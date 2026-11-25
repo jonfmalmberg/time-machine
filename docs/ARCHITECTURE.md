@@ -175,3 +175,7 @@ On the Journey tab the address also carries `jk` (the kind of journey, when it i
 | Google sign-in only | The database's own email sending cannot serve the public | People without a Google account cannot join |
 | Saved history points at data by stable key | Renaming or reordering data never breaks someone's history | Keys can never be reused or changed |
 | Requests are logged, not run on the spot | The hosted site has no way to run a listener or research; a logged request can be batched | The person waits and does not yet see the result (roadmap 8.1b) |
+
+## Visitor analytics
+
+Cloudflare Web Analytics counts page views, referrers, countries and devices without cookies. `src/mods/05_analytics.js` loads its script on the live address only, so test and local visits are not counted. What people do inside the app is counted separately by the site's own usage events (Admin, Usage).
