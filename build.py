@@ -96,6 +96,13 @@ def main():
             json.dump(roadmap.doc(), f, ensure_ascii=False, separators=(',', ':'))
     except Exception as e:                                  # the site must build even if the roadmap cannot be read
         print('roadmap.json not written:', e)
+    # the release notes the owner reviews in Admin, Review (docs/releases/notes.json), newest round first
+    try:
+        notes = json.load(open(os.path.join(ROOT, 'docs', 'releases', 'notes.json'), encoding='utf-8'))
+        with open(os.path.join(OUT, 'release.json'), 'w', encoding='utf-8') as f:
+            json.dump(notes, f, ensure_ascii=False, separators=(',', ':'))
+    except Exception as e:
+        print('release.json not written:', e)
     for p in sorted(glob.glob(os.path.join(SRC, 'static', '*'))):
         shutil.copy(p, os.path.join(OUT, os.path.basename(p)))
 

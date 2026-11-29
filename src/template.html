@@ -1138,8 +1138,8 @@ function showView(v){
   if(v==='list'){ if(selected && listScope==='all') listScope='family'; if(!selected) listScope='all'; filterList(); if(selected) goTo(selected); }
   updateSelbar();
 }
-/* a bare address opens Home (owner, 28 Nov: a calm front door, not the tree); an address that carries a place, time or genre but no view still means the tree, as shared links always have */
-const viewFromHash=()=>{ const h=location.hash.replace('#',''); return VIEWS.includes(h)?h:(/[?&](p|y|g|s|sel|pl|tm|pm|m)=/.test(location.search)?'tree':'home'); };
+/* a bare address opens Home (owner, 28 Nov: a calm front door, not the tree); a link names its own view (src/mods/45_links.js) */
+const viewFromHash=()=>{ const h=location.hash.replace('#',''); return VIEWS.includes(h)?h:'home'; };
 document.querySelectorAll('.vtabs .tab-link').forEach(b=>b.onclick=()=>{ location.hash=b.dataset.view; });
 window.addEventListener('hashchange',()=>showView(viewFromHash()));
 

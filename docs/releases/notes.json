@@ -1,0 +1,138 @@
+{
+ "rounds": [
+  {
+   "id": "2026-11-28-evening",
+   "date": "2026-11-28",
+   "title": "Evening round: arriving, Home, lists, Admin",
+   "note": "Everything pushed to the test site on 28 November after release 9, in one list. Later pushes get their own, shorter round.",
+   "items": [
+    {
+     "id": "e01",
+     "asked": "A shared link must not skip the landing page for someone who is not signed in; remember where they wanted to go and offer it after they are in.",
+     "did": "A link opened by someone not signed in shows the landing page; the link is kept for that tab and taken off the address. After signing in or continuing, Home shows \"Sent to you\" with the link's name and a \"Take me there\" button. Signed-in people go straight to the link.",
+     "test": "In a private window open a link such as ?p=cty:JP&y=1989&s=from:1980. Expect the landing page, then on Home a \"Sent to you: Japan · 1980–1989\" card; \"Take me there\" opens Japan with its songs. Not tried by me: the same through a real Google sign-in."
+    },
+    {
+     "id": "e02",
+     "asked": "Links shared before should follow the site's rules now, with no special case.",
+     "did": "Removed the special case. A link always names its view; a link with a place or time and no view opens on the map with its songs.",
+     "test": "Open an old link of yours while signed in. It should land on the map with the playlist open, or on the view the link names."
+    },
+    {
+     "id": "e03",
+     "asked": "The landing page should make signing in the smoothest path; the places on show must not be a way round it.",
+     "did": "One big button, \"Sign in with Google\". The card of places and songs is display only. \"Continue without an account\" is a small link under the button.",
+     "test": "Look at the landing page signed out. Only the sign-in button should invite a tap."
+    },
+    {
+     "id": "e04",
+     "asked": "Not signed in: every fresh visit goes to the landing page (new tab, reload, after signing out).",
+     "did": "Nothing is remembered about having continued. Signing out also shows the landing page.",
+     "test": "Signed out: reload, open a new tab, type the address again. Each should show the landing page. Sign in, sign out: landing page again."
+    },
+    {
+     "id": "e05",
+     "asked": "The \"Continue without an account\" link is pushed off the page; the page must fit the browser.",
+     "did": "The page now sizes its globe, card and text to the height of the screen.",
+     "test": "On your phone in Safari, portrait: the link should be visible without scrolling. Checked by me at 390×664, 375×548, 360×740, 430×800 and 1280×640. Known: on a phone held sideways (390 high) the link is still below the fold and needs a scroll."
+    },
+    {
+     "id": "e06",
+     "asked": "The landing globe should be a real globe, not a flat picture.",
+     "did": "Drawn by orthographic projection; it turns to each place on show and marks it with a pin.",
+     "test": "Watch the globe: countries should bunch toward the edge, and the pin should sit on the country named in the card."
+    },
+    {
+     "id": "e07",
+     "asked": "The landing page and walkthrough must show, not tell, what the app is for.",
+     "did": "Headline: \"Hear what any place was listening to, in any year.\" Under it, real places and years with three of their songs, changing every five seconds.",
+     "test": "Does a newcomer get it within five seconds? This is the part most open to your judgement."
+    },
+    {
+     "id": "e08",
+     "asked": "There is no homepage. Arriving should feel like walking in the door, not being dropped on the tree.",
+     "did": "A Home tab, first in the bar and the default view: a greeting, four places with songs to go to in one tap, \"Surprise me\", your last three trips when signed in, and rows into the map, the course, the tree, the list and search.",
+     "test": "Sign in: you should land on Home. Tap a place card: map with songs open. First version: nothing personal beyond recent trips yet."
+    },
+    {
+     "id": "e09",
+     "asked": "Leaving the landing page, and signing in, should always go to Home, not my last view.",
+     "did": "Both now arrive at Home.",
+     "test": "Sign in from the landing page while the address still has another view in it."
+    },
+    {
+     "id": "e10",
+     "asked": "A returning member should not get the walkthrough again.",
+     "did": "The question sheet no longer opens by itself. The three hints appear once per device, on the first place someone goes to.",
+     "test": "Sign in on a device where you have used the app: no walkthrough."
+    },
+    {
+     "id": "e11",
+     "asked": "Every signed-in account must have a handle.",
+     "did": "An account with no handle is asked to choose one over the page and cannot go on without it (or signs out).",
+     "test": "Needs an account that has no handle. The rules (3 to 24 letters, digits, underscore; taken names refused) are covered by the automated test."
+    },
+    {
+     "id": "e12",
+     "asked": "Desktop: tabs toward the left, account and settings at the far right.",
+     "did": "Order is now title, view tabs, then search, share, random and the account button at the far right.",
+     "test": "Open the test site on a desktop browser."
+    },
+    {
+     "id": "e13",
+     "asked": "Playlists are capped at 6 or 15 songs; they should be 30 or more when the data has more.",
+     "did": "Found the cap (16, from the days the list was only seeds for a Spotify prompt). Lists now hold up to 40. A list with fewer than 30 is filled out, below a dividing line, from the hits of the four years before, the decade's list and the genres alive there.",
+     "test": "France 1965 should show 30 songs with a line after the 13th. United States 1969 should show 40. \"Made there\" for a country with no home-grown data (Kenya) is still short or empty: that is missing data."
+    },
+    {
+     "id": "e14",
+     "asked": "Yacht rock was not findable; synonyms and related terms must appear in search.",
+     "did": "Search finds other names for a genre, narrower styles inside one, umbrella terms, and styles not in the tree with their nearest genres. 2,227 MusicBrainz terms placed.",
+     "test": "Search: yacht, big band, jazz, emo, acid."
+    },
+    {
+     "id": "e15",
+     "asked": "Known genres must be listed as pending, not hidden; the tree and map should say how many are unplaced.",
+     "did": "The List ends with \"Known, not placed yet\": 666 styles in three parts with their stage and place in the plan. The tree and the map carry a count that opens it.",
+     "test": "List: scroll to the end, open a row. Tree and map: the small count at the bottom left. I looked at the tree only, not the map."
+    },
+    {
+     "id": "e16",
+     "asked": "Admin usage is unclear: people, total actions, actions per visit and time per visit must be separate, with a summary, tabs, and a chart selectable per metric.",
+     "did": "Usage has five tabs: Summary, Features, Places and music, People, Log. One chart switches to any measure and, for a feature, between times done and visits.",
+     "test": "Admin, Usage on the test site. The day-by-day chart works here (the database change is on the test database). Time per visit is only measured properly from 28 Nov."
+    },
+    {
+     "id": "e17",
+     "asked": "Replace Ideas with the roadmap: an ordered list with completion status, what is before the next release, and coverage bars.",
+     "did": "Admin, Roadmap: one bar for the whole roadmap, coverage bars counted from the data at each build, and the items in order with their state.",
+     "test": "Admin, Roadmap. The whole-roadmap bar understates progress: older items were never tagged as they were finished."
+    },
+    {
+     "id": "e18",
+     "asked": "Signing out should return to the landing page.",
+     "did": "It does.",
+     "test": "Account, Sign out."
+    },
+    {
+     "id": "e19",
+     "asked": "Six new genres (copla, dōyō, música guajira, nanguan, Amazigh band music, batuku).",
+     "did": "In the tree with definitions and first playlists. Live since release 9.",
+     "test": "Search for one and open its card."
+    },
+    {
+     "id": "e20",
+     "asked": "Helper messages in your chat were unclear, and \"queue empty\" was wrong.",
+     "did": "The helper's instructions and rulebook now say: read the current dev, retake abandoned work, report in full to the lead on the run log, and end the chat with three parts for you.",
+     "test": "The next helper message you see should have: what the run did, \"Reported to the lead: yes\" with a link, and what, if anything, you must do."
+    },
+    {
+     "id": "e21",
+     "asked": "Release notes in the repository and a place in Admin to review them, mark each item and comment, so the chat is kept for important questions.",
+     "did": "This list. It is docs/releases/notes.json in the repository; your marks and comments are kept in the test database, and I read them at the start of each session.",
+     "test": "Mark an item OK or Needs work and write a comment; reload and check both are still there."
+    }
+   ]
+  }
+ ]
+}

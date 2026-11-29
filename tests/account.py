@@ -290,6 +290,13 @@ with sync_playwright() as pw:
         assert 'the whole roadmap' in txt and '4 of 10' in txt and '41 of 226' in txt and 'shared link' in txt and 'on the test site' in txt, txt
         shot(p, 'admin_roadmap_' + name)
         p.click("[data-rmshow='todo']"); p.wait_for_timeout(200); txt = p.inner_text('#view-me').lower(); assert 'tier a' in txt and 'shared link' not in txt, txt
+        # Review (test site only): release notes with a mark and a comment per item, saved to review_marks
+        p.evaluate("window.__RELEASE={rounds:[{id:'r1',date:'2026-11-28',title:'Evening round',note:'',items:[{id:'e01',asked:'Shared links must not skip the landing page',did:'They do not',test:'Open a link signed out'},{id:'e02',asked:'A homepage',did:'Home tab',test:'Sign in'}]}]}")
+        p.click("[data-adtab='review']"); p.wait_for_timeout(600); txt = p.inner_text('#view-me').lower(); assert 'you asked' in txt and 'a homepage' in txt and 'to check' in txt, txt
+        p.click(".rvitem[data-rv='e02'] [data-rvset='fix']"); p.wait_for_timeout(300); p.fill(".rvitem[data-rv='e02'] .rvcom", 'Too plain'); p.press(".rvitem[data-rv='e02'] .rvcom", 'Tab'); p.wait_for_timeout(300)
+        calls = p.evaluate("window.__sb.calls"); assert sum(1 for c in calls if c == 'upsert review_marks') >= 2, [c for c in calls if 'review' in c]
+        assert p.get_attribute(".rvitem[data-rv='e02'] [data-rvset='fix']", 'aria-pressed') == 'true'
+        shot(p, 'admin_review_' + name)
         p.click("[data-adtab='requests']"); p.wait_for_timeout(400); txt = p.inner_text('#view-me').lower()
         assert 'listener test · japan · 1985' in txt and 'asked 3 times' in txt, txt
         p.click("[data-rq='7']"); p.wait_for_timeout(400); assert 'PROMPT TEXT' in p.input_value('.adprompt')

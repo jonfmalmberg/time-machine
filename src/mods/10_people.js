@@ -158,14 +158,15 @@ async function adminLoad(){ const c=cl(); if(!c) return; AD.at=Date.now();
   if(curView()==='me'&&page==='admin') render(); }
 const pRow=p=>`<button type="button" class="rowb adp" data-ap="${p.id}"><span class="rmedia"><span class="avatar sm${p.status==='active'?'':' guest'}">${p.handle?esc(p.handle.slice(0,1).toUpperCase()):ic('person')}</span></span><span class="rmain"><b>${p.handle?esc(p.handle):'No handle yet'}</b><small>${esc((p.status==='active'?ROLEN[p.role]||p.role:p.status==='pending'?'Waiting':'Suspended')+' · joined '+fmtD(Date.parse(p.joined)))}</small></span>${p.status==='pending'?`<span class="lbtn primary adok" data-ok="${p.id}">Let in</span>`:`<span class="rchev">${ic('chev')}</span>`}</button>`;
 /* The admin page has four parts: Usage (what people did), People, Requests and Ideas (decision D24). */
-let ADTAB='usage'; try{ const v=localStorage.getItem('wmft-adtab'); if(['usage','people','requests','roadmap'].includes(v)) ADTAB=v; }catch(e){}
+let ADTAB='usage'; try{ const v=localStorage.getItem('wmft-adtab'); if(['usage','people','requests','roadmap','review'].includes(v)) ADTAB=v; }catch(e){}
 function adminHtml(){ if(!AD.people&&!AD.err){ if(Date.now()-AD.at>3000) adminLoad(); return `<p class="fine adwait">Reading…</p>`; }
   if(Date.now()-AD.at>30000) adminLoad();
   const s=AD.stats||{}, P=AD.people||[], mine=me(), wait=P.filter(p=>p.status==='pending'), rest=P.filter(p=>p.status!=='pending'&&(!mine||p.id!==mine.id));
-  const tabs=[['usage','Usage'],['people','People'],['requests','Requests'+(s.requests?' '+s.requests:'')],['roadmap','Roadmap']];   /* Roadmap took the place of Ideas (owner, 28 Nov); the ideas table is kept in the database, untouched */
+  const tabs=[['usage','Usage'],['people','People'],['requests','Requests'+(s.requests?' '+s.requests:'')],['roadmap','Roadmap'],...(window.WMCFG&&WMCFG.env==='prod'?[]:[['review','Review']])];   /* Roadmap took the place of Ideas (owner, 28 Nov); the ideas table is kept in the database, untouched */
   let h=`<div class="meadmin">${AD.err?`<p class="fine acctmsg">${esc(AD.err)}</p>`:''}<span class="seg adtabs" role="tablist">${tabs.map(([k,l])=>`<button type="button" role="tab" data-adtab="${k}" aria-pressed="${ADTAB===k}">${l}</button>`).join('')}</span>`;
   if(ADTAB==='usage') h+=usageHtml(s);
   else if(ADTAB==='roadmap') h+=roadmapHtml();
+  else if(ADTAB==='review') h+=reviewHtml();
   else if(ADTAB==='people') h+=`${wait.length?`<p class="shlabel">Waiting to be let in</p><div class="rows">${wait.map(pRow).join('')}</div>`:''}
     <p class="shlabel">Signed-in people</p>${rest.length?`<div class="rows">${rest.map(pRow).join('')}</div>`:`<p class="fine adnone">Nobody else has signed in yet.</p>`}
     <p class="fine">New accounts are let in at once. Approval will apply to filing issues and voting when those are built.</p>`;
@@ -241,6 +242,28 @@ function usageHtml(s){ const D=US.data, S=US.series;
       <p class="shlabel">Travel log, all time</p><div class="mestats">${cell(T.total,'trips')}${cell(T.reviewed,'reviewed')}${cell(T.rated,'scored')}${cell(T.mean_rating,'mean score')}${cell((T.by_status||{}).loved||0,'loved')}${cell((T.by_status||{}).left||0,'not for me')}</div>`; }
   else { h+=`<p class="shlabel">Every action recorded, as stored</p><div class="adtop">${(D.actions||[]).map(r=>`<div class="adbarrow"><span class="adbl">${esc(r.action)}</span><span class="adbt"></span><span class="adbn">${r.n}${r.member?` <small>${r.member} signed in</small>`:''}</span></div>`).join('')}</div><p class="shlabel">Anonymous usage log</p>${anonHtml(s)}`; }
   return h; }
+
+/* Review (test site only; owner, 28 Nov): the lead's release notes, one round per push to the test site, each item saying what
+   was asked, what was done and what to look at. The owner marks each item and can write a comment; marks live in the test
+   database (review_marks, owner only) and the lead reads them at the start of a session, so the chat is kept for questions. */
+let RV={doc:null,marks:null,err:'',at:0,busy:false,show:'open'};
+async function reviewLoad(){ if(RV.busy) return; RV.busy=true; RV.at=Date.now(); await null;
+  try{ RV.doc=window.__RELEASE||await (await fetch('release.json',{cache:'no-store'})).json(); RV.err=''; }catch(e){ RV.doc=null; RV.err='The release notes could not be read.'; }
+  try{ const c=cl(); const r=c?await c.from('review_marks').select('item,status,comment,updated_at'):null; RV.marks={}; ((r&&r.data)||[]).forEach(m=>{ RV.marks[m.item]=m; }); if(r&&r.error) RV.err='Your marks could not be read: '+(r.error.message||''); }catch(e){ RV.marks={}; }
+  RV.busy=false; if(curView()==='me'&&page==='admin'&&ADTAB==='review') render(); }
+async function reviewSave(item,patch){ const c=cl(); if(!c) return; const cur=(RV.marks&&RV.marks[item])||{item,status:'open',comment:null}, row={item,status:patch.status||cur.status||'open',comment:patch.comment!==undefined?(patch.comment||null):(cur.comment||null),updated_at:new Date().toISOString()};
+  RV.marks=RV.marks||{}; RV.marks[item]=row;
+  try{ const r=await c.from('review_marks').upsert(row); if(r&&r.error) RV.err='Not saved: '+(r.error.message||''); else RV.err=''; }catch(e){ RV.err='Not saved.'; } }
+const RVST=[['open','Not looked at'],['ok','OK'],['fix','Needs work'],['later','Later']];
+function reviewHtml(){ const d=RV.doc; if(!d||!RV.marks){ if(!RV.busy&&(!RV.at||Date.now()-RV.at>8000)) reviewLoad(); return `<p class="fine adwait">${RV.err?esc(RV.err):'Reading…'}</p>`; }
+  const st=id=>(RV.marks[id]&&RV.marks[id].status)||'open', all=(d.rounds||[]).flatMap(r=>r.items), cnt=k=>all.filter(i=>k==='all'||st(i.id)===k).length;
+  const seg=`<span class="seg rmseg">${[['open','To look at'],['fix','Needs work'],['ok','OK'],['later','Later'],['all','All']].map(([k,l])=>`<button type="button" data-rvshow="${k}" aria-pressed="${RV.show===k}">${l} ${cnt(k)}</button>`).join('')}</span>`;
+  const rounds=(d.rounds||[]).map(r=>{ const I=r.items.filter(i=>RV.show==='all'||st(i.id)===RV.show); if(!I.length) return '';
+    return `<p class="shlabel">${esc(r.title)} · ${esc(r.date)}</p>${r.note?`<p class="fine rvnote">${esc(r.note)}</p>`:''}${I.map(i=>{ const m=RV.marks[i.id]||{};
+      return `<div class="rvitem" data-rv="${esc(i.id)}"><p class="rvasked"><small>You asked</small>${esc(i.asked)}</p><p><small>Done</small>${esc(i.did)}</p><p><small>To check</small>${esc(i.test)}</p>
+        <span class="seg rvseg">${RVST.map(([k,l])=>`<button type="button" data-rvset="${k}" aria-pressed="${st(i.id)===k}">${l}</button>`).join('')}</span>
+        <textarea class="rvcom" rows="2" placeholder="Your comment" aria-label="Your comment on this item">${esc(m.comment||'')}</textarea></div>`; }).join('')}`; }).join('');
+  return `${RV.err?`<p class="fine acctmsg">${esc(RV.err)}</p>`:''}${seg}${rounds||'<p class="fine adnone">Nothing in this group.</p>'}<p class="fine">The notes are a file in the repository, written at each push to the test site. Your marks and comments are saved as you make them and are read by the lead at the start of its next session.</p>`; }
 
 /* Roadmap: the lead's own roadmap (docs/ROADMAP.md) and the coverage figures, written beside the page as roadmap.json at
    every build by tools/roadmap.py. An ordered list with each item's state, what is waiting for the next release, and bars for
@@ -343,6 +366,10 @@ async function openTester(id){ const p=(AD.people||[]).find(x=>x.id===id), c=cl(
   host.innerHTML=error?`<p class="fine">${esc(error.message||'Could not read.')}</p>`:(data&&data.length?`<div class="triplist adtl">${data.map(r=>`<div class="adtrip">${tripRow(fromDb(r),false)}</div>`).join('')}</div>${data.length===200?'<p class="fine">Showing the latest 200.</p>':''}`:`<p class="fine">No travels yet.</p>`); }
 function wireAdmin(box){ box.querySelectorAll('[data-adtab]').forEach(x=>x.onclick=()=>{ ADTAB=x.dataset.adtab; try{ localStorage.setItem('wmft-adtab',ADTAB); }catch(e){} render(); });
   box.querySelectorAll('[data-addays]').forEach(x=>x.onclick=()=>{ US.days=+x.dataset.addays; US.data=null; US.at=0; render(); });
+  box.querySelectorAll('[data-rvshow]').forEach(x=>x.onclick=()=>{ RV.show=x.dataset.rvshow; render(); });
+  box.querySelectorAll('.rvitem').forEach(it=>{ const id=it.dataset.rv;
+    it.querySelectorAll('[data-rvset]').forEach(b=>b.onclick=async()=>{ it.querySelectorAll('[data-rvset]').forEach(x=>x.setAttribute('aria-pressed',String(x===b))); await reviewSave(id,{status:b.dataset.rvset}); });   /* the row stays where it is until the group is changed, so a comment can still be written */
+    const ta=it.querySelector('.rvcom'); if(ta) ta.addEventListener('change',()=>reviewSave(id,{comment:ta.value.slice(0,4000)})); });
   box.querySelectorAll('[data-rmshow]').forEach(x=>x.onclick=()=>{ RM.show=x.dataset.rmshow; render(); });
   box.querySelectorAll('[data-ustab]').forEach(x=>x.onclick=()=>{ US.tab=x.dataset.ustab; try{ localStorage.setItem('wmft-ustab',US.tab); }catch(e){} render(); });
   box.querySelectorAll('[data-usmode]').forEach(x=>x.onclick=()=>{ US.mode=x.dataset.usmode; render(); });
