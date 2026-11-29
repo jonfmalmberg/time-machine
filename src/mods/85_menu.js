@@ -21,7 +21,7 @@ function aboutHtml(v){ let cd=0, cc=0; try{ for(const iso in YEARL){ const d=new
   <p>The tree holds ${N.length} movements in ${Object.keys(TRADM).length} traditions. The songs come from three places, best first: published year-end charts (${cd} country-decades so far), researched decade lists (${cc} countries), and hand-picked example tracks for each genre.</p>
   <p>Each playlist says which of these it used, and whether its sources have been checked. Where a place and time has no song list yet, the playlist falls back on the genres alive there and says so; you can ask for research under Research in the playlist sheet.</p>
   <h3>Your travels</h3>
-  <p>Testers sign in with Google from the round button at the top right. Every playlist a tester takes is logged under Account: mark each trip as stayed, loved, left early or never boarded, and random picks and journeys then skip what you have heard and lean toward what you liked. A tester's account keeps a handle, that log with its ratings and notes, and which parts of the app they use.</p><p>Without an account nothing is kept about you. To help decide what to build next, the site records what visitors do in it (views opened, places and years chosen, prompts copied) with no name, address or device identifier: only what was used, never who used it. Nothing is stored on your device for this.</p>
+  <p>Testers sign in with Google from the round button at the top right. Every playlist a tester takes is logged under Account: mark each trip as stayed, loved, left early or never boarded, and random picks and journeys then skip what you have heard and lean toward what you liked. A tester's account keeps a handle, that log with its ratings and notes, and which parts of the app they use.</p><p>Without an account nothing is kept about you. To help decide what to build next, the site records what visitors do in it (views opened, places and years chosen, searches, prompts copied) with no name, address or device identifier: only what was used, never who used it. Nothing is stored on your device for this.</p>
   ${note?`<h3>This view</h3><p>${note.innerHTML}</p>`:''}${v==='tree'?'<h3>Reading the tree</h3>':''}`; }
 document.getElementById('helpbtn').addEventListener('click',()=>{ const v=curView(); document.getElementById('helpnote').innerHTML=aboutHtml(v); document.getElementById('helpkey').hidden=v!=='tree';
   ['sub','method'].forEach(id=>{ const e=document.getElementById(id); if(e) e.hidden=true; }); const t=document.querySelector('#sheet-help .sheet-head b'); if(t) t.textContent='World Music Time Machine'; UI.sheet.open('help'); });
@@ -74,7 +74,13 @@ document.getElementById('msearchb').addEventListener('click',openSearch);
 document.getElementById('mscancel').addEventListener('click',closeSearch);
 sq.addEventListener('input',paintRes);
 sq.addEventListener('keydown',e=>{ if(e.key==='Enter'){ const b=res.querySelector('[data-k]'); if(b) b.click(); } else if(e.key==='Escape') closeSearch(); });
-res.addEventListener('click',e=>{ const b=e.target.closest('[data-k]'); if(!b) return; const k=b.dataset.k, t=k[0], id=k.slice(2), v=curView(); closeSearch();
+/* what people look for: the row chosen (and whether it was a genre's own name, another name, a part, an umbrella or a style
+   not in the tree), and words that found nothing. This is how the styles to add next are chosen (roadmap 3.9, 3.10). */
+let missT=0;
+sq.addEventListener('input',()=>{ clearTimeout(missT); missT=setTimeout(()=>{ const q=sq.value.trim(); if(q.length>2&&res.querySelector('.rempty')){ try{ window.TRACK&&window.TRACK('searchmiss',{q:q.slice(0,40)}); }catch(e){} } },1800); });
+res.addEventListener('click',e=>{ const b=e.target.closest('[data-k]'); if(!b) return; const k=b.dataset.k, t=k[0], id=k.slice(2), v=curView();
+  try{ const title=(b.querySelector('b')||{}).textContent||'', g=t==='u'?(DATA.groups||[])[+id]:null; window.TRACK&&window.TRACK('search',{k:t==='u'?(g&&g.kind==='near'?'near':'umbrella'):t,id:t==='y'?null:id.slice(0,40),as:title.slice(0,40)}); }catch(e2){}
+  closeSearch();
   if(t==='g'){ select(id); if(['journey','data','me'].includes(v)){ location.hash='list'; setTimeout(()=>goTo(id),300); } else if(v==='list') goTo(id); }
   else if(t==='u'){ const g=(DATA.groups||[])[+id]; if(g){ location.hash='list'; setTimeout(()=>{ const f=document.getElementById('lfilter'); f.value=g.name; filterList(); },300); } }
   else if(t==='t'){ FG={k:'trad',id}; stApply(); try{ applyHighlight(); }catch(e){} if(['journey','me'].includes(v)) location.hash='tree'; }
