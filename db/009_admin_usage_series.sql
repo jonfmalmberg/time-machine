@@ -13,6 +13,8 @@
 --   actions  one row per day, kind of visitor and action: how many times it
 --            was done (n), in how many visits (visits), and by how many
 --            different signed-in accounts (people).
+--   search, searchmiss   the search results people chose and the words that
+--            found nothing, most frequent first (40 each).
 --   totals   the same two shapes over the whole period, because people and
 --            medians cannot be added up from the daily rows.
 --
@@ -61,6 +63,13 @@ select json_build_object(
   'actions', (select coalesce(json_agg(x order by x.d, x.who, x.action), '[]'::json) from (
       select d, who, action, count(*) as n, count(distinct session) as visits, count(distinct user_id) as people
         from ua group by d, who, action) x),
+  -- what people look for: the search rows chosen (kind 'near' is a style the tree does not hold yet), and words that found nothing
+  'search', (select coalesce(json_agg(x order by x.n desc), '[]'::json) from (
+      select ref->>'k' as kind, ref->>'as' as term, count(*) as n, count(distinct session) as visits
+        from u where action = 'search' and ref->>'as' is not null group by 1, 2 order by 3 desc limit 40) x),
+  'searchmiss', (select coalesce(json_agg(x order by x.n desc), '[]'::json) from (
+      select lower(ref->>'q') as term, count(*) as n, count(distinct session) as visits
+        from u where action = 'searchmiss' and ref->>'q' is not null group by 1 order by 2 desc limit 40) x),
   'totals', json_build_object(
     'who', (select coalesce(json_agg(x), '[]'::json) from (
       select who, count(*) as visits, count(distinct uid) as people, coalesce(sum(acts), 0) as actions,

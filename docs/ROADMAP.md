@@ -128,7 +128,7 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 3.6 Styles the tree does not hold, tier A: 40 new records in five batches of eight (A1 to A5), each researched, reviewed, integrated and rewired as set out in [`research/2026-11-28-styles-not-in-the-tree.md`](research/2026-11-28-styles-not-in-the-tree.md). Order: A1 (hard rock, blues rock, folk rock, country and southern rock, emo, nu metal, industrial, post-rock), A2 (hardcore techno, musical theatre, new age, easy listening, Hindu devotional song, nasheed, Cajun, minstrelsy), A3 (Chinese revolutionary song, marchinha, guarania, dimotiko, chanson québécoise, Bhojpuri pop, lambada, gwo ka), A4, A5. Helper assignments H33 to H37, interleaved with 3.4.
 - 3.7 After each A batch is integrated: move its terms from "not in the tree yet" to the new record, and narrow the neighbours' definitions it takes from.
 - 3.8 Tier B: 79 further records, after 3.4 and 3.6. Not yet ordered among themselves.
-- 3.9 `doing` Tier C (516 search pointers): the search (on the test site) now records which row is chosen and which words find nothing. To do: a table in Admin, Usage, of the most tapped pointers and the most common misses; promote from it.
+- 3.9 `doing` Tier C (516 search pointers): the search (on the test site) now records which row is chosen and which words find nothing. Admin, Usage, Places and music now lists the styles searched for that the tree does not hold, the searches that found nothing and the results chosen (built 28 Nov; needs `db/009` on the database). To do: promote from it once there is data.
 - 3.10 Terms outside MusicBrainz's list (other vocabularies, other languages) are not covered yet.
 
 **Done when:** the coverage table shows every genre passed or flagged.
