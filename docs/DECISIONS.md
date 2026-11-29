@@ -4,6 +4,20 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 
 ## 2026-11-23
 
+### D42. A song list is up to 40 songs, and a short one is filled out to 30 (owner, 28 Nov)
+- **Owner:** many playlists have 6 or 15 songs though the category has far more; Spotify's have about 30. A visitor must not get a tiny playlist in the Songs view.
+- **Cause found:** the list was first built as seeds for a Spotify prompt: 16 songs at most, cut again to fit 2,000 characters, and the Songs tab showed that cut list. Genre fallbacks took at most 6 songs from the leading genre.
+- **Choice:** the visitor's list holds up to 40 songs. The prompt text keeps a 16-song seed list. A list from a year or decade with fewer than 30 songs is filled out, after its own songs and below a line that says so: the top hits of the four years before, then the decade's researched list, then songs from the genres alive there. The source note above the list stays true for the songs above the line.
+- **Checked:** ten places and times before and after (for example France 1965: 13 became 30; Nigeria 1978: 6 became 30; the United States 1969: 16 became 40).
+- **Not known:** whether the filled-out tail feels right to a local; the synthetic listener tests on file were run on the short lists and have not been rerun.
+
+### D41. The landing page shows the app working; a shared link does not skip it (owner, 28 Nov)
+- **Owner:** people he shares the app with do not understand what it is for. The landing page and the walkthrough must show at once why to use it; no write-ups, users do not read. A shared link must not skip the landing page for someone not signed in (the page is the friction that encourages signing in). The Earth must be a real globe, not a flat picture. A returning member must not get the walkthrough again.
+- **Built (first version, not yet reacted to):** the globe is drawn by orthographic projection and turns to a real place, marked with a pin; a card under it shows that place and year with three songs on file for it, changing every five seconds through up to eight examples; the headline is "Hear what any place was listening to, in any year."; the plain button reads "Go to Brazil, 1972" and lands there with the songs open. The walkthrough is three hints (play a song; change the place and year; take the whole playlist) and is shown to a signed-in person only when the account is minutes old.
+- **Shared links:** the landing page shows, the linked view waits behind it, either button opens it; the link's words are kept in the browser across the trip to Google.
+- **Also recorded:** search rows chosen and words that find nothing are now usage events (said in the About sheet).
+- **Not known:** whether this makes a newcomer want to use it; the sign-in round trip with a shared link has not been tried with a real Google account; examples come from the 41 countries with year lists, so the page shows no place the data does not cover.
+
 ### D40. Each style the tree does not hold gets a tier and its tasks (owner, 28 Nov)
 - **Owner:** of the real styles found missing, place each one's research and integration tasks on the roadmap; decide what each needs for the site's goal; most important first.
 - **Choice:** 782 styles in three tiers, listed one by one in `docs/research/2026-11-28-styles-not-in-the-tree.md`. A: 40 new records first, in five batches (150 of the terms). B: 79 records later (116 terms). C: 516 stay search pointers until visitors' taps show which matter.

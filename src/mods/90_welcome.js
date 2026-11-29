@@ -15,23 +15,24 @@ function choices(){ const h=home(), far=['JP','BR','SE','US','CA'].filter(i=>i!=
   far.slice(0,h?1:2).forEach(i=>out.push({iso:i,dec:bestDecade(i),why:out.length?'Somewhere else entirely':'A place to start'}));
   return out; }
 function go(iso,dec){ stopPlay(); GP=null; setPlace({k:'cty',iso}); setYear(Math.min(T1,dec+9)); setStay('from',dec); FG=null; stApply(); applyHighlight(); syncLegend();
-  if(curView()!=='map') location.hash='map';
+  arrive('cty:'+iso,dec); }
+/* one year in one country: where the landing page sends a newcomer */
+function goYear(iso,y){ mark(); stopPlay(); GP=null; setPlace({k:'cty',iso}); setYear(y); setStay('from',y); FG=null; stApply(); applyHighlight(); syncLegend(); arrive('cty:'+iso,y); }
+function arrive(to,d){ if(curView()!=='map') location.hash='map';
   STTAB='songs'; stPanelOpen=true; stBarUI(); stPanelUpdate(); coach(1);
   if(window.FILTERS&&window.FILTERS.paint){ try{ window.FILTERS.paint(); }catch(e){} }
-  try{ window.TRACK&&window.TRACK('welcome',{to:'cty:'+iso,d:dec}); }catch(e){} }
-/* four hints, one at a time, under the playlist's tabs: play a song; where the whole playlist is; where to go next; where
-   the travel log is */
-let step=0;
-const HINT={1:()=>`This is what was on the radio there. Tap ${UI.ic('play')} to hear a song.`,
-  2:()=>`Want all of it? Open <b>Listen</b> for a playlist on Spotify, YouTube or Apple Music, or the plain song list.`,
-  3:()=>`Now try other years with the chips at the top, or open <b>Sounds</b> to follow a genre to where it came from.`,
-  4:()=>(window.ACCOUNT&&window.ACCOUNT.user&&window.ACCOUNT.user())?`Everywhere you go is kept in your travel log. It is under the round button at the top right.`:`The round button at the top right is your account. Sign in there and the places you visit are kept in a travel log.`};
+  try{ window.TRACK&&window.TRACK('welcome',{to,d}); }catch(e){} }
+/* three hints, one at a time, under the playlist's tabs: play a song; make it yours; take the whole playlist */
+let step=0; const LASTH=3;
+const HINT={1:()=>`This is what people there were listening to. Tap ${UI.ic('play')} to hear a song.`,
+  2:()=>`Now make it yours: the chips at the top change the place and the year. Try your home town, the year you were sixteen.`,
+  3:()=>`Want all of it? <b>Listen</b> turns this into a playlist on Spotify, YouTube or Apple Music.`};
 function coach(n){ step=n; const c=document.getElementById('stcoach'); if(!c) return; c.hidden=!n;
-  const lt=document.querySelector('#sttabs button[data-sttab="listen"]'); if(lt) lt.classList.toggle('nudge',n===2);
-  const wb=document.getElementById('whobtn'); if(wb) wb.classList.toggle('nudge',n===4);
-  if(n) c.innerHTML=`<span>${HINT[n]()}</span><span class="stcoachf"><small>${n} of 4</small><button type="button" class="lbtn" id="stcoachn">${n<4?'Next':'Done'}</button></span>`; }
+  const lt=document.querySelector('#sttabs button[data-sttab="listen"]'); if(lt) lt.classList.toggle('nudge',n===3);
+  document.querySelectorAll('.fpills').forEach(f=>f.classList.toggle('nudge',n===2));
+  if(n) c.innerHTML=`<span>${HINT[n]()}</span><span class="stcoachf"><small>${n} of ${LASTH}</small><button type="button" class="lbtn" id="stcoachn">${n<LASTH?'Next':'Done'}</button></span>`; }
 /* every hint can be stepped past with its own button, so the tour never depends on the person doing the thing it names */
-document.addEventListener('click',e=>{ if(e.target.closest&&e.target.closest('#stcoachn')){ coach(step<4?step+1:0); } });
+document.addEventListener('click',e=>{ if(e.target.closest&&e.target.closest('#stcoachn')){ coach(step<LASTH?step+1:0); } });
 /* While the tour is on, a play button does not leave the app: it shows what it would open, and the tour moves on. The
    button still answers the tap, so it never feels dead. */
 let tip=null, tipT=0;
@@ -47,12 +48,13 @@ function show(){ const C=choices(), row=(attr,icon,t,sub)=>`<button type="button
     if(w==='skip'){ try{ window.TRACK&&window.TRACK('welcome',{to:'skip'}); }catch(_){} return; }
     setTimeout(()=>{ if(w==='surprise'){ if(curView()!=='map') location.hash='map'; setTimeout(()=>{ const x=document.getElementById('rolltp'); if(x) x.click(); STTAB='songs'; setTimeout(()=>coach(1),400); try{ window.TRACK&&window.TRACK('welcome',{to:'surprise'}); }catch(_){} },350); }
       else { const c=C[+w]; if(c) go(c.iso,c.dec); } },300); }; }
-window.WELCOME={ show, hold, tab(t){ if(step===2&&t==='listen') coach(3); } };
-document.addEventListener('click',e=>{ if(step===4&&e.target.closest&&e.target.closest('#whobtn')) coach(0); });
-/* Shown once per device: straight away to a signed-in person (signing in offers the walkthrough), and to a visitor without
-   an account when they leave the landing page by "Explore without an account" (the landing page calls show()). */
+window.WELCOME={ show, hold, go:goYear, tab(t){ if(step===3&&t==='listen') coach(0); } };
+/* Shown once: to a person signing in for the first time (their account is minutes old; a returning member on a new
+   device or browser is not walked through again: owner, 28 Nov), and to a visitor without an account when they leave the
+   landing page by "Explore without an account" (the landing page calls show()). Anyone can reopen it from the About sheet. */
+const fresh=u=>{ const t=Date.parse((u&&u.created_at)||''); return !!t&&Date.now()-t<15*60*1000; };
 const asked=/[?&]welcome=1\b/.test(location.search), linked=/[?&](p|y|g|pl|sel|v|invite)=/.test(location.search);
 setTimeout(()=>{ try{ if(asked){ show(); return; } if(seen()||linked||navigator.webdriver||(window.LANDING&&window.LANDING.up)) return;
-    const start=()=>{ if(!seen()&&window.ACCOUNT&&window.ACCOUNT.user&&window.ACCOUNT.user()) show(); };
+    const start=()=>{ const u=window.ACCOUNT&&window.ACCOUNT.user&&window.ACCOUNT.user(); if(!seen()&&u&&fresh(u)) show(); };
     start(); if(window.ACCOUNT&&window.ACCOUNT.onChange) window.ACCOUNT.onChange(()=>{ if(!document.getElementById('sheet-detail')||UI.sheet.current()!=='detail') start(); });
   }catch(e){ console.error('welcome',e); } },900);

@@ -36,6 +36,13 @@ The app only succeeds if it feels good to use. Rules here are a floor; the visio
 - A change to how something looks goes to the owner first as before-and-after screenshots (phone width), made locally. It is pushed only after he has reacted to the pictures. A build is not spent on a first impression of a layout.
 - One demo per review round: everything waiting for the owner goes onto `dev`, pushed once. Not one branch and one build per feature.
 
+## How the owner and the lead work (owner, 28 Nov)
+- A comment from the owner goes onto the roadmap where it belongs, by the lead's judgement, unless he says he wants it done right away. The lead then keeps working the roadmap, most valuable first, with the resources it has.
+- When the owner asks the lead to work on outstanding items on its own, stopping and starting is not the target: he is not always at the computer. The lead goes from one item to the next and does not end a session while it has work it can do.
+- When the two are working together on something, the lead answers what he is commenting on.
+- The site is updated in significant chunks, perhaps once or twice a day or less, to save Cloudflare builds. The lead presents what it has done clearly for the owner to review and approve; a release to `main` follows his approval.
+- Large runs are staged: a pilot, read in full, the brief adjusted, then a few in parallel, checked before the next few. Never the whole job at once.
+
 ## Reporting to the owner
 - Write to the owner as to a manager: the outcome, what needs his decision, what is blocked. No account of each run, rerun or count unless it changes a decision.
 - Open questions are kept in one numbered list and re-presented whole until answered.

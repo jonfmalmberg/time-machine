@@ -148,12 +148,13 @@ input[type=range]{accent-color:var(--accent)}
 #tpflash{z-index:60}
 /* larger screens: tabs join the top bar, sheets become cards */
 @media (min-width:860px){
-  .app{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);grid-template-areas:"top tabs" "filters filters" "content content"}
-  .topbar{padding-right:8px} .topbar h1{min-width:150px}
-  .tabbar{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;justify-content:flex-end;align-items:center;gap:2px;padding:6px 16px 0 0}
+  /* desktop order (owner, 28 Nov): title, then the view tabs toward the left, then search, share and the account button at the far right, as desktop apps have it */
+  .app{grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto minmax(0,1fr);grid-template-areas:"title tabs actions" "filters filters filters" "content content content"}
+  .topbar{display:contents} .topbar h1{grid-area:title;width:190px;box-sizing:border-box;align-self:center;padding:6px 8px 0 16px}
+  .tb-actions{grid-area:actions;align-self:center;padding:6px 12px 0 0}
+  .tabbar{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;justify-content:flex-start;align-items:center;gap:2px;padding:6px 8px 0 4px}
   .tab-link{flex:none;flex-direction:row;gap:6px;font-size:13.5px;padding:7px 12px;border-radius:9px} .tab-link .ic{width:18px;height:18px}
   .tab-link[aria-selected="true"]{background:var(--tintbg)}
-  .topbar{order:0} .tb-actions{margin-left:12px}
   .content{margin:0 12px 12px;border-radius:14px;border:.5px solid var(--sep)}
   .sheet{left:50%;right:auto;width:520px;margin-left:-260px;bottom:20px;border-radius:18px;max-height:80dvh}
   .stpanel{left:auto;right:24px;bottom:24px;width:420px;border-radius:18px;max-height:76dvh}
@@ -331,9 +332,17 @@ input[type=range]{accent-color:var(--accent)}
 #landing.out{opacity:0;pointer-events:none}
 .lstars{position:absolute;inset:-10%;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 78% 12%,#cfd8ff 50%,transparent 51%),radial-gradient(1.4px 1.4px at 64% 72%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 28% 64%,#bcd 50%,transparent 51%),radial-gradient(1px 1px at 90% 48%,#fff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 42% 8%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 6% 82%,#dde 50%,transparent 51%),radial-gradient(1px 1px at 52% 90%,#fff 50%,transparent 51%);opacity:.7;animation:ltw 7s ease-in-out infinite alternate}
 @keyframes ltw{from{opacity:.45}to{opacity:.85}}
-.ltext{position:relative;text-align:center;max-width:420px} .ltext h1{font:700 clamp(34px,9.4vw,52px)/1.02 var(--display);letter-spacing:-.03em;margin:0 0 12px} .ltext p{font:400 clamp(16px,4.4vw,19px)/1.35 var(--body);color:#c9cdf2;margin:0;text-wrap:balance}
-.lglobe{position:relative;order:-1;width:min(74vw,44vh,420px);aspect-ratio:1;border-radius:50%;margin-top:2vh;flex:none;box-shadow:0 0 0 1px rgb(120 170 255 / .25),0 0 60px 6px rgb(70 130 255 / .35),0 0 160px 40px rgb(60 90 220 / .22);transform:rotate(-12deg)}
+.ltext{position:relative;text-align:center;max-width:420px} .ltext h1{font:600 clamp(15px,4.2vw,18px)/1.2 var(--body);letter-spacing:.02em;color:#9fb0ee;margin:0 0 8px} .ltext p{font:700 clamp(25px,7.2vw,36px)/1.08 var(--display);letter-spacing:-.025em;color:#fff;margin:0;text-wrap:balance}
+.lglobe{position:relative;order:-1;width:min(62vw,32vh,360px);aspect-ratio:1;border-radius:50%;margin-top:2vh;flex:none;box-shadow:0 0 0 1px rgb(120 170 255 / .25),0 0 60px 6px rgb(70 130 255 / .35),0 0 160px 40px rgb(60 90 220 / .22);transform:rotate(-12deg)}
 .learth{position:absolute;inset:0;border-radius:50%;background:#16306b center/auto 100% repeat-x;animation:lspin 80s linear infinite;opacity:0;transition:opacity .8s ease} #landing.lit .learth{opacity:1}
+.lcanvas{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;opacity:0;transition:opacity .8s ease} #landing.lit .lcanvas{opacity:1}
+.lglobe.true{transform:none}
+.lcard{appearance:none;border:.5px solid rgb(160 190 255 / .28);background:rgb(20 28 70 / .55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#fff;border-radius:16px;padding:12px 16px 12px;width:100%;max-width:380px;display:flex;flex-direction:column;gap:3px;text-align:left;cursor:pointer;opacity:0;transform:translateY(6px);transition:opacity .25s ease,transform .25s ease;min-height:118px}
+.lcard.in{opacity:1;transform:none}
+.lwhere{display:flex;align-items:baseline;gap:8px;margin-bottom:3px} .lwhere b{font:700 20px/1.15 var(--display);letter-spacing:-.02em} .lwhere i{font:600 20px/1.15 var(--display);font-style:normal;color:#8fb6ff}
+.lsong{font:400 14px/1.3 var(--body);color:rgb(225 232 255 / .78);white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .lsong b{font-weight:600;color:#fff}
+.lhear{position:absolute;right:14px;top:13px;font:600 13px var(--body);color:#8fb6ff} .lcard{position:relative}
+.lshared{margin:0 0 10px;font:500 14px/1.35 var(--body);color:rgb(235 240 255 / .92);text-align:center}
 @keyframes lspin{from{background-position:0 0}to{background-position:200% 0}}
 .lshade{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgb(255 255 255 / .22) 0,rgb(255 255 255 / 0) 34%),radial-gradient(circle at 62% 60%,rgb(0 0 0 / 0) 48%,rgb(0 4 20 / .55) 78%,rgb(0 2 12 / .9) 100%);box-shadow:inset -18px -14px 50px rgb(0 0 20 / .7),inset 6px 6px 22px rgb(140 190 255 / .28)}
 .lbtns{position:relative;width:100%;max-width:380px;display:flex;flex-direction:column;gap:10px}
@@ -346,6 +355,7 @@ input[type=range]{accent-color:var(--accent)}
 /* walkthrough: the Listen tab is pointed at during the second hint */
 .sttabs button.nudge{position:relative;color:var(--accent)} .sttabs button.nudge::after{content:"";position:absolute;top:5px;right:8px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
 .gfset[aria-pressed="true"]{background:var(--tintbg);color:var(--accent)} .gplrow{flex-wrap:wrap}
+.fpills.nudge{box-shadow:0 0 0 2px var(--accent);border-radius:14px}
 .avatar.nudge{box-shadow:0 0 0 3px var(--accent)}
 
 /* the capsule: named filter or selection, top centre of the tree, map and tunnel */

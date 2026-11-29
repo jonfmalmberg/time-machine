@@ -68,6 +68,11 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 1.5b Per-service track ids for songs (Apple first, by the free iTunes lookup; then YouTube video ids; Spotify needs the owner's developer app), so the play arrow opens the song itself and ready-made playlists and in-app YouTube playback become possible.
 - 1.5c A mixed-place filter with no list of its own should not fall back to an unrelated list.
 - 1.5a Ready-made playlists: a link to a real playlist on a service, stored per place and time or genre, offered first under "Get the playlist" where one exists.
+- 1.5a `night` (owner, 28 Nov) A shared link no longer skips the landing page for someone who is not signed in: the linked view waits behind it and opens on either button, and the link survives the trip to Google and back. Not yet tried with a real Google sign-in.
+- 1.5b `night` (owner, 28 Nov) The landing Earth is a true globe (orthographic projection), not a flat picture sliding past.
+- 1.5c `night` (owner, 28 Nov) The walkthrough is shown only to an account that is minutes old, not to a returning member on a new device.
+- 1.5d **Top of the product track (owner, 28 Nov: everyone he has shown the app to is confused about what it is for).** The landing page and the walkthrough must show, not tell, what the app does and why to use it, and make a newcomer want to try it at once. No write-ups. Before-and-after screenshots to the owner first. `night`, first version built 28 Nov: the landing page turns the globe to a real place and year and lists three of its songs, changing every five seconds; one tap goes there with the songs open; the headline is one line; the walkthrough is three hints. Waiting for the owner's reaction to the screenshots.
+- 1.5e `night` (owner, 28 Nov) Song lists were capped at 16 because the list was built as seeds for a Spotify prompt. The list a visitor sees is now up to 40 songs; a list shorter than 30 is filled out from the hits of the years just before, the decade's list and the sounds alive there, below a dividing line (`DECISIONS.md` D42). A place with no home-grown data still shows a short or empty "Made there" list: that is data, roadmap 4.
 - 1.6 Make choosing a from-to range of years easy to find. It exists but is buried.
 - 1.7 Report: what the first weeks of the usage log show about Random and first visits, and what to change.
 
@@ -120,7 +125,7 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 3.6 Styles the tree does not hold, tier A: 40 new records in five batches of eight (A1 to A5), each researched, reviewed, integrated and rewired as set out in [`research/2026-11-28-styles-not-in-the-tree.md`](research/2026-11-28-styles-not-in-the-tree.md). Order: A1 (hard rock, blues rock, folk rock, country and southern rock, emo, nu metal, industrial, post-rock), A2 (hardcore techno, musical theatre, new age, easy listening, Hindu devotional song, nasheed, Cajun, minstrelsy), A3 (Chinese revolutionary song, marchinha, guarania, dimotiko, chanson québécoise, Bhojpuri pop, lambada, gwo ka), A4, A5. Helper assignments H33 to H37, interleaved with 3.4.
 - 3.7 After each A batch is integrated: move its terms from "not in the tree yet" to the new record, and narrow the neighbours' definitions it takes from.
 - 3.8 Tier B: 79 further records, after 3.4 and 3.6. Not yet ordered among themselves.
-- 3.9 Tier C (516 search pointers): record which pointers visitors tap, and promote the most tapped to tier B. Needs one usage event on the search row.
+- 3.9 Tier C (516 search pointers): `night` the search now records which row is chosen and which words find nothing. To do: a table in Admin, Usage, of the most tapped pointers and the most common misses; promote from it.
 - 3.10 Terms outside MusicBrainz's list (other vocabularies, other languages) are not covered yet.
 
 **Done when:** the coverage table shows every genre passed or flagged.
@@ -188,6 +193,7 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 7.10 `released 2026-11-23` Light-mode versions of the globe and the tunnel, branch `light-space`. The tunnel is drawn as ink on a pale ground in the light theme (colour is multiplied instead of added, since light on a pale ground washes out); the area around the satellite globe and beyond the flat map takes the page's ground colour. The satellite globe in light mode could not be looked at in the workspace (the imagery does not load there). Owner's review 23 Nov: globe and tunnel work; the light tunnel now darkens toward the centre so it still reads as a tunnel.
 - 7.12 `review` Tunnel lens (owner, 23 Nov): one finger, or the mouse, opens a lens that stretches the sky at that point and names the stars in it, whatever their strength; time moves with two fingers or the wheel. One-finger drag no longer scrubs time. Helps with prominence (issue 81) by making small genres readable, but does not change which genres lead by default.
 - 7.13 `dev` List and Data redone as inset lists with folded filters (`DECISIONS.md` D26).
+- 7.15 `night` (owner, 28 Nov) Desktop top bar: title, view tabs toward the left, actions and the account button at the far right.
 - 7.14 Switch-off list (`DECISIONS.md` D34). `main`: the five kinds of journey. To add, in this order: each view tab (Tunnel, Data, Journey), the landing page, the guided start, the trip feedback row, Where next, visitor requests, the Listen pane's "in development" rows, the admin Ideas part. Then: a switch the owner can flip on the admin page without a release (needs a small public settings file or function).
 
 **Done when:** Jon has reviewed each screen on his phone against the style guide.
