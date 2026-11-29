@@ -216,6 +216,12 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 8.6 Admin view of reports and issues with their states.
 - 8.7 Report, repeating: what the data says and what Claude proposes to change.
 
+- 8.9 **Admin, Usage, second version (owner, 28 Nov).** The page is one long scroll and its numbers are unclear (is "played a song" people or plays?). Wanted: a summary of the most important things first; then tabs per kind of metric; people, actions in total, actions per visit and time per visit kept apart and labelled; a chart over time that can be switched to any metric, so a feature's use can be followed. Screenshots to the owner first. `night`, first version built 28 Nov: Summary, Features, Places and music, People, Log; figures labelled as people, visits, actions, per visit and time; one chart switchable to any measure and, for a feature, between times done and visits; time on screen now recorded by the page. Needs `db/009_admin_usage_series.sql` (run on dev; prod waits for the owner's approval; without it the page still works, minus the day-by-day chart).
+
+- 8.10 **Every signed-in person has a handle (owner, 28 Nov).** Future social features (a message board, sharing favourites) need a public name that is not their Google identity. A new account chooses a handle before anything else; an existing account without one is asked on its next visit. Decide which features are for signed-in people only; all social features are.
+
+- 8.11 **The roadmap visible in Admin, in place of Ideas (owner, 28 Nov).** The Ideas tab does not reflect how the work actually flows (the owner comments in chat, the lead puts it on the roadmap and does it). Wanted: (a) the roadmap itself as an ordered list of items with completion status, read from the same source the lead works from, showing what is scheduled before the next release; (b) an overview with progress bars refreshed by a script at each build: countries covered, genres covered, languages covered and the like, and one bar for the roadmap as a whole. To decide: where the machine-readable roadmap lives (a structured file in the repository that a script turns into what the page reads, or GitHub issues) and whether it may be public or must be owner-only in the database.
+
 **Done when:** a tester's report reaches Jon in a form he can approve or decline in one step, and the first findings report has led to a change.
 
 ## 9. Journeys

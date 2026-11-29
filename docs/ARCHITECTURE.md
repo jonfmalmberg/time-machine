@@ -181,3 +181,7 @@ On the Journey tab the address also carries `jk` (the kind of journey, when it i
 ## Visitor analytics
 
 Cloudflare Web Analytics counts page views, referrers, countries and devices without cookies. `src/mods/05_analytics.js` loads its script on the live address only, so test and local visits are not counted. What people do inside the app is counted separately by the site's own usage events (Admin, Usage).
+
+## Admin usage figures
+
+The Usage tab reads two database functions, both owner-only: `admin_usage(days)` (what was chosen, who came, how far visits got) and `admin_usage_series(days)` (`db/009`: visits, people, actions and seconds per day, and each action's count per day, for signed-in people and other visitors separately). The page reports how long it was on screen as a `time` action each time it is hidden; the series function uses the largest such report as the visit's length. Search rows chosen and searches that find nothing are actions too (`search`, `searchmiss`).
