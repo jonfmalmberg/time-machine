@@ -131,6 +131,7 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 3.7 After each A batch is integrated: move its terms from "not in the tree yet" to the new record, and narrow the neighbours' definitions it takes from.
 - 3.8 Tier B: 79 further records, after 3.4 and 3.6. Not yet ordered among themselves.
 - 3.9 `doing` Tier C (516 search pointers): the search (on the test site) now records which row is chosen and which words find nothing. Admin, Usage, Places and music now lists the styles searched for that the tree does not hold, the searches that found nothing and the results chosen (built 28 Nov; needs `db/009` on the database). To do: promote from it once there is data.
+- 3.11 `dev` (owner, 28 Nov) Known styles are shown, not hidden: the 666 styles that have no record are listed in the List as "Known, not placed yet" with their stage (known, research, on the tree and map, songs) and their place in the plan; the tree and the map say how many are waiting. When a style gets its record it leaves that list and appears on the tree and the map by itself. To do: the same stage ladder on the cards of genres that are placed but have no definition or no songs.
 - 3.10 Terms outside MusicBrainz's list (other vocabularies, other languages) are not covered yet.
 
 **Done when:** the coverage table shows every genre passed or flagged.

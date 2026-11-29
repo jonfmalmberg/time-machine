@@ -189,3 +189,7 @@ The Usage tab reads two database functions, both owner-only: `admin_usage(days)`
 ## Arriving
 
 Someone who is not signed in sees the landing page (`src/mods/89_landing.js`) on every fresh load; it offers Google sign-in and a small link to continue without an account. Everyone then arrives at Home (`src/mods/88_home.js`), the first tab and the default view for a bare address. A signed-in account without a handle is asked for one before anything else (`src/mods/08_account.js`, `gate`).
+
+## The stages of a genre
+
+Known → research → placed → songs (`DECISIONS.md` D45). A known style lives only in `data/groups.json` (kind `near`, with its `plan`); `src/mods/47_pending.js` lists these in the List and counts them on the tree and the map. A placed genre is a record in `data/genres.json` with tree lines in `data/parentage.json` and a row from the layout step; its card says "Pending" until it has a definition, and its playlist status says whether it has songs.
