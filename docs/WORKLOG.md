@@ -9,7 +9,11 @@ One entry per working session, newest first: what was done, what was decided and
 - Six new genres from H22 accepted with the lead's choices (D38). New tools: `tools/add_genres.py`, `tools/apply_terms.py`.
 - 782 missing styles ranked into tiers with tasks (D40); roadmap 3.3 to 3.10; helper queue restocked (H29 to H37). H23 abandoned: claimed 25 Nov, never handed back.
 - Cloudflare Web Analytics loader added for the live address.
-- Untested: `db/test.sh` (not runnable here); search on a real phone; analytics until the first live visit.
+- Evening, from the owner's comments (all on `dev`, not released): landing page that shows the app working, shared links pass through it, sign-out returns to it (D41); walkthrough for new accounts only; desktop bar order; song lists up to 40 and filled out to 30 (D42); Admin usage second version with `db/009` on dev; Admin Roadmap tab in place of Ideas, written at each build by `tools/roadmap.py` (D43); helper reporting rules; handle required for signed-in accounts (local).
+- Workflow set by the owner and written into `CLAUDE.md`: comments go to the roadmap; the lead keeps working; releases in significant chunks after his review.
+- Chinese-language charts are the first data priority (roadmap 4.9, H38): Chinese Wikipedia year pages are readable by our tool.
+- Waiting on the owner: approval to run `db/009` on prod; release of this round.
+- Untested: `db/test.sh` (not runnable here); Google sign-in from a shared link; the new pages on a real phone; analytics until the first live visit.
 
 ## 2026-11-25 (stories edited by the lead; pushed to dev)
 

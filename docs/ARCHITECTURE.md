@@ -185,3 +185,7 @@ Cloudflare Web Analytics counts page views, referrers, countries and devices wit
 ## Admin usage figures
 
 The Usage tab reads two database functions, both owner-only: `admin_usage(days)` (what was chosen, who came, how far visits got) and `admin_usage_series(days)` (`db/009`: visits, people, actions and seconds per day, and each action's count per day, for signed-in people and other visitors separately). The page reports how long it was on screen as a `time` action each time it is hidden; the series function uses the largest such report as the visit's length. Search rows chosen and searches that find nothing are actions too (`search`, `searchmiss`).
+
+## Arriving
+
+Someone who is not signed in sees the landing page (`src/mods/89_landing.js`) on every fresh load; it offers Google sign-in and a small link to continue without an account. Everyone then arrives at Home (`src/mods/88_home.js`), the first tab and the default view for a bare address. A signed-in account without a handle is asked for one before anything else (`src/mods/08_account.js`, `gate`).

@@ -17,9 +17,9 @@ function choices(){ const h=home(), far=['JP','BR','SE','US','CA'].filter(i=>i!=
 function go(iso,dec){ stopPlay(); GP=null; setPlace({k:'cty',iso}); setYear(Math.min(T1,dec+9)); setStay('from',dec); FG=null; stApply(); applyHighlight(); syncLegend();
   arrive('cty:'+iso,dec); }
 /* one year in one country: where the landing page sends a newcomer */
-function goYear(iso,y){ mark(); stopPlay(); GP=null; setPlace({k:'cty',iso}); setYear(y); setStay('from',y); FG=null; stApply(); applyHighlight(); syncLegend(); arrive('cty:'+iso,y); }
-function arrive(to,d){ if(curView()!=='map') location.hash='map';
-  STTAB='songs'; stPanelOpen=true; stBarUI(); stPanelUpdate(); coach(1);
+function goYear(iso,y){ const first=!seen(); mark(); stopPlay(); GP=null; setPlace({k:'cty',iso}); setYear(y); setStay('from',y); FG=null; stApply(); applyHighlight(); syncLegend(); arrive('cty:'+iso,y,first); }
+function arrive(to,d,hints=true){ if(curView()!=='map') location.hash='map';
+  STTAB='songs'; stPanelOpen=true; stBarUI(); stPanelUpdate(); if(hints) coach(1);   /* the three hints once per device, on the first place someone goes to */
   if(window.FILTERS&&window.FILTERS.paint){ try{ window.FILTERS.paint(); }catch(e){} }
   try{ window.TRACK&&window.TRACK('welcome',{to,d}); }catch(e){} }
 /* three hints, one at a time, under the playlist's tabs: play a song; make it yours; take the whole playlist */
@@ -54,7 +54,5 @@ window.WELCOME={ show, hold, go:goYear, tab(t){ if(step===3&&t==='listen') coach
    landing page by "Explore without an account" (the landing page calls show()). Anyone can reopen it from the About sheet. */
 const fresh=u=>{ const t=Date.parse((u&&u.created_at)||''); return !!t&&Date.now()-t<15*60*1000; };
 const asked=/[?&]welcome=1\b/.test(location.search), linked=/[?&](p|y|g|pl|sel|v|invite)=/.test(location.search);
-setTimeout(()=>{ try{ if(asked){ show(); return; } if(seen()||linked||navigator.webdriver||(window.LANDING&&window.LANDING.up)) return;
-    const start=()=>{ const u=window.ACCOUNT&&window.ACCOUNT.user&&window.ACCOUNT.user(); if(!seen()&&u&&fresh(u)) show(); };
-    start(); if(window.ACCOUNT&&window.ACCOUNT.onChange) window.ACCOUNT.onChange(()=>{ if(!document.getElementById('sheet-detail')||UI.sheet.current()!=='detail') start(); });
-  }catch(e){ console.error('welcome',e); } },900);
+/* Home is where everyone arrives now, so the question sheet no longer opens by itself; it is still reachable from the About sheet and with ?welcome=1 */
+setTimeout(()=>{ try{ if(asked) show(); }catch(e){ console.error('welcome',e); } },900);

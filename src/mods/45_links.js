@@ -49,6 +49,7 @@ function state(){ const o={}, v=curView();
   if(panelShown()) o.pl=GP!=null?GP:'1';
   if(selected&&o.pl!==selected) o.sel=selected;
   if(v==='journey'&&window.JOURNEY&&window.JOURNEY.link){ try{ const j=window.JOURNEY.link(); if(j.kind!=='course') o.jk=j.kind; else if(j.ch!=null) o.jc=String(j.ch+1); }catch(e){} }
+  if(o.v==='home'&&Object.keys(o).length===1) delete o.v;   // Home with nothing chosen is the bare address
   return o; }
 const query=o=>OURS.filter(k=>has(o,k)).map(k=>k+'='+enc(o[k])).join('&');
 const base=()=>location.href.split('#')[0].split('?')[0];
@@ -59,7 +60,7 @@ function applyLink(){ const q=readQuery(), used={};
   if(!Object.keys(q).length) return;
   const place=placeFrom(q.p), y=intIn(q.y,T0,T1), g=genreFrom(q.g);
   let stay=null; if(q.s==='until') stay=['until']; else if(/^from:/.test(q.s||'')){ const f=intIn(q.s.slice(5),T0,T1); if(f!=null) stay=['from',f]; } else { const n=intIn(q.s,0,500); if(n!=null) stay=[n]; }
-  const views=typeof VIEWS!=='undefined'?VIEWS:['tree','map','tunnel','list','journey','data','me'];
+  const views=typeof VIEWS!=='undefined'?VIEWS:['tree','map','tunnel','list','journey','data','me','home'];
   let v=views.includes(q.v)?q.v:null;
   const plG=q.pl&&q.pl!=='1'&&has(byId,q.pl)?q.pl:null, plM=q.pl==='1';
   if(plG&&!['tree','map','tunnel','list'].includes(v)) v='list';   // a genre's playlist sheet sits over the tree, map, tunnel or list

@@ -4,6 +4,14 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 
 ## 2026-11-23
 
+### D44. Signing in is the way in; Home is the front door (owner, 28 Nov, after seeing D41 on dev)
+- **Owner:** the big "Go to Brazil, 1972" button invited people past the login, which defeats the page. The places on show are a good lure but must not be a way round signing in; signing in with Google is a couple of taps and should be the smoothest path. Anyone not signed in must see the landing page on every fresh visit: a new tab, a reload, after signing out. And there is no homepage: someone arriving should feel they have walked in the door, not be dropped onto the family tree or the map.
+- **Landing page now:** one big button, "Sign in with Google"; the card of places and songs is display only; "Continue without an account" is a small link under it. Nothing is remembered about having continued, so the page returns on every load until the person signs in. Automated tests still skip it.
+- **Home:** a new first tab and the default view for a bare address. A greeting (by handle when signed in), four places and years with two of their songs each (one tap goes there with the songs open), "Surprise me", the last three trips of a signed-in person, and rows into the map, the course, the tree, the list and search; a sign-in row for a visitor. No filters, no playlist button on it.
+- **Links:** an address with a place, time or genre but no view still opens the tree, so links shared before today work as they did.
+- **Walkthrough:** the "Where do you want to go?" sheet no longer opens by itself (Home does that job); the three hints appear once, on the first place someone goes to.
+- **Not known:** whether Home is the right content for a returning member; it holds nothing personal yet beyond recent trips. Whether showing the landing page on every reload annoys people who chose not to sign in is the owner's call, and he made it.
+
 ### D43. The roadmap is shown in Admin, in place of Ideas; coverage is counted at every build (owner, 28 Nov)
 - **Owner:** the Ideas tab does not reflect how work flows (he comments in chat, the lead puts it on the roadmap and does it). He wants the lead's roadmap itself on the site as an ordered list with completion status and what is scheduled before the next release, and progress bars refreshed by a script at each build: countries, genres, languages and the like, and one bar for the whole roadmap.
 - **Choice:** `docs/ROADMAP.md` stays the one place the lead edits. `tools/roadmap.py` reads its items and their status tags and counts coverage from `data/`; `build.py` writes the result beside the page as `roadmap.json` at every build; Admin, Roadmap reads it. The Ideas tab is gone from the page; its table and rows stay in the database untouched.

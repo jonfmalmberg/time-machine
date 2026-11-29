@@ -173,9 +173,9 @@ input[type=search]{font:13px var(--body);color:var(--fg);background:var(--panel)
 
 .only-tmt{}
 .wrap:not([data-view="tree"]) .keyline{display:none}
-.wrap[data-view="journey"] .only-tmt,.wrap[data-view="me"] .only-tmt{display:none!important}
+.wrap[data-view="journey"] .only-tmt,.wrap[data-view="me"] .only-tmt,.wrap[data-view="home"] .only-tmt{display:none!important}
 .wrap[data-view="list"] .only-map,.wrap[data-view="data"] .only-map{display:none!important}
-.wrap[data-view="me"] .only-lj,.wrap[data-view="journey"] .only-lj{display:none!important}
+.wrap[data-view="me"] .only-lj,.wrap[data-view="journey"] .only-lj,.wrap[data-view="home"] .only-lj{display:none!important}
 
 #map{position:relative;height:auto;min-height:0}
 #mapcv{display:block;width:100%;height:100%;touch-action:none;cursor:grab;border-radius:6px}
@@ -251,6 +251,7 @@ img.cv{width:100%;height:100%;object-fit:cover;display:block}
 <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
 <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8.200 18H15a3.500 3.500 0 0 0 0-7H9a3.500 3.500 0 0 1 0-7h6.800"/></symbol>
 <symbol id="i-table" viewBox="0 0 24 24"><rect x="3.500" y="4.500" width="17" height="15" rx="2.500"/><path d="M3.500 9.500h17M3.500 14.500h17M9.500 4.500v15"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3.500 11.500L12 4l8.500 7.500"/><path d="M5.500 10v9.500h4.500v-5.500h4v5.500h4.500V10"/></symbol>
 <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20.500c1.200-4 4.300-6 8-6s6.800 2 8 6"/></symbol>
 <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></symbol>
 <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 7h3.500c5 0 6 10 11 10H21M3 17h3.500c1.700 0 2.900-1.100 4-2.600M21 7h-3.500c-1.700 0-2.900 1.100-4 2.600M18 4l3 3-3 3M18 14l3 3-3 3"/></symbol>
@@ -285,6 +286,7 @@ img.cv{width:100%;height:100%;object-fit:cover;display:block}
   </div>
 </header>
 <nav class="tabbar vtabs" role="tablist" aria-label="View">
+  <button type="button" class="tab-link" id="tab-home" role="tab" aria-selected="false" data-view="home" data-title="Home"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></button>
   <button type="button" class="tab-link" id="tab-tree" role="tab" aria-selected="true" data-view="tree" data-title="Family tree"><svg class="ic" aria-hidden="true"><use href="#i-tree"/></svg><span>Tree</span></button>
   <button type="button" class="tab-link" id="tab-map" role="tab" aria-selected="false" data-view="map" data-title="World map"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg><span>Map</span></button>
   <button type="button" class="tab-link" id="tab-tunnel" role="tab" aria-selected="false" data-view="tunnel" data-title="Time tunnel"><svg class="ic" aria-hidden="true"><use href="#i-tunnel"/></svg><span>Tunnel</span></button>
@@ -371,6 +373,7 @@ img.cv{width:100%;height:100%;object-fit:cover;display:block}
         <div id="jlist"></div>
       </section>
       <section class="wview" id="view-data" aria-label="Data lookup" hidden></section>
+      <section class="wview" id="view-home" aria-label="Home" hidden></section>
       <section class="wview" id="view-me" aria-label="My travels" hidden></section>
       <section class="wview" id="view-list" aria-label="Genre list" hidden>
         <div class="lctl"><input id="lfilter" type="search" placeholder="Filter by genre, place, artist or song…" aria-label="Filter the list">
@@ -1091,7 +1094,7 @@ function buildMap(){
 }
 
 /* ---------- selection, legend, views ---------- */
-const curView=()=>['tree','map','tunnel','list','journey','data','me'].find(k=>!document.getElementById('view-'+k).hidden)||'tree';
+const curView=()=>['tree','map','tunnel','list','journey','data','me','home'].find(k=>!document.getElementById('view-'+k).hidden)||'tree';
 /* The capsule: a small floating name at the top centre of the tree, map and tunnel, saying which named filter (a genre,
    tradition or family chosen as the genre filter) is in force, or failing that which genre is selected. It is not shown in
    the list, the filter's home view, where the entry itself is highlighted. Tapping the name goes to that entry; the cross
@@ -1121,7 +1124,7 @@ function buildLegend(){
   L.innerHTML='<span class="lbl">Region</span>'+REG.map(([r,name])=>`<button class="rchip" data-r="${r}" aria-pressed="false"><i style="background:${regColor(r)}"></i>${esc(name)}</button>`).join('');
   L.querySelectorAll('.rchip').forEach(c=>c.onclick=()=>{ setPlace(STP&&STP.k==='reg'&&STP.reg===c.dataset.r?null:{k:'reg',reg:c.dataset.r}); });
 }
-const VIEWS=['tree','map','tunnel','list','journey','data','me'], VIEWHOOK={};
+const VIEWS=['tree','map','tunnel','list','journey','data','me','home'], VIEWHOOK={};
 function showView(v){
   document.querySelector('.wrap').dataset.view=v; closePop(); if(GP!=null&&!GPVIEWS.includes(v)) closeGenrePlaylist();
   VIEWS.forEach(k=>{ document.getElementById('view-'+k).hidden=k!==v; document.getElementById('tab-'+k).setAttribute('aria-selected',String(k===v)); }); { const tt=document.getElementById('tab-'+v), vt=document.getElementById('vtitle'); if(tt&&vt) vt.textContent=tt.dataset.title; }
@@ -1135,7 +1138,8 @@ function showView(v){
   if(v==='list'){ if(selected && listScope==='all') listScope='family'; if(!selected) listScope='all'; filterList(); if(selected) goTo(selected); }
   updateSelbar();
 }
-const viewFromHash=()=>{ const h=location.hash.replace('#',''); return VIEWS.includes(h)?h:'tree'; };
+/* a bare address opens Home (owner, 28 Nov: a calm front door, not the tree); an address that carries a place, time or genre but no view still means the tree, as shared links always have */
+const viewFromHash=()=>{ const h=location.hash.replace('#',''); return VIEWS.includes(h)?h:(/[?&](p|y|g|s|sel|pl|tm|pm|m)=/.test(location.search)?'tree':'home'); };
 document.querySelectorAll('.vtabs .tab-link').forEach(b=>b.onclick=()=>{ location.hash=b.dataset.view; });
 window.addEventListener('hashchange',()=>showView(viewFromHash()));
 
