@@ -9,9 +9,12 @@
 /* a saved sign-in is in the browser's storage before the account module has finished reading it: do not flash the page at a member */
 const hasSession=()=>{ try{ for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(/^sb-.*-auth-token$/.test(k)) return true; } }catch(e){} return false; };
 const asked=/[?&]landing=1\b/.test(location.search), skip=/[?&](code|invite|welcome)=/.test(location.search)||/access_token=/.test(location.hash), shared=/[?&](p|y|g|pl|sel|v|jk)=/.test(location.search);
-/* back from Google: the sign-in returns to the bare address, so put the shared link's words back before the link module reads them */
+/* A shared link and someone who is not signed in (owner, 28 Nov): the person wants what was sent, the owner wants them signed
+   in. So the link is kept for this tab and taken off the address, the landing page shows, and once the person is in (signed
+   in, or continuing without an account) Home offers to take them there. It is not opened behind the page. */
 const LK='wmft-link';
-try{ const s=sessionStorage.getItem(LK); if(s&&!shared){ sessionStorage.removeItem(LK); const q=location.search; history.replaceState(null,'',location.pathname+(q?q+'&'+s.slice(1):s)+location.hash); } }catch(e){}
+const willShow=asked||(!hasSession()&&!skip&&!navigator.webdriver);
+if(shared&&willShow){ try{ const keep=location.search.replace(/^\?/,'').split('&').filter(x=>x&&!/^landing=/.test(x)).join('&'); sessionStorage.setItem(LK,'?'+keep); history.replaceState(null,'',location.pathname+(asked?'?landing=1':'')); }catch(e){} }
 /* the Earth as a globe: each pixel of the disc is looked up on the flat map by its latitude and longitude (orthographic
    projection), so countries bunch up toward the edge as on a real sphere. Returns false if the picture cannot be read. */
 function globe(box,img){ const N=Math.max(240,Math.min(560,Math.round((box.clientWidth||320)*Math.min(2,window.devicePixelRatio||1)))), TW=1024, TH=512;
@@ -49,7 +52,7 @@ function build(){ const el=document.createElement('div'); el.id='landing'; el.se
     <div class="lglobe" aria-hidden="true"><div class="learth"></div><div class="lshade"></div></div>
     <div class="ltext"><h1>World Music Time Machine</h1><p>Hear what any place was listening to, in any year.</p></div>
     ${EX.length?'<div class="lcard" id="lcard" aria-live="polite"></div>':''}
-    <div class="lbtns">${shared?'<p class="lshared">Someone sent you a place in the music.</p>':''}<button type="button" class="lgo" id="lsign">Sign in with Google</button>
+    <div class="lbtns">${shared?'<p class="lshared">Someone sent you a place in the music. It will be waiting once you are in.</p>':''}<button type="button" class="lgo" id="lsign">Sign in with Google</button>
       <p class="lfine">A couple of taps. It keeps a log of where you have been.</p><button type="button" class="llink" id="lanon">Continue without an account</button></div>`;
   document.body.appendChild(el);
   const card=el.querySelector('#lcard'), anonB=el.querySelector('#lanon');
@@ -62,12 +65,14 @@ function build(){ const el=document.createElement('div'); el.id='landing'; el.se
   const earth=el.querySelector('.learth'), use=img=>{ G=globe(el.querySelector('.lglobe'),img); if(G){ earth.style.display='none'; el.querySelector('.lglobe').classList.add('true'); if(EX[cur]) G.to(EX[cur].lon,EX[cur].lat); } else earth.style.backgroundImage=`url("${img.src}")`;   /* the flat sliding picture is only the fallback */
     el.classList.add('lit'); };
   const a=new Image(); a.onload=()=>use(a); a.onerror=()=>{ const b=new Image(); b.crossOrigin='anonymous'; b.onload=()=>use(b); b.src='https://cdn.jsdelivr.net/npm/three-globe@2.31.0/example/img/earth-blue-marble.jpg'; }; a.src='earth.jpg';
-  const close=()=>{ clearInterval(timer); el.classList.add('out'); setTimeout(()=>el.remove(),450); };
+  const close=()=>{ clearInterval(timer); el.classList.add('out'); setTimeout(()=>el.remove(),450); try{ if(curView()!=='home') location.hash='home'; }catch(e){} };   /* leaving the landing page always arrives at Home */
   /* going on without an account opens the app at Home (or at the view a shared link names); nothing is remembered, so the next fresh visit shows this page again */
   anonB.onclick=()=>{ try{ window.TRACK&&window.TRACK('landing',{to:'anon',shared}); }catch(e){} close(); };
-  el.querySelector('#lsign').onclick=()=>{ try{ if(shared) sessionStorage.setItem(LK,location.search); }catch(e){} try{ window.TRACK&&window.TRACK('landing',{to:'signin',shared}); window.TRACKFLUSH&&window.TRACKFLUSH(); }catch(e){}
+  el.querySelector('#lsign').onclick=()=>{ try{ window.TRACK&&window.TRACK('landing',{to:'signin',shared}); window.TRACKFLUSH&&window.TRACKFLUSH(); }catch(e){}
     if(window.ACCOUNT&&window.ACCOUNT.signIn) window.ACCOUNT.signIn(); else if(window.ACCOUNT) { close(); window.ACCOUNT.open(); } };
   return el; }
 window.LANDING={ up:false, show(){ if(!document.getElementById('landing')){ this.up=true; build(); } } };
 window.LANDING.examples=examples;
-if(asked||(!hasSession()&&!skip&&!navigator.webdriver)){ window.LANDING.up=true; build(); }
+window.LANDING.kept=()=>{ try{ return sessionStorage.getItem(LK)||''; }catch(e){ return ''; } };
+window.LANDING.drop=()=>{ try{ sessionStorage.removeItem(LK); }catch(e){} };
+if(willShow){ window.LANDING.up=true; build(); }

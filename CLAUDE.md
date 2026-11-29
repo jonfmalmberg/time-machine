@@ -44,6 +44,8 @@ The app only succeeds if it feels good to use. Rules here are a floor; the visio
 - Large runs are staged: a pilot, read in full, the brief adjusted, then a few in parallel, checked before the next few. Never the whole job at once.
 
 ## Reporting to the owner
+- Release notes, not chat (owner, 28 Nov): every push to `dev` adds a round to `docs/releases/notes.json`, one item per thing he asked for: what he asked, what was done, what to look at and test, and what the lead could not verify. He reads them in Admin, Review on the test site and marks each item (OK, needs work, later) with a comment. The lead reads his marks from the dev database (`review_marks`) at the start of every session and before each push, and acts on them. The chat is for important questions and for what he asks there; a push is announced in one or two lines, not explained again.
+- When the owner asks for something to be removed or replaced, remove it. No compatibility cases kept alive for old behaviour unless he asks for them.
 - Write to the owner as to a manager: the outcome, what needs his decision, what is blocked. No account of each run, rerun or count unless it changes a decision.
 - Open questions are kept in one numbered list and re-presented whole until answered.
 - Next steps are reported in two separate lists: what the lead can do now on its own, and what is blocked, each blocked item with what it waits for and the time the lead will check back. The lead schedules that check so the work resumes without the owner having to ask.

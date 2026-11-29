@@ -114,7 +114,7 @@ with sync_playwright() as pw:
     b, p, errs = open_page(pw, PHONE, '?p=zzz&y=abc&g=&pl=nope&v=nowhere&s=from:x&tm=1&m=zz')
     s = p.evaluate(STATE)
     assert s == {'place': None, 'year': 2026, 'from': 'until', 'span': None, 'genre': None, 'ftm': 'heard', 'fpl': 'heard',
-                 'pmode': 'heard', 'view': 'tree', 'gp': None, 'panel': False, 'mode': s['mode']}, s
+                 'pmode': 'heard', 'view': 'home', 'gp': None, 'panel': False, 'mode': s['mode']}, s
     p.wait_for_timeout(700)
     assert p.evaluate('location.search') == '', p.evaluate('location.search')   # nothing it could read is written back
     # partly good: the readable values still apply
@@ -169,7 +169,8 @@ with sync_playwright() as pw:
     # (e3) the tab title says what the link shows
     b, p, errs = open_page(pw, PHONE, '?p=cty:CA&y=2020&s=from:1980&g=mov:swing')
     p.wait_for_timeout(700)
-    assert p.title() == 'Canada · 1980–2020 · ' + p.evaluate("byId.swing.name") + ' · World Music Time Machine', p.title()
+    # an address with a place and time but no view opens on the map with its songs, so the title says Playlist
+    assert p.title() == 'Canada · 1980–2020 · ' + p.evaluate("byId.swing.name") + ' · Playlist · World Music Time Machine', p.title()
     assert not errs, errs; b.close(); print('ok title')
 
     # (e4) the playlist panel: tabs, a play button per song, a row that unfolds, the display options pop-out

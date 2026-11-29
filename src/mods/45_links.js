@@ -40,7 +40,7 @@ const placeKey=p=>!p?'':p.k==='multi'?'multi:'+(p.items||[]).map(PLKEY).filter(B
 const genreKey=g=>!g?'':g.k==='multi'?'multi:'+(g.items||[]).map(x=>x.k+':'+x.id).join('+'):(GKEY(g)||'');
 const panelShown=()=>{ const p=document.getElementById('stpanel'); return !!p&&!p.hidden; };
 function state(){ const o={}, v=curView();
-  if(v!=='tree') o.v=v;
+  o.v=v;   /* the view is always written; an address with a place, time or genre and no view opens on the map with its songs (owner, 28 Nov: old links follow today's rules, no special cases) */
   const pk=placeKey(STP); if(pk) o.p=pk;
   if(STY!==T1) o.y=String(STY);
   if(STFROM===T0){ /* until: the default stay */ } else if(STFROM!=null) o.s='from:'+STFROM; else o.s=String(STSPAN);
@@ -61,7 +61,7 @@ function applyLink(){ const q=readQuery(), used={};
   const place=placeFrom(q.p), y=intIn(q.y,T0,T1), g=genreFrom(q.g);
   let stay=null; if(q.s==='until') stay=['until']; else if(/^from:/.test(q.s||'')){ const f=intIn(q.s.slice(5),T0,T1); if(f!=null) stay=['from',f]; } else { const n=intIn(q.s,0,500); if(n!=null) stay=[n]; }
   const views=typeof VIEWS!=='undefined'?VIEWS:['tree','map','tunnel','list','journey','data','me','home'];
-  let v=views.includes(q.v)?q.v:null;
+  let v=views.includes(q.v)?q.v:null; if(!v&&(place||y!=null||g||stay)) v='map';
   const plG=q.pl&&q.pl!=='1'&&has(byId,q.pl)?q.pl:null, plM=q.pl==='1';
   if(plG&&!['tree','map','tunnel','list'].includes(v)) v='list';   // a genre's playlist sheet sits over the tree, map, tunnel or list
   if(place){ STP=place; used.p=placeKey(place); }
@@ -77,7 +77,7 @@ function applyLink(){ const q=readQuery(), used={};
   if(v==='journey'&&window.JOURNEY&&window.JOURNEY.open){ try{ const ks=window.JOURNEY.kinds(), k=ks.includes(q.jk)?q.jk:(ks.includes('course')?'course':ks[0]), c=intIn(q.jc,1,99); window.JOURNEY.open(k,c!=null?c-1:null); if(q.jk) used.jk=k; if(c!=null) used.jc=c; }catch(e){} }
   if(!plG&&has(byId,q.sel||'')){ select(q.sel); used.sel=q.sel; }
   if(plG){ select(plG); if(!['tree','map','tunnel','list'].includes(curView())) showView('list'); openGenrePlaylist(plG); used.pl=plG; }
-  else if(plM){ GP=null; stPanelOpen=true; stBarUI(); stPanelUpdate(); used.pl='1'; }
+  else if(plM||(!has(q,'v')&&(place||y!=null)&&!plG)){ GP=null; stPanelOpen=true; stBarUI(); stPanelUpdate(); used.pl='1'; }
   if(window.FILTERS&&window.FILTERS.paint){ try{ window.FILTERS.paint(); }catch(e){} }
   if(Object.keys(used).length){ try{ window.TRACK&&window.TRACK('open_link',used); }catch(e){} }
 }
@@ -118,6 +118,10 @@ if(sb){ sb.onclick=()=>{ const url=shareUrl(), title=what();
     const copy=()=>{ try{ navigator.clipboard.writeText(url).then(()=>say(title?'Link copied: '+title:'Link copied'),()=>say('Could not copy the link')); }catch(e){ say('Could not copy the link'); } };
     if(navigator.share&&matchMedia('(pointer:coarse)').matches){ navigator.share({title:title?title+' · '+SITE:SITE,url})   /* no `text`: with text and url together, iOS "Copy" puts only the text on the clipboard, so a paste into Signal lost the link (owner, 23 Nov). The link's own preview carries the title. */.catch(e=>{ if(!e||e.name!=='AbortError') copy(); }); } else copy(); }; }
 
-window.LINKS={ url:shareUrl, state, apply:applyLink, soon };
+/* a link kept from the landing page: its words, and opening it later from Home */
+function parse(search){ const out={}; String(search||'').replace(/^\?/,'').split('&').forEach(part=>{ const i=part.indexOf('='); if(i<1) return; try{ const k=decodeURIComponent(part.slice(0,i)), v=decodeURIComponent(part.slice(i+1)); if(OURS.includes(k)) out[k]=v; }catch(e){} }); return out; }
+function titleOf(search){ try{ return LINKTITLE(parse(search),NAMES)||''; }catch(e){ return ''; } }
+function openKept(search){ try{ history.replaceState(history.state,'',location.pathname+'?'+String(search).replace(/^\?/,'')); }catch(e){} lastQ=null; applyLink(); write(); }
+window.LINKS={ url:shareUrl, state, apply:applyLink, soon, titleOf, open:openKept };
 /* after every module has loaded, so the views they add or wrap are in place */
 setTimeout(()=>{ try{ applyLink(); }catch(e){ console.error('links',e); } write(); },0);

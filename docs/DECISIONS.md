@@ -4,6 +4,17 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 
 ## 2026-11-23
 
+### D46. Release notes the owner can mark, in place of explanations in chat (owner, 28 Nov)
+- **Owner:** repeated pushes each came with a full explanation in chat that he then had to read twice. He wants release notes in the repository and a place in the test site's Admin to review them: everything he asked for that a push addresses, part by part, with what to look for and test, and a way to set a status and comment on each. Chat is for important questions.
+- **Choice:** `docs/releases/notes.json` holds rounds of items (asked, done, to check). The build writes it beside the page; Admin, Review (test site only) shows it. His mark (not looked at, OK, needs work, later) and comment per item are rows in `review_marks` in the dev database, owner only (`db/010`). The lead reads them by query at the start of a session and before a push.
+- **Why the marks are in the database and the notes in a file:** the notes are the lead's and belong with the code; the marks are the owner's and must survive a rebuild.
+- **Not known:** the write path has only been run against the test stub, not with the owner's real account.
+
+### D47. Old links follow today's rules; a shared link is kept through sign-in and offered on Home (owner, 28 Nov)
+- **Owner:** no special behaviour kept alive for links shared earlier. Someone not signed in who opens a link sees the landing page; the app remembers where they were going and offers it once they are in. The person wants the link, the owner wants a signed-in person: both are respected.
+- **Choice:** a link always names its view; one with a place or time and no view opens on the map with its songs. For someone not signed in, the link is kept for the tab, taken off the address, and shown on Home as "Sent to you" with "Take me there". Leaving the landing page and signing in both arrive at Home. A garbage link opens Home.
+- **Not known:** whether the kept link survives the trip to Google in every browser (it is kept in the tab's session storage); not tried with a real sign-in.
+
 ### D45. A known style is shown at whatever stage it has reached (owner, 28 Nov)
 - **Owner:** new features and known gaps get a visible place in the interface; the project does not hide rough edges it is working on. The styles found missing were findable by search but absent from the List. At minimum a known style is listed as pending; the tree and the map say how many are waiting; once researched it is placed by where it began and what it grew from; then it gets songs.
 - **Stages of a genre, in order:** known (a name, one line, nearest genres) → research (queued or under way) → placed (it has a record: parents put it on the tree, its origin on the map) → songs (a first checked playlist). Tests of the playlist come after.

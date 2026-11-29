@@ -8,9 +8,11 @@ function paint(){ if(!el) return;
   const acct=window.ACCOUNT, u=acct&&acct.user&&acct.user(), p=acct&&acct.profile&&acct.profile(), name=p&&p.handle;
   if(!EX||!EX.length){ try{ EX=(window.LANDING&&window.LANDING.examples?window.LANDING.examples():[]); }catch(e){ EX=[]; } }
   const pick=EX.slice().sort(()=>Math.random()-.5).slice(0,4);
+  let sent='', sentT=''; try{ sent=window.LANDING&&window.LANDING.kept?window.LANDING.kept():''; sentT=sent&&window.LINKS&&window.LINKS.titleOf?window.LINKS.titleOf(sent):''; }catch(e){}
   let rec=[]; try{ rec=u&&window.PEOPLE&&window.PEOPLE.recent?window.PEOPLE.recent(3):[]; }catch(e){}
   el.innerHTML=`<div class="home">
     <header class="hmhead"><h2>${u&&name?`Welcome back, ${esc(name)}`:'Welcome'}</h2><p>Where would you like to listen today?</p></header>
+    ${sent?`<div class="hmsent"><span><small>Sent to you</small><b>${esc(sentT||'A place in the music')}</b></span><button type="button" class="lbtn primary" data-hact="sent">Take me there</button><button type="button" class="sheet-x" data-hact="nosent" aria-label="Dismiss">${ic('x')}</button></div>`:''}
     <div class="hmcards">${pick.map((x,i)=>`<button type="button" class="hmcard" data-hgo="${x.iso}:${x.y}"><span class="hmwhere"><b>${esc(x.name)}</b><i>${x.y}</i></span>${x.songs.slice(0,2).map(s=>`<span class="hmsong"><b>${esc(s[0])}</b> ${esc(s[1])}</span>`).join('')}</button>`).join('')}</div>
     <div class="rows">${row('data-hact="surprise"','shuffle','Surprise me','A random place and moment')}</div>
     ${rec.length?`<p class="shlabel">Where you have been</p><div class="rows">${rec.map(r=>row(`data-hagain="${esc(r.id)}"`,'clock',esc(r.title),esc(r.when))).join('')}</div>`:''}
@@ -24,9 +26,15 @@ el.addEventListener('click',e=>{ const b=e.target.closest('[data-hgo],[data-hact
   else if(b.dataset.hview) location.hash=b.dataset.hview;
   else if(b.dataset.hagain){ try{ window.PEOPLE.again(b.dataset.hagain); }catch(_){} }
   else if(b.dataset.hact==='surprise'){ location.hash='map'; setTimeout(()=>{ const x=document.querySelector('[data-go="rolltp"]')||document.getElementById('rolltp'); if(x) x.click(); },350); }
+  else if(b.dataset.hact==='sent'){ const s=window.LANDING.kept(); window.LANDING.drop(); if(s&&window.LINKS&&window.LINKS.open) window.LINKS.open(s); }
+  else if(b.dataset.hact==='nosent'){ window.LANDING.drop(); paint(); }
   else if(b.dataset.hact==='search'){ try{ window.MENU.openSearch(); }catch(_){} }
   else if(b.dataset.hact==='signin'){ if(window.ACCOUNT&&window.ACCOUNT.signIn) window.ACCOUNT.signIn(); } });
 VIEWHOOK.home=paint;
+/* signing in always arrives at Home, not at whatever view was open before (owner, 28 Nov): the first time an account appears on a page load that came back from Google */
+{ const back=/[?&]code=/.test(location.search)||/access_token=/.test(location.hash); let done=false;
+  const go=()=>{ if(done||!back) return; const u=window.ACCOUNT&&window.ACCOUNT.user&&window.ACCOUNT.user(); if(u){ done=true; if(curView()!=='home') location.hash='home'; else paint(); } };
+  if(window.ACCOUNT&&window.ACCOUNT.onChange) window.ACCOUNT.onChange(go); }
 if(window.ACCOUNT&&window.ACCOUNT.onChange) window.ACCOUNT.onChange(()=>{ if(curView()==='home') paint(); });
 setTimeout(()=>{ if(curView()==='home') paint(); },0);   /* after every module has loaded: the places come from the landing module */
 window.HOME={paint};

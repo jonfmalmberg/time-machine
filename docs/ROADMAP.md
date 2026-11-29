@@ -54,6 +54,8 @@ Milestone 0 comes first because everything else depends on being able to see and
 
 - 0.12 `dev` (owner, 28 Nov) Helper reports: a run reads the current `dev`, never a stale copy; an abandoned claim is retaken; the report to the lead is a full comment on the run log, and the chat message tells the owner what was done, that it was reported, and what, if anything, he must do (`work/README.md`).
 
+- 0.13 `dev` (owner, 28 Nov) Release notes: `docs/releases/notes.json`, a round per push to the test site; Admin, Review on the test site shows them and takes the owner's mark and comment per item (`review_marks` in the dev database, `db/010`); the lead reads the marks at the start of each session. The chat is kept for questions.
+
 **Done when:** the tracker is live, Jon has approved the style guide, and a listener test can be rerun from its recorded version.
 
 ## 1. First visit and shuffle
@@ -75,6 +77,7 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 1.10 `dev` (owner, 28 Nov) The walkthrough is shown only to an account that is minutes old, not to a returning member on a new device.
 - 1.11 **Top of the product track (owner, 28 Nov: everyone he has shown the app to is confused about what it is for).** The landing page and the walkthrough must show, not tell, what the app does and why to use it, and make a newcomer want to try it at once. No write-ups. Before-and-after screenshots to the owner first. `dev`, first version built 28 Nov: the landing page turns the globe to a real place and year and lists three of its songs, changing every five seconds; one tap goes there with the songs open; the headline is one line; the walkthrough is three hints. Waiting for the owner's reaction.
 - 1.13 `dev` (owner, 28 Nov) Signing out returns to the landing page.
+- 1.16 `dev` (owner, 28 Nov) A shared link opened by someone not signed in is kept and offered on Home after they are in; links name their view, with no special case for old links; leaving the landing page and signing in arrive at Home; the landing page fits the screen.
 - 1.14 `dev` (owner, 28 Nov, second round) The landing page puts signing in first: one big button; the places on show are not a way in; going on without an account is a small link. Anyone not signed in sees the page on every fresh visit (new tab, reload, after signing out).
 - 1.15 `dev` (owner, 28 Nov) Home: a calm front door for everyone, in place of opening on the tree. A greeting, four places to go with one tap, a surprise, the last places a signed-in person went, and the ways into the map, the course, the tree, the list and search. First version; to grow with what a returning person wants (continue a course chapter, new since last visit).
 - 1.12 `dev` (owner, 28 Nov) Song lists were capped at 16 because the list was built as seeds for a Spotify prompt. The list a visitor sees is now up to 40 songs; a list shorter than 30 is filled out from the hits of the years just before, the decade's list and the sounds alive there, below a dividing line (`DECISIONS.md` D42). A place with no home-grown data still shows a short or empty "Made there" list: that is data, roadmap 4.
