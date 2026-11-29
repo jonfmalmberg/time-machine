@@ -81,10 +81,10 @@ sq.addEventListener('input',()=>{ clearTimeout(missT); missT=setTimeout(()=>{ co
 res.addEventListener('click',e=>{ const b=e.target.closest('[data-k]'); if(!b) return; const k=b.dataset.k, t=k[0], id=k.slice(2), v=curView();
   try{ const title=(b.querySelector('b')||{}).textContent||'', g=t==='u'?(DATA.groups||[])[+id]:null; window.TRACK&&window.TRACK('search',{k:t==='u'?(g&&g.kind==='near'?'near':'umbrella'):t,id:t==='y'?null:id.slice(0,40),as:title.slice(0,40)}); }catch(e2){}
   closeSearch();
-  if(t==='g'){ select(id); if(['journey','data','me'].includes(v)){ location.hash='list'; setTimeout(()=>goTo(id),300); } else if(v==='list') goTo(id); }
+  if(t==='g'){ select(id); if(['journey','data','me','home'].includes(v)){ location.hash='list'; setTimeout(()=>goTo(id),300); } else if(v==='list') goTo(id); }
   else if(t==='u'){ const g=(DATA.groups||[])[+id]; if(g){ location.hash='list'; setTimeout(()=>{ const f=document.getElementById('lfilter'); f.value=g.name; filterList(); },300); } }
-  else if(t==='t'){ FG={k:'trad',id}; stApply(); try{ applyHighlight(); }catch(e){} if(['journey','me'].includes(v)) location.hash='tree'; }
-  else if(t==='r'||t==='c'||t==='y'){ setPlace(t==='r'?{k:'reg',reg:id}:t==='c'?{k:'cty',iso:id}:{k:'city',i:+id,iso:CITIES[+id].iso2}); if(['journey','me'].includes(v)) location.hash='map'; }
+  else if(t==='t'){ FG={k:'trad',id}; stApply(); try{ applyHighlight(); }catch(e){} if(['journey','me','home'].includes(v)) location.hash='tree'; }
+  else if(t==='r'||t==='c'||t==='y'){ setPlace(t==='r'?{k:'reg',reg:id}:t==='c'?{k:'cty',iso:id}:{k:'city',i:+id,iso:CITIES[+id].iso2}); if(['journey','me','home'].includes(v)) location.hash='map'; }
   else if(t==='a'){ location.hash='data'; setTimeout(()=>{ try{ DATATAB.showArtist(id); }catch(e){} },300); } });
 window.MENU={openSearch,closeSearch};
 /* each view starts with the filter chips scrolled to the start */

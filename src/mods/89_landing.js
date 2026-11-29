@@ -1,12 +1,11 @@
 /* The landing page: the first thing a visitor who is not signed in sees. A slowly turning Earth, what the app is for in one
    line, a coloured button to sign in, and a plain one to go on without an account (which leads into the guided start).
-   Signed-in people never see it. A visitor who has chosen to go on without an account is not shown it again on that
-   device. A shared link does not skip it (owner, 28 Nov: the page is there to encourage signing in): the linked view
+   Signed-in people never see it. Anyone who is not signed in sees it on every fresh visit: a new tab, a reload, after
+   signing out (owner, 28 Nov). Signing in is the main way in and the one big button; going on without an account is a
+   small link under it. The places on show are there to make someone want in, not to be a way round signing in. A shared link does not skip it (owner, 28 Nov: the page is there to encourage signing in): the linked view
    waits behind it and opens whichever button is chosen; the link is kept across the trip to Google and back. Only the
    return from sign-in, an invitation and ?welcome skip it. Automated browsers (the tests) skip it unless the address
    asks with ?landing=1. */
-const KEY='wmft-anon';
-const anon=()=>{ try{ return localStorage.getItem(KEY)==='1'; }catch(e){ return false; } };
 /* a saved sign-in is in the browser's storage before the account module has finished reading it: do not flash the page at a member */
 const hasSession=()=>{ try{ for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(/^sb-.*-auth-token$/.test(k)) return true; } }catch(e){} return false; };
 const asked=/[?&]landing=1\b/.test(location.search), skip=/[?&](code|invite|welcome)=/.test(location.search)||/access_token=/.test(location.hash), shared=/[?&](p|y|g|pl|sel|v|jk)=/.test(location.search);
@@ -49,14 +48,14 @@ function build(){ const el=document.createElement('div'); el.id='landing'; el.se
   el.innerHTML=`<div class="lstars" aria-hidden="true"></div>
     <div class="lglobe" aria-hidden="true"><div class="learth"></div><div class="lshade"></div></div>
     <div class="ltext"><h1>World Music Time Machine</h1><p>Hear what any place was listening to, in any year.</p></div>
-    ${EX.length?'<button type="button" class="lcard" id="lcard" aria-live="polite"></button>':''}
-    <div class="lbtns">${shared?'<p class="lshared">Someone sent you a place in the music.</p>':''}<button type="button" class="lgo" id="lsign">Sign in with Google</button><button type="button" class="lalt" id="lanon">Explore without an account</button>
-      <p class="lfine">Signing in keeps a log of where you have been.</p></div>`;
+    ${EX.length?'<div class="lcard" id="lcard" aria-live="polite"></div>':''}
+    <div class="lbtns">${shared?'<p class="lshared">Someone sent you a place in the music.</p>':''}<button type="button" class="lgo" id="lsign">Sign in with Google</button>
+      <p class="lfine">A couple of taps. It keeps a log of where you have been.</p><button type="button" class="llink" id="lanon">Continue without an account</button></div>`;
   document.body.appendChild(el);
   const card=el.querySelector('#lcard'), anonB=el.querySelector('#lanon');
   const paint=()=>{ const x=EX[cur]; if(!x||!card) return; card.classList.remove('in');
-    setTimeout(()=>{ card.innerHTML=`<span class="lwhere"><b>${esc(x.name)}</b><i>${x.y}</i></span>${x.songs.map(s=>`<span class="lsong"><b>${esc(s[0])}</b> ${esc(s[1])}</span>`).join('')}<span class="lhear">Go there</span>`; card.classList.add('in'); },card.innerHTML?260:0);
-    if(G) G.to(x.lon,x.lat); anonB.textContent=shared?'Open what you were sent':`Go to ${x.name}, ${x.y}`; };
+    setTimeout(()=>{ card.innerHTML=`<span class="lwhere"><b>${esc(x.name)}</b><i>${x.y}</i></span>${x.songs.map(s=>`<span class="lsong"><b>${esc(s[0])}</b> ${esc(s[1])}</span>`).join('')}`; card.classList.add('in'); },card.innerHTML?260:0);
+    if(G) G.to(x.lon,x.lat); };
   const next=()=>{ cur=(cur+1)%EX.length; paint(); };
   if(EX.length){ paint(); timer=setInterval(next,5200); }
   // the same Earth the map uses: the file beside the page if there is one, otherwise NASA's Blue Marble
@@ -64,14 +63,11 @@ function build(){ const el=document.createElement('div'); el.id='landing'; el.se
     el.classList.add('lit'); };
   const a=new Image(); a.onload=()=>use(a); a.onerror=()=>{ const b=new Image(); b.crossOrigin='anonymous'; b.onload=()=>use(b); b.src='https://cdn.jsdelivr.net/npm/three-globe@2.31.0/example/img/earth-blue-marble.jpg'; }; a.src='earth.jpg';
   const close=()=>{ clearInterval(timer); el.classList.add('out'); setTimeout(()=>el.remove(),450); };
-  /* going on without an account lands in the place and year on show, with its songs open: the app's use is seen before anything is read.
-     A shared link goes to its own view instead. */
-  const enter=how=>{ const x=EX[cur]; try{ localStorage.setItem(KEY,'1'); }catch(e){} try{ window.TRACK&&window.TRACK('landing',{to:'anon',how,shared,ex:x?x.iso+':'+x.y:null}); }catch(e){} close();
-    if(shared&&how!=='card') return;
-    setTimeout(()=>{ if(x&&window.WELCOME&&window.WELCOME.go) window.WELCOME.go(x.iso,x.y); else if(window.WELCOME) window.WELCOME.show(); },380); };
-  anonB.onclick=()=>enter('button'); if(card) card.onclick=()=>enter('card');
+  /* going on without an account opens the app at Home (or at the view a shared link names); nothing is remembered, so the next fresh visit shows this page again */
+  anonB.onclick=()=>{ try{ window.TRACK&&window.TRACK('landing',{to:'anon',shared}); }catch(e){} close(); };
   el.querySelector('#lsign').onclick=()=>{ try{ if(shared) sessionStorage.setItem(LK,location.search); }catch(e){} try{ window.TRACK&&window.TRACK('landing',{to:'signin',shared}); window.TRACKFLUSH&&window.TRACKFLUSH(); }catch(e){}
     if(window.ACCOUNT&&window.ACCOUNT.signIn) window.ACCOUNT.signIn(); else if(window.ACCOUNT) { close(); window.ACCOUNT.open(); } };
   return el; }
 window.LANDING={ up:false, show(){ if(!document.getElementById('landing')){ this.up=true; build(); } } };
-if(asked||(!anon()&&!hasSession()&&!skip&&!navigator.webdriver)){ window.LANDING.up=true; build(); }
+window.LANDING.examples=examples;
+if(asked||(!hasSession()&&!skip&&!navigator.webdriver)){ window.LANDING.up=true; build(); }

@@ -352,7 +352,7 @@ function wireAdmin(box){ box.querySelectorAll('[data-adtab]').forEach(x=>x.oncli
   const ex=box.querySelector('#adexp'); if(ex) ex.onclick=()=>exportAnon(ex,box.querySelector('#adexpmsg'));
   box.querySelectorAll('[data-ap]').forEach(r=>r.onclick=ev=>{ const ok=ev.target.closest('[data-ok]'); const p=(AD.people||[]).find(x=>x.id===r.dataset.ap); if(!p) return; if(ok){ setProfile(p.id,p.role,'active'); return; } openTester(p.id); }); }
 
-window.PEOPLE={ openAccount, me, isGuest, isAdmin, history:()=>hist(), heardGenres, travelled, taste, add, setStatus, setField, remove:removeEntry, onChange:f=>subs.push(f), render, unreviewed:()=>[] };
+window.PEOPLE={ openAccount, me, isGuest, isAdmin, history:()=>hist(), recent:n=>hist().slice().sort((a,b)=>(b.upd||b.at)-(a.upd||a.at)).slice(0,n||3).map(e=>({id:e.id,title:eTitle(e),when:e.kind==='genre'?'Genre':whenOf(e)})).filter(x=>x.title), again:id=>{ const e=hist().find(x=>x.id===id); if(e) goAgain(e); }, heardGenres, travelled, taste, add, setStatus, setField, remove:removeEntry, onChange:f=>subs.push(f), render, unreviewed:()=>[] };
 VIEWHOOK.me=render;
 /* follow the account: when someone becomes an active tester, fetch their travels; redraw on every change */
 let lastId=null, wasPending=false;
