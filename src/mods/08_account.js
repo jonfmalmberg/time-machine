@@ -62,7 +62,9 @@ async function signIn(){
     if(error) throw error;                      /* on success the browser leaves for Google */
   }catch(e){ S.phase='out'; S.msg=(e&&e.message)||'Sign-in did not start.'; paint(); }
 }
-async function signOut(){ if(!client) return; S.msg=''; await client.auth.signOut(); }
+async function signOut(){ if(!client) return; S.msg=''; await client.auth.signOut();
+  /* signing out returns to the landing page, as web apps do (owner, 28 Nov) */
+  try{ if(window.LANDING&&window.LANDING.show){ if(location.hash&&location.hash!=='#map') location.hash='map'; window.LANDING.show(); } }catch(e){} }
 async function saveHandle(v){
   v=String(v||'').trim();
   if(!HANDLE.test(v)){ S.msg='A handle is 3 to 24 letters, digits or underscores.'; paint(); return; }

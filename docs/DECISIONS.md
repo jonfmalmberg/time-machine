@@ -4,6 +4,13 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 
 ## 2026-11-23
 
+### D43. The roadmap is shown in Admin, in place of Ideas; coverage is counted at every build (owner, 28 Nov)
+- **Owner:** the Ideas tab does not reflect how work flows (he comments in chat, the lead puts it on the roadmap and does it). He wants the lead's roadmap itself on the site as an ordered list with completion status and what is scheduled before the next release, and progress bars refreshed by a script at each build: countries, genres, languages and the like, and one bar for the whole roadmap.
+- **Choice:** `docs/ROADMAP.md` stays the one place the lead edits. `tools/roadmap.py` reads its items and their status tags and counts coverage from `data/`; `build.py` writes the result beside the page as `roadmap.json` at every build; Admin, Roadmap reads it. The Ideas tab is gone from the page; its table and rows stay in the database untouched.
+- **Why a file and not the database:** the repository is public, so the roadmap is already public; a file needs no database change and refreshes with every build, as he asked. It refreshes only when the site is built, not when the roadmap alone changes.
+- **Status tags:** `done`, `released`, `live` (done); `dev` (on the test site); `night` or `built` (built locally); `doing`; `review` (waiting for the owner); `blocked`; `dropped`; no tag is to do.
+- **Not known:** many older items carry no tag though part of their work is done, so the overall bar understates progress until the lead has gone through them. The bar counts items equally, whatever their size.
+
 ### D42. A song list is up to 40 songs, and a short one is filled out to 30 (owner, 28 Nov)
 - **Owner:** many playlists have 6 or 15 songs though the category has far more; Spotify's have about 30. A visitor must not get a tiny playlist in the Songs view.
 - **Cause found:** the list was first built as seeds for a Spotify prompt: 16 songs at most, cut again to fit 2,000 characters, and the Songs tab showed that cut list. Genre fallbacks took at most 6 songs from the leading genre.

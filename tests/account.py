@@ -281,16 +281,12 @@ with sync_playwright() as pw:
         p.click("[data-ustab='summary']"); p.wait_for_timeout(300)
         p.click("[data-addays='30']"); p.wait_for_timeout(500); assert any('admin_usage {"days":30}' in c for c in p.evaluate("window.__sb.calls"))
         # Ideas: add one, it goes to the top; drag the third above the first; open one and change its state
-        p.click("[data-adtab='ideas']"); p.wait_for_timeout(500); assert p.locator('.idrow').count() == 3
-        p.fill('#idnew', 'A passport of stamps'); p.press('#idnew', 'Enter'); p.wait_for_timeout(400)
-        assert p.locator('.idrow').first.inner_text().startswith('1A passport') or 'A passport' in p.locator('.idrow').first.inner_text()
-        h = p.locator('.idrow').nth(3).locator('.idh').bounding_box(); p.mouse.move(h['x'] + 10, h['y'] + 20); p.mouse.down(); p.mouse.move(h['x'] + 10, h['y'] + 20 - 56 * 3 - 10, steps=6); p.mouse.up(); p.wait_for_timeout(500)
-        assert 'Guess the decade' in p.locator('.idrow').first.inner_text(), p.inner_text('#idlist')
-        shot(p, 'admin_ideas_' + name)
-        p.locator('.idrow').first.locator('.idmain').click(); p.wait_for_timeout(400); p.click("[data-idst='done']"); p.wait_for_timeout(400)
-        assert p.evaluate("window.__sb.ideas.find(x=>x.id===3).status") == 'done'; p.evaluate("UI.sheet.close()"); p.wait_for_timeout(300)
-        assert p.locator('.idrow').count() == 3
-        # Requests
+        # Roadmap (in place of Ideas): the whole plan as a bar, coverage bars, and the items by state
+        p.evaluate("window.__ROADMAP={generated:'2026-11-28T20:00Z',total:10,done:4,next:2,coverage:[{label:'Countries with year-by-year song lists',n:41,of:226,note:''},{label:'Prompt languages',n:42,of:null,note:''}],items:[{id:'1.5a',section:1,sectionTitle:'First visit and shuffle',state:'dev',tag:'dev',title:'A shared link no longer skips the landing page',text:'A shared link no longer skips the landing page.'},{id:'3.6',section:3,sectionTitle:'Genre research',state:'todo',tag:'',title:'Tier A',text:'Tier A.'},{id:'0.1',section:0,sectionTitle:'Working system',state:'done',tag:'done',title:'Repository',text:'Repository.'}]}")
+        p.click("[data-adtab='roadmap']"); p.wait_for_timeout(500); txt = p.inner_text('#view-me').lower()
+        assert 'the whole roadmap' in txt and '4 of 10' in txt and '41 of 226' in txt and 'shared link' in txt and 'on the test site' in txt, txt
+        shot(p, 'admin_roadmap_' + name)
+        p.click("[data-rmshow='todo']"); p.wait_for_timeout(200); txt = p.inner_text('#view-me').lower(); assert 'tier a' in txt and 'shared link' not in txt, txt
         p.click("[data-adtab='requests']"); p.wait_for_timeout(400); txt = p.inner_text('#view-me').lower()
         assert 'listener test · japan · 1985' in txt and 'asked 3 times' in txt, txt
         p.click("[data-rq='7']"); p.wait_for_timeout(400); assert 'PROMPT TEXT' in p.input_value('.adprompt')

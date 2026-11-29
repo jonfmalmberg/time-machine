@@ -158,13 +158,14 @@ async function adminLoad(){ const c=cl(); if(!c) return; AD.at=Date.now();
   if(curView()==='me'&&page==='admin') render(); }
 const pRow=p=>`<button type="button" class="rowb adp" data-ap="${p.id}"><span class="rmedia"><span class="avatar sm${p.status==='active'?'':' guest'}">${p.handle?esc(p.handle.slice(0,1).toUpperCase()):ic('person')}</span></span><span class="rmain"><b>${p.handle?esc(p.handle):'No handle yet'}</b><small>${esc((p.status==='active'?ROLEN[p.role]||p.role:p.status==='pending'?'Waiting':'Suspended')+' · joined '+fmtD(Date.parse(p.joined)))}</small></span>${p.status==='pending'?`<span class="lbtn primary adok" data-ok="${p.id}">Let in</span>`:`<span class="rchev">${ic('chev')}</span>`}</button>`;
 /* The admin page has four parts: Usage (what people did), People, Requests and Ideas (decision D24). */
-let ADTAB='usage'; try{ const v=localStorage.getItem('wmft-adtab'); if(['usage','people','requests','ideas'].includes(v)) ADTAB=v; }catch(e){}
+let ADTAB='usage'; try{ const v=localStorage.getItem('wmft-adtab'); if(['usage','people','requests','roadmap'].includes(v)) ADTAB=v; }catch(e){}
 function adminHtml(){ if(!AD.people&&!AD.err){ if(Date.now()-AD.at>3000) adminLoad(); return `<p class="fine adwait">Reading…</p>`; }
   if(Date.now()-AD.at>30000) adminLoad();
   const s=AD.stats||{}, P=AD.people||[], mine=me(), wait=P.filter(p=>p.status==='pending'), rest=P.filter(p=>p.status!=='pending'&&(!mine||p.id!==mine.id));
-  const tabs=[['usage','Usage'],['people','People'],['requests','Requests'+(s.requests?' '+s.requests:'')],['ideas','Ideas']];
+  const tabs=[['usage','Usage'],['people','People'],['requests','Requests'+(s.requests?' '+s.requests:'')],['roadmap','Roadmap']];   /* Roadmap took the place of Ideas (owner, 28 Nov); the ideas table is kept in the database, untouched */
   let h=`<div class="meadmin">${AD.err?`<p class="fine acctmsg">${esc(AD.err)}</p>`:''}<span class="seg adtabs" role="tablist">${tabs.map(([k,l])=>`<button type="button" role="tab" data-adtab="${k}" aria-pressed="${ADTAB===k}">${l}</button>`).join('')}</span>`;
   if(ADTAB==='usage') h+=usageHtml(s);
+  else if(ADTAB==='roadmap') h+=roadmapHtml();
   else if(ADTAB==='people') h+=`${wait.length?`<p class="shlabel">Waiting to be let in</p><div class="rows">${wait.map(pRow).join('')}</div>`:''}
     <p class="shlabel">Signed-in people</p>${rest.length?`<div class="rows">${rest.map(pRow).join('')}</div>`:`<p class="fine adnone">Nobody else has signed in yet.</p>`}
     <p class="fine">New accounts are let in at once. Approval will apply to filing issues and voting when those are built.</p>`;
@@ -237,6 +238,25 @@ function usageHtml(s){ const D=US.data, S=US.series;
       <p class="shlabel">Travel log, all time</p><div class="mestats">${cell(T.total,'trips')}${cell(T.reviewed,'reviewed')}${cell(T.rated,'scored')}${cell(T.mean_rating,'mean score')}${cell((T.by_status||{}).loved||0,'loved')}${cell((T.by_status||{}).left||0,'not for me')}</div>`; }
   else { h+=`<p class="shlabel">Every action recorded, as stored</p><div class="adtop">${(D.actions||[]).map(r=>`<div class="adbarrow"><span class="adbl">${esc(r.action)}</span><span class="adbt"></span><span class="adbn">${r.n}${r.member?` <small>${r.member} signed in</small>`:''}</span></div>`).join('')}</div><p class="shlabel">Anonymous usage log</p>${anonHtml(s)}`; }
   return h; }
+
+/* Roadmap: the lead's own roadmap (docs/ROADMAP.md) and the coverage figures, written beside the page as roadmap.json at
+   every build by tools/roadmap.py. An ordered list with each item's state, what is waiting for the next release, and bars for
+   how much of the world and of the plan is covered. Read-only here: the owner comments in chat, the lead edits the roadmap. */
+let RM={doc:null,err:'',at:0,busy:false,show:'next'};
+async function roadmapLoad(){ if(RM.busy) return; RM.busy=true; RM.at=Date.now(); await null;   /* never finish inside the render that started it */
+  try{ RM.doc=window.__ROADMAP||await (await fetch('roadmap.json',{cache:'no-store'})).json(); RM.err=''; }catch(e){ RM.doc=null; RM.err='The roadmap file could not be read.'; }
+  RM.busy=false; if(curView()==='me'&&page==='admin'&&ADTAB==='roadmap') render(); }
+const RMST={done:['Done','ok'],dev:['On the test site','wait'],built:['Built, not pushed','wait'],doing:['In progress','go'],review:['Waiting for you','you'],blocked:['Blocked','stop'],todo:['To do',''],dropped:['Dropped','']};
+function roadmapHtml(){ const d=RM.doc; if(!d){ if(!RM.busy&&(!RM.at||Date.now()-RM.at>8000)) roadmapLoad(); return `<p class="fine adwait">${RM.err?esc(RM.err):'Reading…'}</p>`; }
+  const pct=(n,of)=>of?Math.round(100*n/of):0, bar=(label,n,of,note)=>`<div class="rmbar"><div class="rmbl"><b>${esc(label)}</b><span>${of?`${n.toLocaleString()} of ${of.toLocaleString()} · ${pct(n,of)}%`:n.toLocaleString()}</span></div>${of?`<div class="rmbt"><i style="width:${Math.max(1,pct(n,of))}%"></i></div>`:''}${note?`<small>${esc(note)}</small>`:''}</div>`;
+  const I=d.items||[], show=RM.show, pick={next:i=>i.state==='dev'||i.state==='built',open:i=>['doing','review','blocked'].includes(i.state),todo:i=>i.state==='todo',done:i=>i.state==='done',all:()=>true}[show]||(()=>true);
+  const cnt=k=>I.filter({next:i=>i.state==='dev'||i.state==='built',open:i=>['doing','review','blocked'].includes(i.state),todo:i=>i.state==='todo',done:i=>i.state==='done',all:()=>true}[k]).length;
+  const L=I.filter(pick), secs=[...new Set(L.map(i=>i.section))];
+  const list=L.length?secs.map(sn=>{ const R=L.filter(i=>i.section===sn); return `<p class="shlabel">${sn}. ${esc(R[0].sectionTitle)}</p><div class="rows rmrows">${R.map(i=>`<details class="rowb rmrow"><summary><span class="rmid">${esc(i.id)}</span><span class="rmain"><b>${esc(i.title)}</b></span><span class="rmst ${RMST[i.state][1]}">${RMST[i.state][0]}</span></summary><p class="fine">${esc(i.text)}${i.tag?` <i>(${esc(i.tag)})</i>`:''}</p></details>`).join('')}</div>`; }).join(''):`<p class="fine adnone">Nothing in this group.</p>`;
+  return `<div class="rmtop">${bar('The whole roadmap',d.done,d.total,d.next+' more built and waiting for the next release')}</div>
+    <p class="shlabel">Coverage</p><div class="rmcov">${(d.coverage||[]).map(c=>bar(c.label,c.n,c.of,c.note)).join('')}</div>
+    <p class="shlabel">Items</p><span class="seg rmseg">${[['next','Next release'],['open','In progress'],['todo','To do'],['done','Done'],['all','All']].map(([k,l])=>`<button type="button" data-rmshow="${k}" aria-pressed="${show===k}">${l} ${cnt(k)}</button>`).join('')}</span>
+    ${list}<p class="fine">Read from the roadmap file and the data when the site was last built: ${esc((d.generated||'').replace('T',' ').replace('Z',' UTC'))}. Items are in the roadmap's own order.</p>`; }
 
 /* Ideas: features that could be built, in the owner's order. Drag the handle to reorder; tap a row to edit. */
 let ID={rows:null,err:'',at:0,show:'open'};
@@ -320,6 +340,7 @@ async function openTester(id){ const p=(AD.people||[]).find(x=>x.id===id), c=cl(
   host.innerHTML=error?`<p class="fine">${esc(error.message||'Could not read.')}</p>`:(data&&data.length?`<div class="triplist adtl">${data.map(r=>`<div class="adtrip">${tripRow(fromDb(r),false)}</div>`).join('')}</div>${data.length===200?'<p class="fine">Showing the latest 200.</p>':''}`:`<p class="fine">No travels yet.</p>`); }
 function wireAdmin(box){ box.querySelectorAll('[data-adtab]').forEach(x=>x.onclick=()=>{ ADTAB=x.dataset.adtab; try{ localStorage.setItem('wmft-adtab',ADTAB); }catch(e){} render(); });
   box.querySelectorAll('[data-addays]').forEach(x=>x.onclick=()=>{ US.days=+x.dataset.addays; US.data=null; US.at=0; render(); });
+  box.querySelectorAll('[data-rmshow]').forEach(x=>x.onclick=()=>{ RM.show=x.dataset.rmshow; render(); });
   box.querySelectorAll('[data-ustab]').forEach(x=>x.onclick=()=>{ US.tab=x.dataset.ustab; try{ localStorage.setItem('wmft-ustab',US.tab); }catch(e){} render(); });
   box.querySelectorAll('[data-usmode]').forEach(x=>x.onclick=()=>{ US.mode=x.dataset.usmode; render(); });
   box.querySelectorAll('[data-usm]').forEach(x=>x.onclick=()=>{ US.metric=x.dataset.usm; render(); const c=box.querySelector('.uschart'); if(c) c.scrollIntoView({block:'nearest'}); });
