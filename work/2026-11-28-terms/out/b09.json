@@ -1,0 +1,1926 @@
+[
+{
+"term": "surf",
+"show": "Surf",
+"kind": "same",
+"genres": [
+"surfmusic"
+],
+"sure": true
+},
+{
+"term": "surf punk",
+"show": "Surf punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "surf rock",
+"show": "Surf rock",
+"kind": "part",
+"genres": [
+"surfmusic"
+],
+"sure": true
+},
+{
+"term": "sutartinės",
+"show": "Sutartinės",
+"kind": "missing",
+"genres": [
+"kalevalarunosong",
+"georgianpolyphonic"
+],
+"note": "Lithuanian multipart songs sung by women in close, clashing seconds; north-eastern Lithuania, old village tradition.",
+"sure": true
+},
+{
+"term": "swamp blues",
+"show": "Swamp blues",
+"kind": "missing",
+"genres": [
+"chicagoblues",
+"blues"
+],
+"note": "Slow, laid-back electric blues from Baton Rouge, Louisiana, 1950s (Slim Harpo, Lightnin' Slim).",
+"sure": true
+},
+{
+"term": "swamp pop",
+"show": "Swamp pop",
+"kind": "missing",
+"genres": [
+"rnb",
+"zydeco"
+],
+"note": "Rhythm and blues ballads by Cajun and Creole teenagers in south Louisiana and south-east Texas, from the mid-1950s.",
+"sure": true
+},
+{
+"term": "swamp rock",
+"show": "Swamp rock",
+"kind": "missing",
+"genres": [
+"rocknroll"
+],
+"note": "Bluesy, funky roots rock tied to Louisiana and the US Gulf South, late 1960s (Creedence Clearwater Revival, Tony Joe White).",
+"sure": true
+},
+{
+"term": "swancore",
+"show": "Swancore",
+"kind": "missing",
+"genres": [
+"punk",
+"prog"
+],
+"note": "Technical, melodic post-hardcore in the manner of Dance Gavin Dance; Sacramento, California, from the late 2000s.",
+"sure": true
+},
+{
+"term": "sweet jazz",
+"show": "Sweet jazz",
+"kind": "part",
+"genres": [
+"swing"
+],
+"note": "Sweet dance bands (Guy Lombardo) played smooth, melody-first dance music beside the swing bands; placed in swing as the dance-band era, but they were defined by not swinging hard.",
+"sure": false
+},
+{
+"term": "swing revival",
+"show": "Swing revival",
+"kind": "missing",
+"genres": [
+"swing"
+],
+"note": "Rock-era bands reviving swing and jump blues; United States, 1990s.",
+"sure": true
+},
+{
+"term": "symphonic black metal",
+"show": "Symphonic black metal",
+"kind": "part",
+"genres": [
+"norwegianblackmeta"
+],
+"note": "Begun by Norwegian bands (Emperor, Dimmu Borgir) but also made elsewhere; could instead sit under thrash and extreme metal.",
+"sure": false
+},
+{
+"term": "symphonic metal",
+"show": "Symphonic metal",
+"kind": "missing",
+"genres": [
+"finnishmetal",
+"metal"
+],
+"note": "Metal with orchestral and choral arrangements and often operatic female vocals; Netherlands, Finland and Sweden, from the mid-1990s.",
+"sure": true
+},
+{
+"term": "symphonic mugham",
+"show": "Symphonic mugham",
+"kind": "part",
+"genres": [
+"mugham"
+],
+"sure": true
+},
+{
+"term": "symphonic poem",
+"show": "Symphonic poem",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "symphonic prog",
+"show": "Symphonic prog",
+"kind": "part",
+"genres": [
+"prog"
+],
+"sure": true
+},
+{
+"term": "symphonic rock",
+"show": "Symphonic rock",
+"kind": "part",
+"genres": [
+"prog"
+],
+"sure": true
+},
+{
+"term": "symphony",
+"show": "Symphony",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "synth funk",
+"show": "Synth funk",
+"kind": "part",
+"genres": [
+"funk"
+],
+"sure": true
+},
+{
+"term": "t-pop",
+"show": "T-pop",
+"kind": "same",
+"genres": [
+"string"
+],
+"sure": true
+},
+{
+"term": "taizé chant",
+"show": "Taizé chant",
+"kind": "missing",
+"genres": [
+"hymns",
+"gregorian"
+],
+"note": "Short, repeated meditative chants of the ecumenical Taizé Community in Burgundy, France, from the 1950s onward.",
+"sure": true
+},
+{
+"term": "tajaraste",
+"show": "Tajaraste",
+"kind": "missing",
+"genres": [],
+"note": "Old sung dance of the Canary Islands (Tenerife, La Gomera) with drum and chácaras castanets, known since the 16th century.",
+"sure": true,
+"lead": "nearest genres removed by the lead: poor fit"
+},
+{
+"term": "takamba",
+"show": "Takamba",
+"kind": "missing",
+"genres": [
+"desertblues",
+"griot"
+],
+"note": "Songhai and Tuareg praise and dance music for tehardent lute and calabash; Gao and Timbuktu regions of Mali and Niger.",
+"sure": true
+},
+{
+"term": "talempong",
+"show": "Talempong",
+"kind": "missing",
+"genres": [
+"kulintang",
+"gamelan"
+],
+"note": "Minangkabau ensembles of small kettle gongs with drums; West Sumatra, Indonesia, traditional.",
+"sure": true
+},
+{
+"term": "talempong goyang",
+"show": "Talempong goyang",
+"kind": "missing",
+"genres": [
+"dangdut",
+"popsundaandpopdaer"
+],
+"note": "Talempong gongs combined with keyboards and band for dance songs; West Sumatra, Indonesia, modern. Only source found: melodigging.com.",
+"sure": false
+},
+{
+"term": "talking blues",
+"show": "Talking blues",
+"kind": "skip",
+"genres": [],
+"note": "A song form (spoken verses over a guitar vamp) rather than a movement; could be read as part of the folk revival.",
+"sure": false
+},
+{
+"term": "tallava",
+"show": "Tallava",
+"kind": "missing",
+"genres": [
+"turbofolk",
+"manele"
+],
+"note": "Synthesizer-and-clarinet wedding pop of Roma (Ashkali) musicians in Kosovo, spread to Albania and North Macedonia; from the 1990s.",
+"sure": true
+},
+{
+"term": "tamborera",
+"show": "Tamborera",
+"kind": "missing",
+"genres": [
+"son"
+],
+"note": "Taken as the Panamanian tamborera (tamborito mixed with Cuban son and danzón, Ricardo Fábrega, 1930s-40s); the name is also used for a drum style in Zulia, Venezuela, and I could not confirm which the MusicBrainz term means.",
+"sure": false
+},
+{
+"term": "tamborito",
+"show": "Tamborito",
+"kind": "missing",
+"genres": [
+"cumbia"
+],
+"note": "Panama's national song and dance: a woman lead singer, clapping chorus and three drums; colonial-era origin.",
+"sure": true
+},
+{
+"term": "tamborzão",
+"show": "Tamborzão",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"sure": true
+},
+{
+"term": "tammurriata",
+"show": "Tammurriata",
+"kind": "part",
+"genres": [
+"tarantella"
+],
+"sure": true
+},
+{
+"term": "tân cổ giao duyên",
+"show": "Tân cổ giao duyên",
+"kind": "part",
+"genres": [
+"cailuong"
+],
+"sure": true
+},
+{
+"term": "taoist ritual music",
+"show": "Taoist ritual music",
+"kind": "missing",
+"genres": [
+"yayue"
+],
+"note": "Chant and instrumental music of Taoist temple ceremonies in China and Taiwan; ancient to present.",
+"sure": true
+},
+{
+"term": "tape music",
+"show": "Tape music",
+"kind": "part",
+"genres": [
+"concrete"
+],
+"sure": true
+},
+{
+"term": "taquirari",
+"show": "Taquirari",
+"kind": "missing",
+"genres": [
+"andean"
+],
+"note": "Song and dance of the eastern Bolivian lowlands (Santa Cruz, Beni), popular nationally in the 20th century.",
+"sure": true
+},
+{
+"term": "tarana",
+"show": "Tarana",
+"kind": "part",
+"genres": [
+"hindustani"
+],
+"sure": true
+},
+{
+"term": "tarawangsa",
+"show": "Tarawangsa",
+"kind": "missing",
+"genres": [],
+"note": "Sundanese ritual music for a bowed lute and a zither, played for rice-harvest ceremonies; West Java, Indonesia, traditional.",
+"sure": true,
+"lead": "nearest genres removed by the lead: poor fit"
+},
+{
+"term": "tarraxinha",
+"show": "Tarraxinha",
+"kind": "part",
+"genres": [
+"kizomba"
+],
+"sure": true
+},
+{
+"term": "tassa",
+"show": "Tassa",
+"kind": "missing",
+"genres": [
+"chutney"
+],
+"note": "Indo-Trinidadian drum ensembles (kettle drums, bass drum, cymbals) for weddings and Hosay; Trinidad and Guyana, from the 19th century.",
+"sure": true
+},
+{
+"term": "tassu",
+"show": "Tassu",
+"kind": "missing",
+"genres": [
+"mbalax",
+"griot"
+],
+"note": "Wolof rhythmic spoken poetry over sabar drums, often called a forerunner of rap; Senegal, traditional.",
+"sure": true
+},
+{
+"term": "tbm",
+"show": "TBM (techno body music)",
+"kind": "part",
+"genres": [
+"techno"
+],
+"sure": true
+},
+{
+"term": "tchinkoumé",
+"show": "Tchinkoumé",
+"kind": "missing",
+"genres": [
+"wadrum"
+],
+"note": "Funeral rhythm of the Mahi people of Savalou, Benin, played on water-calabash percussion; base of the 1970s-80s tchink system pop.",
+"sure": true
+},
+{
+"term": "tearout",
+"show": "Tearout",
+"kind": "part",
+"genres": [
+"dubstep"
+],
+"note": "The aggressive mid-2000s UK dubstep strain; our dubstep is defined as dark and spacious, so brostep is the other candidate.",
+"sure": false
+},
+{
+"term": "tearout brostep",
+"show": "Tearout brostep",
+"kind": "part",
+"genres": [
+"brostep"
+],
+"sure": true
+},
+{
+"term": "tech house",
+"show": "Tech house",
+"kind": "part",
+"genres": [
+"house"
+],
+"sure": true
+},
+{
+"term": "tech trance",
+"show": "Tech trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"sure": true
+},
+{
+"term": "technical death metal",
+"show": "Technical death metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "technical thrash metal",
+"show": "Technical thrash metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "techno bass",
+"show": "Techno bass",
+"kind": "part",
+"genres": [
+"electro"
+],
+"note": "Bass-heavy electro from Miami and Detroit car-audio scenes; could equally be placed under Miami bass.",
+"sure": false
+},
+{
+"term": "techno kayō",
+"show": "Techno kayō",
+"kind": "part",
+"genres": [
+"kayokyoku"
+],
+"sure": true
+},
+{
+"term": "technobanda",
+"show": "Technobanda",
+"kind": "part",
+"genres": [
+"banda"
+],
+"sure": true
+},
+{
+"term": "technoid",
+"show": "Technoid",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "techstep",
+"show": "Techstep",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "tecnofunk",
+"show": "Tecnofunk",
+"kind": "part",
+"genres": [
+"tecnobrega"
+],
+"note": "Tecnobrega crossed with Brazilian funk in Belém, late 2010s. Only source found: melodigging.com.",
+"sure": false
+},
+{
+"term": "tecnomerengue",
+"show": "Tecnomerengue",
+"kind": "part",
+"genres": [
+"merengue"
+],
+"sure": true
+},
+{
+"term": "tecnorumba",
+"show": "Tecnorumba",
+"kind": "part",
+"genres": [
+"rumbaflam"
+],
+"sure": true
+},
+{
+"term": "tembang cianjuran",
+"show": "Tembang Cianjuran",
+"kind": "missing",
+"genres": [],
+"note": "Sundanese sung poetry with kacapi zither and suling flute; Cianjur, West Java, from the 19th century.",
+"sure": true,
+"lead": "nearest genres removed by the lead: poor fit"
+},
+{
+"term": "terror plugg",
+"show": "Terror plugg",
+"kind": "missing",
+"genres": [
+"rage",
+"soundcloud"
+],
+"note": "Dark, distorted offshoot of plugg trap production; US online scene, around 2020.",
+"sure": true
+},
+{
+"term": "terrorcore",
+"show": "Terrorcore",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"rave"
+],
+"note": "Very fast, dark hardcore techno (gabber); Netherlands and Germany, from the mid-1990s.",
+"sure": true
+},
+{
+"term": "tex-mex",
+"show": "Tex-Mex",
+"kind": "group",
+"genres": [
+"tejano",
+"norteno"
+],
+"sure": true
+},
+{
+"term": "texas blues",
+"show": "Texas blues",
+"kind": "part",
+"genres": [
+"blues"
+],
+"note": "Covers both 1920s Texas country blues (in our early blues) and later electric Texas guitar blues, which our early blues does not hold.",
+"sure": false
+},
+{
+"term": "texas country",
+"show": "Texas country",
+"kind": "missing",
+"genres": [
+"outlaw",
+"honkytonk"
+],
+"note": "Texas and Oklahoma singer-songwriter country (red dirt) outside the Nashville system; from the 1990s.",
+"sure": true
+},
+{
+"term": "text-sound composition",
+"show": "Text-sound composition",
+"kind": "missing",
+"genres": [
+"concrete",
+"elektron"
+],
+"note": "Tape and electronic works made from the speaking voice, between poetry and music; Stockholm, from the 1960s.",
+"sure": true
+},
+{
+"term": "thall",
+"show": "Thall",
+"kind": "missing",
+"genres": [
+"thrash",
+"metal"
+],
+"note": "Atmospheric, extremely down-tuned djent offshoot named by Vildhjarta; Sweden, 2010s.",
+"sure": true
+},
+{
+"term": "theme and variations",
+"show": "Theme and variations",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "third stream",
+"show": "Third stream",
+"kind": "missing",
+"genres": [
+"modjazz",
+"modernism"
+],
+"note": "Composed fusion of jazz and classical concert music named by Gunther Schuller; United States, from 1957.",
+"sure": true
+},
+{
+"term": "third wave ska",
+"show": "Third wave ska",
+"kind": "missing",
+"genres": [
+"twotone",
+"ska"
+],
+"note": "Ska revived with punk and pop in the United States, late 1980s to 1990s.",
+"sure": true
+},
+{
+"term": "thrash metal",
+"show": "Thrash metal",
+"kind": "same",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "thrashcore",
+"show": "Thrashcore",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "thumri",
+"show": "Thumri",
+"kind": "part",
+"genres": [
+"hindustani"
+],
+"sure": true
+},
+{
+"term": "tibetan buddhist chant",
+"show": "Tibetan Buddhist chant",
+"kind": "missing",
+"genres": [],
+"note": "Monastic ritual chant in very deep, overtone-rich voices with long horns, cymbals and drums; Tibet and the Himalaya.",
+"sure": true,
+"lead": "nearest genres removed by the lead: poor fit"
+},
+{
+"term": "tiento",
+"show": "Tiento",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "timbila",
+"show": "Timbila",
+"kind": "missing",
+"genres": [
+"mbira",
+"marrabenta"
+],
+"note": "Chopi orchestras of wooden xylophones with dance and sung poetry; Inhambane, southern Mozambique, traditional.",
+"sure": true
+},
+{
+"term": "tivaner inngernerlu",
+"show": "Tivaner inngernerlu",
+"kind": "missing",
+"genres": [
+"katajjaq"
+],
+"note": "Greenlandic Inuit drum dance and drum song with a frame drum; Greenland, traditional.",
+"sure": true
+},
+{
+"term": "tizita",
+"show": "Tizita",
+"kind": "part",
+"genres": [
+"ethiopop"
+],
+"sure": true
+},
+{
+"term": "toada de boi",
+"show": "Toada de boi",
+"kind": "missing",
+"genres": [
+"maracatu"
+],
+"note": "Songs of the bumba-meu-boi and boi-bumbá ox festivals; Maranhão and Parintins (Amazonas), Brazil.",
+"sure": true
+},
+{
+"term": "toccata",
+"show": "Toccata",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "tonada asturiana",
+"show": "Tonada asturiana",
+"kind": "missing",
+"genres": [
+"jota"
+],
+"note": "Free-rhythm, ornamented solo song of Asturias, northern Spain, sung unaccompanied or with bagpipe; traditional.",
+"sure": true
+},
+{
+"term": "tonada potosina",
+"show": "Tonada potosina",
+"kind": "part",
+"genres": [
+"andean"
+],
+"note": "Charango-accompanied song of northern Potosí, Bolivia; I could not find a dedicated source page.",
+"sure": false
+},
+{
+"term": "tonadilla",
+"show": "Tonadilla",
+"kind": "missing",
+"genres": [
+"zarzuela",
+"copla"
+],
+"note": "Short comic sung stage piece played between the acts in Madrid theatres, mid to late 18th century.",
+"sure": true
+},
+{
+"term": "tondero",
+"show": "Tondero",
+"kind": "part",
+"genres": [
+"zamacueca"
+],
+"sure": true
+},
+{
+"term": "tontipop",
+"show": "Tontipop",
+"kind": "missing",
+"genres": [
+"postpunk",
+"lamovidamadrilena"
+],
+"note": "Naive, sugary Spanish indie pop of the 1990s (Los Fresones Rebeldes, Meteosat).",
+"sure": true
+},
+{
+"term": "totalism",
+"show": "Totalism",
+"kind": "missing",
+"genres": [
+"minimal",
+"postminimal"
+],
+"note": "Loud, rhythmically complex post-minimal composition from downtown New York, 1980s-90s.",
+"sure": true
+},
+{
+"term": "tough guy hardcore",
+"show": "Tough guy hardcore",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "township bubblegum",
+"show": "Township bubblegum",
+"kind": "same",
+"genres": [
+"bubblegum"
+],
+"sure": true
+},
+{
+"term": "township jive",
+"show": "Township jive",
+"kind": "same",
+"genres": [
+"mbaqanga"
+],
+"sure": true
+},
+{
+"term": "toypop",
+"show": "Toypop",
+"kind": "missing",
+"genres": [
+"shibuyakei"
+],
+"note": "Pop built on toy instruments and childlike timbres. I could not confirm place and period from MusicBrainz or Wikipedia.",
+"sure": false
+},
+{
+"term": "toytown pop",
+"show": "Toytown pop",
+"kind": "missing",
+"genres": [
+"psych",
+"britbeat"
+],
+"note": "Whimsical, nursery-flavoured British psychedelic pop, 1967-69.",
+"sure": true
+},
+{
+"term": "toytown techno",
+"show": "Toytown techno",
+"kind": "part",
+"genres": [
+"rave"
+],
+"sure": true
+},
+{
+"term": "tradi-moderne congolais",
+"show": "Tradi-moderne congolais",
+"kind": "missing",
+"genres": [
+"rumbacongo"
+],
+"note": "Kinshasa groups playing village trance music on amplified likembe thumb pianos and scrap percussion (Konono No. 1), from the 1970s.",
+"sure": true
+},
+{
+"term": "tradi-moderne ivoirien",
+"show": "Tradi-moderne ivoirien",
+"kind": "group",
+"genres": [
+"ziglibithy",
+"zoblazo"
+],
+"note": "Umbrella for Ivorian pop built on local ethnic rhythms; the two members named are my reading.",
+"sure": false
+},
+{
+"term": "traditional black gospel",
+"show": "Traditional black gospel",
+"kind": "part",
+"genres": [
+"gospel"
+],
+"sure": true
+},
+{
+"term": "traditional bluegrass",
+"show": "Traditional bluegrass",
+"kind": "part",
+"genres": [
+"bluegrass"
+],
+"sure": true
+},
+{
+"term": "traditional country",
+"show": "Traditional country",
+"kind": "group",
+"genres": [
+"country",
+"honkytonk"
+],
+"sure": true
+},
+{
+"term": "traditional doom metal",
+"show": "Traditional doom metal",
+"kind": "part",
+"genres": [
+"metal"
+],
+"sure": true
+},
+{
+"term": "traditional pop",
+"show": "Traditional pop",
+"kind": "same",
+"genres": [
+"tinpan"
+],
+"sure": true
+},
+{
+"term": "traditional séga",
+"show": "Traditional séga",
+"kind": "part",
+"genres": [
+"sega"
+],
+"sure": true
+},
+{
+"term": "tragédie en musique",
+"show": "Tragédie en musique",
+"kind": "part",
+"genres": [
+"opera"
+],
+"sure": true
+},
+{
+"term": "trallalero",
+"show": "Trallalero",
+"kind": "missing",
+"genres": [],
+"note": "Unaccompanied male polyphony of Genoa's dock workers, with a falsetto and a voice imitating guitar; Liguria, Italy, from the 19th century.",
+"sure": true,
+"lead": "nearest genres removed by the lead: poor fit"
+},
+{
+"term": "trampská hudba",
+"show": "Trampská hudba",
+"kind": "missing",
+"genres": [
+"country",
+"folkrev"
+],
+"note": "Czech and Slovak campfire songs of the tramping movement, modelled on American cowboy and country song; from the 1920s.",
+"sure": true
+},
+{
+"term": "trance 2.0",
+"show": "Trance 2.0",
+"kind": "part",
+"genres": [
+"trance"
+],
+"note": "2010s trance with festival EDM sound design. Only source found: melodigging.com.",
+"sure": false
+},
+{
+"term": "trance metal",
+"show": "Trance metal",
+"kind": "missing",
+"genres": [
+"metal",
+"trance"
+],
+"note": "Metal with trance synth leads and dance beats; Europe, 2000s.",
+"sure": true
+},
+{
+"term": "trancestep",
+"show": "Trancestep",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "trap",
+"show": "Trap",
+"kind": "group",
+"genres": [
+"trap",
+"moderntrap"
+],
+"sure": true
+},
+{
+"term": "trap dancehall",
+"show": "Trap dancehall",
+"kind": "part",
+"genres": [
+"dancehall"
+],
+"sure": true
+},
+{
+"term": "trap edm",
+"show": "Trap EDM",
+"kind": "same",
+"genres": [
+"edmtrap"
+],
+"sure": true
+},
+{
+"term": "trap latino",
+"show": "Trap latino",
+"kind": "same",
+"genres": [
+"latintrap"
+],
+"sure": true
+},
+{
+"term": "trap metal",
+"show": "Trap metal",
+"kind": "part",
+"genres": [
+"soundcloud"
+],
+"sure": true
+},
+{
+"term": "trap shaabi",
+"show": "Trap shaabi",
+"kind": "missing",
+"genres": [
+"mahraganat"
+],
+"note": "Egyptian trap rap using shaabi and mahraganat rhythms and melodies; Cairo and Alexandria, from about 2018.",
+"sure": true
+},
+{
+"term": "trapfunk",
+"show": "Trapfunk",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"sure": true
+},
+{
+"term": "tread",
+"show": "Tread",
+"kind": "missing",
+"genres": [
+"moderntrap",
+"rage"
+],
+"note": "Fast, bouncy Philadelphia trap offshoot with stuttering 808s; from about 2019.",
+"sure": true
+},
+{
+"term": "tribal ambient",
+"show": "Tribal ambient",
+"kind": "part",
+"genres": [
+"ambient"
+],
+"sure": true
+},
+{
+"term": "tribal guarachero",
+"show": "Tribal guarachero",
+"kind": "missing",
+"genres": [
+"mexcumbia",
+"technocumbia"
+],
+"note": "Mexican club music mixing cumbia and pre-Hispanic-styled percussion with house; Mexico City and Monterrey, 2000s.",
+"sure": true
+},
+{
+"term": "tribal house",
+"show": "Tribal house",
+"kind": "part",
+"genres": [
+"house"
+],
+"sure": true
+},
+{
+"term": "trikitixa",
+"show": "Trikitixa",
+"kind": "missing",
+"genres": [],
+"note": "Basque dance music for diatonic button accordion and tambourine; Basque Country, from the late 19th century.",
+"sure": true,
+"lead": "nearest genres removed by the lead: poor fit"
+},
+{
+"term": "troparion",
+"show": "Troparion",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "tropical rock",
+"show": "Tropical rock",
+"kind": "missing",
+"genres": [
+"softrock",
+"countrypop"
+],
+"note": "Easygoing beach rock with country and Caribbean touches (Jimmy Buffett); Florida Keys and US Gulf coast, 1970s.",
+"sure": true
+},
+{
+"term": "tropicanibalismo",
+"show": "Tropicanibalismo",
+"kind": "missing",
+"genres": [
+"cumbia",
+"champeta"
+],
+"note": "Bogotá-centred experimental scene reworking cumbia, porro, champeta and currulao; Colombia, from the 2000s. Only source found: melodigging.com.",
+"sure": false
+},
+{
+"term": "tropipop",
+"show": "Tropipop",
+"kind": "part",
+"genres": [
+"latinpop"
+],
+"sure": true
+},
+{
+"term": "troubadour song",
+"show": "Troubadour song",
+"kind": "part",
+"genres": [
+"troubadour"
+],
+"sure": true
+},
+{
+"term": "trova yucateca",
+"show": "Trova yucateca",
+"kind": "missing",
+"genres": [
+"mexbolero",
+"bolero"
+],
+"note": "Guitar-trio romantic song of Yucatán built on bolero, bambuco and clave; Mérida, Mexico, from the early 20th century.",
+"sure": true
+},
+{
+"term": "truck driving country",
+"show": "Truck driving country",
+"kind": "part",
+"genres": [
+"honkytonk"
+],
+"sure": true
+},
+{
+"term": "tsapiky",
+"show": "Tsapiky",
+"kind": "missing",
+"genres": [],
+"note": "Very fast electric guitar dance music for ceremonies in south-west Madagascar (Toliara), from the 1970s.",
+"sure": true,
+"lead": "nearest genres removed by the lead: poor fit"
+},
+{
+"term": "tsugaru-jamisen",
+"show": "Tsugaru-jamisen",
+"kind": "same",
+"genres": [
+"tsugaru"
+],
+"sure": true
+},
+{
+"term": "tumba",
+"show": "Tumba",
+"kind": "missing",
+"genres": [
+"merengue",
+"calypso"
+],
+"note": "Carnival dance music of Curaçao and Aruba with African-derived rhythm; from the 19th century.",
+"sure": true
+},
+{
+"term": "tumba francesa",
+"show": "Tumba francesa",
+"kind": "missing",
+"genres": [
+"rumba"
+],
+"note": "Drum, song and dance societies of Haitian descent in Santiago de Cuba and Guantánamo, from about 1800.",
+"sure": true
+},
+{
+"term": "tumbélé",
+"show": "Tumbélé",
+"kind": "missing",
+"genres": [
+"biguine"
+],
+"note": "Guadeloupe and Martinique dance-band style of the 1960s mixing biguine and gwoka drumming with Latin and Congolese sounds.",
+"sure": true
+},
+{
+"term": "turkish folk",
+"show": "Turkish folk",
+"kind": "same",
+"genres": [
+"turkfolk"
+],
+"sure": true
+},
+{
+"term": "turntablism",
+"show": "Turntablism",
+"kind": "missing",
+"genres": [
+"boombap",
+"hiphop"
+],
+"note": "Music made by DJs scratching and beat-juggling records as the lead instrument; United States, 1990s.",
+"sure": true
+},
+{
+"term": "twee pop",
+"show": "Twee pop",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"note": "Placed under post-punk and indie as 1980s UK indie pop; its sweet, jangly sound does not match that genre's stated markers.",
+"sure": false
+},
+{
+"term": "twerk",
+"show": "Twerk",
+"kind": "missing",
+"genres": [
+"edmtrap",
+"miamibass"
+],
+"note": "Festival EDM around 100 BPM built on New Orleans bounce; United States, about 2012.",
+"sure": true
+},
+{
+"term": "uaajeerneq",
+"show": "Uaajeerneq",
+"kind": "skip",
+"genres": [],
+"note": "Greenlandic Inuit mask dance; a theatre and dance form rather than a music style. Not on Wikipedia's Music of Greenland page.",
+"sure": false
+},
+{
+"term": "udigrudi",
+"show": "Udigrudi",
+"kind": "missing",
+"genres": [
+"mpb",
+"psych"
+],
+"note": "Psychedelic underground of Recife, Pernambuco, mixing rock with north-eastern Brazilian folk; 1970s.",
+"sure": true
+},
+{
+"term": "ufie music",
+"show": "Ufie music",
+"kind": "missing",
+"genres": [
+"wadrum"
+],
+"note": "Igbo royal and title-holders' music for large wooden slit drums; south-eastern Nigeria, traditional.",
+"sure": true
+},
+{
+"term": "uk drill",
+"show": "UK drill",
+"kind": "part",
+"genres": [
+"ukdrill"
+],
+"sure": true
+},
+{
+"term": "uk funky",
+"show": "UK funky",
+"kind": "missing",
+"genres": [
+"ukgarage",
+"ukhouse"
+],
+"note": "London house offshoot with soca and Afro percussion syncopation; late 2000s.",
+"sure": true
+},
+{
+"term": "uk hardcore",
+"show": "UK hardcore",
+"kind": "missing",
+"genres": [
+"rave",
+"hardstyle"
+],
+"note": "Fast 165-180 BPM successor to happy hardcore with trance leads; United Kingdom, 2000s.",
+"sure": true
+},
+{
+"term": "uk jackin",
+"show": "UK jackin",
+"kind": "part",
+"genres": [
+"ukhouse"
+],
+"note": "Bass-heavy UK house of the early 2010s; fits our UK house revival by sound and date, not confirmed on Wikipedia.",
+"sure": false
+},
+{
+"term": "uk street soul",
+"show": "UK street soul",
+"kind": "missing",
+"genres": [
+"loversrock",
+"crnb"
+],
+"note": "Lo-fi British soul over drum machines and sound-system bass; London and Manchester, late 1980s to early 1990s.",
+"sure": true
+},
+{
+"term": "uk82",
+"show": "UK82",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "unakesa",
+"show": "Unakesa",
+"kind": "missing",
+"genres": [],
+"note": "Secular song and dance of the Fulni-ô people of Águas Belas, Pernambuco, Brazil. Only source found: melodigging.com.",
+"sure": false
+},
+{
+"term": "underground hip hop",
+"show": "Underground hip hop",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "unyago",
+"show": "Unyago",
+"kind": "part",
+"genres": [
+"ngoma"
+],
+"sure": true
+},
+{
+"term": "upopo",
+"show": "Upopo",
+"kind": "missing",
+"genres": [],
+"note": "Ainu sitting songs sung in overlapping canon by women; Hokkaido, Japan, traditional.",
+"sure": true
+},
+{
+"term": "uptempo hardcore",
+"show": "Uptempo hardcore",
+"kind": "missing",
+"genres": [
+"hardstyle"
+],
+"note": "Hardcore techno above 190 BPM with heavily distorted kicks; Netherlands, 2010s.",
+"sure": true
+},
+{
+"term": "urban contemporary gospel",
+"show": "Urban contemporary gospel",
+"kind": "part",
+"genres": [
+"gospel"
+],
+"sure": true
+},
+{
+"term": "urban cowboy",
+"show": "Urban cowboy",
+"kind": "missing",
+"genres": [
+"countrypop",
+"nashvillesound"
+],
+"note": "Soft pop-country that followed the 1980 film Urban Cowboy; United States, early 1980s.",
+"sure": true
+},
+{
+"term": "urtiin duu",
+"show": "Urtiin duu",
+"kind": "same",
+"genres": [
+"longsong"
+],
+"sure": true
+},
+{
+"term": "urumi melam",
+"show": "Urumi melam",
+"kind": "missing",
+"genres": [],
+"note": "Tamil temple and festival drum ensembles led by the urumi drum; Tamil Nadu, and Malaysia and Singapore.",
+"sure": true,
+"lead": "nearest genres removed by the lead: poor fit"
+},
+{
+"term": "us power metal",
+"show": "US power metal",
+"kind": "part",
+"genres": [
+"metal"
+],
+"sure": true
+},
+{
+"term": "utopian virtual",
+"show": "Utopian virtual",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"sure": true
+},
+{
+"term": "uyghur muqam",
+"show": "Uyghur muqam",
+"kind": "same",
+"genres": [
+"uyghur"
+],
+"sure": true
+},
+{
+"term": "uzun hava",
+"show": "Uzun hava",
+"kind": "part",
+"genres": [
+"turkfolk"
+],
+"sure": true
+},
+{
+"term": "vaigat",
+"show": "Vaigat",
+"kind": "missing",
+"genres": [
+"country"
+],
+"note": "Modern Greenlandic popular style described as similar to country music; Greenland, 20th century.",
+"sure": true
+},
+{
+"term": "valaam chant",
+"show": "Valaam chant",
+"kind": "missing",
+"genres": [
+"byzantine"
+],
+"note": "Russian Orthodox chant tradition of Valaam Monastery on Lake Ladoga, mixing znamenny and Byzantine elements.",
+"sure": true
+},
+{
+"term": "vals criollo",
+"show": "Vals criollo",
+"kind": "same",
+"genres": [
+"valscriollo"
+],
+"sure": true
+},
+{
+"term": "vals venezolano",
+"show": "Vals venezolano",
+"kind": "missing",
+"genres": [
+"joropo",
+"pasillo"
+],
+"note": "Venezuelan waltz for cuatro, guitar or piano with shifting 3/4 and 6/8 accents; from the 19th century.",
+"sure": true
+},
+{
+"term": "valsa brasileira",
+"show": "Valsa brasileira",
+"kind": "missing",
+"genres": [
+"choro"
+],
+"note": "Brazilian waltz of serenaders and salon pianists, slow and sentimental; from the 19th century.",
+"sure": true
+},
+{
+"term": "vanera",
+"show": "Vanera",
+"kind": "part",
+"genres": [
+"musicagaucha"
+],
+"sure": true
+},
+{
+"term": "vapornoise",
+"show": "Vapornoise",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"sure": true
+},
+{
+"term": "vaportrap",
+"show": "Vaportrap",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"sure": true
+},
+{
+"term": "vaudeville",
+"show": "Vaudeville",
+"kind": "skip",
+"genres": [],
+"note": "A theatrical variety format rather than a musical style; could be read as the American counterpart of music hall.",
+"sure": false
+},
+{
+"term": "vaudeville blues",
+"show": "Vaudeville blues",
+"kind": "part",
+"genres": [
+"blues"
+],
+"sure": true
+},
+{
+"term": "verismo",
+"show": "Verismo",
+"kind": "part",
+"genres": [
+"opera"
+],
+"sure": true
+},
+{
+"term": "vietnamese bolero",
+"show": "Vietnamese bolero",
+"kind": "part",
+"genres": [
+"nhacvang"
+],
+"sure": true
+},
+{
+"term": "vietnamese classical",
+"show": "Vietnamese classical",
+"kind": "group",
+"genres": [
+"catru",
+"cheo",
+"cailuong"
+],
+"note": "Vague umbrella; the members listed are my reading of what it covers.",
+"sure": false
+},
+{
+"term": "viking metal",
+"show": "Viking metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "Placed under extreme metal (Bathory, Enslaved); Norwegian black metal is the other candidate.",
+"sure": false
+},
+{
+"term": "viking rock",
+"show": "Viking rock",
+"kind": "missing",
+"genres": [
+"punk"
+],
+"note": "Swedish rock mixing punk and rockabilly with Norse and nationalist themes (Ultima Thule); 1980s-90s.",
+"sure": true
+},
+{
+"term": "villancico",
+"show": "Villancico",
+"kind": "skip",
+"genres": [],
+"note": "Iberian and Latin American song form (Renaissance court song, later Christmas carol), treated as a form.",
+"sure": false
+},
+{
+"term": "vinahouse",
+"show": "Vinahouse",
+"kind": "missing",
+"genres": [
+"vpop",
+"eurodance"
+],
+"note": "Vietnamese club music of about 140 BPM with heavy bass and remixed pop vocals; Vietnam, 2010s.",
+"sure": true
+},
+{
+"term": "visa",
+"show": "Visa",
+"kind": "part",
+"genres": [
+"svvisa"
+],
+"sure": true
+},
+{
+"term": "vocal house",
+"show": "Vocal house",
+"kind": "part",
+"genres": [
+"house"
+],
+"sure": true
+},
+{
+"term": "vocal jazz",
+"show": "Vocal jazz",
+"kind": "skip",
+"genres": [],
+"note": "Jazz with a singer, across every jazz era; too broad to place in the tree.",
+"sure": false
+},
+{
+"term": "vocal surf",
+"show": "Vocal surf",
+"kind": "part",
+"genres": [
+"surfmusic"
+],
+"sure": true
+},
+{
+"term": "vocal trance",
+"show": "Vocal trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"sure": true
+},
+{
+"term": "vocalese",
+"show": "Vocalese",
+"kind": "part",
+"genres": [
+"bebop"
+],
+"sure": true
+},
+{
+"term": "vude",
+"show": "Vude",
+"kind": "missing",
+"genres": [
+"pacreggae",
+"polynesian"
+],
+"note": "Fijian pop mixing meke rhythms with disco, rock and country; Fiji, from the 1980s.",
+"sure": true
+},
+{
+"term": "wa euro",
+"show": "Wa euro",
+"kind": "part",
+"genres": [
+"eurobeatandparapar"
+],
+"note": "Japanese-made Euro-style dance-pop of the late 1980s and after; could instead sit under kayōkyoku. Only source found: melodigging.com.",
+"sure": false
+},
+{
+"term": "waila",
+"show": "Waila",
+"kind": "missing",
+"genres": [
+"norteno",
+"polka"
+],
+"note": "Chicken scratch: instrumental polka and cumbia dance music of the Tohono O'odham; southern Arizona, from the 19th century.",
+"sure": true
+},
+{
+"term": "wangga",
+"show": "Wangga",
+"kind": "part",
+"genres": [
+"aboriginal"
+],
+"sure": true
+},
+{
+"term": "war metal",
+"show": "War metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "wassoulou",
+"show": "Wassoulou",
+"kind": "missing",
+"genres": [
+"griot",
+"mandepop"
+],
+"note": "Women-led pop from the Wassoulou region of southern Mali on the kamalengoni hunters' harp; from the 1970s.",
+"sure": true
+},
+{
+"term": "waulking song",
+"show": "Waulking song",
+"kind": "part",
+"genres": [
+"celticfolk"
+],
+"note": "Scottish Gaelic women's work songs; our genre is defined by ballads and dance tunes, so the fit is by region.",
+"sure": false
+},
+{
+"term": "wave",
+"show": "Wave",
+"kind": "missing",
+"genres": [
+"futurebass",
+"cloudrap"
+],
+"note": "Melancholic instrumental bass music with trap drums and reverb-heavy synths; online scene, UK and US, mid-2010s.",
+"sure": true
+},
+{
+"term": "weightless",
+"show": "Weightless",
+"kind": "missing",
+"genres": [
+"grime",
+"ambient"
+],
+"note": "Beatless instrumental grime offshoot (Mumdance, Logos); London, about 2014.",
+"sure": true
+},
+{
+"term": "west coast breaks",
+"show": "West Coast breaks",
+"kind": "missing",
+"genres": [
+"bigbeat",
+"rave"
+],
+"note": "Funky breakbeat rave music from San Francisco and Los Angeles; 1990s.",
+"sure": true
+},
+{
+"term": "west coast hip hop",
+"show": "West Coast hip hop",
+"kind": "group",
+"genres": [
+"gangsta",
+"gfunk"
+],
+"sure": true
+},
+{
+"term": "west coast swing",
+"show": "West Coast swing",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "western",
+"show": "Western",
+"kind": "missing",
+"genres": [
+"country",
+"honkytonk"
+],
+"note": "Cowboy songs of the American West and the singing-cowboy films; United States, 1930s-40s.",
+"sure": true
+},
+{
+"term": "western classical",
+"show": "Western classical",
+"kind": "group",
+"genres": [
+"medpoly",
+"renaiss",
+"baroque",
+"classical",
+"romantic",
+"impression",
+"modernism",
+"opera",
+"minimal",
+"postminimal",
+"gregorian"
+],
+"sure": true
+},
+{
+"term": "western swing",
+"show": "Western swing",
+"kind": "missing",
+"genres": [
+"honkytonk",
+"swing"
+],
+"note": "Swing played by Texas and Oklahoma string bands with fiddles and steel guitar; 1930s-40s.",
+"sure": true
+},
+{
+"term": "whale song",
+"show": "Whale song",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "whistling",
+"show": "Whistling",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "white voice",
+"show": "White voice",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "winter synth",
+"show": "Winter synth",
+"kind": "missing",
+"genres": [
+"ambient"
+],
+"note": "Cold, icy offshoot of dungeon synth; online scene, 2010s.",
+"sure": true
+},
+{
+"term": "witch house",
+"show": "Witch house",
+"kind": "missing",
+"genres": [
+"chillwave",
+"cloudrap"
+],
+"note": "Dark, slowed electronic music with chopped-and-screwed drums and occult imagery; United States, about 2009-2011.",
+"sure": true
+},
+{
+"term": "wong shadow",
+"show": "Wong shadow",
+"kind": "part",
+"genres": [
+"string"
+],
+"sure": true
+},
+{
+"term": "wonky",
+"show": "Wonky",
+"kind": "missing",
+"genres": [
+"idm",
+"lofihiphop"
+],
+"note": "Off-kilter instrumental hip hop with unquantised beats and detuned synths; Los Angeles, Glasgow and London, late 2000s.",
+"sure": true
+},
+{
+"term": "wonky techno",
+"show": "Wonky techno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"sure": true
+},
+{
+"term": "work song",
+"show": "Work song",
+"kind": "part",
+"genres": [
+"spirituals"
+],
+"sure": true
+},
+{
+"term": "world fusion",
+"show": "World fusion",
+"kind": "skip",
+"genres": [],
+"sure": true
+}
+]

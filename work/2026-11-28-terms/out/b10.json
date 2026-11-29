@@ -1,0 +1,327 @@
+[
+{
+"term": "worldbeat",
+"show": "Worldbeat",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "wyrd folk",
+"show": "Wyrd folk",
+"kind": "missing",
+"genres": [
+"folkrev",
+"indiefolk"
+],
+"note": "Eerie, pagan-tinged acid folk drawing on British folklore; United Kingdom, late 1960s-70s and a 2000s revival.",
+"sure": true
+},
+{
+"term": "xẩm",
+"show": "Xẩm",
+"kind": "missing",
+"genres": [
+"catru",
+"cheo"
+],
+"note": "Street songs of blind travelling musicians with đàn nhị fiddle and clappers; northern Vietnam, traditional.",
+"sure": true
+},
+{
+"term": "xaxado",
+"show": "Xaxado",
+"kind": "part",
+"genres": [
+"baiao"
+],
+"sure": true
+},
+{
+"term": "xian psych",
+"show": "Xian psych",
+"kind": "part",
+"genres": [
+"psych"
+],
+"sure": true
+},
+{
+"term": "xote",
+"show": "Xote",
+"kind": "part",
+"genres": [
+"baiao"
+],
+"sure": true
+},
+{
+"term": "xtra raw",
+"show": "Xtra raw",
+"kind": "part",
+"genres": [
+"hardstyle"
+],
+"sure": true
+},
+{
+"term": "xuc",
+"show": "Xuc",
+"kind": "missing",
+"genres": [],
+"note": "Salvadoran dance music created by Paquito Palaviccini in Cojutepeque, 1942.",
+"sure": true
+},
+{
+"term": "yacht rock",
+"show": "Yacht rock",
+"kind": "part",
+"genres": [
+"softrock"
+],
+"sure": true
+},
+{
+"term": "yakousei",
+"show": "Yakousei",
+"kind": "part",
+"genres": [
+"jpop"
+],
+"sure": true
+},
+{
+"term": "yangzhou opera",
+"show": "Yangzhou opera",
+"kind": "part",
+"genres": [
+"kunqu"
+],
+"sure": true
+},
+{
+"term": "yanyue",
+"show": "Yanyue",
+"kind": "part",
+"genres": [
+"yayue"
+],
+"sure": true
+},
+{
+"term": "yaraví",
+"show": "Yaraví",
+"kind": "part",
+"genres": [
+"andean"
+],
+"sure": true
+},
+{
+"term": "yayue",
+"show": "Yayue",
+"kind": "same",
+"genres": [
+"yayue"
+],
+"sure": true
+},
+{
+"term": "yodeling",
+"show": "Yodeling",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "ytpmv",
+"show": "YTPMV",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "yu-mex",
+"show": "Yu-Mex",
+"kind": "missing",
+"genres": [
+"mariachi",
+"yugopop"
+],
+"note": "Mexican ranchera and mariachi songs performed by Yugoslav singers in Serbo-Croatian; Yugoslavia, 1950s-60s.",
+"sure": true
+},
+{
+"term": "yue opera",
+"show": "Yue opera",
+"kind": "part",
+"genres": [
+"kunqu"
+],
+"sure": true
+},
+{
+"term": "yukar",
+"show": "Yukar",
+"kind": "missing",
+"genres": [],
+"note": "Ainu sung epic narratives, performed solo with a beaten rhythm; Hokkaido, Japan, traditional.",
+"sure": true
+},
+{
+"term": "zamacueca",
+"show": "Zamacueca",
+"kind": "part",
+"genres": [
+"zamacueca"
+],
+"sure": true
+},
+{
+"term": "zarzuela barroca",
+"show": "Zarzuela barroca",
+"kind": "part",
+"genres": [
+"zarzuela"
+],
+"sure": true
+},
+{
+"term": "zeitoper",
+"show": "Zeitoper",
+"kind": "part",
+"genres": [
+"opera"
+],
+"sure": true
+},
+{
+"term": "zema",
+"show": "Zema",
+"kind": "same",
+"genres": [
+"ethiozema"
+],
+"sure": true
+},
+{
+"term": "zemirot",
+"show": "Zemirot",
+"kind": "missing",
+"genres": [
+"jewish"
+],
+"note": "Jewish table hymns sung at home around Sabbath and festival meals; medieval onward.",
+"sure": true
+},
+{
+"term": "zenonesque",
+"show": "Zenonesque",
+"kind": "missing",
+"genres": [
+"israelipsytrance",
+"trance"
+],
+"note": "Deep, minimal progressive psytrance named after Zenon Records; Australia, 2000s.",
+"sure": true
+},
+{
+"term": "zess",
+"show": "Zess",
+"kind": "missing",
+"genres": [
+"soca",
+"dancehall"
+],
+"note": "Trinidadian dancehall-leaning party style of slower, bass-heavy riddims; Trinidad and Tobago, late 2010s.",
+"sure": true
+},
+{
+"term": "zeuhl",
+"show": "Zeuhl",
+"kind": "part",
+"genres": [
+"prog"
+],
+"sure": true
+},
+{
+"term": "zeybek",
+"show": "Zeybek",
+"kind": "part",
+"genres": [
+"turkfolk"
+],
+"sure": true
+},
+{
+"term": "zhongguo feng",
+"show": "Zhongguo feng",
+"kind": "part",
+"genres": [
+"shidaiqu"
+],
+"sure": true
+},
+{
+"term": "zikiri",
+"show": "Zikiri",
+"kind": "missing",
+"genres": [
+"griot",
+"mandepop"
+],
+"note": "Malian Islamic praise song turned popular music, sung in Bambara; Mali, 2000s. From my own knowledge; no MusicBrainz or Wikipedia page found.",
+"sure": false
+},
+{
+"term": "zinli",
+"show": "Zinli",
+"kind": "missing",
+"genres": [
+"wadrum"
+],
+"note": "Royal funeral rhythm of Abomey, Benin, played on a clay-pot drum and bells; later modernised by Alèkpéhanhou.",
+"sure": true
+},
+{
+"term": "znamenny chant",
+"show": "Znamenny chant",
+"kind": "missing",
+"genres": [
+"byzantine"
+],
+"note": "Unison Russian Orthodox chant written in neume (kryuki) notation; Russia, from the 11th century.",
+"sure": true
+},
+{
+"term": "zohioliin duu",
+"show": "Zohioliin duu",
+"kind": "missing",
+"genres": [
+"longsong"
+],
+"note": "Mongolian composed songs by known authors in a folk-based idiom; Mongolia, 20th century.",
+"sure": true
+},
+{
+"term": "zolo",
+"show": "Zolo",
+"kind": "missing",
+"genres": [
+"synthpop",
+"prog"
+],
+"note": "Jerky, quirky art-rock and new wave (Devo, XTC, Cardiacs); United States and United Kingdom, late 1970s-80s.",
+"sure": true
+},
+{
+"term": "zouk love",
+"show": "Zouk love",
+"kind": "part",
+"genres": [
+"zouk"
+],
+"sure": true
+}
+]

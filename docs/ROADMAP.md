@@ -114,6 +114,15 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 3.1 Plan: the 132 genres split into batches of one run each, ordered by how likely people are to look for them.
 - 3.2 Onward: one item per batch. Each batch is researched into the schema, run through the listener and completeness tests, and either passes or is flagged with what fell short.
 
+- 3.3 Six new genres from the suggestions note: done 28 Nov (H22; `DECISIONS.md` D38).
+- 3.4 The 84 genres in the tree with no definition: helper batches of eight (H30 onward), tier 2 first.
+- 3.5 Other names in search (alias, part, umbrella, not in the tree yet): done 28 Nov for MusicBrainz's 2,227 terms (D37). 159 unsure answers are held in `work/2026-11-28-terms/out/` for a second look.
+- 3.6 Styles the tree does not hold, tier A: 40 new records in five batches of eight (A1 to A5), each researched, reviewed, integrated and rewired as set out in [`research/2026-11-28-styles-not-in-the-tree.md`](research/2026-11-28-styles-not-in-the-tree.md). Order: A1 (hard rock, blues rock, folk rock, country and southern rock, emo, nu metal, industrial, post-rock), A2 (hardcore techno, musical theatre, new age, easy listening, Hindu devotional song, nasheed, Cajun, minstrelsy), A3 (Chinese revolutionary song, marchinha, guarania, dimotiko, chanson québécoise, Bhojpuri pop, lambada, gwo ka), A4, A5. Helper assignments H33 to H37, interleaved with 3.4.
+- 3.7 After each A batch is integrated: move its terms from "not in the tree yet" to the new record, and narrow the neighbours' definitions it takes from.
+- 3.8 Tier B: 79 further records, after 3.4 and 3.6. Not yet ordered among themselves.
+- 3.9 Tier C (516 search pointers): record which pointers visitors tap, and promote the most tapped to tier B. Needs one usage event on the search row.
+- 3.10 Terms outside MusicBrainz's list (other vocabularies, other languages) are not covered yet.
+
 **Done when:** the coverage table shows every genre passed or flagged.
 
 ## 4. Places and periods

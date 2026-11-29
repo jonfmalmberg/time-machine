@@ -1,0 +1,1066 @@
+{
+"hard rock": {
+"tier": "A",
+"record": "Hard rock"
+},
+"boogie rock": {
+"tier": "A",
+"record": "Hard rock"
+},
+"occult rock": {
+"tier": "A",
+"record": "Hard rock"
+},
+"swamp rock": {
+"tier": "A",
+"record": "Hard rock"
+},
+"blues rock": {
+"tier": "A",
+"record": "Blues rock"
+},
+"british blues": {
+"tier": "A",
+"record": "Blues rock"
+},
+"punk blues": {
+"tier": "A",
+"record": "Blues rock"
+},
+"folk rock": {
+"tier": "A",
+"record": "Folk rock"
+},
+"british folk rock": {
+"tier": "A",
+"record": "Folk rock"
+},
+"psychedelic folk": {
+"tier": "A",
+"record": "Folk rock"
+},
+"progressive folk": {
+"tier": "A",
+"record": "Folk rock"
+},
+"celtic rock": {
+"tier": "A",
+"record": "Folk rock"
+},
+"rock rural": {
+"tier": "A",
+"record": "Folk rock"
+},
+"country rock": {
+"tier": "A",
+"record": "Country rock and southern rock"
+},
+"southern rock": {
+"tier": "A",
+"record": "Country rock and southern rock"
+},
+"roots rock": {
+"tier": "A",
+"record": "Country rock and southern rock"
+},
+"heartland rock": {
+"tier": "A",
+"record": "Country rock and southern rock"
+},
+"tropical rock": {
+"tier": "A",
+"record": "Country rock and southern rock"
+},
+"emo": {
+"tier": "A",
+"record": "Emo and post-hardcore"
+},
+"emo pop": {
+"tier": "A",
+"record": "Emo and post-hardcore"
+},
+"emocore": {
+"tier": "A",
+"record": "Emo and post-hardcore"
+},
+"midwest emo": {
+"tier": "A",
+"record": "Emo and post-hardcore"
+},
+"emoviolence": {
+"tier": "A",
+"record": "Emo and post-hardcore"
+},
+"pop screamo": {
+"tier": "A",
+"record": "Emo and post-hardcore"
+},
+"post-hardcore": {
+"tier": "A",
+"record": "Emo and post-hardcore"
+},
+"progressive post-hardcore": {
+"tier": "A",
+"record": "Emo and post-hardcore"
+},
+"swancore": {
+"tier": "A",
+"record": "Emo and post-hardcore"
+},
+"easycore": {
+"tier": "A",
+"record": "Emo and post-hardcore"
+},
+"neon pop punk": {
+"tier": "A",
+"record": "Emo and post-hardcore"
+},
+"nu metal": {
+"tier": "A",
+"record": "Nu metal and rap rock"
+},
+"rap metal": {
+"tier": "A",
+"record": "Nu metal and rap rock"
+},
+"rap rock": {
+"tier": "A",
+"record": "Nu metal and rap rock"
+},
+"rapcore": {
+"tier": "A",
+"record": "Nu metal and rap rock"
+},
+"funk metal": {
+"tier": "A",
+"record": "Nu metal and rap rock"
+},
+"alternative metal": {
+"tier": "A",
+"record": "Nu metal and rap rock"
+},
+"funk rock": {
+"tier": "A",
+"record": "Nu metal and rap rock"
+},
+"industrial": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"ebm": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"industrial rock": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"industrial metal": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"electro-industrial": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"aggrotech": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"post-industrial": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"power electronics": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"martial industrial": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"death industrial": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"dark electro": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"futurepop": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"power noise": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"industrial hip hop": {
+"tier": "A",
+"record": "Industrial and EBM"
+},
+"post-rock": {
+"tier": "A",
+"record": "Post-rock and math rock"
+},
+"math rock": {
+"tier": "A",
+"record": "Post-rock and math rock"
+},
+"post-metal": {
+"tier": "A",
+"record": "Post-rock and math rock"
+},
+"math pop": {
+"tier": "A",
+"record": "Post-rock and math rock"
+},
+"hardcore techno": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"gabber": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"happy hardcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"frenchcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"speedcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"industrial hardcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"makina": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"jumpstyle": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"nu style gabber": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"freeform hardcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"doomcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"bouncy techno": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"j-core": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"terrorcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"uk hardcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"uptempo hardcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"splittercore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"extratone": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"flashcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"acidcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"deathchant hardcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"darkcore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"dutch trancecore": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"powerstomp": {
+"tier": "A",
+"record": "Hardcore techno and gabber"
+},
+"musical": {
+"tier": "A",
+"record": "Musical theatre"
+},
+"new age": {
+"tier": "A",
+"record": "New age"
+},
+"neoclassical new age": {
+"tier": "A",
+"record": "New age"
+},
+"celtic new age": {
+"tier": "A",
+"record": "New age"
+},
+"andean new age": {
+"tier": "A",
+"record": "New age"
+},
+"native american new age": {
+"tier": "A",
+"record": "New age"
+},
+"easy listening": {
+"tier": "A",
+"record": "Easy listening and lounge"
+},
+"lounge": {
+"tier": "A",
+"record": "Easy listening and lounge"
+},
+"space age pop": {
+"tier": "A",
+"record": "Easy listening and lounge"
+},
+"cocktail nation": {
+"tier": "A",
+"record": "Easy listening and lounge"
+},
+"moogsploitation": {
+"tier": "A",
+"record": "Easy listening and lounge"
+},
+"bhajan": {
+"tier": "A",
+"record": "Hindu devotional song (bhajan and kirtan)"
+},
+"kirtan": {
+"tier": "A",
+"record": "Hindu devotional song (bhajan and kirtan)"
+},
+"abhang": {
+"tier": "A",
+"record": "Hindu devotional song (bhajan and kirtan)"
+},
+"stotra": {
+"tier": "A",
+"record": "Hindu devotional song (bhajan and kirtan)"
+},
+"mantra": {
+"tier": "A",
+"record": "Hindu devotional song (bhajan and kirtan)"
+},
+"nasheed": {
+"tier": "A",
+"record": "Nasheed"
+},
+"cajun": {
+"tier": "A",
+"record": "Cajun"
+},
+"swamp pop": {
+"tier": "A",
+"record": "Cajun"
+},
+"minstrelsy": {
+"tier": "A",
+"record": "Minstrelsy"
+},
+"coon song": {
+"tier": "A",
+"record": "Minstrelsy"
+},
+"chinese revolutionary opera": {
+"tier": "A",
+"record": "Chinese revolutionary song and model opera"
+},
+"red song": {
+"tier": "A",
+"record": "Chinese revolutionary song and model opera"
+},
+"marchinha": {
+"tier": "A",
+"record": "Marchinha"
+},
+"guarania": {
+"tier": "A",
+"record": "Guarania and Paraguayan polka"
+},
+"polka paraguaya": {
+"tier": "A",
+"record": "Guarania and Paraguayan polka"
+},
+"avanzada": {
+"tier": "A",
+"record": "Guarania and Paraguayan polka"
+},
+"dimotiko": {
+"tier": "A",
+"record": "Dimotiko (Greek folk song)"
+},
+"rizitika": {
+"tier": "A",
+"record": "Dimotiko (Greek folk song)"
+},
+"chanson québécoise": {
+"tier": "A",
+"record": "Chanson québécoise"
+},
+"néo-trad": {
+"tier": "A",
+"record": "Chanson québécoise"
+},
+"bhojpuri pop": {
+"tier": "A",
+"record": "Bhojpuri pop"
+},
+"lambada": {
+"tier": "A",
+"record": "Lambada and carimbó"
+},
+"carimbó": {
+"tier": "A",
+"record": "Lambada and carimbó"
+},
+"guitarrada": {
+"tier": "A",
+"record": "Lambada and carimbó"
+},
+"gwo ka": {
+"tier": "A",
+"record": "Gwo ka"
+},
+"western swing": {
+"tier": "A",
+"record": "Western swing"
+},
+"texas country": {
+"tier": "A",
+"record": "Western swing"
+},
+"steel band": {
+"tier": "A",
+"record": "Steel band"
+},
+"hi-nrg": {
+"tier": "A",
+"record": "Hi-NRG"
+},
+"freestyle": {
+"tier": "A",
+"record": "Freestyle"
+},
+"acid jazz": {
+"tier": "A",
+"record": "Acid jazz"
+},
+"nu jazz": {
+"tier": "A",
+"record": "Acid jazz"
+},
+"alternative country": {
+"tier": "A",
+"record": "Alternative country"
+},
+"cowpunk": {
+"tier": "A",
+"record": "Alternative country"
+},
+"gothic country": {
+"tier": "A",
+"record": "Alternative country"
+},
+"red dirt": {
+"tier": "A",
+"record": "Alternative country"
+},
+"cosmic country": {
+"tier": "A",
+"record": "Alternative country"
+},
+"smooth jazz": {
+"tier": "A",
+"record": "Smooth jazz"
+},
+"crossover jazz": {
+"tier": "A",
+"record": "Smooth jazz"
+},
+"skiffle": {
+"tier": "A",
+"record": "Skiffle"
+},
+"boogie-woogie": {
+"tier": "A",
+"record": "Boogie-woogie and stride"
+},
+"stride": {
+"tier": "A",
+"record": "Boogie-woogie and stride"
+},
+"southern gospel": {
+"tier": "A",
+"record": "Southern gospel"
+},
+"country gospel": {
+"tier": "A",
+"record": "Southern gospel"
+},
+"power pop": {
+"tier": "A",
+"record": "Power pop"
+},
+"noh": {
+"tier": "A",
+"record": "Noh and jōruri (Japanese theatre music)"
+},
+"jōruri": {
+"tier": "A",
+"record": "Noh and jōruri (Japanese theatre music)"
+},
+"heikyoku": {
+"tier": "A",
+"record": "Noh and jōruri (Japanese theatre music)"
+},
+"russian orthodox liturgical music": {
+"tier": "A",
+"record": "Russian Orthodox church music"
+},
+"znamenny chant": {
+"tier": "A",
+"record": "Russian Orthodox church music"
+},
+"kyivan chant": {
+"tier": "A",
+"record": "Russian Orthodox church music"
+},
+"valaam chant": {
+"tier": "A",
+"record": "Russian Orthodox church music"
+},
+"tibetan buddhist chant": {
+"tier": "A",
+"record": "Tibetan Buddhist chant"
+},
+"chöd": {
+"tier": "A",
+"record": "Tibetan Buddhist chant"
+},
+"nhạc tiền chiến": {
+"tier": "A",
+"record": "Nhạc tiền chiến (Vietnamese pre-war song)"
+},
+"metalcore": {
+"tier": "A",
+"record": "Metalcore"
+},
+"mathcore": {
+"tier": "A",
+"record": "Metalcore"
+},
+"melodic metalcore": {
+"tier": "A",
+"record": "Metalcore"
+},
+"progressive metalcore": {
+"tier": "A",
+"record": "Metalcore"
+},
+"electronicore": {
+"tier": "A",
+"record": "Metalcore"
+},
+"nintendocore": {
+"tier": "A",
+"record": "Metalcore"
+},
+"quiet storm": {
+"tier": "B",
+"record": "Quiet storm"
+},
+"madchester": {
+"tier": "B",
+"record": "Madchester"
+},
+"chiptune": {
+"tier": "B",
+"record": "Chiptune"
+},
+"bit music": {
+"tier": "B",
+"record": "Chiptune"
+},
+"bitpop": {
+"tier": "B",
+"record": "Chiptune"
+},
+"new beat": {
+"tier": "B",
+"record": "New beat"
+},
+"moombahton": {
+"tier": "B",
+"record": "Moombahton"
+},
+"moombahcore": {
+"tier": "B",
+"record": "Moombahton"
+},
+"baltimore club": {
+"tier": "B",
+"record": "US East Coast club (Baltimore, Jersey, Philly)"
+},
+"jersey club": {
+"tier": "B",
+"record": "US East Coast club (Baltimore, Jersey, Philly)"
+},
+"philly club": {
+"tier": "B",
+"record": "US East Coast club (Baltimore, Jersey, Philly)"
+},
+"jersey club rap": {
+"tier": "B",
+"record": "US East Coast club (Baltimore, Jersey, Philly)"
+},
+"philly club rap": {
+"tier": "B",
+"record": "US East Coast club (Baltimore, Jersey, Philly)"
+},
+"footwork": {
+"tier": "B",
+"record": "Footwork and juke"
+},
+"juke": {
+"tier": "B",
+"record": "Footwork and juke"
+},
+"ghettotech": {
+"tier": "B",
+"record": "Footwork and juke"
+},
+"hyphy": {
+"tier": "B",
+"record": "Hyphy"
+},
+"nu disco": {
+"tier": "B",
+"record": "Nu disco"
+},
+"electroclash": {
+"tier": "B",
+"record": "Electroclash"
+},
+"breakcore": {
+"tier": "B",
+"record": "Breakcore"
+},
+"raggacore": {
+"tier": "B",
+"record": "Breakcore"
+},
+"mashcore": {
+"tier": "B",
+"record": "Breakcore"
+},
+"lolicore": {
+"tier": "B",
+"record": "Breakcore"
+},
+"drone": {
+"tier": "B",
+"record": "Drone"
+},
+"drone metal": {
+"tier": "B",
+"record": "Drone"
+},
+"barbershop": {
+"tier": "B",
+"record": "Barbershop"
+},
+"jug band": {
+"tier": "B",
+"record": "Jug band"
+},
+"parlour music": {
+"tier": "B",
+"record": "Parlour music"
+},
+"foxtrot": {
+"tier": "B",
+"record": "Foxtrot"
+},
+"bélé": {
+"tier": "B",
+"record": "Bélé"
+},
+"arrocha": {
+"tier": "B",
+"record": "Arrocha"
+},
+"arrochadeira": {
+"tier": "B",
+"record": "Arrocha"
+},
+"piseiro": {
+"tier": "B",
+"record": "Piseiro"
+},
+"brega funk": {
+"tier": "B",
+"record": "Brega funk"
+},
+"maxixe": {
+"tier": "B",
+"record": "Maxixe"
+},
+"modinha": {
+"tier": "B",
+"record": "Modinha"
+},
+"seresta": {
+"tier": "B",
+"record": "Modinha"
+},
+"murga": {
+"tier": "B",
+"record": "Murga"
+},
+"murga uruguaya": {
+"tier": "B",
+"record": "Murga"
+},
+"klapa": {
+"tier": "B",
+"record": "Klapa"
+},
+"cante alentejano": {
+"tier": "B",
+"record": "Cante alentejano"
+},
+"cantu a tenore": {
+"tier": "B",
+"record": "Cantu a tenore"
+},
+"cantu a chiterra": {
+"tier": "B",
+"record": "Cantu a tenore"
+},
+"kecak": {
+"tier": "B",
+"record": "Kecak"
+},
+"pinpeat": {
+"tier": "B",
+"record": "Pinpeat"
+},
+"q-pop": {
+"tier": "B",
+"record": "Q-pop"
+},
+"natya sangeet": {
+"tier": "B",
+"record": "Natya sangeet"
+},
+"famo": {
+"tier": "B",
+"record": "Famo"
+},
+"jit": {
+"tier": "B",
+"record": "Jit"
+},
+"gumbe": {
+"tier": "B",
+"record": "Gumbe"
+},
+"junkanoo": {
+"tier": "B",
+"record": "Junkanoo"
+},
+"goombay": {
+"tier": "B",
+"record": "Junkanoo"
+},
+"parang": {
+"tier": "B",
+"record": "Parang"
+},
+"bouyon": {
+"tier": "B",
+"record": "Bouyon"
+},
+"kaseko": {
+"tier": "B",
+"record": "Kaseko"
+},
+"kasékò": {
+"tier": "B",
+"record": "Kaseko"
+},
+"bandari": {
+"tier": "B",
+"record": "Bandari"
+},
+"özgün müzik": {
+"tier": "B",
+"record": "Özgün müzik"
+},
+"nova cançó": {
+"tier": "B",
+"record": "Nova cançó"
+},
+"nederbeat": {
+"tier": "B",
+"record": "Nederbeat and Nederpop"
+},
+"nederpop": {
+"tier": "B",
+"record": "Nederbeat and Nederpop"
+},
+"palingsound": {
+"tier": "B",
+"record": "Nederbeat and Nederpop"
+},
+"liscio": {
+"tier": "B",
+"record": "Liscio"
+},
+"canzone neomelodica": {
+"tier": "B",
+"record": "Canzone neomelodica"
+},
+"narodnozabavna glasba": {
+"tier": "B",
+"record": "Narodnozabavna glasba"
+},
+"mazurka": {
+"tier": "B",
+"record": "Polish folk dances"
+},
+"krakowiak": {
+"tier": "B",
+"record": "Polish folk dances"
+},
+"oberek": {
+"tier": "B",
+"record": "Polish folk dances"
+},
+"kujawiak": {
+"tier": "B",
+"record": "Polish folk dances"
+},
+"guaracha": {
+"tier": "B",
+"record": "Guaracha"
+},
+"pachanga": {
+"tier": "B",
+"record": "Pachanga"
+},
+"chicano rap": {
+"tier": "B",
+"record": "Chicano rap"
+},
+"afroswing": {
+"tier": "B",
+"record": "Afroswing"
+},
+"kaneka": {
+"tier": "B",
+"record": "Kaneka"
+},
+"raqs baladi": {
+"tier": "B",
+"record": "Raqs baladi"
+},
+"spiritual jazz": {
+"tier": "B",
+"record": "Spiritual jazz"
+},
+"sunshine pop": {
+"tier": "B",
+"record": "Sunshine pop and baroque pop"
+},
+"baroque pop": {
+"tier": "B",
+"record": "Sunshine pop and baroque pop"
+},
+"salegy": {
+"tier": "B",
+"record": "Salegy"
+},
+"sardana": {
+"tier": "B",
+"record": "Sardana"
+},
+"rōkyoku": {
+"tier": "B",
+"record": "Rōkyoku"
+},
+"shōmyō": {
+"tier": "B",
+"record": "Shōmyō"
+},
+"sanjo": {
+"tier": "B",
+"record": "Sanjo and sinawi"
+},
+"sinawi": {
+"tier": "B",
+"record": "Sanjo and sinawi"
+},
+"sierreño": {
+"tier": "B",
+"record": "Sierreño"
+},
+"psychobilly": {
+"tier": "B",
+"record": "Psychobilly"
+},
+"neofolk": {
+"tier": "B",
+"record": "Neofolk"
+},
+"dark folk": {
+"tier": "B",
+"record": "Neofolk"
+},
+"wyrd folk": {
+"tier": "B",
+"record": "Neofolk"
+},
+"pagan folk": {
+"tier": "B",
+"record": "Neofolk"
+},
+"folk metal": {
+"tier": "B",
+"record": "Folk metal"
+},
+"celtic metal": {
+"tier": "B",
+"record": "Folk metal"
+},
+"medieval metal": {
+"tier": "B",
+"record": "Folk metal"
+},
+"viking rock": {
+"tier": "B",
+"record": "Folk metal"
+},
+"gothic metal": {
+"tier": "B",
+"record": "Gothic metal and symphonic metal"
+},
+"symphonic metal": {
+"tier": "B",
+"record": "Gothic metal and symphonic metal"
+},
+"djent": {
+"tier": "B",
+"record": "Djent"
+},
+"thall": {
+"tier": "B",
+"record": "Djent"
+},
+"horrorcore": {
+"tier": "B",
+"record": "Horrorcore"
+},
+"uk funky": {
+"tier": "B",
+"record": "UK funky"
+},
+"wassoulou": {
+"tier": "B",
+"record": "Wassoulou"
+},
+"timbila": {
+"tier": "B",
+"record": "Timbila"
+},
+"cuplé": {
+"tier": "B",
+"record": "Cuplé and tonadilla"
+},
+"tonadilla": {
+"tier": "B",
+"record": "Cuplé and tonadilla"
+},
+"trova yucateca": {
+"tier": "B",
+"record": "Trova yucateca"
+},
+"third stream": {
+"tier": "B",
+"record": "Third stream"
+},
+"changüí": {
+"tier": "B",
+"record": "Changüí"
+},
+"conga": {
+"tier": "B",
+"record": "Conga"
+},
+"noise": {
+"tier": "B",
+"record": "Noise (harsh noise)"
+},
+"harsh noise": {
+"tier": "B",
+"record": "Noise (harsh noise)"
+},
+"harsh noise wall": {
+"tier": "B",
+"record": "Noise (harsh noise)"
+},
+"witch house": {
+"tier": "B",
+"record": "Witch house"
+},
+"turntablism": {
+"tier": "B",
+"record": "Turntablism"
+},
+"instrumental hip hop": {
+"tier": "B",
+"record": "Instrumental hip hop"
+},
+"dungeon synth": {
+"tier": "B",
+"record": "Dungeon synth"
+},
+"jam band": {
+"tier": "B",
+"record": "Jam band"
+}
+}

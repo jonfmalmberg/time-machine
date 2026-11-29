@@ -4,6 +4,13 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 
 ## 2026-11-23
 
+### D40. Each style the tree does not hold gets a tier and its tasks (owner, 28 Nov)
+- **Owner:** of the real styles found missing, place each one's research and integration tasks on the roadmap; decide what each needs for the site's goal; most important first.
+- **Choice:** 782 styles in three tiers, listed one by one in `docs/research/2026-11-28-styles-not-in-the-tree.md`. A: 40 new records first, in five batches (150 of the terms). B: 79 records later (116 terms). C: 516 stay search pointers until visitors' taps show which matter.
+- **Why this order:** the site's goal is that a person exploring a place and time finds the music people there lived with. Missing mass-audience styles (hard rock, emo, musicals) are holes any visitor meets; then styles an older person from the place would look for; small scenes last.
+- **Helper order:** tier A batches are interleaved with the 84 existing genres that have no definition, A first.
+- **Not known:** the owner has not reviewed the ranking. Whether some A records should instead widen an existing genre (hard rock inside Heavy metal) is left to each batch's report and the lead's review.
+
 ### D39. Large runs are staged (owner, 28 Nov)
 - **Owner:** running 1,300 sub-agent sessions at once is absurd at this stage. Run some, check the quality, adjust, run more. Parallel a little when quality is expected to be good, weighing delivery time against wasted compute. He also asked the lead to keep covering the roadmap and the issues without being coaxed.
 - **How it is applied:** a pilot batch, read in full by the lead, the brief adjusted, then a few batches in parallel, checked before the next few. The genre-assignment run (D31) follows this when it happens.
