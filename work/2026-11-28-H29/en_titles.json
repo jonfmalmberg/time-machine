@@ -1,0 +1,902 @@
+{
+"IN": {
+"name": "India",
+"number_one": [
+"Lists of box office number-one films",
+"List of highest-grossing Indian films",
+"India Songs",
+"List of 2022 box office number-one films in India",
+"McMullen's Brewery",
+"IMI International Top 20 Singles",
+"List of 2026 box office number-one films in India",
+"List of 2025 box office number-one films in India",
+"List of 2024 box office number-one films in India",
+"List of 2023 box office number-one films in India"
+]
+},
+"CN": {
+"name": "China",
+"number_one": [
+"List of 2016 box office number-one films in China",
+"List of 2020 box office number-one films in China",
+"List of 2018 box office number-one films in China",
+"List of 2013 box office number-one films in China",
+"List of 2017 box office number-one films in China",
+"List of 2014 box office number-one films in China",
+"List of 2019 box office number-one films in China",
+"List of 2015 box office number-one films in China",
+"List of 2021 box office number-one films in China",
+"Nanhai One",
+"List of Billboard China V Chart number-one videos of 2016",
+"List of Billboard China V Chart number-one videos of 2017",
+"List of Billboard China V Chart number-one videos of 2018",
+"List of Billboard China V Chart number-one albums of 2017",
+"Taiwan Number One",
+"List of 2025 box office number-one films in China",
+"List of 2022 box office number-one films in China"
+],
+"year_end": []
+},
+"PK": {
+"name": "Pakistan",
+"number_one": [
+"List of 2022 box office number-one films in Pakistan",
+"List of 2023 box office number-one films in Pakistan"
+]
+},
+"BD": {
+"name": "Bangladesh",
+"number_one": [],
+"year_end": []
+},
+"ET": {
+"name": "Ethiopia",
+"number_one": [],
+"year_end": []
+},
+"EG": {
+"name": "Egypt",
+"number_one": [
+"Holby City series 7"
+],
+"year_end": []
+},
+"PH": {
+"name": "Philippines",
+"number_one": [
+"Philippines Songs",
+"List of 2009 box office number-one films in the Philippines",
+"List of 2011 box office number-one films in the Philippines",
+"List of 2008 box office number-one films in the Philippines",
+"List of 2013 box office number-one films in the Philippines",
+"List of 2010 box office number-one films in the Philippines",
+"List of 2015 box office number-one films in the Philippines",
+"List of 2012 box office number-one films in the Philippines",
+"List of 2014 box office number-one films in the Philippines",
+"Philippines Hot 100"
+]
+},
+"CD": {
+"name": "DR Congo",
+"number_one": [],
+"year_end": []
+},
+"VN": {
+"name": "Vietnam",
+"number_one": [
+"Billboard Vietnam Hot 100",
+"List of number-one songs of 2025 (Vietnam)",
+"List of number-one songs of the 2020s (Vietnam)"
+]
+},
+"IR": {
+"name": "Iran",
+"number_one": []
+},
+"TH": {
+"name": "Thailand",
+"number_one": [
+"List of 2017 box office number-one films in Thailand",
+"List of 2021 box office number-one films in Thailand",
+"List of 2016 box office number-one films in Thailand",
+"List of 2020 box office number-one films in Thailand",
+"List of 2018 box office number-one films in Thailand",
+"List of 2015 box office number-one films in Thailand",
+"List of 2019 box office number-one films in Thailand",
+"Official Thailand Chart",
+"List of 2013 box office number-one films in Thailand",
+"List of 2024 box office number-one films in Thailand",
+"List of 2026 box office number-one films in Thailand",
+"List of 2023 box office number-one films in Thailand",
+"List of 2014 box office number-one films in Thailand",
+"List of 2022 box office number-one films in Thailand",
+"List of 2025 box office number-one films in Thailand"
+]
+},
+"TZ": {
+"name": "Tanzania",
+"number_one": []
+},
+"KE": {
+"name": "Kenya",
+"number_one": [
+"GS1"
+]
+},
+"MM": {
+"name": "Myanmar",
+"number_one": []
+},
+"SD": {
+"name": "Sudan",
+"number_one": []
+},
+"UG": {
+"name": "Uganda",
+"number_one": []
+},
+"DZ": {
+"name": "Algeria",
+"number_one": []
+},
+"IQ": {
+"name": "Iraq",
+"number_one": []
+},
+"AF": {
+"name": "Afghanistan",
+"number_one": []
+},
+"YE": {
+"name": "Yemen",
+"number_one": []
+},
+"AO": {
+"name": "Angola",
+"number_one": []
+},
+"UA": {
+"name": "Ukraine",
+"number_one": []
+},
+"MA": {
+"name": "Morocco",
+"number_one": []
+},
+"UZ": {
+"name": "Uzbekistan",
+"number_one": []
+},
+"MZ": {
+"name": "Mozambique",
+"number_one": []
+},
+"GH": {
+"name": "Ghana",
+"number_one": []
+},
+"SA": {
+"name": "Saudi Arabia",
+"number_one": []
+},
+"MG": {
+"name": "Madagascar",
+"number_one": []
+},
+"CI": {
+"name": "Côte d'Ivoire",
+"number_one": []
+},
+"CM": {
+"name": "Cameroon",
+"number_one": []
+},
+"NP": {
+"name": "Nepal",
+"number_one": []
+},
+"NE": {
+"name": "Niger",
+"number_one": []
+},
+"KP": {
+"name": "North Korea",
+"number_one": []
+},
+"SY": {
+"name": "Syria",
+"number_one": []
+},
+"ML": {
+"name": "Mali",
+"number_one": []
+},
+"BF": {
+"name": "Burkina Faso",
+"number_one": []
+},
+"LK": {
+"name": "Sri Lanka",
+"number_one": []
+},
+"TW": {
+"name": "Taiwan",
+"number_one": [
+"Taiwan Number One Party",
+"Taiwan Number One"
+]
+},
+"MW": {
+"name": "Malawi",
+"number_one": []
+},
+"ZM": {
+"name": "Zambia",
+"number_one": []
+},
+"TD": {
+"name": "Chad",
+"number_one": []
+},
+"KZ": {
+"name": "Kazakhstan",
+"number_one": []
+},
+"SO": {
+"name": "Somalia",
+"number_one": []
+},
+"SN": {
+"name": "Senegal",
+"number_one": []
+},
+"NL": {
+"name": "Netherlands",
+"number_one": [
+"List of 2009 box office number-one films in the Netherlands",
+"List of Dutch Top 40 number-one singles of 2009",
+"Lists of number-one songs",
+"List of number-one albums of 2015 (Netherlands)",
+"List of number-one albums of 2010 (Netherlands)",
+"List of number-one albums of 2011 (Netherlands)"
+]
+},
+"EC": {
+"name": "Ecuador",
+"number_one": [
+"List of 2011 box office number-one films in Ecuador",
+"List of 2010 box office number-one films in Ecuador",
+"List of 2012 box office number-one films in Ecuador",
+"List of 2009 box office number-one films in Ecuador",
+"List of 2013 box office number-one films in Ecuador",
+"List of 2014 box office number-one films in Ecuador",
+"List of 2026 box office number-one films in Ecuador",
+"List of 2025 box office number-one films in Ecuador",
+"List of 2024 box office number-one films in Ecuador",
+"List of 2018 box office number-one films in Ecuador",
+"List of 2017 box office number-one films in Ecuador",
+"List of 2019 box office number-one films in Ecuador",
+"List of 2020 box office number-one films in Ecuador",
+"List of 2023 box office number-one films in Ecuador",
+"List of 2022 box office number-one films in Ecuador",
+"List of 2015 box office number-one films in Ecuador",
+"List of 2021 box office number-one films in Ecuador",
+"List of 2016 box office number-one films in Ecuador"
+]
+},
+"KH": {
+"name": "Cambodia",
+"number_one": []
+},
+"ZW": {
+"name": "Zimbabwe",
+"number_one": []
+},
+"GN": {
+"name": "Guinea",
+"number_one": []
+},
+"BJ": {
+"name": "Benin",
+"number_one": []
+},
+"RW": {
+"name": "Rwanda",
+"number_one": []
+},
+"BI": {
+"name": "Burundi",
+"number_one": []
+},
+"TN": {
+"name": "Tunisia",
+"number_one": []
+},
+"SS": {
+"name": "South Sudan",
+"number_one": []
+},
+"HT": {
+"name": "Haiti",
+"number_one": []
+},
+"JO": {
+"name": "Jordan",
+"number_one": []
+},
+"DO": {
+"name": "Dominican Republic",
+"number_one": []
+},
+"AE": {
+"name": "United Arab Emirates",
+"number_one": []
+},
+"HN": {
+"name": "Honduras",
+"number_one": []
+},
+"CU": {
+"name": "Cuba",
+"number_one": []
+},
+"TJ": {
+"name": "Tajikistan",
+"number_one": []
+},
+"PG": {
+"name": "Papua New Guinea",
+"number_one": []
+},
+"CZ": {
+"name": "Czechia",
+"number_one": []
+},
+"AZ": {
+"name": "Azerbaijan",
+"number_one": []
+},
+"GR": {
+"name": "Greece",
+"number_one": [
+"List of 2013 box office number-one films in Greece",
+"List of number-one albums of 2016 (Greece)"
+]
+},
+"TG": {
+"name": "Togo",
+"number_one": []
+},
+"HU": {
+"name": "Hungary",
+"number_one": [
+"List of number-one singles of the 2010s (Hungary)",
+"List of number-one singles of the 2020s (Hungary)",
+"List of number-one singles of the 2000s (Hungary)",
+"List of artists who reached number one in Hungary"
+]
+},
+"IL": {
+"name": "Israel",
+"number_one": []
+},
+"BY": {
+"name": "Belarus",
+"number_one": []
+},
+"SL": {
+"name": "Sierra Leone",
+"number_one": []
+},
+"LA": {
+"name": "Laos",
+"number_one": []
+},
+"TM": {
+"name": "Turkmenistan",
+"number_one": []
+},
+"LY": {
+"name": "Libya",
+"number_one": []
+},
+"HK": {
+"name": "Hong Kong",
+"number_one": [
+"List of 2022 box office number-one films in Hong Kong",
+"List of 2021 box office number-one films in Hong Kong",
+"Hong Kong Songs",
+"List of 2024 box office number-one films in Hong Kong",
+"List of 2023 box office number-one films in Hong Kong",
+"List of 2025 box office number-one films in Hong Kong",
+"List of number-one albums in Hong Kong"
+]
+},
+"KG": {
+"name": "Kyrgyzstan",
+"number_one": []
+},
+"PY": {
+"name": "Paraguay",
+"number_one": [
+"List of 2020 box office number-one films in Paraguay",
+"List of 2019 box office number-one films in Paraguay"
+]
+},
+"NI": {
+"name": "Nicaragua",
+"number_one": []
+},
+"BG": {
+"name": "Bulgaria",
+"number_one": []
+},
+"RS": {
+"name": "Serbia",
+"number_one": []
+},
+"CG": {
+"name": "Congo",
+"number_one": []
+},
+"SV": {
+"name": "El Salvador",
+"number_one": []
+},
+"LB": {
+"name": "Lebanon",
+"number_one": [
+"List of number-one songs of 2018 (Lebanon)"
+]
+},
+"LR": {
+"name": "Liberia",
+"number_one": []
+},
+"NO": {
+"name": "Norway",
+"number_one": [
+"List of number-one songs in Norway",
+"List of number-one albums in Norway",
+"List of number-one singles of the 2020s (Norway)"
+]
+},
+"PS": {
+"name": "Palestine",
+"number_one": []
+},
+"CF": {
+"name": "Central African Republic",
+"number_one": []
+},
+"OM": {
+"name": "Oman",
+"number_one": []
+},
+"SK": {
+"name": "Slovakia",
+"number_one": [
+"List of number-one songs of the 2010s (Slovakia)",
+"List of number-one songs (Slovakia)",
+"List of number-one songs of the 2000s (Slovakia)",
+"List of number-one songs of the 2020s (Slovakia)"
+]
+},
+"MR": {
+"name": "Mauritania",
+"number_one": []
+},
+"CR": {
+"name": "Costa Rica",
+"number_one": []
+},
+"KW": {
+"name": "Kuwait",
+"number_one": []
+},
+"GE": {
+"name": "Georgia",
+"number_one": [
+"Engine Company Number One (Augusta, Georgia)",
+"Powers Lake (Georgia)"
+]
+},
+"ER": {
+"name": "Eritrea",
+"number_one": []
+},
+"MN": {
+"name": "Mongolia",
+"number_one": []
+},
+"UY": {
+"name": "Uruguay",
+"number_one": [
+"List of airplay number-one hits in Uruguay",
+"List of airplay number-one singles of 2017 (Uruguay)",
+"List of airplay number-one singles of 2022 (Uruguay)",
+"List of airplay number-one singles of 2021 (Uruguay)",
+"List of airplay number-one singles of 2024 (Uruguay)",
+"List of airplay number-one singles of 2019 (Uruguay)",
+"List of airplay number-one singles of 2020 (Uruguay)",
+"List of airplay number-one singles of 2018 (Uruguay)",
+"List of airplay number-one singles of 2023 (Uruguay)"
+]
+},
+"BA": {
+"name": "Bosnia and Herzegovina",
+"number_one": []
+},
+"QA": {
+"name": "Qatar",
+"number_one": []
+},
+"NA": {
+"name": "Namibia",
+"number_one": []
+},
+"MD": {
+"name": "Moldova",
+"number_one": []
+},
+"AM": {
+"name": "Armenia",
+"number_one": []
+},
+"JM": {
+"name": "Jamaica",
+"number_one": []
+},
+"LT": {
+"name": "Lithuania",
+"number_one": [
+"List of 2021 box office number-one films in Lithuania",
+"List of 2025 box office number-one films in Lithuania",
+"List of 2022 box office number-one films in Lithuania",
+"List of 2020 box office number-one films in Lithuania",
+"List of 2023 box office number-one films in Lithuania"
+]
+},
+"GM": {
+"name": "Gambia",
+"number_one": []
+},
+"AL": {
+"name": "Albania",
+"number_one": []
+},
+"GA": {
+"name": "Gabon",
+"number_one": []
+},
+"BW": {
+"name": "Botswana",
+"number_one": []
+},
+"LS": {
+"name": "Lesotho",
+"number_one": []
+},
+"GW": {
+"name": "Guinea-Bissau",
+"number_one": []
+},
+"GQ": {
+"name": "Equatorial Guinea",
+"number_one": []
+},
+"LV": {
+"name": "Latvia",
+"number_one": []
+},
+"MK": {
+"name": "North Macedonia",
+"number_one": []
+},
+"XK": {
+"name": "Kosovo",
+"number_one": []
+},
+"BH": {
+"name": "Bahrain",
+"number_one": []
+},
+"TT": {
+"name": "Trinidad and Tobago",
+"number_one": []
+},
+"TL": {
+"name": "Timor-Leste",
+"number_one": []
+},
+"CY": {
+"name": "Cyprus",
+"number_one": []
+},
+"EE": {
+"name": "Estonia",
+"number_one": []
+},
+"MU": {
+"name": "Mauritius",
+"number_one": []
+},
+"SZ": {
+"name": "Eswatini",
+"number_one": []
+},
+"DJ": {
+"name": "Djibouti",
+"number_one": []
+},
+"FJ": {
+"name": "Fiji",
+"number_one": []
+},
+"KM": {
+"name": "Comoros",
+"number_one": []
+},
+"RE": {
+"name": "Réunion",
+"number_one": []
+},
+"SB": {
+"name": "Solomon Islands",
+"number_one": []
+},
+"GY": {
+"name": "Guyana",
+"number_one": []
+},
+"BT": {
+"name": "Bhutan",
+"number_one": []
+},
+"MO": {
+"name": "Macau",
+"number_one": []
+},
+"LU": {
+"name": "Luxembourg",
+"number_one": [
+"Billboard charts"
+]
+},
+"SR": {
+"name": "Suriname",
+"number_one": []
+},
+"ME": {
+"name": "Montenegro",
+"number_one": []
+},
+"EH": {
+"name": "Western Sahara",
+"number_one": []
+},
+"MT": {
+"name": "Malta",
+"number_one": [
+"List of number-one singles of the 2020s (Malta)"
+]
+},
+"MV": {
+"name": "Maldives",
+"number_one": []
+},
+"CV": {
+"name": "Cape Verde",
+"number_one": []
+},
+"BN": {
+"name": "Brunei",
+"number_one": []
+},
+"BZ": {
+"name": "Belize",
+"number_one": []
+},
+"BS": {
+"name": "Bahamas",
+"number_one": [
+"ERROR {'error': 'failed'}"
+]
+},
+"IS": {
+"name": "Iceland",
+"number_one": []
+},
+"GP": {
+"name": "Guadeloupe",
+"number_one": []
+},
+"MQ": {
+"name": "Martinique",
+"number_one": []
+},
+"VU": {
+"name": "Vanuatu",
+"number_one": []
+},
+"GF": {
+"name": "French Guiana",
+"number_one": []
+},
+"NC": {
+"name": "New Caledonia",
+"number_one": []
+},
+"BB": {
+"name": "Barbados",
+"number_one": [
+"Friends season 9"
+]
+},
+"PF": {
+"name": "French Polynesia",
+"number_one": []
+},
+"ST": {
+"name": "São Tomé and Príncipe",
+"number_one": []
+},
+"WS": {
+"name": "Samoa",
+"number_one": []
+},
+"CW": {
+"name": "Curaçao",
+"number_one": []
+},
+"LC": {
+"name": "Saint Lucia",
+"number_one": []
+},
+"GU": {
+"name": "Guam",
+"number_one": []
+},
+"KI": {
+"name": "Kiribati",
+"number_one": []
+},
+"SC": {
+"name": "Seychelles",
+"number_one": []
+},
+"GD": {
+"name": "Grenada",
+"number_one": []
+},
+"FM": {
+"name": "Micronesia",
+"number_one": []
+},
+"AW": {
+"name": "Aruba",
+"number_one": []
+},
+"JE": {
+"name": "Jersey",
+"number_one": [
+"Pink Floyd bootleg recordings"
+]
+},
+"TO": {
+"name": "Tonga",
+"number_one": []
+},
+"VC": {
+"name": "Saint Vincent",
+"number_one": []
+},
+"AG": {
+"name": "Antigua and Barbuda",
+"number_one": []
+},
+"VI": {
+"name": "US Virgin Islands",
+"number_one": []
+},
+"IM": {
+"name": "Isle of Man",
+"number_one": []
+},
+"AD": {
+"name": "Andorra",
+"number_one": []
+},
+"KY": {
+"name": "Cayman Islands",
+"number_one": []
+},
+"DM": {
+"name": "Dominica",
+"number_one": []
+},
+"BM": {
+"name": "Bermuda",
+"number_one": []
+},
+"FO": {
+"name": "Faroe Islands",
+"number_one": []
+},
+"GL": {
+"name": "Greenland",
+"number_one": []
+},
+"KN": {
+"name": "Saint Kitts and Nevis",
+"number_one": []
+},
+"TC": {
+"name": "Turks and Caicos",
+"number_one": []
+},
+"AS": {
+"name": "American Samoa",
+"number_one": []
+},
+"MP": {
+"name": "Northern Mariana Islands",
+"number_one": []
+},
+"LI": {
+"name": "Liechtenstein",
+"number_one": []
+},
+"MC": {
+"name": "Monaco",
+"number_one": []
+},
+"MH": {
+"name": "Marshall Islands",
+"number_one": []
+},
+"SM": {
+"name": "San Marino",
+"number_one": []
+},
+"PW": {
+"name": "Palau",
+"number_one": []
+},
+"CK": {
+"name": "Cook Islands",
+"number_one": []
+},
+"PM": {
+"name": "Saint Pierre and Miquelon",
+"number_one": []
+},
+"SH": {
+"name": "Saint Helena",
+"number_one": []
+},
+"MS": {
+"name": "Montserrat",
+"number_one": []
+},
+"FK": {
+"name": "Falkland Islands",
+"number_one": []
+},
+"NU": {
+"name": "Niue",
+"number_one": []
+},
+"VA": {
+"name": "Vatican City",
+"number_one": []
+},
+"TF": {
+"name": "French Southern Lands",
+"number_one": []
+},
+"AQ": {
+"name": "Antarctica",
+"number_one": []
+}
+}

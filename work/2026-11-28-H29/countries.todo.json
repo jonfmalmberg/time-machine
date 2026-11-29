@@ -1,0 +1,927 @@
+[
+{
+"cc": "IN",
+"name": "India",
+"pop2025_thousands": 1463865.525
+},
+{
+"cc": "CN",
+"name": "China",
+"pop2025_thousands": 1416096.094
+},
+{
+"cc": "PK",
+"name": "Pakistan",
+"pop2025_thousands": 255219.554
+},
+{
+"cc": "BD",
+"name": "Bangladesh",
+"pop2025_thousands": 175686.899
+},
+{
+"cc": "ET",
+"name": "Ethiopia",
+"pop2025_thousands": 135472.051
+},
+{
+"cc": "EG",
+"name": "Egypt",
+"pop2025_thousands": 118365.995
+},
+{
+"cc": "PH",
+"name": "Philippines",
+"pop2025_thousands": 116786.962
+},
+{
+"cc": "CD",
+"name": "DR Congo",
+"pop2025_thousands": 112832.473
+},
+{
+"cc": "VN",
+"name": "Vietnam",
+"pop2025_thousands": 101598.527
+},
+{
+"cc": "IR",
+"name": "Iran",
+"pop2025_thousands": 92417.681
+},
+{
+"cc": "TH",
+"name": "Thailand",
+"pop2025_thousands": 71619.863
+},
+{
+"cc": "TZ",
+"name": "Tanzania",
+"pop2025_thousands": 70545.865
+},
+{
+"cc": "KE",
+"name": "Kenya",
+"pop2025_thousands": 57532.493
+},
+{
+"cc": "MM",
+"name": "Myanmar",
+"pop2025_thousands": 54850.648
+},
+{
+"cc": "SD",
+"name": "Sudan",
+"pop2025_thousands": 51662.147
+},
+{
+"cc": "UG",
+"name": "Uganda",
+"pop2025_thousands": 51384.894
+},
+{
+"cc": "DZ",
+"name": "Algeria",
+"pop2025_thousands": 47435.312
+},
+{
+"cc": "IQ",
+"name": "Iraq",
+"pop2025_thousands": 47020.774
+},
+{
+"cc": "AF",
+"name": "Afghanistan",
+"pop2025_thousands": 43844.111
+},
+{
+"cc": "YE",
+"name": "Yemen",
+"pop2025_thousands": 41773.878
+},
+{
+"cc": "AO",
+"name": "Angola",
+"pop2025_thousands": 39040.039
+},
+{
+"cc": "UA",
+"name": "Ukraine",
+"pop2025_thousands": 38980.376
+},
+{
+"cc": "MA",
+"name": "Morocco",
+"pop2025_thousands": 38430.77
+},
+{
+"cc": "UZ",
+"name": "Uzbekistan",
+"pop2025_thousands": 37053.428
+},
+{
+"cc": "MZ",
+"name": "Mozambique",
+"pop2025_thousands": 35631.653
+},
+{
+"cc": "GH",
+"name": "Ghana",
+"pop2025_thousands": 35064.272
+},
+{
+"cc": "SA",
+"name": "Saudi Arabia",
+"pop2025_thousands": 34566.328
+},
+{
+"cc": "MG",
+"name": "Madagascar",
+"pop2025_thousands": 32740.678
+},
+{
+"cc": "CI",
+"name": "Côte d'Ivoire",
+"pop2025_thousands": 32711.547
+},
+{
+"cc": "CM",
+"name": "Cameroon",
+"pop2025_thousands": 29879.337
+},
+{
+"cc": "NP",
+"name": "Nepal",
+"pop2025_thousands": 29618.118
+},
+{
+"cc": "NE",
+"name": "Niger",
+"pop2025_thousands": 27917.831
+},
+{
+"cc": "KP",
+"name": "North Korea",
+"pop2025_thousands": 26571.036
+},
+{
+"cc": "SY",
+"name": "Syria",
+"pop2025_thousands": 25620.427
+},
+{
+"cc": "ML",
+"name": "Mali",
+"pop2025_thousands": 25198.821
+},
+{
+"cc": "BF",
+"name": "Burkina Faso",
+"pop2025_thousands": 24074.58
+},
+{
+"cc": "LK",
+"name": "Sri Lanka",
+"pop2025_thousands": 23229.47
+},
+{
+"cc": "TW",
+"name": "Taiwan",
+"pop2025_thousands": 23112.793
+},
+{
+"cc": "MW",
+"name": "Malawi",
+"pop2025_thousands": 22216.12
+},
+{
+"cc": "ZM",
+"name": "Zambia",
+"pop2025_thousands": 21913.874
+},
+{
+"cc": "TD",
+"name": "Chad",
+"pop2025_thousands": 21003.705
+},
+{
+"cc": "KZ",
+"name": "Kazakhstan",
+"pop2025_thousands": 20843.754
+},
+{
+"cc": "SO",
+"name": "Somalia",
+"pop2025_thousands": 19654.739
+},
+{
+"cc": "SN",
+"name": "Senegal",
+"pop2025_thousands": 18931.966
+},
+{
+"cc": "NL",
+"name": "Netherlands",
+"pop2025_thousands": 18346.819
+},
+{
+"cc": "EC",
+"name": "Ecuador",
+"pop2025_thousands": 18289.896
+},
+{
+"cc": "KH",
+"name": "Cambodia",
+"pop2025_thousands": 17847.982
+},
+{
+"cc": "ZW",
+"name": "Zimbabwe",
+"pop2025_thousands": 16950.795
+},
+{
+"cc": "GN",
+"name": "Guinea",
+"pop2025_thousands": 15099.727
+},
+{
+"cc": "BJ",
+"name": "Benin",
+"pop2025_thousands": 14814.46
+},
+{
+"cc": "RW",
+"name": "Rwanda",
+"pop2025_thousands": 14569.341
+},
+{
+"cc": "BI",
+"name": "Burundi",
+"pop2025_thousands": 14390.003
+},
+{
+"cc": "TN",
+"name": "Tunisia",
+"pop2025_thousands": 12348.573
+},
+{
+"cc": "SS",
+"name": "South Sudan",
+"pop2025_thousands": 12188.788
+},
+{
+"cc": "HT",
+"name": "Haiti",
+"pop2025_thousands": 11906.095
+},
+{
+"cc": "JO",
+"name": "Jordan",
+"pop2025_thousands": 11520.684
+},
+{
+"cc": "DO",
+"name": "Dominican Republic",
+"pop2025_thousands": 11520.487
+},
+{
+"cc": "AE",
+"name": "United Arab Emirates",
+"pop2025_thousands": 11346.0
+},
+{
+"cc": "HN",
+"name": "Honduras",
+"pop2025_thousands": 11005.85
+},
+{
+"cc": "CU",
+"name": "Cuba",
+"pop2025_thousands": 10937.203
+},
+{
+"cc": "TJ",
+"name": "Tajikistan",
+"pop2025_thousands": 10786.734
+},
+{
+"cc": "PG",
+"name": "Papua New Guinea",
+"pop2025_thousands": 10762.817
+},
+{
+"cc": "CZ",
+"name": "Czechia",
+"pop2025_thousands": 10609.239
+},
+{
+"cc": "AZ",
+"name": "Azerbaijan",
+"pop2025_thousands": 10397.713
+},
+{
+"cc": "GR",
+"name": "Greece",
+"pop2025_thousands": 9938.844
+},
+{
+"cc": "TG",
+"name": "Togo",
+"pop2025_thousands": 9721.608
+},
+{
+"cc": "HU",
+"name": "Hungary",
+"pop2025_thousands": 9632.287
+},
+{
+"cc": "IL",
+"name": "Israel",
+"pop2025_thousands": 9517.181
+},
+{
+"cc": "BY",
+"name": "Belarus",
+"pop2025_thousands": 8997.603
+},
+{
+"cc": "SL",
+"name": "Sierra Leone",
+"pop2025_thousands": 8819.794
+},
+{
+"cc": "LA",
+"name": "Laos",
+"pop2025_thousands": 7873.046
+},
+{
+"cc": "TM",
+"name": "Turkmenistan",
+"pop2025_thousands": 7618.847
+},
+{
+"cc": "LY",
+"name": "Libya",
+"pop2025_thousands": 7458.555
+},
+{
+"cc": "HK",
+"name": "Hong Kong",
+"pop2025_thousands": 7396.076
+},
+{
+"cc": "KG",
+"name": "Kyrgyzstan",
+"pop2025_thousands": 7295.034
+},
+{
+"cc": "PY",
+"name": "Paraguay",
+"pop2025_thousands": 7013.078
+},
+{
+"cc": "NI",
+"name": "Nicaragua",
+"pop2025_thousands": 7007.502
+},
+{
+"cc": "BG",
+"name": "Bulgaria",
+"pop2025_thousands": 6714.56
+},
+{
+"cc": "RS",
+"name": "Serbia",
+"pop2025_thousands": 6689.039
+},
+{
+"cc": "CG",
+"name": "Congo",
+"pop2025_thousands": 6484.437
+},
+{
+"cc": "SV",
+"name": "El Salvador",
+"pop2025_thousands": 6365.503
+},
+{
+"cc": "LB",
+"name": "Lebanon",
+"pop2025_thousands": 5849.421
+},
+{
+"cc": "LR",
+"name": "Liberia",
+"pop2025_thousands": 5731.206
+},
+{
+"cc": "NO",
+"name": "Norway",
+"pop2025_thousands": 5623.071
+},
+{
+"cc": "PS",
+"name": "Palestine",
+"pop2025_thousands": 5589.623
+},
+{
+"cc": "CF",
+"name": "Central African Republic",
+"pop2025_thousands": 5513.282
+},
+{
+"cc": "OM",
+"name": "Oman",
+"pop2025_thousands": 5494.691
+},
+{
+"cc": "SK",
+"name": "Slovakia",
+"pop2025_thousands": 5474.881
+},
+{
+"cc": "MR",
+"name": "Mauritania",
+"pop2025_thousands": 5315.065
+},
+{
+"cc": "CR",
+"name": "Costa Rica",
+"pop2025_thousands": 5152.95
+},
+{
+"cc": "KW",
+"name": "Kuwait",
+"pop2025_thousands": 5026.078
+},
+{
+"cc": "GE",
+"name": "Georgia",
+"pop2025_thousands": 3806.671
+},
+{
+"cc": "ER",
+"name": "Eritrea",
+"pop2025_thousands": 3607.003
+},
+{
+"cc": "MN",
+"name": "Mongolia",
+"pop2025_thousands": 3517.1
+},
+{
+"cc": "UY",
+"name": "Uruguay",
+"pop2025_thousands": 3384.688
+},
+{
+"cc": "BA",
+"name": "Bosnia and Herzegovina",
+"pop2025_thousands": 3140.095
+},
+{
+"cc": "QA",
+"name": "Qatar",
+"pop2025_thousands": 3115.889
+},
+{
+"cc": "NA",
+"name": "Namibia",
+"pop2025_thousands": 3092.816
+},
+{
+"cc": "MD",
+"name": "Moldova",
+"pop2025_thousands": 2996.106
+},
+{
+"cc": "AM",
+"name": "Armenia",
+"pop2025_thousands": 2952.365
+},
+{
+"cc": "JM",
+"name": "Jamaica",
+"pop2025_thousands": 2837.077
+},
+{
+"cc": "LT",
+"name": "Lithuania",
+"pop2025_thousands": 2830.144
+},
+{
+"cc": "GM",
+"name": "Gambia",
+"pop2025_thousands": 2822.093
+},
+{
+"cc": "AL",
+"name": "Albania",
+"pop2025_thousands": 2771.508
+},
+{
+"cc": "GA",
+"name": "Gabon",
+"pop2025_thousands": 2593.13
+},
+{
+"cc": "BW",
+"name": "Botswana",
+"pop2025_thousands": 2562.122
+},
+{
+"cc": "LS",
+"name": "Lesotho",
+"pop2025_thousands": 2363.325
+},
+{
+"cc": "GW",
+"name": "Guinea-Bissau",
+"pop2025_thousands": 2249.515
+},
+{
+"cc": "GQ",
+"name": "Equatorial Guinea",
+"pop2025_thousands": 1938.431
+},
+{
+"cc": "LV",
+"name": "Latvia",
+"pop2025_thousands": 1853.559
+},
+{
+"cc": "MK",
+"name": "North Macedonia",
+"pop2025_thousands": 1813.791
+},
+{
+"cc": "XK",
+"name": "Kosovo",
+"pop2025_thousands": 1674.125
+},
+{
+"cc": "BH",
+"name": "Bahrain",
+"pop2025_thousands": 1643.332
+},
+{
+"cc": "TT",
+"name": "Trinidad and Tobago",
+"pop2025_thousands": 1511.155
+},
+{
+"cc": "TL",
+"name": "Timor-Leste",
+"pop2025_thousands": 1418.517
+},
+{
+"cc": "CY",
+"name": "Cyprus",
+"pop2025_thousands": 1370.754
+},
+{
+"cc": "EE",
+"name": "Estonia",
+"pop2025_thousands": 1344.232
+},
+{
+"cc": "MU",
+"name": "Mauritius",
+"pop2025_thousands": 1268.28
+},
+{
+"cc": "SZ",
+"name": "Eswatini",
+"pop2025_thousands": 1256.174
+},
+{
+"cc": "DJ",
+"name": "Djibouti",
+"pop2025_thousands": 1184.076
+},
+{
+"cc": "FJ",
+"name": "Fiji",
+"pop2025_thousands": 933.154
+},
+{
+"cc": "KM",
+"name": "Comoros",
+"pop2025_thousands": 882.847
+},
+{
+"cc": "RE",
+"name": "Réunion",
+"pop2025_thousands": 882.405
+},
+{
+"cc": "SB",
+"name": "Solomon Islands",
+"pop2025_thousands": 838.645
+},
+{
+"cc": "GY",
+"name": "Guyana",
+"pop2025_thousands": 835.986
+},
+{
+"cc": "BT",
+"name": "Bhutan",
+"pop2025_thousands": 796.682
+},
+{
+"cc": "MO",
+"name": "Macau",
+"pop2025_thousands": 722.007
+},
+{
+"cc": "LU",
+"name": "Luxembourg",
+"pop2025_thousands": 680.453
+},
+{
+"cc": "SR",
+"name": "Suriname",
+"pop2025_thousands": 639.85
+},
+{
+"cc": "ME",
+"name": "Montenegro",
+"pop2025_thousands": 632.729
+},
+{
+"cc": "EH",
+"name": "Western Sahara",
+"pop2025_thousands": 600.904
+},
+{
+"cc": "MT",
+"name": "Malta",
+"pop2025_thousands": 545.405
+},
+{
+"cc": "MV",
+"name": "Maldives",
+"pop2025_thousands": 529.676
+},
+{
+"cc": "CV",
+"name": "Cape Verde",
+"pop2025_thousands": 527.326
+},
+{
+"cc": "BN",
+"name": "Brunei",
+"pop2025_thousands": 466.33
+},
+{
+"cc": "BZ",
+"name": "Belize",
+"pop2025_thousands": 422.924
+},
+{
+"cc": "BS",
+"name": "Bahamas",
+"pop2025_thousands": 403.033
+},
+{
+"cc": "IS",
+"name": "Iceland",
+"pop2025_thousands": 398.266
+},
+{
+"cc": "GP",
+"name": "Guadeloupe",
+"pop2025_thousands": 373.791
+},
+{
+"cc": "MQ",
+"name": "Martinique",
+"pop2025_thousands": 340.439
+},
+{
+"cc": "VU",
+"name": "Vanuatu",
+"pop2025_thousands": 335.169
+},
+{
+"cc": "GF",
+"name": "French Guiana",
+"pop2025_thousands": 313.666
+},
+{
+"cc": "NC",
+"name": "New Caledonia",
+"pop2025_thousands": 295.333
+},
+{
+"cc": "BB",
+"name": "Barbados",
+"pop2025_thousands": 282.623
+},
+{
+"cc": "PF",
+"name": "French Polynesia",
+"pop2025_thousands": 282.465
+},
+{
+"cc": "ST",
+"name": "São Tomé and Príncipe",
+"pop2025_thousands": 240.254
+},
+{
+"cc": "WS",
+"name": "Samoa",
+"pop2025_thousands": 219.306
+},
+{
+"cc": "CW",
+"name": "Curaçao",
+"pop2025_thousands": 185.487
+},
+{
+"cc": "LC",
+"name": "Saint Lucia",
+"pop2025_thousands": 180.149
+},
+{
+"cc": "GU",
+"name": "Guam",
+"pop2025_thousands": 168.999
+},
+{
+"cc": "KI",
+"name": "Kiribati",
+"pop2025_thousands": 136.488
+},
+{
+"cc": "SC",
+"name": "Seychelles",
+"pop2025_thousands": 132.779
+},
+{
+"cc": "GD",
+"name": "Grenada",
+"pop2025_thousands": 117.303
+},
+{
+"cc": "FM",
+"name": "Micronesia",
+"pop2025_thousands": 113.683
+},
+{
+"cc": "AW",
+"name": "Aruba",
+"pop2025_thousands": 108.147
+},
+{
+"cc": "JE",
+"name": "Jersey",
+"pop2025_thousands": 103.989
+},
+{
+"cc": "TO",
+"name": "Tonga",
+"pop2025_thousands": 103.742
+},
+{
+"cc": "VC",
+"name": "Saint Vincent",
+"pop2025_thousands": 99.924
+},
+{
+"cc": "AG",
+"name": "Antigua and Barbuda",
+"pop2025_thousands": 94.209
+},
+{
+"cc": "VI",
+"name": "US Virgin Islands",
+"pop2025_thousands": 84.138
+},
+{
+"cc": "IM",
+"name": "Isle of Man",
+"pop2025_thousands": 84.118
+},
+{
+"cc": "AD",
+"name": "Andorra",
+"pop2025_thousands": 82.904
+},
+{
+"cc": "KY",
+"name": "Cayman Islands",
+"pop2025_thousands": 75.844
+},
+{
+"cc": "DM",
+"name": "Dominica",
+"pop2025_thousands": 65.871
+},
+{
+"cc": "BM",
+"name": "Bermuda",
+"pop2025_thousands": 64.555
+},
+{
+"cc": "FO",
+"name": "Faroe Islands",
+"pop2025_thousands": 56.002
+},
+{
+"cc": "GL",
+"name": "Greenland",
+"pop2025_thousands": 55.745
+},
+{
+"cc": "KN",
+"name": "Saint Kitts and Nevis",
+"pop2025_thousands": 46.922
+},
+{
+"cc": "TC",
+"name": "Turks and Caicos",
+"pop2025_thousands": 46.855
+},
+{
+"cc": "AS",
+"name": "American Samoa",
+"pop2025_thousands": 46.029
+},
+{
+"cc": "MP",
+"name": "Northern Mariana Islands",
+"pop2025_thousands": 43.541
+},
+{
+"cc": "LI",
+"name": "Liechtenstein",
+"pop2025_thousands": 40.128
+},
+{
+"cc": "MC",
+"name": "Monaco",
+"pop2025_thousands": 38.341
+},
+{
+"cc": "MH",
+"name": "Marshall Islands",
+"pop2025_thousands": 36.282
+},
+{
+"cc": "SM",
+"name": "San Marino",
+"pop2025_thousands": 33.572
+},
+{
+"cc": "PW",
+"name": "Palau",
+"pop2025_thousands": 17.663
+},
+{
+"cc": "CK",
+"name": "Cook Islands",
+"pop2025_thousands": 13.263
+},
+{
+"cc": "PM",
+"name": "Saint Pierre and Miquelon",
+"pop2025_thousands": 5.574
+},
+{
+"cc": "SH",
+"name": "Saint Helena",
+"pop2025_thousands": 5.197
+},
+{
+"cc": "MS",
+"name": "Montserrat",
+"pop2025_thousands": 4.359
+},
+{
+"cc": "FK",
+"name": "Falkland Islands",
+"pop2025_thousands": 3.469
+},
+{
+"cc": "NU",
+"name": "Niue",
+"pop2025_thousands": 1.821
+},
+{
+"cc": "VA",
+"name": "Vatican City",
+"pop2025_thousands": 0.501
+},
+{
+"cc": "TF",
+"name": "French Southern Lands",
+"pop2025_thousands": 0
+},
+{
+"cc": "AQ",
+"name": "Antarctica",
+"pop2025_thousands": 0
+}
+]

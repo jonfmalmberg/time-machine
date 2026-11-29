@@ -1,0 +1,21 @@
+from w import search
+Q=[('PK','en','Lux Style Award for Best Song of the Year'),('PK','en','Nigar Award for Best Male Playback Singer'),
+('BD','en','Meril-Prothom Alo Award best singer'),('BD','bn','মেরিল-প্রথম আলো পুরস্কার'),
+('EG','en','Murex d\'Or best song'),('EG','en','Billboard Arabia Hot 100 number-one'),('EG','ar','قائمة أغاني رقم واحد'),
+('ET','en','Music of Ethiopia popular songs 1960s recordings'),
+('PH','en','Awit Award for Song of the Year'),('PH','en','List of Philippine Top 20 number-one songs'),
+('CD','fr','liste des tubes congolais'),('CD','en','Congolese rumba hits 1960s list'),
+('VN','en','Official Vietnam Chart number-one songs'),('VN','vi','Bài hát Việt'),
+('IR','fa','جایزه موسیقی'),('IR','en','Iranian pop music 1970s hits list'),
+('TH','th','ชาร์ตเพลงไทย'),('TH','en','Thai pop music hits by year'),
+('KE','en','Groove Awards song of the year'),('TZ','en','Kilimanjaro Music Awards song of the year'),('UG','en','Pearl of Africa Music Awards song of the year'),
+('MM','en','Burmese pop music hits'),('SD','en','Sudanese popular songs list'),
+('DZ','fr','raï tubes liste'),('IQ','ar','أشهر الأغاني العراقية'),('AF','en','Afghan pop music songs list'),
+('UA','uk','Список хітів TopHit'),('UA','en','List of number-one songs Ukraine TopHit'),('MA','en','Moroccan chaabi songs list'),
+('UZ','en','Uzbek pop music'),('GH','en','Ghana Music Awards Most Popular Song of the Year'),('SA','en','Saudi Arabia Billboard chart number one'),
+('NP','en','Nepali songs by year list'),('LK','en','Sri Lankan songs list by year'),('KZ','ru','Казахстанский чарт'),('NL','en','List of number-one singles in the Dutch Top 40'),
+('SN','fr','mbalax tubes'),('CM','fr','makossa tubes liste'),('CI','fr','coupé-décalé tubes liste'),('AO','pt','Top Rádio Nacional de Angola'),('MZ','pt','música moçambicana sucessos'),
+('IL','he','מצעד הפזמונים העברי השנתי'),('IL','en','Israeli annual Hebrew song chart'),('GR','el','λίστα επιτυχιών νούμερο ένα'),('HU','hu','Mahasz Top 40 slágerlista listavezetők'),
+('CZ','cs','seznam singlů na prvním místě'),('BY','ru','белорусский чарт'),('LB','en','Lebanese Top 20 number-one'),('IQ','en','The Official MENA Chart'),
+]
+for cc,l,q in Q: print(cc,l,q,'->',search(l,q,8), flush=True)

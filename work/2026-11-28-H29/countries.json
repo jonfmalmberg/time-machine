@@ -1,0 +1,2151 @@
+[
+ {
+  "cc": "IN",
+  "name": "India",
+  "pop2025_thousands": 1463865.525,
+  "result": "needs a new reader",
+  "sources": [
+   "IN-binaca",
+   "IN-indiasongs",
+   "IN-imi"
+  ],
+  "searched_en": "intitle:number-one intitle:\"India\"",
+  "en_titles_found": [
+   "India Songs",
+   "McMullen's Brewery",
+   "IMI International Top 20 Singles"
+  ],
+  "searched_local": [
+   "en: intitle:\"India Songs\"",
+   "en: Filmfare Award for Best Male Playback Singer"
+  ],
+  "note": "Binaca Geetmala needs a new reader (one song a year, 1953 to 2000); IMI International Top 20 (2021 on) can be read now but holds foreign songs only"
+ },
+ {
+  "cc": "CN",
+  "name": "China",
+  "pop2025_thousands": 1416096.094,
+  "result": "collected in H38 (work/2026-11-28-H38/)",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"China\"",
+  "en_titles_found": [
+   "Nanhai One",
+   "List of Billboard China V Chart number-one videos of 2016",
+   "List of Billboard China V Chart number-one videos of 2017",
+   "List of Billboard China V Chart number-one videos of 2018",
+   "List of Billboard China V Chart number-one albums of 2017",
+   "Taiwan Number One"
+  ],
+  "searched_local": []
+ },
+ {
+  "cc": "PK",
+  "name": "Pakistan",
+  "pop2025_thousands": 255219.554,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Pakistan\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Lux Style Award for Best Song of the Year",
+   "en: Nigar Award for Best Male Playback Singer",
+   "en: Pakistan Songs Billboard",
+   "ur: سال کا بہترین گانا",
+   "en: Lux Style Award for Best Song",
+   "en: Coke Studio Pakistan",
+   "en: Pakistani film songs list by year"
+  ],
+  "note": "Lux Style Awards and Nigar Awards pages exist (awards to singers and films, not song lists by year); not read further"
+ },
+ {
+  "cc": "BD",
+  "name": "Bangladesh",
+  "pop2025_thousands": 175686.899,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Bangladesh\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Meril-Prothom Alo Award best singer",
+   "bn: মেরিল-প্রথম আলো পুরস্কার",
+   "en: Bangladesh Songs Billboard",
+   "bn: বছরের সেরা গান তালিকা"
+  ],
+  "note": "Meril-Prothom Alo Awards page lists awards to performers, not songs"
+ },
+ {
+  "cc": "ET",
+  "name": "Ethiopia",
+  "pop2025_thousands": 135472.051,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Ethiopia\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Music of Ethiopia popular songs 1960s recordings",
+   "en: Ethiopian music top songs by year",
+   "am: የአመቱ ምርጥ ዘፈን"
+  ]
+ },
+ {
+  "cc": "EG",
+  "name": "Egypt",
+  "pop2025_thousands": 118365.995,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Egypt\"",
+  "en_titles_found": [
+   "Holby City series 7"
+  ],
+  "searched_local": [
+   "en: Murex d'Or best song",
+   "en: Billboard Arabia Hot 100 number-one",
+   "ar: قائمة أغاني رقم واحد",
+   "en: intitle:\"number-one\" Egypt songs",
+   "ar: قائمة الأغاني الأولى مصر",
+   "ar: أفضل أغنية عربية لعام"
+  ]
+ },
+ {
+  "cc": "PH",
+  "name": "Philippines",
+  "pop2025_thousands": 116786.962,
+  "result": "can be filled by script now",
+  "sources": [
+   "PH-hot100",
+   "PH-songs",
+   "PH-awit"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Philippines\"",
+  "en_titles_found": [
+   "Philippines Songs",
+   "Philippines Hot 100"
+  ],
+  "searched_local": [
+   "en: Awit Award for Song of the Year",
+   "en: List of Philippine Top 20 number-one songs",
+   "en: Philippines Hot 100 number-one songs list",
+   "en: List of Philippines Top 20 number-one",
+   "tl: talaan ng mga numero unong awit"
+  ]
+ },
+ {
+  "cc": "CD",
+  "name": "DR Congo",
+  "pop2025_thousands": 112832.473,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"DR Congo\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "fr: liste des tubes congolais",
+   "en: Congolese rumba hits 1960s list"
+  ]
+ },
+ {
+  "cc": "VN",
+  "name": "Vietnam",
+  "pop2025_thousands": 101598.527,
+  "result": "needs a new reader",
+  "sources": [
+   "VN-billboard",
+   "VN-lansongxanh"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Vietnam\"",
+  "en_titles_found": [
+   "Billboard Vietnam Hot 100",
+   "List of number-one songs of 2025 (Vietnam)",
+   "List of number-one songs of the 2020s (Vietnam)"
+  ],
+  "searched_local": [
+   "en: Official Vietnam Chart number-one songs",
+   "vi: Bài hát Việt",
+   "vi: Làn Sóng Xanh giải thưởng",
+   "vi: bảng xếp hạng bài hát số một",
+   "en: List of number-one songs Vietnam"
+  ]
+ },
+ {
+  "cc": "IR",
+  "name": "Iran",
+  "pop2025_thousands": 92417.681,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Iran\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "fa: جایزه موسیقی",
+   "en: Iranian pop music 1970s hits list",
+   "fa: فهرست آهنگ‌های برتر سال"
+  ]
+ },
+ {
+  "cc": "TH",
+  "name": "Thailand",
+  "pop2025_thousands": 71619.863,
+  "result": "can be filled by script now",
+  "sources": [
+   "TH-official"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Thailand\"",
+  "en_titles_found": [
+   "Official Thailand Chart"
+  ],
+  "searched_local": [
+   "th: ชาร์ตเพลงไทย",
+   "en: Thai pop music hits by year",
+   "th: รายชื่อเพลงอันดับหนึ่ง",
+   "en: Thailand Top 100 number one list"
+  ]
+ },
+ {
+  "cc": "TZ",
+  "name": "Tanzania",
+  "pop2025_thousands": 70545.865,
+  "result": "needs a new reader",
+  "sources": [
+   "TZ-tma"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Tanzania\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Kilimanjaro Music Awards song of the year",
+   "en: Tanzania Music Awards song of the year"
+  ]
+ },
+ {
+  "cc": "KE",
+  "name": "Kenya",
+  "pop2025_thousands": 57532.493,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Kenya\"",
+  "en_titles_found": [
+   "GS1"
+  ],
+  "searched_local": [
+   "en: Groove Awards song of the year",
+   "en: Kenya music awards song of the year"
+  ],
+  "note": "searched for Groove Awards and Kenya music awards; nothing with songs by year found"
+ },
+ {
+  "cc": "MM",
+  "name": "Myanmar",
+  "pop2025_thousands": 54850.648,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Myanmar\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Burmese pop music hits"
+  ]
+ },
+ {
+  "cc": "SD",
+  "name": "Sudan",
+  "pop2025_thousands": 51662.147,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Sudan\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Sudanese popular songs list"
+  ]
+ },
+ {
+  "cc": "UG",
+  "name": "Uganda",
+  "pop2025_thousands": 51384.894,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Uganda\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Pearl of Africa Music Awards song of the year",
+   "en: Uganda music awards song of the year"
+  ]
+ },
+ {
+  "cc": "DZ",
+  "name": "Algeria",
+  "pop2025_thousands": 47435.312,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Algeria\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "fr: raï tubes liste"
+  ]
+ },
+ {
+  "cc": "IQ",
+  "name": "Iraq",
+  "pop2025_thousands": 47020.774,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Iraq\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "ar: أشهر الأغاني العراقية",
+   "en: The Official MENA Chart"
+  ]
+ },
+ {
+  "cc": "AF",
+  "name": "Afghanistan",
+  "pop2025_thousands": 43844.111,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Afghanistan\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Afghan pop music songs list"
+  ]
+ },
+ {
+  "cc": "YE",
+  "name": "Yemen",
+  "pop2025_thousands": 41773.878,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Yemen\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "AO",
+  "name": "Angola",
+  "pop2025_thousands": 39040.039,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Angola\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "pt: Top Rádio Nacional de Angola"
+  ]
+ },
+ {
+  "cc": "UA",
+  "name": "Ukraine",
+  "pop2025_thousands": 38980.376,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Ukraine\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "uk: Список хітів TopHit",
+   "en: List of number-one songs Ukraine TopHit",
+   "en: intitle:\"number-one\" Ukraine",
+   "uk: Список синглів номер один Україна",
+   "uk: TopHit Україна річний чарт",
+   "ru: TopHit Украина годовой чарт"
+  ],
+  "note": "TopHit pages on Ukrainian, Russian and English Wikipedia have no tables"
+ },
+ {
+  "cc": "MA",
+  "name": "Morocco",
+  "pop2025_thousands": 38430.77,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Morocco\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Moroccan chaabi songs list",
+   "en: intitle:\"number-one\" Morocco songs"
+  ]
+ },
+ {
+  "cc": "UZ",
+  "name": "Uzbekistan",
+  "pop2025_thousands": 37053.428,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Uzbekistan\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Uzbek pop music",
+   "uz: Oʻzbekiston musiqa chart"
+  ]
+ },
+ {
+  "cc": "MZ",
+  "name": "Mozambique",
+  "pop2025_thousands": 35631.653,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Mozambique\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "pt: música moçambicana sucessos"
+  ]
+ },
+ {
+  "cc": "GH",
+  "name": "Ghana",
+  "pop2025_thousands": 35064.272,
+  "result": "needs a new reader",
+  "sources": [
+   "GH-gma"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Ghana\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Ghana Music Awards Most Popular Song of the Year",
+   "en: Ghana Music Awards Song of the Year"
+  ]
+ },
+ {
+  "cc": "SA",
+  "name": "Saudi Arabia",
+  "pop2025_thousands": 34566.328,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Saudi Arabia\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Saudi Arabia Billboard chart number one",
+   "en: intitle:\"number-one\" \"Saudi Arabia\""
+  ]
+ },
+ {
+  "cc": "MG",
+  "name": "Madagascar",
+  "pop2025_thousands": 32740.678,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Madagascar\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "CI",
+  "name": "Côte d'Ivoire",
+  "pop2025_thousands": 32711.547,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Côte d'Ivoire\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "fr: coupé-décalé tubes liste"
+  ]
+ },
+ {
+  "cc": "CM",
+  "name": "Cameroon",
+  "pop2025_thousands": 29879.337,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Cameroon\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "fr: makossa tubes liste"
+  ]
+ },
+ {
+  "cc": "NP",
+  "name": "Nepal",
+  "pop2025_thousands": 29618.118,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Nepal\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Nepali songs by year list"
+  ]
+ },
+ {
+  "cc": "NE",
+  "name": "Niger",
+  "pop2025_thousands": 27917.831,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Niger\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "KP",
+  "name": "North Korea",
+  "pop2025_thousands": 26571.036,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"North Korea\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "SY",
+  "name": "Syria",
+  "pop2025_thousands": 25620.427,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Syria\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "ML",
+  "name": "Mali",
+  "pop2025_thousands": 25198.821,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Mali\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "BF",
+  "name": "Burkina Faso",
+  "pop2025_thousands": 24074.58,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Burkina Faso\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "LK",
+  "name": "Sri Lanka",
+  "pop2025_thousands": 23229.47,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Sri Lanka\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Sri Lankan songs list by year"
+  ]
+ },
+ {
+  "cc": "TW",
+  "name": "Taiwan",
+  "pop2025_thousands": 23112.793,
+  "result": "collected in H38 (work/2026-11-28-H38/)",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Taiwan\"",
+  "en_titles_found": [
+   "Taiwan Number One Party",
+   "Taiwan Number One"
+  ],
+  "searched_local": []
+ },
+ {
+  "cc": "MW",
+  "name": "Malawi",
+  "pop2025_thousands": 22216.12,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Malawi\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "ZM",
+  "name": "Zambia",
+  "pop2025_thousands": 21913.874,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Zambia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "TD",
+  "name": "Chad",
+  "pop2025_thousands": 21003.705,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Chad\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "KZ",
+  "name": "Kazakhstan",
+  "pop2025_thousands": 20843.754,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Kazakhstan\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "ru: Казахстанский чарт",
+   "en: intitle:\"number-one\" Kazakhstan",
+   "kk: Қазақстан чарт"
+  ]
+ },
+ {
+  "cc": "SO",
+  "name": "Somalia",
+  "pop2025_thousands": 19654.739,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Somalia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "SN",
+  "name": "Senegal",
+  "pop2025_thousands": 18931.966,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Senegal\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "fr: mbalax tubes"
+  ]
+ },
+ {
+  "cc": "NL",
+  "name": "Netherlands",
+  "pop2025_thousands": 18346.819,
+  "result": "can be filled by script now",
+  "sources": [
+   "NL-top40"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Netherlands\"",
+  "en_titles_found": [
+   "List of Dutch Top 40 number-one singles of 2009",
+   "Lists of number-one songs",
+   "List of number-one albums of 2015 (Netherlands)",
+   "List of number-one albums of 2010 (Netherlands)",
+   "List of number-one albums of 2011 (Netherlands)"
+  ],
+  "searched_local": [
+   "en: List of number-one singles in the Dutch Top 40",
+   "nl: Lijst van nummer 1-hits in de Nederlandse Top 40",
+   "nl: Single Top 100 nummer 1 jaaroverzicht"
+  ]
+ },
+ {
+  "cc": "EC",
+  "name": "Ecuador",
+  "pop2025_thousands": 18289.896,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Ecuador\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "es: intitle:Anexo intitle:\"número uno\" Ecuador"
+  ]
+ },
+ {
+  "cc": "KH",
+  "name": "Cambodia",
+  "pop2025_thousands": 17847.982,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Cambodia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "ZW",
+  "name": "Zimbabwe",
+  "pop2025_thousands": 16950.795,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Zimbabwe\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "GN",
+  "name": "Guinea",
+  "pop2025_thousands": 15099.727,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Guinea\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "BJ",
+  "name": "Benin",
+  "pop2025_thousands": 14814.46,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Benin\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "RW",
+  "name": "Rwanda",
+  "pop2025_thousands": 14569.341,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Rwanda\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "BI",
+  "name": "Burundi",
+  "pop2025_thousands": 14390.003,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Burundi\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "TN",
+  "name": "Tunisia",
+  "pop2025_thousands": 12348.573,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Tunisia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "SS",
+  "name": "South Sudan",
+  "pop2025_thousands": 12188.788,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"South Sudan\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "HT",
+  "name": "Haiti",
+  "pop2025_thousands": 11906.095,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Haiti\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Haitian kompa hits list"
+  ]
+ },
+ {
+  "cc": "JO",
+  "name": "Jordan",
+  "pop2025_thousands": 11520.684,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Jordan\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "DO",
+  "name": "Dominican Republic",
+  "pop2025_thousands": 11520.487,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Dominican Republic\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "es: intitle:Anexo intitle:\"número uno\" \"República Dominicana\""
+  ]
+ },
+ {
+  "cc": "AE",
+  "name": "United Arab Emirates",
+  "pop2025_thousands": 11346.0,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"United Arab Emirates\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: intitle:\"number-one\" \"United Arab Emirates\""
+  ]
+ },
+ {
+  "cc": "HN",
+  "name": "Honduras",
+  "pop2025_thousands": 11005.85,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Honduras\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "es: intitle:Anexo intitle:\"número uno\" Honduras"
+  ]
+ },
+ {
+  "cc": "CU",
+  "name": "Cuba",
+  "pop2025_thousands": 10937.203,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Cuba\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "es: intitle:Anexo Cuba éxitos canciones"
+  ]
+ },
+ {
+  "cc": "TJ",
+  "name": "Tajikistan",
+  "pop2025_thousands": 10786.734,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Tajikistan\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "PG",
+  "name": "Papua New Guinea",
+  "pop2025_thousands": 10762.817,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Papua New Guinea\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "CZ",
+  "name": "Czechia",
+  "pop2025_thousands": 10609.239,
+  "result": "can be filled by script after a small change to tools/wiki_charts.py",
+  "sources": [
+   "CZ-radio"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Czechia\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "cs: seznam singlů na prvním místě",
+   "cs: Seznam singlů na prvním místě v Česku",
+   "en: intitle:\"number-one\" Czech"
+  ],
+  "note": "found through a local query; the English title scan missed it because the titles say \"Czech Republic\", not \"Czechia\""
+ },
+ {
+  "cc": "AZ",
+  "name": "Azerbaijan",
+  "pop2025_thousands": 10397.713,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Azerbaijan\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "GR",
+  "name": "Greece",
+  "pop2025_thousands": 9938.844,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Greece\"",
+  "en_titles_found": [
+   "List of number-one albums of 2016 (Greece)"
+  ],
+  "searched_local": [
+   "el: λίστα επιτυχιών νούμερο ένα",
+   "en: intitle:\"number-one\" Greece singles",
+   "el: Ελληνικό chart IFPI νούμερο ένα",
+   "en: IFPI Greece chart history"
+  ],
+  "note": "English Wikipedia has number-one album lists (e.g. List of number-one albums of 2016 (Greece)), no singles found"
+ },
+ {
+  "cc": "TG",
+  "name": "Togo",
+  "pop2025_thousands": 9721.608,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Togo\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "HU",
+  "name": "Hungary",
+  "pop2025_thousands": 9632.287,
+  "result": "can be filled by script after a small change to tools/wiki_charts.py",
+  "sources": [
+   "HU-singles",
+   "HU-radio"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Hungary\"",
+  "en_titles_found": [
+   "List of number-one singles of the 2010s (Hungary)",
+   "List of number-one singles of the 2020s (Hungary)",
+   "List of number-one singles of the 2000s (Hungary)",
+   "List of artists who reached number one in Hungary"
+  ],
+  "searched_local": [
+   "hu: Mahasz Top 40 slágerlista listavezetők"
+  ]
+ },
+ {
+  "cc": "IL",
+  "name": "Israel",
+  "pop2025_thousands": 9517.181,
+  "result": "needs a new reader",
+  "sources": [
+   "IL-hebrew"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Israel\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "he: מצעד הפזמונים העברי השנתי",
+   "en: Israeli annual Hebrew song chart",
+   "he: מצעד הפזמונים"
+  ]
+ },
+ {
+  "cc": "BY",
+  "name": "Belarus",
+  "pop2025_thousands": 8997.603,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Belarus\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "ru: белорусский чарт",
+   "en: intitle:\"number-one\" Belarus"
+  ]
+ },
+ {
+  "cc": "SL",
+  "name": "Sierra Leone",
+  "pop2025_thousands": 8819.794,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Sierra Leone\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "LA",
+  "name": "Laos",
+  "pop2025_thousands": 7873.046,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Laos\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "TM",
+  "name": "Turkmenistan",
+  "pop2025_thousands": 7618.847,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Turkmenistan\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "LY",
+  "name": "Libya",
+  "pop2025_thousands": 7458.555,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Libya\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "HK",
+  "name": "Hong Kong",
+  "pop2025_thousands": 7396.076,
+  "result": "collected in H38 (work/2026-11-28-H38/)",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Hong Kong\"",
+  "en_titles_found": [
+   "Hong Kong Songs",
+   "List of number-one albums in Hong Kong"
+  ],
+  "searched_local": []
+ },
+ {
+  "cc": "KG",
+  "name": "Kyrgyzstan",
+  "pop2025_thousands": 7295.034,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Kyrgyzstan\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "PY",
+  "name": "Paraguay",
+  "pop2025_thousands": 7013.078,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Paraguay\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "es: intitle:Anexo intitle:\"número uno\" Paraguay"
+  ]
+ },
+ {
+  "cc": "NI",
+  "name": "Nicaragua",
+  "pop2025_thousands": 7007.502,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Nicaragua\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "es: intitle:Anexo intitle:\"número uno\" Nicaragua"
+  ]
+ },
+ {
+  "cc": "BG",
+  "name": "Bulgaria",
+  "pop2025_thousands": 6714.56,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Bulgaria\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "bg: класация номер едно България"
+  ],
+  "note": "the Bulgarian Wikipedia page Bulgarian National Top 40 was found; it has no tables"
+ },
+ {
+  "cc": "RS",
+  "name": "Serbia",
+  "pop2025_thousands": 6689.039,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Serbia\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "sr: лист синглова број један Србија"
+  ]
+ },
+ {
+  "cc": "CG",
+  "name": "Congo",
+  "pop2025_thousands": 6484.437,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Congo\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "SV",
+  "name": "El Salvador",
+  "pop2025_thousands": 6365.503,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"El Salvador\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "es: intitle:Anexo intitle:\"número uno\" \"El Salvador\""
+  ]
+ },
+ {
+  "cc": "LB",
+  "name": "Lebanon",
+  "pop2025_thousands": 5849.421,
+  "result": "needs a new reader",
+  "sources": [
+   "LB-top20"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Lebanon\"",
+  "en_titles_found": [
+   "List of number-one songs of 2018 (Lebanon)"
+  ],
+  "searched_local": [
+   "en: Lebanese Top 20 number-one"
+  ]
+ },
+ {
+  "cc": "LR",
+  "name": "Liberia",
+  "pop2025_thousands": 5731.206,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Liberia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "NO",
+  "name": "Norway",
+  "pop2025_thousands": 5623.071,
+  "result": "can be filled by script now",
+  "sources": [
+   "NO-vglista"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Norway\"",
+  "en_titles_found": [
+   "List of number-one songs in Norway",
+   "List of number-one albums in Norway",
+   "List of number-one singles of the 2020s (Norway)"
+  ],
+  "searched_local": []
+ },
+ {
+  "cc": "PS",
+  "name": "Palestine",
+  "pop2025_thousands": 5589.623,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Palestine\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "CF",
+  "name": "Central African Republic",
+  "pop2025_thousands": 5513.282,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Central African Republic\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "OM",
+  "name": "Oman",
+  "pop2025_thousands": 5494.691,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Oman\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "SK",
+  "name": "Slovakia",
+  "pop2025_thousands": 5474.881,
+  "result": "can be filled by script after a small change to tools/wiki_charts.py",
+  "sources": [
+   "SK-radio"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Slovakia\"",
+  "en_titles_found": [
+   "List of number-one songs of the 2010s (Slovakia)",
+   "List of number-one songs (Slovakia)",
+   "List of number-one songs of the 2000s (Slovakia)",
+   "List of number-one songs of the 2020s (Slovakia)"
+  ],
+  "searched_local": [
+   "sk: singly na prvom mieste Slovensko"
+  ]
+ },
+ {
+  "cc": "MR",
+  "name": "Mauritania",
+  "pop2025_thousands": 5315.065,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Mauritania\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "CR",
+  "name": "Costa Rica",
+  "pop2025_thousands": 5152.95,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Costa Rica\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "es: intitle:Anexo intitle:\"número uno\" \"Costa Rica\""
+  ]
+ },
+ {
+  "cc": "KW",
+  "name": "Kuwait",
+  "pop2025_thousands": 5026.078,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Kuwait\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "GE",
+  "name": "Georgia",
+  "pop2025_thousands": 3806.671,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Georgia\"",
+  "en_titles_found": [
+   "Engine Company Number One (Augusta, Georgia)",
+   "Powers Lake (Georgia)"
+  ],
+  "searched_local": []
+ },
+ {
+  "cc": "ER",
+  "name": "Eritrea",
+  "pop2025_thousands": 3607.003,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Eritrea\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "MN",
+  "name": "Mongolia",
+  "pop2025_thousands": 3517.1,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Mongolia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "UY",
+  "name": "Uruguay",
+  "pop2025_thousands": 3384.688,
+  "result": "can be filled by script now",
+  "sources": [
+   "UY-airplay"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Uruguay\"",
+  "en_titles_found": [
+   "List of airplay number-one hits in Uruguay",
+   "List of airplay number-one singles of 2017 (Uruguay)",
+   "List of airplay number-one singles of 2022 (Uruguay)",
+   "List of airplay number-one singles of 2021 (Uruguay)",
+   "List of airplay number-one singles of 2024 (Uruguay)",
+   "List of airplay number-one singles of 2019 (Uruguay)",
+   "List of airplay number-one singles of 2020 (Uruguay)",
+   "List of airplay number-one singles of 2018 (Uruguay)",
+   "List of airplay number-one singles of 2023 (Uruguay)"
+  ],
+  "searched_local": [
+   "es: intitle:Anexo intitle:\"número uno\" Uruguay"
+  ]
+ },
+ {
+  "cc": "BA",
+  "name": "Bosnia and Herzegovina",
+  "pop2025_thousands": 3140.095,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Bosnia and Herzegovina\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "QA",
+  "name": "Qatar",
+  "pop2025_thousands": 3115.889,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Qatar\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "NA",
+  "name": "Namibia",
+  "pop2025_thousands": 3092.816,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Namibia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "MD",
+  "name": "Moldova",
+  "pop2025_thousands": 2996.106,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Moldova\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "AM",
+  "name": "Armenia",
+  "pop2025_thousands": 2952.365,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Armenia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "JM",
+  "name": "Jamaica",
+  "pop2025_thousands": 2837.077,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Jamaica\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Jamaica singles chart number one list"
+  ]
+ },
+ {
+  "cc": "LT",
+  "name": "Lithuania",
+  "pop2025_thousands": 2830.144,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Lithuania\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: intitle:\"number-one\" Lithuania singles"
+  ]
+ },
+ {
+  "cc": "GM",
+  "name": "Gambia",
+  "pop2025_thousands": 2822.093,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Gambia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "AL",
+  "name": "Albania",
+  "pop2025_thousands": 2771.508,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Albania\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "GA",
+  "name": "Gabon",
+  "pop2025_thousands": 2593.13,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Gabon\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "BW",
+  "name": "Botswana",
+  "pop2025_thousands": 2562.122,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Botswana\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "LS",
+  "name": "Lesotho",
+  "pop2025_thousands": 2363.325,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Lesotho\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "GW",
+  "name": "Guinea-Bissau",
+  "pop2025_thousands": 2249.515,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Guinea-Bissau\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "GQ",
+  "name": "Equatorial Guinea",
+  "pop2025_thousands": 1938.431,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Equatorial Guinea\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "LV",
+  "name": "Latvia",
+  "pop2025_thousands": 1853.559,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Latvia\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: intitle:\"number-one\" Latvia"
+  ]
+ },
+ {
+  "cc": "MK",
+  "name": "North Macedonia",
+  "pop2025_thousands": 1813.791,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"North Macedonia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "XK",
+  "name": "Kosovo",
+  "pop2025_thousands": 1674.125,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Kosovo\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "BH",
+  "name": "Bahrain",
+  "pop2025_thousands": 1643.332,
+  "result": "nothing national found; the regional MENA chart (2022 on) may apply",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Bahrain\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "TT",
+  "name": "Trinidad and Tobago",
+  "pop2025_thousands": 1511.155,
+  "result": "can be filled by script after a small change to tools/wiki_charts.py",
+  "sources": [
+   "TT-roadmarch"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Trinidad and Tobago\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: Road March winners Trinidad"
+  ]
+ },
+ {
+  "cc": "TL",
+  "name": "Timor-Leste",
+  "pop2025_thousands": 1418.517,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Timor-Leste\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "CY",
+  "name": "Cyprus",
+  "pop2025_thousands": 1370.754,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Cyprus\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: intitle:\"number-one\" Cyprus"
+  ]
+ },
+ {
+  "cc": "EE",
+  "name": "Estonia",
+  "pop2025_thousands": 1344.232,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Estonia\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: intitle:\"number-one\" Estonia"
+  ]
+ },
+ {
+  "cc": "MU",
+  "name": "Mauritius",
+  "pop2025_thousands": 1268.28,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Mauritius\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "SZ",
+  "name": "Eswatini",
+  "pop2025_thousands": 1256.174,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Eswatini\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "DJ",
+  "name": "Djibouti",
+  "pop2025_thousands": 1184.076,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Djibouti\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "FJ",
+  "name": "Fiji",
+  "pop2025_thousands": 933.154,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Fiji\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "KM",
+  "name": "Comoros",
+  "pop2025_thousands": 882.847,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Comoros\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "RE",
+  "name": "Réunion",
+  "pop2025_thousands": 882.405,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Réunion\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "SB",
+  "name": "Solomon Islands",
+  "pop2025_thousands": 838.645,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Solomon Islands\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "GY",
+  "name": "Guyana",
+  "pop2025_thousands": 835.986,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Guyana\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "BT",
+  "name": "Bhutan",
+  "pop2025_thousands": 796.682,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Bhutan\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "MO",
+  "name": "Macau",
+  "pop2025_thousands": 722.007,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Macau\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "LU",
+  "name": "Luxembourg",
+  "pop2025_thousands": 680.453,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Luxembourg\"",
+  "en_titles_found": [
+   "Billboard charts"
+  ],
+  "searched_local": [
+   "en: intitle:\"number-one\" Luxembourg"
+  ]
+ },
+ {
+  "cc": "SR",
+  "name": "Suriname",
+  "pop2025_thousands": 639.85,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Suriname\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "ME",
+  "name": "Montenegro",
+  "pop2025_thousands": 632.729,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Montenegro\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "EH",
+  "name": "Western Sahara",
+  "pop2025_thousands": 600.904,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Western Sahara\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "MT",
+  "name": "Malta",
+  "pop2025_thousands": 545.405,
+  "result": "can be filled by script after a small change to tools/wiki_charts.py",
+  "sources": [
+   "MT-singles"
+  ],
+  "searched_en": "intitle:number-one intitle:\"Malta\"",
+  "en_titles_found": [
+   "List of number-one singles of the 2020s (Malta)"
+  ],
+  "searched_local": [
+   "en: intitle:\"number-one\" Malta"
+  ]
+ },
+ {
+  "cc": "MV",
+  "name": "Maldives",
+  "pop2025_thousands": 529.676,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Maldives\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "CV",
+  "name": "Cape Verde",
+  "pop2025_thousands": 527.326,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Cape Verde\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "BN",
+  "name": "Brunei",
+  "pop2025_thousands": 466.33,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Brunei\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "BZ",
+  "name": "Belize",
+  "pop2025_thousands": 422.924,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Belize\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "BS",
+  "name": "Bahamas",
+  "pop2025_thousands": 403.033,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Bahamas\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "IS",
+  "name": "Iceland",
+  "pop2025_thousands": 398.266,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Iceland\"",
+  "en_titles_found": [],
+  "searched_local": [
+   "en: intitle:\"number-one\" Iceland"
+  ]
+ },
+ {
+  "cc": "GP",
+  "name": "Guadeloupe",
+  "pop2025_thousands": 373.791,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Guadeloupe\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "MQ",
+  "name": "Martinique",
+  "pop2025_thousands": 340.439,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Martinique\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "VU",
+  "name": "Vanuatu",
+  "pop2025_thousands": 335.169,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Vanuatu\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "GF",
+  "name": "French Guiana",
+  "pop2025_thousands": 313.666,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"French Guiana\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "NC",
+  "name": "New Caledonia",
+  "pop2025_thousands": 295.333,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"New Caledonia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "BB",
+  "name": "Barbados",
+  "pop2025_thousands": 282.623,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Barbados\"",
+  "en_titles_found": [
+   "Friends season 9"
+  ],
+  "searched_local": []
+ },
+ {
+  "cc": "PF",
+  "name": "French Polynesia",
+  "pop2025_thousands": 282.465,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"French Polynesia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "ST",
+  "name": "São Tomé and Príncipe",
+  "pop2025_thousands": 240.254,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"São Tomé and Príncipe\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "WS",
+  "name": "Samoa",
+  "pop2025_thousands": 219.306,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Samoa\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "CW",
+  "name": "Curaçao",
+  "pop2025_thousands": 185.487,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Curaçao\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "LC",
+  "name": "Saint Lucia",
+  "pop2025_thousands": 180.149,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Saint Lucia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "GU",
+  "name": "Guam",
+  "pop2025_thousands": 168.999,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Guam\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "KI",
+  "name": "Kiribati",
+  "pop2025_thousands": 136.488,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Kiribati\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "SC",
+  "name": "Seychelles",
+  "pop2025_thousands": 132.779,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Seychelles\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "GD",
+  "name": "Grenada",
+  "pop2025_thousands": 117.303,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Grenada\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "FM",
+  "name": "Micronesia",
+  "pop2025_thousands": 113.683,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Micronesia\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "AW",
+  "name": "Aruba",
+  "pop2025_thousands": 108.147,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Aruba\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "JE",
+  "name": "Jersey",
+  "pop2025_thousands": 103.989,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Jersey\"",
+  "en_titles_found": [
+   "Pink Floyd bootleg recordings"
+  ],
+  "searched_local": []
+ },
+ {
+  "cc": "TO",
+  "name": "Tonga",
+  "pop2025_thousands": 103.742,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Tonga\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "VC",
+  "name": "Saint Vincent",
+  "pop2025_thousands": 99.924,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Saint Vincent\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "AG",
+  "name": "Antigua and Barbuda",
+  "pop2025_thousands": 94.209,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Antigua and Barbuda\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "VI",
+  "name": "US Virgin Islands",
+  "pop2025_thousands": 84.138,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"US Virgin Islands\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "IM",
+  "name": "Isle of Man",
+  "pop2025_thousands": 84.118,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Isle of Man\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "AD",
+  "name": "Andorra",
+  "pop2025_thousands": 82.904,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Andorra\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "KY",
+  "name": "Cayman Islands",
+  "pop2025_thousands": 75.844,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Cayman Islands\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "DM",
+  "name": "Dominica",
+  "pop2025_thousands": 65.871,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Dominica\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "BM",
+  "name": "Bermuda",
+  "pop2025_thousands": 64.555,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Bermuda\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "FO",
+  "name": "Faroe Islands",
+  "pop2025_thousands": 56.002,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Faroe Islands\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "GL",
+  "name": "Greenland",
+  "pop2025_thousands": 55.745,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Greenland\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "KN",
+  "name": "Saint Kitts and Nevis",
+  "pop2025_thousands": 46.922,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Saint Kitts and Nevis\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "TC",
+  "name": "Turks and Caicos",
+  "pop2025_thousands": 46.855,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Turks and Caicos\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "AS",
+  "name": "American Samoa",
+  "pop2025_thousands": 46.029,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"American Samoa\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "MP",
+  "name": "Northern Mariana Islands",
+  "pop2025_thousands": 43.541,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Northern Mariana Islands\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "LI",
+  "name": "Liechtenstein",
+  "pop2025_thousands": 40.128,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Liechtenstein\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "MC",
+  "name": "Monaco",
+  "pop2025_thousands": 38.341,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Monaco\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "MH",
+  "name": "Marshall Islands",
+  "pop2025_thousands": 36.282,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Marshall Islands\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "SM",
+  "name": "San Marino",
+  "pop2025_thousands": 33.572,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"San Marino\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "PW",
+  "name": "Palau",
+  "pop2025_thousands": 17.663,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Palau\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "CK",
+  "name": "Cook Islands",
+  "pop2025_thousands": 13.263,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Cook Islands\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "PM",
+  "name": "Saint Pierre and Miquelon",
+  "pop2025_thousands": 5.574,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Saint Pierre and Miquelon\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "SH",
+  "name": "Saint Helena",
+  "pop2025_thousands": 5.197,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Saint Helena\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "MS",
+  "name": "Montserrat",
+  "pop2025_thousands": 4.359,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Montserrat\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "FK",
+  "name": "Falkland Islands",
+  "pop2025_thousands": 3.469,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Falkland Islands\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "NU",
+  "name": "Niue",
+  "pop2025_thousands": 1.821,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Niue\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "VA",
+  "name": "Vatican City",
+  "pop2025_thousands": 0.501,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Vatican City\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "TF",
+  "name": "French Southern Lands",
+  "pop2025_thousands": 0,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"French Southern Lands\"",
+  "en_titles_found": [],
+  "searched_local": []
+ },
+ {
+  "cc": "AQ",
+  "name": "Antarctica",
+  "pop2025_thousands": 0,
+  "result": "nothing found",
+  "sources": [],
+  "searched_en": "intitle:number-one intitle:\"Antarctica\"",
+  "en_titles_found": [],
+  "searched_local": []
+ }
+]
