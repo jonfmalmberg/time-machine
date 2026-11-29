@@ -7,7 +7,8 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 ### D39. Large runs are staged (owner, 28 Nov)
 - **Owner:** running 1,300 sub-agent sessions at once is absurd at this stage. Run some, check the quality, adjust, run more. Parallel a little when quality is expected to be good, weighing delivery time against wasted compute. He also asked the lead to keep covering the roadmap and the issues without being coaxed.
 - **How it is applied:** a pilot batch, read in full by the lead, the brief adjusted, then a few batches in parallel, checked before the next few. The genre-assignment run (D31) follows this when it happens.
-- **Stories:** the owner will review the genre stories later as their own item. They are kept on a local branch `stories` and are not on `dev`. Whether that branch should also be on GitHub is his to say (the branch rule allows only `main` and `dev`).
+- **Stories:** the owner will review the genre stories later as their own item. They are parked in `paused/stories/` on `dev`, which the build does not read (his choice of the two he offered).
+- **Branches:** the owner lifted the two-branch limit the same day: as many branches as serve a good, lasting workflow, avoiding unnecessary Cloudflare builds. The rule in `CLAUDE.md` now says so.
 - **Not known:** the right batch size for the genre run; it depends on what the pilot shows.
 
 ### D38. Six new genres accepted from H22, with the lead's choices (lead, 28 Nov)

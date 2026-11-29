@@ -1,0 +1,1885 @@
+[
+{
+"term": "revue",
+"show": "Revue",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "rhumba",
+"show": "Rhumba",
+"kind": "missing",
+"genres": [
+"son",
+"mambo"
+],
+"note": "American ballroom and big-band adaptation of Cuban son, United States from the early 1930s.",
+"sure": true
+},
+{
+"term": "ricercar",
+"show": "Ricercar",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "riddim dubstep",
+"show": "Riddim dubstep",
+"kind": "part",
+"genres": [
+"brostep"
+],
+"sure": true
+},
+{
+"term": "rigsar",
+"show": "Rigsar",
+"kind": "missing",
+"genres": [
+"filmi"
+],
+"note": "Bhutanese popular song modelled on Indian film music, played on guitar and later synthesizers, from the late 1960s.",
+"sure": true
+},
+{
+"term": "ring shout",
+"show": "Ring shout",
+"kind": "part",
+"genres": [
+"spirituals"
+],
+"sure": true
+},
+{
+"term": "riot grrrl",
+"show": "Riot grrrl",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "ripsaw",
+"show": "Ripsaw",
+"kind": "missing",
+"genres": [
+"calypso"
+],
+"note": "Folk dance music of the Turks and Caicos Islands led by a scraped handsaw with goatskin drum and accordion or guitar; close kin of Bahamian rake-and-scrape.",
+"sure": true
+},
+{
+"term": "ritmada",
+"show": "Ritmada",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"note": "Only source found: melodigging.com. It describes a 2010s Brazilian funk offshoot built on short percussive loops.",
+"sure": false
+},
+{
+"term": "ritual ambient",
+"show": "Ritual ambient",
+"kind": "part",
+"genres": [
+"ambient"
+],
+"sure": true
+},
+{
+"term": "rizitika",
+"show": "Rizitika",
+"kind": "missing",
+"genres": [
+"balkanfolk"
+],
+"note": "Old unaccompanied or lyra-backed men's songs of western Crete (the White Mountains), sung at table and on the road, medieval in origin.",
+"sure": true
+},
+{
+"term": "rock andaluz",
+"show": "Rock andaluz",
+"kind": "part",
+"genres": [
+"rockesp"
+],
+"sure": true
+},
+{
+"term": "rock andino",
+"show": "Rock andino",
+"kind": "part",
+"genres": [
+"rockesp"
+],
+"sure": true
+},
+{
+"term": "rock jiwang",
+"show": "Rock jiwang",
+"kind": "part",
+"genres": [
+"malaysianrock"
+],
+"sure": true
+},
+{
+"term": "rock musical",
+"show": "Rock musical",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "rock opera",
+"show": "Rock opera",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "rock rural",
+"show": "Rock rural",
+"kind": "missing",
+"genres": [
+"mpb",
+"sertanejo"
+],
+"note": "Brazilian 1970s rock that mixed folk rock and country rock with caipira music (Sá, Rodrix & Guarabyra).",
+"sure": true
+},
+{
+"term": "rock urbano",
+"show": "Rock urbano",
+"kind": "part",
+"genres": [
+"rockesp"
+],
+"sure": true
+},
+{
+"term": "rock urbano mexicano",
+"show": "Rock urbano mexicano",
+"kind": "part",
+"genres": [
+"rockesp"
+],
+"sure": true
+},
+{
+"term": "rockaballad",
+"show": "Rockaballad",
+"kind": "part",
+"genres": [
+"rocknroll"
+],
+"note": "Taken as the slow triplet ballad side of 1950s rock and roll; no fuller source found.",
+"sure": false
+},
+{
+"term": "rockabilly",
+"show": "Rockabilly",
+"kind": "part",
+"genres": [
+"rocknroll"
+],
+"sure": true
+},
+{
+"term": "rōkyoku",
+"show": "Rōkyoku",
+"kind": "missing",
+"genres": [
+"minyo",
+"enka"
+],
+"note": "Japanese sung and spoken storytelling (naniwa-bushi) by one performer with a shamisen player, popular from the Meiji era to the 1950s.",
+"sure": true
+},
+{
+"term": "rom kbach",
+"show": "Rom kbach",
+"kind": "missing",
+"genres": [
+"khmerrock"
+],
+"note": "Slow Cambodian social-dance song style of the 1950s and 1960s, sung by the same stars as Cambodian rock.",
+"sure": true
+},
+{
+"term": "romanian popcorn",
+"show": "Romanian popcorn",
+"kind": "same",
+"genres": [
+"popcorn"
+],
+"sure": true
+},
+{
+"term": "romantic classical",
+"show": "Romantic classical",
+"kind": "same",
+"genres": [
+"romantic"
+],
+"sure": true
+},
+{
+"term": "romantic flow",
+"show": "Romantic flow",
+"kind": "part",
+"genres": [
+"reggaeton"
+],
+"sure": true
+},
+{
+"term": "romantische oper",
+"show": "Romantische Oper",
+"kind": "part",
+"genres": [
+"opera"
+],
+"sure": true
+},
+{
+"term": "rominimal",
+"show": "Rominimal",
+"kind": "part",
+"genres": [
+"techno"
+],
+"sure": true
+},
+{
+"term": "roots reggae",
+"show": "Roots reggae",
+"kind": "part",
+"genres": [
+"reggae"
+],
+"sure": true
+},
+{
+"term": "roots rock",
+"show": "Roots rock",
+"kind": "missing",
+"genres": [
+"outlaw",
+"folkrev"
+],
+"note": "Late 1960s onward American rock that returned to country, blues and folk sources (The Band, Creedence Clearwater Revival).",
+"sure": true
+},
+{
+"term": "rumba",
+"show": "Rumba",
+"kind": "group",
+"genres": [
+"rumba",
+"rumbaflam",
+"rumbacongo"
+],
+"sure": true
+},
+{
+"term": "rumba cubana",
+"show": "Rumba cubana",
+"kind": "same",
+"genres": [
+"rumba"
+],
+"sure": true
+},
+{
+"term": "runo song",
+"show": "Runo song",
+"kind": "same",
+"genres": [
+"kalevalarunosong"
+],
+"sure": true
+},
+{
+"term": "russian orthodox liturgical music",
+"show": "Russian Orthodox liturgical music",
+"kind": "missing",
+"genres": [
+"byzantine"
+],
+"note": "Unaccompanied church singing of the Russian Orthodox rite, from znamenny chant to the four-part choral style of Bortniansky and Rachmaninoff.",
+"sure": true
+},
+{
+"term": "rustic stomp",
+"show": "Rustic stomp",
+"kind": "missing",
+"genres": [
+"punk"
+],
+"note": "Only source found: last.fm tag wiki. It describes a Japanese 1990s scene mixing punk and psychobilly with folk instruments (term credited to The Tokyo Skunx).",
+"sure": false
+},
+{
+"term": "ryūkōka",
+"show": "Ryūkōka",
+"kind": "part",
+"genres": [
+"kayokyoku"
+],
+"sure": true
+},
+{
+"term": "sa'idi",
+"show": "Sa'idi",
+"kind": "same",
+"genres": [
+"saidimusic"
+],
+"sure": true
+},
+{
+"term": "sacred harp",
+"show": "Sacred Harp",
+"kind": "part",
+"genres": [
+"hymns"
+],
+"sure": true
+},
+{
+"term": "sacred steel",
+"show": "Sacred steel",
+"kind": "part",
+"genres": [
+"gospel"
+],
+"sure": true
+},
+{
+"term": "saeta",
+"show": "Saeta",
+"kind": "part",
+"genres": [
+"flamenco"
+],
+"sure": true
+},
+{
+"term": "salegy",
+"show": "Salegy",
+"kind": "missing",
+"genres": [
+"sega",
+"maloya"
+],
+"note": "Fast 6/8 dance music of northern Madagascar with electric guitars or accordion, from the 1960s.",
+"sure": true
+},
+{
+"term": "salsa choke",
+"show": "Salsa choke",
+"kind": "part",
+"genres": [
+"colombiansalsa"
+],
+"sure": true
+},
+{
+"term": "salsa dura",
+"show": "Salsa dura",
+"kind": "part",
+"genres": [
+"salsa"
+],
+"sure": true
+},
+{
+"term": "salsa romántica",
+"show": "Salsa romántica",
+"kind": "part",
+"genres": [
+"salsa"
+],
+"sure": true
+},
+{
+"term": "saluang klasik",
+"show": "Saluang klasik",
+"kind": "missing",
+"genres": [],
+"note": "Minangkabau (West Sumatra) songs sung to the saluang bamboo flute, a long-standing village tradition.",
+"sure": true
+},
+{
+"term": "samba de breque",
+"show": "Samba de breque",
+"kind": "part",
+"genres": [
+"samba"
+],
+"sure": true
+},
+{
+"term": "samba de gafieira",
+"show": "Samba de gafieira",
+"kind": "part",
+"genres": [
+"samba"
+],
+"sure": true
+},
+{
+"term": "samba de roda",
+"show": "Samba de roda",
+"kind": "part",
+"genres": [
+"samba"
+],
+"sure": true
+},
+{
+"term": "samba de terreiro",
+"show": "Samba de terreiro",
+"kind": "part",
+"genres": [
+"samba"
+],
+"sure": true
+},
+{
+"term": "samba rap",
+"show": "Samba rap",
+"kind": "missing",
+"genres": [
+"samba",
+"pagode"
+],
+"note": "Brazilian hip hop built on samba rhythm and samples, Rio and São Paulo from the 1990s (Marcelo D2).",
+"sure": true
+},
+{
+"term": "samba soul",
+"show": "Samba soul",
+"kind": "missing",
+"genres": [
+"sambarock",
+"mpb"
+],
+"note": "Brazilian 1970s blend of samba with US soul and funk (Tim Maia, Banda Black Rio).",
+"sure": true
+},
+{
+"term": "samba-choro",
+"show": "Samba-choro",
+"kind": "part",
+"genres": [
+"choro"
+],
+"sure": true
+},
+{
+"term": "samba-enredo",
+"show": "Samba-enredo",
+"kind": "part",
+"genres": [
+"samba"
+],
+"sure": true
+},
+{
+"term": "samba-exaltação",
+"show": "Samba-exaltação",
+"kind": "part",
+"genres": [
+"samba"
+],
+"sure": true
+},
+{
+"term": "samba-jazz",
+"show": "Samba-jazz",
+"kind": "missing",
+"genres": [
+"bossa",
+"modjazz"
+],
+"note": "Instrumental hard-bop treatment of samba by Rio piano trios and horn groups, early 1960s.",
+"sure": true
+},
+{
+"term": "samba-joia",
+"show": "Samba-joia",
+"kind": "part",
+"genres": [
+"samba"
+],
+"sure": true
+},
+{
+"term": "sambalanço",
+"show": "Sambalanço",
+"kind": "missing",
+"genres": [
+"sambarock",
+"bossa"
+],
+"note": "Danceable, jazz-tinged samba for Rio and São Paulo nightclubs, late 1950s and 1960s, the forerunner of samba rock.",
+"sure": true
+},
+{
+"term": "sambass",
+"show": "Sambass",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "sample drill",
+"show": "Sample drill",
+"kind": "part",
+"genres": [
+"ukdrill"
+],
+"sure": true
+},
+{
+"term": "sampledelia",
+"show": "Sampledelia",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "sanjo",
+"show": "Sanjo",
+"kind": "missing",
+"genres": [
+"pansori",
+"kcourt"
+],
+"note": "Korean solo instrumental suite with janggu drum, moving from slow to fast, formed in the late 19th century.",
+"sure": true
+},
+{
+"term": "sanjuanito",
+"show": "Sanjuanito",
+"kind": "part",
+"genres": [
+"andean"
+],
+"sure": true
+},
+{
+"term": "santé engagé",
+"show": "Santé engagé",
+"kind": "missing",
+"genres": [
+"sega"
+],
+"note": "Mauritian protest song of the 1970s onward, mixing sega with Indian and folk instruments.",
+"sure": true
+},
+{
+"term": "sardana",
+"show": "Sardana",
+"kind": "missing",
+"genres": [
+"jota"
+],
+"note": "Catalan circle-dance music played by the cobla wind band, in its modern form from the mid 19th century.",
+"sure": true
+},
+{
+"term": "sarum chant",
+"show": "Sarum chant",
+"kind": "part",
+"genres": [
+"gregorian"
+],
+"sure": true
+},
+{
+"term": "sasscore",
+"show": "Sasscore",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "sawt",
+"show": "Sawt",
+"kind": "missing",
+"genres": [
+"khaleeji",
+"gulffolk"
+],
+"note": "Urban art song of Kuwait and Bahrain for voice, oud and mirwas drum, from the late 19th century.",
+"sure": true
+},
+{
+"term": "saya afroboliviana",
+"show": "Saya afroboliviana",
+"kind": "missing",
+"genres": [
+"morenadaanddiablad",
+"afroperuvianmusic"
+],
+"note": "Drum and call-and-response song of the Afro-Bolivian communities of the Yungas.",
+"sure": true
+},
+{
+"term": "scam rap",
+"show": "Scam rap",
+"kind": "missing",
+"genres": [
+"moderntrap"
+],
+"note": "Detroit-centred rap of the late 2010s about fraud schemes, over fast, sparse Michigan beats.",
+"sure": true
+},
+{
+"term": "schottische",
+"show": "Schottische",
+"kind": "missing",
+"genres": [
+"polka",
+"cefolk"
+],
+"note": "Slow polka-like couple dance and its tunes, spread from Bohemia and Germany across Europe and the Americas from the 1840s.",
+"sure": true
+},
+{
+"term": "schranz",
+"show": "Schranz",
+"kind": "part",
+"genres": [
+"techno"
+],
+"sure": true
+},
+{
+"term": "scottish country dance music",
+"show": "Scottish country dance music",
+"kind": "part",
+"genres": [
+"celticdance"
+],
+"sure": true
+},
+{
+"term": "screamo",
+"show": "Screamo",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "scrumpy and western",
+"show": "Scrumpy and Western",
+"kind": "missing",
+"genres": [
+"celticfolk"
+],
+"note": "Comic West Country English folk-pop in local dialect (The Wurzels, Adge Cutler), from the 1960s.",
+"sure": true
+},
+{
+"term": "sea shanty",
+"show": "Sea shanty",
+"kind": "part",
+"genres": [
+"celticfolk"
+],
+"sure": true
+},
+{
+"term": "sean-nós",
+"show": "Sean-nós",
+"kind": "part",
+"genres": [
+"celticfolk"
+],
+"sure": true
+},
+{
+"term": "seapunk",
+"show": "Seapunk",
+"kind": "missing",
+"genres": [
+"vaporwave",
+"chillwave"
+],
+"note": "Internet microgenre of 2011 to 2013 mixing 1990s rave, house and R&B sounds with an aquatic look.",
+"sure": true
+},
+{
+"term": "séga tambour",
+"show": "Séga tambour",
+"kind": "part",
+"genres": [
+"sega"
+],
+"sure": true
+},
+{
+"term": "seggae",
+"show": "Seggae",
+"kind": "missing",
+"genres": [
+"sega",
+"reggae"
+],
+"note": "Mauritian fusion of sega and reggae created by Kaya in the late 1980s.",
+"sure": true
+},
+{
+"term": "seguidilla",
+"show": "Seguidilla",
+"kind": "missing",
+"genres": [
+"sevillanas",
+"iberianpop"
+],
+"note": "Old Castilian triple-time song and dance with guitar and castanets, the ancestor of sevillanas.",
+"sure": true
+},
+{
+"term": "seishun punk",
+"show": "Seishun punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "semi-trot",
+"show": "Semi-trot",
+"kind": "part",
+"genres": [
+"trot"
+],
+"sure": true
+},
+{
+"term": "seresta",
+"show": "Seresta",
+"kind": "missing",
+"genres": [
+"sambacancao",
+"choro"
+],
+"note": "Brazilian serenade song descended from the modinha: sentimental voice with guitars, from the late 19th century.",
+"sure": true
+},
+{
+"term": "serialism",
+"show": "Serialism",
+"kind": "part",
+"genres": [
+"modernism"
+],
+"sure": true
+},
+{
+"term": "sermon",
+"show": "Sermon",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "sertanejo raiz",
+"show": "Sertanejo raiz",
+"kind": "part",
+"genres": [
+"sertanejo"
+],
+"sure": true
+},
+{
+"term": "sertanejo romântico",
+"show": "Sertanejo romântico",
+"kind": "part",
+"genres": [
+"sertanejo"
+],
+"sure": true
+},
+{
+"term": "sertanejo universitário",
+"show": "Sertanejo universitário",
+"kind": "part",
+"genres": [
+"sertanejo"
+],
+"sure": true
+},
+{
+"term": "seto leelo",
+"show": "Seto leelo",
+"kind": "missing",
+"genres": [
+"kalevalarunosong"
+],
+"note": "Polyphonic song of the Seto people of south-east Estonia: a lead singer answered by a choir with a high solo voice above it.",
+"sure": true
+},
+{
+"term": "sexy drill",
+"show": "Sexy drill",
+"kind": "part",
+"genres": [
+"ukdrill"
+],
+"sure": true
+},
+{
+"term": "shaabi",
+"show": "Shaabi",
+"kind": "same",
+"genres": [
+"shaabi"
+],
+"sure": true
+},
+{
+"term": "shabad kirtan",
+"show": "Shabad kirtan",
+"kind": "same",
+"genres": [
+"kirtan"
+],
+"sure": true
+},
+{
+"term": "shan'ge",
+"show": "Shan'ge",
+"kind": "missing",
+"genres": [
+"huaer"
+],
+"note": "Chinese mountain songs: loud, free-rhythm folk songs sung outdoors across rural China; hua'er is one regional kind.",
+"sure": true
+},
+{
+"term": "shanto",
+"show": "Shanto",
+"kind": "missing",
+"genres": [
+"calypso",
+"mento"
+],
+"note": "Guyanese topical song related to calypso and mento, popularised by Bill Rogers in the 1930s.",
+"sure": true
+},
+{
+"term": "shatta",
+"show": "Shatta",
+"kind": "part",
+"genres": [
+"dancehall"
+],
+"sure": true
+},
+{
+"term": "shima-uta",
+"show": "Shima-uta",
+"kind": "missing",
+"genres": [
+"okinawan",
+"minyo"
+],
+"note": "Songs of the Amami Islands sung in falsetto over sanshin; the word is also used loosely for Okinawan-style song.",
+"sure": true
+},
+{
+"term": "shinkyoku",
+"show": "Shinkyoku",
+"kind": "part",
+"genres": [
+"japart"
+],
+"note": "Only source found: melodigging.com. It describes new compositions for koto, shamisen and shakuhachi from the 1910s onward.",
+"sure": false
+},
+{
+"term": "shitgaze",
+"show": "Shitgaze",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "shoegaze",
+"show": "Shoegaze",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "shōmyō",
+"show": "Shōmyō",
+"kind": "missing",
+"genres": [
+"gagaku"
+],
+"note": "Japanese Buddhist ritual chant of the Tendai and Shingon schools, from the 8th and 9th centuries.",
+"sure": true
+},
+{
+"term": "shoor",
+"show": "Shoor",
+"kind": "missing",
+"genres": [],
+"note": "Only source found: melodigging.com. It describes a fast, rhythmic Shi'a mourning eulogy sung by a maddah in Iran's Muharram ceremonies.",
+"sure": false
+},
+{
+"term": "sichuan opera",
+"show": "Sichuan opera",
+"kind": "part",
+"genres": [
+"kunqu"
+],
+"sure": true
+},
+{
+"term": "sierreño",
+"show": "Sierreño",
+"kind": "missing",
+"genres": [
+"norteno",
+"tumbados"
+],
+"note": "Mexican guitar-trio style (twelve-string lead, rhythm guitar, bass or tuba) from the north-western sierra, from the 1960s.",
+"sure": true
+},
+{
+"term": "sigidrigi",
+"show": "Sigidrigi",
+"kind": "missing",
+"genres": [
+"hawaiian",
+"polynesian"
+],
+"note": "Fijian string-band song with guitars, ukulele and close vocal harmony, sung around the kava bowl, from the early 20th century.",
+"sure": true
+},
+{
+"term": "sigilkore",
+"show": "Sigilkore",
+"kind": "missing",
+"genres": [
+"rage",
+"soundcloud"
+],
+"note": "Online trap offshoot of the early 2020s with pitched, chopped vocals, fast flows and occult imagery.",
+"sure": true
+},
+{
+"term": "sikuri",
+"show": "Sikuri",
+"kind": "part",
+"genres": [
+"andean"
+],
+"sure": true
+},
+{
+"term": "sinawi",
+"show": "Sinawi",
+"kind": "missing",
+"genres": [
+"pansori",
+"kcourt"
+],
+"note": "Korean improvised ensemble music that grew from shaman rituals of the south-west.",
+"sure": true
+},
+{
+"term": "sinfonia concertante",
+"show": "Sinfonia concertante",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "singspiel",
+"show": "Singspiel",
+"kind": "part",
+"genres": [
+"opera"
+],
+"sure": true
+},
+{
+"term": "siren jam",
+"show": "Siren jam",
+"kind": "missing",
+"genres": [
+"pacreggae"
+],
+"note": "New Zealand Pasifika youth music of the 2010s made to be played loud through public-address siren speakers: treble-heavy, reggae and dancehall based.",
+"sure": true
+},
+{
+"term": "sissy bounce",
+"show": "Sissy bounce",
+"kind": "part",
+"genres": [
+"southern"
+],
+"sure": true
+},
+{
+"term": "sitarsploitation",
+"show": "Sitarsploitation",
+"kind": "part",
+"genres": [
+"psych"
+],
+"sure": true
+},
+{
+"term": "sizhu music",
+"show": "Sizhu music",
+"kind": "group",
+"genres": [
+"jiangnansizhu",
+"guangdongmusic",
+"nanguan"
+],
+"sure": true
+},
+{
+"term": "ska punk",
+"show": "Ska punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "skacore",
+"show": "Skacore",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "skate punk",
+"show": "Skate punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "sketch comedy",
+"show": "Sketch comedy",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "skiffle",
+"show": "Skiffle",
+"kind": "missing",
+"genres": [
+"britbeat",
+"folkrev"
+],
+"note": "British 1950s craze for American folk and blues songs on guitar, washboard and tea-chest bass (Lonnie Donegan).",
+"sure": true
+},
+{
+"term": "skiladiko",
+"show": "Skiladiko",
+"kind": "part",
+"genres": [
+"laiko"
+],
+"sure": true
+},
+{
+"term": "skinhead reggae",
+"show": "Skinhead reggae",
+"kind": "part",
+"genres": [
+"reggae"
+],
+"sure": true
+},
+{
+"term": "skizzo",
+"show": "Skizzo",
+"kind": "skip",
+"genres": [],
+"note": "No source found that describes this term.",
+"sure": false
+},
+{
+"term": "skullstep",
+"show": "Skullstep",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "skweee",
+"show": "Skweee",
+"kind": "missing",
+"genres": [
+"electro",
+"idm"
+],
+"note": "Swedish and Finnish stripped-down synth funk of the mid 2000s.",
+"sure": true
+},
+{
+"term": "slack-key guitar",
+"show": "Slack-key guitar",
+"kind": "part",
+"genres": [
+"hawaiian"
+],
+"sure": true
+},
+{
+"term": "slacker rock",
+"show": "Slacker rock",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "slam death metal",
+"show": "Slam death metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "slam poetry",
+"show": "Slam poetry",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "slap house",
+"show": "Slap house",
+"kind": "missing",
+"genres": [
+"deephouse",
+"tropical"
+],
+"note": "Pop house of 2019 onward with a bouncing, slapped bass line, grown from Brazilian bass and deep house.",
+"sure": true
+},
+{
+"term": "sleaze rock",
+"show": "Sleaze rock",
+"kind": "part",
+"genres": [
+"glammetal"
+],
+"sure": true
+},
+{
+"term": "slimepunk",
+"show": "Slimepunk",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"note": "Placed from memory as a vaporwave microgenre; not confirmed on a source.",
+"sure": false
+},
+{
+"term": "slow waltz",
+"show": "Slow waltz",
+"kind": "part",
+"genres": [
+"waltz"
+],
+"sure": true
+},
+{
+"term": "slowcore",
+"show": "Slowcore",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "slowed & reverb",
+"show": "Slowed & reverb",
+"kind": "missing",
+"genres": [
+"screw",
+"vaporwave"
+],
+"note": "Online remix practice of the late 2010s: songs slowed and drenched in reverb, descended from chopped and screwed.",
+"sure": true
+},
+{
+"term": "sludge metal",
+"show": "Sludge metal",
+"kind": "part",
+"genres": [
+"metal"
+],
+"sure": true
+},
+{
+"term": "slushwave",
+"show": "Slushwave",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"sure": true
+},
+{
+"term": "smooth jazz",
+"show": "Smooth jazz",
+"kind": "missing",
+"genres": [
+"fusion",
+"jfusion"
+],
+"note": "Polished, radio-friendly instrumental jazz-pop of the 1980s and 1990s, United States.",
+"sure": true
+},
+{
+"term": "smooth soul",
+"show": "Smooth soul",
+"kind": "part",
+"genres": [
+"soul"
+],
+"sure": true
+},
+{
+"term": "snap",
+"show": "Snap",
+"kind": "missing",
+"genres": [
+"crunk",
+"poprap"
+],
+"note": "Atlanta mid-2000s club rap stripped to finger snaps, 808 and whistles.",
+"sure": true
+},
+{
+"term": "soft visual",
+"show": "Soft visual",
+"kind": "part",
+"genres": [
+"visualkei"
+],
+"sure": true
+},
+{
+"term": "sōkyoku",
+"show": "Sōkyoku",
+"kind": "part",
+"genres": [
+"japart"
+],
+"sure": true
+},
+{
+"term": "son calentano",
+"show": "Son calentano",
+"kind": "missing",
+"genres": [
+"huapango",
+"sonjarocho"
+],
+"note": "Violin-led string music of Mexico's Tierra Caliente (Guerrero and Michoacán), with guitars and tamborita drum.",
+"sure": true
+},
+{
+"term": "son cubano",
+"show": "Son cubano",
+"kind": "same",
+"genres": [
+"son"
+],
+"sure": true
+},
+{
+"term": "son de pascua",
+"show": "Son de Pascua",
+"kind": "missing",
+"genres": [],
+"note": "Only source found: melodigging.com. It describes a festive, mostly instrumental Christmas marimba repertoire from Guatemala.",
+"sure": false
+},
+{
+"term": "son istmeño",
+"show": "Son istmeño",
+"kind": "missing",
+"genres": [
+"sonjarocho",
+"huapango"
+],
+"note": "Slow triple-time sones of the Isthmus of Tehuantepec, Oaxaca, sung in Spanish and Zapotec with guitars, marimba or brass band.",
+"sure": true
+},
+{
+"term": "son montuno",
+"show": "Son montuno",
+"kind": "part",
+"genres": [
+"son"
+],
+"sure": true
+},
+{
+"term": "son nica",
+"show": "Son nica",
+"kind": "missing",
+"genres": [
+"sonjarocho"
+],
+"note": "Nicaraguan national song style created by Camilo Zapata in the 1930s and 1940s: guitar in 6/8 drawn from marimba music.",
+"sure": true
+},
+{
+"term": "sonata",
+"show": "Sonata",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "song of sana’a",
+"show": "Song of Sana'a",
+"kind": "missing",
+"genres": [
+"arabclass",
+"gulffolk"
+],
+"note": "Yemeni urban art song (al-ghina al-san'ani) for voice with qanbus or oud and copper tray, dating from the 14th century.",
+"sure": true
+},
+{
+"term": "sonorism",
+"show": "Sonorism",
+"kind": "part",
+"genres": [
+"modernism"
+],
+"sure": true
+},
+{
+"term": "sophisti-pop",
+"show": "Sophisti-pop",
+"kind": "missing",
+"genres": [
+"synthpop",
+"softrock"
+],
+"note": "Smooth British 1980s pop drawing on jazz and soul (Sade, The Style Council, Prefab Sprout).",
+"sure": true
+},
+{
+"term": "soul blues",
+"show": "Soul blues",
+"kind": "missing",
+"genres": [
+"soul",
+"chicagoblues"
+],
+"note": "Blues sung with soul arrangements and horns, US South from the late 1960s (Bobby Bland, Z.Z. Hill).",
+"sure": true
+},
+{
+"term": "soul jazz",
+"show": "Soul jazz",
+"kind": "part",
+"genres": [
+"modjazz"
+],
+"sure": true
+},
+{
+"term": "sound art",
+"show": "Sound art",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "sound collage",
+"show": "Sound collage",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "sound effects",
+"show": "Sound effects",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "sound poetry",
+"show": "Sound poetry",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "southeast asian classical",
+"show": "Southeast Asian classical",
+"kind": "group",
+"genres": [
+"gamelan",
+"thaiclass",
+"mahagita",
+"hsaingwaing",
+"kulintang"
+],
+"sure": true
+},
+{
+"term": "southern gospel",
+"show": "Southern gospel",
+"kind": "missing",
+"genres": [
+"gospel",
+"country"
+],
+"note": "White gospel quartet singing of the US South with piano, grown from shape-note singing schools from the 1910s.",
+"sure": true
+},
+{
+"term": "southern metal",
+"show": "Southern metal",
+"kind": "part",
+"genres": [
+"metal"
+],
+"sure": true
+},
+{
+"term": "southern rock",
+"show": "Southern rock",
+"kind": "missing",
+"genres": [
+"outlaw"
+],
+"note": "Blues, country and boogie-based guitar rock from the US South, 1970s (Allman Brothers, Lynyrd Skynyrd).",
+"sure": true
+},
+{
+"term": "southern soul",
+"show": "Southern soul",
+"kind": "part",
+"genres": [
+"soul"
+],
+"sure": true
+},
+{
+"term": "sovietwave",
+"show": "Sovietwave",
+"kind": "missing",
+"genres": [
+"synthwave",
+"ruspostpunk"
+],
+"note": "Post-Soviet synth music of the 2010s nostalgic for late-Soviet electronics, space and television sound.",
+"sure": true
+},
+{
+"term": "space age pop",
+"show": "Space age pop",
+"kind": "missing",
+"genres": [
+"exotica"
+],
+"note": "US 1950s and 1960s hi-fi lounge and easy-listening instrumentals with novelty stereo effects; exotica is one branch.",
+"sure": true
+},
+{
+"term": "space ambient",
+"show": "Space ambient",
+"kind": "part",
+"genres": [
+"ambient"
+],
+"sure": true
+},
+{
+"term": "space disco",
+"show": "Space disco",
+"kind": "part",
+"genres": [
+"disco"
+],
+"sure": true
+},
+{
+"term": "space rock",
+"show": "Space rock",
+"kind": "part",
+"genres": [
+"psych"
+],
+"sure": true
+},
+{
+"term": "space rock revival",
+"show": "Space rock revival",
+"kind": "part",
+"genres": [
+"psych"
+],
+"sure": true
+},
+{
+"term": "spacesynth",
+"show": "Spacesynth",
+"kind": "part",
+"genres": [
+"italodisco"
+],
+"sure": true
+},
+{
+"term": "spamwave",
+"show": "Spamwave",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"note": "Only source found: melodigging.com. It describes a vaporwave microgenre built from spam, robocall and advert audio.",
+"sure": false
+},
+{
+"term": "spectralism",
+"show": "Spectralism",
+"kind": "missing",
+"genres": [
+"modernism"
+],
+"note": "French concert music from the 1970s composed from the analysed overtone spectra of sounds (Grisey, Murail).",
+"sure": true
+},
+{
+"term": "speech",
+"show": "Speech",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "speed garage",
+"show": "Speed garage",
+"kind": "part",
+"genres": [
+"ukgarage"
+],
+"sure": true
+},
+{
+"term": "speed house",
+"show": "Speed house",
+"kind": "missing",
+"genres": [
+"house",
+"ukhouse"
+],
+"note": "Fast, bouncy house of the 2020s at around 140 to 150 BPM; placed from memory, not confirmed on a source.",
+"sure": false
+},
+{
+"term": "speed metal",
+"show": "Speed metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "speedcore",
+"show": "Speedcore",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"rave"
+],
+"note": "Hardcore techno pushed past 300 BPM, Europe and the US from the mid 1990s.",
+"sure": true
+},
+{
+"term": "spiritual art song",
+"show": "Spiritual art song",
+"kind": "part",
+"genres": [
+"spirituals"
+],
+"note": "Only source found: melodigging.com. It describes spirituals arranged as recital songs for solo voice and piano, from Harry Burleigh in the 1910s.",
+"sure": false
+},
+{
+"term": "spiritual jazz",
+"show": "Spiritual jazz",
+"kind": "missing",
+"genres": [
+"freejazz",
+"modjazz"
+],
+"note": "Modal and free jazz with religious and Afrocentric aims after John Coltrane, late 1960s and 1970s (Pharoah Sanders, Alice Coltrane).",
+"sure": true
+},
+{
+"term": "splittercore",
+"show": "Splittercore",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"rave"
+],
+"note": "Speedcore at roughly 600 to 1000 BPM, from the 2000s.",
+"sure": true
+},
+{
+"term": "spoken word",
+"show": "Spoken word",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "spouge",
+"show": "Spouge",
+"kind": "missing",
+"genres": [
+"ska",
+"calypso"
+],
+"note": "Barbadian 1960s and 1970s dance music created by Jackie Opel, mixing ska with calypso.",
+"sure": true
+},
+{
+"term": "standup comedy",
+"show": "Stand-up comedy",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "steampunk",
+"show": "Steampunk",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "steel band",
+"show": "Steel band",
+"kind": "missing",
+"genres": [
+"calypso",
+"soca"
+],
+"note": "Trinidadian orchestras of tuned steel pans, from the 1940s, playing calypso, soca and arranged pieces for Panorama.",
+"sure": true
+},
+{
+"term": "stenchcore",
+"show": "Stenchcore",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "sticheron",
+"show": "Sticheron",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "stochastic music",
+"show": "Stochastic music",
+"kind": "part",
+"genres": [
+"modernism"
+],
+"sure": true
+},
+{
+"term": "stomp and holler",
+"show": "Stomp and holler",
+"kind": "part",
+"genres": [
+"indiefolk"
+],
+"sure": true
+},
+{
+"term": "stoner metal",
+"show": "Stoner metal",
+"kind": "part",
+"genres": [
+"metal"
+],
+"sure": true
+},
+{
+"term": "stoner rap",
+"show": "Stoner rap",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "stoner rock",
+"show": "Stoner rock",
+"kind": "part",
+"genres": [
+"metal"
+],
+"sure": true
+},
+{
+"term": "stornello",
+"show": "Stornello",
+"kind": "missing",
+"genres": [
+"tarantella",
+"napoletana"
+],
+"note": "Central Italian improvised folk verse song, often sung as a contest, known from the 17th century.",
+"sure": true
+},
+{
+"term": "stotra",
+"show": "Stotra",
+"kind": "missing",
+"genres": [
+"vedic"
+],
+"note": "Sanskrit Hindu hymns of praise, chanted or sung to simple melodies.",
+"sure": true
+},
+{
+"term": "street punk",
+"show": "Street punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "stride",
+"show": "Stride",
+"kind": "missing",
+"genres": [
+"ragtime",
+"jazz"
+],
+"note": "Harlem solo jazz piano of the 1920s with a leaping left hand, grown from ragtime (James P. Johnson, Fats Waller).",
+"sure": true
+},
+{
+"term": "string quartet",
+"show": "String quartet",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "stutter house",
+"show": "Stutter house",
+"kind": "missing",
+"genres": [
+"ukhouse",
+"futurebass"
+],
+"note": "Emotive early-2020s house built on finely chopped, stuttering vocal samples (Fred again..).",
+"sure": true
+},
+{
+"term": "sufiana kalam",
+"show": "Sufiana kalam",
+"kind": "missing",
+"genres": [
+"hindustani",
+"persian"
+],
+"note": "Kashmiri Sufi classical ensemble music with santoor, saz-e-Kashmir and setar, sung in Persian and Kashmiri, from the 15th century.",
+"sure": true
+},
+{
+"term": "sundanese pop",
+"show": "Sundanese pop",
+"kind": "part",
+"genres": [
+"popsundaandpopdaer"
+],
+"sure": true
+},
+{
+"term": "sunshine pop",
+"show": "Sunshine pop",
+"kind": "missing",
+"genres": [
+"softrock",
+"psych"
+],
+"note": "Bright, harmony-rich Californian pop of the mid to late 1960s (The Association, The 5th Dimension).",
+"sure": true
+},
+{
+"term": "suomisaundi",
+"show": "Suomisaundi",
+"kind": "missing",
+"genres": [
+"israelipsytrance",
+"trance"
+],
+"note": "Finnish freeform psychedelic trance, loose and humorous, from the mid 1990s.",
+"sure": true
+}
+]

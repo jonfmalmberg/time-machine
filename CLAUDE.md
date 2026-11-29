@@ -23,10 +23,12 @@ The app only succeeds if it feels good to use. Rules here are a floor; the visio
 - All tests must pass before anything is pushed.
 
 ## Branches and approval
-- Two branches on GitHub, no more: `main` is the live site and changes only when the owner explicitly approves a release; `dev` is where testing goes: it holds what is ready for the owner to try, and he tests it at dev's preview address.
+- `main` is the live site and changes only when the owner explicitly approves a release; `dev` is where testing goes: it holds what is ready for the owner to try, and he tests it at dev's preview address.
 - The lead works on local branches that are never pushed, shows layout changes as screenshots made locally, then merges into `dev` and pushes `dev` once per review round. There is no `review` branch.
 - `dev` must always run: all tests pass before it is pushed. A release is `main` moved forward to `dev`.
-- Helper branches (`helper/...`) are the only other branches; they touch `work/` alone and do not build.
+- Helper branches (`helper/...`) touch `work/` alone and do not build.
+- Owner, 28 Nov: "You can make as many branches as is appropriate for a good and efficient and long lasting workflow, we just want to avoid unnecessary cloudflare builds." Other branches may therefore be pushed when they serve the work; a push that changes `src/`, `data/`, `build.py` or `wrangler.jsonc` on any branch spends a build, so such pushes stay rare.
+- Work that is held back from the site lives in `paused/` on `dev` (see `paused/README.md`); the build does not read it.
 
 ## Cloudflare builds are a limited free allowance
 - Every push that changes `src/`, `data/`, `build.py` or `wrangler.jsonc` builds. Work and test locally; push `dev` only when there is something for the owner to review, once per review round.
