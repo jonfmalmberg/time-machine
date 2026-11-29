@@ -1,0 +1,2068 @@
+[
+{
+"term": "fandango caiçara",
+"show": "Fandango caiçara",
+"kind": "missing",
+"genres": [
+"sertanejo"
+],
+"note": "Fiddle, viola and clog-dance music of the caiçara coastal communities of São Paulo and Paraná, Brazil, from the 18th century.",
+"sure": true
+},
+{
+"term": "fantasia",
+"show": "Fantasia",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "fantezi",
+"show": "Fantezi",
+"kind": "part",
+"genres": [
+"arabesk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "festival progressive house",
+"show": "Festival progressive house",
+"kind": "part",
+"genres": [
+"edm"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "festival trap",
+"show": "Festival trap",
+"kind": "part",
+"genres": [
+"edmtrap"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "fidget house",
+"show": "Fidget house",
+"kind": "part",
+"genres": [
+"bloghouse"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "field recording",
+"show": "Field recording",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "fife and drum",
+"show": "Fife and drum",
+"kind": "missing",
+"genres": [
+"brass"
+],
+"note": "Marching music for fifes and snare drums, played by military and civic corps in Europe and North America since the 1500s.",
+"sure": true
+},
+{
+"term": "fife and drum blues",
+"show": "Fife and drum blues",
+"kind": "missing",
+"genres": [
+"blues",
+"spirituals"
+],
+"note": "Cane fife over snare and bass drums at picnics in the north Mississippi hill country, recorded from the 1940s.",
+"sure": true
+},
+{
+"term": "filin",
+"show": "Filin",
+"kind": "part",
+"genres": [
+"bolero"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "filipino rondalla",
+"show": "Filipino rondalla",
+"kind": "missing",
+"genres": [
+"harana",
+"kundiman"
+],
+"note": "Philippine ensembles of plucked strings (bandurria, laúd, octavina, guitar, bass) of Spanish origin, from the late 1800s.",
+"sure": true
+},
+{
+"term": "filk",
+"show": "Filk",
+"kind": "missing",
+"genres": [
+"folkrev"
+],
+"note": "Folk-style songs written and sung within science-fiction and fantasy fandom, mainly in the US and UK, from the 1950s.",
+"sure": true
+},
+{
+"term": "flamenco jazz",
+"show": "Flamenco jazz",
+"kind": "missing",
+"genres": [
+"flamenco",
+"fusion"
+],
+"note": "Jazz improvisation on flamenco forms and rhythms, Spain, from the late 1960s.",
+"sure": true
+},
+{
+"term": "flamenco pop",
+"show": "Flamenco pop",
+"kind": "missing",
+"genres": [
+"rumbaflam",
+"flamenco"
+],
+"note": "Spanish pop songs with flamenco singing, guitar and handclaps, from the 1970s and widely popular from the 1990s.",
+"sure": true
+},
+{
+"term": "flashcore",
+"show": "Flashcore",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"techno"
+],
+"note": "Abstract, extremely fast experimental speedcore, France, from the late 1990s.",
+"sure": true
+},
+{
+"term": "flex dance music",
+"show": "Flex dance music",
+"kind": "missing",
+"genres": [
+"dancehall"
+],
+"note": "Instrumental club tracks built from dancehall riddims for flexing dancers in Brooklyn, New York, from the 2000s.",
+"sure": true
+},
+{
+"term": "florida breaks",
+"show": "Florida breaks",
+"kind": "missing",
+"genres": [
+"miamibass",
+"bigbeat"
+],
+"note": "Bass-heavy breakbeat club music from Orlando and Tampa, Florida, in the 1990s.",
+"sure": true
+},
+{
+"term": "fm synthesis",
+"show": "FM synthesis",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "folk",
+"show": "Folk",
+"kind": "group",
+"genres": [
+"folkrev",
+"celticfolk",
+"celticdance",
+"indiefolk",
+"country",
+"bluegrass",
+"balkanfolk",
+"cefolk",
+"russfolk",
+"romfolk",
+"turkfolk",
+"argfolk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "folk metal",
+"show": "Folk metal",
+"kind": "missing",
+"genres": [
+"metal"
+],
+"note": "Heavy metal combined with European folk melodies and instruments, from early-1990s Britain and then Finland, Germany and Russia.",
+"sure": true,
+"lead": "nearest genres trimmed by the lead: poor fit"
+},
+{
+"term": "folk pop",
+"show": "Folk pop",
+"kind": "part",
+"genres": [
+"folkrev"
+],
+"note": "Spans two of ours: 1960s folk pop sits in folkrev, 2010s folk pop in indiefolk.",
+"sure": false
+},
+{
+"term": "folk punk",
+"show": "Folk punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "folk rock",
+"show": "Folk rock",
+"kind": "missing",
+"genres": [
+"folkrev",
+"psych"
+],
+"note": "Folk songs and harmonies played by an electric rock band, US and UK, from 1965.",
+"sure": true
+},
+{
+"term": "folkhop",
+"show": "Folkhop",
+"kind": "part",
+"genres": [
+"bhangra"
+],
+"note": "Description only on melodigging.com: Punjabi folk vocals over hip hop beats, UK diaspora, early 2000s. Could instead sit in punjabipop.",
+"sure": false
+},
+{
+"term": "folktronica",
+"show": "Folktronica",
+"kind": "missing",
+"genres": [
+"idm",
+"indiefolk"
+],
+"note": "Acoustic folk instruments and songs cut up with electronic beats and glitches, UK, from about 2000.",
+"sure": true
+},
+{
+"term": "fon leb",
+"show": "Fon leb",
+"kind": "missing",
+"genres": [
+"thaiclass"
+],
+"note": "Music for the northern Thai (Lanna) fingernail dance of Chiang Mai, in its present form from the early 1900s.",
+"sure": true
+},
+{
+"term": "football chant",
+"show": "Football chant",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "footwork",
+"show": "Footwork",
+"kind": "missing",
+"genres": [
+"house",
+"jungle"
+],
+"note": "160 BPM Chicago battle-dance tracks with stuttering 808s and chopped samples, grown out of ghetto house and juke in the 2000s.",
+"sure": true
+},
+{
+"term": "footwork jungle",
+"show": "Footwork jungle",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "forest psytrance",
+"show": "Forest psytrance",
+"kind": "missing",
+"genres": [
+"israelipsytrance",
+"trance"
+],
+"note": "Dark, fast psychedelic trance with organic, swampy sound design, from Scandinavia and Russia in the 2000s.",
+"sure": true
+},
+{
+"term": "forró de favela",
+"show": "Forró de favela",
+"kind": "part",
+"genres": [
+"baiao"
+],
+"note": "Placed by name as a forró style; the only description found is on melodigging.com.",
+"sure": false
+},
+{
+"term": "forró eletrônico",
+"show": "Forró eletrônico",
+"kind": "part",
+"genres": [
+"baiao"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "forró universitário",
+"show": "Forró universitário",
+"kind": "part",
+"genres": [
+"baiao"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "foxtrot",
+"show": "Foxtrot",
+"kind": "missing",
+"genres": [
+"tinpan",
+"swing"
+],
+"note": "Smooth 4/4 ballroom dance and the dance-band music written for it, US, from 1914.",
+"sure": true
+},
+{
+"term": "frapcore",
+"show": "Frapcore",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"frenchhiphop"
+],
+"note": "Frenchcore kicks under French hardcore rap, France, 2010s. Not verified beyond the MusicBrainz genre list.",
+"sure": false
+},
+{
+"term": "frat rap",
+"show": "Frat rap",
+"kind": "part",
+"genres": [
+"poprap"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "frat rock",
+"show": "Frat rock",
+"kind": "part",
+"genres": [
+"garage"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "freak folk",
+"show": "Freak folk",
+"kind": "part",
+"genres": [
+"indiefolk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "freakbeat",
+"show": "Freakbeat",
+"kind": "part",
+"genres": [
+"britbeat"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "free car music",
+"show": "Free car music",
+"kind": "missing",
+"genres": [
+"drill",
+"ukdrill"
+],
+"note": "US drill offshoot (MusicBrainz: subgenre of drill, from the United States; sourced to Rate Your Music), 2020s. City and sound not confirmed.",
+"sure": false
+},
+{
+"term": "free folk",
+"show": "Free folk",
+"kind": "missing",
+"genres": [
+"indiefolk",
+"psych"
+],
+"note": "Loose, improvised collective folk and drone of the New Weird America scene, US and Finland, from the late 1990s.",
+"sure": true
+},
+{
+"term": "free funk",
+"show": "Free funk",
+"kind": "missing",
+"genres": [
+"fusion",
+"freejazz"
+],
+"note": "Free jazz improvisation over funk rhythms, begun by Ornette Coleman's Prime Time in New York in the mid-1970s.",
+"sure": true
+},
+{
+"term": "free improvisation",
+"show": "Free improvisation",
+"kind": "missing",
+"genres": [
+"freejazz"
+],
+"note": "Improvised music without idiom, pulse or theme, developed in Britain and Europe from the mid-1960s.",
+"sure": true
+},
+{
+"term": "free tekno",
+"show": "Free tekno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "freeform hardcore",
+"show": "Freeform hardcore",
+"kind": "missing",
+"genres": [
+"rave",
+"hardstyle"
+],
+"note": "Fast, trance-influenced hardcore without the sing-along hooks of happy hardcore, UK, from the mid-1990s.",
+"sure": true
+},
+{
+"term": "freestyle",
+"show": "Freestyle",
+"kind": "missing",
+"genres": [
+"electro",
+"dancepop"
+],
+"note": "Latin freestyle: syncopated electro drum machines under sung heartbreak melodies, New York and Miami, 1980s.",
+"sure": true
+},
+{
+"term": "frenchcore",
+"show": "Frenchcore",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"rave"
+],
+"note": "French hardcore techno at 190–200 BPM with a bouncing distorted kick, from the 1990s.",
+"sure": true
+},
+{
+"term": "frenchtek",
+"show": "Frenchtek",
+"kind": "part",
+"genres": [
+"techno"
+],
+"note": "Not found on MusicBrainz mirrors or Wikipedia; taken as French free-party hardtek/tribe.",
+"sure": false
+},
+{
+"term": "frevo de bloco",
+"show": "Frevo de bloco",
+"kind": "part",
+"genres": [
+"frevo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "frevo de rua",
+"show": "Frevo de rua",
+"kind": "part",
+"genres": [
+"frevo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "frevo elétrico",
+"show": "Frevo elétrico",
+"kind": "part",
+"genres": [
+"frevo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "frevo-canção",
+"show": "Frevo-canção",
+"kind": "part",
+"genres": [
+"frevo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "fugue",
+"show": "Fugue",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "full-on",
+"show": "Full-on",
+"kind": "part",
+"genres": [
+"israelipsytrance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "funeral doom metal",
+"show": "Funeral doom metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "Extreme metal by lineage (death-doom), but extremely slow: the opposite of this genre's speed marker.",
+"sure": false
+},
+{
+"term": "funeral march",
+"show": "Funeral march",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "fungi",
+"show": "Fungi",
+"kind": "missing",
+"genres": [
+"calypso",
+"mento"
+],
+"note": "Scratch-band dance music of the British Virgin Islands, with gourd, washtub bass, ukulele and flute.",
+"sure": true
+},
+{
+"term": "funk automotivo",
+"show": "Funk automotivo",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "funk brasileiro",
+"show": "Funk brasileiro",
+"kind": "same",
+"genres": [
+"funkcarioca"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "funk consciente",
+"show": "Funk consciente",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "funk de bh",
+"show": "Funk de BH",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "funk mandelão",
+"show": "Funk mandelão",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "funk melody",
+"show": "Funk melody",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "funk metal",
+"show": "Funk metal",
+"kind": "missing",
+"genres": [
+"grunge",
+"metal"
+],
+"note": "Metal riffs with slapped funk bass and rhythms, US, late 1980s.",
+"sure": true
+},
+{
+"term": "funk ostentação",
+"show": "Funk ostentação",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "funk proibidão",
+"show": "Funk proibidão",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "funk rock",
+"show": "Funk rock",
+"kind": "missing",
+"genres": [
+"funk",
+"grunge"
+],
+"note": "Rock guitar bands playing funk grooves, US, from the early 1970s.",
+"sure": true
+},
+{
+"term": "funknejo",
+"show": "Funknejo",
+"kind": "part",
+"genres": [
+"sertanejo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "funkot",
+"show": "Funkot",
+"kind": "missing",
+"genres": [
+"dangdutkoplo",
+"budots"
+],
+"note": "Funky kota: very fast Indonesian house with dangdut percussion and pitched vocals, from Jakarta's Kota district in the 1990s.",
+"sure": true
+},
+{
+"term": "funktronica",
+"show": "Funktronica",
+"kind": "missing",
+"genres": [
+"frenchhouse",
+"funk"
+],
+"note": "Funk grooves made with synthesizers and electronic dance production, from the 1990s.",
+"sure": true
+},
+{
+"term": "funky breaks",
+"show": "Funky breaks",
+"kind": "part",
+"genres": [
+"bigbeat"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "funky house",
+"show": "Funky house",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "fusion gugak",
+"show": "Fusion gugak",
+"kind": "missing",
+"genres": [
+"koreanminyo",
+"kcourt"
+],
+"note": "Korean traditional instruments and song combined with jazz, pop or rock, South Korea, from the 1980s.",
+"sure": true
+},
+{
+"term": "future bounce",
+"show": "Future bounce",
+"kind": "missing",
+"genres": [
+"edm",
+"ukhouse"
+],
+"note": "Bouncy, pitch-bent festival house grown from future house, Netherlands, from about 2016.",
+"sure": true
+},
+{
+"term": "future core",
+"show": "Future core",
+"kind": "missing",
+"genres": [
+"futurebass",
+"hardstyle"
+],
+"note": "Japanese blend of future bass chords with hardcore tempos and kicks, 2010s.",
+"sure": true
+},
+{
+"term": "future funk",
+"show": "Future funk",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "future garage",
+"show": "Future garage",
+"kind": "part",
+"genres": [
+"ukgarage"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "future house",
+"show": "Future house",
+"kind": "missing",
+"genres": [
+"ukhouse",
+"edm"
+],
+"note": "Deep house with metallic, elastic bass drops made for festival stages, France and the Netherlands, from 2013.",
+"sure": true
+},
+{
+"term": "future rave",
+"show": "Future rave",
+"kind": "part",
+"genres": [
+"edm"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "future riddim",
+"show": "Future riddim",
+"kind": "part",
+"genres": [
+"brostep"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "futurepop",
+"show": "Futurepop",
+"kind": "missing",
+"genres": [
+"synthpop",
+"trance"
+],
+"note": "Synth-pop songs with EBM beats and trance leads, Europe, from the late 1990s.",
+"sure": true
+},
+{
+"term": "futurism",
+"show": "Futurism",
+"kind": "part",
+"genres": [
+"modernism"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "g-house",
+"show": "G-house",
+"kind": "missing",
+"genres": [
+"ukhouse",
+"deephouse"
+],
+"note": "Deep, bass-heavy house with rap vocals and gangsta rap samples, France and the US, from about 2012.",
+"sure": true
+},
+{
+"term": "gabber",
+"show": "Gabber",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"rave"
+],
+"note": "Rotterdam hardcore techno: distorted kicks at 160–190 BPM, from 1992.",
+"sure": true
+},
+{
+"term": "gaelic psalm singing",
+"show": "Gaelic psalm singing",
+"kind": "missing",
+"genres": [
+"hymns"
+],
+"note": "Unaccompanied congregational psalms in Scottish Gaelic, lined out by a precentor and answered in free heterophony, Hebrides, from the 1600s.",
+"sure": true
+},
+{
+"term": "gagok",
+"show": "Gagok",
+"kind": "part",
+"genres": [
+"kcourt"
+],
+"note": "Aristocratic chamber song (jeongak), not strictly court music; same instruments and slow, swelling style.",
+"sure": false
+},
+{
+"term": "gallican chant",
+"show": "Gallican chant",
+"kind": "missing",
+"genres": [
+"gregorian"
+],
+"note": "Plainchant of the Frankish church in Gaul before Gregorian chant replaced it in the 8th–9th centuries.",
+"sure": true
+},
+{
+"term": "gamelan angklung",
+"show": "Gamelan angklung",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan beleganjur",
+"show": "Gamelan beleganjur",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan degung",
+"show": "Gamelan degung",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan gambang",
+"show": "Gamelan gambang",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan gender wayang",
+"show": "Gamelan gender wayang",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan gong gede",
+"show": "Gamelan gong gede",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan gong kebyar",
+"show": "Gamelan gong kebyar",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan jegog",
+"show": "Gamelan jegog",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan joged bumbung",
+"show": "Gamelan joged bumbung",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan salendro",
+"show": "Gamelan salendro",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan sekaten",
+"show": "Gamelan sekaten",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan selunding",
+"show": "Gamelan selunding",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan semar pegulingan",
+"show": "Gamelan semar pegulingan",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan siteran",
+"show": "Gamelan siteran",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gamelan surakarta",
+"show": "Gamelan Surakarta",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gangsta rap",
+"show": "Gangsta rap",
+"kind": "group",
+"genres": [
+"gangsta",
+"gfunk",
+"memphis",
+"trap"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "garage house",
+"show": "Garage house",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "garage psych",
+"show": "Garage psych",
+"kind": "part",
+"genres": [
+"garage"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "garage punk",
+"show": "Garage punk",
+"kind": "part",
+"genres": [
+"garage"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "garage rock revival",
+"show": "Garage rock revival",
+"kind": "part",
+"genres": [
+"garage"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "geek rock",
+"show": "Geek rock",
+"kind": "missing",
+"genres": [
+"grunge",
+"postpunk"
+],
+"note": "Alternative rock defined by nerd-culture lyrics and quirky instrumentation, US, from the 1980s.",
+"sure": true
+},
+{
+"term": "género chico",
+"show": "Género chico",
+"kind": "part",
+"genres": [
+"zarzuela"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "género grande",
+"show": "Género grande",
+"kind": "part",
+"genres": [
+"zarzuela"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gengetone",
+"show": "Gengetone",
+"kind": "part",
+"genres": [
+"genge"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "għana",
+"show": "Għana",
+"kind": "missing",
+"genres": [],
+"note": "Maltese folk singing: improvised rhymed verse duels and ballads over strummed and lead guitars.",
+"sure": true,
+"lead": "nearest genres trimmed by the lead: poor fit"
+},
+{
+"term": "ghetto funk",
+"show": "Ghetto funk",
+"kind": "missing",
+"genres": [
+"bigbeat",
+"funk"
+],
+"note": "Bass-heavy breakbeat reworks of funk and hip hop, UK, from the late 2000s.",
+"sure": true
+},
+{
+"term": "ghetto house",
+"show": "Ghetto house",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "ghettotech",
+"show": "Ghettotech",
+"kind": "missing",
+"genres": [
+"electro",
+"miamibass"
+],
+"note": "Fast Detroit club music joining electro, techno and Miami bass with explicit chanted vocals, 1990s.",
+"sure": true
+},
+{
+"term": "ginan",
+"show": "Ginan",
+"kind": "missing",
+"genres": [
+"sufikafi",
+"kirtan"
+],
+"note": "Devotional hymns of the Nizari Ismaili Muslims of South Asia, sung in Gujarati, Sindhi and related languages, from the medieval period.",
+"sure": true
+},
+{
+"term": "glam",
+"show": "Glam",
+"kind": "group",
+"genres": [
+"glamrock",
+"glammetal"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "glam punk",
+"show": "Glam punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "glitch",
+"show": "Glitch",
+"kind": "part",
+"genres": [
+"idm"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "glitch hop",
+"show": "Glitch hop",
+"kind": "part",
+"genres": [
+"idm"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "glitch hop edm",
+"show": "Glitch hop EDM",
+"kind": "missing",
+"genres": [
+"brostep",
+"edmtrap"
+],
+"note": "Mid-tempo (about 110 BPM) festival bass music with swung, growling synth riffs, from about 2010.",
+"sure": true
+},
+{
+"term": "glitch pop",
+"show": "Glitch pop",
+"kind": "missing",
+"genres": [
+"idm",
+"electropop"
+],
+"note": "Pop songs built with glitch and IDM sound design, from the early 2000s.",
+"sure": true
+},
+{
+"term": "go-go",
+"show": "Go-go",
+"kind": "part",
+"genres": [
+"funk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "goa trance",
+"show": "Goa trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gommance",
+"show": "Gommance",
+"kind": "missing",
+"genres": [
+"sega",
+"maloya"
+],
+"note": "Club style from Réunion mixing séga and maloya with zouk, dancehall and bubbling, 2010s. Description from melodigging.com only.",
+"sure": false
+},
+{
+"term": "gondang",
+"show": "Gondang",
+"kind": "missing",
+"genres": [],
+"note": "Ceremonial music of the Batak of North Sumatra: tuned drums, gongs and the sarune oboe.",
+"sure": true,
+"lead": "nearest genres trimmed by the lead: poor fit"
+},
+{
+"term": "goombay",
+"show": "Goombay",
+"kind": "missing",
+"genres": [
+"calypso",
+"mento"
+],
+"note": "Bahamian goatskin-drum dance music and the calypso-like songs played with it.",
+"sure": true
+},
+{
+"term": "goregrind",
+"show": "Goregrind",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gorenoise",
+"show": "Gorenoise",
+"kind": "missing",
+"genres": [
+"thrash",
+"japanoise"
+],
+"note": "Goregrind reduced to noise: blast beats and pitch-shifted gurgling vocals with no riffs, from the 2000s.",
+"sure": true
+},
+{
+"term": "gospel house",
+"show": "Gospel house",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gospel hymn",
+"show": "Gospel hymn",
+"kind": "part",
+"genres": [
+"hymns"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gospel reggae",
+"show": "Gospel reggae",
+"kind": "part",
+"genres": [
+"reggae"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gothic",
+"show": "Gothic",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"note": "Vague tag; read as the goth scene's rock and darkwave.",
+"sure": false
+},
+{
+"term": "gothic country",
+"show": "Gothic country",
+"kind": "missing",
+"genres": [
+"country",
+"indiefolk"
+],
+"note": "Dark country and Appalachian folk with gothic, religious and murder-ballad themes, US (Denver), from the 1990s.",
+"sure": true
+},
+{
+"term": "gothic metal",
+"show": "Gothic metal",
+"kind": "missing",
+"genres": [
+"metal",
+"thrash"
+],
+"note": "Doom-derived metal with gothic rock atmosphere, keyboards and paired clean and harsh vocals, England, from about 1990.",
+"sure": true
+},
+{
+"term": "gothic rock",
+"show": "Gothic rock",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "grand opera",
+"show": "Grand opera",
+"kind": "part",
+"genres": [
+"opera"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "graphical sound",
+"show": "Graphical sound",
+"kind": "missing",
+"genres": [
+"elektron",
+"concrete"
+],
+"note": "Music synthesised by drawing or photographing waveforms onto film soundtrack, USSR and Germany, from 1930.",
+"sure": true
+},
+{
+"term": "grebo",
+"show": "Grebo",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "grindcore",
+"show": "Grindcore",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "griot",
+"show": "Griot",
+"kind": "same",
+"genres": [
+"griot"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "groove metal",
+"show": "Groove metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "gstanzl",
+"show": "Gstanzl",
+"kind": "part",
+"genres": [
+"cefolk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "guaguancó",
+"show": "Guaguancó",
+"kind": "part",
+"genres": [
+"rumba"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "guajira",
+"show": "Guajira",
+"kind": "same",
+"genres": [
+"guajira"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "guangdong yinyue",
+"show": "Guangdong yinyue",
+"kind": "same",
+"genres": [
+"guangdongmusic"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "guaracha",
+"show": "Guaracha",
+"kind": "missing",
+"genres": [
+"son",
+"salsa"
+],
+"note": "Fast Cuban comic song from the 19th-century Havana bufo theatre, later a staple of son and salsa bands.",
+"sure": true
+},
+{
+"term": "guaracha edm",
+"show": "Guaracha EDM",
+"kind": "missing",
+"genres": [
+"edm",
+"rkt"
+],
+"note": "Colombian tribal-house club style (guaracha, aleteo) with rolling percussion and trumpet-like synths, from the 2010s.",
+"sure": true
+},
+{
+"term": "guaracha santiagueña",
+"show": "Guaracha santiagueña",
+"kind": "missing",
+"genres": [
+"argentinecumbia",
+"cuarteto"
+],
+"note": "Fast tropical dance style from Santiago del Estero, Argentina, with keyboards and accordion, from the 1980s.",
+"sure": true
+},
+{
+"term": "guarania",
+"show": "Guarania",
+"kind": "missing",
+"genres": [
+"chamame",
+"argfolk"
+],
+"note": "Slow, melancholy Paraguayan song in 6/8 created by José Asunción Flores in 1925.",
+"sure": true
+},
+{
+"term": "guayla",
+"show": "Guayla",
+"kind": "missing",
+"genres": [
+"ethiopop"
+],
+"note": "Tigrinya dance music of Eritrea and northern Ethiopia, with krar lute and a steady circling beat.",
+"sure": true
+},
+{
+"term": "gufeng",
+"show": "Gufeng",
+"kind": "part",
+"genres": [
+"shidaiqu"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "guggenmusik",
+"show": "Guggenmusik",
+"kind": "missing",
+"genres": [
+"brass"
+],
+"note": "Deliberately raucous carnival brass and drum bands of Switzerland and southern Germany.",
+"sure": true
+},
+{
+"term": "guided meditation",
+"show": "Guided meditation",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "guitarrada",
+"show": "Guitarrada",
+"kind": "missing",
+"genres": [
+"brega",
+"choro"
+],
+"note": "Instrumental electric-guitar dance music from Pará, Brazil, mixing choro, carimbó, cumbia and merengue, from the 1970s.",
+"sure": true
+},
+{
+"term": "gumbe",
+"show": "Gumbe",
+"kind": "missing",
+"genres": [
+"palmwine",
+"highlife"
+],
+"note": "Frame-drum dance music of Sierra Leone and Guinea-Bissau, and the Bissau pop style built on it.",
+"sure": true
+},
+{
+"term": "gwo ka",
+"show": "Gwo ka",
+"kind": "missing",
+"genres": [
+"bomba",
+"biguine"
+],
+"note": "Guadeloupe's hand-drum, song and dance tradition with seven rhythms, from the plantation era.",
+"sure": true
+},
+{
+"term": "gypsy punk",
+"show": "Gypsy punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "haitian vodou drumming",
+"show": "Haitian Vodou drumming",
+"kind": "missing",
+"genres": [
+"mizikrasin",
+"rara"
+],
+"note": "Ceremonial drum ensembles and songs of Haitian Vodou rites (rada, petwo).",
+"sure": true
+},
+{
+"term": "halftime",
+"show": "Halftime",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hambo",
+"show": "Hambo",
+"kind": "missing",
+"genres": [
+"hardangerfiddleand",
+"cefolk"
+],
+"note": "Swedish couple dance in 3/4 with fiddle or accordion, from the late 1800s.",
+"sure": true
+},
+{
+"term": "hamburger schule",
+"show": "Hamburger Schule",
+"kind": "missing",
+"genres": [
+"neuedeutschewelle",
+"postpunk"
+],
+"note": "German-language indie rock with intellectual lyrics, Hamburg, late 1980s to 1990s.",
+"sure": true
+},
+{
+"term": "hands up",
+"show": "Hands up",
+"kind": "missing",
+"genres": [
+"eurodance",
+"trance"
+],
+"note": "German commercial trance-pop with pitched vocals and off-beat bass, about 2000–2010.",
+"sure": true
+},
+{
+"term": "hanmai",
+"show": "Hanmai",
+"kind": "missing",
+"genres": [
+"chinesehiphop"
+],
+"note": "Chinese 'shouting mic': rhythmic shouted verse over hard dance beats, spread from northeast China by livestreams in the 2010s.",
+"sure": true
+},
+{
+"term": "haozi",
+"show": "Haozi",
+"kind": "missing",
+"genres": [],
+"note": "Chinese work songs: call-and-response chants of boatmen, porters and labourers.",
+"sure": true,
+"lead": "nearest genres trimmed by the lead: poor fit"
+},
+{
+"term": "hapa haole",
+"show": "Hapa haole",
+"kind": "part",
+"genres": [
+"hawaiian"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "happy hardcore",
+"show": "Happy hardcore",
+"kind": "missing",
+"genres": [
+"rave",
+"hardstyle"
+],
+"note": "160–180 BPM hardcore with breakbeats, piano riffs and pitched-up sung hooks, UK and Netherlands, from 1993.",
+"sure": true
+},
+{
+"term": "harawi",
+"show": "Harawi",
+"kind": "part",
+"genres": [
+"andean"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hard beat",
+"show": "Hard beat",
+"kind": "missing",
+"genres": [
+"techno"
+],
+"note": "Harsher offshoot of Belgian new beat with EBM and acid elements, about 1988–1990. Description from melodigging.com only.",
+"sure": false
+},
+{
+"term": "hard bop",
+"show": "Hard bop",
+"kind": "part",
+"genres": [
+"modjazz"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hard drum",
+"show": "Hard drum",
+"kind": "missing",
+"genres": [
+"ukgarage",
+"gqom"
+],
+"note": "Percussion-led UK club music drawing on UK funky and gqom, London, 2010s.",
+"sure": true
+},
+{
+"term": "hard house",
+"show": "Hard house",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"house"
+],
+"note": "Fast, pounding UK house with hoover riffs and off-beat bass, 1990s.",
+"sure": true
+},
+{
+"term": "hard nrg",
+"show": "Hard NRG",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"trance"
+],
+"note": "Dark, driving UK hard dance at about 150 BPM, grown from hard house and Hi-NRG, late 1990s.",
+"sure": true
+},
+{
+"term": "hard renaissance",
+"show": "Hard renaissance",
+"kind": "skip",
+"genres": [],
+"note": "Could not identify: not found on MusicBrainz mirrors, Wikipedia or elsewhere.",
+"sure": false
+},
+{
+"term": "hard rock",
+"show": "Hard rock",
+"kind": "missing",
+"genres": [
+"metal",
+"australianpubrock"
+],
+"note": "Loud, blues-based riff rock, UK and US, from the late 1960s. Could instead be read as part of metal.",
+"sure": false
+},
+{
+"term": "hard techno",
+"show": "Hard techno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hard trance",
+"show": "Hard trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hard trap",
+"show": "Hard trap",
+"kind": "part",
+"genres": [
+"edmtrap"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hardbag",
+"show": "Hardbag",
+"kind": "missing",
+"genres": [
+"house",
+"hardstyle"
+],
+"note": "Harder UK handbag house with hoover and stab riffs, mid-1990s.",
+"sure": true
+},
+{
+"term": "hardbass",
+"show": "Hardbass",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"eurodance"
+],
+"note": "Russian pumping dance music with a bouncing off-beat 'donk' bass and chanted vocals, St Petersburg, from the early 2000s.",
+"sure": true
+},
+{
+"term": "hardcore breaks",
+"show": "Hardcore breaks",
+"kind": "part",
+"genres": [
+"rave"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hardcore hip hop",
+"show": "Hardcore hip hop",
+"kind": "part",
+"genres": [
+"boombap"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hardcore punk",
+"show": "Hardcore punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hardcore techno",
+"show": "Hardcore techno",
+"kind": "missing",
+"genres": [
+"rave",
+"hardstyle"
+],
+"note": "Techno pushed to 160 BPM and beyond with distorted kicks, Germany, Belgium and the Netherlands, from 1990.",
+"sure": true
+},
+{
+"term": "hardgroove techno",
+"show": "Hardgroove techno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hardstep",
+"show": "Hardstep",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hardtekk",
+"show": "Hardtekk",
+"kind": "part",
+"genres": [
+"techno"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hardvapour",
+"show": "Hardvapour",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hardwave",
+"show": "Hardwave",
+"kind": "missing",
+"genres": [
+"edmtrap",
+"futurebass"
+],
+"note": "Wave music hardened with trap drums and trance or hardstyle leads, from about 2017.",
+"sure": true
+},
+{
+"term": "harsh noise",
+"show": "Harsh noise",
+"kind": "missing",
+"genres": [
+"japanoise"
+],
+"note": "Unbroken abrasive noise without rhythm or melody, as an international style (US, Europe, Japan), from the 1980s.",
+"sure": true
+},
+{
+"term": "harsh noise wall",
+"show": "Harsh noise wall",
+"kind": "missing",
+"genres": [
+"japanoise"
+],
+"note": "Static, unchanging walls of dense noise held for long durations, US and France, from the 2000s.",
+"sure": true
+},
+{
+"term": "hát tuồng",
+"show": "Hát tuồng",
+"kind": "missing",
+"genres": [
+"cheo",
+"cailuong"
+],
+"note": "Vietnamese classical court opera with stylised singing, drums and the kèn oboe, from the 13th century.",
+"sure": true
+},
+{
+"term": "hauntology",
+"show": "Hauntology",
+"kind": "missing",
+"genres": [
+"ambient",
+"vaporwave"
+],
+"note": "British electronic music evoking decayed memories of 1960s–70s library music and broadcasting, from the mid-2000s.",
+"sure": true
+},
+{
+"term": "heartland rock",
+"show": "Heartland rock",
+"kind": "missing",
+"genres": [
+"softrock",
+"folkrev"
+],
+"note": "Plain-spoken, roots-based rock about working-class American life, US, late 1970s and 1980s.",
+"sure": true
+},
+{
+"term": "heaven trap",
+"show": "Heaven trap",
+"kind": "part",
+"genres": [
+"edmtrap"
+],
+"note": "Melodic branch of festival trap, mid-2010s; description from melodigging.com only.",
+"sure": false
+},
+{
+"term": "heavy psych",
+"show": "Heavy psych",
+"kind": "part",
+"genres": [
+"psych"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "heikyoku",
+"show": "Heikyoku",
+"kind": "missing",
+"genres": [
+"japart",
+"gagaku"
+],
+"note": "Chanted narration of The Tale of the Heike to biwa lute by blind performers, Japan, from the 13th century.",
+"sure": true
+},
+{
+"term": "henan opera",
+"show": "Henan opera",
+"kind": "missing",
+"genres": [
+"peking",
+"kunqu"
+],
+"note": "Yuju: Henan's bangzi clapper opera with banhu fiddle and forceful singing, from the late Ming and Qing.",
+"sure": true
+},
+{
+"term": "hexd",
+"show": "HexD",
+"kind": "missing",
+"genres": [
+"cloudrap",
+"hyperpop"
+],
+"note": "Bit-crushed, heavily degraded cloud rap and electronic tracks, online, from 2019.",
+"sure": true
+},
+{
+"term": "hi-nrg",
+"show": "Hi-NRG",
+"kind": "missing",
+"genres": [
+"italodisco",
+"disco"
+],
+"note": "Fast electronic disco with octave-jumping synth bass, US and UK, late 1970s to 1980s.",
+"sure": true
+}
+]
