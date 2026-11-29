@@ -87,6 +87,15 @@ def main():
              'mov': {r['id']: r['name'] for r in rows('genres.json')}}
     with open(os.path.join(OUT, 'names.json'), 'w', encoding='utf-8') as f:
         json.dump(names, f, ensure_ascii=False, separators=(',', ':'))
+    # the roadmap and the coverage figures for the owner's Admin page: read from docs/ROADMAP.md and data/ at every build
+    # (tools/roadmap.py). The repository is public, so this file says nothing that is not already public.
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import roadmap
+        with open(os.path.join(OUT, 'roadmap.json'), 'w', encoding='utf-8') as f:
+            json.dump(roadmap.doc(), f, ensure_ascii=False, separators=(',', ':'))
+    except Exception as e:                                  # the site must build even if the roadmap cannot be read
+        print('roadmap.json not written:', e)
     for p in sorted(glob.glob(os.path.join(SRC, 'static', '*'))):
         shutil.copy(p, os.path.join(OUT, os.path.basename(p)))
 

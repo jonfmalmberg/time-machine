@@ -43,6 +43,7 @@ window.supabase={createClient(url,key,opt){ const st=window.__sb; st.url=url; st
            if(c!==st.good) return Promise.resolve({data:null,error:{message:'That code is not valid, has expired or has already been used.'}});
            st.profile.status='active'; return Promise.resolve({data:{active:true,have:1,need:1},error:null}); }
         if(name==='admin_stats') return Promise.resolve({data:{requests:st.requests.filter(x=>x.status==='open').length,anon:212000,anon_cap:250000,anon7:5300,anon_from:'2026-11-01T00:00:00Z',active:2,pending:st.people.filter(p=>p.status==='pending').length,suspended:0,trips:st.trips.length,rated:0,events7:st.events.length,invites:0},error:null});
+        if(name==='admin_usage_series') return Promise.resolve({data:{days:args.days,by_day:[{d:'2026-11-22',who:'anon',visits:12,people:0,actions:60,seconds:1200,median_seconds:40},{d:'2026-11-22',who:'member',visits:2,people:1,actions:30,seconds:900,median_seconds:450},{d:'2026-11-23',who:'anon',visits:30,people:0,actions:150,seconds:3000,median_seconds:60},{d:'2026-11-23',who:'member',visits:5,people:2,actions:80,seconds:3100,median_seconds:600}],actions:[{d:'2026-11-22',who:'anon',action:'play',n:4,visits:2,people:0},{d:'2026-11-23',who:'member',action:'play',n:9,visits:3,people:2},{d:'2026-11-23',who:'anon',action:'view',n:90,visits:28,people:0}],totals:{who:[{who:'anon',visits:42,people:0,actions:210,active_visits:30,seconds:4200,median_seconds:55,median_seconds_active:80},{who:'member',visits:7,people:2,actions:110,active_visits:7,seconds:4000,median_seconds:520,median_seconds_active:520}],actions:[{who:'anon',action:'view',n:90,visits:28,people:0},{who:'member',action:'play',n:9,visits:3,people:2},{who:'anon',action:'play',n:4,visits:2,people:0}]}},error:null});
         if(name==='admin_usage') return Promise.resolve({data:{days:args.days,by_day:[{d:'2026-11-22',anon:12,member:2},{d:'2026-11-23',anon:30,member:5}],funnel:[{who:'anon',visits:42,stayed:30,chose:21,panel:18,played:6,took:9,shared:2,median_seconds:95},{who:'member',visits:7,stayed:7,chose:6,panel:5,played:3,took:4,shared:1,median_seconds:631}],actions:[{action:'view',n:200,member:40}],views:[{k:'map',n:40,member:6}],places:[{k:'cty:JP',n:12,member:3},{k:'city:MX:Tijuana',n:2,member:0}],genres:[{k:'mov:citypop',n:4,member:1}],decades:[{k:1980,n:15,member:2}],services:[{k:'spotify',n:6,member:3}],members:[{id:'u3',handle:'bix',visits:4,events:60,last:'2026-11-23T05:05:13Z',trips:3,reviewed:2}],trips:{total:3,rated:1,reviewed:2,mean_rating:8,by_status:{loved:1,copied:1,left:1}}},error:null});
         if(name==='admin_set_profile'){ const p=st.people.find(x=>x.id===args.target); p.role=args.new_role; p.status=args.new_status; return Promise.resolve({error:null}); } },
      auth:{
@@ -221,8 +222,10 @@ with sync_playwright() as pw:
         p.click('#acctnew'); p.wait_for_timeout(300)
         assert '1234-ABCD-0010' in p.inner_text('#acctbox') and 'Expires in 14 days' in p.inner_text('#acctbox'); shot(p, 'acct_active_' + name)
         assert p.evaluate('document.documentElement.scrollWidth > innerWidth') is False
-        p.click('#acctout'); p.wait_for_timeout(300)
-        assert p.is_visible('#acctin') and 'Travelling as a guest' in p.inner_text('#view-me')
+        p.click('#acctout'); p.wait_for_timeout(500)
+        # signing out returns to the landing page; behind it the account page is the guest's
+        assert p.locator('#landing').count() == 1 and 'Sign in with Google' in p.inner_text('#landing'), 'no landing page after signing out'
+        assert 'Travelling as a guest' in p.inner_text('#view-me')
         assert not errs, errs; b.close(); print('ok pending to active', name)
 
     # 3. Active tester: a copied prompt becomes a trip in the database, marks and removal follow, events are sent.
@@ -265,21 +268,27 @@ with sync_playwright() as pw:
         b, p, errs, asked = open_page(pw, vp, init={'profile': {'handle': 'jon_m', 'role': 'owner', 'status': 'active'}, 'trips': [dict(old, user_id='u3')]}, dark=dark)
         p.click('#whobtn'); p.wait_for_timeout(300); p.click("[data-page='admin']"); p.wait_for_timeout(600)
         # Usage is the first part: both kinds of visitor side by side, signed-in people listed
-        txt = p.inner_text('#view-me').lower(); assert 'how far visits get' in txt and 'not signed in' in txt and 'signed in' in txt and 'japan' in txt and 'city pop' in txt and '1980s' in txt and 'bix' in txt and 'nearly full' in txt and '212,000 of 250,000' in txt, txt
-        assert '49' in p.inner_text('.mestats'), p.inner_text('.mestats')
+        # Summary: people, visits, actions, per visit, time and plays are separate, labelled figures; one chart, switchable
+        txt = p.inner_text('#view-me').lower(); assert 'how far visits get' in txt and 'not signed in' in txt and 'people signed in' in txt and 'actions per visit' in txt and 'time per visit' in txt, txt
+        g = p.inner_text('.usgrid').lower(); assert '49' in g and '13' in g and 'in 5 visits' in g and '2 signed-in people' in g, g
         shot(p, 'admin_' + name)
+        p.select_option('#usmetric', 'a:play'); p.wait_for_timeout(300); assert 'played a song' in p.inner_text('.uscap').lower() and p.locator('[data-usmode]').count() == 2
+        p.click("[data-usmode='visits']"); p.wait_for_timeout(200); assert 'visits in which it happened' in p.inner_text('.uscap').lower()
+        # Features: each with times, visits and people; a row sets the chart
+        p.click("[data-ustab='features']"); p.wait_for_timeout(300); f = p.inner_text('.usfeat').lower(); assert 'played a song' in f and 'opened a view' in f, f
+        shot(p, 'admin_features_' + name)
+        p.click("[data-ustab='content']"); p.wait_for_timeout(300); txt = p.inner_text('#view-me').lower(); assert 'japan' in txt and 'city pop' in txt and '1980s' in txt, txt
+        p.click("[data-ustab='people']"); p.wait_for_timeout(300); assert 'bix' in p.inner_text('#view-me').lower()
+        p.click("[data-ustab='log']"); p.wait_for_timeout(300); txt = p.inner_text('#view-me').lower(); assert 'nearly full' in txt and '212,000 of 250,000' in txt, txt
+        p.click("[data-ustab='summary']"); p.wait_for_timeout(300)
         p.click("[data-addays='30']"); p.wait_for_timeout(500); assert any('admin_usage {"days":30}' in c for c in p.evaluate("window.__sb.calls"))
         # Ideas: add one, it goes to the top; drag the third above the first; open one and change its state
-        p.click("[data-adtab='ideas']"); p.wait_for_timeout(500); assert p.locator('.idrow').count() == 3
-        p.fill('#idnew', 'A passport of stamps'); p.press('#idnew', 'Enter'); p.wait_for_timeout(400)
-        assert p.locator('.idrow').first.inner_text().startswith('1A passport') or 'A passport' in p.locator('.idrow').first.inner_text()
-        h = p.locator('.idrow').nth(3).locator('.idh').bounding_box(); p.mouse.move(h['x'] + 10, h['y'] + 20); p.mouse.down(); p.mouse.move(h['x'] + 10, h['y'] + 20 - 56 * 3 - 10, steps=6); p.mouse.up(); p.wait_for_timeout(500)
-        assert 'Guess the decade' in p.locator('.idrow').first.inner_text(), p.inner_text('#idlist')
-        shot(p, 'admin_ideas_' + name)
-        p.locator('.idrow').first.locator('.idmain').click(); p.wait_for_timeout(400); p.click("[data-idst='done']"); p.wait_for_timeout(400)
-        assert p.evaluate("window.__sb.ideas.find(x=>x.id===3).status") == 'done'; p.evaluate("UI.sheet.close()"); p.wait_for_timeout(300)
-        assert p.locator('.idrow').count() == 3
-        # Requests
+        # Roadmap (in place of Ideas): the whole plan as a bar, coverage bars, and the items by state
+        p.evaluate("window.__ROADMAP={generated:'2026-11-28T20:00Z',total:10,done:4,next:2,coverage:[{label:'Countries with year-by-year song lists',n:41,of:226,note:''},{label:'Prompt languages',n:42,of:null,note:''}],items:[{id:'1.5a',section:1,sectionTitle:'First visit and shuffle',state:'dev',tag:'dev',title:'A shared link no longer skips the landing page',text:'A shared link no longer skips the landing page.'},{id:'3.6',section:3,sectionTitle:'Genre research',state:'todo',tag:'',title:'Tier A',text:'Tier A.'},{id:'0.1',section:0,sectionTitle:'Working system',state:'done',tag:'done',title:'Repository',text:'Repository.'}]}")
+        p.click("[data-adtab='roadmap']"); p.wait_for_timeout(500); txt = p.inner_text('#view-me').lower()
+        assert 'the whole roadmap' in txt and '4 of 10' in txt and '41 of 226' in txt and 'shared link' in txt and 'on the test site' in txt, txt
+        shot(p, 'admin_roadmap_' + name)
+        p.click("[data-rmshow='todo']"); p.wait_for_timeout(200); txt = p.inner_text('#view-me').lower(); assert 'tier a' in txt and 'shared link' not in txt, txt
         p.click("[data-adtab='requests']"); p.wait_for_timeout(400); txt = p.inner_text('#view-me').lower()
         assert 'listener test · japan · 1985' in txt and 'asked 3 times' in txt, txt
         p.click("[data-rq='7']"); p.wait_for_timeout(400); assert 'PROMPT TEXT' in p.input_value('.adprompt')

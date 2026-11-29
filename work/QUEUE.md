@@ -6,7 +6,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 
 ---
 
-**Order (lead, 28 Nov):** H29, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). 84 genres are in the tree with no definition; later batches take the next eight, tier 2 first, then by significance and fame.
+**Order (lead, 28 Nov):** H38, H29, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). 84 genres are in the tree with no definition; later batches take the next eight, tier 2 first, then by significance and fame.
 
 **Order (lead, 24 Nov evening):** a run takes the first open assignment that has no claim branch. A name in the starting message has not been honoured reliably, so the order of this file is the priority: the genre test, the genre stories, then the chart-source survey come first.
 
@@ -31,6 +31,13 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 ## H28. Genre stories for the course, chapters 9 to 11
 - **State:** handed back 2026-11-24; as H26.
 - **Model, ask, hand back:** as H26 with `genres.H28.json`.
+
+## H38. Chinese-language charts: Hong Kong, Taiwan, mainland China (roadmap 4.9; the owner's first data priority)
+- **State:** open
+- **Model:** Opus.
+- **Why:** most of the people the owner will share the app with are ethnically Chinese (Vancouver: Cantonese and Mandarin speakers). There are no year lists for CN, HK or TW in `data/`.
+- **Ask:** year-by-year song lists for Hong Kong, Taiwan and mainland China, as far back as sources go, from pages a script can read. Start with Chinese Wikipedia (the lead confirmed on 28 Nov that `tools/check_evidence.py` reads it): the yearly winners' pages of RTHK's Top Ten Chinese Gold Songs (十大中文金曲, from 1978; year pages are named like 第八屆十大中文金曲得獎名單), the Ultimate Song Chart Awards (叱咤樂壇流行榜, from 1988), Jade Solid Gold (勁歌金曲), the China Music Chart (中国歌曲排行榜), the Global Chinese Music Chart (全球华语歌曲排行榜), Hit FM's yearly hundred singles (Taiwan), Golden Melody Awards song of the year, and any yearly chart pages for QQ Music / Tencent and CCTV-15 that a script can read. Then Baidu Baike or the charts' own sites if they do not refuse scripts (do not get around a bot check). An awards list is not a sales chart: record for each source what it measures (jury award, radio play, votes, streams).
+- **Hand back:** as the chart helpers did (`work/2026-11-24-wikicharts/` for the shape): `sources.json` (source, what it measures, address pattern, years covered, reads with our tool or why not) and `chart.rows.json` (country, year, rank or award, artist and title exactly as the page writes them in Chinese, plus pinyin or the usual English name if the page gives one, the address and the exact string copied from the raw page). Every row must pass `tools/check_evidence.py`. Report per country: years covered, songs per year, what is missing, and which decades have nothing a script can read.
 
 ## H29. Chart sources for the countries that have none (roadmap 2.17c; was H23)
 - **State:** open

@@ -73,5 +73,5 @@ function build(){ const el=document.createElement('div'); el.id='landing'; el.se
   el.querySelector('#lsign').onclick=()=>{ try{ if(shared) sessionStorage.setItem(LK,location.search); }catch(e){} try{ window.TRACK&&window.TRACK('landing',{to:'signin',shared}); window.TRACKFLUSH&&window.TRACKFLUSH(); }catch(e){}
     if(window.ACCOUNT&&window.ACCOUNT.signIn) window.ACCOUNT.signIn(); else if(window.ACCOUNT) { close(); window.ACCOUNT.open(); } };
   return el; }
-window.LANDING={ up:false };
+window.LANDING={ up:false, show(){ if(!document.getElementById('landing')){ this.up=true; build(); } } };
 if(asked||(!anon()&&!hasSession()&&!skip&&!navigator.webdriver)){ window.LANDING.up=true; build(); }

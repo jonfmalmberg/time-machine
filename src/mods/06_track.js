@@ -14,7 +14,9 @@ async function flush(){ if(!Q.length) return; const batch=Q; Q=[];
     await fetch(C.url+'/rest/v1/anon_events',{method:'POST',keepalive:true,headers:{'apikey':C.key,'Authorization':'Bearer '+C.key,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(batch)});
   }catch(e){} }
 setInterval(flush,20000);
-document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden') flush(); });
+/* how long the page was on screen: counted while visible, reported each time it is hidden (the last report of a visit is its length) */
+let vis0=document.visibilityState==='visible'?Date.now():0, visMs=0;
+document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden'){ if(vis0){ visMs+=Date.now()-vis0; vis0=0; } if(C&&C.on) Q.push({session:SES,action:'time',ref:{s:Math.round(visMs/1000)}}); flush(); } else vis0=Date.now(); });
 window.TRACK=track; window.TRACKFLUSH=flush;
 
 /* what gets recorded */

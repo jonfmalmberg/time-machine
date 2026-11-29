@@ -50,7 +50,9 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 0.9 Bring in what the weekly task saved to the old artifact's database before it was moved (at least the run of 22 November).
 - 0.10 `done 23 Nov` Requests: one playlist panel for genres and for place and time, each with a Research row and a Synthetic listener test row (done, requested, or a button). Research is asked for by country and decade, a wide time filter sharing one request between its decades; listener tests log the filters as they are; the owner can ask for a rerun and sees the list on the Admin page. Released to the live site after three review rounds.
 - 0.11 `done 23 Nov` [`ARCHITECTURE.md`](ARCHITECTURE.md): how the site is built, the data model as it is, what is in the database, what each test proves and does not, and the main decisions with their reasons. Kept current with every change of shape.
-- 0.8 **(owner)** Housekeeping: delete the `accounts`, `seed` and `add-readme` branches and close pull request 1; set Cloudflare build watch paths to exclude `db/*`, `tests/*`, `docs/*`, `*.md`; add `http://localhost:8000/**` to the dev sign-in redirect list.
+- 0.8 `review` **(owner)** Housekeeping: delete the `accounts`, `seed` and `add-readme` branches and close pull request 1; set Cloudflare build watch paths to exclude `db/*`, `tests/*`, `docs/*`, `*.md`; add `http://localhost:8000/**` to the dev sign-in redirect list.
+
+- 0.12 `dev` (owner, 28 Nov) Helper reports: a run reads the current `dev`, never a stale copy; an abandoned claim is retaken; the report to the lead is a full comment on the run log, and the chat message tells the owner what was done, that it was reported, and what, if anything, he must do (`work/README.md`).
 
 **Done when:** the tracker is live, Jon has approved the style guide, and a listener test can be rerun from its recorded version.
 
@@ -68,11 +70,12 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 1.5b Per-service track ids for songs (Apple first, by the free iTunes lookup; then YouTube video ids; Spotify needs the owner's developer app), so the play arrow opens the song itself and ready-made playlists and in-app YouTube playback become possible.
 - 1.5c A mixed-place filter with no list of its own should not fall back to an unrelated list.
 - 1.5a Ready-made playlists: a link to a real playlist on a service, stored per place and time or genre, offered first under "Get the playlist" where one exists.
-- 1.5a `night` (owner, 28 Nov) A shared link no longer skips the landing page for someone who is not signed in: the linked view waits behind it and opens on either button, and the link survives the trip to Google and back. Not yet tried with a real Google sign-in.
-- 1.5b `night` (owner, 28 Nov) The landing Earth is a true globe (orthographic projection), not a flat picture sliding past.
-- 1.5c `night` (owner, 28 Nov) The walkthrough is shown only to an account that is minutes old, not to a returning member on a new device.
-- 1.5d **Top of the product track (owner, 28 Nov: everyone he has shown the app to is confused about what it is for).** The landing page and the walkthrough must show, not tell, what the app does and why to use it, and make a newcomer want to try it at once. No write-ups. Before-and-after screenshots to the owner first. `night`, first version built 28 Nov: the landing page turns the globe to a real place and year and lists three of its songs, changing every five seconds; one tap goes there with the songs open; the headline is one line; the walkthrough is three hints. Waiting for the owner's reaction to the screenshots.
-- 1.5e `night` (owner, 28 Nov) Song lists were capped at 16 because the list was built as seeds for a Spotify prompt. The list a visitor sees is now up to 40 songs; a list shorter than 30 is filled out from the hits of the years just before, the decade's list and the sounds alive there, below a dividing line (`DECISIONS.md` D42). A place with no home-grown data still shows a short or empty "Made there" list: that is data, roadmap 4.
+- 1.8 `dev` (owner, 28 Nov) A shared link no longer skips the landing page for someone who is not signed in: the linked view waits behind it and opens on either button, and the link survives the trip to Google and back. Not yet tried with a real Google sign-in.
+- 1.9 `dev` (owner, 28 Nov) The landing Earth is a true globe (orthographic projection), not a flat picture sliding past.
+- 1.10 `dev` (owner, 28 Nov) The walkthrough is shown only to an account that is minutes old, not to a returning member on a new device.
+- 1.11 **Top of the product track (owner, 28 Nov: everyone he has shown the app to is confused about what it is for).** The landing page and the walkthrough must show, not tell, what the app does and why to use it, and make a newcomer want to try it at once. No write-ups. Before-and-after screenshots to the owner first. `dev`, first version built 28 Nov: the landing page turns the globe to a real place and year and lists three of its songs, changing every five seconds; one tap goes there with the songs open; the headline is one line; the walkthrough is three hints. Waiting for the owner's reaction.
+- 1.13 `dev` (owner, 28 Nov) Signing out returns to the landing page.
+- 1.12 `dev` (owner, 28 Nov) Song lists were capped at 16 because the list was built as seeds for a Spotify prompt. The list a visitor sees is now up to 40 songs; a list shorter than 30 is filled out from the hits of the years just before, the decade's list and the sounds alive there, below a dividing line (`DECISIONS.md` D42). A place with no home-grown data still shows a short or empty "Made there" list: that is data, roadmap 4.
 - 1.6 Make choosing a from-to range of years easy to find. It exists but is buried.
 - 1.7 Report: what the first weeks of the usage log show about Random and first visits, and what to change.
 
@@ -87,7 +90,7 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 2.2 `review` Report: open music data sources: [`research/2026-11-23-open-data-sources.md`](research/2026-11-23-open-data-sources.md). MusicBrainz, Wikidata, Discogs, ListenBrainz, Cover Art Archive, AcousticBrainz: what each holds, how it is obtained, licence wording, identifiers, limits. Main findings: only MusicBrainz gives a recording a stable identifier; its genre tags are in the non-commercial part; AcousticBrainz has ended; no open national chart archive was found. Four pages were not read (listed in the report).
 - 2.3 `done 23 Nov, on dev` The schema: [`proposals/2026-11-23-schema.md`](proposals/2026-11-23-schema.md), accepted by the owner and built. Songs, artists, releases and evidence have standalone keys in central files; scopes hold research state; links say which songs belong to which genre or country-year; credits point at individual artists.
 - 2.7 `done 23 Nov, on dev` The existing data moved into the schema; the built page is byte-identical before and after. Left for later steps: possible duplicate songs (809 listed), chart songs mapped to genres, compositions, weights, evidence strings.
-- 2.13 `first part done 23 Nov, on dev` The tree layout method runs on today's data: `tools/layout/optimise.py` (check, place, optimise) and `tests/layout.py`. The stored layout is valid by the method's own rule; its cost is reproduced to within 0.24%, and the cause of that remainder was not found (the original's exact inputs are gone). `place` gives a new genre a row without moving any existing one. Not yet done: adding rways and Korean minyo (their records need sources first: helper assignment H14), a new tradition as a new lane, and running the layout inside the build.
+- 2.13 `done 24 Nov` The tree layout method runs on today's data: `tools/layout/optimise.py` (check, place, optimise) and `tests/layout.py`. The stored layout is valid by the method's own rule; its cost is reproduced to within 0.24%, and the cause of that remainder was not found (the original's exact inputs are gone). `place` gives a new genre a row without moving any existing one. Not yet done: adding rways and Korean minyo (their records need sources first: helper assignment H14), a new tradition as a new lane, and running the layout inside the build.
 - 2.14 Tiers in the data: each scope stores its size estimate (how many songs exist that fit, with its basis and confidence), its own target per tier, the tier reached and the tier accepted by test, as the research tiers proposal describes. The scope files have the place for it; nothing fills it yet. The size estimates from the genre batches are the first input.
 - 2.15 Evidence for the data already in the site. The 10,700 songs moved from the old files have no recorded evidence string: year lists carry a source address only, genre playlists and decade lists carry nothing. By the rule "no made-up data" they are unverified, and the site should say so until they are checked. Plan the backfill by scope in the weighted order, and show the checked share on the status card.
 - 2.4 Proposal: regions. Which ones, how fine-grained, and how a place with no music data looks and behaves on the globe and in lists.
@@ -99,14 +102,14 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 2.11 Proposal: what "a database of all music" means in practice: our own records for what we have researched, plus MusicBrainz identifiers that point at everything else, not a copy of the world's catalogue. Each song and album carries its MusicBrainz identifier where one exists, which also unlocks album art (see milestone 7).
 - 2.12 `review` Proposal: research in tiers, with weights and acceptance tests: [`proposals/2026-11-23-research-tiers.md`](proposals/2026-11-23-research-tiers.md). Depth tiers for genres (to 25 and 50 songs) and for country-years (6, 20, 50, 100), a weighted breadth-first order, weights on songs, and an acceptance test for each scope and pass. Shapes 2.3, 2.6, 2.8 and milestones 3 and 4.
 - 2.16 Validation per field (`DECISIONS.md` D13, D14; [`proposals/2026-11-24-validation.md`](proposals/2026-11-24-validation.md)): merge duplicate songs and show each song once in the Data tab; release year and artist country checked against MusicBrainz; chart sources validated once, with chart position; kind of genre tie; state of each fact shown in the app. `review` 23 Nov: first step built (182 duplicates merged, test added, Data tab shows each song once). The rest not started.
-- 2.17 Charts from Wikipedia's list pages (`DECISIONS.md` D16): read about 1,170 pages by script into candidates; ingest step for place-and-time lists with chart position; then the release-year check over the new songs.
-- 2.17a `dev` Chart ingest (`DECISIONS.md` D22): rows checked against the live page enter as `charted` year lists. Remaining: the pages not yet read (United Kingdom top tens, Oricon, Billboard number ones), weeks at number one, decade pages whose rows carry no year.
-- 2.17b Where chart artists are from (helpers H16 to H19), then `charted` becomes `home` or `foreign` and "Made there" works for these lists.
-- 2.17c Chart sources for the 185 countries without year lists, most populous first (helper H23; `docs/research/2026-11-24-data-quality.md`).
-- 2.17d `dev` Weeks at number one from the dates in the rows; 573 of 831 chart country-years ranked by them (`DECISIONS.md` D33). Remaining: peak position and weeks in the top ten for the United Kingdom pages; decade pages.
+- 2.17 `done 24 Nov` Charts from Wikipedia's list pages (`DECISIONS.md` D16): read about 1,170 pages by script into candidates; ingest step for place-and-time lists with chart position; then the release-year check over the new songs.
+- 2.17a `live` Chart ingest (`DECISIONS.md` D22): rows checked against the live page enter as `charted` year lists. Remaining: the pages not yet read (United Kingdom top tens, Oricon, Billboard number ones), weeks at number one, decade pages whose rows carry no year.
+- 2.17b `done 24 Nov` Where chart artists are from (helpers H16 to H19), then `charted` becomes `home` or `foreign` and "Made there" works for these lists.
+- 2.17c `doing` Chart sources for the 185 countries without year lists, most populous first (helper H23; `docs/research/2026-11-24-data-quality.md`).
+- 2.17d `live` Weeks at number one from the dates in the rows; 573 of 831 chart country-years ranked by them (`DECISIONS.md` D33). Remaining: peak position and weeks in the top ten for the United Kingdom pages; decade pages.
 - 2.19 Combine step: a link records its source table; the master list for a country-year is built from all its tables by a stated rule (`DECISIONS.md` D30).
-- 2.20 Shape test for every text field in `tests/data.py` (debris from tables, sentences where a name should be).
-- 2.21 `dev` Chart credits split with the links the origin helpers read: 1,279 split, 138 duplicate songs merged. Remaining: 2,090 unsplit credits (no helper record, leftover words, or an article name that differs from the credit); spelling variants of titles.
+- 2.20 `done 24 Nov` Shape test for every text field in `tests/data.py` (debris from tables, sentences where a name should be).
+- 2.21 `live` Chart credits split with the links the origin helpers read: 1,279 split, 138 duplicate songs merged. Remaining: 2,090 unsplit credits (no helper record, leftover words, or an article name that differs from the credit); spelling variants of titles.
 - 2.18 Load a country's lists on demand instead of carrying every list in the page.
 
 **Done when:** the schema, regions and weights are approved, the data has moved, and both kinds of test run from the registry.
@@ -116,16 +119,16 @@ Milestone 0 comes first because everything else depends on being able to see and
 **Goal:** every genre has a definition, characteristic songs and passing tests.
 **Why:** Jon's first research priority. 132 genres currently have a name and nothing else.
 
-- 3.1 Plan: the 132 genres split into batches of one run each, ordered by how likely people are to look for them.
-- 3.2 Onward: one item per batch. Each batch is researched into the schema, run through the listener and completeness tests, and either passes or is flagged with what fell short.
+- 3.1 `done 23 Nov` Plan: the 132 genres split into batches of one run each, ordered by how likely people are to look for them.
+- 3.2 `doing` Onward: one item per batch. Each batch is researched into the schema, run through the listener and completeness tests, and either passes or is flagged with what fell short.
 
-- 3.3 Six new genres from the suggestions note: done 28 Nov (H22; `DECISIONS.md` D38).
-- 3.4 The 84 genres in the tree with no definition: helper batches of eight (H30 onward), tier 2 first.
-- 3.5 Other names in search (alias, part, umbrella, not in the tree yet): done 28 Nov for MusicBrainz's 2,227 terms (D37). 159 unsure answers are held in `work/2026-11-28-terms/out/` for a second look.
+- 3.3 `done 28 Nov` Six new genres from the suggestions note: (H22; `DECISIONS.md` D38).
+- 3.4 `doing` The 84 genres in the tree with no definition: helper batches of eight (H30 onward), tier 2 first.
+- 3.5 `done 28 Nov` Other names in search (alias, part, umbrella, not in the tree yet) for MusicBrainz's 2,227 terms (D37). 159 unsure answers are held in `work/2026-11-28-terms/out/` for a second look.
 - 3.6 Styles the tree does not hold, tier A: 40 new records in five batches of eight (A1 to A5), each researched, reviewed, integrated and rewired as set out in [`research/2026-11-28-styles-not-in-the-tree.md`](research/2026-11-28-styles-not-in-the-tree.md). Order: A1 (hard rock, blues rock, folk rock, country and southern rock, emo, nu metal, industrial, post-rock), A2 (hardcore techno, musical theatre, new age, easy listening, Hindu devotional song, nasheed, Cajun, minstrelsy), A3 (Chinese revolutionary song, marchinha, guarania, dimotiko, chanson québécoise, Bhojpuri pop, lambada, gwo ka), A4, A5. Helper assignments H33 to H37, interleaved with 3.4.
 - 3.7 After each A batch is integrated: move its terms from "not in the tree yet" to the new record, and narrow the neighbours' definitions it takes from.
 - 3.8 Tier B: 79 further records, after 3.4 and 3.6. Not yet ordered among themselves.
-- 3.9 Tier C (516 search pointers): `night` the search now records which row is chosen and which words find nothing. To do: a table in Admin, Usage, of the most tapped pointers and the most common misses; promote from it.
+- 3.9 `doing` Tier C (516 search pointers): the search (on the test site) now records which row is chosen and which words find nothing. To do: a table in Admin, Usage, of the most tapped pointers and the most common misses; promote from it.
 - 3.10 Terms outside MusicBrainz's list (other vocabularies, other languages) are not covered yet.
 
 **Done when:** the coverage table shows every genre passed or flagged.
@@ -138,6 +141,8 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 4.1 Plan: the list of country-decades to research, in priority order, with an estimate per batch.
 - 4.2 Onward: one item per batch, tested and passed or flagged as in milestone 3.
 - Research already flagged (Nigeria 1970s, Malaysia 1960s, Quebec in French for the 1970s, Sweden before 1950) stays flagged. It is not retried before milestone 11.
+
+- 4.9 **Chinese-language coverage, first on the data track (owner, 28 Nov).** Most people the owner will share the app with are ethnically Chinese; the app will not land without mainland China, Hong Kong and Taiwan. The data has no year lists for China (that is a gap in our data, not a lack of sources). Sources a script can read were checked on 28 Nov: Chinese Wikipedia has year pages for RTHK's Top Ten Chinese Gold Songs (Hong Kong, from 1978), the Ultimate Song Chart Awards (Hong Kong, from 1988), the China Music Chart 中国歌曲排行榜 and the Global Chinese Music Chart. To find: Jade Solid Gold, Hit FM's yearly hundred (Taiwan), Tencent/QQ Music year charts, CCTV-15's chart. Helper assignment H38, first in the queue. The owner also wants the hard non-English movements reviewed by a Chinese model (Qwen, Kimi); the lead cannot call one from here, so that review is his to run or to connect.
 
 **Done when:** the planned list is passed or flagged in the coverage table.
 
@@ -152,7 +157,7 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 5.2 Report: for genres with enough data, compare the characteristic "golden era" list with what the filters produce. Recommend whether a genre is simply a named filter, or whether "characteristic songs" should be a switch on the shared filter.
 - 5.3 Build whichever 5.2 concludes, after review.
 - 5.3a `review` Essential or Popular: with one genre as the genre filter, the playlist holds either the genre's own hand-picked songs (Essential) or what was most heard in the chosen place and time (Popular). Set in the genre filter; place and time chips are greyed while Essential is shown. This is the "switch on the shared filter" of 5.2, built ahead of the report at the owner's request.
-- 5.3b Map chart songs to genres, so Popular with a genre filter shows that genre's hits and not every hit of the place and time. Needs a genre on each chart song (today they carry only a loose "scene" word). Depends on 2.16 and 2.17.
+- 5.3b `doing` Map chart songs to genres, so Popular with a genre filter shows that genre's hits and not every hit of the place and time. Needs a genre on each chart song (today they carry only a loose "scene" word). Depends on 2.16 and 2.17.
   Plan: `docs/research/2026-11-24-data-quality.md`, "Genres for chart songs"; first data from helper H25.
 - 5.3c Essential songs follow the time filter: a year on every essential song (many have none, see 2.16), then Essential narrowed to the chosen years, with a clear state when the years leave nothing.
 - 5.4 Proposal, then build: selecting a country, a city or a genre on the map without the current overlap.
@@ -188,13 +193,13 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 7.6 `dropped 2026-11-23` The playlist panel sitting above the tab bar on phones (branch `panel-above-tabs`). The owner does not want it as built: the panel is the output, it covered the map or tree so reselecting behind it was of little use, and it took space from the playlist. The panel and the tabs are to be looked at again with the rest of the phone layout.
 - 7.7 Album art back on, without lookups: where a song or its album has a MusicBrainz identifier (2.11), the browser loads the cover straight from the Cover Art Archive. No images are stored by us, because the archive gives no licence for copies.
 - 7.8 `done 23 Nov, on dev` Region colours on the tree, the map and the tunnel now come from Apple's system colours, light and dark (Human Interface Guidelines, Color, Specifications, values as updated June 2025). Europe indigo, North America blue, Caribbean purple, Latin America green, Africa brown, Middle East and North Africa cyan, South Asia orange, Central Asia yellow, East Asia red, Southeast Asia and Oceania mint. Not yet on the live site.
-- 7.9 `provisional, on dev` Status flags and explanation cards in the playlist panel: one coloured word per row, and a card saying what was tested, the standard, the result against it, and how it was run. Still to do before it is final: show the tier a scope has reached and that scope's own standard (needs 2.14), and a card for each new kind of test (recall, evidence, genre listener) as they are registered.
+- 7.9 `live` Status flags and explanation cards in the playlist panel: one coloured word per row, and a card saying what was tested, the standard, the result against it, and how it was run. Still to do before it is final: show the tier a scope has reached and that scope's own standard (needs 2.14), and a card for each new kind of test (recall, evidence, genre listener) as they are registered.
 - 7.11 `released 2026-11-23` Research rows and cards carry an Unverified flag: every list on the site was collected before sources were checked claim by claim, and says so. Branch `unverified-flag`.
 - 7.10 `released 2026-11-23` Light-mode versions of the globe and the tunnel, branch `light-space`. The tunnel is drawn as ink on a pale ground in the light theme (colour is multiplied instead of added, since light on a pale ground washes out); the area around the satellite globe and beyond the flat map takes the page's ground colour. The satellite globe in light mode could not be looked at in the workspace (the imagery does not load there). Owner's review 23 Nov: globe and tunnel work; the light tunnel now darkens toward the centre so it still reads as a tunnel.
 - 7.12 `review` Tunnel lens (owner, 23 Nov): one finger, or the mouse, opens a lens that stretches the sky at that point and names the stars in it, whatever their strength; time moves with two fingers or the wheel. One-finger drag no longer scrubs time. Helps with prominence (issue 81) by making small genres readable, but does not change which genres lead by default.
-- 7.13 `dev` List and Data redone as inset lists with folded filters (`DECISIONS.md` D26).
-- 7.15 `night` (owner, 28 Nov) Desktop top bar: title, view tabs toward the left, actions and the account button at the far right.
-- 7.14 Switch-off list (`DECISIONS.md` D34). `main`: the five kinds of journey. To add, in this order: each view tab (Tunnel, Data, Journey), the landing page, the guided start, the trip feedback row, Where next, visitor requests, the Listen pane's "in development" rows, the admin Ideas part. Then: a switch the owner can flip on the admin page without a release (needs a small public settings file or function).
+- 7.13 `live` List and Data redone as inset lists with folded filters (`DECISIONS.md` D26).
+- 7.15 `dev` (owner, 28 Nov) Desktop top bar: title, view tabs toward the left, actions and the account button at the far right.
+- 7.14 `first part done 24 Nov` Switch-off list (`DECISIONS.md` D34). `main`: the five kinds of journey. To add, in this order: each view tab (Tunnel, Data, Journey), the landing page, the guided start, the trip feedback row, Where next, visitor requests, the Listen pane's "in development" rows, the admin Ideas part. Then: a switch the owner can flip on the admin page without a release (needs a small public settings file or function).
 
 **Done when:** Jon has reviewed each screen on his phone against the style guide.
 
@@ -209,20 +214,26 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 8.3 Human scores and synthetic scores stored separately for the same things.
 - 8.4 A listener's control for the blend, from "memorable" to "archival and new".
 - 8.5 Tester issues: submit and vote; principal testers can file to a priority list; nothing is workable until Jon approves it.
-- 8.5a `dev` Admin usage for signed-in and anonymous visits side by side (`DECISIONS.md` D24).
-- 8.5b `dev` Ideas list on the admin page, ordered by dragging (D24).
-- 8.5c `dev` Trip feedback row in the playlist panel; a trip is logged on play (D23).
+- 8.5a `live` Admin usage for signed-in and anonymous visits side by side (`DECISIONS.md` D24).
+- 8.5b `live` Ideas list on the admin page, ordered by dragging (D24).
+- 8.5c `live` Trip feedback row in the playlist panel; a trip is logged on play (D23).
 - 8.5d Marks on single songs (needs song keys on the page, 10.3).
 - 8.6 Admin view of reports and issues with their states.
 - 8.7 Report, repeating: what the data says and what Claude proposes to change.
+
+- 8.9 **Admin, Usage, second version (owner, 28 Nov).** The page is one long scroll and its numbers are unclear (is "played a song" people or plays?). Wanted: a summary of the most important things first; then tabs per kind of metric; people, actions in total, actions per visit and time per visit kept apart and labelled; a chart over time that can be switched to any metric, so a feature's use can be followed. Screenshots to the owner first. `dev`, first version built 28 Nov: Summary, Features, Places and music, People, Log; figures labelled as people, visits, actions, per visit and time; one chart switchable to any measure and, for a feature, between times done and visits; time on screen now recorded by the page. Needs `db/009_admin_usage_series.sql` (run on dev; prod waits for the owner's approval; without it the page still works, minus the day-by-day chart).
+
+- 8.10 **Every signed-in person has a handle (owner, 28 Nov).** Future social features (a message board, sharing favourites) need a public name that is not their Google identity. A new account chooses a handle before anything else; an existing account without one is asked on its next visit. Decide which features are for signed-in people only; all social features are.
+
+- 8.11 **The roadmap visible in Admin, in place of Ideas (owner, 28 Nov).** The Ideas tab does not reflect how the work actually flows (the owner comments in chat, the lead puts it on the roadmap and does it). Wanted: (a) the roadmap itself as an ordered list of items with completion status, read from the same source the lead works from, showing what is scheduled before the next release; (b) an overview with progress bars refreshed by a script at each build: countries covered, genres covered, languages covered and the like, and one bar for the roadmap as a whole. `dev`, built 28 Nov (`DECISIONS.md` D43): Admin, Roadmap reads `roadmap.json`, which the build writes from this file and from `data/`.
 
 **Done when:** a tester's report reaches Jon in a form he can approve or decline in one step, and the first findings report has led to a change.
 
 ## 9. Journeys
 
-- 9.0 `dev` The course, version 1: eleven chapters by era in the Journey tab (`DECISIONS.md` D25; proposal `docs/proposals/2026-11-24-journeys-and-course.md`).
-- 9.0a `dev` Course lectures: a thesis and a lecture per chapter, shown as not yet checked (`DECISIONS.md` D29). Source check: helper H24.
-- 9.0b **Next version of the course (owner, 24 Nov): every genre tells its own story.** A self-contained history per genre: what led up to it, where, who formed it, and why and how. Each movement is treated as a group of people with a story to tell, not as a definition. Shown on the course stop and on the genre's card. Sourced sentence by sentence (helpers H26 to H28 for the course's stops first; then every genre). The owner asked for this in the first brief for the course and the lead left it out of version 1.
+- 9.0 `live` The course, version 1: eleven chapters by era in the Journey tab (`DECISIONS.md` D25; proposal `docs/proposals/2026-11-24-journeys-and-course.md`).
+- 9.0a `live` Course lectures: a thesis and a lecture per chapter, shown as not yet checked (`DECISIONS.md` D29). Source check: helper H24.
+- 9.0b `review` **Next version of the course (owner, 24 Nov): every genre tells its own story.** A self-contained history per genre: what led up to it, where, who formed it, and why and how. Each movement is treated as a group of people with a story to tell, not as a definition. Shown on the course stop and on the genre's card. Sourced sentence by sentence (helpers H26 to H28 for the course's stops first; then every genre). The owner asked for this in the first brief for the course and the lead left it out of version 1.
 - 9.0c Thread chapters; a check at the end of a chapter.
 
 **Goal:** journeys people can set up without irritation and that deliver what they promise.
@@ -231,7 +242,7 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 9.1 Entry rebuilt on the app's own controls: the globe or place picker for where, the time slider for when. No typed place names, no arithmetic.
 - 9.2 Life journey: a choice between most historically accurate and most nostalgic, each checked with synthetic listeners.
 - 9.3 Traveller: say what your travelling looks like (regions, emphasis) before the route is made.
-- 9.4 Music history course: a narrative that ties the stops together, entries that open the genre's card, and selectable perspectives (for example a Western and a Chinese course).
+- 9.4 `live` Music history course: a narrative that ties the stops together, entries that open the genre's card, and selectable perspectives (for example a Western and a Chinese course).
 - 9.5 Discovery: replace the fixed walk with sliders over reviewed scores giving a ranked list, or remove it. Decided after 2.5 and 2.6.
 
 **Done when:** Jon can enter his own Japan and Canada life in under a minute and each journey type has passed its listener test.

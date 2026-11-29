@@ -158,13 +158,14 @@ async function adminLoad(){ const c=cl(); if(!c) return; AD.at=Date.now();
   if(curView()==='me'&&page==='admin') render(); }
 const pRow=p=>`<button type="button" class="rowb adp" data-ap="${p.id}"><span class="rmedia"><span class="avatar sm${p.status==='active'?'':' guest'}">${p.handle?esc(p.handle.slice(0,1).toUpperCase()):ic('person')}</span></span><span class="rmain"><b>${p.handle?esc(p.handle):'No handle yet'}</b><small>${esc((p.status==='active'?ROLEN[p.role]||p.role:p.status==='pending'?'Waiting':'Suspended')+' · joined '+fmtD(Date.parse(p.joined)))}</small></span>${p.status==='pending'?`<span class="lbtn primary adok" data-ok="${p.id}">Let in</span>`:`<span class="rchev">${ic('chev')}</span>`}</button>`;
 /* The admin page has four parts: Usage (what people did), People, Requests and Ideas (decision D24). */
-let ADTAB='usage'; try{ const v=localStorage.getItem('wmft-adtab'); if(['usage','people','requests','ideas'].includes(v)) ADTAB=v; }catch(e){}
+let ADTAB='usage'; try{ const v=localStorage.getItem('wmft-adtab'); if(['usage','people','requests','roadmap'].includes(v)) ADTAB=v; }catch(e){}
 function adminHtml(){ if(!AD.people&&!AD.err){ if(Date.now()-AD.at>3000) adminLoad(); return `<p class="fine adwait">Reading…</p>`; }
   if(Date.now()-AD.at>30000) adminLoad();
   const s=AD.stats||{}, P=AD.people||[], mine=me(), wait=P.filter(p=>p.status==='pending'), rest=P.filter(p=>p.status!=='pending'&&(!mine||p.id!==mine.id));
-  const tabs=[['usage','Usage'],['people','People'],['requests','Requests'+(s.requests?' '+s.requests:'')],['ideas','Ideas']];
+  const tabs=[['usage','Usage'],['people','People'],['requests','Requests'+(s.requests?' '+s.requests:'')],['roadmap','Roadmap']];   /* Roadmap took the place of Ideas (owner, 28 Nov); the ideas table is kept in the database, untouched */
   let h=`<div class="meadmin">${AD.err?`<p class="fine acctmsg">${esc(AD.err)}</p>`:''}<span class="seg adtabs" role="tablist">${tabs.map(([k,l])=>`<button type="button" role="tab" data-adtab="${k}" aria-pressed="${ADTAB===k}">${l}</button>`).join('')}</span>`;
   if(ADTAB==='usage') h+=usageHtml(s);
+  else if(ADTAB==='roadmap') h+=roadmapHtml();
   else if(ADTAB==='people') h+=`${wait.length?`<p class="shlabel">Waiting to be let in</p><div class="rows">${wait.map(pRow).join('')}</div>`:''}
     <p class="shlabel">Signed-in people</p>${rest.length?`<div class="rows">${rest.map(pRow).join('')}</div>`:`<p class="fine adnone">Nobody else has signed in yet.</p>`}
     <p class="fine">New accounts are let in at once. Approval will apply to filing issues and voting when those are built.</p>`;
@@ -172,38 +173,90 @@ function adminHtml(){ if(!AD.people&&!AD.err){ if(Date.now()-AD.at>3000) adminLo
   else h+=ideasHtml();
   return h+`</div>`; }
 
-/* Usage: one summary for signed-in people and for visitors, read from admin_usage(days) */
-let US={days:14,data:null,err:'',at:0,busy:false};
+/* Usage (second version, owner 28 Nov): a summary first, then tabs per kind of measure, and one chart that can be switched to
+   any measure. Two reads: admin_usage(days) for what was chosen and who came, admin_usage_series(days) for day-by-day counts.
+   Words are kept apart on purpose: a PERSON is a signed-in account (visitors who are not signed in cannot be counted as people),
+   a VISIT is one page load, an ACTION is one thing done, and a feature shows both how many times it was done and in how many visits. */
+let US={days:14,data:null,series:null,err:'',at:0,busy:false,tab:'summary',metric:'visits',mode:'n'};
+try{ US.tab=localStorage.getItem('wmft-ustab')||'summary'; }catch(e){}
 async function usageLoad(){ const c=cl(); if(!c||US.busy) return; US.busy=true; US.at=Date.now();
   try{ const r=await c.rpc('admin_usage',{days:US.days}); if(!r||r.error) throw (r&&r.error)||new Error('Not available.'); US.data=r.data; US.err=''; }
   catch(e){ US.err=(e&&e.message)||'Not available.'; US.data=null; }
+  try{ const r=await c.rpc('admin_usage_series',{days:US.days}); US.series=(r&&!r.error&&r.data&&r.data.by_day)?r.data:null; }catch(e){ US.series=null; }
   US.busy=false; if(curView()==='me'&&page==='admin'&&ADTAB==='usage') render(); }
+const ACTL={view:'Opened a view',filter:'Chose a place, time or genre',paneltab:'Switched tab in a playlist',play:'Played a song',listen:'Took a playlist to a music service',copy:'Copied a prompt or song list',open_link:'Opened an outside link',share:'Shared a link',random:'Used Random',platform:'Changed music service',landing:'Left the landing page',welcome:'Chose in the walkthrough',course:'Took a course step',search:'Chose a search result',searchmiss:'Searched and found nothing',travel:'Trip logged',journey:'Used a journey',request:'Asked for research'};
+const actL=a=>ACTL[a]||a;
 const VIEWN={map:'Map',list:'List',tree:'Tree',tunnel:'Tunnel',journey:'Journey',data:'Data',me:'Account'};
 function useKey(kind,k){ try{ if(kind==='views') return VIEWN[k]||k; if(kind==='decades') return k+'s'; if(kind==='services') return ({spotify:'Spotify',youtube:'YouTube',apple:'Apple Music',list:'Song list'})[k]||k;
     if(kind==='genres') return String(k).split('+').map(x=>{ const id=x.replace(/^multi:/,'').split(':').pop(), pre=x.replace(/^multi:/,'').split(':')[0]; return pre==='mov'&&byId[id]?byId[id].name:pre==='band'&&bandName[id]?bandName[id]:id; }).join(' + ');
     return String(k).replace(/^multi:/,'').split('+').map(x=>{ const [t,...r]=x.split(':'); return t==='cty'?isoName(r[0]):t==='reg'?(regName[r[0]]||r[0]):t==='city'?r.slice(1).join(':')+', '+isoName(r[0]):x; }).join(' + '); }catch(e){ return String(k); } }
-function usageHtml(s){ const D=US.data;
+function usageHtml(s){ const D=US.data, S=US.series;
   const seg=`<span class="seg addays">${[7,14,30,90].map(d=>`<button type="button" data-addays="${d}" aria-pressed="${US.days===d}">${d} days</button>`).join('')}</span>`;
   if(!D){ if(!US.busy&&(!US.at||Date.now()-US.at>8000)) usageLoad(); return seg+`<p class="fine adwait">${US.err?esc(US.err):'Reading…'}</p>`+`<p class="shlabel">Anonymous usage log</p>${anonHtml(s)}`; }
   if(D.days!==US.days&&!US.busy) usageLoad();
+  const tabs=[['summary','Summary'],['features','Features'],['content','Places and music'],['people','People'],['log','Log']];
+  const sub=`<span class="seg ustabs" role="tablist">${tabs.map(([k,l])=>`<button type="button" role="tab" data-ustab="${k}" aria-pressed="${US.tab===k}">${l}</button>`).join('')}</span>`;
   const F={anon:{visits:0},member:{visits:0}}; (D.funnel||[]).forEach(f=>{ F[f.who]=f; });
-  const tot=(F.anon.visits||0)+(F.member.visits||0), pc=(n,d)=>d?Math.round(100*(n||0)/d)+'%':'–', sum=k=>(F.anon[k]||0)+(F.member[k]||0);
-  const cell=(n,l)=>`<span class="stat"><b>${n==null?'–':n}</b><small>${l}</small></span>`;
-  const dur=x=>x==null?'–':x<60?Math.round(x)+' s':Math.round(x/60)+' min';
-  const days=D.by_day||[], mx=Math.max(1,...days.map(d=>d.anon+d.member));
-  const chart=days.length?`<div class="adchart" role="img" aria-label="Visits per day">${days.map(d=>`<span class="adcol" title="${d.d}: ${d.member} signed in, ${d.anon} not"><i class="m" style="height:${Math.round(64*d.member/mx)}px"></i><i class="a" style="height:${Math.round(64*d.anon/mx)}px"></i></span>`).join('')}</div><p class="fine adleg"><span><i class="m"></i>signed in</span><span><i class="a"></i>not signed in</span><span class="sp"></span>${esc(days[0].d)} to ${esc(days[days.length-1].d)} (UTC)</p>`:`<p class="fine adnone">No visits in this period.</p>`;
-  const steps=[['visits','Visits'],['stayed','Did more than open the page'],['chose','Chose a place, time or genre'],['panel','Used a playlist'],['played','Played a song'],['took','Took a playlist away'],['shared','Shared a link']];
-  const fun=`<div class="adtable"><div class="adtr adth"><span></span><span>Not signed in</span><span>Signed in</span></div>${steps.map(([k,l])=>`<div class="adtr"><span>${l}</span><span><b>${F.anon[k]||0}</b>${k==='visits'?'':` <small>${pc(F.anon[k],F.anon.visits)}</small>`}</span><span><b>${F.member[k]||0}</b>${k==='visits'?'':` <small>${pc(F.member[k],F.member.visits)}</small>`}</span></div>`).join('')}<div class="adtr"><span>Median time on the site</span><span><b>${dur(F.anon.median_seconds)}</b></span><span><b>${dur(F.member.median_seconds)}</b></span></div></div>`;
+  const tot=(F.anon.visits||0)+(F.member.visits||0), pc=(n,d)=>d?Math.round(100*(n||0)/d)+'%':'–';
+  const cell=(n,l,sm)=>`<span class="stat"><b>${n==null?'–':n}</b><small>${l}</small>${sm?`<small class="stsub">${sm}</small>`:''}</span>`;
+  const dur=x=>x==null?'–':x<90?Math.round(x)+' s':(Math.round(x/6)/10)+' min', r1=x=>Math.round(x*10)/10;
+  /* day-by-day figures */
+  const W={anon:{},member:{}}; ((S&&S.totals&&S.totals.who)||[]).forEach(w=>{ W[w.who]=w; });
+  const sumW=k=>(+W.anon[k]||0)+(+W.member[k]||0), visitsAll=S?sumW('visits'):tot;
+  const AT={}; ((S&&S.totals&&S.totals.actions)||[]).forEach(a=>{ const o=AT[a.action]=AT[a.action]||{n:0,visits:0,people:0,an:0,mn:0}; o.n+=a.n; o.visits+=a.visits; o.people+=a.people; if(a.who==='anon') o.an+=a.n; else o.mn+=a.n; });
+  const feats=Object.keys(AT).sort((a,b)=>AT[b].n-AT[a].n);
+  const METRICS=[['visits','Visits'],['people','People signed in'],['actions','Actions'],['apv','Actions per visit'],['tpv','Minutes per visit (average)'],...feats.map(a=>['a:'+a,actL(a)])];
+  if(!METRICS.some(m=>m[0]===US.metric)) US.metric='visits';
+  const isFeat=US.metric.startsWith('a:'), fa=isFeat?US.metric.slice(2):null, ratio=US.metric==='apv'||US.metric==='tpv';
+  const dayList=()=>{ const ds=[...new Set(S.by_day.map(x=>x.d))].sort(), out=[]; if(!ds.length) return out; let d=new Date(ds[0]+'T00:00:00Z'); const end=new Date(ds[ds.length-1]+'T00:00:00Z'); for(;d<=end;d=new Date(d.getTime()+864e5)) out.push(d.toISOString().slice(0,10)); return out; };
+  const val=(d,who)=>{ if(isFeat){ const r=S.actions.find(x=>x.d===d&&x.who===who&&x.action===fa); return r?(US.mode==='visits'?r.visits:r.n):0; }
+    const r=S.by_day.find(x=>x.d===d&&x.who===who); if(!r) return 0; return US.metric==='visits'?r.visits:US.metric==='people'?(who==='member'?r.people:0):US.metric==='actions'?+r.actions:0; };
+  const rat=d=>{ const R=S.by_day.filter(x=>x.d===d), v=R.reduce((a,x)=>a+x.visits,0); if(!v) return 0; return US.metric==='apv'?R.reduce((a,x)=>a+(+x.actions),0)/v:R.reduce((a,x)=>a+(+x.seconds),0)/v/60; };
+  let chart='';
+  if(S){ const ds=dayList(), rows=ds.map(d=>ratio?{d,m:rat(d),a:0}:{d,m:val(d,'member'),a:val(d,'anon')}), mx=Math.max(ratio?.1:1,...rows.map(r=>r.m+r.a));
+    const lab=(METRICS.find(m=>m[0]===US.metric)||[])[1], unit=isFeat?(US.mode==='visits'?'visits in which it happened':'times it was done'):'';
+    chart=`<div class="uschart"><div class="ushead"><select id="usmetric" aria-label="What the chart shows">${METRICS.map(([k,l],i)=>`${i===5?'<option disabled>──────────</option>':''}<option value="${k}"${k===US.metric?' selected':''}>${esc(l)}</option>`).join('')}</select>${isFeat?`<span class="seg usmode"><button type="button" data-usmode="n" aria-pressed="${US.mode==='n'}">Times</button><button type="button" data-usmode="visits" aria-pressed="${US.mode==='visits'}">Visits</button></span>`:''}</div>
+      <p class="fine uscap">${esc(lab)}${unit?': '+unit:''} per day${ratio?', all visits together':''}. Tallest bar: <b>${r1(mx)}</b>.</p>
+      ${ds.length?`<div class="adchart ustall" role="img" aria-label="${esc(lab)} per day">${rows.map(r=>`<span class="adcol" title="${r.d}: ${ratio?r1(r.m):r.m+' signed in, '+r.a+' not'}"><i class="m" style="height:${Math.round(96*r.m/mx)}px"></i><i class="a" style="height:${Math.round(96*r.a/mx)}px"></i></span>`).join('')}</div>
+      <p class="fine adleg">${ratio?'<span><i class="m"></i>all visits</span>':'<span><i class="m"></i>signed in</span><span><i class="a"></i>not signed in</span>'}<span class="sp"></span>${esc(ds[0])} to ${esc(ds[ds.length-1])} (UTC)</p>`:`<p class="fine adnone">Nothing in this period.</p>`}</div>`; }
+  else chart=`<p class="fine adnone">Day-by-day charts need the database change in <code>db/009_admin_usage_series.sql</code>, which has not been run on this database yet.</p>`;
+  const steps=[['visits','All visits'],['stayed','Did more than open the page'],['chose','Chose a place, time or genre'],['panel','Used a playlist'],['played','Played at least one song'],['took','Took a playlist away'],['shared','Shared a link']];
+  const fun=`<div class="adtable"><div class="adtr adth"><span>Number of visits that…</span><span>Not signed in</span><span>Signed in</span></div>${steps.map(([k,l])=>`<div class="adtr"><span>${l}</span><span><b>${F.anon[k]||0}</b>${k==='visits'?'':` <small>${pc(F.anon[k],F.anon.visits)}</small>`}</span><span><b>${F.member[k]||0}</b>${k==='visits'?'':` <small>${pc(F.member[k],F.member.visits)}</small>`}</span></div>`).join('')}</div>`;
   const top=(kind,title,empty)=>{ const R=D[kind]||[], m=Math.max(1,...R.map(r=>r.n)); return `<p class="shlabel">${title}</p>${R.length?`<div class="adtop">${R.slice(0,10).map(r=>`<div class="adbarrow"><span class="adbl">${esc(useKey(kind,r.k))}</span><span class="adbt"><i style="width:${Math.max(3,Math.round(100*r.n/m))}%"></i></span><span class="adbn">${r.n}${r.member?` <small>${r.member} signed in</small>`:''}</span></div>`).join('')}</div>`:`<p class="fine adnone">${empty}</p>`}`; };
   const M=D.members||[], T=D.trips||{};
-  return seg+`<div class="mestats">${cell(tot,'visits')}${cell(F.member.visits||0,'signed in')}${cell(pc(sum('chose'),tot),'chose something')}${cell(pc(sum('panel'),tot),'used a playlist')}${cell(pc(sum('played')+0,tot),'played a song')}${cell(s.active,'accounts')}</div>
-    ${chart}<p class="shlabel">How far visits get</p>${fun}
-    <p class="shlabel">Signed-in people, by last visit</p>${M.length?`<div class="rows">${M.map(m=>`<button type="button" class="rowb adp" data-ap="${m.id}"><span class="rmain"><b>${m.handle?esc(m.handle):'No handle yet'}</b><small>${m.visits} visit${m.visits===1?'':'s'} · ${m.events} actions · ${m.trips} trip${m.trips===1?'':'s'}, ${m.reviewed} reviewed · last ${fmtD(Date.parse(m.last))}</small></span><span class="rchev">${ic('chev')}</span></button>`).join('')}</div>`:`<p class="fine adnone">No signed-in visits in this period.</p>`}
-    <p class="shlabel">Travel log, all time</p><div class="mestats">${cell(T.total,'trips')}${cell(T.reviewed,'reviewed')}${cell(T.rated,'scored')}${cell(T.mean_rating,'mean score')}${cell((T.by_status||{}).loved||0,'loved')}${cell((T.by_status||{}).left||0,'not for me')}</div>
-    ${top('places','Places chosen','Nobody chose a place.')}${top('decades','Decades chosen','Nobody chose a decade.')}${top('genres','Genres chosen','Nobody chose a genre.')}${top('views','Views opened','')}${top('services','Where songs were played','No songs played.')}
-    <p class="shlabel">Every action</p><div class="adtop">${(D.actions||[]).map(r=>`<div class="adbarrow"><span class="adbl">${esc(r.action)}</span><span class="adbt"></span><span class="adbn">${r.n}${r.member?` <small>${r.member} signed in</small>`:''}</span></div>`).join('')}</div>
-    <p class="fine">Visits are counted per page load. Counts are by visit, not by person: a visitor who is not signed in has no identity here.</p>
-    <p class="shlabel">Anonymous usage log</p>${anonHtml(s)}`; }
+  let h=seg+sub;
+  if(US.tab==='summary'){ const pl=AT.play||{n:0,visits:0,people:0};
+    h+=`<div class="usgrid">${cell(S?(W.member.people||0):'–','people signed in','different accounts that visited')}${cell(visitsAll,'visits',(S?W.member.visits||0:F.member.visits||0)+' signed in · '+(S?W.anon.visits||0:F.anon.visits||0)+' not')}
+      ${S?cell(sumW('actions'),'actions','things done, in total')+cell(visitsAll?r1(sumW('actions')/visitsAll):'–','actions per visit','average')+cell(visitsAll?dur(sumW('seconds')/visitsAll):'–','time per visit','average · signed in '+dur(W.member.visits?W.member.seconds/W.member.visits:null)+', not '+dur(W.anon.visits?W.anon.seconds/W.anon.visits:null))+cell(pl.n,'songs played','in '+pl.visits+' visit'+(pl.visits===1?'':'s')+' · '+pl.people+' signed-in '+(pl.people===1?'person':'people')):''}
+      ${cell(s.active,'accounts','all time')}</div>${chart}<p class="shlabel">How far visits get</p>${fun}
+      <p class="fine">A visit is one page load. A person is a signed-in account; visitors who are not signed in have no identity here, so they are counted in visits only. Time per visit is the time the page was on screen, measured since 28 Nov 2026; earlier visits are undercounted.</p>`; }
+  else if(US.tab==='features'){
+    h+=chart+(S?`<div class="adtable usfeat"><div class="adtr adth"><span>Feature</span><span>Times</span><span>Visits</span><span>Of visits</span><span>People</span></div>${feats.map(a=>`<button type="button" class="adtr usrow${US.metric==='a:'+a?' on':''}" data-usm="a:${esc(a)}"><span>${esc(actL(a))}</span><span><b>${AT[a].n}</b></span><span>${AT[a].visits}</span><span>${pc(AT[a].visits,visitsAll)}</span><span>${AT[a].people}</span></button>`).join('')}</div>
+      <p class="fine">Times: how often it was done. Visits: in how many visits it happened at least once. People: different signed-in accounts that did it. Tap a row to chart it.</p>`:''); }
+  else if(US.tab==='content'){ h+=top('places','Places chosen','Nobody chose a place.')+top('decades','Decades chosen','Nobody chose a decade.')+top('genres','Genres chosen','Nobody chose a genre.')+top('views','Views opened','')+top('services','Where songs were played','No songs played.')+`<p class="fine">Counted in visits: in how many visits each was chosen.</p>`; }
+  else if(US.tab==='people'){ h+=`<p class="shlabel">Signed-in people, by last visit</p>${M.length?`<div class="rows">${M.map(m=>`<button type="button" class="rowb adp" data-ap="${m.id}"><span class="rmain"><b>${m.handle?esc(m.handle):'No handle yet'}</b><small>${m.visits} visit${m.visits===1?'':'s'} · ${m.events} actions · ${m.trips} trip${m.trips===1?'':'s'}, ${m.reviewed} reviewed · last ${fmtD(Date.parse(m.last))}</small></span><span class="rchev">${ic('chev')}</span></button>`).join('')}</div>`:`<p class="fine adnone">No signed-in visits in this period.</p>`}
+      <p class="shlabel">Travel log, all time</p><div class="mestats">${cell(T.total,'trips')}${cell(T.reviewed,'reviewed')}${cell(T.rated,'scored')}${cell(T.mean_rating,'mean score')}${cell((T.by_status||{}).loved||0,'loved')}${cell((T.by_status||{}).left||0,'not for me')}</div>`; }
+  else { h+=`<p class="shlabel">Every action recorded, as stored</p><div class="adtop">${(D.actions||[]).map(r=>`<div class="adbarrow"><span class="adbl">${esc(r.action)}</span><span class="adbt"></span><span class="adbn">${r.n}${r.member?` <small>${r.member} signed in</small>`:''}</span></div>`).join('')}</div><p class="shlabel">Anonymous usage log</p>${anonHtml(s)}`; }
+  return h; }
+
+/* Roadmap: the lead's own roadmap (docs/ROADMAP.md) and the coverage figures, written beside the page as roadmap.json at
+   every build by tools/roadmap.py. An ordered list with each item's state, what is waiting for the next release, and bars for
+   how much of the world and of the plan is covered. Read-only here: the owner comments in chat, the lead edits the roadmap. */
+let RM={doc:null,err:'',at:0,busy:false,show:'next'};
+async function roadmapLoad(){ if(RM.busy) return; RM.busy=true; RM.at=Date.now(); await null;   /* never finish inside the render that started it */
+  try{ RM.doc=window.__ROADMAP||await (await fetch('roadmap.json',{cache:'no-store'})).json(); RM.err=''; }catch(e){ RM.doc=null; RM.err='The roadmap file could not be read.'; }
+  RM.busy=false; if(curView()==='me'&&page==='admin'&&ADTAB==='roadmap') render(); }
+const RMST={done:['Done','ok'],dev:['On the test site','wait'],built:['Built, not pushed','wait'],doing:['In progress','go'],review:['Waiting for you','you'],blocked:['Blocked','stop'],todo:['To do',''],dropped:['Dropped','']};
+function roadmapHtml(){ const d=RM.doc; if(!d){ if(!RM.busy&&(!RM.at||Date.now()-RM.at>8000)) roadmapLoad(); return `<p class="fine adwait">${RM.err?esc(RM.err):'Reading…'}</p>`; }
+  const pct=(n,of)=>of?Math.round(100*n/of):0, bar=(label,n,of,note)=>`<div class="rmbar"><div class="rmbl"><b>${esc(label)}</b><span>${of?`${n.toLocaleString()} of ${of.toLocaleString()} · ${pct(n,of)}%`:n.toLocaleString()}</span></div>${of?`<div class="rmbt"><i style="width:${Math.max(1,pct(n,of))}%"></i></div>`:''}${note?`<small>${esc(note)}</small>`:''}</div>`;
+  const I=d.items||[], show=RM.show, pick={next:i=>i.state==='dev'||i.state==='built',open:i=>['doing','review','blocked'].includes(i.state),todo:i=>i.state==='todo',done:i=>i.state==='done',all:()=>true}[show]||(()=>true);
+  const cnt=k=>I.filter({next:i=>i.state==='dev'||i.state==='built',open:i=>['doing','review','blocked'].includes(i.state),todo:i=>i.state==='todo',done:i=>i.state==='done',all:()=>true}[k]).length;
+  const L=I.filter(pick), secs=[...new Set(L.map(i=>i.section))];
+  const list=L.length?secs.map(sn=>{ const R=L.filter(i=>i.section===sn); return `<p class="shlabel">${sn}. ${esc(R[0].sectionTitle)}</p><div class="rows rmrows">${R.map(i=>`<details class="rowb rmrow"><summary><span class="rmid">${esc(i.id)}</span><span class="rmain"><b>${esc(i.title)}</b></span><span class="rmst ${RMST[i.state][1]}">${RMST[i.state][0]}</span></summary><p class="fine">${esc(i.text)}${i.tag?` <i>(${esc(i.tag)})</i>`:''}</p></details>`).join('')}</div>`; }).join(''):`<p class="fine adnone">Nothing in this group.</p>`;
+  return `<div class="rmtop">${bar('The whole roadmap',d.done,d.total,d.next+' more built and waiting for the next release')}</div>
+    <p class="shlabel">Coverage</p><div class="rmcov">${(d.coverage||[]).map(c=>bar(c.label,c.n,c.of,c.note)).join('')}</div>
+    <p class="shlabel">Items</p><span class="seg rmseg">${[['next','Next release'],['open','In progress'],['todo','To do'],['done','Done'],['all','All']].map(([k,l])=>`<button type="button" data-rmshow="${k}" aria-pressed="${show===k}">${l} ${cnt(k)}</button>`).join('')}</span>
+    ${list}<p class="fine">Read from the roadmap file and the data when the site was last built: ${esc((d.generated||'').replace('T',' ').replace('Z',' UTC'))}. Items are in the roadmap's own order.</p>`; }
 
 /* Ideas: features that could be built, in the owner's order. Drag the handle to reorder; tap a row to edit. */
 let ID={rows:null,err:'',at:0,show:'open'};
@@ -286,7 +339,12 @@ async function openTester(id){ const p=(AD.people||[]).find(x=>x.id===id), c=cl(
   const host=b.querySelector('#adtrips'); if(!host) return;
   host.innerHTML=error?`<p class="fine">${esc(error.message||'Could not read.')}</p>`:(data&&data.length?`<div class="triplist adtl">${data.map(r=>`<div class="adtrip">${tripRow(fromDb(r),false)}</div>`).join('')}</div>${data.length===200?'<p class="fine">Showing the latest 200.</p>':''}`:`<p class="fine">No travels yet.</p>`); }
 function wireAdmin(box){ box.querySelectorAll('[data-adtab]').forEach(x=>x.onclick=()=>{ ADTAB=x.dataset.adtab; try{ localStorage.setItem('wmft-adtab',ADTAB); }catch(e){} render(); });
-  box.querySelectorAll('[data-addays]').forEach(x=>x.onclick=()=>{ US.days=+x.dataset.addays; US.data=null; US.at=0; render(); }); wireIdeas(box);
+  box.querySelectorAll('[data-addays]').forEach(x=>x.onclick=()=>{ US.days=+x.dataset.addays; US.data=null; US.at=0; render(); });
+  box.querySelectorAll('[data-rmshow]').forEach(x=>x.onclick=()=>{ RM.show=x.dataset.rmshow; render(); });
+  box.querySelectorAll('[data-ustab]').forEach(x=>x.onclick=()=>{ US.tab=x.dataset.ustab; try{ localStorage.setItem('wmft-ustab',US.tab); }catch(e){} render(); });
+  box.querySelectorAll('[data-usmode]').forEach(x=>x.onclick=()=>{ US.mode=x.dataset.usmode; render(); });
+  box.querySelectorAll('[data-usm]').forEach(x=>x.onclick=()=>{ US.metric=x.dataset.usm; render(); const c=box.querySelector('.uschart'); if(c) c.scrollIntoView({block:'nearest'}); });
+  { const m=box.querySelector('#usmetric'); if(m) m.onchange=()=>{ US.metric=m.value; render(); }; } wireIdeas(box);
   box.querySelectorAll('[data-rq]').forEach(r=>r.onclick=()=>openReq(r.dataset.rq));
   const ex=box.querySelector('#adexp'); if(ex) ex.onclick=()=>exportAnon(ex,box.querySelector('#adexpmsg'));
   box.querySelectorAll('[data-ap]').forEach(r=>r.onclick=ev=>{ const ok=ev.target.closest('[data-ok]'); const p=(AD.people||[]).find(x=>x.id===r.dataset.ap); if(!p) return; if(ok){ setProfile(p.id,p.role,'active'); return; } openTester(p.id); }); }

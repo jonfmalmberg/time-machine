@@ -10,14 +10,26 @@ Scheduled helper runs put everything they produce here, and nowhere else. Nothin
 
 ## What a helper run does
 
-1. Reads `CLAUDE.md`, this file and `QUEUE.md` on `dev`.
-2. Takes the first assignment whose state is `open`, unless the message that started the run names one ("take assignment H19"): then it takes that one, provided its state is `open` and no `helper/*` branch for it exists yet; if it is not open or already has a branch, it falls back to the first open one and says so in its report. If there is none, it posts "queue empty" to the run log and stops.
+1. Gets the current `dev` first: `git fetch origin` and read `CLAUDE.md`, this file and `QUEUE.md` as they are on `origin/dev`, never from a copy already in the workspace (on 28 Nov a run read a stale copy and found nothing to do while nine assignments were open). If `origin` cannot be fetched, say so in the report and stop.
+2. Takes the first assignment whose state is `open`, unless the message that started the run names one ("take assignment H19"): then it takes that one, provided its state is `open` and no `helper/*` branch for it exists yet; if it is not open or already has a branch, it falls back to the first open one and says so in its report. A claim branch that holds only its claim commit and is more than 20 hours old is abandoned: take that assignment (today's date gives the branch a new name) and say so in the report. If nothing can be taken, the report to the lead says, for each assignment marked `open`, exactly why it could not be taken; never just "queue empty".
    **Claim it before working (added 24 Nov after three runs did the same assignment):** as soon as the assignment is chosen, create its branch `helper/<date>-<id>` from `dev` with one empty commit (`git commit --allow-empty -m "Claim <id>"`) and push it. If the push is refused because the branch already exists, another run has it: choose the next open assignment and claim that. Only then start the work. The hand-back is a second push to the same branch.
 3. Works on a branch named `helper/<date>-<assignment id>`, made from `dev`.
 4. Writes only inside `work/<date>-<assignment id>/`. Always a `REPORT.md` there (format below).
 5. Sets the assignment's state in `QUEUE.md` to `handed back <date>`. This is the only line it changes outside its own folder.
 6. Commits once and pushes the branch once. No merge, no pull request.
-7. Posts a short comment on the run log issue: the assignment, the branch, the model it ran on, the models of any sub-agents, what is in the folder, what fell short.
+7. Reports to the lead with a comment on the run log issue (issue 74). This comment is the report: the lead reads it at the start of its next session and must be able to act on it without anything else. It holds the assignment, the branch, the model it ran on, the models of any sub-agents, what is in the folder, what fell short, and every problem met during the run in full sentences (what happened, what you did about it, what the lead needs to do). Two-word notes are not a report.
+8. Ends with a message in its own chat, for the owner (next section).
+
+## What you say in the chat at the end
+
+The person who reads your chat is the owner, Jon. He is not the lead and cannot act on a list of "things for the lead". The lead is another Claude session; it reads issue 74, not your chat. So:
+
+- Put every problem and every question in the issue 74 comment first. Then write the chat message.
+- The chat message has exactly these three parts, in plain words:
+  1. **What this run did:** one or two sentences (the assignment and the result, or that no work was done and why).
+  2. **Reported to the lead:** "Yes, in the run log: <link to your comment>." If the comment could not be posted, say so and paste the full report here instead.
+  3. **Needed from you:** "Nothing." or the one thing only the owner can do (for example, a permission), said so he can do it without reading anything else.
+- Do not address the lead in the chat. Do not list problems there that are not in the issue comment.
 
 ## What a helper never does
 
