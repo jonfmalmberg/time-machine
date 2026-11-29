@@ -1,0 +1,1897 @@
+[
+{
+"genre": "carnatic",
+"i": 0,
+"text": "From the 12th century, Persian and Islamic influence in North India pulled Indian classical music into two styles, and by the 16th and 17th centuries the southern Carnatic style stood apart from Hindustani music.",
+"what": "'southern' (Carnatic style) is not in the quotes; they say only that Carnatic and Hindustani were clearly demarcated.",
+"absent_near_quote": []
+},
+{
+"genre": "carnatic",
+"i": 1,
+"text": "Purandara Dasa (1484–1564) set the graded exercises by which it is still traditionally taught, starting beginners on the raga Mayamalavagowla.",
+"what": "'set the graded exercises' is not in the quotes, which say only that it is taught 'according to the system formulated by Purandara Dasa'. The Mayamalavagowla quote has no subject, so it does not say Purandara Dasa introduced it.",
+"absent_near_quote": []
+},
+{
+"genre": "carnatic",
+"i": 4,
+"text": "Tyagaraja, whose father worked at the court of Thuljaji, spent most of his life in Thiruvaiyaru and turned down King Serfoji II's invitation to court; about 720 of his songs, in Sanskrit and Telugu, survive.",
+"what": "'King Serfoji II' is not named; the quote says only 'The king'.",
+"absent_near_quote": [
+"II's"
+]
+},
+{
+"genre": "carnatic",
+"i": 5,
+"text": "At Fort St. George in Madras, Dikshitar and his brothers heard Western orchestral music and the violin, and his brother Balaswami brought the violin into Carnatic music.",
+"what": "'in Madras' is not in the quotes (only Fort St. George). 'his brother Balaswami': no quote says Balaswami was his brother.",
+"absent_near_quote": []
+},
+{
+"genre": "baroque",
+"i": 0,
+"text": "In late Renaissance Florence, a circle of humanists and musicians meeting under Count Giovanni de' Bardi, the Camerata, rejected the many-voiced polyphony of their day and looked to ancient Greek drama.",
+"what": "The name 'the Camerata' is not in the quotes.",
+"absent_near_quote": []
+},
+{
+"genre": "baroque",
+"i": 1,
+"text": "In 1598 Jacopo Peri and the poet Ottavio Rinuccini staged Dafne, sung throughout, and in 1600 Peri's Euridice followed, the earliest surviving opera.",
+"what": "'Jacopo' and 'the poet Ottavio' are not in the quotes, which say only 'Peri and Rinuccini'.",
+"absent_near_quote": []
+},
+{
+"genre": "baroque",
+"i": 2,
+"text": "Singers were now backed by a basso continuo: a keyboard player read figures written above the bass line and improvised the chords.",
+"what": "'Singers were now backed by a basso continuo' is not in the quotes, which describe only figured bass read and improvised by keyboard players.",
+"absent_near_quote": [
+"Singers"
+]
+},
+{
+"genre": "baroque",
+"i": 4,
+"text": "Trading cities wanted opera houses paid for by subscription, and in 1637 Venice opened San Cassiano, the first public opera house in Europe.",
+"what": "'Venice' is not in the San Cassiano quote. 'Trading cities wanted': the quote attributes the demand to 'the rise of the middle class in centres of trade'.",
+"absent_near_quote": [
+"Trading"
+]
+},
+{
+"genre": "baroque",
+"i": 5,
+"text": "Heinrich Schütz took the Venetian style to Germany, and Jean-Baptiste Lully bought patents to be the French king's sole composer of operas.",
+"what": "'Jean-Baptiste Lully' is not named; the quote says only 'He'.",
+"absent_near_quote": []
+},
+{
+"genre": "baroque",
+"i": 6,
+"text": "Arcangelo Corelli published concerti grossi that set a full orchestra against a smaller group, and his pupil Antonio Vivaldi wrote hundreds of works on that model.",
+"what": "'published concerti grossi' is not stated: the quotes say Corelli 'was one of the first composers to publish widely' and describe the concerto grosso separately. 'his pupil' is fine ('Numbered among his students').",
+"absent_near_quote": []
+},
+{
+"genre": "baroque",
+"i": 7,
+"text": "Italian composers moved to the galant style around 1730, while Johann Sebastian Bach kept to the Baroque manner until 1750, and the galant style led into the Classical period.",
+"what": "'Bach kept to the Baroque manner' drops the quote's 'largely continued', so it is stronger than the quote. The quote names 'German composers such as' Bach.",
+"absent_near_quote": []
+},
+{
+"genre": "cumbia",
+"i": 0,
+"text": "Admiral José Prudencio Padilla wrote that on the night of 18 June 1821 Indigenous people in Arjona greeted the feast of Saint John with gaitas and cumbiambas.",
+"what": "'Indigenous people ... greeted' is not in the quotes, which mention 'indigenous gaitas', not indigenous people. 'on the night of 18 June 1821' rests only on a Spanish fragment ('No era noche de luna la del 18 de junio de 1821') that is not tied to the festival.",
+"absent_near_quote": [
+"Saint"
+]
+},
+{
+"genre": "cumbia",
+"i": 1,
+"text": "In Santa Marta in 1825–26 the Swedish naval lieutenant Carl August Gosselman saw a street dance played on a bamboo flute like a gaita, a maraca and a drum from a fire-hollowed trunk.",
+"what": "'a street dance' and 'a maraca' are not in the quotes. 'bamboo flute': the quote says 'bamboo clarinet'.",
+"absent_near_quote": []
+},
+{
+"genre": "cumbia",
+"i": 4,
+"text": "Clarinetist Lucho Bermúdez, who grew up in El Carmen de Bolívar, wrote stylized orchestral arrangements of cumbia, and by the 1940s it was spreading from the coast to the rest of Colombia.",
+"what": "'Bermúdez, who grew up in El Carmen de Bolívar': the El Carmen quote's subject is an unnamed 'he', not identified as Bermúdez.",
+"absent_near_quote": []
+},
+{
+"genre": "cumbia",
+"i": 6,
+"text": "In 1946 Bermúdez recorded 60 of his compositions for RCA Víctor in Argentina.",
+"what": "'Bermúdez' is not named; the quote says only 'who in 1946 recorded'.",
+"absent_near_quote": []
+},
+{
+"genre": "bolero",
+"i": 0,
+"text": "The bolero did not come from the Italian opera and canzone then popular in Havana, but from romantic folk poetry sung by a new kind of troubadour in Santiago de Cuba, the trovadores.",
+"what": "'did not come from' is stronger than the quote's 'did not stem directly from'.",
+"absent_near_quote": []
+},
+{
+"genre": "bolero",
+"i": 2,
+"text": "Pepe Sánchez, born in Santiago de Cuba in 1856, wrote the first bolero, \"Tristezas\", in 1883.",
+"what": "'Pepe' is not in the quote, which says 'born José Sánchez'.",
+"absent_near_quote": []
+},
+{
+"genre": "bolero",
+"i": 5,
+"text": "In 1905 the tenor Adolfo Colombo recorded the bolero \"La Dorila\", through the trovador Sindo Garay, who settled in Havana the next year.",
+"what": "'recorded the bolero' is not stated: the fragment says only 'in the year 1905 was \"La Dorila\" by the tenor Adolfo Colombo', with no verb 'recorded' and no genre.",
+"absent_near_quote": []
+},
+{
+"genre": "bolero",
+"i": 6,
+"text": "Around 1915 the first radio stations spread the bolero in Puerto Rico and Mexico, where Agustín Lara and María Grever wrote boleros of their own.",
+"what": "'Agustín Lara and María Grever wrote boleros of their own' is not in the quotes, which list them only as 'Mexican composers'.",
+"absent_near_quote": []
+},
+{
+"genre": "bolero",
+"i": 8,
+"text": "From the late 1940s, filin singers such as César Portillo de la Luz and José Antonio Méndez turned the bolero toward jazz-influenced crooning.",
+"what": "'turned the bolero toward' is not in the quotes, which say that filin's 'Cuban roots were in the bolero and the canción'. The agency is added.",
+"absent_near_quote": [
+"1940s"
+]
+},
+{
+"genre": "blues",
+"i": 0,
+"text": "Before the blues, enslaved people in the American South sang field hollers and ring shouts.",
+"what": "'in the American South' is not in the quote.",
+"absent_near_quote": []
+},
+{
+"genre": "blues",
+"i": 1,
+"text": "After emancipation, Black farm workers moved from slavery into sharecropping.",
+"what": "'After emancipation, Black farm workers moved' is not in the quote, which says only 'This period corresponds to the transition from slavery to sharecropping'.",
+"absent_near_quote": []
+},
+{
+"genre": "blues",
+"i": 3,
+"text": "In 1920 Mamie Smith became the first African American to record a blues song.",
+"what": "'Mamie Smith' is not named; the quote has no subject ('was the first African American...').",
+"absent_near_quote": []
+},
+{
+"genre": "blues",
+"i": 4,
+"text": "The women who sang it on the vaudeville stage were led by Ma Rainey, Bessie Smith and Lucille Bogan.",
+"what": "'on the vaudeville stage' and 'were led by' are not in the quote, which says only 'among them \"the big three\"'.",
+"absent_near_quote": []
+},
+{
+"genre": "blues",
+"i": 7,
+"text": "In 1923 Sylvester Weaver was the first to record slide guitar, fretting the strings with a knife blade or a bottle neck.",
+"what": "'Sylvester Weaver' is not named; the quote has no subject.",
+"absent_near_quote": []
+},
+{
+"genre": "blues",
+"i": 11,
+"text": "In 1948 Muddy Waters's \"I Can't Be Satisfied\" made Chicago a centre for electric blues.",
+"what": "'made Chicago a centre' adds a cause: the quote says Chicago 'became a center ... from 1948 on, when' Muddy Waters recorded it.",
+"absent_near_quote": [
+"Waters's"
+]
+},
+{
+"genre": "blues",
+"i": 12,
+"text": "With jazz and gospel, the blues went into rhythm and blues.",
+"what": "'the blues' as subject is not in the quote, which begins 'which, together with jazz and gospel music, became a component of R&B'; its referent is not given.",
+"absent_near_quote": []
+},
+{
+"genre": "filmi",
+"i": 2,
+"text": "Ardeshir Irani's Alam Ara (1931), the first Indian sound film, had seven songs.",
+"what": "'Indian' (sound film) is not in the quote, which says 'the first sound film'.",
+"absent_near_quote": [
+"Irani's"
+]
+},
+{
+"genre": "filmi",
+"i": 3,
+"text": "It was shot at Jyoti Studios in Bombay.",
+"what": "'It' (Alam Ara) is not named in the quote, which says only 'Principal photography was completed ... at Jyoti Studios'.",
+"absent_near_quote": []
+},
+{
+"genre": "filmi",
+"i": 4,
+"text": "Its \"De De Khuda Ke Naam Pe Pyaare\", sung by Wazir Muhammad Khan, is counted as the first song of Hindi cinema.",
+"what": "The song title 'De De Khuda Ke Naam Pe Pyaare' and the singer 'Wazir Muhammad Khan' are not in the quote, which reads 'He became popular ... acknowledged as the first song of Hindi cinema'.",
+"absent_near_quote": []
+},
+{
+"genre": "filmi",
+"i": 5,
+"text": "Irani said he had only a pump organ and a tabla player.",
+"what": "'Irani' is not named; the quote says 'he had only a pump organ and tabla player'.",
+"absent_near_quote": []
+},
+{
+"genre": "filmi",
+"i": 6,
+"text": "Singers at first recorded twice, once during the shoot and again in the studio.",
+"what": "'at first' is not in the quote.",
+"absent_near_quote": []
+},
+{
+"genre": "filmi",
+"i": 7,
+"text": "In 1935 Raichand Boral introduced playback singing to Hindi film in Dhoop Chhaon.",
+"what": "'Raichand Boral' is not named; the quote says 'he introduced'.",
+"absent_near_quote": []
+},
+{
+"genre": "filmi",
+"i": 8,
+"text": "Its song \"Main Khush Hona Chahun\" was sung by a women's chorus led by Parul Ghosh.",
+"what": "The song title 'Main Khush Hona Chahun' is not in the quote, which says only 'had an all women chorus led by Parul Ghosh'.",
+"absent_near_quote": []
+},
+{
+"genre": "filmi",
+"i": 10,
+"text": "From 1948 the music director Ghulam Haider trained the singer Lata Mangeshkar.",
+"what": "'Lata Mangeshkar' is not named; the quote says 'mentored her'.",
+"absent_near_quote": []
+},
+{
+"genre": "filmi",
+"i": 12,
+"text": "Cheap cassettes carried the songs across Asia and the diaspora until that industry crashed in 2000.",
+"what": "'carried the songs across Asia and the diaspora' is not in the quote, which says only 'The spread was galvanised by' cassettes.",
+"absent_near_quote": []
+},
+{
+"genre": "bossa",
+"i": 0,
+"text": "In the late 1950s the slower samba-canção was the main rhythm in Brazilian music.",
+"what": "'In the late 1950s', 'slower' and 'was the main rhythm in Brazilian music' are not in the quote, which breaks off at 'emerged at the time when samba-canção'.",
+"absent_near_quote": [
+"1950s"
+]
+},
+{
+"genre": "bossa",
+"i": 1,
+"text": "Samba guitarists had been playing complex chord arrangements since the early 1920s.",
+"what": "'complex chord arrangements' is not in the quote, which says 'similar arrangement structures'.",
+"absent_near_quote": []
+},
+{
+"genre": "bossa",
+"i": 2,
+"text": "The nightclubs of Beco das Garrafas, a small dead-end alley in Copacabana, were where it took shape.",
+"what": "'The nightclubs of' and the name 'Beco das Garrafas' are not in the quote, which says only 'a small dead-end alley in Copacabana' and 'considered a historical cradle'.",
+"absent_near_quote": []
+},
+{
+"genre": "bossa",
+"i": 3,
+"text": "On Elizeth Cardoso's album Canção do Amor Demais, João Gilberto played guitar on two songs by Tom Jobim and Vinicius de Moraes.",
+"what": "'João Gilberto played guitar' and 'by Tom Jobim and Vinicius de Moraes' are not in the quote, which says only that Elizeth Cardoso 'recorded two compositions'.",
+"absent_near_quote": []
+},
+{
+"genre": "bossa",
+"i": 4,
+"text": "Gilberto cut the samba drum band down to one guitar: his thumb played the surdo's part, his fingers the tamborim's.",
+"what": "'Gilberto' and 'cut the samba drum band down to one guitar' are not in the quote, which says only 'the thumb stylized a surdo; the index, middle and ring fingers phrased like a tamborim'.",
+"absent_near_quote": []
+},
+{
+"genre": "bossa",
+"i": 5,
+"text": "He also sang quietly, where Brazilian singers before him had used brassy, almost operatic voices.",
+"what": "'He also sang quietly' is not in the quote, which gives only the before ('brassy, almost operatic').",
+"absent_near_quote": []
+},
+{
+"genre": "bossa",
+"i": 8,
+"text": "On 21 November 1962 Brazil's consulate presented bossa nova at Carnegie Hall in New York.",
+"what": "'in New York' is not in the quote.",
+"absent_near_quote": []
+},
+{
+"genre": "bossa",
+"i": 11,
+"text": "At home, MPB followed; its start is often tied to Elis Regina singing Vinicius de Moraes and Edu Lobo's \"Arrastão\".",
+"what": "'At home, MPB followed' adds a sequence; the quote says only that MPB's beginning 'is often associated with' Arrastão.",
+"absent_near_quote": [
+"Lobo's"
+]
+},
+{
+"genre": "disco",
+"i": 0,
+"text": "The discothèque came from France: Olivier Coquelin, a French expatriate, opened Le Club in Manhattan on New Year's Eve 1960.",
+"what": "'The discothèque came from France', 'opened Le Club' and 'in Manhattan' are not in the quote, which says only 'by French expatriate Olivier Coquelin, on New Year's Eve 1960'.",
+"absent_near_quote": [
+"France"
+]
+},
+{
+"genre": "disco",
+"i": 1,
+"text": "In Philadelphia in the early 1970s, the producers Gamble and Huff gave soul lush strings, thumping basslines and sliding hi-hats.",
+"what": "'In Philadelphia', 'in the early 1970s', 'the producers Gamble and Huff' and 'soul' are not in the quote, which says only that something 'evolved ... into a style featuring lush strings, thumping basslines, and sliding hi-hat rhythms'.",
+"absent_near_quote": []
+},
+{
+"genre": "disco",
+"i": 2,
+"text": "On Valentine's Day 1970 the DJ David Mancuso held the first party at his Manhattan home, later called the Loft.",
+"what": "'the DJ David Mancuso' and 'later called the Loft' are not in the quote, which says 'He'. 'the first party' drops the quote's 'first major party'.",
+"absent_near_quote": []
+},
+{
+"genre": "disco",
+"i": 3,
+"text": "Gay men, often harassed in bars, could dance there together without fear of the police.",
+"what": "'Gay men, often harassed in bars' is not in the quote, which says only 'they could dance together without fear of police action'.",
+"absent_near_quote": []
+},
+{
+"genre": "disco",
+"i": 4,
+"text": "Alex Rosner put the crowd at about sixty percent black and seventy percent gay.",
+"what": "'Alex Rosner put' is not in the quote; the quote has no speaker.",
+"absent_near_quote": []
+},
+{
+"genre": "disco",
+"i": 5,
+"text": "Manu Dibango's \"Soul Makossa\", first released in France in 1972, was taken up by New York's underground disco scene.",
+"what": "'Manu Dibango's \"Soul Makossa\"' and 'first released in France in 1972' are not in the quote, which says only 'it was picked up by the underground disco scene in New York'.",
+"absent_near_quote": [
+"Dibango's",
+"York's"
+]
+},
+{
+"genre": "disco",
+"i": 6,
+"text": "DJs mixed one record into the next with no break, so the dancing never stopped.",
+"what": "'DJs mixed' names an agent that the quote does not give.",
+"absent_near_quote": []
+},
+{
+"genre": "disco",
+"i": 7,
+"text": "Tom Moulton, wanting dance songs to last longer, made the extended mix on the 12-inch record.",
+"what": "'Tom Moulton', 'made the extended mix' and 'on the 12-inch record' are not in the quote, which says only 'who wanted to extend the enjoyment of dance songs'.",
+"absent_near_quote": [
+"12-inch"
+]
+},
+{
+"genre": "afrobeat",
+"i": 5,
+"text": "He worked it out with drummer Tony Allen.",
+"what": "'He worked it out' (African music) is not in the quote, which says he 'experimented with different contemporary music of that time' with Allen.",
+"absent_near_quote": []
+},
+{
+"genre": "afrobeat",
+"i": 9,
+"text": "It played a residency at his own club, the Afrika Shrine, from 1970 to 1975.",
+"what": "'his own club' is not in the quote, which says only 'at the Afrika Shrine'.",
+"absent_near_quote": []
+},
+{
+"genre": "afrobeat",
+"i": 10,
+"text": "Brian Eno and David Byrne carried its polyrhythms into Talking Heads' 1980 album Remain in Light.",
+"what": "'Brian Eno and David Byrne' are not named; the quote says 'Both'.",
+"absent_near_quote": []
+},
+{
+"genre": "afrobeat",
+"i": 12,
+"text": "Kuti's sons Femi and Seun play it today.",
+"what": "'play it today' is not in the quote, which says only that they are 'examples of these artists'.",
+"absent_near_quote": []
+},
+{
+"genre": "dancehall",
+"i": 4,
+"text": "Sound systems such as Killimanjaro and Black Scorpio brought new deejays such as General Echo and Yellowman, whose sexually explicit lyrics were called \"slackness\".",
+"what": "'Sound systems ... brought new deejays' is not in the quotes, which list sound systems and deejays in separate fragments with no link between them. The 'slackness' label is said of Yellowman's lyrics only, not General Echo's.",
+"absent_near_quote": []
+},
+{
+"genre": "dancehall",
+"i": 6,
+"text": "In 1984 Wayne Smith and Noel Davey built a riddim on the \"rock\" preset of a Casiotone MT-40 keyboard, because Davey could not afford a Yamaha DX-7.",
+"what": "'Wayne' is not in the quote, which says only 'Smith'. The rest is supported.",
+"absent_near_quote": []
+},
+{
+"genre": "dancehall",
+"i": 7,
+"text": "King Jammy released it as \"Under Mi Sleng Teng\" in 1985, and many artists recorded over the same riddim.",
+"what": "'King Jammy' and the title 'Under Mi Sleng Teng' are not in the quotes, which say only 'released in 1985 on Jammy's Records'.",
+"absent_near_quote": []
+},
+{
+"genre": "dancehall",
+"i": 8,
+"text": "Afterwards most riddims were made by keyboard players alone.",
+"what": "'Afterwards' adds a sequence that the quote does not state.",
+"absent_near_quote": []
+},
+{
+"genre": "afrobeats",
+"i": 3,
+"text": "In 2007 P-Square built their album Game Over on Nigerian rhythms and melodies.",
+"what": "'P-Square' is not named; the quote has no subject ('released their album').",
+"absent_near_quote": []
+},
+{
+"genre": "afrobeats",
+"i": 4,
+"text": "In London, DJ Abrantee added an s to afrobeat to present the sound to British dancefloors, and in April 2011 he launched an Afrobeats show on Choice FM.",
+"what": "'In London' is not in the quotes. The 'adding an s' fragment has no subject, so it does not say DJ Abrantee did it.",
+"absent_near_quote": []
+},
+{
+"genre": "afrobeats",
+"i": 9,
+"text": "Drake released \"One Dance\" with Wizkid and Kyla in 2016, and in 2021 Wizkid and Tems became the first Nigerian pop artists on the Billboard Hot 100.",
+"what": "'Drake' is not named; the quote says 'he released'. 'in 2021': the Wizkid/Tems quote says 'In the same year', and the year can be inferred only from a separate fragment ('In April 2021, Davido's song').",
+"absent_near_quote": []
+},
+{
+"genre": "amapiano",
+"i": 3,
+"text": "Kabelo Motha, known as Kabza de Small, moved from eMalahleni to Pretoria and began his music career in 2009.",
+"what": "'Kabelo' is not in the quotes, which give only 'Motha' and 'Kabza de Small'.",
+"absent_near_quote": []
+},
+{
+"genre": "amapiano",
+"i": 6,
+"text": "Kabza de Small credits the producer MDU aka TRP with finding the log-drum sound while trying out new plug-ins.",
+"what": "'Kabza de Small credits' is not in the quotes, which do not give the speaker. 'the producer' is not in the quotes either.",
+"absent_near_quote": []
+},
+{
+"genre": "edmpop",
+"i": 6,
+"text": "Avicii and Swedish House Mafia played arenas rather than clubs; in December 2011 Swedish House Mafia became the first electronic act to sell out Madison Square Garden.",
+"what": "'Avicii and Swedish House Mafia played arenas': the quote does not say who 'toured major venues such as arenas and stadiums'.",
+"absent_near_quote": []
+},
+{
+"genre": "edmpop",
+"i": 7,
+"text": "Avicii's 2013 \"Wake Me Up\", sung by soul singer Aloe Blacc, drew on bluegrass.",
+"what": "'sung by soul singer Aloe Blacc': the Blacc quote says he 'provides vocals for the track' without naming the track, so it is not tied to 'Wake Me Up'.",
+"absent_near_quote": []
+},
+{
+"genre": "gregorian",
+"i": 0,
+"text": "In the fifth century a singing school, the Schola Cantorum, was founded in Rome, while Gaul kept its own Gallican chant and Italy an Old Roman chant.",
+"what": "'while' ties Gallican and Old Roman chant to the fifth century; the second quote only lists regional chants (Spain, Gaul, Italy) with no date. 'kept its own' also implies continuity the quote does not state.",
+"absent_near_quote": []
+},
+{
+"genre": "gregorian",
+"i": 2,
+"text": "In 785–786, at Charlemagne's request, Pope Adrian I sent a papal sacramentary with Roman chants to the Carolingian court, and a project overseen by Chrodegang of Metz promoted the Roman Mass across Francia.",
+"what": "'In 785–786': no date appears in any quote.",
+"absent_near_quote": []
+},
+{
+"genre": "gregorian",
+"i": 3,
+"text": "Scholars date this blend of Roman and Gallican chant to around 750; it was fitted into what became the eight church modes.",
+"what": "'it was fitted into what became the eight church modes': the quote fragment says only that something 'came to be known as the western system of the eight church modes' and does not say the chant was fitted into it.",
+"absent_near_quote": []
+},
+{
+"genre": "gregorian",
+"i": 4,
+"text": "The Metz project also invented neumes, free-form signs showing the shape of a remembered melody.",
+"what": "'invented neumes': the quote says the project invented a notation 'using freeform neumes', not that it invented neumes themselves.",
+"absent_near_quote": []
+},
+{
+"genre": "gregorian",
+"i": 6,
+"text": "The first manuscripts with notation date from around 930, many of them from Regensburg, St. Gall, Laon and St. Martial.",
+"what": "'The first manuscripts with notation': the quote says 'The first extant sources'. Dropping 'extant' turns 'earliest surviving' into 'earliest ever'.",
+"absent_near_quote": []
+},
+{
+"genre": "gagaku",
+"i": 2,
+"text": "In 736 the monk Buttetsu brought Rin'yū music, said to come from India and Southeast Asia; in 752 Tang, Korean and native dances marked the eye-opening of the Great Buddha at Tōdai-ji in Nara.",
+"what": "'the monk Buttetsu brought Rin'yū music' is stated flat, but the quote hedges it (伝えたとされる, 'is said to have brought'). 'in Nara' is not in any quote (the quote names only the Tōdai-ji Buddha).",
+"absent_near_quote": [
+"Buttetsu",
+"Rin'y",
+"India",
+"Southeast",
+"Asia",
+"Tang",
+"Korean",
+"Great",
+"Buddha",
+"Nara."
+]
+},
+{
+"genre": "gagaku",
+"i": 3,
+"text": "In the 9th and 10th centuries the Heian court fused these imported styles with native song, and split the repertoire into a left side built on Tang music and a right side built on Korean music.",
+"what": "'the Heian court fused ... and split the repertoire' makes the court the agent. The quotes say the style fused with indigenous styles during the Heian period, and that the left/right distinction 'became clear' (明確化した) in early Heian. Neither names the court or a deliberate split.",
+"absent_near_quote": []
+},
+{
+"genre": "gagaku",
+"i": 4,
+"text": "Courtiers played too: Minamoto no Hiromasa is remembered for the flute and biwa, Fujiwara no Moronaga as a biwa master.",
+"what": "'Courtiers played too': the quotes do not call Hiromasa or Moronaga courtiers. They only say each is known for flute and biwa anecdotes, or as a biwa master.",
+"absent_near_quote": [
+"Courtiers",
+"Minamoto",
+"Hiromasa",
+"Fujiwara",
+"Moronaga"
+]
+},
+{
+"genre": "hindustani",
+"i": 3,
+"text": "At Gwalior, Raja Man Singh Tomar (1486–1516) moved classical song from Sanskrit into Hindi, and dhrupad developed at his court.",
+"what": "'At Gwalior' is in no quote. 'moved classical song from Sanskrit into Hindi' is stronger than the quote's 'also participated in the shift'.",
+"absent_near_quote": []
+},
+{
+"genre": "hindustani",
+"i": 4,
+"text": "In 1562 Tansen joined the court of the Mughal emperor Akbar, where he introduced new ragas and compositions.",
+"what": "'where he introduced': the third quote says Tansen introduced ragas and compositions but does not place this at Akbar's court (minor).",
+"absent_near_quote": []
+},
+{
+"genre": "hindustani",
+"i": 5,
+"text": "When the Mughal Empire broke up, smaller courts such as Oudh, Patiala and Banaras kept paying musicians, and their family styles became the gharanas.",
+"what": "'their family styles became the gharanas': the quote says patronage gave rise to 'the diversity of styles' known as gharanas. 'family' is not in it.",
+"absent_near_quote": []
+},
+{
+"genre": "hindustani",
+"i": 6,
+"text": "In 1901 Vishnu Digambar Paluskar opened the Gandharva Mahavidyalaya school in Lahore, and between 1909 and 1932 Vishnu Narayan Bhatkhande sorted the ragas into thaats.",
+"what": "The names 'Vishnu Digambar Paluskar' and 'Vishnu Narayan Bhatkhande' are not in the quotes, which say only 'he'. 'sorted the ragas into thaats' is stronger than the quote's 'suggested a possible categorization of ragas ... into a number of thaats'.",
+"absent_near_quote": []
+},
+{
+"genre": "georgianpolyphonic",
+"i": 0,
+"text": "Georgian villagers were singing in parts before Christianity reached Georgia at the start of the 4th century.",
+"what": "'Georgian villagers' and 'Christianity' do not appear in the quotes: the first fragment breaks off at 'predates the' and the second gives only a date. The hedge 'It is widely accepted in contemporary musicology' is dropped, so the claim is stated flat.",
+"absent_near_quote": []
+},
+{
+"genre": "georgianpolyphonic",
+"i": 3,
+"text": "In Kakheti, table songs set two soloists over a long drone bass; in Guria, three or four singers each took a separate line, with a yodel called krimanchuli.",
+"what": "'a yodel called krimanchuli': the quote says only 'known as krimanchuli' and does not describe it as a yodel.",
+"absent_near_quote": []
+},
+{
+"genre": "georgianpolyphonic",
+"i": 4,
+"text": "As farm work changed, the supra feast became where many kinds of song survived.",
+"what": "'farm work': the quote says 'working processes'. 'the supra feast': the quote says 'the traditional feast'. 'supra' is not in it.",
+"absent_near_quote": []
+},
+{
+"genre": "georgianpolyphonic",
+"i": 7,
+"text": "In 1968 Anzor Erkomaishvili founded the Rustavi Choir; the Kakhetian song Chakrulo went into space on the Voyager records in 1977, and UNESCO listed Georgian polyphonic singing in 2001.",
+"what": "'Anzor Erkomaishvili': the quote says 'he'. 'the Kakhetian song Chakrulo': no quote names the song or its region. The Voyager quotes have no stated subject.",
+"absent_near_quote": []
+},
+{
+"genre": "gnawa",
+"i": 2,
+"text": "At the lila, a ritual that runs from late evening until sunrise, a maalem plays the three-string guembri and calls the spirits while his troupe clacks heavy iron qraqeb castanets.",
+"what": "'a maalem plays' and 'his troupe clacks': neither the maalem nor a troupe is in the quotes. The quotes name the instruments and say that someone using the guembri calls 'the saints and supernatural entities'.",
+"absent_near_quote": []
+},
+{
+"genre": "gnawa",
+"i": 3,
+"text": "The night runs through seven suites, one for each family of spirits, called mluk, each with its own colour, incense, rhythm and dance.",
+"what": "'one for each family of spirits, called mluk': the quotes say the mluk 'are evoked by seven musical patterns ... who set up the seven suites'. They do not call the mluk families of spirits or say there is one suite per family.",
+"absent_near_quote": []
+},
+{
+"genre": "gnawa",
+"i": 4,
+"text": "Other Moroccan brotherhoods open with their founding saint's Arabic texts; the Gnawa, whose ancestors did not read Arabic, open instead by singing of their enslaved forebears.",
+"what": "'Other Moroccan brotherhoods', 'founding saint's' and 'Arabic texts': the quote says only 'The ceremonies begin by reciting that saint's written works or spiritual prescriptions'. It does not say Moroccan, founding or Arabic.",
+"absent_near_quote": []
+},
+{
+"genre": "gnawa",
+"i": 5,
+"text": "Since 1998 the Gnaoua World Music Festival in Essaouira has put maalems on stage with Randy Weston, Pharoah Sanders and other jazz musicians.",
+"what": "'put maalems on stage with' and 'other jazz musicians': the quote only lists past participants (Weston, Rudolph, The Wailers, Sanders). It does not mention playing with maalems or call them jazz musicians, and The Wailers are not jazz.",
+"absent_near_quote": []
+},
+{
+"genre": "gnawa",
+"i": 6,
+"text": "Maalem Mahmoud Guinia, born in 1951, played with Pharoah Sanders and Carlos Santana.",
+"what": "'Maalem Mahmoud Guinia': no name appears in the quotes, which say only 'Moroccan musician (b. 1951' and 'He played with'.",
+"absent_near_quote": []
+},
+{
+"genre": "gnawa",
+"i": 7,
+"text": "In 2019 UNESCO inscribed Gnawa on its list of the intangible heritage of humanity.",
+"what": "'on its list of the intangible heritage of humanity': the quote says only that Gnawa was 'inscribed at UNESCO's 14th session' and does not name the list (minor).",
+"absent_near_quote": []
+},
+{
+"genre": "ghazal",
+"i": 0,
+"text": "The ghazal began as Arabic love poetry in the 7th century, entered Persian in the 10th, and reached the Indian subcontinent in the 12th with the courts of a new Islamic sultanate.",
+"what": "'love poetry': the quote says '7th-century Arabic poetry'. 'love' is not in it.",
+"absent_near_quote": []
+},
+{
+"genre": "ghazal",
+"i": 1,
+"text": "In the 13th century Amir Khusrow began writing it in the local Hindavi tongue, putting Persian verse forms into local speech.",
+"what": "'began writing it [the ghazal] in the local Hindavi tongue': the quote credits Khusrow with 'pioneering the literary use of the vernacular Hindustani language (then known as Hindavi)', not specifically with writing ghazals in it.",
+"absent_near_quote": []
+},
+{
+"genre": "ghazal",
+"i": 2,
+"text": "In the 18th century poets such as Mir Taqi Mir, born in Agra in 1723, moved the ghazal from Persian into Urdu.",
+"what": "'poets such as Mir Taqi Mir ... moved the ghazal from Persian into Urdu' makes the poets the agents. The quote says the ghazal 'transitioned' to Urdu and reached its Golden Age through poets such as Mir.",
+"absent_near_quote": []
+},
+{
+"genre": "ghazal",
+"i": 5,
+"text": "In Delhi the Red Fort hosted mushaira gatherings and paid poets such as Ghalib, until the rebellion of 1857 ended that patronage.",
+"what": "'of 1857': the quote says only 'the rebellion' and gives no date. 'In Delhi' is also not stated.",
+"absent_near_quote": []
+},
+{
+"genre": "ghazal",
+"i": 6,
+"text": "Akhtari Bai Faizabadi, born in 1914 and later called Begum Akhtar, put ghazals on gramophone records and was among the first women to sing them in public concerts, not private gatherings.",
+"what": "'later called Begum Akhtar' is in no quote. 'among the first women' is stronger than the quote's 'amongst the early female singers'.",
+"absent_near_quote": []
+},
+{
+"genre": "japart",
+"i": 0,
+"text": "The koto had been kept to the court, tuned to gagaku, and the shamisen descended from the Chinese sanxian, which reached Japan in the 16th century through the Ryukyu Kingdom and the port of Sakai.",
+"what": "'the shamisen descended from the Chinese sanxian, which reached Japan ... through the Ryukyu Kingdom and the port of Sakai' merges two quotes: the sanxian came via Ryukyu, and 'the ancestor of the shamisen' came via Sakai. No quote says the sanxian is that ancestor, or that the sanxian came through Sakai.",
+"absent_near_quote": []
+},
+{
+"genre": "japart",
+"i": 1,
+"text": "Yatsuhashi Kengyo (1614–1685), a blind Kyoto shamisen player, learned the koto from a court musician and first taught it to the public.",
+"what": "'first taught it to the public' is stated flat; the quote says Yatsuhashi 'is credited as the first'.",
+"absent_near_quote": []
+},
+{
+"genre": "japart",
+"i": 2,
+"text": "He replaced the six old koto songs with a new form, kumiuta, and retuned the koto to scales taken from shamisen music.",
+"what": "'replaced the six old koto songs': the quote says he 'vastly extended the limited selection of only six traditional koto songs', which is an extension, not a replacement.",
+"absent_near_quote": []
+},
+{
+"genre": "japart",
+"i": 3,
+"text": "In the Edo period, monks of the Fuke Zen sect, the komuso, walked Japan playing the shakuhachi as meditation and begging for alms, exempt from the shogun's travel limits.",
+"what": "'monks' and 'the komuso': neither word is in the quotes.",
+"absent_near_quote": []
+},
+{
+"genre": "japart",
+"i": 4,
+"text": "The Meiji Restoration of 1868 abolished the shogunate and the Fuke sect, and the shakuhachi was allowed back only to accompany koto and shamisen, later taking the kokyu's place in the trio called sankyoku.",
+"what": "'the trio called sankyoku': the word sankyoku is not in the quotes. 'allowed back' is also a mild addition; the quote says only that it continued 'only as an accompanying instrument'.",
+"absent_near_quote": []
+},
+{
+"genre": "japart",
+"i": 5,
+"text": "Michio Miyagi, born in Kobe in 1894 and blind from the age of eight, joined Western music to the koto, wrote Haru no Umi in 1929 and built a 17-string bass koto.",
+"what": "'in 1894': no birth year appears in the quotes, which give only Kobe and blindness in 1902 at age 8.",
+"absent_near_quote": []
+},
+{
+"genre": "flamenco",
+"i": 0,
+"text": "Romani migrants reached Andalusia in the 15th century and met the Arab-Andalusian music already there.",
+"what": "'Romani migrants': the quote's subject is only 'they'.",
+"absent_near_quote": []
+},
+{
+"genre": "flamenco",
+"i": 1,
+"text": "In 1783 King Carlos III issued a decree that improved the legal position of Spain's gitanos.",
+"what": "'Spain's gitanos': the quote breaks off at 'the social situation of the'. Neither quote names the group whose legal situation improved.",
+"absent_near_quote": [
+"Spain's"
+]
+},
+{
+"genre": "flamenco",
+"i": 5,
+"text": "Local singers there reworked Andalusian folk songs in their own style, and the paying public's taste pulled technique and themes into one shared form.",
+"what": "'Local singers there' and 'the paying public': the quotes give no subject or place for the reinterpreting and say 'the taste of the public'. 'paying' is not in them.",
+"absent_near_quote": []
+},
+{
+"genre": "flamenco",
+"i": 6,
+"text": "From 1920 to 1955 promoters staged it in bullrings and theatres as \"flamenco opera\", and in 1922 Manuel de Falla and Federico García Lorca answered with a cante jondo contest in Granada open only to amateurs.",
+"what": "'promoters staged it': the quote says shows 'began to be held' and names no promoters. 'Manuel de Falla and Federico García Lorca' are not named in the quotes. 'answered with' adds a cause: the quotes do not link the contest to flamenco opera.",
+"absent_near_quote": []
+},
+{
+"genre": "flamenco",
+"i": 7,
+"text": "In the flamenco fusion of the 1970s, guitarist Paco de Lucía from Algeciras and singer Camarón de la Isla broke with Antonio Mairena's conservatism, and Paco de Lucía brought in Brazilian music, Arabic music and jazz.",
+"what": "'Paco de Lucía ... and Camarón de la Isla broke with Antonio Mairena's conservatism' and 'Paco de Lucía brought in Brazilian music, Arabic music and jazz': the quote fragments ('its definitive break', 'opening up to new influences') do not name who broke or who opened up. 'Antonio' is also not in the quotes.",
+"absent_near_quote": []
+},
+{
+"genre": "jazz",
+"i": 1,
+"text": "Until 1843 Africans in New Orleans danced to drums on Sundays at Congo Square.",
+"what": "'Africans ... danced': the quote says festivals 'with African-based dances to drums' were organized. It does not say the dancers were Africans.",
+"absent_near_quote": []
+},
+{
+"genre": "jazz",
+"i": 2,
+"text": "The brass, drums and reeds of the city's marching and dance bands became the instruments of jazz.",
+"what": "'the city's' marching and dance bands: the quote says 'marching bands and dance bands' and names no city (minor).",
+"absent_near_quote": []
+},
+{
+"genre": "jazz",
+"i": 12,
+"text": "Henderson and Don Redman developed the \"talking to one another\" formula for hot swing.",
+"what": "'Don Redman': the quote says only 'Redman' (minor).",
+"absent_near_quote": []
+},
+{
+"genre": "gospel",
+"i": 0,
+"text": "Chicago's established Black churches of the time discouraged clapping, stomping and improvising as unrefined.",
+"what": "'Chicago's established Black churches of the time': the quote has no subject, place or time and says only that these expressions 'were actively discouraged'.",
+"absent_near_quote": []
+},
+{
+"genre": "gospel",
+"i": 1,
+"text": "Thomas A. Dorsey moved to Chicago in 1919.",
+"what": "'Thomas A.': the quote says only 'Dorsey' (minor).",
+"absent_near_quote": []
+},
+{
+"genre": "gospel",
+"i": 5,
+"text": "With Theodore Frye, music director of Ebenezer Baptist Church, Dorsey trained a new choir to sing his songs with a \"gospel blues\" sound.",
+"what": "'Ebenezer Baptist Church': the quote says only 'Ebenezer's music director' (minor).",
+"absent_near_quote": []
+},
+{
+"genre": "gospel",
+"i": 6,
+"text": "With Sallie Martin he set up Dorsey House of Music, the first Black-owned gospel publishing house in the United States.",
+"what": "'Sallie Martin': the quote says only 'Martin' (minor).",
+"absent_near_quote": [
+"United",
+"States."
+]
+},
+{
+"genre": "funk",
+"i": 0,
+"text": "In New Orleans, Dave Bartholomew and Professor Longhair brought Afro-Cuban instruments and the clave pattern into rhythm and blues.",
+"what": "'In New Orleans' and 'into rhythm and blues': the quote names neither the place nor the genre the elements were brought into.",
+"absent_near_quote": []
+},
+{
+"genre": "funk",
+"i": 3,
+"text": "By the mid-1960s Brown put the weight on the first beat of every bar instead of the backbeat.",
+"what": "'By the mid-1960s' and 'instead of the backbeat': the quote gives no date and does not mention the backbeat. It says only that the groove 'emphasized the downbeat—with heavy emphasis on the first beat of every measure'.",
+"absent_near_quote": []
+},
+{
+"genre": "funk",
+"i": 6,
+"text": "His arranger Alfred \"Pee Wee\" Ellis credited drummer Clyde Stubblefield's New Orleans drumming as the basis of modern funk.",
+"what": "'His arranger Alfred \"Pee Wee\"': the quote says only 'Ellis', with no role or first name. 'drummer' is not stated either.",
+"absent_near_quote": [
+"Stubblefield's"
+]
+},
+{
+"genre": "funk",
+"i": 9,
+"text": "George Clinton's bands Parliament and Funkadelic mixed it with jazz and psychedelic rock.",
+"what": "'George Clinton's bands Parliament and Funkadelic': no quote names them; it says only 'Together, they produced a new kind of funk sound'.",
+"absent_near_quote": []
+},
+{
+"genre": "funk",
+"i": 11,
+"text": "From the late 1980s hip-hop artists sampled funk records, and James Brown is said to be hip-hop's most sampled artist.",
+"what": "'From the late 1980s hip-hop artists sampled funk records' is in no quote. 'James Brown' is not named: the quote has no subject and says only 'is said to be the most sampled artist in the history of hip-hop'.",
+"absent_near_quote": []
+},
+{
+"genre": "house",
+"i": 0,
+"text": "After Disco Demolition Night in Chicago, dance music passed from major labels to DJs in the city's underground clubs.",
+"what": "'After': the quotes do not order the shift after Disco Demolition Night. 'the city's' underground clubs: the quote says 'the underground club scene' with no city.",
+"absent_near_quote": []
+},
+{
+"genre": "house",
+"i": 1,
+"text": "Frankie Knuckles, who had moved from New York City, was resident DJ at the Warehouse in Chicago from 1977 to 1982, where the dancers were mainly black gay men.",
+"what": "'Frankie Knuckles': the quotes say only 'he' (minor).",
+"absent_near_quote": []
+},
+{
+"genre": "house",
+"i": 2,
+"text": "Ron Hardy played at its successor, the Music Box, from 1983.",
+"what": "'Ron Hardy played': Ron Hardy is not in the quote, which says only that the Music Box reopened under that name in 1983 after Knuckles left.",
+"absent_near_quote": []
+},
+{
+"genre": "house",
+"i": 4,
+"text": "By one account, the Importes Etc. record shop labelled his records \"As Heard at the Warehouse\", shortened to \"House\".",
+"what": "'the Importes Etc. record shop': the quote says only 'in the store' and gives no name.",
+"absent_near_quote": []
+},
+{
+"genre": "house",
+"i": 5,
+"text": "In 1984 Jesse Saunders made \"On and On\" with a Roland TR-808 drum machine and a TB-303 bass synthesizer.",
+"what": "'\"On and On\"': the quotes do not name the track.",
+"absent_near_quote": []
+},
+{
+"genre": "house",
+"i": 7,
+"text": "Phuture's \"Acid Tracks\" (1987) started acid house.",
+"what": "'started acid house' is stated flat; the quote says its origin on vinyl 'is generally cited as' Acid Tracks.",
+"absent_near_quote": []
+},
+{
+"genre": "house",
+"i": 8,
+"text": "In January 1987 Steve \"Silk\" Hurley's \"Jack Your Body\" reached number one in the UK, and Britain had its Second Summer of Love in 1988 and 1989.",
+"what": "'Britain had': the second quote has no subject and does not name Britain (minor).",
+"absent_near_quote": [
+"Britain"
+]
+},
+{
+"genre": "jpop",
+"i": 0,
+"text": "Until the late 1980s, Japanese popular song was sold as kayōkyoku, a name in use since the 1920s.",
+"what": "'Until the late 1980s' and 'sold as': the quote says 'a term for Japanese popular music from the 1920s to the 1980s'. It does not say 'late' or say the music was marketed under the name.",
+"absent_near_quote": [
+"Until"
+]
+},
+{
+"genre": "jpop",
+"i": 1,
+"text": "When the singer Hibari Misora died in 1989, many kayōkyoku television shows, among them The Best Ten, were closed.",
+"what": "'television shows': the quote says 'programs' and does not say they were on television (minor).",
+"absent_near_quote": []
+},
+{
+"genre": "jpop",
+"i": 6,
+"text": "From 1994 to 1997 the producer Tetsuya Komuro led dance and techno acts such as TRF and Namie Amuro, with 20 songs that each sold over a million copies.",
+"what": "'the producer Tetsuya Komuro led dance and techno acts': the quote says the period was dominated by acts 'from the' (truncated) and that 'Komuro was responsible for 20 hit songs'. 'producer', 'Tetsuya' and Komuro leading the acts are not stated.",
+"absent_near_quote": []
+},
+{
+"genre": "jpop",
+"i": 7,
+"text": "Japan's physical music sales peaked in 1998, and Hikaru Utada's first Japanese album, First Love, released in March 1999, became the best-selling album in Oricon history.",
+"what": "'First Love': the quotes do not name the album.",
+"absent_near_quote": [
+"Japan's",
+"Utada's"
+]
+},
+{
+"genre": "jpop",
+"i": 8,
+"text": "In December 2002 the phone company au opened a market for ringtone song downloads.",
+"what": "'ringtone song downloads': the quote breaks off at 'the digital-download market for' and does not say ringtones.",
+"absent_near_quote": []
+},
+{
+"genre": "frenchhouse",
+"i": 3,
+"text": "Thomas Bangalter's records for his label Roulé were among the first, and in 1996 Motorbass built house tracks from samples and filtered loops on Pansoul.",
+"what": "'Motorbass': the quotes name no act for 'among the first in France to produce house tracks ... samples and filtered loops' or for Pansoul.",
+"absent_near_quote": [
+"Bangalter's"
+]
+},
+{
+"genre": "frenchhouse",
+"i": 7,
+"text": "In 1998 Bangalter, Benjamin Diamond and Alan Braxe, as Stardust, released \"Music Sounds Better with You\", which sold over two million copies.",
+"what": "'as Stardust' and the title '\"Music Sounds Better with You\"': neither is in the quotes, which say only 'le titre' ... 'morceau produit par' Bangalter, Diamond and Braxe.",
+"absent_near_quote": []
+},
+{
+"genre": "maracatu",
+"i": 0,
+"text": "Maracatu nação grew out of the crowning of Kings of Congo, enslaved people given leadership roles in the enslaved community by the Portuguese administration.",
+"what": "'enslaved people' as a description of the Kings of Congo: quote only says they were granted leadership roles within the enslaved community, not that they were themselves enslaved",
+"absent_near_quote": []
+},
+{
+"genre": "maracatu",
+"i": 1,
+"text": "Its oldest record, from Pernambuco, dates to 1711.",
+"what": "'from Pernambuco': quote gives only the date 1711, no place",
+"absent_near_quote": []
+},
+{
+"genre": "maracatu",
+"i": 4,
+"text": "They parade with 80 to 100 drummers on rope-tuned alfaias and a gonguê bell, behind a king and queen dressed as the Portuguese Baroque court.",
+"what": "'behind a king and queen dressed as': quote says only that they imitate the Portuguese Baroque royal court; no king and queen, no order of procession",
+"absent_near_quote": []
+},
+{
+"genre": "maracatu",
+"i": 6,
+"text": "Around 1991 Chico Science, from Olinda's Rio Doce neighbourhood, co-founded the Mangue Bit movement, and his band Chico Science & Nação Zumbi fused maracatu with rock, funk and hip hop.",
+"what": "'his band Chico Science & Nação Zumbi': band name not in quotes, which say only 'their music fused...'",
+"absent_near_quote": [
+"Olinda's"
+]
+},
+{
+"genre": "maracatu",
+"i": 7,
+"text": "In the 1990s Maracatu Nação Pernambuco took the genre to overseas audiences, and groups now play it in cities including Lisbon and Toronto.",
+"what": "'groups now play it in cities including Lisbon and Toronto': quote is only the fragment 'including Lisbon, Toronto' with no statement that groups play it there",
+"absent_near_quote": []
+},
+{
+"genre": "romantic",
+"i": 1,
+"text": "Composers had lived under aristocratic patronage; now they increasingly wrote for public concerts with large paying audiences.",
+"what": "'increasingly': quote says composers 'often wrote' for public concerts, no trend",
+"absent_near_quote": []
+},
+{
+"genre": "romantic",
+"i": 2,
+"text": "The move away from Viennese classicism ran through the work of Beethoven and of Franz Schubert, whose Erlkönig is among the first Romantic lieder.",
+"what": "'whose Erlkönig is among the first Romantic lieder': quote says Schubert is one of the first lieder composers, with Erlkönig; it does not call Erlkönig one of the first Romantic lieder",
+"absent_near_quote": []
+},
+{
+"genre": "romantic",
+"i": 4,
+"text": "Its centres lay in Berlin, Dresden and Leipzig, where Felix Mendelssohn took over the Gewandhaus Orchestra in 1835 and founded a conservatory in 1843.",
+"what": "'Felix Mendelssohn' not named in quotes ('he accepted'); 'founded a conservatory in 1843': quote says the institution was founded in 1843, not that he founded it",
+"absent_near_quote": []
+},
+{
+"genre": "romantic",
+"i": 5,
+"text": "Better valves and keys from the Industrial Revolution made wind instruments more reliable, and Hector Berlioz enlarged the orchestra.",
+"what": "'from the Industrial Revolution' and 'made wind instruments more reliable': quote says only there were major improvements in valves and keys",
+"absent_near_quote": [
+"Better"
+]
+},
+{
+"genre": "romantic",
+"i": 6,
+"text": "Franz Liszt, a Hungarian piano virtuoso, created the symphonic poem: one movement built on a theme, character or literary text.",
+"what": "'one movement built on a theme': quote says 'usually composed of a single movement' and 'inspired by'; 'usually' dropped; quote also says 'they will create', not Liszt alone",
+"absent_near_quote": []
+},
+{
+"genre": "romantic",
+"i": 7,
+"text": "Richard Wagner took chromatic harmony to its extreme in Tristan und Isolde, and from 1876 the Bayreuth Festival staged only his works.",
+"what": "'Richard Wagner took chromatic harmony to its extreme in Tristan': quote says chromaticism reaches its extreme in Tristan und Isolde without naming Wagner as its composer",
+"absent_near_quote": []
+},
+{
+"genre": "mariachi",
+"i": 0,
+"text": "Mariachi grew out of the son jalisciense, the string music of the Jalisco area.",
+"what": "'the string music of the Jalisco area': quote says only that mariachi developed from this son style and is an alternative name for son jalisciense",
+"absent_near_quote": []
+},
+{
+"genre": "mariachi",
+"i": 1,
+"text": "Its early players used only guitars and harps and dressed in peasant clothes.",
+"what": "'only guitars and harps': quote says 'only string instruments such as guitars and harps'",
+"absent_near_quote": []
+},
+{
+"genre": "mariachi",
+"i": 3,
+"text": "Gaspar Vargas founded the group later called Mariachi Vargas de Tecalitlán in the late 1890s.",
+"what": "'the group later called Mariachi Vargas de Tecalitlán': group name not in quote, which says only 'founded by Gaspar Vargas in the late 1890s'",
+"absent_near_quote": []
+},
+{
+"genre": "mariachi",
+"i": 4,
+"text": "In 1905 a hacienda family brought a mariachi from Cocula to Mexico City to play for President Porfirio Díaz.",
+"what": "'to Mexico City': quote says brought from Cocula to play for Díaz, no destination city",
+"absent_near_quote": []
+},
+{
+"genre": "mariachi",
+"i": 5,
+"text": "After the Mexican Revolution the haciendas let their musicians go, and groups wandered and played for a fee, which made them add waltzes and polkas.",
+"what": "'After the Mexican Revolution the haciendas let their musicians go': not in quote, which says only that groups began to wander and play for a fee",
+"absent_near_quote": []
+},
+{
+"genre": "mariachi",
+"i": 6,
+"text": "Farm workers from Jalisco who moved to the capital settled around Plaza Garibaldi.",
+"what": "'the capital': quote says 'moved to the city', not which city",
+"absent_near_quote": []
+},
+{
+"genre": "mariachi",
+"i": 8,
+"text": "Tito Guízar was the first film charro to sing mariachi, in Allá en el Rancho Grande in 1936.",
+"what": "'film charro': quote says only 'the first to sing mariachi was Tito Guízar'",
+"absent_near_quote": []
+},
+{
+"genre": "mariachi",
+"i": 9,
+"text": "Silvestre Vargas and his arranger Rubén Fuentes then standardised much of the repertoire.",
+"what": "'Silvestre' and 'his arranger Rubén' and 'then': quote says only 'Fuentes along with Vargas'",
+"absent_near_quote": []
+},
+{
+"genre": "mambo",
+"i": 0,
+"text": "In 1910 José Urfé added a montuno, the improvised closing section of the son, to his danzón \"El bombín de Barreto\".",
+"what": "'his danzón': quote says 'his composition', not that it was a danzón",
+"absent_near_quote": []
+},
+{
+"genre": "mambo",
+"i": 1,
+"text": "The charanga Arcaño y sus Maravillas, led by the flautist Antonio Arcaño, made popular a danzón with a new rhythm.",
+"what": "'a danzón with a new rhythm': quote fragment does not say what was made popular",
+"absent_near_quote": []
+},
+{
+"genre": "mambo",
+"i": 2,
+"text": "In the mid-to-late 1930s its players said \"vamos a mambear\", \"let's mambo\", of the danzón's final improvisation.",
+"what": "'its players': quote says 'some members of the Arcaño group'",
+"absent_near_quote": []
+},
+{
+"genre": "mambo",
+"i": 4,
+"text": "Dámaso Pérez Prado went to Mexico in 1949 looking for work and gave the name mambo to a new style.",
+"what": "'Dámaso Pérez Prado': quote says only 'he'",
+"absent_near_quote": []
+},
+{
+"genre": "mambo",
+"i": 5,
+"text": "His band had four to five trumpets and four to five saxophones over bass, drums, congas and bongos.",
+"what": "'His band': quote describes 'an expanded instrumentation' without saying whose",
+"absent_near_quote": []
+},
+{
+"genre": "mambo",
+"i": 7,
+"text": "In New York the Palladium Ballroom called itself the \"temple of mambo\".",
+"what": "'In New York the Palladium': quote says only 'The Ballroom'",
+"absent_near_quote": []
+},
+{
+"genre": "rocknroll",
+"i": 0,
+"text": "During and just after the Second World War, fuel shortages and smaller audiences made large jazz bands too costly.",
+"what": "'too costly': quote says 'less economical'",
+"absent_near_quote": []
+},
+{
+"genre": "rocknroll",
+"i": 2,
+"text": "In 1951 the Cleveland disc jockey Alan Freed began playing this music on the radio and calling it \"rock and roll\".",
+"what": "'on the radio': quote says Freed 'began playing this music style', no medium",
+"absent_near_quote": []
+},
+{
+"genre": "rocknroll",
+"i": 7,
+"text": "It was named and sold as a genre of its own once the industry saw that affluent white teenagers were listening.",
+"what": "'named and sold' and 'the industry saw': quote says the realization led to its development as a distinct genre; no industry agent, no selling",
+"absent_near_quote": []
+},
+{
+"genre": "rocknroll",
+"i": 8,
+"text": "Haley's song, used in the opening of the film Blackboard Jungle a year after it was recorded, set the boom in motion.",
+"what": "'Haley's song': quote says only 'it'",
+"absent_near_quote": [
+"Haley's"
+]
+},
+{
+"genre": "rumbacongo",
+"i": 0,
+"text": "It grew from maringa, a Bakongo partner dance of the old Kingdom of Loango, related to West African highlife.",
+"what": "'It grew from maringa' and 'partner dance': quote says only that maringa was a Bakongo dance similar to highlife, practised in Loango",
+"absent_near_quote": []
+},
+{
+"genre": "rumbacongo",
+"i": 4,
+"text": "In 1954, 90% of the 30,000 music requests logged by radio were for Congolese rumba.",
+"what": "'logged by radio': quote says 'request logs' and 'requests received' with no radio",
+"absent_near_quote": []
+},
+{
+"genre": "rumbacongo",
+"i": 5,
+"text": "In early 1956 the Loningisa label's session players renamed themselves OK Jazz in honour of their new employer.",
+"what": "'the Loningisa label's session players': quote says 'the Bana Loningisa', not that they were a label's session players",
+"absent_near_quote": []
+},
+{
+"genre": "rumbacongo",
+"i": 8,
+"text": "Antoine Kasongo's orchestra is credited with adding the sebene, a repeated instrumental passage built on guitar figures.",
+"what": "'Antoine': first name not in quote ('Kasongo'); 'built on guitar figures': quote says 'often built around'",
+"absent_near_quote": []
+},
+{
+"genre": "reggae",
+"i": 3,
+"text": "That year the Maytals' \"Do the Reggay\" put the word in print.",
+"what": "'the Maytals' \"Do the Reggay\"': quote says only 'the 1968 rocksteady hit', unnamed",
+"absent_near_quote": []
+},
+{
+"genre": "reggae",
+"i": 4,
+"text": "As record shops spread, producers such as Bunny Lee and Harry J could start out without a sound system or shop of their own.",
+"what": "'As record shops spread': quote says 'This shift', unspecified",
+"absent_near_quote": []
+},
+{
+"genre": "reggae",
+"i": 5,
+"text": "Rastafari shaped the songs: Burning Spear recalled musicians drawing on its emphasis on Africa.",
+"what": "'Rastafari shaped the songs' and 'Burning Spear recalled': quote says only 'musicians drew on the movement's emphasis on Africa and culture', no speaker, movement unnamed",
+"absent_near_quote": []
+},
+{
+"genre": "reggae",
+"i": 8,
+"text": "By 1973 these instrumental \"versions\", made in rival studios, had become dub.",
+"what": "'had become dub': quote fragment ends at 'instrumental reggae \"versions\"' and does not say what they became",
+"absent_near_quote": []
+},
+{
+"genre": "reggae",
+"i": 10,
+"text": "In South London, singers such as Carroll Thompson and Janet Kay led lovers rock.",
+"what": "'Carroll' and 'lovers rock': quote says 'Thompson' and 'the South London genre', unnamed",
+"absent_near_quote": []
+},
+{
+"genre": "metal",
+"i": 0,
+"text": "British bands such as the Rolling Stones and the Yardbirds made blues rock by covering blues songs at faster tempos.",
+"what": "'British': quote does not give the bands' nationality",
+"absent_near_quote": []
+},
+{
+"genre": "metal",
+"i": 1,
+"text": "Cream's first two albums, Fresh Cream (1966) and Disraeli Gears (1967), are counted as models for the style.",
+"what": "'Cream's': quote says 'Their first two LPs', band unnamed",
+"absent_near_quote": [
+"Cream's"
+]
+},
+{
+"genre": "metal",
+"i": 5,
+"text": "The factories and metalworking of Birmingham have also been credited with the band's sound.",
+"what": "'of Birmingham': quote says 'a manufacturing city' without naming it",
+"absent_near_quote": []
+},
+{
+"genre": "metal",
+"i": 6,
+"text": "By 1969 singer Ian Gillan and guitarist Ritchie Blackmore had taken Deep Purple the same way.",
+"what": "'Deep Purple': quote says 'the band', unnamed",
+"absent_near_quote": []
+},
+{
+"genre": "metal",
+"i": 7,
+"text": "Judas Priest followed with twin guitars, fast tempos and a sound without the blues.",
+"what": "'Judas Priest followed': quote says 'its twin-guitar attack', band unnamed, no sequence",
+"absent_near_quote": []
+},
+{
+"genre": "metal",
+"i": 9,
+"text": "Its bands, among them Iron Maiden, Saxon and Def Leppard, cut back the blues further and played faster.",
+"what": "'among them Iron Maiden, Saxon and Def Leppard': no bands named in quote",
+"absent_near_quote": []
+},
+{
+"genre": "metal",
+"i": 10,
+"text": "In the early 1980s bands in the United States built thrash metal from it and hardcore punk.",
+"what": "'bands in the United States': quote gives no place",
+"absent_near_quote": []
+},
+{
+"genre": "jungle",
+"i": 0,
+"text": "Jungle grew from the British rave scene and Jamaican sound-system culture as breakbeat hardcore split apart in 1992 and 1993.",
+"what": "'as breakbeat hardcore split apart': quotes give the two facts separately and do not tie jungle's growth to the fragmentation",
+"absent_near_quote": []
+},
+{
+"genre": "jungle",
+"i": 2,
+"text": "Paul Ibiza of Ibiza Records fused bleeps and breaks with reggae basslines, and Lennie De Ice's \"We Are I.E.\" laid a ragga bassline under the beat.",
+"what": "'Paul Ibiza of Ibiza Records': quote says only 'Paul'",
+"absent_near_quote": [
+"Ice's"
+]
+},
+{
+"genre": "jungle",
+"i": 7,
+"text": "In 1994 and 1995 M-Beat and General Levy's \"Incredible\" reached the UK top 40, Kiss 100 started a jungle show and BBC Radio 1 followed with One in the Jungle.",
+"what": "'reached the UK top 40': not in quotes; 'a jungle show': quote names the 'Givin' It Up' show without saying it was jungle; BBC One in the Jungle not dated to 1994-95 in quotes",
+"absent_near_quote": []
+},
+{
+"genre": "jungle",
+"i": 8,
+"text": "Dillinja, Roni Size and Krust then moved the sound toward drum and bass, and Roni Size and Reprazent's New Forms won the Mercury Music Prize in 1997.",
+"what": "'Roni Size and Reprazent's New Forms': quote says 'from Reprazent', no Roni Size link",
+"absent_near_quote": [
+"Reprazent's"
+]
+},
+{
+"genre": "kpop",
+"i": 1,
+"text": "The 1980s belonged to ballad singers such as Lee Moon-se and Byun Jin-sub.",
+"what": "'belonged to': quote says 'saw the rise of' ballad singers",
+"absent_near_quote": []
+},
+{
+"genre": "kpop",
+"i": 2,
+"text": "On 11 April 1992 the trio Seo Taiji and Boys debuted on an MBC talent show with \"I Know\" and got the jury's lowest rating, but the song and their first album became hits.",
+"what": "'with \"I Know\"': song title not in quotes",
+"absent_near_quote": []
+},
+{
+"genre": "kpop",
+"i": 6,
+"text": "Lee's boy band H.O.T. debuted in 1996 after training in singing, dancing, etiquette and handling the media; \"Candy\" set a formula of energetic dance steps later idol groups adopted.",
+"what": "'\"Candy\" set a formula': song not named in quotes, which mention only energetic dance steps adopted by later groups",
+"absent_near_quote": [
+"Lee's"
+]
+},
+{
+"genre": "kpop",
+"i": 7,
+"text": "After the 1997 Asian financial crisis H.O.T. released a Mandarin-language album, and the government funded a K-pop department.",
+"what": "'After the 1997 Asian financial crisis': quote says only something 'prompted' entertainers to seek new markets; crisis not named",
+"absent_near_quote": []
+},
+{
+"genre": "reggaeton",
+"i": 2,
+"text": "From 1992 DJ Playero and rappers from around San Juan and Carolina, Puerto Rico, recorded in carports and housing projects such as Villa Kennedy.",
+"what": "'recorded in carports': quotes say these were the first places reggaeton was sung and mention housing complexes; no carports, no recording",
+"absent_near_quote": []
+},
+{
+"genre": "reggaeton",
+"i": 8,
+"text": "From 2018, starting with \"Te Boté\", producers turned to a sharper, minimalist dembow.",
+"what": "'From 2018': quote gives no year",
+"absent_near_quote": []
+},
+{
+"genre": "melodic",
+"i": 0,
+"text": "Kanye West had used Auto-Tune on background vocals for The College Dropout in 2004, but not for lead vocals.",
+"what": "'on background vocals': quote says only that he 'experimented with it' on The College Dropout",
+"absent_near_quote": []
+},
+{
+"genre": "melodic",
+"i": 1,
+"text": "In 2008, working on remixes of Lil Wayne's \"Lollipop\" and Young Jeezy's \"Put On\", he took to it, and T-Pain coached him.",
+"what": "'In 2008': quotes do not date the remix work",
+"absent_near_quote": [
+"Jeezy's"
+]
+},
+{
+"genre": "melodic",
+"i": 4,
+"text": "West felt rapping could not carry what he felt, so he mostly sang, through Auto-Tune, over the Roland TR-808 drum machine in minor keys.",
+"what": "'so': quotes state the feeling and the singing separately, no causal link",
+"absent_near_quote": []
+},
+{
+"genre": "melodic",
+"i": 6,
+"text": "Drake's producer Noah \"40\" Shebib named the album as an influence on the mixtape So Far Gone, released in February 2009 and launched with a party in Toronto.",
+"what": "'Drake's producer Noah \"40\" Shebib named': quote says '[someone] said' without naming the speaker",
+"absent_near_quote": []
+},
+{
+"genre": "melodic",
+"i": 8,
+"text": "The album is credited with starting emo rap; B.o.B and Childish Gambino turned to introspection after it, and Juice Wrld and Lil Uzi Vert later named it as an influence.",
+"what": "'Juice Wrld ... later named it as an influence': quote says someone 'credits its influence on' Juice Wrld's music, not that Juice Wrld named it",
+"absent_near_quote": []
+},
+{
+"genre": "latintrap",
+"i": 1,
+"text": "Ozuna dates it to \"El Pistolón\" in 2007, by Arcángel & De la Ghetto, Yaga & Mackie and Jowell & Randy in Puerto Rico; De la Ghetto says he began around 2005 or 2006.",
+"what": "'Ozuna' and 'De la Ghetto' as speakers: quotes say '[someone] states', speakers unnamed",
+"absent_near_quote": []
+},
+{
+"genre": "latintrap",
+"i": 6,
+"text": "Jorge Fonseca's compilation Trap Capos: Season 1 was the first Latin trap LP to top Billboard's Latin Rhythm Albums.",
+"what": "'Jorge Fonseca's': compiler not named in quote",
+"absent_near_quote": [
+"Fonseca's",
+"Billboard's"
+]
+},
+{
+"genre": "latintrap",
+"i": 7,
+"text": "In 2018 Cardi B's \"I Like It\", with Bad Bunny and J Balvin, became the first Latin trap song to reach number one on the US Billboard Hot 100.",
+"what": "'\"I Like It\"': quote says 'Cardi B's hit single', title not given",
+"absent_near_quote": []
+},
+{
+"genre": "moderntrap",
+"i": 1,
+"text": "In the mid-2000s Atlanta producers DJ Toomp, Shawty Redd and Zaytoven set its sound: synth, orchestra and string swells over 808 kick drums.",
+"what": "'set its sound' and 'mid-2000s': quote lists them as notable producers 'during the mid to late 2000s' and says the sound developed in Atlanta, not that they set it",
+"absent_near_quote": []
+},
+{
+"genre": "moderntrap",
+"i": 9,
+"text": "Katy Perry's \"Dark Horse\" with Juicy J reached number one on the Billboard Hot 100 in January 2014.",
+"what": "'Katy Perry's': artist not named in quotes",
+"absent_near_quote": []
+},
+{
+"genre": "tilawa",
+"i": 2,
+"text": "In the following generation, reciters in Mecca, Medina, Kufa, Basra and Syria became known as teachers, and their ways of reading took their names.",
+"what": "'In the following generation' is not in the quotes, which give no time for the renowned teachers.",
+"absent_near_quote": []
+},
+{
+"genre": "tilawa",
+"i": 6,
+"text": "In 1944 Mahmoud Khalil Al-Hussary won Egyptian Radio's reciters' competition, and became the first to record the whole Quran in the measured murattal style.",
+"what": "'measured' as a description of murattal is not in the quotes, which say only 'in the murattal style'.",
+"absent_near_quote": [
+"Radio's"
+]
+},
+{
+"genre": "wadrum",
+"i": 1,
+"text": "Yoruba tradition names Ayangalu as the first drummer, made a deity at his death, and families whose names begin with Ayan are the hereditary keepers of his craft.",
+"what": "'families whose names begin with Ayan': the quote says only 'This prefix marks its bearers out as hereditary custodians'; neither the prefix 'Ayan' nor 'families' is stated.",
+"absent_near_quote": []
+},
+{
+"genre": "wadrum",
+"i": 4,
+"text": "Under the drums an iron bell sounds a seven-stroke key pattern.",
+"what": "'Under the drums' is not in the quotes; 'key pattern' is not the quote's term ('standard pattern'); 'an iron bell sounds' is stated flat where the quote says the pattern 'is often sounded on an iron bell'.",
+"absent_near_quote": [
+"Under"
+]
+},
+{
+"genre": "tinpan",
+"i": 1,
+"text": "After the Civil War, middle-class families owned pianos and bought sheet music to play new songs at home.",
+"what": "'owned pianos': the quote says 'ownership was widespread in middle-class families' without naming pianos; 'new songs' is also not stated (quote: 'perform the piece at home').",
+"absent_near_quote": []
+},
+{
+"genre": "tinpan",
+"i": 5,
+"text": "Publishers paid song pluggers, George Gershwin among them, to play new songs in music stores and sell the sheet music.",
+"what": "'Publishers paid song pluggers': the quotes say pluggers 'represented the music publishers' and that 'Most music stores had song pluggers on staff'; who paid them is not stated.",
+"absent_near_quote": []
+},
+{
+"genre": "tinpan",
+"i": 7,
+"text": "From the 1930s the phonograph, radio and film replaced sheet music as the driving force, and in the 1950s rock and roll, centred on the Brill Building, took over.",
+"what": "'From the 1930s' and 'in the 1950s' are not in the quotes, which give no dates; 'took over' is stronger than the quote's 'upstaged'.",
+"absent_near_quote": []
+},
+{
+"genre": "spirituals",
+"i": 0,
+"text": "Spirituals grew from African musical traditions blended with Christian hymns brought by missionaries and slaveholders to enslaved Africans in the American South.",
+"what": "'to enslaved Africans in the American South' is not in the quote, which names no recipients or place.",
+"absent_near_quote": []
+},
+{
+"genre": "spirituals",
+"i": 1,
+"text": "The revivals of the First Great Awakening in the 1730s and 1740s converted many enslaved people.",
+"what": "'the First Great Awakening' is not named; the quote says only 'a series of Christian revivals in the 1730s and 1740s'.",
+"absent_near_quote": []
+},
+{
+"genre": "spirituals",
+"i": 3,
+"text": "They stayed oral until 1867, when the abolitionists Charles Pickard Ware, Lucy McKim Garrison and William Francis Allen printed Slave Songs of the United States, with songs Ware took down from the Gullah people of South Carolina's Port Royal Islands.",
+"what": "'They stayed oral until 1867' is stronger than the quote ('The first collection ... was published in 1867'); the title 'Slave Songs of the United States' is not in the quotes.",
+"absent_near_quote": [
+"Carolina's"
+]
+},
+{
+"genre": "spirituals",
+"i": 5,
+"text": "At first they left out the slave songs, sacred to their parents; then the Reverend Alexander Reid gave them \"Swing Low, Sweet Chariot\", learned from Wallace and Minerva Willis, enslaved by the Choctaw.",
+"what": "'the Reverend Alexander Reid': the quote names only 'Reid'; title and first name are not stated.",
+"absent_near_quote": []
+},
+{
+"genre": "spirituals",
+"i": 7,
+"text": "Harry Burleigh made spirituals into art songs for solo concert singers.",
+"what": "'Harry Burleigh' is not named in the quote, which has no subject.",
+"absent_near_quote": []
+},
+{
+"genre": "tango",
+"i": 0,
+"text": "Tango grew from the payada, the milonga of the Argentine and Uruguayan pampas, and Uruguayan candombe, which had been practised in Argentina since the first enslaved Africans were brought there.",
+"what": "'which had been practised in Argentina since the first enslaved Africans were brought there' is stated flat; the quote says 'It is believed that this candombe existed and was practised...'.",
+"absent_near_quote": [
+"Africans"
+]
+},
+{
+"genre": "tango",
+"i": 6,
+"text": "In the Golden Age, from about 1935 to 1952, tango was played by orquestas típicas of over a dozen players, among them those of Juan d'Arienzo, Francisco Canaro and Aníbal Troilo.",
+"what": "'orquestas típicas of over a dozen players' states it flat; the quote says 'bands often including over a dozen performers'.",
+"absent_near_quote": []
+},
+{
+"genre": "son",
+"i": 0,
+"text": "Most musicologists place son's earliest forms in Cuba's Oriente Province.",
+"what": "'Most musicologists place' is not in the quote, which gives no attribution.",
+"absent_near_quote": []
+},
+{
+"genre": "son",
+"i": 13,
+"text": "After the Cuban Revolution, son, mambo and rumba fed into salsa, first in New York.",
+"what": "'After the Cuban Revolution' is not in the quote, which gives no time.",
+"absent_near_quote": []
+},
+{
+"genre": "samba",
+"i": 0,
+"text": "Rio's urban samba drew on rural dance traditions from across Brazil.",
+"what": "'rural dance traditions': the quote says 'traditions associated with the universe of rural communities'; 'dance' is not stated.",
+"absent_near_quote": [
+"Rio's"
+]
+},
+{
+"genre": "samba",
+"i": 3,
+"text": "Their homes held cooking and the gatherings called pagodes, where urban samba grew.",
+"what": "'Their homes' is not in the quote, which says only '[something] hosted various community activities'; the host is not named.",
+"absent_near_quote": []
+},
+{
+"genre": "samba",
+"i": 4,
+"text": "Regulars at Tia Ciata's house included Sinhô, Pixinguinha, Heitor dos Prazeres, João da Baiana and Donga.",
+"what": "'Tia Ciata's house' is not in the quote, which says only 'its members regulars'.",
+"absent_near_quote": [
+"Ciata's"
+]
+},
+{
+"genre": "samba",
+"i": 6,
+"text": "Donga registered it under his name, and contemporaries said he had taken a collective song.",
+"what": "'Donga' and 'contemporaries' are not named in the quote ('accused him of appropriating a collective, anonymous creation, registering it as his own'); 'Donga registered it under his name' states as fact what the quote gives as part of an accusation.",
+"absent_near_quote": []
+},
+{
+"genre": "samba",
+"i": 8,
+"text": "Ismael Silva and his companions marked the beat on the surdo, making the rhythm more syncopated.",
+"what": "'Ismael Silva and his companions' is not in the quote, which names no one.",
+"absent_near_quote": []
+},
+{
+"genre": "samba",
+"i": 10,
+"text": "Their Deixa Falar was the first carnival group to use a bateria of surdo, tamborim and cuíca.",
+"what": "'Deixa Falar' is not named; the quote says only 'the first carnival association to use...'.",
+"absent_near_quote": []
+},
+{
+"genre": "samba",
+"i": 12,
+"text": "Later, a new way of accompanying and singing samba, spread from Rio's South Zone, became known as bossa nova.",
+"what": "'became known as bossa nova': the quote is cut at 'became known' and does not name bossa nova.",
+"absent_near_quote": [
+"Rio's"
+]
+},
+{
+"genre": "swing",
+"i": 1,
+"text": "In his solos Louis Armstrong accented the second and fourth beats and ran into the main beats with lead-in notes.",
+"what": "'Louis Armstrong' is not named in the quote ('in his solos').",
+"absent_near_quote": []
+},
+{
+"genre": "swing",
+"i": 2,
+"text": "In the southwest, Black territory bands built dance tunes on riffs played in call and response.",
+"what": "'In the southwest, Black territory bands' is not in the quote, which has no subject or place.",
+"absent_near_quote": []
+},
+{
+"genre": "swing",
+"i": 3,
+"text": "In Kansas City, Bennie Moten renamed his signature tune from \"Moten Stomp\" to \"Moten Swing\".",
+"what": "'In Kansas City', 'Bennie' and that Moten himself 'renamed' the tune are not stated; the quote says only 'the change in the name of Moten's signature tune'.",
+"absent_near_quote": []
+},
+{
+"genre": "swing",
+"i": 4,
+"text": "In 1931 Chick Webb's orchestra began a long stay at the Savoy Ballroom.",
+"what": "'Chick Webb's orchestra' is not named; the quote's subject is missing ('started its extended stay').",
+"absent_near_quote": [
+"Webb's"
+]
+},
+{
+"genre": "swing",
+"i": 5,
+"text": "The Great Depression put Henderson's band out of business in 1934.",
+"what": "'The Great Depression' is not in the quote, which says only '[something] drove some bands out of business'.",
+"absent_near_quote": []
+},
+{
+"genre": "swing",
+"i": 8,
+"text": "Other dance bands copied him, opening a swing era that lasted until 1946.",
+"what": "'Other dance bands copied him' is not in the quote, which says only '[something] launched the swing era that lasted until 1946'.",
+"absent_near_quote": []
+},
+{
+"genre": "swing",
+"i": 9,
+"text": "Dancers answered with the Lindy Hop, which had started in the late 1920s.",
+"what": "'Dancers answered with' implies a response to Goodman's band; the quote says only that swing dancing 'originated in the late 1920s as the Lindy Hop'.",
+"absent_near_quote": []
+},
+{
+"genre": "swing",
+"i": 10,
+"text": "In 1937 Count Basie's orchestra brought the Kansas City riff style to the Savoy.",
+"what": "'brought the Kansas City riff style to the Savoy': the quote says that with its 1937 Savoy engagement Basie's orchestra 'brought the ... Kansas City style of swing to national attention'.",
+"absent_near_quote": [
+"Basie's"
+]
+},
+{
+"genre": "ska",
+"i": 0,
+"text": "After the Second World War, Jamaicans bought radios and could hear rhythm and blues from the American South.",
+"what": "'After the Second World War' is not in the quote.",
+"absent_near_quote": []
+},
+{
+"genre": "ska",
+"i": 1,
+"text": "Ska joined that sound to Jamaican mento and American jazz.",
+"what": "'Jamaican mento': the quote says 'Caribbean mento'.",
+"absent_near_quote": []
+},
+{
+"genre": "ska",
+"i": 3,
+"text": "In the second half of 1959 Dodd and Reid began issuing their own recordings of local artists on disc.",
+"what": "'their own recordings of local artists on disc' is more than the quote, which says only 'began to issue these recordings'; 'on disc' and 'of local artists' are not in this quote.",
+"absent_near_quote": []
+},
+{
+"genre": "ska",
+"i": 6,
+"text": "The producers had turned to recording local artists because new American jump blues and R&B tunes ran short in the late 1950s.",
+"what": "'American' jump blues and R&B tunes: the quote does not say the tunes were American.",
+"absent_near_quote": []
+},
+{
+"genre": "ska",
+"i": 7,
+"text": "Within two or three years the copied American shuffle had become ska, with the guitar chopping on the offbeat.",
+"what": "'the copied American shuffle' is not in the quote, whose subject is only 'it'.",
+"absent_near_quote": []
+},
+{
+"genre": "ska",
+"i": 9,
+"text": "Millie Small's \"My Boy Lollypop\" of 1964 was Jamaica's first international hit.",
+"what": "'Millie' and the title 'My Boy Lollypop' are not in the quote, which says only 'Small's rhythmically similar version'.",
+"absent_near_quote": []
+},
+{
+"genre": "soul",
+"i": 0,
+"text": "Soul grew out of African-American gospel music and rhythm and blues, joining their religious and secular styles in the 1950s.",
+"what": "'African-American gospel music and rhythm and blues' and 'in the 1950s' are not in the quote, which says only 'the hybridization of their respective religious and secular styles'.",
+"absent_near_quote": []
+},
+{
+"genre": "soul",
+"i": 3,
+"text": "In Detroit, Berry Gordy founded Tamla Records, later Motown, on 12 January 1959.",
+"what": "'In Detroit', 'Berry Gordy' and 'later Motown' are not in the quote, which says only 'as Tamla Records on January 12, 1959'.",
+"absent_near_quote": []
+},
+{
+"genre": "soul",
+"i": 5,
+"text": "In Memphis, the siblings Estelle and James Stewart ran Stax Records.",
+"what": "'In Memphis' is not in the quote; 'ran' is not stated (quote: 'founded by').",
+"absent_near_quote": [
+"Memphis"
+]
+},
+{
+"genre": "soul",
+"i": 7,
+"text": "Stax put the voice further back in the mix and used horns where other records used backing singers.",
+"what": "'Stax' as the subject is not in the quote, which has none.",
+"absent_near_quote": []
+},
+{
+"genre": "soul",
+"i": 10,
+"text": "Aretha Franklin, first a gospel singer, began making secular records in 1960 and later recorded for Atlantic.",
+"what": "'Aretha Franklin' is not named in the quote.",
+"absent_near_quote": []
+},
+{
+"genre": "soul",
+"i": 11,
+"text": "After the 1967 Detroit riot, Gordy moved Motown to Los Angeles.",
+"what": "'After the 1967 Detroit riot' is not in the quote, which gives no time or cause for the move.",
+"absent_near_quote": []
+},
+{
+"genre": "soul",
+"i": 13,
+"text": "Neo soul, drawing on hip-hop, grew from it around 1994.",
+"what": "'grew from it [soul]' is not in the quote, which says only that neo soul 'developed around 1994'.",
+"absent_near_quote": []
+},
+{
+"genre": "salsa",
+"i": 0,
+"text": "Salsa was built on the son montuno of the Cuban bandleaders Arsenio Rodríguez, Conjunto Chappottín and Roberto Faz.",
+"what": "'Cuban bandleaders' is not in the quote, which names Arsenio Rodríguez, Conjunto Chappottín and Roberto Faz without calling them Cuban or bandleaders.",
+"absent_near_quote": []
+},
+{
+"genre": "salsa",
+"i": 2,
+"text": "Its centre, the Palladium Ballroom, closed in 1966 after losing its liquor licence.",
+"what": "'Its centre' and 'Ballroom' are not in the quote ('In 1966, the Palladium closed because it lost its liquor license').",
+"absent_near_quote": []
+},
+{
+"genre": "salsa",
+"i": 4,
+"text": "Fania brought out Willie Colón, Celia Cruz, Larry Harlow, Ray Barretto, Héctor Lavoe and Ismael Miranda.",
+"what": "'Fania brought out' is not in the quote, which is only a list beginning 'including' with no subject or verb.",
+"absent_near_quote": []
+},
+{
+"genre": "salsa",
+"i": 7,
+"text": "Fania marketed it as one Puerto Rican and pan-Latin sound for people from all of Latin America.",
+"what": "'Fania marketed it' is not in the quote, which has no subject ('presenting an all-embracing Puerto Rican, Pan-American or Latino sound').",
+"absent_near_quote": []
+},
+{
+"genre": "salsa",
+"i": 9,
+"text": "In the 1980s Colombia, Venezuela, Peru, Mexico and Panama made their own salsa.",
+"what": "'In the 1980s' is not in the quote.",
+"absent_near_quote": []
+},
+{
+"genre": "salsa",
+"i": 11,
+"text": "In Cuba, some say a D'León performance set off the work that became timba.",
+"what": "'In Cuba' is not in the quote.",
+"absent_near_quote": []
+},
+{
+"genre": "techno",
+"i": 0,
+"text": "Detroit's high-school parties of the early 1980s danced to European disco, which locals called \"progressive\", and to synth-pop.",
+"what": "'early 1980s' and 'European disco' are not in the quote, which says only '[something] referred to as progressive in Detroit' and synth-pop in the high school party scene.",
+"absent_near_quote": [
+"1980s",
+"European"
+]
+},
+{
+"genre": "techno",
+"i": 3,
+"text": "Atkins took the word techno from Alvin Toffler's \"techno rebels\" when his duo Cybotron, with Richard Davis, released \"Alleys of Your Mind\" in 1981.",
+"what": "'Atkins took the word techno from': the quote has no subject ('inspired by ... Toffler's conception of techno rebels') and does not say who took the word.",
+"absent_near_quote": []
+},
+{
+"genre": "techno",
+"i": 8,
+"text": "In the early 1990s clubs such as Tresor opened in empty buildings in former East Berlin, and by 1999 the Love Parade drew a reported 1.5 million people.",
+"what": "'Berlin' is not named; the quote says 'the former East of the city'.",
+"absent_near_quote": []
+},
+{
+"genre": "teenpop",
+"i": 0,
+"text": "In 1986 ten Swedish disc jockeys, among them Dag Krister Volle, known as Denniz PoP, founded the remix service SweMix.",
+"what": "'among them Dag Krister Volle': the quotes do not say Volle was one of the ten founders; the second quote is only his name.",
+"absent_near_quote": []
+},
+{
+"genre": "teenpop",
+"i": 1,
+"text": "In 1992 Denniz PoP remade a demo by Ace of Base as \"All That She Wants\".",
+"what": "'by Ace of Base' is not in the quotes; that Denniz PoP did the remake is not stated (quote: 're-recorded at the SweMix studio', no agent).",
+"absent_near_quote": []
+},
+{
+"genre": "teenpop",
+"i": 3,
+"text": "Denniz took on Karl Martin Sandberg, singer of the funk metal band It's Alive, as a songwriter and renamed him Max Martin.",
+"what": "'took on ... as a songwriter' is not in the quotes, which say only that Sandberg caught Denniz PoP's attention and was renamed.",
+"absent_near_quote": []
+},
+{
+"genre": "teenpop",
+"i": 4,
+"text": "From 1996 Cheiron wrote and produced in a joint venture with Zomba, starting with the Backstreet Boys' debut album.",
+"what": "'wrote' (quote: 'joint production and publishing venture') and 'the Backstreet Boys' debut album' (quote: 'began with the American boy band Backstreet Boys') are not stated.",
+"absent_near_quote": []
+},
+{
+"genre": "teenpop",
+"i": 5,
+"text": "Early in 1998 Jive Records sent the 16-year-old Britney Spears to record \"...Baby One More Time\", a song first written for TLC, who had turned it down.",
+"what": "'to record \"...Baby One More Time\"' is not in the quotes: Jive 'sent Cheiron' Spears, and 'The track' written for TLC is not named.",
+"absent_near_quote": []
+},
+{
+"genre": "y2krnb",
+"i": 2,
+"text": "Timbaland, born in Norfolk and schooled in Virginia Beach, went to New York with Elliott when DeVante Swing of Jodeci signed her group Sista.",
+"what": "'Timbaland' is not named in the quotes; 'Swing of Jodeci' is not stated (quote: 'DeVante'); 'went to New York with Elliott' depends on Timbaland being Mosley, which the quotes do not say (quote: 'Elliott brought Mosley and Barcliff along with her to New York').",
+"absent_near_quote": []
+},
+{
+"genre": "y2krnb",
+"i": 5,
+"text": "Rodney Jerkins (Darkchild), raised in New Jersey, produced Brandy and Monica's \"The Boy Is Mine\" in 1998 and Destiny's Child's \"Say My Name\" in 1999.",
+"what": "'Rodney' and '(Darkchild)' are not in the quotes (only 'Jerkins'); 'produced' is not stated: the quotes are list entries with year and song only.",
+"absent_near_quote": [
+"Monica's",
+"Child's"
+]
+}
+]
