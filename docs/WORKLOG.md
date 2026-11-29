@@ -2,6 +2,15 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-11-28 (other names in search; six new genres; missing styles ranked; release 9)
+
+- Owner: hold the stories as their own item; keep working without being asked; stage large runs. Stories parked in `paused/stories/`. Branch limit lifted by the owner; `CLAUDE.md` updated with his words.
+- Search finds other names: 129 aliases, 730 narrower styles, 67 umbrella terms, 666 styles not in the tree with their nearest genres (D37). Ten sub-agent batches of 200, staged 1, 3, 3, 3; first four read in full, the rest sampled.
+- Six new genres from H22 accepted with the lead's choices (D38). New tools: `tools/add_genres.py`, `tools/apply_terms.py`.
+- 782 missing styles ranked into tiers with tasks (D40); roadmap 3.3 to 3.10; helper queue restocked (H29 to H37). H23 abandoned: claimed 25 Nov, never handed back.
+- Cloudflare Web Analytics loader added for the live address.
+- Untested: `db/test.sh` (not runnable here); search on a real phone; analytics until the first live visit.
+
 ## 2026-11-25 (stories edited by the lead; pushed to dev)
 
 - Owner's reaction to the first stories: too much text, and one hook shown with a hedge in place of a fix. Course stop made short (hook, two songs, playlist, the rest folded); the detailed story moved to the genre card in four beats (D35).

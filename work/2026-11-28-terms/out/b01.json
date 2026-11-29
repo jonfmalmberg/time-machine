@@ -1,0 +1,1900 @@
+[
+{
+"term": "2 tone",
+"show": "2 Tone",
+"kind": "same",
+"genres": [
+"twotone"
+],
+"sure": true
+},
+{
+"term": "2-step",
+"show": "2-step",
+"kind": "part",
+"genres": [
+"ukgarage"
+],
+"sure": true
+},
+{
+"term": "3-step",
+"show": "3-step",
+"kind": "missing",
+"genres": [
+"amapiano",
+"afrohouse"
+],
+"sure": true,
+"note": "South African club style mixing Afro house, amapiano and gqom over a three-kick pattern, early 2020s."
+},
+{
+"term": "aak",
+"show": "Aak",
+"kind": "part",
+"genres": [
+"kcourt"
+],
+"sure": true
+},
+{
+"term": "abhang",
+"show": "Abhang",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "Marathi devotional songs to Vithoba from the Varkari saint-poets, Maharashtra, 13th century onward."
+},
+{
+"term": "aboio",
+"show": "Aboio",
+"kind": "missing",
+"genres": [
+"baiao"
+],
+"sure": true,
+"note": "Unaccompanied cattle-herding chant of the vaqueiros of the Brazilian Northeast backlands."
+},
+{
+"term": "abstract hip hop",
+"show": "Abstract hip hop",
+"kind": "missing",
+"genres": [
+"conscious",
+"boombap"
+],
+"sure": true,
+"note": "Experimental underground rap with unconventional beats and abstract lyrics, US, late 1990s onward (Anticon, Def Jux)."
+},
+{
+"term": "acholitronix",
+"show": "Acholitronix",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "Electronic versions of Acholi courtship-dance music (larakaraka) on keyboards and drum machines, northern Uganda, 2000s."
+},
+{
+"term": "acid breaks",
+"show": "Acid breaks",
+"kind": "missing",
+"genres": [
+"rave",
+"bigbeat"
+],
+"sure": true,
+"note": "Breakbeat tracks led by TB-303 acid lines, UK and US, from the late 1980s."
+},
+{
+"term": "acid house",
+"show": "Acid house",
+"kind": "part",
+"genres": [
+"house"
+],
+"sure": true
+},
+{
+"term": "acid jazz",
+"show": "Acid jazz",
+"kind": "missing",
+"genres": [
+"funk",
+"triphop"
+],
+"sure": true,
+"note": "Club music joining jazz-funk and soul with hip hop beats, London, late 1980s to 1990s."
+},
+{
+"term": "acid rock",
+"show": "Acid rock",
+"kind": "part",
+"genres": [
+"psych"
+],
+"sure": true
+},
+{
+"term": "acid techno",
+"show": "Acid techno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"sure": true
+},
+{
+"term": "acid trance",
+"show": "Acid trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"sure": true
+},
+{
+"term": "acidcore",
+"show": "Acidcore",
+"kind": "missing",
+"genres": [
+"techno",
+"hardstyle"
+],
+"sure": true,
+"note": "Hardcore techno driven by distorted TB-303 lines, Europe, 1990s."
+},
+{
+"term": "acousmatic",
+"show": "Acousmatic",
+"kind": "part",
+"genres": [
+"concrete"
+],
+"sure": true
+},
+{
+"term": "acoustic blues",
+"show": "Acoustic blues",
+"kind": "part",
+"genres": [
+"blues"
+],
+"sure": true
+},
+{
+"term": "acoustic chicago blues",
+"show": "Acoustic Chicago blues",
+"kind": "part",
+"genres": [
+"blues"
+],
+"sure": false,
+"note": "Pre-war Chicago blues predates our electric Chicago blues genre; placed with early blues."
+},
+{
+"term": "acoustic rock",
+"show": "Acoustic rock",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "acoustic texas blues",
+"show": "Acoustic Texas blues",
+"kind": "part",
+"genres": [
+"blues"
+],
+"sure": true
+},
+{
+"term": "adhan",
+"show": "Adhan",
+"kind": "part",
+"genres": [
+"tilawa"
+],
+"sure": true
+},
+{
+"term": "afoxê",
+"show": "Afoxé",
+"kind": "missing",
+"genres": [
+"axe",
+"maracatu"
+],
+"sure": true,
+"note": "Afro-Brazilian carnival processions playing candomblé ijexá rhythms on atabaque, agogô and xequerê, Salvador, from the 1890s."
+},
+{
+"term": "african blues",
+"show": "African blues",
+"kind": "same",
+"genres": [
+"desertblues"
+],
+"sure": false,
+"note": "Slightly wider than desert blues (any West African blues-like guitar music), but the same body of music in practice."
+},
+{
+"term": "afro rock",
+"show": "Afro rock",
+"kind": "missing",
+"genres": [
+"zamrock",
+"afrobeat"
+],
+"sure": true,
+"note": "Rock bands using African rhythms and percussion, West Africa and London, late 1960s to 1970s (Osibisa)."
+},
+{
+"term": "afro trap",
+"show": "Afro trap",
+"kind": "part",
+"genres": [
+"frenchhiphop"
+],
+"sure": true
+},
+{
+"term": "afro-funk",
+"show": "Afro-funk",
+"kind": "part",
+"genres": [
+"afrobeat"
+],
+"sure": false,
+"note": "Wider than Lagos Afrobeat (also Ghana, Benin, Togo funk bands of the 1970s)."
+},
+{
+"term": "afro-jazz",
+"show": "Afro-jazz",
+"kind": "group",
+"genres": [
+"ethiojazz",
+"capejazz"
+],
+"sure": true
+},
+{
+"term": "afro-zouk",
+"show": "Afro-zouk",
+"kind": "part",
+"genres": [
+"zouk"
+],
+"sure": true
+},
+{
+"term": "afropiano",
+"show": "Afropiano",
+"kind": "part",
+"genres": [
+"afrobeats"
+],
+"sure": true
+},
+{
+"term": "afroswing",
+"show": "Afroswing",
+"kind": "missing",
+"genres": [
+"afrobeats",
+"dancehall"
+],
+"sure": true,
+"note": "British rap-and-singing style over Afrobeats and dancehall rhythms, London, mid 2010s."
+},
+{
+"term": "agbadza",
+"show": "Agbadza",
+"kind": "part",
+"genres": [
+"wadrum"
+],
+"sure": true
+},
+{
+"term": "agbekor",
+"show": "Agbekor",
+"kind": "part",
+"genres": [
+"wadrum"
+],
+"sure": true
+},
+{
+"term": "aggrotech",
+"show": "Aggrotech",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "Harsh electro-industrial dance music with distorted vocals and trance-like synth leads, Germany and Mexico, late 1990s onward."
+},
+{
+"term": "agronejo",
+"show": "Agronejo",
+"kind": "part",
+"genres": [
+"sertanejo"
+],
+"sure": true
+},
+{
+"term": "ahwash",
+"show": "Ahwash",
+"kind": "part",
+"genres": [
+"amazighahwashandah"
+],
+"sure": true
+},
+{
+"term": "akishibu-kei",
+"show": "Akishibu-kei",
+"kind": "part",
+"genres": [
+"shibuyakei"
+],
+"sure": false,
+"note": "Late-2000s blend of Akihabara anime/idol pop with Shibuya-kei; could also sit under anime song."
+},
+{
+"term": "aleke",
+"show": "Aleke",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "Drum-based popular music of the Ndyuka Maroons of Suriname and French Guiana, from the 1950s."
+},
+{
+"term": "algorave",
+"show": "Algorave",
+"kind": "missing",
+"genres": [
+"idm"
+],
+"sure": true,
+"note": "Dance music made by live-coding algorithms in front of the audience, UK, from 2012."
+},
+{
+"term": "alloukou",
+"show": "Alloukou",
+"kind": "missing",
+"genres": [
+"ziglibithy"
+],
+"sure": true,
+"note": "Bété dance rhythm from western Côte d'Ivoire, popularised as band music in the 1980s and 1990s."
+},
+{
+"term": "alpenrock",
+"show": "Alpenrock",
+"kind": "missing",
+"genres": [
+"volkstumlichemusik"
+],
+"sure": true,
+"note": "Rock and pop mixed with Alpine folk music and dialect singing, Austria, Bavaria and Switzerland, from the 1980s."
+},
+{
+"term": "alté",
+"show": "Alté",
+"kind": "missing",
+"genres": [
+"afrobeats",
+"altrnb"
+],
+"sure": true,
+"note": "Nigerian alternative scene blending Afrobeats with R&B, indie and rap, Lagos, mid 2010s."
+},
+{
+"term": "alternative country",
+"show": "Alternative country",
+"kind": "missing",
+"genres": [
+"outlaw",
+"indiefolk"
+],
+"sure": true,
+"note": "Country played with punk and indie rock attitude outside Nashville, US, from about 1990 (Uncle Tupelo)."
+},
+{
+"term": "alternative dance",
+"show": "Alternative dance",
+"kind": "missing",
+"genres": [
+"postpunk",
+"synthpop"
+],
+"sure": true,
+"note": "Indie and post-punk bands working with club beats and electronics, UK, 1980s onward (New Order)."
+},
+{
+"term": "alternative folk",
+"show": "Alternative folk",
+"kind": "part",
+"genres": [
+"indiefolk"
+],
+"sure": false,
+"note": "Loose term; overlaps indie folk almost entirely."
+},
+{
+"term": "alternative hip hop",
+"show": "Alternative hip hop",
+"kind": "group",
+"genres": [
+"boombap",
+"conscious"
+],
+"sure": true
+},
+{
+"term": "alternative metal",
+"show": "Alternative metal",
+"kind": "missing",
+"genres": [
+"grunge",
+"metal"
+],
+"sure": true,
+"note": "Metal mixed with alternative rock, funk or experimental elements, US, late 1980s to 1990s (Faith No More, Tool)."
+},
+{
+"term": "alternative pop",
+"show": "Alternative pop",
+"kind": "part",
+"genres": [
+"altpop"
+],
+"sure": false,
+"note": "Loose term; wider than our minimal alt-pop genre."
+},
+{
+"term": "alternative punk",
+"show": "Alternative punk",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "alternative rock",
+"show": "Alternative rock",
+"kind": "group",
+"genres": [
+"grunge",
+"postpunk",
+"britpop"
+],
+"sure": true
+},
+{
+"term": "ambasse bey",
+"show": "Ambasse bey",
+"kind": "missing",
+"genres": [
+"makossa"
+],
+"sure": true,
+"note": "Guitar-and-percussion dance music of the Cameroonian coast, a forerunner of makossa, from the 1930s."
+},
+{
+"term": "ambient americana",
+"show": "Ambient Americana",
+"kind": "part",
+"genres": [
+"ambient"
+],
+"sure": true
+},
+{
+"term": "ambient dub",
+"show": "Ambient dub",
+"kind": "part",
+"genres": [
+"ambient"
+],
+"sure": false,
+"note": "Has dub bass and beats, which our ambient definition excludes; could be missing."
+},
+{
+"term": "ambient house",
+"show": "Ambient house",
+"kind": "part",
+"genres": [
+"ambient"
+],
+"sure": false,
+"note": "Chill-out room music with house elements; could equally sit under house."
+},
+{
+"term": "ambient noise wall",
+"show": "Ambient noise wall",
+"kind": "missing",
+"genres": [
+"japanoise",
+"ambient"
+],
+"sure": true,
+"note": "Static, unchanging walls of quiet noise texture, an offshoot of harsh noise wall, 2000s onward."
+},
+{
+"term": "ambient plugg",
+"show": "Ambient plugg",
+"kind": "missing",
+"genres": [
+"cloudrap"
+],
+"sure": true,
+"note": "Beatless or washed-out version of plugg trap beats, online, early 2020s."
+},
+{
+"term": "ambient pop",
+"show": "Ambient pop",
+"kind": "missing",
+"genres": [
+"ambient",
+"chillwave"
+],
+"sure": true,
+"note": "Pop songs wrapped in ambient textures and dream-pop haze, UK and US, from the 1980s."
+},
+{
+"term": "ambient techno",
+"show": "Ambient techno",
+"kind": "part",
+"genres": [
+"idm"
+],
+"sure": true
+},
+{
+"term": "ambient trance",
+"show": "Ambient trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"sure": true
+},
+{
+"term": "ambrosian chant",
+"show": "Ambrosian chant",
+"kind": "part",
+"genres": [
+"gregorian"
+],
+"sure": false,
+"note": "Milanese rite plainchant, a separate repertory from Gregorian; fits our definition (Latin plainchant of the Western church) but not the name."
+},
+{
+"term": "american gamelan",
+"show": "American gamelan",
+"kind": "missing",
+"genres": [
+"gamelan",
+"minimal"
+],
+"sure": true,
+"note": "New compositions for gamelan-style ensembles, often on home-built instruments, US, from the 1970s (Lou Harrison)."
+},
+{
+"term": "american primitive guitar",
+"show": "American primitive guitar",
+"kind": "missing",
+"genres": [
+"folkrev",
+"blues"
+],
+"sure": true,
+"note": "Solo steel-string fingerpicked guitar compositions drawn from country blues, US, from the late 1950s (John Fahey)."
+},
+{
+"term": "americana",
+"show": "Americana",
+"kind": "group",
+"genres": [
+"country",
+"bluegrass",
+"folkrev",
+"honkytonk",
+"outlaw",
+"blues"
+],
+"sure": true
+},
+{
+"term": "amigacore",
+"show": "Amigacore",
+"kind": "missing",
+"genres": [
+"rave"
+],
+"sure": true,
+"note": "Hardcore techno and breakcore made on Commodore Amiga trackers, Europe, 1990s."
+},
+{
+"term": "anarcho-punk",
+"show": "Anarcho-punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "anatolian rock",
+"show": "Anatolian rock",
+"kind": "same",
+"genres": [
+"anatolianpsych"
+],
+"sure": true
+},
+{
+"term": "andalusian classical",
+"show": "Andalusian classical",
+"kind": "same",
+"genres": [
+"andalusi"
+],
+"sure": true
+},
+{
+"term": "andean new age",
+"show": "Andean new age",
+"kind": "missing",
+"genres": [
+"andean"
+],
+"sure": true,
+"note": "Panpipe and quena melodies set to synthesizer new-age backing, Andes and export market, from the 1980s."
+},
+{
+"term": "anglican chant",
+"show": "Anglican chant",
+"kind": "missing",
+"genres": [
+"hymns"
+],
+"sure": true,
+"note": "Harmonised chanting of prose psalms in the Church of England, from the 16th-17th centuries."
+},
+{
+"term": "animal sounds",
+"show": "Animal sounds",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "anti-folk",
+"show": "Anti-folk",
+"kind": "missing",
+"genres": [
+"folkrev",
+"indiefolk"
+],
+"sure": true,
+"note": "Raw, ironic acoustic songwriting with punk attitude, New York's East Village, from the mid 1980s."
+},
+{
+"term": "appalachian folk",
+"show": "Appalachian folk",
+"kind": "part",
+"genres": [
+"country"
+],
+"sure": true
+},
+{
+"term": "aquacrunk",
+"show": "Aquacrunk",
+"kind": "missing",
+"genres": [
+"futurebass",
+"edmtrap"
+],
+"sure": true,
+"note": "Glasgow take on wonky: slow crunk-like beats under bright, woozy synths, late 2000s (Rustie, Hudson Mohawke)."
+},
+{
+"term": "arabesk rap",
+"show": "Arabesk rap",
+"kind": "part",
+"genres": [
+"turkishhiphop"
+],
+"sure": true
+},
+{
+"term": "arena rock",
+"show": "Arena rock",
+"kind": "part",
+"genres": [
+"softrock"
+],
+"sure": true
+},
+{
+"term": "arrocha",
+"show": "Arrocha",
+"kind": "missing",
+"genres": [
+"brega",
+"sertanejo"
+],
+"sure": true,
+"note": "Romantic keyboard-led dance music grown from seresta and brega, Candeias, Bahia, early 2000s."
+},
+{
+"term": "arrocha funk",
+"show": "Arrocha funk",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"sure": false,
+"note": "Fusion of arrocha and Brazilian funk; arrocha itself is not in our list."
+},
+{
+"term": "arrocha sertanejo",
+"show": "Arrocha sertanejo",
+"kind": "part",
+"genres": [
+"sertanejo"
+],
+"sure": true
+},
+{
+"term": "arrochadeira",
+"show": "Arrochadeira",
+"kind": "missing",
+"genres": [
+"axe",
+"brega"
+],
+"sure": true,
+"note": "Fast Bahian party music mixing arrocha with pagode baiano and electronic beats, Bahia, 2010s."
+},
+{
+"term": "ars antiqua",
+"show": "Ars antiqua",
+"kind": "part",
+"genres": [
+"medpoly"
+],
+"sure": true
+},
+{
+"term": "ars nova",
+"show": "Ars nova",
+"kind": "part",
+"genres": [
+"medpoly"
+],
+"sure": true
+},
+{
+"term": "ars subtilior",
+"show": "Ars subtilior",
+"kind": "part",
+"genres": [
+"medpoly"
+],
+"sure": true
+},
+{
+"term": "art pop",
+"show": "Art pop",
+"kind": "missing",
+"genres": [
+"synthpop",
+"altpop"
+],
+"sure": true,
+"note": "Pop that borrows from art, the avant-garde and studio experiment, UK and US, from the late 1960s (Kate Bush, Björk)."
+},
+{
+"term": "art punk",
+"show": "Art punk",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "art rock",
+"show": "Art rock",
+"kind": "group",
+"genres": [
+"prog",
+"krautrock",
+"glamrock"
+],
+"sure": true
+},
+{
+"term": "art song",
+"show": "Art song",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "artcore",
+"show": "Artcore",
+"kind": "missing",
+"genres": [
+"jungle"
+],
+"sure": true,
+"note": "Japanese doujin and rhythm-game electronic music setting piano and strings over drum and bass or hardcore beats, 2000s onward."
+},
+{
+"term": "ashkenazi cantorial music",
+"show": "Ashkenazi cantorial music",
+"kind": "part",
+"genres": [
+"jewish"
+],
+"sure": true
+},
+{
+"term": "asian rock",
+"show": "Asian rock",
+"kind": "group",
+"genres": [
+"chinarock",
+"koreanrock",
+"groupsounds",
+"visualkei",
+"pinoyrock",
+"indonesianrock",
+"malaysianrock",
+"khmerrock",
+"banglarock"
+],
+"sure": true
+},
+{
+"term": "asmr",
+"show": "ASMR",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "assiko",
+"show": "Assiko",
+"kind": "missing",
+"genres": [
+"makossa",
+"bikutsi"
+],
+"sure": true,
+"note": "Bassa guitar-and-bottle-percussion dance music from southern Cameroon, 20th century."
+},
+{
+"term": "atmospheric black metal",
+"show": "Atmospheric black metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "atmospheric drum and bass",
+"show": "Atmospheric drum and bass",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "atmospheric sludge metal",
+"show": "Atmospheric sludge metal",
+"kind": "missing",
+"genres": [
+"thrash",
+"grunge"
+],
+"sure": true,
+"note": "Slow, heavy sludge metal with long post-rock builds (post-metal), US, 1990s onward (Neurosis, Isis)."
+},
+{
+"term": "audio documentary",
+"show": "Audio documentary",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "audio drama",
+"show": "Audio drama",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "autonomic",
+"show": "Autonomic",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "avant-folk",
+"show": "Avant-folk",
+"kind": "missing",
+"genres": [
+"indiefolk",
+"folkrev"
+],
+"sure": true,
+"note": "Folk forms opened up with drones, improvisation and odd instruments (free folk), US and UK, 1960s and again in the 2000s."
+},
+{
+"term": "avant-garde",
+"show": "Avant-garde",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "avant-garde jazz",
+"show": "Avant-garde jazz",
+"kind": "group",
+"genres": [
+"freejazz",
+"jfree"
+],
+"sure": true
+},
+{
+"term": "avant-garde metal",
+"show": "Avant-garde metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": false,
+"note": "Placed under extreme metal; many bands are not thrash-derived."
+},
+{
+"term": "avant-garde pop",
+"show": "Avant-garde pop",
+"kind": "missing",
+"genres": [
+"synthpop",
+"altpop"
+],
+"sure": true,
+"note": "Pop songs built with experimental methods; overlaps art pop, from the late 1960s."
+},
+{
+"term": "avant-prog",
+"show": "Avant-prog",
+"kind": "part",
+"genres": [
+"prog"
+],
+"sure": true
+},
+{
+"term": "avanzada",
+"show": "Avanzada",
+"kind": "missing",
+"genres": [],
+"sure": false,
+"note": "Paraguayan style created by Oscar Nelson Safuán joining guarania and Paraguayan polka with modern harmony, 1970s."
+},
+{
+"term": "avtorskaya pesnya",
+"show": "Avtorskaya pesnya",
+"kind": "same",
+"genres": [
+"bard"
+],
+"sure": true
+},
+{
+"term": "bacardi",
+"show": "Bacardi",
+"kind": "missing",
+"genres": [
+"kwaito",
+"amapiano"
+],
+"sure": true,
+"note": "Pretoria township house with fast snare rolls and bright synth leads, from the mid 2000s (DJ Spoko, DJ Mujava)."
+},
+{
+"term": "bachatón",
+"show": "Bachatón",
+"kind": "part",
+"genres": [
+"reggaeton"
+],
+"sure": true
+},
+{
+"term": "bagatelle",
+"show": "Bagatelle",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "baguala",
+"show": "Baguala",
+"kind": "part",
+"genres": [
+"argfolk"
+],
+"sure": true
+},
+{
+"term": "baisha xiyue",
+"show": "Baisha xiyue",
+"kind": "missing",
+"genres": [
+"jiangnansizhu"
+],
+"sure": true,
+"note": "Classical orchestral suite music of the Naxi people, Lijiang, Yunnan, said to date from the Yuan era."
+},
+{
+"term": "baithak gana",
+"show": "Baithak gana",
+"kind": "part",
+"genres": [
+"chutney"
+],
+"sure": true
+},
+{
+"term": "bakersfield sound",
+"show": "Bakersfield sound",
+"kind": "part",
+"genres": [
+"honkytonk"
+],
+"sure": true
+},
+{
+"term": "balani show",
+"show": "Balani show",
+"kind": "missing",
+"genres": [
+"mandepop"
+],
+"sure": true,
+"note": "Bamako street-party music: sped-up balafon patterns on samplers and drum machines, Mali, from the late 1990s."
+},
+{
+"term": "balearic beat",
+"show": "Balearic beat",
+"kind": "missing",
+"genres": [
+"house"
+],
+"sure": true,
+"note": "Eclectic, sunny DJ style and the mid-tempo dance records it inspired, Ibiza, mid 1980s."
+},
+{
+"term": "balearic trance",
+"show": "Balearic trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"sure": true
+},
+{
+"term": "balinese gamelan",
+"show": "Balinese gamelan",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"sure": true
+},
+{
+"term": "ballad",
+"show": "Ballad",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "ballad opera",
+"show": "Ballad opera",
+"kind": "missing",
+"genres": [
+"opera",
+"musichall"
+],
+"sure": true,
+"note": "English comic stage plays with spoken dialogue and songs set to popular tunes, London, from 1728."
+},
+{
+"term": "ballet",
+"show": "Ballet",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "ballet de cour",
+"show": "Ballet de cour",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "ballroom house",
+"show": "Ballroom house",
+"kind": "part",
+"genres": [
+"house"
+],
+"sure": true
+},
+{
+"term": "baltimore club",
+"show": "Baltimore club",
+"kind": "missing",
+"genres": [
+"house",
+"miamibass"
+],
+"sure": true,
+"note": "Fast breakbeat house at about 130 BPM with chopped vocal samples, Baltimore, from the late 1980s."
+},
+{
+"term": "bandari",
+"show": "Bandari",
+"kind": "missing",
+"genres": [
+"iranpop"
+],
+"sure": true,
+"note": "Fast 6/8 dance music of Iran's Persian Gulf coast, with ney-anban bagpipe and hand drums."
+},
+{
+"term": "bandinha",
+"show": "Bandinha",
+"kind": "missing",
+"genres": [
+"musicagaucha"
+],
+"sure": false,
+"note": "Small brass-and-accordion dance bands of German-descended communities in southern Brazil."
+},
+{
+"term": "banga",
+"show": "Banga",
+"kind": "missing",
+"genres": [
+"gnawa"
+],
+"sure": false,
+"note": "Processional trance ritual music of Black communities in southern Tunisia, with big drums and iron castanets."
+},
+{
+"term": "bantengan",
+"show": "Bantengan",
+"kind": "missing",
+"genres": [
+"gamelan"
+],
+"sure": false,
+"note": "Bull-effigy trance dance with small gamelan and drum ensemble, Malang region, East Java."
+},
+{
+"term": "baqashot",
+"show": "Baqashot",
+"kind": "missing",
+"genres": [
+"jewish"
+],
+"sure": true,
+"note": "Sephardic and Mizrahi sung supplication poems, performed by groups in maqam before dawn on Sabbath, Aleppo and Morocco, from the 16th century."
+},
+{
+"term": "barber beats",
+"show": "Barber beats",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"sure": true
+},
+{
+"term": "barbershop",
+"show": "Barbershop",
+"kind": "missing",
+"genres": [
+"tinpan",
+"doowop"
+],
+"sure": true,
+"note": "Unaccompanied four-part close-harmony quartet singing, US, from about 1900."
+},
+{
+"term": "bard rock",
+"show": "Bard rock",
+"kind": "part",
+"genres": [
+"russianrock"
+],
+"sure": false,
+"note": "Russian rock closest to bard song; could sit under Soviet bard song."
+},
+{
+"term": "bardcore",
+"show": "Bardcore",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "Pop hits rearranged in mock-medieval style on lutes and recorders, online, 2020."
+},
+{
+"term": "baroque pop",
+"show": "Baroque pop",
+"kind": "missing",
+"genres": [
+"psych",
+"britbeat"
+],
+"sure": true,
+"note": "Pop and rock songs arranged with harpsichord, strings and classical touches, US and UK, mid 1960s."
+},
+{
+"term": "baroque suite",
+"show": "Baroque suite",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "bashment soca",
+"show": "Bashment soca",
+"kind": "part",
+"genres": [
+"soca"
+],
+"sure": true
+},
+{
+"term": "bass house",
+"show": "Bass house",
+"kind": "missing",
+"genres": [
+"ukhouse",
+"brostep"
+],
+"sure": true,
+"note": "House with heavy dubstep-style bass sounds, UK and US, 2010s."
+},
+{
+"term": "bassline",
+"show": "Bassline",
+"kind": "part",
+"genres": [
+"ukgarage"
+],
+"sure": true
+},
+{
+"term": "batida",
+"show": "Batida",
+"kind": "part",
+"genres": [
+"kuduro"
+],
+"sure": true
+},
+{
+"term": "batidão romântico",
+"show": "Batidão romântico",
+"kind": "missing",
+"genres": [
+"funkcarioca",
+"brega"
+],
+"sure": false,
+"note": "Slow, romantic Brazilian funk-derived dance style, 2010s; sources found were thin."
+},
+{
+"term": "batonebi songs",
+"show": "Batonebi songs",
+"kind": "part",
+"genres": [
+"georgianpolyphonic"
+],
+"sure": true
+},
+{
+"term": "battle rap",
+"show": "Battle rap",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "battle record",
+"show": "Battle record",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "batucada",
+"show": "Batucada",
+"kind": "part",
+"genres": [
+"samba"
+],
+"sure": true
+},
+{
+"term": "batuque",
+"show": "Batuque",
+"kind": "missing",
+"genres": [
+"funana"
+],
+"sure": false,
+"note": "Women's call-and-response song and dance over cloth-drum polyrhythm, Santiago, Cape Verde (taken as the Cape Verdean sense)."
+},
+{
+"term": "baul gaan",
+"show": "Baul gaan",
+"kind": "same",
+"genres": [
+"baul"
+],
+"sure": true
+},
+{
+"term": "beach music",
+"show": "Beach music",
+"kind": "part",
+"genres": [
+"rnb"
+],
+"sure": false,
+"note": "Carolina shag-dance scene built on R&B and soul records; spans both of those genres."
+},
+{
+"term": "beat bolha",
+"show": "Beat bolha",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"sure": true
+},
+{
+"term": "beat bruxaria",
+"show": "Beat bruxaria",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"sure": true
+},
+{
+"term": "beat fino",
+"show": "Beat fino",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"sure": true
+},
+{
+"term": "beat music",
+"show": "Beat music",
+"kind": "same",
+"genres": [
+"britbeat"
+],
+"sure": true
+},
+{
+"term": "beat poetry",
+"show": "Beat poetry",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "beat rock",
+"show": "Beat rock",
+"kind": "missing",
+"genres": [
+"jpop",
+"visualkei"
+],
+"sure": false,
+"note": "Japanese guitar-band rock with new-wave drive from the 1980s band boom (BOØWY)."
+},
+{
+"term": "beatboxing",
+"show": "Beatboxing",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "beatdown hardcore",
+"show": "Beatdown hardcore",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "bedoui wahrani",
+"show": "Bedoui wahrani",
+"kind": "part",
+"genres": [
+"rai"
+],
+"sure": true
+},
+{
+"term": "bedroom pop",
+"show": "Bedroom pop",
+"kind": "missing",
+"genres": [
+"chillwave",
+"indiefolk"
+],
+"sure": true,
+"note": "Home-recorded, lo-fi intimate pop spread online, US and elsewhere, 2010s."
+},
+{
+"term": "beijing opera",
+"show": "Beijing opera",
+"kind": "same",
+"genres": [
+"peking"
+],
+"sure": true
+},
+{
+"term": "bélé",
+"show": "Bélé",
+"kind": "missing",
+"genres": [
+"biguine"
+],
+"sure": true,
+"note": "Martinican drum, song and dance tradition led by the bèlè drum and tibwa sticks, from the slavery era."
+},
+{
+"term": "belgian techno",
+"show": "Belgian techno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"sure": true
+},
+{
+"term": "bend-skin",
+"show": "Bend-skin",
+"kind": "missing",
+"genres": [
+"makossa",
+"bikutsi"
+],
+"sure": true,
+"note": "Bamileke-derived street dance music of Cameroon, popular from the early 1990s."
+},
+{
+"term": "beneventan chant",
+"show": "Beneventan chant",
+"kind": "part",
+"genres": [
+"gregorian"
+],
+"sure": false,
+"note": "Southern Italian plainchant, a separate repertory from Gregorian; fits our definition but not the name."
+},
+{
+"term": "beni",
+"show": "Beni",
+"kind": "part",
+"genres": [
+"ngoma"
+],
+"sure": false,
+"note": "Brass-band-influenced East African ngoma; our ngoma definition is drum-led."
+},
+{
+"term": "benna",
+"show": "Benna",
+"kind": "missing",
+"genres": [
+"calypso"
+],
+"sure": true,
+"note": "Antiguan topical call-and-response song, close to calypso, from the late 19th century."
+},
+{
+"term": "beompae",
+"show": "Beompae",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "Korean Buddhist ritual chant, from the Silla period."
+},
+{
+"term": "bérite club",
+"show": "Bérite club",
+"kind": "missing",
+"genres": [
+"gqom",
+"grime"
+],
+"sure": false,
+"note": "Parisian hybrid club music mixing UK bass, Afro and Latin rhythms, late 2010s."
+},
+{
+"term": "berlin school",
+"show": "Berlin School",
+"kind": "part",
+"genres": [
+"krautrock"
+],
+"sure": false,
+"note": "Sequencer-led synth music (Tangerine Dream, Klaus Schulze); usually filed under krautrock's kosmische wing but could stand alone."
+},
+{
+"term": "bhajan",
+"show": "Bhajan",
+"kind": "missing",
+"genres": [
+"hindustani"
+],
+"sure": true,
+"note": "Hindu devotional songs sung solo or in groups, across India, from the medieval bhakti movement."
+},
+{
+"term": "bhavageethe",
+"show": "Bhavageethe",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "Kannada light music setting modern poetry to song, Karnataka, 20th century."
+},
+{
+"term": "bhojpuri pop",
+"show": "Bhojpuri pop",
+"kind": "missing",
+"genres": [
+"filmi",
+"nifolk"
+],
+"sure": true,
+"note": "Bhojpuri-language popular and film song, Bihar and eastern Uttar Pradesh, from the cassette era."
+},
+{
+"term": "big band",
+"show": "Big band",
+"kind": "same",
+"genres": [
+"swing"
+],
+"sure": true
+},
+{
+"term": "big room house",
+"show": "Big room house",
+"kind": "same",
+"genres": [
+"edm"
+],
+"sure": true
+},
+{
+"term": "big room trance",
+"show": "Big room trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"sure": true
+},
+{
+"term": "binaural beats",
+"show": "Binaural beats",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "biraha",
+"show": "Biraha",
+"kind": "part",
+"genres": [
+"nifolk"
+],
+"sure": true
+},
+{
+"term": "birdsong",
+"show": "Birdsong",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "birmingham sound",
+"show": "Birmingham sound",
+"kind": "part",
+"genres": [
+"techno"
+],
+"sure": true
+},
+{
+"term": "bit music",
+"show": "Bit music",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "Chiptune: music made with the sound chips of 8-bit and 16-bit computers and consoles, from the 1980s."
+},
+{
+"term": "bitpop",
+"show": "Bitpop",
+"kind": "missing",
+"genres": [
+"synthpop",
+"electropop"
+],
+"sure": true,
+"note": "Pop and electronic songs using 8-bit chip sounds alongside ordinary instruments, from the late 1990s."
+},
+{
+"term": "black 'n' roll",
+"show": "Black 'n' roll",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "black ambient",
+"show": "Black ambient",
+"kind": "part",
+"genres": [
+"ambient"
+],
+"sure": true
+},
+{
+"term": "black metal",
+"show": "Black metal",
+"kind": "group",
+"genres": [
+"norwegianblackmeta",
+"thrash"
+],
+"sure": true
+},
+{
+"term": "black midi",
+"show": "Black MIDI",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "MIDI pieces with so many notes the score looks black, played by software, Japan and online, from 2009."
+},
+{
+"term": "black noise",
+"show": "Black noise",
+"kind": "missing",
+"genres": [
+"japanoise",
+"thrash"
+],
+"sure": false,
+"note": "Black metal dissolved into harsh noise textures, Scandinavia and North America, 1990s onward."
+},
+{
+"term": "blackened crust",
+"show": "Blackened crust",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "blackened death metal",
+"show": "Blackened death metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "blackgaze",
+"show": "Blackgaze",
+"kind": "missing",
+"genres": [
+"thrash",
+"postpunk"
+],
+"sure": true,
+"note": "Black metal blended with shoegaze haze, France and US, from the mid 2000s (Alcest, Deafheaven)."
+},
+{
+"term": "bleep techno",
+"show": "Bleep techno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"sure": true
+},
+{
+"term": "blue-eyed soul",
+"show": "Blue-eyed soul",
+"kind": "part",
+"genres": [
+"soul"
+],
+"sure": true
+},
+{
+"term": "bluegrass gospel",
+"show": "Bluegrass gospel",
+"kind": "part",
+"genres": [
+"bluegrass"
+],
+"sure": true
+},
+{
+"term": "blues rock",
+"show": "Blues rock",
+"kind": "missing",
+"genres": [
+"psych",
+"chicagoblues"
+],
+"sure": true,
+"note": "Amplified rock built on blues forms and guitar solos, UK and US, mid 1960s."
+},
+{
+"term": "bocet",
+"show": "Bocet",
+"kind": "part",
+"genres": [
+"romfolk"
+],
+"sure": true
+},
+{
+"term": "boduberu",
+"show": "Boduberu",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "Maldivian drum, song and dance that builds from slow to frenzied."
+},
+{
+"term": "boedra",
+"show": "Boedra",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "Bhutanese court-derived traditional song with dranyen lute, from the 17th century."
+},
+{
+"term": "bogino duu",
+"show": "Bogino duu",
+"kind": "missing",
+"genres": [
+"longsong"
+],
+"sure": true,
+"note": "Mongolian short song: strophic, rhythmic folk songs, the counterpart to long song."
+},
+{
+"term": "bolero español",
+"show": "Bolero español",
+"kind": "missing",
+"genres": [
+"iberianpop"
+],
+"sure": false,
+"note": "Spanish triple-time dance and song with castanets and guitar, from the late 18th century; unrelated to the Cuban bolero."
+},
+{
+"term": "bolero son",
+"show": "Bolero son",
+"kind": "part",
+"genres": [
+"bolero"
+],
+"sure": true
+},
+{
+"term": "bolero-beat",
+"show": "Bolero-beat",
+"kind": "part",
+"genres": [
+"spanish1960slights"
+],
+"sure": false,
+"note": "1960s boleros played by beat groups; sources found were thin."
+},
+{
+"term": "bomba del chota",
+"show": "Bomba del Chota",
+"kind": "missing",
+"genres": [],
+"sure": true,
+"note": "Afro-Ecuadorian drum, guitar and song style from the Chota Valley, northern Ecuador."
+},
+{
+"term": "boogie",
+"show": "Boogie",
+"kind": "missing",
+"genres": [
+"funk",
+"disco"
+],
+"sure": true,
+"note": "Post-disco electro-funk at mid tempo with synth bass and handclaps, US, about 1979 to 1985."
+},
+{
+"term": "boogie rock",
+"show": "Boogie rock",
+"kind": "missing",
+"genres": [
+"rocknroll"
+],
+"sure": true,
+"note": "Blues-based rock locked on a repetitive shuffle groove, US and UK, late 1960s to 1970s (Canned Heat, Status Quo)."
+},
+{
+"term": "boogie-woogie",
+"show": "Boogie-woogie",
+"kind": "missing",
+"genres": [
+"blues",
+"swing"
+],
+"sure": true,
+"note": "Piano blues with a rolling left-hand bass figure, US, 1920s to 1940s."
+},
+{
+"term": "bounce",
+"show": "Bounce",
+"kind": "part",
+"genres": [
+"southern"
+],
+"sure": true
+}
+]

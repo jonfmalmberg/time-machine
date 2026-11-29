@@ -1,0 +1,2057 @@
+[
+{
+"term": "oberek",
+"show": "Oberek",
+"kind": "missing",
+"genres": [
+"cefolk",
+"polka"
+],
+"note": "Fast triple-time Polish village dance music for fiddle, accordion and drum, from Mazovia, 17th century on.",
+"sure": true
+},
+{
+"term": "occult rock",
+"show": "Occult rock",
+"kind": "missing",
+"genres": [
+"metal",
+"psych"
+],
+"note": "Dark heavy psychedelic rock with occult themes, US and UK from the late 1960s (Coven, Black Widow), revived in the 2000s.",
+"sure": true
+},
+{
+"term": "odissi classical",
+"show": "Odissi classical",
+"kind": "missing",
+"genres": [
+"hindustani",
+"carnatic"
+],
+"note": "The raga-based classical music of Odisha, eastern India, tied to Odissi dance and Jagannath temple song.",
+"sure": true
+},
+{
+"term": "ogene music",
+"show": "Ogene music",
+"kind": "missing",
+"genres": [
+"highlife",
+"wadrum"
+],
+"note": "Igbo music of south-eastern Nigeria led by the ogene double iron bell, with chant and percussion; traditional, with a modern band form.",
+"sure": true
+},
+{
+"term": "oi",
+"show": "Oi!",
+"kind": "part",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "old roman chant",
+"show": "Old Roman chant",
+"kind": "part",
+"genres": [
+"gregorian"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "old school death metal",
+"show": "Old school death metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "old-time",
+"show": "Old-time",
+"kind": "part",
+"genres": [
+"country"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "omutibo",
+"show": "Omutibo",
+"kind": "missing",
+"genres": [
+"benga",
+"palmwine"
+],
+"note": "Acoustic fingerpicked guitar song of the Luhya of western Kenya, 1950s and 1960s (George Mukabi).",
+"sure": true
+},
+{
+"term": "onda nueva",
+"show": "Onda nueva",
+"kind": "missing",
+"genres": [
+"joropo",
+"bossa"
+],
+"note": "Venezuelan fusion of joropo with jazz and bossa nova, created by Aldemaro Romero in Caracas around 1968.",
+"sure": true
+},
+{
+"term": "ondō",
+"show": "Ondō",
+"kind": "part",
+"genres": [
+"minyo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "onkyo",
+"show": "Onkyō",
+"kind": "missing",
+"genres": [
+"jfree",
+"japanoise"
+],
+"note": "Very quiet, sparse free improvisation with electronics, Tokyo from the late 1990s (Sachiko M, Toshimaru Nakamura).",
+"sure": true
+},
+{
+"term": "opera buffa",
+"show": "Opera buffa",
+"kind": "part",
+"genres": [
+"opera"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "opéra comique",
+"show": "Opéra comique",
+"kind": "part",
+"genres": [
+"opera"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "opera semiseria",
+"show": "Opera semiseria",
+"kind": "part",
+"genres": [
+"opera"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "opera seria",
+"show": "Opera seria",
+"kind": "part",
+"genres": [
+"opera"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "opera-ballet",
+"show": "Opéra-ballet",
+"kind": "part",
+"genres": [
+"opera"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "operatic pop",
+"show": "Operatic pop",
+"kind": "missing",
+"genres": [
+"opera",
+"canzone"
+],
+"note": "Pop songs sung in an operatic voice, or arias in pop arrangements; international from the 1990s (Andrea Bocelli, Il Divo).",
+"sure": true
+},
+{
+"term": "oratorio",
+"show": "Oratorio",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "orchestral",
+"show": "Orchestral",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "orchestral jazz",
+"show": "Orchestral jazz",
+"kind": "part",
+"genres": [
+"swing"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "orchestral song",
+"show": "Orchestral song",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "organic house",
+"show": "Organic house",
+"kind": "missing",
+"genres": [
+"deephouse",
+"afrohouse"
+],
+"note": "Slow, melodic house with acoustic and non-Western instrument timbres, international from the 2010s.",
+"sure": true
+},
+{
+"term": "ori deck",
+"show": "Ori deck",
+"kind": "missing",
+"genres": [
+"reggaeton"
+],
+"note": "Slow dembow-based electronic party music from Tahiti and French Polynesia, 2010s. Only source: melodigging.com.",
+"sure": false
+},
+{
+"term": "oriental ballad",
+"show": "Oriental ballad",
+"kind": "part",
+"genres": [
+"koreanballad"
+],
+"note": "Korean ballad with traditional Korean colour, late 1990s. Only source: melodigging.com.",
+"sure": false
+},
+{
+"term": "orkes gambus",
+"show": "Orkes gambus",
+"kind": "missing",
+"genres": [
+"zapinandjoget",
+"qasidahmodern"
+],
+"note": "Indonesian and Malay ensembles of Hadhrami Arab origin led by the gambus lute, playing Arabic-style songs; 20th century.",
+"sure": true
+},
+{
+"term": "orthodox pop",
+"show": "Orthodox pop",
+"kind": "missing",
+"genres": [],
+"note": "Pop and soft rock with religious Hebrew and Yiddish lyrics for Orthodox Jewish audiences, New York and Israel from the 1970s (Mordechai Ben David).",
+"sure": true
+},
+{
+"term": "osare kei",
+"show": "Oshare kei",
+"kind": "part",
+"genres": [
+"visualkei"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "outrun",
+"show": "Outrun",
+"kind": "part",
+"genres": [
+"synthwave"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "outsider house",
+"show": "Outsider house",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "overture",
+"show": "Overture",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "özgün müzik",
+"show": "Özgün müzik",
+"kind": "missing",
+"genres": [
+"turkfolk",
+"anatolianpsych"
+],
+"note": "Turkish left-wing protest song blending folk and Western instruments, 1970s and 1980s (Zülfü Livaneli, Ahmet Kaya).",
+"sure": true
+},
+{
+"term": "p-funk",
+"show": "P-Funk",
+"kind": "part",
+"genres": [
+"funk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pachanga",
+"show": "Pachanga",
+"kind": "missing",
+"genres": [
+"mambo",
+"salsa"
+],
+"note": "Cuban dance music played by charanga bands, a craze in Havana and New York from 1959.",
+"sure": true
+},
+{
+"term": "pagan black metal",
+"show": "Pagan black metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pagan folk",
+"show": "Pagan folk",
+"kind": "missing",
+"genres": [
+"celticfolk"
+],
+"note": "Neo-pagan folk on medieval and traditional instruments, Germany and the Netherlands from the late 1990s (Faun, Omnia).",
+"sure": true
+},
+{
+"term": "paghjella",
+"show": "Paghjella",
+"kind": "missing",
+"genres": [
+"georgianpolyphonic"
+],
+"note": "Unaccompanied three-part male polyphonic singing of Corsica, sacred and secular; oral tradition.",
+"sure": true
+},
+{
+"term": "pagodão",
+"show": "Pagodão",
+"kind": "missing",
+"genres": [
+"pagode",
+"axe"
+],
+"note": "Percussion-heavy dance pagode from Salvador, Bahia, from the 1990s (É o Tchan, Harmonia do Samba).",
+"sure": true
+},
+{
+"term": "pagode romântico",
+"show": "Pagode romântico",
+"kind": "part",
+"genres": [
+"pagode"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "paisley underground",
+"show": "Paisley Underground",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pala",
+"show": "Pala",
+"kind": "missing",
+"genres": [],
+"note": "Sung ballad-narration of Odisha, eastern India, led by a singer with chorus and cymbals. Found only through a search-result listing under Odia folk; not confirmed on MusicBrainz or Wikipedia.",
+"sure": false
+},
+{
+"term": "palingsound",
+"show": "Palingsound",
+"kind": "missing",
+"genres": [
+"levenslied",
+"europop"
+],
+"note": "Melodic harmony pop from the fishing town of Volendam, Netherlands, from the late 1960s (The Cats, BZN).",
+"sure": true
+},
+{
+"term": "palm-wine",
+"show": "Palm-wine",
+"kind": "same",
+"genres": [
+"palmwine"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "palo de mayo",
+"show": "Palo de mayo",
+"kind": "missing",
+"genres": [
+"calypso",
+"puntaandpuntarock"
+],
+"note": "Afro-Caribbean May festival dance music of Bluefields on Nicaragua's Caribbean coast; a pop band form from the 1970s.",
+"sure": true
+},
+{
+"term": "pandilla",
+"show": "Pandilla",
+"kind": "missing",
+"genres": [
+"andean"
+],
+"note": "Peruvian carnival group-dance music; the name is used both in the Amazon (San Martín, Loreto) and in Puno. Which one the term means is not settled.",
+"sure": false
+},
+{
+"term": "paramaribop",
+"show": "Paramaribop",
+"kind": "missing",
+"genres": [
+"afrocubanjazz",
+"fusion"
+],
+"note": "Jazz fused with Surinamese kaseko and kawina rhythms, played by Surinamese musicians in the Netherlands from the 1980s.",
+"sure": true
+},
+{
+"term": "parang",
+"show": "Parang",
+"kind": "missing",
+"genres": [
+"calypso",
+"joropo"
+],
+"note": "Spanish-language Christmas string-band music of Trinidad, of Venezuelan origin, with cuatro, maracas and box bass.",
+"sure": true
+},
+{
+"term": "parlour music",
+"show": "Parlour music",
+"kind": "missing",
+"genres": [
+"tinpan",
+"musichall"
+],
+"note": "Sentimental songs and piano pieces published for home performance, Britain and the US, 19th century.",
+"sure": true
+},
+{
+"term": "partido alto",
+"show": "Partido alto",
+"kind": "part",
+"genres": [
+"samba"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "partyschlager",
+"show": "Partyschlager",
+"kind": "part",
+"genres": [
+"schlager"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "passion setting",
+"show": "Passion setting",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "pásztordal",
+"show": "Pásztordal",
+"kind": "missing",
+"genres": [
+"tanchaz",
+"magyarnota"
+],
+"note": "Hungarian shepherds' songs and flute or bagpipe tunes; rural oral tradition.",
+"sure": true
+},
+{
+"term": "payada",
+"show": "Payada",
+"kind": "missing",
+"genres": [
+"argfolk"
+],
+"note": "Improvised sung verse duels by gaucho singers with guitar, Argentina, Uruguay and southern Brazil, 19th century on.",
+"sure": true
+},
+{
+"term": "peak time techno",
+"show": "Peak time techno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pep band",
+"show": "Pep band",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "persian pop",
+"show": "Persian pop",
+"kind": "same",
+"genres": [
+"iranpop"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "philly club",
+"show": "Philly club",
+"kind": "missing",
+"genres": [
+"house",
+"miamibass"
+],
+"note": "Fast breakbeat club music from Philadelphia, an offshoot of Baltimore club, from the 2000s.",
+"sure": true
+},
+{
+"term": "philly club rap",
+"show": "Philly club rap",
+"kind": "missing",
+"genres": [
+"moderntrap"
+],
+"note": "Rap over fast Philly and Jersey club beats, Philadelphia, early 2020s (2Rare).",
+"sure": true
+},
+{
+"term": "philly drill",
+"show": "Philly drill",
+"kind": "missing",
+"genres": [
+"ukdrill",
+"drill"
+],
+"note": "Philadelphia's drill scene, late 2010s on.",
+"sure": true
+},
+{
+"term": "philly soul",
+"show": "Philly soul",
+"kind": "part",
+"genres": [
+"soul"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "phonk",
+"show": "Phonk",
+"kind": "same",
+"genres": [
+"phonk"
+],
+"note": "Our genre is drift phonk (2020); the term also covers the earlier 2010s rap phonk it grew from.",
+"sure": false
+},
+{
+"term": "phonk house",
+"show": "Phonk house",
+"kind": "part",
+"genres": [
+"phonk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "piano blues",
+"show": "Piano blues",
+"kind": "part",
+"genres": [
+"blues"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "piano rock",
+"show": "Piano rock",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "picopop",
+"show": "Picopop",
+"kind": "part",
+"genres": [
+"shibuyakei"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "piedmont blues",
+"show": "Piedmont blues",
+"kind": "part",
+"genres": [
+"blues"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pigfuck",
+"show": "Pigfuck",
+"kind": "missing",
+"genres": [
+"postpunk",
+"punk"
+],
+"note": "Abrasive US noise rock of the 1980s (Big Black, Butthole Surfers).",
+"sure": true
+},
+{
+"term": "pilón",
+"show": "Pilón",
+"kind": "missing",
+"genres": [
+"mambo",
+"son"
+],
+"note": "Cuban dance rhythm created by Enrique Bonne and Pacho Alonso in Santiago de Cuba, early 1960s.",
+"sure": true
+},
+{
+"term": "pinpeat",
+"show": "Pinpeat",
+"kind": "missing",
+"genres": [
+"thaiclass"
+],
+"note": "Cambodian court and temple ensemble music of gong circles, xylophones and oboe; the Khmer counterpart of Thai piphat.",
+"sure": true
+},
+{
+"term": "pìobaireachd",
+"show": "Pìobaireachd",
+"kind": "missing",
+"genres": [
+"celticdance",
+"celticfolk"
+],
+"note": "The slow theme-and-variations art music of the Scottish Highland bagpipe (ceòl mòr), 16th century on.",
+"sure": true
+},
+{
+"term": "piosenka aktorska",
+"show": "Piosenka aktorska",
+"kind": "missing",
+"genres": [
+"polishpop",
+"chanson"
+],
+"note": "Polish 'actor's song': theatrical, text-led song performed by actors, from the 1960s.",
+"sure": true
+},
+{
+"term": "pipe band music",
+"show": "Pipe band music",
+"kind": "missing",
+"genres": [
+"celticdance",
+"brass"
+],
+"note": "Massed Highland bagpipes with snare, tenor and bass drums playing marches, strathspeys and reels; Scotland, 19th century on.",
+"sure": true
+},
+{
+"term": "pirekua",
+"show": "Pirekua",
+"kind": "missing",
+"genres": [
+"mariachi",
+"huapango"
+],
+"note": "Song of the Purépecha people of Michoacán, Mexico, in Purépecha and Spanish, with guitars in slow triple time.",
+"sure": true
+},
+{
+"term": "piseiro",
+"show": "Piseiro",
+"kind": "missing",
+"genres": [
+"baiao",
+"sertanejo"
+],
+"note": "Keyboard-driven electronic forró (pisadinha) from north-eastern Brazil, 2010s on (Barões da Pisadinha).",
+"sure": true
+},
+{
+"term": "piyyut",
+"show": "Piyyut",
+"kind": "part",
+"genres": [
+"jewish"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pizzica",
+"show": "Pizzica",
+"kind": "part",
+"genres": [
+"tarantella"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "plainchant",
+"show": "Plainchant",
+"kind": "same",
+"genres": [
+"gregorian"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "plugg",
+"show": "Plugg",
+"kind": "part",
+"genres": [
+"moderntrap"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pluggnb",
+"show": "PluggnB",
+"kind": "missing",
+"genres": [
+"moderntrap",
+"trapsoul"
+],
+"note": "Plugg beats with lush R&B chords and sung vocals, US online scene, 2020s.",
+"sure": true
+},
+{
+"term": "plunderphonics",
+"show": "Plunderphonics",
+"kind": "missing",
+"genres": [
+"concrete",
+"triphop"
+],
+"note": "Music made wholly from samples of existing recordings; named by John Oswald in 1985 (later The Avalanches).",
+"sure": true
+},
+{
+"term": "poetry",
+"show": "Poetry",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "polca criolla",
+"show": "Polca criolla",
+"kind": "part",
+"genres": [
+"valscriollo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "polifonia occitana",
+"show": "Polifonia occitana",
+"kind": "missing",
+"genres": [
+"troubadour"
+],
+"note": "Polyphonic group singing in Occitan with percussion, southern France; traditional, revived from the 1990s.",
+"sure": true
+},
+{
+"term": "political hip hop",
+"show": "Political hip hop",
+"kind": "part",
+"genres": [
+"conscious"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "polka paraguaya",
+"show": "Polka paraguaya",
+"kind": "missing",
+"genres": [
+"chamame"
+],
+"note": "Paraguay's national dance music in a 6/8-against-3/4 swing on harp and guitars, 19th century on.",
+"sure": true
+},
+{
+"term": "polonaise",
+"show": "Polonaise",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "pon-chak disco",
+"show": "Ppongjjak disco",
+"kind": "part",
+"genres": [
+"trot"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pop ghazal",
+"show": "Pop ghazal",
+"kind": "part",
+"genres": [
+"ghazal"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pop metal",
+"show": "Pop metal",
+"kind": "same",
+"genres": [
+"glammetal"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pop minang",
+"show": "Pop Minang",
+"kind": "part",
+"genres": [
+"popsundaandpopdaer"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pop punk",
+"show": "Pop punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pop raï",
+"show": "Pop raï",
+"kind": "part",
+"genres": [
+"rai"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pop rap",
+"show": "Pop rap",
+"kind": "same",
+"genres": [
+"poprap"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pop rock",
+"show": "Pop rock",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "pop screamo",
+"show": "Pop screamo",
+"kind": "missing",
+"genres": [
+"punk"
+],
+"note": "Screamo with pop-punk hooks and clean choruses, US, 2000s.",
+"sure": true
+},
+{
+"term": "pop soul",
+"show": "Pop soul",
+"kind": "part",
+"genres": [
+"soul"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pop yeh-yeh",
+"show": "Pop yeh-yeh",
+"kind": "part",
+"genres": [
+"malaypop"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "porn groove",
+"show": "Porn groove",
+"kind": "part",
+"genres": [
+"funk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pornogrind",
+"show": "Pornogrind",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "post-bop",
+"show": "Post-bop",
+"kind": "part",
+"genres": [
+"modjazz"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "post-britpop",
+"show": "Post-Britpop",
+"kind": "part",
+"genres": [
+"britpop"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "post-classical",
+"show": "Post-classical",
+"kind": "part",
+"genres": [
+"postminimal"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "post-dubstep",
+"show": "Post-dubstep",
+"kind": "missing",
+"genres": [
+"dubstep",
+"ukgarage"
+],
+"note": "UK music after dubstep mixing its bass with garage, R&B and ambient, from 2009 (James Blake, Mount Kimbie).",
+"sure": true
+},
+{
+"term": "post-grunge",
+"show": "Post-grunge",
+"kind": "part",
+"genres": [
+"grunge"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "post-hardcore",
+"show": "Post-hardcore",
+"kind": "missing",
+"genres": [
+"punk",
+"postpunk"
+],
+"note": "Hardcore punk opened up with complex structures and dynamics, US from the mid-1980s (Fugazi, At the Drive-In).",
+"sure": true
+},
+{
+"term": "post-industrial",
+"show": "Post-industrial",
+"kind": "missing",
+"genres": [
+"postpunk",
+"japanoise"
+],
+"note": "Umbrella for the styles that grew out of industrial music, UK and Europe from the early 1980s.",
+"sure": true
+},
+{
+"term": "post-metal",
+"show": "Post-metal",
+"kind": "missing",
+"genres": [
+"metal"
+],
+"note": "Slow, atmospheric metal with post-rock builds, US from the 1990s (Neurosis, Isis).",
+"sure": true
+},
+{
+"term": "post-minimalism",
+"show": "Post-minimalism",
+"kind": "same",
+"genres": [
+"postminimal"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "post-rock",
+"show": "Post-rock",
+"kind": "missing",
+"genres": [
+"postpunk",
+"ambient"
+],
+"note": "Mostly instrumental guitar music built on texture and long crescendos, UK and North America from the 1990s (Mogwai, Godspeed You! Black Emperor).",
+"sure": true
+},
+{
+"term": "powada",
+"show": "Powada",
+"kind": "missing",
+"genres": [
+"lavani"
+],
+"note": "Marathi heroic ballad sung by shahirs with duff drum and chorus, Maharashtra, 17th century on.",
+"sure": true
+},
+{
+"term": "power electronics",
+"show": "Power electronics",
+"kind": "missing",
+"genres": [
+"japanoise"
+],
+"note": "Harsh static noise, feedback and screamed vocals, UK from 1980 (Whitehouse).",
+"sure": true
+},
+{
+"term": "power metal",
+"show": "Power metal",
+"kind": "part",
+"genres": [
+"metal"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "power noise",
+"show": "Power noise",
+"kind": "missing",
+"genres": [
+"japanoise",
+"techno"
+],
+"note": "Distorted rhythmic noise built on pounding beats, Germany and Belgium, 1990s.",
+"sure": true
+},
+{
+"term": "power pop",
+"show": "Power pop",
+"kind": "missing",
+"genres": [
+"britbeat",
+"softrock"
+],
+"note": "Tight, melodic guitar pop with ringing chords and harmonies, US and UK from the early 1970s (Big Star, Cheap Trick).",
+"sure": true
+},
+{
+"term": "power soca",
+"show": "Power soca",
+"kind": "part",
+"genres": [
+"soca"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "powerstomp",
+"show": "Powerstomp",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"rave"
+],
+"note": "UK hardcore at about 170 BPM with hardstyle-type kicks, UK, 2010s.",
+"sure": true
+},
+{
+"term": "powerviolence",
+"show": "Powerviolence",
+"kind": "part",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "praise & worship",
+"show": "Praise & worship",
+"kind": "part",
+"genres": [
+"contemporarychrist"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "praise break",
+"show": "Praise break",
+"kind": "part",
+"genres": [
+"gospel"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "prank calls",
+"show": "Prank calls",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "prelude",
+"show": "Prelude",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "process music",
+"show": "Process music",
+"kind": "part",
+"genres": [
+"minimal"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "production music",
+"show": "Production music",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "progressive",
+"show": "Progressive",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "progressive bluegrass",
+"show": "Progressive bluegrass",
+"kind": "part",
+"genres": [
+"bluegrass"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "progressive breaks",
+"show": "Progressive breaks",
+"kind": "missing",
+"genres": [
+"bigbeat",
+"trance"
+],
+"note": "Breakbeat club music with the long builds and atmospheres of progressive house, UK, late 1990s on.",
+"sure": true
+},
+{
+"term": "progressive country",
+"show": "Progressive country",
+"kind": "part",
+"genres": [
+"outlaw"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "progressive electronic",
+"show": "Progressive electronic",
+"kind": "missing",
+"genres": [
+"krautrock",
+"ambient"
+],
+"note": "Long-form synthesizer and sequencer music, West Germany and beyond from the early 1970s (Tangerine Dream, Klaus Schulze).",
+"sure": true
+},
+{
+"term": "progressive folk",
+"show": "Progressive folk",
+"kind": "missing",
+"genres": [
+"folkrev",
+"prog"
+],
+"note": "Folk with complex arrangements and non-folk influences, UK and US from the late 1960s.",
+"sure": true
+},
+{
+"term": "progressive house",
+"show": "Progressive house",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "progressive metal",
+"show": "Progressive metal",
+"kind": "part",
+"genres": [
+"metal"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "progressive metalcore",
+"show": "Progressive metalcore",
+"kind": "missing",
+"genres": [
+"thrash",
+"metal"
+],
+"note": "Metalcore with odd metres and technical, djent-like riffing, US, UK and Australia from the late 2000s.",
+"sure": true
+},
+{
+"term": "progressive pop",
+"show": "Progressive pop",
+"kind": "missing",
+"genres": [
+"prog",
+"softrock"
+],
+"note": "Pop songs with the ambitious arrangements and structures of progressive rock, UK and US from the late 1960s.",
+"sure": true
+},
+{
+"term": "progressive post-hardcore",
+"show": "Progressive post-hardcore",
+"kind": "missing",
+"genres": [
+"punk",
+"prog"
+],
+"note": "Post-hardcore with progressive rock complexity, US, 2000s (The Mars Volta, Coheed and Cambria).",
+"sure": true
+},
+{
+"term": "progressive psytrance",
+"show": "Progressive psytrance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "progressive soul",
+"show": "Progressive soul",
+"kind": "part",
+"genres": [
+"soul"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "progressive trance",
+"show": "Progressive trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "psichedelia occulta italiana",
+"show": "Psichedelia occulta italiana",
+"kind": "missing",
+"genres": [
+"psych"
+],
+"note": "Italian Occult Psychedelia: dark, ritual psychedelic rock drawing on Italian film scores, Rome, 2010s.",
+"sure": true
+},
+{
+"term": "psybient",
+"show": "Psybient",
+"kind": "missing",
+"genres": [
+"ambient",
+"israelipsytrance"
+],
+"note": "Downtempo and ambient music using psytrance sound design, international from the mid-1990s (Shpongle).",
+"sure": true
+},
+{
+"term": "psybreaks",
+"show": "Psybreaks",
+"kind": "missing",
+"genres": [
+"israelipsytrance",
+"bigbeat"
+],
+"note": "Psytrance sounds over breakbeats instead of a four-on-the-floor kick, 2000s.",
+"sure": true
+},
+{
+"term": "psychedelic",
+"show": "Psychedelic",
+"kind": "group",
+"genres": [
+"psych",
+"krautrock",
+"anatolianpsych",
+"zamrock",
+"khmerrock"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "psychedelic folk",
+"show": "Psychedelic folk",
+"kind": "missing",
+"genres": [
+"folkrev",
+"psych"
+],
+"note": "Acoustic folk with psychedelic drones, modal tunes and surreal lyrics, UK and US from the mid-1960s (Incredible String Band).",
+"sure": true
+},
+{
+"term": "psychedelic pop",
+"show": "Psychedelic pop",
+"kind": "part",
+"genres": [
+"psych"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "psychedelic soul",
+"show": "Psychedelic soul",
+"kind": "part",
+"genres": [
+"soul"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "psychobilly",
+"show": "Psychobilly",
+"kind": "missing",
+"genres": [
+"punk",
+"rocknroll"
+],
+"note": "Rockabilly played at punk speed with horror themes and slapped double bass, US and UK from the late 1970s (The Cramps, The Meteors).",
+"sure": true
+},
+{
+"term": "psychploitation",
+"show": "Psychploitation",
+"kind": "part",
+"genres": [
+"psych"
+],
+"note": "Late-1960s cash-in psychedelic studio records. Only source: melodigging.com.",
+"sure": false
+},
+{
+"term": "psycore",
+"show": "Psycore",
+"kind": "part",
+"genres": [
+"trance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "psystyle",
+"show": "Psystyle",
+"kind": "part",
+"genres": [
+"hardstyle"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "psytrance",
+"show": "Psytrance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "pub rock",
+"show": "Pub rock",
+"kind": "missing",
+"genres": [
+"punk",
+"rocknroll"
+],
+"note": "Back-to-basics rhythm and blues and rock and roll played in London pubs, early to mid 1970s (Dr. Feelgood).",
+"sure": true
+},
+{
+"term": "puirt à beul",
+"show": "Puirt à beul",
+"kind": "missing",
+"genres": [
+"celticdance",
+"celticfolk"
+],
+"note": "Scottish Gaelic 'mouth music': dance tunes sung to quick, rhythmic words in place of instruments.",
+"sure": true
+},
+{
+"term": "pumpcore",
+"show": "Pumpcore",
+"kind": "missing",
+"genres": [
+"phonk",
+"hardstyle"
+],
+"note": "Bass-heavy, sped-up gym and edit music, online, early 2020s. Only source: melodigging.com.",
+"sure": false
+},
+{
+"term": "punk blues",
+"show": "Punk blues",
+"kind": "missing",
+"genres": [
+"garage",
+"punk"
+],
+"note": "Raw blues played with punk aggression, US from the 1980s (The Gun Club, Jon Spencer Blues Explosion).",
+"sure": true
+},
+{
+"term": "punk poetry",
+"show": "Punk poetry",
+"kind": "missing",
+"genres": [
+"punk"
+],
+"note": "Spoken or shouted verse from the punk scene, UK, late 1970s (John Cooper Clarke).",
+"sure": true
+},
+{
+"term": "punk rap",
+"show": "Punk rap",
+"kind": "part",
+"genres": [
+"soundcloud"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "punk rock",
+"show": "Punk rock",
+"kind": "same",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "punto",
+"show": "Punto",
+"kind": "part",
+"genres": [
+"guajira"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "purple sound",
+"show": "Purple sound",
+"kind": "part",
+"genres": [
+"dubstep"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "puxa",
+"show": "Puxa",
+"kind": "missing",
+"genres": [
+"semba",
+"rumbacongo"
+],
+"note": "Guitar dance-band music of São Tomé and Príncipe, 1970s and 1980s (África Negra).",
+"sure": true
+},
+{
+"term": "q-pop",
+"show": "Q-pop",
+"kind": "missing",
+"genres": [
+"kpop",
+"toimusic"
+],
+"note": "Kazakh-language idol pop modelled on K-pop, Almaty from 2015 (Ninety One).",
+"sure": true
+},
+{
+"term": "qaraami",
+"show": "Qaraami",
+"kind": "missing",
+"genres": [
+"sudanesepopularson",
+"taarab"
+],
+"note": "Somali love song with oud (kaban), urban Somalia from the 1940s.",
+"sure": true
+},
+{
+"term": "queercore",
+"show": "Queercore",
+"kind": "part",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "quiet storm",
+"show": "Quiet storm",
+"kind": "missing",
+"genres": [
+"soul",
+"hiphopsoul"
+],
+"note": "Smooth, slow, late-night R&B radio style, US from 1976 (Smokey Robinson, Anita Baker).",
+"sure": true
+},
+{
+"term": "quyi",
+"show": "Quyi",
+"kind": "missing",
+"genres": [
+"kunqu"
+],
+"note": "Chinese sung and spoken storytelling arts (drum song, tanci, clapper tales) with small accompaniment; centuries old.",
+"sure": true
+},
+{
+"term": "r&b",
+"show": "R&B",
+"kind": "group",
+"genres": [
+"rnb",
+"crnb",
+"hiphopsoul",
+"neosoul",
+"y2krnb",
+"altrnb",
+"trapsoul"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "rabbit song",
+"show": "Rabbit song",
+"kind": "missing",
+"genres": [
+"plains"
+],
+"note": "Indigenous North American song cycle or social-dance song. Only source: melodigging.com (Great Basin and Mojave song cycles).",
+"sure": false
+},
+{
+"term": "raga rock",
+"show": "Raga rock",
+"kind": "part",
+"genres": [
+"psych"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "ragga",
+"show": "Ragga",
+"kind": "part",
+"genres": [
+"dancehall"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "ragga hip-hop",
+"show": "Ragga hip-hop",
+"kind": "missing",
+"genres": [
+"dancehall",
+"boombap"
+],
+"note": "Dancehall toasting over hip hop beats, New York, London and Kingston from the late 1980s.",
+"sure": true
+},
+{
+"term": "ragga jungle",
+"show": "Ragga jungle",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "raggacore",
+"show": "Raggacore",
+"kind": "missing",
+"genres": [
+"jungle",
+"rave"
+],
+"note": "Breakcore-speed chopped breaks with ragga vocals, 2000s.",
+"sure": true
+},
+{
+"term": "raggatek",
+"show": "Raggatek",
+"kind": "missing",
+"genres": [
+"jungle",
+"techno"
+],
+"note": "Free-party tekno with ragga vocals and jungle bass, France and UK, 2000s.",
+"sure": true
+},
+{
+"term": "ragtime song",
+"show": "Ragtime song",
+"kind": "part",
+"genres": [
+"ragtime"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "rain sounds",
+"show": "Rain sounds",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "rap metal",
+"show": "Rap metal",
+"kind": "missing",
+"genres": [
+"metal",
+"grunge"
+],
+"note": "Rapped vocals over heavy metal riffs, US from the late 1980s (Rage Against the Machine).",
+"sure": true
+},
+{
+"term": "rap rock",
+"show": "Rap rock",
+"kind": "missing",
+"genres": [
+"grunge",
+"boombap"
+],
+"note": "Rapped vocals over rock guitars and live drums, US from the mid-1980s.",
+"sure": true
+},
+{
+"term": "rapcore",
+"show": "Rapcore",
+"kind": "missing",
+"genres": [
+"punk",
+"grunge"
+],
+"note": "Rap over hardcore punk, US from the late 1980s (Biohazard, Downset).",
+"sure": true
+},
+{
+"term": "rapso",
+"show": "Rapso",
+"kind": "missing",
+"genres": [
+"soca",
+"calypso"
+],
+"note": "Trinidadian rhythmic street poetry over soca and calypso rhythms, from the 1970s (Lancelot Layne, Brother Resistance).",
+"sure": true
+},
+{
+"term": "raqs baladi",
+"show": "Raqs baladi",
+"kind": "missing",
+"genres": [
+"shaabi",
+"saidimusic"
+],
+"note": "Egyptian urban folk dance (belly dance) music with accordion or saxophone improvisation over tabla, Cairo, 20th century.",
+"sure": true
+},
+{
+"term": "rasin",
+"show": "Rasin",
+"kind": "same",
+"genres": [
+"mizikrasin"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "rasqueado cuiabano",
+"show": "Rasqueado cuiabano",
+"kind": "missing",
+"genres": [
+"sertanejo",
+"chamame"
+],
+"note": "Dance music of Cuiabá, Mato Grosso, Brazil, derived from the Paraguayan polka, late 19th century on.",
+"sure": true
+},
+{
+"term": "rasteirinha",
+"show": "Rasteirinha",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "ratchet music",
+"show": "Ratchet music",
+"kind": "missing",
+"genres": [
+"crunk",
+"gangsta"
+],
+"note": "Sparse, bouncy Los Angeles club rap of the early 2010s (DJ Mustard, YG).",
+"sure": true
+},
+{
+"term": "rautalanka",
+"show": "Rautalanka",
+"kind": "missing",
+"genres": [
+"surfmusic",
+"suomirock"
+],
+"note": "Finnish instrumental electric-guitar pop in the style of The Shadows, early 1960s.",
+"sure": true
+},
+{
+"term": "raw punk",
+"show": "Raw punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "rawphoric",
+"show": "Rawphoric",
+"kind": "part",
+"genres": [
+"hardstyle"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "rawstyle",
+"show": "Rawstyle",
+"kind": "part",
+"genres": [
+"hardstyle"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "red dirt",
+"show": "Red dirt",
+"kind": "missing",
+"genres": [
+"outlaw",
+"countrypop"
+],
+"note": "Rootsy country-rock from Oklahoma and Texas, centred on Stillwater, from the 1970s.",
+"sure": true
+},
+{
+"term": "red disco",
+"show": "Red disco",
+"kind": "missing",
+"genres": [
+"estrada",
+"disco"
+],
+"note": "Disco made in the Soviet Union, late 1970s and 1980s.",
+"sure": true
+},
+{
+"term": "red song",
+"show": "Red song",
+"kind": "missing",
+"genres": [
+"sovmass",
+"nhaco"
+],
+"note": "Chinese revolutionary songs praising the Communist Party and the revolution, 1930s on.",
+"sure": true
+},
+{
+"term": "reductionism",
+"show": "Reductionism",
+"kind": "missing",
+"genres": [
+"freejazz",
+"jfree"
+],
+"note": "Very quiet, sparse free improvisation focused on small sounds and silence, Berlin and London from the late 1990s.",
+"sure": true
+},
+{
+"term": "regalia",
+"show": "Regalia",
+"kind": "part",
+"genres": [
+"moderntrap"
+],
+"note": "Triumphant, orchestral trap. Only source: melodigging.com.",
+"sure": false
+},
+{
+"term": "reggae panameño",
+"show": "Reggae panameño",
+"kind": "same",
+"genres": [
+"reggaeesp"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "reggae rock",
+"show": "Reggae rock",
+"kind": "missing",
+"genres": [
+"reggae",
+"twotone"
+],
+"note": "Rock bands playing reggae and ska rhythms, US and UK from the late 1970s (The Police, Sublime).",
+"sure": true
+},
+{
+"term": "reggae-pop",
+"show": "Reggae-pop",
+"kind": "part",
+"genres": [
+"reggae"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "regional mexicano",
+"show": "Regional mexicano",
+"kind": "group",
+"genres": [
+"mariachi",
+"banda",
+"norteno",
+"corrido",
+"grupera",
+"duranguense",
+"tejano",
+"tumbados",
+"huapango",
+"mexcumbia"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "renaissance",
+"show": "Renaissance",
+"kind": "same",
+"genres": [
+"renaiss"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "reparto",
+"show": "Reparto",
+"kind": "missing",
+"genres": [
+"reggaeton",
+"timba"
+],
+"note": "Cuban reggaeton variant built on a clave-based beat with timba feel, Havana from the late 2000s (Chocolate MC).",
+"sure": true
+},
+{
+"term": "repente",
+"show": "Repente",
+"kind": "missing",
+"genres": [
+"baiao"
+],
+"note": "Improvised sung verse duels with viola or pandeiro, north-eastern Brazil, 19th century on.",
+"sure": true
+},
+{
+"term": "requiem",
+"show": "Requiem",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+}
+]

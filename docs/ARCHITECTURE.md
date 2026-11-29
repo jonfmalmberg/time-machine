@@ -128,6 +128,8 @@ On a phone only one bottom sheet shows at a time: a filter sheet takes the playl
 
 ## Sub-genres and duplicates
 
+A genre record may carry `aliases` (other names for the same genre) and `subgenres` (below). `data/groups.json` holds umbrella terms that cover several genres and, marked `"kind":"near"`, styles the tree does not hold yet with their nearest genres. All of these exist so that search finds a term a visitor already knows (`DECISIONS.md` D37); `tools/apply_terms.py` adds them and `tests/data.py` checks that no term is claimed twice. New genre records from a helper go in with `tools/add_genres.py`, then `tools/layout/optimise.py place --write`, then `tools/ingest.py`.
+
 A genre record may carry `subgenres`: names of closely related styles folded into it (`DECISIONS.md` D10). They appear on the genre's entry as "Includes" and are found by search; they have no records, playlists or tests of their own.
 
 A song is stored once. `tools/merge_duplicates.py` merges records with the same title, main artists and release year (D14), and `tests/data.py` fails if such a pair exists. The Data tab lists each song once; a song that sits in several lists shows "In N lists" and unfolds them.
@@ -175,3 +177,7 @@ On the Journey tab the address also carries `jk` (the kind of journey, when it i
 | Google sign-in only | The database's own email sending cannot serve the public | People without a Google account cannot join |
 | Saved history points at data by stable key | Renaming or reordering data never breaks someone's history | Keys can never be reused or changed |
 | Requests are logged, not run on the spot | The hosted site has no way to run a listener or research; a logged request can be batched | The person waits and does not yet see the result (roadmap 8.1b) |
+
+## Visitor analytics
+
+Cloudflare Web Analytics counts page views, referrers, countries and devices without cookies. `src/mods/05_analytics.js` loads its script on the live address only, so test and local visits are not counted. What people do inside the app is counted separately by the site's own usage events (Admin, Usage).

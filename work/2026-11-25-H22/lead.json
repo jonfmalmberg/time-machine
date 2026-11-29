@@ -1,0 +1,82 @@
+{
+ "copla": {
+  "judgements": {
+   "significance": 3,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 3
+  },
+  "tier": 3
+ },
+ "doyo": {
+  "judgements": {
+   "significance": 2,
+   "ease": 4,
+   "fame": 1,
+   "intrigue": 3
+  },
+  "tier": 3
+ },
+ "guajira": {
+  "judgements": {
+   "significance": 3,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 3
+  },
+  "tier": 3,
+  "began_basis": "estimate",
+  "aliases": [
+   "punto guajiro",
+   "punto cubano",
+   "punto",
+   "música campesina",
+   "guajira"
+  ],
+  "subgenres": [
+   "Guajira-son",
+   "Guajira de salón",
+   "Controversia"
+  ]
+ },
+ "nanguan": {
+  "judgements": {
+   "significance": 3,
+   "ease": 1,
+   "fame": 1,
+   "intrigue": 4
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ },
+ "amazighbands": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 1,
+   "intrigue": 4
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "batuku": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 1,
+   "intrigue": 4
+  },
+  "tier": 3,
+  "began_basis": "estimate",
+  "aliases": [
+   "batuque",
+   "batuco",
+   "batuko",
+   "batuk",
+   "neo-batuku"
+  ],
+  "subgenres": [
+   "Finaçon"
+  ]
+ }
+}

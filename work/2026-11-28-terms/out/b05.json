@@ -1,0 +1,2094 @@
+[
+{
+"term": "hi-tech",
+"show": "Hi-tech",
+"kind": "missing",
+"genres": [
+"israelipsytrance",
+"trance"
+],
+"note": "Very fast (170+ BPM), glitchy offshoot of dark psytrance, Russia and Mexico, mid-2000s on.",
+"sure": true
+},
+{
+"term": "hi-tech full-on",
+"show": "Hi-tech full-on",
+"kind": "missing",
+"genres": [
+"israelipsytrance",
+"trance"
+],
+"note": "Hybrid of full-on psytrance and hi-tech: melodic full-on leads at faster tempos, 2010s.",
+"sure": true
+},
+{
+"term": "hill country blues",
+"show": "Hill country blues",
+"kind": "part",
+"genres": [
+"blues"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "himene tarava",
+"show": "Hīmene tārava",
+"kind": "part",
+"genres": [
+"polynesian"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hip hop",
+"show": "Hip hop",
+"kind": "group",
+"genres": [
+"hiphop",
+"boombap",
+"gangsta",
+"gfunk",
+"southern",
+"conscious",
+"crunk",
+"poprap",
+"trap",
+"moderntrap",
+"melodic",
+"drill"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hip house",
+"show": "Hip house",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hipco",
+"show": "Hipco",
+"kind": "missing",
+"genres": [
+"hiplife",
+"afrobeats"
+],
+"note": "Liberian hip hop rapped in Liberian English (Kolokwa), Monrovia, from the 1980s and strongest since the 2000s.",
+"sure": true
+},
+{
+"term": "holy minimalism",
+"show": "Holy minimalism",
+"kind": "part",
+"genres": [
+"postminimal"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "honkyoku",
+"show": "Honkyoku",
+"kind": "part",
+"genres": [
+"japart"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hopepunk",
+"show": "Hopepunk",
+"kind": "skip",
+"genres": [],
+"note": "An attitude label borrowed from fiction, not a defined sound; only music source found is melodigging.com.",
+"sure": false
+},
+{
+"term": "hornpipe",
+"show": "Hornpipe",
+"kind": "part",
+"genres": [
+"celticdance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "horror punk",
+"show": "Horror punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "horror synth",
+"show": "Horror synth",
+"kind": "part",
+"genres": [
+"synthwave"
+],
+"note": "Taken as the horror-soundtrack strand of synthwave (John Carpenter style); not looked up.",
+"sure": false
+},
+{
+"term": "horrorcore",
+"show": "Horrorcore",
+"kind": "missing",
+"genres": [
+"memphis",
+"gangsta"
+],
+"note": "Rap built on horror-film imagery and violent, macabre lyrics; Houston, Memphis, Detroit and New York, late 1980s on.",
+"sure": true
+},
+{
+"term": "hot rod music",
+"show": "Hot rod music",
+"kind": "part",
+"genres": [
+"surfmusic"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "houston sound",
+"show": "Houston sound",
+"kind": "part",
+"genres": [
+"southern"
+],
+"note": "Houston hip hop (Rap-A-Lot onward); only source found is melodigging.com.",
+"sure": false
+},
+{
+"term": "huaylarsh",
+"show": "Huaylarsh",
+"kind": "part",
+"genres": [
+"andean"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "huayno con arpa",
+"show": "Huayno con arpa",
+"kind": "part",
+"genres": [
+"andean"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hungarian folk",
+"show": "Hungarian folk",
+"kind": "group",
+"genres": [
+"verbunkos",
+"magyarnota",
+"tanchaz"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hyangak",
+"show": "Hyangak",
+"kind": "part",
+"genres": [
+"kcourt"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hybrid trap",
+"show": "Hybrid trap",
+"kind": "part",
+"genres": [
+"edmtrap"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "hyper techno",
+"show": "Hyper techno",
+"kind": "part",
+"genres": [
+"eurobeatandparapar"
+],
+"note": "Japanese 1990s para para club techno, largely Italian-produced; source melodigging.com.",
+"sure": false
+},
+{
+"term": "hypertechno",
+"show": "Hypertechno",
+"kind": "missing",
+"genres": [
+"eurodance",
+"hardstyle"
+],
+"note": "Fast, bouncy techno-pop, often sped-up covers of pop hits; Germany and neighbours, from late 2022. Source: melodigging.com.",
+"sure": false
+},
+{
+"term": "hyphy",
+"show": "Hyphy",
+"kind": "missing",
+"genres": [
+"crunk",
+"poprap"
+],
+"note": "Bay Area (Oakland, Vallejo) party rap with bouncing, sparse synth beats, late 1990s to mid-2000s.",
+"sure": true
+},
+{
+"term": "hypnagogic pop",
+"show": "Hypnagogic pop",
+"kind": "missing",
+"genres": [
+"chillwave",
+"vaporwave"
+],
+"note": "Lo-fi, tape-warped pop evoking half-remembered 1980s media; United States, late 2000s.",
+"sure": true
+},
+{
+"term": "ʻōteʻa",
+"show": "ʻŌteʻa",
+"kind": "part",
+"genres": [
+"polynesian"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "iavnana",
+"show": "Iavnana",
+"kind": "part",
+"genres": [
+"georgianpolyphonic"
+],
+"note": "Georgian lullaby and healing songs, sung solo or in parts; placed with Georgian folk singing.",
+"sure": false
+},
+{
+"term": "idol kayō",
+"show": "Idol kayō",
+"kind": "part",
+"genres": [
+"kayokyoku"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "illbient",
+"show": "Illbient",
+"kind": "missing",
+"genres": [
+"triphop",
+"ambient"
+],
+"note": "Dark, dub-heavy mix of ambient, hip hop beats and noise from New York (Brooklyn), mid-1990s.",
+"sure": true
+},
+{
+"term": "impromptu",
+"show": "Impromptu",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "indeterminacy",
+"show": "Indeterminacy",
+"kind": "part",
+"genres": [
+"modernism"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "indian classical",
+"show": "Indian classical",
+"kind": "group",
+"genres": [
+"hindustani",
+"carnatic"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "indie pop",
+"show": "Indie pop",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "indie rock",
+"show": "Indie rock",
+"kind": "group",
+"genres": [
+"postpunk",
+"grunge",
+"britpop"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "indie surf",
+"show": "Indie surf",
+"kind": "missing",
+"genres": [
+"postpunk",
+"surfmusic"
+],
+"note": "Reverb-heavy, lo-fi indie rock borrowing surf guitar tone; United States (California), 2010s.",
+"sure": true
+},
+{
+"term": "indietronica",
+"show": "Indietronica",
+"kind": "missing",
+"genres": [
+"chillwave",
+"synthrevival"
+],
+"note": "Indie rock and pop songwriting with electronic production (The Postal Service, Hot Chip); US and Europe, 2000s.",
+"sure": true
+},
+{
+"term": "indo jazz",
+"show": "Indo jazz",
+"kind": "missing",
+"genres": [
+"fusion",
+"hindustani"
+],
+"note": "Jazz combined with Indian raga and tala, from the 1960s in Britain, the US and India.",
+"sure": true
+},
+{
+"term": "indorock",
+"show": "Indorock",
+"kind": "part",
+"genres": [
+"rocknroll"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "industrial",
+"show": "Industrial",
+"kind": "missing",
+"genres": [
+"postpunk",
+"japanoise"
+],
+"note": "Abrasive, confrontational music from tape noise, electronics and found sound; Britain (Throbbing Gristle, Cabaret Voltaire), from 1975.",
+"sure": true
+},
+{
+"term": "industrial folk song",
+"show": "Industrial folk song",
+"kind": "missing",
+"genres": [
+"celticfolk",
+"folkrev"
+],
+"note": "Songs of miners, weavers and other industrial workers, mainly Britain, 18th to 20th century.",
+"sure": true
+},
+{
+"term": "industrial hardcore",
+"show": "Industrial hardcore",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"rave"
+],
+"note": "Dark, distorted, mechanical strain of hardcore techno; Netherlands and France, 1990s on.",
+"sure": true
+},
+{
+"term": "industrial hip hop",
+"show": "Industrial hip hop",
+"kind": "missing",
+"genres": [
+"boombap",
+"postpunk"
+],
+"note": "Hip hop over harsh industrial noise and distortion (Tackhead, Dälek, Death Grips); US and UK, mid-1980s on.",
+"sure": true
+},
+{
+"term": "industrial metal",
+"show": "Industrial metal",
+"kind": "missing",
+"genres": [
+"neuedeutscheharte",
+"metal"
+],
+"note": "Metal riffs with sequencers, samples and machine rhythms (Ministry, Godflesh); US and UK, late 1980s.",
+"sure": true
+},
+{
+"term": "industrial musical",
+"show": "Industrial musical",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "industrial rock",
+"show": "Industrial rock",
+"kind": "missing",
+"genres": [
+"neuedeutscheharte",
+"grunge"
+],
+"note": "Rock with industrial electronics and noise (Nine Inch Nails, Ministry); US and Europe, 1980s and 1990s.",
+"sure": true
+},
+{
+"term": "industrial techno",
+"show": "Industrial techno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "instrumental",
+"show": "Instrumental",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "instrumental hip hop",
+"show": "Instrumental hip hop",
+"kind": "missing",
+"genres": [
+"lofihiphop",
+"boombap"
+],
+"note": "Hip hop beats released without rapping (DJ Shadow, J Dilla, Madlib); US and UK, 1990s on.",
+"sure": true
+},
+{
+"term": "instrumental jazz",
+"show": "Instrumental jazz",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "instrumental rock",
+"show": "Instrumental rock",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "integral serialism",
+"show": "Integral serialism",
+"kind": "part",
+"genres": [
+"modernism"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "interview",
+"show": "Interview",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "irish folk",
+"show": "Irish folk",
+"kind": "group",
+"genres": [
+"celticfolk",
+"celticdance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "isa",
+"show": "Isa",
+"kind": "missing",
+"genres": [
+"jota"
+],
+"note": "Lively dance-song of the Canary Islands, descended from the jota, 19th century on.",
+"sure": true
+},
+{
+"term": "islamic modal music",
+"show": "Islamic modal music",
+"kind": "group",
+"genres": [
+"arabclass",
+"persian",
+"ottoman",
+"andalusi",
+"mugham",
+"shashmaqam",
+"uyghur",
+"iraqimaqam"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "islamic religious music",
+"show": "Islamic religious music",
+"kind": "group",
+"genres": [
+"tilawa",
+"qawwali",
+"sufikafi",
+"qasidahmodern"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "italo house",
+"show": "Italo house",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "izlan",
+"show": "Izlan",
+"kind": "part",
+"genres": [
+"amazighahwashandah"
+],
+"note": "Short sung Amazigh poems of the Middle Atlas, sung in ahidus; not looked up.",
+"sure": false
+},
+{
+"term": "izvorna bosanska muzika",
+"show": "Izvorna bosanska muzika",
+"kind": "missing",
+"genres": [
+"sevdah",
+"balkanfolk"
+],
+"note": "Rural Bosnian 'root' music: two close voices over violin and šargija, north-east Bosnia, recorded from the 1960s.",
+"sure": true
+},
+{
+"term": "j-core",
+"show": "J-core",
+"kind": "missing",
+"genres": [
+"rave",
+"hardstyle"
+],
+"note": "Japanese hardcore techno with anime and game samples, doujin scene, late 1990s on.",
+"sure": true
+},
+{
+"term": "j-euro",
+"show": "J-euro",
+"kind": "part",
+"genres": [
+"eurobeatandparapar"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "j-rock",
+"show": "J-rock",
+"kind": "group",
+"genres": [
+"groupsounds",
+"visualkei"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jácara",
+"show": "Jácara",
+"kind": "part",
+"genres": [
+"baroque"
+],
+"note": "Spanish Golden Age theatre song and dance type found in Baroque guitar and vocal repertoire; could equally be skipped as a form.",
+"sure": false
+},
+{
+"term": "jackin house",
+"show": "Jackin' house",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jam band",
+"show": "Jam band",
+"kind": "missing",
+"genres": [
+"psych"
+],
+"note": "Rock bands built on long live improvisation after the Grateful Dead (Phish); United States, 1980s and 1990s on.",
+"sure": true
+},
+{
+"term": "jamaican ska",
+"show": "Jamaican ska",
+"kind": "same",
+"genres": [
+"ska"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "james bay fiddling",
+"show": "James Bay fiddling",
+"kind": "missing",
+"genres": [
+"celticdance"
+],
+"note": "Cree fiddle dance music of James Bay, Canada, learned from Scottish fur traders, 18th century on.",
+"sure": true
+},
+{
+"term": "jamgrass",
+"show": "Jamgrass",
+"kind": "part",
+"genres": [
+"bluegrass"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jangle pop",
+"show": "Jangle pop",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "japanese classical",
+"show": "Japanese classical",
+"kind": "group",
+"genres": [
+"gagaku",
+"japart"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "javanese gamelan",
+"show": "Javanese gamelan",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jawaiian",
+"show": "Jawaiian",
+"kind": "part",
+"genres": [
+"pacreggae"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jazz",
+"show": "Jazz",
+"kind": "group",
+"genres": [
+"jazz",
+"swing",
+"bebop",
+"modjazz",
+"freejazz",
+"fusion",
+"gypsyjazz",
+"afrocubanjazz",
+"nordicjazz",
+"ethiojazz",
+"capejazz",
+"jfusion"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jazz blues",
+"show": "Jazz blues",
+"kind": "missing",
+"genres": [
+"swing",
+"rnb"
+],
+"note": "Blues songs and forms played by jazz musicians; United States, 1920s on.",
+"sure": true
+},
+{
+"term": "jazz guachaca",
+"show": "Jazz guachaca",
+"kind": "missing",
+"genres": [
+"swing",
+"tonada"
+],
+"note": "Chilean popular hot jazz played for working-class dance halls, mid-20th century and later revival; not looked up.",
+"sure": false
+},
+{
+"term": "jazz house",
+"show": "Jazz house",
+"kind": "part",
+"genres": [
+"deephouse"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jazz mugham",
+"show": "Jazz mugham",
+"kind": "missing",
+"genres": [
+"mugham",
+"modjazz"
+],
+"note": "Jazz improvisation on Azerbaijani mugham modes (Vagif Mustafazadeh); Baku, 1960s on.",
+"sure": true
+},
+{
+"term": "jazz poetry",
+"show": "Jazz poetry",
+"kind": "missing",
+"genres": [
+"modjazz",
+"conscious"
+],
+"note": "Poetry recited with or shaped by jazz, from the Harlem Renaissance and the Beats to The Last Poets; United States, 1920s on.",
+"sure": true
+},
+{
+"term": "jazz pop",
+"show": "Jazz pop",
+"kind": "missing",
+"genres": [
+"soulpop",
+"neosoul"
+],
+"note": "Pop songs with jazz harmony, instrumentation and vocal style (Norah Jones, Jamie Cullum); a loose label.",
+"sure": false
+},
+{
+"term": "jazz rap",
+"show": "Jazz rap",
+"kind": "part",
+"genres": [
+"boombap"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jazz rock",
+"show": "Jazz rock",
+"kind": "same",
+"genres": [
+"fusion"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jazz-funk",
+"show": "Jazz-funk",
+"kind": "part",
+"genres": [
+"fusion"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jazzstep",
+"show": "Jazzstep",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jeongak",
+"show": "Jeongak",
+"kind": "part",
+"genres": [
+"kcourt"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jerk",
+"show": "Jerk",
+"kind": "missing",
+"genres": [
+"cloudrap",
+"rage"
+],
+"note": "Underground rap microgenre with sparse, snare-led drums and plugg-style pads; New York, early 2020s. Source: melodigging.com.",
+"sure": false
+},
+{
+"term": "jerk rap",
+"show": "Jerk rap",
+"kind": "missing",
+"genres": [
+"poprap"
+],
+"note": "Minimal, bouncy Los Angeles teen rap tied to the jerkin' dance (New Boyz), 2008 to 2010.",
+"sure": true
+},
+{
+"term": "jersey club",
+"show": "Jersey club",
+"kind": "missing",
+"genres": [
+"house",
+"miamibass"
+],
+"note": "Fast (about 130 to 140 BPM) club music with a triplet kick pattern and chopped samples, from Baltimore club; Newark, New Jersey, 2000s.",
+"sure": true
+},
+{
+"term": "jersey club rap",
+"show": "Jersey club rap",
+"kind": "missing",
+"genres": [
+"ukdrill",
+"rage"
+],
+"note": "Rap over Jersey club beats; New Jersey, Philadelphia and New York, early 2020s.",
+"sure": true
+},
+{
+"term": "jersey drill",
+"show": "Jersey drill",
+"kind": "part",
+"genres": [
+"ukdrill"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jersey sound",
+"show": "Jersey sound",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "Newark's gospel-tinged garage house (Club Zanzibar), 1980s; meaning taken from melodigging.com.",
+"sure": false
+},
+{
+"term": "jesus music",
+"show": "Jesus music",
+"kind": "part",
+"genres": [
+"contemporarychrist"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jhumar",
+"show": "Jhumar",
+"kind": "part",
+"genres": [
+"nifolk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jibonmukhi gaan",
+"show": "Jibonmukhi gaan",
+"kind": "part",
+"genres": [
+"bengalisong"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jit",
+"show": "Jit",
+"kind": "missing",
+"genres": [
+"sungura",
+"chimurenga"
+],
+"note": "Fast Zimbabwean guitar dance pop (Bhundu Boys, Four Brothers), Harare, 1980s.",
+"sure": true
+},
+{
+"term": "jiuta",
+"show": "Jiuta",
+"kind": "part",
+"genres": [
+"japart"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "joik",
+"show": "Joik",
+"kind": "same",
+"genres": [
+"joik"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jongo",
+"show": "Jongo",
+"kind": "missing",
+"genres": [
+"samba",
+"lundu"
+],
+"note": "Afro-Brazilian drum, song and circle dance of south-east Brazil, of Bantu origin, 19th century; a forerunner of samba.",
+"sure": true
+},
+{
+"term": "jōruri",
+"show": "Jōruri",
+"kind": "missing",
+"genres": [
+"japart",
+"minyo"
+],
+"note": "Japanese narrative chanting with shamisen, the music of bunraku puppet theatre (gidayū-bushi), from the 17th century.",
+"sure": true
+},
+{
+"term": "jubilee",
+"show": "Jubilee",
+"kind": "part",
+"genres": [
+"gospel"
+],
+"note": "Taken as jubilee quartet singing; the Fisk Jubilee style would sit under spirituals instead.",
+"sure": false
+},
+{
+"term": "jug band",
+"show": "Jug band",
+"kind": "missing",
+"genres": [
+"blues",
+"country"
+],
+"note": "String bands with blown jug, kazoo and washboard playing blues and rags; Louisville and Memphis, 1920s and 1930s.",
+"sure": true
+},
+{
+"term": "juke",
+"show": "Juke",
+"kind": "missing",
+"genres": [
+"house",
+"jungle"
+],
+"note": "Chicago's fast (about 160 BPM) offshoot of ghetto house, the music of footwork dance battles, late 1990s on.",
+"sure": true
+},
+{
+"term": "jump blues",
+"show": "Jump blues",
+"kind": "part",
+"genres": [
+"rnb"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jump up",
+"show": "Jump up",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jumpstyle",
+"show": "Jumpstyle",
+"kind": "missing",
+"genres": [
+"hardstyle"
+],
+"note": "Hard dance at about 140 to 150 BPM with a bouncing distorted kick and its own jumping dance; Belgium and the Netherlands, late 1990s to 2000s.",
+"sure": true
+},
+{
+"term": "jungle dutch",
+"show": "Jungle Dutch",
+"kind": "missing",
+"genres": [
+"edm",
+"budots"
+],
+"note": "Indonesian club music built from Dutch house leads and breakbeats, 2010s.",
+"sure": false
+},
+{
+"term": "jungle techno",
+"show": "Jungle techno",
+"kind": "part",
+"genres": [
+"rave"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "jungle terror",
+"show": "Jungle terror",
+"kind": "missing",
+"genres": [
+"edm"
+],
+"note": "Festival house with tribal drums, animal samples and abrupt drops (Wiwek); Netherlands, mid-2010s.",
+"sure": true
+},
+{
+"term": "junkanoo",
+"show": "Junkanoo",
+"kind": "missing",
+"genres": [
+"soca",
+"calypso"
+],
+"note": "Bahamian street-parade music of goatskin drums, cowbells, whistles and brass, from the slavery era on.",
+"sure": true
+},
+{
+"term": "kacapi suling",
+"show": "Kacapi suling",
+"kind": "missing",
+"genres": [
+"jaipongan",
+"gamelan"
+],
+"note": "Quiet Sundanese instrumental music for kacapi zithers and suling bamboo flute, West Java.",
+"sure": true
+},
+{
+"term": "kadodi",
+"show": "Kadodi",
+"kind": "missing",
+"genres": [
+"ngoma"
+],
+"note": "Drum-ensemble dance music of the Bagisu of eastern Uganda, played for imbalu circumcision ceremonies.",
+"sure": true
+},
+{
+"term": "kafi",
+"show": "Kafi",
+"kind": "same",
+"genres": [
+"sufikafi"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "kagura",
+"show": "Kagura",
+"kind": "missing",
+"genres": [
+"gagaku",
+"minyo"
+],
+"note": "Shinto ritual music and dance, from the court mikagura to village sato-kagura with flutes and drums; Japan, ancient to present.",
+"sure": true
+},
+{
+"term": "kai",
+"show": "Kai",
+"kind": "part",
+"genres": [
+"throat"
+],
+"note": "Altai throat-sung epic; placed with the neighbouring Tuvan and Mongolian throat singing.",
+"sure": false
+},
+{
+"term": "kakawin",
+"show": "Kakawin",
+"kind": "missing",
+"genres": [
+"gamelan"
+],
+"note": "Old Javanese court poetry in Sanskrit-derived metres, still chanted in Bali; mainly a literary form.",
+"sure": false
+},
+{
+"term": "kalattut",
+"show": "Kalattuut",
+"kind": "missing",
+"genres": [
+"polka"
+],
+"note": "Greenlandic polka-style dance music on accordion and fiddle, taken from European whalers, 18th century on.",
+"sure": true
+},
+{
+"term": "kalon'ny fahiny",
+"show": "Kalon'ny fahiny",
+"kind": "missing",
+"genres": [
+"musichall"
+],
+"note": "Malagasy 'songs of the past': piano-accompanied theatre songs and duets from Antananarivo, early to mid 20th century.",
+"sure": false
+},
+{
+"term": "kan ha diskan",
+"show": "Kan ha diskan",
+"kind": "part",
+"genres": [
+"bretonmusic"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "kaneka",
+"show": "Kaneka",
+"kind": "missing",
+"genres": [
+"pacreggae"
+],
+"note": "Kanak popular music of New Caledonia joining traditional pilou rhythms to reggae, from the mid-1980s.",
+"sure": true
+},
+{
+"term": "kantan chamorrita",
+"show": "Kantan Chamorrita",
+"kind": "missing",
+"genres": [],
+"note": "Improvised call-and-response verse singing of the Chamorro people, Guam and the Mariana Islands.",
+"sure": true
+},
+{
+"term": "kanto",
+"show": "Kanto",
+"kind": "missing",
+"genres": [
+"ottoman"
+],
+"note": "Light theatrical songs of Istanbul's music halls, sung mainly by Greek and Armenian women, about 1880 to the 1930s.",
+"sure": true
+},
+{
+"term": "kantruem",
+"show": "Kantruem",
+"kind": "same",
+"genres": [
+"kantrum"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "kaseko",
+"show": "Kaseko",
+"kind": "missing",
+"genres": [
+"calypso"
+],
+"note": "Surinamese dance music joining Creole kawina drumming to brass, calypso and jazz; Paramaribo, 1930s on.",
+"sure": true
+},
+{
+"term": "kasékò",
+"show": "Kasékò",
+"kind": "missing",
+"genres": [
+"bomba",
+"biguine"
+],
+"note": "Creole drum, song and dance of French Guiana.",
+"sure": true
+},
+{
+"term": "kawaii future bass",
+"show": "Kawaii future bass",
+"kind": "part",
+"genres": [
+"futurebass"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "kawaii metal",
+"show": "Kawaii metal",
+"kind": "missing",
+"genres": [
+"metal",
+"jpop"
+],
+"note": "Heavy metal fused with Japanese idol pop (Babymetal); Japan, early 2010s.",
+"sure": true
+},
+{
+"term": "kecak",
+"show": "Kecak",
+"kind": "missing",
+"genres": [
+"gamelan"
+],
+"note": "Balinese interlocking vocal chant ('cak') by a large male chorus, from trance ritual, staged since the 1930s.",
+"sure": true
+},
+{
+"term": "keller synth",
+"show": "Keller synth",
+"kind": "missing",
+"genres": [
+"ambient"
+],
+"note": "Raw, lo-fi cassette offshoot of dungeon synth; Germany and Central Europe, 2020s. Source: melodigging.com.",
+"sure": false
+},
+{
+"term": "keroncong",
+"show": "Keroncong",
+"kind": "same",
+"genres": [
+"kroncong"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "kete",
+"show": "Kete",
+"kind": "part",
+"genres": [
+"wadrum"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "ketuk tilu",
+"show": "Ketuk tilu",
+"kind": "missing",
+"genres": [
+"jaipongan"
+],
+"note": "Sundanese village dance music for rebab, kendang, three small kettle gongs and a singer-dancer; West Java; the source of jaipongan.",
+"sure": true
+},
+{
+"term": "khrueang sai",
+"show": "Khrueang sai",
+"kind": "part",
+"genres": [
+"thaiclass"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "khyal",
+"show": "Khyal",
+"kind": "part",
+"genres": [
+"hindustani"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "kidumbak",
+"show": "Kidumbak",
+"kind": "part",
+"genres": [
+"taarab"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "kilapanga",
+"show": "Kilapanga",
+"kind": "missing",
+"genres": [
+"semba",
+"rumbacongo"
+],
+"note": "Guitar dance music of northern Angola and the Kongo region, close to Congolese rumba, mid-20th century on.",
+"sure": true
+},
+{
+"term": "kirtan",
+"show": "Kirtan",
+"kind": "missing",
+"genres": [
+"kirtan"
+],
+"note": "Call-and-response devotional singing of Hindu bhakti traditions (Bengal, Maharashtra, ISKCON); the tree holds only the Sikh form.",
+"sure": false
+},
+{
+"term": "klapa",
+"show": "Klapa",
+"kind": "missing",
+"genres": [
+"dalmatianpop"
+],
+"note": "Unaccompanied close-harmony singing by small groups, Dalmatia, Croatia, from the 19th century.",
+"sure": true
+},
+{
+"term": "klasik",
+"show": "Klasik",
+"kind": "missing",
+"genres": [
+"hindustani",
+"afghanpopularsong"
+],
+"note": "Afghan classical music of Kabul's Kharabat quarter, derived from Hindustani raga with rubab and tabla, from the 1860s.",
+"sure": true
+},
+{
+"term": "kleinkunst",
+"show": "Kleinkunst",
+"kind": "missing",
+"genres": [
+"chanson",
+"liedermacher"
+],
+"note": "Dutch-language cabaret and singer-songwriter song, Flanders and the Netherlands, 1960s on.",
+"sure": true
+},
+{
+"term": "kliningan",
+"show": "Kliningan",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "konnakol",
+"show": "Konnakol",
+"kind": "part",
+"genres": [
+"carnatic"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "könsrock",
+"show": "Könsrock",
+"kind": "missing",
+"genres": [
+"dansband"
+],
+"note": "Swedish comic rock with obscene lyrics (Eddie Meduza, Onkel Kånkel), late 1970s on.",
+"sure": true
+},
+{
+"term": "kontakion",
+"show": "Kontakion",
+"kind": "part",
+"genres": [
+"byzantine"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "koplo",
+"show": "Koplo",
+"kind": "same",
+"genres": [
+"dangdutkoplo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "korean classical",
+"show": "Korean classical",
+"kind": "group",
+"genres": [
+"kcourt",
+"pansori",
+"pungmul",
+"koreanminyo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "korean revolutionary opera",
+"show": "Korean revolutionary opera",
+"kind": "missing",
+"genres": [],
+"note": "North Korean state opera with strophic songs and offstage chorus (Sea of Blood), from 1971.",
+"sure": true
+},
+{
+"term": "kouta",
+"show": "Kouta",
+"kind": "part",
+"genres": [
+"japart"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "krakowiak",
+"show": "Krakowiak",
+"kind": "missing",
+"genres": [
+"polka"
+],
+"note": "Fast syncopated duple-time dance from the Kraków region of Poland, 16th century on.",
+"sure": true
+},
+{
+"term": "kréyol djaz",
+"show": "Kréyol djaz",
+"kind": "missing",
+"genres": [
+"biguine",
+"afrocubanjazz"
+],
+"note": "Creole jazz of Haiti and the French Antilles, joining jazz to biguine, gwo ka, kompa and rara rhythms.",
+"sure": true
+},
+{
+"term": "krushclub",
+"show": "Krushclub",
+"kind": "missing",
+"genres": [
+"cloudrap",
+"hyperpop"
+],
+"note": "Bitcrushed, distorted trap over Jersey club kicks; SoundCloud, United States, early 2020s. Source: melodigging.com.",
+"sure": false
+},
+{
+"term": "kuda lumping",
+"show": "Kuda lumping",
+"kind": "missing",
+"genres": [
+"gamelan"
+],
+"note": "Javanese trance dance with woven flat horses, to a small gamelan with drums and reed; Java.",
+"sure": true
+},
+{
+"term": "kujawiak",
+"show": "Kujawiak",
+"kind": "missing",
+"genres": [
+"cefolk",
+"waltz"
+],
+"note": "Slow, lyrical triple-time dance from Kujawy, central Poland, 19th century.",
+"sure": true
+},
+{
+"term": "kumiuta",
+"show": "Kumiuta",
+"kind": "part",
+"genres": [
+"japart"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "kwassa kwassa",
+"show": "Kwassa kwassa",
+"kind": "part",
+"genres": [
+"rumbacongo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "kyivan chant",
+"show": "Kyivan chant",
+"kind": "missing",
+"genres": [
+"byzantine"
+],
+"note": "Slavic Orthodox liturgical chant of the Kyiv tradition, from the 16th and 17th centuries, later sung in harmony.",
+"sure": true
+},
+{
+"term": "lambada",
+"show": "Lambada",
+"kind": "missing",
+"genres": [
+"zouk",
+"brega"
+],
+"note": "Fast couple-dance pop from Pará, northern Brazil, mixing carimbó with Caribbean rhythms; 1980s, worldwide hit in 1989.",
+"sure": true
+},
+{
+"term": "ländlermusik",
+"show": "Ländlermusik",
+"kind": "part",
+"genres": [
+"cefolk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "langgam jawa",
+"show": "Langgam Jawa",
+"kind": "part",
+"genres": [
+"kroncong"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "latin",
+"show": "Latin",
+"kind": "group",
+"genres": [
+"salsa",
+"son",
+"mambo",
+"bolero",
+"cumbia",
+"merengue",
+"bachata",
+"tango",
+"samba",
+"mariachi",
+"latinpop",
+"reggaeton"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "latin disco",
+"show": "Latin disco",
+"kind": "part",
+"genres": [
+"disco"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "latin funk",
+"show": "Latin funk",
+"kind": "missing",
+"genres": [
+"funk",
+"boogaloo"
+],
+"note": "Funk with Latin percussion and horn lines (War, Mandrill, Fania-era crossovers); United States, late 1960s and 1970s.",
+"sure": true
+},
+{
+"term": "latin house",
+"show": "Latin house",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "latin jazz",
+"show": "Latin jazz",
+"kind": "group",
+"genres": [
+"afrocubanjazz",
+"bossa"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "latin rock",
+"show": "Latin rock",
+"kind": "group",
+"genres": [
+"rockesp",
+"brock"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "latin soul",
+"show": "Latin soul",
+"kind": "part",
+"genres": [
+"boogaloo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "lauda",
+"show": "Lauda",
+"kind": "missing",
+"genres": [
+"troubadour",
+"medpoly"
+],
+"note": "Italian vernacular devotional song of lay confraternities, single-line then in parts, 13th to 16th century.",
+"sure": true
+},
+{
+"term": "lecture",
+"show": "Lecture",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "leftfield",
+"show": "Leftfield",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "lento violento",
+"show": "Lento violento",
+"kind": "part",
+"genres": [
+"italodance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "levenslied",
+"show": "Levenslied",
+"kind": "same",
+"genres": [
+"levenslied"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "lied",
+"show": "Lied",
+"kind": "part",
+"genres": [
+"romantic"
+],
+"note": "German art song for voice and piano, centred on the Romantic era; could equally be skipped as a form.",
+"sure": false
+},
+{
+"term": "liquid funk",
+"show": "Liquid funk",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "liquid riddim",
+"show": "Liquid riddim",
+"kind": "missing",
+"genres": [
+"brostep",
+"futurebass"
+],
+"note": "Melodic, smoother take on riddim dubstep, 2010s; not looked up.",
+"sure": false
+},
+{
+"term": "liscio",
+"show": "Liscio",
+"kind": "missing",
+"genres": [
+"polka",
+"waltz"
+],
+"note": "Ballroom dance music of Romagna, Italy (waltz, polka, mazurka) for clarinet, sax and accordion orchestras, late 19th century on.",
+"sure": true
+},
+{
+"term": "livetronica",
+"show": "Livetronica",
+"kind": "missing",
+"genres": [
+"psych",
+"house"
+],
+"note": "Jam bands playing electronic dance styles live (STS9, The Disco Biscuits); United States, late 1990s on.",
+"sure": true
+},
+{
+"term": "liwa",
+"show": "Liwa",
+"kind": "part",
+"genres": [
+"gulffolk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "lo-fi",
+"show": "Lo-fi",
+"kind": "missing",
+"genres": [
+"postpunk",
+"lofihiphop"
+],
+"note": "Music defined by rough home-recording sound, chiefly 1980s and 1990s US indie; a loose label.",
+"sure": false
+},
+{
+"term": "lo-fi house",
+"show": "Lo-fi house",
+"kind": "part",
+"genres": [
+"deephouse"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "lolicore",
+"show": "Lolicore",
+"kind": "missing",
+"genres": [
+"jungle",
+"hyperpop"
+],
+"note": "Breakcore at extreme speed with pitched-up anime voice samples; internet scene, mid-2000s.",
+"sure": true
+},
+{
+"term": "loner folk",
+"show": "Loner folk",
+"kind": "part",
+"genres": [
+"folkrev"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "loud kei",
+"show": "Loud kei",
+"kind": "missing",
+"genres": [
+"visualkei",
+"metal"
+],
+"note": "Japanese 'loud rock': metalcore and post-hardcore weight with J-rock melody, 2000s on. Source: melodigging.com.",
+"sure": false
+},
+{
+"term": "louisiana blues",
+"show": "Louisiana blues",
+"kind": "missing",
+"genres": [
+"blues",
+"zydeco"
+],
+"note": "Slow, loose electric blues of Baton Rouge and New Orleans (swamp blues), 1950s.",
+"sure": true
+},
+{
+"term": "lounge",
+"show": "Lounge",
+"kind": "missing",
+"genres": [
+"exotica",
+"bossa"
+],
+"note": "Easy-listening mood music for cocktail lounges, United States, 1950s and 1960s, revived in the 1990s.",
+"sure": true
+},
+{
+"term": "lowend",
+"show": "Lowend",
+"kind": "missing",
+"genres": [
+"moderntrap",
+"poprap"
+],
+"note": "Fast, clap-driven Milwaukee dance rap, early 2020s. Source: melodigging.com.",
+"sure": false
+},
+{
+"term": "lowercase",
+"show": "Lowercase",
+"kind": "part",
+"genres": [
+"ambient"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "lullaby",
+"show": "Lullaby",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "lute song",
+"show": "Lute song",
+"kind": "missing",
+"genres": [
+"renaiss"
+],
+"note": "Solo song with lute accompaniment (John Dowland), England, about 1597 to 1622.",
+"sure": true
+},
+{
+"term": "machine rock",
+"show": "Machine rock",
+"kind": "missing",
+"genres": [
+"neuedeutscheharte",
+"grunge"
+],
+"note": "Hard rock with rigid industrial and electronic pulse; United States, 2000s. Source: melodigging.com.",
+"sure": false
+},
+{
+"term": "mad",
+"show": "MAD",
+"kind": "missing",
+"genres": [
+"eurobeatandparapar"
+],
+"note": "Japanese fan remix culture (otoMAD): chopped anime and game voice clips arranged over fast club beats, Nico Nico Douga, 2000s on. Source: melodigging.com; may be better skipped.",
+"sure": false
+},
+{
+"term": "madchester",
+"show": "Madchester",
+"kind": "missing",
+"genres": [
+"britpop",
+"postpunk"
+],
+"note": "Manchester indie rock fused with acid house rhythm and psychedelia (Stone Roses, Happy Mondays), 1988 to 1992.",
+"sure": true
+},
+{
+"term": "maddahi",
+"show": "Maddahi",
+"kind": "missing",
+"genres": [
+"tilawa",
+"persian"
+],
+"note": "Shia devotional eulogy and lament chanting, Iran.",
+"sure": true
+},
+{
+"term": "madrigal",
+"show": "Madrigal",
+"kind": "part",
+"genres": [
+"renaiss"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "mafioso rap",
+"show": "Mafioso rap",
+"kind": "part",
+"genres": [
+"boombap"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "maftirim",
+"show": "Maftirim",
+"kind": "missing",
+"genres": [
+"ottoman",
+"jewish"
+],
+"note": "Hebrew devotional hymns sung to Ottoman makam by Sephardic choirs, Edirne and Istanbul, 17th century on.",
+"sure": true
+},
+{
+"term": "mainstream rock",
+"show": "Mainstream rock",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "makina",
+"show": "Makina",
+"kind": "missing",
+"genres": [
+"trance",
+"hardstyle"
+],
+"note": "Fast, melodic Spanish hard dance from Valencia and Catalonia, early 1990s; later adopted in north-east England.",
+"sure": true
+},
+{
+"term": "malagueña venezolana",
+"show": "Malagueña venezolana",
+"kind": "missing",
+"genres": [
+"joropo"
+],
+"note": "Slow, free sung form of eastern Venezuela and Margarita Island, with cuatro, mandolin and guitar.",
+"sure": true
+},
+{
+"term": "malay gamelan",
+"show": "Malay gamelan",
+"kind": "part",
+"genres": [
+"gamelan"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "mallsoft",
+"show": "Mallsoft",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "malouf",
+"show": "Malouf",
+"kind": "part",
+"genres": [
+"andalusi"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "maloya électronique",
+"show": "Maloya électronique",
+"kind": "part",
+"genres": [
+"maloya"
+],
+"note": "",
+"sure": true
+}
+]

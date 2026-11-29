@@ -613,11 +613,12 @@ function listItem(id){
   const par=n.parents.length?n.parents.map((p,k)=>k===0?`<b>${goLink(p)}</b>`:goLink(p)).join(', '):'a root tradition';
   const kids=n.children.length?n.children.map(goLink).join(', '):'';
   const sub=(DATA.sub||{})[id]||[];
-  const hay=(n.name+' '+sub.join(' ')+' '+n.place+' '+(d?d.fits.map(f=>f[0]+' '+f[1]).join(' '):'')).toLowerCase();
+  const hay=(n.name+' '+sub.join(' ')+' '+((DATA.aka||{})[id]||[]).join(' ')+' '+(DATA.groups||[]).filter(g=>g.genres.includes(id)).map(g=>g.name).join(' ')+' '+n.place+' '+(d?d.fits.map(f=>f[0]+' '+f[1]).join(' '):'')).toLowerCase();
   return `<details class="gitem${d?' def':''}" id="g-${id}" data-id="${id}" data-hay="${esc(hay)}">
   <summary><i style="background:${regColor(n.reg)}"></i><span class="gname">${esc(n.name)}</span><span class="gmeta">${d?esc(d.window):fmtYear(n.year)} · ${esc(n.place)}</span>${d?'':'<span class="todo">pending</span>'}</summary>
   <div class="gbody">
     <p class="gpar">From ${par}${kids?` · Leads to ${kids}`:''}</p>
+    ${((DATA.aka||{})[id]||[]).length?`<p class="gsub"><span class="label">Also called</span> ${DATA.aka[id].map(esc).join(' · ')}</p>`:''}
     ${sub.length?`<p class="gsub"><span class="label">Includes</span> ${sub.map(esc).join(' · ')}</p>`:''}
     ${d?`<p class="gsound">${esc(d.sound)}</p>${storyHtml(id)}
     <div class="gcols"><div><p class="label">Listen for</p><ul>${d.markers.map(m=>`<li>${esc(m)}</li>`).join('')}</ul></div>

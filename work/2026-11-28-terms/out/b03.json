@@ -1,0 +1,1950 @@
+[
+{
+"term": "crunkcore",
+"show": "Crunkcore",
+"kind": "missing",
+"genres": [
+"electropop",
+"crunk"
+],
+"note": "Crunk beats and party synths with screamed scene-band vocals; United States, mid-2000s.",
+"sure": true
+},
+{
+"term": "crust punk",
+"show": "Crust punk",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "csárdás",
+"show": "Csárdás",
+"kind": "part",
+"genres": [
+"magyarnota"
+],
+"note": "Hungarian dance that runs through magyar nóta, verbunkos and táncház alike; magyar nóta is the genre whose definition names it.",
+"sure": false
+},
+{
+"term": "cubatón",
+"show": "Cubatón",
+"kind": "part",
+"genres": [
+"reggaeton"
+],
+"sure": true
+},
+{
+"term": "cuddlecore",
+"show": "Cuddlecore",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "cueca",
+"show": "Cueca",
+"kind": "part",
+"genres": [
+"zamacueca"
+],
+"sure": true
+},
+{
+"term": "cueca brava",
+"show": "Cueca brava",
+"kind": "part",
+"genres": [
+"zamacueca"
+],
+"sure": true
+},
+{
+"term": "cumbia amazónica",
+"show": "Cumbia amazónica",
+"kind": "part",
+"genres": [
+"chicha"
+],
+"sure": true
+},
+{
+"term": "cumbia argentina",
+"show": "Cumbia argentina",
+"kind": "same",
+"genres": [
+"argentinecumbia"
+],
+"sure": true
+},
+{
+"term": "cumbia chilena",
+"show": "Cumbia chilena",
+"kind": "same",
+"genres": [
+"chileancumbia"
+],
+"sure": true
+},
+{
+"term": "cumbia colombiana",
+"show": "Cumbia colombiana",
+"kind": "same",
+"genres": [
+"cumbia"
+],
+"sure": true
+},
+{
+"term": "cumbia mexicana",
+"show": "Cumbia mexicana",
+"kind": "same",
+"genres": [
+"mexcumbia"
+],
+"sure": true
+},
+{
+"term": "cumbia norteña mexicana",
+"show": "Cumbia norteña mexicana",
+"kind": "part",
+"genres": [
+"mexcumbia"
+],
+"sure": true
+},
+{
+"term": "cumbia norteña peruana",
+"show": "Cumbia norteña peruana",
+"kind": "part",
+"genres": [
+"chicha"
+],
+"sure": true
+},
+{
+"term": "cumbia peruana",
+"show": "Cumbia peruana",
+"kind": "same",
+"genres": [
+"chicha"
+],
+"sure": true
+},
+{
+"term": "cumbia pop",
+"show": "Cumbia pop",
+"kind": "part",
+"genres": [
+"argentinecumbia"
+],
+"note": "2010s Uruguayan and Argentine pop cumbia (cumbia cheta); began in Uruguay, so the Argentine genre is a partial fit.",
+"sure": false
+},
+{
+"term": "cumbia rebajada",
+"show": "Cumbia rebajada",
+"kind": "part",
+"genres": [
+"mexcumbia"
+],
+"sure": true
+},
+{
+"term": "cumbia salvadoreña",
+"show": "Cumbia salvadoreña",
+"kind": "part",
+"genres": [
+"cumbia"
+],
+"sure": true
+},
+{
+"term": "cumbia sanjuanera",
+"show": "Cumbia sanjuanera",
+"kind": "part",
+"genres": [
+"chicha"
+],
+"sure": true
+},
+{
+"term": "cumbia santafesina",
+"show": "Cumbia santafesina",
+"kind": "part",
+"genres": [
+"argentinecumbia"
+],
+"sure": true
+},
+{
+"term": "cumbia sonidera",
+"show": "Cumbia sonidera",
+"kind": "part",
+"genres": [
+"mexcumbia"
+],
+"sure": true
+},
+{
+"term": "cumbia sureña peruana",
+"show": "Cumbia sureña peruana",
+"kind": "part",
+"genres": [
+"chicha"
+],
+"sure": true
+},
+{
+"term": "cumbia tejana",
+"show": "Cumbia tejana",
+"kind": "part",
+"genres": [
+"tejano"
+],
+"sure": true
+},
+{
+"term": "cumbia turra",
+"show": "Cumbia turra",
+"kind": "part",
+"genres": [
+"villera"
+],
+"sure": true
+},
+{
+"term": "cumbiatón",
+"show": "Cumbiatón",
+"kind": "missing",
+"genres": [
+"reggaeton",
+"mexcumbia"
+],
+"note": "Cumbia melodies over a reggaeton beat; Mexico and Peru, 2000s.",
+"sure": true
+},
+{
+"term": "cuplé",
+"show": "Cuplé",
+"kind": "missing",
+"genres": [
+"copla",
+"zarzuela"
+],
+"note": "Light, often risqué Spanish variety-theatre song, about 1890s to 1920s; the forerunner of copla.",
+"sure": true
+},
+{
+"term": "cururu",
+"show": "Cururu",
+"kind": "missing",
+"genres": [
+"sertanejo"
+],
+"note": "Improvised sung verse duels with viola caipira in rural São Paulo and Mato Grosso, Brazil; a colonial-era caipira tradition.",
+"sure": true
+},
+{
+"term": "cut-up noise",
+"show": "Cut-up noise",
+"kind": "missing",
+"genres": [
+"japanoise"
+],
+"note": "Harsh noise built from abrupt, rapid edits between blasts and silence; Japan and the United States, 1990s on.",
+"sure": true
+},
+{
+"term": "cyber metal",
+"show": "Cyber metal",
+"kind": "missing",
+"genres": [
+"thrash",
+"neuedeutscheharte"
+],
+"note": "Industrial metal with machine-tight riffs, synths and science-fiction themes; United States and Europe, 1990s.",
+"sure": true
+},
+{
+"term": "cybergrind",
+"show": "Cybergrind",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "cyberpunk",
+"show": "Cyberpunk",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "d-beat",
+"show": "D-beat",
+"kind": "part",
+"genres": [
+"punk"
+],
+"sure": true
+},
+{
+"term": "dabke",
+"show": "Dabke",
+"kind": "same",
+"genres": [
+"dabke"
+],
+"sure": true
+},
+{
+"term": "dance-punk",
+"show": "Dance-punk",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "dance-punk revival",
+"show": "Dance-punk revival",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "dance-rock",
+"show": "Dance-rock",
+"kind": "part",
+"genres": [
+"synthpop"
+],
+"note": "Early-1980s post-disco rock tied to new wave; loosely defined term.",
+"sure": false
+},
+{
+"term": "dancefloor drum and bass",
+"show": "Dancefloor drum and bass",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "dangak",
+"show": "Dangak",
+"kind": "part",
+"genres": [
+"kcourt"
+],
+"sure": true
+},
+{
+"term": "danmono",
+"show": "Danmono",
+"kind": "part",
+"genres": [
+"japart"
+],
+"sure": true
+},
+{
+"term": "dansktop",
+"show": "Dansktop",
+"kind": "missing",
+"genres": [
+"dansband",
+"schlager"
+],
+"note": "Danish-language dance-band and schlager pop named after the radio chart Dansktoppen; Denmark, from 1968.",
+"sure": true
+},
+{
+"term": "dariacore",
+"show": "Dariacore",
+"kind": "part",
+"genres": [
+"hyperpop"
+],
+"sure": true
+},
+{
+"term": "dark ambient",
+"show": "Dark ambient",
+"kind": "part",
+"genres": [
+"ambient"
+],
+"sure": true
+},
+{
+"term": "dark cabaret",
+"show": "Dark cabaret",
+"kind": "missing",
+"genres": [
+"weimarcabaret",
+"postpunk"
+],
+"note": "Cabaret and vaudeville song styles played with gothic and punk theatricality; United States and Europe, 2000s.",
+"sure": true
+},
+{
+"term": "dark disco",
+"show": "Dark disco",
+"kind": "missing",
+"genres": [
+"italodisco",
+"disco"
+],
+"note": "Slow, moody club music mixing Italo disco, EBM and new wave; Europe, 2010s.",
+"sure": false
+},
+{
+"term": "dark electro",
+"show": "Dark electro",
+"kind": "missing",
+"genres": [
+"synthpop",
+"neuedeutscheharte"
+],
+"note": "Harsh, horror-tinged offshoot of EBM and electro-industrial with distorted vocals; Germany and Belgium, late 1980s on.",
+"sure": true
+},
+{
+"term": "dark folk",
+"show": "Dark folk",
+"kind": "missing",
+"genres": [
+"folkrev",
+"postpunk"
+],
+"note": "Sombre acoustic folk grown out of post-industrial and gothic scenes (neofolk); England, 1980s on.",
+"sure": true
+},
+{
+"term": "dark garage",
+"show": "Dark garage",
+"kind": "part",
+"genres": [
+"ukgarage"
+],
+"sure": true
+},
+{
+"term": "dark jazz",
+"show": "Dark jazz",
+"kind": "missing",
+"genres": [
+"nordicjazz",
+"ambient"
+],
+"note": "Very slow, noir-like jazz with ambient and doom weight (Bohren & der Club of Gore); Germany, 1990s on.",
+"sure": true
+},
+{
+"term": "dark plugg",
+"show": "Dark plugg",
+"kind": "part",
+"genres": [
+"moderntrap"
+],
+"sure": true
+},
+{
+"term": "dark psytrance",
+"show": "Dark psytrance",
+"kind": "missing",
+"genres": [
+"israelipsytrance",
+"trance"
+],
+"note": "Fast, sinister psytrance without melodic uplift; Germany and Russia, early 2000s.",
+"sure": true
+},
+{
+"term": "dark wave",
+"show": "Dark wave",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "darkcore",
+"show": "Darkcore",
+"kind": "part",
+"genres": [
+"rave"
+],
+"sure": true
+},
+{
+"term": "darkcore edm",
+"show": "Darkcore",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"rave"
+],
+"note": "Dark, atmospheric strain of hardcore techno; Netherlands, mid-1990s on. Reading of the MusicBrainz term is assumed (hardcore techno sense, not the 1993 UK breakbeat one).",
+"sure": false
+},
+{
+"term": "darkstep",
+"show": "Darkstep",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "darksynth",
+"show": "Darksynth",
+"kind": "part",
+"genres": [
+"synthwave"
+],
+"sure": true
+},
+{
+"term": "data sonification",
+"show": "Data sonification",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "death 'n' roll",
+"show": "Death 'n' roll",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "death industrial",
+"show": "Death industrial",
+"kind": "missing",
+"genres": [
+"japanoise"
+],
+"note": "Slow, bleak industrial noise with low drones and distorted voice; Sweden and the United States, late 1980s on.",
+"sure": true
+},
+{
+"term": "death metal",
+"show": "Death metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "death-doom metal",
+"show": "Death-doom metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "deathchant hardcore",
+"show": "Deathchant hardcore",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"rave"
+],
+"note": "British hardcore techno with breakbeats and hip hop samples, named after Hellfish's Deathchant label; England, mid-1990s on.",
+"sure": true
+},
+{
+"term": "deathcore",
+"show": "Deathcore",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "deathgrind",
+"show": "Deathgrind",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "deathrock",
+"show": "Deathrock",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "deathstep",
+"show": "Deathstep",
+"kind": "part",
+"genres": [
+"brostep"
+],
+"sure": true
+},
+{
+"term": "dechovka",
+"show": "Dechovka",
+"kind": "part",
+"genres": [
+"polka"
+],
+"sure": true
+},
+{
+"term": "deconstructed club",
+"show": "Deconstructed club",
+"kind": "missing",
+"genres": [
+"idm",
+"hyperpop"
+],
+"note": "Abrasive, fragmented club music that breaks dance rhythms apart; New York, London and Berlin, 2010s.",
+"sure": true
+},
+{
+"term": "deejay",
+"show": "Deejay",
+"kind": "group",
+"genres": [
+"dancehall",
+"reggae"
+],
+"sure": true
+},
+{
+"term": "deep drum and bass",
+"show": "Deep drum and bass",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "deep funk",
+"show": "Deep funk",
+"kind": "part",
+"genres": [
+"funk"
+],
+"sure": true
+},
+{
+"term": "deep soul",
+"show": "Deep soul",
+"kind": "part",
+"genres": [
+"soul"
+],
+"sure": true
+},
+{
+"term": "deep tech",
+"show": "Deep tech",
+"kind": "part",
+"genres": [
+"ukhouse"
+],
+"note": "London tech-house offshoot of the early 2010s; fits the UK house revival by place and date, not by its pop vocals.",
+"sure": false
+},
+{
+"term": "deep techno",
+"show": "Deep techno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"sure": true
+},
+{
+"term": "delta blues",
+"show": "Delta blues",
+"kind": "part",
+"genres": [
+"blues"
+],
+"sure": true
+},
+{
+"term": "dembow",
+"show": "Dembow",
+"kind": "same",
+"genres": [
+"dembow"
+],
+"sure": true
+},
+{
+"term": "demostyle",
+"show": "Demostyle",
+"kind": "missing",
+"genres": [],
+"note": "Melodic tracker-module music of the Amiga and PC demoscene; Northern Europe, late 1980s and 1990s.",
+"sure": false
+},
+{
+"term": "dennery segment",
+"show": "Dennery segment",
+"kind": "part",
+"genres": [
+"soca"
+],
+"sure": true
+},
+{
+"term": "denpa",
+"show": "Denpa",
+"kind": "missing",
+"genres": [
+"anison",
+"jpop"
+],
+"note": "Deliberately strange, hyper-cute, fast otaku pop (denpa song); Japan, 1990s on.",
+"sure": true
+},
+{
+"term": "depressive black metal",
+"show": "Depressive black metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "Black metal made outside the Norwegian scene; placed under extreme metal, with norwegianblackmeta as the close neighbour.",
+"sure": false
+},
+{
+"term": "descarga",
+"show": "Descarga",
+"kind": "part",
+"genres": [
+"afrocubanjazz"
+],
+"sure": true
+},
+{
+"term": "desert rock",
+"show": "Desert rock",
+"kind": "missing",
+"genres": [
+"grunge",
+"metal"
+],
+"note": "Heavy, droning stoner rock from the Palm Desert scene (Kyuss); California, late 1980s and 1990s.",
+"sure": true
+},
+{
+"term": "desgarrada",
+"show": "Desgarrada",
+"kind": "missing",
+"genres": [
+"fado"
+],
+"note": "Improvised sung duels with concertina in northern Portugal (Minho); a long-standing folk tradition.",
+"sure": true
+},
+{
+"term": "detroit techno",
+"show": "Detroit techno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"sure": true
+},
+{
+"term": "detroit trap",
+"show": "Detroit trap",
+"kind": "part",
+"genres": [
+"moderntrap"
+],
+"sure": true
+},
+{
+"term": "deutscher krach",
+"show": "Deutscher Krach",
+"kind": "missing",
+"genres": [
+"hardstyle"
+],
+"note": "Very fast German uptempo hardcore; Germany, 2020s. Only source is the scene's own site deutscherkrach.pages.dev.",
+"sure": false
+},
+{
+"term": "dhaanto",
+"show": "Dhaanto",
+"kind": "missing",
+"genres": [
+"sudanesepopularson",
+"ethiopop"
+],
+"note": "Somali song and dance style with a loping rhythm, from the Somali region of Ethiopia and Somalia; revived in the 1930s and in modern Somali pop.",
+"sure": true
+},
+{
+"term": "dhol tasha",
+"show": "Dhol tasha",
+"kind": "missing",
+"genres": [
+"lavani"
+],
+"note": "Massed street drumming on dhol and tasha for Ganesh festival processions; Maharashtra, India, organised troupes from the 1960s.",
+"sure": true
+},
+{
+"term": "dhrupad",
+"show": "Dhrupad",
+"kind": "part",
+"genres": [
+"hindustani"
+],
+"sure": true
+},
+{
+"term": "digicore",
+"show": "Digicore",
+"kind": "part",
+"genres": [
+"hyperpop"
+],
+"sure": true
+},
+{
+"term": "digital cumbia",
+"show": "Digital cumbia",
+"kind": "missing",
+"genres": [
+"argentinecumbia",
+"cumbia"
+],
+"note": "Cumbia rebuilt with electronic club production (ZZK Records); Buenos Aires and Lima, mid-2000s.",
+"sure": true
+},
+{
+"term": "digital fusion",
+"show": "Digital fusion",
+"kind": "missing",
+"genres": [
+"jfusion",
+"fusion"
+],
+"note": "Sequenced, video-game-styled jazz fusion made by internet producers; 2010s. Genre name used by Rate Your Music.",
+"sure": false
+},
+{
+"term": "digital hardcore",
+"show": "Digital hardcore",
+"kind": "missing",
+"genres": [
+"rave",
+"punk"
+],
+"note": "Hardcore punk shouting over breakbeats, distortion and techno (Atari Teenage Riot); Berlin, early 1990s.",
+"sure": true
+},
+{
+"term": "dimotiko",
+"show": "Dimotiko",
+"kind": "missing",
+"genres": [
+"balkanfolk",
+"laiko"
+],
+"note": "Greek rural folk song and dance music (dimotika) with clarinet, violin and lute; mainland Greece, centuries old.",
+"sure": true
+},
+{
+"term": "dissonant black metal",
+"show": "Dissonant black metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "Black metal made mostly outside Norway; placed under extreme metal, with norwegianblackmeta as the close neighbour.",
+"sure": false
+},
+{
+"term": "dissonant death metal",
+"show": "Dissonant death metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "diva house",
+"show": "Diva house",
+"kind": "part",
+"genres": [
+"house"
+],
+"sure": true
+},
+{
+"term": "divertissement",
+"show": "Divertissement",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "dixieland",
+"show": "Dixieland",
+"kind": "part",
+"genres": [
+"jazz"
+],
+"sure": true
+},
+{
+"term": "djanba",
+"show": "Djanba",
+"kind": "part",
+"genres": [
+"aboriginal"
+],
+"sure": true
+},
+{
+"term": "djent",
+"show": "Djent",
+"kind": "missing",
+"genres": [
+"thrash",
+"prog"
+],
+"note": "Progressive metal built on syncopated, palm-muted low-string riffs (after Meshuggah); Sweden and online, 2000s.",
+"sure": true
+},
+{
+"term": "doble paso",
+"show": "Doble paso",
+"kind": "part",
+"genres": [
+"reggaeton"
+],
+"note": "Reggaeton with the dembow at double speed, Puerto Rico, 2010s; only source is melodigging.com.",
+"sure": false
+},
+{
+"term": "dobrado",
+"show": "Dobrado",
+"kind": "part",
+"genres": [
+"brass"
+],
+"sure": true
+},
+{
+"term": "dondang sayang",
+"show": "Dondang sayang",
+"kind": "missing",
+"genres": [
+"zapinandjoget"
+],
+"note": "Malay and Peranakan exchange of sung pantun love verses over violin, rebana and gong; Malacca, from the 15th century.",
+"sure": true
+},
+{
+"term": "dongjing",
+"show": "Dongjing",
+"kind": "missing",
+"genres": [
+"yayue",
+"jiangnansizhu"
+],
+"note": "Ritual ensemble music of scripture-chanting societies in Yunnan, China (Naxi and Han); centuries old.",
+"sure": true
+},
+{
+"term": "dongzu dage",
+"show": "Dong grand song (Dongzu dage)",
+"kind": "missing",
+"genres": [
+"huaer"
+],
+"note": "Unaccompanied multi-part choral singing of the Dong (Kam) people; Guizhou, China, centuries old.",
+"sure": true
+},
+{
+"term": "donk",
+"show": "Donk",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"eurodance"
+],
+"note": "Bouncy hard house with a hollow off-beat 'donk' bass and MCs; North West England, 2000s.",
+"sure": true
+},
+{
+"term": "donosti sound",
+"show": "Donosti Sound",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "doom metal",
+"show": "Doom metal",
+"kind": "part",
+"genres": [
+"metal"
+],
+"sure": true
+},
+{
+"term": "doomcore",
+"show": "Doomcore",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"techno"
+],
+"note": "Slow, dark, heavy hardcore techno; Germany and the Netherlands, early 1990s.",
+"sure": true
+},
+{
+"term": "doomgaze",
+"show": "Doomgaze",
+"kind": "missing",
+"genres": [
+"postpunk",
+"metal"
+],
+"note": "Doom metal weight under shoegaze haze and soft vocals; United States and Europe, 2000s.",
+"sure": true
+},
+{
+"term": "doskpop",
+"show": "Doskpop",
+"kind": "missing",
+"genres": [
+"italodisco"
+],
+"note": "Demoscene tracker pop in a spacesynth and Italo disco manner; Europe, 1990s on. Sources: MusicBrainz relations and melodigging.com.",
+"sure": false
+},
+{
+"term": "downtempo",
+"show": "Downtempo",
+"kind": "group",
+"genres": [
+"triphop",
+"lofihiphop"
+],
+"sure": true
+},
+{
+"term": "downtempo deathcore",
+"show": "Downtempo deathcore",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"sure": true
+},
+{
+"term": "dream pop",
+"show": "Dream pop",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "dream trance",
+"show": "Dream trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"sure": true
+},
+{
+"term": "dreampunk",
+"show": "Dreampunk",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"sure": true
+},
+{
+"term": "dreamwave",
+"show": "Dreamwave",
+"kind": "part",
+"genres": [
+"synthwave"
+],
+"sure": true
+},
+{
+"term": "drill",
+"show": "Drill",
+"kind": "group",
+"genres": [
+"drill",
+"ukdrill"
+],
+"sure": true
+},
+{
+"term": "drill and bass",
+"show": "Drill and bass",
+"kind": "part",
+"genres": [
+"idm"
+],
+"sure": true
+},
+{
+"term": "drinking song",
+"show": "Drinking song",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "drone",
+"show": "Drone",
+"kind": "missing",
+"genres": [
+"ambient",
+"minimal"
+],
+"note": "Music of sustained tones with little or no change (La Monte Young onward); New York, 1960s.",
+"sure": true
+},
+{
+"term": "drone metal",
+"show": "Drone metal",
+"kind": "missing",
+"genres": [
+"metal",
+"ambient"
+],
+"note": "Doom metal slowed to sustained, feedback-heavy drones (Earth, Sunn O))); Seattle, early 1990s.",
+"sure": true
+},
+{
+"term": "drum and bass",
+"show": "Drum and bass",
+"kind": "same",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "drum and bugle corps",
+"show": "Drum and bugle corps",
+"kind": "part",
+"genres": [
+"brass"
+],
+"sure": true
+},
+{
+"term": "drumfunk",
+"show": "Drumfunk",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "drumless hip hop",
+"show": "Drumless hip hop",
+"kind": "part",
+"genres": [
+"boombap"
+],
+"sure": true
+},
+{
+"term": "drumline",
+"show": "Drumline",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "drumstep",
+"show": "Drumstep",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "dub poetry",
+"show": "Dub poetry",
+"kind": "part",
+"genres": [
+"reggae"
+],
+"sure": true
+},
+{
+"term": "dub techno",
+"show": "Dub techno",
+"kind": "part",
+"genres": [
+"techno"
+],
+"sure": true
+},
+{
+"term": "dubstep",
+"show": "Dubstep",
+"kind": "group",
+"genres": [
+"dubstep",
+"brostep"
+],
+"sure": true
+},
+{
+"term": "dubstyle",
+"show": "Dubstyle",
+"kind": "part",
+"genres": [
+"hardstyle"
+],
+"sure": true
+},
+{
+"term": "dubwise",
+"show": "Dubwise",
+"kind": "part",
+"genres": [
+"jungle"
+],
+"sure": true
+},
+{
+"term": "duma",
+"show": "Duma",
+"kind": "same",
+"genres": [
+"kobzardumy"
+],
+"sure": true
+},
+{
+"term": "dunedin sound",
+"show": "Dunedin sound",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "dungeon chip",
+"show": "Dungeon chip",
+"kind": "missing",
+"genres": [
+"ambient"
+],
+"note": "Dungeon synth made with chiptune sounds, in the style of old role-playing games; online, 2010s. Reading taken from dungeon-synth.neocities.org, which lists it as 'chip synth'.",
+"sure": false
+},
+{
+"term": "dungeon rap",
+"show": "Dungeon rap",
+"kind": "missing",
+"genres": [
+"memphis",
+"phonk"
+],
+"note": "Lo-fi Memphis-style rap over dungeon synth melodies; online, about 2020.",
+"sure": true
+},
+{
+"term": "dungeon sound",
+"show": "Dungeon sound",
+"kind": "part",
+"genres": [
+"dubstep"
+],
+"sure": true
+},
+{
+"term": "dungeon synth",
+"show": "Dungeon synth",
+"kind": "missing",
+"genres": [
+"ambient",
+"norwegianblackmeta"
+],
+"note": "Lo-fi medieval-fantasy keyboard music that came out of the black metal scene; Norway, early 1990s.",
+"sure": true
+},
+{
+"term": "dutch house",
+"show": "Dutch house",
+"kind": "part",
+"genres": [
+"edm"
+],
+"sure": true
+},
+{
+"term": "dutch trancecore",
+"show": "Dutch trancecore",
+"kind": "missing",
+"genres": [
+"trance",
+"hardstyle"
+],
+"note": "Trance melodies at hardcore speed, Netherlands, 1990s; no description found beyond the name, reading inferred from 'trancecore'.",
+"sure": false
+},
+{
+"term": "eai",
+"show": "EAI (electroacoustic improvisation)",
+"kind": "missing",
+"genres": [
+"concrete",
+"freejazz"
+],
+"note": "Quiet, textural free improvisation with electronics and extended technique; Tokyo, London and Berlin, late 1990s.",
+"sure": true
+},
+{
+"term": "early hardstyle",
+"show": "Early hardstyle",
+"kind": "part",
+"genres": [
+"hardstyle"
+],
+"sure": true
+},
+{
+"term": "east coast hip hop",
+"show": "East Coast hip hop",
+"kind": "group",
+"genres": [
+"hiphop",
+"boombap"
+],
+"sure": true
+},
+{
+"term": "eastern-style polka",
+"show": "Eastern-style polka",
+"kind": "part",
+"genres": [
+"polka"
+],
+"sure": true
+},
+{
+"term": "easy listening",
+"show": "Easy listening",
+"kind": "missing",
+"genres": [
+"exotica",
+"tinpan"
+],
+"note": "Soft orchestral and vocal arrangements of popular tunes made for relaxed background listening; United States and Britain, 1950s to 1970s.",
+"sure": true
+},
+{
+"term": "easycore",
+"show": "Easycore",
+"kind": "missing",
+"genres": [
+"punk",
+"grunge"
+],
+"note": "Pop punk with metalcore breakdowns; United States and France, late 2000s.",
+"sure": true
+},
+{
+"term": "ebm",
+"show": "EBM",
+"kind": "missing",
+"genres": [
+"synthpop",
+"techno"
+],
+"note": "Electronic body music: hard sequenced bass, marching beats and barked vocals; Belgium and Germany, early 1980s.",
+"sure": true
+},
+{
+"term": "eccojams",
+"show": "Eccojams",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"sure": true
+},
+{
+"term": "edm",
+"show": "EDM",
+"kind": "group",
+"genres": [
+"house",
+"techno",
+"trance",
+"jungle",
+"edm",
+"dubstep",
+"brostep",
+"electro",
+"ukgarage",
+"hardstyle",
+"deephouse",
+"futurebass"
+],
+"sure": true
+},
+{
+"term": "electric blues",
+"show": "Electric blues",
+"kind": "part",
+"genres": [
+"chicagoblues"
+],
+"note": "Broader than Chicago blues (also Texas, Memphis, British); Chicago blues is the only electric blues genre in the tree.",
+"sure": false
+},
+{
+"term": "electric texas blues",
+"show": "Electric Texas blues",
+"kind": "missing",
+"genres": [
+"chicagoblues",
+"blues"
+],
+"note": "Amplified Texas guitar blues with swing and jump feel (T-Bone Walker to Stevie Ray Vaughan); Texas, 1940s on.",
+"sure": true
+},
+{
+"term": "electro hop",
+"show": "Electro hop",
+"kind": "part",
+"genres": [
+"electro"
+],
+"sure": true
+},
+{
+"term": "electro house",
+"show": "Electro house",
+"kind": "group",
+"genres": [
+"bloghouse",
+"edm"
+],
+"sure": true
+},
+{
+"term": "electro latino",
+"show": "Electro latino",
+"kind": "part",
+"genres": [
+"latinpop"
+],
+"sure": true
+},
+{
+"term": "electro swing",
+"show": "Electro swing",
+"kind": "missing",
+"genres": [
+"swing",
+"house"
+],
+"note": "Swing-era samples and horns over house and hip hop beats; France and Austria, 2000s.",
+"sure": true
+},
+{
+"term": "electro trance",
+"show": "Electro trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"sure": true
+},
+{
+"term": "electro-disco",
+"show": "Electro-disco",
+"kind": "part",
+"genres": [
+"disco"
+],
+"sure": true
+},
+{
+"term": "electro-funk",
+"show": "Electro-funk",
+"kind": "same",
+"genres": [
+"electro"
+],
+"sure": true
+},
+{
+"term": "electro-industrial",
+"show": "Electro-industrial",
+"kind": "missing",
+"genres": [
+"synthpop",
+"neuedeutscheharte"
+],
+"note": "Dense, layered, harsh electronic offshoot of EBM and industrial (Skinny Puppy, Front Line Assembly); Canada and Europe, mid-1980s.",
+"sure": true
+},
+{
+"term": "electroacoustic",
+"show": "Electroacoustic",
+"kind": "group",
+"genres": [
+"concrete",
+"elektron"
+],
+"sure": true
+},
+{
+"term": "electroclash",
+"show": "Electroclash",
+"kind": "missing",
+"genres": [
+"bloghouse",
+"synthpop"
+],
+"note": "Deadpan 1980s-style electro and new wave revived for clubs; New York, Munich and Berlin, about 1998 to 2003.",
+"sure": true
+},
+{
+"term": "electronic",
+"show": "Electronic",
+"kind": "group",
+"genres": [
+"techno",
+"house",
+"ambient",
+"trance",
+"jungle",
+"idm",
+"electro",
+"synthpop",
+"dubstep",
+"elektron",
+"concrete",
+"edm"
+],
+"sure": true
+},
+{
+"term": "electronic rock",
+"show": "Electronic rock",
+"kind": "group",
+"genres": [
+"synthpop",
+"krautrock"
+],
+"note": "Loose umbrella term; listed the two genres of ours it most plainly covers.",
+"sure": false
+},
+{
+"term": "electronica",
+"show": "Electronica",
+"kind": "group",
+"genres": [
+"idm",
+"triphop",
+"bigbeat",
+"ambient"
+],
+"sure": true
+},
+{
+"term": "electronicore",
+"show": "Electronicore",
+"kind": "missing",
+"genres": [
+"thrash",
+"brostep"
+],
+"note": "Metalcore and post-hardcore with trance and dubstep electronics; Britain and the United States, 2000s.",
+"sure": true
+},
+{
+"term": "electropunk",
+"show": "Electropunk",
+"kind": "missing",
+"genres": [
+"punk",
+"synthpop"
+],
+"note": "Punk songs played on synthesizers and drum machines (Suicide, The Screamers); United States, late 1970s on.",
+"sure": true
+},
+{
+"term": "electrotango",
+"show": "Electrotango",
+"kind": "missing",
+"genres": [
+"nuevotango",
+"tango"
+],
+"note": "Tango instruments and samples over downtempo and house beats (Gotan Project, Bajofondo); Paris and Buenos Aires, about 2000.",
+"sure": true
+},
+{
+"term": "eleki",
+"show": "Eleki",
+"kind": "missing",
+"genres": [
+"groupsounds",
+"surfmusic"
+],
+"note": "Japanese instrumental electric-guitar boom set off by the Ventures; Japan, 1964 to 1966, just before group sounds.",
+"sure": true
+},
+{
+"term": "eletrofunk",
+"show": "Eletrofunk",
+"kind": "part",
+"genres": [
+"funkcarioca"
+],
+"sure": true
+},
+{
+"term": "embolada",
+"show": "Embolada",
+"kind": "missing",
+"genres": [
+"baiao"
+],
+"note": "Fast improvised tongue-twisting verse sung by duelling pairs with pandeiro; Northeast Brazil, 19th century on.",
+"sure": true
+},
+{
+"term": "emo",
+"show": "Emo",
+"kind": "missing",
+"genres": [
+"punk",
+"grunge"
+],
+"note": "Confessional, melodic rock that grew out of hardcore punk; Washington DC, 1985, then the US Midwest and mainstream.",
+"sure": true
+},
+{
+"term": "emo pop",
+"show": "Emo pop",
+"kind": "missing",
+"genres": [
+"grunge",
+"punk"
+],
+"note": "Emo with pop-punk hooks and polished production; United States, late 1990s and 2000s.",
+"sure": true
+},
+{
+"term": "emocore",
+"show": "Emocore",
+"kind": "missing",
+"genres": [
+"punk"
+],
+"note": "The first, hardcore-punk form of emo (Rites of Spring, Embrace); Washington DC, mid-1980s.",
+"sure": true
+},
+{
+"term": "emoviolence",
+"show": "Emoviolence",
+"kind": "missing",
+"genres": [
+"punk"
+],
+"note": "Screamo pushed to powerviolence speed and chaos; United States, 1990s.",
+"sure": true
+},
+{
+"term": "english pastoral school",
+"show": "English Pastoral School",
+"kind": "missing",
+"genres": [
+"impression",
+"romantic"
+],
+"note": "English concert music drawing on folk song and landscape (Vaughan Williams, Butterworth, Finzi); England, about 1900 to 1950.",
+"sure": true
+},
+{
+"term": "epic collage",
+"show": "Epic collage",
+"kind": "missing",
+"genres": [
+"vaporwave",
+"concrete"
+],
+"note": "Long, maximal sample-collage pieces by internet producers; online, 2010s. Genre name used by Rate Your Music.",
+"sure": false
+},
+{
+"term": "epic doom metal",
+"show": "Epic doom metal",
+"kind": "part",
+"genres": [
+"metal"
+],
+"sure": true
+},
+{
+"term": "epic house",
+"show": "Epic house",
+"kind": "part",
+"genres": [
+"house"
+],
+"sure": true
+},
+{
+"term": "ethereal wave",
+"show": "Ethereal wave",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"sure": true
+},
+{
+"term": "étude",
+"show": "Étude",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "euphoric hardstyle",
+"show": "Euphoric hardstyle",
+"kind": "part",
+"genres": [
+"hardstyle"
+],
+"sure": true
+},
+{
+"term": "euro house",
+"show": "Euro house",
+"kind": "part",
+"genres": [
+"eurodance"
+],
+"sure": true
+},
+{
+"term": "euro-disco",
+"show": "Euro-disco",
+"kind": "part",
+"genres": [
+"disco"
+],
+"sure": true
+},
+{
+"term": "euro-trance",
+"show": "Euro-trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"sure": true
+},
+{
+"term": "euskal kantagintza berria",
+"show": "Euskal Kantagintza Berria",
+"kind": "missing",
+"genres": [
+"folkrev",
+"nuevacancion"
+],
+"note": "Basque-language new song movement of singer-songwriters (Ez Dok Amairu); Basque Country, 1960s and 1970s.",
+"sure": true
+},
+{
+"term": "experimental",
+"show": "Experimental",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "experimental big band",
+"show": "Experimental big band",
+"kind": "missing",
+"genres": [
+"freejazz",
+"swing"
+],
+"note": "Large jazz ensembles using avant-garde writing and free improvisation (Sun Ra, Globe Unity); United States and Europe, 1950s on.",
+"sure": true
+},
+{
+"term": "experimental electronic",
+"show": "Experimental electronic",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "experimental hip hop",
+"show": "Experimental hip hop",
+"kind": "missing",
+"genres": [
+"boombap",
+"cloudrap"
+],
+"note": "Hip hop with unconventional, abstract or abrasive production; United States, 1990s on.",
+"sure": true
+},
+{
+"term": "experimental rock",
+"show": "Experimental rock",
+"kind": "missing",
+"genres": [
+"krautrock",
+"postpunk"
+],
+"note": "Rock that abandons standard song form and sound for avant-garde methods (Velvet Underground, Zappa, Beefheart); United States and Europe, mid-1960s on.",
+"sure": true
+},
+{
+"term": "expressionism",
+"show": "Expressionism",
+"kind": "part",
+"genres": [
+"modernism"
+],
+"sure": true
+},
+{
+"term": "extratone",
+"show": "Extratone",
+"kind": "missing",
+"genres": [
+"hardstyle",
+"japanoise"
+],
+"note": "Hardcore techno above 1,000 BPM, where the kicks blur into a tone; Germany and online, 1990s on.",
+"sure": true
+},
+{
+"term": "fado de coimbra",
+"show": "Fado de Coimbra",
+"kind": "part",
+"genres": [
+"fado"
+],
+"sure": true
+},
+{
+"term": "fahrtenlied",
+"show": "Fahrtenlied",
+"kind": "missing",
+"genres": [
+"liedermacher"
+],
+"note": "Hiking and campfire songs of the German youth movement (Wandervogel, Bündische Jugend); Germany, about 1900 on.",
+"sure": true
+},
+{
+"term": "fairy tale",
+"show": "Fairy tale",
+"kind": "skip",
+"genres": [],
+"sure": true
+},
+{
+"term": "fakaseasea",
+"show": "Fakaseasea",
+"kind": "missing",
+"genres": [
+"polynesian"
+],
+"note": "Traditional Tuvaluan sung dance, slow and freely danced by a few performers; Tuvalu.",
+"sure": true
+},
+{
+"term": "falak",
+"show": "Falak",
+"kind": "missing",
+"genres": [
+"shashmaqam",
+"uzbeksong"
+],
+"note": "Mountain Tajik lament singing, solo or with ghijak and dombra; Badakhshan and southern Tajikistan, centuries old.",
+"sure": true
+},
+{
+"term": "famo",
+"show": "Famo",
+"kind": "missing",
+"genres": [
+"maskandi",
+"mbaqanga"
+],
+"note": "Sotho accordion and drum music with shouted praise verses, born among migrant miners; Lesotho and South Africa, 1920s.",
+"sure": true
+},
+{
+"term": "fandango",
+"show": "Fandango",
+"kind": "missing",
+"genres": [
+"flamenco",
+"jota"
+],
+"note": "Spanish triple-time couple dance and song with guitar and castanets, with many regional and flamenco forms; Spain, 18th century on.",
+"sure": false
+}
+]
