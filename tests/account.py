@@ -222,8 +222,10 @@ with sync_playwright() as pw:
         p.click('#acctnew'); p.wait_for_timeout(300)
         assert '1234-ABCD-0010' in p.inner_text('#acctbox') and 'Expires in 14 days' in p.inner_text('#acctbox'); shot(p, 'acct_active_' + name)
         assert p.evaluate('document.documentElement.scrollWidth > innerWidth') is False
-        p.click('#acctout'); p.wait_for_timeout(300)
-        assert p.is_visible('#acctin') and 'Travelling as a guest' in p.inner_text('#view-me')
+        p.click('#acctout'); p.wait_for_timeout(500)
+        # signing out returns to the landing page; behind it the account page is the guest's
+        assert p.locator('#landing').count() == 1 and 'Sign in with Google' in p.inner_text('#landing'), 'no landing page after signing out'
+        assert 'Travelling as a guest' in p.inner_text('#view-me')
         assert not errs, errs; b.close(); print('ok pending to active', name)
 
     # 3. Active tester: a copied prompt becomes a trip in the database, marks and removal follow, events are sent.

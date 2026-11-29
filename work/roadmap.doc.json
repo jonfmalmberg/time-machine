@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-29T03:35Z",
+"generated": "2026-11-29T03:51Z",
 "items": [
 {
 "id": "0.1",
@@ -95,8 +95,8 @@
 "id": "0.8",
 "section": 0,
 "sectionTitle": "Working system",
-"state": "todo",
-"tag": "",
+"state": "review",
+"tag": "review",
 "title": "(owner) Housekeeping: delete the accounts, seed and add-readme branches and close pull request 1; set Cloudflare build watch paths to exclud…",
 "text": "(owner) Housekeeping: delete the accounts, seed and add-readme branches and close pull request 1; set Cloudflare build watch paths to exclude db/*, tests/*, docs/*, *.md; add http://localhost:8000/ to the dev sign-in redirect list."
 },
@@ -173,7 +173,7 @@
 "text": "Ready-made playlists: a link to a real playlist on a service, stored per place and time or genre, offered first under \"Get the playlist\" where one exists."
 },
 {
-"id": "1.5a",
+"id": "1.8",
 "section": 1,
 "sectionTitle": "First visit and shuffle",
 "state": "dev",
@@ -182,7 +182,7 @@
 "text": "(owner, 28 Nov) A shared link no longer skips the landing page for someone who is not signed in: the linked view waits behind it and opens on either button, and the link survives the trip to Google and back. Not yet tried with a real Google sign-in."
 },
 {
-"id": "1.5b",
+"id": "1.9",
 "section": 1,
 "sectionTitle": "First visit and shuffle",
 "state": "dev",
@@ -191,7 +191,7 @@
 "text": "(owner, 28 Nov) The landing Earth is a true globe (orthographic projection), not a flat picture sliding past."
 },
 {
-"id": "1.5c",
+"id": "1.10",
 "section": 1,
 "sectionTitle": "First visit and shuffle",
 "state": "dev",
@@ -200,7 +200,7 @@
 "text": "(owner, 28 Nov) The walkthrough is shown only to an account that is minutes old, not to a returning member on a new device."
 },
 {
-"id": "1.5d",
+"id": "1.11",
 "section": 1,
 "sectionTitle": "First visit and shuffle",
 "state": "dev",
@@ -209,7 +209,16 @@
 "text": "Top of the product track (owner, 28 Nov: everyone he has shown the app to is confused about what it is for). The landing page and the walkthrough must show, not tell, what the app does and why to use it, and make a newcomer want to try it at once. No write-ups. Before-and-after screenshots to the owner first. , first version built 28 Nov: the landing page turns the globe to a real place and year and lists three of its songs, changing every five seconds; one tap goes there with the songs open; the headline is one line; the walkthrough is three hints. Waiting for the owner's reaction."
 },
 {
-"id": "1.5e",
+"id": "1.13",
+"section": 1,
+"sectionTitle": "First visit and shuffle",
+"state": "dev",
+"tag": "dev",
+"title": "(owner, 28 Nov) Signing out returns to the landing page.",
+"text": "(owner, 28 Nov) Signing out returns to the landing page."
+},
+{
+"id": "1.12",
 "section": 1,
 "sectionTitle": "First visit and shuffle",
 "state": "dev",
@@ -275,8 +284,8 @@
 "id": "2.13",
 "section": 2,
 "sectionTitle": "Data design",
-"state": "doing",
-"tag": "first part done 23 Nov, on dev",
+"state": "done",
+"tag": "done 24 Nov",
 "title": "The tree layout method runs on today's data: tools/layout/optimise.py (check, place, optimise) and tests/layout.py. The stored layout is val…",
 "text": "The tree layout method runs on today's data: tools/layout/optimise.py (check, place, optimise) and tests/layout.py. The stored layout is valid by the method's own rule; its cost is reproduced to within 0.24%, and the cause of that remainder was not found (the original's exact inputs are gone). place gives a new genre a row without moving any existing one. Not yet done: adding rways and Korean minyo (their records need sources first: helper assignment H14), a new tradition as a new lane, and running the layout inside the build."
 },
@@ -383,8 +392,8 @@
 "id": "2.17",
 "section": 2,
 "sectionTitle": "Data design",
-"state": "todo",
-"tag": "",
+"state": "done",
+"tag": "done 24 Nov",
 "title": "Charts from Wikipedia's list pages (DECISIONS.md D16): read about 1,170 pages by script into candidates; ingest step for place-and-time list…",
 "text": "Charts from Wikipedia's list pages (DECISIONS.md D16): read about 1,170 pages by script into candidates; ingest step for place-and-time lists with chart position; then the release-year check over the new songs."
 },
@@ -401,8 +410,8 @@
 "id": "2.17b",
 "section": 2,
 "sectionTitle": "Data design",
-"state": "todo",
-"tag": "",
+"state": "done",
+"tag": "done 24 Nov",
 "title": "Where chart artists are from (helpers H16 to H19), then charted becomes home or foreign and \"Made there\" works for these lists.",
 "text": "Where chart artists are from (helpers H16 to H19), then charted becomes home or foreign and \"Made there\" works for these lists."
 },
@@ -410,8 +419,8 @@
 "id": "2.17c",
 "section": 2,
 "sectionTitle": "Data design",
-"state": "todo",
-"tag": "",
+"state": "doing",
+"tag": "doing",
 "title": "Chart sources for the 185 countries without year lists, most populous first (helper H23; docs/research/2026-11-24-data-quality.md).",
 "text": "Chart sources for the 185 countries without year lists, most populous first (helper H23; docs/research/2026-11-24-data-quality.md)."
 },
@@ -437,8 +446,8 @@
 "id": "2.20",
 "section": 2,
 "sectionTitle": "Data design",
-"state": "todo",
-"tag": "",
+"state": "done",
+"tag": "done 24 Nov",
 "title": "Shape test for every text field in tests/data.py (debris from tables, sentences where a name should be).",
 "text": "Shape test for every text field in tests/data.py (debris from tables, sentences where a name should be)."
 },
@@ -464,8 +473,8 @@
 "id": "3.1",
 "section": 3,
 "sectionTitle": "Genre research",
-"state": "todo",
-"tag": "",
+"state": "done",
+"tag": "done 23 Nov",
 "title": "Plan: the 132 genres split into batches of one run each, ordered by how likely people are to look for them.",
 "text": "Plan: the 132 genres split into batches of one run each, ordered by how likely people are to look for them."
 },
@@ -473,8 +482,8 @@
 "id": "3.2",
 "section": 3,
 "sectionTitle": "Genre research",
-"state": "todo",
-"tag": "",
+"state": "doing",
+"tag": "doing",
 "title": "Onward: one item per batch. Each batch is researched into the schema, run through the listener and completeness tests, and either passes or …",
 "text": "Onward: one item per batch. Each batch is researched into the schema, run through the listener and completeness tests, and either passes or is flagged with what fell short."
 },
@@ -491,8 +500,8 @@
 "id": "3.4",
 "section": 3,
 "sectionTitle": "Genre research",
-"state": "todo",
-"tag": "",
+"state": "doing",
+"tag": "doing",
 "title": "The 84 genres in the tree with no definition: helper batches of eight (H30 onward), tier 2 first.",
 "text": "The 84 genres in the tree with no definition: helper batches of eight (H30 onward), tier 2 first."
 },
@@ -569,6 +578,15 @@
 "text": "Onward: one item per batch, tested and passed or flagged as in milestone 3."
 },
 {
+"id": "4.9",
+"section": 4,
+"sectionTitle": "Places and periods",
+"state": "todo",
+"tag": "",
+"title": "Chinese-language coverage, first on the data track (owner, 28 Nov). Most people the owner will share the app with are ethnically Chinese; th…",
+"text": "Chinese-language coverage, first on the data track (owner, 28 Nov). Most people the owner will share the app with are ethnically Chinese; the app will not land without mainland China, Hong Kong and Taiwan. The data has no year lists for China (that is a gap in our data, not a lack of sources). Sources a script can read were checked on 28 Nov: Chinese Wikipedia has year pages for RTHK's Top Ten Chinese Gold Songs (Hong Kong, from 1978), the Ultimate Song Chart Awards (Hong Kong, from 1988), the China Music Chart 中国歌曲排行榜 and the Global Chinese Music Chart. To find: Jade Solid Gold, Hit FM's yearly hundred (Taiwan), Tencent/QQ Music year charts, CCTV-15's chart. Helper assignment H38, first in the queue. The owner also wants the hard non-English movements reviewed by a Chinese model (Qwen, Kimi); the lead cannot call one from here, so that review is his to run or to connect."
+},
+{
 "id": "5.1",
 "section": 5,
 "sectionTitle": "One experience",
@@ -626,8 +644,8 @@
 "id": "5.3b",
 "section": 5,
 "sectionTitle": "One experience",
-"state": "todo",
-"tag": "",
+"state": "doing",
+"tag": "doing",
 "title": "Map chart songs to genres, so Popular with a genre filter shows that genre's hits and not every hit of the place and time. Needs a genre on …",
 "text": "Map chart songs to genres, so Popular with a genre filter shows that genre's hits and not every hit of the place and time. Needs a genre on each chart song (today they carry only a loose \"scene\" word). Depends on 2.16 and 2.17."
 },
@@ -851,8 +869,8 @@
 "id": "7.14",
 "section": 7,
 "sectionTitle": "iOS redesign pass",
-"state": "todo",
-"tag": "",
+"state": "doing",
+"tag": "first part done 24 Nov",
 "title": "Switch-off list (DECISIONS.md D34). main: the five kinds of journey. To add, in this order: each view tab (Tunnel, Data, Journey), the landi…",
 "text": "Switch-off list (DECISIONS.md D34). main: the five kinds of journey. To add, in this order: each view tab (Tunnel, Data, Journey), the landing page, the guided start, the trip feedback row, Where next, visitor requests, the Listen pane's \"in development\" rows, the admin Ideas part. Then: a switch the owner can flip on the admin page without a release (needs a small public settings file or function)."
 },
@@ -971,7 +989,7 @@
 "state": "todo",
 "tag": "",
 "title": "Admin, Usage, second version (owner, 28 Nov). The page is one long scroll and its numbers are unclear (is \"played a song\" people or plays?).…",
-"text": "Admin, Usage, second version (owner, 28 Nov). The page is one long scroll and its numbers are unclear (is \"played a song\" people or plays?). Wanted: a summary of the most important things first; then tabs per kind of metric; people, actions in total, actions per visit and time per visit kept apart and labelled; a chart over time that can be switched to any metric, so a feature's use can be followed. Screenshots to the owner first. night, first version built 28 Nov: Summary, Features, Places and music, People, Log; figures labelled as people, visits, actions, per visit and time; one chart switchable to any measure and, for a feature, between times done and visits; time on screen now recorded by the page. Needs db/009_admin_usage_series.sql (run on dev; prod waits for the owner's approval; without it the page still works, minus the day-by-day chart)."
+"text": "Admin, Usage, second version (owner, 28 Nov). The page is one long scroll and its numbers are unclear (is \"played a song\" people or plays?). Wanted: a summary of the most important things first; then tabs per kind of metric; people, actions in total, actions per visit and time per visit kept apart and labelled; a chart over time that can be switched to any metric, so a feature's use can be followed. Screenshots to the owner first. dev, first version built 28 Nov: Summary, Features, Places and music, People, Log; figures labelled as people, visits, actions, per visit and time; one chart switchable to any measure and, for a feature, between times done and visits; time on screen now recorded by the page. Needs db/009_admin_usage_series.sql (run on dev; prod waits for the owner's approval; without it the page still works, minus the day-by-day chart)."
 },
 {
 "id": "8.10",
@@ -989,7 +1007,7 @@
 "state": "todo",
 "tag": "",
 "title": "The roadmap visible in Admin, in place of Ideas (owner, 28 Nov). The Ideas tab does not reflect how the work actually flows (the owner comme…",
-"text": "The roadmap visible in Admin, in place of Ideas (owner, 28 Nov). The Ideas tab does not reflect how the work actually flows (the owner comments in chat, the lead puts it on the roadmap and does it). Wanted: (a) the roadmap itself as an ordered list of items with completion status, read from the same source the lead works from, showing what is scheduled before the next release; (b) an overview with progress bars refreshed by a script at each build: countries covered, genres covered, languages covered and the like, and one bar for the roadmap as a whole. To decide: where the machine-readable roadmap lives (a structured file in the repository that a script turns into what the page reads, or GitHub issues) and whether it may be public or must be owner-only in the database."
+"text": "The roadmap visible in Admin, in place of Ideas (owner, 28 Nov). The Ideas tab does not reflect how the work actually flows (the owner comments in chat, the lead puts it on the roadmap and does it). Wanted: (a) the roadmap itself as an ordered list of items with completion status, read from the same source the lead works from, showing what is scheduled before the next release; (b) an overview with progress bars refreshed by a script at each build: countries covered, genres covered, languages covered and the like, and one bar for the roadmap as a whole. dev, built 28 Nov (DECISIONS.md D43): Admin, Roadmap reads roadmap.json, which the build writes from this file and from data/."
 },
 {
 "id": "9.0",
@@ -1013,8 +1031,8 @@
 "id": "9.0b",
 "section": 9,
 "sectionTitle": "Journeys",
-"state": "todo",
-"tag": "",
+"state": "review",
+"tag": "review",
 "title": "Next version of the course (owner, 24 Nov): every genre tells its own story. A self-contained history per genre: what led up to it, where, w…",
 "text": "Next version of the course (owner, 24 Nov): every genre tells its own story. A self-contained history per genre: what led up to it, where, who formed it, and why and how. Each movement is treated as a group of people with a story to tell, not as a definition. Shown on the course stop and on the genre's card. Sourced sentence by sentence (helpers H26 to H28 for the course's stops first; then every genre). The owner asked for this in the first brief for the course and the lead left it out of version 1."
 },
@@ -1058,8 +1076,8 @@
 "id": "9.4",
 "section": 9,
 "sectionTitle": "Journeys",
-"state": "todo",
-"tag": "",
+"state": "done",
+"tag": "live",
 "title": "Music history course: a narrative that ties the stops together, entries that open the genre's card, and selectable perspectives (for example…",
 "text": "Music history course: a narrative that ties the stops together, entries that open the genre's card, and selectable perspectives (for example a Western and a Chinese course)."
 },
@@ -1192,7 +1210,7 @@
 "note": ""
 }
 ],
-"total": 125,
-"done": 28,
-"next": 6
+"total": 127,
+"done": 34,
+"next": 7
 }
