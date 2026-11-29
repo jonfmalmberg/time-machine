@@ -236,6 +236,7 @@ input[type=search]{font:13px var(--body);color:var(--fg);background:var(--panel)
 .reqline{margin:0;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
 .seedl ol{margin:6px 0;padding-left:22px;font-size:13px;display:flex;flex-direction:column;gap:3px}
 .seedl summary{cursor:pointer}
+.seedl .seedsep{list-style:none;margin:6px 0 0;padding:10px 14px 4px;border-top:.5px solid var(--sep,var(--line));font:600 12px var(--body);color:var(--mut,#8e8e93);text-transform:none}
 .cvw{display:inline-block;width:40px;height:40px;border-radius:6px;background:var(--fill,rgb(120 120 128 / .12));vertical-align:middle;margin-right:8px;overflow:hidden;flex:none}
 img.cv{width:100%;height:100%;object-fit:cover;display:block}
 #stlinks{display:flex;flex-direction:column;gap:6px}
@@ -1354,28 +1355,41 @@ function stTracks(id,k,old){
   for(const x of pool){ const key=x.t.toLowerCase(); if(seen.has(key)) continue; seen.add(key); out.push([x.a,x.t]); if(out.length>=k) break; }
   return out;
 }
+/* How long a song list may be. The list was first built as seeds for a Spotify prompt (16 songs, cut again to fit 2,000
+   characters) and the Songs tab showed that cut list. The list a visitor sees is now up to LMAX songs; only the prompt text
+   keeps the short seed list (owner, 28 Nov: playlists must not be tiny when the data has more). */
+const LMAX=40, LFILL=30, PSEEDS=16, LFOR=Math.round(LMAX/4);
 function stPrompt(){
   const place=placeName(), when=stWhen(), [y0,y1]=stRange(), there=place?'there':'around the world';
   const go=place?`takes me to ${place}`:'takes me around the world', cands=stCands(), mode=PMODE;
   // genre fallback where no era list exists: home sounds first; in "heard there" foreign sounds fill at most a quarter, in "made there" none
   const collect=old=>{ const picks=[]; let used=0, nForeign=0;
     const order=[...cands.filter(c=>c.loc),...(mode==='home'&&STP?[]:cands.filter(c=>!c.loc))];
-    for(const c of order){ if(picks.length>=16||used>=9) break;
+    for(const c of order){ if(picks.length>=LMAX||used>=16) break;
       if(STP&&STY>=1900&&c.id==='tilawa') continue;            // recitation is not a song on a what-was-on-the-radio list
-      if(!c.loc&&STP&&nForeign>=4) continue;
-      const nl=cands.filter(x=>x.loc).indexOf(c), k=c.loc?(nl===0?(c.h>=.99?6:4):nl<3?3:2):1;
-      const t=stTracks(c.id,Math.min(k,16-picks.length),old); if(t.length){ used++; picks.push(...t); if(!c.loc) nForeign+=t.length; } }
+      if(!c.loc&&STP&&nForeign>=LFOR) continue;
+      const nl=cands.filter(x=>x.loc).indexOf(c), k=c.loc?(nl===0?(c.h>=.99?14:10):nl<3?8:5):3;
+      const t=stTracks(c.id,Math.min(k,LMAX-picks.length),old); if(t.length){ used++; picks.push(...t); if(!c.loc) nForeign+=t.length; } }
     return picks; };
   let old=y1<1925, picks=null, era=false;
   const ys=!old&&STP?yearSeeds(mode):null; if(ys&&ys.length>=6){ picks=ys.map(x=>[x[0],x[1]]); era='year'; }
   else if(ys&&ys.length){ // a thin year: its sourced hits first, then the decade list
-    const es=eraSeeds(mode)||[], all=dedupeSongs([...ys,...es]); if(all.length>=6){ picks=all.slice(0,16).map(x=>[x[0],x[1]]); era='year'; }
-    else{ picks=dedupeSongs([...all.map(x=>[x[0],x[1]]),...collect(old)]).slice(0,16); era='mix'; } }   // very thin: the few sourced songs lead, the sounds alive there fill the rest
+    const es=eraSeeds(mode)||[], all=dedupeSongs([...ys,...es]); if(all.length>=6){ picks=all.slice(0,LMAX).map(x=>[x[0],x[1]]); era='year'; }
+    else{ picks=dedupeSongs([...all.map(x=>[x[0],x[1]]),...collect(old)]).slice(0,LMAX); era='mix'; } }   // very thin: the few sourced songs lead, the sounds alive there fill the rest
   if(!picks&&!old&&STP){ const es=eraSeeds(mode); if(es&&es.length>=6){ picks=es.map(x=>[x[0],x[1]]); era=true; }
     else if(es&&es.length){ // a short list: its songs first, the rest from the sounds alive there
-      picks=dedupeSongs([...es.map(x=>[x[0],x[1]]),...collect(old)]).slice(0,16); era='mix'; } }
+      picks=dedupeSongs([...es.map(x=>[x[0],x[1]]),...collect(old)]).slice(0,LMAX); era='mix'; } }
   if(!picks){ picks=collect(old); if(!old&&picks.length<4&&y1<1960){ const p2=collect(true); if(p2.length>picks.length){ old=true; picks=p2; } } }
   if(STSKIP) picks=picks.filter(x=>!skipped(x));
+  /* A short list is filled out to LFILL songs, in this order and after the list's own songs: hits of the few years before
+     (still heard), then the decade's researched list, then songs from the sounds alive there. `own` is where the list's own
+     songs end, so the page can draw a line there and the source note stays true for what is above it. */
+  let own=picks.length;
+  if(STP&&!old&&era&&era!=='mix'&&picks.length<LFILL){ const iso=placeIso(), extra=[];
+    try{ if(iso&&YEARL[iso]) for(let d=1;d<=4;d++){ const L=YEARL[iso][y0-d]; if(L) extra.push(...(L.songs||[]).filter(s=>!skipped(s)&&(mode!=='home'||s[3]==='home')).slice().sort((a,b)=>a[4]-b[4]).slice(0,6).map(x=>[x[0],x[1]])); } }catch(e){}
+    try{ if(era==='year'){ const es=eraSeeds(mode)||[]; extra.push(...es.map(x=>[x[0],x[1]])); } }catch(e){}
+    try{ extra.push(...collect(old)); }catch(e){}
+    picks=dedupeSongs([...picks,...extra]).slice(0,LFILL); own=Math.min(own,picks.length); }
   const code=STROLE?null:useLang(langOfPlace()), T=code?LT(code):null, E=LANGS.en;
   const fill=t=>t.replace(/\{place\}/g,code?placeNameIn(code):(place||'the world')).replace(/\{when\}/g,code?whenIn(code):when).replace(/\{end\}/g,code?fmtYIn(code,y1):fmtY(y1));
   const pick=L=>old?L.momentOld:(STP?(mode==='home'?(L.momentHome||L.momentRec):(L.momentHeard||L.momentRec)):L.momentRec);
@@ -1389,9 +1403,9 @@ function stPrompt(){
       sub('fill my whole stay with','fill the visit with'); sub("Take me on as long a trip as you can, and don't bring me home early. ",''); }
     else if(STROLE==='newcomer'){ sub(/the way someone who (grew up there remembers it|lived there then remembers that year)\./,'the way someone who had just moved there remembers it: what a newcomer heard on the radio, on television, at work and in the shops, the big songs everyone around them knew, not the deep local cuts.'); }
     else if(STROLE==='carry'){ sub(/that takes me to (.+?) in (.+?), made only of music from there:/,'of the music from $1 that people who had moved abroad kept playing at home in $2, the records and tapes they brought along and the new hits sent from home:'); sub('fill my whole stay with','fill it with'); } }
-  let list=picks.slice(), txt;
+  let list=picks.slice(0,PSEEDS), txt;   // the prompt carries a short seed list; the visitor's list is all of picks
   do{ txt=head+(list.length?`\n\n${T?T.labels[old?'pieces':'tracks']:(old?'Pieces':'Tracks')}: `+list.map(x=>`${nm(x[0])} - ${nm(x[1])}`).join('; '):''); if(txt.length<=2000) break; list.pop(); }while(list.length);
-  return {txt,cands,era,seeds:list};
+  return {txt,cands,era,seeds:picks,own};
 }
 function stPanelUpdate(){
   if(GP!=null){ if(stPanelOpen) genrePanel(); return; }
@@ -1719,7 +1733,7 @@ function stLinks(pr){
   const box=document.getElementById('stlinks'); if(!box) return; const seeds=pr.seeds||[], place=placeName(), when=stWhen();
   const sig=JSON.stringify([seeds,place,when,COVERS,NMODE]); if(sig===SEEDSIG) return; SEEDSIG=sig;
   const iso=placeIso(), cn=iso?isoName(iso):place;
-  box.innerHTML=(seeds.length?`<details class="seedl"${SEEDOPEN?' open':''}><summary class="sghead"><b>${seeds.length} songs</b>${playNote()}</summary><ol>${seeds.map(x=>songLi(x[0],x[1],cvImg(x[0],x[1]))).join('')}</ol></details>`:'')
+  box.innerHTML=(seeds.length?`<details class="seedl"${SEEDOPEN?' open':''}><summary class="sghead"><b>${seeds.length} songs</b>${playNote()}</summary><ol>${seeds.map((x,i)=>(pr.own!=null&&i===pr.own&&i>0&&i<seeds.length?'<li class="seedsep">Also in the air: hits of the years just before, and the sounds alive there</li>':'')+songLi(x[0],x[1],cvImg(x[0],x[1]))).join('')}</ol></details>`:'')
     +(place?lookupLine(`the hits of ${place}, ${when}`,`${place} top hits ${when}`,`${cn} number-one singles ${when}`):'');
   const dl=box.querySelector('details'); if(dl){ dl.addEventListener('toggle',()=>{ SEEDOPEN=dl.open; if(dl.open) fillCovers(dl); }); if(dl.open) fillCovers(dl); }
   stFold(box);
@@ -1835,10 +1849,10 @@ function yearSeeds(mode){
   // A list taken from a chart (basis 'chart', decision D22) stays in chart order: all of it for "heard there", the songs whose
   // first-named artist is recorded as from the country for "made there" (D28). No position: an even spread across the list.
   if(yrs.every(y=>YEARL[iso][y].basis==='chart')){ const P=mode==='home'?songs.filter(s=>s[3]==='home'):songs; if(!P.length) return null;
-    if(P.some(s=>s[8]!=null)||P.length<=16||yrs.every(y=>YEARL[iso][y].order==='weeks')) return P.slice(0,16); const out=[]; for(let k=0;k<16;k++) out.push(P[Math.floor(k*P.length/16)]); return out; }
-  if(mode==='home') return mixed.slice(0,16);
-  const nf=Math.min(foreign.length,mixed.length>=6?4:Math.floor((mixed.length+foreign.length)/3));
-  const out=[...mixed.slice(0,16-nf)]; foreign.slice(0,nf).forEach((f,i)=>out.splice(Math.min(out.length,2+i*3),0,f)); // foreign hits sprinkled in, not stacked at the end
+    if(P.some(s=>s[8]!=null)||P.length<=LMAX||yrs.every(y=>YEARL[iso][y].order==='weeks')) return P.slice(0,LMAX); const out=[]; for(let k=0;k<LMAX;k++) out.push(P[Math.floor(k*P.length/LMAX)]); return out; }
+  if(mode==='home') return mixed.slice(0,LMAX);
+  const nf=Math.min(foreign.length,mixed.length>=6?Math.max(4,Math.round(Math.min(mixed.length,LMAX)/4)):Math.floor((mixed.length+foreign.length)/3));
+  const out=[...mixed.slice(0,LMAX-nf)]; foreign.slice(0,nf).forEach((f,i)=>out.splice(Math.min(out.length,2+i*3),0,f)); // foreign hits sprinkled in, not stacked at the end
   return out;
 }
 const SCENE_PREF={CA:{franco:/^(montr[eé]al|qu[eé]bec|trois-rivi[eè]res|sherbrooke|saguenay|gatineau|rimouski|chicoutimi|gasp[eé])/i}};
@@ -1855,9 +1869,9 @@ function eraSeeds(mode){
     songs=[...recent,...older.slice(0,Math.max(0,6-recent.length))]; }
   const near=(a,b)=>Math.abs(a[2]-STY)-Math.abs(b[2]-STY)||(a[5]==='h'?-1:0);
   const home=songs.filter(s=>s[3]==='home').sort(near), foreign=songs.filter(s=>s[3]==='foreign').sort(near);
-  if(mode==='home') return home.slice(0,16);
-  const nf=Math.min(foreign.length,home.length>=6?4:Math.floor((home.length+foreign.length)/3));   // like a local radio: home-grown carries it, at most four big foreign hits
-  return [...home.slice(0,16-nf),...foreign.slice(0,nf)];
+  if(mode==='home') return home.slice(0,LMAX);
+  const nf=Math.min(foreign.length,home.length>=6?Math.max(4,Math.round(Math.min(home.length,LMAX)/4)):Math.floor((home.length+foreign.length)/3));   // like a local radio: home-grown carries it, at most four big foreign hits
+  return [...home.slice(0,LMAX-nf),...foreign.slice(0,nf)];
 }
 function setPmode(v){ PMODE=v==='home'?'home':'heard'; try{ localStorage.setItem('wmft-pmode',PMODE); }catch(e){} stPanelUpdate(); }
 function pmodeToggle(){ return `<span class="plang" role="group" aria-label="Which songs"><button type="button" data-pm="heard" aria-pressed="${PMODE==='heard'}" title="What locals heard: mostly home-grown, plus the foreign hits that were big there">Heard there</button><button type="button" data-pm="home" aria-pressed="${PMODE==='home'}" title="Only music made there by local artists">Made there</button></span>`; }
