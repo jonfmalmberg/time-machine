@@ -4,6 +4,13 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 
 ## 2026-11-23
 
+### D45. A known style is shown at whatever stage it has reached (owner, 28 Nov)
+- **Owner:** new features and known gaps get a visible place in the interface; the project does not hide rough edges it is working on. The styles found missing were findable by search but absent from the List. At minimum a known style is listed as pending; the tree and the map say how many are waiting; once researched it is placed by where it began and what it grew from; then it gets songs.
+- **Stages of a genre, in order:** known (a name, one line, nearest genres) → research (queued or under way) → placed (it has a record: parents put it on the tree, its origin on the map) → songs (a first checked playlist). Tests of the playlist come after.
+- **Built:** `data/groups.json` entries of kind `near` carry `plan` (A1 to A5, B, C) and the `record` they will belong to (`tools/plan_terms.py`, from the lead's ranking). The List ends with a group "Known, not placed yet" in three parts (next to be researched, planned, known), each style with its stage ladder; the List's text filter finds them; a genre scope or the place, time and genre filters hide them, since an unplaced style has none of those. The tree and the map carry a small count that opens that group.
+- **No rework when a style is researched:** it gains a record through `tools/add_genres.py` and the layout step, its `near` entry is removed or turned into a part of the new record, and every view picks it up from the data.
+- **Not known:** whether 666 pending rows are too many to browse; they are folded by default.
+
 ### D44. Signing in is the way in; Home is the front door (owner, 28 Nov, after seeing D41 on dev)
 - **Owner:** the big "Go to Brazil, 1972" button invited people past the login, which defeats the page. The places on show are a good lure but must not be a way round signing in; signing in with Google is a couple of taps and should be the smoothest path. Anyone not signed in must see the landing page on every fresh visit: a new tab, a reload, after signing out. And there is no homepage: someone arriving should feel they have walked in the door, not be dropped onto the family tree or the map.
 - **Landing page now:** one big button, "Sign in with Google"; the card of places and songs is display only; "Continue without an account" is a small link under it. Nothing is remembered about having continued, so the page returns on every load until the person signs in. Automated tests still skip it.

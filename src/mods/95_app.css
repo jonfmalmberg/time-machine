@@ -405,6 +405,12 @@ input[type=range]{accent-color:var(--accent)}
 #hgate{position:fixed;inset:0;z-index:310;display:flex;align-items:center;justify-content:center;padding:24px;background:rgb(0 0 0 / .45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .hgbox{width:100%;max-width:380px;background:var(--panel);color:var(--fg);border-radius:18px;padding:22px 20px 16px;display:flex;flex-direction:column;gap:10px;box-shadow:0 20px 60px rgb(0 0 0 / .35)} .hgbox h2{font:700 22px/1.15 var(--display);letter-spacing:-.02em;margin:0} .hgbox p{margin:0;font:400 15px/1.35 var(--body)} .hgbox p.fine{font-size:13px;color:var(--muted)} .hgbox p.bad{color:#c22b22}
 .hgbox input{font:400 17px var(--body);color:var(--fg);background:var(--f7-searchbar-input-bg-color,rgb(118 118 128 / .12));border:0;border-radius:10px;padding:11px 12px} .hgbox .dlkb{align-self:center}
+/* Known, not placed yet */
+.pitem{border-top:1px solid var(--line);padding:8px 2px} .pitem summary{display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none} .pitem summary::-webkit-details-marker{display:none} .pitem .gname{font:600 15px var(--body);flex:1 1 auto;min-width:0}
+.pchip{flex:none;font:600 11.5px var(--body);padding:3px 8px;border-radius:999px;background:rgb(118 118 128 / .14);color:var(--muted);white-space:nowrap} .pchip.a{background:rgb(255 149 0 / .18);color:#b36200} .pchip.b{background:rgb(0 122 255 / .14);color:var(--accent)}
+.pbody{padding:6px 0 4px;display:flex;flex-direction:column;gap:6px} .pbody p{margin:0;font:400 14px/1.4 var(--body)} .pbody p.fine{font-size:13px;color:var(--muted)} .pintro{margin:0 2px 8px}
+.pladder{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;font:500 12px var(--body);color:var(--muted)} .pladder span{padding:2px 8px;border-radius:999px;background:rgb(118 118 128 / .12)} .pladder span.done{background:rgb(52 199 89 / .18);color:#1f8a3b} .pladder span.now{background:rgb(255 149 0 / .18);color:#b36200} .pladder i{font-style:normal;opacity:.5}
+.pendchip{position:absolute;left:12px;bottom:12px;z-index:5;appearance:none;border:.5px solid var(--sep);background:var(--panel);color:var(--muted);font:500 12.5px var(--body);padding:6px 11px;border-radius:999px;cursor:pointer;box-shadow:0 1px 4px rgb(0 0 0 / .12)} .pendchip b{color:var(--fg)}
 /* Home */
 .wrap[data-view="home"] .filterrow,.wrap[data-view="home"] .selbar{display:none}
 #view-home{overflow:auto;-webkit-overflow-scrolling:touch}
