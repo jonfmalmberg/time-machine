@@ -204,14 +204,15 @@ with sync_playwright() as pw:
     for name, vp, dark in (('phone', PHONE, False), ('desktop', DESK, True)):
         b, p, errs, asked = open_page(pw, vp, init={}, dark=dark)
         assert 'wait' in p.get_attribute('#whobtn', 'class'), 'account button does not show review state'
+        # an account without a handle is asked to choose one before anything else; the rules are checked there
+        assert p.is_visible('#hgate') and 'Choose your name' in p.inner_text('#hgate'), 'no handle gate'
+        p.fill('#hgin', 'a b'); p.click('#hgsave'); p.wait_for_timeout(200); assert '3 to 24' in p.inner_text('#hgate')
+        p.fill('#hgin', 'Jon'); p.click('#hgsave'); p.wait_for_timeout(300); assert 'taken' in p.inner_text('#hgate')
+        shot(p, 'acct_handle_gate_' + name)
+        p.fill('#hgin', 'night_owl'); p.press('#hgin', 'Enter'); p.wait_for_timeout(400); assert p.locator('#hgate').count() == 0, 'gate stayed after a handle was chosen'
         p.click('#whobtn'); p.wait_for_timeout(500)
         assert 'Under review' in p.inner_text('#view-me')
-        txt = p.inner_text('#acctbox'); assert 'No handle yet' in txt and 'Under review' in txt, txt
-        assert not p.is_visible('#acctsave'), 'Save shows before anything is typed'
-        p.fill('#accth', 'a b'); p.click('#acctsave'); p.wait_for_timeout(200); assert '3 to 24' in p.inner_text('#acctbox')
-        p.fill('#accth', 'Jon'); p.click('#acctsave'); p.wait_for_timeout(300); assert 'taken' in p.inner_text('#acctbox')
-        p.fill('#accth', 'night_owl'); p.press('#accth', 'Enter'); p.wait_for_timeout(300)
-        assert p.is_visible('#acctok') and not p.is_visible('#acctsave')
+        txt = p.inner_text('#acctbox'); assert 'night_owl' in txt and 'Under review' in txt, txt
         assert p.inner_text('#whobtn').strip() == 'N', 'account button does not show the handle initial'
         shot(p, 'acct_pending_' + name)
         p.fill('#acctcode', 'nope'); p.click('#acctuse'); p.wait_for_timeout(300); assert 'not valid' in p.inner_text('#acctbox')

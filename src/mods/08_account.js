@@ -107,7 +107,20 @@ const ROLE={beta:'Beta tester',principal:'Principal tester',owner:'Owner'};
 const NOTE={
   pending:['clock','Under review','Your profile has been requested. You get in when the owner approves it, or straight away with an invite code from a tester.'],
   suspended:['x','Suspended','This profile has been suspended by the owner.']};
+/* Every signed-in person has a handle (owner, 28 Nov): a public name that is not their Google identity, needed before any
+   social feature. An account without one is asked for it over the page and cannot go on until it is chosen (or signs out). */
+function gate(){ const need=S.phase==='in'&&S.profile&&!S.profile.handle; let g=document.getElementById('hgate');
+  if(!need){ if(g) g.remove(); return; }
+  if(!g){ g=document.createElement('div'); g.id='hgate'; g.setAttribute('role','dialog'); g.setAttribute('aria-label','Choose your name'); document.body.appendChild(g);
+    g.innerHTML=`<div class="hgbox"><h2>Choose your name</h2><p>This is how you appear in the app. It is not your Google name or address, and you can change it later.</p>
+      <input id="hgin" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="24" placeholder="night_owl" aria-label="Your name in the app">
+      <p class="fine" id="hgmsg">3 to 24 letters, digits or underscores.</p>
+      <button type="button" class="lbtn primary" id="hgsave">Continue</button><button type="button" class="dlkb" id="hgout">Sign out instead</button></div>`;
+    const go=async()=>{ const v=g.querySelector('#hgin').value; await saveHandle(v); const m=g.querySelector('#hgmsg'); if(m&&S.msg){ m.textContent=S.msg; m.classList.add('bad'); } };
+    g.querySelector('#hgsave').onclick=go; g.querySelector('#hgin').addEventListener('keydown',e=>{ if(e.key==='Enter') go(); }); g.querySelector('#hgout').onclick=signOut;
+    setTimeout(()=>{ try{ g.querySelector('#hgin').focus(); }catch(e){} },200); } }
 function paint(){
+  try{ gate(); }catch(e){}
   paintBtn(); if(!box||!box.isConnected) return;
   const p=S.profile, msg=S.msg?`<p class="fine acctmsg" role="status">${h(S.msg)}</p>`:'';
   if(S.phase!=='in'){
