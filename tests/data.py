@@ -243,6 +243,30 @@ for p in sorted(glob.glob(os.path.join(D, 'links', 'g', '*.json')) + glob.glob(o
         if kind == 'g' and role in ('intro', 'peak', 'reference'):
             chosen.setdefault(l.get('song'), set()).add(sid[2:])
 
+# ---- other names: an alias or a folded-in style belongs to one genre; an umbrella term names at least two genres ----
+import re as _re, unicodedata as _ud
+def _nm(s):
+    return _re.sub(r'[\W_]+', ' ', ''.join(c for c in _ud.normalize('NFD', s) if not _ud.combining(c)).casefold()).strip()
+_seen = {_nm(g['name']): 'the name of ' + g['id'] for g in genres.values()}
+for g in genres.values():
+    for f in ('aliases', 'subgenres'):
+        for x in g.get(f, []):
+            k = _nm(x) if isinstance(x, str) else ''
+            if not k:
+                bad('other names', 'genres.json ' + g['id'], '%s holds %r' % (f, x))
+            elif k in _seen and _seen[k] != 'the name of ' + g['id']:
+                bad('other names', 'genres.json ' + g['id'], '%r in %s is already %s' % (x, f, _seen[k]))
+            else:
+                _seen[k] = '%s of %s' % (f, g['id'])
+_gp = os.path.join(D, 'groups.json')
+for r in (load(_gp) if os.path.exists(_gp) else []):
+    k = _nm(r.get('name', ''))
+    if not k or k in _seen:
+        bad('other names', 'groups.json', 'name %r is empty or already %s' % (r.get('name'), _seen.get(k)))
+    _seen[k] = 'an umbrella term'
+    if len(set(r.get('genres', []))) < (1 if r.get('kind') == 'near' else 2) or any(x not in genres for x in r.get('genres', [])):
+        bad('other names', 'groups.json ' + str(r.get('name')), 'needs genres that exist: two or more for an umbrella term, one or two for a near term')
+
 # ---- evidence: every id named exists; a checked record says what was checked where ----
 for g in genres.values():
     for e in (g.get('definition') or {}).get('evidence', []):

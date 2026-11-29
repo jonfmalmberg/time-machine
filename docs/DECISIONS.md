@@ -4,6 +4,25 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 
 ## 2026-11-23
 
+### D39. Large runs are staged (owner, 28 Nov)
+- **Owner:** running 1,300 sub-agent sessions at once is absurd at this stage. Run some, check the quality, adjust, run more. Parallel a little when quality is expected to be good, weighing delivery time against wasted compute. He also asked the lead to keep covering the roadmap and the issues without being coaxed.
+- **How it is applied:** a pilot batch, read in full by the lead, the brief adjusted, then a few batches in parallel, checked before the next few. The genre-assignment run (D31) follows this when it happens.
+- **Stories:** the owner will review the genre stories later as their own item. They are kept on a local branch `stories` and are not on `dev`. Whether that branch should also be on GitHub is his to say (the branch rule allows only `main` and `dev`).
+- **Not known:** the right batch size for the genre run; it depends on what the pilot shows.
+
+### D38. Six new genres accepted from H22, with the lead's choices (lead, 28 Nov)
+- copla, dōyō, música guajira and punto cubano, nanguan, Amazigh band music, batuku are in the tree with definitions and first playlists (155 new songs; every claim found by the check script).
+- **Choices:** judgements and tier are the lead's (all tier 3). Parents are the helper's proposals and are judgements, not sourced descent, except guajira's Iberian roots. Batuku's 1772 is an estimate: the 1772 ban names "zambunas", not batuku, and sure written records begin in the 19th century. Finaçon is a style inside batuku, not another name for it. Guajira is one record covering punto, guajira and guajira-son. The guajira to flamenco line is left out because flamenco already has two other parents.
+- **Not decided:** whether `iberianpop` should be renamed so "copla" does not point at 1500 to 1800; whether the four sung coplas in pasodoble's list also belong to copla; new ids the researchers asked about (cuplé, tabanka, beiguan, Canary Islands folk, Rif Amazigh song, shin-min'yō).
+
+### D37. Other names for genres: alias, part, umbrella, or not in the tree yet (owner, 28 Nov)
+- **Owner:** he met "yacht rock" outside the app and it was not findable. Synonyms and related terms must appear in search; the lead decides for each whether it is another name for one of our genres, a narrower style inside one, or a group of several.
+- **Model:** on a genre record, `aliases` (another name for the same thing) and `subgenres` (a narrower style folded in). In `data/groups.json`, an umbrella term with the genres it covers, and, marked `"kind":"near"`, a style the tree does not hold yet with its one or two nearest genres. Search shows which case it is: "Also called", "Includes", "Covers N genres", "Not in the tree yet, nearest: ...". The List filter finds a genre by any of these.
+- **Where the terms come from:** MusicBrainz's public genre list (2,227 terms). 392 matched our names by script. The other 1,835 are placed by sub-agents in batches of 200 to one brief (`work/2026-11-28-terms/BRIEF.md`); the lead read the first batch in full before running more. Only confident answers are applied; unsure ones are kept in the work folder.
+- **These are editorial judgements, not sourced facts.** They are navigation aids; nothing about them is shown as sourced.
+- **Use of the "not in the tree yet" terms:** they are the list of candidate genres. Which of them deserve a record is not decided.
+- **Not known:** how many placements a specialist would dispute. Terms outside MusicBrainz's list are not covered.
+
 ### D36. Every story sentence is read against its quote by the lead; a story is edited before it is shown (owner, 25 Nov)
 - **Why:** the owner: "Make it right. Check first then push." and "You are the editor." A script proves a quote is on its page, not that the sentence says only what the quote says.
 - **What was done to the 55 stories:** all 553 sentences were compared with their quotes (four sub-agent checkers, then the lead read every flag and the page text around the doubtful ones). 158 sentences were cut: lists of names, chart trivia and side facts that made the story long, and sentences that said more than their quote and were not needed. About 70 were reworded to what the quote supports: hedges restored ("is credited with", "is believed", "largely", "often"), added causes, sequences, agents and dates removed, one contradiction fixed (the koto story said "replaced" where the source says "extended"). 395 sentences remain; the middle story is about 140 words.

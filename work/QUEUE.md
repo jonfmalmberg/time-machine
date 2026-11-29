@@ -6,6 +6,8 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 
 ---
 
+**Order (lead, 28 Nov):** H29, then H30 to H32. 84 genres are in the tree with no definition; later batches take the next eight, tier 2 first, then by significance and fame.
+
 **Order (lead, 24 Nov evening):** a run takes the first open assignment that has no claim branch. A name in the starting message has not been honoured reliably, so the order of this file is the priority: the genre test, the genre stories, then the chart-source survey come first.
 
 ## H25. Synthetic expert test for genres, pilot (roadmap 5.3b; decision D31)
@@ -30,8 +32,27 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **State:** handed back 2026-11-24; as H26.
 - **Model, ask, hand back:** as H26 with `genres.H28.json`.
 
-## H23. Chart sources for the countries that have none (roadmap 2.17c)
+## H29. Chart sources for the countries that have none (roadmap 2.17c; was H23)
 - **State:** open
+- **Model:** Opus.
+- **Why:** 41 of 226 countries have year-by-year lists. Of the most populous, China, India, Pakistan, Bangladesh, Ethiopia, the Philippines, Egypt, Vietnam, DR Congo, Iran, Thailand and Kenya have none. The owner wants the easiest sources found first.
+- **Ask:** A survey, not data collection. For each country in `data/countries.json` with no file under `data/scopes/c/<code>/` holding a `year list` (work out the list yourself), most populous first, as far as the run allows: find what a script could read to say what was popular there by year. Look in this order and stop at the first that works: (1) list pages on the Wikipedia of the country's own language (es: "Anexo:Sencillos número uno…", pt, ru, tr, ar, hi, id, th, vi, zh, ko and so on), fetched as rendered HTML through `https://<lang>.wikipedia.org/w/api.php?action=parse&page=<title>&prop=text&format=json`; (2) English Wikipedia pages we have not read: `work/2026-11-24-wikicharts/pages.json` lists what we have; look for year-end charts, award lists that a national public votes on, radio airplay charts, film-song lists for countries where film song is the popular music (India, Pakistan, Egypt); (3) a national chart body or archive site with tables a script can read. For each source record the page titles or address pattern, the years covered, one example row copied from the raw page, what it measures (sales, airplay, a jury: say which, because a jury's list does not count as heard there, decision D7), and whether `tools/wiki_charts.py` would read its tables as they are (try it on one page and give the output).
+- **Hand back:** `sources.json` (country, source, address pattern, years, measure, example row, reads with our tool: yes, no and why) and a ranked list in the report: which countries can be filled by script now, which need a new reader, which have nothing.
+
+## H30. Genre research, batch 8: genres with no definition
+- **State:** open
+- **Model, ask, hand back:** as H13 (read `work/2026-11-23-H13/` for the shape and `work/README.md` for the evidence rule), for these eight genres, which are in the tree with no definition and no playlist: `polishpop`, `afrohouse`, `weimarcabaret`, `kumidaiko`, `norwegianblackmeta`, `guoyue`, `zydeco`, `bhangra2`. Only songs whose claim the check script finds go into the add files. Keep each `definition.sound` to two sentences a newcomer can picture.
+
+## H31. Genre research, batch 9: genres with no definition
+- **State:** open
+- **Model, ask, hand back:** as H13 (read `work/2026-11-23-H13/` for the shape and `work/README.md` for the evidence rule), for these eight genres, which are in the tree with no definition and no playlist: `sambarock`, `zamrock`, `venezuelansalsa`, `cadencelypso`, `finnishmetal`, `israelipsytrance`, `neuedeutscheharte`, `iraqipastasong`. Only songs whose claim the check script finds go into the add files. Keep each `definition.sound` to two sentences a newcomer can picture.
+
+## H32. Genre research, batch 10: genres with no definition
+- **State:** open
+- **Model, ask, hand back:** as H13 (read `work/2026-11-23-H13/` for the shape and `work/README.md` for the evidence rule), for these eight genres, which are in the tree with no definition and no playlist: `coladeira`, `gaana`, `bikutsi`, `nubianmusic`, `afroperuvianmusic`, `koreanrock`, `iranianrock`, `braziliangospel`. Only songs whose claim the check script finds go into the add files. Keep each `definition.sound` to two sentences a newcomer can picture.
+
+## H23. Chart sources for the countries that have none (roadmap 2.17c)
+- **State:** abandoned 2026-11-28: claimed on 25 Nov and never handed back; its claim branch blocked later runs. Replaced by H29 above with the same ask.
 - **Model:** Opus.
 - **Why:** 41 of 226 countries have year-by-year lists. Of the most populous, China, India, Pakistan, Bangladesh, Ethiopia, the Philippines, Egypt, Vietnam, DR Congo, Iran, Thailand and Kenya have none. The owner wants the easiest sources found first.
 - **Ask:** A survey, not data collection. For each country in `data/countries.json` with no file under `data/scopes/c/<code>/` holding a `year list` (work out the list yourself), most populous first, as far as the run allows: find what a script could read to say what was popular there by year. Look in this order and stop at the first that works: (1) list pages on the Wikipedia of the country's own language (es: "Anexo:Sencillos número uno…", pt, ru, tr, ar, hi, id, th, vi, zh, ko and so on), fetched as rendered HTML through `https://<lang>.wikipedia.org/w/api.php?action=parse&page=<title>&prop=text&format=json`; (2) English Wikipedia pages we have not read: `work/2026-11-24-wikicharts/pages.json` lists what we have; look for year-end charts, award lists that a national public votes on, radio airplay charts, film-song lists for countries where film song is the popular music (India, Pakistan, Egypt); (3) a national chart body or archive site with tables a script can read. For each source record the page titles or address pattern, the years covered, one example row copied from the raw page, what it measures (sales, airplay, a jury: say which, because a jury's list does not count as heard there, decision D7), and whether `tools/wiki_charts.py` would read its tables as they are (try it on one page and give the output).
@@ -146,7 +167,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Model, ask, hand back:** as H20 with `songs.2.json`.
 
 ## H22. Records for six new genres (research note `docs/research/2026-11-24-genre-suggestions.md`, numbers 1 to 6)
-- **State:** open
+- **State:** accepted 2026-11-28. In `data/` with the lead's decisions in `work/2026-11-25-H22/lead.json` and `docs/DECISIONS.md` D38: batuku's 1772 is an estimate; finaçon is a style inside batuku; guajira is one record; the guajira to flamenco line is left out (flamenco already has two other parents). Not decided: renaming `iberianpop`, linking the four pasodoble coplas, the new ids the researchers asked about.
 - **Model:** Opus.
 - **Ask:** As H14 (read its folder `work/2026-11-23-H14/` for the shape and its report for the standard), for: copla / canción española; dōyō; música guajira / punto cubano; nanguan / nanyin; modern Amazigh band music; batuku (with finaçon and tabanka as sub-genres). For each propose the genre record, its parent on the tree with the reason, where and when it was present, a definition with evidence, and a first playlist with evidence.
 - **Hand back:** as H14.

@@ -19,7 +19,7 @@ import glob, json, os
 KEYS = ['tests', 'verified', 'era', 'yearl', 'ysrc', 'langs', 'isoLang', 'cityLang', 'st', 'cnt', 'iso',
         'neAlias', 'cities', 'regions', 'bands', 'nodes', 'layout', 'scores',
         'playlists', 'known', 'done', 'indoc', 'edges', 'tier', 'trad', 'tradOf',
-        'ends', 'defs', 'notes', 'method', 'sub', 'relcheck', 'course', 'stories']
+        'ends', 'defs', 'notes', 'method', 'sub', 'aka', 'groups', 'relcheck', 'course', 'stories']
 CITY_FIELDS = [('name', 'name'), ('country', 'iso2'), ('lat', 'lat'), ('lon', 'lon'), ('founded', 'founded'),
                ('ended', 'ended'), ('names', 'names'), ('size', 'size'), ('kind', 'kind'), ('radius_km', 'r'),
                ('note', 'note'), ('x', 'x')]
@@ -252,6 +252,9 @@ def legacy_data(data_dir):
                      for r in songs.values() if (r.get('released') or {}).get('check')},
         # named sub-genres folded into a genre (DECISIONS.md D10): shown on its card and found by search
         'sub': {g: G[g]['subgenres'] for g in gid if G[g].get('subgenres')},
+        # other names for the same genre, and umbrella terms that cover several genres (data/groups.json); both are for search
+        'aka': {g: G[g]['aliases'] for g in gid if G[g].get('aliases')},
+        'groups': _load(os.path.join(data_dir, 'groups.json')) if os.path.exists(os.path.join(data_dir, 'groups.json')) else [],
         # the course's lectures (data/course.json): written prose, marked with whether it has been checked (DECISIONS.md D29)
         # each genre's story (data/stories.json): {genre id: {story, checked}}; only stories whose sentences passed the check
         'stories': _load(os.path.join(data_dir, 'stories.json')) if os.path.exists(os.path.join(data_dir, 'stories.json')) else {},

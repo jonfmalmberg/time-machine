@@ -1,0 +1,601 @@
+agreek	Ancient Greek music	chant	-500
+jewish	Jewish liturgical chant	chant	-500
+byzantine	Byzantine chant	chant	400
+ethiozema	Ethiopian zema chant	chant	550
+gregorian	Gregorian chant	chant	800
+medpoly	Medieval polyphony	chant	1170
+renaiss	Renaissance polyphony	chant	1450
+hymns	Protestant hymns and chorales	chant	1524
+baroque	Baroque	chant	1600
+opera	Opera	chant	1600
+classical	Classical period	chant	1750
+romantic	Romantic	chant	1820
+impression	Impressionism	chant	1890
+modernism	Modernism	chant	1910
+filmscore	Film score	chant	1930
+minimal	Minimalism	chant	1964
+mesop	Mesopotamian hymns	maqam	-1400
+persian	Persian classical (dastgah)	maqam	600
+arabclass	Arabic classical (maqam)	maqam	750
+andalusi	Andalusi music	maqam	850
+ottoman	Ottoman and Turkish classical	maqam	1450
+mugham	Azerbaijani mugham	maqam	1500
+uyghur	Uyghur Twelve Muqam	maqam	1550
+shashmaqam	Shashmaqam	maqam	1600
+taarab	Taarab	maqam	1900
+rebetiko	Rebetiko	maqam	1920
+rai	Raï	maqam	1930
+tarab	Egyptian tarab song	maqam	1870
+arabesk	Arabesk	maqam	1968
+shaabi	Egyptian shaabi	maqam	1972
+vedic	Vedic chant	raga	-1500
+nifolk	North Indian folk	raga	1000
+hindustani	Hindustani classical	raga	1250
+qawwali	Qawwali	raga	1290
+carnatic	Carnatic classical	raga	1500
+baul	Baul	raga	1700
+ghazal	Ghazal (Urdu)	raga	1750
+rabindra	Rabindra sangeet	raga	1890
+filmi	Filmi (Bollywood song)	raga	1931
+bhangra	British bhangra	raga	1985
+punjabipop	Punjabi pop and desi hip hop	raga	2005
+yayue	Chinese ritual and court music	eastasia	-1000
+guqin	Guqin music	eastasia	-500
+gagaku	Gagaku	eastasia	700
+kcourt	Korean court music	eastasia	1100
+kunqu	Kunqu and Chinese opera	eastasia	1550
+minyo	Japanese min’yō and shamisen	eastasia	1600
+okinawan	Okinawan min’yō	eastasia	1600
+pansori	Pansori	eastasia	1700
+peking	Peking opera	eastasia	1790
+tsugaru	Tsugaru shamisen	eastasia	1900
+aboriginal	Aboriginal Australian song	indig	-1500
+joik	Sámi joik	indig	1000
+plains	Plains powwow song	indig	1000
+katajjaq	Inuit katajjaq	indig	1000
+polynesian	Polynesian chant and dance	indig	1000
+throat	Tuvan and Mongolian throat singing	indig	1200
+longsong	Mongolian long song	indig	1200
+kuy	Kazakh küy (dombra)	indig	1500
+balkanfolk	Balkan and Bulgarian folk	folk	1000
+troubadour	Troubadour and Iberian song	folk	1100
+roma	Romani music	folk	1400
+celticfolk	Anglo-Celtic folk ballads	folk	1500
+cefolk	Central European folk dance (Ländler)	folk	1600
+klezmer	Klezmer	folk	1600
+flamenco	Flamenco	folk	1780
+waltz	Waltz	folk	1790
+brass	Brass bands and marches	folk	1820
+fado	Fado	folk	1820
+polka	Polka	folk	1830
+romabrass	Balkan Roma brass	folk	1850
+country	Early country (hillbilly)	folk	1922
+bluegrass	Bluegrass	folk	1945
+folkrev	Folk revival and singer-songwriter	folk	1950
+bard	Soviet bard song	folk	1960
+turbofolk	Turbo-folk and chalga	folk	1990
+russromance	Russian romance	folk	1820
+napoletana	Canzone napoletana	pop	1835
+musichall	Music hall and operetta	pop	1850
+tinpan	Tin Pan Alley	pop	1890
+chanson	Chanson	pop	1900
+shidaiqu	Shidaiqu and Mandopop	pop	1927
+kayokyoku	Kayōkyoku	pop	1930
+trot	Trot	pop	1930
+enka	Enka	pop	1950
+nhacvang	Nhạc vàng (Saigon golden music)	pop	1955
+exotica	Exotica	pop	1957
+balada	Latin ballad (balada)	pop	1960
+iranpop	Iranian pop	pop	1960
+yeye	Yé-yé	pop	1962
+citypop	City pop	pop	1975
+cantopop	Cantopop	pop	1975
+opm	Manila sound and OPM	pop	1975
+latinpop	Latin pop	pop	1984
+jpop	J-pop	pop	1990
+kpop	K-pop	pop	1992
+shibuyakei	Shibuya-kei	pop	1993
+vpop	V-pop	pop	1995
+ragtime	Ragtime	jazz	1893
+jazz	Early jazz	jazz	1915
+swing	Swing	jazz	1930
+gypsyjazz	Gypsy jazz (jazz manouche)	jazz	1934
+afrocubanjazz	Afro-Cuban jazz	jazz	1943
+bebop	Bebop	jazz	1944
+modjazz	Cool, hard bop and modal jazz	jazz	1955
+freejazz	Free jazz	jazz	1959
+ethiojazz	Ethio-jazz	jazz	1969
+jfree	Japanese free jazz	jazz	1969
+fusion	Jazz fusion	jazz	1969
+nordicjazz	Nordic jazz (ECM)	jazz	1970
+capejazz	Cape jazz	jazz	1974
+jfusion	Japanese jazz fusion	jazz	1978
+spirituals	Spirituals and work songs	soul	1800
+blues	Early blues (Delta, country, classic)	soul	1900
+gospel	Gospel	soul	1930
+rnb	Rhythm and blues	soul	1945
+soul	Soul and Motown	soul	1959
+funk	Funk	soul	1965
+hiphop	Old-school hip hop	hiphop	1973
+crnb	New jack swing	soul	1987
+bongoflava	Bongo Flava	hiphop	1995
+grime	Grime	hiphop	2002
+trap	Early trap	hiphop	2003
+drill	Chicago drill	hiphop	2011
+latintrap	Latin trap	riddim	2015
+rocknroll	Rock and roll	rock	1954
+britbeat	British beat	rock	1962
+khmerrock	Cambodian rock	rock	1963
+psych	Psychedelic rock	rock	1966
+rockesp	Rock en español	rock	1967
+anatolianpsych	Anatolian psych rock	rock	1968
+krautrock	Krautrock	rock	1968
+prog	Progressive rock	rock	1969
+softrock	Soft rock and AOR	rock	1970
+metal	Heavy metal	rock	1970
+punk	Punk	rock	1974
+postpunk	Post-punk and indie	rock	1979
+chinarock	Chinese rock	rock	1986
+grunge	Grunge and alt rock	rock	1988
+britpop	Britpop	rock	1993
+ruspostpunk	Post-punk revival (Russia and Belarus)	rock	2015
+hunnu	Mongolian folk metal	rock	2010
+concrete	Musique concrète	electronica	1948
+elektron	Elektronische Musik	electronica	1951
+disco	Disco	dance	1974
+ambient	Ambient	electronica	1975
+synthpop	New wave and synth-pop	westpop	1978
+italodisco	Italo disco	dance	1978
+japanoise	Japanoise	electronica	1980
+electro	Electro	dance	1982
+kankyo	Kankyō ongaku (ambient)	electronica	1982
+house	House	dance	1984
+techno	Techno	dance	1985
+miamibass	Miami bass	dance	1985
+funkcarioca	Funk carioca (baile funk)	dance	1989
+trance	Trance	dance	1990
+jungle	Jungle and drum and bass	dance	1992
+kwaito	Kwaito	dance	1992
+ukgarage	UK garage	dance	1994
+asianunder	Asian Underground	dance	1995
+frenchhouse	French house	dance	1996
+kuduro	Kuduro	dance	1996
+dubstep	UK dubstep	dance	2003
+mahraganat	Mahraganat	dance	2007
+edm	Big room and festival EDM	dance	2010
+arabelec	Arabic and Anatolian electronic	dance	2010
+amapiano	Amapiano	dance	2012
+gqom	Gqom	dance	2012
+calypso	Calypso	riddim	1900
+mento	Mento	riddim	1920
+ska	Ska	riddim	1959
+rocksteady	Rocksteady	riddim	1966
+reggae	Reggae and dub	riddim	1968
+chutney	Chutney	riddim	1970
+soca	Soca	riddim	1975
+pacreggae	Pacific reggae	riddim	1979
+dancehall	Dancehall	riddim	1980
+reggaeton	Reggaeton	riddim	1995
+dembow	Dominican dembow	riddim	2005
+bomba	Bomba	afrocuban	1700
+habanera	Habanera and danzón	afrocuban	1840
+merengue	Merengue	afrocuban	1850
+rumba	Cuban rumba	afrocuban	1880
+bolero	Trova and bolero	afrocuban	1885
+son	Cuban son	afrocuban	1900
+plena	Plena	afrocuban	1900
+mambo	Mambo and cha-cha-chá	afrocuban	1938
+kompa	Kompa	afrocuban	1955
+bachata	Bachata	afrocuban	1960
+salsa	Salsa	afrocuban	1965
+boogaloo	Boogaloo	afrocuban	1966
+nuevatrova	Nueva trova	afrocuban	1967
+zouk	Zouk	afrocuban	1980
+kizomba	Kizomba	africa	1984
+timba	Timba	afrocuban	1990
+lundu	Lundu	brazil	1780
+choro	Choro	brazil	1870
+frevo	Frevo	brazil	1907
+samba	Samba	brazil	1917
+sertanejo	Sertanejo	brazil	1929
+baiao	Baião and forró	brazil	1946
+bossa	Bossa nova	brazil	1958
+mpb	MPB and Tropicália	brazil	1966
+pagode	Pagode	brazil	1978
+axe	Axé and samba-reggae	brazil	1985
+andean	Andean music (huayno, panpipes)	mainland	500
+zamacueca	Zamacueca, cueca and marinera	mainland	1800
+sonjarocho	Son jarocho	mainland	1750
+joropo	Joropo	mainland	1750
+candombe	Candombe	mainland	1800
+argfolk	Argentine folklore (zamba, chacarera)	mainland	1850
+corrido	Corrido	mainland	1880
+banda	Banda sinaloense	mainland	1890
+tango	Tango	mainland	1890
+mariachi	Mariachi and ranchera	mainland	1900
+valscriollo	Música criolla (Peruvian waltz)	mainland	1900
+vallenato	Vallenato	mainland	1910
+chamame	Chamamé	mainland	1930
+norteno	Norteño	mainland	1930
+cumbia	Cumbia	mainland	1850
+nuevotango	Nuevo tango	mainland	1955
+nuevacancion	Nueva canción	mainland	1965
+chicha	Chicha (Peruvian cumbia)	mainland	1968
+tejano	Tejano	mainland	1975
+champeta	Champeta	mainland	1980
+villera	Cumbia villera	mainland	2000
+tumbados	Corridos tumbados	mainland	2018
+wadrum	West African drum and dance	africa	1000
+centralafr	Central African polyphony	africa	1000
+mbira	Shona mbira music	africa	1000
+griot	Griot tradition	africa	1235
+gnawa	Gnawa	africa	1600
+palmwine	Palm-wine music	africa	1900
+highlife	Highlife	africa	1920
+juju	Jùjú	africa	1932
+mbube	Mbube and isicathamiya	africa	1939
+rumbacongo	Congolese rumba and soukous	africa	1950
+semba	Semba	africa	1950
+mbaqanga	Mbaqanga	africa	1960
+afrobeat	Afrobeat	africa	1970
+benga	Benga	africa	1970
+mbalax	Mbalax	africa	1975
+chimurenga	Chimurenga	africa	1977
+desertblues	Desert blues	africa	1980
+coupe	Coupé-décalé	africa	2002
+afrobeats	Afrobeats	africa	2008
+gamelan	Gamelan	sea	1000
+morlam	Mor lam	sea	1500
+kundiman	Kundiman	sea	1880
+kroncong	Kroncong	sea	1880
+hawaiian	Hawaiian slack-key and steel guitar	sea	1890
+lukthung	Luk thung	sea	1945
+dangdut	Dangdut	sea	1970
+jaipongan	Jaipongan	sea	1974
+boombap	Golden age and boom bap	hiphop	1986
+gangsta	West Coast gangsta rap	hiphop	1986
+gfunk	G-funk	hiphop	1992
+southern	Southern hip hop (Dirty South)	hiphop	1990
+memphis	Memphis rap	hiphop	1991
+screw	Chopped and screwed	hiphop	1993
+conscious	Conscious and lyrical rap	hiphop	1998
+crunk	Crunk	hiphop	2000
+poprap	2000s pop-rap and club rap	hiphop	2000
+chipmunk	Chipmunk soul	hiphop	2001
+melodic	Melodic rap (the 808s line)	hiphop	2008
+cloudrap	Cloud rap	hiphop	2009
+moderntrap	Modern trap (Atlanta sound)	hiphop	2010
+soundcloud	SoundCloud rap	hiphop	2015
+emorap	Emo rap	hiphop	2016
+ukdrill	UK and Brooklyn drill	hiphop	2016
+rage	Rage	hiphop	2020
+phonk	Drift phonk	hiphop	2020
+hiphopsoul	Hip hop soul and 90s R&B	soul	1992
+neosoul	Neo-soul	soul	1995
+y2krnb	Y2K R&B	soul	1998
+altrnb	Alternative R&B	soul	2011
+trapsoul	Trap soul	soul	2015
+dancepop	Dance-pop	westpop	1983
+teenpop	Teen pop (Max Martin era)	westpop	1997
+soulpop	British retro soul-pop	westpop	2006
+electropop	Electropop	westpop	2008
+edmpop	EDM-pop	westpop	2011
+altpop	Minimal alt-pop	westpop	2013
+hyperpop	Hyperpop	westpop	2013
+synthrevival	Synth-pop revival	westpop	2014
+countrypop	Country pop crossover	folk	1995
+indiefolk	Indie folk	folk	2005
+deephouse	Deep house	dance	1985
+bigbeat	Big beat	dance	1995
+bloghouse	Blog house and French electro	dance	2006
+brostep	Brostep	dance	2010
+ukhouse	UK house revival	dance	2012
+edmtrap	EDM trap	dance	2012
+futurebass	Future bass	dance	2012
+tropical	Tropical house	dance	2014
+triphop	Trip hop	electronica	1991
+idm	IDM	electronica	1992
+synthwave	Synthwave	electronica	2006
+chillwave	Chillwave	electronica	2009
+vaporwave	Vaporwave	electronica	2010
+lofihiphop	Lo-fi hip hop	electronica	2013
+honkytonk	Honky-tonk	folk	1940
+nashvillesound	Nashville sound	folk	1957
+outlaw	Outlaw country	folk	1972
+brocountry	Bro-country	folk	2011
+chicagoblues	Chicago blues	soul	1947
+iberianpop	Iberian popular song and guitar (romance, copla, décima)	folk	1500
+garage	Garage rock and proto-punk	rock	1964
+thrash	Thrash and extreme metal	rock	1983
+rave	Breakbeat hardcore and rave	dance	1990
+postminimal	Post-minimal and neo-classical	chant	1976
+songo	Songo	afrocuban	1970
+twotone	2 Tone ska revival	riddim	1979
+reggaeesp	Reggae en español	riddim	1985
+mexcumbia	Mexican cumbia and sonidera	mainland	1960
+laiko	Laïko	maqam	1955
+turkpop	Turkish pop	maqam	1970
+arabpop	Modern Arabic pop (al-jeel)	maqam	1985
+marabi	Marabi and kwela	africa	1925
+mandepop	Mande dance-band pop	africa	1961
+novokomp	Newly composed folk (novokomponovana)	folk	1965
+japart	Japanese art music (koto, shamisen, shakuhachi)	eastasia	1600
+mesoamerican	Mesoamerican ritual music (conch, flutes, teponaztli)	indig	-1000
+kalevalarunosong	Kalevala runosong (runolaulu)	folk	500
+tilawa	Qur'anic recitation (tilawa) and the call to prayer	chant	610
+georgianpolyphonic	Georgian polyphonic singing	folk	1000
+ngoma	Ngoma (East African drum and dance)	africa	1000
+amazighahwashandah	Amazigh ahwash and ahidus	africa	1000
+cheo	Chèo	eastasia	1000
+catru	Ca trù	eastasia	1100
+quanho	Quan họ	eastasia	1200
+bihusongs	Bihu songs (Bihu geet)	raga	1300
+thaiclass	Thai classical (piphat and mahori)	sea	1350
+hausa	Hausa court and praise music (kakaki, goge, maroka)	africa	1400
+pungmul	Pungmul (nongak)	eastasia	1400
+huaer	Hua'er	eastasia	1400
+kulintang	Kulintang	sea	1400
+malhun	Malhun	maqam	1450
+turkfolk	Turkish folk song (türkü and âşık saz)	maqam	1500
+garbaanddandiyaraa	Garba and dandiya raas	raga	1500
+kirtan	Sikh gurbani kirtan	raga	1520
+akyn	Kazakh and Kyrgyz akyn song (aitys, zhyr, än)	indig	1520
+mahagita	Mahagita (Burmese classical song)	sea	1550
+sufikafi	Sufi kafi (Punjabi, Saraiki and Sindhi)	raga	1580
+gulffolk	Arabian Peninsula folk (ardah, samri, fijiri)	maqam	1600
+kobzardumy	Kobzar dumy (Ukrainian epic song)	folk	1600
+tarantella	Tarantella	folk	1600
+iraqimaqam	Iraqi maqam	maqam	1600
+pashtofolksong	Pashto folk song (charbeta, tappa)	raga	1600
+bhawaiyaandbhatial	Bhawaiya and bhatiali	raga	1600
+hsaingwaing	Hsaing waing	sea	1600
+zapinandjoget	Zapin and joget	sea	1600
+zarzuela	Zarzuela	chant	1657
+dabke	Levantine dabke	maqam	1700
+celticdance	Irish and Scottish dance music (reels, jigs, céilí, Cape Breton)	folk	1700
+maracatu	Maracatu	brazil	1700
+currulao	Currulao (Pacific marimba music)	mainland	1700
+jota	Jota	folk	1700
+hardangerfiddleand	Hardanger fiddle and bygdedans (slåtter)	folk	1700
+saidimusic	Sa'idi music	maqam	1700
+lavani	Lavani	raga	1700
+uzbeksong	Uzbek folk and classical song (katta ashula, lapar, dutar song)	maqam	1750
+sega	Sega	africa	1750
+maloya	Maloya	africa	1750
+rara	Rara	afrocuban	1750
+huapango	Huapango (son huasteco)	mainland	1750
+verbunkos	Verbunkos	folk	1760
+sevdah	Sevdalinka and starogradska (Bosnian and Yugoslav urban song)	maqam	1800
+morna	Morna	folk	1800
+morenadaanddiablad	Morenada and diablada	mainland	1800
+sevillanas	Sevillanas	folk	1800
+dohori	Dohori	raga	1800
+tamangselo	Tamang selo	raga	1800
+bambuco	Bambuco	mainland	1820
+pasillo	Pasillo	mainland	1830
+magyarnota	Magyar nóta (Hungarian popular song)	folk	1850
+meringue	Haitian méringue (mereng)	afrocuban	1850
+gaitazuliana	Gaita zuliana	mainland	1850
+pasodoble	Pasodoble	folk	1850
+harana	Harana (serenade)	sea	1850
+jiangnansizhu	Jiangnan sizhu (silk and bamboo)	eastasia	1860
+musette	Bal-musette (Paris accordion dance music)	folk	1880
+gambangkromong	Gambang kromong	sea	1880
+shokaandgunka	Shōka and gunka (school and military songs)	pop	1881
+nurthi	Nurthi	raga	1886
+biguine	Biguine	afrocuban	1890
+meykhana	Meykhana	folk	1900
+romfolk	Romanian folk and lăutărească (doina, hora, sârbă)	folk	1900
+funana	Funaná	africa	1900
+porro	Porro	mainland	1900
+changga	Changga	pop	1900
+russfolk	Russian folk song and folk choirs	folk	1910
+cailuong	Cải lương (Vietnamese reformed opera)	eastasia	1918
+schlager	Schlager	pop	1920
+russianchanson	Russian chanson (blatnaya pesnya)	folk	1920
+hebrewsong	Hebrew folk song (Shirei Eretz Yisrael) and army troupe song	folk	1920
+sudanesehaqiba	Sudanese haqiba (hageeba)	africa	1920
+twoubadou	Twoubadou	afrocuban	1920
+weimarcabaret	Weimar cabaret (Kabarett)	pop	1920
+guoyue	Guoyue (modern Chinese national music)	eastasia	1920
+guangdongmusic	Guangdong music (Cantonese instrumental)	eastasia	1920
+sovmass	Soviet mass song (massovaya pesnya)	pop	1925
+svvisa	Swedish visa and schlager (svensk visa och schlager)	pop	1925
+iraqipastasong	Iraqi pasta song (pesteh)	maqam	1925
+nazrulgeeti	Nazrul Geeti	raga	1926
+tonada	Chilean tonada and música típica	mainland	1927
+sambacancao	Samba-canção	brazil	1928
+mexbolero	Mexican bolero and trío romántico	afrocuban	1928
+zydeco	Zydeco	soul	1929
+algchaabi	Algerian chaâbi	maqam	1930
+canzone	Italian canzone (musica leggera)	pop	1930
+iskelma	Finnish iskelmä and Finnish tango	pop	1930
+maskandi	Maskandi	africa	1930
+afrikaanspop	Afrikaans pop	pop	1930
+coladeira	Coladeira	africa	1930
+hokkienpop	Taiwanese Hokkien pop (Taiyu ge)	pop	1932
+lukkrung	Luk krung (Thai city song)	pop	1932
+tamilfilm	Tamil film music (Kollywood)	raga	1935
+bengalisong	Bengali modern song (adhunik gaan)	raga	1935
+marrabenta	Marrabenta	africa	1935
+australiancountrya	Australian country and bush ballad	folk	1936
+apala	Apala	africa	1938
+saralagee	Sarala gee (Sinhala light song)	raga	1939
+kabyle	Kabyle song	maqam	1940
+morchaabi	Moroccan chaabi and aita	maqam	1940
+sudanesepopularson	Sudanese popular song (golden age)	africa	1940
+gaana	Gaana	raga	1940
+dikirbarat	Dikir barat	sea	1940
+cuarteto	Cuarteto	mainland	1943
+muzicausoara	Muzică ușoară (Romanian easy music)	pop	1945
+nhaco	Nhạc đỏ (red music)	pop	1945
+sinhalafilmsong	Sinhala film song	raga	1947
+doowop	Doo-wop	soul	1948
+musicagaucha	Música gaúcha (Brazilian gaucho music)	mainland	1948
+baila	Baila	pop	1950
+afghanpopularsong	Afghan popular song (radio era)	pop	1950
+kurdish	Kurdish song (dengbêj to Kurdish pop)	maqam	1950
+levenslied	Dutch levenslied (Nederlandstalig sing-along song)	pop	1950
+yugopop	Yugoslav zabavna muzika (festival pop)	pop	1950
+kadongokamu	Kadongo kamu	africa	1950
+bikutsi	Bikutsi	africa	1950
+nubianmusic	Nubian music	africa	1950
+nepalisong	Nepali modern song (adhunik geet)	raga	1951
+kumidaiko	Kumi-daiko (ensemble taiko)	eastasia	1951
+lebsong	Lebanese song (Rahbani and Fairuz)	maqam	1952
+rumbaflam	Rumba flamenca and rumba catalana	folk	1955
+irishshow	Irish showband	pop	1955
+ethiopop	Ethiopian popular song (zemenawi muzika)	africa	1955
+estrada	Soviet estrada and VIA	pop	1955
+argentinecumbia	Argentine cumbia	mainland	1955
+waka	Waka	africa	1955
+afroperuvianmusic	Afro-Peruvian music (festejo, landó)	mainland	1956
+makossa	Makossa	africa	1958
+nuevaola	Nueva ola	pop	1958
+humppa	Humppa	pop	1958
+polishrock	Polish rock	rock	1959
+spanish1960slights	Spanish 1960s light song and yé-yé (canción ligera)	pop	1959
+entekhno	Éntekhno (Greek art-popular song)	maqam	1960
+dansi	Muziki wa dansi (Tanzanian dance-band music)	africa	1960
+volkstumlichemusik	Volkstümliche Musik	pop	1960
+cantautori	Cantautori (Italian singer-songwriters)	pop	1960
+mizrahimusic	Mizrahi music (muzika mizrahit)	maqam	1960
+mezwed	Mezwed (Tunisian mezoued)	maqam	1960
+string	String (Thai pop)	pop	1960
+surfmusic	Surf music	rock	1960
+afgospel	Southern African gospel	africa	1960
+bhangra2	Bhangra (Punjab-side)	raga	1960
+polishpop	Polish pop (estrada vocal music)	pop	1961
+dalmatianpop	Dalmatian pop	pop	1961
+chileancumbia	Chilean cumbia	mainland	1962
+hunbeat	Hungarian beat and rock	rock	1962
+romanianrock	Romanian rock	rock	1962
+koreanrock	Korean rock	rock	1962
+malaypop	Malay pop (pop yeh-yeh to Malaysian pop)	pop	1963
+anison	Anime song (anison)	pop	1963
+sambarock	Samba rock	brazil	1963
+liedermacher	Liedermacher (German singer-songwriters)	folk	1964
+russianrock	Russian rock	rock	1965
+groupsounds	Group sounds (GS)	rock	1965
+dansband	Dansband (Swedish dance-band music)	pop	1965
+khaleeji	Khaleeji (Gulf Arabic song and pop)	maqam	1965
+jovemguarda	Jovem Guarda	rock	1965
+iranianrock	Iranian rock	rock	1965
+popsundaandpopdaer	Pop Sunda and regional pop (pop daerah)	pop	1965
+pakistanipop	Pakistani pop	pop	1966
+fuji	Fuji	africa	1966
+danishrock	Danish rock (dansk rock)	rock	1967
+ukrainianpop	Ukrainian pop	pop	1968
+varietefrancaise	Variété française	pop	1968
+rabiz	Rabiz	maqam	1968
+brega	Brega (Brazilian sentimental song)	brazil	1968
+braziliangospel	Brazilian gospel	pop	1968
+tongguitarandnorae	T'ong guitar folk and the song movement (norae undong)	folk	1968
+israelirock	Israeli rock	rock	1969
+contemporarychrist	Contemporary Christian music (CCM)	westpop	1969
+popindo	Indonesian pop (pop Indonesia)	pop	1969
+yugoslavrock	Yugoslav rock (YU rock)	rock	1970
+pinoyrock	Pinoy rock	rock	1970
+burmesestereoandco	Burmese stereo and copy thachin	pop	1970
+australianpubrock	Australian pub rock	rock	1970
+grupera	Grupera	mainland	1970
+colombiansalsa	Colombian salsa	afrocuban	1970
+ostrock	Ostrock (East German rock)	rock	1970
+bretonmusic	Breton music (bagad, fest-noz, Celtic folk rock)	folk	1970
+indonesianrock	Indonesian rock	rock	1970
+glamrock	Glam rock	rock	1971
+ghiwane	Ghiwane movement (Nass El Ghiwane, Jil Jilala)	maqam	1971
+kenyanswahiliandco	Kenyan Swahili rumba (Wanyika sound)	africa	1971
+newmusic	New music (nyū myūjikku)	pop	1972
+banglarock	Bangla rock (band music)	rock	1972
+europop	Europop (ABBA-era Eurovision pop)	westpop	1972
+zamrock	Zamrock	rock	1972
+venezuelansalsa	Venezuelan salsa	afrocuban	1972
+tanchaz	Táncház (Hungarian dance-house revival)	folk	1972
+suomirock	Suomirock (Finnish-language rock)	rock	1973
+phlengphueachiwit	Songs for life (phleng phuea chiwit)	folk	1973
+cadencelypso	Cadence-lypso	afrocuban	1973
+romanianfolk	Romanian folk song movement (muzică folk, Cenaclul Flacăra)	folk	1973
+campusfolksong	Campus folk song (xiaoyuan minge)	folk	1975
+kidandali	Kidandali (Ugandan band music)	africa	1975
+ziglibithy	Ziglibithy	africa	1975
+kalindula	Kalindula	africa	1975
+loversrock	Lovers rock	riddim	1975
+staifi	Staifi	maqam	1975
+qasidahmodern	Qasidah modern	sea	1975
+popkreatif	Pop kreatif	pop	1977
+neuedeutschewelle	Neue Deutsche Welle	rock	1978
+nigerianreggae	Nigerian reggae	riddim	1978
+mizikrasin	Mizik rasin (Haitian roots music)	afrocuban	1978
+puntaandpuntarock	Punta and punta rock	riddim	1978
+yugoslavnewwave	Yugoslav new wave (novi val)	rock	1978
+lamovidamadrilena	La Movida Madrileña	rock	1980
+pimba	Pimba	pop	1980
+sungura	Sungura	africa	1980
+pinoyhiphop	Pinoy hip hop	hiphop	1980
+malaysianrock	Malaysian rock (rock kapak)	rock	1980
+indianpop	Indian pop (Indi-pop)	pop	1981
+glammetal	Glam metal (hair metal)	rock	1981
+brock	BRock (Brazilian 1980s rock)	rock	1981
+visualkei	Visual kei	rock	1982
+bubblegum	Bubblegum (township pop)	pop	1983
+burgerhighlife	Burger-highlife	africa	1983
+frenchhiphop	French hip hop	hiphop	1984
+shangaanelectrotso	Tsonga disco and Shangaan electro	dance	1984
+finnishmetal	Finnish metal	rock	1984
+koreanballad	Korean ballad	pop	1985
+technocumbia	Technocumbia (tecnocumbia)	mainland	1985
+kantrum	Kantrum	sea	1985
+manele	Manele	folk	1986
+northwestwind	Northwest Wind (xibeifeng)	pop	1986
+popsa	Russian pop (popsa)	pop	1988
+japanesehiphop	Japanese hip hop	hiphop	1988
+eurodance	Eurodance	dance	1989
+discopolo	Disco polo	dance	1989
+russianhiphop	Russian hip hop	hiphop	1990
+uzbekpop	Uzbek pop (estrada)	pop	1990
+zouglou	Zouglou	africa	1990
+zoblazo	Zoblazo	africa	1990
+italianhiphop	Italian hip hop	hiphop	1990
+sufirock	Sufi rock	rock	1990
+eurobeatandparapar	Eurobeat and para para	dance	1990
+iramamalaysia	Irama Malaysia (pop etnik)	pop	1990
+deutschrap	Deutschrap (German hip hop)	hiphop	1991
+manguebeat	Manguebeat	rock	1991
+norwegianblackmeta	Norwegian black metal	rock	1991
+campursari	Campursari	sea	1993
+israelipsytrance	Israeli psytrance	dance	1993
+hiplife	Hiplife	hiphop	1994
+afrohouse	Afro house	dance	1994
+duranguense	Duranguense	mainland	1994
+neuedeutscheharte	Neue Deutsche Härte	rock	1994
+koreanhiphop	Korean hip hop	hiphop	1995
+ndombolo	Ndombolo	africa	1995
+turkishhiphop	Turkish hip hop	hiphop	1995
+kazakhhiphop	Kazakh hip hop	hiphop	1995
+italodance	Italo dance	dance	1996
+moroccanhiphop	Moroccan hip hop	hiphop	1996
+vietnamesehiphop	Vietnamese hip hop	hiphop	1996
+turkishrock	Turkish rock (post-1990s)	rock	1998
+hardstyle	Hardstyle	dance	1999
+kapuka	Kapuka	hiphop	1999
+toimusic	Toi music (Kazakh wedding pop)	pop	2000
+dangdutkoplo	Dangdut koplo	sea	2000
+genge	Genge	hiphop	2000
+iranianhiphop	Iranian hip hop	hiphop	2000
+chinesehiphop	Chinese hip hop	hiphop	2000
+tecnobrega	Tecnobrega	dance	2001
+singeli	Singeli	dance	2005
+popmelayu	Pop Melayu (Indonesia)	pop	2005
+rkt	RKT (cachengue)	riddim	2006
+popcorn	Popcorn (Romanian dance-pop)	dance	2008
+budots	Budots	dance	2009
+ppop	P-pop	pop	2018
+rways	Rways (Tashelhit singer-poets)	africa	1750
+koreanminyo	Korean folk song (minyo)	eastasia	1756
+copla	Copla (canción española)	folk	1917
+doyo	Dōyō (Japanese children's songs)	pop	1918
+guajira	Música guajira and punto cubano	afrocuban	1700
+nanguan	Nanguan / nanyin (Hokkien chamber music)	eastasia	1600
+amazighbands	Amazigh band music (tazenzart and tagroupit)	africa	1972
+batuku	Batuku (Cape Verdean batuque)	africa	1772

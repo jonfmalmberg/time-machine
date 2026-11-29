@@ -56,8 +56,12 @@ function artists(){ if(ART) return ART; const m=new Map(), add=a=>{ const k=norm
   ART=[...m.values()]; return ART; }
 function paintRes(){ const s=norm(sq.value.trim()); if(s.length<2){ res.innerHTML=''; res.hidden=true; return; }
   const out=[], st=(a,b)=>(norm(a).startsWith(s)?0:1)-(norm(b).startsWith(s)?0:1), k=x=>`data-k="${x}"`;
-  const SUB=DATA.sub||{}, subHit=n=>(SUB[n.id]||[]).find(x=>norm(x).includes(s));
-  N.filter(n=>norm(n.name).includes(s)||subHit(n)).sort((a,b)=>st(a.name,b.name)||a.name.localeCompare(b.name)).slice(0,8).forEach(n=>{ const h=norm(n.name).includes(s)?'':subHit(n); out.push(row(k('g:'+n.id),dot(regColor(n.reg)),esc(n.name),(h?'Includes '+esc(h)+' · ':'Genre · ')+esc(n.place)+', '+fmtY(n.year))); });
+  /* a genre is found by its name, by another name for it (alias), or by a narrower style folded into it; the row says which */
+  const SUB=DATA.sub||{}, AKA=DATA.aka||{}, subHit=n=>(SUB[n.id]||[]).find(x=>norm(x).includes(s)), akaHit=n=>(AKA[n.id]||[]).find(x=>norm(x).includes(s));
+  const how=n=>norm(n.name).includes(s)?[0,'',n.name]:akaHit(n)?[1,'Also called '+esc(akaHit(n))+' · ',akaHit(n)]:[2,'Includes '+esc(subHit(n))+' · ',subHit(n)];
+  N.filter(n=>norm(n.name).includes(s)||akaHit(n)||subHit(n)).map(n=>({n,h:how(n)})).sort((a,b)=>st(a.h[2],b.h[2])||a.h[0]-b.h[0]||a.n.name.localeCompare(b.n.name)).slice(0,8).forEach(({n,h})=>out.push(row(k('g:'+n.id),dot(regColor(n.reg)),esc(n.name),(h[1]||'Genre · ')+esc(n.place)+', '+fmtY(n.year))));
+  /* an umbrella term covers several genres; choosing it lists them */
+  (DATA.groups||[]).map((g,i)=>({g,i})).filter(o=>norm(o.g.name).includes(s)).sort((a,b)=>st(a.g.name,b.g.name)).slice(0,4).forEach(o=>{ const m=o.g.genres.filter(id=>byId[id]); if(m.length) out.push(row(k('u:'+o.i),ic('list'),esc(o.g.name),o.g.kind==='near'?'Not in the tree yet · nearest: '+esc(m.map(id=>byId[id].name).join(', ')):'Covers '+m.length+' genres · '+esc(m.slice(0,3).map(id=>byId[id].name).join(', '))+(m.length>3?'…':''))); });
   Object.keys(TRADM).filter(t=>TRADM[t].length>1&&norm(TRADN[t]||'').includes(s)).slice(0,3).forEach(t=>out.push(row(k('t:'+t),ic('note'),esc(TRADN[t]),'Tradition · sets the genre filter')));
   REG.forEach(([r,n])=>{ if(norm(n).includes(s)) out.push(row(k('r:'+r),dot(regColor(r)),esc(n),'Continent · sets the place filter')); });
   Object.keys(ISO).filter(i=>norm(isoName(i)).includes(s)).sort((a,b)=>st(isoName(a),isoName(b))).slice(0,5).forEach(i=>out.push(row(k('c:'+i),ic('pin'),esc(isoName(i)),'Country · sets the place filter')));
@@ -72,6 +76,7 @@ sq.addEventListener('input',paintRes);
 sq.addEventListener('keydown',e=>{ if(e.key==='Enter'){ const b=res.querySelector('[data-k]'); if(b) b.click(); } else if(e.key==='Escape') closeSearch(); });
 res.addEventListener('click',e=>{ const b=e.target.closest('[data-k]'); if(!b) return; const k=b.dataset.k, t=k[0], id=k.slice(2), v=curView(); closeSearch();
   if(t==='g'){ select(id); if(['journey','data','me'].includes(v)){ location.hash='list'; setTimeout(()=>goTo(id),300); } else if(v==='list') goTo(id); }
+  else if(t==='u'){ const g=(DATA.groups||[])[+id]; if(g){ location.hash='list'; setTimeout(()=>{ const f=document.getElementById('lfilter'); f.value=g.name; filterList(); },300); } }
   else if(t==='t'){ FG={k:'trad',id}; stApply(); try{ applyHighlight(); }catch(e){} if(['journey','me'].includes(v)) location.hash='tree'; }
   else if(t==='r'||t==='c'||t==='y'){ setPlace(t==='r'?{k:'reg',reg:id}:t==='c'?{k:'cty',iso:id}:{k:'city',i:+id,iso:CITIES[+id].iso2}); if(['journey','me'].includes(v)) location.hash='map'; }
   else if(t==='a'){ location.hash='data'; setTimeout(()=>{ try{ DATATAB.showArtist(id); }catch(e){} },300); } });

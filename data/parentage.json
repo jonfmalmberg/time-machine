@@ -1174,5 +1174,16 @@
 {"from":"kpop","to":"ppop","kind":"principal"},
 {"from":"opm","to":"ppop","kind":"other"},
 {"from":"jiangnansizhu","to":"guoyue","kind":"principal"},
-{"from":"koreanminyo","to":"pansori","kind":"other"}
+{"from":"koreanminyo","to":"pansori","kind":"other"},
+{"from":"zarzuela","to":"copla","kind":"principal"},
+{"from":"flamenco","to":"copla","kind":"other"},
+{"from":"pasodoble","to":"copla","kind":"other"},
+{"from":"shokaandgunka","to":"doyo","kind":"principal"},
+{"from":"iberianpop","to":"guajira","kind":"principal"},
+{"from":"guajira","to":"twoubadou","kind":"other"},
+{"from":"yayue","to":"nanguan","kind":"principal"},
+{"from":"ghiwane","to":"amazighbands","kind":"principal"},
+{"from":"rways","to":"amazighbands","kind":"other"},
+{"from":"amazighahwashandah","to":"amazighbands","kind":"other"},
+{"from":"wadrum","to":"batuku","kind":"principal"}
 ]
