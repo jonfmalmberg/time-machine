@@ -1,0 +1,2058 @@
+[
+ {
+  "term": "maloya élektrik",
+  "show": "Maloya élektrik",
+  "kind": "part",
+  "genres": [
+   "maloya"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mambo chileno",
+  "show": "Mambo chileno",
+  "kind": "missing",
+  "genres": [
+   "reggaeton",
+   "merengue"
+  ],
+  "note": "Chilean club-oriented urbano built on Dominican mambo urbano and reggaeton, Chile, 2010s. Only source: melodigging.com.",
+  "sure": false
+ },
+ {
+  "term": "mambo urbano",
+  "show": "Mambo urbano",
+  "kind": "part",
+  "genres": [
+   "merengue"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mangambeu",
+  "show": "Mangambeu",
+  "kind": "missing",
+  "genres": [
+   "makossa",
+   "bikutsi"
+  ],
+  "note": "Bamileke (Bangangté) rhythm from western Cameroon, made into pop by Pierre Didy Tchakounté from the 1970s.",
+  "sure": true
+ },
+ {
+  "term": "mangue beat",
+  "show": "Mangue beat",
+  "kind": "same",
+  "genres": [
+   "manguebeat"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mantra",
+  "show": "Mantra",
+  "kind": "missing",
+  "genres": [
+   "vedic"
+  ],
+  "note": "Sung or chanted repetition of Hindu and Buddhist sacred formulas, South Asia and Tibet, ancient; on record mostly modern devotional and new-age albums. Broad term; could also be treated as a form.",
+  "sure": false
+ },
+ {
+  "term": "manyao",
+  "show": "Manyao",
+  "kind": "missing",
+  "genres": [
+   "eurodance"
+  ],
+  "note": "Chinese club music (慢摇): mid-tempo dance remixes of Mandopop with Eurodance and hi-NRG synths, mainland China, 2000s.",
+  "sure": true
+ },
+ {
+  "term": "mappila",
+  "show": "Mappila",
+  "kind": "missing",
+  "genres": [],
+  "note": "Mappila pattu: Malayalam-Arabic songs of the Muslim community of Kerala's Malabar coast, from the 17th century.",
+  "sure": true
+ },
+ {
+  "term": "march",
+  "show": "March",
+  "kind": "part",
+  "genres": [
+   "brass"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "marching band",
+  "show": "Marching band",
+  "kind": "part",
+  "genres": [
+   "brass"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "marchinha",
+  "show": "Marchinha",
+  "kind": "missing",
+  "genres": [
+   "samba",
+   "frevo"
+  ],
+  "note": "Rio de Janeiro carnival march song, comic and brassy, 1920s to 1960s.",
+  "sure": true
+ },
+ {
+  "term": "marinera norteña",
+  "show": "Marinera norteña",
+  "kind": "part",
+  "genres": [
+   "zamacueca"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "martial industrial",
+  "show": "Martial industrial",
+  "kind": "missing",
+  "genres": [
+   "ambient"
+  ],
+  "note": "Post-industrial music built on military drums, orchestral samples and speeches, Europe, late 1980s on.",
+  "sure": true
+ },
+ {
+  "term": "mashcore",
+  "show": "Mashcore",
+  "kind": "missing",
+  "genres": [
+   "jungle",
+   "rave"
+  ],
+  "note": "Breakcore made from frantic mash-ups of pop samples, UK, 2000s.",
+  "sure": true
+ },
+ {
+  "term": "maskanda",
+  "show": "Maskanda",
+  "kind": "same",
+  "genres": [
+   "maskandi"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mass",
+  "show": "Mass",
+  "kind": "skip",
+  "genres": [],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mataali",
+  "show": "Mataali",
+  "kind": "missing",
+  "genres": [],
+  "note": "Devotional praise singing with small frame drums among the Muslim community of Buganda, Uganda, from the late 19th century. Sources: melodigging.com and a Daily Monitor article, not MusicBrainz or Wikipedia.",
+  "sure": false
+ },
+ {
+  "term": "math pop",
+  "show": "Math pop",
+  "kind": "missing",
+  "genres": [
+   "postpunk"
+  ],
+  "note": "Indie pop using math rock's odd metres and tapped guitar lines, UK, US and Japan, 2000s on.",
+  "sure": true
+ },
+ {
+  "term": "math rock",
+  "show": "Math rock",
+  "kind": "missing",
+  "genres": [
+   "postpunk",
+   "prog"
+  ],
+  "note": "Indie rock built on odd time signatures, stop-start rhythms and angular interlocking guitars, US Midwest and Japan, late 1980s on.",
+  "sure": true
+ },
+ {
+  "term": "mathcore",
+  "show": "Mathcore",
+  "kind": "missing",
+  "genres": [
+   "thrash",
+   "punk"
+  ],
+  "note": "Metalcore with constantly shifting metres and dissonant riffs, US, 1990s.",
+  "sure": true
+ },
+ {
+  "term": "maxixe",
+  "show": "Maxixe",
+  "kind": "missing",
+  "genres": [
+   "choro",
+   "lundu"
+  ],
+  "note": "Rio de Janeiro couple dance mixing polka, habanera and lundu, 1870s to 1920s; a forerunner of samba.",
+  "sure": true
+ },
+ {
+  "term": "mazurka",
+  "show": "Mazurka",
+  "kind": "missing",
+  "genres": [
+   "polka",
+   "waltz"
+  ],
+  "note": "Polish triple-time folk dance with accents on the second or third beat, spread through European ballrooms in the 19th century.",
+  "sure": true
+ },
+ {
+  "term": "mbolé",
+  "show": "Mbolé",
+  "kind": "missing",
+  "genres": [
+   "bikutsi",
+   "makossa"
+  ],
+  "note": "Percussion-and-chant street music from Yaoundé wakes turned youth pop, Cameroon, 2010s.",
+  "sure": true
+ },
+ {
+  "term": "mchiriku",
+  "show": "Mchiriku",
+  "kind": "missing",
+  "genres": [
+   "singeli",
+   "ngoma"
+  ],
+  "note": "Fast Dar es Salaam street music on small keyboards and drums, Tanzania, 1970s on; the root of singeli.",
+  "sure": true
+ },
+ {
+  "term": "medieval",
+  "show": "Medieval",
+  "kind": "group",
+  "genres": [
+   "gregorian",
+   "medpoly",
+   "troubadour"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "medieval lyric poetry",
+  "show": "Medieval lyric poetry",
+  "kind": "missing",
+  "genres": [
+   "troubadour"
+  ],
+  "note": "Sung courtly verse of medieval Europe (troubadours, trouvères, Minnesänger), 12th to 14th century; broader than our troubadour genre, which covers only Occitania and Iberia.",
+  "sure": true
+ },
+ {
+  "term": "medieval metal",
+  "show": "Medieval metal",
+  "kind": "missing",
+  "genres": [
+   "metal",
+   "neuedeutscheharte"
+  ],
+  "note": "Metal with bagpipes, hurdy-gurdy and medieval melodies, Germany, 1990s.",
+  "sure": true
+ },
+ {
+  "term": "medieval rock",
+  "show": "Medieval rock",
+  "kind": "missing",
+  "genres": [
+   "neuedeutscheharte",
+   "metal"
+  ],
+  "note": "Mittelalter-Rock: rock bands with bagpipes, shawms and medieval tunes, Germany, 1990s.",
+  "sure": true
+ },
+ {
+  "term": "mega funk",
+  "show": "Mega funk",
+  "kind": "part",
+  "genres": [
+   "funkcarioca"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "meiji shinkyoku",
+  "show": "Meiji shinkyoku",
+  "kind": "part",
+  "genres": [
+   "japart"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "melbourne bounce",
+  "show": "Melbourne bounce",
+  "kind": "part",
+  "genres": [
+   "edm"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "melodic bass",
+  "show": "Melodic bass",
+  "kind": "missing",
+  "genres": [
+   "futurebass",
+   "brostep"
+  ],
+  "note": "Emotional, song-like bass music joining melodic dubstep and future bass, US, 2010s.",
+  "sure": true
+ },
+ {
+  "term": "melodic black metal",
+  "show": "Melodic black metal",
+  "kind": "part",
+  "genres": [
+   "thrash"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "melodic death metal",
+  "show": "Melodic death metal",
+  "kind": "part",
+  "genres": [
+   "thrash"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "melodic dubstep",
+  "show": "Melodic dubstep",
+  "kind": "missing",
+  "genres": [
+   "futurebass",
+   "brostep"
+  ],
+  "note": "Dubstep with trance-like chords, vocals and soaring leads in place of aggressive drops, US and UK, 2010s.",
+  "sure": true
+ },
+ {
+  "term": "melodic hardcore",
+  "show": "Melodic hardcore",
+  "kind": "part",
+  "genres": [
+   "punk"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "melodic house",
+  "show": "Melodic house",
+  "kind": "part",
+  "genres": [
+   "house"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "melodic metalcore",
+  "show": "Melodic metalcore",
+  "kind": "missing",
+  "genres": [
+   "thrash",
+   "punk"
+  ],
+  "note": "Metalcore with Swedish melodic death metal riffs and sung choruses, US, 2000s.",
+  "sure": true
+ },
+ {
+  "term": "melodic techno",
+  "show": "Melodic techno",
+  "kind": "part",
+  "genres": [
+   "techno"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "melodic trance",
+  "show": "Melodic trance",
+  "kind": "part",
+  "genres": [
+   "trance"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mélodie",
+  "show": "Mélodie",
+  "kind": "skip",
+  "genres": [],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "menzuma",
+  "show": "Menzuma",
+  "kind": "missing",
+  "genres": [],
+  "note": "Ethiopian Muslim devotional praise song (manzuma), sung in Amharic, Oromo and other languages, often with drum, centred on Wollo and Harar.",
+  "sure": true
+ },
+ {
+  "term": "merengue típico",
+  "show": "Merengue típico",
+  "kind": "part",
+  "genres": [
+   "merengue"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "merenhouse",
+  "show": "Merenhouse",
+  "kind": "part",
+  "genres": [
+   "merengue"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "merequetengue",
+  "show": "Merequetengue",
+  "kind": "missing",
+  "genres": [
+   "mexcumbia"
+  ],
+  "note": "Mexican tropical dance style of the 1960s. Only source: melodigging.com, whose account (Isthmus of Tehuantepec, c. 1900) I could not confirm.",
+  "sure": false
+ },
+ {
+  "term": "méringue",
+  "show": "Méringue",
+  "kind": "same",
+  "genres": [
+   "meringue"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "merseybeat",
+  "show": "Merseybeat",
+  "kind": "part",
+  "genres": [
+   "britbeat"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "metal",
+  "show": "Metal",
+  "kind": "group",
+  "genres": [
+   "metal",
+   "thrash",
+   "glammetal",
+   "norwegianblackmeta",
+   "finnishmetal",
+   "neuedeutscheharte",
+   "hunnu"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "metalcore",
+  "show": "Metalcore",
+  "kind": "missing",
+  "genres": [
+   "thrash",
+   "punk"
+  ],
+  "note": "Hardcore punk fused with extreme metal riffs and breakdowns, US, 1990s.",
+  "sure": true
+ },
+ {
+  "term": "métis fiddling",
+  "show": "Métis fiddling",
+  "kind": "missing",
+  "genres": [
+   "celticdance"
+  ],
+  "note": "Fiddle dance music of the Métis of the Canadian prairies, Scottish and French tunes with irregular phrasing and foot percussion, 19th century on.",
+  "sure": true
+ },
+ {
+  "term": "meyxana",
+  "show": "Meyxana",
+  "kind": "same",
+  "genres": [
+   "meykhana"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mgodro",
+  "show": "Mgodro",
+  "kind": "missing",
+  "genres": [
+   "sega",
+   "taarab"
+  ],
+  "note": "Dance music of Mayotte and the Comoros, close to Malagasy salegy, popular from the 1980s.",
+  "sure": true
+ },
+ {
+  "term": "microfunk",
+  "show": "Microfunk",
+  "kind": "part",
+  "genres": [
+   "jungle"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "microhouse",
+  "show": "Microhouse",
+  "kind": "part",
+  "genres": [
+   "house"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "microsound",
+  "show": "Microsound",
+  "kind": "missing",
+  "genres": [
+   "idm",
+   "ambient"
+  ],
+  "note": "Computer music built from tiny grains and clicks of sound, international, late 1990s.",
+  "sure": true
+ },
+ {
+  "term": "microtonal classical",
+  "show": "Microtonal classical",
+  "kind": "part",
+  "genres": [
+   "modernism"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "midtempo bass",
+  "show": "Midtempo bass",
+  "kind": "missing",
+  "genres": [
+   "brostep",
+   "edmtrap"
+  ],
+  "note": "Dark, industrial bass music at about 100 BPM, North America, mid-2010s.",
+  "sure": true
+ },
+ {
+  "term": "midwest emo",
+  "show": "Midwest emo",
+  "kind": "missing",
+  "genres": [
+   "postpunk",
+   "punk"
+  ],
+  "note": "Emo with twinkling arpeggiated guitars and confessional vocals, US Midwest, 1990s.",
+  "sure": true
+ },
+ {
+  "term": "miejski folk",
+  "show": "Miejski folk",
+  "kind": "missing",
+  "genres": [],
+  "note": "Polish urban folk: street and courtyard band songs of Warsaw and Lwów, early 20th century.",
+  "sure": true
+ },
+ {
+  "term": "military cadence",
+  "show": "Military cadence",
+  "kind": "skip",
+  "genres": [],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "milonga",
+  "show": "Milonga",
+  "kind": "part",
+  "genres": [
+   "tango"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "milonga ciudadana",
+  "show": "Milonga ciudadana",
+  "kind": "part",
+  "genres": [
+   "tango"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "min'yō",
+  "show": "Min'yō",
+  "kind": "same",
+  "genres": [
+   "minyo"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "minatory",
+  "show": "Minatory",
+  "kind": "part",
+  "genres": [
+   "brostep"
+  ],
+  "note": "Described as an extreme experimental strain of deathstep, late 2010s; only source: melodigging.com.",
+  "sure": false
+ },
+ {
+  "term": "mincecore",
+  "show": "Mincecore",
+  "kind": "part",
+  "genres": [
+   "thrash"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "minimal drum and bass",
+  "show": "Minimal drum and bass",
+  "kind": "part",
+  "genres": [
+   "jungle"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "minimal synth",
+  "show": "Minimal synth",
+  "kind": "part",
+  "genres": [
+   "synthpop"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "minimal techno",
+  "show": "Minimal techno",
+  "kind": "part",
+  "genres": [
+   "techno"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "minimal wave",
+  "show": "Minimal wave",
+  "kind": "part",
+  "genres": [
+   "synthpop"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "minneapolis sound",
+  "show": "Minneapolis sound",
+  "kind": "part",
+  "genres": [
+   "funk"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "minnesang",
+  "show": "Minnesang",
+  "kind": "missing",
+  "genres": [
+   "troubadour"
+  ],
+  "note": "German courtly love song of the Minnesänger, 12th to 14th century.",
+  "sure": true
+ },
+ {
+  "term": "minstrelsy",
+  "show": "Minstrelsy",
+  "kind": "missing",
+  "genres": [
+   "musichall",
+   "ragtime"
+  ],
+  "note": "US blackface minstrel-show songs with banjo, fiddle and bones, 1830s to 1900s.",
+  "sure": true
+ },
+ {
+  "term": "mobb music",
+  "show": "Mobb music",
+  "kind": "part",
+  "genres": [
+   "gangsta"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mod",
+  "show": "Mod",
+  "kind": "part",
+  "genres": [
+   "britbeat"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mod revival",
+  "show": "Mod revival",
+  "kind": "missing",
+  "genres": [
+   "punk",
+   "britbeat"
+  ],
+  "note": "Punk-era bands reviving 1960s mod beat and soul, UK, 1978 to 1981.",
+  "sure": true
+ },
+ {
+  "term": "moda de viola",
+  "show": "Moda de viola",
+  "kind": "part",
+  "genres": [
+   "sertanejo"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "modern blues",
+  "show": "Modern blues",
+  "kind": "part",
+  "genres": [
+   "chicagoblues"
+  ],
+  "note": "Vague term for contemporary electric blues; placed with the electric-band blues genre.",
+  "sure": false
+ },
+ {
+  "term": "modern classical",
+  "show": "Modern classical",
+  "kind": "group",
+  "genres": [
+   "impression",
+   "modernism",
+   "minimal",
+   "postminimal"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "modern creative",
+  "show": "Modern creative",
+  "kind": "part",
+  "genres": [
+   "freejazz"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "modern hardtek",
+  "show": "Modern hardtek",
+  "kind": "missing",
+  "genres": [
+   "hardstyle",
+   "techno"
+  ],
+  "note": "Fast free-party tekno with bouncy kicks and melodic leads, France, 2010s.",
+  "sure": true
+ },
+ {
+  "term": "modern laiko",
+  "show": "Modern laiko",
+  "kind": "part",
+  "genres": [
+   "laiko"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "modinha",
+  "show": "Modinha",
+  "kind": "missing",
+  "genres": [
+   "lundu",
+   "choro"
+  ],
+  "note": "Sentimental Portuguese and Brazilian salon song with guitar or piano, 18th and 19th centuries.",
+  "sure": true
+ },
+ {
+  "term": "moe song",
+  "show": "Moe song",
+  "kind": "part",
+  "genres": [
+   "anison"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "monodrama",
+  "show": "Monodrama",
+  "kind": "skip",
+  "genres": [],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mood kayō",
+  "show": "Mood kayō",
+  "kind": "part",
+  "genres": [
+   "kayokyoku"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "moogsploitation",
+  "show": "Moogsploitation",
+  "kind": "missing",
+  "genres": [
+   "exotica"
+  ],
+  "note": "Novelty albums of pop and classical tunes played on the Moog synthesizer, US and Europe, 1968 to mid-1970s.",
+  "sure": true
+ },
+ {
+  "term": "moombahcore",
+  "show": "Moombahcore",
+  "kind": "missing",
+  "genres": [
+   "brostep",
+   "reggaeton"
+  ],
+  "note": "Moombahton's 110 BPM reggaeton beat with brostep bass drops, US, 2010s.",
+  "sure": true
+ },
+ {
+  "term": "moombahton",
+  "show": "Moombahton",
+  "kind": "missing",
+  "genres": [
+   "reggaeton",
+   "edm"
+  ],
+  "note": "Dutch house slowed to a reggaeton beat at about 110 BPM, Washington DC, 2009.",
+  "sure": true
+ },
+ {
+  "term": "mor lam sing",
+  "show": "Mor lam sing",
+  "kind": "part",
+  "genres": [
+   "morlam"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "motet",
+  "show": "Motet",
+  "kind": "skip",
+  "genres": [],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "moutya",
+  "show": "Moutya",
+  "kind": "missing",
+  "genres": [
+   "sega",
+   "maloya"
+  ],
+  "note": "Seychelles drum, chant and dance of enslaved Africans' descendants, performed at night around a fire with heated goatskin drums, 18th century on.",
+  "sure": true
+ },
+ {
+  "term": "movimiento alterado",
+  "show": "Movimiento alterado",
+  "kind": "part",
+  "genres": [
+   "corrido"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mozarabic chant",
+  "show": "Mozarabic chant",
+  "kind": "missing",
+  "genres": [
+   "gregorian"
+  ],
+  "note": "Liturgical plainchant of the Visigothic (Hispanic) rite, Iberia, 6th to 11th century, surviving in Toledo.",
+  "sure": true
+ },
+ {
+  "term": "muak",
+  "show": "Muak",
+  "kind": "missing",
+  "genres": [
+   "pansori",
+   "pungmul"
+  ],
+  "note": "Korean shamanic ritual music played in gut ceremonies, with regional styles documented through the Joseon era.",
+  "sure": true
+ },
+ {
+  "term": "mugham",
+  "show": "Mugham",
+  "kind": "same",
+  "genres": [
+   "mugham"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "mugithi",
+  "show": "Mugithi",
+  "kind": "missing",
+  "genres": [
+   "benga"
+  ],
+  "note": "Kikuyu one-man-guitar sing-along dance music, central Kenya, 1990s on.",
+  "sure": true
+ },
+ {
+  "term": "muiñeira",
+  "show": "Muiñeira",
+  "kind": "missing",
+  "genres": [
+   "jota",
+   "celticdance"
+  ],
+  "note": "Galician and Asturian 6/8 bagpipe dance, north-west Spain, from at least the 18th century.",
+  "sure": true
+ },
+ {
+  "term": "mulatós",
+  "show": "Mulatós",
+  "kind": "missing",
+  "genres": [
+   "magyarnota"
+  ],
+  "note": "Hungarian synthesizer party and wedding music drawing on nóta and Romani song, 1990s on.",
+  "sure": true
+ },
+ {
+  "term": "muliza",
+  "show": "Muliza",
+  "kind": "part",
+  "genres": [
+   "andean"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "murga",
+  "show": "Murga",
+  "kind": "missing",
+  "genres": [
+   "candombe"
+  ],
+  "note": "Carnival street-theatre song with chorus and drums, from Cádiz to Montevideo and Buenos Aires, early 20th century on.",
+  "sure": true
+ },
+ {
+  "term": "murga uruguaya",
+  "show": "Murga uruguaya",
+  "kind": "missing",
+  "genres": [
+   "candombe"
+  ],
+  "note": "Montevideo carnival choral theatre: massed nasal voices over bass drum, snare and cymbals, from the 1900s.",
+  "sure": true
+ },
+ {
+  "term": "musette",
+  "show": "Musette",
+  "kind": "same",
+  "genres": [
+   "musette"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "música cebolla",
+  "show": "Música cebolla",
+  "kind": "missing",
+  "genres": [
+   "mexbolero",
+   "valscriollo"
+  ],
+  "note": "Chile's tearful working-class sentimental song (boleros, Peruvian waltzes, rancheras), 1950s on.",
+  "sure": true
+ },
+ {
+  "term": "música de intervenção",
+  "show": "Música de intervenção",
+  "kind": "missing",
+  "genres": [
+   "fado",
+   "nuevacancion"
+  ],
+  "note": "Portuguese protest song around the 1974 revolution (José Afonso and others), 1960s and 1970s.",
+  "sure": true
+ },
+ {
+  "term": "música festera",
+  "show": "Música festera",
+  "kind": "missing",
+  "genres": [
+   "pasodoble",
+   "brass"
+  ],
+  "note": "Wind-band marches and pasodobles for the Moros y Cristianos festivals, Valencia region (Alcoy), from the 1880s.",
+  "sure": true
+ },
+ {
+  "term": "música llanera",
+  "show": "Música llanera",
+  "kind": "same",
+  "genres": [
+   "joropo"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "música típica chilena",
+  "show": "Música típica chilena",
+  "kind": "part",
+  "genres": [
+   "tonada"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "musical",
+  "show": "Musical",
+  "kind": "missing",
+  "genres": [
+   "tinpan",
+   "musichall"
+  ],
+  "note": "Musical theatre: Broadway and West End stage shows and their show tunes, from the 1920s.",
+  "sure": true
+ },
+ {
+  "term": "mūsīqā lubnāniyya",
+  "show": "Mūsīqā lubnāniyya",
+  "kind": "group",
+  "genres": [
+   "lebsong",
+   "dabke"
+  ],
+  "note": "Country-level term for Lebanese music; listed the Lebanese genres we have.",
+  "sure": false
+ },
+ {
+  "term": "musique concrète instrumentale",
+  "show": "Musique concrète instrumentale",
+  "kind": "part",
+  "genres": [
+   "modernism"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "muzika yehudit mekorit",
+  "show": "Muzika yehudit mekorit",
+  "kind": "missing",
+  "genres": [
+   "mizrahimusic",
+   "israelirock"
+  ],
+  "note": "Israeli religious singer-songwriter pop and rock with Hebrew lyrics from Jewish sources, 2000s. Only source: melodigging.com.",
+  "sure": false
+ },
+ {
+  "term": "muzikat dika'on",
+  "show": "Muzikat dika'on",
+  "kind": "part",
+  "genres": [
+   "mizrahimusic"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nagara naam",
+  "show": "Nagara naam",
+  "kind": "missing",
+  "genres": [
+   "bihusongs"
+  ],
+  "note": "Assamese devotional group singing led by pairs of nagara kettledrums and cymbals, lower Assam.",
+  "sure": true
+ },
+ {
+  "term": "nagauta",
+  "show": "Nagauta",
+  "kind": "part",
+  "genres": [
+   "japart"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nanguan",
+  "show": "Nanguan",
+  "kind": "same",
+  "genres": [
+   "nanguan"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "narcocorrido",
+  "show": "Narcocorrido",
+  "kind": "part",
+  "genres": [
+   "corrido"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "narodnozabavna glasba",
+  "show": "Narodnozabavna glasba",
+  "kind": "missing",
+  "genres": [
+   "volkstumlichemusik",
+   "polka"
+  ],
+  "note": "Slovenian folk-pop for accordion, clarinet, trumpet and vocal trio (the Avsenik Oberkrainer sound), from 1953.",
+  "sure": true
+ },
+ {
+  "term": "nasheed",
+  "show": "Nasheed",
+  "kind": "missing",
+  "genres": [
+   "tilawa"
+  ],
+  "note": "Islamic devotional song, usually unaccompanied or with frame drum only, across the Muslim world.",
+  "sure": true
+ },
+ {
+  "term": "native american new age",
+  "show": "Native American new age",
+  "kind": "missing",
+  "genres": [
+   "ambient",
+   "plains"
+  ],
+  "note": "Native American flute and chant set in new-age arrangements, US Southwest, 1980s on.",
+  "sure": true
+ },
+ {
+  "term": "nature sounds",
+  "show": "Nature sounds",
+  "kind": "skip",
+  "genres": [],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "natya sangeet",
+  "show": "Natya sangeet",
+  "kind": "missing",
+  "genres": [
+   "hindustani",
+   "lavani"
+  ],
+  "note": "Songs of Marathi musical theatre (sangeet natak), raga-based, Maharashtra, from the 1880s.",
+  "sure": true
+ },
+ {
+  "term": "nederbeat",
+  "show": "Nederbeat",
+  "kind": "missing",
+  "genres": [
+   "britbeat"
+  ],
+  "note": "Dutch beat groups answering the British Invasion, The Hague and Amsterdam, 1960s.",
+  "sure": true
+ },
+ {
+  "term": "nederpop",
+  "show": "Nederpop",
+  "kind": "missing",
+  "genres": [
+   "levenslied"
+  ],
+  "note": "Dutch pop and rock, especially Dutch-language bands of the late 1970s and 1980s.",
+  "sure": true
+ },
+ {
+  "term": "neo kyma",
+  "show": "Neo kyma",
+  "kind": "part",
+  "genres": [
+   "entekhno"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neo rave",
+  "show": "Neo rave",
+  "kind": "missing",
+  "genres": [
+   "rave",
+   "hardstyle"
+  ],
+  "note": "Late 2010s and 2020s European revival of 1990s rave, hard trance and hard house sounds. Only source: melodigging.com.",
+  "sure": false
+ },
+ {
+  "term": "neo-acoustic",
+  "show": "Neo-acoustic",
+  "kind": "missing",
+  "genres": [
+   "shibuyakei",
+   "postpunk"
+  ],
+  "note": "Japanese name for bright, jangly acoustic guitar pop after early-1980s UK indie, Japan, 1980s; a root of Shibuya-kei.",
+  "sure": true
+ },
+ {
+  "term": "neo-bop",
+  "show": "Neo-bop",
+  "kind": "part",
+  "genres": [
+   "modjazz"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neo-city pop",
+  "show": "Neo-city pop",
+  "kind": "part",
+  "genres": [
+   "citypop"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neo-grime",
+  "show": "Neo-grime",
+  "kind": "part",
+  "genres": [
+   "grime"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neo-medieval folk",
+  "show": "Neo-medieval folk",
+  "kind": "missing",
+  "genres": [
+   "celticfolk",
+   "troubadour"
+  ],
+  "note": "Modern bands playing medieval and pagan-themed folk on period instruments, Germany and wider Europe, 1990s on.",
+  "sure": true
+ },
+ {
+  "term": "neo-progressive rock",
+  "show": "Neo-progressive rock",
+  "kind": "part",
+  "genres": [
+   "prog"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neo-psychedelia",
+  "show": "Neo-psychedelia",
+  "kind": "part",
+  "genres": [
+   "psych"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neo-rockabilly",
+  "show": "Neo-rockabilly",
+  "kind": "part",
+  "genres": [
+   "rocknroll"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "néo-trad",
+  "show": "Néo-trad",
+  "kind": "missing",
+  "genres": [
+   "celticdance"
+  ],
+  "note": "Quebec bands mixing traditional fiddle tunes, podorythmie and call-and-response songs with rock and pop, late 1990s on.",
+  "sure": true
+ },
+ {
+  "term": "neo-traditional country",
+  "show": "Neo-traditional country",
+  "kind": "missing",
+  "genres": [
+   "honkytonk",
+   "outlaw"
+  ],
+  "note": "Return to honky-tonk and western swing sounds in mainstream Nashville country, US, 1980s.",
+  "sure": true
+ },
+ {
+  "term": "neo-trance",
+  "show": "Neo-trance",
+  "kind": "part",
+  "genres": [
+   "trance"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neoclassical dark wave",
+  "show": "Neoclassical dark wave",
+  "kind": "missing",
+  "genres": [
+   "postpunk",
+   "ambient"
+  ],
+  "note": "Dark wave using orchestral instruments, choirs and ethereal female vocals, Europe and Australia, mid-1980s on.",
+  "sure": true
+ },
+ {
+  "term": "neoclassical metal",
+  "show": "Neoclassical metal",
+  "kind": "part",
+  "genres": [
+   "metal"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neoclassical new age",
+  "show": "Neoclassical new age",
+  "kind": "missing",
+  "genres": [
+   "postminimal",
+   "ambient"
+  ],
+  "note": "New-age music in classical forms for piano and orchestra, US and Europe, 1980s on.",
+  "sure": true
+ },
+ {
+  "term": "neoclassicism",
+  "show": "Neoclassicism",
+  "kind": "part",
+  "genres": [
+   "modernism"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neocrust",
+  "show": "Neocrust",
+  "kind": "part",
+  "genres": [
+   "punk"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neofolk",
+  "show": "Neofolk",
+  "kind": "missing",
+  "genres": [
+   "postpunk"
+  ],
+  "note": "Dark acoustic folk that grew out of post-industrial music, England, 1980s.",
+  "sure": true
+ },
+ {
+  "term": "neofolklore",
+  "show": "Neofolklore",
+  "kind": "missing",
+  "genres": [
+   "tonada",
+   "nuevacancion"
+  ],
+  "note": "Chilean vocal groups giving folk songs polished harmony arrangements, Santiago, early 1960s; forerunner of nueva canción.",
+  "sure": true
+ },
+ {
+  "term": "neon pop punk",
+  "show": "Neon pop punk",
+  "kind": "missing",
+  "genres": [
+   "punk",
+   "electropop"
+  ],
+  "note": "Pop punk with synths and glossy pop hooks, US, late 2000s.",
+  "sure": true
+ },
+ {
+  "term": "neoperreo",
+  "show": "Neoperreo",
+  "kind": "part",
+  "genres": [
+   "reggaeton"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neoromanticism",
+  "show": "Neoromanticism",
+  "kind": "part",
+  "genres": [
+   "romantic"
+  ],
+  "note": "20th-century composers returning to Romantic tonal language; placed in Romantic although later in date.",
+  "sure": false
+ },
+ {
+  "term": "nepali lok geet",
+  "show": "Nepali lok geet",
+  "kind": "group",
+  "genres": [
+   "dohori",
+   "tamangselo"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nerdcore",
+  "show": "Nerdcore",
+  "kind": "missing",
+  "genres": [
+   "conscious"
+  ],
+  "note": "Hip hop about computers, games and science fiction, US, 2000s.",
+  "sure": true
+ },
+ {
+  "term": "nerdcore techno",
+  "show": "Nerdcore techno",
+  "kind": "missing",
+  "genres": [
+   "hardstyle",
+   "rave"
+  ],
+  "note": "Very fast hardcore techno with anime and video-game samples, Japan, late 1990s on.",
+  "sure": true
+ },
+ {
+  "term": "neue deutsche todeskunst",
+  "show": "Neue Deutsche Todeskunst",
+  "kind": "missing",
+  "genres": [
+   "postpunk"
+  ],
+  "note": "German-language dark wave with theatrical recitation on death and philosophy, Germany, early 1990s.",
+  "sure": true
+ },
+ {
+  "term": "neurofunk",
+  "show": "Neurofunk",
+  "kind": "part",
+  "genres": [
+   "jungle"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "neurohop",
+  "show": "Neurohop",
+  "kind": "missing",
+  "genres": [
+   "brostep",
+   "jungle"
+  ],
+  "note": "Glitch hop at about 100 BPM with neurofunk's twisting bass sound design, 2010s.",
+  "sure": true
+ },
+ {
+  "term": "new age",
+  "show": "New age",
+  "kind": "missing",
+  "genres": [
+   "ambient",
+   "kankyo"
+  ],
+  "note": "Calm instrumental music for relaxation and meditation (synthesizers, piano, flute), US and Europe, 1970s on.",
+  "sure": true
+ },
+ {
+  "term": "new beat",
+  "show": "New beat",
+  "kind": "missing",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "note": "Slow, heavy Belgian club music from EBM and acid house, Belgium, 1987 to 1990.",
+  "sure": true
+ },
+ {
+  "term": "new complexity",
+  "show": "New complexity",
+  "kind": "part",
+  "genres": [
+   "modernism"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "new jazz",
+  "show": "New jazz",
+  "kind": "missing",
+  "genres": [
+   "rage",
+   "soundcloud"
+  ],
+  "note": "Underground SoundCloud trap offshoot named by rapper Lunchbox, US, about 2021. Only source: melodigging.com; the term is also used loosely for other jazz styles.",
+  "sure": false
+ },
+ {
+  "term": "new mexico music",
+  "show": "New Mexico music",
+  "kind": "missing",
+  "genres": [
+   "tejano",
+   "mariachi"
+  ],
+  "note": "Spanish-language popular music of New Mexico mixing ranchera, country and rock and roll, from the 1950s.",
+  "sure": true
+ },
+ {
+  "term": "new orleans blues",
+  "show": "New Orleans blues",
+  "kind": "part",
+  "genres": [
+   "rnb"
+  ],
+  "note": "Piano- and horn-led New Orleans blues overlaps New Orleans R&B; placed with rhythm and blues.",
+  "sure": false
+ },
+ {
+  "term": "new orleans r&b",
+  "show": "New Orleans R&B",
+  "kind": "part",
+  "genres": [
+   "rnb"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "new rave",
+  "show": "New rave",
+  "kind": "missing",
+  "genres": [
+   "bloghouse",
+   "postpunk"
+  ],
+  "note": "Indie rock bands with rave synths and glow-stick imagery, UK, 2006 to 2008.",
+  "sure": true
+ },
+ {
+  "term": "new romantic",
+  "show": "New romantic",
+  "kind": "part",
+  "genres": [
+   "synthpop"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "new york drill",
+  "show": "New York drill",
+  "kind": "part",
+  "genres": [
+   "ukdrill"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "ngâm thơ",
+  "show": "Ngâm thơ",
+  "kind": "missing",
+  "genres": [
+   "catru",
+   "quanho"
+  ],
+  "note": "Vietnamese sung recitation of poetry with zither or flute accompaniment.",
+  "sure": true
+ },
+ {
+  "term": "nhạc tiền chiến",
+  "show": "Nhạc tiền chiến",
+  "kind": "missing",
+  "genres": [
+   "nhacvang"
+  ],
+  "note": "Vietnam's first Western-style romantic songs, Hanoi, late 1930s and 1940s.",
+  "sure": true
+ },
+ {
+  "term": "night full-on",
+  "show": "Night full-on",
+  "kind": "missing",
+  "genres": [
+   "israelipsytrance",
+   "trance"
+  ],
+  "note": "Darker, faster branch of full-on psytrance, 2000s.",
+  "sure": true
+ },
+ {
+  "term": "nightcore",
+  "show": "Nightcore",
+  "kind": "missing",
+  "genres": [
+   "eurodance",
+   "hyperpop"
+  ],
+  "note": "Dance and pop tracks sped up and pitched up, from a Norwegian duo in 2002 to an internet remix style.",
+  "sure": true
+ },
+ {
+  "term": "nigun",
+  "show": "Nigun",
+  "kind": "missing",
+  "genres": [
+   "jewish",
+   "klezmer"
+  ],
+  "note": "Hasidic wordless devotional melody sung on syllables, Eastern Europe, 18th century on.",
+  "sure": true
+ },
+ {
+  "term": "nintendocore",
+  "show": "Nintendocore",
+  "kind": "missing",
+  "genres": [
+   "punk",
+   "thrash"
+  ],
+  "note": "Hardcore and metalcore mixed with chiptune and video-game sounds, US, early 2000s.",
+  "sure": true
+ },
+ {
+  "term": "nitzhonot",
+  "show": "Nitzhonot",
+  "kind": "part",
+  "genres": [
+   "israelipsytrance"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "njuup",
+  "show": "Njuup",
+  "kind": "missing",
+  "genres": [
+   "mbalax"
+  ],
+  "note": "Serer ritual song and drum tradition of Senegal; the root of mbalax.",
+  "sure": true
+ },
+ {
+  "term": "no melody trap",
+  "show": "No melody trap",
+  "kind": "missing",
+  "genres": [
+   "moderntrap"
+  ],
+  "note": "Trap beats made only of drums, 808s and percussive hits, Detroit and Flint underground, about 2020. Only source: melodigging.com.",
+  "sure": false
+ },
+ {
+  "term": "no wave",
+  "show": "No wave",
+  "kind": "part",
+  "genres": [
+   "postpunk"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nocturne",
+  "show": "Nocturne",
+  "kind": "skip",
+  "genres": [],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "noh",
+  "show": "Noh",
+  "kind": "missing",
+  "genres": [
+   "gagaku",
+   "japart"
+  ],
+  "note": "Music of Japanese noh theatre: chant with flute and three drums, from the 14th century.",
+  "sure": true
+ },
+ {
+  "term": "noiadance",
+  "show": "Noiadance",
+  "kind": "missing",
+  "genres": [
+   "funkcarioca",
+   "edm"
+  ],
+  "note": "Brazilian club style mixing Dutch house and moombahton with funk vocals, 2010s. Only source: melodigging.com.",
+  "sure": false
+ },
+ {
+  "term": "noise",
+  "show": "Noise",
+  "kind": "missing",
+  "genres": [
+   "japanoise"
+  ],
+  "note": "Music made of noise, feedback and distortion without melody or rhythm, worldwide, from the 1970s; our tree has only the Japanese scene.",
+  "sure": true
+ },
+ {
+  "term": "noise pop",
+  "show": "Noise pop",
+  "kind": "part",
+  "genres": [
+   "postpunk"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "noise rock",
+  "show": "Noise rock",
+  "kind": "part",
+  "genres": [
+   "postpunk"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "noisecore",
+  "show": "Noisecore",
+  "kind": "part",
+  "genres": [
+   "thrash"
+  ],
+  "note": "Extreme offshoot of hardcore punk and grindcore; placed with extreme metal for lack of a hardcore genre.",
+  "sure": false
+ },
+ {
+  "term": "noisegrind",
+  "show": "Noisegrind",
+  "kind": "part",
+  "genres": [
+   "thrash"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "non-music",
+  "show": "Non-music",
+  "kind": "skip",
+  "genres": [],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nortec",
+  "show": "Nortec",
+  "kind": "missing",
+  "genres": [
+   "norteno",
+   "techno"
+  ],
+  "note": "Electronic music built from norteño and banda samples, Tijuana, 1999.",
+  "sure": true
+ },
+ {
+  "term": "northern soul",
+  "show": "Northern soul",
+  "kind": "part",
+  "genres": [
+   "soul"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nóta",
+  "show": "Nóta",
+  "kind": "same",
+  "genres": [
+   "magyarnota"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nouveau zydeco",
+  "show": "Nouveau zydeco",
+  "kind": "part",
+  "genres": [
+   "zydeco"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nova cançó",
+  "show": "Nova cançó",
+  "kind": "missing",
+  "genres": [
+   "chanson",
+   "folkrev"
+  ],
+  "note": "Catalan-language singer-songwriter movement under Franco, Barcelona and Valencia, 1960s.",
+  "sure": true
+ },
+ {
+  "term": "novelty piano",
+  "show": "Novelty piano",
+  "kind": "part",
+  "genres": [
+   "ragtime"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "novo dub",
+  "show": "Novo dub",
+  "kind": "part",
+  "genres": [
+   "reggae"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nu disco",
+  "show": "Nu disco",
+  "kind": "missing",
+  "genres": [
+   "disco",
+   "frenchhouse"
+  ],
+  "note": "Disco and boogie revived with modern electronic production, Europe, 2000s.",
+  "sure": true
+ },
+ {
+  "term": "nu jazz",
+  "show": "Nu jazz",
+  "kind": "missing",
+  "genres": [
+   "fusion",
+   "triphop"
+  ],
+  "note": "Jazz playing combined with house, broken beat and downtempo electronics, Europe, late 1990s.",
+  "sure": true
+ },
+ {
+  "term": "nu metal",
+  "show": "Nu metal",
+  "kind": "missing",
+  "genres": [
+   "metal",
+   "grunge"
+  ],
+  "note": "Down-tuned metal with hip hop rhythms, rapping and turntables, California, mid-1990s.",
+  "sure": true
+ },
+ {
+  "term": "nu skool breaks",
+  "show": "Nu skool breaks",
+  "kind": "missing",
+  "genres": [
+   "bigbeat",
+   "rave"
+  ],
+  "note": "Dark, technical breakbeat with drum and bass sound design, London, late 1990s.",
+  "sure": true
+ },
+ {
+  "term": "nu style gabber",
+  "show": "Nu style gabber",
+  "kind": "missing",
+  "genres": [
+   "hardstyle",
+   "rave"
+  ],
+  "note": "Slower, heavier-kicked Dutch hardcore techno (mainstream hardcore), Netherlands, late 1990s on.",
+  "sure": true
+ },
+ {
+  "term": "nueva canción chilena",
+  "show": "Nueva canción chilena",
+  "kind": "part",
+  "genres": [
+   "nuevacancion"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nueva canción española",
+  "show": "Nueva canción española",
+  "kind": "missing",
+  "genres": [
+   "nuevacancion",
+   "folkrev"
+  ],
+  "note": "Spanish singer-songwriter protest song of the late Franco years, 1960s and 1970s.",
+  "sure": true
+ },
+ {
+  "term": "nueva cumbia chilena",
+  "show": "Nueva cumbia chilena",
+  "kind": "part",
+  "genres": [
+   "chileancumbia"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nuevo cancionero",
+  "show": "Nuevo cancionero",
+  "kind": "part",
+  "genres": [
+   "nuevacancion"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nuevo flamenco",
+  "show": "Nuevo flamenco",
+  "kind": "part",
+  "genres": [
+   "flamenco"
+  ],
+  "note": "",
+  "sure": true
+ },
+ {
+  "term": "nustyle",
+  "show": "Nustyle",
+  "kind": "part",
+  "genres": [
+   "hardstyle"
+  ],
+  "note": "Ambiguous: read as the melodic 'nu-style' phase of hardstyle; it can also mean nu style gabber.",
+  "sure": false
+ },
+ {
+  "term": "nwobhm",
+  "show": "NWOBHM",
+  "kind": "part",
+  "genres": [
+   "metal"
+  ],
+  "note": "",
+  "sure": true
+ }
+]
