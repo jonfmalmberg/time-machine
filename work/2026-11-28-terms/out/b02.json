@@ -1,0 +1,2045 @@
+[
+{
+"term": "bounce beat",
+"show": "Bounce beat",
+"kind": "missing",
+"genres": [
+"funk"
+],
+"note": "Faster, percussion-heavy style of go-go from Washington, D.C., from the early 2000s.",
+"sure": true
+},
+{
+"term": "bouncy techno",
+"show": "Bouncy techno",
+"kind": "missing",
+"genres": [
+"rave",
+"hardstyle"
+],
+"note": "Bouncing off-beat hardcore techno of Scotland and the Netherlands, early to mid 1990s.",
+"sure": true
+},
+{
+"term": "bouyon",
+"show": "Bouyon",
+"kind": "missing",
+"genres": [
+"cadencelypso",
+"soca"
+],
+"note": "Fast drum-machine carnival music of Dominica mixing cadence-lypso and jing ping, from the late 1980s.",
+"sure": true
+},
+{
+"term": "boyfriend country",
+"show": "Boyfriend country",
+"kind": "part",
+"genres": [
+"countrypop"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "bozlak",
+"show": "Bozlak",
+"kind": "part",
+"genres": [
+"turkfolk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "brass band",
+"show": "Brass band",
+"kind": "same",
+"genres": [
+"brass"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "brazilian bass",
+"show": "Brazilian bass",
+"kind": "missing",
+"genres": [
+"deephouse",
+"tropical"
+],
+"note": "Brazilian house style with deep, pulsing bass lines, from the mid 2010s (Alok).",
+"sure": true
+},
+{
+"term": "brazilian phonk",
+"show": "Brazilian phonk",
+"kind": "part",
+"genres": [
+"phonk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "break-in",
+"show": "Break-in",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "breakbeat",
+"show": "Breakbeat",
+"kind": "group",
+"genres": [
+"rave",
+"bigbeat",
+"jungle"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "breakbeat kota",
+"show": "Breakbeat kota",
+"kind": "missing",
+"genres": [
+"rave"
+],
+"note": "Fast Indonesian club breakbeat from the Kota nightlife district of Jakarta, 2000s onward.",
+"sure": true
+},
+{
+"term": "breakcore",
+"show": "Breakcore",
+"kind": "missing",
+"genres": [
+"jungle",
+"idm"
+],
+"note": "Very fast, chaotic chopped breakbeats with distortion and wild sampling, Europe and North America from the mid 1990s.",
+"sure": true
+},
+{
+"term": "breaks",
+"show": "Breaks",
+"kind": "group",
+"genres": [
+"bigbeat",
+"rave"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "breakstep",
+"show": "Breakstep",
+"kind": "missing",
+"genres": [
+"ukgarage",
+"dubstep"
+],
+"note": "Breakbeat-driven offshoot of UK garage in London around 2000, alongside early dubstep.",
+"sure": true
+},
+{
+"term": "brega calypso",
+"show": "Brega calypso",
+"kind": "missing",
+"genres": [
+"brega",
+"tecnobrega"
+],
+"note": "Fast, Caribbean-flavoured guitar brega from Belém, Pará, from the 1990s (Banda Calypso).",
+"sure": true
+},
+{
+"term": "brega funk",
+"show": "Brega funk",
+"kind": "missing",
+"genres": [
+"funkcarioca",
+"brega"
+],
+"note": "Recife dance music joining brega melodies to funk carioca beats, from the 2010s.",
+"sure": true
+},
+{
+"term": "briddim",
+"show": "Briddim",
+"kind": "part",
+"genres": [
+"brostep"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "brill building",
+"show": "Brill Building",
+"kind": "missing",
+"genres": [
+"tinpan",
+"doowop"
+],
+"note": "Professionally written New York teen pop of the late 1950s and early 1960s (Goffin and King, girl groups).",
+"sure": true
+},
+{
+"term": "brit funk",
+"show": "Brit funk",
+"kind": "part",
+"genres": [
+"funk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "britcore",
+"show": "Britcore",
+"kind": "missing",
+"genres": [
+"boombap"
+],
+"note": "Fast, hard British hip hop of the late 1980s and early 1990s.",
+"sure": true
+},
+{
+"term": "british blues",
+"show": "British blues",
+"kind": "missing",
+"genres": [
+"chicagoblues",
+"britbeat"
+],
+"note": "British electric blues bands modelled on Chicago blues, from the early 1960s (Alexis Korner, John Mayall).",
+"sure": true
+},
+{
+"term": "british brass band",
+"show": "British brass band",
+"kind": "part",
+"genres": [
+"brass"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "british folk rock",
+"show": "British folk rock",
+"kind": "missing",
+"genres": [
+"folkrev",
+"celticfolk"
+],
+"note": "Traditional British songs played by electric rock bands, from the late 1960s (Fairport Convention, Steeleye Span).",
+"sure": true
+},
+{
+"term": "british rhythm & blues",
+"show": "British rhythm & blues",
+"kind": "part",
+"genres": [
+"britbeat"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "broadband noise",
+"show": "Broadband noise",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "broken beat",
+"show": "Broken beat",
+"kind": "missing",
+"genres": [
+"ukgarage",
+"neosoul"
+],
+"note": "West London club music of the late 1990s with syncopated, off-kilter drums and jazz-funk harmony.",
+"sure": true
+},
+{
+"term": "broken transmission",
+"show": "Broken transmission",
+"kind": "part",
+"genres": [
+"vaporwave"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "brutal death metal",
+"show": "Brutal death metal",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "brutal prog",
+"show": "Brutal prog",
+"kind": "missing",
+"genres": [
+"prog"
+],
+"note": "Loud, dissonant, highly complex avant-garde rock from the US and Japan, 1990s onward.",
+"sure": true
+},
+{
+"term": "bubblegum bass",
+"show": "Bubblegum bass",
+"kind": "part",
+"genres": [
+"hyperpop"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "bubblegum dance",
+"show": "Bubblegum dance",
+"kind": "part",
+"genres": [
+"eurodance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "bubblegum pop",
+"show": "Bubblegum pop",
+"kind": "missing",
+"genres": [
+"teenpop",
+"britbeat"
+],
+"note": "Simple, upbeat producer-made pop for pre-teens in the US, 1967 to the early 1970s (The Archies, Ohio Express).",
+"sure": true
+},
+{
+"term": "bubbling",
+"show": "Bubbling",
+"kind": "missing",
+"genres": [
+"dancehall"
+],
+"note": "Sped-up dancehall style made by Dutch Antillean DJs in the Netherlands from the late 1980s.",
+"sure": true
+},
+{
+"term": "bubbling house",
+"show": "Bubbling house",
+"kind": "missing",
+"genres": [
+"house",
+"dancehall"
+],
+"note": "Dutch house offshoot of bubbling with its syncopated drum patterns, 2000s.",
+"sure": true
+},
+{
+"term": "buchiage trance",
+"show": "Buchiage trance",
+"kind": "part",
+"genres": [
+"trance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "budget rock",
+"show": "Budget rock",
+"kind": "part",
+"genres": [
+"garage"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "bulería",
+"show": "Bulería",
+"kind": "part",
+"genres": [
+"flamenco"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "bullerengue",
+"show": "Bullerengue",
+"kind": "missing",
+"genres": [
+"cumbia"
+],
+"note": "Afro-Colombian drum and call-and-response song led by women singers, from the Caribbean coast of Colombia and Panama's Darién.",
+"sure": true
+},
+{
+"term": "burmese classical",
+"show": "Burmese classical",
+"kind": "group",
+"genres": [
+"mahagita",
+"hsaingwaing"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "burmese mono",
+"show": "Burmese mono",
+"kind": "missing",
+"genres": [
+"burmesestereoandco",
+"mahagita"
+],
+"note": "Burmese popular song of the mid 20th century recorded in mono, blending Burmese melody with Western instruments, before the stereo era of the 1970s.",
+"sure": true
+},
+{
+"term": "burning spirits",
+"show": "Burning spirits",
+"kind": "part",
+"genres": [
+"punk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "burrakatha",
+"show": "Burrakatha",
+"kind": "missing",
+"genres": [],
+"note": "Sung and spoken storytelling of Andhra Pradesh and Telangana, India, with a lead narrator and two drummers.",
+"sure": true
+},
+{
+"term": "bytebeat",
+"show": "Bytebeat",
+"kind": "missing",
+"genres": [
+"idm"
+],
+"note": "Music generated by one-line computer formulas that output raw audio samples, online from 2011.",
+"sure": true
+},
+{
+"term": "c-pop",
+"show": "C-pop",
+"kind": "group",
+"genres": [
+"shidaiqu",
+"cantopop",
+"hokkienpop"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "c86",
+"show": "C86",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "cabaret",
+"show": "Cabaret",
+"kind": "group",
+"genres": [
+"weimarcabaret",
+"musichall"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "cabo zouk",
+"show": "Cabo zouk",
+"kind": "missing",
+"genres": [
+"zouk",
+"kizomba"
+],
+"note": "Cape Verdean zouk sung in Creole, made largely by the diaspora in Rotterdam and Paris from the late 1980s.",
+"sure": true
+},
+{
+"term": "cachaca",
+"show": "Cachaca",
+"kind": "missing",
+"genres": [
+"cumbia",
+"villera"
+],
+"note": "Paraguayan form of cumbia, popular from the 1990s.",
+"sure": true
+},
+{
+"term": "cajun",
+"show": "Cajun",
+"kind": "missing",
+"genres": [
+"zydeco"
+],
+"note": "French-language fiddle and accordion dance music of the Cajuns of south-west Louisiana, recorded from the 1920s.",
+"sure": true
+},
+{
+"term": "cakewalk",
+"show": "Cakewalk",
+"kind": "part",
+"genres": [
+"ragtime"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "čalgija",
+"show": "Čalgija",
+"kind": "missing",
+"genres": [
+"sevdah",
+"ottoman"
+],
+"note": "Ottoman-era urban ensemble music of Macedonia with clarinet, violin, oud and kanun.",
+"sure": true
+},
+{
+"term": "calipso venezolano",
+"show": "Calipso venezolano",
+"kind": "missing",
+"genres": [
+"calypso"
+],
+"note": "Calypso of El Callao, Venezuela, brought by Antillean migrants in the late 19th century, sung in Spanish and English patois.",
+"sure": true
+},
+{
+"term": "campus folk",
+"show": "Campus folk",
+"kind": "same",
+"genres": [
+"campusfolksong"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "canción melódica",
+"show": "Canción melódica",
+"kind": "part",
+"genres": [
+"balada"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "candombe beat",
+"show": "Candombe beat",
+"kind": "missing",
+"genres": [
+"candombe",
+"rockesp"
+],
+"note": "Uruguayan fusion of candombe drumming with beat rock, late 1960s and 1970s (El Kinto, Totem).",
+"sure": true
+},
+{
+"term": "cantata",
+"show": "Cantata",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "cante alentejano",
+"show": "Cante alentejano",
+"kind": "missing",
+"genres": [],
+"note": "Unaccompanied two-part choral singing of the Alentejo region of southern Portugal.",
+"sure": true
+},
+{
+"term": "canterbury scene",
+"show": "Canterbury scene",
+"kind": "part",
+"genres": [
+"prog"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "canto a lo poeta",
+"show": "Canto a lo poeta",
+"kind": "missing",
+"genres": [
+"tonada",
+"guajira"
+],
+"note": "Chilean rural sung poetry in ten-line décimas, sacred and secular, with guitarrón or guitar.",
+"sure": true
+},
+{
+"term": "canto cardenche",
+"show": "Canto cardenche",
+"kind": "missing",
+"genres": [
+"corrido"
+],
+"note": "Unaccompanied three-voice song of the Comarca Lagunera in northern Mexico, from the late 19th century.",
+"sure": true
+},
+{
+"term": "canto degli alpini",
+"show": "Canto degli alpini",
+"kind": "missing",
+"genres": [],
+"note": "Male-choir songs of the Italian Alpine troops and mountain regions, from the First World War on.",
+"sure": true
+},
+{
+"term": "cantonese opera",
+"show": "Cantonese opera",
+"kind": "part",
+"genres": [
+"kunqu"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "cantoria",
+"show": "Cantoria",
+"kind": "missing",
+"genres": [
+"baiao"
+],
+"note": "Improvised sung verse duels (repente) with viola guitars in north-eastern Brazil.",
+"sure": true
+},
+{
+"term": "cantu a chiterra",
+"show": "Cantu a chiterra",
+"kind": "missing",
+"genres": [],
+"note": "Sardinian solo singing with guitar, performed as contests in northern Sardinia.",
+"sure": true
+},
+{
+"term": "cantu a tenore",
+"show": "Cantu a tenore",
+"kind": "missing",
+"genres": [],
+"note": "Sardinian four-part male polyphony with guttural bass voices, from the Barbagia region.",
+"sure": true
+},
+{
+"term": "canzona",
+"show": "Canzona",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "canzone d'autore",
+"show": "Canzone d'autore",
+"kind": "same",
+"genres": [
+"cantautori"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "canzone neomelodica",
+"show": "Canzone neomelodica",
+"kind": "missing",
+"genres": [
+"napoletana",
+"canzone"
+],
+"note": "Neapolitan-dialect pop melodrama with keyboards, from Naples in the 1980s and 1990s.",
+"sure": true
+},
+{
+"term": "cape breton fiddling",
+"show": "Cape Breton fiddling",
+"kind": "part",
+"genres": [
+"celticdance"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "caporal",
+"show": "Caporal",
+"kind": "missing",
+"genres": [
+"morenadaanddiablad",
+"andean"
+],
+"note": "Bolivian carnival dance music for brass band, created in La Paz in 1969 from the saya.",
+"sure": true
+},
+{
+"term": "capriccio",
+"show": "Capriccio",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "carimbó",
+"show": "Carimbó",
+"kind": "missing",
+"genres": [
+"lundu"
+],
+"note": "Afro-indigenous drum dance music of Pará, northern Brazil, popularised on record in the 1970s.",
+"sure": true
+},
+{
+"term": "carnavalito",
+"show": "Carnavalito",
+"kind": "part",
+"genres": [
+"andean"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "carranga",
+"show": "Carranga",
+"kind": "missing",
+"genres": [
+"bambuco",
+"vallenato"
+],
+"note": "Peasant string-band music of Boyacá, Colombia, from the 1970s (Jorge Velosa).",
+"sure": true
+},
+{
+"term": "celtic",
+"show": "Celtic",
+"kind": "group",
+"genres": [
+"celticfolk",
+"celticdance",
+"bretonmusic"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "celtic chant",
+"show": "Celtic chant",
+"kind": "missing",
+"genres": [
+"gregorian"
+],
+"note": "Liturgical chant of the early medieval churches of Ireland and Britain, before Gregorian chant replaced it. [Placed from general knowledge; almost no repertoire survives, so the term may be used loosely.]",
+"sure": false
+},
+{
+"term": "celtic electronica",
+"show": "Celtic electronica",
+"kind": "missing",
+"genres": [
+"celticdance"
+],
+"note": "Irish and Scottish traditional tunes set to electronic dance beats, from the 1990s (Afro Celt Sound System, Martyn Bennett).",
+"sure": true
+},
+{
+"term": "celtic metal",
+"show": "Celtic metal",
+"kind": "missing",
+"genres": [
+"metal",
+"celticfolk"
+],
+"note": "Folk metal with Irish and Scottish melodies and instruments, from Ireland in the early 1990s (Cruachan, Primordial).",
+"sure": true
+},
+{
+"term": "celtic new age",
+"show": "Celtic new age",
+"kind": "missing",
+"genres": [
+"ambient",
+"celticfolk"
+],
+"note": "Soft, atmospheric new-age music on Irish and Scottish melodies, from the 1980s (Enya, Clannad).",
+"sure": true
+},
+{
+"term": "celtic punk",
+"show": "Celtic punk",
+"kind": "missing",
+"genres": [
+"punk",
+"celticdance"
+],
+"note": "Punk rock with Irish and Scottish folk tunes and instruments, from London in the early 1980s (The Pogues).",
+"sure": true
+},
+{
+"term": "celtic rock",
+"show": "Celtic rock",
+"kind": "missing",
+"genres": [
+"celticfolk",
+"bretonmusic"
+],
+"note": "Rock bands using Irish and Scottish traditional tunes and instruments, from the early 1970s (Horslips, Runrig).",
+"sure": true
+},
+{
+"term": "central asian throat singing",
+"show": "Central Asian throat singing",
+"kind": "same",
+"genres": [
+"throat"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chachachá",
+"show": "Chachachá",
+"kind": "part",
+"genres": [
+"mambo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chakacha",
+"show": "Chakacha",
+"kind": "missing",
+"genres": [
+"taarab",
+"ngoma"
+],
+"note": "Swahili women's wedding dance music of the Kenyan and Tanzanian coast, later taken up by pop bands.",
+"sure": true
+},
+{
+"term": "chamamé tropical",
+"show": "Chamamé tropical",
+"kind": "missing",
+"genres": [
+"chamame",
+"argentinecumbia"
+],
+"note": "Chamamé mixed with cumbia rhythm for dance halls in north-eastern Argentina, from the 1970s.",
+"sure": true
+},
+{
+"term": "chamarrita açoriana",
+"show": "Chamarrita açoriana",
+"kind": "missing",
+"genres": [],
+"note": "Traditional called couple dance and song of the Azores, Portugal.",
+"sure": true
+},
+{
+"term": "chamarrita rioplatense",
+"show": "Chamarrita rioplatense",
+"kind": "missing",
+"genres": [
+"chamame",
+"argfolk"
+],
+"note": "Folk dance song of Entre Ríos in Argentina, Uruguay and southern Brazil, descended from the Azorean chamarrita.",
+"sure": true
+},
+{
+"term": "chamber folk",
+"show": "Chamber folk",
+"kind": "part",
+"genres": [
+"indiefolk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chamber pop",
+"show": "Chamber pop",
+"kind": "missing",
+"genres": [
+"indiefolk",
+"postpunk"
+],
+"note": "Indie pop arranged with strings, horns and woodwinds, from the 1990s (The Divine Comedy, Belle and Sebastian).",
+"sure": true
+},
+{
+"term": "chanchona",
+"show": "Chanchona",
+"kind": "missing",
+"genres": [
+"cumbia"
+],
+"note": "String-band dance music of eastern El Salvador with violins, guitars and a large bass.",
+"sure": true
+},
+{
+"term": "changa tuki",
+"show": "Changa tuki",
+"kind": "missing",
+"genres": [
+"house"
+],
+"note": "Raw electronic dance music of the Caracas barrios, Venezuela, from the 1990s.",
+"sure": true
+},
+{
+"term": "change ringing",
+"show": "Change ringing",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "changjak gugak",
+"show": "Changjak gugak",
+"kind": "missing",
+"genres": [
+"kcourt",
+"koreanminyo"
+],
+"note": "Newly composed music for Korean traditional instruments, from the 1960s onward.",
+"sure": true
+},
+{
+"term": "changüí",
+"show": "Changüí",
+"kind": "missing",
+"genres": [
+"son"
+],
+"note": "Rural string and percussion dance music of Guantánamo, eastern Cuba, an older relative of son.",
+"sure": true
+},
+{
+"term": "chanson à texte",
+"show": "Chanson à texte",
+"kind": "part",
+"genres": [
+"chanson"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chanson française",
+"show": "Chanson française",
+"kind": "same",
+"genres": [
+"chanson"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chanson québécoise",
+"show": "Chanson québécoise",
+"kind": "missing",
+"genres": [
+"chanson"
+],
+"note": "French-language song of Quebec, from the chansonniers of the 1950s and 1960s (Félix Leclerc, Gilles Vigneault).",
+"sure": true
+},
+{
+"term": "chanson réaliste",
+"show": "Chanson réaliste",
+"kind": "part",
+"genres": [
+"chanson"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chaozhou xianshi",
+"show": "Chaozhou xianshi",
+"kind": "missing",
+"genres": [
+"jiangnansizhu",
+"guangdongmusic"
+],
+"note": "String ensemble music of the Chaozhou region of eastern Guangdong, China.",
+"sure": true
+},
+{
+"term": "chap hop",
+"show": "Chap hop",
+"kind": "missing",
+"genres": [
+"boombap"
+],
+"note": "Comic British hip hop in the persona of an Edwardian gentleman, from the late 2000s.",
+"sure": true
+},
+{
+"term": "character piece",
+"show": "Character piece",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "charanga",
+"show": "Charanga",
+"kind": "group",
+"genres": [
+"habanera",
+"mambo"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chazzanut",
+"show": "Chazzanut",
+"kind": "part",
+"genres": [
+"jewish"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chicago bop",
+"show": "Chicago bop",
+"kind": "missing",
+"genres": [
+"drill"
+],
+"note": "Bright, fast, Auto-Tuned Chicago dance rap of 2013 to 2015 (Sicko Mobb, DLow).",
+"sure": true
+},
+{
+"term": "chicago house",
+"show": "Chicago house",
+"kind": "part",
+"genres": [
+"house"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chicago polka",
+"show": "Chicago polka",
+"kind": "part",
+"genres": [
+"polka"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chicago soul",
+"show": "Chicago soul",
+"kind": "part",
+"genres": [
+"soul"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chicano rap",
+"show": "Chicano rap",
+"kind": "missing",
+"genres": [
+"gangsta",
+"gfunk"
+],
+"note": "Mexican-American hip hop from Los Angeles and the US Southwest, from about 1990 (Kid Frost, Cypress Hill).",
+"sure": true
+},
+{
+"term": "children's music",
+"show": "Children's music",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "chilena",
+"show": "Chilena",
+"kind": "missing",
+"genres": [
+"zamacueca"
+],
+"note": "Dance song of the Costa Chica of Guerrero and Oaxaca, Mexico, descended from the Chilean cueca brought in the 19th century.",
+"sure": true
+},
+{
+"term": "chillout",
+"show": "Chillout",
+"kind": "group",
+"genres": [
+"ambient",
+"triphop"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chillstep",
+"show": "Chillstep",
+"kind": "missing",
+"genres": [
+"dubstep",
+"futurebass"
+],
+"note": "Soft, melodic, atmospheric offshoot of dubstep, online from about 2010.",
+"sure": true
+},
+{
+"term": "chillsynth",
+"show": "Chillsynth",
+"kind": "part",
+"genres": [
+"synthwave"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chimayche",
+"show": "Chimayche",
+"kind": "missing",
+"genres": [
+"andean"
+],
+"note": "Festive mestizo song and dance of the Ancash highlands of Peru, close to the huayno. [Could not confirm from MusicBrainz or Wikipedia; description rests on the listings at melodigging.com. May belong inside Andean music.]",
+"sure": false
+},
+{
+"term": "chinese classical",
+"show": "Chinese classical",
+"kind": "group",
+"genres": [
+"yayue",
+"guqin",
+"jiangnansizhu",
+"guangdongmusic",
+"nanguan",
+"guoyue"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chinese literati music",
+"show": "Chinese literati music",
+"kind": "part",
+"genres": [
+"guqin"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "chinese revolutionary opera",
+"show": "Chinese revolutionary opera",
+"kind": "missing",
+"genres": [
+"peking"
+],
+"note": "Model operas (yangbanxi) of the Cultural Revolution, 1960s and 1970s, joining Peking opera singing to Western orchestra.",
+"sure": true
+},
+{
+"term": "chiptune",
+"show": "Chiptune",
+"kind": "missing",
+"genres": [
+"idm"
+],
+"note": "Music made with the sound chips of old computers and game consoles, from the 1980s.",
+"sure": true
+},
+{
+"term": "chöd",
+"show": "Chöd",
+"kind": "missing",
+"genres": [],
+"note": "Tibetan Buddhist ritual chant sung with hand drum, bell and thighbone trumpet. [Placed from general knowledge as a ritual chant practice; it may be better treated as not a movement.]",
+"sure": false
+},
+{
+"term": "chopper",
+"show": "Chopper",
+"kind": "missing",
+"genres": [
+"boombap"
+],
+"note": "Very fast-paced rapping style from the US Midwest, from the early 1990s (Twista, Tech N9ne). [A rapping technique as much as a movement; nearest genre is a loose fit.]",
+"sure": false
+},
+{
+"term": "choral symphony",
+"show": "Choral symphony",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "chotis madrileño",
+"show": "Chotis madrileño",
+"kind": "missing",
+"genres": [
+"zarzuela",
+"pasodoble"
+],
+"note": "Madrid's version of the schottische couple dance, played on barrel organ and in zarzuela, from the 1850s.",
+"sure": true
+},
+{
+"term": "christian hardcore",
+"show": "Christian hardcore",
+"kind": "missing",
+"genres": [
+"punk"
+],
+"note": "Hardcore punk with Christian lyrics, US from the 1980s.",
+"sure": true
+},
+{
+"term": "christian hip hop",
+"show": "Christian hip hop",
+"kind": "missing",
+"genres": [
+"contemporarychrist",
+"conscious"
+],
+"note": "Hip hop with Christian lyrics, US from the mid 1980s.",
+"sure": true
+},
+{
+"term": "christian metal",
+"show": "Christian metal",
+"kind": "missing",
+"genres": [
+"metal",
+"contemporarychrist"
+],
+"note": "Heavy metal with Christian lyrics, US and Sweden from the early 1980s (Stryper).",
+"sure": true
+},
+{
+"term": "christian rock",
+"show": "Christian rock",
+"kind": "part",
+"genres": [
+"contemporarychrist"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "christmas music",
+"show": "Christmas music",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "church music",
+"show": "Church music",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "chuscada",
+"show": "Chuscada",
+"kind": "part",
+"genres": [
+"andean"
+],
+"note": "A lively huayno variant of Ancash, Peru; placed from general knowledge, not confirmed on MusicBrainz or Wikipedia.",
+"sure": false
+},
+{
+"term": "chutney soca",
+"show": "Chutney soca",
+"kind": "part",
+"genres": [
+"chutney"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "cilokaq",
+"show": "Cilokaq",
+"kind": "missing",
+"genres": [
+"dangdut"
+],
+"note": "Sasak popular music of Lombok, Indonesia, with gambus lute, flute and drums. [Placed from general knowledge, not confirmed on MusicBrainz or Wikipedia.]",
+"sure": false
+},
+{
+"term": "cinematic classical",
+"show": "Cinematic classical",
+"kind": "part",
+"genres": [
+"filmscore"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "ciranda",
+"show": "Ciranda",
+"kind": "missing",
+"genres": [
+"baiao",
+"maracatu"
+],
+"note": "Circle-dance song of coastal Pernambuco, Brazil, with slow steady drum beat and call-and-response singing.",
+"sure": true
+},
+{
+"term": "circus march",
+"show": "Circus march",
+"kind": "part",
+"genres": [
+"brass"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "classic blues",
+"show": "Classic blues",
+"kind": "part",
+"genres": [
+"blues"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "classic country",
+"show": "Classic country",
+"kind": "group",
+"genres": [
+"country",
+"honkytonk",
+"nashvillesound",
+"outlaw"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "classic jazz",
+"show": "Classic jazz",
+"kind": "same",
+"genres": [
+"jazz"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "classic ragtime",
+"show": "Classic ragtime",
+"kind": "part",
+"genres": [
+"ragtime"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "classic rock",
+"show": "Classic rock",
+"kind": "group",
+"genres": [
+"britbeat",
+"psych",
+"prog",
+"metal",
+"softrock",
+"glamrock"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "classical",
+"show": "Classical",
+"kind": "group",
+"genres": [
+"medpoly",
+"renaiss",
+"baroque",
+"classical",
+"romantic",
+"impression",
+"modernism",
+"minimal",
+"postminimal",
+"opera"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "classical crossover",
+"show": "Classical crossover",
+"kind": "missing",
+"genres": [
+"opera"
+],
+"note": "Operatic or classical voices and players performing pop-styled material, from the 1990s (Andrea Bocelli, Sarah Brightman).",
+"sure": true
+},
+{
+"term": "cleveland-style polka",
+"show": "Cleveland-style polka",
+"kind": "part",
+"genres": [
+"polka"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "close harmony",
+"show": "Close harmony",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "club",
+"show": "Club",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "cocktail nation",
+"show": "Cocktail Nation",
+"kind": "missing",
+"genres": [
+"exotica"
+],
+"note": "1990s US revival of 1950s lounge, exotica and space-age pop (Combustible Edison).",
+"sure": true
+},
+{
+"term": "coco",
+"show": "Coco",
+"kind": "missing",
+"genres": [
+"baiao",
+"maracatu"
+],
+"note": "Afro-Brazilian circle dance song of the north-east with handclaps, stamping, ganzá and pandeiro.",
+"sure": true
+},
+{
+"term": "coke rap",
+"show": "Coke rap",
+"kind": "missing",
+"genres": [
+"trap",
+"boombap"
+],
+"note": "Hip hop centred on cocaine-dealing narratives, US East Coast and South, 1990s and 2000s (Raekwon, Clipse). [A lyrical theme more than a sound; could be treated as not a movement.]",
+"sure": false
+},
+{
+"term": "coldwave",
+"show": "Coldwave",
+"kind": "part",
+"genres": [
+"postpunk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "colindă",
+"show": "Colindă",
+"kind": "missing",
+"genres": [
+"romfolk"
+],
+"note": "Romanian and Moldovan ritual winter carols sung by groups going house to house.",
+"sure": true
+},
+{
+"term": "colour bass",
+"show": "Colour bass",
+"kind": "missing",
+"genres": [
+"brostep",
+"futurebass"
+],
+"note": "Bright, melodic, heavily harmonised dubstep, online from about 2020 (Chime, Ace Aura).",
+"sure": true
+},
+{
+"term": "comédie-ballet",
+"show": "Comédie-ballet",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "comedy",
+"show": "Comedy",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "comedy hip hop",
+"show": "Comedy hip hop",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "comedy rock",
+"show": "Comedy rock",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "comfy synth",
+"show": "Comfy synth",
+"kind": "missing",
+"genres": [
+"ambient"
+],
+"note": "Gentle, cosy lo-fi keyboard music that grew out of dungeon synth, online from 2019.",
+"sure": true
+},
+{
+"term": "compas",
+"show": "Compas",
+"kind": "same",
+"genres": [
+"kompa"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "complextro",
+"show": "Complextro",
+"kind": "missing",
+"genres": [
+"bloghouse",
+"brostep"
+],
+"note": "Electro house with rapidly cut, constantly changing bass sounds, around 2010 (Porter Robinson, Wolfgang Gartner).",
+"sure": true
+},
+{
+"term": "concert band",
+"show": "Concert band",
+"kind": "part",
+"genres": [
+"brass"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "concert spiritual",
+"show": "Concert spiritual",
+"kind": "part",
+"genres": [
+"spirituals"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "concertina band",
+"show": "Concertina band",
+"kind": "missing",
+"genres": [
+"brass"
+],
+"note": "Bands of massed concertinas playing marches and light music, northern England from the late 19th century. [Placed from general knowledge, not confirmed on MusicBrainz or Wikipedia.]",
+"sure": false
+},
+{
+"term": "concerto",
+"show": "Concerto",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "concerto for orchestra",
+"show": "Concerto for orchestra",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "concerto grosso",
+"show": "Concerto grosso",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "conducted improvisation",
+"show": "Conducted improvisation",
+"kind": "missing",
+"genres": [
+"freejazz"
+],
+"note": "Group improvisation shaped live by a conductor's hand signals, from the 1980s (Butch Morris, John Zorn's Cobra).",
+"sure": true
+},
+{
+"term": "conga",
+"show": "Conga",
+"kind": "missing",
+"genres": [
+"rumba"
+],
+"note": "Cuban carnival street music for marching comparsa groups, with conga drums, bells and cornet.",
+"sure": true
+},
+{
+"term": "conscious hip hop",
+"show": "Conscious hip hop",
+"kind": "same",
+"genres": [
+"conscious"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "contemporary christian",
+"show": "Contemporary Christian",
+"kind": "same",
+"genres": [
+"contemporarychrist"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "contemporary classical",
+"show": "Contemporary classical",
+"kind": "group",
+"genres": [
+"modernism",
+"concrete",
+"elektron",
+"minimal",
+"postminimal"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "contemporary country",
+"show": "Contemporary country",
+"kind": "group",
+"genres": [
+"countrypop",
+"brocountry"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "contemporary folk",
+"show": "Contemporary folk",
+"kind": "group",
+"genres": [
+"folkrev",
+"indiefolk"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "contemporary gospel",
+"show": "Contemporary gospel",
+"kind": "part",
+"genres": [
+"gospel"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "contemporary jazz",
+"show": "Contemporary jazz",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "contemporary r&b",
+"show": "Contemporary R&B",
+"kind": "group",
+"genres": [
+"crnb",
+"hiphopsoul",
+"y2krnb",
+"neosoul",
+"altrnb",
+"trapsoul"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "contenance angloise",
+"show": "Contenance angloise",
+"kind": "part",
+"genres": [
+"renaiss"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "contra",
+"show": "Contra",
+"kind": "missing",
+"genres": [
+"celticdance",
+"country"
+],
+"note": "Fiddle-led dance music for New England contra dancing, from the 18th century and revived in the 1970s.",
+"sure": true
+},
+{
+"term": "cool jazz",
+"show": "Cool jazz",
+"kind": "part",
+"genres": [
+"modjazz"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "coon song",
+"show": "Coon song",
+"kind": "missing",
+"genres": [
+"ragtime",
+"tinpan"
+],
+"note": "American popular songs of about 1880 to 1920 built on racist caricatures of Black people, often in ragtime rhythm.",
+"sure": true
+},
+{
+"term": "copla cajamarquina",
+"show": "Copla cajamarquina",
+"kind": "missing",
+"genres": [
+"andean"
+],
+"note": "Carnival verses sung to guitar and drum in Cajamarca, northern Peru. [Placed from general knowledge, not confirmed on MusicBrainz or Wikipedia.]",
+"sure": false
+},
+{
+"term": "corrido tumbado",
+"show": "Corrido tumbado",
+"kind": "same",
+"genres": [
+"tumbados"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "cosmic country",
+"show": "Cosmic country",
+"kind": "missing",
+"genres": [
+"outlaw",
+"psych"
+],
+"note": "Country mixed with psychedelic rock and soul, from late 1960s California (Gram Parsons).",
+"sure": true
+},
+{
+"term": "country and irish",
+"show": "Country and Irish",
+"kind": "missing",
+"genres": [
+"irishshow",
+"nashvillesound"
+],
+"note": "Irish blend of American country with Irish ballads and showband dance music, from the 1960s (Big Tom, Daniel O'Donnell).",
+"sure": true
+},
+{
+"term": "country blues",
+"show": "Country blues",
+"kind": "part",
+"genres": [
+"blues"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "country boogie",
+"show": "Country boogie",
+"kind": "missing",
+"genres": [
+"honkytonk",
+"rocknroll"
+],
+"note": "Country with boogie-woogie bass lines, US from the mid 1940s; a forerunner of rockabilly.",
+"sure": true
+},
+{
+"term": "country folk",
+"show": "Country folk",
+"kind": "missing",
+"genres": [
+"folkrev",
+"outlaw"
+],
+"note": "Singer-songwriter folk with country instrumentation, US from the late 1960s (John Prine, Townes Van Zandt).",
+"sure": true
+},
+{
+"term": "country gospel",
+"show": "Country gospel",
+"kind": "missing",
+"genres": [
+"country",
+"gospel"
+],
+"note": "Gospel songs in country style, from the rural white churches of the US South, recorded from the 1920s.",
+"sure": true
+},
+{
+"term": "country pop",
+"show": "Country pop",
+"kind": "group",
+"genres": [
+"nashvillesound",
+"countrypop"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "country rap",
+"show": "Country rap",
+"kind": "missing",
+"genres": [
+"brocountry",
+"southern"
+],
+"note": "Fusion of country and hip hop, US South from the 2000s (Bubba Sparxxx, Colt Ford).",
+"sure": true
+},
+{
+"term": "country rock",
+"show": "Country rock",
+"kind": "missing",
+"genres": [
+"softrock",
+"outlaw"
+],
+"note": "Rock bands using country songs, harmonies and pedal steel, from late 1960s California (The Byrds, Eagles).",
+"sure": true
+},
+{
+"term": "country soul",
+"show": "Country soul",
+"kind": "part",
+"genres": [
+"soul"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "country yodeling",
+"show": "Country yodeling",
+"kind": "part",
+"genres": [
+"country"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "countrypolitan",
+"show": "Countrypolitan",
+"kind": "part",
+"genres": [
+"nashvillesound"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "cowboy poetry",
+"show": "Cowboy poetry",
+"kind": "skip",
+"genres": [],
+"note": "",
+"sure": true
+},
+{
+"term": "cowpunk",
+"show": "Cowpunk",
+"kind": "missing",
+"genres": [
+"punk",
+"outlaw"
+],
+"note": "Punk mixed with country, from Los Angeles and the UK in the early 1980s (Jason and the Scorchers, Lone Justice).",
+"sure": true
+},
+{
+"term": "crack rock steady",
+"show": "Crack rock steady",
+"kind": "missing",
+"genres": [
+"punk",
+"twotone"
+],
+"note": "Ska mixed with crust punk, from New York's squat scene in the late 1980s and 1990s (Choking Victim).",
+"sure": true
+},
+{
+"term": "crime jazz",
+"show": "Crime jazz",
+"kind": "missing",
+"genres": [
+"modjazz",
+"filmscore"
+],
+"note": "Tense big-band and small-group jazz written for crime films and television, US, 1950s and 1960s (Peter Gunn).",
+"sure": true
+},
+{
+"term": "crossbreed",
+"show": "Crossbreed",
+"kind": "missing",
+"genres": [
+"jungle",
+"hardstyle"
+],
+"note": "Fusion of hardcore techno and drum and bass, the Netherlands from the late 2000s.",
+"sure": true
+},
+{
+"term": "crossover jazz",
+"show": "Crossover jazz",
+"kind": "missing",
+"genres": [
+"fusion"
+],
+"note": "Jazz blended with pop, R&B and funk for radio, US from the 1970s; the forerunner of smooth jazz.",
+"sure": true
+},
+{
+"term": "crossover prog",
+"show": "Crossover prog",
+"kind": "part",
+"genres": [
+"prog"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "crossover thrash",
+"show": "Crossover thrash",
+"kind": "part",
+"genres": [
+"thrash"
+],
+"note": "",
+"sure": true
+},
+{
+"term": "cruise",
+"show": "Cruise",
+"kind": "missing",
+"genres": [
+"afrobeats",
+"amapiano"
+],
+"note": "Fast Nigerian street dance music of looped freebeats and viral voice samples, Lagos, from about 2020. [Not on Wikipedia; description from okayafrica.com and daily.bandcamp.com.]",
+"sure": false
+}
+]
