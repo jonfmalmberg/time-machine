@@ -17,9 +17,9 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter Disp
 <script>
 const $=id=>document.getElementById(id), cl=x=>x<0?0:x>1?1:x, span=(t,a,b)=>cl((t-a)/(b-a)), band=(t,a,b,f=.35)=>Math.min(span(t,a,a+f),1-span(t,b-f,b)), out=x=>1-Math.pow(1-cl(x),3);
 const LAST=711, OFF=29, B=60/62, bt=b=>(b+1)*B, END=29.933333333333334;   // the video starts one beat before the voice (count 4); bt(b) is the time of beat b of the vocal phrases
-const on=(t,a,b)=>band(t,a-.04,b,.12);   // captions and cards change on the beat, quickly
+const on=(t,a,b)=>band(t,a-.17,b+.17,.35);   // soft fades, with the middle of each fade on the beat
 window.__set=async i=>{ const t=i/30, im=$('im'); im.src='app/'+String(Math.max(0,Math.min(i-OFF,LAST))).padStart(4,'0')+'.jpg'; await im.decode();
-  const ph=t<bt(0)-.001?0:1-span(t,bt(24)-.12,bt(24)); $('phone').style.opacity=ph; $('phone').style.transform='scale('+(0.975+0.025*out(span(t,bt(0),bt(0)+.25)))+')';
-  $('c1').style.opacity=on(t,.08,bt(3)); $('c2').style.opacity=on(t,bt(3),bt(5)+.7); $('c4').style.opacity=on(t,bt(9),bt(12)); $('c5').style.opacity=on(t,bt(12),bt(16)); $('c6').style.opacity=on(t,bt(16),bt(24));
-  $('end').style.opacity=Math.min(span(t,bt(24)-.04,bt(24)+.1),1-span(t,END-.5,END)); };
+  const ph=Math.min(span(t,bt(0)-.25,bt(0)+.25),1-span(t,bt(24)-.3,bt(24)+.05)); $('phone').style.opacity=ph; $('phone').style.transform='scale('+(0.975+0.025*out(span(t,bt(0)-.25,bt(0)+.45)))+')';
+  $('c1').style.opacity=Math.min(span(t,.05,.4),1-span(t,bt(3)-.17,bt(3)+.17)); $('c2').style.opacity=on(t,bt(3),bt(5)+.7); $('c4').style.opacity=on(t,bt(9),bt(12)); $('c5').style.opacity=on(t,bt(12),bt(16)); $('c6').style.opacity=on(t,bt(16),bt(24));
+  $('end').style.opacity=Math.min(span(t,bt(24)-.15,bt(24)+.3),1-span(t,END-.6,END)); };
 </script>

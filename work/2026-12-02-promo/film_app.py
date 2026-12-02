@@ -39,11 +39,11 @@ with sync_playwright() as pw:
         p.evaluate("teleportPick=()=>({y:1985,place:{k:'cty',iso:'JP'}})")
         ev={}
         def at(sec,js): ev.setdefault(round(sec*FPS),[]).append(js)
-        at(V(5)-.15,"__tapAt(...__c('#lsign'))"); at(V(5),"(()=>{ document.getElementById('lanon').click(); const l=document.getElementById('landing'); if(l) l.remove(); })()")   # the Google screen cannot be filmed: the film goes on as the app does after it
+        at(V(5)-.4,"__tapAt(...__c('#lsign'))"); at(V(5)-.22,"document.getElementById('lanon').click()")   # the tap comes early so the middle of the page's own fade falls on the beat   # the Google screen cannot be filmed: the film goes on as the app does after it
         at(V(7)-.15,"__tapAt(...__c('[data-hact=\"surprise\"]'))"); at(V(7),"document.querySelector('[data-hact=\"surprise\"]').click()")
-        HOLD=(V(7),V(11))
-        at(V(11)-.15,"__tapAt(...__c('#stmoment'))"); at(V(11),"(()=>{ if(!stPanelOpen) document.getElementById('stmoment').click(); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
-        at(V(11)+.1,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
+        HOLD=(V(7),V(11)-.2)
+        at(V(11)-.35,"__tapAt(...__c('#stmoment'))"); at(V(11)-.2,"(()=>{ if(!stPanelOpen) document.getElementById('stmoment').click(); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
+        at(V(11)-.1,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
         A=round(V(14)*FPS)
         for i in range(A):
             for js in ev.get(i,[]): p.evaluate(js)

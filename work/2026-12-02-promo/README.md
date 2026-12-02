@@ -21,3 +21,7 @@ Instagram's music picker snaps to beats near popular start points, so the owner 
 ## One beat before the voice; hard cuts (2 Dec, after the owner tried Instagram)
 
 Instagram's picker allows 30 s of a song. The video starts at 7.939 s into the owner's file, on count 4 of the bar before the voice (the guitar riff into the "one"), and lasts 29.93 s. Beats are counted from the voice's first beat: -1 the opening line alone, 0 the landing page cuts in, 3 Sign in (cut to Home), 5 Surprise me (cut to the map), 8 arrival, 9 the playlist, 12, 13, 14 the places, 16 the tree, 21 the tap on Baroque, 24 the closing card. To make the early changes land hard on the beat, the film removes the landing page at once on beat 3 (the app fades it over 0.45 s) and runs the page's clock at 0.94 speed during the flight so it leaves on beat 5 and arrives on beat 8. Captions switch on the beat in about a tenth of a second.
+
+## The result on the beat, not the tap (2 Dec, owner's correction)
+
+The hard cuts are gone: the app's own fades are back and captions fade over a third of a second. What sits on the beat is the visible change, so each tap comes early by the length of what it starts: Sign in 0.22 s before beat 3 (the middle of the landing page's 0.45 s fade is on the beat), the playlist button 0.2 s before beat 9 (the sheet is up on the beat), Surprise me on beat 5 itself (the map appears at once). The flight is still run at 0.94 speed to arrive on beat 8. Each caption and card fade has its middle on its beat.
