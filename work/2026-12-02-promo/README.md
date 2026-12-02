@@ -37,3 +37,5 @@ Bars are counted 1 2 3 4 from the voice's first beat. Bar 1: the landing page on
 ## Intro re-timed; a trimmed copy for Instagram (2 Dec)
 
 Bar 1 is now: the opening line on 1, the landing page on 2, Home on 4 (the first beat of the video, the 4 before the voice, is black). The rest is as in the layout above. Instagram plays the music about three quarters of a beat early once a story is posted, whatever its editor shows, so a second file has the first 22 frames (0.73 s) cut: `ffmpeg -i promo.mp4 -vf "trim=start_frame=22,setpts=PTS-STARTPTS" ...`. That copy is the one to post; the full one is the reference.
+
+Later the same day: the landing page is built afresh as it comes into view, so its globe swings round to the first place (Japan 1983) and settles, with the page's clock at 0.62 speed so the slowing takes the two beats; and the List card's arrival highlight is left out.
