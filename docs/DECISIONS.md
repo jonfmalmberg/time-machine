@@ -10,6 +10,11 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 - **Why the marks are in the database and the notes in a file:** the notes are the lead's and belong with the code; the marks are the owner's and must survive a rebuild.
 - **Not known:** the write path has only been run against the test stub, not with the owner's real account.
 
+### D48. Sound: remastered by default (owner, 2 Dec)
+- **Choice (owner):** the playlist prompt carries one of two instructions, chosen by a switch that is remembered on the device. Remastered, the default: the original artists' recordings in their best-sounding form, a remaster or restoration where one exists. As recorded: the original masters with the sound of their time. Both exclude covers, re-recordings and live versions unless that version was the hit. **Why (owner):** "most people myself included typically want to listen to 'remastered' or new versions of the songs rather than gramophone sound for old music."
+- **Choice (lead):** the switch is off for music older than recording (those prompts already ask for modern performances). The older phrase "in the original recordings" is taken out of the prompt, since the new sentence says it. The words describing where hits were heard follow the year: radio and records before 1955, radio and TV to 2005, YouTube and streaming charts from 2006.
+- **Not known:** whether Spotify's playlist feature obeys either instruction; it has not been tried on a real account. The sentence is English in every prompt language.
+
 ### D47. Old links follow today's rules; a shared link is kept through sign-in and offered on Home (owner, 28 Nov)
 - **Owner:** no special behaviour kept alive for links shared earlier. Someone not signed in who opens a link sees the landing page; the app remembers where they were going and offers it once they are in. The person wants the link, the owner wants a signed-in person: both are respected.
 - **Choice:** a link always names its view; one with a place or time and no view opens on the map with its songs. For someone not signed in, the link is kept for the tab, taken off the address, and shown on Home as "Sent to you" with "Take me there". Leaving the landing page and signing in both arrive at Home. A garbage link opens Home.

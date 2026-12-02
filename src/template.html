@@ -328,6 +328,7 @@ img.cv{width:100%;height:100%;object-fit:cover;display:block}
           <details class="stdet" id="stplabel"><summary class="rowb abrow"><span class="rmain"><b>AI playlist prompt</b><small>For Spotify's AI playlist. Written from these songs and the sounds of this place and time.</small></span><button class="lbtn primary" id="stcopy" type="button">Copy</button></summary>
             <div class="stdetb"><textarea id="stprompt" readonly rows="7"></textarea>
               <p class="fine"><span class="mono" id="stlen"></span></p>
+              <div class="stoptl"><span class="fine">Sound</span> <span id="stsnd"></span></div>
               <div class="stoptl"><span class="fine">Prompt language</span> <span id="stplang"></span></div>
               <div class="stoptl" id="stpnrow"><span class="fine">Names in the prompt</span> <span id="stpnames"></span></div></div></details>
           <button class="rowb abrow" id="stexact" type="button"><span class="rmain"><b>Exact playlist of these songs</b><small>Copies the song list and opens TuneMyMusic, which builds it in Spotify</small></span><span class="stout">↗</span></button>
@@ -684,6 +685,18 @@ const SC=DATA.scores, KNOWN=new Set(DATA.known), INDOC=new Set(DATA.indoc);
 const PROMPT_A="Please make me a playlist that takes me back in time to relive [GENRE] at its peak. You're the time machine, carrying me on a one way voyage forward through time. Ease me in with a few early tracks that set my feet in the era. Then drop me into the years when the sound owned the room and keep me there: the era is the trip, so fill it with the music that truly defined it, the songs people danced to, drove to and fell in love to back then, in the original recordings when possible. Only at the very end, bring me home the way a dream fades into morning, with a last glimpse or two of the present: well-known later songs that are the genre at heart, the hits that revived it, or famous modern tracks that sample or nod to it. Obscure new songs don't count; they would land me in an alternate present, not mine. If none truly fit, let the era have the last word. Below are intro and peak tracks to set out from. Play as many of them as feel right, but they are only the first steps: fill the rest of the voyage with everything else that belongs, and make it as long a trip as you can. Play everything in the order it happened, each song flowing into the next so I never feel the jump between years.";
 const PROMPT_B="Please make me a playlist that immerses me in [GENRE]. This music lived long before recording, so take me there through the finest performances and field recordings of today: the pieces and performers its own masters and listeners would call essential, not fusions or modern remakes. Open with something welcoming that sets the scene, then go deep into the heart of the tradition and stay there, letting the music unfold at its own pace. Mix the defining works with a few that show its range. Below are recordings to set out from. Play as many of them as feel right, then go well beyond them and let me stay as long as you can. Order everything so each piece flows into the next and nothing jars.";
 const usesB=id=>byId[id].year<1890;
+/* Which sound the prompt asks for (owner, 2 Dec): the same original performances either way, but 'clean' asks for the remastered
+   or restored release where one exists (the default: most people do not want gramophone hiss), and 'orig' asks for the
+   recording as first released. It does not apply where the prompt already asks for modern performances of music older than
+   recording. The sentence is English in every prompt language for now. */
+let SND='clean'; try{ SND=localStorage.getItem('wmft-snd')==='orig'?'orig':'clean'; }catch(e){}
+const SNDTXT={clean:"Use the original artists' recordings in their best-sounding form: where a remastered or restored version exists, play that one, not a worn or noisy transfer. No covers, re-recordings or live versions, unless that version was the hit.",
+  orig:"Use the original artists' recordings exactly as first released: the original masters, with the sound of their time, surface noise included. No remasters, remixes, re-recordings, covers or live versions, unless that version was the hit."};
+const sndApply=head=>head.replace(/, in the original recordings(?: when possible)?/,'')+' '+SNDTXT[SND];
+function sndToggle(applies){ return `<span class="plang" role="group" aria-label="Sound"><button type="button" data-snd="clean" aria-pressed="${SND==='clean'}"${applies?' title="The remastered or restored release where one exists"':' disabled'}>Remastered</button><button type="button" data-snd="orig" aria-pressed="${SND==='orig'}"${applies?' title="As first released, with the sound of its time"':' disabled'}>As recorded</button></span>${applies?'':'<span class="fine"> Not used here: this music is older than recording, so the prompt asks for today\'s performances.</span>'}`; }
+function setSnd(v){ SND=v==='orig'?'orig':'clean'; try{ localStorage.setItem('wmft-snd',SND); }catch(e){} try{ window.TRACK&&window.TRACK('sound',{to:SND}); }catch(e){}
+  refreshPromptBoxes(); stPanelUpdate(); }
+document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('.plang button[data-snd]'); if(!b||b.disabled) return; e.preventDefault(); e.stopPropagation(); setSnd(b.dataset.snd); });
 const PL=DATA.playlists||{};
 /* ---------- song and artist names: as listed, original script only, or romanized only ---------- */
 // lists hold a name either in one form or as "original script (romanized or international name)"; the switch picks which form goes into a prompt
@@ -715,11 +728,12 @@ function promptFor(id){
   const n=byId[id], d=DEFS[id], B=usesB(id), pl=PL[id], code=useLang(langOfMovement(id)), T=code?LT(code):null;
   const tpl=B?(T?T.genreB:PROMPT_B):(T?T.genreA:PROMPT_A), lab=k=>T?T.labels[k]:({intro:'Intro',peak:'Peak',recordings:'Recordings'})[k];
   const win=windowIn(code,d.window);
-  let head=tpl.replace('[GENRE]',`${n.name} (${n.place}, ${win})`);
+  const snd=h=>B?h:sndApply(h);
+  let head=snd(tpl.replace('[GENRE]',`${n.name} (${n.place}, ${win})`));
   if(pl && (pl.intro.length+pl.peak.length)>=4){
     let peak=pl.peak.slice(), intro=pl.intro.slice(), t;
     const build=()=>head+'\n\n'+[plLine(lab('intro'),intro),plLine(lab('peak'),peak)].filter(Boolean).join('\n');
-    if(build().length>2000) head=tpl.replace('[GENRE]',`${n.name} (${win})`); // drop the place before any track
+    if(build().length>2000) head=snd(tpl.replace('[GENRE]',`${n.name} (${win})`)); // drop the place before any track
     t=build(); while(t.length>2000&&(peak.length>2||intro.length>1)){ if(peak.length>2) peak.pop(); else intro.pop(); t=build(); }
     return t;
   }
@@ -752,7 +766,7 @@ function genrePanel(){
   gn.innerHTML=`${esc(d?d.window:fmtYear(n.year))} · ${esc(n.place)}`+(d?` · <b>${pl?ST[pl.status]:'Prompt from the reference tracks'}</b>${pl&&pl.note?'. '+esc(pl.note):''}`:' · <b>Pending</b>: no definition, reference tracks or playlist yet.');
   $('stplabel').hidden=!can; $('stprompt').hidden=!can; $('stcopy').hidden=!can; $('stsrc').innerHTML=''; $('stpmode').innerHTML='';
   if(can){ const txt=withPromptNames(()=>promptFor(id)); $('stprompt').value=txt; $('stlen').textContent=`${txt.length} characters`;
-    $('stplang').innerHTML=plangToggle(langOfMovement(id)); { const two=!!pl&&hasTwoForms([...pl.intro,...pl.peak]), xs=pl?[...pl.intro,...pl.peak]:[]; $('stnames').innerHTML=namesToggle(two,xs); $('stpnames').innerHTML=pnamesToggle(two,xs); $('stpnrow').hidden=!two; $('stmore').hidden=!two; if(!two) $('stmeta').hidden=true; } } else { $('stprompt').value=''; $('stnames').innerHTML=''; $('stmore').hidden=true; $('stmeta').hidden=true; }
+    $('stsnd').innerHTML=sndToggle(!usesB(id)); $('stplang').innerHTML=plangToggle(langOfMovement(id)); { const two=!!pl&&hasTwoForms([...pl.intro,...pl.peak]), xs=pl?[...pl.intro,...pl.peak]:[]; $('stnames').innerHTML=namesToggle(two,xs); $('stpnames').innerHTML=pnamesToggle(two,xs); $('stpnrow').hidden=!two; $('stmore').hidden=!two; if(!two) $('stmeta').hidden=true; } } else { $('stprompt').value=''; $('stnames').innerHTML=''; $('stmore').hidden=true; $('stmeta').hidden=true; }
   const li=xs=>xs.map(x=>songLi(x[0],x[1])).join('');
   const sec=(t,xs,tag,body)=>xs&&xs.length?`<details class="seedl" open><summary class="fine"><b>${t} (${xs.length})</b></summary><${tag}>${body||li(xs)}</${tag}></details>`:'';
   $('stlinks').innerHTML=((pl?(pl.intro||[]).length+(pl.peak||[]).length:(d?d.fits.length:0))?`<div class="sghead"><b>${pl?(pl.intro||[]).length+(pl.peak||[]).length:d.fits.length} songs</b>${playNote()}</div>`:'')+(pl?sec('Intro',pl.intro,'ol')+sec('Peak',pl.peak,'ol')+sec('Albums to listen to instead',pl.albums,'ul',pl.albums&&pl.albums.map(a=>`<li><span>${esc(a[0])} — <i>${esc(a[1])}</i></span> ${lkBtn(a[0],a[1])}</li>`).join(''))
@@ -1399,7 +1413,7 @@ function stPrompt(){
   const pick=L=>old?L.momentOld:(STP?(mode==='home'?(L.momentHome||L.momentRec):(L.momentHeard||L.momentRec)):L.momentRec);
   let head=T?fill(pick(T)):(STP||old?fill(pick(E)).replace('takes me to  in','takes me around the world in'):
     `Please make me a playlist that ${go} in ${when} and lets me live there for a while. Play what people ${there} were really listening to at that time, in the original recordings: the hits on the radio, the records at parties, the songs in cafés and on the street, the local sounds and the imports everyone loved, all released by ${fmtY(y1)}. Ease me in with the biggest songs of the moment, then wander through everything the world was loving, from the famous to the local favourites. Below are tracks from the sounds alive ${there} then, all released by ${fmtY(y1)}. They are only where the trip begins: play as many of them as feel right, then keep going and fill my whole stay with everything else that belongs there. Take me on as long a trip as you can, and don't bring me home early. Order everything so each song flows into the next and nothing jars.`);
-  if(!T&&STP&&!old&&y0===y1){ head=head.replace('(the radio hits, the dance and party favourites, the film songs, the evergreens everyone knew by heart)',`(that year's biggest hits on the radio, on TV, on YouTube and in the streaming charts, the dance and party favourites, and the regional and street sounds everyone was playing)`)
+  if(!T&&STP&&!old&&y0===y1){ head=head.replace('(the radio hits, the dance and party favourites, the film songs, the evergreens everyone knew by heart)',`(that year's biggest hits ${y1>=2006?'on the radio, on TV, on YouTube and in the streaming charts':y1>=1955?'on the radio and on TV':'on the radio and on records'}, the dance and party favourites, and the regional and street sounds everyone was playing)`)
       .replace('Start with the songs below, which were heard there then','Start with the songs below, which were the hits there that year').replace('the way someone who grew up there remembers it','the way someone who lived there then remembers that year')
       .replace('Mix the biggest local hits with the songs every local knew by heart','Mix that year\'s biggest local hits from every scene'); }
   if(!T&&STP&&!old&&STROLE){ const sub=(re,to)=>{ head=head.replace(re,to); };
@@ -1407,9 +1421,10 @@ function stPrompt(){
       sub('fill my whole stay with','fill the visit with'); sub("Take me on as long a trip as you can, and don't bring me home early. ",''); }
     else if(STROLE==='newcomer'){ sub(/the way someone who (grew up there remembers it|lived there then remembers that year)\./,'the way someone who had just moved there remembers it: what a newcomer heard on the radio, on television, at work and in the shops, the big songs everyone around them knew, not the deep local cuts.'); }
     else if(STROLE==='carry'){ sub(/that takes me to (.+?) in (.+?), made only of music from there:/,'of the music from $1 that people who had moved abroad kept playing at home in $2, the records and tapes they brought along and the new hits sent from home:'); sub('fill my whole stay with','fill it with'); } }
+  if(!old) head=sndApply(head);
   let list=picks.slice(0,PSEEDS), txt;   // the prompt carries a short seed list; the visitor's list is all of picks
   do{ txt=head+(list.length?`\n\n${T?T.labels[old?'pieces':'tracks']:(old?'Pieces':'Tracks')}: `+list.map(x=>`${nm(x[0])} - ${nm(x[1])}`).join('; '):''); if(txt.length<=2000) break; list.pop(); }while(list.length);
-  return {txt,cands,era,seeds:picks,own};
+  return {txt,cands,era,seeds:picks,own,old};
 }
 function stPanelUpdate(){
   if(GP!=null){ if(stPanelOpen) genrePanel(); return; }
@@ -1428,7 +1443,7 @@ function stPanelUpdate(){
   document.getElementById('stpeaks').innerHTML=chips.length?chips.map(c=>`<button type="button" data-id="${c.id}" title="${c.h>=.99?'At its peak':(STY<STD[c.id][0]?'On the rise':'Past its peak, still loved')}"${c.h>=.99?'':' class="anc"'}><i style="background:${stColor(c.id)}"></i>${esc(byId[c.id].name)}</button>`).join(''):'<span class="fine">Nothing on record here at this moment. Travel on, or pick another place.</span>';
   document.getElementById('stpeaks').querySelectorAll('button').forEach(b=>b.onclick=()=>select(b.dataset.id));
   const ta=document.getElementById('stprompt'); ta.value=txt; document.getElementById('stlen').textContent=`${txt.length} characters`;
-  document.getElementById('stplang').innerHTML=plangToggle(langOfPlace()); { const two=hasTwoForms(pr0.seeds||[]), $=k=>document.getElementById(k); $('stnames').innerHTML=namesToggle(two,pr0.seeds||[]); $('stpnames').innerHTML=pnamesToggle(two,pr0.seeds||[]); $('stpnrow').hidden=!two; $('stmore').hidden=!two; if(!two) $('stmeta').hidden=true; }
+  document.getElementById('stsnd').innerHTML=sndToggle(ESS?!usesB(FG.id):!pr0.old); document.getElementById('stplang').innerHTML=plangToggle(langOfPlace()); { const two=hasTwoForms(pr0.seeds||[]), $=k=>document.getElementById(k); $('stnames').innerHTML=namesToggle(two,pr0.seeds||[]); $('stpnames').innerHTML=pnamesToggle(two,pr0.seeds||[]); $('stpnrow').hidden=!two; $('stmore').hidden=!two; if(!two) $('stmeta').hidden=true; }
 
   const pr=stPrompt(), src=eraSource(), iso=placeIso(), key=iso&&(iso+'_'+decadeKey(STY));
   if(ESS) pr.seeds=pr0.seeds;

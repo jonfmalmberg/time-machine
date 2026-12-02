@@ -1,6 +1,26 @@
 {
  "rounds": [
   {
+   "id": "2026-12-02",
+   "date": "2026-12-02",
+   "title": "Sound switch on the playlist prompt",
+   "note": "One addition, pushed to the test site and released to the live site the same day at the owner's request.",
+   "items": [
+    {
+     "id": "s01",
+     "asked": "A switch on the Spotify prompt between remastered and original recordings, remastered as the default, with the prompt telling Spotify which to choose.",
+     "did": "Under the prompt, above Prompt language, a Sound switch: Remastered | As recorded. The choice is remembered on the device and changes one sentence of the prompt, for places and for genres. For music older than recording the switch is off with a note.",
+     "test": "Open France 1965, Songs, and read the last sentences of the prompt; switch to As recorded and read them again. Paste each into Spotify and listen for the difference on a pre-1950 place such as United States 1928. Not tried by me: whether Spotify obeys either sentence. The sentence stays in English when the prompt language is changed."
+    },
+    {
+     "id": "s02",
+     "asked": "(Found while doing this.) A 1965 prompt asked for hits 'on YouTube and in the streaming charts'.",
+     "did": "The words follow the year: radio and records before 1955, radio and TV from 1955 to 2005, YouTube and streaming charts from 2006.",
+     "test": "Compare the prompt for a place in 1930, 1975 and 2015."
+    }
+   ]
+  },
+  {
    "id": "2026-11-28-evening",
    "date": "2026-11-28",
    "title": "Evening round: arriving, Home, lists, Admin",

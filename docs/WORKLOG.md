@@ -2,6 +2,14 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-02 (sound switch; release 10)
+
+- Owner: a switch on the playlist prompt between remastered and original recordings, remastered the default (D48, roadmap 6.7); the same choice across the whole app later (6.8). Built in `src/template.html`; the prompt's words about where hits were heard now follow the year.
+- 29 Nov, by the owner: working records go in `work/`; screenshots are not kept; the helper's scheduled task is switched off; local side branches deleted, work is on local `dev`.
+- Release 10: `main` moved to `dev` at the owner's word ("Push stable parts or whole to prod"); `db/009_admin_usage_series.sql` run on the live database (two owner-only functions, no data changed). `db/010` stays dev only.
+- Review marks in the dev database: none. Helper branches h38 and h29 not yet read.
+- Tests run: data, layout, smoke, links, account. Untested: whether Spotify obeys the sound sentence; Google sign-in; the new pages on a real phone; `db/test.sh`.
+
 ## 2026-11-28 (other names in search; six new genres; missing styles ranked; release 9)
 
 - Owner: hold the stories as their own item; keep working without being asked; stage large runs. Stories parked in `paused/stories/`. Branch limit lifted by the owner; `CLAUDE.md` updated with his words.
