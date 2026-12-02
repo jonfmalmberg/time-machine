@@ -17,3 +17,7 @@ The owner asked for the sequence to follow the song's phrasing, a breather at th
 ## No lead-in (2 Dec, last)
 
 Instagram's music picker snaps to beats near popular start points, so the owner could not start two beats early. The video now starts at 8.907 s into his file, the first beat of the phrase where the voice enters, and lasts 30 beats, 29.03 s. Every beat number in the section above is two lower: Sign in on 3, Surprise me on 5, arrival on 8, the playlist on 9, the places on 12, 13 and 14, the tree on 16, the tap on Baroque on 21, the closing card on 24, the end on 30.
+
+## One beat before the voice; hard cuts (2 Dec, after the owner tried Instagram)
+
+Instagram's picker allows 30 s of a song. The video starts at 7.939 s into the owner's file, on count 4 of the bar before the voice (the guitar riff into the "one"), and lasts 29.93 s. Beats are counted from the voice's first beat: -1 the opening line alone, 0 the landing page cuts in, 3 Sign in (cut to Home), 5 Surprise me (cut to the map), 8 arrival, 9 the playlist, 12, 13, 14 the places, 16 the tree, 21 the tap on Baroque, 24 the closing card. To make the early changes land hard on the beat, the film removes the landing page at once on beat 3 (the app fades it over 0.45 s) and runs the page's clock at 0.94 speed during the flight so it leaves on beat 5 and arrives on beat 8. Captions switch on the beat in about a tenth of a second.

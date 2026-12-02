@@ -24,8 +24,8 @@ class Film:
         s.p.clock.install(); s.p.goto(PAGE+q,wait_until='domcontentloaded')
         s.p.wait_for_timeout(5000); s.p.clock.pause_at(s.p.evaluate('Date.now()')+500); s.p.wait_for_timeout(200)
         s.p.evaluate('(()=>{'+HELP+'})()'); s.acc=0.0
-    def step(s):
-        s.acc+=1000/FPS; ms=int(s.acc); s.acc-=ms; s.p.clock.run_for(ms); s.p.evaluate("__frame()")
+    def step(s,rate=1.0):
+        s.acc+=1000/FPS*rate; ms=int(s.acc); s.acc-=ms; s.p.clock.run_for(ms); s.p.evaluate("__frame()")
     def shot(s,n): s.p.screenshot(path=f'{O}/{n:04d}.jpg',type='jpeg',quality=92)
 
 n=0
@@ -39,9 +39,9 @@ with sync_playwright() as pw:
         p.evaluate("teleportPick=()=>({y:1985,place:{k:'cty',iso:'JP'}})")
         ev={}
         def at(sec,js): ev.setdefault(round(sec*FPS),[]).append(js)
-        at(V(5)-.15,"__tapAt(...__c('#lsign'))"); at(V(5),"document.getElementById('lanon').click()")   # the Google screen cannot be filmed: the film goes on as the app does after it
-        at(V(7),"__tapAt(...__c('[data-hact=\"surprise\"]'))"); at(V(7)+.15,"document.querySelector('[data-hact=\"surprise\"]').click()")
-        HOLD=(V(7)+.15,V(11))
+        at(V(5)-.15,"__tapAt(...__c('#lsign'))"); at(V(5),"(()=>{ document.getElementById('lanon').click(); const l=document.getElementById('landing'); if(l) l.remove(); })()")   # the Google screen cannot be filmed: the film goes on as the app does after it
+        at(V(7)-.15,"__tapAt(...__c('[data-hact=\"surprise\"]'))"); at(V(7),"document.querySelector('[data-hact=\"surprise\"]').click()")
+        HOLD=(V(7),V(11))
         at(V(11)-.15,"__tapAt(...__c('#stmoment'))"); at(V(11),"(()=>{ if(!stPanelOpen) document.getElementById('stmoment').click(); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
         at(V(11)+.1,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
         A=round(V(14)*FPS)
@@ -49,7 +49,7 @@ with sync_playwright() as pw:
             for js in ev.get(i,[]): p.evaluate(js)
             if V(12.1)*FPS<=i<V(13.5)*FPS:   # the list is scrolled a little, as a finger would
                 p.evaluate("(u)=>{ const P=document.getElementById('stpanel'); const c=[P,...P.querySelectorAll('*')].find(e=>e.scrollHeight>e.clientHeight+40&&getComputedStyle(e).overflowY!='visible'&&getComputedStyle(e).overflowY!='hidden'); if(c){ const e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; c.scrollTop=150*e; } }",(i-V(12.1)*FPS)/(1.4*B*FPS))
-            f.step()
+            f.step(2.4/(3*B-0.35) if (V(7)+.35)*FPS<=i<V(10)*FPS else 1.0)
             if i>V(7)*FPS: p.evaluate("(()=>{ const r=document.querySelector('.reshuf'); if(r&&!r.hidden) r.hidden=true; })()")
             if HOLD[0]*FPS<=i<HOLD[1]*FPS-1: p.evaluate("(()=>{ if(stPanelOpen){ stPanelOpen=false; stBarUI(); } })()")   # the film's own, slightly longer wait before the playlist
             f.shot(n); n+=1
