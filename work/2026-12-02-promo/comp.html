@@ -5,18 +5,19 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter Disp
 #phone{position:absolute;left:135px;top:300px;width:810px;height:1440px;border-radius:64px;overflow:hidden;box-shadow:0 0 0 2px var(--line),0 40px 120px rgba(0,0,0,.6);background:#000}
 #phone img{display:block;width:810px;height:1440px}
 .cap{position:absolute;left:70px;right:70px;top:168px;height:112px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;font-size:54px;letter-spacing:-.02em;line-height:1.1;opacity:0}
-#c1{font-size:76px;font-weight:700}
+#c1{font-size:66px;font-weight:700}#c6{font-size:50px}
 #end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;text-align:center}
 #end b{font-size:88px;font-weight:700;letter-spacing:-.03em;line-height:1.05}#end b span{color:var(--blue)}
+#end u{text-decoration:none;font-size:44px;font-weight:600;letter-spacing:-.01em}
 #end i{font-style:normal;font-size:30px;color:var(--dim);font-weight:500}
 </style><div id="stage"><div id="phone"><img id="im"></div>
-<div class="cap" id="c1">Where. When.</div><div class="cap" id="c2">What they were listening to.</div><div class="cap" id="c3">Every sound, and where it came from.</div>
-<div id="end"><b>World Music<br><span>Time Machine</span></b><i>time-machine.jon-f-malmberg.workers.dev</i></div></div>
+<div class="cap" id="c1">Travel the world by ear.</div><div class="cap" id="c2">Any place. Any year.</div><div class="cap" id="c4">Hear what they were playing.</div><div class="cap" id="c5">Then go somewhere else.</div><div class="cap" id="c6">Meet the relatives of your favorite sound.</div>
+<div id="end"><b>World Music<br><span>Time Machine</span></b><u>Where to first?</u><i>time-machine.jon-f-malmberg.workers.dev</i></div></div>
 <script>
 const $=id=>document.getElementById(id), cl=x=>x<0?0:x>1?1:x, span=(t,a,b)=>cl((t-a)/(b-a)), band=(t,a,b,f=.35)=>Math.min(span(t,a,a+f),1-span(t,b-f,b)), out=x=>1-Math.pow(1-cl(x),3);
 const LAST=575;
 window.__set=async i=>{ const t=i/30, im=$('im'); im.src='app/'+String(Math.min(i,LAST)).padStart(4,'0')+'.jpg'; await im.decode();
   const ph=1-span(t,18.95,19.3); $('phone').style.opacity=ph; $('phone').style.transform='scale('+(0.97+0.03*Math.min(out(span(t,0,.7)),ph))+')';
-  $('c1').style.opacity=band(t,.3,2.5); $('c2').style.opacity=band(t,8.4,10.7); $('c3').style.opacity=band(t,14.1,18.9);
+  $('c1').style.opacity=band(t,.3,2.6); $('c2').style.opacity=band(t,3.0,4.7); $('c4').style.opacity=band(t,8.4,10.7); $('c5').style.opacity=band(t,10.9,13.7); $('c6').style.opacity=band(t,14.1,18.9);
   $('end').style.opacity=Math.min(span(t,19.2,19.7),1-span(t,20.9,21.2)); };
 </script>
