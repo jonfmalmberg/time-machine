@@ -4,6 +4,8 @@ from playwright.sync_api import sync_playwright
 PAGE='file://'+os.path.abspath('dist/index.html'); O=sys.argv[1]; os.makedirs(O,exist_ok=True)
 FPS=30
 B=60/62.0   # one beat of the song (62 beats a minute); the film's events sit on beats
+D=2*B-0.6   # the app film starts this long into the video (the video opens with two beats of music before the voice)
+V=lambda beats: beats*B-D   # app-film time of a video beat
 HELP="""
 window.__ring=document.createElement('div'); __ring.style.cssText='position:fixed;z-index:99999;pointer-events:none;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.28);border:2px solid rgba(255,255,255,.85);opacity:0;left:0;top:0';
 document.body.appendChild(__ring); window.__tap=null;
@@ -37,25 +39,25 @@ with sync_playwright() as pw:
         p.evaluate("teleportPick=()=>({y:1985,place:{k:'cty',iso:'JP'}})")
         ev={}
         def at(sec,js): ev.setdefault(round(sec*FPS),[]).append(js)
-        at(3*B-.15,"__tapAt(...__c('#lsign'))"); at(3*B,"document.getElementById('lanon').click()")   # the Google screen cannot be filmed: the film goes on as the app does after it
-        at(5*B,"__tapAt(...__c('[data-hact=\"surprise\"]'))"); at(5*B+.15,"document.querySelector('[data-hact=\"surprise\"]').click()")
-        HOLD=(5*B+.15,9*B)
-        at(9*B-.15,"__tapAt(...__c('#stmoment'))"); at(9*B,"(()=>{ if(!stPanelOpen) document.getElementById('stmoment').click(); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
-        at(9*B+.1,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
-        A=round(13*B*FPS)
+        at(V(5)-.15,"__tapAt(...__c('#lsign'))"); at(V(5),"document.getElementById('lanon').click()")   # the Google screen cannot be filmed: the film goes on as the app does after it
+        at(V(7),"__tapAt(...__c('[data-hact=\"surprise\"]'))"); at(V(7)+.15,"document.querySelector('[data-hact=\"surprise\"]').click()")
+        HOLD=(V(7)+.15,V(11))
+        at(V(11)-.15,"__tapAt(...__c('#stmoment'))"); at(V(11),"(()=>{ if(!stPanelOpen) document.getElementById('stmoment').click(); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
+        at(V(11)+.1,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
+        A=round(V(14)*FPS)
         for i in range(A):
             for js in ev.get(i,[]): p.evaluate(js)
-            if 9.9*FPS<=i<11.3*FPS:   # the list is scrolled a little, as a finger would
-                p.evaluate("(u)=>{ const P=document.getElementById('stpanel'); const c=[P,...P.querySelectorAll('*')].find(e=>e.scrollHeight>e.clientHeight+40&&getComputedStyle(e).overflowY!='visible'&&getComputedStyle(e).overflowY!='hidden'); if(c){ const e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; c.scrollTop=150*e; } }",(i-9.9*FPS)/(1.4*FPS))
+            if V(12.1)*FPS<=i<V(13.5)*FPS:   # the list is scrolled a little, as a finger would
+                p.evaluate("(u)=>{ const P=document.getElementById('stpanel'); const c=[P,...P.querySelectorAll('*')].find(e=>e.scrollHeight>e.clientHeight+40&&getComputedStyle(e).overflowY!='visible'&&getComputedStyle(e).overflowY!='hidden'); if(c){ const e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; c.scrollTop=150*e; } }",(i-V(12.1)*FPS)/(1.4*B*FPS))
             f.step()
-            if i>4.5*FPS: p.evaluate("(()=>{ const r=document.querySelector('.reshuf'); if(r&&!r.hidden) r.hidden=true; })()")
+            if i>V(7)*FPS: p.evaluate("(()=>{ const r=document.querySelector('.reshuf'); if(r&&!r.hidden) r.hidden=true; })()")
             if HOLD[0]*FPS<=i<HOLD[1]*FPS-1: p.evaluate("(()=>{ if(stPanelOpen){ stPanelOpen=false; stBarUI(); } })()")   # the film's own, slightly longer wait before the playlist
             f.shot(n); n+=1
         meta['map']=[0,n]; print('map',n,f.errs, p.evaluate("[PLKEY(STP),STY,stPanelOpen,TP==null]")); p.close()
     # ---- three more places: stills, shown as cuts ----
     if which in('all','cuts'):
         for ci,q in enumerate(['?v=map&p=cty:BR&y=1972&s=0&pl=1','?v=map&p=cty:FR&y=1965&s=0&pl=1','?v=map&p=cty:US&y=1969&s=0&pl=1']):
-            n=round((13+ci)*B*FPS); n1=round((14+ci)*B*FPS)
+            n=round(V([14,15,16][ci])*FPS); n1=round(V([15,16,18][ci])*FPS)
             f=Film(ctx,q); p=f.p
             p.evaluate("(()=>{ flyTo(placeLL(),Math.max(7,pxPerDeg()),30); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
             for _ in range(20): f.step()
@@ -64,15 +66,15 @@ with sync_playwright() as pw:
             print('cut',q,f.errs); p.close()
     # ---- scene B: the tree. Zoom in on city pop as two fingers would, then tap it ----
     if which in('all','tree'):
-        n=round(16*B*FPS)
+        n=round(V(18)*FPS)
         f=Film(ctx,'?v=tree'); p=f.p; G='baroque'
-        T=round(5.4*FPS)
+        T=round((8*B+0.5)*FPS)
         for i in range(T):
             t=i/FPS
-            if 0.5*B<=t<3*B:
-                p.evaluate("(g)=>{ const b=box(); setScale(s*1.0461,SX(g),SY(g)); tx+=(b.clientWidth*.3-SX(g))*.07; ty+=(b.clientHeight*.5-SY(g))*.07; clampView(); render(); }",G)
-            if i==round((3*B-.15)*FPS): p.evaluate("(g)=>__tapAt(SX(g)+box().getBoundingClientRect().left,SY(g)+box().getBoundingClientRect().top)",G)
-            if i==round(3*B*FPS): p.evaluate("(g)=>select(g)",G)
+            if 1*B<=t<4*B:
+                p.evaluate("(g)=>{ const b=box(); setScale(s*1.0398,SX(g),SY(g)); tx+=(b.clientWidth*.3-SX(g))*.07; ty+=(b.clientHeight*.5-SY(g))*.07; clampView(); render(); }",G)
+            if i==round((5*B-.15)*FPS): p.evaluate("(g)=>__tapAt(SX(g)+box().getBoundingClientRect().left,SY(g)+box().getBoundingClientRect().top)",G)
+            if i==round(5*B*FPS): p.evaluate("(g)=>select(g)",G)
             f.step(); f.shot(n); n+=1
         print('tree',n,f.errs, p.evaluate("s")); p.close()
     b.close()
