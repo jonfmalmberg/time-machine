@@ -25,3 +25,7 @@ Instagram's picker allows 30 s of a song. The video starts at 7.939 s into the o
 ## The result on the beat, not the tap (2 Dec, owner's correction)
 
 The hard cuts are gone: the app's own fades are back and captions fade over a third of a second. What sits on the beat is the visible change, so each tap comes early by the length of what it starts: Sign in 0.22 s before beat 3 (the middle of the landing page's 0.45 s fade is on the beat), the playlist button 0.2 s before beat 9 (the sheet is up on the beat), Surprise me on beat 5 itself (the map appears at once). The flight is still run at 0.94 speed to arrive on beat 8. Each caption and card fade has its middle on its beat.
+
+## Major changes on counts 1 and 3 (2 Dec, owner)
+
+Counting each bar 1 2 3 4 from the voice's first beat, every screen change now falls on a 1 or a 3: bar 1: the landing page on 1, Home on 3; bar 2: the map on 1, the flight arrives on 4 (the end of a movement, not a screen change); bar 3: the playlist on 1, Brazil on 3; bar 4: France on 1, the United States on 3; bar 5: the tree on 1, then the zoom; bar 6: Baroque lights up on 1; bar 7: the closing card on 1. This replaces the earlier beat lists.

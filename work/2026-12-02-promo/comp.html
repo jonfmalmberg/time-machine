@@ -20,6 +20,6 @@ const LAST=711, OFF=29, B=60/62, bt=b=>(b+1)*B, END=29.933333333333334;   // the
 const on=(t,a,b)=>band(t,a-.17,b+.17,.35);   // soft fades, with the middle of each fade on the beat
 window.__set=async i=>{ const t=i/30, im=$('im'); im.src='app/'+String(Math.max(0,Math.min(i-OFF,LAST))).padStart(4,'0')+'.jpg'; await im.decode();
   const ph=Math.min(span(t,bt(0)-.25,bt(0)+.25),1-span(t,bt(24)-.3,bt(24)+.05)); $('phone').style.opacity=ph; $('phone').style.transform='scale('+(0.975+0.025*out(span(t,bt(0)-.25,bt(0)+.45)))+')';
-  $('c1').style.opacity=Math.min(span(t,.05,.4),1-span(t,bt(3)-.17,bt(3)+.17)); $('c2').style.opacity=on(t,bt(3),bt(5)+.7); $('c4').style.opacity=on(t,bt(9),bt(12)); $('c5').style.opacity=on(t,bt(12),bt(16)); $('c6').style.opacity=on(t,bt(16),bt(24));
+  $('c1').style.opacity=Math.min(span(t,.05,.4),1-span(t,bt(2)-.17,bt(2)+.17)); $('c2').style.opacity=on(t,bt(2),bt(6)); $('c4').style.opacity=on(t,bt(8),bt(10)); $('c5').style.opacity=on(t,bt(10),bt(16)); $('c6').style.opacity=on(t,bt(16),bt(24));
   $('end').style.opacity=Math.min(span(t,bt(24)-.15,bt(24)+.3),1-span(t,END-.6,END)); };
 </script>
