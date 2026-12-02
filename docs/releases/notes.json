@@ -1,6 +1,32 @@
 {
  "rounds": [
   {
+   "id": "2026-12-02-b",
+   "date": "2026-12-02",
+   "title": "Made there by default; shuffle on the map",
+   "note": "From the owner's comments on the promo video. On the test site only.",
+   "items": [
+    {
+     "id": "t01",
+     "asked": "Made there should be the default: We Are the World showed in Japan 1985.",
+     "did": "A place now means Made there. Heard there is still in the place filter. Where we have nothing made there but have what was heard, the list shows Heard there and says so.",
+     "test": "Open Japan 1985: the pill reads 'Japan made here' and the list has no foreign songs. Open Belgium 1985: the subtitle says Heard there, with the reason. Switch to Heard here in the place filter and copy the link: it carries pm=heard. Not tried by me on a real phone."
+    },
+    {
+     "id": "t02",
+     "asked": "A City pop pill showed over the map after a shuffle to a place.",
+     "did": "A shuffle on the map no longer selects a genre. On the tree it still travels to a genre and selects it.",
+     "test": "On the map: shuffle, Teleport. Expect the place and year pills only."
+    },
+    {
+     "id": "t03",
+     "asked": "Promo video.",
+     "did": "Third cut: Made there list, no genre pill, the tree zooms to Baroque.",
+     "test": "The file sent in the chat. In the film the shuffle is fixed to Japan 1985 and the playlist is held shut until arrival; the app itself opens it as the flight starts (roadmap 6.11 asks whether it should wait)."
+    }
+   ]
+  },
+  {
    "id": "2026-12-02",
    "date": "2026-12-02",
    "title": "Sound switch on the playlist prompt",

@@ -2,7 +2,7 @@
      v   view (tree is the default)            p   place, the key form PLKEY makes (cty:JP, reg:eur, city:JP:Osaka, multi:cty:JP+reg:eur)
      y   year (2026 is the default)            s   stay: years either side (0 = just that year), until, or from:<year>
      g   genre filter, the key form GKEY makes tm  made: "born then" instead of "alive then"
-     pm  made: "made here" instead of "heard here"     m   home: playlist "made there" instead of "heard there"
+     pm  heard: "heard here" instead of the default, "made here"
      pl  1 = the place-and-time playlist panel is open; a genre id = that genre's playlist is open
      sel the selected genre (left out when pl already names it)
      jk  on the Journey tab, the kind of journey when it is not the course (life, hist, trav, disc)
@@ -45,7 +45,7 @@ function state(){ const o={}, v=curView();
   if(STY!==T1) o.y=String(STY);
   if(STFROM===T0){ /* until: the default stay */ } else if(STFROM!=null) o.s='from:'+STFROM; else o.s=String(STSPAN);
   const gk=genreKey(FG); if(gk) o.g=gk;
-  if(FTM==='made') o.tm='made'; if(FPL==='made') o.pm='made'; if(PMODE==='home') o.m='home';
+  if(FTM==='made') o.tm='made'; if(FPL==='heard'&&STP) o.pm='heard';
   if(panelShown()) o.pl=GP!=null?GP:'1';
   if(selected&&o.pl!==selected) o.sel=selected;
   if(v==='journey'&&window.JOURNEY&&window.JOURNEY.link){ try{ const j=window.JOURNEY.link(); if(j.kind!=='course') o.jk=j.kind; else if(j.ch!=null) o.jc=String(j.ch+1); }catch(e){} }
@@ -69,8 +69,7 @@ function applyLink(){ const q=readQuery(), used={};
   if(stay){ if(stay[0]==='from') setStay('from',Math.min(stay[1],STY)); else setStay(stay[0]); used.s=q.s; }
   if(g){ FG=g; used.g=genreKey(g); }
   if(q.tm==='made'){ FTM='made'; used.tm='made'; }
-  if(q.pm==='made'){ FPL='made'; used.pm='made'; }
-  if(q.m==='home'||q.m==='heard'){ PMODE=q.m; used.m=q.m; }   // this visit only: the person's own saved choice is not overwritten
+  if(q.pm==='heard'){ FPL='heard'; used.pm='heard'; }
   if(used.p||used.y!=null||used.s||used.g||used.tm||used.pm){ if(typeof stopPlay==='function') stopPlay(); syncLegend(); stApply(); applyHighlight(); }
   if(v){ used.v=v; if(location.hash.replace('#','')!==v){ try{ history.replaceState(history.state,'',location.href.split('#')[0]+'#'+v); }catch(e){} } showView(v); }
   // a link to the Journey tab always says which journey: no jk means the course, no jc means its front page
@@ -95,7 +94,6 @@ FHOOKS.push(soon);
 { const sv=showView; showView=function(){ const r=sv.apply(this,arguments); soon(); return r; }; }
 { const sb=stBarUI; stBarUI=function(){ const r=sb.apply(this,arguments); soon(); return r; }; }
 { const se=select; select=function(){ const r=se.apply(this,arguments); soon(); return r; }; }
-{ const sm=setPmode; setPmode=function(){ const r=sm.apply(this,arguments); soon(); return r; }; }
 
 /* ---- the one control: Copy link, beside Copy prompt ---- */
 const btn=document.getElementById('stlink');

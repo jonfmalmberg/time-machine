@@ -1189,7 +1189,7 @@ const CNT=DATA.cnt||{};                             // id -> [origin ISO2, [coun
 const ANC={}; N.forEach(n=>ANC[n.id]=lineage(n.id).anc);
 // filters: a place at any depth (STP), a time (STY with a stay, or a range from STFROM to STY; T0 = all of history up to STY), a branch of the family tree (FG),
 // and for place and time whether a movement counts when it was heard there/then or only when it was made there/then
-let STFROM=T0, FPL='heard', FTM='heard', FG=null;
+let STFROM=T0, FPL='made', FTM='heard', FG=null, FELL=false;   // a place means made there unless the person chooses heard there (owner, 2 Dec)
 const FHOOKS=[];                                    // called after any filter change
 FHOOKS.push(()=>gfsetPaint());                     // list entries show whether they are the genre filter
 FHOOKS.push(()=>updateSelbar());                   // the capsule names the genre filter
@@ -1327,7 +1327,7 @@ const timeIsDefault=()=>STFROM===T0&&STY>=T1;
 const fActive=()=>!!(STP||FG||!timeIsDefault()||FTM==='made');
 const inF=id=>{ const v=STV&&STV.get(id); return !!v&&!v.anc; };
 function resetFilters(which){ stopPlay();
-  if(which==='place'||which==='all'){ STP=null; FPL='heard'; }
+  if(which==='place'||which==='all'){ STP=null; FPL='made'; }
   if(which==='time'||which==='all'){ setYear(T1); setStay('until'); FTM='heard'; }
   if(which==='genre'||which==='all'){ FG=null; }
   if(which==='all') stPanelOpen=false;
@@ -1431,13 +1431,15 @@ function stPanelUpdate(){
   if(!STON||!stPanelOpen) return;
   stMode(); { const $=k=>document.getElementById(k); $('stplabel').hidden=false; $('stprompt').hidden=false; $('stcopy').hidden=false; }
   PMODE=FPL==='made'?'home':'heard';   // made here / heard here is chosen in the place filter and named in the title
+  // made there is the default; where our data has nothing made in this place and time but does have what was heard, the list falls back and says so
+  FELL=false; if(FPL==='made'&&STP&&!essentialOf()&&!stPrompt().own){ PMODE='heard'; if(stPrompt().own) FELL=true; else PMODE='home'; }
   const ESS=essentialOf(), pr0=withPromptNames(stPrompt), cands=pr0.cands, txt=ESS?withPromptNames(()=>promptFor(FG.id)):pr0.txt;
   if(ESS) pr0.seeds=[...(ESS.intro||[]),...(ESS.peak||[])];
   { const [ya,yb]=stRange(); document.getElementById('sthere').textContent=`${placeName()||'Everywhere'} · ${ya===yb?fmtY(ya):ya<=T0?'up to '+fmtY(yb):fmtY(ya)+'–'+fmtY(yb)}`;
     // heard there or made there is chosen in the place filter; here it is the subtitle
     const sub=document.getElementById('stgnote'), bits=[];
     if(ESS) bits.push('Essential '+fgName(),'place and years not applied');   // the genre's own list: the greyed chips above are not used
-    else { if(STP) bits.push(FPL==='made'?'Made there':'Heard there'); if(FG) bits.push((FG.k==='mov'?'Popular ':'')+fgName()); }
+    else { if(STP) bits.push(FELL?'Heard there (nothing made there in our data yet)':FPL==='made'?'Made there':'Heard there'); if(FG) bits.push((FG.k==='mov'?'Popular ':'')+fgName()); }
     sub.hidden=!bits.length; sub.textContent=bits.join(' · '); }
   const chips=cands.slice(0,18);
   document.getElementById('stpeaks').innerHTML=chips.length?chips.map(c=>`<button type="button" data-id="${c.id}" title="${c.h>=.99?'At its peak':(STY<STD[c.id][0]?'On the rise':'Past its peak, still loved')}"${c.h>=.99?'':' class="anc"'}><i style="background:${stColor(c.id)}"></i>${esc(byId[c.id].name)}</button>`).join(''):'<span class="fine">Nothing on record here at this moment. Travel on, or pick another place.</span>';
@@ -1608,7 +1610,7 @@ function teleport(fresh){
   const save=[STP,STYf,STFROM,STSPAN]; STP=dest.place; setYear(dest.y); setStay(0); const target=(stCands()[0]||{}).id||null; STP=save[0]; setYear(save[1]); STFROM=save[2]; STSPAN=save[3];
   cap.innerHTML=`<span>${fmtY(dest.y)}</span><b>${esc(placeName(dest.place))}</b>`;
   if(!reduce){ fl.hidden=false; fl.classList.remove('go'); void fl.offsetWidth; fl.classList.add('go'); setTimeout(()=>{ fl.hidden=true; },1900); }
-  stopPlay(); setStay(0); FTM='heard'; FPL='heard'; STP=dest.place; GP=null; stPanelOpen=true; syncLegend();
+  stopPlay(); setStay(0); FTM='heard'; FPL='made'; STP=dest.place; GP=null; stPanelOpen=true; syncLegend();
   const dur=reduce?10:(v==='tree'?2600:2400);
   let anchor=selected; if(!anchor&&v==='tree'){ const H=box().clientHeight, W=box().clientWidth; let best=1e9; Object.keys(nodeEls).forEach(id=>{ const d=Math.hypot(SX(id)-W/2,SY(id)-H/2); if(d<best){ best=d; anchor=id; } }); }
   TP={t0:performance.now(),dur,u0:stU,u1:U(dest.y),view:v,target,path:v==='tree'&&target?graphPath(anchor,target):null,s0:s,s1:Math.max(s,1.8)};
@@ -1625,7 +1627,10 @@ function tpStep(ts){
     tx+=B.clientWidth/2-x; ty+=B.clientHeight/2-y;
   }
   if(ts-stPanelT>350){ stPanelT=ts; stPanelUpdate(); }
-  if(t>=1){ const tgt=TP.target; TP=null; WL=worldline(tgt); if(tgt) select(tgt); stApply(); return false; }
+  if(t>=1){ const tgt=TP.target, tv=TP.view; TP=null;
+    // on the map the jump is to a place: no genre is selected there, so no genre pill appears (owner, 2 Dec)
+    if(tv==='map'){ if(selected) select(null); WL=worldline(null); } else { WL=worldline(tgt); if(tgt) select(tgt); }
+    stApply(); return false; }
   return true;
 }
 
@@ -1892,9 +1897,6 @@ function eraSeeds(mode){
   const nf=Math.min(foreign.length,home.length>=6?Math.max(4,Math.round(Math.min(home.length,LMAX)/4)):Math.floor((home.length+foreign.length)/3));   // like a local radio: home-grown carries it, at most four big foreign hits
   return [...home.slice(0,LMAX-nf),...foreign.slice(0,nf)];
 }
-function setPmode(v){ PMODE=v==='home'?'home':'heard'; try{ localStorage.setItem('wmft-pmode',PMODE); }catch(e){} stPanelUpdate(); }
-function pmodeToggle(){ return `<span class="plang" role="group" aria-label="Which songs"><button type="button" data-pm="heard" aria-pressed="${PMODE==='heard'}" title="What locals heard: mostly home-grown, plus the foreign hits that were big there">Heard there</button><button type="button" data-pm="home" aria-pressed="${PMODE==='home'}" title="Only music made there by local artists">Made there</button></span>`; }
-document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-pm]'); if(!b) return; e.preventDefault(); setPmode(b.dataset.pm); });
 
 /* ---------- test log and synthetic listeners ---------- */
 let DB=null, SAMPLE=null, USERCAP=null;

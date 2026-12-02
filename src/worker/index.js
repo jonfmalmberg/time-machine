@@ -5,7 +5,7 @@
 import { linkTitle } from './title.js';
 
 const SITE = 'World Music Time Machine';
-const OURS = ['v', 'p', 'y', 's', 'g', 'tm', 'pm', 'm', 'pl', 'sel'];
+const OURS = ['v', 'p', 'y', 's', 'g', 'tm', 'pm', 'pl', 'sel'];
 let NAMES = null;
 
 function readQuery(search){ const out = {}; String(search || '').replace(/^\?/, '').split('&').forEach(part => { if(!part) return;

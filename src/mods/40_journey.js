@@ -202,7 +202,7 @@ function pairsOf(r,iso,pp){ const isos=Object.keys(YEARL).filter(i=>ISO[i]&&isoR
   const out=[]; for(let j=0;per.some(L=>j<L.length);j++) per.forEach(L=>{ if(L[j]) out.push(L[j]); });
   const fa=fActive(), [f0,f1]=stRange();
   return out.filter(([i,d])=>{ const y1=Math.min(d+9,NOWY); if(J.hide&&pp.tr.has(i+'_'+d)) return false; if(!fa) return true;
-    if(FG||FTM==='made'||FPL==='made') return false; if(STP&&!placeInside({k:'cty',iso:i},STP)) return false; return d<=f1&&y1>=f0; }); }
+    if(FG||FTM==='made') return false; if(STP&&!placeInside({k:'cty',iso:i},STP)) return false; return d<=f1&&y1>=f0; }); }
 function travStops(pp){ const T=J.trav, regs=T.order.filter(r=>!T.off.includes(r));
   if(!regs.length) return {items:[],empty:'No regions chosen. Tick at least one region in the route above.'};
   // significance leads, easier listening first among equals; movements still without seed songs wait a little

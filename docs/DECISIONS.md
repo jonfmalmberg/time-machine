@@ -10,6 +10,11 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 - **Why the marks are in the database and the notes in a file:** the notes are the lead's and belong with the code; the marks are the owner's and must survive a rebuild.
 - **Not known:** the write path has only been run against the test stub, not with the owner's real account.
 
+### D49. Made there is the default (owner, 2 Dec)
+- **Choice (owner):** choosing a place shows what was made there. Heard there is the other choice in the place filter.
+- **Choice (lead):** where the data holds no song made in that place and time but does hold what was heard (Belgium, Switzerland, Guatemala and others: 41 of 287 country-years sampled), the song list falls back to Heard there and its subtitle says so, in place of an empty list. The journey's country stops no longer disappear when the place filter is on Made there, since that is now every place filter. The old per-device playlist switch (`setPmode`, link part `m`) had no control left on the page and is removed.
+- **Not known:** how often a visitor wants the foreign hits; no usage data on the switch yet.
+
 ### D48. Sound: remastered by default (owner, 2 Dec)
 - **Choice (owner):** the playlist prompt carries one of two instructions, chosen by a switch that is remembered on the device. Remastered, the default: the original artists' recordings in their best-sounding form, a remaster or restoration where one exists. As recorded: the original masters with the sound of their time. Both exclude covers, re-recordings and live versions unless that version was the hit. **Why (owner):** "most people myself included typically want to listen to 'remastered' or new versions of the songs rather than gramophone sound for old music."
 - **Choice (lead):** the switch is off for music older than recording (those prompts already ask for modern performances). The older phrase "in the original recordings" is taken out of the prompt, since the new sentence says it. The words describing where hits were heard follow the year: radio and records before 1955, radio and TV to 2005, YouTube and streaming charts from 2006.

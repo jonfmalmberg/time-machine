@@ -75,8 +75,8 @@ with sync_playwright() as pw:
          "setPlace({k:'reg',reg:'eur'}); setYear(1965); setStay(5); FG={k:'band',id:%r}; stApply(); applyHighlight(); location.hash='map';" % band),
         ('city, from a year, movement, made here, born then, tunnel, panel open',
          "setPlace({k:'city',i:%d,iso:CITIES[%d].iso2}); setYear(1999); setStay('from',1980); FG={k:'mov',id:'swing'}; FPL='made'; FTM='made'; stApply(); location.hash='tunnel'; setTimeout(()=>{ stPanelOpen=true; stBarUI(); stPanelUpdate(); },100);" % (city, city)),
-        ('several places, until a year, several genres, playlist made there',
-         "setPlace({k:'multi',items:[{k:'cty',iso:'JP'},{k:'cty',iso:'BR'},{k:'reg',reg:'eur'}]}); setYear(1950); setStay('until'); FG={k:'multi',items:[{k:'trad',id:%r},{k:'mov',id:'swing'}]}; stApply(); setPmode('home');" % trad),
+        ('several places, until a year, several genres, heard there',
+         "setPlace({k:'multi',items:[{k:'cty',iso:'JP'},{k:'cty',iso:'BR'},{k:'reg',reg:'eur'}]}); setYear(1950); setStay('until'); FG={k:'multi',items:[{k:'trad',id:%r},{k:'mov',id:'swing'}]}; FPL='heard'; stApply();" % trad),
         ('country, a few years, genre playlist in the list',
          "setPlace({k:'cty',iso:'NG'}); setYear(1977); setStay(2); stApply(); location.hash='list'; setTimeout(()=>{ select('swing'); openGenrePlaylist('swing'); },150);"),
         ('city whose name has a space, several places with a city, list without a panel',
@@ -113,7 +113,7 @@ with sync_playwright() as pw:
     # (d) garbage opens the default state without a script error
     b, p, errs = open_page(pw, PHONE, '?p=zzz&y=abc&g=&pl=nope&v=nowhere&s=from:x&tm=1&m=zz')
     s = p.evaluate(STATE)
-    assert s == {'place': None, 'year': 2026, 'from': 'until', 'span': None, 'genre': None, 'ftm': 'heard', 'fpl': 'heard',
+    assert s == {'place': None, 'year': 2026, 'from': 'until', 'span': None, 'genre': None, 'ftm': 'heard', 'fpl': 'made',
                  'pmode': 'heard', 'view': 'home', 'gp': None, 'panel': False, 'mode': s['mode']}, s
     p.wait_for_timeout(700)
     assert p.evaluate('location.search') == '', p.evaluate('location.search')   # nothing it could read is written back
@@ -178,7 +178,7 @@ with sync_playwright() as pw:
     pane = lambda: p.evaluate("[...document.querySelectorAll('#stpanel [data-stpane]')].filter(x=>!x.hidden).map(x=>x.dataset.stpane)")
     click = lambda sel: (p.evaluate("document.querySelector(%r).click()" % sel), p.wait_for_timeout(200))
     assert pane() == ['songs'], pane()
-    assert p.inner_text('#sthere') == 'Japan · 1985' and 'Heard there' in p.inner_text('#stgnote')
+    assert p.inner_text('#sthere') == 'Japan · 1985' and p.inner_text('#stgnote').startswith('Made there')
     n = p.locator('#stlinks .sgrow').count(); assert n > 5 and p.locator('#stlinks .sgrow .stplay').count() == n
     assert p.locator('#stlinks .sgfind').count() == 0
     click('#stlinks .sgrow'); assert p.locator('#stlinks .sgfind').count() == 1 and 'Wikipedia' in p.inner_text('#stlinks .sgfind')
