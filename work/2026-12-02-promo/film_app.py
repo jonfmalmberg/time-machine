@@ -41,8 +41,8 @@ with sync_playwright() as pw:
         p.evaluate("teleportPick=()=>({y:1985,place:{k:'cty',iso:'JP'}})")
         ev={}
         def at(sec,js): ev.setdefault(round(sec*FPS),[]).append(js)
-        # bar 1: Home on 3 (the tap comes early so the middle of the landing page's own fade is on the beat)
-        at(Sb(2)-.4,"__tapAt(...__c('#lsign'))"); at(Sb(2)-.22,"document.getElementById('lanon').click()")
+        # bar 1: the opening line on 1, the landing page on 2, Home on 4 (the tap comes early so the middle of the landing page's own fade is on the beat)
+        at(Sb(3)-.4,"__tapAt(...__c('#lsign'))"); at(Sb(3)-.22,"document.getElementById('lanon').click()")
         # bar 2: the globe on 1, shuffle and take-off on 2, landing on 4
         at(Sb(4)-.15,"__tapAt(...__c('[data-hview=\"map\"]'))"); at(Sb(4),"document.querySelector('[data-hview=\"map\"]').click()")
         at(Sb(5)-.15,"__tapAt(...__c('#mrandb'))"); at(Sb(5),"document.querySelector('[data-go=\"rolltp\"]').click()")

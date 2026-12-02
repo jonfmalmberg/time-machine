@@ -33,3 +33,7 @@ Counting each bar 1 2 3 4 from the voice's first beat, every screen change now f
 ## The owner's bar-by-bar layout (2 Dec)
 
 Bars are counted 1 2 3 4 from the voice's first beat. Bar 1: the landing page on 1, Home on 3. Bar 2: the globe on 1 (a tap on Home's "The world map"), the shuffle button and take-off on 2, landing in Japan on 4. Bar 3: the playlist on 1 with all 30 songs shown, the list scrolls to its last song from 2 to 4. Bar 4: Brazil on 1, France on 2, the United States on 3. Bar 5: the tree, zooming for the whole bar. Bar 6: Baroque selected on 1, its card in the List on 3. Bar 7: the closing card. In the film the shuffle button starts the trip directly (in the app it first opens a sheet of four choices) and the flight is run at 1.24 speed to last exactly two beats. This replaces the earlier layouts.
+
+## Intro re-timed; a trimmed copy for Instagram (2 Dec)
+
+Bar 1 is now: the opening line on 1, the landing page on 2, Home on 4 (the first beat of the video, the 4 before the voice, is black). The rest is as in the layout above. Instagram plays the music about three quarters of a beat early once a story is posted, whatever its editor shows, so a second file has the first 22 frames (0.73 s) cut: `ffmpeg -i promo.mp4 -vf "trim=start_frame=22,setpts=PTS-STARTPTS" ...`. That copy is the one to post; the full one is the reference.
