@@ -16,7 +16,7 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter Disp
 <div id="end"><b>World Music<br><span>Time Machine</span></b><u>Where to first?</u><i>time-machine.jon-f-malmberg.workers.dev</i><s>Made for fun. Free forever.</s></div></div>
 <script>
 const $=id=>document.getElementById(id), cl=x=>x<0?0:x>1?1:x, span=(t,a,b)=>cl((t-a)/(b-a)), band=(t,a,b,f=.35)=>Math.min(span(t,a,a+f),1-span(t,b-f,b)), out=x=>1-Math.pow(1-cl(x),3);
-const LAST=711, OFF=29, B=60/62, bt=b=>(b+1)*B, END=29.933333333333334;   // the video starts one beat before the voice (count 4); bt(b) is the time of beat b of the vocal phrases
+const LAST=711, OFF=29, B=60/62, bt=b=>(b+1)*B, END=30.733333333333334;   // the video starts one beat before the voice (count 4); bt(b) is the time of beat b of the vocal phrases
 const on=(t,a,b)=>band(t,a-.17,b+.17,.35);   // soft fades, with the middle of each fade on the beat
 window.__set=async i=>{ const t=i/30, im=$('im'); im.src='app/'+String(Math.max(0,Math.min(i-OFF,LAST))).padStart(4,'0')+'.jpg'; await im.decode();
   const ph=Math.min(span(t,bt(1)-.25,bt(1)+.25),1-span(t,bt(24)-.3,bt(24)+.05)); $('phone').style.opacity=ph; $('phone').style.transform='scale('+(0.975+0.025*out(span(t,bt(1)-.25,bt(1)+.45)))+')';
