@@ -49,12 +49,12 @@ with sync_playwright() as pw:
         HOLD=(Sb(5),Sb(8)-.2)
         # bar 3: the playlist on 1 (sheet up on the beat), the list scrolls from 2 to 4
         at(Sb(8)-.35,"__tapAt(...__c('#stmoment'))"); at(Sb(8)-.2,"(()=>{ if(!stPanelOpen) document.getElementById('stmoment').click(); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
-        at(Sb(8)-.1,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
+        at(Sb(8)-.17,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; const m=[...document.querySelectorAll('#stpanel button')].find(e=>/^Show all/.test(e.innerText.trim())); if(m) m.click(); })()")   # the whole list is opened at once
         A=round(Sb(12)*FPS)
         for i in range(A):
             for js in ev.get(i,[]): p.evaluate(js)
             if Sb(9)*FPS<=i<=Sb(11)*FPS:
-                p.evaluate("(u)=>{ const P=document.getElementById('stpanel'); const c=[P,...P.querySelectorAll('*')].find(e=>e.scrollHeight>e.clientHeight+40&&getComputedStyle(e).overflowY!='visible'&&getComputedStyle(e).overflowY!='hidden'); if(c){ const e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; c.scrollTop=230*e; } }",min(1,(i-Sb(9)*FPS)/(2*B*FPS)))
+                p.evaluate("(u)=>{ const P=document.getElementById('stpanel'); const c=[P,...P.querySelectorAll('*')].find(e=>e.scrollHeight>e.clientHeight+40&&getComputedStyle(e).overflowY!='visible'&&getComputedStyle(e).overflowY!='hidden'); if(!c) return; if(window.__st==null){ const rows=P.querySelectorAll('#stlinks .sgrow'), last=rows[rows.length-1]; window.__st=Math.max(0,Math.min(c.scrollHeight-c.clientHeight, c.scrollTop+last.getBoundingClientRect().bottom-c.getBoundingClientRect().bottom+18)); } const e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; c.scrollTop=window.__st*e; }",min(1,(i-Sb(9)*FPS)/(2*B*FPS)))
             f.step(2.4/(2*B) if Sb(5)*FPS<=i<Sb(7)*FPS else 1.0)   # the flight is run a little fast so it takes exactly two beats
             if i>Sb(5)*FPS: p.evaluate("(()=>{ const r=document.querySelector('.reshuf'); if(r&&!r.hidden) r.hidden=true; })()")
             if HOLD[0]*FPS<=i<HOLD[1]*FPS-1: p.evaluate("(()=>{ if(stPanelOpen){ stPanelOpen=false; stBarUI(); } })()")
