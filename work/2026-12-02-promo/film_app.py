@@ -30,27 +30,30 @@ with sync_playwright() as pw:
     b=pw.chromium.launch(); ctx=b.new_context(viewport={'width':400,'height':711},color_scheme='dark',device_scale_factor=2.025)
     which=sys.argv[2] if len(sys.argv)>2 else 'all'
     meta={}
-    # ---- scene A: the map. Shuffle, Teleport, arrive in Japan 1985, wait, open the playlist ----
+    # ---- scene A: the landing page, sign in, Home, Surprise me, arrive in Japan 1985, a short wait, the playlist ----
     if which in('all','map'):
-        f=Film(ctx,'?v=map'); p=f.p
+        f=Film(ctx,'?landing=1'); p=f.p
         p.evaluate("teleportPick=()=>({y:1985,place:{k:'cty',iso:'JP'}})")
-        ev={}   # frame -> js
+        ev={}
         def at(sec,js): ev.setdefault(round(sec*FPS),[]).append(js)
-        at(1.7,"__tapAt(...__c('#mrandb'))"); at(1.85,"document.getElementById('mrandb').click()")
-        at(2.9,"__tapAt(...__c('[data-go=\"rolltp\"]'))"); at(3.05,"document.querySelector('[data-go=\"rolltp\"]').click()")
-        for k in range(1,12): at(3.05+k*0.04,"(()=>{ if(stPanelOpen&&TP){ stPanelOpen=false; stBarUI(); } const r=document.querySelector('.reshuf'); if(r) r.hidden=true; })()")
-        at(7.6,"__tapAt(...__c('#stmoment'))"); at(7.75,"(()=>{ document.getElementById('stmoment').click(); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
-        at(7.9,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; const r=document.querySelector('.reshuf'); if(r) r.hidden=true; })()")
-        A=round(10.6*FPS)
+        at(2.4,"__tapAt(...__c('#lsign'))"); at(2.55,"document.getElementById('lanon').click()")   # the Google screen cannot be filmed: the film goes on as the app does after it
+        at(4.4,"__tapAt(...__c('[data-hact=\"surprise\"]'))"); at(4.55,"document.querySelector('[data-hact=\"surprise\"]').click()")
+        HOLD=(4.55,8.2)
+        at(8.05,"__tapAt(...__c('#stmoment'))"); at(8.2,"(()=>{ if(!stPanelOpen) document.getElementById('stmoment').click(); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
+        at(8.3,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
+        A=round(10.8*FPS)
         for i in range(A):
             for js in ev.get(i,[]): p.evaluate(js)
-            if 8.9*FPS<=i<10.3*FPS:   # the list is scrolled a little, as a finger would
-                p.evaluate("(u)=>{ const P=document.getElementById('stpanel'); const c=[P,...P.querySelectorAll('*')].find(e=>e.scrollHeight>e.clientHeight+40&&getComputedStyle(e).overflowY!='visible'&&getComputedStyle(e).overflowY!='hidden'); if(c){ const e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; c.scrollTop=150*e; } }",(i-8.9*FPS)/(1.4*FPS))
-            f.step(); f.shot(n); n+=1
-        meta['map']=[0,n]; print('map',n,f.errs, p.evaluate("[PLKEY(STP),STY,stPanelOpen]")); p.close()
+            if 9.1*FPS<=i<10.5*FPS:   # the list is scrolled a little, as a finger would
+                p.evaluate("(u)=>{ const P=document.getElementById('stpanel'); const c=[P,...P.querySelectorAll('*')].find(e=>e.scrollHeight>e.clientHeight+40&&getComputedStyle(e).overflowY!='visible'&&getComputedStyle(e).overflowY!='hidden'); if(c){ const e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; c.scrollTop=150*e; } }",(i-9.1*FPS)/(1.4*FPS))
+            f.step()
+            if i>4.5*FPS: p.evaluate("(()=>{ const r=document.querySelector('.reshuf'); if(r&&!r.hidden) r.hidden=true; })()")
+            if HOLD[0]*FPS<=i<HOLD[1]*FPS-1: p.evaluate("(()=>{ if(stPanelOpen){ stPanelOpen=false; stBarUI(); } })()")   # the film's own, slightly longer wait before the playlist
+            f.shot(n); n+=1
+        meta['map']=[0,n]; print('map',n,f.errs, p.evaluate("[PLKEY(STP),STY,stPanelOpen,TP==null]")); p.close()
     # ---- three more places: stills, shown as cuts ----
     if which in('all','cuts'):
-        n=round(10.6*FPS)
+        n=round(10.8*FPS)
         for q in ['?v=map&p=cty:BR&y=1972&s=0&pl=1','?v=map&p=cty:FR&y=1965&s=0&pl=1','?v=map&p=cty:US&y=1969&s=0&pl=1']:
             f=Film(ctx,q); p=f.p
             p.evaluate("(()=>{ flyTo(placeLL(),Math.max(7,pxPerDeg()),30); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
@@ -60,7 +63,7 @@ with sync_playwright() as pw:
             print('cut',q,f.errs); p.close()
     # ---- scene B: the tree. Zoom in on city pop as two fingers would, then tap it ----
     if which in('all','tree'):
-        n=round(13.6*FPS)
+        n=round(13.8*FPS)
         f=Film(ctx,'?v=tree'); p=f.p; G='baroque'
         T=round(6.0*FPS)
         for i in range(T):

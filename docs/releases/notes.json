@@ -21,8 +21,14 @@
     {
      "id": "t03",
      "asked": "Promo video.",
-     "did": "Third cut: Made there list, no genre pill, the tree zooms to Baroque.",
-     "test": "The file sent in the chat. In the film the shuffle is fixed to Japan 1985 and the playlist is held shut until arrival; the app itself opens it as the flight starts (roadmap 6.11 asks whether it should wait)."
+     "did": "Fourth cut: opens on the landing page and the sign-in button, then Home and Surprise me; Made there list; no genre pill; shorter wait on Japan; the tree zooms to Baroque.",
+     "test": "The file sent in the chat. In the film the shuffle is fixed to Japan 1985, the Google screen is skipped, and the wait before the playlist is 0.9 s against the app's 0.5 s."
+    },
+    {
+     "id": "t04",
+     "asked": "After a shuffle the app should also wait on the place before the playlist opens, about a third to a quarter as long as the video did.",
+     "did": "The playlist stays shut during the flight and opens half a second after arrival, in every view a shuffle travels in.",
+     "test": "Map: shuffle, Teleport. Expect the flight, the place for a moment, then the playlist. Say if half a second is too short or too long."
     }
    ]
   },

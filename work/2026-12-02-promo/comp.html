@@ -14,9 +14,9 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter Disp
 <div id="end"><b>World Music<br><span>Time Machine</span></b><i>time-machine.jon-f-malmberg.workers.dev</i></div></div>
 <script>
 const $=id=>document.getElementById(id), cl=x=>x<0?0:x>1?1:x, span=(t,a,b)=>cl((t-a)/(b-a)), band=(t,a,b,f=.35)=>Math.min(span(t,a,a+f),1-span(t,b-f,b)), out=x=>1-Math.pow(1-cl(x),3);
-const LAST=569;
+const LAST=575;
 window.__set=async i=>{ const t=i/30, im=$('im'); im.src='app/'+String(Math.min(i,LAST)).padStart(4,'0')+'.jpg'; await im.decode();
-  const ph=1-span(t,18.75,19.1); $('phone').style.opacity=ph; $('phone').style.transform='scale('+(0.97+0.03*Math.min(out(span(t,0,.7)),ph))+')';
-  $('c1').style.opacity=band(t,.3,3.0); $('c2').style.opacity=band(t,7.9,10.5); $('c3').style.opacity=band(t,13.9,18.7);
-  $('end').style.opacity=Math.min(span(t,19.0,19.5),1-span(t,20.7,21.0)); };
+  const ph=1-span(t,18.95,19.3); $('phone').style.opacity=ph; $('phone').style.transform='scale('+(0.97+0.03*Math.min(out(span(t,0,.7)),ph))+')';
+  $('c1').style.opacity=band(t,.3,2.5); $('c2').style.opacity=band(t,8.4,10.7); $('c3').style.opacity=band(t,14.1,18.9);
+  $('end').style.opacity=Math.min(span(t,19.2,19.7),1-span(t,20.9,21.2)); };
 </script>

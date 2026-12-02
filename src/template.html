@@ -1601,6 +1601,7 @@ function teleportPick(fresh){ const within=STP, been=fresh&&window.PEOPLE?window
 function graphPath(a,b){ if(!a||a===b) return [b]; const prev={[a]:null}, q=[a];
   while(q.length){ const x=q.shift(); if(x===b) break; [...byId[x].parents,...byId[x].children].forEach(y=>{ if(!(y in prev)){ prev[y]=x; q.push(y); } }); }
   if(!(b in prev)) return [b]; const p=[]; for(let x=b;x!=null;x=prev[x]) p.unshift(x); return p; }
+const TPDWELL=500;   // ms between arriving and the playlist opening, so the place is seen first
 function teleport(fresh){
   if(TP) return;
   const dest=teleportPick(fresh===true), v=curView();
@@ -1610,7 +1611,7 @@ function teleport(fresh){
   const save=[STP,STYf,STFROM,STSPAN]; STP=dest.place; setYear(dest.y); setStay(0); const target=(stCands()[0]||{}).id||null; STP=save[0]; setYear(save[1]); STFROM=save[2]; STSPAN=save[3];
   cap.innerHTML=`<span>${fmtY(dest.y)}</span><b>${esc(placeName(dest.place))}</b>`;
   if(!reduce){ fl.hidden=false; fl.classList.remove('go'); void fl.offsetWidth; fl.classList.add('go'); setTimeout(()=>{ fl.hidden=true; },1900); }
-  stopPlay(); setStay(0); FTM='heard'; FPL='made'; STP=dest.place; GP=null; stPanelOpen=true; syncLegend();
+  stopPlay(); setStay(0); FTM='heard'; FPL='made'; STP=dest.place; GP=null; stPanelOpen=false; syncLegend();   // the playlist stays shut for the flight and opens a moment after arrival (owner, 2 Dec)
   const dur=reduce?10:(v==='tree'?2600:2400);
   let anchor=selected; if(!anchor&&v==='tree'){ const H=box().clientHeight, W=box().clientWidth; let best=1e9; Object.keys(nodeEls).forEach(id=>{ const d=Math.hypot(SX(id)-W/2,SY(id)-H/2); if(d<best){ best=d; anchor=id; } }); }
   TP={t0:performance.now(),dur,u0:stU,u1:U(dest.y),view:v,target,path:v==='tree'&&target?graphPath(anchor,target):null,s0:s,s1:Math.max(s,1.8)};
@@ -1630,7 +1631,9 @@ function tpStep(ts){
   if(t>=1){ const tgt=TP.target, tv=TP.view; TP=null;
     // on the map the jump is to a place: no genre is selected there, so no genre pill appears (owner, 2 Dec)
     if(tv==='map'){ if(selected) select(null); WL=worldline(null); } else { WL=worldline(tgt); if(tgt) select(tgt); }
-    stApply(); return false; }
+    stApply();
+    { const here=STP; setTimeout(()=>{ if(TP||STP!==here||GP!=null||stPanelOpen) return; stPanelOpen=true; stBarUI(); stPanelUpdate(); },TPDWELL); }
+    return false; }
   return true;
 }
 
