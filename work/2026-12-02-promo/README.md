@@ -29,3 +29,7 @@ The hard cuts are gone: the app's own fades are back and captions fade over a th
 ## Major changes on counts 1 and 3 (2 Dec, owner)
 
 Counting each bar 1 2 3 4 from the voice's first beat, every screen change now falls on a 1 or a 3: bar 1: the landing page on 1, Home on 3; bar 2: the map on 1, the flight arrives on 4 (the end of a movement, not a screen change); bar 3: the playlist on 1, Brazil on 3; bar 4: France on 1, the United States on 3; bar 5: the tree on 1, then the zoom; bar 6: Baroque lights up on 1; bar 7: the closing card on 1. This replaces the earlier beat lists.
+
+## The owner's bar-by-bar layout (2 Dec)
+
+Bars are counted 1 2 3 4 from the voice's first beat. Bar 1: the landing page on 1, Home on 3. Bar 2: the globe on 1 (a tap on Home's "The world map"), the shuffle button and take-off on 2, landing in Japan on 4. Bar 3: the playlist on 1, the list scrolls on 3. Bar 4: Brazil on 1, France on 2, the United States on 3. Bar 5: the tree, zooming for the whole bar. Bar 6: Baroque selected on 1, its card in the List on 3. Bar 7: the closing card. In the film the shuffle button starts the trip directly (in the app it first opens a sheet of four choices) and the flight is run at 1.24 speed to last exactly two beats. This replaces the earlier layouts.

@@ -33,48 +33,58 @@ with sync_playwright() as pw:
     b=pw.chromium.launch(); ctx=b.new_context(viewport={'width':400,'height':711},color_scheme='dark',device_scale_factor=2.025)
     which=sys.argv[2] if len(sys.argv)>2 else 'all'
     meta={}
-    # ---- scene A: the landing page, sign in, Home, Surprise me, arrive in Japan 1985, a short wait, the playlist ----
+    # Beats are counted from the voice's first beat: Sb(0) is count 1 of bar 1, Sb(4) count 1 of bar 2, and so on.
+    Sb=lambda b: b*B
+    # ---- bars 1 to 3: landing page, Home, the globe, shuffle and travel to Japan 1985, the playlist ----
     if which in('all','map'):
         f=Film(ctx,'?landing=1'); p=f.p
         p.evaluate("teleportPick=()=>({y:1985,place:{k:'cty',iso:'JP'}})")
         ev={}
         def at(sec,js): ev.setdefault(round(sec*FPS),[]).append(js)
-        at(V(4)-.4,"__tapAt(...__c('#lsign'))"); at(V(4)-.22,"document.getElementById('lanon').click()")   # the tap comes early so the middle of the page's own fade falls on the beat   # the Google screen cannot be filmed: the film goes on as the app does after it
-        at(V(6)-.15,"__tapAt(...__c('[data-hact=\"surprise\"]'))"); at(V(6),"document.querySelector('[data-hact=\"surprise\"]').click()")
-        HOLD=(V(6),V(10)-.2)
-        at(V(10)-.35,"__tapAt(...__c('#stmoment'))"); at(V(10)-.2,"(()=>{ if(!stPanelOpen) document.getElementById('stmoment').click(); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
-        at(V(10)-.1,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
-        A=round(V(12)*FPS)
+        # bar 1: Home on 3 (the tap comes early so the middle of the landing page's own fade is on the beat)
+        at(Sb(2)-.4,"__tapAt(...__c('#lsign'))"); at(Sb(2)-.22,"document.getElementById('lanon').click()")
+        # bar 2: the globe on 1, shuffle and take-off on 2, landing on 4
+        at(Sb(4)-.15,"__tapAt(...__c('[data-hview=\"map\"]'))"); at(Sb(4),"document.querySelector('[data-hview=\"map\"]').click()")
+        at(Sb(5)-.15,"__tapAt(...__c('#mrandb'))"); at(Sb(5),"document.querySelector('[data-go=\"rolltp\"]').click()")
+        HOLD=(Sb(5),Sb(8)-.2)
+        # bar 3: the playlist on 1 (sheet up on the beat), the list scrolls on 3
+        at(Sb(8)-.35,"__tapAt(...__c('#stmoment'))"); at(Sb(8)-.2,"(()=>{ if(!stPanelOpen) document.getElementById('stmoment').click(); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
+        at(Sb(8)-.1,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
+        A=round(Sb(12)*FPS)
         for i in range(A):
             for js in ev.get(i,[]): p.evaluate(js)
-            if V(10.6)*FPS<=i<V(11.8)*FPS:   # the list is scrolled a little, as a finger would
-                p.evaluate("(u)=>{ const P=document.getElementById('stpanel'); const c=[P,...P.querySelectorAll('*')].find(e=>e.scrollHeight>e.clientHeight+40&&getComputedStyle(e).overflowY!='visible'&&getComputedStyle(e).overflowY!='hidden'); if(c){ const e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; c.scrollTop=150*e; } }",(i-V(10.6)*FPS)/(1.2*B*FPS))
-            f.step(2.4/(3*B-0.35) if (V(6)+.35)*FPS<=i<V(9)*FPS else 1.0)
-            if i>V(6)*FPS: p.evaluate("(()=>{ const r=document.querySelector('.reshuf'); if(r&&!r.hidden) r.hidden=true; })()")
-            if HOLD[0]*FPS<=i<HOLD[1]*FPS-1: p.evaluate("(()=>{ if(stPanelOpen){ stPanelOpen=false; stBarUI(); } })()")   # the film's own, slightly longer wait before the playlist
+            if Sb(10)*FPS<=i<Sb(11.7)*FPS:
+                p.evaluate("(u)=>{ const P=document.getElementById('stpanel'); const c=[P,...P.querySelectorAll('*')].find(e=>e.scrollHeight>e.clientHeight+40&&getComputedStyle(e).overflowY!='visible'&&getComputedStyle(e).overflowY!='hidden'); if(c){ const e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; c.scrollTop=230*e; } }",(i-Sb(10)*FPS)/(1.7*B*FPS))
+            f.step(2.4/(2*B) if Sb(5)*FPS<=i<Sb(7)*FPS else 1.0)   # the flight is run a little fast so it takes exactly two beats
+            if i>Sb(5)*FPS: p.evaluate("(()=>{ const r=document.querySelector('.reshuf'); if(r&&!r.hidden) r.hidden=true; })()")
+            if HOLD[0]*FPS<=i<HOLD[1]*FPS-1: p.evaluate("(()=>{ if(stPanelOpen){ stPanelOpen=false; stBarUI(); } })()")
             f.shot(n); n+=1
-        meta['map']=[0,n]; print('map',n,f.errs, p.evaluate("[PLKEY(STP),STY,stPanelOpen,TP==null]")); p.close()
-    # ---- three more places: stills, shown as cuts ----
+        print('map',n,f.errs, p.evaluate("[PLKEY(STP),STY,stPanelOpen,TP==null]")); p.close()
+    # ---- bar 4: three more places on 1, 2 and 3 ----
     if which in('all','cuts'):
         for ci,q in enumerate(['?v=map&p=cty:BR&y=1972&s=0&pl=1','?v=map&p=cty:FR&y=1965&s=0&pl=1','?v=map&p=cty:US&y=1969&s=0&pl=1']):
-            n=round(V([12,14,16][ci])*FPS); n1=round(V([14,16,18][ci])*FPS)
+            n=round(Sb([12,13,14][ci])*FPS); n1=round(Sb([13,14,16][ci])*FPS)
             f=Film(ctx,q); p=f.p
             p.evaluate("(()=>{ flyTo(placeLL(),Math.max(7,pxPerDeg()),30); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
             for _ in range(20): f.step()
             p.wait_for_timeout(300); f.step()
-            for i in range(n1-n): f.shot(n) if i==0 else os.link(f'{O}/{n-i:04d}.jpg',f'{O}/{n:04d}.jpg') if not os.path.exists(f'{O}/{n:04d}.jpg') else None; n+=1
+            f.shot(n)
+            for k in range(n+1,n1): 
+                if os.path.exists(f'{O}/{k:04d}.jpg'): os.remove(f'{O}/{k:04d}.jpg')
+                os.link(f'{O}/{n:04d}.jpg',f'{O}/{k:04d}.jpg')
             print('cut',q,f.errs); p.close()
-    # ---- scene B: the tree. Zoom in on city pop as two fingers would, then tap it ----
+    # ---- bars 5 and 6: the tree zooms for a whole bar, Baroque is selected on 1, its card in the list opens on 3 ----
     if which in('all','tree'):
-        n=round(V(18)*FPS)
+        n=round(Sb(16)*FPS)
         f=Film(ctx,'?v=tree'); p=f.p; G='baroque'
-        T=round((8*B+0.5)*FPS)
+        T=round((8*B+0.5)*FPS); Z=round(4*B*FPS)-2
         for i in range(T):
-            t=i/FPS
-            if 0.5*B<=t<3.5*B:
-                p.evaluate("(g)=>{ const b=box(); setScale(s*1.0398,SX(g),SY(g)); tx+=(b.clientWidth*.3-SX(g))*.07; ty+=(b.clientHeight*.5-SY(g))*.07; clampView(); render(); }",G)
+            if 1<=i<=Z:
+                p.evaluate("([g,k])=>{ const b=box(); setScale(s*k,SX(g),SY(g)); tx+=(b.clientWidth*.3-SX(g))*.07; ty+=(b.clientHeight*.5-SY(g))*.07; clampView(); render(); }",[G,(2.57/0.0774)**(1/Z)])
             if i==round((4*B-.15)*FPS): p.evaluate("(g)=>__tapAt(SX(g)+box().getBoundingClientRect().left,SY(g)+box().getBoundingClientRect().top)",G)
             if i==round(4*B*FPS): p.evaluate("(g)=>select(g)",G)
+            if i==round((6*B-.15)*FPS): p.evaluate("__tapAt(...__c('#selname'))")
+            if i==round(6*B*FPS): p.evaluate("document.getElementById('selname').click()")
             f.step(); f.shot(n); n+=1
-        print('tree',n,f.errs, p.evaluate("s")); p.close()
+        print('tree',n,f.errs, p.evaluate("[s,curView(),selected]")); p.close()
     b.close()
