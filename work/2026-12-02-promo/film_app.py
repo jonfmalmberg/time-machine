@@ -4,8 +4,8 @@ from playwright.sync_api import sync_playwright
 PAGE='file://'+os.path.abspath('dist/index.html'); O=sys.argv[1]; os.makedirs(O,exist_ok=True)
 FPS=30
 B=60/62.0   # one beat of the song (62 beats a minute); the film's events sit on beats
-D=2*B-0.6   # the app film starts this long into the video (the video opens with two beats of music before the voice)
-V=lambda beats: beats*B-D   # app-film time of a video beat
+D=0.0   # the app film starts with the video, on the first beat of the phrase where the voice enters
+V=lambda beats: (beats-2)*B-D   # app-film time of a beat (numbered as in the cut that had a two-beat lead-in)
 HELP="""
 window.__ring=document.createElement('div'); __ring.style.cssText='position:fixed;z-index:99999;pointer-events:none;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.28);border:2px solid rgba(255,255,255,.85);opacity:0;left:0;top:0';
 document.body.appendChild(__ring); window.__tap=null;

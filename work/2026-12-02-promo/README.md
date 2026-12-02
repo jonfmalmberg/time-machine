@@ -13,3 +13,7 @@ The owner chose "The World We Knew (Over and Over)" (Frank Sinatra, 1967) as the
 ## Cut on the phrases (2 Dec, later still)
 
 The owner asked for the sequence to follow the song's phrasing, a breather at the start, and the end on "when we two were in love" near 0:37. The voice's phrases in his file each last eight beats and begin at 8.91, 16.65, 24.39 and 32.13 s; the last word fades by about 38.2 s. The video now starts at 6.972 s into the file (two beats of guitar before the voice) and lasts 32 beats, 30.97 s. Video beats: 0 the opening line alone, 2 the landing page as the voice enters, 5 Sign in, 7 Surprise me, 10 arrival in Japan (second phrase), 11 the playlist, 14, 15 and 16 the three places, 18 the tree (third phrase), 19 to 22 the zoom, 23 the tap on Baroque, 26 the closing card (fourth phrase), 32 the end. This replaces the beat list in the section above.
+
+## No lead-in (2 Dec, last)
+
+Instagram's music picker snaps to beats near popular start points, so the owner could not start two beats early. The video now starts at 8.907 s into his file, the first beat of the phrase where the voice enters, and lasts 30 beats, 29.03 s. Every beat number in the section above is two lower: Sign in on 3, Surprise me on 5, arrival on 8, the playlist on 9, the places on 12, 13 and 14, the tree on 16, the tap on Baroque on 21, the closing card on 24, the end on 30.
