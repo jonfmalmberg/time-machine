@@ -47,14 +47,14 @@ with sync_playwright() as pw:
         at(Sb(4)-.15,"__tapAt(...__c('[data-hview=\"map\"]'))"); at(Sb(4),"document.querySelector('[data-hview=\"map\"]').click()")
         at(Sb(5)-.15,"__tapAt(...__c('#mrandb'))"); at(Sb(5),"document.querySelector('[data-go=\"rolltp\"]').click()")
         HOLD=(Sb(5),Sb(8)-.2)
-        # bar 3: the playlist on 1 (sheet up on the beat), the list scrolls on 3
+        # bar 3: the playlist on 1 (sheet up on the beat), the list scrolls from 2 to 4
         at(Sb(8)-.35,"__tapAt(...__c('#stmoment'))"); at(Sb(8)-.2,"(()=>{ if(!stPanelOpen) document.getElementById('stmoment').click(); const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
         at(Sb(8)-.1,"(()=>{ const x=document.getElementById('stfb'); if(x) x.hidden=true; })()")
         A=round(Sb(12)*FPS)
         for i in range(A):
             for js in ev.get(i,[]): p.evaluate(js)
-            if Sb(10)*FPS<=i<Sb(11.7)*FPS:
-                p.evaluate("(u)=>{ const P=document.getElementById('stpanel'); const c=[P,...P.querySelectorAll('*')].find(e=>e.scrollHeight>e.clientHeight+40&&getComputedStyle(e).overflowY!='visible'&&getComputedStyle(e).overflowY!='hidden'); if(c){ const e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; c.scrollTop=230*e; } }",(i-Sb(10)*FPS)/(1.7*B*FPS))
+            if Sb(9)*FPS<=i<=Sb(11)*FPS:
+                p.evaluate("(u)=>{ const P=document.getElementById('stpanel'); const c=[P,...P.querySelectorAll('*')].find(e=>e.scrollHeight>e.clientHeight+40&&getComputedStyle(e).overflowY!='visible'&&getComputedStyle(e).overflowY!='hidden'); if(c){ const e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; c.scrollTop=230*e; } }",min(1,(i-Sb(9)*FPS)/(2*B*FPS)))
             f.step(2.4/(2*B) if Sb(5)*FPS<=i<Sb(7)*FPS else 1.0)   # the flight is run a little fast so it takes exactly two beats
             if i>Sb(5)*FPS: p.evaluate("(()=>{ const r=document.querySelector('.reshuf'); if(r&&!r.hidden) r.hidden=true; })()")
             if HOLD[0]*FPS<=i<HOLD[1]*FPS-1: p.evaluate("(()=>{ if(stPanelOpen){ stPanelOpen=false; stBarUI(); } })()")
