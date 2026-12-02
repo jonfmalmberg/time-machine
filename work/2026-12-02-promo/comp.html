@@ -9,10 +9,11 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter Disp
 #end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;text-align:center}
 #end b{font-size:88px;font-weight:700;letter-spacing:-.03em;line-height:1.05}#end b span{color:var(--blue)}
 #end u{text-decoration:none;font-size:44px;font-weight:600;letter-spacing:-.01em}
+#end s{text-decoration:none;font-size:34px;font-weight:500;color:var(--ink);margin-top:36px}
 #end i{font-style:normal;font-size:38px;color:var(--dim);font-weight:500}
 </style><div id="stage"><div id="phone"><img id="im"></div>
 <div class="cap" id="c1">Travel the world by ear.</div><div class="cap" id="c2">Any place. Any year.</div><div class="cap" id="c4">Hear what they were playing.</div><div class="cap" id="c5">Then go somewhere else.</div><div class="cap" id="c6">Meet the relatives of your favorite sound.</div>
-<div id="end"><b>World Music<br><span>Time Machine</span></b><u>Where to first?</u><i>time-machine.jon-f-malmberg.workers.dev</i></div></div>
+<div id="end"><b>World Music<br><span>Time Machine</span></b><u>Where to first?</u><i>time-machine.jon-f-malmberg.workers.dev</i><s>Made for fun. Free forever.</s></div></div>
 <script>
 const $=id=>document.getElementById(id), cl=x=>x<0?0:x>1?1:x, span=(t,a,b)=>cl((t-a)/(b-a)), band=(t,a,b,f=.35)=>Math.min(span(t,a,a+f),1-span(t,b-f,b)), out=x=>1-Math.pow(1-cl(x),3);
 const LAST=575;
