@@ -46,7 +46,11 @@ function index(){ if(!IDX||IDXSIG!==sig()) buildIndex(); return IDX; }
 function siteOn(){ return !S.ignore&&fActive(); }
 function placeOK(iso,P=STP){ if(!P) return true; if(P.k==='multi') return P.items.some(q=>placeOK(iso,q)); if(P.k==='reg') return isoReg(iso)===P.reg; return iso===placeIso(P); }
 function songPass(){ if(!siteOn()) return ()=>true; const [y0,y1]=stRange();
-  return r=>{ if(r.kind==='genre') return inF(r.mid); if(FG) return false; if(!placeOK(r.iso)) return false;
+  /* a song from a genre's curated list is shown only if the song itself fits the filters (owner, 3 Dec: Dua Lipa appeared under
+     Canada 1981 to 1985 because only the genre's presence was tested): its own recording year must fall in the years chosen, and
+     under a place filter the genre's home country stands in for the song's, which the curated lists do not record */
+  const timed=!timeIsDefault();
+  return r=>{ if(r.kind==='genre') return inF(r.mid)&&(!timed||(r.year!=null&&r.year>=y0&&r.year<=y1))&&(!STP||placeOK(r.iso)); if(FG) return false; if(!placeOK(r.iso)) return false;
     return r.kind==='chart'?(r.year>=y0&&r.year<=y1):(r.year<=y1&&r.year+9>=y0); }; }
 function siteNote(){ if(S.ignore) return fActive()?'Site filters ignored on this page.':'';
   if(!fActive()) return ''; const [y0,y1]=stRange(), bits=[];

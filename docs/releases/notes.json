@@ -1,6 +1,20 @@
 {
  "rounds": [
   {
+   "id": "2026-12-03-c",
+   "date": "2026-12-03",
+   "title": "Filters and genres, first step",
+   "note": "On the test site. The agreed model is in DECISIONS D51; the rest of it follows in later rounds.",
+   "items": [
+    {
+     "id": "f01",
+     "asked": "Data view, Canada, heard here, 1983 plus or minus 2 showed Dua Lipa.",
+     "did": "Songs from a genre's curated list were shown whenever the genre was present in the place and years, whatever the song's own year. With that filter the page listed 842 of them (one from 1893). They are now shown only if the song's own year is in the range and, under a place filter, the genre's home country matches. The same filter now lists 102 songs, all from Canada's lists for 1981 to 1985.",
+     "test": "Data, Songs, with Canada and 1981 to 1985: no song outside those years. Then clear the place: curated songs recorded in 1981 to 1985 return. The curated lists do not record each song's country, so the genre's home country stands in for it."
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-b",
    "date": "2026-12-03",
    "title": "Loading",

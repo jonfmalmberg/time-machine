@@ -11,6 +11,8 @@ One entry per working session, newest first: what was done, what was decided and
 - Release 12, at the owner's word: the loading changes moved to `main`. No database change.
 - Helpers: Sonnet tested against Opus as classifier, judge and collector (`work/2026-12-03-model-eval/`); owner agreed to Sonnet for sorting and first-pass judging with Opus settling. Scheduled task switched back on, twice a day (22:41 and 03:41 Vancouver), stored instructions updated (`work/HELPER_PROMPT.md`). Fifteen assignments queued (H39 to H45 new). The task's settings still list both database connectors: the lead has no way to remove them; the instructions forbid their use. The last run before the pause (29 Nov) failed on the usage limit.
 - H38 (Chinese-language charts) and H29 (chart sources) read by the lead; check rerun and Hong Kong ingest still owed.
+- Filters and genres (owner, 3 Dec, 02:17 to 03:04): model agreed, D51. First step on `dev`: curated rows in the Data view obey years and place (842 stray rows under Canada 1981 to 1985 before, none after). Next: toggle removal, essentials as preview, selection bar, three-state picker (roadmap 6.12).
+- Database connectors (owner, 3 Dec): the tools that run SQL or change the database now ask every time on the live database; the read-only tools do not. The owner lifted this on dev. The helper task keeps its connectors; with the setting it cannot read or change rows unattended.
 - Untested: the Usage page's new switch on a real phone; `db/test.sh`.
 
 ## 2026-12-02 (sound switch; release 10)
