@@ -9,6 +9,8 @@ One entry per working session, newest first: what was done, what was decided and
 - Release 11, at the owner's word: `db/011` run on the live database (functions only, no data changed), `main` moved to `dev`. It carries Made there as the default, the shuffle dwell, bubblegrunge and the usage fixes.
 - Loading (owner, 2 Dec night): measured, then split the page from its script and data, added an opening screen, postponed tree, list, tunnel and map-outline work, removed the charting library and unused fonts (D50, roadmap 0.15). On `dev`, not released. Untested on a real phone.
 - Release 12, at the owner's word: the loading changes moved to `main`. No database change.
+- Helpers: Sonnet tested against Opus as classifier, judge and collector (`work/2026-12-03-model-eval/`); owner agreed to Sonnet for sorting and first-pass judging with Opus settling. Scheduled task switched back on, twice a day (22:41 and 03:41 Vancouver), stored instructions updated (`work/HELPER_PROMPT.md`). Fifteen assignments queued (H39 to H45 new). The task's settings still list both database connectors: the lead has no way to remove them; the instructions forbid their use. The last run before the pause (29 Nov) failed on the usage limit.
+- H38 (Chinese-language charts) and H29 (chart sources) read by the lead; check rerun and Hong Kong ingest still owed.
 - Untested: the Usage page's new switch on a real phone; `db/test.sh`.
 
 ## 2026-12-02 (sound switch; release 10)
