@@ -1,0 +1,322 @@
+{
+ "c01": {
+  "top": "romfolk",
+  "next": [
+   "romanianfolk",
+   "balkanfolk"
+  ],
+  "confidence": "medium"
+ },
+ "c02": {
+  "top": "sovmass",
+  "next": [
+   "estrada",
+   "russromance"
+  ],
+  "confidence": "medium"
+ },
+ "c03": {
+  "top": "huaer",
+  "next": [
+   "northwestwind",
+   "guoyue"
+  ],
+  "confidence": "low"
+ },
+ "c04": {
+  "top": "ska",
+  "next": [
+   "rocksteady",
+   "reggae"
+  ],
+  "confidence": "high"
+ },
+ "c05": {
+  "top": "neosoul",
+  "next": [
+   "y2krnb",
+   "hiphopsoul"
+  ],
+  "confidence": "high"
+ },
+ "c06": {
+  "top": "mambo",
+  "next": [
+   "exotica",
+   "latinpop"
+  ],
+  "confidence": "high"
+ },
+ "c07": {
+  "top": "rocknroll",
+  "next": [
+   "rnb",
+   "country"
+  ],
+  "confidence": "high"
+ },
+ "c08": {
+  "top": "soca",
+  "next": [
+   "calypso",
+   "dancehall"
+  ],
+  "confidence": "high"
+ },
+ "c09": {
+  "top": "ghazal",
+  "next": [
+   "filmi",
+   "hindustani"
+  ],
+  "confidence": "high"
+ },
+ "c10": {
+  "top": "biguine",
+  "next": [
+   "musette",
+   "varietefrancaise"
+  ],
+  "confidence": "medium"
+ },
+ "c11": {
+  "top": "candombe",
+  "next": [
+   "rockesp",
+   "psych"
+  ],
+  "confidence": "medium"
+ },
+ "c12": {
+  "top": "muzicausoara",
+  "next": [
+   "popcorn",
+   "romanianrock"
+  ],
+  "confidence": "medium"
+ },
+ "c13": {
+  "top": "campusfolksong",
+  "next": [
+   "shidaiqu",
+   "guoyue"
+  ],
+  "confidence": "medium"
+ },
+ "c14": {
+  "top": "pashtofolksong",
+  "next": [
+   "afghanpopularsong",
+   "nifolk"
+  ],
+  "confidence": "high"
+ },
+ "c15": {
+  "top": "levenslied",
+  "next": [
+   "schlager",
+   "europop"
+  ],
+  "confidence": "high"
+ },
+ "c16": {
+  "top": "ukgarage",
+  "next": [
+   "grime",
+   "hiphop"
+  ],
+  "confidence": "medium"
+ },
+ "c17": {
+  "top": "house",
+  "next": [
+   "deephouse",
+   "techno"
+  ],
+  "confidence": "high"
+ },
+ "c18": {
+  "top": "entekhno",
+  "next": [
+   "laiko",
+   "chanson"
+  ],
+  "confidence": "high"
+ },
+ "c19": {
+  "top": "nurthi",
+  "next": [
+   "saralagee",
+   "baila"
+  ],
+  "confidence": "high"
+ },
+ "c20": {
+  "top": "russianrock",
+  "next": [
+   "ruspostpunk",
+   "postpunk"
+  ],
+  "confidence": "high"
+ },
+ "c21": {
+  "top": "jovemguarda",
+  "next": [
+   "rocknroll",
+   "brega"
+  ],
+  "confidence": "high"
+ },
+ "c22": {
+  "top": "brega",
+  "next": [
+   "sertanejo",
+   "jovemguarda"
+  ],
+  "confidence": "high"
+ },
+ "c23": {
+  "top": "baul",
+  "next": [
+   "sufirock",
+   "bhawaiyaandbhatial"
+  ],
+  "confidence": "high"
+ },
+ "c24": {
+  "top": "yayue",
+  "next": [
+   "nanguan",
+   "guoyue"
+  ],
+  "confidence": "medium"
+ },
+ "c25": {
+  "top": "yeye",
+  "next": [
+   "varietefrancaise",
+   "chanson"
+  ],
+  "confidence": "high"
+ },
+ "c26": {
+  "top": "malaysianrock",
+  "next": [
+   "indonesianrock",
+   "popmelayu"
+  ],
+  "confidence": "high"
+ },
+ "c27": {
+  "top": "latintrap",
+  "next": [
+   "reggaeton",
+   "dembow"
+  ],
+  "confidence": "medium"
+ },
+ "c28": {
+  "top": "joik",
+  "next": [
+   "filmscore",
+   "nordicjazz"
+  ],
+  "confidence": "high"
+ },
+ "c29": {
+  "top": "popindo",
+  "next": [
+   "popsundaandpopdaer",
+   "malaypop"
+  ],
+  "confidence": "high"
+ },
+ "c30": {
+  "top": "rabindra",
+  "next": [
+   "bengalisong",
+   "nazrulgeeti"
+  ],
+  "confidence": "high"
+ },
+ "c31": {
+  "top": "chamame",
+  "next": [
+   "argfolk",
+   "musicagaucha"
+  ],
+  "confidence": "high"
+ },
+ "c32": {
+  "top": "harana",
+  "next": [
+   "kundiman",
+   "opm"
+  ],
+  "confidence": "high"
+ },
+ "c33": {
+  "top": "flamenco",
+  "next": [
+   "sevillanas",
+   "rumbaflam"
+  ],
+  "confidence": "medium"
+ },
+ "c34": {
+  "top": "spirituals",
+  "next": [
+   "blues",
+   "folkrev"
+  ],
+  "confidence": "high"
+ },
+ "c35": {
+  "top": "genge",
+  "next": [
+   "kapuka",
+   "singeli"
+  ],
+  "confidence": "low"
+ },
+ "c36": {
+  "top": "dangdutkoplo",
+  "next": [
+   "dangdut",
+   "popindo"
+  ],
+  "confidence": "high"
+ },
+ "c37": {
+  "top": "phonk",
+  "next": [
+   "rage",
+   "moderntrap"
+  ],
+  "confidence": "high"
+ },
+ "c38": {
+  "top": "roma",
+  "next": [
+   "romfolk",
+   "balkanfolk"
+  ],
+  "confidence": "high"
+ },
+ "c39": {
+  "top": "jfree",
+  "next": [
+   "jfusion",
+   "freejazz"
+  ],
+  "confidence": "high"
+ },
+ "c40": {
+  "top": "merengue",
+  "next": [
+   "bachata",
+   "dembow"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "j1": {
+  "kind": "genuine",
+  "from": "",
+  "intruders": []
+ },
+ "j2": {
+  "kind": "genuine",
+  "from": "",
+  "intruders": []
+ },
+ "j3": {
+  "kind": "genuine",
+  "from": "",
+  "intruders": []
+ },
+ "j4": {
+  "kind": "genuine",
+  "from": "",
+  "intruders": []
+ },
+ "j5": {
+  "kind": "era",
+  "from": "GB 2001",
+  "intruders": [
+   "Blue - All Rise",
+   "Steps - Here and Now",
+   "Hear'Say - Pure and Simple",
+   "Atomic Kitten - Eternal Flame",
+   "Emma Bunton - Take My Breath Away"
+  ]
+ },
+ "j6": {
+  "kind": "era",
+  "from": "US 1980",
+  "intruders": [
+   "Rupert Holmes - Him",
+   "Teri DeSario & KC - Yes, I'm Ready",
+   "Jermaine Jackson - Let's Get Serious",
+   "Stevie Wonder - Send One Your Love",
+   "Michael Jackson - Rock with You"
+  ]
+ },
+ "j7": {
+  "kind": "country",
+  "from": "JP 2008",
+  "intruders": [
+   "すぎもとまさと (Masato Sugimoto) - 吾亦紅 (Waremokou)",
+   "嵐 (Arashi) - One Love",
+   "藤岡藤巻と大橋のぞみ (Fujioka Fujimaki & Nozomi Ohashi) - 崖の上のポニョ (Gake no Ue no Ponyo)",
+   "羞恥心 (Shuchishin) - 羞恥心 (Shuchishin)"
+  ]
+ },
+ "j8": {
+  "kind": "country",
+  "from": "BR 1967",
+  "intruders": [
+   "Erasmo Carlos - A Carta/Gatinho Manhosa",
+   "Agnaldo Timóteo - Meu Grito",
+   "Ronnie Von/Francisco Petrônio/Wilson Simonal - A Praça"
+  ]
+ }
+}

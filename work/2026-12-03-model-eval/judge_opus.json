@@ -1,0 +1,906 @@
+{
+ "j1": {
+  "persona": {
+   "name": "Yumi",
+   "born": 1970,
+   "town": "Takasaki, Gunma",
+   "background": "Middle-school girl, father a factory foreman; heard music on The Best Ten (TBS) and Yoru no Hit Studio, Yuyake Nyan Nyan after school, rented LPs at a Yurikamome-style rental shop and dubbed cassettes; Touch anime on Sunday evenings."
+  },
+  "seeds": [
+   {
+    "song": "チェッカーズ (The Checkers) - ジュリアに傷心 (Julia ni Heartbreak)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "中森明菜 (Akina Nakamori) - ミ・アモーレ〔Meu amor é・・・〕 (Mi Amore)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "小林明子 (Akiko Kobayashi) - 恋におちて -Fall in love- (Koi ni Ochite)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "C-C-B - Romanticが止まらない (Romantic ga Tomaranai)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "中森明菜 (Akina Nakamori) - 飾りじゃないのよ涙は (Kazari ja Nai no yo Namida wa)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "安全地帯 (Anzen Chitai) - 悲しみにさよなら (Kanashimi ni Sayonara)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "松田聖子 (Seiko Matsuda) - 天使のウィンク (Tenshi no Wink)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "中村あゆみ (Ayumi Nakamura) - 翼の折れたエンジェル (Tsubasa no Oreta Angel)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "杉山清貴&オメガトライブ (Kiyotaka Sugiyama & Omega Tribe) - ふたりの夏物語 -NEVER ENDING SUMMER- (Futari no Natsu Monogatari)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "吉幾三 (Ikuzo Yoshi) - 俺ら東京さ行ぐだ (Ora Tokyo sa Iguda)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "おニャン子クラブ (Onyanko Club) - セーラー服を脱がさないで (Sailor Fuku wo Nugasanaide)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "岩崎良美 (Yoshimi Iwasaki) - タッチ (Touch)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 9,
+  "wouldSay": "Ah, the Checkers and Akina back to back - this is exactly The Best Ten in my second year of middle school.",
+  "missing": [
+   "斉藤由貴 (Yuki Saito) - 卒業 (Sotsugyou), 1985",
+   "米米CLUB (Kome Kome Club) - Kome Kome War, 1985",
+   "HOUND DOG - ff (フォルテシモ), 1985",
+   "サザンオールスターズ (Southern All Stars) - Bye Bye My Love, 1985",
+   "石川さゆり (Sayuri Ishikawa) - 波止場しぐれ (Hatoba Shigure), 1985",
+   "小泉今日子 (Kyoko Koizumi) - なんてったってアイドル (Nantettatte Idol), 1985"
+  ],
+  "fake": "Nothing feels fake; it leans heavily on idol and pop with almost no straight enka, which my parents and grandparents had on at home.",
+  "missingScene": "Serious enka and Kohaku-style kayokyoku for adults (only the comic Yoshi Ikuzo stands in); band boom precursors such as BOOWY and Rebecca. Unsure on exact release months for a couple of late-1984 singles (Kazari ja Nai no yo, Ora Tokyo sa Iguda), but both were still hits in 1985."
+ },
+ "j2": {
+  "persona": {
+   "name": "Márcia",
+   "born": 1958,
+   "town": "Nova Iguaçu, Rio de Janeiro",
+   "background": "Daughter of a bus driver; Rádio Globo and Rádio Tupi on the kitchen radio, TV Globo novelas (Selva de Pedra) and their soundtrack LPs, Festival Internacional da Canção on TV, Portela samba school rehearsals at Carnival."
+  },
+  "seeds": [
+   {
+    "song": "Clara Nunes - Ilu Ayê (Terra da Vida)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Maria Alcina - Fio Maravilha",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Roberto Carlos - Como Vai Você",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Terry Winter - Summer Holiday",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Elis Regina - Casa no Campo",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Elis Regina - Águas de Março",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Light Reflections - Tell Me Once Again",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Maria Bethânia & Gal Costa - Oração de Mãe Menininha",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sérgio Sampaio - Eu Quero É Botar Meu Bloco na Rua",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Os Originais do Samba - Esperanças Perdidas",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Waldick Soriano - Eu Não Sou Cachorro Não",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Odair José - Vou Tirar Você Desse Lugar",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 8,
+  "wouldSay": "Fio Maravilha! Everyone sang that after the festival - and Roberto, of course, Sunday on the radio.",
+  "missing": [
+   "Jorge Ben - Taj Mahal, 1972",
+   "Novos Baianos - Preta Pretinha, 1972",
+   "Tim Maia - Não Quero Dinheiro (Só Quero Amar), 1971",
+   "Martinho da Vila - Disritmia, 1974 [unsure of year]",
+   "Paulinho da Viola - Foi um Rio que Passou em Minha Vida, 1970",
+   "Antonio Marcos - Como Vai Você, 1972"
+  ],
+  "fake": "Little feels fake; it tilts slightly toward MPB critics' favourites (Águas de Março, Oração de Mãe Menininha) that a working-class teenager knew less than the novela and radio hits.",
+  "missingScene": "Música sertaneja and caipira (Tonico & Tinoco, Milionário & José Rico starting out) for the interior; Northeastern forró; Jovem Guarda leftovers and the soul of Tim Maia and Cassiano. Unsure of exact year for Os Originais do Samba and Bethânia/Gal single."
+ },
+ "j3": {
+  "persona": {
+   "name": "Jean-Pierre",
+   "born": 1950,
+   "town": "Saint-Étienne",
+   "background": "Son of a miner; listened to Salut les copains on Europe n°1 every evening, transistor radio, jukebox at the café, bals on Saturday, the monthly SLC magazine; parents played Bourvil, Aznavour and accordion musette."
+  },
+  "seeds": [
+   {
+    "song": "France Gall - Sacré Charlemagne",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Enrico Macias - Les Filles de mon Pays",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Enrico Macias - Mon Cœur d'attache",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Christophe - Aline",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sheila - Le Folklore Américain",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Claude François - Même Si Tu Revenais",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sheila - Toujours des Beaux Jours",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Claude François - Les Choses de la Maison",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sheila - C'est Toi Que J'aime",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   }
+  ],
+  "score": 6,
+  "wouldSay": "Sacré Charlemagne, that was everywhere - but three Sheila and no Poupée de cire?",
+  "missing": [
+   "France Gall - Poupée de cire, poupée de son, 1965",
+   "Charles Aznavour - La Bohème, 1965",
+   "Jean Ferrat - Potemkine, 1965",
+   "Guy Mardel - N'avoue jamais, 1965",
+   "Johnny Hallyday - Les Mauvais Garçons, 1965 [unsure of year]",
+   "Hugues Aufray - Céline, 1966"
+  ],
+  "fake": "It is a narrow yé-yé jukebox (three Sheila, two Claude François, two Macias) with lesser B-list titles instead of the year's defining songs.",
+  "missingScene": "Chanson for adults (Aznavour, Brel, Brassens, Ferrat, Bécaud), accordion bal musette played at village dances, Johnny Hallyday and Sylvie Vartan as the core of yé-yé, and Eurovision-winner Poupée de cire. Unsure of exact years for several Sheila and Claude François titles; C'est toi que j'aime may be 1963."
+ },
+ "j4": {
+  "persona": {
+   "name": "Debbie",
+   "born": 1955,
+   "town": "Dayton, Ohio",
+   "background": "Daughter of a GM plant worker; WING and WHIO on the transistor, CKLW from Windsor at night, American Bandstand and The Ed Sullivan Show, 45s from the Woolworth's, The Archie Show on Saturday mornings."
+  },
+  "seeds": [
+   {
+    "song": "The Archies - Sugar, Sugar",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The 5th Dimension - Aquarius/Let the Sunshine In",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The Temptations - I Can't Get Next to You",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sly and the Family Stone - Everyday People",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Tommy Roe - Dizzy",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sly and the Family Stone - Hot Fun in the Summertime",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Tommy James and the Shondells - Crimson and Clover",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Three Dog Night - One",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Tommy James and the Shondells - Crystal Blue Persuasion",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The Cowsills - Hair",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Marvin Gaye - Too Busy Thinking About My Baby",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Henry Mancini - Love Theme from Romeo and Juliet",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The Youngbloods - Get Together",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The Friends of Distinction - Grazing in the Grass",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Elvis Presley - Suspicious Minds",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Creedence Clearwater Revival - Proud Mary",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 9,
+  "wouldSay": "Sugar, Sugar! We watched the Archies cartoon every Saturday - and Aquarius, that was the whole summer.",
+  "missing": [
+   "Zager and Evans - In the Year 2525, 1969",
+   "Johnny Cash - A Boy Named Sue, 1969",
+   "Steam - Na Na Hey Hey Kiss Him Goodbye, 1969",
+   "Neil Diamond - Sweet Caroline, 1969",
+   "Glen Campbell - Galveston, 1969",
+   "Merle Haggard - Okie from Muskogee, 1969"
+  ],
+  "fake": "Nothing feels fake; it is AM Top 40 only, so it misses what older siblings and rural relatives played.",
+  "missingScene": "Country radio (Cash, Glen Campbell, Haggard, Tammy Wynette) and FM/Woodstock rock (Hendrix, Janis Joplin, CSN, Steppenwolf) are absent."
+ },
+ "j5": {
+  "persona": {
+   "name": "Gary",
+   "born": 1967,
+   "town": "Wolverhampton",
+   "background": "Son of a bus mechanic; Top of the Pops every Thursday, Radio 1 chart show on Sunday, Smash Hits, school discos, older sister's Madness and Specials records, 2-Tone and new romantic badges at school."
+  },
+  "seeds": [
+   {
+    "song": "Blue - All Rise",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "Steps - Here and Now",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "St Winifred's School Choir - There's No-one Quite Like Grandma",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Jona Lewie - Stop the Cavalry",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Hear'Say - Pure and Simple",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "Adam and the Ants - Antmusic",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Atomic Kitten - Eternal Flame",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "Queen - Flash",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "John Lennon - Woman",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Phil Collins - In the Air Tonight",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ultravox - Vienna",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Adam and the Ants - Young Parisians",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Visage - Fade to Grey",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Madness - The Return of the Los Palmas 7",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Emma Bunton - Take My Breath Away",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "Slade - We'll Bring the House Down",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 2,
+  "wouldSay": "Blue? Steps? That's what my kids had on in 2001 - this isn't 1981.",
+  "missing": [
+   "The Specials - Ghost Town, 1981",
+   "The Human League - Don't You Want Me, 1981",
+   "Soft Cell - Tainted Love, 1981",
+   "Adam and the Ants - Stand and Deliver, 1981",
+   "Shakin' Stevens - This Ole House, 1981",
+   "Bucks Fizz - Making Your Mind Up, 1981"
+  ],
+  "fake": "Five of the songs, including the first two, are 2001 pop hits, so the year has been confused with 2001, and the genuine 1981 songs all come from one January chart.",
+  "missingScene": "Everything after January 1981: 2-Tone at its peak, synth-pop (Human League, Soft Cell, Depeche Mode), Shakin' Stevens rockabilly revival, Bucks Fizz and Eurovision, and the Royal Wedding summer."
+ },
+ "j6": {
+  "persona": {
+   "name": "Linda",
+   "born": 1943,
+   "town": "Fresno, California",
+   "background": "Daughter of a raisin packer; KMAK and KYNO Top 40 on the car radio, American Bandstand after school, jukebox at the drive-in, sock hops in the high-school gym, Perry Como's Saturday show with her parents."
+  },
+  "seeds": [
+   {
+    "song": "Rupert Holmes - Him",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "The Everly Brothers - Claudette",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Elvis Presley - Don't",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Teri DeSario & KC - Yes, I'm Ready",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "Billy Vaughn - Sail Along, Silv'ry Moon",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Billy Vaughn - Raunchy",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Perry Como - Catch a Falling Star",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Perry Como - Magic Moments",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The Champs - Tequila",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Tommy Edwards - It's All in the Game",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Jermaine Jackson - Let's Get Serious",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "Conway Twitty - It's Only Make Believe",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Stevie Wonder - Send One Your Love",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "The Everly Brothers - Bird Dog",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Michael Jackson - Rock with You",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "The Silhouettes - Get a Job",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 3,
+  "wouldSay": "What on earth is this first one? Oh - Claudette, Elvis, now that's '58... but then it jumps to disco again.",
+  "missing": [
+   "The Coasters - Yakety Yak, 1958",
+   "Sheb Wooley - The Purple People Eater, 1958",
+   "Danny & the Juniors - At the Hop, 1958",
+   "Chuck Berry - Johnny B. Goode, 1958",
+   "The Kingston Trio - Tom Dooley, 1958",
+   "Ricky Nelson - Poor Little Fool, 1958"
+  ],
+  "fake": "Five 1979-80 songs (Rupert Holmes first of all) are mixed in, apparently from a 1980 chart, so it opens on the wrong decade.",
+  "missingScene": "Rock and roll and doo-wop proper (Chuck Berry, Jerry Lee Lewis, Little Richard, the Coasters, Platters), novelty hits (Purple People Eater, Witch Doctor), folk revival (Kingston Trio) and country (Johnny Cash). Billy Vaughn's Raunchy was a cover; Bill Justis had the bigger hit. Magic Moments was bigger in the UK than the US."
+ },
+ "j7": {
+  "persona": {
+   "name": "Brenda",
+   "born": 1993,
+   "town": "Culiacán, Sinaloa",
+   "background": "Secondary-school student; banda on La Mejor FM and at quinceañeras and weddings, Telehit and Ritmoson on cable, YouTube and Ares downloads on the family PC, pirated CDs from the tianguis, MP3 player on the bus."
+  },
+  "seeds": [
+   {
+    "song": "すぎもとまさと (Masato Sugimoto) - 吾亦紅 (Waremokou)",
+    "knew": "no",
+    "origin": "foreign",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Julieta Venegas - El presente",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "嵐 (Arashi) - One Love",
+    "knew": "no",
+    "origin": "foreign",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Banda El Recodo - Te presumo",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Alejandro Fernández - No se me hace fácil",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Kalimba - Se te olvidó",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "La Arrolladora Banda El Limón - Sobre mis pies",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "藤岡藤巻と大橋のぞみ (Fujioka Fujimaki & Nozomi Ohashi) - 崖の上のポニョ (Gake no Ue no Ponyo)",
+    "knew": "no",
+    "origin": "foreign",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Vicente Fernández - Para siempre",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "La Arrolladora Banda El Limón - Primer tiempo",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Banda el Recodo - No hay novedad",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "羞恥心 (Shuchishin) - 羞恥心 (Shuchishin)",
+    "knew": "no",
+    "origin": "foreign",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 2,
+  "wouldSay": "What is this, Japanese? ...okay, Julieta, but why does it start like a karaoke bar in Tokyo?",
+  "missing": [
+   "Camila - Todo cambió, 2006",
+   "Reik - Inolvidable, 2008 [unsure of year]",
+   "Jesse & Joy - Espacio sideral, 2008",
+   "Belanova - Baila mi corazón, 2005",
+   "Los Tigres del Norte - La granja, 2009 [unsure; possibly later]",
+   "El Chapo de Sinaloa - Te hubieras ido antes, 2008 [unsure of year]"
+  ],
+  "fake": "Four Japanese 2008 hits, including the opening song, are mixed in as if they were Mexican, which no Mexican teenager would recognise.",
+  "missingScene": "Pop-rock and pop ballads (Camila, Reik, Jesse & Joy, Belanova, Zoé), duranguense (K-Paz de la Sierra, Patrulla 81), narcocorridos, cumbia sonidera in the capital, and the reggaeton that played at every school party. Unsure of the exact release years of Primer tiempo, No hay novedad and Kalimba's single."
+ },
+ "j8": {
+  "persona": {
+   "name": "Paolo",
+   "born": 1952,
+   "town": "Brescia",
+   "background": "Son of a metalworker; Hit Parade and Bandiera Gialla on RAI radio, Sanremo and Canzonissima on TV, the jukebox at the bar, Cantagiro in summer, 45s from the newsagent."
+  },
+  "seeds": [
+   {
+    "song": "Erasmo Carlos - A Carta/Gatinho Manhosa",
+    "knew": "no",
+    "origin": "foreign",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Agnaldo Timóteo - Meu Grito",
+    "knew": "no",
+    "origin": "foreign",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Fausto Leali - A chi",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Equipe 84 - 29 settembre",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Dalida - Bang Bang",
+    "knew": "maybe",
+    "origin": "foreign",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Gianni Morandi - C'era un ragazzo che come me...",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Gianni Morandi - Se perdo anche te",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "I Camaleonti - L'ora dell'amore",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Jimmy Fontana - La mia serenata",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Dik Dik - Senza luce",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ronnie Von/Francisco Petrônio/Wilson Simonal - A Praça",
+    "knew": "no",
+    "origin": "foreign",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 3,
+  "wouldSay": "Portuguese? Who is this? ...ah, Fausto Leali, A chi - finally, that was on every jukebox.",
+  "missing": [
+   "Little Tony - Cuore matto, 1967",
+   "Adriano Celentano - La coppia più bella del mondo, 1967",
+   "Claudio Villa & Iva Zanicchi - Non pensare a me, 1967",
+   "Luigi Tenco - Ciao amore ciao, 1967",
+   "The Rokes - Bisogna saper perdere, 1967",
+   "Caterina Caselli - Sono bugiarda, 1967"
+  ],
+  "fake": "It opens with two Brazilian songs and ends with a third, as if Brazil's 1967 chart had leaked in, so the first sounds are not Italian at all.",
+  "missingScene": "Sanremo 1967 (and the Tenco tragedy), Celentano and the Clan, Mina, Rita Pavone, Caterina Caselli, the beat bands beyond Equipe 84, and canzone napoletana and liscio heard at village feste. C'era un ragazzo dates from 1966 and Dalida's Bang Bang (an Italian-language cover) from 1966; unsure of exact year for La mia serenata."
+ }
+}
