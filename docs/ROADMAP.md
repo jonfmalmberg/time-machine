@@ -262,6 +262,7 @@ Milestone 0 comes first because everything else depends on being able to see and
 **Why:** entry is the first barrier; the course is a list, not a course; discovery has not earned its place.
 
 - 9.1 Entry rebuilt on the app's own controls: the globe or place picker for where, the time slider for when. No typed place names, no arithmetic.
+- 9.1b (owner, 3 Dec: "The life one so tedious to enter") A leg of a life is entered by pointing, not typing: in the life journey, "Add the current filters as a leg" takes the place and years the site is set to, and "Set the filters to this leg" does the reverse; a life is then a list of filter sets in order (D51). Works with today's place and years; gains "heard in one place, made in another" when the two place slots (6.13) exist. Serves this section's test: the owner enters his own Japan and Canada life in under a minute.
 - 9.2 Life journey: a choice between most historically accurate and most nostalgic, each checked with synthetic listeners.
 - 9.3 Traveller: say what your travelling looks like (regions, emphasis) before the route is made.
 - 9.4 `live` Music history course: a narrative that ties the stops together, entries that open the genre's card, and selectable perspectives (for example a Western and a Chinese course).
