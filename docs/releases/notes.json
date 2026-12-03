@@ -1,6 +1,32 @@
 {
  "rounds": [
   {
+   "id": "2026-12-03-e",
+   "date": "2026-12-03",
+   "title": "Rigour switch; a place filter is not born there",
+   "note": "Replaces parts of round 2026-12-03-d: the yellow label on every row and the Show all button are gone (DECISIONS D53).",
+   "items": [
+    {
+     "id": "h01",
+     "asked": "Everything in yellow looks broken. Give the filters a setting 1 2 3: genres we have songs for, genres we assume exist there, or everything.",
+     "did": "The Place and Genre sheets have one switch, Songs | Known | All, that governs the picker, tree, map, list and playlist. Songs: only genres we hold songs for in the place and years. Known (the default): also genres our records place there. All: everything, the ones not expected marked red. Rows no longer carry a yellow label; a count shows where there are songs. The genre chip still turns yellow or red once you pick a genre with no songs. The setting travels in a shared link.",
+     "test": "Canada 1971, Genre: Known lists the families present, no yellow. Songs: empty for Canada, with a line saying so (chart songs carry no genre yet). United States 1956 to 1960, Songs: nine families with counts. All: red on what is not expected."
+    },
+    {
+     "id": "h02",
+     "asked": "Born there is self-evident from the dot on the map. A place filter should show the genres our data has as made or heard in Canada.",
+     "did": "Born there is no longer the test. Canada 1971 showed 1 movement in the tree and no dot on the map; it now shows the 44 movements our records place in Canada then.",
+     "test": "Canada 1971 on Tree and Map. Known gap, yours of 04:18: Made there and Heard there show the same genres at Known, because the presence records do not say which. K-pop in Canada is the case. Helper assignment H46 is queued to sort the records into made and heard, as a pilot of 300."
+    },
+    {
+     "id": "h03",
+     "asked": "A genre filter should not strip the tree and map down to one item and hide the parents; selecting a genre should remove the unrelated.",
+     "did": "With a genre filter the genre's whole branch stays in view: the parts that pass the place and years at full strength, the rest of the branch and its ancestors faded. Unrelated genres are removed. Before, Rock and roll with Canada 1971 left the tree empty.",
+     "test": "Canada 1971 with Rock and roll: the branch and where it came from are drawn. Say if I have read this differently from what you meant."
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-d",
    "date": "2026-12-03",
    "title": "Filters and genres: the three states; life legs from the filters",

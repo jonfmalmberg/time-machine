@@ -61,18 +61,32 @@ def states(pw):
     assert 'Not collected' in p.evaluate("document.getElementById('stsrc').textContent")
     assert not errs, errs
     b.close()
-    # not expected here: hidden in the picker until "Show all", still selectable, red chip
+    # not expected here: hidden in the picker until the rigour is set to All, still selectable, red chip
     b, p, errs = open_('?v=tree&p=cty:CA&y=1971&s=0')
     p.click('[data-fp="genre"]'); p.wait_for_timeout(500)
     p.fill('#fq', 'brega'); p.wait_for_timeout(300)
     assert p.evaluate("document.querySelectorAll('.flist [data-fg]').length") == 0, 'a genre not expected here is offered without asking'
-    p.click('.gallb'); p.wait_for_timeout(300)
+    p.click('[data-rig="3"]'); p.wait_for_timeout(300)
+    p.fill('#fq', 'brega'); p.wait_for_timeout(300)
     p.click('.flist [data-fg^="mov:"]'); p.wait_for_timeout(500)
     assert p.evaluate('gState(FG).st') == 0
     assert p.evaluate("document.querySelector('[data-fp=\"genre\"]').parentNode.classList.contains('gs0')"), 'no red chip'
     assert not p.evaluate('document.documentElement.scrollWidth > innerWidth'), 'page scrolls sideways'
     assert not errs, errs
     b.close()
+    b.close()
+    # rigour: Songs keeps only genres with songs, Known adds the ones our records place there, All shows the rest; a place filter
+    # is not "born there"; under a genre filter the branch stays in view
+    b, p, errs = open_('?v=tree&p=cty:CA&y=1971&s=0')
+    cnt = "[...STV.values()].filter(v=>!v.anc).length"
+    known = p.evaluate(cnt)
+    assert known > 5, 'Canada 1971 at Known shows %d genres' % known
+    p.evaluate("FR=1; stApply()"); songs = p.evaluate(cnt)
+    p.evaluate("FR=3; stApply()"); every = p.evaluate(cnt)
+    assert songs <= known < every, (songs, known, every)
+    p.evaluate("FR=2; FG={k:'mov',id:'rocknroll'}; stApply()")
+    assert p.evaluate("STV.has('rocknroll')"), 'the filtered genre left the view'
+    assert not errs, errs
     print('ok genre states')
 
 def legs(pw):

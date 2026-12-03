@@ -538,6 +538,6 @@ input[type=range]{accent-color:var(--accent)}
 .flist small.gsp.gs1{color:var(--gs1)} .flist small.gsp.gs0{color:var(--gs0)} .flist small.gsn{font-variant-numeric:tabular-nums}
 .fgrp.gs1.on{background:color-mix(in srgb,var(--gs1) 16%,transparent)} .fgrp.gs1.on .fchip,.fgrp.gs1.on .fchipx,.fgrp.gs1.on .fchip .ic{color:var(--gs1)}
 .fgrp.gs0.on{background:color-mix(in srgb,var(--gs0) 14%,transparent)} .fgrp.gs0.on .fchip,.fgrp.gs0.on .fchipx,.fgrp.gs0.on .fchip .ic{color:var(--gs0)}
-.gallb{margin:10px 0 0;border:0;background:none;color:var(--accent);font:15px var(--body);padding:6px 4px;cursor:pointer;text-align:left}
+.frig{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:10px 0}
 #stsrc .gsp{margin-right:4px}
 .flist button{text-align:left} .flist small.gsp,.flist small.gsn{flex:none;margin-left:10px} .fchip>small{flex:none}

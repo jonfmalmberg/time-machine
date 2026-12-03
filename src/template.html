@@ -1219,7 +1219,10 @@ const CNT=DATA.cnt||{};                             // id -> [origin ISO2, [coun
 const ANC={}; N.forEach(n=>ANC[n.id]=lineage(n.id).anc);
 // filters: a place at any depth (STP), a time (STY with a stay, or a range from STFROM to STY; T0 = all of history up to STY), a branch of the family tree (FG),
 // and for place and time whether a movement counts when it was heard there/then or only when it was made there/then
-let STFROM=T0, FPL='made', FTM='heard', FG=null, FELL=false;   // a place means made there unless the person chooses heard there (owner, 2 Dec)
+let STFROM=T0, FPL='made', FTM='heard', FG=null, FELL=false;
+/* how sure the filters must be (owner, 3 Dec; D53): 1 = only genres we hold songs for under the place and years, 2 = also genres our
+   records place there then (the default), 3 = everything, the ones not expected there included */
+let FR=2;   // a place means made there unless the person chooses heard there (owner, 2 Dec)
 const FHOOKS=[];                                    // called after any filter change
 FHOOKS.push(()=>gfsetPaint());                     // list entries show whether they are the genre filter
 FHOOKS.push(()=>updateSelbar());                   // the capsule names the genre filter
@@ -1251,19 +1254,18 @@ let RCC={}, ST_MUTED='#888';
 function stCompute(){
   RCC={}; REG.forEach(([r])=>RCC[r]=regColor(r)); ST_MUTED=css('--muted');
   if(!STON){ STV=null; return; }
-  STV=new Map(); const single=stSingle(), [r0,r1]=single?[STYf,STYf]:stRange(), y=single?STYf:r1, m0=single?STY:r0;
+  let G1=null; STV=new Map(); const single=stSingle(), [r0,r1]=single?[STYf,STYf]:stRange(), y=single?STYf:r1, m0=single?STY:r0;
   N.forEach(n=>{ if(n.year>y||!fMember(n.id)) return;
     if(FTM==='made'&&(n.year<m0||n.year>Math.round(y))) return;                       // made then: it began inside the window
-    if(!(FPL==='made'?placeMade(n.id):placeKnown(n.id,y))) return;
-    STV.set(n.id,{h:single?heatAt(n.id,y):rangeHeat(n.id,r0,r1),anc:false}); });
+    /* a place filter keeps the genres our data places there, to the chosen rigour; where a genre was born is not the test (owner, 3 Dec).
+       Under a genre filter the genre's own branch stays in view, faded where it fails the place, so its relations are not hidden */
+    const h=single?heatAt(n.id,y):rangeHeat(n.id,r0,r1), ok=FR===3||(FR===1?(G1||(G1=gStates().own))[n.id]>0:placeKnown(n.id,y));
+    if(!ok){ if(FG) STV.set(n.id,{h:Math.min(.3,h),anc:true}); return; }
+    STV.set(n.id,{h,anc:false}); });
   if(STP||FG||FTM==='made') [...STV.keys()].forEach(id=>ANC[id].forEach(p=>{ if(!STV.has(p)&&byId[p].year<=y) STV.set(p,{h:Math.min(.3,heatAt(p,y)),anc:true}); }));
 }
 // in the chosen branch of the family tree: a sound family (band), a tradition, or a movement and everything descended from it
 function fMember(id,G=FG){ if(!G) return true; if(G.k==='multi') return G.items.some(x=>fMember(id,x)); const n=byId[id]; return G.k==='band'?n.band===G.id:G.k==='trad'?TRAD_OF[id]===G.id:(id===G.id||ANC[id].has(G.id)); }
-// made in the chosen place: born in that region, country, or within reach of that city or area
-function placeMade(id,p=STP){ if(!p) return true; if(p.k==='multi') return p.items.some(q=>placeMade(id,q)); const n=byId[id]; if(p.k==='reg') return n.reg===p.reg;
-  if(p.k==='cty'){ const c=CNT[id]; return !!(c&&c[0])&&c[0]===p.iso; }
-  const c=CITIES[p.i]; return gcDist([c.lon,c.lat],[n.lon,n.lat])<(c.r?c.r/6371:0.016); }
 /* D51: what our data holds for a genre under the chosen place and years, the genre filter itself left out.
    Songs: a genre's hand-picked songs whose own recording year is in the years chosen. Under a place filter they count for
    the genre's home country only, because the hand-picked lists do not record where each song was made or heard.
@@ -1276,10 +1278,10 @@ function gSongsOf(id){ const pl=PL[id]; if(!pl||!gGate(id)||!homeOK(id)) return 
   return [...(pl.intro||[]),...(pl.peak||[])].map((x,i)=>({a:x[0],t:x[1],y:Y[i]&&Y[i][0]!=null?Y[i][0]:null})).filter(x=>!timed||(x.y!=null&&x.y>=y0&&x.y<=y1)); }
 let GST=null, GSTSIG='';
 function gStates(){ const sig=JSON.stringify([STP,STY,STFROM,STSPAN,FPL,FTM]); if(GST&&sig===GSTSIG) return GST;
-  const [y0,y1]=stRange(), mov={}, trad={}, band={}, add=(o,k,n,kn)=>{ const v=o[k]||(o[k]=[0,false]); v[0]+=n; if(kn) v[1]=true; };
+  const [y0,y1]=stRange(), mov={}, trad={}, band={}, own={}, add=(o,k,n,kn)=>{ const v=o[k]||(o[k]=[0,false]); v[0]+=n; if(kn) v[1]=true; };
   N.forEach(n=>{ const id=n.id, k=gSongsOf(id).length, kn=gGate(id)&&placeKnown(id,y1)&&rangeHeat(id,y0,y1)>=.45;   // present there then, whether the place filter is made there or heard there: music of a genre is made wherever it is played, not only where the genre was born
-    add(mov,id,k,kn); ANC[id].forEach(a=>add(mov,a,k,kn)); add(band,n.band,k,kn); if(TRAD_OF[id]) add(trad,TRAD_OF[id],k,kn); });
-  GST={mov,trad,band}; GSTSIG=sig; return GST; }
+    own[id]=k; add(mov,id,k,kn); ANC[id].forEach(a=>add(mov,a,k,kn)); add(band,n.band,k,kn); if(TRAD_OF[id]) add(trad,TRAD_OF[id],k,kn); });
+  GST={mov,trad,band,own}; GSTSIG=sig; return GST; }
 function gState(G){ if(!G) return null; if(G.k==='multi'){ const L=G.items.map(gState), n=L.reduce((a,x)=>a+x.n,0); return {n,st:n?2:Math.max(0,...L.map(x=>x.st))}; }
   const v=(gStates()[G.k]||{})[G.id]||[0,false]; return {n:v[0],st:v[0]?2:v[1]?1:0}; }
 const GSW=['not expected here','not collected'];
@@ -1375,12 +1377,13 @@ const stSingle=()=>STFROM==null&&!STSPAN;
 // the stay: a number of years either side, 'until' (everything up to the year) or a start year
 function setStay(v,from){ if(v==='until'){ STFROM=T0; STSPAN=1; } else if(v==='from'){ STFROM=Math.max(T0,Math.min(STY,Math.round(+from))); STSPAN=1; } else { STFROM=null; STSPAN=+v||0; } }
 const timeIsDefault=()=>STFROM===T0&&STY>=T1;
-const fActive=()=>!!(STP||FG||!timeIsDefault()||FTM==='made');
+const fActive=()=>!!(STP||FG||!timeIsDefault()||FTM==='made'||FR===1);
 const inF=id=>{ const v=STV&&STV.get(id); return !!v&&!v.anc; };
 function resetFilters(which){ stopPlay();
   if(which==='place'||which==='all'){ STP=null; FPL='made'; }
   if(which==='time'||which==='all'){ setYear(T1); setStay('until'); FTM='heard'; }
   if(which==='genre'||which==='all'){ FG=null; }
+  if(which==='all') FR=2;
   if(which==='all') stPanelOpen=false;
   syncLegend(); stApply(); applyHighlight(); }
 function stWhen(){ return whenIn(null); }
