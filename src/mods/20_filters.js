@@ -2,6 +2,7 @@
 const bar=document.createElement('div'); bar.className='fbar'; bar.id='fbar';
 const ic=UI.ic;
 bar.innerHTML=`<div class="fpills" role="group" aria-label="Filters" data-keepsheet>
+  <button type="button" class="fset" data-fp="set" aria-expanded="false" aria-label="Filter settings" title="Filter settings">${ic('sliders')}</button>
   <span class="fgrp"><button type="button" class="fchip fbtn" data-fp="place" aria-expanded="false"></button><button type="button" class="fchipx fx" data-fr="place" aria-label="Reset place">${ic('x')}</button></span>
   <span class="fgrp"><button type="button" class="fchip fbtn" data-fp="time" aria-expanded="false"></button><button type="button" class="fchipx fx" data-fr="time" aria-label="Reset time">${ic('x')}</button></span>
   <span class="fgrp"><button type="button" class="fchip fbtn" data-fp="genre" aria-expanded="false"></button><button type="button" class="fchipx fx" data-fr="genre" aria-label="Reset genre">${ic('x')}</button></span>
@@ -29,7 +30,7 @@ function paint(){
   document.getElementById('fresetall').hidden=!fActive();
   let n=0; if(STV) STV.forEach(v=>{ if(!v.anc) n++; });
   document.getElementById('fcount').textContent=fActive()?`${n} of ${N.length} movements`:'';
-  ['place','time','genre'].forEach(k=>$b(k).setAttribute('aria-expanded',String(open===k)));
+  ['place','time','genre','set'].forEach(k=>$b(k).setAttribute('aria-expanded',String(open===k))); $b('set').classList.toggle('on',FR!==2);
   const v=curView(); bar.hidden=(v==='journey'||v==='me'); if(moment) moment.hidden=!['tree','map','tunnel','list'].includes(v);   /* the list follows the filters too, so it has the playlist button (owner, 3 Dec) */
 }
 const seg=(name,cur,opts)=>`<span class="seg" role="group">${opts.map(([v,l,t])=>`<button type="button" data-${name}="${v}" aria-pressed="${cur===v}" title="${t||''}">${l}</button>`).join('')}</span>`;
@@ -70,7 +71,9 @@ const tradBand=t=>{ const m=TRADM[t]; return m&&m.length?byId[m[0]].band:null; }
 const tradsOf=b=>Object.keys(TRADM).filter(t=>tradBand(t)===b).sort((a,c)=>String(TRADN[a]).localeCompare(String(TRADN[c])));
 /* The rigour of the filters (D53): one switch for the picker, the tree, the map, the list and the playlist. */
 const RIG=[[1,'Songs','Only genres we hold songs for in the place and years chosen'],[2,'Known','Also genres our records place there then, with or without songs'],[3,'All','Everything, including genres our records do not place there']];
-const rigRow=()=>`<div class="frig"><span class="seg" role="group" aria-label="How sure the filters must be">${RIG.map(([v,l,t])=>`<button type="button" data-rig="${v}" aria-pressed="${FR===v}" title="${t}">${l}</button>`).join('')}</span><span class="fine">${RIG[FR-1][2]}.</span></div>`;
+/* Filter settings (owner, 3 Dec): what holds for all three filters at once lives behind one button on the filter row. The rigour is a
+   property of a genre in a place in some years, so it reads the same whichever filter was set first. */
+const setHtml=()=>`<p class="shlabel">Which genres count as being in a place and time</p><div class="flist">${RIG.map(([v,l,t])=>`<button type="button" class="frig${FR===v?' on':''}" data-rig="${v}" aria-pressed="${FR===v}"><span><b>${l}</b><small>${t}</small></span>${FR===v?ic('check'):''}</button>`).join('')}</div><p class="fine">This applies to the tree, the map, the list, the genre choices and the playlist.</p>`;
 /* options follow the rigour: at Songs only those with songs, at Known also those our records place there, at All everything
    with the ones not expected marked red. An option already chosen is always shown. A count is the songs it would give. */
 function genreHtml(){ const s=norm(q.genre.trim()); let body='', crumbs='', hid=0;
@@ -90,9 +93,9 @@ function genreHtml(){ const s=norm(q.genre.trim()); let body='', crumbs='', hid=
   } else { const t=drill.genre.id, b=tradBand(t); crumbs=`<button type="button" data-dg="">All families</button> › <button type="button" data-dg="band:${b}">${esc(bandName[b])}</button> › <b>${esc(TRADN[t]||t)}</b>`;
     body=opt('trad:'+t,`<b>All of ${esc(TRADN[t]||t)}</b>`)+TRADM[t].slice().sort((a,c)=>byId[a].year-byId[c].year).map(id=>opt('mov:'+id,`${esc(byId[id].name)} <small>${fmtY(byId[id].year)}</small>`)).join(''); }
   const where=gWhere();
-  const none=hid&&!body?`<p class="fine">${FR===1?`No genre here has songs ${where?esc(where):''} in our data. Known shows the genres our records place there.`:`Nothing here is placed ${where?esc(where):'there'} by our records. All shows everything.`}</p>`:'';
+  const none=hid&&!body?`<p class="fine">${FR===1?`No genre here has songs ${where?esc(where):''} in our data. Filter settings can show the genres our records place there.`:`Nothing here is placed ${where?esc(where):'there'} by our records. Filter settings can show everything.`}</p>`:'';
   return `<div class="fhead"><div class="fqw"><input type="search" id="fq" placeholder="Search families, traditions and movements" value="${esc(q.genre)}" aria-label="Search genres"></div></div>${modeRow('genre')}
-  ${crumbs?`<p class="fcrumb">${crumbs}</p>`:''}<div class="flist">${body}</div>${none}${hid&&body?`<p class="fine">${hid} more ${FR===1?'without songs':'not expected'} ${where?esc(where):'here'}: ${FR===1?'Known':'All'} shows them.</p>`:''}<p class="fine">A movement filter keeps the movement and everything descended from it.</p>`; }
+  ${crumbs?`<p class="fcrumb">${crumbs}</p>`:''}<div class="flist">${body}</div>${none}${hid&&body?`<p class="fine">${hid} more ${FR===1?'without songs':'not expected'} ${where?esc(where):'here'}. Filter settings can show them.</p>`:''}<p class="fine">A movement filter keeps the movement and everything descended from it.</p>`; }
 
 /* time */
 const ERAS=[['All of history',T0,T1],['Before recording (up to 1876)',T0,1876],['The recording era (1877 to now)',1877,T1],['The streaming era (2008 to now)',2008,T1]];
@@ -112,9 +115,9 @@ let shown=false;
 function render(){ if(stctl&&stctl.parentNode!==thost) thost.appendChild(stctl);
   if(!open){ if(shown){ shown=false; UI.sheet.close('filter'); } paint(); return; }
   if(open==='place'&&STP&&STP.k==='multi') multi.place=true; if(open==='genre'&&FG&&FG.k==='multi') multi.genre=true;
-  panel.innerHTML=open==='place'?placeHtml()+rigRow():open==='genre'?rigRow()+genreHtml():timeHtml(); paint();
+  panel.innerHTML=open==='place'?placeHtml():open==='genre'?genreHtml():open==='set'?setHtml():timeHtml(); paint();
   { const ps=new Set(items(STP).map(pk)), gs=new Set(items(FG).map(gk)); panel.querySelectorAll('.flist [data-pl]').forEach(b=>{ const on=ps.has(b.dataset.pl); b.classList.toggle('on',on); if(b.parentNode.classList.contains('frow')) b.parentNode.classList.toggle('on',on); }); panel.querySelectorAll('.flist [data-fg]').forEach(b=>{ const on=gs.has(b.dataset.fg); b.classList.toggle('on',on); if(b.parentNode.classList.contains('frow')) b.parentNode.classList.toggle('on',on); }); }
-  document.getElementById('fsheett').textContent=open==='place'?'Place':open==='genre'?'Genre':'Time';
+  document.getElementById('fsheett').textContent=open==='place'?'Place':open==='genre'?'Genre':open==='set'?'Filter settings':'Time';
   if(!shown||UI.sheet.current()!=='filter'){ shown=true; UI.sheet.open('filter',{clear:true,peek:open==='time',onClose:()=>{ shown=false; if(open){ open=null; if(stctl) thost.appendChild(stctl); paint(); } }}); }
   else document.getElementById('sheet-filter').classList.toggle('peek',open==='time');
   if(open==='time'&&stctl){ const slot=panel.querySelector('#ftslot'); if(slot) slot.appendChild(stctl); }

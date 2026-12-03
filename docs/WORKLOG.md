@@ -10,6 +10,7 @@ One entry per working session, newest first: what was done, what was decided and
 - Tests: `tests/smoke.py` gained the three-state check; all five suites pass. `db/test.sh` not run (no local Postgres here). No database change.
 - Roadmap 9.1b built on `dev`: in a life journey, "Add the filters as a leg" and, on each leg, "Set the filters to this leg". The owner's test (his own life in under a minute) is his to run.
 - Owner (04:10 to 04:18): the yellow rows look broken; wants a rigour setting; born there is not what a place filter means; a genre filter keeps relations in view; made and heard must differ (K-pop in Canada). Built D53 locally with before-and-after pictures; H46 queued for made versus heard. Place slots and the time slider are next, at his word.
+- Owner (04:36 to 04:58): agreed what heard and made mean (D54), H46 rewritten to pilot them; asked for iOS-style lists in the filter sheets and the rigour behind a settings button on the filter row. Both built and pushed.
 - Untested: a real phone; Spotify with a prompt that has no seed songs.
 
 ## 2026-12-03 (usage page; promo film)

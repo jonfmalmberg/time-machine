@@ -66,7 +66,9 @@ def states(pw):
     p.click('[data-fp="genre"]'); p.wait_for_timeout(500)
     p.fill('#fq', 'brega'); p.wait_for_timeout(300)
     assert p.evaluate("document.querySelectorAll('.flist [data-fg]').length") == 0, 'a genre not expected here is offered without asking'
+    p.click('[data-fp="set"]'); p.wait_for_timeout(500)
     p.click('[data-rig="3"]'); p.wait_for_timeout(300)
+    p.click('[data-fp="genre"]'); p.wait_for_timeout(500)
     p.fill('#fq', 'brega'); p.wait_for_timeout(300)
     p.click('.flist [data-fg^="mov:"]'); p.wait_for_timeout(500)
     assert p.evaluate('gState(FG).st') == 0
