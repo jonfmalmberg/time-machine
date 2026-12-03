@@ -39,6 +39,7 @@ async function readProfile(){
   const {data,error}=await client.from('profiles').select('handle,role,status').eq('id',S.user.id).maybeSingle();
   if(error){ S.msg='Your profile could not be read. '+(error.message||''); return; }
   S.profile=data||null; if(!data) S.msg='No profile exists for this account yet.';
+  if(data&&data.role==='owner'){ try{ localStorage.setItem('wmft-own','1'); }catch(e){} }   /* this device is the owner's: see 06_track.js */
   if(data&&data.status==='active'){ const r=await client.from('invites').select('code,expires_at').is('used_by',null).gt('expires_at',new Date().toISOString()).order('created_at'); S.invites=(r&&r.data)||[]; }
   else S.invites=[];
 }

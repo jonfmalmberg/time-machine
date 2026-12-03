@@ -64,7 +64,8 @@ function build(){ const el=document.createElement('div'); el.id='landing'; el.se
   // the same Earth the map uses: the file beside the page if there is one, otherwise NASA's Blue Marble
   const earth=el.querySelector('.learth'), use=img=>{ G=globe(el.querySelector('.lglobe'),img); if(G){ earth.style.display='none'; el.querySelector('.lglobe').classList.add('true'); if(EX[cur]) G.to(EX[cur].lon,EX[cur].lat); } else earth.style.backgroundImage=`url("${img.src}")`;   /* the flat sliding picture is only the fallback */
     el.classList.add('lit'); };
-  const a=new Image(); a.onload=()=>use(a); a.onerror=()=>{ const b=new Image(); b.crossOrigin='anonymous'; b.onload=()=>use(b); b.src='https://cdn.jsdelivr.net/npm/three-globe@2.31.0/example/img/earth-blue-marble.jpg'; }; a.src='earth.jpg';
+  /* (a file 'earth.jpg' beside the page used to be tried first; the site never shipped one, so every landing page logged a 'not found') */
+  const a=new Image(); a.crossOrigin='anonymous'; a.onload=()=>use(a); a.src='https://cdn.jsdelivr.net/npm/three-globe@2.31.0/example/img/earth-blue-marble.jpg';
   const close=()=>{ clearInterval(timer); el.classList.add('out'); setTimeout(()=>el.remove(),450); try{ if(curView()!=='home') location.hash='home'; }catch(e){} };   /* leaving the landing page always arrives at Home */
   /* going on without an account opens the app at Home (or at the view a shared link names); nothing is remembered, so the next fresh visit shows this page again */
   anonB.onclick=()=>{ try{ window.TRACK&&window.TRACK('landing',{to:'anon',shared}); }catch(e){} close(); };

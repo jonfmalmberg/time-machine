@@ -12,6 +12,9 @@ Each numbered `.sql` file is one change to the Supabase database, kept here so t
 | `006_open_signups.sql` | New accounts start active (a travel log needs no approval); those waiting are let in. Approval is kept for issue filing and voting, not built yet | 23 Nov 2026 | 23 Nov 2026 |
 | `007_admin_usage_ideas.sql` | `admin_usage(days)`: one usage summary for signed-in and anonymous visits, owner only; the table `ideas`, owner only | 24 Nov 2026 | 24 Nov 2026 |
 | `008_ideas_seed.sql` | Thirty feature ideas from the lead, for the owner to reorder | 24 Nov 2026 | 24 Nov 2026 |
+| `009_admin_usage_series.sql` | `admin_usage_series(days)`: day-by-day visits, people, actions and time, and what was searched for; owner only | 28 Nov 2026 | 2 Dec 2026 |
+| `010_review_marks.sql` | The owner's marks on release notes (test site only) | 28 Nov 2026 | not for prod |
+| `011_admin_usage_fixes.sql` | Replaces the two usage functions: time per visit no longer counts a tab left open, days follow the owner's time zone, and the owner's own visits can be left out | 3 Dec 2026 | waiting for approval |
 | `001_make_owner.sql` | Makes the first signed-in person the owner | 22 Nov 2026 | 22 Nov 2026 |
 
 ## How changes are applied

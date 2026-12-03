@@ -282,7 +282,10 @@ with sync_playwright() as pw:
         p.click("[data-ustab='people']"); p.wait_for_timeout(300); assert 'bix' in p.inner_text('#view-me').lower()
         p.click("[data-ustab='log']"); p.wait_for_timeout(300); txt = p.inner_text('#view-me').lower(); assert 'nearly full' in txt and '212,000 of 250,000' in txt, txt
         p.click("[data-ustab='summary']"); p.wait_for_timeout(300)
-        p.click("[data-addays='30']"); p.wait_for_timeout(500); assert any('admin_usage {"days":30}' in c for c in p.evaluate("window.__sb.calls"))
+        p.click("[data-addays='30']"); p.wait_for_timeout(500); assert any('admin_usage {"days":30,"others_only":true}' in c for c in p.evaluate("window.__sb.calls"))
+        # the owner's own visits are left out unless he asks: the switch asks the database again, and the days are his own
+        p.click("[data-usothers='0']"); p.wait_for_timeout(500); C=p.evaluate("window.__sb.calls")
+        assert any('admin_usage {"days":30,"others_only":false}' in c for c in C) and any('admin_usage_series {"days":30,"tz":' in c and '"others_only":false' in c for c in C), C[-4:]
         # Ideas: add one, it goes to the top; drag the third above the first; open one and change its state
         # Roadmap (in place of Ideas): the whole plan as a bar, coverage bars, and the items by state
         p.evaluate("window.__ROADMAP={generated:'2026-11-28T20:00Z',total:10,done:4,next:2,coverage:[{label:'Countries with year-by-year song lists',n:41,of:226,note:''},{label:'Prompt languages',n:42,of:null,note:''}],items:[{id:'1.5a',section:1,sectionTitle:'First visit and shuffle',state:'dev',tag:'dev',title:'A shared link no longer skips the landing page',text:'A shared link no longer skips the landing page.'},{id:'3.6',section:3,sectionTitle:'Genre research',state:'todo',tag:'',title:'Tier A',text:'Tier A.'},{id:'0.1',section:0,sectionTitle:'Working system',state:'done',tag:'done',title:'Repository',text:'Repository.'}]}")

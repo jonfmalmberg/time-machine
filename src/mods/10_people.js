@@ -178,12 +178,17 @@ function adminHtml(){ if(!AD.people&&!AD.err){ if(Date.now()-AD.at>3000) adminLo
    any measure. Two reads: admin_usage(days) for what was chosen and who came, admin_usage_series(days) for day-by-day counts.
    Words are kept apart on purpose: a PERSON is a signed-in account (visitors who are not signed in cannot be counted as people),
    a VISIT is one page load, an ACTION is one thing done, and a feature shows both how many times it was done and in how many visits. */
-let US={days:14,data:null,series:null,err:'',at:0,busy:false,tab:'summary',metric:'visits',mode:'n'};
-try{ US.tab=localStorage.getItem('wmft-ustab')||'summary'; }catch(e){}
+let US={days:14,data:null,series:null,err:'',at:0,busy:false,tab:'summary',metric:'visits',mode:'n',others:true,old:false};
+try{ US.tab=localStorage.getItem('wmft-ustab')||'summary'; US.others=localStorage.getItem('wmft-usothers')!=='0'; }catch(e){}
+/* the owner's own visits are left out unless he asks for them (owner, 2 Dec: "cloudflare numbers are basically just me"); days are his own, not UTC.
+   A database that has not had db/011 run answers the old call only: then everyone is counted and the switch is not shown. */
+const usTz=()=>{ try{ return Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC'; }catch(e){ return 'UTC'; } };
 async function usageLoad(){ const c=cl(); if(!c||US.busy) return; US.busy=true; US.at=Date.now();
-  try{ const r=await c.rpc('admin_usage',{days:US.days}); if(!r||r.error) throw (r&&r.error)||new Error('Not available.'); US.data=r.data; US.err=''; }
+  try{ let r=await c.rpc('admin_usage',{days:US.days,others_only:US.others}); US.old=false;
+    if(r&&r.error){ r=await c.rpc('admin_usage',{days:US.days}); US.old=true; }
+    if(!r||r.error) throw (r&&r.error)||new Error('Not available.'); US.data=r.data; US.err=''; }
   catch(e){ US.err=(e&&e.message)||'Not available.'; US.data=null; }
-  try{ const r=await c.rpc('admin_usage_series',{days:US.days}); US.series=(r&&!r.error&&r.data&&r.data.by_day)?r.data:null; }catch(e){ US.series=null; }
+  try{ const r=await (US.old?c.rpc('admin_usage_series',{days:US.days}):c.rpc('admin_usage_series',{days:US.days,tz:usTz(),others_only:US.others})); US.series=(r&&!r.error&&r.data&&r.data.by_day)?r.data:null; }catch(e){ US.series=null; }
   US.busy=false; if(curView()==='me'&&page==='admin'&&ADTAB==='usage') render(); }
 const ACTL={view:'Opened a view',filter:'Chose a place, time or genre',paneltab:'Switched tab in a playlist',play:'Played a song',listen:'Took a playlist to a music service',copy:'Copied a prompt or song list',open_link:'Opened an outside link',share:'Shared a link',random:'Used Random',platform:'Changed music service',landing:'Left the landing page',welcome:'Chose in the walkthrough',course:'Took a course step',search:'Chose a search result',searchmiss:'Searched and found nothing',travel:'Trip logged',journey:'Used a journey',request:'Asked for research'};
 const actL=a=>ACTL[a]||a;
@@ -192,7 +197,8 @@ function useKey(kind,k){ try{ if(kind==='views') return VIEWN[k]||k; if(kind==='
     if(kind==='genres') return String(k).split('+').map(x=>{ const id=x.replace(/^multi:/,'').split(':').pop(), pre=x.replace(/^multi:/,'').split(':')[0]; return pre==='mov'&&byId[id]?byId[id].name:pre==='band'&&bandName[id]?bandName[id]:id; }).join(' + ');
     return String(k).replace(/^multi:/,'').split('+').map(x=>{ const [t,...r]=x.split(':'); return t==='cty'?isoName(r[0]):t==='reg'?(regName[r[0]]||r[0]):t==='city'?r.slice(1).join(':')+', '+isoName(r[0]):x; }).join(' + '); }catch(e){ return String(k); } }
 function usageHtml(s){ const D=US.data, S=US.series;
-  const seg=`<span class="seg addays">${[7,14,30,90].map(d=>`<button type="button" data-addays="${d}" aria-pressed="${US.days===d}">${d} days</button>`).join('')}</span>`;
+  const seg=`<span class="seg addays">${[7,14,30,90].map(d=>`<button type="button" data-addays="${d}" aria-pressed="${US.days===d}">${d} days</button>`).join('')}</span>`
+    +(US.old?'':`<span class="seg addays uswho"><button type="button" data-usothers="1" aria-pressed="${US.others}">Without me</button><button type="button" data-usothers="0" aria-pressed="${!US.others}">Everyone</button></span>`);
   if(!D){ if(!US.busy&&(!US.at||Date.now()-US.at>8000)) usageLoad(); return seg+`<p class="fine adwait">${US.err?esc(US.err):'Reading…'}</p>`+`<p class="shlabel">Anonymous usage log</p>${anonHtml(s)}`; }
   if(D.days!==US.days&&!US.busy) usageLoad();
   const tabs=[['summary','Summary'],['features','Features'],['content','Places and music'],['people','People'],['log','Log']];
@@ -219,7 +225,7 @@ function usageHtml(s){ const D=US.data, S=US.series;
     chart=`<div class="uschart"><div class="ushead"><select id="usmetric" aria-label="What the chart shows">${METRICS.map(([k,l],i)=>`${i===5?'<option disabled>──────────</option>':''}<option value="${k}"${k===US.metric?' selected':''}>${esc(l)}</option>`).join('')}</select>${isFeat?`<span class="seg usmode"><button type="button" data-usmode="n" aria-pressed="${US.mode==='n'}">Times</button><button type="button" data-usmode="visits" aria-pressed="${US.mode==='visits'}">Visits</button></span>`:''}</div>
       <p class="fine uscap">${esc(lab)}${unit?': '+unit:''} per day${ratio?', all visits together':''}. Tallest bar: <b>${r1(mx)}</b>.</p>
       ${ds.length?`<div class="adchart ustall" role="img" aria-label="${esc(lab)} per day">${rows.map(r=>`<span class="adcol" title="${r.d}: ${ratio?r1(r.m):r.m+' signed in, '+r.a+' not'}"><i class="m" style="height:${Math.round(96*r.m/mx)}px"></i><i class="a" style="height:${Math.round(96*r.a/mx)}px"></i></span>`).join('')}</div>
-      <p class="fine adleg">${ratio?'<span><i class="m"></i>all visits</span>':'<span><i class="m"></i>signed in</span><span><i class="a"></i>not signed in</span>'}<span class="sp"></span>${esc(ds[0])} to ${esc(ds[ds.length-1])} (UTC)</p>`:`<p class="fine adnone">Nothing in this period.</p>`}</div>`; }
+      <p class="fine adleg">${ratio?'<span><i class="m"></i>all visits</span>':'<span><i class="m"></i>signed in</span><span><i class="a"></i>not signed in</span>'}<span class="sp"></span>${esc(ds[0])} to ${esc(ds[ds.length-1])} (${esc((S.tz||'UTC').replace(/_/g,' '))} days)</p>`:`<p class="fine adnone">Nothing in this period.</p>`}</div>`; }
   else chart=`<p class="fine adnone">Day-by-day charts need the database change in <code>db/009_admin_usage_series.sql</code>, which has not been run on this database yet.</p>`;
   const steps=[['visits','All visits'],['stayed','Did more than open the page'],['chose','Chose a place, time or genre'],['panel','Used a playlist'],['played','Played at least one song'],['took','Took a playlist away'],['shared','Shared a link']];
   const fun=`<div class="adtable"><div class="adtr adth"><span>Number of visits that…</span><span>Not signed in</span><span>Signed in</span></div>${steps.map(([k,l])=>`<div class="adtr"><span>${l}</span><span><b>${F.anon[k]||0}</b>${k==='visits'?'':` <small>${pc(F.anon[k],F.anon.visits)}</small>`}</span><span><b>${F.member[k]||0}</b>${k==='visits'?'':` <small>${pc(F.member[k],F.member.visits)}</small>`}</span></div>`).join('')}</div>`;
@@ -230,7 +236,7 @@ function usageHtml(s){ const D=US.data, S=US.series;
     h+=`<div class="usgrid">${cell(S?(W.member.people||0):'–','people signed in','different accounts that visited')}${cell(visitsAll,'visits',(S?W.member.visits||0:F.member.visits||0)+' signed in · '+(S?W.anon.visits||0:F.anon.visits||0)+' not')}
       ${S?cell(sumW('actions'),'actions','things done, in total')+cell(visitsAll?r1(sumW('actions')/visitsAll):'–','actions per visit','average')+cell(visitsAll?dur(sumW('seconds')/visitsAll):'–','time per visit','average · signed in '+dur(W.member.visits?W.member.seconds/W.member.visits:null)+', not '+dur(W.anon.visits?W.anon.seconds/W.anon.visits:null))+cell(pl.n,'songs played','in '+pl.visits+' visit'+(pl.visits===1?'':'s')+' · '+pl.people+' signed-in '+(pl.people===1?'person':'people')):''}
       ${cell(s.active,'accounts','all time')}</div>${chart}<p class="shlabel">How far visits get</p>${fun}
-      <p class="fine">A visit is one page load. A person is a signed-in account; visitors who are not signed in have no identity here, so they are counted in visits only. Time per visit is the time the page was on screen, measured since 28 Nov 2026; earlier visits are undercounted.</p>`; }
+      <p class="fine">A visit is one page load. A person is a signed-in account; visitors who are not signed in have no identity here, so they are counted in visits only. Time per visit is the time the page was in use: the page reports about every 20 seconds, and a silence of more than five minutes is not counted, so a tab left open does not add hours. Visits shorter than one report count as 0 s.${US.old?'':(US.others?' Left out: your own account, and visits made without signing in on a device you have signed in on (marked from 3 Dec 2026; your earlier signed-out visits are still counted).':' Your own visits are included.')}</p>`; }
   else if(US.tab==='features'){
     h+=chart+(S?`<div class="adtable usfeat"><div class="adtr adth"><span>Feature</span><span>Times</span><span>Visits</span><span>Of visits</span><span>People</span></div>${feats.map(a=>`<button type="button" class="adtr usrow${US.metric==='a:'+a?' on':''}" data-usm="a:${esc(a)}"><span>${esc(actL(a))}</span><span><b>${AT[a].n}</b></span><span>${AT[a].visits}</span><span>${pc(AT[a].visits,visitsAll)}</span><span>${AT[a].people}</span></button>`).join('')}</div>
       <p class="fine">Times: how often it was done. Visits: in how many visits it happened at least once. People: different signed-in accounts that did it. Tap a row to chart it.</p>`:''); }
@@ -366,6 +372,7 @@ async function openTester(id){ const p=(AD.people||[]).find(x=>x.id===id), c=cl(
   host.innerHTML=error?`<p class="fine">${esc(error.message||'Could not read.')}</p>`:(data&&data.length?`<div class="triplist adtl">${data.map(r=>`<div class="adtrip">${tripRow(fromDb(r),false)}</div>`).join('')}</div>${data.length===200?'<p class="fine">Showing the latest 200.</p>':''}`:`<p class="fine">No travels yet.</p>`); }
 function wireAdmin(box){ box.querySelectorAll('[data-adtab]').forEach(x=>x.onclick=()=>{ ADTAB=x.dataset.adtab; try{ localStorage.setItem('wmft-adtab',ADTAB); }catch(e){} render(); });
   box.querySelectorAll('[data-addays]').forEach(x=>x.onclick=()=>{ US.days=+x.dataset.addays; US.data=null; US.at=0; render(); });
+  box.querySelectorAll('[data-usothers]').forEach(x=>x.onclick=()=>{ US.others=x.dataset.usothers==='1'; try{ localStorage.setItem('wmft-usothers',US.others?'1':'0'); }catch(e){} US.data=null; US.at=0; render(); });
   box.querySelectorAll('[data-rvshow]').forEach(x=>x.onclick=()=>{ RV.show=x.dataset.rvshow; render(); });
   box.querySelectorAll('.rvitem').forEach(it=>{ const id=it.dataset.rv;
     it.querySelectorAll('[data-rvset]').forEach(b=>b.onclick=async()=>{ it.querySelectorAll('[data-rvset]').forEach(x=>x.setAttribute('aria-pressed',String(x===b))); await reviewSave(id,{status:b.dataset.rvset}); });   /* the row stays where it is until the group is changed, so a comment can still be written */

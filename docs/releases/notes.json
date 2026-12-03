@@ -1,6 +1,32 @@
 {
  "rounds": [
   {
+   "id": "2026-12-03",
+   "date": "2026-12-03",
+   "title": "Usage page fixes",
+   "note": "From checking the live usage numbers at the owner's request. On the test site; the live database needs db/011 run before the live Usage page shows the fixes.",
+   "items": [
+    {
+     "id": "u01",
+     "asked": "Check the statistics page for bugs.",
+     "did": "Three faults fixed. Time per visit counted a tab left open (one visit: 13 hours); it now counts time in use. Days were UTC days, so an evening showed on the next day; they are now days in your time zone. Nearly every visit was yours; a switch, Without me | Everyone, leaves out your account and, from now on, your signed-out visits on devices you have signed in on.",
+     "test": "Admin, Usage on the test site. Not looked at by me with real data on a real phone: the switch sits beside the day range and may wrap at phone width. The test database holds mostly test visits, so the numbers there mean little; the live figures need db/011 on the live database."
+    },
+    {
+     "id": "u02",
+     "asked": "Why 4xx on Cloudflare.",
+     "did": "Three requests returned 'not found' on visits: the landing page asked for earth.jpg (never shipped) before using the outside picture; browsers ask for /favicon.ico and iPhones for /apple-touch-icon-precomposed.png. The first is removed and the two files are added.",
+     "test": "After release, the 4xx count should fall. I cannot see the Cloudflare dashboard; other 4xx there are likely scanners asking for pages that do not exist."
+    },
+    {
+     "id": "u03",
+     "asked": "(Found while checking.) Time on screen was missing for some phone visits.",
+     "did": "The page now also reports when it is closed, not only when it is hidden.",
+     "test": "Nothing to see."
+    }
+   ]
+  },
+  {
    "id": "2026-12-02-b",
    "date": "2026-12-02",
    "title": "Made there by default; shuffle on the map",

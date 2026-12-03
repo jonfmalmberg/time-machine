@@ -16,14 +16,18 @@ async function flush(){ if(!Q.length) return; const batch=Q; Q=[];
 setInterval(flush,20000);
 /* how long the page was on screen: counted while visible, reported each time it is hidden (the last report of a visit is its length) */
 let vis0=document.visibilityState==='visible'?Date.now():0, visMs=0;
-document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden'){ if(vis0){ visMs+=Date.now()-vis0; vis0=0; } if(C&&C.on) Q.push({session:SES,action:'time',ref:{s:Math.round(visMs/1000)}}); flush(); } else vis0=Date.now(); });
+const hid=()=>{ if(vis0){ visMs+=Date.now()-vis0; vis0=0; if(C&&C.on) Q.push({session:SES,action:'time',ref:{s:Math.round(visMs/1000)}}); } flush(); };
+document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden') hid(); else vis0=Date.now(); });
+addEventListener('pagehide',hid);   /* some phones close a page without ever calling it hidden */
 window.TRACK=track; window.TRACKFLUSH=flush;
 
 /* what gets recorded */
 const pk=p=>{ if(!p) return null; if(p.k==='cty') return 'cty:'+p.iso; if(p.k==='reg') return 'reg:'+p.reg; if(p.k==='city'){ const c=CITIES[p.i]; return c?'city:'+c.iso2+':'+c.name:null; } if(p.k==='multi') return 'multi:'+(p.items||[]).map(pk).join('+').slice(0,200); return null; };
 const gk=g=>!g?null:g.k==='multi'?'multi:'+(g.items||[]).map(x=>x.k+':'+x.id).join('+').slice(0,200):g.k+':'+g.id;
 window.PLKEY=pk; window.GKEY=gk;
-track('session',{w:innerWidth,h:innerHeight,dark:matchMedia('(prefers-color-scheme: dark)').matches,lang:navigator.language,ref:(document.referrer?new URL(document.referrer).hostname:'')||null,v:curView()});
+/* a device the owner has signed in on says so, so that his own signed-out visits can be left out of the usage figures (08_account.js sets the mark) */
+const OWN=(()=>{ try{ return localStorage.getItem('wmft-own')==='1'; }catch(e){ return false; } })();
+track('session',{...(OWN?{own:'1'}:{}),w:innerWidth,h:innerHeight,dark:matchMedia('(prefers-color-scheme: dark)').matches,lang:navigator.language,ref:(document.referrer?new URL(document.referrer).hostname:'')||null,v:curView()});
 const showView0=showView; showView=function(v){ const r=showView0.apply(this,arguments); try{ track('view',{v}); }catch(e){} return r; };
 /* filters: one row once the choice has settled, not one per drag step */
 let ft=null, last='';

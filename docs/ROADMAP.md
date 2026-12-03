@@ -54,6 +54,7 @@ Milestone 0 comes first because everything else depends on being able to see and
 
 - 0.12 `dev` (owner, 28 Nov) Helper reports: a run reads the current `dev`, never a stale copy; an abandoned claim is retaken; the report to the lead is a full comment on the run log, and the chat message tells the owner what was done, that it was reported, and what, if anything, he must do (`work/README.md`).
 
+- 0.14 `dev` (owner, 2 Dec: check the statistics for bugs; "cloudflare numbers are basically just me") Usage page: the owner's own visits left out by default, days in his time zone, time per visit no longer inflated by a tab left open (`db/011`, on the dev database; the live database waits for approval). Requests that returned "not found" on every visit removed: the landing page's `earth.jpg`, `favicon.ico`, `apple-touch-icon-precomposed.png`.
 - 0.13 `dev` (owner, 28 Nov) Release notes: `docs/releases/notes.json`, a round per push to the test site; Admin, Review on the test site shows them and takes the owner's mark and comment per item (`review_marks` in the dev database, `db/010`); the lead reads the marks at the start of each session. The chat is kept for questions.
 
 **Done when:** the tracker is live, Jon has approved the style guide, and a listener test can be rerun from its recorded version.

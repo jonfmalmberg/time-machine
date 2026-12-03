@@ -184,7 +184,7 @@ Cloudflare Web Analytics counts page views, referrers, countries and devices wit
 
 ## Admin usage figures
 
-The Usage tab reads two database functions, both owner-only: `admin_usage(days)` (what was chosen, who came, how far visits got) and `admin_usage_series(days)` (`db/009`: visits, people, actions and seconds per day, and each action's count per day, for signed-in people and other visitors separately). The page reports how long it was on screen as a `time` action each time it is hidden; the series function uses the largest such report as the visit's length. Search rows chosen and searches that find nothing are actions too (`search`, `searchmiss`).
+Since `db/011` the two functions also take `others_only` (leave out the owner's account and the signed-out visits of a device the owner has signed in on, which the page marks with `own` in its first row) and the series takes `tz` (the owner's time zone, for day boundaries); time per visit is the sum of gaps between a visit's batches of rows, leaving out gaps over five minutes. A database without 011 answers the old call and the page falls back to it. The Usage tab reads two database functions, both owner-only: `admin_usage(days)` (what was chosen, who came, how far visits got) and `admin_usage_series(days)` (`db/009`: visits, people, actions and seconds per day, and each action's count per day, for signed-in people and other visitors separately). The page reports how long it was on screen as a `time` action each time it is hidden; the series function uses the largest such report as the visit's length. Search rows chosen and searches that find nothing are actions too (`search`, `searchmiss`).
 
 ## Arriving
 

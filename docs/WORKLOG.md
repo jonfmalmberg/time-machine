@@ -2,6 +2,12 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-03 (usage page; promo film)
+
+- Owner asked for the statistics and sign-in pages to be checked. Read the live database (counts only): three accounts; the two others signed in once each on 24 and 27 Nov, before the handle step was live (2 Dec), and have not returned. Faults found and fixed on `dev`: time per visit, UTC days, the owner's own visits (`db/011`, run on dev; live waits for approval); three "not found" requests per visit removed.
+- 2 Dec later: promo film through many cuts with the owner (`work/2026-12-02-promo/`), Made there default (D49), shuffle dwell, bubblegrunge.
+- Untested: the Usage page's new switch on a real phone; `db/test.sh`.
+
 ## 2026-12-02 (sound switch; release 10)
 
 - Owner: a switch on the playlist prompt between remastered and original recordings, remastered the default (D48, roadmap 6.7); the same choice across the whole app later (6.8). Built in `src/template.html`; the prompt's words about where hits were heard now follow the year.
