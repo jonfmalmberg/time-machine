@@ -29,6 +29,12 @@
      "asked": "After a shuffle the app should also wait on the place before the playlist opens, about a third to a quarter as long as the video did.",
      "did": "The playlist stays shut during the flight and opens half a second after arrival, in every view a shuffle travels in.",
      "test": "Map: shuffle, Teleport. Expect the flight, the place for a moment, then the playlist. Say if half a second is too short or too long."
+    },
+    {
+     "id": "t05",
+     "asked": "Bubblegrunge is missing.",
+     "did": "Added as a style known but not yet in the tree, pointing at its nearest genres, Grunge and alt rock and Post-punk and indie. Search finds it and it is in the List's 'Known, not placed yet' group (third tier, like Bedroom pop).",
+     "test": "Search 'bubblegrunge'. The description is from the Wikipedia article on the term, not checked by the evidence script; say if it should move up the order for a place in the tree."
     }
    ]
   },
