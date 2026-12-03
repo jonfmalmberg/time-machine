@@ -7,6 +7,7 @@ One entry per working session, newest first: what was done, what was decided and
 - Owner asked for the statistics and sign-in pages to be checked. Read the live database (counts only): three accounts; the two others signed in once each on 24 and 27 Nov, before the handle step was live (2 Dec), and have not returned. Faults found and fixed on `dev`: time per visit, UTC days, the owner's own visits (`db/011`, run on dev; live waits for approval); three "not found" requests per visit removed.
 - 2 Dec later: promo film through many cuts with the owner (`work/2026-12-02-promo/`), Made there default (D49), shuffle dwell, bubblegrunge.
 - Release 11, at the owner's word: `db/011` run on the live database (functions only, no data changed), `main` moved to `dev`. It carries Made there as the default, the shuffle dwell, bubblegrunge and the usage fixes.
+- Loading (owner, 2 Dec night): measured, then split the page from its script and data, added an opening screen, postponed tree, list, tunnel and map-outline work, removed the charting library and unused fonts (D50, roadmap 0.15). On `dev`, not released. Untested on a real phone.
 - Untested: the Usage page's new switch on a real phone; `db/test.sh`.
 
 ## 2026-12-02 (sound switch; release 10)

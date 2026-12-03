@@ -11,6 +11,10 @@ const med=a=>{ a=a.slice().sort((x,y)=>x-y); const k=a.length>>1; return a.lengt
 const GAL={};                 // tradition -> galaxy
 const GS={};                  // movement id -> {g, ox, oy, lx} offset from its galaxy centre, in disc units
 
+/* The sky map takes a few hundred rounds of settling to work out (about half a second on a phone). It used to be done on every page
+   load; it is now done the first time the tunnel is drawn. */
+let TUNREADY=false;
+function tunInit(){ if(TUNREADY) return; TUNREADY=true;
 /* ---- 1. galaxy sizes and centres ---- */
 { const ts=Object.keys(TRADM);
   let sum=0; ts.forEach(t=>{ const m=TRADM[t].length; sum+=m>1?Math.pow(m,.9):.42; });
@@ -67,10 +71,12 @@ for(const t in GAL){ const g=GAL[t], m=g.m, h=s=>hash01(s+t);
   loc.forEach(([id,lx,ly])=>{ ly*=g.q; const ox=(lx*g.ct-ly*g.st)*g.r, oy=(lx*g.st+ly*g.ct)*g.r;
     GS[id]={g, ox, oy, lr:Math.hypot(lx,ly/g.q), side:m>1?(Math.abs(ox)>g.r*.08?Math.sign(ox):0):0}; });
 }
-window.TUNGAL=GAL; window.TUNSTAR=GS;
+}
+/* asked for from outside (tests, other modules): worked out on the first ask */
+Object.defineProperty(window,'TUNGAL',{configurable:true,get(){ tunInit(); return GAL; }}); Object.defineProperty(window,'TUNSTAR',{configurable:true,get(){ tunInit(); return GS; }});
 
 /* ---- 3. drawing ---- */
-tunnelDraw = function(dt){
+tunnelDraw = function(dt){ tunInit();
   const cv=document.getElementById('tunnel'); if(!cv) return;
   const dpr=Math.min(2,window.devicePixelRatio||1), W=cv.clientWidth, H=cv.clientHeight; if(!W||!H) return;
   if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){ cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr); }

@@ -1,6 +1,26 @@
 {
  "rounds": [
   {
+   "id": "2026-12-03-b",
+   "date": "2026-12-03",
+   "title": "Loading",
+   "note": "On the test site. No database change.",
+   "items": [
+    {
+     "id": "p01",
+     "asked": "First load takes up to two seconds and shows a dead page; make it close to instant, and whatever shows meanwhile must look purposeful.",
+     "did": "The page now arrives as a small file that shows an opening screen (the name and a thin moving line) at once; the script and data follow in a separate file the browser keeps. Work a Home visit does not need is postponed. Measured on a mid-range phone setting: working page after 2.3 s on a first visit (was 5.3 s) and 0.65 s on a return visit (was 3.2 s); the opening screen shows at 0.2 s.",
+     "test": "Open the test site on your phone twice: the second time should be near instant. Then open Tree, Map, Tunnel and List once each: the first opening of Tree or List may take a moment, as they are now built then. Not measured by me on a real phone or network."
+    },
+    {
+     "id": "p02",
+     "asked": "Remove dead parts.",
+     "did": "Removed: a 785 KB charting library used only to hand over the map outline, three web fonts no longer used, the tunnel's layout work at every load.",
+     "test": "The map's country outlines appear a moment after the map is first opened."
+    }
+   ]
+  },
+  {
    "id": "2026-12-03",
    "date": "2026-12-03",
    "title": "Usage page fixes",

@@ -6,7 +6,7 @@ The page still reads the data shape of 23 November 2026; tools/legacy_data.py ma
 data model's files (docs/proposals/2026-11-23-schema.md).
 """
 import glob
-import shutil, json, os, sys
+import shutil, json, os, sys, hashlib
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, 'src')
@@ -46,6 +46,26 @@ def read(path):
         return f.read()
 
 
+MAIN_OPEN = '<script>\nconst DATA = '
+
+
+def lazy_data(data):
+    """The data as the page's script reads it: DATA.<name>, as before, but each part is kept as text and read into
+    memory the first time something asks for it. Reading text this way is several times faster than having the
+    browser compile it as script, and a visit that never opens a year list never pays for the year lists (the largest
+    part, kept per country for the same reason)."""
+    js = lambda v: json.dumps(json.dumps(v, ensure_ascii=False, separators=(',', ':')), ensure_ascii=False)
+    parts = []
+    for k, v in data.items():
+        if k == 'yearl' and isinstance(v, dict):
+            parts.append(json.dumps(k) + ':{' + ','.join(json.dumps(i) + ':' + js(x) for i, x in v.items()) + '}')
+        else:
+            parts.append(json.dumps(k) + ':' + js(v))
+    return ('(()=>{ const lazy=R=>{ const D={}; Object.keys(R).forEach(k=>{ const put=v=>Object.defineProperty(D,k,{value:v,writable:true,enumerable:true,configurable:true});\n'
+            '  Object.defineProperty(D,k,{enumerable:true,configurable:true,set:put,get(){ const r=R[k]; R[k]=null; const v=typeof r===\'string\'?JSON.parse(r):lazy(r); put(v); return v; }}); }); return D; };\n'
+            '  return lazy({' + ',\n'.join(parts) + '}); })()')
+
+
 def main():
     data = legacy_data(DATA)
 
@@ -65,16 +85,31 @@ def main():
     page = (read(os.path.join(SRC, 'template.html'))
             .replace('/*@MODS@*/', js)
             .replace('/*@MODCSS@*/', css)
-            .replace('__DATA__', json.dumps(data, ensure_ascii=False, separators=(',', ':'))))
+            .replace('__DATA__', lazy_data(data)))
 
     # The template starts with <title> and <style>; they belong in <head>.
     i = page.index('</style>') + len('</style>')
     html = HEAD + page[:i] + '\n</head>\n<body>\n' + page[i:] + '\n</body>\n</html>\n'
 
     os.makedirs(OUT, exist_ok=True)
+    # The page that arrives first is small: markup, styles and the opening screen. The data and the script go in one
+    # file beside it, fetched without holding the page up and named after its contents, so a browser that has it never
+    # asks for it again and a new build is a new name (src/static/_headers lets it be kept for a year).
+    a = html.index(MAIN_OPEN); b = html.rindex('</script>')
+    app = html[a + len('<script>'):b]
+    name = 'app.' + hashlib.sha256(app.encode('utf-8')).hexdigest()[:12] + '.js'
+    for old in glob.glob(os.path.join(OUT, 'app.*.js')):
+        os.remove(old)
+    with open(os.path.join(OUT, name), 'w', encoding='utf-8') as f:
+        f.write(app)
+    html = (html[:a] + '<script>/* the opening screen is drawn first, then the script is run (the browser has been fetching it meanwhile) */\n'
+            '(function(){ var go=function(){ var s=document.createElement("script"); s.src="' + name + '"; document.body.appendChild(s); };\n'
+            '  if(window.requestAnimationFrame) requestAnimationFrame(function(){ setTimeout(go,0); }); else go(); setTimeout(function(){ if(!window.__going){ window.__going=1; } },0); })();</script>'
+            + html[b + len('</script>'):]
+            ).replace('</head>', '<link rel="preload" href="' + name + '" as="script">\n</head>', 1)
     with open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(html)
-    print('dist/index.html', len(html.encode('utf-8')), 'bytes')
+    print('dist/index.html', len(html.encode('utf-8')), 'bytes;', name, len(app.encode('utf-8')), 'bytes')
 
     # Names the Worker needs to describe a shared link, and the icon and preview image.
     def rows(name):
