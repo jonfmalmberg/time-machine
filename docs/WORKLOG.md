@@ -2,6 +2,14 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-03 (filters: the three states)
+
+- Owner (03:26): "Essentials looks ok can you continue". Built the next step of D51 on `dev`: the genre filter's three states, the yellow and red chip, the playlist under a genre filter (only that genre's songs; prompt-only with a research request where there are none). Choices and what is not known are in D52.
+- Found while building: the playlist had been ignoring the genre filter (heading named the genre, songs were the place's chart hits). Fixed as part of this.
+- Counted on the page for Canada 1971: no movement has songs, 83 are yellow, 518 red. Cause: chart songs carry no genre; only hand-picked genre lists do, and they count for the genre's home country. Reported to the owner in release note g03.
+- Tests: `tests/smoke.py` gained the three-state check; all five suites pass. `db/test.sh` not run (no local Postgres here). No database change.
+- Untested: a real phone; Spotify with a prompt that has no seed songs.
+
 ## 2026-12-03 (usage page; promo film)
 
 - Owner asked for the statistics and sign-in pages to be checked. Read the live database (counts only): three accounts; the two others signed in once each on 24 and 27 Nov, before the handle step was live (2 Dec), and have not returned. Faults found and fixed on `dev`: time per visit, UTC days, the owner's own visits (`db/011`, run on dev; live waits for approval); three "not found" requests per visit removed.

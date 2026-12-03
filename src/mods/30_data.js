@@ -50,7 +50,7 @@ function songPass(){ if(!siteOn()) return ()=>true; const [y0,y1]=stRange();
      Canada 1981 to 1985 because only the genre's presence was tested): its own recording year must fall in the years chosen, and
      under a place filter the genre's home country stands in for the song's, which the curated lists do not record */
   const timed=!timeIsDefault();
-  return r=>{ if(r.kind==='genre') return inF(r.mid)&&(!timed||(r.year!=null&&r.year>=y0&&r.year<=y1))&&(!STP||placeOK(r.iso)); if(FG) return false; if(!placeOK(r.iso)) return false;
+  return r=>{ if(r.kind==='genre') return inF(r.mid)&&gGate(r.mid)&&(!timed||(r.year!=null&&r.year>=y0&&r.year<=y1))&&homeOK(r.mid); if(FG) return false; if(!placeOK(r.iso)) return false;
     return r.kind==='chart'?(r.year>=y0&&r.year<=y1):(r.year<=y1&&r.year+9>=y0); }; }
 function siteNote(){ if(S.ignore) return fActive()?'Site filters ignored on this page.':'';
   if(!fActive()) return ''; const [y0,y1]=stRange(), bits=[];

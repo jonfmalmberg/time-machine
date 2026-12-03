@@ -10,6 +10,14 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 - **Why the marks are in the database and the notes in a file:** the notes are the lead's and belong with the code; the marks are the owner's and must survive a rebuild.
 - **Not known:** the write path has only been run against the test stub, not with the owner's real account.
 
+### D52. The three states as built (lead, 3 Dec; follows D51)
+- **Has songs** counts a genre's hand-picked songs (`PL`) whose own recording year is in the years chosen; under a place filter they count for the genre's home country only, since those lists do not record where a song was made or heard. The Data view and the playlist use the same test (`gSongsOf`, `homeOK`, `gGate`), so the count in the picker is the number of songs the playlist can draw on. A movement's count includes its descendants, as its filter does.
+- **Known, not collected** means the genre had begun, passes "born then" if that is set, is recorded as present in the place by the end of the years (`placeKnown`) and was alive in the window. It is the same whether the place filter says made there or heard there: music of a genre is made wherever it is played. **Not expected here** is everything else.
+- **A playlist under a genre filter holds only that genre's songs** (`stPromptG`). Chart and decade lists are left out because their songs carry no genre; before this the genre was named in the heading and ignored in the songs. With no songs the prompt asks by description alone and the Research row offers a request (kind `research`, key `gp:<genre>|<place>|<years>|<made or heard>`); no database change was needed.
+- **Why the scope files are not read yet:** they record research by country and decade, not by genre in a place; there is nothing in them to tell "researched and found nothing" from "not researched" for a genre.
+- **Known mismatch, left for 6.13:** with a place set to made there, the tree, map and list still show only genres *born* in the place (D49), while the picker calls a genre present there "known". So Rock in Canada is yellow in the picker and absent from the tree. The two place slots replace that rule.
+- **Not known:** how many reds are wrong (presence spans are mostly first estimates); whether a prompt with no seed songs gives a usable playlist on Spotify; whether yellow on nearly every genre under a place filter reads as honest or as broken. The genre prompt is English only.
+
 ### D51. Filters decide results; essentials are content; selection is a cursor (owner and lead, 3 Dec)
 The owner found Dua Lipa in the Data view under Canada, heard here, 1981 to 1985, and said the genre handling was "half and half". Agreed in the chat that night:
 - **Filters are the only thing that decides results.** Every chip must be satisfied; within a chip any listed value will do. Every view and playlist shows only what satisfies them.

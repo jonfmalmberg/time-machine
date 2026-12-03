@@ -60,7 +60,11 @@ function momentRows(){ const place=placeName()||'the world', pl=STP&&window.PLKE
   const prompt=$('stprompt').value||'', g=FG&&window.GKEY?window.GKEY(FG):null, t=iso&&!g&&TESTS.find(x=>x.iso===iso&&a>=x.y0&&b<=x.y1);
   const lis={key:[pl,a+'-'+b,PMODE,hash(prompt)].join('|').slice(0,200),ref:{pl,label:place+(g?' · '+fgName():''),y0:a,y1:b,mode:PMODE,filter:{pl,g,y0:a,y1:b,year:STY,until:STFROM!=null,time:FTM,place:FPL},prompt:prompt.slice(0,3000)}};
   if(t){ lis.done=true; lis.t=t; lis.text=`${cn}, ${t.y0}–${t.y1}. `+tested(t); } else lis.text=`Not run for ${place}${g?', '+fgName():''}, ${stWhen()}. The test uses exactly these filters.`;
-  res.ctx={mode:'moment',iso,cn,place,D,year:a===b?STY:null}; lis.ctx={mode:'moment',cn:iso?cn:place,when:t?`${t.y0}–${t.y1}`:stWhen()};
+  res.ctx={mode:'moment',iso,cn,place,D,year:a===b?STY:null};
+  /* under a genre filter with no song in the data (D51), the research that can be asked for is that genre in this place and time */
+  if(g){ const gs=gState(FG); if(gs.st<2){ const label=fgName()+(gWhere()?' '+gWhere():'');
+    res={text:label,key:('gp:'+g+'|'+pl+'|'+a+'-'+b+'|'+FPL).slice(0,200),ref:{kind:'genre_place',g,pl,y0:a,y1:b,place:FPL,state:gs.st,label},ctx:{mode:'gplace',label,st:gs.st,name:fgName()}}; } }
+  lis.ctx={mode:'moment',cn:iso?cn:place,when:t?`${t.y0}–${t.y1}`:stWhen()};
   return [res,lis]; }
 
 function genreRows(){ const id=GP, n=byId[id], d=DEFS[id], pl=PL[id], ref=k=>({gid:id,kind:k,label:n.name});
@@ -109,7 +113,7 @@ const verif=r=>{ if(!hasList(r)) return null; const v=share(r);
 function where(r){ const c=r.ctx||{};
   if(r.kind==='listener') return c.mode==='genre'?(c.noList?'No playlist to test yet':'This playlist'):`${c.cn}, ${c.when}`;
   if(r.none) return r.text;
-  if(c.mode==='genre') return c.name;
+  if(c.mode==='genre') return c.name; if(c.mode==='gplace') return c.label;
   const D=c.D||[]; return D.length>1?`${c.cn}, ${D[0].dec}s to ${D[D.length-1].dec}s: ${D.length} decades`:`${c.cn}, ${D[0].dec}s`; }
 const sec=(h,body)=>body?`<p class="shlabel">${h}</p><div class="cardp">${body}</div>`:'';
 const bar=(n)=>`<span class="scb" aria-hidden="true"><i style="width:${n*10}%"></i></span>`;
@@ -126,6 +130,9 @@ function listenerCard(r){ const c=r.ctx, t=r.t, st=status(r), genre=c.mode==='ge
     +sec(t&&t.result!=='pass'?'What fell short':'Note',t&&t.note?esc(t.note.charAt(0).toUpperCase()+t.note.slice(1))+'.':'')+sec('How it was run',how); }
 function researchCard(r){ const c=r.ctx, st=status(r); let means, std, have='';
   if(r.none){ means='Research collects the songs people in one country actually heard, year by year, from the charts and press of the time.'; std='It is done for one country at a time, from the 1940s on.'; have=esc(r.text); }
+  else if(c.mode==='gplace'){ means='The songs of one genre in one place and time, each with its source: what was recorded or heard there in those years.';
+    std='Not set yet. No genre has been researched for a single place and time so far; a request is kept and tells us where people look.';
+    have=c.st===1?`Our records place ${esc(c.name)} there then. No songs are collected for it there.`:`Our records do not place ${esc(c.name)} there then; most of those records are first estimates and may be wrong. No songs are collected.`; }
   else if(c.mode==='genre'){ const pl=c.pl, d=c.d;
     means='A written definition of the genre, reference tracks that fit it, and a playlist of its defining recordings from its beginnings and its peak.';
     std='Full: 12 or more songs. Thin: the genre is researched but few recordings exist or were found. Longer lists, sized to how much of the genre exists, are planned.';

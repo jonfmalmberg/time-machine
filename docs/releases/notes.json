@@ -1,6 +1,32 @@
 {
  "rounds": [
   {
+   "id": "2026-12-03-d",
+   "date": "2026-12-03",
+   "title": "Filters and genres: the three states",
+   "note": "On the test site. Continues round 2026-12-03-c (DECISIONS D51, D52).",
+   "items": [
+    {
+     "id": "g01",
+     "asked": "A user should not be able to pick a genre filter with zero song hits without knowing it; but nobody is locked out, in case our data is wrong. Yellow chip for known but not collected, red for not expected.",
+     "did": "In the genre filter every family, tradition and movement now says what our data holds for it under the place and years already chosen: a song count, or 'not collected' in yellow (our records place it there then, no songs for it), and those our records do not place there are hidden behind 'Show all: N more not expected ...', where they show in red and can still be chosen. Search follows the same rule. The genre chip on the filter bar turns yellow ('no songs') or red ('not expected').",
+     "test": "Canada, 1971, open Genre: families read 'not collected'; search 'brega' finds nothing until Show all, then it is red and can be picked; the chip turns red. United States, 1958 plus or minus 2: Rock and roll reads 13 songs. Not verified: how it reads on a real phone."
+    },
+    {
+     "id": "g02",
+     "asked": "Filters are the only thing that decides results; a genre with no songs gives a prompt-only playlist with a request button.",
+     "did": "With a genre filter set, the playlist now holds only that genre's songs that fit the years and the place. Before, the genre was named in the heading but the songs were the place's chart hits of any genre. Where there are none, the Songs tab says so in a yellow or red line, the prompt asks for the genre, place and years by description with no seed songs, the look-up links search for the genre, and the Research row offers a request for that genre in that place and time (it arrives in Admin, Requests).",
+     "test": "United States, 1956 to 1960, Rock and roll: 13 songs, all recorded in those years. Canada, 1971, Rock: no songs, yellow line, prompt without a track list, Research row reads 'Rock in Canada, 1971' with Request. The prompt for a genre is English only for now. Not verified: what Spotify makes of a prompt with no seed songs."
+    },
+    {
+     "id": "g03",
+     "asked": "(Lead: what you should know about the counts.)",
+     "did": "A song counts for a genre only if it is on that genre's hand-picked list, and under a place filter only for the genre's home country, because those lists do not record where a song was made or heard. The chart songs (30,057 songs in the data, counted by tests/data.py) carry no genre yet, so with a place set almost every genre reads 'not collected': for Canada 1971, 83 movements are yellow, 518 red, none has songs (counted on the page). That changes when the classifier labels chart songs (roadmap 2.19, 6.15). 'Present there then' comes from the presence records, most of them first estimates.",
+     "test": "Nothing to test; say if the yellow everywhere under a place filter reads as broken rather than honest, and I will change the wording."
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-c",
    "date": "2026-12-03",
    "title": "Filters and genres, first two steps",

@@ -528,3 +528,16 @@ input[type=range]{accent-color:var(--accent)}
 .gbeat p,.gstory>p{font:400 15px/1.5 var(--body);margin:0}
 @media (min-width:900px) and (max-height:780px){ .lglobe{width:min(25dvh,240px)} #landing{gap:1.6vh} }
 @media (max-height:520px){ .lglobe{width:min(30vw,18dvh,160px)} .ltext p{font-size:20px} }
+
+/* D51: what the data holds for a genre under the chosen place and years: yellow = known there, no songs collected; red = our records do not place it there */
+:root{--gs1:#b07a00;--gs0:#c9342b}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){--gs1:#ffd60a;--gs0:#ff6961} }
+:root[data-theme="dark"]{--gs1:#ffd60a;--gs0:#ff6961}
+.gsp{display:inline-flex;align-items:center;gap:5px;font-weight:600;white-space:nowrap} .gsp i{width:8px;height:8px;border-radius:50%;flex:none}
+.gsp.gs1{color:var(--gs1)} .gsp.gs1 i{background:var(--gs1)} .gsp.gs0{color:var(--gs0)} .gsp.gs0 i{background:var(--gs0)}
+.flist small.gsp.gs1{color:var(--gs1)} .flist small.gsp.gs0{color:var(--gs0)} .flist small.gsn{font-variant-numeric:tabular-nums}
+.fgrp.gs1.on{background:color-mix(in srgb,var(--gs1) 16%,transparent)} .fgrp.gs1.on .fchip,.fgrp.gs1.on .fchipx,.fgrp.gs1.on .fchip .ic{color:var(--gs1)}
+.fgrp.gs0.on{background:color-mix(in srgb,var(--gs0) 14%,transparent)} .fgrp.gs0.on .fchip,.fgrp.gs0.on .fchipx,.fgrp.gs0.on .fchip .ic{color:var(--gs0)}
+.gallb{margin:10px 0 0;border:0;background:none;color:var(--accent);font:15px var(--body);padding:6px 4px;cursor:pointer;text-align:left}
+#stsrc .gsp{margin-right:4px}
+.flist button{text-align:left} .flist small.gsp,.flist small.gsn{flex:none;margin-left:10px} .fchip>small{flex:none}
