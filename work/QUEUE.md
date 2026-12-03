@@ -6,7 +6,11 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 
 ---
 
-**Order (lead, 28 Nov):** H38, H29, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). 84 genres are in the tree with no definition; later batches take the next eight, tier 2 first, then by significance and fame.
+**Order (lead, 3 Dec; two runs a day from 3 Dec, owner's instruction):** H39, H42, H43, H40, H45, H41, H44, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). Song data first, then genre data. Fifteen assignments, a little over a week at two a day.
+
+**Models (owner, 2 Dec; test in `work/2026-12-03-model-eval/`):** the run is Opus. Sonnet sub-agents do the large repetitive parts: pulling rows from a page already chosen, assigning songs to genres, first-pass judging. Opus chooses sources, settles anything a Sonnet sub-agent marks low confidence or two sub-agents disagree on, and writes the report. Details in `README.md`, Models.
+
+**Order (lead, 28 Nov), superseded:** H38, H29, H33, H34, H30, H35, H31, H36, H32, H37. 84 genres are in the tree with no definition; later batches take the next eight, tier 2 first, then by significance and fame.
 
 **Order (lead, 24 Nov evening):** a run takes the first open assignment that has no claim branch. A name in the starting message has not been honoured reliably, so the order of this file is the priority: the genre test, the genre stories, then the chart-source survey come first.
 
@@ -33,18 +37,67 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Model, ask, hand back:** as H26 with `genres.H28.json`.
 
 ## H38. Chinese-language charts: Hong Kong, Taiwan, mainland China (roadmap 4.9; the owner's first data priority)
-- **State:** open
+- **State:** handed back 2026-11-28 (branch `helper/2026-11-28-h38`). Report read by the lead 3 Dec: Hong Kong 1977 to 2026 is well covered, mainland China and Taiwan are thin. The lead's rerun of the check and the ingest are still to do; H42 and H45 follow from it.
 - **Model:** Opus.
 - **Why:** most of the people the owner will share the app with are ethnically Chinese (Vancouver: Cantonese and Mandarin speakers). There are no year lists for CN, HK or TW in `data/`.
 - **Ask:** year-by-year song lists for Hong Kong, Taiwan and mainland China, as far back as sources go, from pages a script can read. Start with Chinese Wikipedia (the lead confirmed on 28 Nov that `tools/check_evidence.py` reads it): the yearly winners' pages of RTHK's Top Ten Chinese Gold Songs (十大中文金曲, from 1978; year pages are named like 第八屆十大中文金曲得獎名單), the Ultimate Song Chart Awards (叱咤樂壇流行榜, from 1988), Jade Solid Gold (勁歌金曲), the China Music Chart (中国歌曲排行榜), the Global Chinese Music Chart (全球华语歌曲排行榜), Hit FM's yearly hundred singles (Taiwan), Golden Melody Awards song of the year, and any yearly chart pages for QQ Music / Tencent and CCTV-15 that a script can read. Then Baidu Baike or the charts' own sites if they do not refuse scripts (do not get around a bot check). An awards list is not a sales chart: record for each source what it measures (jury award, radio play, votes, streams).
 - **Hand back:** as the chart helpers did (`work/2026-11-24-wikicharts/` for the shape): `sources.json` (source, what it measures, address pattern, years covered, reads with our tool or why not) and `chart.rows.json` (country, year, rank or award, artist and title exactly as the page writes them in Chinese, plus pinyin or the usual English name if the page gives one, the address and the exact string copied from the raw page). Every row must pass `tools/check_evidence.py`. Report per country: years covered, songs per year, what is missing, and which decades have nothing a script can read.
 
 ## H29. Chart sources for the countries that have none (roadmap 2.17c; was H23)
-- **State:** open
+- **State:** handed back 2026-11-28 (branch `helper/2026-11-28-h29`). Report read by the lead 3 Dec; H39, H40 and H41 follow from its ranked list.
 - **Model:** Opus.
 - **Why:** 41 of 226 countries have year-by-year lists. Of the most populous, China, India, Pakistan, Bangladesh, Ethiopia, the Philippines, Egypt, Vietnam, DR Congo, Iran, Thailand and Kenya have none. The owner wants the easiest sources found first.
 - **Ask:** A survey, not data collection. For each country in `data/countries.json` with no file under `data/scopes/c/<code>/` holding a `year list` (work out the list yourself), most populous first, as far as the run allows: find what a script could read to say what was popular there by year. Look in this order and stop at the first that works: (1) list pages on the Wikipedia of the country's own language (es: "Anexo:Sencillos número uno…", pt, ru, tr, ar, hi, id, th, vi, zh, ko and so on), fetched as rendered HTML through `https://<lang>.wikipedia.org/w/api.php?action=parse&page=<title>&prop=text&format=json`; (2) English Wikipedia pages we have not read: `work/2026-11-24-wikicharts/pages.json` lists what we have; look for year-end charts, award lists that a national public votes on, radio airplay charts, film-song lists for countries where film song is the popular music (India, Pakistan, Egypt); (3) a national chart body or archive site with tables a script can read. For each source record the page titles or address pattern, the years covered, one example row copied from the raw page, what it measures (sales, airplay, a jury: say which, because a jury's list does not count as heard there, decision D7), and whether `tools/wiki_charts.py` would read its tables as they are (try it on one page and give the output).
 - **Hand back:** `sources.json` (country, source, address pattern, years, measure, example row, reads with our tool: yes, no and why) and a ranked list in the report: which countries can be filled by script now, which need a new reader, which have nothing.
+
+## H39. Year lists by script: Netherlands and Norway (roadmap 2.21; from H29's ranked list, items 1 and 2)
+- **State:** open
+- **Model:** Opus for the run. No sub-agents needed; if you split the pages, Sonnet sub-agents may run the tool on a slice each.
+- **Why:** H29 found that `tools/wiki_charts.py` reads these pages as they are. Neither country has a year list on the site.
+- **Ask:** Read `work/2026-11-28-H29/` on branch `helper/2026-11-28-h29` (`git fetch origin` then `git show origin/helper/2026-11-28-h29:work/2026-11-28-H29/REPORT.md`, and `sources.json` beside it) for the page titles. Run `tools/wiki_charts.py` on every Dutch Top 40 number-one page, 1960 to 2026, and on the two Norwegian pages (the year of a Norwegian row comes from its date, not the page title). Work as `work/2026-11-24-wikicharts/` did: read its README or report first for the row shape. Record for each source what the chart measures, with the sentence copied from a page that says so; if no page says, write that.
+- **Hand back:** `chart.rows.json` in the shape of `work/2026-11-28-H38/chart.rows.json` on branch `helper/2026-11-28-h38` (`cc`, `year`, `year_basis`, `source`, `kind`, `rank`, `weeks`, `title`, `artist`, `url`, `quote`), `sources.json`, the result of `tools/check_evidence.py` and of `tools/check_chart_rows.py` on every row, `unverified.json` for rows that fail. In the report: rows and distinct songs per country per decade, years with nothing, and every page the tool misread.
+
+## H42. Where the artists of the Hong Kong, Taiwan and mainland China rows are from (roadmap 4.9, 2.17; decisions D7, D16, D22)
+- **State:** open
+- **Model:** Opus for the run. Sonnet sub-agents look up artists in parallel, each given a slice of the list and the evidence rule in full; any artist a sub-agent is unsure of comes back to you.
+- **Why:** The owner's first data priority is Chinese-language music. H38 collected 10,203 chart rows. A chart row shows a song was heard in a place; "Made there", now the site's default, needs where the artist is from.
+- **Ask:** As H16 (read its text in this file and `work/2026-11-24-H16/` for the shape), for the artist credits in `work/2026-11-28-H38/chart.rows.json` on branch `helper/2026-11-28-h38`, most rows first, as far as the run allows. Sources in order: the artist's Chinese Wikipedia article (`https://zh.wikipedia.org/wiki/<Title>?action=raw`), then the English one. A Hong Kong singer born in mainland China or elsewhere: record the birthplace and, separately, the place the first sentence names them a singer of (`based`), and say in the report how many differ, because the lead must decide which the site uses.
+- **Hand back:** as H16: `origins.json` (with the extra field `based` where it differs), `sources.json`, `evidence-check.json`, `unverified.json`. In the report: how far down the list you got, counts found and not found, and every credit whose split into artists you were unsure of.
+
+## H43. Which genre is each chart song: pilot on 300 songs (roadmap 2.19; the classifier the owner asked for, 2 Dec)
+- **State:** open
+- **Model:** Opus for the run. Sonnet sub-agents do the classifying, 50 songs each; Opus settles what they leave open.
+- **Why:** The year lists hold thousands of songs with no genre, so a genre's page cannot show its hits and a year list cannot be filtered by genre. In the test of 3 Dec (`work/2026-12-03-model-eval/`) Sonnet put 35 of 40 songs in the genre we file them under and 38 of 40 in the right tradition; when it said "high" it was right 26 times in 28.
+- **Ask:** Take 300 songs from `data/links/c/` (songs linked to a country and year), spread evenly over the countries and decades we have, choosing by a fixed rule you write down (not by picking). Give each Sonnet sub-agent 50 of them (artist, title, year, country) and the list of genre ids and names from `data/genres.json`, with these instructions: first choice and two more, confidence high, medium or low, no web, ids from the list only, and "none fits" allowed when no genre in the list is right (say which nearest genre and why). Then: every song marked low, every "none fits", and a random 40 of the rest go to a second Sonnet sub-agent that has not seen the first answer; where the two differ, you decide, looking the song up on the web if needed and recording the page and a quoted string.
+- **Hand back:** `assignments.json` (`song` id, `top`, `next`, `confidence`, `second` where there was a second opinion, `settled_by`: sonnet, sonnet twice, opus), `none_fits.json` with the reason for each, `disagreements.json`. In the report: how often the two Sonnet opinions agreed on the random 40, how many songs each genre got, which genres swallowed songs that belong elsewhere, the genres the songs called for that we do not have, and your judgement of whether the whole of the year lists can be done this way.
+
+## H40. Year lists by script: Czech Republic, Slovakia, Hungary, Uruguay, the Philippines, Thailand (roadmap 2.21; H29 items 3 to 9)
+- **State:** open
+- **Model:** Opus for the run; Sonnet sub-agents may pull rows from pages you have already chosen and checked one of.
+- **Why:** H29 found these readable now or after a small change. None has a year list on the site.
+- **Ask:** As H39 for the sources H29 lists for these six countries. Three use pages that cover a decade, which `tools/wiki_charts.py` dates by the decade in the title: do not change the tool; copy it into your folder as `wiki_charts_decade.py`, make the copy take each row's year from its date column, and say in the report exactly what you changed so the lead can move it into `tools/`. The Philippines page also holds top-ten tables: keep number ones and top tens apart in `kind`.
+- **Hand back:** as H39, plus `wiki_charts_decade.py` and a diff of it against the tool.
+
+## H45. Taiwan and mainland China: more sources (roadmap 4.9)
+- **State:** open
+- **Model:** Opus. Sonnet sub-agents only to pull rows from a source you have already read one page of.
+- **Why:** H38 found Hong Kong well covered but Taiwan and the mainland thin: for Taiwan a jury award and one song a year; for the mainland ten songs a year from one Shanghai station since 1994. The owner named Tencent's music charts and CCTV-15 as places to look and wants China covered.
+- **Ask:** A survey first, then rows from the best two sources. Look for year-by-year lists a script can read for Taiwan and for mainland China, in this order: Chinese Wikipedia pages H38 did not read (Hit FM 年度百首單曲 by year, KKBOX 年度榜 or 風雲榜, 中華音樂人交流協會 十大單曲, G-Music 風雲榜 year-end, 全球華語歌曲排行榜 by year, 音乐风云榜, CCTV-15 全球中文音乐榜上榜, 中国歌曲排行榜 other years, 春节联欢晚会 song lists as a measure of what the whole country heard); then the chart bodies' own sites and archived copies of them (web.archive.org addresses are allowed and are checked like any page). For each source: address pattern, years, what it measures with the sentence that says so, one example row. Then collect rows from the best source for each of Taiwan and the mainland. Do not get around a site's bot check; a site that refuses scripts is recorded as such. Before 1990 (Taiwan) and before 1994 (mainland): say plainly what exists (campus folk song lists, Teresa Teng era sales lists, film song lists) even if nothing is readable.
+- **Hand back:** `sources.json` in H29's shape, `chart.rows.json` in H38's shape for the two sources collected, the two check results, `unverified.json`. In the report: per place, years now covered and songs per year, and what is still missing.
+
+## H41. India and Israel: a reader for two year lists (roadmap 2.21; H29 items 12 and 13)
+- **State:** open
+- **Model:** Opus for the run; Sonnet sub-agents may pull rows once your reader works on one page.
+- **Why:** India has no year list before 2021 except Binaca Geetmala (1953 to 1993 as annual lists; check the last year yourself, the two Wikipedia articles disagree). Israel's annual Hebrew song chart runs from 1969.
+- **Ask:** Write a small reader in your folder for each: Binaca Geetmala annual lists (the year is a column and the artist column is "Singer(s)"; record the film as well, since a Hindi film song is known by its film), and the Israeli Annual Hebrew Song Chart (the English page for the song of the year, then the Hebrew decade pages for the full parades if a script can read them). Record what each measures with the sentence that says so.
+- **Hand back:** as H39, with `film` as an extra field for India, and the two readers.
+
+## H44. First-pass listener check of "Made there" lists (roadmap 2.20; the judge the owner asked for, 2 Dec)
+- **State:** open
+- **Model:** Opus for the run. Sonnet sub-agents do the judging, eight lists each. This is a screening, not the registered listener test: no score from it is recorded as a test result.
+- **Why:** "Made there" became the default on 3 Dec, so its lists are now what a visitor sees first. In the test of 3 Dec Sonnet caught 17 of 17 planted wrong songs with the listener brief, and wrongly flagged 5 of 87 real ones.
+- **Ask:** Build the home-grown seed list for 48 country-years the way the page does (`tools/legacy_data.py` gives the year lists; a song's fourth field `home` marks it as made there; take the first 16): the six most populous countries we have year lists for, eight years each spread over their range, chosen by a rule you write down. Give each Sonnet sub-agent eight cases and `tests/listener/briefs/place-time.v1.md` unchanged, no web. For every song a sub-agent flags (not known, foreign, wrong year), look it up yourself on the web and record whether the flag is right, with the page and a quoted string. Do not rescore the lists yourself.
+- **Hand back:** `cases.json`, the sub-agents' result files, `flags.json` (song id, list, what was flagged, right or wrong, url, quote), its `evidence-check.json`. In the report: how many flags were right, the lists scored 7 or lower, the songs that are in the wrong year or wrong country in our data (these are corrections for the lead), and the songs the listeners most often said were missing.
 
 ## H33. New genres, tier A batch 1 (roadmap 3.6)
 - **State:** open

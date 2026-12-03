@@ -58,9 +58,12 @@ Usage is limited, so the model is chosen per kind of work and recorded every tim
 | :- | :- |
 | The helper run itself: research, reading sources, writing the report | Opus |
 | Sub-agents for mechanical work: extracting rows from a page already found, reformatting, counting | Sonnet |
+| Sub-agents that sort or judge many items of one kind: which genre a song belongs to, a first-pass listener check | Sonnet, each item with a confidence; anything marked low, and anything two sub-agents disagree on, is settled by the run (Opus), never left as Sonnet's guess |
 | Sub-agents for research that needs judgement between sources | Opus |
 | Synthetic listener tests | The model named in the test's registry entry, never another |
 | Schema, architecture, resolving disagreements, review before merge | The lead session (Fable). A helper does not do these; it hands the question back |
+
+Why this split (owner, 2 Dec; test of 3 Dec in `work/2026-12-03-model-eval/`): on 40 songs Sonnet and Opus classified equally well, and on 8 lists Sonnet caught every planted wrong song but raised more false alarms; on web collection neither invented a row, but Sonnet handled an ambiguous case (a tie, a run crossing a year) worse. So Sonnet does the volume, and a judgement between sources stays with Opus. A Sonnet score is never recorded as a listener test result: the test's registered model is Opus.
 
 Each assignment in the queue names its model. `REPORT.md` states the model identifier the run was configured with and the model given to each sub-agent.
 
