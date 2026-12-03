@@ -129,3 +129,4 @@
 .czmore>summary::after{content:"";width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);opacity:.6;transition:transform .15s;margin-right:4px}
 .czmore[open]>summary::after{transform:rotate(-135deg)}
 .czmore .czsound{font-size:15px;margin:4px 0 8px}
+.j4ff{padding:8px 0 2px} .j4tof{flex:1 1 100%;text-align:left;color:var(--accent)}

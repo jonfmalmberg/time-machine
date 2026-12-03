@@ -8,6 +8,7 @@ One entry per working session, newest first: what was done, what was decided and
 - Found while building: the playlist had been ignoring the genre filter (heading named the genre, songs were the place's chart hits). Fixed as part of this.
 - Counted on the page for Canada 1971: no movement has songs, 83 are yellow, 518 red. Cause: chart songs carry no genre; only hand-picked genre lists do, and they count for the genre's home country. Reported to the owner in release note g03.
 - Tests: `tests/smoke.py` gained the three-state check; all five suites pass. `db/test.sh` not run (no local Postgres here). No database change.
+- Roadmap 9.1b built on `dev`: in a life journey, "Add the filters as a leg" and, on each leg, "Set the filters to this leg". The owner's test (his own life in under a minute) is his to run.
 - Untested: a real phone; Spotify with a prompt that has no seed songs.
 
 ## 2026-12-03 (usage page; promo film)

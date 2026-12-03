@@ -75,7 +75,33 @@ def states(pw):
     b.close()
     print('ok genre states')
 
+def legs(pw):
+    """A life's leg is entered from the filters and can be put back onto them (roadmap 9.1b)."""
+    errors = []
+    browser = pw.chromium.launch()
+    page = browser.new_page(viewport={'width': 400, 'height': 800})
+    page.on('pageerror', lambda e: errors.append(str(e)))
+    page.route('**/*', lambda r: r.continue_() if r.request.url.startswith('file:') else r.abort())
+    page.goto('file://' + os.path.abspath(PAGE) + '?v=map&p=cty:JP&y=1990&s=from:1982', wait_until='domcontentloaded')
+    page.wait_for_timeout(1200)
+    page.evaluate("location.hash='journey'"); page.wait_for_timeout(600)
+    page.click('.j4kind button[data-kind="life"]'); page.wait_for_timeout(300)
+    page.evaluate("(()=>{ const d=document.querySelector('#j4set details'); if(d) d.open=true; })()")
+    n0 = page.evaluate("document.querySelectorAll('.j4leg').length")
+    page.click('[data-act=legfilters]'); page.wait_for_timeout(300)
+    leg = page.evaluate("(()=>{ const L=[...document.querySelectorAll('.j4leg')], g=L[L.length-1]; return [L.length, g.querySelector('[data-f=\"leg.from\"]').value, g.querySelector('[data-f=\"leg.to\"]').value]; })()")
+    assert leg == [n0 + 1, '1982', '1990'], leg
+    page.evaluate("resetFilters('all')"); page.wait_for_timeout(300)
+    assert page.evaluate("!document.querySelector('[data-act=legfilters]')"), 'offers a leg with no filters set'
+    page.evaluate("[...document.querySelectorAll('[data-act=legtof]')].pop().click()"); page.wait_for_timeout(700)
+    assert page.evaluate("JSON.stringify([curView(),STP.iso,stRange()])") == '["map","JP",[1982,1990]]'
+    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), 'page scrolls sideways'
+    browser.close()
+    assert not errors, errors
+    print('ok life legs from filters')
+
 with sync_playwright() as pw:
     states(pw)
+    legs(pw)
     run(pw, 'phone', {'width': 400, 'height': 800})
     run(pw, 'desktop', {'width': 1280, 'height': 800})

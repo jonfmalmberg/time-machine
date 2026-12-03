@@ -60,7 +60,6 @@ const pFrom=v=>{ const [k,x]=v.split(':'); return k==='reg'?{k:'reg',reg:x}:k===
 function toggle(L,key,kf,item){ L=L.slice(); const i=L.findIndex(x=>kf(x)===key); if(i>=0) L.splice(i,1); else L.push(item); return L; }
 function pickPlace(v){ const p=pFrom(v); if(!multi.place){ setPlace(p); close(); return; } setPlace(pack(toggle(items(STP),v,pk,p))); render(); }
 function pickGenre(v){ const [k,id]=v.split(':'), g={k,id}; if(!multi.genre){ FG=g; stApply(); applyHighlight(); close(); return; } FG=pack(toggle(items(FG),v,gk,g)); stApply(); applyHighlight(); render(); }
-/* which songs one genre brings to the playlist: the ones that define it, or the ones most heard */
 function modeRow(which){ const L=which==='place'?items(STP):items(FG), kf=which==='place'?pk:gk, nm=which==='place'?(x=>placeName(x).split(', ')[0]):(x=>fgName(x)), attr=which==='place'?'data-pl':'data-fg';
   return `<div class="fmode">${seg('fmm',multi[which]?'m':'s',[['s','One'],['m','Several']])}${multi[which]?`<button type="button" class="lbtn primary" data-done>Done</button>`:''}</div>`+
     (multi[which]&&L.length?`<div class="fsel">${L.map(x=>`<button type="button" class="fselb" ${attr}="${kf(x)}">${esc(nm(x))} ${ic('x')}</button>`).join('')}</div>`:''); }

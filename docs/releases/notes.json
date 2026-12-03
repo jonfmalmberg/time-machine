@@ -3,7 +3,7 @@
   {
    "id": "2026-12-03-d",
    "date": "2026-12-03",
-   "title": "Filters and genres: the three states",
+   "title": "Filters and genres: the three states; life legs from the filters",
    "note": "On the test site. Continues round 2026-12-03-c (DECISIONS D51, D52).",
    "items": [
     {
@@ -23,6 +23,12 @@
      "asked": "(Lead: what you should know about the counts.)",
      "did": "A song counts for a genre only if it is on that genre's hand-picked list, and under a place filter only for the genre's home country, because those lists do not record where a song was made or heard. The chart songs (30,057 songs in the data, counted by tests/data.py) carry no genre yet, so with a place set almost every genre reads 'not collected': for Canada 1971, 83 movements are yellow, 518 red, none has songs (counted on the page). That changes when the classifier labels chart songs (roadmap 2.19, 6.15). 'Present there then' comes from the presence records, most of them first estimates.",
      "test": "Nothing to test; say if the yellow everywhere under a place filter reads as broken rather than honest, and I will change the wording."
+    },
+    {
+     "id": "g04",
+     "asked": "The life one is so tedious to enter: set the next timespan from the current filter, and set the filter from a leg.",
+     "did": "In Journey, A life, under the legs: 'Add the filters as a leg: Japan, 1982 to 1990' adds the place and years the filters are set to (one place, and a year or a span; with 'everything up to' a year the leg starts where the last one ended). Each leg has 'Set the filters to this leg', which sets place and years and opens the map. The old button now reads 'Add a leg by hand'. Undo takes back an added leg.",
+     "test": "Enter your own Japan and Canada life this way and say whether it comes in under a minute, and where it drags: the trip between Map and Journey for each leg is the part I expect to feel slow. Not verified on a real phone."
     }
    ]
   },

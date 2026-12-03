@@ -156,12 +156,23 @@ const EX={
   jc:{label:'Japan and Canada, with trips',birth:1990,legs:[['cty:JP',1990,2008],['cty:CA',2008,2012],['city:New York~US',2010,2010,1],['cty:JP',2012,2014],['city:Montreal~CA',2013,2013,1],['cty:CA',2014,2019],['city:Bali~ID',2016,2016,1]]} };
 function loadExample(k){ const e=EX[k]; if(!e) return; state(); UNDO=JSON.stringify(J.life);
   J.life={title:e.label,birth:e.birth,cut:'auto',legs:e.legs.map(([p,a,b,br])=>({pl:parsePl(p),from:a,to:b,brief:!!br,label:br?'brief trip':''}))}; J.kind='life'; PK=null; save(); }
+/* A leg entered by pointing, not typing (owner, 3 Dec; roadmap 9.1b): the place and years the site's filters are set to become
+   a leg, and a leg can be put back onto the filters to look at it or to change it into the next one. */
+function legFromFilters(){ if(!STP||STP.k==='multi') return null; const pl=fixPl(STP.k==='city'?{k:'city',i:STP.i,iso:CITIES[STP.i].iso2,n:CITIES[STP.i].name}:{...STP}); if(!pl) return null;
+  if(timeIsDefault()) return null; const [y0,y1]=stRange(), L=J.life.legs, last=L[L.length-1], end=last?(last.brief?last.from:last.to):null;
+  // "everything up to a year" has no start: it starts where the last leg ended, if that is earlier
+  const from=STFROM===T0?(end!=null&&end<y1?end:y1):Math.round(y0), to=Math.round(y1);
+  return {pl,from,to,brief:false,label:''}; }
+function filtersLine(){ const g=legFromFilters(), nm=g?`${esc(plName(g.pl,g.to))}, ${g.from===g.to?fmtY(g.from):fmtY(g.from)+' to '+fmtY(g.to)}`:'';
+  return `<div class="j4line j4ff">${g?`<button type="button" class="lbtn" data-act="legfilters">Add the filters as a leg: ${nm}</button>`
+    :`<span class="fine">To add a leg without typing: choose one place and a year or a span of years in the filters on the Map, then come back here.${STP&&STP.k==='multi'?' The filters hold several places now; a leg is one place.':STP&&timeIsDefault()?' The filters have a place but no years yet.':''}</span>`}</div>`; }
 function lifeSet(){ const L=J.life;
   const legs=L.legs.map((g,i)=>`<div class="j4leg" data-leg="${i}"><span class="jn mono">${i+1}</span>${placeBtn('leg:'+i,g.pl,g.brief?g.from:g.to)}
     <span class="j4yrs"><input type="number" class="j4num" data-f="leg.from" min="${T0}" max="${T1}" step="1" value="${g.from}" aria-label="${g.brief?'Year':'From year'}">${g.brief?'':`<span>to</span><input type="number" class="j4num" data-f="leg.to" min="${T0}" max="${T1}" step="1" value="${g.to}" aria-label="To year">`}</span>
     <label class="jo"><input type="checkbox" data-f="leg.brief"${g.brief?' checked':''}> brief trip</label>
     <input type="text" class="j4txt" data-f="leg.label" maxlength="40" placeholder="Label (optional)" value="${esc(g.label||'')}" aria-label="Label">
     <span class="j4mv"><button type="button" class="lbtn" data-act="legup" title="Move up" aria-label="Move leg ${i+1} up"${i?'':' disabled'}>↑</button><button type="button" class="lbtn" data-act="legdn" title="Move down" aria-label="Move leg ${i+1} down"${i<L.legs.length-1?'':' disabled'}>↓</button><button type="button" class="lbtn" data-act="legrm" title="Remove" aria-label="Remove leg ${i+1}">✕</button></span>
+    ${g.pl?`<button type="button" class="lbtn j4tof" data-act="legtof" title="Set the site's filters to this place and these years and open the map">Set the filters to this leg</button>`:''}
     ${PK&&PK.tgt==='leg:'+i?pickerHtml():''}</div>`).join('');
   return `<div class="j4line"><span class="fine">Start from an example, then edit it:</span>${Object.keys(EX).map(k=>`<button type="button" class="lbtn" data-act="ex" data-ex="${k}">${esc(EX[k].label)}</button>`).join('')}${UNDO?'<button type="button" class="lbtn" data-act="undo">Undo</button>':''}</div>
   <div class="j4line"><label class="jo">Whose journey <input type="text" class="j4txt" data-f="life.title" maxlength="40" value="${esc(L.title||'')}" placeholder="Name (optional)"></label>
@@ -169,7 +180,8 @@ function lifeSet(){ const L=J.life;
     <label class="jo"><input type="checkbox" data-f="life.carry"${L.carry!==false?' checked':''}> After a move, keep the old country's music playing alongside</label>
     <label class="jo">Stops <select data-f="life.cut">${CUTS.map(([v,l])=>`<option value="${v}"${v===L.cut?' selected':''}>${l}</option>`).join('')}</select></label></div>
   <div class="j4legs">${legs||'<p class="fine">No legs yet.</p>'}</div>
-  <div class="j4line"><button type="button" class="lbtn" data-act="legadd">Add a leg</button>${L.legs.length?'<button type="button" class="lbtn" data-act="legclear">Clear all</button>':''}<span class="fine">The years in the examples are made up: change them to the real ones. The site filters do not limit a life.</span></div>`; }
+  ${filtersLine()}
+  <div class="j4line"><button type="button" class="lbtn" data-act="legadd">Add a leg by hand</button>${L.legs.length?'<button type="button" class="lbtn" data-act="legclear">Clear all</button>':''}<span class="fine">The years in the examples are made up: change them to the real ones. The site filters do not limit a life.</span></div>`; }
 
 /* ---------- 2. music history ---------- */
 const CHAP=[[-1e9,1500,'before 1500'],[1500,1800,'1500–1800'],[1800,1900,'1800–1900'],[1900,1945,'1900–1945'],[1945,1970,'1945–1970'],[1970,1990,'1970–1990'],[1990,1e9,'1990 to now']];
@@ -422,6 +434,9 @@ root.addEventListener('click',e=>{ const cz=e.target.closest('[data-czch],[data-
   if(a==='ex'){ loadExample(b.dataset.ex); render(); return; }
   if(a==='undo'){ if(UNDO){ J.life=JSON.parse(UNDO); J.life.legs.forEach(l=>l.pl=fixPl(l.pl)); UNDO=null; save(); render(); } return; }
   if(a==='legadd'){ const L=J.life.legs, last=L[L.length-1], from=last?(last.brief?last.from:last.to):1960; L.push({pl:null,from,to:Math.min(T1,from+5),brief:false,label:''}); PK={tgt:'leg:'+(L.length-1),q:''}; save(); render(); const q=root.querySelector('.j4pkq'); if(q) q.focus(); return; }
+  if(a==='legfilters'){ const g=legFromFilters(); if(!g) return; UNDO=JSON.stringify(J.life); J.life.legs.push(g); PK=null; save(); render(); try{ window.TRACK&&window.TRACK('leg',{a:'fromfilters',pl:plKey(g.pl),y0:g.from,y1:g.to}); }catch(_){} return; }
+  if(a==='legtof'){ const g=J.life.legs[+b.closest('.j4leg').dataset.leg]; if(!g||!g.pl) return; const a0=Math.round(+g.from), b0=g.brief?a0:Math.round(+g.to), lo=Math.min(a0,b0), hi=Math.max(a0,b0);
+    stopPlay(); setPlace(g.pl.k==='city'?{k:'city',i:g.pl.i,iso:g.pl.iso}:{...g.pl}); setYear(hi); if(lo===hi) setStay(0); else setStay('from',lo); stApply(); try{ window.TRACK&&window.TRACK('leg',{a:'tofilters',pl:plKey(g.pl),y0:lo,y1:hi}); }catch(_){} location.hash='map'; return; }
   if(a==='legclear'){ UNDO=JSON.stringify(J.life); J.life.legs=[]; PK=null; save(); render(); return; }
   if(a==='legup'||a==='legdn'||a==='legrm'){ const i=+b.closest('.j4leg').dataset.leg, L=J.life.legs; if(a==='legrm'){ UNDO=JSON.stringify(J.life); L.splice(i,1); } else swap(L,i,a==='legup'?i-1:i+1); PK=null; save(); render(); return; }
   if(a==='regup'||a==='regdn'){ const r=b.closest('.j4reg').dataset.reg, O=J.trav.order, i=O.indexOf(r); swap(O,i,a==='regup'?i-1:i+1); J.trav.extra={}; J.trav.skip={}; save(); render(); return; }
