@@ -1,6 +1,20 @@
 {
  "rounds": [
   {
+   "id": "2026-12-03-g",
+   "date": "2026-12-03",
+   "title": "Netherlands and Norway year lists",
+   "note": "From helper run H39, checked and ingested by the lead (DECISIONS D56).",
+   "items": [
+    {
+     "id": "j01",
+     "asked": "(Roadmap 2.21: year lists for countries that had none.)",
+     "did": "The Netherlands has a year list for every year from 1965 to 2026 (Dutch Top 40 weekly number ones) and Norway from 1995 to 2026 (VG-lista weekly number ones): 94 year lists, 1,366 songs-in-a-year. I reran the evidence check myself on five of the pages: 500 of 500 rows found. Left out: the Dutch pages for 1960 to 1964 (they name a chart that did not exist yet), two Norwegian rows with a broken credit, Norway 1994 (one song).",
+     "test": "Netherlands, any year from 1965; Norway, any year from 1995: the playlist should be that year's number ones. Heard there shows all of them; Made there shows only the ones whose artist is recorded as Dutch or Norwegian (108 of 1,366 so far, so Made there is thin). Not verified: whether the lists feel right to someone from either country."
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-f",
    "date": "2026-12-03",
    "title": "Made in and Heard in; no redundant choices; a bigger way back",
