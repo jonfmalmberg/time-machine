@@ -89,6 +89,23 @@ def states(pw):
     p.evaluate("FR=2; FG={k:'mov',id:'rocknroll'}; stApply()")
     assert p.evaluate("STV.has('rocknroll')"), 'the filtered genre left the view'
     assert not errs, errs
+    b.close()
+    # two place slots (D55): music made in one country and heard in another comes from the second one's charts; all-of keeps
+    # only songs on every chart; a list of several never holds a place and something inside it
+    b, p, errs = open_('?v=map&p=cty:CA&y=1985&s=2&pm=heard&p2=cty:GB')
+    x = p.evaluate("(()=>{ const R=crossSongs().rows, AH=artistHome(); return {n:R.length, bad:R.filter(r=>r.iso!=='CA'||!(AH.get(String(r.s[0]).toLowerCase())||new Set()).has('GB')).length, sub:stPrompt().seeds.length}; })()")
+    assert x['n'] > 0 and x['bad'] == 0 and x['sub'] > 0, x
+    assert 'p2=cty%3AGB' in p.evaluate("location.search") or 'p2=cty:GB' in p.evaluate("location.search")
+    b.close()
+    b, p, errs = open_('?v=map&p=multi:cty:CA+cty:US&y=1985&s=2&pm=heard&pa=1')
+    both, any_ = p.evaluate("[crossSongs().rows.length, crossSongs(undefined,undefined,false).rows.length]")
+    assert 0 < both < any_, (both, any_)
+    p.click('[data-fp="place"]'); p.wait_for_timeout(500)
+    p.click('[data-dr="reg:nam"]') if p.query_selector('[data-dr="reg:nam"]') else None
+    p.evaluate("(()=>{ const c=CITIES.findIndex(c=>c.iso2==='CA'); document.querySelector('#fq').value=CITIES[c].name; document.querySelector('#fq').dispatchEvent(new Event('input')); })()"); p.wait_for_timeout(400)
+    p.click('.flist [data-pl^="city:"]'); p.wait_for_timeout(400)
+    assert p.evaluate("STP.items.filter(x=>x.k==='cty'&&x.iso==='CA').length") == 0, 'Canada and a place inside Canada are both chosen'
+    assert not errs, errs
     print('ok genre states')
 
 def legs(pw):

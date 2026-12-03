@@ -554,3 +554,12 @@ input[type=range]{accent-color:var(--accent)}
 .fset.on{background:var(--tintbg);color:var(--accent)}
 #stsrc .gsp{margin-right:4px}
 .flist button{text-align:left} .flist small.gsp,.flist small.gsn{flex:none} .fchip>small{flex:none}
+/* the way back up a filter list: large enough to press (owner, 3 Dec) */
+.fcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:15px;margin:2px 0 10px;color:var(--muted)} .fcrumb button{min-height:40px;padding:0 12px;background:var(--fill);border-radius:10px;font-size:15px} .fcrumb b{color:var(--fg);padding:0 4px}
+/* Made in / Heard in slots at the top of the place sheet */
+.fslots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 10px}
+.fslot{display:flex;min-width:0;background:var(--rowbg);border-radius:12px;border:1.5px solid transparent} .fslot.on{border-color:var(--accent)}
+.fslot>button:first-child{flex:1;min-width:0;border:0;background:none;text-align:left;padding:8px 10px;display:flex;flex-direction:column;gap:1px;cursor:pointer;color:var(--fg);font:15px var(--body)}
+.fslot small{color:var(--muted);font-size:12px} .fslot b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.fslotx{flex:none;border:0;background:none;width:34px;cursor:pointer;color:var(--muted)} .fslotx .ic{width:14px;height:14px}
+.flist .dim{opacity:.45}

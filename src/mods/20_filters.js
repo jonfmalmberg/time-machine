@@ -22,7 +22,7 @@ const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 function timeLabel(){ if(STFROM===T0) return STY>=T1?'All of history':'Everything up to '+fmtY(STY); if(STFROM!=null) return fmtY(STFROM)+' to '+fmtY(STY); return STSPAN?`${fmtY(STY)} ± ${STSPAN} yrs`:fmtY(STY); }
 function paint(){
   const on=[!!STP,!(timeIsDefault()&&FTM!=='made'),!!FG];
-  $b('place').innerHTML=`${ic('pin')}<span>${STP?esc(placeName())+(FPL==='made'?' <small>made here</small>':''):'Everywhere'}</span>`;
+  $b('place').innerHTML=`${ic('pin')}<span>${!STP?'Everywhere':STP2?`${esc(placeName(slotOf('made')))} <small>heard in</small> ${esc(placeName(slotOf('heard')))}`:esc(placeName())+(FPL==='made'?' <small>made here</small>':' <small>heard here</small>')}</span>`;
   $b('time').innerHTML=`${ic('clock')}<span>${esc(timeLabel())}${FTM==='made'?' <small>born then</small>':''}</span>`;
   { const gs=FG?gState(FG).st:2; $b('genre').innerHTML=`${ic('note')}<span>${FG?esc(fgName()):'Everything'}</span>${FG&&gs<2?`<small>${gs?'no songs':'not expected'}</small>`:''}`; const gp=$b('genre').parentNode; gp.classList.toggle('gs1',gs===1); gp.classList.toggle('gs0',gs===0); }
   ['place','time','genre'].forEach((k,n)=>$b(k).parentNode.classList.toggle('on',on[n]));
@@ -40,6 +40,19 @@ const REGS=REG.map(r=>r[0]);
 const ctyOf=reg=>Object.keys(ISO).filter(i=>ISO[i][1]===reg).sort((a,b)=>isoName(a).localeCompare(isoName(b)));
 const citiesOf=iso=>CITIES.map((c,i)=>({c,i})).filter(o=>o.c.iso2===iso).sort((a,b)=>(b.c.size-a.c.size)||a.c.name.localeCompare(b.c.name));
 const cnm=c=>c.name+(c.kind==='area'?' (area)':'');
+/* Made in and Heard in: two slots, each one place or several. The list below edits the slot that is pressed. A country with
+   no song under the other slot and the years is greyed, and can still be chosen. */
+let eslot=null;
+const slotGet=r=>slotOf(r), slotSet=(r,p)=>{ if(FPL===r||!STP){ if(!STP) FPL=r; if(p) setPlace(p); else { STP=STP2; STP2=null; if(STP) FPL=r==='made'?'heard':'made'; setPlace(STP); } } else { STP2=p; stApply(); } if(!slotOf('heard')||slotOf('heard').k!=='multi') FALL=false; };
+function slotRow(){ const r=eslot||FPL, one=(k,l)=>{ const p=slotGet(k); return `<span class="fslot${r===k?' on':''}"><button type="button" data-slot="${k}" aria-pressed="${r===k}"><small>${l}</small><b>${p?esc(placeName(p)):'Anywhere'}</b></button>${p?`<button type="button" class="fslotx" data-slotx="${k}" aria-label="Clear ${l}">${ic('x')}</button>`:''}</span>`; };
+  const h=slotGet('heard');
+  return `<div class="fslots">${one('made','Made in')}${one('heard','Heard in')}</div>`+(h&&h.k==='multi'?`<div class="fmode">${seg('fall',FALL?'all':'any',[['any','Heard in any of them','A song that charted in at least one'],['all','In all of them','Only songs that charted in every one']])}</div>`:''); }
+let XC=null, XCSIG='';
+function slotDim(){ const r=eslot||FPL, other=slotGet(r==='made'?'heard':'made'); if(!other) return null; const sig=JSON.stringify([r,other,stRange(),FALL]); if(XC&&sig===XCSIG) return XC;
+  const has=new Set();
+  if(r==='made'){ const AH=artistHome(); crossSongs(null,other,false).rows.forEach(x=>{ if(x.s[3]==='home') has.add(x.iso); (AH.get(String(x.s[0]).toLowerCase())||[]).forEach(i=>has.add(i)); }); }
+  else crossSongs(other,{k:'multi',items:Object.keys(YEARL).map(iso=>({k:'cty',iso}))},false).rows.forEach(x=>has.add(x.iso));
+  XC=has; XCSIG=sig; return has; }
 function placeHtml(){ const s=norm(q.place.trim()); let body='', crumbs='';
   if(s){ const out=[];
     REGS.forEach(r=>{ if(norm(regName[r]).includes(s)) out.push(`<button type="button" data-pl="reg:${r}"><b>${esc(regName[r])}</b> <small>continent</small></button>`); });
@@ -51,17 +64,21 @@ function placeHtml(){ const s=norm(q.place.trim()); let body='', crumbs='';
     body=`<button type="button" data-pl="reg:${r}"><b>All of ${esc(regName[r])}</b></button>`+ctyOf(r).map(i=>{ const n=citiesOf(i).length; return `<span class="frow"><button type="button" data-pl="cty:${i}">${esc(isoName(i))}</button>${n?`<button type="button" class="fmore" data-dr="cty:${i}">${n} places ›</button>`:''}</span>`; }).join('');
   } else { const i=drill.place.iso, r=isoReg(i); crumbs=`<button type="button" data-dr="">All continents</button> › <button type="button" data-dr="reg:${r}">${esc(regName[r])}</button> › <b>${esc(isoName(i))}</b>`;
     body=`<button type="button" data-pl="cty:${i}"><b>All of ${esc(isoName(i))}</b></button>`+citiesOf(i).map(o=>`<button type="button" data-pl="city:${o.i}">${esc(cnm(o.c))}</button>`).join(''); }
-  return `<div class="fhead"><div class="fqw"><input type="search" id="fq" placeholder="Search continents, countries, cities and areas" value="${esc(q.place)}" aria-label="Search places"></div>${seg('fpl',FPL,[['heard','Heard here','Everything that was known in this place'],['made','Made here','Only what originated in this place']])}</div>${modeRow('place')}
+  return `<div class="fhead"><div class="fqw"><input type="search" id="fq" placeholder="Search continents, countries, cities and areas" value="${esc(q.place)}" aria-label="Search places"></div></div>${slotRow()}${modeRow('place')}
   ${crumbs?`<p class="fcrumb">${crumbs}</p>`:''}<div class="flist">${body}</div>`; }
 /* one or several: in "Several" mode a tap adds or removes, and the sheet stays open */
 let multi={place:false,genre:false};
 const pk=p=>p.k==='reg'?'reg:'+p.reg:p.k==='cty'?'cty:'+p.iso:'city:'+p.i, gk=g=>g.k+':'+g.id;
 const items=X=>!X?[]:X.k==='multi'?X.items:[X], pack=L=>L.length===0?null:L.length===1?L[0]:{k:'multi',items:L};
 const pFrom=v=>{ const [k,x]=v.split(':'); return k==='reg'?{k:'reg',reg:x}:k==='cty'?{k:'cty',iso:x}:{k:'city',i:+x,iso:CITIES[+x].iso2}; };
-function toggle(L,key,kf,item){ L=L.slice(); const i=L.findIndex(x=>kf(x)===key); if(i>=0) L.splice(i,1); else L.push(item); return L; }
-function pickPlace(v){ const p=pFrom(v); if(!multi.place){ setPlace(p); close(); return; } setPlace(pack(toggle(items(STP),v,pk,p))); render(); }
-function pickGenre(v){ const [k,id]=v.split(':'), g={k,id}; if(!multi.genre){ FG=g; stApply(); applyHighlight(); close(); return; } FG=pack(toggle(items(FG),v,gk,g)); stApply(); applyHighlight(); render(); }
-function modeRow(which){ const L=which==='place'?items(STP):items(FG), kf=which==='place'?pk:gk, nm=which==='place'?(x=>placeName(x).split(', ')[0]):(x=>fgName(x)), attr=which==='place'?'data-pl':'data-fg';
+/* a choice that lies inside another says nothing more than the larger one (Canada and British Columbia; Rock and Punk): adding
+   one drops whatever it contains or is contained in, so a list of several never holds both (owner, 3 Dec) */
+const pIn=(a,b)=>b.k==='reg'?(a.k!=='reg'&&isoReg(a.k==='cty'?a.iso:CITIES[a.i].iso2)===b.reg):b.k==='cty'?(a.k==='city'&&CITIES[a.i].iso2===b.iso):false;
+const gIn=(a,b)=>b.k==='band'?(a.k==='trad'?tradBand(a.id)===b.id:a.k==='mov'&&byId[a.id].band===b.id):b.k==='trad'?(a.k==='mov'&&TRAD_OF[a.id]===b.id):(a.k==='mov'&&b.k==='mov'&&ANC[a.id].has(b.id));
+function toggle(L,key,kf,item,inside){ L=L.slice(); const i=L.findIndex(x=>kf(x)===key); if(i>=0) L.splice(i,1); else{ L=L.filter(x=>!inside(x,item)&&!inside(item,x)); L.push(item); } return L; }
+function pickPlace(v){ const p=pFrom(v), r=eslot||FPL; if(!multi.place){ slotSet(r,p); if(STP2||eslot) render(); else close(); return; } slotSet(r,pack(toggle(items(slotGet(r)),v,pk,p,pIn))); render(); }
+function pickGenre(v){ const [k,id]=v.split(':'), g={k,id}; if(!multi.genre){ FG=g; stApply(); applyHighlight(); close(); return; } FG=pack(toggle(items(FG),v,gk,g,gIn)); stApply(); applyHighlight(); render(); }
+function modeRow(which){ const L=which==='place'?items(slotGet(eslot||FPL)):items(FG), kf=which==='place'?pk:gk, nm=which==='place'?(x=>placeName(x).split(', ')[0]):(x=>fgName(x)), attr=which==='place'?'data-pl':'data-fg';
   return `<div class="fmode">${seg('fmm',multi[which]?'m':'s',[['s','One'],['m','Several']])}${multi[which]?`<button type="button" class="lbtn primary" data-done>Done</button>`:''}</div>`+
     (multi[which]&&L.length?`<div class="fsel">${L.map(x=>`<button type="button" class="fselb" ${attr}="${kf(x)}">${esc(nm(x))} ${ic('x')}</button>`).join('')}</div>`:''); }
 
@@ -114,9 +131,9 @@ function applyTime(){ const sel=panel.querySelector('#fstay').value, y=Math.max(
 let shown=false;
 function render(){ if(stctl&&stctl.parentNode!==thost) thost.appendChild(stctl);
   if(!open){ if(shown){ shown=false; UI.sheet.close('filter'); } paint(); return; }
-  if(open==='place'&&STP&&STP.k==='multi') multi.place=true; if(open==='genre'&&FG&&FG.k==='multi') multi.genre=true;
+  if(open==='place'){ const cur=slotGet(eslot||FPL); multi.place=!!(cur&&cur.k==='multi')||(multi.place&&!cur); } if(open==='genre'&&FG&&FG.k==='multi') multi.genre=true;
   panel.innerHTML=open==='place'?placeHtml():open==='genre'?genreHtml():open==='set'?setHtml():timeHtml(); paint();
-  { const ps=new Set(items(STP).map(pk)), gs=new Set(items(FG).map(gk)); panel.querySelectorAll('.flist [data-pl]').forEach(b=>{ const on=ps.has(b.dataset.pl); b.classList.toggle('on',on); if(b.parentNode.classList.contains('frow')) b.parentNode.classList.toggle('on',on); }); panel.querySelectorAll('.flist [data-fg]').forEach(b=>{ const on=gs.has(b.dataset.fg); b.classList.toggle('on',on); if(b.parentNode.classList.contains('frow')) b.parentNode.classList.toggle('on',on); }); }
+  { const ps=new Set(items(slotGet(eslot||FPL)).map(pk)), dim=open==='place'?slotDim():null; if(dim) panel.querySelectorAll('.flist [data-pl^="cty:"]').forEach(b=>{ const off=!dim.has(b.dataset.pl.slice(4)); b.classList.toggle('dim',off); if(off) b.title='No song in our data with the other place and these years'; }); const  gs=new Set(items(FG).map(gk)); panel.querySelectorAll('.flist [data-pl]').forEach(b=>{ const on=ps.has(b.dataset.pl); b.classList.toggle('on',on); if(b.parentNode.classList.contains('frow')) b.parentNode.classList.toggle('on',on); }); panel.querySelectorAll('.flist [data-fg]').forEach(b=>{ const on=gs.has(b.dataset.fg); b.classList.toggle('on',on); if(b.parentNode.classList.contains('frow')) b.parentNode.classList.toggle('on',on); }); }
   document.getElementById('fsheett').textContent=open==='place'?'Place':open==='genre'?'Genre':open==='set'?'Filter settings':'Time';
   if(!shown||UI.sheet.current()!=='filter'){ shown=true; UI.sheet.open('filter',{clear:true,peek:open==='time',onClose:()=>{ shown=false; if(open){ open=null; if(stctl) thost.appendChild(stctl); paint(); } }}); }
   else document.getElementById('sheet-filter').classList.toggle('peek',open==='time');
@@ -130,7 +147,9 @@ function close(){ open=null; render(); }
 panel.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; const d=b.dataset;
   if(d.pl){ pickPlace(d.pl); }
   else if('dr' in d){ const v=d.dr; drill.place=!v?null:v.startsWith('reg:')?{k:'reg',reg:v.slice(4)}:{k:'cty',iso:v.slice(4)}; render(); }
-  else if(d.fpl){ FPL=d.fpl; stApply(); render(); }
+  else if(d.slot){ eslot=d.slot; drill.place=null; render(); }
+  else if(d.slotx){ slotSet(d.slotx,null); stApply(); render(); }
+  else if(d.fall){ FALL=d.fall==='all'; stApply(); render(); }
   else if(d.fg){ pickGenre(d.fg); }
   else if(d.fmm){ multi[open]=d.fmm==='m'; render(); }
   else if('done' in d){ close(); }
@@ -139,7 +158,7 @@ panel.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) r
   else if(d.ftm){ FTM=d.ftm; stApply(); render(); }
   else if(d.tq){ const [a,b2]=d.tq.split(':').map(Number); stopPlay(); setYear(b2); if(a===T0) setStay('until'); else setStay('from',a); stApply(); render(); } });
 bar.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return;
-  if(b.dataset.fp){ open=open===b.dataset.fp?null:b.dataset.fp; q.place=q.genre=''; render(); if(open&&open!=='time'&&matchMedia('(pointer:fine)').matches){ const f=panel.querySelector('#fq'); if(f) setTimeout(()=>f.focus(),320); } }
+  if(b.dataset.fp){ open=open===b.dataset.fp?null:b.dataset.fp; q.place=q.genre=''; eslot=null; render(); if(open&&open!=='time'&&matchMedia('(pointer:fine)').matches){ const f=panel.querySelector('#fq'); if(f) setTimeout(()=>f.focus(),320); } }
   else if(b.dataset.fr){ resetFilters(b.dataset.fr); render(); }
   else if(b.id==='fresetall'){ resetFilters('all'); close(); } });
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&open) close(); });

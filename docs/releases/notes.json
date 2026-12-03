@@ -1,6 +1,32 @@
 {
  "rounds": [
   {
+   "id": "2026-12-03-f",
+   "date": "2026-12-03",
+   "title": "Made in and Heard in; no redundant choices; a bigger way back",
+   "note": "DECISIONS D55.",
+   "items": [
+    {
+     "id": "i01",
+     "asked": "Two place slots, Made in and Heard in; do not wait for artist countries: heard in comes from the charts, made in from a simple rule on the artists, options with no songs greyed.",
+     "did": "The place sheet starts with two boxes, Made in and Heard in. Press one, then choose from the list; each has its own ✕. With both set, the songs are the Heard in country's chart songs whose artist has a home-grown song on the Made in country's own charts (that is the only record of an artist's country the data holds). Countries with no song under the other box and the years are greyed and can still be chosen. With several Heard in places a switch offers 'Heard in any of them' or 'In all of them'. The chip reads 'United Kingdom heard in Canada'. Both boxes travel in a shared link.",
+     "test": "Canada heard, 1983 to 1987, then Made in United Kingdom: 15 songs (counted on the page). Made in Japan: none, with a line saying so and a prompt by description. Heard in Canada and United States, In all of them: 35 songs against 563 for any. Known limits: an artist who never charted at home is missing, so the lists are short; the tree and map follow the first box only; the Data view follows the first box only."
+    },
+    {
+     "id": "i02",
+     "asked": "I can select both Canada and British Columbia: redundant either way.",
+     "did": "In Several, choosing a place drops any chosen place that contains it or lies inside it; the same for genres (a family and one of its movements).",
+     "test": "Several: choose Canada, then a place in Canada: Canada is replaced; choose Canada again: the place inside is dropped."
+    },
+    {
+     "id": "i03",
+     "asked": "The way back up a filter list could be bigger and easier to press.",
+     "did": "The path above the list ('All continents › Europe') is now buttons 40 px high.",
+     "test": "Place and Genre sheets, one or two levels down."
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-e",
    "date": "2026-12-03",
    "title": "Rigour switch; a place filter is not born there",

@@ -3,6 +3,8 @@
      y   year (2026 is the default)            s   stay: years either side (0 = just that year), until, or from:<year>
      g   genre filter, the key form GKEY makes tm  made: "born then" instead of "alive then"
      pm  heard: "heard here" instead of the default, "made here"
+     p2  the place in the other slot (Made in when p is Heard in, and the reverse), written like p
+     pa  1: with several Heard in places, songs that charted in all of them
      r   1 or 3: the rigour of the filters when it is not the default 2 (1 = only where we hold songs, 3 = everything)
      pl  1 = the place-and-time playlist panel is open; a genre id = that genre's playlist is open
      sel the selected genre (left out when pl already names it)
@@ -10,7 +12,7 @@
      jc  on the Journey tab, the course chapter that is open (1 is the first); absent on the course's front page
    Defaults are left out. Opening an address applies each value it can read and ignores each it cannot.
    Other parameters in the address (the sign-in return: code, error, invite) are never touched here. */
-const OURS=['v','p','y','s','g','tm','pm','r','m','pl','sel','jk','jc'];
+const OURS=['v','p','y','s','g','tm','pm','r','p2','pa','m','pl','sel','jk','jc'];
 const has=(o,k)=>!!o&&Object.prototype.hasOwnProperty.call(o,k);
 const enc=v=>encodeURIComponent(v).replace(/%3A/gi,':').replace(/%2B/gi,'+');
 /* read the query by hand: URLSearchParams would turn the "+" between places into a space */
@@ -47,6 +49,7 @@ function state(){ const o={}, v=curView();
   if(STFROM===T0){ /* until: the default stay */ } else if(STFROM!=null) o.s='from:'+STFROM; else o.s=String(STSPAN);
   const gk=genreKey(FG); if(gk) o.g=gk;
   if(FTM==='made') o.tm='made'; if(FPL==='heard'&&STP) o.pm='heard'; if(FR!==2) o.r=String(FR);
+  { const k2=placeKey(STP2); if(STP&&k2) o.p2=k2; if(FALL&&STP) o.pa='1'; }
   if(panelShown()) o.pl=GP!=null?GP:'1';
   if(selected&&o.pl!==selected) o.sel=selected;
   if(v==='journey'&&window.JOURNEY&&window.JOURNEY.link){ try{ const j=window.JOURNEY.link(); if(j.kind!=='course') o.jk=j.kind; else if(j.ch!=null) o.jc=String(j.ch+1); }catch(e){} }
@@ -72,6 +75,7 @@ function applyLink(){ const q=readQuery(), used={};
   if(q.tm==='made'){ FTM='made'; used.tm='made'; }
   if(q.pm==='heard'){ FPL='heard'; used.pm='heard'; }
   if(q.r==='1'||q.r==='3'){ FR=+q.r; used.r=q.r; }
+  if(place){ const p2=placeFrom(q.p2); if(p2){ STP2=p2; used.p2=placeKey(p2); } if(q.pa==='1'){ FALL=true; used.pa='1'; } }
   if(used.p||used.y!=null||used.s||used.g||used.tm||used.pm||used.r){ if(typeof stopPlay==='function') stopPlay(); syncLegend(); stApply(); applyHighlight(); }
   if(v){ used.v=v; if(location.hash.replace('#','')!==v){ try{ history.replaceState(history.state,'',location.href.split('#')[0]+'#'+v); }catch(e){} } showView(v); }
   // a link to the Journey tab always says which journey: no jk means the course, no jc means its front page

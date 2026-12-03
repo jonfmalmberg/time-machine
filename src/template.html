@@ -1223,7 +1223,11 @@ const ANC={}; N.forEach(n=>ANC[n.id]=lineage(n.id).anc);
 let STFROM=T0, FPL='made', FTM='heard', FG=null, FELL=false;
 /* how sure the filters must be (owner, 3 Dec; D53): 1 = only genres we hold songs for under the place and years, 2 = also genres our
    records place there then (the default), 3 = everything, the ones not expected there included */
-let FR=2;   // a place means made there unless the person chooses heard there (owner, 2 Dec)
+let FR=2;
+/* Two place slots (owner, 3 Dec; D55): Made in and Heard in. STP with FPL is the first slot, as before; STP2 is the other one,
+   so its role is the opposite of FPL. FALL: with several places in Heard in, a song must have charted in all of them, not any. */
+let STP2=null, FALL=false;
+const slotOf=role=>FPL===role?STP:STP2;   // a place means made there unless the person chooses heard there (owner, 2 Dec)
 const FHOOKS=[];                                    // called after any filter change
 FHOOKS.push(()=>gfsetPaint());                     // list entries show whether they are the genre filter
 FHOOKS.push(()=>updateSelbar());                   // the capsule names the genre filter
@@ -1381,7 +1385,7 @@ const timeIsDefault=()=>STFROM===T0&&STY>=T1;
 const fActive=()=>!!(STP||FG||!timeIsDefault()||FTM==='made'||FR===1);
 const inF=id=>{ const v=STV&&STV.get(id); return !!v&&!v.anc; };
 function resetFilters(which){ stopPlay();
-  if(which==='place'||which==='all'){ STP=null; FPL='made'; }
+  if(which==='place'||which==='all'){ STP=null; STP2=null; FALL=false; FPL='made'; }
   if(which==='time'||which==='all'){ setYear(T1); setStay('until'); FTM='heard'; }
   if(which==='genre'||which==='all'){ FG=null; }
   if(which==='all') FR=2;
@@ -1446,8 +1450,38 @@ function stPromptG(){ const place=placeName(), [y0,y1]=stRange(), timed=!timeIsD
   let list=picks.slice(0,PSEEDS), txt;
   do{ txt=head+(list.length?`\n\n${old?'Pieces':'Tracks'}: `+list.map(x=>`${nm(x[0])} - ${nm(x[1])}`).join('; '):''); if(txt.length<=2000) break; list.pop(); }while(list.length);
   return {txt,cands,era:'genre',seeds:picks,own:picks.length,old,gst:gState(FG).st}; }
+/* Chart songs across the two place slots. Heard in is the charts of those countries (a region is its countries; a city is its
+   country). Made in keeps a song when it is marked home-grown on that country's own chart, or when its artist has a home-grown
+   song on the chart of a Made in country: that is the only record of an artist's country the data holds, so artists who never
+   charted at home are left out, not guessed. With no Heard in, the charts are those of the Made in countries. */
+const isosOf=p=>!p?[]:p.k==='multi'?[...new Set(p.items.flatMap(isosOf))]:p.k==='reg'?Object.keys(ISO).filter(i=>isoReg(i)===p.reg):[p.k==='city'?CITIES[p.i].iso2:p.iso];
+let AHOME=null;
+function artistHome(){ if(AHOME) return AHOME; AHOME=new Map(); const add=(a,iso)=>{ const k=String(a).toLowerCase(); let s=AHOME.get(k); if(!s) AHOME.set(k,s=new Set()); s.add(iso); };
+  for(const iso in YEARL){ const L=YEARL[iso]; for(const y in L) (L[y].songs||[]).forEach(s=>{ if(s[3]==='home') add(s[0],iso); }); }
+  for(const iso in ERA) for(const d in ERA[iso]) ((ERA[iso][d]||{}).songs||[]).forEach(s=>{ if(s[3]==='home') add(s[0],iso); });
+  return AHOME; }
+const crossOn=()=>!!STP&&(!!STP2||(STP.k==='multi'&&isosOf(STP).some(i=>YEARL[i])));   // several places with no chart among them keep the older list built from the sounds alive there
+function crossSongs(made=slotOf('made'),heard=slotOf('heard'),all=FALL){ const [y0,y1]=stRange(), M=made?new Set(isosOf(made)):null, H=isosOf(heard||made).filter(i=>YEARL[i]), AH=M?artistHome():null;
+  const key=s=>String(s[0]).toLowerCase()+'|'+String(s[1]).toLowerCase(), per=H.map(iso=>{ const out=[], L=YEARL[iso];
+    for(let y=Math.max(y0,1900);y<=y1;y++) if(L[y]) (L[y].songs||[]).forEach(s=>{ if(s[2]>y1||skipped(s)) return;
+      if(M&&!((M.has(iso)&&s[3]==='home')||[...(AH.get(String(s[0]).toLowerCase())||[])].some(i=>M.has(i)))) return; out.push({s,iso,y,r:+s[4]||99}); });
+    return out.sort((a,b)=>a.r-b.r||Math.abs(a.y-STY)-Math.abs(b.y-STY)); });
+  let rows=[]; for(let i=0;per.some(L=>i<L.length);i++) per.forEach(L=>{ if(L[i]) rows.push(L[i]); });
+  if(all&&heard&&H.length>1){ const cnt=new Map(); per.forEach(L=>new Set(L.map(x=>key(x.s))).forEach(k=>cnt.set(k,(cnt.get(k)||0)+1))); rows=rows.filter(x=>cnt.get(key(x.s))===H.length); }
+  const seen=new Set(); return {rows:rows.filter(x=>{ const k=key(x.s); if(seen.has(k)) return false; seen.add(k); return true; }),charts:H.length}; }
+function stPromptX(){ const made=slotOf('made'), heard=slotOf('heard'), when=stWhen(), [y0,y1]=stRange(), X=crossSongs(), mn=made?placeName(made):'', hn=heard?placeName(heard):'';
+  const picks=dedupeSongs(X.rows.map(x=>[x.s[0],x.s[1]])).slice(0,LMAX), both=FALL&&heard&&heard.k==='multi', t=timeIsDefault()?'':(y0===y1?` in ${when}`:STFROM===T0?` up to ${fmtY(y1)}`:/^the /.test(when)?` in ${when}`:` from ${fmtY(y0)} to ${fmtY(y1)}`);
+  let head=(made&&heard?`Please make me a playlist of music made in ${mn} that people in ${hn} were listening to${t}`
+      :made?`Please make me a playlist of the home-grown hits of ${mn}${t}`
+      :both?`Please make me a playlist of the songs that were hits in every one of these places${t}: ${hn}`:`Please make me a playlist of what people in ${hn} were listening to${t}`)
+    +`. ${picks.length?'Start with the songs below, which were on the charts there then, and go on with more of the same kind from the same years.':'Go by this description alone.'}${timeIsDefault()?'':` Nothing released after ${fmtY(y1)}.`}`;
+  head=sndApply(head);
+  let list=picks.slice(0,PSEEDS), txt;
+  do{ txt=head+(list.length?`\n\nTracks: `+list.map(x=>`${nm(x[0])} - ${nm(x[1])}`).join('; '):''); if(txt.length<=2000) break; list.pop(); }while(list.length);
+  return {txt,cands:stCands(),era:'cross',seeds:picks,own:picks.length,old:false,charts:X.charts,made:mn,heard:hn,both}; }
 function stPrompt(){
   if(FG) return stPromptG();
+  if(crossOn()) return stPromptX();
   const place=placeName(), when=stWhen(), [y0,y1]=stRange(), there=place?'there':'around the world';
   const go=place?`takes me to ${place}`:'takes me around the world', cands=stCands(), mode=PMODE;
   // genre fallback where no era list exists: home sounds first; in "heard there" foreign sounds fill at most a quarter, in "made there" none
@@ -1502,13 +1536,13 @@ function stPanelUpdate(){
   stMode(); { const $=k=>document.getElementById(k); $('stplabel').hidden=false; $('stprompt').hidden=false; $('stcopy').hidden=false; }
   PMODE=FPL==='made'?'home':'heard';   // made here / heard here is chosen in the place filter and named in the title
   // made there is the default; where our data has nothing made in this place and time but does have what was heard, the list falls back and says so
-  FELL=false; if(!FG&&FPL==='made'&&STP&&!stPrompt().own){ PMODE='heard'; if(stPrompt().own) FELL=true; else PMODE='home'; }
+  FELL=false; if(!FG&&!crossOn()&&FPL==='made'&&STP&&!stPrompt().own){ PMODE='heard'; if(stPrompt().own) FELL=true; else PMODE='home'; }
   /* the playlist is always what the filters give (D51): a genre's own hand-picked list is not a filter; it opens as a preview (openGenrePlaylist) */
   const pr0=withPromptNames(stPrompt), cands=pr0.cands, txt=pr0.txt;
   { const [ya,yb]=stRange(); document.getElementById('sthere').textContent=`${placeName()||'Everywhere'} · ${ya===yb?fmtY(ya):ya<=T0?'up to '+fmtY(yb):fmtY(ya)+'–'+fmtY(yb)}`;
     // heard there or made there is chosen in the place filter; here it is the subtitle
     const sub=document.getElementById('stgnote'), bits=[];
-    if(STP) bits.push(FELL?'Heard there (nothing made there in our data yet)':FPL==='made'?'Made there':'Heard there'); if(FG) bits.push(fgName());
+    if(STP2) bits.push(`Made in ${placeName(slotOf('made'))}, heard in ${placeName(slotOf('heard'))}`); else if(STP) bits.push(FELL?'Heard there (nothing made there in our data yet)':FPL==='made'?'Made there':FALL&&STP.k==='multi'?'Heard in all of them':'Heard there'); if(FG) bits.push(fgName());
     sub.hidden=!bits.length; sub.textContent=bits.join(' · '); }
   const chips=cands.slice(0,18);
   document.getElementById('stpeaks').innerHTML=chips.length?chips.map(c=>`<button type="button" data-id="${c.id}" title="${c.h>=.99?'At its peak':(STY<STD[c.id][0]?'On the rise':'Past its peak, still loved')}"${c.h>=.99?'':' class="anc"'}><i style="background:${stColor(c.id)}"></i>${esc(byId[c.id].name)}</button>`).join(''):'<span class="fine">Nothing on record here at this moment. Travel on, or pick another place.</span>';
@@ -1521,7 +1555,9 @@ function stPanelUpdate(){
     return pr.gst===2?`${pr.seeds.length} song${pr.seeds.length===1?'':'s'} from our hand-picked lists for ${g}${timeIsDefault()?'':', each recorded in the years chosen'}.${pn?' Under a place filter a genre\'s songs count for its home country only: the lists do not record where each song was made or heard.':''}`
       :pr.gst===1?`<span class="gsp gs1"><i></i>Not collected</span> Our records place ${g}${at}, but we hold no songs for it there. The prompt below asks for it by description alone. Research can be requested below.`
       :`<span class="gsp gs0"><i></i>Not expected here</span> Our records do not place ${g}${at}. They may be wrong or incomplete, so the prompt below still asks for it, by description alone. Research can be requested below.`; };
-  document.getElementById('stsrc').innerHTML=FG?gline():(pr.era?`${pr.era==='year'?(chartKind(iso)?`${chartKind(iso)==='weekly top ten'?'Songs that entered the top ten':chartKind(iso)==='mixed'?'Songs from the weekly charts':'Songs that reached number one'} in ${esc(isoName(iso))}${PMODE==='home'?', home-grown only where the artist\'s country is recorded':''}${(()=>{ const L=YEARL[iso]||{}, [a,b]=stRange(); let n=0, w=0; for(let y=a;y<=b;y++) if(L[y]){ n++; if(L[y].order==='weeks') w++; } return n&&n===w?', longest at number one first':', spread across the period'; })()}.`:`The year's biggest hits in ${esc(isoName(iso))}, from published year-end charts.`):''}${pr.era==='year'?'':`${pr.era==='mix'?'Partly what':'What'} people in ${esc(isoName(iso))} heard then, ${PMODE==='home'?'home-grown only':'mostly home-grown'}, from ${src==='researched'?'a researched list':src==='verified'?'a list verified after an earlier trip':'<b>an AI draft, not yet verified</b>'}.`}`
+  const xline=()=>pr.seeds.length?`${pr.seeds.length} song${pr.seeds.length===1?'':'s'} from the charts of ${esc(pr.heard||pr.made)}${pr.both?', each on the charts of every one of them':''}${pr.made?`, kept where ${pr.heard?`the artist has a home-grown song on the charts of ${esc(pr.made)}`:'the chart marks the song home-grown'}. That is the only record of an artist's country we hold; artists who never charted at home are missing`:''}.`
+    :`<span class="gsp gs1"><i></i>No songs</span> ${pr.charts?`The charts we hold for ${esc(pr.heard||pr.made)} have no song that fits${pr.made&&pr.heard?`: an artist counts as from ${esc(pr.made)} only if one of their songs is marked home-grown on its charts`:''}.`:`We hold no charts for ${esc(pr.heard||pr.made)} in those years.`} The prompt below asks by description alone.`;
+  document.getElementById('stsrc').innerHTML=FG?gline():crossOn()?xline():(pr.era?`${pr.era==='year'?(chartKind(iso)?`${chartKind(iso)==='weekly top ten'?'Songs that entered the top ten':chartKind(iso)==='mixed'?'Songs from the weekly charts':'Songs that reached number one'} in ${esc(isoName(iso))}${PMODE==='home'?', home-grown only where the artist\'s country is recorded':''}${(()=>{ const L=YEARL[iso]||{}, [a,b]=stRange(); let n=0, w=0; for(let y=a;y<=b;y++) if(L[y]){ n++; if(L[y].order==='weeks') w++; } return n&&n===w?', longest at number one first':', spread across the period'; })()}.`:`The year's biggest hits in ${esc(isoName(iso))}, from published year-end charts.`):''}${pr.era==='year'?'':`${pr.era==='mix'?'Partly what':'What'} people in ${esc(isoName(iso))} heard then, ${PMODE==='home'?'home-grown only':'mostly home-grown'}, from ${src==='researched'?'a researched list':src==='verified'?'a list verified after an earlier trip':'<b>an AI draft, not yet verified</b>'}.`}`
     :(key&&drafting.has(key)?'Drafting a song list for this place and decade…':(STP?'No song list for this place and time yet: the playlist below is built from the sounds alive here.':'')))
     +(STP&&iso&&SAMPLE&&DB?` <label class="fine fillsw"><input type="checkbox" id="stfill"${FILL?' checked':''}> Fill gaps with AI drafts</label>`:'');
   const fb=document.getElementById('stfill'); if(fb) fb.onchange=()=>{ FILL=fb.checked; try{ localStorage.setItem('wmft-fill',FILL?'on':'off'); }catch(e){} stPanelUpdate(); };
@@ -1829,7 +1865,7 @@ document.addEventListener('click',e=>{ const b=e.target.closest('#stplat button'
 let SEEDOPEN=true, SEEDSIG='';
 function stLinks(pr){
   const box=document.getElementById('stlinks'); if(!box) return; const seeds=pr.seeds||[], place=placeName(), when=stWhen();
-  const sig=JSON.stringify([seeds,place,when,COVERS,NMODE,FG]); if(sig===SEEDSIG) return; SEEDSIG=sig;
+  const sig=JSON.stringify([seeds,place,when,COVERS,NMODE,FG,STP2]); if(sig===SEEDSIG) return; SEEDSIG=sig;
   const iso=placeIso(), cn=iso?isoName(iso):place;
   box.innerHTML=(seeds.length?`<details class="seedl"${SEEDOPEN?' open':''}><summary class="sghead"><b>${seeds.length} songs</b>${playNote()}</summary><ol>${seeds.map((x,i)=>(pr.own!=null&&i===pr.own&&i>0&&i<seeds.length?'<li class="seedsep">Also in the air: hits of the years just before, and the sounds alive there</li>':'')+songLi(x[0],x[1],cvImg(x[0],x[1]))).join('')}</ol></details>`:'')
     +(FG?lookupLine(`${fgName()}${place?' in '+place:''}`,`${fgName()} ${place||''} ${timeIsDefault()?'':when}`.replace(/\s+/g,' ').trim(),`${fgName()} music ${cn||''}`.trim()):place?lookupLine(`the hits of ${place}, ${when}`,`${place} top hits ${when}`,`${cn} number-one singles ${when}`):'');
