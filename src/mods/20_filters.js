@@ -30,7 +30,7 @@ function paint(){
   let n=0; if(STV) STV.forEach(v=>{ if(!v.anc) n++; });
   document.getElementById('fcount').textContent=fActive()?`${n} of ${N.length} movements`:'';
   ['place','time','genre'].forEach(k=>$b(k).setAttribute('aria-expanded',String(open===k)));
-  const v=curView(); bar.hidden=(v==='journey'||v==='me'); if(moment) moment.hidden=!['tree','map','tunnel'].includes(v);
+  const v=curView(); bar.hidden=(v==='journey'||v==='me'); if(moment) moment.hidden=!['tree','map','tunnel','list'].includes(v);   /* the list follows the filters too, so it has the playlist button (owner, 3 Dec) */
 }
 const seg=(name,cur,opts)=>`<span class="seg" role="group">${opts.map(([v,l,t])=>`<button type="button" data-${name}="${v}" aria-pressed="${cur===v}" title="${t||''}">${l}</button>`).join('')}</span>`;
 

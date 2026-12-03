@@ -23,6 +23,18 @@
      "asked": "Tapping a movement should not set a filter; offer buttons instead of the pill.",
      "did": "The bar that appears when a genre is tapped now belongs to the selection only. It has two actions, Filter to this genre and Essentials, and a close button. A genre that is the filter is named in the filter chips, not in this bar.",
      "test": "Map or tree: tap a genre, then try both buttons. Not looked at by me on a real phone. With a genre set as the only filter the map still drew every genre's dot in my check; I have not established whether that is how it was before."
+    },
+    {
+     "id": "f04",
+     "asked": "The List can scroll left and right a little.",
+     "did": "The line that counts the movements had side margins that made the List 8 pixels wider than the screen. Fixed.",
+     "test": "List on your phone: no sideways movement. The row of filter chips at the top still scrolls sideways when the chips do not fit; that is meant."
+    },
+    {
+     "id": "f05",
+     "asked": "The List has filters but no playlist button.",
+     "did": "The playlist button now shows in the List as well, and opens the playlist for the filters set.",
+     "test": "List with a place and years set: tap the round button at the top right."
     }
    ]
   },

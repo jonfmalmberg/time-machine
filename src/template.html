@@ -1317,7 +1317,7 @@ function stBarUI(){
   document.getElementById('stback').setAttribute('aria-pressed',String(stPlay<0));
   document.getElementById('stfwd').setAttribute('aria-pressed',String(stPlay>0));
   document.getElementById('stmoment').setAttribute('aria-pressed',String(stPanelOpen));
-  document.getElementById('stpanel').hidden=GP!=null?!(stPanelOpen&&GPVIEWS.includes(curView())):!(STON&&stPanelOpen&&['tree','map','tunnel'].includes(curView()));
+  document.getElementById('stpanel').hidden=GP!=null?!(stPanelOpen&&GPVIEWS.includes(curView())):!(STON&&stPanelOpen&&['tree','map','tunnel','list'].includes(curView()));
 }
 // one loop drives time, the tree, the map and the tunnel
 function stApply(){ stCompute(); stBarUI(); WL=worldline(selected); stKick(); if(curView()==='map') requestMapDraw(); stPanelUpdate(); if(curView()==='list') filterList(); FHOOKS.forEach(f=>{ try{ f(); }catch(e){} }); }
