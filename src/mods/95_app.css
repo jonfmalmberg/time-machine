@@ -563,3 +563,14 @@ input[type=range]{accent-color:var(--accent)}
 .fslot small{color:var(--muted);font-size:12px} .fslot b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
 .fslotx{flex:none;border:0;background:none;width:34px;cursor:pointer;color:var(--muted)} .fslotx .ic{width:14px;height:14px}
 .flist .dim{opacity:.45}
+/* the two-handle time slider (roadmap 6.16) */
+.trange{position:relative;height:44px;margin:6px 14px 0;touch-action:none;cursor:pointer}
+.trange canvas{position:absolute;left:0;top:9px;width:100%;height:26px;border-radius:6px;background:var(--fill)}
+.trsel{position:absolute;top:5px;height:34px;border:2px solid var(--fg);border-radius:8px;box-sizing:border-box;pointer-events:none;background:color-mix(in srgb,var(--fg) 8%,transparent)}
+.trh{position:absolute;top:0;width:28px;height:44px;margin-left:-14px;border:0;background:none;padding:0;cursor:ew-resize;touch-action:none}
+.trh::after{content:"";position:absolute;left:9px;top:3px;width:10px;height:38px;border-radius:5px;background:var(--fg);box-shadow:0 1px 4px rgb(0 0 0 / .3)}
+.trh:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-radius:8px}
+.trends{display:flex;justify-content:space-between;margin:2px 14px 10px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.trrow input{width:5.6em!important;text-align:center;font-variant-numeric:tabular-nums}
+.trkey{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:0 0 12px} .trkey i{display:inline-block;width:14px;height:10px;border-radius:2px;background:var(--accent)} .trkey .k2{opacity:.22;margin-left:8px}
+#ftslot #stslider{display:none}

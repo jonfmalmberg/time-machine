@@ -116,17 +116,57 @@ function genreHtml(){ const s=norm(q.genre.trim()); let body='', crumbs='', hid=
 
 /* time */
 const ERAS=[['All of history',T0,T1],['Before recording (up to 1876)',T0,1876],['The recording era (1877 to now)',1877,T1],['The streaming era (2008 to now)',2008,T1]];
-function timeHtml(){ const mode=STFROM===T0?'until':STFROM!=null?'range':String(STSPAN);
-  const P=[['until','Everything up to that year'],['0','Just that year'],['2','A few years'],['5','A decade'],['12','A lifetime'],['range','From a year of my choosing']];
-  return `<div class="tyear"><input id="fyear" type="number" step="1" min="${T0}" max="${T1}" value="${STY}" aria-label="Year"><div id="ftslot"></div></div>
-  <div class="ftime"><label>Stay <select id="fstay">${P.map(([v,l])=>`<option value="${v}"${v===mode?' selected':''}>${l}</option>`).join('')}</select></label>
-  <label id="ffromw"${mode==='range'?'':' hidden'}>From <input id="ffrom" type="number" step="1" value="${STFROM!=null&&STFROM!==T0?STFROM:Math.max(T0,STY-10)}" aria-label="From year"></label></div>
+/* Time: one slider with two handles, a first year and a last year (owner, 3 Dec; roadmap 6.16, 6.14). Along it the years
+   that have songs under the place and genre filters are drawn strong, and the years our records place the music there are
+   drawn faint. "Fit to the songs" snaps both handles to the strong part. The view is zoomed to the part that matters. */
+function timeData(){ const made=slotOf('made'), heard=slotOf('heard'), songs=new Set();
+  if(FG){ N.forEach(n=>{ const pl=PL[n.id]; if(!pl||!fMember(n.id)||!homeOK(n.id)) return; (pl.yrs||[]).forEach(y=>{ if(y&&y[0]!=null) songs.add(y[0]); }); }); }
+  else if(STP){ isosOf(heard||made).forEach(iso=>{ const L=YEARL[iso]; if(L) for(const y in L){ const S=L[y].songs||[]; if(heard?S.length:S.some(x=>x[3]==='home')) songs.add(+y); }
+      const E=ERA[iso]; if(E) for(const d in E){ if(((E[d]||{}).songs||[]).length){ const d0=parseInt(d,10); if(isFinite(d0)) for(let y=d0;y<d0+10;y++) songs.add(y); } } }); }
+  const on=!!(FG||STP), mem=on?N.filter(n=>fMember(n.id)):[], pres=y=>mem.some(n=>n.year<=y&&heatAt(n.id,y)>=.45&&(!STP||placeKnown(n.id,y)));
+  const ys=[...songs].filter(y=>y>=T0&&y<=T1).sort((x,y)=>x-y); let p0=null,p1=null;
+  if(on){ for(let y=T1;y>=T0;y-=(y>1800?1:10)){ if(pres(y)){ if(p1==null) p1=y; p0=y; } } }
+  return {on,songs,s0:ys.length?ys[0]:null,s1:ys.length?ys[ys.length-1]:null,pres,p0,p1}; }
+let TD=null, TZ=null;
+function timeZoom(){ const [a,b]=stRange(), d0=TD.s0??TD.p0, d1=TD.s1??TD.p1, lo=Math.min(a,d0??a), hi=Math.max(b,d1??b);   // zoom to the years with songs and the years chosen; to the presence span only where there are no songs
+  if(!TD.on||(TD.s0==null&&TD.p0==null)) return [T0,T1]; const span=Math.max(10,hi-lo), pad=Math.max(3,Math.round(span*.06)); return [Math.max(T0,lo-pad),Math.min(T1,hi+pad)]; }
+const tpos=y=>{ const u0=U(TZ[0]), u1=U(TZ[1]); return Math.max(0,Math.min(1,(U(Math.max(TZ[0],Math.min(TZ[1],y)))-u0)/(u1-u0||1))); };
+const tyear=f=>{ const u0=U(TZ[0]), u1=U(TZ[1]); return Math.max(TZ[0],Math.min(TZ[1],Math.round(UinvF(u0+f*(u1-u0))))); };
+function timeHtml(){ TD=timeData(); TZ=timeZoom(); const [a,b]=stRange();
+  return `<div class="trange" id="trange"><canvas id="trc" height="26"></canvas><div class="trsel" id="trsel"></div>
+    <button type="button" class="trh" id="trha" data-h="a" role="slider" aria-label="First year" aria-valuemin="${T0}" aria-valuemax="${T1}"></button><button type="button" class="trh" id="trhb" data-h="b" role="slider" aria-label="Last year" aria-valuemin="${T0}" aria-valuemax="${T1}"></button></div>
+  <div class="trends"><span>${fmtY(TZ[0])}</span><span>${fmtY(TZ[1])}</span></div>
+  <div class="ftime trrow"><label>From <input id="tfrom" type="number" step="1" min="${T0}" max="${T1}" value="${Math.max(T0,a)}" aria-label="First year"></label><label>to <input id="tto" type="number" step="1" min="${T0}" max="${T1}" value="${Math.min(T1,b)}" aria-label="Last year"></label>
+    ${TD.s0!=null?`<button type="button" class="lbtn" id="tfit" title="Set both ends to the years we hold songs for">Fit to the songs</button>`:''}${timeIsDefault()?'':`<button type="button" class="lbtn" id="tall">All of history</button>`}</div>
+  ${TD.on?`<p class="fine trkey"><i class="k1"></i>years with songs${TD.s0==null?' (none)':''} <i class="k2"></i>${FG?esc(fgName()):'music'} present${STP?' there':''}, no songs</p>`:''}
+  <div id="ftslot"></div>
   <div class="ftime">${seg('ftm',FTM,[['heard','Alive then','Everything that could be heard in that time'],['made','Born then','Only what began in that time']])}
   <select id="fera" aria-label="Jump to an era"><option value="">Jump to an era…</option>${ERAS.map(([l],n)=>`<option value="${n}">${l}</option>`).join('')}</select></div>`; }
-function applyTime(){ const sel=panel.querySelector('#fstay').value, y=Math.max(T0,Math.min(T1,Math.round(+panel.querySelector('#fyear').value||STY)));
-  stopPlay(); setYear(y);
-  if(sel==='until') setStay('until'); else if(sel==='range'){ const f=Math.round(+panel.querySelector('#ffrom').value); setStay('from',isFinite(f)?Math.min(f,y):y-10); } else setStay(+sel);
-  stApply(); syncTime(); }
+function setSpan(a,b){ a=Math.max(T0,Math.min(T1,Math.round(a))); b=Math.max(T0,Math.min(T1,Math.round(b))); if(a>b){ const t=a; a=b; b=t; }
+  stopPlay(); setYear(b); if(a===b) setStay(0); else if(a<=T0) setStay('until'); else setStay('from',a); stApply(); }
+function timeDraw(){ const box=panel.querySelector('#trange'); if(!box||!TD) return; const cv=panel.querySelector('#trc'), w=box.clientWidth||320, dpr=Math.min(3,window.devicePixelRatio||1);
+  cv.width=Math.round(w*dpr); cv.height=Math.round(26*dpr); const g=cv.getContext('2d'), cs=getComputedStyle(document.documentElement), acc=cs.getPropertyValue('--accent').trim()||'#0a84ff';
+  g.clearRect(0,0,cv.width,cv.height);
+  for(let x=0;x<cv.width;x++){ const y0=tyear(x/cv.width), y1=tyear((x+1)/cv.width); let has=false, pr=false; for(let y=y0;y<=Math.max(y0,y1);y++){ if(TD.songs.has(y)){ has=true; break; } }
+    if(!has&&TD.on) pr=TD.pres(y0); if(has||pr){ g.globalAlpha=has?1:.22; g.fillStyle=acc; g.fillRect(x,has?0:cv.height*.3,1,has?cv.height:cv.height*.4); } }
+  g.globalAlpha=1; timeHandles(); }
+function timeHandles(){ const [a,b]=stRange(), A=Math.max(T0,a), B=Math.min(T1,b), ha=panel.querySelector('#trha'), hb=panel.querySelector('#trhb'), sel=panel.querySelector('#trsel'); if(!ha) return;
+  const pa=tpos(A)*100, pb=tpos(B)*100; ha.style.left=pa+'%'; hb.style.left=pb+'%'; sel.style.left=pa+'%'; sel.style.width=Math.max(0,pb-pa)+'%';
+  ha.setAttribute('aria-valuenow',A); hb.setAttribute('aria-valuenow',B); ha.setAttribute('aria-valuetext',fmtY(A)); hb.setAttribute('aria-valuetext',fmtY(B));
+  const f=panel.querySelector('#tfrom'), t=panel.querySelector('#tto'), ae=document.activeElement; if(f&&ae!==f) f.value=A; if(t&&ae!==t) t.value=B; }
+function timeWire(){ const box=panel.querySelector('#trange'); if(!box) return; timeDraw();
+  let drag=null; const at=e=>{ const r=box.getBoundingClientRect(); return tyear(Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))); };
+  const move=e=>{ if(!drag) return; const [a,b]=stRange(), A=Math.max(T0,a), B=Math.min(T1,b), y=at(e); if(drag==='?'){ if(y===A) return; drag=y>B?'b':'a'; }   /* both handles on one year: the direction of the drag picks the handle */
+    if(drag==='a') setSpan(Math.min(y,B),B); else setSpan(A,Math.max(y,A)); timeHandles(); paint(); e.preventDefault(); };
+  box.onpointerdown=e=>{ const [a,b]=stRange(), y=at(e), h=e.target.closest('.trh'); drag=Math.max(T0,a)===Math.min(T1,b)&&(h||y===Math.max(T0,a))?'?':h?h.dataset.h:(Math.abs(y-Math.max(T0,a))<=Math.abs(y-Math.min(T1,b))?'a':'b'); try{ box.setPointerCapture(e.pointerId); }catch(_){} move(e); };
+  box.onpointermove=move; box.onpointerup=box.onpointercancel=()=>{ if(drag){ drag=null; render(); } };
+  panel.querySelectorAll('.trh').forEach(h=>{ h.onkeydown=e=>{ const d=e.key==='ArrowLeft'||e.key==='ArrowDown'?-1:e.key==='ArrowRight'||e.key==='ArrowUp'?1:0; if(!d) return; e.preventDefault();
+      const [a,b]=stRange(), A=Math.max(T0,a), B=Math.min(T1,b), k=e.shiftKey?10:1; if(h.dataset.h==='a') setSpan(Math.min(A+d*k,B),B); else setSpan(A,Math.max(B+d*k,A)); timeHandles(); paint(); }; });
+  const f=panel.querySelector('#tfrom'), t=panel.querySelector('#tto'), go=()=>{ const a=+f.value, b=+t.value; if(isFinite(a)&&isFinite(b)){ setSpan(a,b); TZ=timeZoom(); timeDraw(); paint(); } };   // redrawn in place: replacing the sheet here would take the other box away from under the finger
+  [f,t].forEach(i=>{ i.onchange=go; i.onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); i.blur(); } }; });
+  const fit=panel.querySelector('#tfit'); if(fit) fit.onclick=()=>{ setSpan(TD.s0,TD.s1); render(); try{ window.TRACK&&window.TRACK('filter',{fit:1}); }catch(_){} };
+  const all=panel.querySelector('#tall'); if(all) all.onclick=()=>{ stopPlay(); setYear(T1); setStay('until'); stApply(); render(); };
+  const er=panel.querySelector('#fera'); er.onchange=()=>{ const E=ERAS[+er.value]; if(!E) return; stopPlay(); setYear(E[2]); if(E[1]===T0) setStay('until'); else setStay('from',E[1]); stApply(); render(); }; }
 
 let shown=false;
 function render(){ if(stctl&&stctl.parentNode!==thost) thost.appendChild(stctl);
@@ -139,9 +179,7 @@ function render(){ if(stctl&&stctl.parentNode!==thost) thost.appendChild(stctl);
   else document.getElementById('sheet-filter').classList.toggle('peek',open==='time');
   if(open==='time'&&stctl){ const slot=panel.querySelector('#ftslot'); if(slot) slot.appendChild(stctl); }
   const fq=panel.querySelector('#fq'); if(fq){ fq.oninput=()=>{ q[open]=fq.value; const pos=fq.selectionStart; render(); const n=panel.querySelector('#fq'); n.focus(); try{ n.setSelectionRange(pos,pos); }catch(e){} }; }
-  const st=panel.querySelector('#fstay'); if(st){ st.onchange=()=>{ panel.querySelector('#ffromw').hidden=st.value!=='range'; applyTime(); };
-    panel.querySelectorAll('#fyear,#ffrom').forEach(i=>{ i.onchange=applyTime; i.onkeydown=e=>{ if(e.key==='Enter'){ e.preventDefault(); i.blur(); } }; });
-    const er=panel.querySelector('#fera'); er.onchange=()=>{ const E=ERAS[+er.value]; if(!E) return; stopPlay(); setYear(E[2]); if(E[1]===T0) setStay('until'); else setStay('from',E[1]); stApply(); render(); }; }
+  if(open==='time') timeWire();
 }
 function close(){ open=null; render(); }
 panel.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; const d=b.dataset;
@@ -162,9 +200,7 @@ bar.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) ret
   else if(b.dataset.fr){ resetFilters(b.dataset.fr); render(); }
   else if(b.id==='fresetall'){ resetFilters('all'); close(); } });
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&open) close(); });
-const syncTime=()=>{ paint(); if(open!=='time') return; const y=panel.querySelector('#fyear'), s=panel.querySelector('#fstay'), f=panel.querySelector('#ffrom'), a=document.activeElement;
-  if(y&&a!==y) y.value=STY; const mode=STFROM===T0?'until':STFROM!=null?'range':String(STSPAN); if(s&&a!==s&&[...s.options].some(o=>o.value===mode)) s.value=mode;
-  if(f&&a!==f&&STFROM!=null&&STFROM!==T0) f.value=STFROM; const yl=panel.querySelector('#fylab'); if(yl) yl.textContent=mode==='range'?'To year':mode==='until'?'Up to year':'Year'; const w=panel.querySelector('#ffromw'); if(w&&a!==s) w.hidden=mode!=='range';
+const syncTime=()=>{ paint(); if(open!=='time') return; timeHandles();
   panel.querySelectorAll('[data-ftm]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ftm===FTM))); };
 FHOOKS.push(syncTime);
 // while time is playing the year moves without a filter event: follow it

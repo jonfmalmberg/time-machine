@@ -1,6 +1,26 @@
 {
  "rounds": [
   {
+   "id": "2026-12-03-h",
+   "date": "2026-12-03",
+   "title": "Time: one slider with two ends",
+   "note": "Roadmap 6.16 and the button half of 6.14 (DECISIONS D57). Built locally; pushed after you have seen the pictures.",
+   "items": [
+    {
+     "id": "k01",
+     "asked": "The time control as a slider with two handles, start and end; colour the years that have song data; the presence span fainter; fit to data.",
+     "did": "The Time sheet has one slider with a first-year and a last-year handle, in place of the year box, the one-handle slider and the Stay menu. Years with songs under the place and genre filters are drawn in strong blue, years our records place the music there in pale blue. The slider is zoomed to the years that matter (for Canada: 1940 to 2026). 'Fit to the songs' puts both ends on the first and last year with songs; 'All of history' clears the time filter. From and to can also be typed; the handles take arrow keys.",
+     "test": "Canada: open Time, press Fit to the songs, then drag either end. United States with Rock and roll: the strong part is the years of its hand-picked songs. With no place and no genre the slider is plain and spans all of history. Not verified: dragging with a finger on a real phone (tried only with a mouse in the test browser)."
+    },
+    {
+     "id": "k02",
+     "asked": "The prompt's time range fitted to what is known (6.14), with the setting in Filter settings.",
+     "did": "Not built: only the button above. The prompt still uses exactly the years chosen.",
+     "test": "Nothing yet. Question 1 in the chat asks which rule you want."
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-g",
    "date": "2026-12-03",
    "title": "Netherlands and Norway year lists",

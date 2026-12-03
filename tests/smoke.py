@@ -106,6 +106,20 @@ def states(pw):
     p.click('.flist [data-pl^="city:"]'); p.wait_for_timeout(400)
     assert p.evaluate("STP.items.filter(x=>x.k==='cty'&&x.iso==='CA').length") == 0, 'Canada and a place inside Canada are both chosen'
     assert not errs, errs
+    b.close()
+    # the two-handle time slider: Fit to the songs sets both ends to the first and last year with songs; typed years set a span
+    b, p, errs = open_('?v=map&p=cty:CA&pm=heard')
+    p.click('[data-fp="time"]'); p.wait_for_timeout(600)
+    assert p.evaluate("document.querySelectorAll('#trange .trh').length") == 2
+    p.click('#tfit'); p.wait_for_timeout(400)
+    a0, b0 = p.evaluate("stRange()")
+    assert p.evaluate("(()=>{ const L=YEARL.CA, ys=Object.keys(L).map(Number); return JSON.stringify([Math.min(...ys)<=%d, Math.max(...ys)]); })()" % a0) and a0 < b0, (a0, b0)
+    p.fill('#tfrom', '1971'); p.fill('#tto', '1975'); p.press('#tto', 'Enter'); p.wait_for_timeout(400)
+    assert p.evaluate("JSON.stringify(stRange())") == '[1971,1975]'
+    p.focus('#trha'); p.keyboard.press('ArrowRight'); p.wait_for_timeout(200)
+    assert p.evaluate("JSON.stringify(stRange())") == '[1972,1975]'
+    assert not p.evaluate('document.documentElement.scrollWidth > innerWidth'), 'page scrolls sideways'
+    assert not errs, errs
     print('ok genre states')
 
 def legs(pw):
