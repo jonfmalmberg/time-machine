@@ -3,7 +3,7 @@
   {
    "id": "2026-12-03-c",
    "date": "2026-12-03",
-   "title": "Filters and genres, first step",
+   "title": "Filters and genres, first two steps",
    "note": "On the test site. The agreed model is in DECISIONS D51; the rest of it follows in later rounds.",
    "items": [
     {
@@ -11,6 +11,18 @@
      "asked": "Data view, Canada, heard here, 1983 plus or minus 2 showed Dua Lipa.",
      "did": "Songs from a genre's curated list were shown whenever the genre was present in the place and years, whatever the song's own year. With that filter the page listed 842 of them (one from 1893). They are now shown only if the song's own year is in the range and, under a place filter, the genre's home country matches. The same filter now lists 102 songs, all from Canada's lists for 1981 to 1985.",
      "test": "Data, Songs, with Canada and 1981 to 1985: no song outside those years. Then clear the place: curated songs recorded in 1981 to 1985 return. The curated lists do not record each song's country, so the genre's home country stands in for it."
+    },
+    {
+     "id": "f02",
+     "asked": "Remove the essential/popular toggle; essentials should not be a filter option.",
+     "did": "The toggle is gone from the genre filter. A playlist is always what the filters give. A genre's hand-picked list opens on its own from the genre's card (the button now reads Essentials) or from the selection bar, and its heading says the filters are not applied. Opening it changes no filter.",
+     "test": "Set a genre filter with a place and years: the playlist follows all three. Open Essentials for the same genre: its own list, with the note under the name; close it and the filters are as they were."
+    },
+    {
+     "id": "f03",
+     "asked": "Tapping a movement should not set a filter; offer buttons instead of the pill.",
+     "did": "The bar that appears when a genre is tapped now belongs to the selection only. It has two actions, Filter to this genre and Essentials, and a close button. A genre that is the filter is named in the filter chips, not in this bar.",
+     "test": "Map or tree: tap a genre, then try both buttons. Not looked at by me on a real phone. With a genre set as the only filter the map still drew every genre's dot in my check; I have not established whether that is how it was before."
     }
    ]
   },

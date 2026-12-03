@@ -365,7 +365,7 @@ setTimeout(function(){ var n=document.getElementById('splashnote'); if(n&&docume
     <span><svg width="34" height="8" aria-hidden="true"><line x1="0" y1="4" x2="34" y2="4" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/></svg>Other parent</span>
     <span>Soft bands are traditions (streams); dots with bars are movements and their active years · bands group by sound · colour shows region · scroll or pinch to zoom for finer movements</span>
   </div>
-  <div class="selbar" id="selbar" hidden><i id="seldot"></i><b id="selname"></b><span id="selmeta"></span><span class="sp"></span><span class="lbl">Show in</span><button data-show="tree">Tree</button><button data-show="map">Map</button><button data-show="tunnel">Tunnel</button><button data-show="list">List</button><button id="selclear" aria-label="Clear selection">✕</button></div>
+  <div class="selbar" id="selbar" hidden><i id="seldot"></i><b id="selname"></b><span id="selmeta"></span><button type="button" class="selact" id="selfilter" data-fgset="" aria-pressed="false">Filter to this genre</button><button type="button" class="selact" id="seless" data-gpl="">Essentials</button><span class="sp"></span><span class="lbl">Show in</span><button data-show="tree">Tree</button><button data-show="map">Map</button><button data-show="tunnel">Tunnel</button><button data-show="list">List</button><button id="selclear" aria-label="Clear selection">✕</button></div>
   <div>
       <section class="wview" id="view-tree" aria-label="Family tree">
         <div class="treebox" id="treebox">
@@ -647,7 +647,7 @@ function listItem(id){
     ${d.near.length?`<p class="label">Close, but belongs elsewhere</p><ul class="near">${d.near.map(x=>`<li>${esc(x[0])} — “${esc(x[1])}” <span class="mono">${x[2]}</span> → ${goLink(x[3])}. ${esc(x[4])}</li>`).join('')}</ul>`:''}`
     :'<p class="fine">Pending: listed by name and placed on the tree, the map and the timeline. Its definition, reference tracks and playlist are still to come.</p>'}
     ${lookupLine(n.name,`${n.name} music ${n.place}`,`${n.name} music`)}
-    <div class="strow gplrow"><button class="lbtn primary gfset" type="button" data-fgset="${id}" aria-pressed="false">Filter to this genre</button><button class="lbtn" type="button" data-gpl="${id}">Playlist</button><span class="fine">${PL[id]?ST[PL[id].status]:(d?'Prompt from the reference tracks':'Not researched yet')}</span></div>
+    <div class="strow gplrow"><button class="lbtn primary gfset" type="button" data-fgset="${id}" aria-pressed="false">Filter to this genre</button><button class="lbtn" type="button" data-gpl="${id}">Essentials</button><span class="fine">${PL[id]?ST[PL[id].status]:(d?'Prompt from the reference tracks':'Not researched yet')}</span></div>
   </div></details>`;
 }
 // list scope: what the list shows; 'family' = the selected genre, its parents and its children
@@ -758,7 +758,8 @@ function promptFor(id){
   return t;
 }
 const plStatus=id=>(PL[id]&&PL[id].status)||'thin';
-const ST={full:'Full playlist',thin:'Thin: few recordings',none:'No playlist: listen to albums'};
+/* shown under the genre's name in its playlist sheet: this is the hand-picked list, and the site's filters do not apply to it (D51) */
+const ST={full:'Essentials, hand-picked (filters not applied)',thin:'Essentials, hand-picked: few recordings (filters not applied)',none:'No playlist: listen to albums'};
 /* The playlist panel has two modes: a place and time (the moment), or one genre. GP is the genre shown, or null. */
 let GP=null;
 function stStatus(){}   // research and listener-test rows; filled in by src/mods/07_requests.js
@@ -1136,13 +1137,18 @@ const curView=()=>['tree','map','tunnel','list','journey','data','me','home'].fi
    tradition or family chosen as the genre filter) is in force, or failing that which genre is selected. It is not shown in
    the list, the filter's home view, where the entry itself is highlighted. Tapping the name goes to that entry; the cross
    clears the filter (or the selection). */
-function capsuleOf(){ if(FG&&FG.k!=='multi') return {kind:'filter',name:fgName(),id:FG.k==='mov'?FG.id:null,reg:FG.k==='mov'?byId[FG.id].reg:null};
+/* The bar is for the selected genre only: a cursor that sets nothing. From it a genre can be made the filter, or its hand-picked list opened.
+   A genre that is the filter is named in the filter chips, not here (D51). */
+function capsuleOf(){
   if(selected) return {kind:'selected',name:byId[selected].name,id:selected,reg:byId[selected].reg}; return null; }
 function updateSelbar(){
   const bar=document.getElementById('selbar'), c=capsuleOf(); if(!c){ bar.hidden=true; return; }
   bar.hidden=false; bar.dataset.kind=c.kind; bar.dataset.id=c.id||'';
   const dot=document.getElementById('seldot'); dot.style.background=c.reg?regColor(c.reg):'var(--accent)';
   document.getElementById('selname').textContent=c.name;
+  const sf=document.getElementById('selfilter'), se=document.getElementById('seless'), pl=PL[c.id];
+  sf.dataset.fgset=c.id; se.dataset.gpl=c.id; se.hidden=!(pl&&((pl.intro||[]).length+(pl.peak||[]).length));
+  try{ gfsetPaint(); }catch(e){}
 }
 function select(id){
   selected=id; if(id) regFocus=null; if(!id) listScope='all'; WL=STON?worldline(id):null;
@@ -1152,7 +1158,7 @@ function select(id){
   if(STON) stKick();
 }
 document.getElementById('selbar').addEventListener('click',e=>{ const b=e.target.closest('button[data-show]'); if(b){ if(curView()===b.dataset.show) showView(b.dataset.show); else location.hash=b.dataset.show; } });
-document.getElementById('selclear').onclick=()=>{ const c=capsuleOf(); if(c&&c.kind==='filter'){ FG=null; if(typeof stopPlay==='function') stopPlay(); stApply(); applyHighlight(); if(window.FILTERS&&window.FILTERS.paint){ try{ window.FILTERS.paint(); }catch(_){} } updateSelbar(); } else select(null); };
+document.getElementById('selclear').onclick=()=>select(null);
 document.getElementById('selname').onclick=()=>{ const id=document.getElementById('selbar').dataset.id; if(!id) return; select(id); location.hash='list'; };
 function syncLegend(){ document.querySelectorAll('.rchip').forEach(c=>c.setAttribute('aria-pressed',(STP&&STP.k==='reg'&&STP.reg===c.dataset.r)?'true':'false')); }
 const fgName=(G=FG)=>{ if(!G) return ''; if(G.k==='multi'){ const n=G.items.map(x=>fgName(x)); return n.length>3?n.slice(0,2).join(', ')+' and '+(n.length-2)+' more':n.slice(0,-1).join(', ')+' and '+n[n.length-1]; } return G.k==='band'?bandName[G.id]:G.k==='trad'?(TRADN[G.id]||G.id):byId[G.id].name; };
@@ -1456,28 +1462,25 @@ function stPanelUpdate(){
   stMode(); { const $=k=>document.getElementById(k); $('stplabel').hidden=false; $('stprompt').hidden=false; $('stcopy').hidden=false; }
   PMODE=FPL==='made'?'home':'heard';   // made here / heard here is chosen in the place filter and named in the title
   // made there is the default; where our data has nothing made in this place and time but does have what was heard, the list falls back and says so
-  FELL=false; if(FPL==='made'&&STP&&!essentialOf()&&!stPrompt().own){ PMODE='heard'; if(stPrompt().own) FELL=true; else PMODE='home'; }
-  const ESS=essentialOf(), pr0=withPromptNames(stPrompt), cands=pr0.cands, txt=ESS?withPromptNames(()=>promptFor(FG.id)):pr0.txt;
-  if(ESS) pr0.seeds=[...(ESS.intro||[]),...(ESS.peak||[])];
+  FELL=false; if(FPL==='made'&&STP&&!stPrompt().own){ PMODE='heard'; if(stPrompt().own) FELL=true; else PMODE='home'; }
+  /* the playlist is always what the filters give (D51): a genre's own hand-picked list is not a filter; it opens as a preview (openGenrePlaylist) */
+  const pr0=withPromptNames(stPrompt), cands=pr0.cands, txt=pr0.txt;
   { const [ya,yb]=stRange(); document.getElementById('sthere').textContent=`${placeName()||'Everywhere'} · ${ya===yb?fmtY(ya):ya<=T0?'up to '+fmtY(yb):fmtY(ya)+'–'+fmtY(yb)}`;
     // heard there or made there is chosen in the place filter; here it is the subtitle
     const sub=document.getElementById('stgnote'), bits=[];
-    if(ESS) bits.push('Essential '+fgName(),'place and years not applied');   // the genre's own list: the greyed chips above are not used
-    else { if(STP) bits.push(FELL?'Heard there (nothing made there in our data yet)':FPL==='made'?'Made there':'Heard there'); if(FG) bits.push((FG.k==='mov'?'Popular ':'')+fgName()); }
+    if(STP) bits.push(FELL?'Heard there (nothing made there in our data yet)':FPL==='made'?'Made there':'Heard there'); if(FG) bits.push(fgName());
     sub.hidden=!bits.length; sub.textContent=bits.join(' · '); }
   const chips=cands.slice(0,18);
   document.getElementById('stpeaks').innerHTML=chips.length?chips.map(c=>`<button type="button" data-id="${c.id}" title="${c.h>=.99?'At its peak':(STY<STD[c.id][0]?'On the rise':'Past its peak, still loved')}"${c.h>=.99?'':' class="anc"'}><i style="background:${stColor(c.id)}"></i>${esc(byId[c.id].name)}</button>`).join(''):'<span class="fine">Nothing on record here at this moment. Travel on, or pick another place.</span>';
   document.getElementById('stpeaks').querySelectorAll('button').forEach(b=>b.onclick=()=>select(b.dataset.id));
   const ta=document.getElementById('stprompt'); ta.value=txt; document.getElementById('stlen').textContent=`${txt.length} characters`;
-  document.getElementById('stsnd').innerHTML=sndToggle(ESS?!usesB(FG.id):!pr0.old); document.getElementById('stplang').innerHTML=plangToggle(langOfPlace()); { const two=hasTwoForms(pr0.seeds||[]), $=k=>document.getElementById(k); $('stnames').innerHTML=namesToggle(two,pr0.seeds||[]); $('stpnames').innerHTML=pnamesToggle(two,pr0.seeds||[]); $('stpnrow').hidden=!two; $('stmore').hidden=!two; if(!two) $('stmeta').hidden=true; }
+  document.getElementById('stsnd').innerHTML=sndToggle(!pr0.old); document.getElementById('stplang').innerHTML=plangToggle(langOfPlace()); { const two=hasTwoForms(pr0.seeds||[]), $=k=>document.getElementById(k); $('stnames').innerHTML=namesToggle(two,pr0.seeds||[]); $('stpnames').innerHTML=pnamesToggle(two,pr0.seeds||[]); $('stpnrow').hidden=!two; $('stmore').hidden=!two; if(!two) $('stmeta').hidden=true; }
 
   const pr=stPrompt(), src=eraSource(), iso=placeIso(), key=iso&&(iso+'_'+decadeKey(STY));
-  if(ESS) pr.seeds=pr0.seeds;
   document.getElementById('stsrc').innerHTML=(pr.era?`${pr.era==='year'?(chartKind(iso)?`${chartKind(iso)==='weekly top ten'?'Songs that entered the top ten':chartKind(iso)==='mixed'?'Songs from the weekly charts':'Songs that reached number one'} in ${esc(isoName(iso))}${PMODE==='home'?', home-grown only where the artist\'s country is recorded':''}${(()=>{ const L=YEARL[iso]||{}, [a,b]=stRange(); let n=0, w=0; for(let y=a;y<=b;y++) if(L[y]){ n++; if(L[y].order==='weeks') w++; } return n&&n===w?', longest at number one first':', spread across the period'; })()}.`:`The year's biggest hits in ${esc(isoName(iso))}, from published year-end charts.`):''}${pr.era==='year'?'':`${pr.era==='mix'?'Partly what':'What'} people in ${esc(isoName(iso))} heard then, ${PMODE==='home'?'home-grown only':'mostly home-grown'}, from ${src==='researched'?'a researched list':src==='verified'?'a list verified after an earlier trip':'<b>an AI draft, not yet verified</b>'}.`}`
     :(key&&drafting.has(key)?'Drafting a song list for this place and decade…':(STP?'No song list for this place and time yet: the playlist below is built from the sounds alive here.':'')))
     +(STP&&iso&&SAMPLE&&DB?` <label class="fine fillsw"><input type="checkbox" id="stfill"${FILL?' checked':''}> Fill gaps with AI drafts</label>`:'');
   const fb=document.getElementById('stfill'); if(fb) fb.onchange=()=>{ FILL=fb.checked; try{ localStorage.setItem('wmft-fill',FILL?'on':'off'); }catch(e){} stPanelUpdate(); };
-  if(ESS) document.getElementById('stsrc').textContent=`The songs that define ${byId[FG.id].name}, hand-picked. For what was most heard, switch to Popular in the genre filter.`;
   stLinks(pr); maybeFill(); logTravel();
   if(window.FILTERS&&window.FILTERS.paint){ try{ window.FILTERS.paint(); }catch(e){} }
   stStatus();
@@ -1849,8 +1852,6 @@ document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closes
 const ERA=DATA.era||{};
 /* With one genre as the genre filter, which songs the playlist holds: 'essential' = the songs that define the sound (the
    genre's own hand-picked list), 'popular' = what was most heard in the chosen place and time. Set in the genre filter. */
-let FSONG='essential'; try{ if(localStorage.getItem('wmft-fsong')==='popular') FSONG='popular'; }catch(e){}
-const essentialOf=()=>{ if(FSONG!=='essential'||!FG||FG.k!=='mov') return null; const pl=PL[FG.id]; return pl&&((pl.intro||[]).length+(pl.peak||[]).length)?pl:null; };
 let PMODE='heard'; try{ PMODE=localStorage.getItem('wmft-pmode')==='home'?'home':'heard'; }catch(e){}
 const decadeKey=y=>String(Math.max(1940,Math.min(2020,Math.floor(y/10)*10)));
 function placeIso(p=STP){ if(!p||p.k==='reg') return null; if(p.k==='multi'){ const s=new Set(p.items.map(q=>placeIso(q))); return s.size===1?[...s][0]:null; } return p.k==='city'?CITIES[p.i].iso2:p.iso; }

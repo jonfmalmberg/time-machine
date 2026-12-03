@@ -314,8 +314,6 @@ input[type=range]{accent-color:var(--accent)}
 .stpanel{height:min(62dvh,var(--sheet-max,62dvh));max-height:none;transition:height .22s ease} .stpanel.tall{height:var(--sheet-max,80dvh)} .stpanel{touch-action:pan-y} .stpanel .sheet-grab,.stpanel .sthead{touch-action:none}
 @media (min-width:701px){ .stpanel{height:min(76dvh,680px)} .stpanel.tall{height:min(88dvh,820px)} }
 .filter-up .fmoment[aria-pressed="true"]{background:var(--fill);color:var(--fg)}
-.fsongs{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap} .fsongs small{color:var(--muted);font-size:13px} .fsongs.off{opacity:.45}
-.fsongs .seg button{display:inline-flex;align-items:center;gap:5px} .fsongs .seg .ic{width:15px;height:15px}
 .fgrp.ign{opacity:.42} .fgrp.ign .fchip>span{text-decoration:line-through;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent)}
 .stpanel .sheet-grab{cursor:ns-resize}
 
