@@ -51,7 +51,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `sources.json` (country, source, address pattern, years, measure, example row, reads with our tool: yes, no and why) and a ranked list in the report: which countries can be filled by script now, which need a new reader, which have nothing.
 
 ## H39. Year lists by script: Netherlands and Norway (roadmap 2.21; from H29's ranked list, items 1 and 2)
-- **State:** open
+- **State:** handed back 2026-12-03
 - **Model:** Opus for the run. No sub-agents needed; if you split the pages, Sonnet sub-agents may run the tool on a slice each.
 - **Why:** H29 found that `tools/wiki_charts.py` reads these pages as they are. Neither country has a year list on the site.
 - **Ask:** Read `work/2026-11-28-H29/` on branch `helper/2026-11-28-h29` (`git fetch origin` then `git show origin/helper/2026-11-28-h29:work/2026-11-28-H29/REPORT.md`, and `sources.json` beside it) for the page titles. Run `tools/wiki_charts.py` on every Dutch Top 40 number-one page, 1960 to 2026, and on the two Norwegian pages (the year of a Norwegian row comes from its date, not the page title). Work as `work/2026-11-24-wikicharts/` did: read its README or report first for the row shape. Record for each source what the chart measures, with the sentence copied from a page that says so; if no page says, write that.

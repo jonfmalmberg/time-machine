@@ -1,0 +1,93 @@
+[
+ {
+  "id": "nl-top40",
+  "country": "NL",
+  "source": "Dutch Top 40 (Nederlandse Top 40), weekly number ones",
+  "pattern": "List of Dutch Top 40 number-one singles of <year>",
+  "address": "https://en.wikipedia.org/wiki/List_of_Dutch_Top_40_number-one_singles_of_<year>",
+  "measure": "weekly chart; record-shop sales from 1965, airplay of a set of radio stations added from July 1999, downloads 2006 to 2014, from February 2014 airplay, streaming and social media",
+  "measure_kind": "sales; from 1999 sales and airplay; from 2014 airplay and streaming",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dutch_Top_40",
+    "quote": "It was first published and broadcast on 2 January 1965 by Radio Veronica, a Dutch offshore radio station that had been looking for a reliable weekly chart based on Dutch record sales.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dutch_Top_40",
+    "quote": "For most of its history, the Top 40 was based on sales figures of record stores.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dutch_Top_40",
+    "quote": "As of 1999, the airplay of a limited number of radio stations was included.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dutch_Top_40",
+    "quote": "Between 2006 and 2014, download figures were added to the mix.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dutch_Top_40",
+    "quote": "As of February 2014, the chart is a combination of airplay, streaming, and social media trends.",
+    "check": "found"
+   },
+   {
+    "url": "https://nl.wikipedia.org/wiki/Nederlandse_Top_40",
+    "quote": "Tot 1999 werd de Top 40 wekelijks samengesteld alleen op basis van de verkoopcijfers.",
+    "check": "found"
+   },
+   {
+    "url": "https://nl.wikipedia.org/wiki/Nederlandse_Top_40",
+    "quote": "Sinds de Top 40 van 10 juli 1999 wordt airplay meegeteld.",
+    "check": "found"
+   }
+  ],
+  "years": [
+   1965,
+   2026
+  ],
+  "years_with_rows": 62,
+  "rows": 907,
+  "reads_with_our_tool": "yes: tools/wiki_charts.py reads the tables; work/2026-12-03-H39/read.py adds the year from the date or section heading, the weeks and the quote"
+ },
+ {
+  "id": "no-vglista",
+  "country": "NO",
+  "source": "VG-lista (Norway), weekly number ones",
+  "pattern": "List of number-one songs in Norway; List of number-one singles of the 2020s (Norway)",
+  "address": "https://en.wikipedia.org/wiki/List_of_number-one_songs_in_Norway",
+  "measure": "weekly singles chart; at first physical record sales only, widened in the 2000s and 2010s to downloads and streaming; now the 100 most sold and streamed singles of the week",
+  "measure_kind": "sales; later sales, downloads and streaming",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/VG-lista",
+    "quote": "The data is collected by Nielsen Soundscan International and based on the sales in approximately 100 shops in Norway.",
+    "check": "found"
+   },
+   {
+    "url": "https://no.wikipedia.org/wiki/VG-lista",
+    "quote": "VG-lista består av en albumliste og en singelliste over de 100 mest solgte og strømmede musikkalbumene og singlene i Norge den siste uken.",
+    "check": "found"
+   },
+   {
+    "url": "https://no.wikipedia.org/wiki/VG-lista",
+    "quote": "Opprinnelig var bare fysisk platesalg inkludert, men i 2000- og 2010-årene ble beregningsgrunnlaget utvidet til å også omfatte lovlig musikknedlastning og strømming.",
+    "check": "found"
+   },
+   {
+    "url": "https://no.wikipedia.org/wiki/VG-lista",
+    "quote": "Den offisielle listen fra IFPI ble fra og med april 2025 publisert gjennom Nettavisen og topplista.",
+    "check": "found"
+   }
+  ],
+  "years": [
+   1994,
+   2026
+  ],
+  "years_with_rows": 33,
+  "rows": 460,
+  "reads_with_our_tool": "yes: tools/wiki_charts.py reads the tables; work/2026-12-03-H39/read.py adds the year from the date or section heading, the weeks and the quote"
+ }
+]
