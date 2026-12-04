@@ -120,6 +120,16 @@ def states(pw):
     assert p.evaluate("JSON.stringify(stRange())") == '[1972,1975]'
     assert not p.evaluate('document.documentElement.scrollWidth > innerWidth'), 'page scrolls sideways'
     assert not errs, errs
+    b.close()
+    # the playlist's years follow the rigour (D58): Songs fits them to the years with songs, All keeps them
+    b, p, errs = open_('?v=tree&p=cty:US&g=mov:rocknroll&r=1')
+    f = p.evaluate("stPrompt().fitted")
+    assert f['fit'] and f['y0'] > 1900 and f['y1'] <= 2026, f
+    assert ('from %d to %d' % (f['y0'], f['y1'])) in p.evaluate("stPrompt().txt"), 'the prompt does not ask for the fitted years'
+    assert p.evaluate("JSON.stringify(stRange())") == '[-1500,2026]', 'fitting the prompt changed the years chosen'
+    p.evaluate("FR=3; stApply()")
+    assert not p.evaluate("stPrompt().fitted.fit")
+    assert not errs, errs
     print('ok genre states')
 
 def legs(pw):

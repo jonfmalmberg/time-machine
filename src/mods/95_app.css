@@ -574,3 +574,4 @@ input[type=range]{accent-color:var(--accent)}
 .trrow input{width:5.6em!important;text-align:center;font-variant-numeric:tabular-nums}
 .trkey{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:0 0 12px} .trkey i{display:inline-block;width:14px;height:10px;border-radius:2px;background:var(--accent)} .trkey .k2{opacity:.22;margin-left:8px}
 #ftslot #stslider{display:none}
+.fitnote{display:block;margin-top:4px}

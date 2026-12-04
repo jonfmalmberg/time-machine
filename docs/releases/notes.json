@@ -4,7 +4,7 @@
    "id": "2026-12-03-h",
    "date": "2026-12-03",
    "title": "Time: one slider with two ends",
-   "note": "Roadmap 6.16 and the button half of 6.14 (DECISIONS D57). Built locally; pushed after you have seen the pictures.",
+   "note": "Roadmap 6.16 and 6.14 (DECISIONS D57, D58).",
    "items": [
     {
      "id": "k01",
@@ -14,9 +14,9 @@
     },
     {
      "id": "k02",
-     "asked": "The prompt's time range fitted to what is known (6.14), with the setting in Filter settings.",
-     "did": "Not built: only the button above. The prompt still uses exactly the years chosen.",
-     "test": "Nothing yet. Question 1 in the chat asks which rule you want."
+     "asked": "Prompt years fit by the filter setting: fit to the data on strict, fit to the ranges on the middle setting, manual on All; made and heard point at their own spans, with heard as the placeholder until those are collected.",
+     "did": "The playlist prompt now asks for fitted years: at Songs, the first to last year we hold songs for; at Known, the years the music is recorded as there (songs included); at All, exactly the years you chose. A fit only narrows your years; if none of them has data the prompt keeps them and says so. When the years are fitted, a line under the songs says which years the prompt asks for and why. Made in uses the heard-there records for now (placeholder until H46). The years you chose, the slider and the views are not changed.",
+     "test": "Canada with no time set, Songs: prompt asks for 1940 to 2026. United States with Rock and roll, Songs: 1951 to 2023. Set All in Filter settings: the prompt goes back to your years. Known: Canada with no time set gives 1000 to 2026, which is the presence records' first estimate for any music in Canada; it shows how loose those records are."
     }
    ]
   },

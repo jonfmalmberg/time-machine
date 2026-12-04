@@ -6,7 +6,7 @@ One entry per working session, newest first: what was done, what was decided and
 
 - One helper run since the restart: H39 (Netherlands, Norway), on issue #74 at 11:06 UTC. The 22:41 run of 2 Dec left nothing on the issue. Read the report and the comment in full; scanned all 1,367 rows for odd week totals, broken credits and duplicates (week totals over 53 are double A-sides counted once each; a song titled "1" is real); reran `tools/check_evidence.py` on every row of five pages: 500 of 500. Accepted and ingested: 94 year lists; 24 spelling duplicates merged. Decisions in D56. H47 queued for Norway before 1994.
 - H38, owed since 28 Nov: second check, 30 rows from each of the 14 sources, 404 of 404. Accepted. Its ingest needs a combine step the tool does not have (several charts a year, votes and juries); the plan is in D56. Not built yet.
-- Built locally, not pushed: the two-handle time slider (D57). Pictures sent to the owner.
+- Built: the two-handle time slider (D57) and the prompt's years fitted by the rigour (D58). Owner (22:19): prepare `dev` for a release to the live site.
 - Untested: the new lists with a listener from either country. `db/test.sh` not run.
 
 ## 2026-12-03 (filters: the three states)

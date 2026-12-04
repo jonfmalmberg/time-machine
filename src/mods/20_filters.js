@@ -87,7 +87,7 @@ function modeRow(which){ const L=which==='place'?items(slotGet(eslot||FPL)):item
 const tradBand=t=>{ const m=TRADM[t]; return m&&m.length?byId[m[0]].band:null; };
 const tradsOf=b=>Object.keys(TRADM).filter(t=>tradBand(t)===b).sort((a,c)=>String(TRADN[a]).localeCompare(String(TRADN[c])));
 /* The rigour of the filters (D53): one switch for the picker, the tree, the map, the list and the playlist. */
-const RIG=[[1,'Songs','Only genres we hold songs for in the place and years chosen'],[2,'Known','Also genres our records place there then, with or without songs'],[3,'All','Everything, including genres our records do not place there']];
+const RIG=[[1,'Songs','Only genres we hold songs for in the place and years chosen. The playlist asks for the years with songs'],[2,'Known','Also genres our records place there then, with or without songs. The playlist asks for the years the music was there'],[3,'All','Everything, including genres our records do not place there. The playlist asks for exactly the years you chose']];
 /* Filter settings (owner, 3 Dec): what holds for all three filters at once lives behind one button on the filter row. The rigour is a
    property of a genre in a place in some years, so it reads the same whichever filter was set first. */
 const setHtml=()=>`<p class="shlabel">Which genres count as being in a place and time</p><div class="flist">${RIG.map(([v,l,t])=>`<button type="button" class="frig${FR===v?' on':''}" data-rig="${v}" aria-pressed="${FR===v}"><span><b>${l}</b><small>${t}</small></span>${FR===v?ic('check'):''}</button>`).join('')}</div><p class="fine">This applies to the tree, the map, the list, the genre choices and the playlist.</p>`;
@@ -119,14 +119,6 @@ const ERAS=[['All of history',T0,T1],['Before recording (up to 1876)',T0,1876],[
 /* Time: one slider with two handles, a first year and a last year (owner, 3 Dec; roadmap 6.16, 6.14). Along it the years
    that have songs under the place and genre filters are drawn strong, and the years our records place the music there are
    drawn faint. "Fit to the songs" snaps both handles to the strong part. The view is zoomed to the part that matters. */
-function timeData(){ const made=slotOf('made'), heard=slotOf('heard'), songs=new Set();
-  if(FG){ N.forEach(n=>{ const pl=PL[n.id]; if(!pl||!fMember(n.id)||!homeOK(n.id)) return; (pl.yrs||[]).forEach(y=>{ if(y&&y[0]!=null) songs.add(y[0]); }); }); }
-  else if(STP){ isosOf(heard||made).forEach(iso=>{ const L=YEARL[iso]; if(L) for(const y in L){ const S=L[y].songs||[]; if(heard?S.length:S.some(x=>x[3]==='home')) songs.add(+y); }
-      const E=ERA[iso]; if(E) for(const d in E){ if(((E[d]||{}).songs||[]).length){ const d0=parseInt(d,10); if(isFinite(d0)) for(let y=d0;y<d0+10;y++) songs.add(y); } } }); }
-  const on=!!(FG||STP), mem=on?N.filter(n=>fMember(n.id)):[], pres=y=>mem.some(n=>n.year<=y&&heatAt(n.id,y)>=.45&&(!STP||placeKnown(n.id,y)));
-  const ys=[...songs].filter(y=>y>=T0&&y<=T1).sort((x,y)=>x-y); let p0=null,p1=null;
-  if(on){ for(let y=T1;y>=T0;y-=(y>1800?1:10)){ if(pres(y)){ if(p1==null) p1=y; p0=y; } } }
-  return {on,songs,s0:ys.length?ys[0]:null,s1:ys.length?ys[ys.length-1]:null,pres,p0,p1}; }
 let TD=null, TZ=null;
 function timeZoom(){ const [a,b]=stRange(), d0=TD.s0??TD.p0, d1=TD.s1??TD.p1, lo=Math.min(a,d0??a), hi=Math.max(b,d1??b);   // zoom to the years with songs and the years chosen; to the presence span only where there are no songs
   if(!TD.on||(TD.s0==null&&TD.p0==null)) return [T0,T1]; const span=Math.max(10,hi-lo), pad=Math.max(3,Math.round(span*.06)); return [Math.max(T0,lo-pad),Math.min(T1,hi+pad)]; }

@@ -10,6 +10,12 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 - **Why the marks are in the database and the notes in a file:** the notes are the lead's and belong with the code; the marks are the owner's and must survive a rebuild.
 - **Not known:** the write path has only been run against the test stub, not with the owner's real account.
 
+### D58. The playlist's years follow the rigour (owner, 3 Dec 22:17)
+- **Owner:** "Prompt years for now fit based on filter setting: fit data on strict, fit ranges, or allow manual"; made and heard point at what they will use; heard is the placeholder range until made spans are collected. The lead added, and the owner accepted ("Fair"): a fit only narrows the years chosen, never widens them.
+- **Built:** `promptFit()` reads `timeData()` (moved to the page script; cached on place, genre and rigour). Songs: years with songs. Known: presence years, songs included. All: no fit. `stPrompt()` writes the prompt under the fitted years by swapping the year state for that one call; the years chosen, the slider and the views are untouched. A line under the songs says when the years are fitted or when nothing fell inside them.
+- **Placeholder:** under Made in, presence is the heard-there records (`placeKnown`). When H46's spans are in, Made in reads the made span and Heard in the widely-heard and following spans.
+- **Not known:** whether a fitted range wider than a few decades gives Spotify anything better than the unfitted one; the Known fit is only as good as the presence records, which are first estimates (Canada: from 1000).
+
 ### D57. The time slider as built (lead, 3 Dec; roadmap 6.16)
 - One slider, two handles, written into the existing time state: both on one year is "just that year", the first handle at the far left is "everything up to", otherwise "from a year". The symmetric stays (a few years, a decade, a lifetime around a year) are no longer offered in the sheet; a link that carries one still opens, and the slider shows it as a span.
 - **Strong colour:** with a genre filter, the recording years of the hand-picked songs of the genres inside it (home country under a place filter); with a place and no genre, the years that place's charts have a year list, plus the decades with a decade list; under Made there, only years with a home-grown song. **Faint colour:** years in which a genre inside the filters is alive and, with a place, recorded as present there.

@@ -1271,6 +1271,26 @@ function stCompute(){
 }
 // in the chosen branch of the family tree: a sound family (band), a tradition, or a movement and everything descended from it
 function fMember(id,G=FG){ if(!G) return true; if(G.k==='multi') return G.items.some(x=>fMember(id,x)); const n=byId[id]; return G.k==='band'?n.band===G.id:G.k==='trad'?TRAD_OF[id]===G.id:(id===G.id||ANC[id].has(G.id)); }
+/* What the data holds over time under the place and genre filters, the years chosen left out (the time slider and the prompt
+   both read it). songs: years with songs; p0..p1: years the music is recorded as present there. Under Made in, presence uses the
+   heard-there records until made and heard spans are collected (D54, H46): a placeholder, not a claim that it was made there. */
+let TDC=null, TDS='';
+function timeData(){ const sig=JSON.stringify([STP,STP2,FPL,FG,FR]); if(TDC&&TDS===sig) return TDC; const made=slotOf('made'), heard=slotOf('heard'), songs=new Set();
+  if(FG){ N.forEach(n=>{ const pl=PL[n.id]; if(!pl||!fMember(n.id)||!homeOK(n.id)) return; (pl.yrs||[]).forEach(y=>{ if(y&&y[0]!=null) songs.add(y[0]); }); }); }
+  else if(STP){ isosOf(heard||made).forEach(iso=>{ const L=YEARL[iso]; if(L) for(const y in L){ const S=L[y].songs||[]; if(heard?S.length:S.some(x=>x[3]==='home')) songs.add(+y); }
+      const E=ERA[iso]; if(E) for(const d in E){ if(((E[d]||{}).songs||[]).length){ const d0=parseInt(d,10); if(isFinite(d0)) for(let y=d0;y<d0+10;y++) songs.add(y); } } }); }
+  const on=!!(FG||STP), mem=on?N.filter(n=>fMember(n.id)):[], pres=y=>mem.some(n=>n.year<=y&&heatAt(n.id,y)>=.45&&(!STP||placeKnown(n.id,y)));
+  const ys=[...songs].filter(y=>y>=T0&&y<=T1).sort((x,y)=>x-y); let p0=null,p1=null;
+  if(on){ for(let y=T1;y>=T0;y-=(y>1800?1:10)){ if(pres(y)){ if(p1==null) p1=y; p0=y; } } }
+  TDS=sig; return TDC={on,songs,s0:ys.length?ys[0]:null,s1:ys.length?ys[ys.length-1]:null,pres,p0,p1}; }
+/* The playlist's years fitted to the data, by the rigour in Filter settings (owner, 3 Dec; D58): Songs = the years with songs,
+   Known = the years the music was there (songs included), All = the years exactly as chosen. A fit only narrows the years
+   chosen; where nothing falls inside them the chosen years stand. */
+function promptFit(){ const [a,b]=stRange(), none={y0:a,y1:b,fit:false};
+  if(FR===3||!(FG||STP)) return none; const T=timeData();
+  let lo=FR===1?T.s0:T.p0, hi=FR===1?T.s1:T.p1; if(FR===2&&T.s0!=null){ lo=lo==null?T.s0:Math.min(lo,T.s0); hi=hi==null?T.s1:Math.max(hi,T.s1); }
+  if(lo==null) return none; const y0=Math.max(a,lo), y1=Math.min(b,hi);
+  return y0>y1?{...none,miss:true}:{y0,y1,fit:y0!==a||y1!==b,a,b}; }
 /* D51: what our data holds for a genre under the chosen place and years, the genre filter itself left out.
    Songs: a genre's hand-picked songs whose own recording year is in the years chosen. Under a place filter they count for
    the genre's home country only, because the hand-picked lists do not record where each song was made or heard.
@@ -1479,7 +1499,11 @@ function stPromptX(){ const made=slotOf('made'), heard=slotOf('heard'), when=stW
   let list=picks.slice(0,PSEEDS), txt;
   do{ txt=head+(list.length?`\n\nTracks: `+list.map(x=>`${nm(x[0])} - ${nm(x[1])}`).join('; '):''); if(txt.length<=2000) break; list.pop(); }while(list.length);
   return {txt,cands:stCands(),era:'cross',seeds:picks,own:picks.length,old:false,charts:X.charts,made:mn,heard:hn,both}; }
-function stPrompt(){
+/* the prompt is written for the fitted years: the year state is swapped for the duration of one call and put back */
+function stPrompt(){ const F=promptFit(); if(!F.fit) return {...stPrompt0(),fitted:F};
+  const keep=[STY,STYf,stU,STFROM,STSPAN]; STY=STYf=F.y1; stU=U(F.y1); STFROM=F.y0===F.y1?null:F.y0; STSPAN=F.y0===F.y1?0:1;
+  try{ return {...stPrompt0(),fitted:F}; } finally { [STY,STYf,stU,STFROM,STSPAN]=keep; } }
+function stPrompt0(){
   if(FG) return stPromptG();
   if(crossOn()) return stPromptX();
   const place=placeName(), when=stWhen(), [y0,y1]=stRange(), there=place?'there':'around the world';
@@ -1560,6 +1584,9 @@ function stPanelUpdate(){
   document.getElementById('stsrc').innerHTML=FG?gline():crossOn()?xline():(pr.era?`${pr.era==='year'?(chartKind(iso)?`${chartKind(iso)==='weekly top ten'?'Songs that entered the top ten':chartKind(iso)==='mixed'?'Songs from the weekly charts':'Songs that reached number one'} in ${esc(isoName(iso))}${PMODE==='home'?', home-grown only where the artist\'s country is recorded':''}${(()=>{ const L=YEARL[iso]||{}, [a,b]=stRange(); let n=0, w=0; for(let y=a;y<=b;y++) if(L[y]){ n++; if(L[y].order==='weeks') w++; } return n&&n===w?', longest at number one first':', spread across the period'; })()}.`:`The year's biggest hits in ${esc(isoName(iso))}, from published year-end charts.`):''}${pr.era==='year'?'':`${pr.era==='mix'?'Partly what':'What'} people in ${esc(isoName(iso))} heard then, ${PMODE==='home'?'home-grown only':'mostly home-grown'}, from ${src==='researched'?'a researched list':src==='verified'?'a list verified after an earlier trip':'<b>an AI draft, not yet verified</b>'}.`}`
     :(key&&drafting.has(key)?'Drafting a song list for this place and decade…':(STP?'No song list for this place and time yet: the playlist below is built from the sounds alive here.':'')))
     +(STP&&iso&&SAMPLE&&DB?` <label class="fine fillsw"><input type="checkbox" id="stfill"${FILL?' checked':''}> Fill gaps with AI drafts</label>`:'');
+  { const F=pr.fitted||{}, el=document.getElementById('stsrc'), rg=(x,y)=>x===y?fmtY(x):`${fmtY(x)} to ${fmtY(y)}`;
+    if(F.fit) el.insertAdjacentHTML('beforeend',` <span class="fitnote">The prompt asks for ${rg(F.y0,F.y1)}, the years ${FR===1?'we hold songs for':'the music was there'} inside the ${rg(Math.max(T0,F.a),Math.min(T1,F.b))} you chose. Filter settings: All keeps your years.</span>`);
+    else if(F.miss) el.insertAdjacentHTML('beforeend',` <span class="fitnote">None of the years you chose ${FR===1?'has songs':'has this music recorded there'} in our data, so the prompt keeps your years.</span>`); }
   const fb=document.getElementById('stfill'); if(fb) fb.onchange=()=>{ FILL=fb.checked; try{ localStorage.setItem('wmft-fill',FILL?'on':'off'); }catch(e){} stPanelUpdate(); };
   stLinks(pr); maybeFill(); logTravel();
   if(window.FILTERS&&window.FILTERS.paint){ try{ window.FILTERS.paint(); }catch(e){} }
