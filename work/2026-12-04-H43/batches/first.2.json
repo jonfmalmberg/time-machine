@@ -1,0 +1,602 @@
+[
+ {
+  "song": "s_3wd8cpydwd",
+  "top": "latintrap",
+  "next": [
+   "moderntrap",
+   "reggaeton"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Chilean urban track judged from names and year."
+ },
+ {
+  "song": "s_weycw8mvy7",
+  "top": "shidaiqu",
+  "next": [
+   "guoyue",
+   "musichall"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_5y62qezyc9",
+  "top": "sovmass",
+  "next": [
+   "guoyue",
+   "opera"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": true,
+  "why": "A Chinese socialist-era mass song for baritone; Soviet mass song is the nearest, but no Chinese revolutionary song genre is listed."
+ },
+ {
+  "song": "s_55nvtqkgyr",
+  "top": "cantopop",
+  "next": [
+   "shidaiqu",
+   "filmscore"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_sz4s8j0va7",
+  "top": "shidaiqu",
+  "next": [
+   "cantopop",
+   "y2krnb"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Mandopop ballad."
+ },
+ {
+  "song": "s_3qa5pge5zk",
+  "top": "kpop",
+  "next": [
+   "dancepop",
+   "synthrevival"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_71nxwk7cqh",
+  "top": "vallenato",
+  "next": [
+   "porro",
+   "cumbia"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_rtt3cdagrc",
+  "top": "vallenato",
+  "next": [
+   "cumbia",
+   "porro"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_5fq5c74way",
+  "top": "cumbia",
+  "next": [
+   "porro",
+   "vallenato"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Colombian tropical dance band of 1970."
+ },
+ {
+  "song": "s_n21t0kr4ba",
+  "top": "rockesp",
+  "next": [
+   "grunge",
+   "bolero"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_v4tjmybv8p",
+  "top": "latinpop",
+  "next": [
+   "rockesp",
+   "softrock"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_j8296c7pyd",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_pvvsed6y4g",
+  "top": "son",
+  "next": [
+   "rumba",
+   "mambo"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Big-band Afro-Cuban son."
+ },
+ {
+  "song": "s_ge17qmsvwt",
+  "top": "spanish1960slights",
+  "next": [
+   "balada",
+   "europop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Fórmula V were a Spanish pop group."
+ },
+ {
+  "song": "s_89tjzgzn16",
+  "top": "nuevatrova",
+  "next": [
+   "bolero",
+   "balada"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_rkadzwsj5z",
+  "top": "songo",
+  "next": [
+   "timba",
+   "salsa"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_13zjwy737r",
+  "top": "son",
+  "next": [
+   "timba",
+   "rumba"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year only."
+ },
+ {
+  "song": "s_1vf17r3fzm",
+  "top": "reggaeton",
+  "next": [
+   "dembow",
+   "latintrap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_hyhwnejbe9",
+  "top": "schlager",
+  "next": [
+   "weimarcabaret",
+   "chanson"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_bgev26jfz9",
+  "top": "folkrev",
+  "next": [
+   "surfmusic",
+   "softrock"
+  ],
+  "confidence": "low",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Harmony-pop arrangement of a folk song; no clean fit."
+ },
+ {
+  "song": "s_7409cf78j2",
+  "top": "krautrock",
+  "next": [
+   "synthpop",
+   "elektron"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_e1av0sswgj",
+  "top": "softrock",
+  "next": [
+   "gospel",
+   "hiphopsoul"
+  ],
+  "confidence": "low",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Orchestral pop ballad with gospel choir."
+ },
+ {
+  "song": "s_wjpnvpxgfq",
+  "top": "schlager",
+  "next": [
+   "volkstumlichemusik",
+   "neuedeutschewelle"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "German comic song judged from names and year."
+ },
+ {
+  "song": "s_zrxn3wh0r1",
+  "top": "deutschrap",
+  "next": [
+   "melodic",
+   "cloudrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year."
+ },
+ {
+  "song": "s_6xhxycvgcb",
+  "top": "musichall",
+  "next": [
+   "tinpan",
+   "svvisa"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Danish revue song of 1940."
+ },
+ {
+  "song": "s_na2kj9fhhf",
+  "top": "rocknroll",
+  "next": [
+   "britbeat",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_vbdqkdd8a2",
+  "top": "danishrock",
+  "next": [
+   "softrock",
+   "folkrev"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_2k47neyfrg",
+  "top": "danishrock",
+  "next": [
+   "europop",
+   "schlager"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Danish 1990s pop judged from names and year."
+ },
+ {
+  "song": "s_bn72q81x5c",
+  "top": "y2krnb",
+  "next": [
+   "dancepop",
+   "poprap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_ecytnr2sza",
+  "top": "moderntrap",
+  "next": [
+   "melodic",
+   "trapsoul"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Danish rap judged from names and year."
+ },
+ {
+  "song": "s_g5ce10jecw",
+  "top": "tarab",
+  "next": [
+   "arabclass",
+   "tilawa"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_as3bqt3ek2",
+  "top": "tarab",
+  "next": [
+   "arabclass",
+   "lebsong"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_tva87v8bn4",
+  "top": "nubianmusic",
+  "next": [
+   "arabpop",
+   "tarab"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_wd8vtgefhc",
+  "top": "arabpop",
+  "next": [
+   "qasidahmodern",
+   "tilawa"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": true,
+  "why": "Islamic devotional pop (nasheed) with strings; nearest is modern Arabic pop but it is not al-jeel dance pop."
+ },
+ {
+  "song": "s_gksea5k85p",
+  "top": "moderntrap",
+  "next": [
+   "melodic",
+   "mahraganat"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_as907ev96q",
+  "top": "copla",
+  "next": [
+   "flamenco",
+   "iberianpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_xbky709px7",
+  "top": "spanish1960slights",
+  "next": [
+   "nuevaola",
+   "balada"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_j50az6w2sw",
+  "top": "softrock",
+  "next": [
+   "countrypop",
+   "europop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_7av01e9g69",
+  "top": "electropop",
+  "next": [
+   "triphop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_y2789wjqfv",
+  "top": "rockesp",
+  "next": [
+   "rumbaflam",
+   "latinpop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Spanish pop-rock anthem judged from names and year."
+ },
+ {
+  "song": "s_5jxa7b93dj",
+  "top": "latinpop",
+  "next": [
+   "dancepop",
+   "tropical"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_8wfksfn9qx",
+  "top": "iskelma",
+  "next": [
+   "humppa",
+   "svvisa"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_v268j2dxvm",
+  "top": "britbeat",
+  "next": [
+   "rocknroll",
+   "doowop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_atv1f7zd1c",
+  "top": "humppa",
+  "next": [
+   "iskelma",
+   "polka"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Finnish accordion dance tune judged from names and year."
+ },
+ {
+  "song": "s_s5sv6c9rjy",
+  "top": "suomirock",
+  "next": [
+   "postpunk",
+   "prog"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_vxzc0tdn6v",
+  "top": "electropop",
+  "next": [
+   "dancepop",
+   "edmpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_fnfr75p712",
+  "top": "chanson",
+  "next": [
+   "swing",
+   "varietefrancaise"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_zre98tvet8",
+  "top": "varietefrancaise",
+  "next": [
+   "yeye",
+   "psych"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_20dkccgek8",
+  "top": "varietefrancaise",
+  "next": [
+   "dancepop",
+   "disco"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_gfxmmn1hk0",
+  "top": "softrock",
+  "next": [
+   "soulpop",
+   "soul"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ }
+]

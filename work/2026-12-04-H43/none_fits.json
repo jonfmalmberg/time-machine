@@ -1,0 +1,74 @@
+[
+ {
+  "song": "s_dq2g968zfg",
+  "artist": "Parchís",
+  "title": "El baile de los pajaritos",
+  "nearest": "polka",
+  "missing": "children's pop (songs by child groups)",
+  "reason": "Parchís, a Spanish children's group, covering the Birdie Song, an oom-pah accordion dance tune by Werner Thomas. Polka is the nearest sound; the record is children's pop, which we lack."
+ },
+ {
+  "song": "s_gccgwxrvbz",
+  "artist": "31 Minutos",
+  "title": "Mi muñeca me habló",
+  "nearest": "rockesp",
+  "missing": "children's TV songs",
+  "reason": "Song from the Chilean puppet show 31 Minutos, whose music was produced by Pablo Ilabaca of the rock band Chancho en Piedra. No page describes this song's sound; from memory it is a gentle pop-rock ballad, so Spanish-language rock is nearest."
+ },
+ {
+  "song": "s_5y62qezyc9",
+  "artist": "刘秉义",
+  "title": "我为祖国献石油 (Wo wei zuguo xian shiyou)",
+  "nearest": "sovmass",
+  "missing": "Chinese revolutionary mass song",
+  "reason": "1964 song by Qin Yongcheng to words by oil worker Xue Zhuguo, sung by Liu Bingyi; People's Weekly calls it a heroic hymn of the oil workers. A Chinese mass song; Soviet mass song is the nearest listed."
+ },
+ {
+  "song": "s_13zjwy737r",
+  "artist": "Surcaribe",
+  "title": "Añoranza por la conga",
+  "nearest": "timba",
+  "missing": "Cuban conga (Santiago carnival comparsa music)",
+  "reason": "Track from Sur Caribe's 2005 album Credenciales; the Santiago de Cuba band works close to the carnival conga, which we lack. Timba is the nearest dance-band genre listed."
+ },
+ {
+  "song": "s_2k47neyfrg",
+  "artist": "Timm & Gordon",
+  "title": "21 go'nat historier",
+  "nearest": "danishrock",
+  "missing": "spoken comedy recordings",
+  "reason": "Timm og Gordon are a Danish comedy duo known for TV goodnight stories; the 1995 release shares its title with those stories, so it is most likely comedy rather than music (not heard). Nothing listed fits; Danish rock is a placeholder."
+ },
+ {
+  "song": "s_wd8vtgefhc",
+  "artist": "Sami Yusuf",
+  "title": "Al-Muallim",
+  "nearest": "arabpop",
+  "missing": "Islamic nasheed (devotional pop)",
+  "reason": "Title song of Sami Yusuf's 2003 debut album, an Islamic devotional song (nasheed) with Arabic and English vocals, judged from memory; Wikipedia files him under Islamic music. Nasheed is not listed; modern Arabic pop is nearest. The quote identifies the record only."
+ },
+ {
+  "song": "s_sawbxhx9tf",
+  "artist": "Lou Christie",
+  "title": "I'm Gonna Make You Mine",
+  "nearest": "rocknroll",
+  "missing": "1960s orchestral pop (Wall of Sound, bubblegum)",
+  "reason": "1969 single written by bubblegum producer Tony Romeo and arranged in Phil Spector's Wall of Sound style. We have no 1960s pop genre of that kind; rock and roll is nearest."
+ },
+ {
+  "song": "s_s8p8gvt1v0",
+  "artist": "Dog Eat Dog",
+  "title": "No Fronts - The Remixes",
+  "nearest": "metal",
+  "missing": "rap metal (rap rock)",
+  "reason": "Remix release from the New Jersey band Dog Eat Dog, early rap metal mixing hardcore, metal and hip hop. Rap metal is missing; heavy metal is nearest."
+ },
+ {
+  "song": "s_3b20ypnfh3",
+  "artist": "The Mixtures",
+  "title": "The Pushbike Song",
+  "nearest": "britbeat",
+  "missing": "bubblegum / jug-band good-time pop (late 1960s to early 1970s)",
+  "reason": "1970 hit by the Australian pop group The Mixtures, listed as bubblegum pop and modelled on Mungo Jerry's jug-band 'In the Summertime'. We have no bubblegum or jug-band pop genre (our 'bubblegum' is South African township pop); British beat is the nearest."
+ }
+]

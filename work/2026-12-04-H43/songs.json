@@ -1,0 +1,3002 @@
+[
+{
+"song": "s_s86zrq6hny",
+"artist": "Aníbal Troilo",
+"title": "Quejas de Bandoneón",
+"year": 1944,
+"country": "AR",
+"decade": 1940,
+"role": "home",
+"scope": "c:AR:1940s"
+},
+{
+"song": "s_kghsrpddmd",
+"artist": "Palito Ortega",
+"title": "La felicidad",
+"year": 1967,
+"country": "AR",
+"decade": 1960,
+"role": "home",
+"scope": "c:AR:1960s"
+},
+{
+"song": "s_dq2g968zfg",
+"artist": "Parchís",
+"title": "El baile de los pajaritos",
+"year": 1981,
+"country": "AR",
+"decade": 1980,
+"role": "charted",
+"scope": "c:AR:1981"
+},
+{
+"song": "s_xdfqqs116q",
+"artist": "Diego Torres",
+"title": "Color esperanza",
+"year": 2001,
+"country": "AR",
+"decade": 2000,
+"role": "home",
+"scope": "c:AR:2000s"
+},
+{
+"song": "s_df0br9bm7z",
+"artist": "Bizarrap",
+"title": "Shakira: Bzrp Music Sessions, Vol. 53",
+"year": 2023,
+"country": "AR",
+"decade": 2020,
+"role": "home",
+"scope": "c:AR:2020s"
+},
+{
+"song": "s_nxe7hhqdvq",
+"artist": "Edelweiss",
+"title": "Bring Me Edelweiss",
+"year": 1989,
+"country": "AT",
+"decade": 1980,
+"role": "home",
+"scope": "c:AT:1989"
+},
+{
+"song": "s_mg7q3nw6cv",
+"artist": "Emilia",
+"title": "Big Big World",
+"year": 1998,
+"country": "AT",
+"decade": 1990,
+"role": "charted",
+"scope": "c:AT:1998"
+},
+{
+"song": "s_yy5vmd8smj",
+"artist": "Duffy",
+"title": "Mercy",
+"year": 2008,
+"country": "AT",
+"decade": 2000,
+"role": "foreign",
+"scope": "c:AT:2008"
+},
+{
+"song": "s_azrvan6yr8",
+"artist": "The BossHoss",
+"title": "Don't Gimme That",
+"year": 2012,
+"country": "AT",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:AT:2012"
+},
+{
+"song": "s_e21whka3he",
+"artist": "Shakira and Burna Boy",
+"title": "Dai Dai",
+"year": 2026,
+"country": "AT",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:AT:2026"
+},
+{
+"song": "s_pr6cxak3mf",
+"artist": "Holly Johnson",
+"title": "Americanos",
+"year": 1989,
+"country": "AT",
+"decade": 1980,
+"role": "foreign",
+"scope": "c:AT:1989"
+},
+{
+"song": "s_jqrvfa7210",
+"artist": "Rihanna featuring Jay-Z",
+"title": "Umbrella",
+"year": 2007,
+"country": "AU",
+"decade": 2000,
+"role": "foreign",
+"scope": "c:AU:2007"
+},
+{
+"song": "s_k2dxb55rth",
+"artist": "Psy",
+"title": "Gangnam Style",
+"year": 2012,
+"country": "AU",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:AU:2012"
+},
+{
+"song": "s_pg8fp61yna",
+"artist": "Harry Styles",
+"title": "Watermelon Sugar",
+"year": 2020,
+"country": "AU",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:AU:2020"
+},
+{
+"song": "s_c8zjqcpzq1",
+"artist": "Madonna",
+"title": "Hung Up",
+"year": 2005,
+"country": "AU",
+"decade": 2000,
+"role": "foreign",
+"scope": "c:AU:2005"
+},
+{
+"song": "s_vfcgey2vat",
+"artist": "Grace featuring G-Eazy",
+"title": "You Don't Own Me",
+"year": 2015,
+"country": "AU",
+"decade": 2010,
+"role": "charted",
+"scope": "c:AU:2015"
+},
+{
+"song": "s_y2x3v2anv6",
+"artist": "Noah Kahan",
+"title": "Stick Season",
+"year": 2024,
+"country": "AU",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:AU:2024"
+},
+{
+"song": "s_dknges4mcj",
+"artist": "Mike Oldfield",
+"title": "Moonlight Shadow",
+"year": 1983,
+"country": "BE",
+"decade": 1980,
+"role": "foreign",
+"scope": "c:BE:1983"
+},
+{
+"song": "s_wcw3e45fs9",
+"artist": "Joe Bataan",
+"title": "Rap-O Clap-O",
+"year": 1980,
+"country": "BE",
+"decade": 1980,
+"role": "foreign",
+"scope": "c:BE:1980"
+},
+{
+"song": "s_00981df4x5",
+"artist": "Fleetwood Mac",
+"title": "Everywhere",
+"year": 1988,
+"country": "BE",
+"decade": 1980,
+"role": "foreign",
+"scope": "c:BE:1988"
+},
+{
+"song": "s_a1ab8sedc2",
+"artist": "Madonna",
+"title": "Into the Groove",
+"year": 1985,
+"country": "BE",
+"decade": 1980,
+"role": "foreign",
+"scope": "c:BE:1985"
+},
+{
+"song": "s_d1zsk21c41",
+"artist": "Tom Tom Club",
+"title": "Wordy Rappinghood",
+"year": 1981,
+"country": "BE",
+"decade": 1980,
+"role": "foreign",
+"scope": "c:BE:1981"
+},
+{
+"song": "s_87vn2pzz1r",
+"artist": "Carlos Vives and Ricky Martin",
+"title": "Canción Bonita",
+"year": 2021,
+"country": "BO",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:BO:2021"
+},
+{
+"song": "s_x28dv335cg",
+"artist": "Maluma",
+"title": "Agua de Jamaica",
+"year": 2021,
+"country": "BO",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:BO:2021"
+},
+{
+"song": "s_r1s7gaxtj3",
+"artist": "Emilia featuring Alex Rose",
+"title": "Bendicion",
+"year": 2021,
+"country": "BO",
+"decade": 2020,
+"role": "charted",
+"scope": "c:BO:2021"
+},
+{
+"song": "s_ds2j9svf47",
+"artist": "Bonny Lovy featuring Serkiel",
+"title": "Amor Amor",
+"year": 2021,
+"country": "BO",
+"decade": 2020,
+"role": "home",
+"scope": "c:BO:2021"
+},
+{
+"song": "s_n73q8pdvsz",
+"artist": "Nio Garcia",
+"title": "AM",
+"year": 2021,
+"country": "BO",
+"decade": 2020,
+"role": "charted",
+"scope": "c:BO:2021"
+},
+{
+"song": "s_4gyegrnb7d",
+"artist": "NKlabe",
+"title": "Se Parece A Ella",
+"year": 2021,
+"country": "BO",
+"decade": 2020,
+"role": "charted",
+"scope": "c:BO:2021"
+},
+{
+"song": "s_g7sdxmncdm",
+"artist": "Dorival Caymmi",
+"title": "Marina",
+"year": 1947,
+"country": "BR",
+"decade": 1940,
+"role": "home",
+"scope": "c:BR:1940s"
+},
+{
+"song": "s_ftcz99dfkh",
+"artist": "Roberto Carlos",
+"title": "Esqueça",
+"year": 1966,
+"country": "BR",
+"decade": 1960,
+"role": "home",
+"scope": "c:BR:1966"
+},
+{
+"song": "s_pj7jfxzkax",
+"artist": "Chico Buarque",
+"title": "Meu Caro Amigo",
+"year": 1976,
+"country": "BR",
+"decade": 1970,
+"role": "home",
+"scope": "c:BR:1976"
+},
+{
+"song": "s_h6j35f1dnv",
+"artist": "Companhia do Pagode",
+"title": "Na Boquinha da Garrafa",
+"year": 1995,
+"country": "BR",
+"decade": 1990,
+"role": "home",
+"scope": "c:BR:1990s"
+},
+{
+"song": "s_72x7y683v4",
+"artist": "Luan Santana",
+"title": "Meteoro",
+"year": 2009,
+"country": "BR",
+"decade": 2000,
+"role": "home",
+"scope": "c:BR:2000s"
+},
+{
+"song": "s_edz0k88mvz",
+"artist": "Xamã",
+"title": "Malvadão 3",
+"year": 2022,
+"country": "BR",
+"decade": 2020,
+"role": "home",
+"scope": "c:BR:2020s"
+},
+{
+"song": "s_w6jjp16t21",
+"artist": "Guy Lombardo & His Royal Canadians",
+"title": "Humoresque",
+"year": 1946,
+"country": "CA",
+"decade": 1940,
+"role": "home",
+"scope": "c:CA:1940s"
+},
+{
+"song": "s_w71rzfdqfr",
+"artist": "The Association",
+"title": "Cherish",
+"year": 1966,
+"country": "CA",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:CA:1966"
+},
+{
+"song": "s_1b4wq4e1he",
+"artist": "Samantha Fox",
+"title": "Touch Me (I Want Your Body)",
+"year": 1987,
+"country": "CA",
+"decade": 1980,
+"role": "foreign",
+"scope": "c:CA:1987"
+},
+{
+"song": "s_qb2y1pa5z7",
+"artist": "Clay Aiken",
+"title": "Solitaire",
+"year": 2004,
+"country": "CA",
+"decade": 2000,
+"role": "foreign",
+"scope": "c:CA:2004"
+},
+{
+"song": "s_d0qr42bepe",
+"artist": "Tate McRae",
+"title": "It's ok I'm ok",
+"year": 2025,
+"country": "CA",
+"decade": 2020,
+"role": "home",
+"scope": "c:CA:2020s"
+},
+{
+"song": "s_c69br80v8c",
+"artist": "Les Humphries Singers",
+"title": "Mexico",
+"year": 1968,
+"country": "CH",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:CH:1968"
+},
+{
+"song": "s_fdhzw869mc",
+"artist": "Lilly Wood and the Prick & Robin Schulz",
+"title": "Prayer in C",
+"year": 2014,
+"country": "CH",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:CH:2014"
+},
+{
+"song": "s_hpm2wwkdwx",
+"artist": "Teddy Swims",
+"title": "Lose Control",
+"year": 2024,
+"country": "CH",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:CH:2024"
+},
+{
+"song": "s_2qgmc085wj",
+"artist": "Plastic Bertrand",
+"title": "Ça plane pour moi",
+"year": 1968,
+"country": "CH",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:CH:1968"
+},
+{
+"song": "s_x2en3419q6",
+"artist": "Rihanna",
+"title": "Man Down",
+"year": 2011,
+"country": "CH",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:CH:2011"
+},
+{
+"song": "s_e0pdz97qpj",
+"artist": "Jawsh 685 and Jason Derulo",
+"title": "Savage Love (Laxed – Siren Beat)",
+"year": 2020,
+"country": "CH",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:CH:2020"
+},
+{
+"song": "s_mrdmx68vk2",
+"artist": "Trío Los Panchos",
+"title": "Sin ti",
+"year": 1948,
+"country": "CL",
+"decade": 1940,
+"role": "foreign",
+"scope": "c:CL:1940s"
+},
+{
+"song": "s_dtxhkpye81",
+"artist": "Cecilia",
+"title": "Baño de Mar a Medianoche",
+"year": 1964,
+"country": "CL",
+"decade": 1960,
+"role": "home",
+"scope": "c:CL:1960s"
+},
+{
+"song": "s_6rc9tvqfse",
+"artist": "ABBA",
+"title": "Fernando",
+"year": 1976,
+"country": "CL",
+"decade": 1970,
+"role": "foreign",
+"scope": "c:CL:1970s"
+},
+{
+"song": "s_y0df7w7kwa",
+"artist": "Lucybell",
+"title": "Cuando respiro en tu boca",
+"year": 1998,
+"country": "CL",
+"decade": 1990,
+"role": "home",
+"scope": "c:CL:1990s"
+},
+{
+"song": "s_gccgwxrvbz",
+"artist": "31 Minutos",
+"title": "Mi muñeca me habló",
+"year": 2003,
+"country": "CL",
+"decade": 2000,
+"role": "home",
+"scope": "c:CL:2000s"
+},
+{
+"song": "s_3wd8cpydwd",
+"artist": "Kidd Voodoo, Jere Klein, Swift 047",
+"title": "WHISKY A LA ROCA",
+"year": 2025,
+"country": "CL",
+"decade": 2020,
+"role": "home",
+"scope": "c:CL:2025"
+},
+{
+"song": "s_weycw8mvy7",
+"artist": "龚秋霞",
+"title": "秋水伊人 (Qiushui yiren)",
+"year": 1937,
+"country": "CN",
+"decade": 1940,
+"role": "home",
+"scope": "c:CN:1940s"
+},
+{
+"song": "s_5y62qezyc9",
+"artist": "刘秉义",
+"title": "我为祖国献石油 (Wo wei zuguo xian shiyou)",
+"year": 1964,
+"country": "CN",
+"decade": 1960,
+"role": "home",
+"scope": "c:CN:1960s"
+},
+{
+"song": "s_55nvtqkgyr",
+"artist": "叶丽仪",
+"title": "上海滩 (Shanghai tan)",
+"year": 1980,
+"country": "CN",
+"decade": 1980,
+"role": "home",
+"scope": "c:CN:1980s"
+},
+{
+"song": "s_sz4s8j0va7",
+"artist": "周杰伦",
+"title": "七里香 (Qi li xiang)",
+"year": 2004,
+"country": "CN",
+"decade": 2000,
+"role": "home",
+"scope": "c:CN:2000s"
+},
+{
+"song": "s_3qa5pge5zk",
+"artist": "ROSÉ",
+"title": "APT.",
+"year": 2024,
+"country": "CN",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:CN:2020s"
+},
+{
+"song": "s_71nxwk7cqh",
+"artist": "Guillermo Buitrago",
+"title": "La víspera de año nuevo",
+"year": 1948,
+"country": "CO",
+"decade": 1940,
+"role": "home",
+"scope": "c:CO:1940s"
+},
+{
+"song": "s_rtt3cdagrc",
+"artist": "Bovea y sus Vallenatos",
+"title": "El testamento",
+"year": 1962,
+"country": "CO",
+"decade": 1960,
+"role": "home",
+"scope": "c:CO:1960s"
+},
+{
+"song": "s_5fq5c74way",
+"artist": "Rodolfo Aicardi, Los Hispanos",
+"title": "Adonay",
+"year": 1970,
+"country": "CO",
+"decade": 1970,
+"role": "home",
+"scope": "c:CO:1970s"
+},
+{
+"song": "s_n21t0kr4ba",
+"artist": "Aterciopelados",
+"title": "Bolero falaz",
+"year": 1995,
+"country": "CO",
+"decade": 1990,
+"role": "home",
+"scope": "c:CO:1990s"
+},
+{
+"song": "s_v4tjmybv8p",
+"artist": "Juanes",
+"title": "A Dios le pido",
+"year": 2002,
+"country": "CO",
+"decade": 2000,
+"role": "home",
+"scope": "c:CO:2000s"
+},
+{
+"song": "s_j8296c7pyd",
+"artist": "KAROL G, Shakira",
+"title": "TQG",
+"year": 2023,
+"country": "CO",
+"decade": 2020,
+"role": "home",
+"scope": "c:CO:2020s"
+},
+{
+"song": "s_pvvsed6y4g",
+"artist": "Orquesta Casino de la Playa",
+"title": "Bruca Maniguá",
+"year": 1937,
+"country": "CU",
+"decade": 1940,
+"role": "home",
+"scope": "c:CU:1940s"
+},
+{
+"song": "s_ge17qmsvwt",
+"artist": "Fórmula V",
+"title": "Cuéntame",
+"year": 1969,
+"country": "CU",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:CU:1960s"
+},
+{
+"song": "s_89tjzgzn16",
+"artist": "Pablo Milanés",
+"title": "El Breve Espacio en Que No Estás",
+"year": 1978,
+"country": "CU",
+"decade": 1970,
+"role": "home",
+"scope": "c:CU:1970s"
+},
+{
+"song": "s_rkadzwsj5z",
+"artist": "Los Van Van",
+"title": "Qué sorpresa",
+"year": 1994,
+"country": "CU",
+"decade": 1990,
+"role": "home",
+"scope": "c:CU:1990s"
+},
+{
+"song": "s_13zjwy737r",
+"artist": "Surcaribe",
+"title": "Añoranza por la conga",
+"year": 2005,
+"country": "CU",
+"decade": 2000,
+"role": "home",
+"scope": "c:CU:2000s"
+},
+{
+"song": "s_1vf17r3fzm",
+"artist": "Bad Bunny",
+"title": "Tití Me Preguntó",
+"year": 2022,
+"country": "CU",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:CU:2020s"
+},
+{
+"song": "s_hyhwnejbe9",
+"artist": "Lale Andersen",
+"title": "Lili Marleen",
+"year": 1939,
+"country": "DE",
+"decade": 1940,
+"role": "home",
+"scope": "c:DE:1940s"
+},
+{
+"song": "s_bgev26jfz9",
+"artist": "The Beach Boys",
+"title": "Sloop John B",
+"year": 1966,
+"country": "DE",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:DE:1966"
+},
+{
+"song": "s_7409cf78j2",
+"artist": "Kraftwerk",
+"title": "Autobahn",
+"year": 1974,
+"country": "DE",
+"decade": 1970,
+"role": "home",
+"scope": "c:DE:1970s"
+},
+{
+"song": "s_e1av0sswgj",
+"artist": "Michael Jackson",
+"title": "Earth Song",
+"year": 1995,
+"country": "DE",
+"decade": 1990,
+"role": "foreign",
+"scope": "c:DE:1995"
+},
+{
+"song": "s_wjpnvpxgfq",
+"artist": "Die Gerd-Show",
+"title": "Der Steuersong",
+"year": 2002,
+"country": "DE",
+"decade": 2000,
+"role": "charted",
+"scope": "c:DE:2002"
+},
+{
+"song": "s_zrxn3wh0r1",
+"artist": "Twenty4tim",
+"title": "Icecream",
+"year": 2023,
+"country": "DE",
+"decade": 2020,
+"role": "home",
+"scope": "c:DE:2023"
+},
+{
+"song": "s_6xhxycvgcb",
+"artist": "Liva Weel",
+"title": "Man binder os på mund og hånd",
+"year": 1940,
+"country": "DK",
+"decade": 1940,
+"role": "home",
+"scope": "c:DK:1940s"
+},
+{
+"song": "s_na2kj9fhhf",
+"artist": "The Beatles",
+"title": "The Ballad of John and Yoko",
+"year": 1969,
+"country": "DK",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:DK:1969"
+},
+{
+"song": "s_vbdqkdd8a2",
+"artist": "Gasolin'",
+"title": "Endelig jul igen",
+"year": 1977,
+"country": "DK",
+"decade": 1970,
+"role": "home",
+"scope": "c:DK:1970s"
+},
+{
+"song": "s_2k47neyfrg",
+"artist": "Timm & Gordon",
+"title": "21 go'nat historier",
+"year": 1995,
+"country": "DK",
+"decade": 1990,
+"role": "home",
+"scope": "c:DK:1990s"
+},
+{
+"song": "s_bn72q81x5c",
+"artist": "Rihanna",
+"title": "Umbrella",
+"year": 2007,
+"country": "DK",
+"decade": 2000,
+"role": "foreign",
+"scope": "c:DK:2000s"
+},
+{
+"song": "s_ecytnr2sza",
+"artist": "Lolo featuring Gilli",
+"title": "Kiki",
+"year": 2020,
+"country": "DK",
+"decade": 2020,
+"role": "charted",
+"scope": "c:DK:2020"
+},
+{
+"song": "s_g5ce10jecw",
+"artist": "أم كلثوم",
+"title": "ولد الهدى (Wulida El Huda)",
+"year": 1949,
+"country": "EG",
+"decade": 1940,
+"role": "home",
+"scope": "c:EG:1940s"
+},
+{
+"song": "s_as3bqt3ek2",
+"artist": "أم كلثوم",
+"title": "الأطلال (El Atlal)",
+"year": 1966,
+"country": "EG",
+"decade": 1960,
+"role": "home",
+"scope": "c:EG:1960s"
+},
+{
+"song": "s_tva87v8bn4",
+"artist": "محمد منير",
+"title": "اتكلمي (Etkalemy)",
+"year": 1983,
+"country": "EG",
+"decade": 1980,
+"role": "home",
+"scope": "c:EG:1980s"
+},
+{
+"song": "s_wd8vtgefhc",
+"artist": "Sami Yusuf",
+"title": "Al-Muallim",
+"year": 2003,
+"country": "EG",
+"decade": 2000,
+"role": "foreign",
+"scope": "c:EG:2000s"
+},
+{
+"song": "s_gksea5k85p",
+"artist": "ويجز",
+"title": "بعودة يا بلدي (Be'oda Ya Belady)",
+"year": 2022,
+"country": "EG",
+"decade": 2020,
+"role": "home",
+"scope": "c:EG:2020s"
+},
+{
+"song": "s_as907ev96q",
+"artist": "Lola Flores, Manolo Caracol",
+"title": "La niña de fuego",
+"year": 1944,
+"country": "ES",
+"decade": 1940,
+"role": "home",
+"scope": "c:ES:1940s"
+},
+{
+"song": "s_xbky709px7",
+"artist": "Luis Aguilé",
+"title": "Dile",
+"year": 1963,
+"country": "ES",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:ES:1963"
+},
+{
+"song": "s_j50az6w2sw",
+"artist": "Bonnie Tyler",
+"title": "It's a Heartache",
+"year": 1978,
+"country": "ES",
+"decade": 1970,
+"role": "foreign",
+"scope": "c:ES:1978"
+},
+{
+"song": "s_7av01e9g69",
+"artist": "Madonna",
+"title": "Drowned World/Substitute for Love",
+"year": 1998,
+"country": "ES",
+"decade": 1990,
+"role": "foreign",
+"scope": "c:ES:1998"
+},
+{
+"song": "s_y2789wjqfv",
+"artist": "Melendi",
+"title": "Volveremos (himno Eventual Del Real Oviedo)",
+"year": 2006,
+"country": "ES",
+"decade": 2000,
+"role": "home",
+"scope": "c:ES:2006"
+},
+{
+"song": "s_5jxa7b93dj",
+"artist": "Ana Mena",
+"title": "Música ligera",
+"year": 2022,
+"country": "ES",
+"decade": 2020,
+"role": "home",
+"scope": "c:ES:2020s"
+},
+{
+"song": "s_8wfksfn9qx",
+"artist": "Reino Helismaa",
+"title": "Suutarin tyttären pihalla",
+"year": 1948,
+"country": "FI",
+"decade": 1940,
+"role": "home",
+"scope": "c:FI:1940s"
+},
+{
+"song": "s_v268j2dxvm",
+"artist": "The Beatles",
+"title": "She Loves You",
+"year": 1963,
+"country": "FI",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:FI:1960s"
+},
+{
+"song": "s_atv1f7zd1c",
+"artist": "Kake Randelin",
+"title": "Avaa hakas",
+"year": 1982,
+"country": "FI",
+"decade": 1980,
+"role": "home",
+"scope": "c:FI:1980s"
+},
+{
+"song": "s_s5sv6c9rjy",
+"artist": "CMX",
+"title": "Melankolia",
+"year": 2003,
+"country": "FI",
+"decade": 2000,
+"role": "home",
+"scope": "c:FI:2003"
+},
+{
+"song": "s_vxzc0tdn6v",
+"artist": "Loreen",
+"title": "Tattoo",
+"year": 2023,
+"country": "FI",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:FI:2020s"
+},
+{
+"song": "s_fnfr75p712",
+"artist": "Charles Trenet",
+"title": "La Mer",
+"year": 1946,
+"country": "FR",
+"decade": 1940,
+"role": "home",
+"scope": "c:FR:1940s"
+},
+{
+"song": "s_zre98tvet8",
+"artist": "Johnny Hallyday",
+"title": "San Francisco",
+"year": 1967,
+"country": "FR",
+"decade": 1960,
+"role": "home",
+"scope": "c:FR:1967"
+},
+{
+"song": "s_20dkccgek8",
+"artist": "Johnny Hallyday & Sylvie Vartan",
+"title": "J'ai un problème",
+"year": 1973,
+"country": "FR",
+"decade": 1970,
+"role": "home",
+"scope": "c:FR:1973"
+},
+{
+"song": "s_gfxmmn1hk0",
+"artist": "The Christians",
+"title": "Words",
+"year": 1990,
+"country": "FR",
+"decade": 1990,
+"role": "charted",
+"scope": "c:FR:1990"
+},
+{
+"song": "s_s25gn512c5",
+"artist": "Le Roi Soleil",
+"title": "Le Roi Soleil",
+"year": 2005,
+"country": "FR",
+"decade": 2000,
+"role": "charted",
+"scope": "c:FR:2005"
+},
+{
+"song": "s_5037ckmnbc",
+"artist": "Juliette Armanet",
+"title": "Le dernier jour du disco",
+"year": 2021,
+"country": "FR",
+"decade": 2020,
+"role": "home",
+"scope": "c:FR:2020s"
+},
+{
+"song": "s_3a5zfn68xh",
+"artist": "Vera Lynn",
+"title": "Yours",
+"year": 1941,
+"country": "GB",
+"decade": 1940,
+"role": "home",
+"scope": "c:GB:1940s"
+},
+{
+"song": "s_sawbxhx9tf",
+"artist": "Lou Christie",
+"title": "I'm Gonna Make You Mine",
+"year": 1969,
+"country": "GB",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:GB:1969"
+},
+{
+"song": "s_bnysyb9exc",
+"artist": "The Michael Zager Band",
+"title": "Let's All Chant",
+"year": 1978,
+"country": "GB",
+"decade": 1970,
+"role": "charted",
+"scope": "c:GB:1978"
+},
+{
+"song": "s_s8p8gvt1v0",
+"artist": "Dog Eat Dog",
+"title": "No Fronts - The Remixes",
+"year": 1996,
+"country": "GB",
+"decade": 1990,
+"role": "charted",
+"scope": "c:GB:1996"
+},
+{
+"song": "s_vx576c283z",
+"artist": "Five + Queen",
+"title": "We Will Rock You",
+"year": 2000,
+"country": "GB",
+"decade": 2000,
+"role": "charted",
+"scope": "c:GB:2000"
+},
+{
+"song": "s_s575b75jdz",
+"artist": "Drake & 21 Savage",
+"title": "Rich Flex",
+"year": 2022,
+"country": "GB",
+"decade": 2020,
+"role": "charted",
+"scope": "c:GB:2022"
+},
+{
+"song": "s_dmwegdcrvy",
+"artist": "Μάρκος Βαμβακάρης",
+"title": "Φραγκοσυριανή (Frangosyriani)",
+"year": 1935,
+"country": "GR",
+"decade": 1940,
+"role": "home",
+"scope": "c:GR:1940s"
+},
+{
+"song": "s_hkjdakb121",
+"artist": "Adamo",
+"title": "Tombe la neige",
+"year": 1963,
+"country": "GR",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:GR:1960s"
+},
+{
+"song": "s_nab55xtdqq",
+"artist": "Χάρις Αλεξίου",
+"title": "Η Μαρία με τα κίτρινα (I Maria me ta kitrina)",
+"year": 1973,
+"country": "GR",
+"decade": 1970,
+"role": "home",
+"scope": "c:GR:1970s"
+},
+{
+"song": "s_jtatn0mp3p",
+"artist": "Los del Río",
+"title": "Macarena",
+"year": 1993,
+"country": "GR",
+"decade": 1990,
+"role": "foreign",
+"scope": "c:GR:1990s"
+},
+{
+"song": "s_236mfx6k58",
+"artist": "Αντώνης Ρέμος",
+"title": "Όλος ο κόσμος είσαι εσύ (Olos o kosmos eisai esy)",
+"year": 2002,
+"country": "GR",
+"decade": 2000,
+"role": "home",
+"scope": "c:GR:2000s"
+},
+{
+"song": "s_345ssdwhb4",
+"artist": "Sicario",
+"title": "FWTIA",
+"year": 2025,
+"country": "GR",
+"decade": 2020,
+"role": "home",
+"scope": "c:GR:2020s"
+},
+{
+"song": "s_gq402vb3mq",
+"artist": "Grupo Montez de Durango",
+"title": "Tú sin mí",
+"year": 2018,
+"country": "GT",
+"decade": 2010,
+"role": "charted",
+"scope": "c:GT:2018"
+},
+{
+"song": "s_0e34y07nkv",
+"artist": "Cristian Jacobo",
+"title": "Ya tiene novio mi ex",
+"year": 2018,
+"country": "GT",
+"decade": 2010,
+"role": "charted",
+"scope": "c:GT:2018"
+},
+{
+"song": "s_g61g1pwye7",
+"artist": "Luis Fonsi ft. Stefflon Don",
+"title": "Calypso",
+"year": 2018,
+"country": "GT",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:GT:2018"
+},
+{
+"song": "s_d8d7knt3hx",
+"artist": "La Adictiva Banda San José de Mesillas",
+"title": "En peligro de extinción",
+"year": 2018,
+"country": "GT",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:GT:2018"
+},
+{
+"song": "s_t03a96vsf2",
+"artist": "DJ Snake featuring Selena Gomez, Ozuna and Cardi B",
+"title": "Taki Taki",
+"year": 2018,
+"country": "GT",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:GT:2018"
+},
+{
+"song": "s_rgw81pfwx1",
+"artist": "Julión Álvarez y su Norteño Banda",
+"title": "Yo te lo estoy afirmando",
+"year": 2018,
+"country": "GT",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:GT:2018"
+},
+{
+"song": "s_rj07w71jvj",
+"artist": "Grše",
+"title": "Mamma mia",
+"year": 2023,
+"country": "HR",
+"decade": 2020,
+"role": "home",
+"scope": "c:HR:2023"
+},
+{
+"song": "s_mjr9qn2rfc",
+"artist": "Nucci",
+"title": "Crno oko",
+"year": 2022,
+"country": "HR",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:HR:2022"
+},
+{
+"song": "s_tva8k6w5gp",
+"artist": "Grše and Miach",
+"title": "Sante",
+"year": 2026,
+"country": "HR",
+"decade": 2020,
+"role": "home",
+"scope": "c:HR:2026"
+},
+{
+"song": "s_xvg5erw55w",
+"artist": "Devito featuring Breskvica",
+"title": "Tu tu tu",
+"year": 2023,
+"country": "HR",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:HR:2023"
+},
+{
+"song": "s_8cqd625h5s",
+"artist": "Mina Kostić",
+"title": "Ljubav",
+"year": 2026,
+"country": "HR",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:HR:2026"
+},
+{
+"song": "s_zp51mgajjf",
+"artist": "Senidah",
+"title": "Behute",
+"year": 2022,
+"country": "HR",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:HR:2022"
+},
+{
+"song": "s_zn249b1ed2",
+"artist": "Ismail Marzuki",
+"title": "Bandung Selatan di Waktu Malam",
+"year": 1948,
+"country": "ID",
+"decade": 1940,
+"role": "home",
+"scope": "c:ID:1940s"
+},
+{
+"song": "s_gcg10sn373",
+"artist": "Waldjinah",
+"title": "Walang Kekek",
+"year": "1960s",
+"country": "ID",
+"decade": 1960,
+"role": "home",
+"scope": "c:ID:1960s"
+},
+{
+"song": "s_w3cjwcx15m",
+"artist": "Koes Plus",
+"title": "Bunga di Tepi Jalan",
+"year": 1971,
+"country": "ID",
+"decade": 1970,
+"role": "home",
+"scope": "c:ID:1970s"
+},
+{
+"song": "s_kc2kyqhx42",
+"artist": "KLa Project",
+"title": "Yogyakarta",
+"year": 1990,
+"country": "ID",
+"decade": 1990,
+"role": "home",
+"scope": "c:ID:1990s"
+},
+{
+"song": "s_0jksz0gswc",
+"artist": "Dewa 19",
+"title": "Pupus",
+"year": 2002,
+"country": "ID",
+"decade": 2000,
+"role": "home",
+"scope": "c:ID:2000s"
+},
+{
+"song": "s_qrn5eq2g12",
+"artist": "Nadhif Basalamah",
+"title": "penjaga hati",
+"year": 2023,
+"country": "ID",
+"decade": 2020,
+"role": "home",
+"scope": "c:ID:2023"
+},
+{
+"song": "s_nw7bc7zw75",
+"artist": "Delia Murphy",
+"title": "Down by the Glenside",
+"year": 1940,
+"country": "IE",
+"decade": 1940,
+"role": "home",
+"scope": "c:IE:1940s"
+},
+{
+"song": "s_c8xk0t346n",
+"artist": "Herman's Hermits",
+"title": "I'm into Something Good",
+"year": 1964,
+"country": "IE",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:IE:1964"
+},
+{
+"song": "s_hpd8nwttp2",
+"artist": "Art Garfunkel",
+"title": "Bright Eyes",
+"year": 1979,
+"country": "IE",
+"decade": 1970,
+"role": "foreign",
+"scope": "c:IE:1979"
+},
+{
+"song": "s_7sv47n82ec",
+"artist": "Richie Kavanagh",
+"title": "Aon Focal Eile",
+"year": 1996,
+"country": "IE",
+"decade": 1990,
+"role": "home",
+"scope": "c:IE:1996"
+},
+{
+"song": "s_m455qz7dgc",
+"artist": "Westlife",
+"title": "Uptown Girl",
+"year": 2001,
+"country": "IE",
+"decade": 2000,
+"role": "home",
+"scope": "c:IE:2001"
+},
+{
+"song": "s_9sfnfvdj0s",
+"artist": "The Pogues featuring Kirsty MacColl",
+"title": "Fairytale of New York",
+"year": 2023,
+"country": "IE",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:IE:2023"
+},
+{
+"song": "s_bmam3nftw2",
+"artist": "Lata Mangeshkar",
+"title": "Aayega Aanewala",
+"year": 1949,
+"country": "IN",
+"decade": 1940,
+"role": "home",
+"scope": "c:IN:1940s"
+},
+{
+"song": "s_z4pabdvpfx",
+"artist": "Manna Dey",
+"title": "Manasa Maine Varu",
+"year": 1965,
+"country": "IN",
+"decade": 1960,
+"role": "home",
+"scope": "c:IN:1960s"
+},
+{
+"song": "s_j8732ckha3",
+"artist": "Kavita Krishnamurthy",
+"title": "Hawa Hawai",
+"year": 1987,
+"country": "IN",
+"decade": 1980,
+"role": "home",
+"scope": "c:IN:1980s"
+},
+{
+"song": "s_r7gah2nc50",
+"artist": "Alisha Chinai, Shankar Mahadevan & Javed Ali",
+"title": "Kajra Re",
+"year": 2005,
+"country": "IN",
+"decade": 2000,
+"role": "home",
+"scope": "c:IN:2000s"
+},
+{
+"song": "s_dh5pwdy0md",
+"artist": "Arijit Singh & Shilpa Rao",
+"title": "Tum Kya Mile",
+"year": 2023,
+"country": "IN",
+"decade": 2020,
+"role": "home",
+"scope": "c:IN:2020s"
+},
+{
+"song": "s_rnpddbya99",
+"artist": "غلامحسین بنان (Gholam-Hossein Banan)",
+"title": "ای ایران (Ey Iran)",
+"year": 1944,
+"country": "IR",
+"decade": 1940,
+"role": "home",
+"scope": "c:IR:1940s"
+},
+{
+"song": "s_c11xfeyzgd",
+"artist": "فرهاد (Farhad)",
+"title": "مرد تنها (Mard-e Tanha)",
+"year": 1969,
+"country": "IR",
+"decade": 1960,
+"role": "home",
+"scope": "c:IR:1960s"
+},
+{
+"song": "s_0gndf7xanj",
+"artist": "داریوش (Dariush)",
+"title": "فریاد زیر آب (Faryad Zire Ab)",
+"year": 1977,
+"country": "IR",
+"decade": 1970,
+"role": "home",
+"scope": "c:IR:1970s"
+},
+{
+"song": "s_fcyy8ajf6e",
+"artist": "ابی (Ebi)",
+"title": "اتل متل (Atal Matal)",
+"year": 1994,
+"country": "IR",
+"decade": 1990,
+"role": "home",
+"scope": "c:IR:1990s"
+},
+{
+"song": "s_1e6pxb7nkp",
+"artist": "سیروان خسروی (Sirvan Khosravi)",
+"title": "ساعت ۹ (Saat-e 9)",
+"year": 2009,
+"country": "IR",
+"decade": 2000,
+"role": "home",
+"scope": "c:IR:2000s"
+},
+{
+"song": "s_dz2kebxk4x",
+"artist": "علی یاسینی (Ali Yasini)",
+"title": "بهتر از منه (Behtar Az Mane)",
+"year": 2021,
+"country": "IR",
+"decade": 2020,
+"role": "home",
+"scope": "c:IR:2020s"
+},
+{
+"song": "s_49gpm12p6b",
+"artist": "Quartetto Cetra",
+"title": "Nella vecchia fattoria",
+"year": 1949,
+"country": "IT",
+"decade": 1940,
+"role": "home",
+"scope": "c:IT:1940s"
+},
+{
+"song": "s_x58yxw54tz",
+"artist": "Rocco Granata",
+"title": "Marina",
+"year": 1960,
+"country": "IT",
+"decade": 1960,
+"role": "home",
+"scope": "c:IT:1960"
+},
+{
+"song": "s_txhg1k0wtg",
+"artist": "Luis Miguel",
+"title": "Noi, ragazzi di oggi",
+"year": 1985,
+"country": "IT",
+"decade": 1980,
+"role": "foreign",
+"scope": "c:IT:1985"
+},
+{
+"song": "s_s9df3mb5hb",
+"artist": "Gianna Nannini and Giorgia",
+"title": "Salvami",
+"year": 2009,
+"country": "IT",
+"decade": 2000,
+"role": "home",
+"scope": "c:IT:2009"
+},
+{
+"song": "s_td51ed1arm",
+"artist": "Luchè featuring Geolier",
+"title": "Ginevra",
+"year": 2025,
+"country": "IT",
+"decade": 2020,
+"role": "home",
+"scope": "c:IT:2025"
+},
+{
+"song": "s_15pqhebmt1",
+"artist": "Wynonie Harris",
+"title": "Good Rocking Tonight",
+"year": 1948,
+"country": "JM",
+"decade": 1940,
+"role": "foreign",
+"scope": "c:JM:1940s"
+},
+{
+"song": "s_86pys464n2",
+"artist": "Desmond Dekker",
+"title": "007 (Shanty Town)",
+"year": 1967,
+"country": "JM",
+"decade": 1960,
+"role": "home",
+"scope": "c:JM:1960s"
+},
+{
+"song": "s_tyaf237krb",
+"artist": "Ken Boothe",
+"title": "Everything I Own",
+"year": 1974,
+"country": "JM",
+"decade": 1970,
+"role": "home",
+"scope": "c:JM:1970s"
+},
+{
+"song": "s_e5wrngr3jg",
+"artist": "Garnett Silk",
+"title": "Hello Mama Africa",
+"year": 1993,
+"country": "JM",
+"decade": 1990,
+"role": "home",
+"scope": "c:JM:1990s"
+},
+{
+"song": "s_wae3mg2wyz",
+"artist": "Vybz Kartel",
+"title": "Romping Shop",
+"year": 2009,
+"country": "JM",
+"decade": 2000,
+"role": "home",
+"scope": "c:JM:2000s"
+},
+{
+"song": "s_6t4xwrq9t6",
+"artist": "Skeng",
+"title": "Gvnman Shift",
+"year": 2021,
+"country": "JM",
+"decade": 2020,
+"role": "home",
+"scope": "c:JM:2020s"
+},
+{
+"song": "s_jmth988xb3",
+"artist": "藤山一郎",
+"title": "長崎の鐘 (Nagasaki no Kane)",
+"year": 1949,
+"country": "JP",
+"decade": 1940,
+"role": "home",
+"scope": "c:JP:1940s"
+},
+{
+"song": "s_mbmas86bd3",
+"artist": "Mari Watanabe",
+"title": "Tokyo Dodonpa Musume",
+"year": 1961,
+"country": "JP",
+"decade": 1960,
+"role": "charted",
+"scope": "c:JP:1961"
+},
+{
+"song": "s_q7bafjkpxq",
+"artist": "Kentaro Shimizu",
+"title": "Kaeranai / Koibitoyo",
+"year": 1977,
+"country": "JP",
+"decade": 1970,
+"role": "charted",
+"scope": "c:JP:1977"
+},
+{
+"song": "s_0046xc4xar",
+"artist": "Speed",
+"title": "Alive",
+"year": 1998,
+"country": "JP",
+"decade": 1990,
+"role": "charted",
+"scope": "c:JP:1998"
+},
+{
+"song": "s_phed6ms1mk",
+"artist": "慎吾ママ (Shingo Mama)",
+"title": "慎吾ママのおはロック (Shingo Mama no Oha Rock)",
+"year": 2000,
+"country": "JP",
+"decade": 2000,
+"role": "home",
+"scope": "c:JP:2000"
+},
+{
+"song": "s_mzh8m1hqfx",
+"artist": "≒Joy",
+"title": "Taiikukan Disco",
+"year": 2024,
+"country": "JP",
+"decade": 2020,
+"role": "charted",
+"scope": "c:JP:2024"
+},
+{
+"song": "s_5vjx5f2r9m",
+"artist": "고운봉",
+"title": "선창 (Seonchang)",
+"year": 1941,
+"country": "KR",
+"decade": 1940,
+"role": "home",
+"scope": "c:KR:1940s"
+},
+{
+"song": "s_zcdbgq8mqa",
+"artist": "나훈아",
+"title": "사랑은 눈물의 씨앗 (Sarangeun nunmurui ssiat)",
+"year": 1969,
+"country": "KR",
+"decade": 1960,
+"role": "home",
+"scope": "c:KR:1960s"
+},
+{
+"song": "s_ncem5asvmx",
+"artist": "나훈아",
+"title": "고향역 (Gohyangyeok)",
+"year": 1972,
+"country": "KR",
+"decade": 1970,
+"role": "home",
+"scope": "c:KR:1970s"
+},
+{
+"song": "s_1ny4styqd9",
+"artist": "서태지와 아이들",
+"title": "하여가 (Hayeoga)",
+"year": 1993,
+"country": "KR",
+"decade": 1990,
+"role": "home",
+"scope": "c:KR:1990s"
+},
+{
+"song": "s_rp8ab4cqf5",
+"artist": "임창정 (Im Chang-jung)",
+"title": "소주 한 잔 (A Glass of Soju)",
+"year": 2003,
+"country": "KR",
+"decade": 2000,
+"role": "home",
+"scope": "c:KR:2003"
+},
+{
+"song": "s_qy1y740m4d",
+"artist": "imase",
+"title": "NIGHT DANCER",
+"year": 2022,
+"country": "KR",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:KR:2020s"
+},
+{
+"song": "s_87cssgbsk8",
+"artist": "Fernando Fernández",
+"title": "Ya nada soy",
+"year": 1948,
+"country": "MX",
+"decade": 1940,
+"role": "home",
+"scope": "c:MX:1940s"
+},
+{
+"song": "s_00xxfejafy",
+"artist": "Marco Antonio Vázquez",
+"title": "Te vi llorando",
+"year": 1969,
+"country": "MX",
+"decade": 1960,
+"role": "charted",
+"scope": "c:MX:1969"
+},
+{
+"song": "s_zv8z0k6zk2",
+"artist": "Dave Maclean/Grupo Yndio",
+"title": "¿Por qué nos dijimos adiós?",
+"year": 1975,
+"country": "MX",
+"decade": 1970,
+"role": "foreign",
+"scope": "c:MX:1975"
+},
+{
+"song": "s_b7p45dty6x",
+"artist": "Elvis Crespo",
+"title": "Suavemente",
+"year": 1998,
+"country": "MX",
+"decade": 1990,
+"role": "foreign",
+"scope": "c:MX:1990s"
+},
+{
+"song": "s_fmeh0g51k3",
+"artist": "The Last Goodnight",
+"title": "Pictures of You",
+"year": 2008,
+"country": "MX",
+"decade": 2000,
+"role": "foreign",
+"scope": "c:MX:2008"
+},
+{
+"song": "s_4tsbxh2tze",
+"artist": "Bad Bunny featuring Ñengo Flow and Jowell & Randy",
+"title": "Safaera",
+"year": 2020,
+"country": "MX",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:MX:2020"
+},
+{
+"song": "s_f66cnb4vtg",
+"artist": "The Seekers",
+"title": "A World of Our Own",
+"year": 1965,
+"country": "MY",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:MY:1965"
+},
+{
+"song": "s_yxp0y3j1se",
+"artist": "Blackpink",
+"title": "Pink Venom",
+"year": 2022,
+"country": "MY",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:MY:2022"
+},
+{
+"song": "s_n7ez7vdjk9",
+"artist": "The Seekers",
+"title": "I'll Never Find Another You",
+"year": 1965,
+"country": "MY",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:MY:1965"
+},
+{
+"song": "s_vqsshjjc60",
+"artist": "Fifty Fifty",
+"title": "Cupid",
+"year": 2023,
+"country": "MY",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:MY:2023"
+},
+{
+"song": "s_71th0aj8m8",
+"artist": "Naomi & The Boys",
+"title": "It's All Over",
+"year": 1965,
+"country": "MY",
+"decade": 1960,
+"role": "home",
+"scope": "c:MY:1965"
+},
+{
+"song": "s_f94297p213",
+"artist": "Tunde King",
+"title": "Oba Oyinbo",
+"year": 1937,
+"country": "NG",
+"decade": 1940,
+"role": "home",
+"scope": "c:NG:1940s"
+},
+{
+"song": "s_pjbw18mw87",
+"artist": "Victor Olaiya",
+"title": "Omo Pupa",
+"year": "1960s",
+"country": "NG",
+"decade": 1960,
+"role": "home",
+"scope": "c:NG:1960s"
+},
+{
+"song": "s_qgr0ans9zk",
+"artist": "Sikiru Ayinde Barrister",
+"title": "Ori Mi Ewo Ni Nse",
+"year": 1975,
+"country": "NG",
+"decade": 1970,
+"role": "home",
+"scope": "c:NG:1975"
+},
+{
+"song": "s_7kd5avncnc",
+"artist": "Lorine Okotie",
+"title": "Love Medicine",
+"year": 1990,
+"country": "NG",
+"decade": 1990,
+"role": "home",
+"scope": "c:NG:1990s"
+},
+{
+"song": "s_464kn316hm",
+"artist": "50 Cent",
+"title": "In da Club",
+"year": 2003,
+"country": "NG",
+"decade": 2000,
+"role": "foreign",
+"scope": "c:NG:2000s"
+},
+{
+"song": "s_4z3entzsv7",
+"artist": "Bnxn and Sarz",
+"title": "Back Outside",
+"year": 2026,
+"country": "NG",
+"decade": 2020,
+"role": "home",
+"scope": "c:NG:2026"
+},
+{
+"song": "s_gezbxveaxf",
+"artist": "Nelly Verschuur",
+"title": "Diep in mijn hart",
+"year": 1943,
+"country": "NL",
+"decade": 1940,
+"role": "home",
+"scope": "c:NL:1940s"
+},
+{
+"song": "s_zya2evwwbm",
+"artist": "Toon Hermans",
+"title": "Mien waar is mijn feestneus",
+"year": 1968,
+"country": "NL",
+"decade": 1960,
+"role": "charted",
+"scope": "c:NL:1968"
+},
+{
+"song": "s_kcspcb7xs5",
+"artist": "Barry & Eileen",
+"title": "If You Go",
+"year": 1975,
+"country": "NL",
+"decade": 1970,
+"role": "charted",
+"scope": "c:NL:1975"
+},
+{
+"song": "s_hrdrycg0g8",
+"artist": "Coolio feat. L.V.",
+"title": "Gangsta's Paradise",
+"year": 1995,
+"country": "NL",
+"decade": 1990,
+"role": "foreign",
+"scope": "c:NL:1995"
+},
+{
+"song": "s_czfrp5arz5",
+"artist": "Madonna",
+"title": "Give It 2 Me",
+"year": 2008,
+"country": "NL",
+"decade": 2000,
+"role": "foreign",
+"scope": "c:NL:2008"
+},
+{
+"song": "s_s2deacz08e",
+"artist": "S10",
+"title": "De diepte",
+"year": 2022,
+"country": "NL",
+"decade": 2020,
+"role": "charted",
+"scope": "c:NL:2022"
+},
+{
+"song": "s_yvd1y9m5nq",
+"artist": "Kurt Foss & Reidar Bøe",
+"title": "Fantomene",
+"year": 1949,
+"country": "NO",
+"decade": 1940,
+"role": "home",
+"scope": "c:NO:1940s"
+},
+{
+"song": "s_5nqgxchv16",
+"artist": "Wenche Myhre",
+"title": "La meg være ung",
+"year": 1964,
+"country": "NO",
+"decade": 1960,
+"role": "home",
+"scope": "c:NO:1960s"
+},
+{
+"song": "s_011exjkhdd",
+"artist": "Gro Anita Schønn",
+"title": "En enkel sang om frihet",
+"year": 1970,
+"country": "NO",
+"decade": 1970,
+"role": "home",
+"scope": "c:NO:1970s"
+},
+{
+"song": "s_490wy502hs",
+"artist": "Vengaboys",
+"title": "Boom, Boom, Boom, Boom",
+"year": 1999,
+"country": "NO",
+"decade": 1990,
+"role": "foreign",
+"scope": "c:NO:1999"
+},
+{
+"song": "s_hkv3hg9kt1",
+"artist": "MGMT",
+"title": "Kids",
+"year": 2008,
+"country": "NO",
+"decade": 2000,
+"role": "charted",
+"scope": "c:NO:2008"
+},
+{
+"song": "s_heywyr2wg5",
+"artist": "Undergrunn",
+"title": "Tenke sjæl",
+"year": 2024,
+"country": "NO",
+"decade": 2020,
+"role": "home",
+"scope": "c:NO:2024"
+},
+{
+"song": "s_yrmt5ht8bk",
+"artist": "Shelley Fabares",
+"title": "Johnny Angel",
+"year": 1962,
+"country": "NZ",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:NZ:1962"
+},
+{
+"song": "s_rrcxqd39wq",
+"artist": "Neil Diamond",
+"title": "Cracklin' Rosie",
+"year": 1970,
+"country": "NZ",
+"decade": 1970,
+"role": "foreign",
+"scope": "c:NZ:1970"
+},
+{
+"song": "s_9dj6cjwysq",
+"artist": "Mr. Big",
+"title": "To Be with You",
+"year": 1992,
+"country": "NZ",
+"decade": 1990,
+"role": "foreign",
+"scope": "c:NZ:1992"
+},
+{
+"song": "s_1e0ntcahf8",
+"artist": "Peter & Gordon",
+"title": "Lady Godiva",
+"year": 1966,
+"country": "NZ",
+"decade": 1960,
+"role": "charted",
+"scope": "c:NZ:1966"
+},
+{
+"song": "s_3b20ypnfh3",
+"artist": "The Mixtures",
+"title": "The Pushbike Song",
+"year": 1971,
+"country": "NZ",
+"decade": 1970,
+"role": "charted",
+"scope": "c:NZ:1971"
+},
+{
+"song": "s_gffc0zbpmf",
+"artist": "Shawn Mendes and Camila Cabello",
+"title": "Señorita",
+"year": 2019,
+"country": "PA",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:PA:2019"
+},
+{
+"song": "s_qzkvrhzmz6",
+"artist": "Myke Towers",
+"title": "Diosa",
+"year": 2020,
+"country": "PA",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:PA:2020"
+},
+{
+"song": "s_1drzya220z",
+"artist": "Maluma featuring Becky G and Anitta",
+"title": "Mala Mía (Remix)",
+"year": 2018,
+"country": "PA",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:PA:2018"
+},
+{
+"song": "s_5gdv0h53wr",
+"artist": "Emil and Ir Sais",
+"title": "Así No Vale",
+"year": 2022,
+"country": "PA",
+"decade": 2020,
+"role": "charted",
+"scope": "c:PA:2022"
+},
+{
+"song": "s_4c84f1q385",
+"artist": "Silvestre Dangond and Maluma",
+"title": "Vivir Bailando",
+"year": 2019,
+"country": "PA",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:PA:2019"
+},
+{
+"song": "s_2r9b1yqmbz",
+"artist": "Prince Royce and Maria Becerra",
+"title": "Te Espero",
+"year": 2022,
+"country": "PA",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:PA:2022"
+},
+{
+"song": "s_3knpdq3ept",
+"artist": "Tulio Enrique León/Lucho Macedo",
+"title": "Ron y Tabaco",
+"year": 1965,
+"country": "PE",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:PE:1965"
+},
+{
+"song": "s_31abvah2pz",
+"artist": "Edoardo Vianello",
+"title": "Mira como me balanceo (Guarda come dondolo)",
+"year": 1964,
+"country": "PE",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:PE:1964"
+},
+{
+"song": "s_wb715smxg8",
+"artist": "Pérez Prado/Enrique Lynch/Carlos Pickling",
+"title": "Limena",
+"year": 1964,
+"country": "PE",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:PE:1964"
+},
+{
+"song": "s_zjpzs5fnny",
+"artist": "Sonia López",
+"title": "El Ladrón",
+"year": 1963,
+"country": "PE",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:PE:1963"
+},
+{
+"song": "s_1e9n093gg9",
+"artist": "Leo Dan",
+"title": "Fanny",
+"year": 1964,
+"country": "PE",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:PE:1964"
+},
+{
+"song": "s_g4612yt30e",
+"artist": "Lucho Barrios/Julio Jaramillo/Johnny Farfán",
+"title": "Rondando Tu Esquina",
+"year": 1965,
+"country": "PE",
+"decade": 1960,
+"role": "home",
+"scope": "c:PE:1965"
+},
+{
+"song": "s_1kt96sjkte",
+"artist": "Sylvia La Torre",
+"title": "Dahil Sa Iyo",
+"year": 1938,
+"country": "PH",
+"decade": 1940,
+"role": "home",
+"scope": "c:PH:1940s"
+},
+{
+"song": "s_skstk6cagh",
+"artist": "Pilita Corrales",
+"title": "A Million Thanks to You",
+"year": 1963,
+"country": "PH",
+"decade": 1960,
+"role": "home",
+"scope": "c:PH:1960s"
+},
+{
+"song": "s_bz8vq82a33",
+"artist": "Kuh Ledesma",
+"title": "Till I Met You",
+"year": 1987,
+"country": "PH",
+"decade": 1980,
+"role": "home",
+"scope": "c:PH:1980s"
+},
+{
+"song": "s_j6tvgb40v9",
+"artist": "Mayonnaise",
+"title": "Jopay",
+"year": 2004,
+"country": "PH",
+"decade": 2000,
+"role": "home",
+"scope": "c:PH:2000s"
+},
+{
+"song": "s_j9347n40vn",
+"artist": "Dionela",
+"title": "Sining (feat. Jay R)",
+"year": 2024,
+"country": "PH",
+"decade": 2020,
+"role": "home",
+"scope": "c:PH:2020s"
+},
+{
+"song": "s_tdz7agyxtw",
+"artist": "Glenn Miller and His Orchestra",
+"title": "Chattanooga Choo Choo",
+"year": 1941,
+"country": "PL",
+"decade": 1940,
+"role": "foreign",
+"scope": "c:PL:1940s"
+},
+{
+"song": "s_r5zqpwvcy5",
+"artist": "Czerwone Gitary",
+"title": "Nie zadzieraj nosa",
+"year": 1966,
+"country": "PL",
+"decade": 1960,
+"role": "home",
+"scope": "c:PL:1960s"
+},
+{
+"song": "s_2wwehjgtc0",
+"artist": "Budka Suflera",
+"title": "Cień wielkiej góry",
+"year": 1975,
+"country": "PL",
+"decade": 1970,
+"role": "home",
+"scope": "c:PL:1970s"
+},
+{
+"song": "s_7nxmrn5f2p",
+"artist": "T.Love",
+"title": "King",
+"year": 1997,
+"country": "PL",
+"decade": 1990,
+"role": "home",
+"scope": "c:PL:1990s"
+},
+{
+"song": "s_spyv1exbmx",
+"artist": "Ich Troje",
+"title": "Keine Grenzen – Żadnych granic",
+"year": 2003,
+"country": "PL",
+"decade": 2000,
+"role": "home",
+"scope": "c:PL:2000s"
+},
+{
+"song": "s_n3k6h98g04",
+"artist": "Sanah",
+"title": "Nic dwa razy",
+"year": 2022,
+"country": "PL",
+"decade": 2020,
+"role": "home",
+"scope": "c:PL:2022"
+},
+{
+"song": "s_w6kkj7rdam",
+"artist": "Karol G & Nicki Minaj",
+"title": "Tusa",
+"year": 2020,
+"country": "PR",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:PR:2020"
+},
+{
+"song": "s_shdcgt5pfx",
+"artist": "J Balvin",
+"title": "Blanco",
+"year": 2020,
+"country": "PR",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:PR:2020"
+},
+{
+"song": "s_ytc10q37vb",
+"artist": "Natti Natasha & Romeo Santos",
+"title": "Lo Mejor Version de Mi",
+"year": 2020,
+"country": "PR",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:PR:2020"
+},
+{
+"song": "s_7c6td6fjmj",
+"artist": "Nicky Jam & Daddy Yankee",
+"title": "Muévelo",
+"year": 2020,
+"country": "PR",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:PR:2020"
+},
+{
+"song": "s_t9chr2kys0",
+"artist": "Daddy Yankee",
+"title": "Que Tire Pa Lante",
+"year": 2020,
+"country": "PR",
+"decade": 2020,
+"role": "home",
+"scope": "c:PR:2020"
+},
+{
+"song": "s_c53t9f8rnf",
+"artist": "Static And Ben El ft Chesca & Pitbull",
+"title": "Subelo (Further Up)",
+"year": 2020,
+"country": "PR",
+"decade": 2020,
+"role": "charted",
+"scope": "c:PR:2020"
+},
+{
+"song": "s_806y8decex",
+"artist": "Amália Rodrigues",
+"title": "Ai Mouraria",
+"year": 1945,
+"country": "PT",
+"decade": 1940,
+"role": "home",
+"scope": "c:PT:1940s"
+},
+{
+"song": "s_wdzq9mxkxw",
+"artist": "Quarteto 1111",
+"title": "A Lenda de El-Rei D. Sebastião",
+"year": 1967,
+"country": "PT",
+"decade": 1960,
+"role": "home",
+"scope": "c:PT:1960s"
+},
+{
+"song": "s_mbyb4rkrhj",
+"artist": "Duarte Mendes",
+"title": "Madrugada",
+"year": 1975,
+"country": "PT",
+"decade": 1970,
+"role": "home",
+"scope": "c:PT:1970s"
+},
+{
+"song": "s_hnqgg95y1w",
+"artist": "Bryan Adams",
+"title": "(Everything I Do) I Do It for You",
+"year": 1991,
+"country": "PT",
+"decade": 1990,
+"role": "foreign",
+"scope": "c:PT:1991"
+},
+{
+"song": "s_v8be66vt3d",
+"artist": "Sarah Connor",
+"title": "From Sarah with Love",
+"year": 2002,
+"country": "PT",
+"decade": 2000,
+"role": "foreign",
+"scope": "c:PT:2002"
+},
+{
+"song": "s_9v09d7tvwq",
+"artist": "DJ Japa NK, MC Meno K, MC Ryan SP and MC Jacaré",
+"title": "Posso Até Não Te Dar Flores",
+"year": 2025,
+"country": "PT",
+"decade": 2020,
+"role": "charted",
+"scope": "c:PT:2025"
+},
+{
+"song": "s_mqzmw3w670",
+"artist": "Bogdan DLP and Ian",
+"title": "Roma",
+"year": 2023,
+"country": "RO",
+"decade": 2020,
+"role": "charted",
+"scope": "c:RO:2023"
+},
+{
+"song": "s_9wdmhwk47d",
+"artist": "Irina Rimes",
+"title": "Hora fetelor",
+"year": 2025,
+"country": "RO",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:RO:2025"
+},
+{
+"song": "s_93j5820m7p",
+"artist": "Theo Rose",
+"title": "A venit poliția (From \"Candidatul Perfect\" The Movie)",
+"year": 2024,
+"country": "RO",
+"decade": 2020,
+"role": "charted",
+"scope": "c:RO:2024"
+},
+{
+"song": "s_sdf4bhysdj",
+"artist": "Jador",
+"title": "Fana",
+"year": 2023,
+"country": "RO",
+"decade": 2020,
+"role": "charted",
+"scope": "c:RO:2023"
+},
+{
+"song": "s_2wamfpj8x4",
+"artist": "Jador",
+"title": "Skinny",
+"year": 2023,
+"country": "RO",
+"decade": 2020,
+"role": "charted",
+"scope": "c:RO:2023"
+},
+{
+"song": "s_ypfpy7j257",
+"artist": "Emaa",
+"title": "Noaptea",
+"year": 2026,
+"country": "RO",
+"decade": 2020,
+"role": "home",
+"scope": "c:RO:2026"
+},
+{
+"song": "s_hf8hqcgpdg",
+"artist": "Клавдия Шульженко",
+"title": "Давай закурим (Davay zakurim)",
+"year": 1943,
+"country": "RU",
+"decade": 1940,
+"role": "home",
+"scope": "c:RU:1940s"
+},
+{
+"song": "s_djwh6nrsvs",
+"artist": "Марк Бернес",
+"title": "Хотят ли русские войны (Khotyat li russkie voyny)",
+"year": 1961,
+"country": "RU",
+"decade": 1960,
+"role": "home",
+"scope": "c:RU:1960s"
+},
+{
+"song": "s_n8kq2t3gjz",
+"artist": "Алла Пугачёва",
+"title": "Всё могут короли (Vsyo mogut koroli)",
+"year": 1978,
+"country": "RU",
+"decade": 1970,
+"role": "home",
+"scope": "c:RU:1970s"
+},
+{
+"song": "s_0x4rbs2t64",
+"artist": "Агата Кристи",
+"title": "Как на войне (Kak na voyne)",
+"year": 1993,
+"country": "RU",
+"decade": 1990,
+"role": "home",
+"scope": "c:RU:1990s"
+},
+{
+"song": "s_hwe45ztyxy",
+"artist": "Серебро",
+"title": "Song #1",
+"year": 2007,
+"country": "RU",
+"decade": 2000,
+"role": "home",
+"scope": "c:RU:2000s"
+},
+{
+"song": "s_xjpq2mkphw",
+"artist": "twocolors",
+"title": "Lovefool",
+"year": 2020,
+"country": "RU",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:RU:2020s"
+},
+{
+"song": "s_t0d9k7xp8s",
+"artist": "Ulla Billquist",
+"title": "Min soldat",
+"year": 1940,
+"country": "SE",
+"decade": 1940,
+"role": "home",
+"scope": "c:SE:1940s"
+},
+{
+"song": "s_j631xjewvy",
+"artist": "Gerry & The Pacemakers",
+"title": "How Do You Do It?",
+"year": 1963,
+"country": "SE",
+"decade": 1960,
+"role": "foreign",
+"scope": "c:SE:1963"
+},
+{
+"song": "s_9ab2dwmz75",
+"artist": "Björn Skifs",
+"title": "Michelangelo",
+"year": 1975,
+"country": "SE",
+"decade": 1970,
+"role": "home",
+"scope": "c:SE:1970s"
+},
+{
+"song": "s_yfhgj0nqee",
+"artist": "Carola",
+"title": "Fångad av en stormvind",
+"year": 1991,
+"country": "SE",
+"decade": 1990,
+"role": "home",
+"scope": "c:SE:1990s"
+},
+{
+"song": "s_s6ha18aw7f",
+"artist": "Lena Philipsson & Orup",
+"title": "Nu när du gått",
+"year": 2008,
+"country": "SE",
+"decade": 2000,
+"role": "home",
+"scope": "c:SE:2000s"
+},
+{
+"song": "s_m8smxqn7rf",
+"artist": "Victor Leksell",
+"title": "Svag",
+"year": 2020,
+"country": "SE",
+"decade": 2020,
+"role": "home",
+"scope": "c:SE:2020s"
+},
+{
+"song": "s_rs6ej7tbws",
+"artist": "Ariana Grande",
+"title": "Thank U, Next",
+"year": 2018,
+"country": "SG",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:SG:2018"
+},
+{
+"song": "s_exm405e2f4",
+"artist": "BTS",
+"title": "Life Goes On",
+"year": 2020,
+"country": "SG",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:SG:2020"
+},
+{
+"song": "s_r6a97n289k",
+"artist": "Blackpink",
+"title": "Ddu-Du Ddu-Du",
+"year": 2018,
+"country": "SG",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:SG:2018"
+},
+{
+"song": "s_y076h3fcd6",
+"artist": "Jin",
+"title": "Don't Say You Love Me",
+"year": 2025,
+"country": "SG",
+"decade": 2020,
+"role": "foreign",
+"scope": "c:SG:2025"
+},
+{
+"song": "s_zrz7yz7jbp",
+"artist": "Ariana Grande",
+"title": "7 Rings",
+"year": 2019,
+"country": "SG",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:SG:2019"
+},
+{
+"song": "s_c1a4kyef08",
+"artist": "Naughty Boy featuring Sam Smith",
+"title": "La La La",
+"year": 2013,
+"country": "SI",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:SI:2013"
+},
+{
+"song": "s_pk4d1p3enq",
+"artist": "Pink",
+"title": "True Love",
+"year": 2013,
+"country": "SI",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:SI:2013"
+},
+{
+"song": "s_9awd4hqyx8",
+"artist": "Nika Zorjan",
+"title": "Nasmeh življenja",
+"year": 2013,
+"country": "SI",
+"decade": 2010,
+"role": "home",
+"scope": "c:SI:2013"
+},
+{
+"song": "s_2t005xy9zs",
+"artist": "Passenger",
+"title": "Let Her Go",
+"year": 2013,
+"country": "SI",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:SI:2013"
+},
+{
+"song": "s_c5f5nreryd",
+"artist": "Marlon Roudette",
+"title": "New Age",
+"year": 2013,
+"country": "SI",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:SI:2013"
+},
+{
+"song": "s_t5xmyvr9kz",
+"artist": "Katy Perry",
+"title": "Roar",
+"year": 2013,
+"country": "SI",
+"decade": 2010,
+"role": "foreign",
+"scope": "c:SI:2013"
+},
+{
+"song": "s_b3045fhywk",
+"artist": "Seyyan Hanım",
+"title": "Mazi",
+"year": 1932,
+"country": "TR",
+"decade": 1940,
+"role": "home",
+"scope": "c:TR:1940s"
+},
+{
+"song": "s_ytqqt4sw3x",
+"artist": "Cem Karaca",
+"title": "Emrah",
+"year": 1967,
+"country": "TR",
+"decade": 1960,
+"role": "home",
+"scope": "c:TR:1960s"
+},
+{
+"song": "s_b7j26q9jh0",
+"artist": "Sezen Aksu",
+"title": "Allahaısmarladık",
+"year": 1977,
+"country": "TR",
+"decade": 1970,
+"role": "home",
+"scope": "c:TR:1970s"
+},
+{
+"song": "s_6b6bhn24m7",
+"artist": "Tarkan",
+"title": "Şımarık",
+"year": 1997,
+"country": "TR",
+"decade": 1990,
+"role": "home",
+"scope": "c:TR:1990s"
+},
+{
+"song": "s_ff56yeemek",
+"artist": "Serdar Ortaç",
+"title": "Gram",
+"year": 2009,
+"country": "TR",
+"decade": 2000,
+"role": "home",
+"scope": "c:TR:2009"
+},
+{
+"song": "s_bmat0bq093",
+"artist": "Rıza Tamer",
+"title": "Benden Sonra",
+"year": 2025,
+"country": "TR",
+"decade": 2020,
+"role": "home",
+"scope": "c:TR:2025"
+},
+{
+"song": "s_caxb7n59hh",
+"artist": "Dinah Shore",
+"title": "I'll Walk Alone",
+"year": 1944,
+"country": "US",
+"decade": 1940,
+"role": "home",
+"scope": "c:US:1944"
+},
+{
+"song": "s_9vm2ptd5ed",
+"artist": "Toni Fisher",
+"title": "The Big Hurt",
+"year": 1960,
+"country": "US",
+"decade": 1960,
+"role": "home",
+"scope": "c:US:1960"
+},
+{
+"song": "s_y20efg4qee",
+"artist": "Bill Conti",
+"title": "Gonna Fly Now",
+"year": 1977,
+"country": "US",
+"decade": 1970,
+"role": "home",
+"scope": "c:US:1977"
+},
+{
+"song": "s_bmnfd4cym0",
+"artist": "Wilson Phillips",
+"title": "Hold On",
+"year": 1990,
+"country": "US",
+"decade": 1990,
+"role": "home",
+"scope": "c:US:1990"
+},
+{
+"song": "s_k9cvr6tphf",
+"artist": "Petey Pablo",
+"title": "Freek-a-Leek",
+"year": 2004,
+"country": "US",
+"decade": 2000,
+"role": "home",
+"scope": "c:US:2004"
+},
+{
+"song": "s_t0x4aqyw11",
+"artist": "Doja Cat",
+"title": "Vegas",
+"year": 2022,
+"country": "US",
+"decade": 2020,
+"role": "home",
+"scope": "c:US:2022"
+},
+{
+"song": "s_fg58v2jdg8",
+"artist": "Oscarcito",
+"title": "Tumbaye",
+"year": 2014,
+"country": "VE",
+"decade": 2010,
+"role": "home",
+"scope": "c:VE:2014"
+},
+{
+"song": "s_5739hj9mxr",
+"artist": "The Boom",
+"title": "Me Vuelves Loco",
+"year": 2015,
+"country": "VE",
+"decade": 2010,
+"role": "charted",
+"scope": "c:VE:2015"
+},
+{
+"song": "s_gtpa91jj4r",
+"artist": "Benavides",
+"title": "Tu Rompecabezas",
+"year": 2014,
+"country": "VE",
+"decade": 2010,
+"role": "charted",
+"scope": "c:VE:2014"
+},
+{
+"song": "s_794ptrypsv",
+"artist": "Lasso",
+"title": "De Tu a Tu",
+"year": 2015,
+"country": "VE",
+"decade": 2010,
+"role": "home",
+"scope": "c:VE:2015"
+},
+{
+"song": "s_nr08x1q1q2",
+"artist": "Juan Miguel",
+"title": "Amigos con beneficios",
+"year": 2018,
+"country": "VE",
+"decade": 2010,
+"role": "charted",
+"scope": "c:VE:2018"
+},
+{
+"song": "s_g6x8bbgmfm",
+"artist": "Rogers Sky",
+"title": "Tu Juguete Preferido",
+"year": 2014,
+"country": "VE",
+"decade": 2010,
+"role": "charted",
+"scope": "c:VE:2014"
+},
+{
+"song": "s_9y2p7dbp61",
+"artist": "Ban Hợp Ca Thăng Long",
+"title": "Hòn vọng phu",
+"year": 1947,
+"country": "VN",
+"decade": 1940,
+"role": "home",
+"scope": "c:VN:1940s"
+},
+{
+"song": "s_0p68pvk03m",
+"artist": "Phương Dung",
+"title": "Tạ từ trong đêm",
+"year": 1965,
+"country": "VN",
+"decade": 1960,
+"role": "home",
+"scope": "c:VN:1960s"
+},
+{
+"song": "s_5s22ksgdy3",
+"artist": "Lê Uyên & Phương",
+"title": "Vũng lầy của chúng ta",
+"year": 1970,
+"country": "VN",
+"decade": 1970,
+"role": "home",
+"scope": "c:VN:1970s"
+},
+{
+"song": "s_dhnt3sj6bh",
+"artist": "Hồng Nhung",
+"title": "Đóa hoa vô thường",
+"year": 1997,
+"country": "VN",
+"decade": 1990,
+"role": "home",
+"scope": "c:VN:1990s"
+},
+{
+"song": "s_j5e27qs5pp",
+"artist": "Lam Trường",
+"title": "Cho bạn cho tôi",
+"year": 2002,
+"country": "VN",
+"decade": 2000,
+"role": "home",
+"scope": "c:VN:2000s"
+},
+{
+"song": "s_mhfc32jkqx",
+"artist": "MONO",
+"title": "Waiting for You",
+"year": 2022,
+"country": "VN",
+"decade": 2020,
+"role": "home",
+"scope": "c:VN:2020s"
+},
+{
+"song": "s_94e9aqxedz",
+"artist": "Bing Crosby",
+"title": "White Christmas",
+"year": 1942,
+"country": "ZA",
+"decade": 1940,
+"role": "foreign",
+"scope": "c:ZA:1940s"
+},
+{
+"song": "s_qpwbwpzfqt",
+"artist": "Winston Mankunku Ngozi",
+"title": "Yakhal' Inkomo",
+"year": 1968,
+"country": "ZA",
+"decade": 1960,
+"role": "home",
+"scope": "c:ZA:1960s"
+},
+{
+"song": "s_qdfxpsepjw",
+"artist": "Charisma",
+"title": "Mammy Blue",
+"year": 1971,
+"country": "ZA",
+"decade": 1970,
+"role": "home",
+"scope": "c:ZA:1970s"
+},
+{
+"song": "s_wm1y84t1qd",
+"artist": "Bayete",
+"title": "Mmalo-We",
+"year": 1994,
+"country": "ZA",
+"decade": 1990,
+"role": "home",
+"scope": "c:ZA:1990s"
+},
+{
+"song": "s_c60tcjm69z",
+"artist": "Mgarimbe",
+"title": "Sister Bethina",
+"year": 2006,
+"country": "ZA",
+"decade": 2000,
+"role": "home",
+"scope": "c:ZA:2000s"
+},
+{
+"song": "s_s4gg6gjcg4",
+"artist": "Tyla",
+"title": "Water",
+"year": 2023,
+"country": "ZA",
+"decade": 2020,
+"role": "home",
+"scope": "c:ZA:2020s"
+}
+]

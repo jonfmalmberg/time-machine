@@ -1,0 +1,602 @@
+[
+ {
+  "song": "s_heywyr2wg5",
+  "top": "melodic",
+  "next": [
+   "poprap",
+   "moderntrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Unknown Norwegian-language act; guessing a melodic rap-pop sound."
+ },
+ {
+  "song": "s_yrmt5ht8bk",
+  "top": "doowop",
+  "next": [
+   "softrock",
+   "rocknroll"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Early-60s teen pop ballad with girl-group backing."
+ },
+ {
+  "song": "s_rrcxqd39wq",
+  "top": "softrock",
+  "next": [
+   "folkrev",
+   "countrypop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_9dj6cjwysq",
+  "top": "softrock",
+  "next": [
+   "glammetal",
+   "countrypop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Acoustic power ballad."
+ },
+ {
+  "song": "s_1e0ntcahf8",
+  "top": "britbeat",
+  "next": [
+   "musichall",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_3b20ypnfh3",
+  "top": "softrock",
+  "next": [
+   "britbeat",
+   "musichall"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Light 1970-ish pop-rock novelty; genre uncertain."
+ },
+ {
+  "song": "s_gffc0zbpmf",
+  "top": "dancepop",
+  "next": [
+   "latinpop",
+   "teenpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_qzkvrhzmz6",
+  "top": "latintrap",
+  "next": [
+   "reggaeton",
+   "latinpop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Likely Puerto Rican trap-reggaeton from the year and artist."
+ },
+ {
+  "song": "s_1drzya220z",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_5gdv0h53wr",
+  "top": "latintrap",
+  "next": [
+   "reggaeton",
+   "latinpop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year only."
+ },
+ {
+  "song": "s_4c84f1q385",
+  "top": "vallenato",
+  "next": [
+   "latinpop",
+   "reggaeton"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_2r9b1yqmbz",
+  "top": "bachata",
+  "next": [
+   "latinpop",
+   "reggaeton"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_3knpdq3ept",
+  "top": "bolero",
+  "next": [
+   "valscriollo",
+   "mambo"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "1960s Latin song, probably a bolero; judged from names and year."
+ },
+ {
+  "song": "s_31abvah2pz",
+  "top": "canzone",
+  "next": [
+   "surfmusic",
+   "rocknroll"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Italian summer beat-pop hit."
+ },
+ {
+  "song": "s_wb715smxg8",
+  "top": "mambo",
+  "next": [
+   "valscriollo",
+   "afrocubanjazz"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Prado's mambo treatment of a Peruvian waltz title."
+ },
+ {
+  "song": "s_zjpzs5fnny",
+  "top": "bolero",
+  "next": [
+   "valscriollo",
+   "mariachi"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year only."
+ },
+ {
+  "song": "s_1e9n093gg9",
+  "top": "nuevaola",
+  "next": [
+   "balada",
+   "rocknroll"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Argentine early-60s romantic pop in the nueva ola mould."
+ },
+ {
+  "song": "s_g4612yt30e",
+  "top": "bolero",
+  "next": [
+   "valscriollo",
+   "pasillo"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Sentimental Latin duet-style song of the mid 1960s."
+ },
+ {
+  "song": "s_1kt96sjkte",
+  "top": "kundiman",
+  "next": [
+   "harana",
+   "opm"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_skstk6cagh",
+  "top": "opm",
+  "next": [
+   "tinpan",
+   "kundiman"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Filipino pop ballad of the early 60s; no better period genre in the list."
+ },
+ {
+  "song": "s_bz8vq82a33",
+  "top": "opm",
+  "next": [
+   "softrock",
+   "balada"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_j6tvgb40v9",
+  "top": "pinoyrock",
+  "next": [
+   "opm",
+   "postpunk"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Alt-rock power ballad."
+ },
+ {
+  "song": "s_j9347n40vn",
+  "top": "opm",
+  "next": [
+   "ppop",
+   "altpop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Recent Filipino pop; judged from names."
+ },
+ {
+  "song": "s_tdz7agyxtw",
+  "top": "swing",
+  "next": [
+   "tinpan",
+   "jazz"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_r5zqpwvcy5",
+  "top": "polishrock",
+  "next": [
+   "britbeat",
+   "polishpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_2wwehjgtc0",
+  "top": "polishrock",
+  "next": [
+   "prog",
+   "softrock"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_7nxmrn5f2p",
+  "top": "polishrock",
+  "next": [
+   "punk",
+   "postpunk"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_spyv1exbmx",
+  "top": "polishpop",
+  "next": [
+   "europop",
+   "eurodance"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_n3k6h98g04",
+  "top": "polishpop",
+  "next": [
+   "indiefolk",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_w6kkj7rdam",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_shdcgt5pfx",
+  "top": "reggaeton",
+  "next": [
+   "latintrap",
+   "latinpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_ytc10q37vb",
+  "top": "bachata",
+  "next": [
+   "latinpop",
+   "reggaeton"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Bachata-reggaeton hybrid by Romeo Santos guest; not sure of the recording."
+ },
+ {
+  "song": "s_7c6td6fjmj",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "dembow"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_t9chr2kys0",
+  "top": "salsa",
+  "next": [
+   "reggaeton",
+   "latinpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Salsa-flavoured track from Daddy Yankee."
+ },
+ {
+  "song": "s_c53t9f8rnf",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Israeli dance act with Pitbull; likely reggaeton-pop crossover."
+ },
+ {
+  "song": "s_806y8decex",
+  "top": "fado",
+  "next": [
+   "iberianpop",
+   "copla"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_wdzq9mxkxw",
+  "top": "psych",
+  "next": [
+   "folkrev",
+   "prog"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Portuguese 1967 band mixing folk and psychedelia."
+ },
+ {
+  "song": "s_mbyb4rkrhj",
+  "top": "folkrev",
+  "next": [
+   "nuevacancion",
+   "troubadour"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Post-revolution Portuguese singer-songwriter; judged from names and year."
+ },
+ {
+  "song": "s_hnqgg95y1w",
+  "top": "softrock",
+  "next": [
+   "countrypop",
+   "glammetal"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_v8be66vt3d",
+  "top": "y2krnb",
+  "next": [
+   "dancepop",
+   "teenpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_9v09d7tvwq",
+  "top": "funkcarioca",
+  "next": [
+   "phonk",
+   "trap"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Brazilian funk of 2025; judged from the MC credits."
+ },
+ {
+  "song": "s_mqzmw3w670",
+  "top": "moderntrap",
+  "next": [
+   "melodic",
+   "latintrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Romanian rap-pop act; judged from names."
+ },
+ {
+  "song": "s_9wdmhwk47d",
+  "top": "romfolk",
+  "next": [
+   "popcorn",
+   "manele"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Pop song with folk-dance theme; unsure of arrangement."
+ },
+ {
+  "song": "s_93j5820m7p",
+  "top": "popcorn",
+  "next": [
+   "manele",
+   "romfolk"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Romanian pop for a comedy film; judged from names."
+ },
+ {
+  "song": "s_sdf4bhysdj",
+  "top": "moderntrap",
+  "next": [
+   "manele",
+   "melodic"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Romanian rapper; judged from names."
+ },
+ {
+  "song": "s_2wamfpj8x4",
+  "top": "moderntrap",
+  "next": [
+   "manele",
+   "melodic"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Romanian rapper; judged from names."
+ },
+ {
+  "song": "s_ypfpy7j257",
+  "top": "popcorn",
+  "next": [
+   "altpop",
+   "electropop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Recent Romanian pop; unknown recording."
+ },
+ {
+  "song": "s_hf8hqcgpdg",
+  "top": "sovmass",
+  "next": [
+   "estrada",
+   "russromance"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_djwh6nrsvs",
+  "top": "sovmass",
+  "next": [
+   "estrada",
+   "bard"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_n8kq2t3gjz",
+  "top": "estrada",
+  "next": [
+   "popsa",
+   "russianrock"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ }
+]

@@ -1,0 +1,9475 @@
+[
+ {
+  "song": "s_s86zrq6hny",
+  "artist": "Aníbal Troilo",
+  "title": "Quejas de Bandoneón",
+  "year": 1944,
+  "country": "AR",
+  "top": "tango",
+  "next": [
+   "nuevotango",
+   "habanera"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "tango",
+   "next": [
+    "nuevotango",
+    "habanera"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_kghsrpddmd",
+  "artist": "Palito Ortega",
+  "title": "La felicidad",
+  "year": 1967,
+  "country": "AR",
+  "top": "nuevaola",
+  "next": [
+   "balada",
+   "latinpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "nuevaola",
+   "next": [
+    "balada",
+    "latinpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "nuevaola",
+   "next": [
+    "balada",
+    "latinpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Early-60s/67 Argentine nueva ola pop."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_dq2g968zfg",
+  "artist": "Parchís",
+  "title": "El baile de los pajaritos",
+  "year": 1981,
+  "country": "AR",
+  "top": "polka",
+  "next": [
+   "schlager",
+   "europop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "polka",
+   "next": [
+    "europop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": true,
+   "why": "Spanish children's group doing the Birdie Song novelty dance; polka is the nearest list genre but it is children's pop."
+  },
+  "second": {
+   "top": "polka",
+   "next": [
+    "schlager",
+    "dancepop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Children's novelty dance with an oompah polka feel."
+  },
+  "none_fits": true,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://es.wikipedia.org/wiki/Parch%C3%ADs_(banda)",
+   "quote": "fue un grupo musical infantil español que alcanzó una muy notable repercusión",
+   "note": "Parchís, a Spanish children's group, covering the Birdie Song, an oom-pah accordion dance tune by Werner Thomas. Polka is the nearest sound; the record is children's pop, which we lack.",
+   "missing": "children's pop (songs by child groups)"
+  }
+ },
+ {
+  "song": "s_xdfqqs116q",
+  "artist": "Diego Torres",
+  "title": "Color esperanza",
+  "year": 2001,
+  "country": "AR",
+  "top": "latinpop",
+  "next": [
+   "balada",
+   "rockesp"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "balada",
+    "rockesp"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_df0br9bm7z",
+  "artist": "Bizarrap",
+  "title": "Shakira: Bzrp Music Sessions, Vol. 53",
+  "year": 2023,
+  "country": "AR",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "latintrap"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "latintrap"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_nxe7hhqdvq",
+  "artist": "Edelweiss",
+  "title": "Bring Me Edelweiss",
+  "year": 1989,
+  "country": "AT",
+  "top": "synthpop",
+  "next": [
+   "europop",
+   "eurodance"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "synthpop",
+   "next": [
+    "europop",
+    "eurodance"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_mg7q3nw6cv",
+  "artist": "Emilia",
+  "title": "Big Big World",
+  "year": 1998,
+  "country": "AT",
+  "top": "europop",
+  "next": [
+   "softrock",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "europop",
+   "next": [
+    "softrock",
+    "dancepop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_yy5vmd8smj",
+  "artist": "Duffy",
+  "title": "Mercy",
+  "year": 2008,
+  "country": "AT",
+  "top": "soulpop",
+  "next": [
+   "soul",
+   "rnb"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "soulpop",
+   "next": [
+    "soul",
+    "rnb"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_azrvan6yr8",
+  "artist": "The BossHoss",
+  "title": "Don't Gimme That",
+  "year": 2012,
+  "country": "AT",
+  "top": "rocknroll",
+  "next": [
+   "countrypop",
+   "outlaw"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "rocknroll",
+   "next": [
+    "countrypop",
+    "outlaw"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_e21whka3he",
+  "artist": "Shakira and Burna Boy",
+  "title": "Dai Dai",
+  "year": 2026,
+  "country": "AT",
+  "top": "afrobeats",
+  "next": [
+   "latinpop",
+   "reggaeton"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "afrobeats",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "2026 release I do not know; guessing a Latin pop and Afrobeats pairing."
+  },
+  "second": {
+   "top": "afrobeats",
+   "next": [
+    "latinpop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Not known to me; judged from the Burna Boy pairing."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://notjustok.com/songs/shakira-burna-boy-dai-dai/amp/",
+   "quote": "blending a heavy, syncopated Afro-fusion bassline with sharp, syncopated Latin percussion",
+   "note": "Official 2026 FIFA World Cup song by Shakira and Burna Boy. Afro-fusion groove under Latin pop percussion; Wikipedia lists Afrobeats first among its influences.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_pr6cxak3mf",
+  "artist": "Holly Johnson",
+  "title": "Americanos",
+  "year": 1989,
+  "country": "AT",
+  "top": "dancepop",
+  "next": [
+   "synthpop",
+   "house"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "synthpop",
+    "house"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_jqrvfa7210",
+  "artist": "Rihanna featuring Jay-Z",
+  "title": "Umbrella",
+  "year": 2007,
+  "country": "AU",
+  "top": "y2krnb",
+  "next": [
+   "dancepop",
+   "poprap"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "y2krnb",
+   "next": [
+    "dancepop",
+    "poprap"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_k2dxb55rth",
+  "artist": "Psy",
+  "title": "Gangnam Style",
+  "year": 2012,
+  "country": "AU",
+  "top": "kpop",
+  "next": [
+   "edm",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "kpop",
+   "next": [
+    "edm",
+    "dancepop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "kpop",
+   "next": [
+    "dancepop",
+    "edm"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_pg8fp61yna",
+  "artist": "Harry Styles",
+  "title": "Watermelon Sugar",
+  "year": 2020,
+  "country": "AU",
+  "top": "softrock",
+  "next": [
+   "soulpop",
+   "indiefolk"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "soulpop",
+    "indiefolk"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_c8zjqcpzq1",
+  "artist": "Madonna",
+  "title": "Hung Up",
+  "year": 2005,
+  "country": "AU",
+  "top": "dancepop",
+  "next": [
+   "disco",
+   "electropop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "disco",
+    "electropop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "dancepop",
+   "next": [
+    "electropop",
+    "disco"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "ABBA-sampling dance-pop."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_vfcgey2vat",
+  "artist": "Grace featuring G-Eazy",
+  "title": "You Don't Own Me",
+  "year": 2015,
+  "country": "AU",
+  "top": "altpop",
+  "next": [
+   "soulpop",
+   "trapsoul"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "altpop",
+   "next": [
+    "soulpop",
+    "trapsoul"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_y2x3v2anv6",
+  "artist": "Noah Kahan",
+  "title": "Stick Season",
+  "year": 2024,
+  "country": "AU",
+  "top": "indiefolk",
+  "next": [
+   "folkrev",
+   "countrypop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "indiefolk",
+   "next": [
+    "folkrev",
+    "countrypop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_dknges4mcj",
+  "artist": "Mike Oldfield",
+  "title": "Moonlight Shadow",
+  "year": 1983,
+  "country": "BE",
+  "top": "softrock",
+  "next": [
+   "synthpop",
+   "prog"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "synthpop",
+    "prog"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_wcw3e45fs9",
+  "artist": "Joe Bataan",
+  "title": "Rap-O Clap-O",
+  "year": 1980,
+  "country": "BE",
+  "top": "disco",
+  "next": [
+   "hiphop",
+   "boogaloo"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "disco",
+   "next": [
+    "hiphop",
+    "boogaloo"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_00981df4x5",
+  "artist": "Fleetwood Mac",
+  "title": "Everywhere",
+  "year": 1988,
+  "country": "BE",
+  "top": "softrock",
+  "next": [
+   "synthpop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "synthpop",
+    "dancepop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_a1ab8sedc2",
+  "artist": "Madonna",
+  "title": "Into the Groove",
+  "year": 1985,
+  "country": "BE",
+  "top": "dancepop",
+  "next": [
+   "synthpop",
+   "disco"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "synthpop",
+    "disco"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_d1zsk21c41",
+  "artist": "Tom Tom Club",
+  "title": "Wordy Rappinghood",
+  "year": 1981,
+  "country": "BE",
+  "top": "synthpop",
+  "next": [
+   "hiphop",
+   "funk"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "synthpop",
+   "next": [
+    "hiphop",
+    "funk"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_87vn2pzz1r",
+  "artist": "Carlos Vives and Ricky Martin",
+  "title": "Canción Bonita",
+  "year": 2021,
+  "country": "BO",
+  "top": "latinpop",
+  "next": [
+   "vallenato",
+   "tropical"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "vallenato",
+    "tropical"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_x28dv335cg",
+  "artist": "Maluma",
+  "title": "Agua de Jamaica",
+  "year": 2021,
+  "country": "BO",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "tropical"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "tropical"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_r1s7gaxtj3",
+  "artist": "Emilia featuring Alex Rose",
+  "title": "Bendicion",
+  "year": 2021,
+  "country": "BO",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Unknown recording; guessing from the artists and year."
+  },
+  "second": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the artists and year; Latin urban pop."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://es.wikipedia.org/wiki/Emilia_Mernes",
+   "quote": "lanzó un nuevo sencillo, «Bendición», en colaboración con el cantante puertorriqueño Alex Rose",
+   "note": "Single by the Argentine singer Emilia with Puerto Rican Alex Rose; her page lists urban pop and reggaeton. The quote identifies the record, not its genre.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_ds2j9svf47",
+  "artist": "Bonny Lovy featuring Serkiel",
+  "title": "Amor Amor",
+  "year": 2021,
+  "country": "BO",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Unknown recording; guessing from the 2021 Latin urban context."
+  },
+  "second": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; Bolivian urban Latin."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://es.wikipedia.org/wiki/Bonny_Lovy",
+   "quote": "estrenaron la canción \"Tu mamá\" en ritmo de reguetón",
+   "note": "Bolivian singer Bonny Lovy's page describes reggaeton work; nothing found on this song or on Serkiel, so the genre is his usual style, not checked for this record.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_n73q8pdvsz",
+  "artist": "Nio Garcia",
+  "title": "AM",
+  "year": 2021,
+  "country": "BO",
+  "top": "reggaeton",
+  "next": [
+   "latintrap",
+   "latinpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "latinpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_4gyegrnb7d",
+  "artist": "NKlabe",
+  "title": "Se Parece A Ella",
+  "year": 2021,
+  "country": "BO",
+  "top": "salsa",
+  "next": [
+   "merengue",
+   "latinpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Unknown recording; guessing from the 2021 Latin urban context."
+  },
+  "second": {
+   "top": "latintrap",
+   "next": [
+    "reggaeton",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; Bolivian urban Latin."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://www.primerahora.com/entretenimiento/musica/notas/nklabe-dedica-movido-tema-a-las-mujeres/",
+   "quote": "agrupación de música tropical N’klabe las celebra con un movido tema que las exalta por su belleza humana",
+   "note": "N'Klabe are a Puerto Rican tropical (salsa) group; the 2021 single was released for International Women's Day. Not an urban record as both classifiers guessed.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_g7sdxmncdm",
+  "artist": "Dorival Caymmi",
+  "title": "Marina",
+  "year": 1947,
+  "country": "BR",
+  "top": "sambacancao",
+  "next": [
+   "samba",
+   "mpb"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "sambacancao",
+   "next": [
+    "samba",
+    "mpb"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "sambacancao",
+   "next": [
+    "samba",
+    "mpb"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_ftcz99dfkh",
+  "artist": "Roberto Carlos",
+  "title": "Esqueça",
+  "year": 1966,
+  "country": "BR",
+  "top": "jovemguarda",
+  "next": [
+   "balada",
+   "brega"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "jovemguarda",
+   "next": [
+    "balada",
+    "brega"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "jovemguarda",
+   "next": [
+    "balada",
+    "sambacancao"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Romantic ballad from the Jovem Guarda era."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_pj7jfxzkax",
+  "artist": "Chico Buarque",
+  "title": "Meu Caro Amigo",
+  "year": 1976,
+  "country": "BR",
+  "top": "mpb",
+  "next": [
+   "samba",
+   "sambacancao"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "mpb",
+   "next": [
+    "samba",
+    "sambacancao"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "mpb",
+   "next": [
+    "sambacancao",
+    "samba"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_h6j35f1dnv",
+  "artist": "Companhia do Pagode",
+  "title": "Na Boquinha da Garrafa",
+  "year": 1995,
+  "country": "BR",
+  "top": "pagode",
+  "next": [
+   "samba",
+   "axe"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "pagode",
+   "next": [
+    "samba",
+    "axe"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_72x7y683v4",
+  "artist": "Luan Santana",
+  "title": "Meteoro",
+  "year": 2009,
+  "country": "BR",
+  "top": "sertanejo",
+  "next": [
+   "countrypop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "sertanejo",
+   "next": [
+    "countrypop",
+    "dancepop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_edz0k88mvz",
+  "artist": "Xamã",
+  "title": "Malvadão 3",
+  "year": 2022,
+  "country": "BR",
+  "top": "funkcarioca",
+  "next": [
+   "moderntrap",
+   "melodic"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "funkcarioca"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Brazilian rap track I do not know well; trap-leaning is a guess."
+  },
+  "second": {
+   "top": "moderntrap",
+   "next": [
+    "funkcarioca",
+    "latintrap"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Brazilian trap; nearest listed is modern trap."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://www.tribunadosertao.com.br/variedades/2022/02/05/420590-malvadao-3-de-xama-mantem-se-no-topo-spotify",
+   "quote": "uma mistura de rap e funk, mas bem refinado e flertando com o pop",
+   "note": "Rapper Xamã's 2022 hit produced by NeoBeats and DJ Gustah; the page calls it a mix of rap and Brazilian funk with a pop lean, so funk carioca over trap.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_w6jjp16t21",
+  "artist": "Guy Lombardo & His Royal Canadians",
+  "title": "Humoresque",
+  "year": 1946,
+  "country": "CA",
+  "top": "swing",
+  "next": [
+   "tinpan",
+   "romantic"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "swing",
+   "next": [
+    "tinpan",
+    "romantic"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_w71rzfdqfr",
+  "artist": "The Association",
+  "title": "Cherish",
+  "year": 1966,
+  "country": "CA",
+  "top": "softrock",
+  "next": [
+   "psych",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "psych",
+    "folkrev"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_1b4wq4e1he",
+  "artist": "Samantha Fox",
+  "title": "Touch Me (I Want Your Body)",
+  "year": 1987,
+  "country": "CA",
+  "top": "dancepop",
+  "next": [
+   "italodisco",
+   "synthpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "italodisco",
+    "synthpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_qb2y1pa5z7",
+  "artist": "Clay Aiken",
+  "title": "Solitaire",
+  "year": 2004,
+  "country": "CA",
+  "top": "softrock",
+  "next": [
+   "teenpop",
+   "contemporarychrist"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "teenpop",
+    "contemporarychrist"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "softrock",
+   "next": [
+    "teenpop",
+    "balada"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Adult-contemporary pop ballad."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_d0qr42bepe",
+  "artist": "Tate McRae",
+  "title": "It's ok I'm ok",
+  "year": 2025,
+  "country": "CA",
+  "top": "dancepop",
+  "next": [
+   "altpop",
+   "electropop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "altpop",
+    "electropop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_c69br80v8c",
+  "artist": "Les Humphries Singers",
+  "title": "Mexico",
+  "year": 1968,
+  "country": "CH",
+  "top": "schlager",
+  "next": [
+   "europop",
+   "gospel"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "schlager",
+   "next": [
+    "europop",
+    "gospel"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_fdhzw869mc",
+  "artist": "Lilly Wood and the Prick & Robin Schulz",
+  "title": "Prayer in C",
+  "year": 2014,
+  "country": "CH",
+  "top": "tropical",
+  "next": [
+   "deephouse",
+   "edmpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "tropical",
+   "next": [
+    "deephouse",
+    "edmpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_hpm2wwkdwx",
+  "artist": "Teddy Swims",
+  "title": "Lose Control",
+  "year": 2024,
+  "country": "CH",
+  "top": "soulpop",
+  "next": [
+   "soul",
+   "rnb"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "soulpop",
+   "next": [
+    "soul",
+    "rnb"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_2qgmc085wj",
+  "artist": "Plastic Bertrand",
+  "title": "Ça plane pour moi",
+  "year": 1968,
+  "country": "CH",
+  "top": "punk",
+  "next": [
+   "synthpop",
+   "varietefrancaise"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "punk",
+   "next": [
+    "synthpop",
+    "varietefrancaise"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_x2en3419q6",
+  "artist": "Rihanna",
+  "title": "Man Down",
+  "year": 2011,
+  "country": "CH",
+  "top": "dancehall",
+  "next": [
+   "y2krnb",
+   "reggae"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "dancehall",
+   "next": [
+    "y2krnb",
+    "reggae"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_e0pdz97qpj",
+  "artist": "Jawsh 685 and Jason Derulo",
+  "title": "Savage Love (Laxed – Siren Beat)",
+  "year": 2020,
+  "country": "CH",
+  "top": "dancepop",
+  "next": [
+   "pacreggae",
+   "tropical"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "pacreggae",
+    "tropical"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_mrdmx68vk2",
+  "artist": "Trío Los Panchos",
+  "title": "Sin ti",
+  "year": 1948,
+  "country": "CL",
+  "top": "mexbolero",
+  "next": [
+   "bolero",
+   "mariachi"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "mexbolero",
+   "next": [
+    "bolero",
+    "mariachi"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_dtxhkpye81",
+  "artist": "Cecilia",
+  "title": "Baño de Mar a Medianoche",
+  "year": 1964,
+  "country": "CL",
+  "top": "nuevaola",
+  "next": [
+   "tonada",
+   "spanish1960slights"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "nuevaola",
+   "next": [
+    "tonada",
+    "spanish1960slights"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_6rc9tvqfse",
+  "artist": "ABBA",
+  "title": "Fernando",
+  "year": 1976,
+  "country": "CL",
+  "top": "europop",
+  "next": [
+   "dancepop",
+   "softrock"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "europop",
+   "next": [
+    "dancepop",
+    "softrock"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "europop",
+   "next": [
+    "schlager",
+    "softrock"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_y0df7w7kwa",
+  "artist": "Lucybell",
+  "title": "Cuando respiro en tu boca",
+  "year": 1998,
+  "country": "CL",
+  "top": "rockesp",
+  "next": [
+   "grunge",
+   "postpunk"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "rockesp",
+   "next": [
+    "grunge",
+    "postpunk"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_gccgwxrvbz",
+  "artist": "31 Minutos",
+  "title": "Mi muñeca me habló",
+  "year": 2003,
+  "country": "CL",
+  "top": "rockesp",
+  "next": [
+   "latinpop",
+   "postpunk"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "rockesp",
+   "next": [
+    "latinpop",
+    "nuevaola"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": true,
+   "why": "Chilean children's TV puppet-show song; rock en español is the nearest but it is children's pop."
+  },
+  "second": {
+   "top": "rockesp",
+   "next": [
+    "latinpop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": true,
+   "why": "Chilean children's TV puppet pop-rock song; no children's pop genre in the list, nearest is Spanish-language rock."
+  },
+  "none_fits": true,
+  "settled_by": "opus",
+  "opus": {
+   "url": null,
+   "quote": null,
+   "note": "Song from the Chilean puppet show 31 Minutos, whose music was produced by Pablo Ilabaca of the rock band Chancho en Piedra. No page describes this song's sound; from memory it is a gentle pop-rock ballad, so Spanish-language rock is nearest.",
+   "missing": "children's TV songs"
+  }
+ },
+ {
+  "song": "s_3wd8cpydwd",
+  "artist": "Kidd Voodoo, Jere Klein, Swift 047",
+  "title": "WHISKY A LA ROCA",
+  "year": 2025,
+  "country": "CL",
+  "top": "latintrap",
+  "next": [
+   "reggaeton",
+   "moderntrap"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "latintrap",
+   "next": [
+    "moderntrap",
+    "reggaeton"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Chilean urban track judged from names and year."
+  },
+  "second": {
+   "top": "latintrap",
+   "next": [
+    "reggaeton",
+    "moderntrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; Chilean urban trap."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": null,
+   "quote": null,
+   "note": "No page found for this 2025 Chilean track; Jere Klein's Spanish Wikipedia page puts him in Chilean urban music and trap. Genre judged from the artists only.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_weycw8mvy7",
+  "artist": "龚秋霞",
+  "title": "秋水伊人 (Qiushui yiren)",
+  "year": 1937,
+  "country": "CN",
+  "top": "shidaiqu",
+  "next": [
+   "guoyue",
+   "musichall"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "shidaiqu",
+   "next": [
+    "guoyue",
+    "musichall"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_5y62qezyc9",
+  "artist": "刘秉义",
+  "title": "我为祖国献石油 (Wo wei zuguo xian shiyou)",
+  "year": 1964,
+  "country": "CN",
+  "top": "sovmass",
+  "next": [
+   "nhaco",
+   "guoyue"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "sovmass",
+   "next": [
+    "guoyue",
+    "opera"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": true,
+   "why": "A Chinese socialist-era mass song for baritone; Soviet mass song is the nearest, but no Chinese revolutionary song genre is listed."
+  },
+  "second": {
+   "top": "sovmass",
+   "next": [
+    "romantic",
+    "opera"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": true,
+   "why": "Chinese revolutionary mass song for baritone in Soviet style; no Chinese mass-song genre listed, nearest is Soviet mass song."
+  },
+  "none_fits": true,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://paper.people.com.cn/rmzk/html/2019-10/29/content_1953116.htm",
+   "quote": "这首热情豪迈的石油工人的英雄赞歌",
+   "note": "1964 song by Qin Yongcheng to words by oil worker Xue Zhuguo, sung by Liu Bingyi; People's Weekly calls it a heroic hymn of the oil workers. A Chinese mass song; Soviet mass song is the nearest listed.",
+   "missing": "Chinese revolutionary mass song"
+  }
+ },
+ {
+  "song": "s_55nvtqkgyr",
+  "artist": "叶丽仪",
+  "title": "上海滩 (Shanghai tan)",
+  "year": 1980,
+  "country": "CN",
+  "top": "cantopop",
+  "next": [
+   "shidaiqu",
+   "filmscore"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "cantopop",
+   "next": [
+    "shidaiqu",
+    "filmscore"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_sz4s8j0va7",
+  "artist": "周杰伦",
+  "title": "七里香 (Qi li xiang)",
+  "year": 2004,
+  "country": "CN",
+  "top": "shidaiqu",
+  "next": [
+   "cantopop",
+   "y2krnb"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "shidaiqu",
+   "next": [
+    "cantopop",
+    "y2krnb"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Mandopop ballad."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_3qa5pge5zk",
+  "artist": "ROSÉ",
+  "title": "APT.",
+  "year": 2024,
+  "country": "CN",
+  "top": "kpop",
+  "next": [
+   "dancepop",
+   "synthrevival"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "kpop",
+   "next": [
+    "dancepop",
+    "synthrevival"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_71nxwk7cqh",
+  "artist": "Guillermo Buitrago",
+  "title": "La víspera de año nuevo",
+  "year": 1948,
+  "country": "CO",
+  "top": "vallenato",
+  "next": [
+   "porro",
+   "cumbia"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "vallenato",
+   "next": [
+    "porro",
+    "cumbia"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "vallenato",
+   "next": [
+    "porro",
+    "cumbia"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Early Colombian Caribbean-coast accordion song."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_rtt3cdagrc",
+  "artist": "Bovea y sus Vallenatos",
+  "title": "El testamento",
+  "year": 1962,
+  "country": "CO",
+  "top": "vallenato",
+  "next": [
+   "cumbia",
+   "porro"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "vallenato",
+   "next": [
+    "cumbia",
+    "porro"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_5fq5c74way",
+  "artist": "Rodolfo Aicardi, Los Hispanos",
+  "title": "Adonay",
+  "year": 1970,
+  "country": "CO",
+  "top": "cumbia",
+  "next": [
+   "porro",
+   "vallenato"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "cumbia",
+   "next": [
+    "porro",
+    "vallenato"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Colombian tropical dance band of 1970."
+  },
+  "second": {
+   "top": "cumbia",
+   "next": [
+    "porro",
+    "colombiansalsa"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Colombian tropical dance song of the cumbia kind."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_n21t0kr4ba",
+  "artist": "Aterciopelados",
+  "title": "Bolero falaz",
+  "year": 1995,
+  "country": "CO",
+  "top": "rockesp",
+  "next": [
+   "grunge",
+   "bolero"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "rockesp",
+   "next": [
+    "grunge",
+    "bolero"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_v4tjmybv8p",
+  "artist": "Juanes",
+  "title": "A Dios le pido",
+  "year": 2002,
+  "country": "CO",
+  "top": "latinpop",
+  "next": [
+   "rockesp",
+   "softrock"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "rockesp",
+    "softrock"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_j8296c7pyd",
+  "artist": "KAROL G, Shakira",
+  "title": "TQG",
+  "year": 2023,
+  "country": "CO",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_pvvsed6y4g",
+  "artist": "Orquesta Casino de la Playa",
+  "title": "Bruca Maniguá",
+  "year": 1937,
+  "country": "CU",
+  "top": "son",
+  "next": [
+   "rumba",
+   "mambo"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "son",
+   "next": [
+    "rumba",
+    "mambo"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Big-band Afro-Cuban son."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_ge17qmsvwt",
+  "artist": "Fórmula V",
+  "title": "Cuéntame",
+  "year": 1969,
+  "country": "CU",
+  "top": "spanish1960slights",
+  "next": [
+   "balada",
+   "europop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "spanish1960slights",
+   "next": [
+    "balada",
+    "europop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Fórmula V were a Spanish pop group."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_89tjzgzn16",
+  "artist": "Pablo Milanés",
+  "title": "El Breve Espacio en Que No Estás",
+  "year": 1978,
+  "country": "CU",
+  "top": "nuevatrova",
+  "next": [
+   "bolero",
+   "balada"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "nuevatrova",
+   "next": [
+    "bolero",
+    "balada"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_rkadzwsj5z",
+  "artist": "Los Van Van",
+  "title": "Qué sorpresa",
+  "year": 1994,
+  "country": "CU",
+  "top": "songo",
+  "next": [
+   "timba",
+   "salsa"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "songo",
+   "next": [
+    "timba",
+    "salsa"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_13zjwy737r",
+  "artist": "Surcaribe",
+  "title": "Añoranza por la conga",
+  "year": 2005,
+  "country": "CU",
+  "top": "timba",
+  "next": [
+   "son",
+   "rumba"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "son",
+   "next": [
+    "timba",
+    "rumba"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year only."
+  },
+  "second": {
+   "top": "timba",
+   "next": [
+    "son",
+    "salsa"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; Cuban dance band."
+  },
+  "none_fits": true,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://oncubanews.com/en/culture/music-culture/sur-caribe-nene-2/",
+   "quote": "conga (which is very close to the work by the band)",
+   "note": "Track from Sur Caribe's 2005 album Credenciales; the Santiago de Cuba band works close to the carnival conga, which we lack. Timba is the nearest dance-band genre listed.",
+   "missing": "Cuban conga (Santiago carnival comparsa music)"
+  }
+ },
+ {
+  "song": "s_1vf17r3fzm",
+  "artist": "Bad Bunny",
+  "title": "Tití Me Preguntó",
+  "year": 2022,
+  "country": "CU",
+  "top": "reggaeton",
+  "next": [
+   "dembow",
+   "latintrap"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "dembow",
+    "latintrap"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_hyhwnejbe9",
+  "artist": "Lale Andersen",
+  "title": "Lili Marleen",
+  "year": 1939,
+  "country": "DE",
+  "top": "schlager",
+  "next": [
+   "weimarcabaret",
+   "chanson"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "schlager",
+   "next": [
+    "weimarcabaret",
+    "chanson"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_bgev26jfz9",
+  "artist": "The Beach Boys",
+  "title": "Sloop John B",
+  "year": 1966,
+  "country": "DE",
+  "top": "folkrev",
+  "next": [
+   "softrock",
+   "psych"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "folkrev",
+   "next": [
+    "surfmusic",
+    "softrock"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Harmony-pop arrangement of a folk song; no clean fit."
+  },
+  "second": {
+   "top": "surfmusic",
+   "next": [
+    "folkrev",
+    "softrock"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Beach Boys harmony pop arrangement of a folk song."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Sloop_John_B",
+   "quote": "recorded a folk rock adaptation that was produced and arranged by",
+   "note": "The Beach Boys' 1966 Pet Sounds single, a folk-rock arrangement of a Bahamian folk song. Folk revival is the nearest; it is not surf music.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_7409cf78j2",
+  "artist": "Kraftwerk",
+  "title": "Autobahn",
+  "year": 1974,
+  "country": "DE",
+  "top": "krautrock",
+  "next": [
+   "synthpop",
+   "elektron"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "krautrock",
+   "next": [
+    "synthpop",
+    "elektron"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "krautrock",
+   "next": [
+    "synthpop",
+    "elektron"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_e1av0sswgj",
+  "artist": "Michael Jackson",
+  "title": "Earth Song",
+  "year": 1995,
+  "country": "DE",
+  "top": "soul",
+  "next": [
+   "gospel",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "gospel",
+    "hiphopsoul"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Orchestral pop ballad with gospel choir."
+  },
+  "second": {
+   "top": "soul",
+   "next": [
+    "gospel",
+    "softrock"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Dramatic pop ballad with gospel choir."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Earth_Song",
+   "quote": "is a ballad that incorporates elements of blues and",
+   "note": "Michael Jackson's 1995 ballad, described as drawing on blues and gospel with a gospel-choir finale. Soul is the nearest blend of those; gospel next.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_wjpnvpxgfq",
+  "artist": "Die Gerd-Show",
+  "title": "Der Steuersong",
+  "year": 2002,
+  "country": "DE",
+  "top": "rumbaflam",
+  "next": [
+   "dancepop",
+   "schlager"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "schlager",
+   "next": [
+    "volkstumlichemusik",
+    "neuedeutschewelle"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "German comic song judged from names and year."
+  },
+  "second": {
+   "top": "schlager",
+   "next": [
+    "neuedeutschewelle",
+    "volkstumlichemusik"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "German novelty song, probably a schlager parody; judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://de.wikipedia.org/wiki/Gerd-Show",
+   "quote": "1999 begannen die Gerd-Show-Macher damit, bekannte Melodien mit neuen Texten zu versehen und mit Schröder-Stimme zu singen",
+   "note": "Radio-comedy parody of The Ketchup Song by Las Ketchup, with new words sung in Gerhard Schröder's voice; the sound follows the Spanish rumba-pop original.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_zrxn3wh0r1",
+  "artist": "Twenty4tim",
+  "title": "Icecream",
+  "year": 2023,
+  "country": "DE",
+  "top": "dancepop",
+  "next": [
+   "hyperpop",
+   "deutschrap"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "deutschrap",
+   "next": [
+    "melodic",
+    "cloudrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year."
+  },
+  "second": {
+   "top": "deutschrap",
+   "next": [
+    "hyperpop",
+    "moderntrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; recent German rap/pop."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": null,
+   "quote": null,
+   "note": "2023 single by German influencer and singer Twenty4tim (German Wikipedia lists him as a pop singer); no page describes the song's sound. Judged as influencer dance-pop, not rap.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_6xhxycvgcb",
+  "artist": "Liva Weel",
+  "title": "Man binder os på mund og hånd",
+  "year": 1940,
+  "country": "DK",
+  "top": "musichall",
+  "next": [
+   "tinpan",
+   "svvisa"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "musichall",
+   "next": [
+    "tinpan",
+    "svvisa"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Danish revue song of 1940."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_na2kj9fhhf",
+  "artist": "The Beatles",
+  "title": "The Ballad of John and Yoko",
+  "year": 1969,
+  "country": "DK",
+  "top": "rocknroll",
+  "next": [
+   "britbeat",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "rocknroll",
+   "next": [
+    "britbeat",
+    "folkrev"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "rocknroll",
+   "next": [
+    "britbeat",
+    "folkrev"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Rockabilly-flavoured late Beatles single."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_vbdqkdd8a2",
+  "artist": "Gasolin'",
+  "title": "Endelig jul igen",
+  "year": 1977,
+  "country": "DK",
+  "top": "danishrock",
+  "next": [
+   "softrock",
+   "folkrev"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "danishrock",
+   "next": [
+    "softrock",
+    "folkrev"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "danishrock",
+   "next": [
+    "softrock",
+    "rocknroll"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_2k47neyfrg",
+  "artist": "Timm & Gordon",
+  "title": "21 go'nat historier",
+  "year": 1995,
+  "country": "DK",
+  "top": "danishrock",
+  "next": [
+   "europop",
+   "schlager"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "danishrock",
+   "next": [
+    "europop",
+    "schlager"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Danish 1990s pop judged from names and year."
+  },
+  "second": {
+   "top": "danishrock",
+   "next": [
+    "softrock",
+    "europop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Not known to me; Danish pop of the mid-1990s judged from names."
+  },
+  "none_fits": true,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://da.wikipedia.org/wiki/Timm_og_Gordon",
+   "quote": "hvor især deres godnathistorier fængede med den faste udgangsreplik",
+   "note": "Timm og Gordon are a Danish comedy duo known for TV goodnight stories; the 1995 release shares its title with those stories, so it is most likely comedy rather than music (not heard). Nothing listed fits; Danish rock is a placeholder.",
+   "missing": "spoken comedy recordings"
+  }
+ },
+ {
+  "song": "s_bn72q81x5c",
+  "artist": "Rihanna",
+  "title": "Umbrella",
+  "year": 2007,
+  "country": "DK",
+  "top": "y2krnb",
+  "next": [
+   "dancepop",
+   "poprap"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "y2krnb",
+   "next": [
+    "dancepop",
+    "poprap"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_ecytnr2sza",
+  "artist": "Lolo featuring Gilli",
+  "title": "Kiki",
+  "year": 2020,
+  "country": "DK",
+  "top": "moderntrap",
+  "next": [
+   "afrobeats",
+   "melodic"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "trapsoul"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Danish rap judged from names and year."
+  },
+  "second": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "trap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; Danish rap."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://lex.dk/Gilli",
+   "quote": "Gilli er en prisvindende dansk rapper og sanger",
+   "note": "Danish rap single featuring Gilli, whose style Lex describes as mixing hip hop, pop, afrobeat and baile funk. Nothing found on Lolo or this song; trap is a guess from the artists.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_g5ce10jecw",
+  "artist": "أم كلثوم",
+  "title": "ولد الهدى (Wulida El Huda)",
+  "year": 1949,
+  "country": "EG",
+  "top": "tarab",
+  "next": [
+   "arabclass",
+   "tilawa"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "tarab",
+   "next": [
+    "arabclass",
+    "tilawa"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_as3bqt3ek2",
+  "artist": "أم كلثوم",
+  "title": "الأطلال (El Atlal)",
+  "year": 1966,
+  "country": "EG",
+  "top": "tarab",
+  "next": [
+   "arabclass",
+   "lebsong"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "tarab",
+   "next": [
+    "arabclass",
+    "lebsong"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_tva87v8bn4",
+  "artist": "محمد منير",
+  "title": "اتكلمي (Etkalemy)",
+  "year": 1983,
+  "country": "EG",
+  "top": "nubianmusic",
+  "next": [
+   "arabpop",
+   "tarab"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "nubianmusic",
+   "next": [
+    "arabpop",
+    "tarab"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_wd8vtgefhc",
+  "artist": "Sami Yusuf",
+  "title": "Al-Muallim",
+  "year": 2003,
+  "country": "EG",
+  "top": "arabpop",
+  "next": [
+   "qasidahmodern",
+   "tilawa"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "arabpop",
+   "next": [
+    "qasidahmodern",
+    "tilawa"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": true,
+   "why": "Islamic devotional pop (nasheed) with strings; nearest is modern Arabic pop but it is not al-jeel dance pop."
+  },
+  "second": {
+   "top": "arabpop",
+   "next": [
+    "tilawa",
+    "lebsong"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": true,
+   "why": "Religious nasheed pop with Arabic vocals; no nasheed genre listed, nearest is modern Arabic pop."
+  },
+  "none_fits": true,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Sami_Yusuf",
+   "quote": "became a hit in the Middle East, North Africa, and South-East Asia, topping the charts in Egypt and Turkey",
+   "note": "Title song of Sami Yusuf's 2003 debut album, an Islamic devotional song (nasheed) with Arabic and English vocals, judged from memory; Wikipedia files him under Islamic music. Nasheed is not listed; modern Arabic pop is nearest. The quote identifies the record only.",
+   "missing": "Islamic nasheed (devotional pop)"
+  }
+ },
+ {
+  "song": "s_gksea5k85p",
+  "artist": "ويجز",
+  "title": "بعودة يا بلدي (Be'oda Ya Belady)",
+  "year": 2022,
+  "country": "EG",
+  "top": "moderntrap",
+  "next": [
+   "melodic",
+   "mahraganat"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "mahraganat"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_as907ev96q",
+  "artist": "Lola Flores, Manolo Caracol",
+  "title": "La niña de fuego",
+  "year": 1944,
+  "country": "ES",
+  "top": "copla",
+  "next": [
+   "flamenco",
+   "iberianpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "copla",
+   "next": [
+    "flamenco",
+    "iberianpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_xbky709px7",
+  "artist": "Luis Aguilé",
+  "title": "Dile",
+  "year": 1963,
+  "country": "ES",
+  "top": "spanish1960slights",
+  "next": [
+   "nuevaola",
+   "balada"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "spanish1960slights",
+   "next": [
+    "nuevaola",
+    "balada"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "spanish1960slights",
+   "next": [
+    "nuevaola",
+    "balada"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_j50az6w2sw",
+  "artist": "Bonnie Tyler",
+  "title": "It's a Heartache",
+  "year": 1978,
+  "country": "ES",
+  "top": "softrock",
+  "next": [
+   "countrypop",
+   "europop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "countrypop",
+    "europop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "softrock",
+   "next": [
+    "countrypop",
+    "soulpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_7av01e9g69",
+  "artist": "Madonna",
+  "title": "Drowned World/Substitute for Love",
+  "year": 1998,
+  "country": "ES",
+  "top": "electropop",
+  "next": [
+   "triphop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "electropop",
+   "next": [
+    "triphop",
+    "dancepop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_y2789wjqfv",
+  "artist": "Melendi",
+  "title": "Volveremos (himno Eventual Del Real Oviedo)",
+  "year": 2006,
+  "country": "ES",
+  "top": "rumbaflam",
+  "next": [
+   "rockesp",
+   "latinpop"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "rockesp",
+   "next": [
+    "rumbaflam",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Spanish pop-rock anthem judged from names and year."
+  },
+  "second": {
+   "top": "rumbaflam",
+   "next": [
+    "rockesp",
+    "iberianpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Football anthem by a rumba-pop singer; judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://www.lahiguera.net/musicalia/noticias/9592.html",
+   "quote": "es un himno para un equipo que, con doce mil socios, se prepara para abandonar el infierno de Segunda División B",
+   "note": "Melendi's 2006 football anthem for Real Oviedo. The page confirms the record but not its sound; rumba-pop is Melendi's usual style, not checked for this song.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_5jxa7b93dj",
+  "artist": "Ana Mena",
+  "title": "Música ligera",
+  "year": 2022,
+  "country": "ES",
+  "top": "latinpop",
+  "next": [
+   "dancepop",
+   "tropical"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "dancepop",
+    "tropical"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "latinpop",
+   "next": [
+    "dancepop",
+    "tropical"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Pop cover of a Soda Stereo song."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_8wfksfn9qx",
+  "artist": "Reino Helismaa",
+  "title": "Suutarin tyttären pihalla",
+  "year": 1948,
+  "country": "FI",
+  "top": "iskelma",
+  "next": [
+   "humppa",
+   "svvisa"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "iskelma",
+   "next": [
+    "humppa",
+    "svvisa"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_v268j2dxvm",
+  "artist": "The Beatles",
+  "title": "She Loves You",
+  "year": 1963,
+  "country": "FI",
+  "top": "britbeat",
+  "next": [
+   "rocknroll",
+   "doowop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "britbeat",
+   "next": [
+    "rocknroll",
+    "doowop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_atv1f7zd1c",
+  "artist": "Kake Randelin",
+  "title": "Avaa hakas",
+  "year": 1982,
+  "country": "FI",
+  "top": "iskelma",
+  "next": [
+   "humppa",
+   "schlager"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "humppa",
+   "next": [
+    "iskelma",
+    "polka"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Finnish accordion dance tune judged from names and year."
+  },
+  "second": {
+   "top": "iskelma",
+   "next": [
+    "humppa",
+    "suomirock"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Finnish 1980s popular song, judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://fi.wikipedia.org/wiki/Kake_Randelin",
+   "quote": "Vuonna 1983 \"Avaa hakas\" valittiin vuoden iskelmäksi",
+   "note": "Kake Randelin is a Finnish iskelmä singer, and \"Avaa hakas\" was named the iskelmä of the year in 1983.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_s5sv6c9rjy",
+  "artist": "CMX",
+  "title": "Melankolia",
+  "year": 2003,
+  "country": "FI",
+  "top": "suomirock",
+  "next": [
+   "postpunk",
+   "prog"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "suomirock",
+   "next": [
+    "postpunk",
+    "prog"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_vxzc0tdn6v",
+  "artist": "Loreen",
+  "title": "Tattoo",
+  "year": 2023,
+  "country": "FI",
+  "top": "electropop",
+  "next": [
+   "dancepop",
+   "edmpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "electropop",
+   "next": [
+    "dancepop",
+    "edmpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_fnfr75p712",
+  "artist": "Charles Trenet",
+  "title": "La Mer",
+  "year": 1946,
+  "country": "FR",
+  "top": "chanson",
+  "next": [
+   "swing",
+   "varietefrancaise"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "chanson",
+   "next": [
+    "swing",
+    "varietefrancaise"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "chanson",
+   "next": [
+    "varietefrancaise",
+    "musette"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_zre98tvet8",
+  "artist": "Johnny Hallyday",
+  "title": "San Francisco",
+  "year": 1967,
+  "country": "FR",
+  "top": "varietefrancaise",
+  "next": [
+   "yeye",
+   "psych"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "varietefrancaise",
+   "next": [
+    "yeye",
+    "psych"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "varietefrancaise",
+   "next": [
+    "psych",
+    "softrock"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "French flower-power pop."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_20dkccgek8",
+  "artist": "Johnny Hallyday & Sylvie Vartan",
+  "title": "J'ai un problème",
+  "year": 1973,
+  "country": "FR",
+  "top": "varietefrancaise",
+  "next": [
+   "dancepop",
+   "disco"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "varietefrancaise",
+   "next": [
+    "dancepop",
+    "disco"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "varietefrancaise",
+   "next": [
+    "disco",
+    "dancepop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Duet pop with disco touches."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_gfxmmn1hk0",
+  "artist": "The Christians",
+  "title": "Words",
+  "year": 1990,
+  "country": "FR",
+  "top": "softrock",
+  "next": [
+   "soulpop",
+   "soul"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "soulpop",
+    "soul"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_s25gn512c5",
+  "artist": "Le Roi Soleil",
+  "title": "Le Roi Soleil",
+  "year": 2005,
+  "country": "FR",
+  "top": "varietefrancaise",
+  "next": [
+   "chanson",
+   "europop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "varietefrancaise",
+   "next": [
+    "chanson",
+    "europop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "French pop musical cast recording; judged from title and year."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_5037ckmnbc",
+  "artist": "Juliette Armanet",
+  "title": "Le dernier jour du disco",
+  "year": 2021,
+  "country": "FR",
+  "top": "varietefrancaise",
+  "next": [
+   "disco",
+   "synthrevival"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "varietefrancaise",
+   "next": [
+    "disco",
+    "synthrevival"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_3a5zfn68xh",
+  "artist": "Vera Lynn",
+  "title": "Yours",
+  "year": 1941,
+  "country": "GB",
+  "top": "tinpan",
+  "next": [
+   "musichall",
+   "swing"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "tinpan",
+   "next": [
+    "musichall",
+    "swing"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_sawbxhx9tf",
+  "artist": "Lou Christie",
+  "title": "I'm Gonna Make You Mine",
+  "year": 1969,
+  "country": "GB",
+  "top": "rocknroll",
+  "next": [
+   "soul",
+   "softrock"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "rocknroll",
+    "soul"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": true,
+   "why": "Falsetto bubblegum-style pop-rock single; no bubblegum pop genre in the list, nearest is soft rock."
+  },
+  "second": {
+   "top": "softrock",
+   "next": [
+    "rocknroll",
+    "soul"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": true,
+   "why": "Falsetto bubblegum-pop single; no matching pop genre in list, nearest soft rock."
+  },
+  "none_fits": true,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/I%27m_Gonna_Make_You_Mine_(Lou_Christie_song)",
+   "quote": "Lou Christie's version was arranged in the style of",
+   "note": "1969 single written by bubblegum producer Tony Romeo and arranged in Phil Spector's Wall of Sound style. We have no 1960s pop genre of that kind; rock and roll is nearest.",
+   "missing": "1960s orchestral pop (Wall of Sound, bubblegum)"
+  }
+ },
+ {
+  "song": "s_bnysyb9exc",
+  "artist": "The Michael Zager Band",
+  "title": "Let's All Chant",
+  "year": 1978,
+  "country": "GB",
+  "top": "disco",
+  "next": [
+   "funk",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "disco",
+   "next": [
+    "funk",
+    "dancepop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_s8p8gvt1v0",
+  "artist": "Dog Eat Dog",
+  "title": "No Fronts - The Remixes",
+  "year": 1996,
+  "country": "GB",
+  "top": "metal",
+  "next": [
+   "punk",
+   "boombap"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "metal",
+   "next": [
+    "boombap",
+    "grunge"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": true,
+   "why": "Rap-metal and hardcore crossover remix release; no rap-rock genre in the list, nearest is heavy metal."
+  },
+  "second": {
+   "top": "punk",
+   "next": [
+    "metal",
+    "grunge"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": true,
+   "why": "Rap-metal/hardcore crossover; no rap-rock genre in list."
+  },
+  "none_fits": true,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Dog_Eat_Dog_(band)",
+   "quote": "the band was one of the earliest to combine metal and rap together",
+   "note": "Remix release from the New Jersey band Dog Eat Dog, early rap metal mixing hardcore, metal and hip hop. Rap metal is missing; heavy metal is nearest.",
+   "missing": "rap metal (rap rock)"
+  }
+ },
+ {
+  "song": "s_vx576c283z",
+  "artist": "Five + Queen",
+  "title": "We Will Rock You",
+  "year": 2000,
+  "country": "GB",
+  "top": "teenpop",
+  "next": [
+   "dancepop",
+   "poprap"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "teenpop",
+   "next": [
+    "dancepop",
+    "poprap"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Boy band with Queen rap-rock cover."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_s575b75jdz",
+  "artist": "Drake & 21 Savage",
+  "title": "Rich Flex",
+  "year": 2022,
+  "country": "GB",
+  "top": "moderntrap",
+  "next": [
+   "melodic",
+   "trap"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "trap"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "southern"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_dmwegdcrvy",
+  "artist": "Μάρκος Βαμβακάρης",
+  "title": "Φραγκοσυριανή (Frangosyriani)",
+  "year": 1935,
+  "country": "GR",
+  "top": "rebetiko",
+  "next": [
+   "laiko",
+   "entekhno"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "rebetiko",
+   "next": [
+    "laiko",
+    "entekhno"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_hkjdakb121",
+  "artist": "Adamo",
+  "title": "Tombe la neige",
+  "year": 1963,
+  "country": "GR",
+  "top": "varietefrancaise",
+  "next": [
+   "chanson",
+   "balada"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "varietefrancaise",
+   "next": [
+    "chanson",
+    "balada"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_nab55xtdqq",
+  "artist": "Χάρις Αλεξίου",
+  "title": "Η Μαρία με τα κίτρινα (I Maria me ta kitrina)",
+  "year": 1973,
+  "country": "GR",
+  "top": "entekhno",
+  "next": [
+   "laiko",
+   "rebetiko"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "entekhno",
+   "next": [
+    "laiko",
+    "rebetiko"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_jtatn0mp3p",
+  "artist": "Los del Río",
+  "title": "Macarena",
+  "year": 1993,
+  "country": "GR",
+  "top": "latinpop",
+  "next": [
+   "eurodance",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "eurodance",
+    "dancepop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_236mfx6k58",
+  "artist": "Αντώνης Ρέμος",
+  "title": "Όλος ο κόσμος είσαι εσύ (Olos o kosmos eisai esy)",
+  "year": 2002,
+  "country": "GR",
+  "top": "laiko",
+  "next": [
+   "entekhno",
+   "europop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "laiko",
+   "next": [
+    "entekhno",
+    "europop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Greek pop-laiko ballad judged from names and year."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_345ssdwhb4",
+  "artist": "Sicario",
+  "title": "FWTIA",
+  "year": 2025,
+  "country": "GR",
+  "top": "moderntrap",
+  "next": [
+   "ukdrill",
+   "trap"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "moderntrap",
+   "next": [
+    "trap",
+    "drill"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Greek trap artist; judged from name and year."
+  },
+  "second": {
+   "top": "moderntrap",
+   "next": [
+    "ukdrill",
+    "trap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Greek trap judged from names and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": null,
+   "quote": null,
+   "note": "2025 track by the Greek rapper Sicario; no readable page describes it. Judged as Greek trap from the artist.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_gq402vb3mq",
+  "artist": "Grupo Montez de Durango",
+  "title": "Tú sin mí",
+  "year": 2018,
+  "country": "GT",
+  "top": "duranguense",
+  "next": [
+   "banda",
+   "grupera"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "banda",
+   "next": [
+    "grupera",
+    "duranguense"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Mexican regional group; style uncertain."
+  },
+  "second": {
+   "top": "grupera",
+   "next": [
+    "banda",
+    "norteno"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Grupo_Mont%C3%A9z_de_Durango",
+   "quote": "Grupo Montéz de Durango was the band most closely identified with it",
+   "note": "Grupo Montéz de Durango are the band most identified with the duranguense style; the 2018 song itself was not checked.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_0e34y07nkv",
+  "artist": "Cristian Jacobo",
+  "title": "Ya tiene novio mi ex",
+  "year": 2018,
+  "country": "GT",
+  "top": "banda",
+  "next": [
+   "norteno",
+   "grupera"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "banda",
+   "next": [
+    "norteno",
+    "grupera"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Regional Mexican; judged from name and year."
+  },
+  "second": {
+   "top": "banda",
+   "next": [
+    "grupera",
+    "norteno"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Mexican regional song judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": null,
+   "quote": null,
+   "note": "No readable page on Cristian Jacobo or this song; a song of the same title is listed for a banda group, and the artists listed as similar to him are banda acts. Banda judged, not checked.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_g61g1pwye7",
+  "artist": "Luis Fonsi ft. Stefflon Don",
+  "title": "Calypso",
+  "year": 2018,
+  "country": "GT",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "tropical"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "tropical"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_d8d7knt3hx",
+  "artist": "La Adictiva Banda San José de Mesillas",
+  "title": "En peligro de extinción",
+  "year": 2018,
+  "country": "GT",
+  "top": "banda",
+  "next": [
+   "norteno",
+   "duranguense"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "banda",
+   "next": [
+    "norteno",
+    "duranguense"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_t03a96vsf2",
+  "artist": "DJ Snake featuring Selena Gomez, Ozuna and Cardi B",
+  "title": "Taki Taki",
+  "year": 2018,
+  "country": "GT",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "edmpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "edmpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_rgw81pfwx1",
+  "artist": "Julión Álvarez y su Norteño Banda",
+  "title": "Yo te lo estoy afirmando",
+  "year": 2018,
+  "country": "GT",
+  "top": "banda",
+  "next": [
+   "norteno",
+   "grupera"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "banda",
+   "next": [
+    "norteno",
+    "grupera"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_rj07w71jvj",
+  "artist": "Grše",
+  "title": "Mamma mia",
+  "year": 2023,
+  "country": "HR",
+  "top": "moderntrap",
+  "next": [
+   "dancepop",
+   "dalmatianpop"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "dalmatianpop",
+    "turbofolk"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Croatian pop act; judged from names and year."
+  },
+  "second": {
+   "top": "dalmatianpop",
+   "next": [
+    "turbofolk",
+    "novokomp"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Croatian club pop judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Gr%C5%A1e",
+   "quote": "is a Croatian musician and rapper",
+   "note": "Grše is a Croatian rapper whose page lists trap; \"Mamma Mia\" (2023) was the first Croatian song to top Billboard's Croatia chart. Its sound is not described; trap judged from the artist.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_mjr9qn2rfc",
+  "artist": "Nucci",
+  "title": "Crno oko",
+  "year": 2022,
+  "country": "HR",
+  "top": "moderntrap",
+  "next": [
+   "turbofolk",
+   "melodic"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Balkan pop-folk; judged from names and year."
+  },
+  "second": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "dalmatianpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Balkan pop-folk judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Nucci_(rapper)",
+   "quote": "Balkan Trap Song of the Year",
+   "note": "Nucci is a Serbian trap rapper; 'Crno oko' was nominated for Balkan Trap Song of the Year at the 2023 Music Awards Ceremony, so trap rather than turbo-folk.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_tva8k6w5gp",
+  "artist": "Grše and Miach",
+  "title": "Sante",
+  "year": 2026,
+  "country": "HR",
+  "top": "melodic",
+  "next": [
+   "moderntrap",
+   "altrnb"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "dalmatianpop",
+    "turbofolk"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Croatian pop collaboration; judged from names and year."
+  },
+  "second": {
+   "top": "dalmatianpop",
+   "next": [
+    "turbofolk",
+    "novokomp"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Croatian pop judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Grše",
+   "quote": "is a Croatian musician and rapper",
+   "note": "Duet of Croatian trap rapper Grše and R&B/pop singer Miach; no page describes 'Sante' itself, so melodic rap is judged from the pairing and their earlier duets.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_xvg5erw55w",
+  "artist": "Devito featuring Breskvica",
+  "title": "Tu tu tu",
+  "year": 2023,
+  "country": "HR",
+  "top": "moderntrap",
+  "next": [
+   "turbofolk",
+   "melodic"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Balkan pop-folk; judged from names and year."
+  },
+  "second": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "dalmatianpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Balkan pop judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Breskvica",
+   "quote": "She is known for performing both urban and folk-influenced popular music",
+   "note": "Devito is a Serbian trap rapper and Breskvica sings urban and folk-influenced pop; 'Tu tu tu' is Balkan trap with folk-pop vocals, so trap first, turbo-folk second.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_8cqd625h5s",
+  "artist": "Mina Kostić",
+  "title": "Ljubav",
+  "year": 2026,
+  "country": "HR",
+  "top": "turbofolk",
+  "next": [
+   "novokomp",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Balkan pop-folk; judged from names and year."
+  },
+  "second": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "yugopop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Mina_Kostić",
+   "quote": "is a Bosnian-Serbian turbo-folk singer",
+   "note": "Mina Kostić is a turbo-folk singer; 'Ljubav' is from her 2005 album and charted in Croatia in 2026 after going viral.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_zp51mgajjf",
+  "artist": "Senidah",
+  "title": "Behute",
+  "year": 2022,
+  "country": "HR",
+  "top": "moderntrap",
+  "next": [
+   "altrnb",
+   "sevdah"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "moderntrap",
+   "next": [
+    "trapsoul",
+    "altrnb"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Balkan trap-pop; judged from name and year."
+  },
+  "second": {
+   "top": "moderntrap",
+   "next": [
+    "turbofolk",
+    "hiphopsoul"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Balkan trap-pop judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Senidah",
+   "quote": "The song features flamenco-influenced sonic textures and lyrics drawing on Bosnian folk traditions",
+   "note": "Senidah works in alternative R&B and trap; 'Behute' adds flamenco-influenced textures and Bosnian folk lyrics. The page does not name the beat, so trap is a judgement, low confidence.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_zn249b1ed2",
+  "artist": "Ismail Marzuki",
+  "title": "Bandung Selatan di Waktu Malam",
+  "year": 1948,
+  "country": "ID",
+  "top": "kroncong",
+  "next": [
+   "popindo",
+   "tinpan"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "kroncong",
+   "next": [
+    "popindo",
+    "tinpan"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_gcg10sn373",
+  "artist": "Waldjinah",
+  "title": "Walang Kekek",
+  "year": "1960s",
+  "country": "ID",
+  "top": "kroncong",
+  "next": [
+   "campursari",
+   "gamelan"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "kroncong",
+   "next": [
+    "campursari",
+    "gamelan"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "kroncong",
+   "next": [
+    "campursari",
+    "popindo"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_w3cjwcx15m",
+  "artist": "Koes Plus",
+  "title": "Bunga di Tepi Jalan",
+  "year": 1971,
+  "country": "ID",
+  "top": "popindo",
+  "next": [
+   "indonesianrock",
+   "britbeat"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "popindo",
+   "next": [
+    "indonesianrock",
+    "britbeat"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_kc2kyqhx42",
+  "artist": "KLa Project",
+  "title": "Yogyakarta",
+  "year": 1990,
+  "country": "ID",
+  "top": "popindo",
+  "next": [
+   "softrock",
+   "synthpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "popindo",
+   "next": [
+    "softrock",
+    "synthpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_0jksz0gswc",
+  "artist": "Dewa 19",
+  "title": "Pupus",
+  "year": 2002,
+  "country": "ID",
+  "top": "popindo",
+  "next": [
+   "indonesianrock",
+   "softrock"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "popindo",
+   "next": [
+    "indonesianrock",
+    "softrock"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_qrn5eq2g12",
+  "artist": "Nadhif Basalamah",
+  "title": "penjaga hati",
+  "year": 2023,
+  "country": "ID",
+  "top": "popindo",
+  "next": [
+   "altpop",
+   "indiefolk"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "popindo",
+   "next": [
+    "altpop",
+    "indiefolk"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "popindo",
+   "next": [
+    "altpop",
+    "popmelayu"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_nw7bc7zw75",
+  "artist": "Delia Murphy",
+  "title": "Down by the Glenside",
+  "year": 1940,
+  "country": "IE",
+  "top": "celticfolk",
+  "next": [
+   "folkrev",
+   "musichall"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "celticfolk",
+   "next": [
+    "folkrev",
+    "musichall"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_c8xk0t346n",
+  "artist": "Herman's Hermits",
+  "title": "I'm into Something Good",
+  "year": 1964,
+  "country": "IE",
+  "top": "britbeat",
+  "next": [
+   "rocknroll",
+   "musichall"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "britbeat",
+   "next": [
+    "rocknroll",
+    "musichall"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_hpd8nwttp2",
+  "artist": "Art Garfunkel",
+  "title": "Bright Eyes",
+  "year": 1979,
+  "country": "IE",
+  "top": "softrock",
+  "next": [
+   "folkrev",
+   "tinpan"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "folkrev",
+    "tinpan"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "softrock",
+   "next": [
+    "folkrev",
+    "europop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_7sv47n82ec",
+  "artist": "Richie Kavanagh",
+  "title": "Aon Focal Eile",
+  "year": 1996,
+  "country": "IE",
+  "top": "irishshow",
+  "next": [
+   "celticfolk",
+   "country"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "irishshow",
+   "next": [
+    "celticfolk",
+    "humppa"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Irish-language novelty pop; judged from name and year."
+  },
+  "second": {
+   "top": "irishshow",
+   "next": [
+    "celticdance",
+    "schlager"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Irish novelty pop judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Richie_Kavanagh",
+   "quote": "Genres Country and Irish Comedy novelty",
+   "note": "Richie Kavanagh's genres are listed as country and Irish, comedy and novelty; 'Aon Focal Eile' was his 1996 number one. Country and Irish comes out of the showband scene, the closest genre we have.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_m455qz7dgc",
+  "artist": "Westlife",
+  "title": "Uptown Girl",
+  "year": 2001,
+  "country": "IE",
+  "top": "teenpop",
+  "next": [
+   "europop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "teenpop",
+   "next": [
+    "europop",
+    "dancepop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_9sfnfvdj0s",
+  "artist": "The Pogues featuring Kirsty MacColl",
+  "title": "Fairytale of New York",
+  "year": 2023,
+  "country": "IE",
+  "top": "celticfolk",
+  "next": [
+   "folkrev",
+   "postpunk"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "celticfolk",
+   "next": [
+    "folkrev",
+    "postpunk"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_bmam3nftw2",
+  "artist": "Lata Mangeshkar",
+  "title": "Aayega Aanewala",
+  "year": 1949,
+  "country": "IN",
+  "top": "filmi",
+  "next": [
+   "ghazal",
+   "hindustani"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "filmi",
+   "next": [
+    "ghazal",
+    "hindustani"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_z4pabdvpfx",
+  "artist": "Manna Dey",
+  "title": "Manasa Maine Varu",
+  "year": 1965,
+  "country": "IN",
+  "top": "filmi",
+  "next": [
+   "tamilfilm",
+   "bengalisong"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "filmi",
+   "next": [
+    "tamilfilm",
+    "bengalisong"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Malayalam film song; no Malayalam film genre, filmi is nearest."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_j8732ckha3",
+  "artist": "Kavita Krishnamurthy",
+  "title": "Hawa Hawai",
+  "year": 1987,
+  "country": "IN",
+  "top": "filmi",
+  "next": [
+   "disco",
+   "indianpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "filmi",
+   "next": [
+    "disco",
+    "indianpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_r7gah2nc50",
+  "artist": "Alisha Chinai, Shankar Mahadevan & Javed Ali",
+  "title": "Kajra Re",
+  "year": 2005,
+  "country": "IN",
+  "top": "filmi",
+  "next": [
+   "dancepop",
+   "indianpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "filmi",
+   "next": [
+    "dancepop",
+    "indianpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_dh5pwdy0md",
+  "artist": "Arijit Singh & Shilpa Rao",
+  "title": "Tum Kya Mile",
+  "year": 2023,
+  "country": "IN",
+  "top": "filmi",
+  "next": [
+   "indianpop",
+   "ghazal"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "filmi",
+   "next": [
+    "indianpop",
+    "ghazal"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_rnpddbya99",
+  "artist": "غلامحسین بنان (Gholam-Hossein Banan)",
+  "title": "ای ایران (Ey Iran)",
+  "year": 1944,
+  "country": "IR",
+  "top": "persian",
+  "next": [
+   "iranpop",
+   "romantic"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "persian",
+   "next": [
+    "iranpop",
+    "romantic"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_c11xfeyzgd",
+  "artist": "فرهاد (Farhad)",
+  "title": "مرد تنها (Mard-e Tanha)",
+  "year": 1969,
+  "country": "IR",
+  "top": "iranpop",
+  "next": [
+   "iranianrock",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "iranpop",
+   "next": [
+    "iranianrock",
+    "folkrev"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "iranpop",
+   "next": [
+    "iranianrock",
+    "psych"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_0gndf7xanj",
+  "artist": "داریوش (Dariush)",
+  "title": "فریاد زیر آب (Faryad Zire Ab)",
+  "year": 1977,
+  "country": "IR",
+  "top": "iranpop",
+  "next": [
+   "softrock",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "iranpop",
+   "next": [
+    "softrock",
+    "folkrev"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_fcyy8ajf6e",
+  "artist": "ابی (Ebi)",
+  "title": "اتل متل (Atal Matal)",
+  "year": 1994,
+  "country": "IR",
+  "top": "iranpop",
+  "next": [
+   "synthpop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "iranpop",
+   "next": [
+    "synthpop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Iranian diaspora pop; judged from names and year."
+  },
+  "second": {
+   "top": "iranpop",
+   "next": [
+    "synthpop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Iranian diaspora pop judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Ebi",
+   "quote": "is an Iranian pop singer who first started his career in Tehran",
+   "note": "Ebi is an Iranian pop singer; 'Atal Matal' (1994) is listed among his songs and is diaspora Persian pop.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_1e6pxb7nkp",
+  "artist": "سیروان خسروی (Sirvan Khosravi)",
+  "title": "ساعت ۹ (Saat-e 9)",
+  "year": 2009,
+  "country": "IR",
+  "top": "iranpop",
+  "next": [
+   "synthpop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "iranpop",
+   "next": [
+    "dancepop",
+    "turkpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Iranian pop; judged from names and year."
+  },
+  "second": {
+   "top": "iranpop",
+   "next": [
+    "kurdish",
+    "turkpop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://fa.wikipedia.org/wiki/سیروان_خسروی",
+   "quote": "آهنگساز، تنظیم‌کننده، خواننده پاپ، راک و موسیقی الکترونیک و بازیگر اهل ایران است",
+   "note": "Sirvan Khosravi is described as a singer of pop, rock and electronic music; 'Saat-e 9' is the title song of his 2009 album. Iranian pop.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_dz2kebxk4x",
+  "artist": "علی یاسینی (Ali Yasini)",
+  "title": "بهتر از منه (Behtar Az Mane)",
+  "year": 2021,
+  "country": "IR",
+  "top": "iranpop",
+  "next": [
+   "altrnb",
+   "iranianhiphop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "iranpop",
+   "next": [
+    "altrnb",
+    "iranianhiphop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Iranian pop; judged from names and year."
+  },
+  "second": {
+   "top": "iranpop",
+   "next": [
+    "iranianhiphop",
+    "trapsoul"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://fa.wikipedia.org/wiki/علی_یاسینی",
+   "quote": "خواننده، ترانه‌سرا و آهنگساز و تنظیم کننده موسیقی پاپ ایرانی است",
+   "note": "Ali Yasini is described as a singer, songwriter and arranger of Iranian pop; 'Behtar Az Mane' is listed among his songs.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_49gpm12p6b",
+  "artist": "Quartetto Cetra",
+  "title": "Nella vecchia fattoria",
+  "year": 1949,
+  "country": "IT",
+  "top": "canzone",
+  "next": [
+   "swing",
+   "tinpan"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "canzone",
+   "next": [
+    "swing",
+    "tinpan"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_x58yxw54tz",
+  "artist": "Rocco Granata",
+  "title": "Marina",
+  "year": 1960,
+  "country": "IT",
+  "top": "canzone",
+  "next": [
+   "schlager",
+   "levenslied"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "canzone",
+   "next": [
+    "schlager",
+    "levenslied"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Italian-language pop hit of the Belgian-Italian singer."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_txhg1k0wtg",
+  "artist": "Luis Miguel",
+  "title": "Noi, ragazzi di oggi",
+  "year": 1985,
+  "country": "IT",
+  "top": "canzone",
+  "next": [
+   "balada",
+   "latinpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "canzone",
+   "next": [
+    "balada",
+    "latinpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Italian-language sung pop ballad of the 1980s."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_s9df3mb5hb",
+  "artist": "Gianna Nannini and Giorgia",
+  "title": "Salvami",
+  "year": 2009,
+  "country": "IT",
+  "top": "canzone",
+  "next": [
+   "softrock",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "canzone",
+   "next": [
+    "softrock",
+    "dancepop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Italian pop-rock duet ballad."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_td51ed1arm",
+  "artist": "Luchè featuring Geolier",
+  "title": "Ginevra",
+  "year": 2025,
+  "country": "IT",
+  "top": "italianhiphop",
+  "next": [
+   "moderntrap",
+   "trap"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "italianhiphop",
+   "next": [
+    "moderntrap",
+    "trap"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Neapolitan rap collaboration of the 2020s."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_15pqhebmt1",
+  "artist": "Wynonie Harris",
+  "title": "Good Rocking Tonight",
+  "year": 1948,
+  "country": "JM",
+  "top": "rnb",
+  "next": [
+   "rocknroll",
+   "blues"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "rnb",
+   "next": [
+    "rocknroll",
+    "blues"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Jump blues, a root of rock and roll."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_86pys464n2",
+  "artist": "Desmond Dekker",
+  "title": "007 (Shanty Town)",
+  "year": 1967,
+  "country": "JM",
+  "top": "rocksteady",
+  "next": [
+   "ska",
+   "reggae"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "rocksteady",
+   "next": [
+    "ska",
+    "reggae"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Classic rocksteady."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_tyaf237krb",
+  "artist": "Ken Boothe",
+  "title": "Everything I Own",
+  "year": 1974,
+  "country": "JM",
+  "top": "reggae",
+  "next": [
+   "loversrock",
+   "soulpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "reggae",
+   "next": [
+    "loversrock",
+    "soulpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Reggae soul cover, lovers-rock feel."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_e5wrngr3jg",
+  "artist": "Garnett Silk",
+  "title": "Hello Mama Africa",
+  "year": 1993,
+  "country": "JM",
+  "top": "reggae",
+  "next": [
+   "dancehall",
+   "loversrock"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "reggae",
+   "next": [
+    "dancehall",
+    "loversrock"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Roots reggae singjay-era ballad."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_wae3mg2wyz",
+  "artist": "Vybz Kartel",
+  "title": "Romping Shop",
+  "year": 2009,
+  "country": "JM",
+  "top": "dancehall",
+  "next": [
+   "reggae",
+   "trap"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "dancehall",
+   "next": [
+    "reggae",
+    "trap"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Dancehall."
+  },
+  "second": {
+   "top": "dancehall",
+   "next": [
+    "reggae",
+    "poprap"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_6t4xwrq9t6",
+  "artist": "Skeng",
+  "title": "Gvnman Shift",
+  "year": 2021,
+  "country": "JM",
+  "top": "dancehall",
+  "next": [
+   "ukdrill",
+   "trap"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "dancehall",
+   "next": [
+    "ukdrill",
+    "trap"
+   ],
+   "confidence": "high",
+   "known": "no",
+   "none_fits": false,
+   "why": "Modern dancehall."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_jmth988xb3",
+  "artist": "藤山一郎",
+  "title": "長崎の鐘 (Nagasaki no Kane)",
+  "year": 1949,
+  "country": "JP",
+  "top": "kayokyoku",
+  "next": [
+   "shokaandgunka",
+   "enka"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "kayokyoku",
+   "next": [
+    "shokaandgunka",
+    "enka"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Postwar kayokyoku ballad."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_mbmas86bd3",
+  "artist": "Mari Watanabe",
+  "title": "Tokyo Dodonpa Musume",
+  "year": 1961,
+  "country": "JP",
+  "top": "kayokyoku",
+  "next": [
+   "enka",
+   "jazz"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "kayokyoku",
+   "next": [
+    "enka",
+    "jazz"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Early 1960s Japanese pop song judged from names and year."
+  },
+  "second": {
+   "top": "kayokyoku",
+   "next": [
+    "swing",
+    "enka"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_q7bafjkpxq",
+  "artist": "Kentaro Shimizu",
+  "title": "Kaeranai / Koibitoyo",
+  "year": 1977,
+  "country": "JP",
+  "top": "kayokyoku",
+  "next": [
+   "newmusic",
+   "enka"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "kayokyoku",
+   "next": [
+    "enka",
+    "newmusic"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; 1970s Japanese popular song."
+  },
+  "second": {
+   "top": "kayokyoku",
+   "next": [
+    "enka",
+    "newmusic"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Japanese 1970s song judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://ja.wikipedia.org/wiki/帰らない/恋人よ",
+   "quote": "ジャンル 歌謡曲",
+   "note": "Kentaro Shimizu's 1977 double A-side single, an Oricon number one; the page's infobox gives its genre as kayōkyoku (歌謡曲). The quote is the infobox's genre row.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_0046xc4xar",
+  "artist": "Speed",
+  "title": "Alive",
+  "year": 1998,
+  "country": "JP",
+  "top": "jpop",
+  "next": [
+   "dancepop",
+   "eurobeatandparapar"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "jpop",
+   "next": [
+    "dancepop",
+    "eurobeatandparapar"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Late-90s idol J-pop."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_phed6ms1mk",
+  "artist": "慎吾ママ (Shingo Mama)",
+  "title": "慎吾ママのおはロック (Shingo Mama no Oha Rock)",
+  "year": 2000,
+  "country": "JP",
+  "top": "jpop",
+  "next": [
+   "doyo",
+   "anison"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "jpop",
+   "next": [
+    "doyo",
+    "anison"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Novelty kids' pop by a TV character."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_mzh8m1hqfx",
+  "artist": "≒Joy",
+  "title": "Taiikukan Disco",
+  "year": 2024,
+  "country": "JP",
+  "top": "jpop",
+  "next": [
+   "disco",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "jpop",
+   "next": [
+    "citypop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; idol disco-pop."
+  },
+  "second": {
+   "top": "jpop",
+   "next": [
+    "disco",
+    "citypop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://ja.wikipedia.org/wiki/体育館ディスコ",
+   "quote": "日本の女性アイドルグループ・≒JOYの楽曲",
+   "note": "Debut single (2024) of the Japanese idol group ≒JOY; the page's infobox gives its genre as J-POP. Idol pop with a disco theme.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_5vjx5f2r9m",
+  "artist": "고운봉",
+  "title": "선창 (Seonchang)",
+  "year": 1941,
+  "country": "KR",
+  "top": "trot",
+  "next": [
+   "koreanminyo",
+   "changga"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "trot",
+   "next": [
+    "koreanminyo",
+    "changga"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Prewar trot."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_zcdbgq8mqa",
+  "artist": "나훈아",
+  "title": "사랑은 눈물의 씨앗 (Sarangeun nunmurui ssiat)",
+  "year": 1969,
+  "country": "KR",
+  "top": "trot",
+  "next": [
+   "koreanballad",
+   "kayokyoku"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "trot",
+   "next": [
+    "koreanballad",
+    "kayokyoku"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Trot."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_ncem5asvmx",
+  "artist": "나훈아",
+  "title": "고향역 (Gohyangyeok)",
+  "year": 1972,
+  "country": "KR",
+  "top": "trot",
+  "next": [
+   "koreanballad",
+   "koreanminyo"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "trot",
+   "next": [
+    "koreanballad",
+    "koreanminyo"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Trot."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_1ny4styqd9",
+  "artist": "서태지와 아이들",
+  "title": "하여가 (Hayeoga)",
+  "year": 1993,
+  "country": "KR",
+  "top": "kpop",
+  "next": [
+   "koreanhiphop",
+   "koreanrock"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "kpop",
+   "next": [
+    "koreanhiphop",
+    "koreanrock"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Early K-pop rap-rock fusion."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_rp8ab4cqf5",
+  "artist": "임창정 (Im Chang-jung)",
+  "title": "소주 한 잔 (A Glass of Soju)",
+  "year": 2003,
+  "country": "KR",
+  "top": "koreanballad",
+  "next": [
+   "trot",
+   "kpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "koreanballad",
+   "next": [
+    "trot",
+    "kpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Sentimental Korean ballad."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_qy1y740m4d",
+  "artist": "imase",
+  "title": "NIGHT DANCER",
+  "year": 2022,
+  "country": "KR",
+  "top": "jpop",
+  "next": [
+   "citypop",
+   "synthrevival"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "jpop",
+   "next": [
+    "citypop",
+    "synthrevival"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Modern J-pop with city-pop flavour."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_87cssgbsk8",
+  "artist": "Fernando Fernández",
+  "title": "Ya nada soy",
+  "year": 1948,
+  "country": "MX",
+  "top": "mexbolero",
+  "next": [
+   "mariachi",
+   "bolero"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "mexbolero",
+   "next": [
+    "mariachi",
+    "bolero"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Mexican romantic song of the 1940s."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_00xxfejafy",
+  "artist": "Marco Antonio Vázquez",
+  "title": "Te vi llorando",
+  "year": 1969,
+  "country": "MX",
+  "top": "mexbolero",
+  "next": [
+   "balada",
+   "mariachi"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "mariachi",
+   "next": [
+    "mexbolero",
+    "balada"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; Mexican romantic ranchera or ballad."
+  },
+  "second": {
+   "top": "mariachi",
+   "next": [
+    "mexbolero",
+    "grupera"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://frontera.library.ucla.edu/recordings/te-vi-llorando-0",
+   "quote": "Composer Vazquez, Marco Antonio Genre Bolero",
+   "note": "Marco Antonio Vázquez wrote and recorded 'Te vi llorando'; the Frontera archive lists covers of it as bolero (one cover as rock). His own recording carries no genre there, so bolero is taken from the covers.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_zv8z0k6zk2",
+  "artist": "Dave Maclean/Grupo Yndio",
+  "title": "¿Por qué nos dijimos adiós?",
+  "year": 1975,
+  "country": "MX",
+  "top": "balada",
+  "next": [
+   "grupera",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "balada",
+   "next": [
+    "grupera",
+    "mexbolero"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; Spanish-language ballad."
+  },
+  "second": {
+   "top": "balada",
+   "next": [
+    "softrock",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Mexican 1970s soft ballad judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://es.wikipedia.org/wiki/Grupo_Yndio",
+   "quote": "A finales de ese año graban \"Porque nos dijimos adiós\" éxito que consolidó al Grupo Yndio",
+   "note": "Grupo Yndio's breakthrough hit, recorded in 1974; the page gives the group's style as grupero and romantic ballad (balada romántica). A soft romantic ballad, so balada.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_b7p45dty6x",
+  "artist": "Elvis Crespo",
+  "title": "Suavemente",
+  "year": 1998,
+  "country": "MX",
+  "top": "merengue",
+  "next": [
+   "salsa",
+   "latinpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "merengue",
+   "next": [
+    "salsa",
+    "latinpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Merengue."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_fmeh0g51k3",
+  "artist": "The Last Goodnight",
+  "title": "Pictures of You",
+  "year": 2008,
+  "country": "MX",
+  "top": "softrock",
+  "next": [
+   "grunge",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "grunge",
+    "dancepop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Pop-rock ballad."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_4tsbxh2tze",
+  "artist": "Bad Bunny featuring Ñengo Flow and Jowell & Randy",
+  "title": "Safaera",
+  "year": 2020,
+  "country": "MX",
+  "top": "reggaeton",
+  "next": [
+   "latintrap",
+   "dembow"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "dembow"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Reggaeton."
+  },
+  "second": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "dembow"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_f66cnb4vtg",
+  "artist": "The Seekers",
+  "title": "A World of Our Own",
+  "year": 1965,
+  "country": "MY",
+  "top": "folkrev",
+  "next": [
+   "britbeat",
+   "celticfolk"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "folkrev",
+   "next": [
+    "britbeat",
+    "celticfolk"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Folk-pop of The Seekers."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_yxp0y3j1se",
+  "artist": "Blackpink",
+  "title": "Pink Venom",
+  "year": 2022,
+  "country": "MY",
+  "top": "kpop",
+  "next": [
+   "trap",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "kpop",
+   "next": [
+    "trap",
+    "dancepop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "K-pop."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_n7ez7vdjk9",
+  "artist": "The Seekers",
+  "title": "I'll Never Find Another You",
+  "year": 1965,
+  "country": "MY",
+  "top": "folkrev",
+  "next": [
+   "softrock",
+   "britbeat"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "folkrev",
+   "next": [
+    "softrock",
+    "britbeat"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Folk-pop of The Seekers."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_vqsshjjc60",
+  "artist": "Fifty Fifty",
+  "title": "Cupid",
+  "year": 2023,
+  "country": "MY",
+  "top": "kpop",
+  "next": [
+   "dancepop",
+   "altpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "kpop",
+   "next": [
+    "dancepop",
+    "altpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "K-pop."
+  },
+  "second": {
+   "top": "kpop",
+   "next": [
+    "dancepop",
+    "altpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_71th0aj8m8",
+  "artist": "Naomi & The Boys",
+  "title": "It's All Over",
+  "year": 1965,
+  "country": "MY",
+  "top": "britbeat",
+  "next": [
+   "malaypop",
+   "garage"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "malaypop",
+   "next": [
+    "britbeat",
+    "garage"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; 1960s Malay or Singapore pop yeh-yeh."
+  },
+  "second": {
+   "top": "malaypop",
+   "next": [
+    "britbeat",
+    "groupsounds"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://singapore60smusic.blogspot.com/2018/06/alphonso-soosay-memories-of-naomi-boys.html",
+   "quote": "The Country-Rock and Folk-Rock influenced style associated with the mid half of 1960’s Rock Music",
+   "note": "Naomi & The Boys were an English-singing Singapore beat group; 'It's All Over' (1965, Philips) was their first original hit. The band's percussionist describes that scene as country-rock and folk-rock influenced 1960s rock. English-language beat, not Malay-language pop yeh-yeh.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_f94297p213",
+  "artist": "Tunde King",
+  "title": "Oba Oyinbo",
+  "year": 1937,
+  "country": "NG",
+  "top": "juju",
+  "next": [
+   "palmwine",
+   "highlife"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "juju",
+   "next": [
+    "palmwine",
+    "highlife"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Prewar Yoruba popular song."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_pjbw18mw87",
+  "artist": "Victor Olaiya",
+  "title": "Omo Pupa",
+  "year": "1960s",
+  "country": "NG",
+  "top": "highlife",
+  "next": [
+   "juju",
+   "afrobeat"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "highlife",
+   "next": [
+    "juju",
+    "afrobeat"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Highlife."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_qgr0ans9zk",
+  "artist": "Sikiru Ayinde Barrister",
+  "title": "Ori Mi Ewo Ni Nse",
+  "year": 1975,
+  "country": "NG",
+  "top": "fuji",
+  "next": [
+   "apala",
+   "juju"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "fuji",
+   "next": [
+    "apala",
+    "juju"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Fuji."
+  },
+  "second": {
+   "top": "fuji",
+   "next": [
+    "apala",
+    "juju"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_7kd5avncnc",
+  "artist": "Lorine Okotie",
+  "title": "Love Medicine",
+  "year": 1990,
+  "country": "NG",
+  "top": "contemporarychrist",
+  "next": [
+   "gospel",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "rnb",
+    "softrock"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; 1990 pop or R&B."
+  },
+  "second": {
+   "top": "dancepop",
+   "next": [
+    "hiphopsoul",
+    "soul"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Nigerian 1990 pop judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://archivi.ng/the-archivist/stories/issue-4/nigerian-creators-history/lorine-okotie",
+   "quote": "she introduced a sound that blended Gospel with Pop and Soul",
+   "note": "Love Medicine (1990) was Lorine Okotie's breakthrough album and title track, gospel blended with pop and soul, which is contemporary Christian pop rather than secular dance-pop.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_464kn316hm",
+  "artist": "50 Cent",
+  "title": "In da Club",
+  "year": 2003,
+  "country": "NG",
+  "top": "poprap",
+  "next": [
+   "gangsta",
+   "southern"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "poprap",
+   "next": [
+    "gangsta",
+    "southern"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Pop-rap hit."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_4z3entzsv7",
+  "artist": "Bnxn and Sarz",
+  "title": "Back Outside",
+  "year": 2026,
+  "country": "NG",
+  "top": "afrobeats",
+  "next": [
+   "afrohouse",
+   "amapiano"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "afrobeats",
+   "next": [
+    "afrohouse",
+    "amapiano"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Modern Nigerian afrobeats."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_gezbxveaxf",
+  "artist": "Nelly Verschuur",
+  "title": "Diep in mijn hart",
+  "year": 1943,
+  "country": "NL",
+  "top": "levenslied",
+  "next": [
+   "musichall",
+   "schlager"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "levenslied",
+   "next": [
+    "musichall",
+    "schlager"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Wartime Dutch song."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_zya2evwwbm",
+  "artist": "Toon Hermans",
+  "title": "Mien waar is mijn feestneus",
+  "year": 1968,
+  "country": "NL",
+  "top": "levenslied",
+  "next": [
+   "musichall",
+   "schlager"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "levenslied",
+   "next": [
+    "musichall",
+    "schlager"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Dutch comic cabaret song."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_kcspcb7xs5",
+  "artist": "Barry & Eileen",
+  "title": "If You Go",
+  "year": 1975,
+  "country": "NL",
+  "top": "europop",
+  "next": [
+   "varietefrancaise",
+   "schlager"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "schlager",
+   "next": [
+    "softrock",
+    "europop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; light pop duo."
+  },
+  "second": {
+   "top": "levenslied",
+   "next": [
+    "schlager",
+    "softrock"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Dutch duo judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://nl.wikipedia.org/wiki/Tu_t'en_vas",
+   "quote": "In 1975 bracht het duo Barry & Eileen een Engelstalige versie met de titel \"If You Go\" uit",
+   "note": "English version by the British pop duo Barry & Eileen of Alain Barrière and Noëlle Cordier's French duet 'Tu t'en vas', a hit in the Netherlands and Flanders in 1975. Mid-1970s European light-pop duet; not Dutch levenslied.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_hrdrycg0g8",
+  "artist": "Coolio feat. L.V.",
+  "title": "Gangsta's Paradise",
+  "year": 1995,
+  "country": "NL",
+  "top": "gangsta",
+  "next": [
+   "gfunk",
+   "conscious"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "gangsta",
+   "next": [
+    "gfunk",
+    "conscious"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Rap with G-funk feel."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_czfrp5arz5",
+  "artist": "Madonna",
+  "title": "Give It 2 Me",
+  "year": 2008,
+  "country": "NL",
+  "top": "dancepop",
+  "next": [
+   "electropop",
+   "edmpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "electropop",
+    "edmpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Dance-pop."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_s2deacz08e",
+  "artist": "S10",
+  "title": "De diepte",
+  "year": 2022,
+  "country": "NL",
+  "top": "altpop",
+  "next": [
+   "europop",
+   "electropop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "altpop",
+   "next": [
+    "europop",
+    "electropop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Dutch Eurovision ballad."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_yvd1y9m5nq",
+  "artist": "Kurt Foss & Reidar Bøe",
+  "title": "Fantomene",
+  "year": 1949,
+  "country": "NO",
+  "top": "svvisa",
+  "next": [
+   "musichall",
+   "schlager"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "musichall",
+   "next": [
+    "svvisa",
+    "tinpan"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; Norwegian comic revue duo."
+  },
+  "second": {
+   "top": "musichall",
+   "next": [
+    "tinpan",
+    "svvisa"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Norwegian 1949 light duo song judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://no.wikipedia.org/wiki/Radiofantomene_(1950-årene)",
+   "quote": "Disse to leverte en rekke radioschlãgere i 1950-årene",
+   "note": "Kurt Foss and Reidar Bøe were the Bergen revue duo Radiofantomene, who made radio schlagers and comic songs. Nothing describes 'Fantomene' itself; Nordic visa and schlager fits better than music hall.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_5nqgxchv16",
+  "artist": "Wenche Myhre",
+  "title": "La meg være ung",
+  "year": 1964,
+  "country": "NO",
+  "top": "schlager",
+  "next": [
+   "svvisa",
+   "yeye"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "schlager",
+   "next": [
+    "svvisa",
+    "yeye"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Norwegian schlager."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_011exjkhdd",
+  "artist": "Gro Anita Schønn",
+  "title": "En enkel sang om frihet",
+  "year": 1970,
+  "country": "NO",
+  "top": "svvisa",
+  "next": [
+   "folkrev",
+   "europop"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "folkrev",
+   "next": [
+    "svvisa",
+    "nuevacancion"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; Scandinavian song of freedom."
+  },
+  "second": {
+   "top": "svvisa",
+   "next": [
+    "europop",
+    "folkrev"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Norwegian 1970 light song judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://no.wikipedia.org/wiki/Gro_Anita_Schønn",
+   "quote": "Hun fikk i 1970-årene flere hits med norskspråklige versjoner av utenlandske hitsingler",
+   "note": "Norwegian version of Bobby Darin's 'A Simple Song of Freedom' by pop singer and Melodi Grand Prix entrant Gro Anita Schønn, a number one in Norway. The sound is not described; Nordic light pop, with the folk original as second choice.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_490wy502hs",
+  "artist": "Vengaboys",
+  "title": "Boom, Boom, Boom, Boom",
+  "year": 1999,
+  "country": "NO",
+  "top": "eurodance",
+  "next": [
+   "dancepop",
+   "italodance"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "eurodance",
+   "next": [
+    "dancepop",
+    "italodance"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Eurodance."
+  },
+  "second": {
+   "top": "eurodance",
+   "next": [
+    "dancepop",
+    "italodance"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_hkv3hg9kt1",
+  "artist": "MGMT",
+  "title": "Kids",
+  "year": 2008,
+  "country": "NO",
+  "top": "synthrevival",
+  "next": [
+   "postpunk",
+   "electropop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "synthrevival",
+   "next": [
+    "postpunk",
+    "electropop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Indie synth-pop."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_heywyr2wg5",
+  "artist": "Undergrunn",
+  "title": "Tenke sjæl",
+  "year": 2024,
+  "country": "NO",
+  "top": "melodic",
+  "next": [
+   "poprap",
+   "moderntrap"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "melodic",
+   "next": [
+    "poprap",
+    "moderntrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Unknown Norwegian-language act; guessing a melodic rap-pop sound."
+  },
+  "second": {
+   "top": "altpop",
+   "next": [
+    "synthrevival",
+    "postpunk"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Norwegian-language pop judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://no.wikipedia.org/wiki/Undergrunn_(musikkgruppe)",
+   "quote": "er en norsk rapgruppe fra Oslo",
+   "note": "Undergrunn is an Oslo rap group (Spellemann of the Year 2023). The page does not describe 'Tenke sjæl'; melodic rap is judged from their known style, not alt-pop.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_yrmt5ht8bk",
+  "artist": "Shelley Fabares",
+  "title": "Johnny Angel",
+  "year": 1962,
+  "country": "NZ",
+  "top": "doowop",
+  "next": [
+   "softrock",
+   "rocknroll"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "doowop",
+   "next": [
+    "softrock",
+    "rocknroll"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Early-60s teen pop ballad with girl-group backing."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_rrcxqd39wq",
+  "artist": "Neil Diamond",
+  "title": "Cracklin' Rosie",
+  "year": 1970,
+  "country": "NZ",
+  "top": "softrock",
+  "next": [
+   "folkrev",
+   "countrypop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "folkrev",
+    "countrypop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_9dj6cjwysq",
+  "artist": "Mr. Big",
+  "title": "To Be with You",
+  "year": 1992,
+  "country": "NZ",
+  "top": "softrock",
+  "next": [
+   "glammetal",
+   "countrypop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "glammetal",
+    "countrypop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Acoustic power ballad."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_1e0ntcahf8",
+  "artist": "Peter & Gordon",
+  "title": "Lady Godiva",
+  "year": 1966,
+  "country": "NZ",
+  "top": "britbeat",
+  "next": [
+   "musichall",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "britbeat",
+   "next": [
+    "musichall",
+    "folkrev"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "britbeat",
+   "next": [
+    "folkrev",
+    "softrock"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_3b20ypnfh3",
+  "artist": "The Mixtures",
+  "title": "The Pushbike Song",
+  "year": 1971,
+  "country": "NZ",
+  "top": "britbeat",
+  "next": [
+   "softrock",
+   "glamrock"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "britbeat",
+    "musichall"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Light 1970-ish pop-rock novelty; genre uncertain."
+  },
+  "second": {
+   "top": "softrock",
+   "next": [
+    "britbeat",
+    "glamrock"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false
+  },
+  "none_fits": true,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/The_Pushbike_Song",
+   "quote": "the song is essentially Mungo Jerry's \"In the Summertime\" with similar but different lyrics",
+   "note": "1970 hit by the Australian pop group The Mixtures, listed as bubblegum pop and modelled on Mungo Jerry's jug-band 'In the Summertime'. We have no bubblegum or jug-band pop genre (our 'bubblegum' is South African township pop); British beat is the nearest.",
+   "missing": "bubblegum / jug-band good-time pop (late 1960s to early 1970s)"
+  }
+ },
+ {
+  "song": "s_gffc0zbpmf",
+  "artist": "Shawn Mendes and Camila Cabello",
+  "title": "Señorita",
+  "year": 2019,
+  "country": "PA",
+  "top": "dancepop",
+  "next": [
+   "latinpop",
+   "teenpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "latinpop",
+    "teenpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_qzkvrhzmz6",
+  "artist": "Myke Towers",
+  "title": "Diosa",
+  "year": 2020,
+  "country": "PA",
+  "top": "latintrap",
+  "next": [
+   "reggaeton",
+   "latinpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "latintrap",
+   "next": [
+    "reggaeton",
+    "latinpop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Likely Puerto Rican trap-reggaeton from the year and artist."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_1drzya220z",
+  "artist": "Maluma featuring Becky G and Anitta",
+  "title": "Mala Mía (Remix)",
+  "year": 2018,
+  "country": "PA",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_5gdv0h53wr",
+  "artist": "Emil and Ir Sais",
+  "title": "Así No Vale",
+  "year": 2022,
+  "country": "PA",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "kizomba"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "latintrap",
+   "next": [
+    "reggaeton",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year only."
+  },
+  "second": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from name and year; Panamanian urban pop."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://diariocorreo.pe/espectaculos/emil-supero-los-dos-millones-de-reproducciones-con-el-videoclip-de-asi-no-vale-su-tema-con-ir-sais-farandula-nndc-noticia/",
+   "quote": "Con una primera base de la pista que mezcla cumbia, kizomba y géneros urbanos",
+   "note": "Collaboration between the Peruvian singer Emil and the Dutch artist Ir Sais (2022), on a track that mixes cumbia, kizomba and urban styles: Latin pop rather than trap. The article calls Emil Peruvian, though our record says Panama.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_4c84f1q385",
+  "artist": "Silvestre Dangond and Maluma",
+  "title": "Vivir Bailando",
+  "year": 2019,
+  "country": "PA",
+  "top": "vallenato",
+  "next": [
+   "latinpop",
+   "reggaeton"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "vallenato",
+   "next": [
+    "latinpop",
+    "reggaeton"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_2r9b1yqmbz",
+  "artist": "Prince Royce and Maria Becerra",
+  "title": "Te Espero",
+  "year": 2022,
+  "country": "PA",
+  "top": "bachata",
+  "next": [
+   "latinpop",
+   "reggaeton"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "bachata",
+   "next": [
+    "latinpop",
+    "reggaeton"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_3knpdq3ept",
+  "artist": "Tulio Enrique León/Lucho Macedo",
+  "title": "Ron y Tabaco",
+  "year": 1965,
+  "country": "PE",
+  "top": "cumbia",
+  "next": [
+   "chicha",
+   "mexcumbia"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "bolero",
+   "next": [
+    "valscriollo",
+    "mambo"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "1960s Latin song, probably a bolero; judged from names and year."
+  },
+  "second": {
+   "top": "bolero",
+   "next": [
+    "valscriollo",
+    "balada"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; romantic song of the mid-1960s."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://es.wikipedia.org/wiki/Tulio_Enrique_León",
+   "quote": "Éxitos como La pollera amarilla, Ron y tabaco, El cable submarino",
+   "note": "'Ron y tabaco' is one of the hits of the Venezuelan keyboard player Tulio Enrique León, whose page puts him under Venezuelan cumbia groups; Lucho Macedo also led a cumbia orchestra. A cumbia, not a bolero.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_31abvah2pz",
+  "artist": "Edoardo Vianello",
+  "title": "Mira como me balanceo (Guarda come dondolo)",
+  "year": 1964,
+  "country": "PE",
+  "top": "canzone",
+  "next": [
+   "surfmusic",
+   "rocknroll"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "canzone",
+   "next": [
+    "surfmusic",
+    "rocknroll"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Italian summer beat-pop hit."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_wb715smxg8",
+  "artist": "Pérez Prado/Enrique Lynch/Carlos Pickling",
+  "title": "Limena",
+  "year": 1964,
+  "country": "PE",
+  "top": "mambo",
+  "next": [
+   "valscriollo",
+   "afrocubanjazz"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "mambo",
+   "next": [
+    "valscriollo",
+    "afrocubanjazz"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Prado's mambo treatment of a Peruvian waltz title."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_zjpzs5fnny",
+  "artist": "Sonia López",
+  "title": "El Ladrón",
+  "year": 1963,
+  "country": "PE",
+  "top": "porro",
+  "next": [
+   "mexcumbia",
+   "bolero"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "bolero",
+   "next": [
+    "valscriollo",
+    "mariachi"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year only."
+  },
+  "second": {
+   "top": "valscriollo",
+   "next": [
+    "bolero",
+    "mariachi"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from names and year; Peruvian singer of the early 1960s."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://frontera.library.ucla.edu/recordings/el-ladron-1",
+   "quote": "Genre Porro Accompaniment vocal: Sonia Lopez",
+   "note": "'El Ladrón' is La Sonora Santanera's record with Sonia López singing (Columbia 45); the Frontera archive gives its genre as porro. López is Mexican, though our record says Peru.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_1e9n093gg9",
+  "artist": "Leo Dan",
+  "title": "Fanny",
+  "year": 1964,
+  "country": "PE",
+  "top": "nuevaola",
+  "next": [
+   "balada",
+   "rocknroll"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "nuevaola",
+   "next": [
+    "balada",
+    "rocknroll"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Argentine early-60s romantic pop in the nueva ola mould."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_g4612yt30e",
+  "artist": "Lucho Barrios/Julio Jaramillo/Johnny Farfán",
+  "title": "Rondando Tu Esquina",
+  "year": 1965,
+  "country": "PE",
+  "top": "bolero",
+  "next": [
+   "valscriollo",
+   "pasillo"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "bolero",
+   "next": [
+    "valscriollo",
+    "pasillo"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Sentimental Latin duet-style song of the mid 1960s."
+  },
+  "second": {
+   "top": "bolero",
+   "next": [
+    "valscriollo",
+    "pasillo"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Barrios and Jaramillo were bolero and waltz singers of the 1960s."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_1kt96sjkte",
+  "artist": "Sylvia La Torre",
+  "title": "Dahil Sa Iyo",
+  "year": 1938,
+  "country": "PH",
+  "top": "kundiman",
+  "next": [
+   "harana",
+   "opm"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "kundiman",
+   "next": [
+    "harana",
+    "opm"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_skstk6cagh",
+  "artist": "Pilita Corrales",
+  "title": "A Million Thanks to You",
+  "year": 1963,
+  "country": "PH",
+  "top": "opm",
+  "next": [
+   "tinpan",
+   "kundiman"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "opm",
+   "next": [
+    "tinpan",
+    "kundiman"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Filipino pop ballad of the early 60s; no better period genre in the list."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_bz8vq82a33",
+  "artist": "Kuh Ledesma",
+  "title": "Till I Met You",
+  "year": 1987,
+  "country": "PH",
+  "top": "opm",
+  "next": [
+   "softrock",
+   "balada"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "opm",
+   "next": [
+    "softrock",
+    "balada"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_j6tvgb40v9",
+  "artist": "Mayonnaise",
+  "title": "Jopay",
+  "year": 2004,
+  "country": "PH",
+  "top": "pinoyrock",
+  "next": [
+   "opm",
+   "postpunk"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "pinoyrock",
+   "next": [
+    "opm",
+    "postpunk"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Alt-rock power ballad."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_j9347n40vn",
+  "artist": "Dionela",
+  "title": "Sining (feat. Jay R)",
+  "year": 2024,
+  "country": "PH",
+  "top": "opm",
+  "next": [
+   "ppop",
+   "altpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "opm",
+   "next": [
+    "ppop",
+    "altpop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Recent Filipino pop; judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_tdz7agyxtw",
+  "artist": "Glenn Miller and His Orchestra",
+  "title": "Chattanooga Choo Choo",
+  "year": 1941,
+  "country": "PL",
+  "top": "swing",
+  "next": [
+   "tinpan",
+   "jazz"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "swing",
+   "next": [
+    "tinpan",
+    "jazz"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_r5zqpwvcy5",
+  "artist": "Czerwone Gitary",
+  "title": "Nie zadzieraj nosa",
+  "year": 1966,
+  "country": "PL",
+  "top": "polishrock",
+  "next": [
+   "britbeat",
+   "polishpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "polishrock",
+   "next": [
+    "britbeat",
+    "polishpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_2wwehjgtc0",
+  "artist": "Budka Suflera",
+  "title": "Cień wielkiej góry",
+  "year": 1975,
+  "country": "PL",
+  "top": "polishrock",
+  "next": [
+   "prog",
+   "softrock"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "polishrock",
+   "next": [
+    "prog",
+    "softrock"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_7nxmrn5f2p",
+  "artist": "T.Love",
+  "title": "King",
+  "year": 1997,
+  "country": "PL",
+  "top": "polishrock",
+  "next": [
+   "punk",
+   "postpunk"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "polishrock",
+   "next": [
+    "punk",
+    "postpunk"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_spyv1exbmx",
+  "artist": "Ich Troje",
+  "title": "Keine Grenzen – Żadnych granic",
+  "year": 2003,
+  "country": "PL",
+  "top": "polishpop",
+  "next": [
+   "europop",
+   "eurodance"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "polishpop",
+   "next": [
+    "europop",
+    "eurodance"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "europop",
+   "next": [
+    "polishpop",
+    "eurodance"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Pop-rock Eurovision-style entry."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Ich_Troje",
+   "quote": "is a Polish pop band",
+   "note": "Ich Troje is a Polish pop band; 'Keine Grenzen – Żadnych granic' was their three-language Eurovision 2003 entry, which placed seventh.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_n3k6h98g04",
+  "artist": "Sanah",
+  "title": "Nic dwa razy",
+  "year": 2022,
+  "country": "PL",
+  "top": "polishpop",
+  "next": [
+   "indiefolk",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "polishpop",
+   "next": [
+    "indiefolk",
+    "folkrev"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_w6kkj7rdam",
+  "artist": "Karol G & Nicki Minaj",
+  "title": "Tusa",
+  "year": 2020,
+  "country": "PR",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_shdcgt5pfx",
+  "artist": "J Balvin",
+  "title": "Blanco",
+  "year": 2020,
+  "country": "PR",
+  "top": "reggaeton",
+  "next": [
+   "latintrap",
+   "latinpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "latinpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_ytc10q37vb",
+  "artist": "Natti Natasha & Romeo Santos",
+  "title": "Lo Mejor Version de Mi",
+  "year": 2020,
+  "country": "PR",
+  "top": "bachata",
+  "next": [
+   "latinpop",
+   "reggaeton"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "bachata",
+   "next": [
+    "latinpop",
+    "reggaeton"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Bachata-reggaeton hybrid by Romeo Santos guest; not sure of the recording."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_7c6td6fjmj",
+  "artist": "Nicky Jam & Daddy Yankee",
+  "title": "Muévelo",
+  "year": 2020,
+  "country": "PR",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "dembow"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "dembow"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_t9chr2kys0",
+  "artist": "Daddy Yankee",
+  "title": "Que Tire Pa Lante",
+  "year": 2020,
+  "country": "PR",
+  "top": "salsa",
+  "next": [
+   "reggaeton",
+   "latinpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "salsa",
+   "next": [
+    "reggaeton",
+    "latinpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Salsa-flavoured track from Daddy Yankee."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_c53t9f8rnf",
+  "artist": "Static And Ben El ft Chesca & Pitbull",
+  "title": "Subelo (Further Up)",
+  "year": 2020,
+  "country": "PR",
+  "top": "dancepop",
+  "next": [
+   "reggaeton",
+   "latinpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Israeli dance act with Pitbull; likely reggaeton-pop crossover."
+  },
+  "second": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "dancepop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Israeli pop act with Pitbull; reggaeton-pop."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Further_Up_(Na,_Na,_Na,_Na,_Na)",
+   "quote": "Genre Dance-pop reggaeton",
+   "note": "2020 single by the Israeli duo Static & Ben El with Pitbull; the infobox lists dance-pop and reggaeton.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_806y8decex",
+  "artist": "Amália Rodrigues",
+  "title": "Ai Mouraria",
+  "year": 1945,
+  "country": "PT",
+  "top": "fado",
+  "next": [
+   "iberianpop",
+   "copla"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "fado",
+   "next": [
+    "iberianpop",
+    "copla"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "fado",
+   "next": [
+    "iberianpop",
+    "copla"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_wdzq9mxkxw",
+  "artist": "Quarteto 1111",
+  "title": "A Lenda de El-Rei D. Sebastião",
+  "year": 1967,
+  "country": "PT",
+  "top": "psych",
+  "next": [
+   "folkrev",
+   "prog"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "psych",
+   "next": [
+    "folkrev",
+    "prog"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Portuguese 1967 band mixing folk and psychedelia."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_mbyb4rkrhj",
+  "artist": "Duarte Mendes",
+  "title": "Madrugada",
+  "year": 1975,
+  "country": "PT",
+  "top": "europop",
+  "next": [
+   "folkrev",
+   "canzone"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "folkrev",
+   "next": [
+    "nuevacancion",
+    "troubadour"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Post-revolution Portuguese singer-songwriter; judged from names and year."
+  },
+  "second": {
+   "top": "folkrev",
+   "next": [
+    "iberianpop",
+    "fado"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Portuguese singer-songwriter of 1975, judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://pt.wikipedia.org/wiki/Madrugada_(canção)",
+   "quote": "e foi orquestrada por Pedro Vaz Osório",
+   "note": "Portugal's orchestrated Eurovision entry of 1975, celebrating the Carnation Revolution. The page gives no style; filed with Eurovision-era festival pop, folk revival second because of its revolutionary theme.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_hnqgg95y1w",
+  "artist": "Bryan Adams",
+  "title": "(Everything I Do) I Do It for You",
+  "year": 1991,
+  "country": "PT",
+  "top": "softrock",
+  "next": [
+   "countrypop",
+   "glammetal"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "countrypop",
+    "glammetal"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "softrock",
+   "next": [
+    "dancepop",
+    "europop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_v8be66vt3d",
+  "artist": "Sarah Connor",
+  "title": "From Sarah with Love",
+  "year": 2002,
+  "country": "PT",
+  "top": "y2krnb",
+  "next": [
+   "dancepop",
+   "teenpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "y2krnb",
+   "next": [
+    "dancepop",
+    "teenpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_9v09d7tvwq",
+  "artist": "DJ Japa NK, MC Meno K, MC Ryan SP and MC Jacaré",
+  "title": "Posso Até Não Te Dar Flores",
+  "year": 2025,
+  "country": "PT",
+  "top": "funkcarioca",
+  "next": [
+   "phonk",
+   "trap"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "funkcarioca",
+   "next": [
+    "phonk",
+    "trap"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Brazilian funk of 2025; judged from the MC credits."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_mqzmw3w670",
+  "artist": "Bogdan DLP and Ian",
+  "title": "Roma",
+  "year": 2023,
+  "country": "RO",
+  "top": "moderntrap",
+  "next": [
+   "manele",
+   "melodic"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Romanian rap-pop act; judged from names."
+  },
+  "second": {
+   "top": "dancepop",
+   "next": [
+    "manele",
+    "popcorn"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Romanian pop-rap act; judged from names and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://ro.wikipedia.org/wiki/Hip_Hop-ul_românesc",
+   "quote": "New World Order reprezentat de artiștii casei de discuri, Ian, Floris, Aerozen",
+   "note": "A 2023 number one in Romania by Bogdan DLP and Ian. The Romanian hip hop page lists Ian among the Romanian trap acts; Bogdan DLP is known for trap crossed with manele, but no page here says so.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_9wdmhwk47d",
+  "artist": "Irina Rimes",
+  "title": "Hora fetelor",
+  "year": 2025,
+  "country": "RO",
+  "top": "romfolk",
+  "next": [
+   "popcorn",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "romfolk",
+   "next": [
+    "popcorn",
+    "manele"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Pop song with folk-dance theme; unsure of arrangement."
+  },
+  "second": {
+   "top": "romfolk",
+   "next": [
+    "popcorn",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Title suggests a folk-flavoured Romanian pop song."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": null,
+   "quote": null,
+   "note": "A 2025 single by the Moldovan singer-songwriter Irina Rimes. Her Romanian page lists it but describes no sound; the title (\"the girls' hora\") and her folk-tinged 2025 singles suggest pop over a folk dance, judged without a source.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_93j5820m7p",
+  "artist": "Theo Rose",
+  "title": "A venit poliția (From \"Candidatul Perfect\" The Movie)",
+  "year": 2024,
+  "country": "RO",
+  "top": "popcorn",
+  "next": [
+   "manele",
+   "romfolk"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "popcorn",
+   "next": [
+    "manele",
+    "romfolk"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Romanian pop for a comedy film; judged from names."
+  },
+  "second": {
+   "top": "popcorn",
+   "next": [
+    "dancepop",
+    "manele"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Film-tie-in Romanian dance-pop; judged from names."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": null,
+   "quote": null,
+   "note": "Theo Rose's song from the soundtrack of the film Candidatul Perfect, a Romanian number one in late 2024 (Romanian Wikipedia). No page found describes its sound, so Romanian dance-pop stays the call.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_sdf4bhysdj",
+  "artist": "Jador",
+  "title": "Fana",
+  "year": 2023,
+  "country": "RO",
+  "top": "manele",
+  "next": [
+   "popcorn",
+   "moderntrap"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "moderntrap",
+   "next": [
+    "manele",
+    "melodic"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Romanian rapper; judged from names."
+  },
+  "second": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "popcorn"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Romanian rapper; trap judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://ro.wikipedia.org/wiki/Alex_Velea",
+   "quote": "cei doi artiști, Alex Velea și Jador, lansează a doua melodie manea a lor",
+   "note": "Jador is a Romanian singer whose duets with Alex Velea are described as manele. Not a rapper as both opinions assumed; Fana itself has no page, so this rests on the artist.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_2wamfpj8x4",
+  "artist": "Jador",
+  "title": "Skinny",
+  "year": 2023,
+  "country": "RO",
+  "top": "manele",
+  "next": [
+   "popcorn",
+   "moderntrap"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "moderntrap",
+   "next": [
+    "manele",
+    "melodic"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Romanian rapper; judged from names."
+  },
+  "second": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "popcorn"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Romanian rapper; trap judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://ro.wikipedia.org/wiki/Alex_Velea",
+   "quote": "cei doi artiști, Alex Velea și Jador, lansează a doua melodie manea a lor",
+   "note": "Skinny was a Romanian number one in February 2023 (Romanian charts page). Jador's songs with Alex Velea are described as manele; the classification rests on the artist, not a description of this record.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_ypfpy7j257",
+  "artist": "Emaa",
+  "title": "Noaptea",
+  "year": 2026,
+  "country": "RO",
+  "top": "altpop",
+  "next": [
+   "popcorn",
+   "electropop"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "popcorn",
+   "next": [
+    "altpop",
+    "electropop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Recent Romanian pop; unknown recording."
+  },
+  "second": {
+   "top": "dancepop",
+   "next": [
+    "altpop",
+    "popcorn"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Romanian pop singer; judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": null,
+   "quote": null,
+   "note": "Emaa is a Romanian singer-songwriter on Global Records; her Romanian page tags her as alternative music only in the infobox and says nothing of this 2026 single. Judged from the artist.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_hf8hqcgpdg",
+  "artist": "Клавдия Шульженко",
+  "title": "Давай закурим (Davay zakurim)",
+  "year": 1943,
+  "country": "RU",
+  "top": "sovmass",
+  "next": [
+   "estrada",
+   "russromance"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "sovmass",
+   "next": [
+    "estrada",
+    "russromance"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_djwh6nrsvs",
+  "artist": "Марк Бернес",
+  "title": "Хотят ли русские войны (Khotyat li russkie voyny)",
+  "year": 1961,
+  "country": "RU",
+  "top": "sovmass",
+  "next": [
+   "estrada",
+   "bard"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "sovmass",
+   "next": [
+    "estrada",
+    "bard"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_n8kq2t3gjz",
+  "artist": "Алла Пугачёва",
+  "title": "Всё могут короли (Vsyo mogut koroli)",
+  "year": 1978,
+  "country": "RU",
+  "top": "estrada",
+  "next": [
+   "popsa",
+   "russianrock"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "estrada",
+   "next": [
+    "popsa",
+    "russianrock"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_0x4rbs2t64",
+  "artist": "Агата Кристи",
+  "title": "Как на войне (Kak na voyne)",
+  "year": 1993,
+  "country": "RU",
+  "top": "russianrock",
+  "next": [
+   "ruspostpunk",
+   "postpunk"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "russianrock",
+   "next": [
+    "ruspostpunk",
+    "postpunk"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_hwe45ztyxy",
+  "artist": "Серебро",
+  "title": "Song #1",
+  "year": 2007,
+  "country": "RU",
+  "top": "popsa",
+  "next": [
+   "dancepop",
+   "europop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "popsa",
+   "next": [
+    "dancepop",
+    "europop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_xjpq2mkphw",
+  "artist": "twocolors",
+  "title": "Lovefool",
+  "year": 2020,
+  "country": "RU",
+  "top": "tropical",
+  "next": [
+   "deephouse",
+   "edmpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "tropical",
+   "next": [
+    "deephouse",
+    "edmpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_t0d9k7xp8s",
+  "artist": "Ulla Billquist",
+  "title": "Min soldat",
+  "year": 1940,
+  "country": "SE",
+  "top": "svvisa",
+  "next": [
+   "schlager",
+   "tinpan"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "svvisa",
+   "next": [
+    "schlager",
+    "tinpan"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_j631xjewvy",
+  "artist": "Gerry & The Pacemakers",
+  "title": "How Do You Do It?",
+  "year": 1963,
+  "country": "SE",
+  "top": "britbeat",
+  "next": [
+   "rocknroll",
+   "doowop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "britbeat",
+   "next": [
+    "rocknroll",
+    "doowop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "britbeat",
+   "next": [
+    "rocknroll",
+    "softrock"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_9ab2dwmz75",
+  "artist": "Björn Skifs",
+  "title": "Michelangelo",
+  "year": 1975,
+  "country": "SE",
+  "top": "svvisa",
+  "next": [
+   "europop",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "svvisa",
+   "next": [
+    "europop",
+    "softrock"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_yfhgj0nqee",
+  "artist": "Carola",
+  "title": "Fångad av en stormvind",
+  "year": 1991,
+  "country": "SE",
+  "top": "europop",
+  "next": [
+   "svvisa",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "europop",
+   "next": [
+    "svvisa",
+    "dancepop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "europop",
+   "next": [
+    "svvisa",
+    "dancepop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_s6ha18aw7f",
+  "artist": "Lena Philipsson & Orup",
+  "title": "Nu när du gått",
+  "year": 2008,
+  "country": "SE",
+  "top": "svvisa",
+  "next": [
+   "europop",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "svvisa",
+   "next": [
+    "europop",
+    "dancepop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_m8smxqn7rf",
+  "artist": "Victor Leksell",
+  "title": "Svag",
+  "year": 2020,
+  "country": "SE",
+  "top": "altpop",
+  "next": [
+   "electropop",
+   "svvisa"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "altpop",
+   "next": [
+    "altrnb",
+    "electropop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from name and year only; a recent Swedish pop track."
+  },
+  "second": {
+   "top": "altpop",
+   "next": [
+    "electropop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Swedish pop singer; judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": null,
+   "quote": null,
+   "note": "Svag (2020) is the most-streamed Swedish-language song, a Swedish pop single by former Idol contestant Victor Leksell; the pages call it only pop. A soft, sparse pop ballad, nearest to minimal alt-pop; no Swedish mainstream-pop genre in the list.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_rs6ej7tbws",
+  "artist": "Ariana Grande",
+  "title": "Thank U, Next",
+  "year": 2018,
+  "country": "SG",
+  "top": "trapsoul",
+  "next": [
+   "altpop",
+   "altrnb"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "trapsoul",
+   "next": [
+    "altpop",
+    "altrnb"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_exm405e2f4",
+  "artist": "BTS",
+  "title": "Life Goes On",
+  "year": 2020,
+  "country": "SG",
+  "top": "kpop",
+  "next": [
+   "koreanballad",
+   "altpop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "kpop",
+   "next": [
+    "koreanballad",
+    "altpop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_r6a97n289k",
+  "artist": "Blackpink",
+  "title": "Ddu-Du Ddu-Du",
+  "year": 2018,
+  "country": "SG",
+  "top": "kpop",
+  "next": [
+   "moderntrap",
+   "edmtrap"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "kpop",
+   "next": [
+    "moderntrap",
+    "edmtrap"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "kpop",
+   "next": [
+    "moderntrap",
+    "dancepop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_y076h3fcd6",
+  "artist": "Jin",
+  "title": "Don't Say You Love Me",
+  "year": 2025,
+  "country": "SG",
+  "top": "kpop",
+  "next": [
+   "koreanballad",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "kpop",
+   "next": [
+    "koreanrock",
+    "softrock"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "A K-pop soloist's 2025 single, judged from name and year."
+  },
+  "second": {
+   "top": "kpop",
+   "next": [
+    "koreanrock",
+    "koreanballad"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Member of a K-pop group; rock-leaning pop single."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Don't_Say_You_Love_Me_(Jin_song)",
+   "quote": "described the song as \"sonically soft and emotionally unresolved\"",
+   "note": "Lead single of South Korean singer Jin's 2025 EP Echo; Clash called it soft with a restrained structure and light melody. A soft K-pop single, ballad second.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_zrz7yz7jbp",
+  "artist": "Ariana Grande",
+  "title": "7 Rings",
+  "year": 2019,
+  "country": "SG",
+  "top": "trapsoul",
+  "next": [
+   "moderntrap",
+   "altpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "trapsoul",
+   "next": [
+    "moderntrap",
+    "altpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_c1a4kyef08",
+  "artist": "Naughty Boy featuring Sam Smith",
+  "title": "La La La",
+  "year": 2013,
+  "country": "SI",
+  "top": "edmpop",
+  "next": [
+   "soulpop",
+   "electropop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "edmpop",
+   "next": [
+    "soulpop",
+    "electropop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_pk4d1p3enq",
+  "artist": "Pink",
+  "title": "True Love",
+  "year": 2013,
+  "country": "SI",
+  "top": "dancepop",
+  "next": [
+   "altpop",
+   "soulpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "altpop",
+    "soulpop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_9awd4hqyx8",
+  "artist": "Nika Zorjan",
+  "title": "Nasmeh življenja",
+  "year": 2013,
+  "country": "SI",
+  "top": "europop",
+  "next": [
+   "yugopop",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "europop",
+   "next": [
+    "yugopop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Slovenian pop singer from the 2013 listing; not known to me."
+  },
+  "second": {
+   "top": "europop",
+   "next": [
+    "dancepop",
+    "yugopop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Slovenian young pop singer; judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": null,
+   "quote": null,
+   "note": "Nika Zorjan, a Slovenian pop singer produced by Raay, took fifth at the Melodije morja in sonca festival 2013 with this song (Slovenian Wikipedia, in a list, not quotable). Festival pop; the page gives no further sound.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_2t005xy9zs",
+  "artist": "Passenger",
+  "title": "Let Her Go",
+  "year": 2013,
+  "country": "SI",
+  "top": "folkrev",
+  "next": [
+   "indiefolk",
+   "softrock"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "folkrev",
+   "next": [
+    "indiefolk",
+    "softrock"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_c5f5nreryd",
+  "artist": "Marlon Roudette",
+  "title": "New Age",
+  "year": 2013,
+  "country": "SI",
+  "top": "soulpop",
+  "next": [
+   "reggae",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "reggae",
+   "next": [
+    "tropical",
+    "soulpop"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": false,
+   "why": "A reggae-tinged pop song; it sits between reggae and pop."
+  },
+  "second": {
+   "top": "dancepop",
+   "next": [
+    "reggae",
+    "tropical"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/New_Age_(Marlon_Roudette_song)",
+   "quote": "is a song by British recording artist",
+   "note": "Debut solo single (2011) of the former Mattafix singer, produced by Guy Chambers; the page calls it pop only. A British pop song with a Caribbean lilt; soul-pop is the nearest fit, reggae second. Judged from knowledge of the record.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_t5xmyvr9kz",
+  "artist": "Katy Perry",
+  "title": "Roar",
+  "year": 2013,
+  "country": "SI",
+  "top": "teenpop",
+  "next": [
+   "dancepop",
+   "electropop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "teenpop",
+   "next": [
+    "dancepop",
+    "electropop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_b3045fhywk",
+  "artist": "Seyyan Hanım",
+  "title": "Mazi",
+  "year": 1932,
+  "country": "TR",
+  "top": "ottoman",
+  "next": [
+   "turkfolk",
+   "arabclass"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "ottoman",
+   "next": [
+    "turkfolk",
+    "arabclass"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_ytqqt4sw3x",
+  "artist": "Cem Karaca",
+  "title": "Emrah",
+  "year": 1967,
+  "country": "TR",
+  "top": "anatolianpsych",
+  "next": [
+   "turkfolk",
+   "rocknroll"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "anatolianpsych",
+   "next": [
+    "rocknroll",
+    "turkfolk"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Early Turkish rock band recording; sound uncertain from name and year."
+  },
+  "second": {
+   "top": "anatolianpsych",
+   "next": [
+    "turkfolk",
+    "rocknroll"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Early Turkish rock single; judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://tr.wikipedia.org/wiki/Cem_Karaca",
+   "quote": "Apaşlar daha önceleri batı tarzı müzik yapmaktaydı ancak Karaca ile tanıştıktan sonra müzik daha doğuya döndü.",
+   "note": "Cem Karaca with Apaşlar entered Emrah, his setting of a poem by Erzurumlu Emrah, in the 1967 Golden Microphone contest and came second; the band turned from Western music toward Eastern sounds. An early Anatolian rock record.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_b7j26q9jh0",
+  "artist": "Sezen Aksu",
+  "title": "Allahaısmarladık",
+  "year": 1977,
+  "country": "TR",
+  "top": "turkpop",
+  "next": [
+   "arabesk",
+   "turkfolk"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "turkpop",
+   "next": [
+    "arabesk",
+    "turkfolk"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_6b6bhn24m7",
+  "artist": "Tarkan",
+  "title": "Şımarık",
+  "year": 1997,
+  "country": "TR",
+  "top": "turkpop",
+  "next": [
+   "dancepop",
+   "europop"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "turkpop",
+   "next": [
+    "dancepop",
+    "europop"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_ff56yeemek",
+  "artist": "Serdar Ortaç",
+  "title": "Gram",
+  "year": 2009,
+  "country": "TR",
+  "top": "turkpop",
+  "next": [
+   "dancepop",
+   "arabelec"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "turkpop",
+   "next": [
+    "dancepop",
+    "arabelec"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_bmat0bq093",
+  "artist": "Rıza Tamer",
+  "title": "Benden Sonra",
+  "year": 2025,
+  "country": "TR",
+  "top": "turkpop",
+  "next": [
+   "arabesk",
+   "turkishrock"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "turkpop",
+   "next": [
+    "arabesk",
+    "turkishhiphop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Recent Turkish single, judged from name and year."
+  },
+  "second": {
+   "top": "turkpop",
+   "next": [
+    "turkishrock",
+    "arabesk"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Contemporary Turkish pop."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": null,
+   "quote": null,
+   "note": "No page found for this 2025 single or for a singer of this name (a Turkish Wikipedia search on the name returns only 1970s film pages). Left as Turkish pop from the year alone.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_caxb7n59hh",
+  "artist": "Dinah Shore",
+  "title": "I'll Walk Alone",
+  "year": 1944,
+  "country": "US",
+  "top": "tinpan",
+  "next": [
+   "swing",
+   "musichall"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "tinpan",
+   "next": [
+    "swing",
+    "musichall"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_9vm2ptd5ed",
+  "artist": "Toni Fisher",
+  "title": "The Big Hurt",
+  "year": 1960,
+  "country": "US",
+  "top": "tinpan",
+  "next": [
+   "rnb",
+   "exotica"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "tinpan",
+   "next": [
+    "rocknroll",
+    "doowop"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": false,
+   "why": "Dramatic 1960 pop ballad with an unusual vocal effect; no genre fits exactly."
+  },
+  "second": {
+   "top": "tinpan",
+   "next": [
+    "rnb",
+    "exotica"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/The_Big_Hurt_(song)",
+   "quote": "is a pop song that was a hit for",
+   "note": "Toni Fisher's 1959 hit, written by Wayne Shanklin in a 'moderate beguine tempo' and famous for its phasing effect; it also reached 16 on the R&B chart. A traditional pop ballad.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_y20efg4qee",
+  "artist": "Bill Conti",
+  "title": "Gonna Fly Now",
+  "year": 1977,
+  "country": "US",
+  "top": "filmscore",
+  "next": [
+   "disco",
+   "brass"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "filmscore",
+   "next": [
+    "disco",
+    "brass"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_bmnfd4cym0",
+  "artist": "Wilson Phillips",
+  "title": "Hold On",
+  "year": 1990,
+  "country": "US",
+  "top": "softrock",
+  "next": [
+   "dancepop",
+   "hiphopsoul"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "dancepop",
+    "hiphopsoul"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_k9cvr6tphf",
+  "artist": "Petey Pablo",
+  "title": "Freek-a-Leek",
+  "year": 2004,
+  "country": "US",
+  "top": "crunk",
+  "next": [
+   "southern",
+   "poprap"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "southern",
+   "next": [
+    "crunk",
+    "poprap"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "crunk",
+   "next": [
+    "southern",
+    "poprap"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Freek-a-Leek",
+   "quote": "\"Freek-a-Leek\" is backed by an instrumentation which features a \"slowly strolling riff\", as well as following a tempo described as",
+   "note": "Produced by Lil Jon (2003-04), with a heavy-synth, marching-band-inspired beat and layered vocal chants; the page files it as Southern hip hop. The production is crunk.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_t0x4aqyw11",
+  "artist": "Doja Cat",
+  "title": "Vegas",
+  "year": 2022,
+  "country": "US",
+  "top": "dancepop",
+  "next": [
+   "poprap",
+   "moderntrap"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "dancepop",
+   "next": [
+    "poprap",
+    "moderntrap"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_fg58v2jdg8",
+  "artist": "Oscarcito",
+  "title": "Tumbaye",
+  "year": 2014,
+  "country": "VE",
+  "top": "merengue",
+  "next": [
+   "latinpop",
+   "reggaeton"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "dembow"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Venezuelan urban-pop artist; judged from name and year."
+  },
+  "second": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "dancehall"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Venezuelan urban act; judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://www.metro.pr/noticias/2014/11/19/retumba-oscarcito-en-las-ondas-radiales-con-su-tumbaye",
+   "quote": "fusisonará ritmos de soka, merengue, pop, electrónica, calypso y salsa",
+   "note": "Oscarcito's 2014 solo breakthrough; the article says his coming album mixes soca, merengue, pop, electronic, calypso and salsa, and it is a 'very lively' song. Tropical dance fusion rather than reggaeton; merengue is the nearest listed genre.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_5739hj9mxr",
+  "artist": "The Boom",
+  "title": "Me Vuelves Loco",
+  "year": 2015,
+  "country": "VE",
+  "top": "merengue",
+  "next": [
+   "latinpop",
+   "reggaeton"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "bachata"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "second": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Venezuelan act of 2015; judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://lapatilla.com/2014/07/27/me-vuelves-loco-tiene-a-the-boom-en-la-cuspide/",
+   "quote": "es un merengue romántico que va dirigido a todas esas princesas",
+   "note": "La Patilla (July 2014) calls the song a romantic merengue, with urban rhythms in the mix. Note the article is from 2014, not 2015.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_gtpa91jj4r",
+  "artist": "Benavides",
+  "title": "Tu Rompecabezas",
+  "year": 2014,
+  "country": "VE",
+  "top": "merengue",
+  "next": [
+   "latinpop",
+   "bachata"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "balada"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "second": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Venezuelan act of 2014; judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://es.wikipedia.org/wiki/Benavides_(cantante)",
+   "quote": "como mejor video tropical del año por «Mi ex» y mejor álbum tropical del año por",
+   "note": "Tu rompecabezas (late 2013) is on Benavides's album Aquí estoy, which the page calls tropical music and which was nominated as tropical album of the year. Which tropical style is not stated; merengue judged as the likeliest.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_794ptrypsv",
+  "artist": "Lasso",
+  "title": "De Tu a Tu",
+  "year": 2015,
+  "country": "VE",
+  "top": "latinpop",
+  "next": [
+   "rockesp",
+   "balada"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "balada",
+    "rockesp"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "second": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "balada"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Venezuelan act of 2015; judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://es.wikipedia.org/wiki/Lasso_(cantante)",
+   "quote": "Lasso recibió el premio a Mejor artista pop-rock en los",
+   "note": "«De tú a tú», released March 2014 per the page (not 2015), from Venezuelan singer Lasso, who won best pop-rock artist at the 2015 HTV awards. Latin pop with a pop-rock edge.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_nr08x1q1q2",
+  "artist": "Juan Miguel",
+  "title": "Amigos con beneficios",
+  "year": 2018,
+  "country": "VE",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "merengue"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "balada"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "second": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Title and year suggest urban Latin pop."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://buenamusica.com/noticias/pepsi-y-juan-miguel-son-amigos-con-beneficios",
+   "quote": "una canción urbana, donde el pasado se cuenta desde las vivencias",
+   "note": "Buena Música (November 2017) calls Juan Miguel's \"Amigos con beneficios\" an urban song; he sings pop, rock, tropical and urban. Filed under reggaeton as the urban Latin genre; the article is from 2017, not 2018.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_g6x8bbgmfm",
+  "artist": "Rogers Sky",
+  "title": "Tu Juguete Preferido",
+  "year": 2014,
+  "country": "VE",
+  "top": "merengue",
+  "next": [
+   "reggaeton",
+   "latinpop"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "second": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Title and year suggest romantic reggaeton."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://buenamusica.com/rogers-sky/biografia",
+   "quote": "productor en el género tropical urbano",
+   "note": "Rogers Sky is a Venezuelan singer of 'tropical urbano', mostly electronic merengue per his biography; no page describes this song. Merengue rather than reggaeton, judged from the artist.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_9y2p7dbp61",
+  "artist": "Ban Hợp Ca Thăng Long",
+  "title": "Hòn vọng phu",
+  "year": 1947,
+  "country": "VN",
+  "top": "nhaco",
+  "next": [
+   "nhacvang",
+   "vpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "nhaco",
+   "next": [
+    "nhacvang",
+    "vpop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_0p68pvk03m",
+  "artist": "Phương Dung",
+  "title": "Tạ từ trong đêm",
+  "year": 1965,
+  "country": "VN",
+  "top": "nhacvang",
+  "next": [
+   "bolero",
+   "balada"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "nhacvang",
+   "next": [
+    "bolero",
+    "balada"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "second": {
+   "top": "nhacvang",
+   "next": [
+    "bolero",
+    "vpop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Saigon-era song of 1965."
+  },
+  "none_fits": false,
+  "settled_by": "sonnet twice"
+ },
+ {
+  "song": "s_5s22ksgdy3",
+  "artist": "Lê Uyên & Phương",
+  "title": "Vũng lầy của chúng ta",
+  "year": 1970,
+  "country": "VN",
+  "top": "folkrev",
+  "next": [
+   "nhacvang",
+   "vpop"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "nhacvang",
+   "next": [
+    "folkrev",
+    "vpop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Lê Uyên and Phương were a folk-flavoured duo of the Saigon era; nhac vang is the nearest."
+  },
+  "second": {
+   "top": "folkrev",
+   "next": [
+    "nhacvang",
+    "vpop"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": "Folk-guitar duo of the Saigon war years."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://vi.wikipedia.org/wiki/Lê_Uyên_Phương",
+   "quote": "với những ca khúc nồng nàn, khắc khoải và đôi khi bàng bạc, triết lý như",
+   "note": "The married duo Lê Uyên Phương brought intense, philosophical love songs, this one named among them, to Saigon before 1975. Their guitar-and-two-voices sound sits with folk singer-songwriters more than with nhạc vàng; the page does not name the style.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_dhnt3sj6bh",
+  "artist": "Hồng Nhung",
+  "title": "Đóa hoa vô thường",
+  "year": 1997,
+  "country": "VN",
+  "top": "vpop",
+  "next": [
+   "nhacvang",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "vpop",
+   "next": [
+    "nhacvang",
+    "softrock"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_j5e27qs5pp",
+  "artist": "Lam Trường",
+  "title": "Cho bạn cho tôi",
+  "year": 2002,
+  "country": "VN",
+  "top": "vpop",
+  "next": [
+   "dancepop",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "vpop",
+   "next": [
+    "dancepop",
+    "softrock"
+   ],
+   "confidence": "medium",
+   "known": "no",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_mhfc32jkqx",
+  "artist": "MONO",
+  "title": "Waiting for You",
+  "year": 2022,
+  "country": "VN",
+  "top": "vpop",
+  "next": [
+   "altpop",
+   "altrnb"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "vpop",
+   "next": [
+    "altpop",
+    "altrnb"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_94e9aqxedz",
+  "artist": "Bing Crosby",
+  "title": "White Christmas",
+  "year": 1942,
+  "country": "ZA",
+  "top": "tinpan",
+  "next": [
+   "swing",
+   "musichall"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "tinpan",
+   "next": [
+    "swing",
+    "musichall"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_qpwbwpzfqt",
+  "artist": "Winston Mankunku Ngozi",
+  "title": "Yakhal' Inkomo",
+  "year": 1968,
+  "country": "ZA",
+  "top": "capejazz",
+  "next": [
+   "modjazz",
+   "freejazz"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "capejazz",
+   "next": [
+    "modjazz",
+    "freejazz"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ },
+ {
+  "song": "s_qdfxpsepjw",
+  "artist": "Charisma",
+  "title": "Mammy Blue",
+  "year": 1971,
+  "country": "ZA",
+  "top": "europop",
+  "next": [
+   "softrock",
+   "soul"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "softrock",
+   "next": [
+    "europop",
+    "tinpan"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "A South African pop band's cover of a European pop ballad; judged from name and year."
+  },
+  "second": {
+   "top": "softrock",
+   "next": [
+    "afrikaanspop",
+    "soul"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Soft-rock pop ballad of 1971; judged from name."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Mamy_Blue",
+   "quote": "Originally written with French lyrics, the song was rendered in English in 1971 to become an international hit for the",
+   "note": "Hubert Giraud's French song, a 1971 European pop hit; in South Africa the session group Charisma's version spent twelve weeks at number one. European pop ballad.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_wm1y84t1qd",
+  "artist": "Bayete",
+  "title": "Mmalo-We",
+  "year": 1994,
+  "country": "ZA",
+  "top": "mbaqanga",
+  "next": [
+   "bubblegum",
+   "reggae"
+  ],
+  "confidence": "low",
+  "first": {
+   "top": "mbaqanga",
+   "next": [
+    "bubblegum",
+    "afgospel"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "South African Afro-fusion band; judged from name and year."
+  },
+  "second": {
+   "top": "mbaqanga",
+   "next": [
+    "mbube",
+    "bubblegum"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "South African Afro-fusion band; judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Jabu_Khanyile",
+   "quote": "a band that combined Afro-jazz and reggae",
+   "note": "Mmalo-We (1993) is a Jabu Khanyile & Bayete release; Bayete mixed Afro-jazz and reggae and Khanyile is listed as Afro-pop and Afro-soul. Mbaqanga-rooted South African Afro-pop; the list has no Afro-pop or Afro-jazz genre.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_c60tcjm69z",
+  "artist": "Mgarimbe",
+  "title": "Sister Bethina",
+  "year": 2006,
+  "country": "ZA",
+  "top": "kwaito",
+  "next": [
+   "afrohouse",
+   "mbaqanga"
+  ],
+  "confidence": "medium",
+  "first": {
+   "top": "kwaito",
+   "next": [
+    "maskandi",
+    "afgospel"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "second": {
+   "top": "kwaito",
+   "next": [
+    "mbaqanga",
+    "afrohouse"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from name and year."
+  },
+  "none_fits": false,
+  "settled_by": "opus",
+  "opus": {
+   "url": "https://en.wikipedia.org/wiki/Ghetto_Ruff",
+   "quote": "grow the label into the premiere kwaito label in South Africa today",
+   "note": "Mgarimbe is listed as an artist of Ghetto Ruff, described as South Africa's leading kwaito label. Sister Bethina has no page; kwaito rests on the artist and label.",
+   "missing": null
+  }
+ },
+ {
+  "song": "s_s4gg6gjcg4",
+  "artist": "Tyla",
+  "title": "Water",
+  "year": 2023,
+  "country": "ZA",
+  "top": "amapiano",
+  "next": [
+   "afrobeats",
+   "altrnb"
+  ],
+  "confidence": "high",
+  "first": {
+   "top": "amapiano",
+   "next": [
+    "afrobeats",
+    "altrnb"
+   ],
+   "confidence": "high",
+   "known": "yes",
+   "none_fits": false,
+   "why": ""
+  },
+  "none_fits": false,
+  "settled_by": "sonnet"
+ }
+]

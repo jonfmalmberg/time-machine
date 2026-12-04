@@ -1,0 +1,458 @@
+[
+ {
+  "song": "s_kghsrpddmd",
+  "top": "nuevaola",
+  "next": [
+   "balada",
+   "latinpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Early-60s/67 Argentine nueva ola pop."
+ },
+ {
+  "song": "s_dq2g968zfg",
+  "top": "polka",
+  "next": [
+   "schlager",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Children's novelty dance with an oompah polka feel."
+ },
+ {
+  "song": "s_e21whka3he",
+  "top": "afrobeats",
+  "next": [
+   "latinpop",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Not known to me; judged from the Burna Boy pairing."
+ },
+ {
+  "song": "s_k2dxb55rth",
+  "top": "kpop",
+  "next": [
+   "dancepop",
+   "edm"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_c8zjqcpzq1",
+  "top": "dancepop",
+  "next": [
+   "electropop",
+   "disco"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "ABBA-sampling dance-pop."
+ },
+ {
+  "song": "s_r1s7gaxtj3",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the artists and year; Latin urban pop."
+ },
+ {
+  "song": "s_ds2j9svf47",
+  "top": "reggaeton",
+  "next": [
+   "latintrap",
+   "latinpop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; Bolivian urban Latin."
+ },
+ {
+  "song": "s_4gyegrnb7d",
+  "top": "latintrap",
+  "next": [
+   "reggaeton",
+   "latinpop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; Bolivian urban Latin."
+ },
+ {
+  "song": "s_g7sdxmncdm",
+  "top": "sambacancao",
+  "next": [
+   "samba",
+   "mpb"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_ftcz99dfkh",
+  "top": "jovemguarda",
+  "next": [
+   "balada",
+   "sambacancao"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Romantic ballad from the Jovem Guarda era."
+ },
+ {
+  "song": "s_pj7jfxzkax",
+  "top": "mpb",
+  "next": [
+   "sambacancao",
+   "samba"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_edz0k88mvz",
+  "top": "moderntrap",
+  "next": [
+   "funkcarioca",
+   "latintrap"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Brazilian trap; nearest listed is modern trap."
+ },
+ {
+  "song": "s_qb2y1pa5z7",
+  "top": "softrock",
+  "next": [
+   "teenpop",
+   "balada"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Adult-contemporary pop ballad."
+ },
+ {
+  "song": "s_6rc9tvqfse",
+  "top": "europop",
+  "next": [
+   "schlager",
+   "softrock"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_gccgwxrvbz",
+  "top": "rockesp",
+  "next": [
+   "latinpop",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "yes",
+  "none_fits": true,
+  "why": "Chilean children's TV puppet pop-rock song; no children's pop genre in the list, nearest is Spanish-language rock."
+ },
+ {
+  "song": "s_3wd8cpydwd",
+  "top": "latintrap",
+  "next": [
+   "reggaeton",
+   "moderntrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; Chilean urban trap."
+ },
+ {
+  "song": "s_5y62qezyc9",
+  "top": "sovmass",
+  "next": [
+   "romantic",
+   "opera"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": true,
+  "why": "Chinese revolutionary mass song for baritone in Soviet style; no Chinese mass-song genre listed, nearest is Soviet mass song."
+ },
+ {
+  "song": "s_71nxwk7cqh",
+  "top": "vallenato",
+  "next": [
+   "porro",
+   "cumbia"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Early Colombian Caribbean-coast accordion song."
+ },
+ {
+  "song": "s_5fq5c74way",
+  "top": "cumbia",
+  "next": [
+   "porro",
+   "colombiansalsa"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Colombian tropical dance song of the cumbia kind."
+ },
+ {
+  "song": "s_13zjwy737r",
+  "top": "timba",
+  "next": [
+   "son",
+   "salsa"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; Cuban dance band."
+ },
+ {
+  "song": "s_bgev26jfz9",
+  "top": "surfmusic",
+  "next": [
+   "folkrev",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Beach Boys harmony pop arrangement of a folk song."
+ },
+ {
+  "song": "s_7409cf78j2",
+  "top": "krautrock",
+  "next": [
+   "synthpop",
+   "elektron"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_e1av0sswgj",
+  "top": "soul",
+  "next": [
+   "gospel",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Dramatic pop ballad with gospel choir."
+ },
+ {
+  "song": "s_wjpnvpxgfq",
+  "top": "schlager",
+  "next": [
+   "neuedeutschewelle",
+   "volkstumlichemusik"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "German novelty song, probably a schlager parody; judged from names."
+ },
+ {
+  "song": "s_zrxn3wh0r1",
+  "top": "deutschrap",
+  "next": [
+   "hyperpop",
+   "moderntrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; recent German rap/pop."
+ },
+ {
+  "song": "s_na2kj9fhhf",
+  "top": "rocknroll",
+  "next": [
+   "britbeat",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Rockabilly-flavoured late Beatles single."
+ },
+ {
+  "song": "s_vbdqkdd8a2",
+  "top": "danishrock",
+  "next": [
+   "softrock",
+   "rocknroll"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_2k47neyfrg",
+  "top": "danishrock",
+  "next": [
+   "softrock",
+   "europop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Not known to me; Danish pop of the mid-1990s judged from names."
+ },
+ {
+  "song": "s_ecytnr2sza",
+  "top": "moderntrap",
+  "next": [
+   "melodic",
+   "trap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; Danish rap."
+ },
+ {
+  "song": "s_wd8vtgefhc",
+  "top": "arabpop",
+  "next": [
+   "tilawa",
+   "lebsong"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": true,
+  "why": "Religious nasheed pop with Arabic vocals; no nasheed genre listed, nearest is modern Arabic pop."
+ },
+ {
+  "song": "s_xbky709px7",
+  "top": "spanish1960slights",
+  "next": [
+   "nuevaola",
+   "balada"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_j50az6w2sw",
+  "top": "softrock",
+  "next": [
+   "countrypop",
+   "soulpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_y2789wjqfv",
+  "top": "rumbaflam",
+  "next": [
+   "rockesp",
+   "iberianpop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Football anthem by a rumba-pop singer; judged from names."
+ },
+ {
+  "song": "s_5jxa7b93dj",
+  "top": "latinpop",
+  "next": [
+   "dancepop",
+   "tropical"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Pop cover of a Soda Stereo song."
+ },
+ {
+  "song": "s_atv1f7zd1c",
+  "top": "iskelma",
+  "next": [
+   "humppa",
+   "suomirock"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Finnish 1980s popular song, judged from names."
+ },
+ {
+  "song": "s_fnfr75p712",
+  "top": "chanson",
+  "next": [
+   "varietefrancaise",
+   "musette"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_zre98tvet8",
+  "top": "varietefrancaise",
+  "next": [
+   "psych",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "French flower-power pop."
+ },
+ {
+  "song": "s_20dkccgek8",
+  "top": "varietefrancaise",
+  "next": [
+   "disco",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Duet pop with disco touches."
+ }
+]

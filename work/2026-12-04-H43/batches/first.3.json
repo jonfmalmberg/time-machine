@@ -1,0 +1,602 @@
+[
+ {
+  "song": "s_s25gn512c5",
+  "top": "varietefrancaise",
+  "next": [
+   "chanson",
+   "europop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "French pop musical cast recording; judged from title and year."
+ },
+ {
+  "song": "s_5037ckmnbc",
+  "top": "varietefrancaise",
+  "next": [
+   "disco",
+   "synthrevival"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_3a5zfn68xh",
+  "top": "tinpan",
+  "next": [
+   "musichall",
+   "swing"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_sawbxhx9tf",
+  "top": "softrock",
+  "next": [
+   "rocknroll",
+   "soul"
+  ],
+  "confidence": "low",
+  "known": "yes",
+  "none_fits": true,
+  "why": "Falsetto bubblegum-style pop-rock single; no bubblegum pop genre in the list, nearest is soft rock."
+ },
+ {
+  "song": "s_bnysyb9exc",
+  "top": "disco",
+  "next": [
+   "funk",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_s8p8gvt1v0",
+  "top": "metal",
+  "next": [
+   "boombap",
+   "grunge"
+  ],
+  "confidence": "low",
+  "known": "yes",
+  "none_fits": true,
+  "why": "Rap-metal and hardcore crossover remix release; no rap-rock genre in the list, nearest is heavy metal."
+ },
+ {
+  "song": "s_vx576c283z",
+  "top": "teenpop",
+  "next": [
+   "dancepop",
+   "poprap"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Boy band with Queen rap-rock cover."
+ },
+ {
+  "song": "s_s575b75jdz",
+  "top": "moderntrap",
+  "next": [
+   "melodic",
+   "trap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_dmwegdcrvy",
+  "top": "rebetiko",
+  "next": [
+   "laiko",
+   "entekhno"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_hkjdakb121",
+  "top": "varietefrancaise",
+  "next": [
+   "chanson",
+   "balada"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_nab55xtdqq",
+  "top": "entekhno",
+  "next": [
+   "laiko",
+   "rebetiko"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_jtatn0mp3p",
+  "top": "latinpop",
+  "next": [
+   "eurodance",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_236mfx6k58",
+  "top": "laiko",
+  "next": [
+   "entekhno",
+   "europop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Greek pop-laiko ballad judged from names and year."
+ },
+ {
+  "song": "s_345ssdwhb4",
+  "top": "moderntrap",
+  "next": [
+   "trap",
+   "drill"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Greek trap artist; judged from name and year."
+ },
+ {
+  "song": "s_gq402vb3mq",
+  "top": "banda",
+  "next": [
+   "grupera",
+   "duranguense"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Mexican regional group; style uncertain."
+ },
+ {
+  "song": "s_0e34y07nkv",
+  "top": "banda",
+  "next": [
+   "norteno",
+   "grupera"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Regional Mexican; judged from name and year."
+ },
+ {
+  "song": "s_g61g1pwye7",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "tropical"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_d8d7knt3hx",
+  "top": "banda",
+  "next": [
+   "norteno",
+   "duranguense"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_t03a96vsf2",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "edmpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_rgw81pfwx1",
+  "top": "banda",
+  "next": [
+   "norteno",
+   "grupera"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_rj07w71jvj",
+  "top": "dancepop",
+  "next": [
+   "dalmatianpop",
+   "turbofolk"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Croatian pop act; judged from names and year."
+ },
+ {
+  "song": "s_mjr9qn2rfc",
+  "top": "turbofolk",
+  "next": [
+   "novokomp",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Balkan pop-folk; judged from names and year."
+ },
+ {
+  "song": "s_tva8k6w5gp",
+  "top": "dancepop",
+  "next": [
+   "dalmatianpop",
+   "turbofolk"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Croatian pop collaboration; judged from names and year."
+ },
+ {
+  "song": "s_xvg5erw55w",
+  "top": "turbofolk",
+  "next": [
+   "novokomp",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Balkan pop-folk; judged from names and year."
+ },
+ {
+  "song": "s_8cqd625h5s",
+  "top": "turbofolk",
+  "next": [
+   "novokomp",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Balkan pop-folk; judged from names and year."
+ },
+ {
+  "song": "s_zp51mgajjf",
+  "top": "moderntrap",
+  "next": [
+   "trapsoul",
+   "altrnb"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Balkan trap-pop; judged from name and year."
+ },
+ {
+  "song": "s_zn249b1ed2",
+  "top": "kroncong",
+  "next": [
+   "popindo",
+   "tinpan"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_gcg10sn373",
+  "top": "kroncong",
+  "next": [
+   "campursari",
+   "gamelan"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_w3cjwcx15m",
+  "top": "popindo",
+  "next": [
+   "indonesianrock",
+   "britbeat"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_kc2kyqhx42",
+  "top": "popindo",
+  "next": [
+   "softrock",
+   "synthpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_0jksz0gswc",
+  "top": "popindo",
+  "next": [
+   "indonesianrock",
+   "softrock"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_qrn5eq2g12",
+  "top": "popindo",
+  "next": [
+   "altpop",
+   "indiefolk"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_nw7bc7zw75",
+  "top": "celticfolk",
+  "next": [
+   "folkrev",
+   "musichall"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_c8xk0t346n",
+  "top": "britbeat",
+  "next": [
+   "rocknroll",
+   "musichall"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_hpd8nwttp2",
+  "top": "softrock",
+  "next": [
+   "folkrev",
+   "tinpan"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_7sv47n82ec",
+  "top": "irishshow",
+  "next": [
+   "celticfolk",
+   "humppa"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Irish-language novelty pop; judged from name and year."
+ },
+ {
+  "song": "s_m455qz7dgc",
+  "top": "teenpop",
+  "next": [
+   "europop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_9sfnfvdj0s",
+  "top": "celticfolk",
+  "next": [
+   "folkrev",
+   "postpunk"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_bmam3nftw2",
+  "top": "filmi",
+  "next": [
+   "ghazal",
+   "hindustani"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_z4pabdvpfx",
+  "top": "filmi",
+  "next": [
+   "tamilfilm",
+   "bengalisong"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Malayalam film song; no Malayalam film genre, filmi is nearest."
+ },
+ {
+  "song": "s_j8732ckha3",
+  "top": "filmi",
+  "next": [
+   "disco",
+   "indianpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_r7gah2nc50",
+  "top": "filmi",
+  "next": [
+   "dancepop",
+   "indianpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_dh5pwdy0md",
+  "top": "filmi",
+  "next": [
+   "indianpop",
+   "ghazal"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_rnpddbya99",
+  "top": "persian",
+  "next": [
+   "iranpop",
+   "romantic"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_c11xfeyzgd",
+  "top": "iranpop",
+  "next": [
+   "iranianrock",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_0gndf7xanj",
+  "top": "iranpop",
+  "next": [
+   "softrock",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_fcyy8ajf6e",
+  "top": "iranpop",
+  "next": [
+   "synthpop",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Iranian diaspora pop; judged from names and year."
+ },
+ {
+  "song": "s_1e6pxb7nkp",
+  "top": "iranpop",
+  "next": [
+   "dancepop",
+   "turkpop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Iranian pop; judged from names and year."
+ },
+ {
+  "song": "s_dz2kebxk4x",
+  "top": "iranpop",
+  "next": [
+   "altrnb",
+   "iranianhiphop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Iranian pop; judged from names and year."
+ },
+ {
+  "song": "s_49gpm12p6b",
+  "top": "canzone",
+  "next": [
+   "swing",
+   "tinpan"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ }
+]

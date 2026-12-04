@@ -1,0 +1,352 @@
+[
+ {
+  "song": "s_dq2g968zfg",
+  "top": "polka",
+  "next": [
+   "schlager",
+   "europop"
+  ],
+  "confidence": "medium",
+  "none_fits": true,
+  "missing": "children's pop (songs by child groups)",
+  "url": "https://es.wikipedia.org/wiki/Parch%C3%ADs_(banda)",
+  "quote": "fue un grupo musical infantil español que alcanzó una muy notable repercusión",
+  "note": "Parchís, a Spanish children's group, covering the Birdie Song, an oom-pah accordion dance tune by Werner Thomas. Polka is the nearest sound; the record is children's pop, which we lack."
+ },
+ {
+  "song": "s_e21whka3he",
+  "top": "afrobeats",
+  "next": [
+   "latinpop",
+   "reggaeton"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://notjustok.com/songs/shakira-burna-boy-dai-dai/amp/",
+  "quote": "blending a heavy, syncopated Afro-fusion bassline with sharp, syncopated Latin percussion",
+  "note": "Official 2026 FIFA World Cup song by Shakira and Burna Boy. Afro-fusion groove under Latin pop percussion; Wikipedia lists Afrobeats first among its influences."
+ },
+ {
+  "song": "s_r1s7gaxtj3",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://es.wikipedia.org/wiki/Emilia_Mernes",
+  "quote": "lanzó un nuevo sencillo, «Bendición», en colaboración con el cantante puertorriqueño Alex Rose",
+  "note": "Single by the Argentine singer Emilia with Puerto Rican Alex Rose; her page lists urban pop and reggaeton. The quote identifies the record, not its genre."
+ },
+ {
+  "song": "s_ds2j9svf47",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://es.wikipedia.org/wiki/Bonny_Lovy",
+  "quote": "estrenaron la canción \"Tu mamá\" en ritmo de reguetón",
+  "note": "Bolivian singer Bonny Lovy's page describes reggaeton work; nothing found on this song or on Serkiel, so the genre is his usual style, not checked for this record."
+ },
+ {
+  "song": "s_4gyegrnb7d",
+  "top": "salsa",
+  "next": [
+   "merengue",
+   "latinpop"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://www.primerahora.com/entretenimiento/musica/notas/nklabe-dedica-movido-tema-a-las-mujeres/",
+  "quote": "agrupación de música tropical N’klabe las celebra con un movido tema que las exalta por su belleza humana",
+  "note": "N'Klabe are a Puerto Rican tropical (salsa) group; the 2021 single was released for International Women's Day. Not an urban record as both classifiers guessed."
+ },
+ {
+  "song": "s_edz0k88mvz",
+  "top": "funkcarioca",
+  "next": [
+   "moderntrap",
+   "melodic"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://www.tribunadosertao.com.br/variedades/2022/02/05/420590-malvadao-3-de-xama-mantem-se-no-topo-spotify",
+  "quote": "uma mistura de rap e funk, mas bem refinado e flertando com o pop",
+  "note": "Rapper Xamã's 2022 hit produced by NeoBeats and DJ Gustah; the page calls it a mix of rap and Brazilian funk with a pop lean, so funk carioca over trap."
+ },
+ {
+  "song": "s_gccgwxrvbz",
+  "top": "rockesp",
+  "next": [
+   "latinpop",
+   "postpunk"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "children's TV songs",
+  "url": null,
+  "quote": null,
+  "note": "Song from the Chilean puppet show 31 Minutos, whose music was produced by Pablo Ilabaca of the rock band Chancho en Piedra. No page describes this song's sound; from memory it is a gentle pop-rock ballad, so Spanish-language rock is nearest."
+ },
+ {
+  "song": "s_3wd8cpydwd",
+  "top": "latintrap",
+  "next": [
+   "reggaeton",
+   "moderntrap"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": null,
+  "quote": null,
+  "note": "No page found for this 2025 Chilean track; Jere Klein's Spanish Wikipedia page puts him in Chilean urban music and trap. Genre judged from the artists only."
+ },
+ {
+  "song": "s_5y62qezyc9",
+  "top": "sovmass",
+  "next": [
+   "nhaco",
+   "guoyue"
+  ],
+  "confidence": "medium",
+  "none_fits": true,
+  "missing": "Chinese revolutionary mass song",
+  "url": "https://paper.people.com.cn/rmzk/html/2019-10/29/content_1953116.htm",
+  "quote": "这首热情豪迈的石油工人的英雄赞歌",
+  "note": "1964 song by Qin Yongcheng to words by oil worker Xue Zhuguo, sung by Liu Bingyi; People's Weekly calls it a heroic hymn of the oil workers. A Chinese mass song; Soviet mass song is the nearest listed."
+ },
+ {
+  "song": "s_13zjwy737r",
+  "top": "timba",
+  "next": [
+   "son",
+   "rumba"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "Cuban conga (Santiago carnival comparsa music)",
+  "url": "https://oncubanews.com/en/culture/music-culture/sur-caribe-nene-2/",
+  "quote": "conga (which is very close to the work by the band)",
+  "note": "Track from Sur Caribe's 2005 album Credenciales; the Santiago de Cuba band works close to the carnival conga, which we lack. Timba is the nearest dance-band genre listed."
+ },
+ {
+  "song": "s_bgev26jfz9",
+  "top": "folkrev",
+  "next": [
+   "softrock",
+   "psych"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Sloop_John_B",
+  "quote": "recorded a folk rock adaptation that was produced and arranged by",
+  "note": "The Beach Boys' 1966 Pet Sounds single, a folk-rock arrangement of a Bahamian folk song. Folk revival is the nearest; it is not surf music."
+ },
+ {
+  "song": "s_e1av0sswgj",
+  "top": "soul",
+  "next": [
+   "gospel",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Earth_Song",
+  "quote": "is a ballad that incorporates elements of blues and",
+  "note": "Michael Jackson's 1995 ballad, described as drawing on blues and gospel with a gospel-choir finale. Soul is the nearest blend of those; gospel next."
+ },
+ {
+  "song": "s_wjpnvpxgfq",
+  "top": "rumbaflam",
+  "next": [
+   "dancepop",
+   "schlager"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://de.wikipedia.org/wiki/Gerd-Show",
+  "quote": "1999 begannen die Gerd-Show-Macher damit, bekannte Melodien mit neuen Texten zu versehen und mit Schröder-Stimme zu singen",
+  "note": "Radio-comedy parody of The Ketchup Song by Las Ketchup, with new words sung in Gerhard Schröder's voice; the sound follows the Spanish rumba-pop original."
+ },
+ {
+  "song": "s_zrxn3wh0r1",
+  "top": "dancepop",
+  "next": [
+   "hyperpop",
+   "deutschrap"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": null,
+  "quote": null,
+  "note": "2023 single by German influencer and singer Twenty4tim (German Wikipedia lists him as a pop singer); no page describes the song's sound. Judged as influencer dance-pop, not rap."
+ },
+ {
+  "song": "s_2k47neyfrg",
+  "top": "danishrock",
+  "next": [
+   "europop",
+   "schlager"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "spoken comedy recordings",
+  "url": "https://da.wikipedia.org/wiki/Timm_og_Gordon",
+  "quote": "hvor især deres godnathistorier fængede med den faste udgangsreplik",
+  "note": "Timm og Gordon are a Danish comedy duo known for TV goodnight stories; the 1995 release shares its title with those stories, so it is most likely comedy rather than music (not heard). Nothing listed fits; Danish rock is a placeholder."
+ },
+ {
+  "song": "s_ecytnr2sza",
+  "top": "moderntrap",
+  "next": [
+   "afrobeats",
+   "melodic"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://lex.dk/Gilli",
+  "quote": "Gilli er en prisvindende dansk rapper og sanger",
+  "note": "Danish rap single featuring Gilli, whose style Lex describes as mixing hip hop, pop, afrobeat and baile funk. Nothing found on Lolo or this song; trap is a guess from the artists."
+ },
+ {
+  "song": "s_wd8vtgefhc",
+  "top": "arabpop",
+  "next": [
+   "qasidahmodern",
+   "tilawa"
+  ],
+  "confidence": "medium",
+  "none_fits": true,
+  "missing": "Islamic nasheed (devotional pop)",
+  "url": "https://en.wikipedia.org/wiki/Sami_Yusuf",
+  "quote": "became a hit in the Middle East, North Africa, and South-East Asia, topping the charts in Egypt and Turkey",
+  "note": "Title song of Sami Yusuf's 2003 debut album, an Islamic devotional song (nasheed) with Arabic and English vocals, judged from memory; Wikipedia files him under Islamic music. Nasheed is not listed; modern Arabic pop is nearest. The quote identifies the record only."
+ },
+ {
+  "song": "s_y2789wjqfv",
+  "top": "rumbaflam",
+  "next": [
+   "rockesp",
+   "latinpop"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://www.lahiguera.net/musicalia/noticias/9592.html",
+  "quote": "es un himno para un equipo que, con doce mil socios, se prepara para abandonar el infierno de Segunda División B",
+  "note": "Melendi's 2006 football anthem for Real Oviedo. The page confirms the record but not its sound; rumba-pop is Melendi's usual style, not checked for this song."
+ },
+ {
+  "song": "s_atv1f7zd1c",
+  "top": "iskelma",
+  "next": [
+   "humppa",
+   "schlager"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://fi.wikipedia.org/wiki/Kake_Randelin",
+  "quote": "Vuonna 1983 \"Avaa hakas\" valittiin vuoden iskelmäksi",
+  "note": "Kake Randelin is a Finnish iskelmä singer, and \"Avaa hakas\" was named the iskelmä of the year in 1983."
+ },
+ {
+  "song": "s_sawbxhx9tf",
+  "top": "rocknroll",
+  "next": [
+   "soul",
+   "softrock"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "1960s orchestral pop (Wall of Sound, bubblegum)",
+  "url": "https://en.wikipedia.org/wiki/I%27m_Gonna_Make_You_Mine_(Lou_Christie_song)",
+  "quote": "Lou Christie's version was arranged in the style of",
+  "note": "1969 single written by bubblegum producer Tony Romeo and arranged in Phil Spector's Wall of Sound style. We have no 1960s pop genre of that kind; rock and roll is nearest."
+ },
+ {
+  "song": "s_s8p8gvt1v0",
+  "top": "metal",
+  "next": [
+   "punk",
+   "boombap"
+  ],
+  "confidence": "medium",
+  "none_fits": true,
+  "missing": "rap metal (rap rock)",
+  "url": "https://en.wikipedia.org/wiki/Dog_Eat_Dog_(band)",
+  "quote": "the band was one of the earliest to combine metal and rap together",
+  "note": "Remix release from the New Jersey band Dog Eat Dog, early rap metal mixing hardcore, metal and hip hop. Rap metal is missing; heavy metal is nearest."
+ },
+ {
+  "song": "s_345ssdwhb4",
+  "top": "moderntrap",
+  "next": [
+   "ukdrill",
+   "trap"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": null,
+  "quote": null,
+  "note": "2025 track by the Greek rapper Sicario; no readable page describes it. Judged as Greek trap from the artist."
+ },
+ {
+  "song": "s_gq402vb3mq",
+  "top": "duranguense",
+  "next": [
+   "banda",
+   "grupera"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Grupo_Mont%C3%A9z_de_Durango",
+  "quote": "Grupo Montéz de Durango was the band most closely identified with it",
+  "note": "Grupo Montéz de Durango are the band most identified with the duranguense style; the 2018 song itself was not checked."
+ },
+ {
+  "song": "s_0e34y07nkv",
+  "top": "banda",
+  "next": [
+   "norteno",
+   "grupera"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": null,
+  "quote": null,
+  "note": "No readable page on Cristian Jacobo or this song; a song of the same title is listed for a banda group, and the artists listed as similar to him are banda acts. Banda judged, not checked."
+ },
+ {
+  "song": "s_rj07w71jvj",
+  "top": "moderntrap",
+  "next": [
+   "dancepop",
+   "dalmatianpop"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Gr%C5%A1e",
+  "quote": "is a Croatian musician and rapper",
+  "note": "Grše is a Croatian rapper whose page lists trap; \"Mamma Mia\" (2023) was the first Croatian song to top Billboard's Croatia chart. Its sound is not described; trap judged from the artist."
+ }
+]

@@ -1,0 +1,677 @@
+[
+ {
+  "song": "s_mjr9qn2rfc",
+  "artist": "Nucci",
+  "title": "Crno oko",
+  "year": 2022,
+  "country": "HR",
+  "opinion_a": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Balkan pop-folk; judged from names and year."
+  },
+  "opinion_b": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "dalmatianpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Balkan pop-folk judged from names."
+  }
+ },
+ {
+  "song": "s_tva8k6w5gp",
+  "artist": "Grše and Miach",
+  "title": "Sante",
+  "year": 2026,
+  "country": "HR",
+  "opinion_a": {
+   "top": "dancepop",
+   "next": [
+    "dalmatianpop",
+    "turbofolk"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Croatian pop collaboration; judged from names and year."
+  },
+  "opinion_b": {
+   "top": "dalmatianpop",
+   "next": [
+    "turbofolk",
+    "novokomp"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Croatian pop judged from names."
+  }
+ },
+ {
+  "song": "s_xvg5erw55w",
+  "artist": "Devito featuring Breskvica",
+  "title": "Tu tu tu",
+  "year": 2023,
+  "country": "HR",
+  "opinion_a": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Balkan pop-folk; judged from names and year."
+  },
+  "opinion_b": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "dalmatianpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Balkan pop judged from names."
+  }
+ },
+ {
+  "song": "s_8cqd625h5s",
+  "artist": "Mina Kostić",
+  "title": "Ljubav",
+  "year": 2026,
+  "country": "HR",
+  "opinion_a": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Balkan pop-folk; judged from names and year."
+  },
+  "opinion_b": {
+   "top": "turbofolk",
+   "next": [
+    "novokomp",
+    "yugopop"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": null
+  }
+ },
+ {
+  "song": "s_zp51mgajjf",
+  "artist": "Senidah",
+  "title": "Behute",
+  "year": 2022,
+  "country": "HR",
+  "opinion_a": {
+   "top": "moderntrap",
+   "next": [
+    "trapsoul",
+    "altrnb"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Balkan trap-pop; judged from name and year."
+  },
+  "opinion_b": {
+   "top": "moderntrap",
+   "next": [
+    "turbofolk",
+    "hiphopsoul"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Balkan trap-pop judged from names."
+  }
+ },
+ {
+  "song": "s_7sv47n82ec",
+  "artist": "Richie Kavanagh",
+  "title": "Aon Focal Eile",
+  "year": 1996,
+  "country": "IE",
+  "opinion_a": {
+   "top": "irishshow",
+   "next": [
+    "celticfolk",
+    "humppa"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Irish-language novelty pop; judged from name and year."
+  },
+  "opinion_b": {
+   "top": "irishshow",
+   "next": [
+    "celticdance",
+    "schlager"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Irish novelty pop judged from names."
+  }
+ },
+ {
+  "song": "s_fcyy8ajf6e",
+  "artist": "ابی (Ebi)",
+  "title": "اتل متل (Atal Matal)",
+  "year": 1994,
+  "country": "IR",
+  "opinion_a": {
+   "top": "iranpop",
+   "next": [
+    "synthpop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Iranian diaspora pop; judged from names and year."
+  },
+  "opinion_b": {
+   "top": "iranpop",
+   "next": [
+    "synthpop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Iranian diaspora pop judged from names."
+  }
+ },
+ {
+  "song": "s_1e6pxb7nkp",
+  "artist": "سیروان خسروی (Sirvan Khosravi)",
+  "title": "ساعت ۹ (Saat-e 9)",
+  "year": 2009,
+  "country": "IR",
+  "opinion_a": {
+   "top": "iranpop",
+   "next": [
+    "dancepop",
+    "turkpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Iranian pop; judged from names and year."
+  },
+  "opinion_b": {
+   "top": "iranpop",
+   "next": [
+    "kurdish",
+    "turkpop"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": null
+  }
+ },
+ {
+  "song": "s_dz2kebxk4x",
+  "artist": "علی یاسینی (Ali Yasini)",
+  "title": "بهتر از منه (Behtar Az Mane)",
+  "year": 2021,
+  "country": "IR",
+  "opinion_a": {
+   "top": "iranpop",
+   "next": [
+    "altrnb",
+    "iranianhiphop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Iranian pop; judged from names and year."
+  },
+  "opinion_b": {
+   "top": "iranpop",
+   "next": [
+    "iranianhiphop",
+    "trapsoul"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": null
+  }
+ },
+ {
+  "song": "s_q7bafjkpxq",
+  "artist": "Kentaro Shimizu",
+  "title": "Kaeranai / Koibitoyo",
+  "year": 1977,
+  "country": "JP",
+  "opinion_a": {
+   "top": "kayokyoku",
+   "next": [
+    "enka",
+    "newmusic"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; 1970s Japanese popular song."
+  },
+  "opinion_b": {
+   "top": "kayokyoku",
+   "next": [
+    "enka",
+    "newmusic"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Japanese 1970s song judged from names."
+  }
+ },
+ {
+  "song": "s_mzh8m1hqfx",
+  "artist": "≒Joy",
+  "title": "Taiikukan Disco",
+  "year": 2024,
+  "country": "JP",
+  "opinion_a": {
+   "top": "jpop",
+   "next": [
+    "citypop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; idol disco-pop."
+  },
+  "opinion_b": {
+   "top": "jpop",
+   "next": [
+    "disco",
+    "citypop"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": null
+  }
+ },
+ {
+  "song": "s_00xxfejafy",
+  "artist": "Marco Antonio Vázquez",
+  "title": "Te vi llorando",
+  "year": 1969,
+  "country": "MX",
+  "opinion_a": {
+   "top": "mariachi",
+   "next": [
+    "mexbolero",
+    "balada"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; Mexican romantic ranchera or ballad."
+  },
+  "opinion_b": {
+   "top": "mariachi",
+   "next": [
+    "mexbolero",
+    "grupera"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": null
+  }
+ },
+ {
+  "song": "s_zv8z0k6zk2",
+  "artist": "Dave Maclean/Grupo Yndio",
+  "title": "¿Por qué nos dijimos adiós?",
+  "year": 1975,
+  "country": "MX",
+  "opinion_a": {
+   "top": "balada",
+   "next": [
+    "grupera",
+    "mexbolero"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; Spanish-language ballad."
+  },
+  "opinion_b": {
+   "top": "balada",
+   "next": [
+    "softrock",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Mexican 1970s soft ballad judged from names."
+  }
+ },
+ {
+  "song": "s_71th0aj8m8",
+  "artist": "Naomi & The Boys",
+  "title": "It's All Over",
+  "year": 1965,
+  "country": "MY",
+  "opinion_a": {
+   "top": "malaypop",
+   "next": [
+    "britbeat",
+    "garage"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; 1960s Malay or Singapore pop yeh-yeh."
+  },
+  "opinion_b": {
+   "top": "malaypop",
+   "next": [
+    "britbeat",
+    "groupsounds"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": null
+  }
+ },
+ {
+  "song": "s_7kd5avncnc",
+  "artist": "Lorine Okotie",
+  "title": "Love Medicine",
+  "year": 1990,
+  "country": "NG",
+  "opinion_a": {
+   "top": "dancepop",
+   "next": [
+    "rnb",
+    "softrock"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; 1990 pop or R&B."
+  },
+  "opinion_b": {
+   "top": "dancepop",
+   "next": [
+    "hiphopsoul",
+    "soul"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Nigerian 1990 pop judged from names."
+  }
+ },
+ {
+  "song": "s_kcspcb7xs5",
+  "artist": "Barry & Eileen",
+  "title": "If You Go",
+  "year": 1975,
+  "country": "NL",
+  "opinion_a": {
+   "top": "schlager",
+   "next": [
+    "softrock",
+    "europop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; light pop duo."
+  },
+  "opinion_b": {
+   "top": "levenslied",
+   "next": [
+    "schlager",
+    "softrock"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Dutch duo judged from names."
+  }
+ },
+ {
+  "song": "s_yvd1y9m5nq",
+  "artist": "Kurt Foss & Reidar Bøe",
+  "title": "Fantomene",
+  "year": 1949,
+  "country": "NO",
+  "opinion_a": {
+   "top": "musichall",
+   "next": [
+    "svvisa",
+    "tinpan"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; Norwegian comic revue duo."
+  },
+  "opinion_b": {
+   "top": "musichall",
+   "next": [
+    "tinpan",
+    "svvisa"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Norwegian 1949 light duo song judged from names."
+  }
+ },
+ {
+  "song": "s_011exjkhdd",
+  "artist": "Gro Anita Schønn",
+  "title": "En enkel sang om frihet",
+  "year": 1970,
+  "country": "NO",
+  "opinion_a": {
+   "top": "folkrev",
+   "next": [
+    "svvisa",
+    "nuevacancion"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; Scandinavian song of freedom."
+  },
+  "opinion_b": {
+   "top": "svvisa",
+   "next": [
+    "europop",
+    "folkrev"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Norwegian 1970 light song judged from names."
+  }
+ },
+ {
+  "song": "s_heywyr2wg5",
+  "artist": "Undergrunn",
+  "title": "Tenke sjæl",
+  "year": 2024,
+  "country": "NO",
+  "opinion_a": {
+   "top": "melodic",
+   "next": [
+    "poprap",
+    "moderntrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Unknown Norwegian-language act; guessing a melodic rap-pop sound."
+  },
+  "opinion_b": {
+   "top": "altpop",
+   "next": [
+    "synthrevival",
+    "postpunk"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Norwegian-language pop judged from names."
+  }
+ },
+ {
+  "song": "s_3b20ypnfh3",
+  "artist": "The Mixtures",
+  "title": "The Pushbike Song",
+  "year": 1971,
+  "country": "NZ",
+  "opinion_a": {
+   "top": "softrock",
+   "next": [
+    "britbeat",
+    "musichall"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Light 1970-ish pop-rock novelty; genre uncertain."
+  },
+  "opinion_b": {
+   "top": "softrock",
+   "next": [
+    "britbeat",
+    "glamrock"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": null
+  }
+ },
+ {
+  "song": "s_5gdv0h53wr",
+  "artist": "Emil and Ir Sais",
+  "title": "Así No Vale",
+  "year": 2022,
+  "country": "PA",
+  "opinion_a": {
+   "top": "latintrap",
+   "next": [
+    "reggaeton",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from the names and year only."
+  },
+  "opinion_b": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from name and year; Panamanian urban pop."
+  }
+ },
+ {
+  "song": "s_3knpdq3ept",
+  "artist": "Tulio Enrique León/Lucho Macedo",
+  "title": "Ron y Tabaco",
+  "year": 1965,
+  "country": "PE",
+  "opinion_a": {
+   "top": "bolero",
+   "next": [
+    "valscriollo",
+    "mambo"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "1960s Latin song, probably a bolero; judged from names and year."
+  },
+  "opinion_b": {
+   "top": "bolero",
+   "next": [
+    "valscriollo",
+    "balada"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; romantic song of the mid-1960s."
+  }
+ },
+ {
+  "song": "s_zjpzs5fnny",
+  "artist": "Sonia López",
+  "title": "El Ladrón",
+  "year": 1963,
+  "country": "PE",
+  "opinion_a": {
+   "top": "bolero",
+   "next": [
+    "valscriollo",
+    "mariachi"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from the names and year only."
+  },
+  "opinion_b": {
+   "top": "valscriollo",
+   "next": [
+    "bolero",
+    "mariachi"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; Peruvian singer of the early 1960s."
+  }
+ },
+ {
+  "song": "s_spyv1exbmx",
+  "artist": "Ich Troje",
+  "title": "Keine Grenzen – Żadnych granic",
+  "year": 2003,
+  "country": "PL",
+  "opinion_a": {
+   "top": "polishpop",
+   "next": [
+    "europop",
+    "eurodance"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": ""
+  },
+  "opinion_b": {
+   "top": "europop",
+   "next": [
+    "polishpop",
+    "eurodance"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": "Pop-rock Eurovision-style entry."
+  }
+ },
+ {
+  "song": "s_c53t9f8rnf",
+  "artist": "Static And Ben El ft Chesca & Pitbull",
+  "title": "Subelo (Further Up)",
+  "year": 2020,
+  "country": "PR",
+  "opinion_a": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Israeli dance act with Pitbull; likely reggaeton-pop crossover."
+  },
+  "opinion_b": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "dancepop"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": "Israeli pop act with Pitbull; reggaeton-pop."
+  }
+ }
+]

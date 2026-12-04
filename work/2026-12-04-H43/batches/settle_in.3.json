@@ -1,0 +1,677 @@
+[
+ {
+  "song": "s_mbyb4rkrhj",
+  "artist": "Duarte Mendes",
+  "title": "Madrugada",
+  "year": 1975,
+  "country": "PT",
+  "opinion_a": {
+   "top": "folkrev",
+   "next": [
+    "nuevacancion",
+    "troubadour"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Post-revolution Portuguese singer-songwriter; judged from names and year."
+  },
+  "opinion_b": {
+   "top": "folkrev",
+   "next": [
+    "iberianpop",
+    "fado"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Portuguese singer-songwriter of 1975, judged from name and year."
+  }
+ },
+ {
+  "song": "s_mqzmw3w670",
+  "artist": "Bogdan DLP and Ian",
+  "title": "Roma",
+  "year": 2023,
+  "country": "RO",
+  "opinion_a": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Romanian rap-pop act; judged from names."
+  },
+  "opinion_b": {
+   "top": "dancepop",
+   "next": [
+    "manele",
+    "popcorn"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Romanian pop-rap act; judged from names and year."
+  }
+ },
+ {
+  "song": "s_9wdmhwk47d",
+  "artist": "Irina Rimes",
+  "title": "Hora fetelor",
+  "year": 2025,
+  "country": "RO",
+  "opinion_a": {
+   "top": "romfolk",
+   "next": [
+    "popcorn",
+    "manele"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Pop song with folk-dance theme; unsure of arrangement."
+  },
+  "opinion_b": {
+   "top": "romfolk",
+   "next": [
+    "popcorn",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Title suggests a folk-flavoured Romanian pop song."
+  }
+ },
+ {
+  "song": "s_93j5820m7p",
+  "artist": "Theo Rose",
+  "title": "A venit poliția (From \"Candidatul Perfect\" The Movie)",
+  "year": 2024,
+  "country": "RO",
+  "opinion_a": {
+   "top": "popcorn",
+   "next": [
+    "manele",
+    "romfolk"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Romanian pop for a comedy film; judged from names."
+  },
+  "opinion_b": {
+   "top": "popcorn",
+   "next": [
+    "dancepop",
+    "manele"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Film-tie-in Romanian dance-pop; judged from names."
+  }
+ },
+ {
+  "song": "s_sdf4bhysdj",
+  "artist": "Jador",
+  "title": "Fana",
+  "year": 2023,
+  "country": "RO",
+  "opinion_a": {
+   "top": "moderntrap",
+   "next": [
+    "manele",
+    "melodic"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Romanian rapper; judged from names."
+  },
+  "opinion_b": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "popcorn"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Romanian rapper; trap judged from name and year."
+  }
+ },
+ {
+  "song": "s_2wamfpj8x4",
+  "artist": "Jador",
+  "title": "Skinny",
+  "year": 2023,
+  "country": "RO",
+  "opinion_a": {
+   "top": "moderntrap",
+   "next": [
+    "manele",
+    "melodic"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Romanian rapper; judged from names."
+  },
+  "opinion_b": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "popcorn"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Romanian rapper; trap judged from name and year."
+  }
+ },
+ {
+  "song": "s_ypfpy7j257",
+  "artist": "Emaa",
+  "title": "Noaptea",
+  "year": 2026,
+  "country": "RO",
+  "opinion_a": {
+   "top": "popcorn",
+   "next": [
+    "altpop",
+    "electropop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Recent Romanian pop; unknown recording."
+  },
+  "opinion_b": {
+   "top": "dancepop",
+   "next": [
+    "altpop",
+    "popcorn"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Romanian pop singer; judged from name and year."
+  }
+ },
+ {
+  "song": "s_m8smxqn7rf",
+  "artist": "Victor Leksell",
+  "title": "Svag",
+  "year": 2020,
+  "country": "SE",
+  "opinion_a": {
+   "top": "altpop",
+   "next": [
+    "altrnb",
+    "electropop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from name and year only; a recent Swedish pop track."
+  },
+  "opinion_b": {
+   "top": "altpop",
+   "next": [
+    "electropop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Swedish pop singer; judged from name and year."
+  }
+ },
+ {
+  "song": "s_y076h3fcd6",
+  "artist": "Jin",
+  "title": "Don't Say You Love Me",
+  "year": 2025,
+  "country": "SG",
+  "opinion_a": {
+   "top": "kpop",
+   "next": [
+    "koreanrock",
+    "softrock"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "A K-pop soloist's 2025 single, judged from name and year."
+  },
+  "opinion_b": {
+   "top": "kpop",
+   "next": [
+    "koreanrock",
+    "koreanballad"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": "Member of a K-pop group; rock-leaning pop single."
+  }
+ },
+ {
+  "song": "s_9awd4hqyx8",
+  "artist": "Nika Zorjan",
+  "title": "Nasmeh življenja",
+  "year": 2013,
+  "country": "SI",
+  "opinion_a": {
+   "top": "europop",
+   "next": [
+    "yugopop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Slovenian pop singer from the 2013 listing; not known to me."
+  },
+  "opinion_b": {
+   "top": "europop",
+   "next": [
+    "dancepop",
+    "yugopop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Slovenian young pop singer; judged from name and year."
+  }
+ },
+ {
+  "song": "s_c5f5nreryd",
+  "artist": "Marlon Roudette",
+  "title": "New Age",
+  "year": 2013,
+  "country": "SI",
+  "opinion_a": {
+   "top": "reggae",
+   "next": [
+    "tropical",
+    "soulpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "A reggae-tinged pop song; it sits between reggae and pop."
+  },
+  "opinion_b": {
+   "top": "dancepop",
+   "next": [
+    "reggae",
+    "tropical"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": ""
+  }
+ },
+ {
+  "song": "s_ytqqt4sw3x",
+  "artist": "Cem Karaca",
+  "title": "Emrah",
+  "year": 1967,
+  "country": "TR",
+  "opinion_a": {
+   "top": "anatolianpsych",
+   "next": [
+    "rocknroll",
+    "turkfolk"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Early Turkish rock band recording; sound uncertain from name and year."
+  },
+  "opinion_b": {
+   "top": "anatolianpsych",
+   "next": [
+    "turkfolk",
+    "rocknroll"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Early Turkish rock single; judged from name and year."
+  }
+ },
+ {
+  "song": "s_bmat0bq093",
+  "artist": "Rıza Tamer",
+  "title": "Benden Sonra",
+  "year": 2025,
+  "country": "TR",
+  "opinion_a": {
+   "top": "turkpop",
+   "next": [
+    "arabesk",
+    "turkishhiphop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Recent Turkish single, judged from name and year."
+  },
+  "opinion_b": {
+   "top": "turkpop",
+   "next": [
+    "turkishrock",
+    "arabesk"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": "Contemporary Turkish pop."
+  }
+ },
+ {
+  "song": "s_9vm2ptd5ed",
+  "artist": "Toni Fisher",
+  "title": "The Big Hurt",
+  "year": 1960,
+  "country": "US",
+  "opinion_a": {
+   "top": "tinpan",
+   "next": [
+    "rocknroll",
+    "doowop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Dramatic 1960 pop ballad with an unusual vocal effect; no genre fits exactly."
+  },
+  "opinion_b": {
+   "top": "tinpan",
+   "next": [
+    "rnb",
+    "exotica"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": ""
+  }
+ },
+ {
+  "song": "s_k9cvr6tphf",
+  "artist": "Petey Pablo",
+  "title": "Freek-a-Leek",
+  "year": 2004,
+  "country": "US",
+  "opinion_a": {
+   "top": "southern",
+   "next": [
+    "crunk",
+    "poprap"
+   ],
+   "confidence": "high",
+   "none_fits": false,
+   "why": ""
+  },
+  "opinion_b": {
+   "top": "crunk",
+   "next": [
+    "southern",
+    "poprap"
+   ],
+   "confidence": "high",
+   "none_fits": false,
+   "why": ""
+  }
+ },
+ {
+  "song": "s_fg58v2jdg8",
+  "artist": "Oscarcito",
+  "title": "Tumbaye",
+  "year": 2014,
+  "country": "VE",
+  "opinion_a": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "dembow"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Venezuelan urban-pop artist; judged from name and year."
+  },
+  "opinion_b": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "dancehall"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": "Venezuelan urban act; judged from name and year."
+  }
+ },
+ {
+  "song": "s_5739hj9mxr",
+  "artist": "The Boom",
+  "title": "Me Vuelves Loco",
+  "year": 2015,
+  "country": "VE",
+  "opinion_a": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "bachata"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "opinion_b": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Venezuelan act of 2015; judged from name and year."
+  }
+ },
+ {
+  "song": "s_gtpa91jj4r",
+  "artist": "Benavides",
+  "title": "Tu Rompecabezas",
+  "year": 2014,
+  "country": "VE",
+  "opinion_a": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "balada"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "opinion_b": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Venezuelan act of 2014; judged from name and year."
+  }
+ },
+ {
+  "song": "s_794ptrypsv",
+  "artist": "Lasso",
+  "title": "De Tu a Tu",
+  "year": 2015,
+  "country": "VE",
+  "opinion_a": {
+   "top": "latinpop",
+   "next": [
+    "balada",
+    "rockesp"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "opinion_b": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "balada"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Venezuelan act of 2015; judged from name and year."
+  }
+ },
+ {
+  "song": "s_nr08x1q1q2",
+  "artist": "Juan Miguel",
+  "title": "Amigos con beneficios",
+  "year": 2018,
+  "country": "VE",
+  "opinion_a": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "balada"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "opinion_b": {
+   "top": "latinpop",
+   "next": [
+    "reggaeton",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Title and year suggest urban Latin pop."
+  }
+ },
+ {
+  "song": "s_g6x8bbgmfm",
+  "artist": "Rogers Sky",
+  "title": "Tu Juguete Preferido",
+  "year": 2014,
+  "country": "VE",
+  "opinion_a": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "opinion_b": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Title and year suggest romantic reggaeton."
+  }
+ },
+ {
+  "song": "s_5s22ksgdy3",
+  "artist": "Lê Uyên & Phương",
+  "title": "Vũng lầy của chúng ta",
+  "year": 1970,
+  "country": "VN",
+  "opinion_a": {
+   "top": "nhacvang",
+   "next": [
+    "folkrev",
+    "vpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Lê Uyên and Phương were a folk-flavoured duo of the Saigon era; nhac vang is the nearest."
+  },
+  "opinion_b": {
+   "top": "folkrev",
+   "next": [
+    "nhacvang",
+    "vpop"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": "Folk-guitar duo of the Saigon war years."
+  }
+ },
+ {
+  "song": "s_qdfxpsepjw",
+  "artist": "Charisma",
+  "title": "Mammy Blue",
+  "year": 1971,
+  "country": "ZA",
+  "opinion_a": {
+   "top": "softrock",
+   "next": [
+    "europop",
+    "tinpan"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "A South African pop band's cover of a European pop ballad; judged from name and year."
+  },
+  "opinion_b": {
+   "top": "softrock",
+   "next": [
+    "afrikaanspop",
+    "soul"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Soft-rock pop ballad of 1971; judged from name."
+  }
+ },
+ {
+  "song": "s_wm1y84t1qd",
+  "artist": "Bayete",
+  "title": "Mmalo-We",
+  "year": 1994,
+  "country": "ZA",
+  "opinion_a": {
+   "top": "mbaqanga",
+   "next": [
+    "bubblegum",
+    "afgospel"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "South African Afro-fusion band; judged from name and year."
+  },
+  "opinion_b": {
+   "top": "mbaqanga",
+   "next": [
+    "mbube",
+    "bubblegum"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "South African Afro-fusion band; judged from name and year."
+  }
+ },
+ {
+  "song": "s_c60tcjm69z",
+  "artist": "Mgarimbe",
+  "title": "Sister Bethina",
+  "year": 2006,
+  "country": "ZA",
+  "opinion_a": {
+   "top": "kwaito",
+   "next": [
+    "maskandi",
+    "afgospel"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from name and year only."
+  },
+  "opinion_b": {
+   "top": "kwaito",
+   "next": [
+    "mbaqanga",
+    "afrohouse"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from name and year."
+  }
+ }
+]
