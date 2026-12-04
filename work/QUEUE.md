@@ -58,7 +58,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `chart.rows.json` in the shape of `work/2026-11-28-H38/chart.rows.json` on branch `helper/2026-11-28-h38` (`cc`, `year`, `year_basis`, `source`, `kind`, `rank`, `weeks`, `title`, `artist`, `url`, `quote`), `sources.json`, the result of `tools/check_evidence.py` and of `tools/check_chart_rows.py` on every row, `unverified.json` for rows that fail. In the report: rows and distinct songs per country per decade, years with nothing, and every page the tool misread.
 
 ## H42. Where the artists of the Hong Kong, Taiwan and mainland China rows are from (roadmap 4.9, 2.17; decisions D7, D16, D22)
-- **State:** open
+- **State:** handed back 2026-12-03
 - **Model:** Opus for the run. Sonnet sub-agents look up artists in parallel, each given a slice of the list and the evidence rule in full; any artist a sub-agent is unsure of comes back to you.
 - **Why:** The owner's first data priority is Chinese-language music. H38 collected 10,203 chart rows. A chart row shows a song was heard in a place; "Made there", now the site's default, needs where the artist is from.
 - **Ask:** As H16 (read its text in this file and `work/2026-11-24-H16/` for the shape), for the artist credits in `work/2026-11-28-H38/chart.rows.json` on branch `helper/2026-11-28-h38`, most rows first, as far as the run allows. Sources in order: the artist's Chinese Wikipedia article (`https://zh.wikipedia.org/wiki/<Title>?action=raw`), then the English one. A Hong Kong singer born in mainland China or elsewhere: record the birthplace and, separately, the place the first sentence names them a singer of (`based`), and say in the report how many differ, because the lead must decide which the site uses.
