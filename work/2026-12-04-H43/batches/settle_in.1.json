@@ -1,0 +1,677 @@
+[
+ {
+  "song": "s_dq2g968zfg",
+  "artist": "Parchís",
+  "title": "El baile de los pajaritos",
+  "year": 1981,
+  "country": "AR",
+  "opinion_a": {
+   "top": "polka",
+   "next": [
+    "europop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": true,
+   "why": "Spanish children's group doing the Birdie Song novelty dance; polka is the nearest list genre but it is children's pop."
+  },
+  "opinion_b": {
+   "top": "polka",
+   "next": [
+    "schlager",
+    "dancepop"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": "Children's novelty dance with an oompah polka feel."
+  }
+ },
+ {
+  "song": "s_e21whka3he",
+  "artist": "Shakira and Burna Boy",
+  "title": "Dai Dai",
+  "year": 2026,
+  "country": "AT",
+  "opinion_a": {
+   "top": "latinpop",
+   "next": [
+    "afrobeats",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "2026 release I do not know; guessing a Latin pop and Afrobeats pairing."
+  },
+  "opinion_b": {
+   "top": "afrobeats",
+   "next": [
+    "latinpop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Not known to me; judged from the Burna Boy pairing."
+  }
+ },
+ {
+  "song": "s_r1s7gaxtj3",
+  "artist": "Emilia featuring Alex Rose",
+  "title": "Bendicion",
+  "year": 2021,
+  "country": "BO",
+  "opinion_a": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Unknown recording; guessing from the artists and year."
+  },
+  "opinion_b": {
+   "top": "reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from the artists and year; Latin urban pop."
+  }
+ },
+ {
+  "song": "s_ds2j9svf47",
+  "artist": "Bonny Lovy featuring Serkiel",
+  "title": "Amor Amor",
+  "year": 2021,
+  "country": "BO",
+  "opinion_a": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Unknown recording; guessing from the 2021 Latin urban context."
+  },
+  "opinion_b": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; Bolivian urban Latin."
+  }
+ },
+ {
+  "song": "s_4gyegrnb7d",
+  "artist": "NKlabe",
+  "title": "Se Parece A Ella",
+  "year": 2021,
+  "country": "BO",
+  "opinion_a": {
+   "top": "reggaeton",
+   "next": [
+    "latintrap",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Unknown recording; guessing from the 2021 Latin urban context."
+  },
+  "opinion_b": {
+   "top": "latintrap",
+   "next": [
+    "reggaeton",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; Bolivian urban Latin."
+  }
+ },
+ {
+  "song": "s_edz0k88mvz",
+  "artist": "Xamã",
+  "title": "Malvadão 3",
+  "year": 2022,
+  "country": "BR",
+  "opinion_a": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "funkcarioca"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Brazilian rap track I do not know well; trap-leaning is a guess."
+  },
+  "opinion_b": {
+   "top": "moderntrap",
+   "next": [
+    "funkcarioca",
+    "latintrap"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": "Brazilian trap; nearest listed is modern trap."
+  }
+ },
+ {
+  "song": "s_gccgwxrvbz",
+  "artist": "31 Minutos",
+  "title": "Mi muñeca me habló",
+  "year": 2003,
+  "country": "CL",
+  "opinion_a": {
+   "top": "rockesp",
+   "next": [
+    "latinpop",
+    "nuevaola"
+   ],
+   "confidence": "low",
+   "none_fits": true,
+   "why": "Chilean children's TV puppet-show song; rock en español is the nearest but it is children's pop."
+  },
+  "opinion_b": {
+   "top": "rockesp",
+   "next": [
+    "latinpop",
+    "dancepop"
+   ],
+   "confidence": "low",
+   "none_fits": true,
+   "why": "Chilean children's TV puppet pop-rock song; no children's pop genre in the list, nearest is Spanish-language rock."
+  }
+ },
+ {
+  "song": "s_3wd8cpydwd",
+  "artist": "Kidd Voodoo, Jere Klein, Swift 047",
+  "title": "WHISKY A LA ROCA",
+  "year": 2025,
+  "country": "CL",
+  "opinion_a": {
+   "top": "latintrap",
+   "next": [
+    "moderntrap",
+    "reggaeton"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Chilean urban track judged from names and year."
+  },
+  "opinion_b": {
+   "top": "latintrap",
+   "next": [
+    "reggaeton",
+    "moderntrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; Chilean urban trap."
+  }
+ },
+ {
+  "song": "s_5y62qezyc9",
+  "artist": "刘秉义",
+  "title": "我为祖国献石油 (Wo wei zuguo xian shiyou)",
+  "year": 1964,
+  "country": "CN",
+  "opinion_a": {
+   "top": "sovmass",
+   "next": [
+    "guoyue",
+    "opera"
+   ],
+   "confidence": "medium",
+   "none_fits": true,
+   "why": "A Chinese socialist-era mass song for baritone; Soviet mass song is the nearest, but no Chinese revolutionary song genre is listed."
+  },
+  "opinion_b": {
+   "top": "sovmass",
+   "next": [
+    "romantic",
+    "opera"
+   ],
+   "confidence": "medium",
+   "none_fits": true,
+   "why": "Chinese revolutionary mass song for baritone in Soviet style; no Chinese mass-song genre listed, nearest is Soviet mass song."
+  }
+ },
+ {
+  "song": "s_13zjwy737r",
+  "artist": "Surcaribe",
+  "title": "Añoranza por la conga",
+  "year": 2005,
+  "country": "CU",
+  "opinion_a": {
+   "top": "son",
+   "next": [
+    "timba",
+    "rumba"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year only."
+  },
+  "opinion_b": {
+   "top": "timba",
+   "next": [
+    "son",
+    "salsa"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; Cuban dance band."
+  }
+ },
+ {
+  "song": "s_bgev26jfz9",
+  "artist": "The Beach Boys",
+  "title": "Sloop John B",
+  "year": 1966,
+  "country": "DE",
+  "opinion_a": {
+   "top": "folkrev",
+   "next": [
+    "surfmusic",
+    "softrock"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Harmony-pop arrangement of a folk song; no clean fit."
+  },
+  "opinion_b": {
+   "top": "surfmusic",
+   "next": [
+    "folkrev",
+    "softrock"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": "Beach Boys harmony pop arrangement of a folk song."
+  }
+ },
+ {
+  "song": "s_e1av0sswgj",
+  "artist": "Michael Jackson",
+  "title": "Earth Song",
+  "year": 1995,
+  "country": "DE",
+  "opinion_a": {
+   "top": "softrock",
+   "next": [
+    "gospel",
+    "hiphopsoul"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Orchestral pop ballad with gospel choir."
+  },
+  "opinion_b": {
+   "top": "soul",
+   "next": [
+    "gospel",
+    "softrock"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": "Dramatic pop ballad with gospel choir."
+  }
+ },
+ {
+  "song": "s_wjpnvpxgfq",
+  "artist": "Die Gerd-Show",
+  "title": "Der Steuersong",
+  "year": 2002,
+  "country": "DE",
+  "opinion_a": {
+   "top": "schlager",
+   "next": [
+    "volkstumlichemusik",
+    "neuedeutschewelle"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "German comic song judged from names and year."
+  },
+  "opinion_b": {
+   "top": "schlager",
+   "next": [
+    "neuedeutschewelle",
+    "volkstumlichemusik"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "German novelty song, probably a schlager parody; judged from names."
+  }
+ },
+ {
+  "song": "s_zrxn3wh0r1",
+  "artist": "Twenty4tim",
+  "title": "Icecream",
+  "year": 2023,
+  "country": "DE",
+  "opinion_a": {
+   "top": "deutschrap",
+   "next": [
+    "melodic",
+    "cloudrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year."
+  },
+  "opinion_b": {
+   "top": "deutschrap",
+   "next": [
+    "hyperpop",
+    "moderntrap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; recent German rap/pop."
+  }
+ },
+ {
+  "song": "s_2k47neyfrg",
+  "artist": "Timm & Gordon",
+  "title": "21 go'nat historier",
+  "year": 1995,
+  "country": "DK",
+  "opinion_a": {
+   "top": "danishrock",
+   "next": [
+    "europop",
+    "schlager"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Danish 1990s pop judged from names and year."
+  },
+  "opinion_b": {
+   "top": "danishrock",
+   "next": [
+    "softrock",
+    "europop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Not known to me; Danish pop of the mid-1990s judged from names."
+  }
+ },
+ {
+  "song": "s_ecytnr2sza",
+  "artist": "Lolo featuring Gilli",
+  "title": "Kiki",
+  "year": 2020,
+  "country": "DK",
+  "opinion_a": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "trapsoul"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Danish rap judged from names and year."
+  },
+  "opinion_b": {
+   "top": "moderntrap",
+   "next": [
+    "melodic",
+    "trap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Judged from names and year; Danish rap."
+  }
+ },
+ {
+  "song": "s_wd8vtgefhc",
+  "artist": "Sami Yusuf",
+  "title": "Al-Muallim",
+  "year": 2003,
+  "country": "EG",
+  "opinion_a": {
+   "top": "arabpop",
+   "next": [
+    "qasidahmodern",
+    "tilawa"
+   ],
+   "confidence": "medium",
+   "none_fits": true,
+   "why": "Islamic devotional pop (nasheed) with strings; nearest is modern Arabic pop but it is not al-jeel dance pop."
+  },
+  "opinion_b": {
+   "top": "arabpop",
+   "next": [
+    "tilawa",
+    "lebsong"
+   ],
+   "confidence": "medium",
+   "none_fits": true,
+   "why": "Religious nasheed pop with Arabic vocals; no nasheed genre listed, nearest is modern Arabic pop."
+  }
+ },
+ {
+  "song": "s_y2789wjqfv",
+  "artist": "Melendi",
+  "title": "Volveremos (himno Eventual Del Real Oviedo)",
+  "year": 2006,
+  "country": "ES",
+  "opinion_a": {
+   "top": "rockesp",
+   "next": [
+    "rumbaflam",
+    "latinpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Spanish pop-rock anthem judged from names and year."
+  },
+  "opinion_b": {
+   "top": "rumbaflam",
+   "next": [
+    "rockesp",
+    "iberianpop"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Football anthem by a rumba-pop singer; judged from names."
+  }
+ },
+ {
+  "song": "s_atv1f7zd1c",
+  "artist": "Kake Randelin",
+  "title": "Avaa hakas",
+  "year": 1982,
+  "country": "FI",
+  "opinion_a": {
+   "top": "humppa",
+   "next": [
+    "iskelma",
+    "polka"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Finnish accordion dance tune judged from names and year."
+  },
+  "opinion_b": {
+   "top": "iskelma",
+   "next": [
+    "humppa",
+    "suomirock"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Finnish 1980s popular song, judged from names."
+  }
+ },
+ {
+  "song": "s_sawbxhx9tf",
+  "artist": "Lou Christie",
+  "title": "I'm Gonna Make You Mine",
+  "year": 1969,
+  "country": "GB",
+  "opinion_a": {
+   "top": "softrock",
+   "next": [
+    "rocknroll",
+    "soul"
+   ],
+   "confidence": "low",
+   "none_fits": true,
+   "why": "Falsetto bubblegum-style pop-rock single; no bubblegum pop genre in the list, nearest is soft rock."
+  },
+  "opinion_b": {
+   "top": "softrock",
+   "next": [
+    "rocknroll",
+    "soul"
+   ],
+   "confidence": "low",
+   "none_fits": true,
+   "why": "Falsetto bubblegum-pop single; no matching pop genre in list, nearest soft rock."
+  }
+ },
+ {
+  "song": "s_s8p8gvt1v0",
+  "artist": "Dog Eat Dog",
+  "title": "No Fronts - The Remixes",
+  "year": 1996,
+  "country": "GB",
+  "opinion_a": {
+   "top": "metal",
+   "next": [
+    "boombap",
+    "grunge"
+   ],
+   "confidence": "low",
+   "none_fits": true,
+   "why": "Rap-metal and hardcore crossover remix release; no rap-rock genre in the list, nearest is heavy metal."
+  },
+  "opinion_b": {
+   "top": "punk",
+   "next": [
+    "metal",
+    "grunge"
+   ],
+   "confidence": "low",
+   "none_fits": true,
+   "why": "Rap-metal/hardcore crossover; no rap-rock genre in list."
+  }
+ },
+ {
+  "song": "s_345ssdwhb4",
+  "artist": "Sicario",
+  "title": "FWTIA",
+  "year": 2025,
+  "country": "GR",
+  "opinion_a": {
+   "top": "moderntrap",
+   "next": [
+    "trap",
+    "drill"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Greek trap artist; judged from name and year."
+  },
+  "opinion_b": {
+   "top": "moderntrap",
+   "next": [
+    "ukdrill",
+    "trap"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Greek trap judged from names and year."
+  }
+ },
+ {
+  "song": "s_gq402vb3mq",
+  "artist": "Grupo Montez de Durango",
+  "title": "Tú sin mí",
+  "year": 2018,
+  "country": "GT",
+  "opinion_a": {
+   "top": "banda",
+   "next": [
+    "grupera",
+    "duranguense"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Mexican regional group; style uncertain."
+  },
+  "opinion_b": {
+   "top": "grupera",
+   "next": [
+    "banda",
+    "norteno"
+   ],
+   "confidence": "medium",
+   "none_fits": false,
+   "why": null
+  }
+ },
+ {
+  "song": "s_0e34y07nkv",
+  "artist": "Cristian Jacobo",
+  "title": "Ya tiene novio mi ex",
+  "year": 2018,
+  "country": "GT",
+  "opinion_a": {
+   "top": "banda",
+   "next": [
+    "norteno",
+    "grupera"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Regional Mexican; judged from name and year."
+  },
+  "opinion_b": {
+   "top": "banda",
+   "next": [
+    "grupera",
+    "norteno"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Mexican regional song judged from names."
+  }
+ },
+ {
+  "song": "s_rj07w71jvj",
+  "artist": "Grše",
+  "title": "Mamma mia",
+  "year": 2023,
+  "country": "HR",
+  "opinion_a": {
+   "top": "dancepop",
+   "next": [
+    "dalmatianpop",
+    "turbofolk"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Croatian pop act; judged from names and year."
+  },
+  "opinion_b": {
+   "top": "dalmatianpop",
+   "next": [
+    "turbofolk",
+    "novokomp"
+   ],
+   "confidence": "low",
+   "none_fits": false,
+   "why": "Croatian club pop judged from names."
+  }
+ }
+]

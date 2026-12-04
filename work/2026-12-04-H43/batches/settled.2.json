@@ -1,0 +1,352 @@
+[
+ {
+  "song": "s_mjr9qn2rfc",
+  "top": "moderntrap",
+  "next": [
+   "turbofolk",
+   "melodic"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Nucci_(rapper)",
+  "quote": "Balkan Trap Song of the Year",
+  "note": "Nucci is a Serbian trap rapper; 'Crno oko' was nominated for Balkan Trap Song of the Year at the 2023 Music Awards Ceremony, so trap rather than turbo-folk."
+ },
+ {
+  "song": "s_tva8k6w5gp",
+  "top": "melodic",
+  "next": [
+   "moderntrap",
+   "altrnb"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Grše",
+  "quote": "is a Croatian musician and rapper",
+  "note": "Duet of Croatian trap rapper Grše and R&B/pop singer Miach; no page describes 'Sante' itself, so melodic rap is judged from the pairing and their earlier duets."
+ },
+ {
+  "song": "s_xvg5erw55w",
+  "top": "moderntrap",
+  "next": [
+   "turbofolk",
+   "melodic"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Breskvica",
+  "quote": "She is known for performing both urban and folk-influenced popular music",
+  "note": "Devito is a Serbian trap rapper and Breskvica sings urban and folk-influenced pop; 'Tu tu tu' is Balkan trap with folk-pop vocals, so trap first, turbo-folk second."
+ },
+ {
+  "song": "s_8cqd625h5s",
+  "top": "turbofolk",
+  "next": [
+   "novokomp",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Mina_Kostić",
+  "quote": "is a Bosnian-Serbian turbo-folk singer",
+  "note": "Mina Kostić is a turbo-folk singer; 'Ljubav' is from her 2005 album and charted in Croatia in 2026 after going viral."
+ },
+ {
+  "song": "s_zp51mgajjf",
+  "top": "moderntrap",
+  "next": [
+   "altrnb",
+   "sevdah"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Senidah",
+  "quote": "The song features flamenco-influenced sonic textures and lyrics drawing on Bosnian folk traditions",
+  "note": "Senidah works in alternative R&B and trap; 'Behute' adds flamenco-influenced textures and Bosnian folk lyrics. The page does not name the beat, so trap is a judgement, low confidence."
+ },
+ {
+  "song": "s_7sv47n82ec",
+  "top": "irishshow",
+  "next": [
+   "celticfolk",
+   "country"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Richie_Kavanagh",
+  "quote": "Genres Country and Irish Comedy novelty",
+  "note": "Richie Kavanagh's genres are listed as country and Irish, comedy and novelty; 'Aon Focal Eile' was his 1996 number one. Country and Irish comes out of the showband scene, the closest genre we have."
+ },
+ {
+  "song": "s_fcyy8ajf6e",
+  "top": "iranpop",
+  "next": [
+   "synthpop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Ebi",
+  "quote": "is an Iranian pop singer who first started his career in Tehran",
+  "note": "Ebi is an Iranian pop singer; 'Atal Matal' (1994) is listed among his songs and is diaspora Persian pop."
+ },
+ {
+  "song": "s_1e6pxb7nkp",
+  "top": "iranpop",
+  "next": [
+   "synthpop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://fa.wikipedia.org/wiki/سیروان_خسروی",
+  "quote": "آهنگساز، تنظیم‌کننده، خواننده پاپ، راک و موسیقی الکترونیک و بازیگر اهل ایران است",
+  "note": "Sirvan Khosravi is described as a singer of pop, rock and electronic music; 'Saat-e 9' is the title song of his 2009 album. Iranian pop."
+ },
+ {
+  "song": "s_dz2kebxk4x",
+  "top": "iranpop",
+  "next": [
+   "altrnb",
+   "iranianhiphop"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://fa.wikipedia.org/wiki/علی_یاسینی",
+  "quote": "خواننده، ترانه‌سرا و آهنگساز و تنظیم کننده موسیقی پاپ ایرانی است",
+  "note": "Ali Yasini is described as a singer, songwriter and arranger of Iranian pop; 'Behtar Az Mane' is listed among his songs."
+ },
+ {
+  "song": "s_q7bafjkpxq",
+  "top": "kayokyoku",
+  "next": [
+   "newmusic",
+   "enka"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://ja.wikipedia.org/wiki/帰らない/恋人よ",
+  "quote": "ジャンル 歌謡曲",
+  "note": "Kentaro Shimizu's 1977 double A-side single, an Oricon number one; the page's infobox gives its genre as kayōkyoku (歌謡曲). The quote is the infobox's genre row."
+ },
+ {
+  "song": "s_mzh8m1hqfx",
+  "top": "jpop",
+  "next": [
+   "disco",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://ja.wikipedia.org/wiki/体育館ディスコ",
+  "quote": "日本の女性アイドルグループ・≒JOYの楽曲",
+  "note": "Debut single (2024) of the Japanese idol group ≒JOY; the page's infobox gives its genre as J-POP. Idol pop with a disco theme."
+ },
+ {
+  "song": "s_00xxfejafy",
+  "top": "mexbolero",
+  "next": [
+   "balada",
+   "mariachi"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://frontera.library.ucla.edu/recordings/te-vi-llorando-0",
+  "quote": "Composer Vazquez, Marco Antonio Genre Bolero",
+  "note": "Marco Antonio Vázquez wrote and recorded 'Te vi llorando'; the Frontera archive lists covers of it as bolero (one cover as rock). His own recording carries no genre there, so bolero is taken from the covers."
+ },
+ {
+  "song": "s_zv8z0k6zk2",
+  "top": "balada",
+  "next": [
+   "grupera",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://es.wikipedia.org/wiki/Grupo_Yndio",
+  "quote": "A finales de ese año graban \"Porque nos dijimos adiós\" éxito que consolidó al Grupo Yndio",
+  "note": "Grupo Yndio's breakthrough hit, recorded in 1974; the page gives the group's style as grupero and romantic ballad (balada romántica). A soft romantic ballad, so balada."
+ },
+ {
+  "song": "s_71th0aj8m8",
+  "top": "britbeat",
+  "next": [
+   "malaypop",
+   "garage"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://singapore60smusic.blogspot.com/2018/06/alphonso-soosay-memories-of-naomi-boys.html",
+  "quote": "The Country-Rock and Folk-Rock influenced style associated with the mid half of 1960’s Rock Music",
+  "note": "Naomi & The Boys were an English-singing Singapore beat group; 'It's All Over' (1965, Philips) was their first original hit. The band's percussionist describes that scene as country-rock and folk-rock influenced 1960s rock. English-language beat, not Malay-language pop yeh-yeh."
+ },
+ {
+  "song": "s_7kd5avncnc",
+  "top": "contemporarychrist",
+  "next": [
+   "gospel",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://archivi.ng/the-archivist/stories/issue-4/nigerian-creators-history/lorine-okotie",
+  "quote": "she introduced a sound that blended Gospel with Pop and Soul",
+  "note": "Love Medicine (1990) was Lorine Okotie's breakthrough album and title track, gospel blended with pop and soul, which is contemporary Christian pop rather than secular dance-pop."
+ },
+ {
+  "song": "s_kcspcb7xs5",
+  "top": "europop",
+  "next": [
+   "varietefrancaise",
+   "schlager"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://nl.wikipedia.org/wiki/Tu_t'en_vas",
+  "quote": "In 1975 bracht het duo Barry & Eileen een Engelstalige versie met de titel \"If You Go\" uit",
+  "note": "English version by the British pop duo Barry & Eileen of Alain Barrière and Noëlle Cordier's French duet 'Tu t'en vas', a hit in the Netherlands and Flanders in 1975. Mid-1970s European light-pop duet; not Dutch levenslied."
+ },
+ {
+  "song": "s_yvd1y9m5nq",
+  "top": "svvisa",
+  "next": [
+   "musichall",
+   "schlager"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://no.wikipedia.org/wiki/Radiofantomene_(1950-årene)",
+  "quote": "Disse to leverte en rekke radioschlãgere i 1950-årene",
+  "note": "Kurt Foss and Reidar Bøe were the Bergen revue duo Radiofantomene, who made radio schlagers and comic songs. Nothing describes 'Fantomene' itself; Nordic visa and schlager fits better than music hall."
+ },
+ {
+  "song": "s_011exjkhdd",
+  "top": "svvisa",
+  "next": [
+   "folkrev",
+   "europop"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://no.wikipedia.org/wiki/Gro_Anita_Schønn",
+  "quote": "Hun fikk i 1970-årene flere hits med norskspråklige versjoner av utenlandske hitsingler",
+  "note": "Norwegian version of Bobby Darin's 'A Simple Song of Freedom' by pop singer and Melodi Grand Prix entrant Gro Anita Schønn, a number one in Norway. The sound is not described; Nordic light pop, with the folk original as second choice."
+ },
+ {
+  "song": "s_heywyr2wg5",
+  "top": "melodic",
+  "next": [
+   "poprap",
+   "moderntrap"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://no.wikipedia.org/wiki/Undergrunn_(musikkgruppe)",
+  "quote": "er en norsk rapgruppe fra Oslo",
+  "note": "Undergrunn is an Oslo rap group (Spellemann of the Year 2023). The page does not describe 'Tenke sjæl'; melodic rap is judged from their known style, not alt-pop."
+ },
+ {
+  "song": "s_3b20ypnfh3",
+  "top": "britbeat",
+  "next": [
+   "softrock",
+   "glamrock"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "bubblegum / jug-band good-time pop (late 1960s to early 1970s)",
+  "url": "https://en.wikipedia.org/wiki/The_Pushbike_Song",
+  "quote": "the song is essentially Mungo Jerry's \"In the Summertime\" with similar but different lyrics",
+  "note": "1970 hit by the Australian pop group The Mixtures, listed as bubblegum pop and modelled on Mungo Jerry's jug-band 'In the Summertime'. We have no bubblegum or jug-band pop genre (our 'bubblegum' is South African township pop); British beat is the nearest."
+ },
+ {
+  "song": "s_5gdv0h53wr",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "kizomba"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://diariocorreo.pe/espectaculos/emil-supero-los-dos-millones-de-reproducciones-con-el-videoclip-de-asi-no-vale-su-tema-con-ir-sais-farandula-nndc-noticia/",
+  "quote": "Con una primera base de la pista que mezcla cumbia, kizomba y géneros urbanos",
+  "note": "Collaboration between the Peruvian singer Emil and the Dutch artist Ir Sais (2022), on a track that mixes cumbia, kizomba and urban styles: Latin pop rather than trap. The article calls Emil Peruvian, though our record says Panama."
+ },
+ {
+  "song": "s_3knpdq3ept",
+  "top": "cumbia",
+  "next": [
+   "chicha",
+   "mexcumbia"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://es.wikipedia.org/wiki/Tulio_Enrique_León",
+  "quote": "Éxitos como La pollera amarilla, Ron y tabaco, El cable submarino",
+  "note": "'Ron y tabaco' is one of the hits of the Venezuelan keyboard player Tulio Enrique León, whose page puts him under Venezuelan cumbia groups; Lucho Macedo also led a cumbia orchestra. A cumbia, not a bolero."
+ },
+ {
+  "song": "s_zjpzs5fnny",
+  "top": "porro",
+  "next": [
+   "mexcumbia",
+   "bolero"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://frontera.library.ucla.edu/recordings/el-ladron-1",
+  "quote": "Genre Porro Accompaniment vocal: Sonia Lopez",
+  "note": "'El Ladrón' is La Sonora Santanera's record with Sonia López singing (Columbia 45); the Frontera archive gives its genre as porro. López is Mexican, though our record says Peru."
+ },
+ {
+  "song": "s_spyv1exbmx",
+  "top": "polishpop",
+  "next": [
+   "europop",
+   "eurodance"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Ich_Troje",
+  "quote": "is a Polish pop band",
+  "note": "Ich Troje is a Polish pop band; 'Keine Grenzen – Żadnych granic' was their three-language Eurovision 2003 entry, which placed seventh."
+ },
+ {
+  "song": "s_c53t9f8rnf",
+  "top": "dancepop",
+  "next": [
+   "reggaeton",
+   "latinpop"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "missing": null,
+  "url": "https://en.wikipedia.org/wiki/Further_Up_(Na,_Na,_Na,_Na,_Na)",
+  "quote": "Genre Dance-pop reggaeton",
+  "note": "2020 single by the Israeli duo Static & Ben El with Pitbull; the infobox lists dance-pop and reggaeton."
+ }
+]

@@ -14,7 +14,8 @@ What goes in (decisions D7, D8, D16, D22):
   recorded as from elsewhere (origins: work/*/origins.json, with the helper's checked quote as evidence), and
   `charted` when no origin is recorded: heard there, counted for "Made there" only once an origin is known.
 - The scope carries `basis: chart`, so the page keeps chart order for "Heard there" whatever the roles.
-- Order (`rank`): a year-end chart by its position, which is also stored as `chart_pos`; a list of weekly number
+- Order (`rank`): a combined list (kind `combined`, several charts in one country and year, D56) in the order the
+  combine step gives, each link keeping every chart the song was on in `charts`; a year-end chart by its position, which is also stored as `chart_pos`; a list of weekly number
   ones in the order the page gives them (the order they first led the chart), with `peak` 1 and the date; a list of
   top-ten entries in the order they entered.
 - A country-year with fewer than six rows is left out: it would replace a fuller decade list with a thin one.
@@ -48,6 +49,15 @@ def as_text(recs):
 
 def records(folder):
     return [r for p in sorted(glob.glob(os.path.join(D, folder, '*.json'))) for r in load(p)]
+
+
+def origin_of(o):
+    """Where a handed-back artist record says the artist made music: the place the article's first sentence names them a
+    singer or group of (`based`) where H42 recorded one apart from the birthplace, else `country` (decision D59).
+    Returns the countries and the checked string that says so."""
+    if o.get('based'):
+        b = o['based']; return (b if isinstance(b, list) else [b]), o['based_quote']
+    c = o['country']; return (c if isinstance(c, list) else [c]), o['quote']
 
 
 def main():
@@ -127,12 +137,14 @@ def main():
     for sid, rs in by_scope.items():
         cc, year = sid.split(':')[1], int(sid.split(':')[2])
         kinds = {r['kind'] for r in rs}
-        if 'year-end' in kinds:                             # a year-end chart outranks a list of number ones for the same year
+        if 'combined' in kinds:                             # already one list made from several charts: keep its order
+            rs = sorted(rs, key=lambda r: r['pos'])
+        elif 'year-end' in kinds:                             # a year-end chart outranks a list of number ones for the same year
             rs = sorted((r for r in rs if r['kind'] == 'year-end'), key=lambda r: r['pos'])
         elif len(kinds) > 1:                                # top-ten entries and number ones for one year: the wider list stands
             rs = [r for r in rs if r['kind'] == 'top ten']
             kinds = {'top ten'}
-        by_weeks = 'year-end' not in kinds and all('weeks' in r for r in rs)
+        by_weeks = not kinds & {'year-end', 'combined'} and all('weeks' in r for r in rs)
         if by_weeks:                                        # weeks at number one are known for the whole year: the longest reign first
             rs = sorted(rs, key=lambda r: -r['weeks'])     # (a stable sort: equal reigns stay in date order)
         dec = str(year // 10 * 10)
@@ -153,16 +165,25 @@ def main():
             role, origin = 'charted', None
             o = lead.get(r['artist'])
             if o:
-                cs = o['country'] if isinstance(o['country'], list) else [o['country']]
-                k = (o['url'], o['quote'])
+                cs, q = origin_of(o)
+                k = (o['url'], q)
                 if k not in ev_by_text:
-                    e = {'id': mint('e_'), 'url': o['url'], 'text': o['quote'], 'read': o['read'], 'check': {'result': 'found', 'date': o['read']}}
+                    e = {'id': mint('e_'), 'url': o['url'], 'text': q, 'read': o['read'], 'check': {'result': 'found', 'date': o['read']}}
                     new_ev.append(e); ev_by_text[k] = e['id']
                 role = 'home' if cc in cs else 'foreign'
                 origin = {'artist': o['artist'], 'country': cs, 'evidence': ev_by_text[k]}
             l = {'song': s, 'scope': sid, 'role': role, 'rank': n, 'evidence': [ev_by_url[r['url']]], 'scene': '',
                  'quote': r['title'], 'check': {'result': 'found', 'date': cdate}}
-            if r['kind'] == 'year-end': l['chart_pos'] = r['pos']; l['chart'] = 'year-end chart'
+            if r['kind'] == 'combined':
+                l['chart'] = 'combined charts'; l['charts'] = []
+                for c in r['charts']:
+                    if c['url'] not in ev_by_url:
+                        e = {'id': mint('e_'), 'title': 'Wikipedia: ' + c['page'], 'url': c['url'], 'read': cdate}
+                        new_ev.append(e); ev_by_url[c['url']] = e['id']
+                    if ev_by_url[c['url']] not in l['evidence']: l['evidence'].append(ev_by_url[c['url']])
+                    l['charts'].append(dict({'chart': c['chart'], 'evidence': ev_by_url[c['url']], 'quote': c['quote']}, **({'weeks': c['weeks']} if c.get('weeks') else {})))
+                if r.get('weeks'): l['weeks'] = r['weeks']
+            elif r['kind'] == 'year-end': l['chart_pos'] = r['pos']; l['chart'] = 'year-end chart'
             elif r['kind'] == 'top ten':
                 l['chart'] = 'weekly top ten'
                 if r.get('date'): l['entered'] = r['date'][:40]
@@ -173,7 +194,7 @@ def main():
             if origin: l['origin'] = origin
             roles[role] += 1
             links[(cc, dec)].append(l)
-        note = ('Year-end chart positions' if 'year-end' in kinds else 'Songs that entered the weekly top ten, in the order they entered' if 'top ten' in kinds else 'Weekly number ones in the order they first led the chart') + \
+        note = ('Songs that led the weekly charts or were named in the year-end chart awards, those on the most charts first' if 'combined' in kinds else 'Year-end chart positions' if 'year-end' in kinds else 'Songs that entered the weekly top ten, in the order they entered' if 'top ten' in kinds else 'Weekly number ones in the order they first led the chart') + \
                ', read from Wikipedia\'s list page and checked against it.'
         if by_weeks: note = note.replace('Weekly number ones in the order they first led the chart', 'Weekly number ones, longest at number one first (weeks worked out from the dates on the page)')
         scopes[(cc, dec)].append(dict({'id': sid, 'status': 'year list', 'basis': 'chart', 'note': note}, **({'order': 'weeks'} if by_weeks else {})))

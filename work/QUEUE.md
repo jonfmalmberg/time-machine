@@ -6,7 +6,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 
 ---
 
-**Order (lead, 3 Dec; two runs a day from 3 Dec, owner's instruction):** H42, H43, H46, H40, H45, H41, H44, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). Song data first, then genre data. Sixteen assignments, a little over a week at two a day.
+**Order (lead, 3 Dec; two runs a day from 3 Dec, owner's instruction):** H46, H48, H40, H45, H49, H41, H44, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). Song data first, then genre data. Eighteen assignments, a little over a week at two a day.
 
 **Models (owner, 2 Dec; test in `work/2026-12-03-model-eval/`):** the run is Opus. Sonnet sub-agents do the large repetitive parts: pulling rows from a page already chosen, assigning songs to genres, first-pass judging. Opus chooses sources, settles anything a Sonnet sub-agent marks low confidence or two sub-agents disagree on, and writes the report. Details in `README.md`, Models.
 
@@ -37,7 +37,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Model, ask, hand back:** as H26 with `genres.H28.json`.
 
 ## H38. Chinese-language charts: Hong Kong, Taiwan, mainland China (roadmap 4.9; the owner's first data priority)
-- **State:** handed back 2026-11-28 (branch `helper/2026-11-28-h38`). Report read by the lead 3 Dec: Hong Kong 1977 to 2026 is well covered, mainland China and Taiwan are thin. The lead's rerun of the check and the ingest are still to do; H42 and H45 follow from it. 3 Dec, second check: 30 rows from each of the 14 sources, 404 of 404 found. Accepted; its ingest waits for the combine step set out in D56.
+- **State:** accepted 2026-12-03; ingested 2026-12-04 through the lead's combine step (`work/2026-12-04-H38-combine/`, decision D56): Hong Kong 1977 to 2026 and mainland China, 83 year lists.
 - **Model:** Opus.
 - **Why:** most of the people the owner will share the app with are ethnically Chinese (Vancouver: Cantonese and Mandarin speakers). There are no year lists for CN, HK or TW in `data/`.
 - **Ask:** year-by-year song lists for Hong Kong, Taiwan and mainland China, as far back as sources go, from pages a script can read. Start with Chinese Wikipedia (the lead confirmed on 28 Nov that `tools/check_evidence.py` reads it): the yearly winners' pages of RTHK's Top Ten Chinese Gold Songs (十大中文金曲, from 1978; year pages are named like 第八屆十大中文金曲得獎名單), the Ultimate Song Chart Awards (叱咤樂壇流行榜, from 1988), Jade Solid Gold (勁歌金曲), the China Music Chart (中国歌曲排行榜), the Global Chinese Music Chart (全球华语歌曲排行榜), Hit FM's yearly hundred singles (Taiwan), Golden Melody Awards song of the year, and any yearly chart pages for QQ Music / Tencent and CCTV-15 that a script can read. Then Baidu Baike or the charts' own sites if they do not refuse scripts (do not get around a bot check). An awards list is not a sales chart: record for each source what it measures (jury award, radio play, votes, streams).
@@ -58,14 +58,14 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `chart.rows.json` in the shape of `work/2026-11-28-H38/chart.rows.json` on branch `helper/2026-11-28-h38` (`cc`, `year`, `year_basis`, `source`, `kind`, `rank`, `weeks`, `title`, `artist`, `url`, `quote`), `sources.json`, the result of `tools/check_evidence.py` and of `tools/check_chart_rows.py` on every row, `unverified.json` for rows that fail. In the report: rows and distinct songs per country per decade, years with nothing, and every page the tool misread.
 
 ## H42. Where the artists of the Hong Kong, Taiwan and mainland China rows are from (roadmap 4.9, 2.17; decisions D7, D16, D22)
-- **State:** open
+- **State:** accepted 2026-12-04 (branch `helper/2026-12-03-h42`). The lead reran the evidence check on 60 random claims: 59 found; the one not found (盧廣仲) is a page edited after the run, birthplace unchanged, quote updated. Applied with the chart ingest. Answers to its questions in D59.
 - **Model:** Opus for the run. Sonnet sub-agents look up artists in parallel, each given a slice of the list and the evidence rule in full; any artist a sub-agent is unsure of comes back to you.
 - **Why:** The owner's first data priority is Chinese-language music. H38 collected 10,203 chart rows. A chart row shows a song was heard in a place; "Made there", now the site's default, needs where the artist is from.
 - **Ask:** As H16 (read its text in this file and `work/2026-11-24-H16/` for the shape), for the artist credits in `work/2026-11-28-H38/chart.rows.json` on branch `helper/2026-11-28-h38`, most rows first, as far as the run allows. Sources in order: the artist's Chinese Wikipedia article (`https://zh.wikipedia.org/wiki/<Title>?action=raw`), then the English one. A Hong Kong singer born in mainland China or elsewhere: record the birthplace and, separately, the place the first sentence names them a singer of (`based`), and say in the report how many differ, because the lead must decide which the site uses.
 - **Hand back:** as H16: `origins.json` (with the extra field `based` where it differs), `sources.json`, `evidence-check.json`, `unverified.json`. In the report: how far down the list you got, counts found and not found, and every credit whose split into artists you were unsure of.
 
 ## H43. Which genre is each chart song: pilot on 300 songs (roadmap 2.19; the classifier the owner asked for, 2 Dec)
-- **State:** open
+- **State:** accepted as a pilot 2026-12-04 (branch `helper/2026-12-04-h43`); nothing goes into `data/` from it. The lead reran the evidence check on all 64 quotes: 64 found. Answers to its questions in D60; H48 and H49 follow from it.
 - **Model:** Opus for the run. Sonnet sub-agents do the classifying, 50 songs each; Opus settles what they leave open.
 - **Why:** The year lists hold thousands of songs with no genre, so a genre's page cannot show its hits and a year list cannot be filtered by genre. In the test of 3 Dec (`work/2026-12-03-model-eval/`) Sonnet put 35 of 40 songs in the genre we file them under and 38 of 40 in the right tradition; when it said "high" it was right 26 times in 28.
 - **Ask:** Take 300 songs from `data/links/c/` (songs linked to a country and year), spread evenly over the countries and decades we have, choosing by a fixed rule you write down (not by picking). Give each Sonnet sub-agent 50 of them (artist, title, year, country) and the list of genre ids and names from `data/genres.json`, with these instructions: first choice and two more, confidence high, medium or low, no web, ids from the list only, and "none fits" allowed when no genre in the list is right (say which nearest genre and why). Then: every song marked low, every "none fits", and a random 40 of the rest go to a second Sonnet sub-agent that has not seen the first answer; where the two differ, you decide, looking the song up on the web if needed and recording the page and a quoted string.
@@ -85,6 +85,20 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Why:** The Norwegian year lists start in 1995 (H39). The English VG-lista article links year-end pages, "VG-lista 1958" to "VG-lista 1963" and "VG-lista 1964 to 1994", that H39 did not read.
 - **Ask:** Read those pages (and the Norwegian article's own lists if they are fuller). Say first what each list is: a year-end ranking, weekly number ones, or something else, with the sentence from the page that says so. Then make rows as H39 did (`work/2026-12-03-H39/read.py` on `dev` shows the year handling and the quotes; its report lists what `tools/wiki_charts.py` misreads). Keep `weeks` as a number.
 - **Hand back:** `chart.rows.json` in H39's shape, `sources.json`, the results of `tools/check_evidence.py` and `tools/check_chart_rows.py` on every row, `unverified.json`. In the report: rows and distinct songs per decade, years with nothing, every page the tool misread.
+
+## H48. Genres the classifier pilot found missing: proposals with evidence (roadmap 2.19; decision D60)
+- **State:** open
+- **Model:** Opus; no sub-agents needed.
+- **Why:** In H43, songs with no fitting genre fell into catch-alls: soft rock took every mainstream pop ballad of any decade, modern trap took all rap from countries with no hip hop genre of their own. Running the classifier on 25,000 songs before these exist would file thousands wrongly.
+- **Ask:** For each candidate, write one entry in the shape of `data/genres.json` (read five existing entries first, including `softrock`, `moderntrap` and `bubblegum`), with where it sits in the tree (`parent` from `data/parentage.json`'s shape), began and ended years, a one-sentence sound, and two sources with quotes that `tools/check_evidence.py` finds. Candidates: (1) mainstream pop and pop rock, as distinct from soft rock and dance-pop, with a rule for where the line falls; (2) national hip hop scenes: Greek, former Yugoslav, Romanian, Scandinavian, Brazilian trap (say for each whether the literature treats it as a scene of its own; propose only those that it does); (3) children's pop; (4) nasheed; (5) Cuban conga; (6) 1960s US orchestral and bubblegum pop; (7) South African Afro-pop. Rap rock and folk rock are in H33; do not repeat them.
+- **Hand back:** `genres.proposed.json`, `sources.json` with the check's results, and in the report for each candidate: propose or not, why, and three songs from `work/2026-12-04-H43/assignments.json` that would move to it.
+
+## H49. Classifier pilot 2: the changed method, and an accuracy score (roadmap 2.19; decision D60)
+- **State:** open (after H48 is accepted)
+- **Model:** Opus for the run. Sonnet sub-agents classify, 50 songs each; Opus sub-agents look up every low or none-fits song on the web.
+- **Why:** H43 showed that a second Sonnet opinion does not catch Sonnet's wrong low answers, and that agreement on high and medium answers is not proof they are right.
+- **Ask:** 300 new songs by H43's `select.py` rule with a new seed, spread across decades as well as countries. Sonnet first pass as in H43's `brief.md`, giving genre names with ids. Every low or none-fits song goes straight to an Opus lookup (no second Sonnet). Then, to score: for 100 of the high and medium answers chosen at random, find the song's genre as filed by a source (the song's or album's Wikipedia infobox, or a page about the song) and record it with a quote; mark each Sonnet answer right, near (a parent or child of the filed genre on our tree), or wrong.
+- **Hand back:** as H43, plus `score.json` (song, Sonnet answer, filed genre, url, quote, verdict). In the report: right, near and wrong out of 100, the genres most often wrong, and the time the Opus lookups took per 25 songs.
 
 ## H40. Year lists by script: Czech Republic, Slovakia, Hungary, Uruguay, the Philippines, Thailand (roadmap 2.21; H29 items 3 to 9)
 - **State:** open

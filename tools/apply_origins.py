@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(ROOT, 'data')
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from split_credits import B32          # noqa: E402
-from ingest_charts import load, as_text, records   # noqa: E402
+from ingest_charts import load, as_text, records, origin_of   # noqa: E402
 
 
 def main():
@@ -51,10 +51,10 @@ def main():
             if l.get('role') != 'charted' or 'quote' not in l: continue
             o = lead.get(credit.get(l['song']))
             if not o: tally['still no origin'] += 1; continue
-            cs = o['country'] if isinstance(o['country'], list) else [o['country']]
-            k = (o['url'], o['quote'])
+            cs, q = origin_of(o)
+            k = (o['url'], q)
             if k not in ev_by_text:
-                e = {'id': mint(), 'url': o['url'], 'text': o['quote'], 'read': o['read'], 'check': {'result': 'found', 'date': o['read']}}
+                e = {'id': mint(), 'url': o['url'], 'text': q, 'read': o['read'], 'check': {'result': 'found', 'date': o['read']}}
                 new_ev.append(e); ev_by_text[k] = e['id']
             cc = l['scope'].split(':')[1]
             l['role'] = 'home' if cc in cs else 'foreign'

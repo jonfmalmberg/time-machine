@@ -1,0 +1,602 @@
+[
+ {
+  "song": "s_s86zrq6hny",
+  "top": "tango",
+  "next": [
+   "nuevotango",
+   "habanera"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_kghsrpddmd",
+  "top": "nuevaola",
+  "next": [
+   "balada",
+   "latinpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_dq2g968zfg",
+  "top": "polka",
+  "next": [
+   "europop",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "yes",
+  "none_fits": true,
+  "why": "Spanish children's group doing the Birdie Song novelty dance; polka is the nearest list genre but it is children's pop."
+ },
+ {
+  "song": "s_xdfqqs116q",
+  "top": "latinpop",
+  "next": [
+   "balada",
+   "rockesp"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_df0br9bm7z",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "latintrap"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_nxe7hhqdvq",
+  "top": "synthpop",
+  "next": [
+   "europop",
+   "eurodance"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_mg7q3nw6cv",
+  "top": "europop",
+  "next": [
+   "softrock",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_yy5vmd8smj",
+  "top": "soulpop",
+  "next": [
+   "soul",
+   "rnb"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_azrvan6yr8",
+  "top": "rocknroll",
+  "next": [
+   "countrypop",
+   "outlaw"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_e21whka3he",
+  "top": "latinpop",
+  "next": [
+   "afrobeats",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "2026 release I do not know; guessing a Latin pop and Afrobeats pairing."
+ },
+ {
+  "song": "s_pr6cxak3mf",
+  "top": "dancepop",
+  "next": [
+   "synthpop",
+   "house"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_jqrvfa7210",
+  "top": "y2krnb",
+  "next": [
+   "dancepop",
+   "poprap"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_k2dxb55rth",
+  "top": "kpop",
+  "next": [
+   "edm",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_pg8fp61yna",
+  "top": "softrock",
+  "next": [
+   "soulpop",
+   "indiefolk"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_c8zjqcpzq1",
+  "top": "dancepop",
+  "next": [
+   "disco",
+   "electropop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_vfcgey2vat",
+  "top": "altpop",
+  "next": [
+   "soulpop",
+   "trapsoul"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_y2x3v2anv6",
+  "top": "indiefolk",
+  "next": [
+   "folkrev",
+   "countrypop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_dknges4mcj",
+  "top": "softrock",
+  "next": [
+   "synthpop",
+   "prog"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_wcw3e45fs9",
+  "top": "disco",
+  "next": [
+   "hiphop",
+   "boogaloo"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_00981df4x5",
+  "top": "softrock",
+  "next": [
+   "synthpop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_a1ab8sedc2",
+  "top": "dancepop",
+  "next": [
+   "synthpop",
+   "disco"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_d1zsk21c41",
+  "top": "synthpop",
+  "next": [
+   "hiphop",
+   "funk"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_87vn2pzz1r",
+  "top": "latinpop",
+  "next": [
+   "vallenato",
+   "tropical"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_x28dv335cg",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "tropical"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_r1s7gaxtj3",
+  "top": "reggaeton",
+  "next": [
+   "latintrap",
+   "latinpop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Unknown recording; guessing from the artists and year."
+ },
+ {
+  "song": "s_ds2j9svf47",
+  "top": "reggaeton",
+  "next": [
+   "latintrap",
+   "latinpop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Unknown recording; guessing from the 2021 Latin urban context."
+ },
+ {
+  "song": "s_n73q8pdvsz",
+  "top": "reggaeton",
+  "next": [
+   "latintrap",
+   "latinpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_4gyegrnb7d",
+  "top": "reggaeton",
+  "next": [
+   "latintrap",
+   "latinpop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Unknown recording; guessing from the 2021 Latin urban context."
+ },
+ {
+  "song": "s_g7sdxmncdm",
+  "top": "sambacancao",
+  "next": [
+   "samba",
+   "mpb"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_ftcz99dfkh",
+  "top": "jovemguarda",
+  "next": [
+   "balada",
+   "brega"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_pj7jfxzkax",
+  "top": "mpb",
+  "next": [
+   "samba",
+   "sambacancao"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_h6j35f1dnv",
+  "top": "pagode",
+  "next": [
+   "samba",
+   "axe"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_72x7y683v4",
+  "top": "sertanejo",
+  "next": [
+   "countrypop",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_edz0k88mvz",
+  "top": "moderntrap",
+  "next": [
+   "melodic",
+   "funkcarioca"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Brazilian rap track I do not know well; trap-leaning is a guess."
+ },
+ {
+  "song": "s_w6jjp16t21",
+  "top": "swing",
+  "next": [
+   "tinpan",
+   "romantic"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_w71rzfdqfr",
+  "top": "softrock",
+  "next": [
+   "psych",
+   "folkrev"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_1b4wq4e1he",
+  "top": "dancepop",
+  "next": [
+   "italodisco",
+   "synthpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_qb2y1pa5z7",
+  "top": "softrock",
+  "next": [
+   "teenpop",
+   "contemporarychrist"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_d0qr42bepe",
+  "top": "dancepop",
+  "next": [
+   "altpop",
+   "electropop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_c69br80v8c",
+  "top": "schlager",
+  "next": [
+   "europop",
+   "gospel"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_fdhzw869mc",
+  "top": "tropical",
+  "next": [
+   "deephouse",
+   "edmpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_hpm2wwkdwx",
+  "top": "soulpop",
+  "next": [
+   "soul",
+   "rnb"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_2qgmc085wj",
+  "top": "punk",
+  "next": [
+   "synthpop",
+   "varietefrancaise"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_x2en3419q6",
+  "top": "dancehall",
+  "next": [
+   "y2krnb",
+   "reggae"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_e0pdz97qpj",
+  "top": "dancepop",
+  "next": [
+   "pacreggae",
+   "tropical"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_mrdmx68vk2",
+  "top": "mexbolero",
+  "next": [
+   "bolero",
+   "mariachi"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_dtxhkpye81",
+  "top": "nuevaola",
+  "next": [
+   "tonada",
+   "spanish1960slights"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_6rc9tvqfse",
+  "top": "europop",
+  "next": [
+   "dancepop",
+   "softrock"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_y0df7w7kwa",
+  "top": "rockesp",
+  "next": [
+   "grunge",
+   "postpunk"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_gccgwxrvbz",
+  "top": "rockesp",
+  "next": [
+   "latinpop",
+   "nuevaola"
+  ],
+  "confidence": "low",
+  "known": "yes",
+  "none_fits": true,
+  "why": "Chilean children's TV puppet-show song; rock en español is the nearest but it is children's pop."
+ }
+]

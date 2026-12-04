@@ -1,0 +1,446 @@
+[
+ {
+  "song": "s_5gdv0h53wr",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from name and year; Panamanian urban pop."
+ },
+ {
+  "song": "s_3knpdq3ept",
+  "top": "bolero",
+  "next": [
+   "valscriollo",
+   "balada"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; romantic song of the mid-1960s."
+ },
+ {
+  "song": "s_zjpzs5fnny",
+  "top": "valscriollo",
+  "next": [
+   "bolero",
+   "mariachi"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; Peruvian singer of the early 1960s."
+ },
+ {
+  "song": "s_g4612yt30e",
+  "top": "bolero",
+  "next": [
+   "valscriollo",
+   "pasillo"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Barrios and Jaramillo were bolero and waltz singers of the 1960s."
+ },
+ {
+  "song": "s_spyv1exbmx",
+  "top": "europop",
+  "next": [
+   "polishpop",
+   "eurodance"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Pop-rock Eurovision-style entry."
+ },
+ {
+  "song": "s_c53t9f8rnf",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Israeli pop act with Pitbull; reggaeton-pop."
+ },
+ {
+  "song": "s_806y8decex",
+  "top": "fado",
+  "next": [
+   "iberianpop",
+   "copla"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_mbyb4rkrhj",
+  "top": "folkrev",
+  "next": [
+   "iberianpop",
+   "fado"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Portuguese singer-songwriter of 1975, judged from name and year."
+ },
+ {
+  "song": "s_hnqgg95y1w",
+  "top": "softrock",
+  "next": [
+   "dancepop",
+   "europop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_mqzmw3w670",
+  "top": "dancepop",
+  "next": [
+   "manele",
+   "popcorn"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Romanian pop-rap act; judged from names and year."
+ },
+ {
+  "song": "s_9wdmhwk47d",
+  "top": "romfolk",
+  "next": [
+   "popcorn",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Title suggests a folk-flavoured Romanian pop song."
+ },
+ {
+  "song": "s_93j5820m7p",
+  "top": "popcorn",
+  "next": [
+   "dancepop",
+   "manele"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Film-tie-in Romanian dance-pop; judged from names."
+ },
+ {
+  "song": "s_sdf4bhysdj",
+  "top": "moderntrap",
+  "next": [
+   "melodic",
+   "popcorn"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Romanian rapper; trap judged from name and year."
+ },
+ {
+  "song": "s_2wamfpj8x4",
+  "top": "moderntrap",
+  "next": [
+   "melodic",
+   "popcorn"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Romanian rapper; trap judged from name and year."
+ },
+ {
+  "song": "s_ypfpy7j257",
+  "top": "dancepop",
+  "next": [
+   "altpop",
+   "popcorn"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Romanian pop singer; judged from name and year."
+ },
+ {
+  "song": "s_j631xjewvy",
+  "top": "britbeat",
+  "next": [
+   "rocknroll",
+   "softrock"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_yfhgj0nqee",
+  "top": "europop",
+  "next": [
+   "svvisa",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_m8smxqn7rf",
+  "top": "altpop",
+  "next": [
+   "electropop",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Swedish pop singer; judged from name and year."
+ },
+ {
+  "song": "s_r6a97n289k",
+  "top": "kpop",
+  "next": [
+   "moderntrap",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_y076h3fcd6",
+  "top": "kpop",
+  "next": [
+   "koreanrock",
+   "koreanballad"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Member of a K-pop group; rock-leaning pop single."
+ },
+ {
+  "song": "s_9awd4hqyx8",
+  "top": "europop",
+  "next": [
+   "dancepop",
+   "yugopop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Slovenian young pop singer; judged from name and year."
+ },
+ {
+  "song": "s_c5f5nreryd",
+  "top": "dancepop",
+  "next": [
+   "reggae",
+   "tropical"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_ytqqt4sw3x",
+  "top": "anatolianpsych",
+  "next": [
+   "turkfolk",
+   "rocknroll"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Early Turkish rock single; judged from name and year."
+ },
+ {
+  "song": "s_bmat0bq093",
+  "top": "turkpop",
+  "next": [
+   "turkishrock",
+   "arabesk"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Contemporary Turkish pop."
+ },
+ {
+  "song": "s_9vm2ptd5ed",
+  "top": "tinpan",
+  "next": [
+   "rnb",
+   "exotica"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_k9cvr6tphf",
+  "top": "crunk",
+  "next": [
+   "southern",
+   "poprap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_fg58v2jdg8",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "dancehall"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Venezuelan urban act; judged from name and year."
+ },
+ {
+  "song": "s_5739hj9mxr",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "latintrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Venezuelan act of 2015; judged from name and year."
+ },
+ {
+  "song": "s_gtpa91jj4r",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Venezuelan act of 2014; judged from name and year."
+ },
+ {
+  "song": "s_794ptrypsv",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "balada"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Venezuelan act of 2015; judged from name and year."
+ },
+ {
+  "song": "s_nr08x1q1q2",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "latintrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Title and year suggest urban Latin pop."
+ },
+ {
+  "song": "s_g6x8bbgmfm",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Title and year suggest romantic reggaeton."
+ },
+ {
+  "song": "s_0p68pvk03m",
+  "top": "nhacvang",
+  "next": [
+   "bolero",
+   "vpop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Saigon-era song of 1965."
+ },
+ {
+  "song": "s_5s22ksgdy3",
+  "top": "folkrev",
+  "next": [
+   "nhacvang",
+   "vpop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Folk-guitar duo of the Saigon war years."
+ },
+ {
+  "song": "s_qdfxpsepjw",
+  "top": "softrock",
+  "next": [
+   "afrikaanspop",
+   "soul"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Soft-rock pop ballad of 1971; judged from name."
+ },
+ {
+  "song": "s_wm1y84t1qd",
+  "top": "mbaqanga",
+  "next": [
+   "mbube",
+   "bubblegum"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "South African Afro-fusion band; judged from name and year."
+ },
+ {
+  "song": "s_c60tcjm69z",
+  "top": "kwaito",
+  "next": [
+   "mbaqanga",
+   "afrohouse"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from name and year."
+ }
+]

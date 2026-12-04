@@ -1,0 +1,602 @@
+[
+ {
+  "song": "s_x58yxw54tz",
+  "top": "canzone",
+  "next": [
+   "schlager",
+   "levenslied"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Italian-language pop hit of the Belgian-Italian singer."
+ },
+ {
+  "song": "s_txhg1k0wtg",
+  "top": "canzone",
+  "next": [
+   "balada",
+   "latinpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Italian-language sung pop ballad of the 1980s."
+ },
+ {
+  "song": "s_s9df3mb5hb",
+  "top": "canzone",
+  "next": [
+   "softrock",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Italian pop-rock duet ballad."
+ },
+ {
+  "song": "s_td51ed1arm",
+  "top": "italianhiphop",
+  "next": [
+   "moderntrap",
+   "trap"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Neapolitan rap collaboration of the 2020s."
+ },
+ {
+  "song": "s_15pqhebmt1",
+  "top": "rnb",
+  "next": [
+   "rocknroll",
+   "blues"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Jump blues, a root of rock and roll."
+ },
+ {
+  "song": "s_86pys464n2",
+  "top": "rocksteady",
+  "next": [
+   "ska",
+   "reggae"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Classic rocksteady."
+ },
+ {
+  "song": "s_tyaf237krb",
+  "top": "reggae",
+  "next": [
+   "loversrock",
+   "soulpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Reggae soul cover, lovers-rock feel."
+ },
+ {
+  "song": "s_e5wrngr3jg",
+  "top": "reggae",
+  "next": [
+   "dancehall",
+   "loversrock"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Roots reggae singjay-era ballad."
+ },
+ {
+  "song": "s_wae3mg2wyz",
+  "top": "dancehall",
+  "next": [
+   "reggae",
+   "trap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Dancehall."
+ },
+ {
+  "song": "s_6t4xwrq9t6",
+  "top": "dancehall",
+  "next": [
+   "ukdrill",
+   "trap"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false,
+  "why": "Modern dancehall."
+ },
+ {
+  "song": "s_jmth988xb3",
+  "top": "kayokyoku",
+  "next": [
+   "shokaandgunka",
+   "enka"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Postwar kayokyoku ballad."
+ },
+ {
+  "song": "s_mbmas86bd3",
+  "top": "kayokyoku",
+  "next": [
+   "enka",
+   "jazz"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Early 1960s Japanese pop song judged from names and year."
+ },
+ {
+  "song": "s_q7bafjkpxq",
+  "top": "kayokyoku",
+  "next": [
+   "enka",
+   "newmusic"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; 1970s Japanese popular song."
+ },
+ {
+  "song": "s_0046xc4xar",
+  "top": "jpop",
+  "next": [
+   "dancepop",
+   "eurobeatandparapar"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Late-90s idol J-pop."
+ },
+ {
+  "song": "s_phed6ms1mk",
+  "top": "jpop",
+  "next": [
+   "doyo",
+   "anison"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Novelty kids' pop by a TV character."
+ },
+ {
+  "song": "s_mzh8m1hqfx",
+  "top": "jpop",
+  "next": [
+   "citypop",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; idol disco-pop."
+ },
+ {
+  "song": "s_5vjx5f2r9m",
+  "top": "trot",
+  "next": [
+   "koreanminyo",
+   "changga"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Prewar trot."
+ },
+ {
+  "song": "s_zcdbgq8mqa",
+  "top": "trot",
+  "next": [
+   "koreanballad",
+   "kayokyoku"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Trot."
+ },
+ {
+  "song": "s_ncem5asvmx",
+  "top": "trot",
+  "next": [
+   "koreanballad",
+   "koreanminyo"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Trot."
+ },
+ {
+  "song": "s_1ny4styqd9",
+  "top": "kpop",
+  "next": [
+   "koreanhiphop",
+   "koreanrock"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Early K-pop rap-rock fusion."
+ },
+ {
+  "song": "s_rp8ab4cqf5",
+  "top": "koreanballad",
+  "next": [
+   "trot",
+   "kpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Sentimental Korean ballad."
+ },
+ {
+  "song": "s_qy1y740m4d",
+  "top": "jpop",
+  "next": [
+   "citypop",
+   "synthrevival"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Modern J-pop with city-pop flavour."
+ },
+ {
+  "song": "s_87cssgbsk8",
+  "top": "mexbolero",
+  "next": [
+   "mariachi",
+   "bolero"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Mexican romantic song of the 1940s."
+ },
+ {
+  "song": "s_00xxfejafy",
+  "top": "mariachi",
+  "next": [
+   "mexbolero",
+   "balada"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; Mexican romantic ranchera or ballad."
+ },
+ {
+  "song": "s_zv8z0k6zk2",
+  "top": "balada",
+  "next": [
+   "grupera",
+   "mexbolero"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; Spanish-language ballad."
+ },
+ {
+  "song": "s_b7p45dty6x",
+  "top": "merengue",
+  "next": [
+   "salsa",
+   "latinpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Merengue."
+ },
+ {
+  "song": "s_fmeh0g51k3",
+  "top": "softrock",
+  "next": [
+   "grunge",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Pop-rock ballad."
+ },
+ {
+  "song": "s_4tsbxh2tze",
+  "top": "reggaeton",
+  "next": [
+   "latintrap",
+   "dembow"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Reggaeton."
+ },
+ {
+  "song": "s_f66cnb4vtg",
+  "top": "folkrev",
+  "next": [
+   "britbeat",
+   "celticfolk"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Folk-pop of The Seekers."
+ },
+ {
+  "song": "s_yxp0y3j1se",
+  "top": "kpop",
+  "next": [
+   "trap",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "K-pop."
+ },
+ {
+  "song": "s_n7ez7vdjk9",
+  "top": "folkrev",
+  "next": [
+   "softrock",
+   "britbeat"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Folk-pop of The Seekers."
+ },
+ {
+  "song": "s_vqsshjjc60",
+  "top": "kpop",
+  "next": [
+   "dancepop",
+   "altpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "K-pop."
+ },
+ {
+  "song": "s_71th0aj8m8",
+  "top": "malaypop",
+  "next": [
+   "britbeat",
+   "garage"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; 1960s Malay or Singapore pop yeh-yeh."
+ },
+ {
+  "song": "s_f94297p213",
+  "top": "juju",
+  "next": [
+   "palmwine",
+   "highlife"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Prewar Yoruba popular song."
+ },
+ {
+  "song": "s_pjbw18mw87",
+  "top": "highlife",
+  "next": [
+   "juju",
+   "afrobeat"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Highlife."
+ },
+ {
+  "song": "s_qgr0ans9zk",
+  "top": "fuji",
+  "next": [
+   "apala",
+   "juju"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Fuji."
+ },
+ {
+  "song": "s_7kd5avncnc",
+  "top": "dancepop",
+  "next": [
+   "rnb",
+   "softrock"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; 1990 pop or R&B."
+ },
+ {
+  "song": "s_464kn316hm",
+  "top": "poprap",
+  "next": [
+   "gangsta",
+   "southern"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Pop-rap hit."
+ },
+ {
+  "song": "s_4z3entzsv7",
+  "top": "afrobeats",
+  "next": [
+   "afrohouse",
+   "amapiano"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Modern Nigerian afrobeats."
+ },
+ {
+  "song": "s_gezbxveaxf",
+  "top": "levenslied",
+  "next": [
+   "musichall",
+   "schlager"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Wartime Dutch song."
+ },
+ {
+  "song": "s_zya2evwwbm",
+  "top": "levenslied",
+  "next": [
+   "musichall",
+   "schlager"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Dutch comic cabaret song."
+ },
+ {
+  "song": "s_kcspcb7xs5",
+  "top": "schlager",
+  "next": [
+   "softrock",
+   "europop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; light pop duo."
+ },
+ {
+  "song": "s_hrdrycg0g8",
+  "top": "gangsta",
+  "next": [
+   "gfunk",
+   "conscious"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Rap with G-funk feel."
+ },
+ {
+  "song": "s_czfrp5arz5",
+  "top": "dancepop",
+  "next": [
+   "electropop",
+   "edmpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Dance-pop."
+ },
+ {
+  "song": "s_s2deacz08e",
+  "top": "altpop",
+  "next": [
+   "europop",
+   "electropop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Dutch Eurovision ballad."
+ },
+ {
+  "song": "s_yvd1y9m5nq",
+  "top": "musichall",
+  "next": [
+   "svvisa",
+   "tinpan"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; Norwegian comic revue duo."
+ },
+ {
+  "song": "s_5nqgxchv16",
+  "top": "schlager",
+  "next": [
+   "svvisa",
+   "yeye"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": "Norwegian schlager."
+ },
+ {
+  "song": "s_011exjkhdd",
+  "top": "folkrev",
+  "next": [
+   "svvisa",
+   "nuevacancion"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from names and year; Scandinavian song of freedom."
+ },
+ {
+  "song": "s_490wy502hs",
+  "top": "eurodance",
+  "next": [
+   "dancepop",
+   "italodance"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Eurodance."
+ },
+ {
+  "song": "s_hkv3hg9kt1",
+  "top": "synthrevival",
+  "next": [
+   "postpunk",
+   "electropop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Indie synth-pop."
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "song": "s_0x4rbs2t64",
+  "top": "russianrock",
+  "next": [
+   "ruspostpunk",
+   "postpunk"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_hwe45ztyxy",
+  "top": "popsa",
+  "next": [
+   "dancepop",
+   "europop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_xjpq2mkphw",
+  "top": "tropical",
+  "next": [
+   "deephouse",
+   "edmpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_t0d9k7xp8s",
+  "top": "svvisa",
+  "next": [
+   "schlager",
+   "tinpan"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_j631xjewvy",
+  "top": "britbeat",
+  "next": [
+   "rocknroll",
+   "doowop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_9ab2dwmz75",
+  "top": "svvisa",
+  "next": [
+   "europop",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_yfhgj0nqee",
+  "top": "europop",
+  "next": [
+   "svvisa",
+   "dancepop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_s6ha18aw7f",
+  "top": "svvisa",
+  "next": [
+   "europop",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_m8smxqn7rf",
+  "top": "altpop",
+  "next": [
+   "altrnb",
+   "electropop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from name and year only; a recent Swedish pop track."
+ },
+ {
+  "song": "s_rs6ej7tbws",
+  "top": "trapsoul",
+  "next": [
+   "altpop",
+   "altrnb"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_exm405e2f4",
+  "top": "kpop",
+  "next": [
+   "koreanballad",
+   "altpop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_r6a97n289k",
+  "top": "kpop",
+  "next": [
+   "moderntrap",
+   "edmtrap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_y076h3fcd6",
+  "top": "kpop",
+  "next": [
+   "koreanrock",
+   "softrock"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "A K-pop soloist's 2025 single, judged from name and year."
+ },
+ {
+  "song": "s_zrz7yz7jbp",
+  "top": "trapsoul",
+  "next": [
+   "moderntrap",
+   "altpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_c1a4kyef08",
+  "top": "edmpop",
+  "next": [
+   "soulpop",
+   "electropop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_pk4d1p3enq",
+  "top": "dancepop",
+  "next": [
+   "altpop",
+   "soulpop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_9awd4hqyx8",
+  "top": "europop",
+  "next": [
+   "yugopop",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Slovenian pop singer from the 2013 listing; not known to me."
+ },
+ {
+  "song": "s_2t005xy9zs",
+  "top": "folkrev",
+  "next": [
+   "indiefolk",
+   "softrock"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_c5f5nreryd",
+  "top": "reggae",
+  "next": [
+   "tropical",
+   "soulpop"
+  ],
+  "confidence": "low",
+  "known": "yes",
+  "none_fits": false,
+  "why": "A reggae-tinged pop song; it sits between reggae and pop."
+ },
+ {
+  "song": "s_t5xmyvr9kz",
+  "top": "teenpop",
+  "next": [
+   "dancepop",
+   "electropop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_b3045fhywk",
+  "top": "ottoman",
+  "next": [
+   "turkfolk",
+   "arabclass"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_ytqqt4sw3x",
+  "top": "anatolianpsych",
+  "next": [
+   "rocknroll",
+   "turkfolk"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Early Turkish rock band recording; sound uncertain from name and year."
+ },
+ {
+  "song": "s_b7j26q9jh0",
+  "top": "turkpop",
+  "next": [
+   "arabesk",
+   "turkfolk"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_6b6bhn24m7",
+  "top": "turkpop",
+  "next": [
+   "dancepop",
+   "europop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_ff56yeemek",
+  "top": "turkpop",
+  "next": [
+   "dancepop",
+   "arabelec"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_bmat0bq093",
+  "top": "turkpop",
+  "next": [
+   "arabesk",
+   "turkishhiphop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Recent Turkish single, judged from name and year."
+ },
+ {
+  "song": "s_caxb7n59hh",
+  "top": "tinpan",
+  "next": [
+   "swing",
+   "musichall"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_9vm2ptd5ed",
+  "top": "tinpan",
+  "next": [
+   "rocknroll",
+   "doowop"
+  ],
+  "confidence": "low",
+  "known": "yes",
+  "none_fits": false,
+  "why": "Dramatic 1960 pop ballad with an unusual vocal effect; no genre fits exactly."
+ },
+ {
+  "song": "s_y20efg4qee",
+  "top": "filmscore",
+  "next": [
+   "disco",
+   "brass"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_bmnfd4cym0",
+  "top": "softrock",
+  "next": [
+   "dancepop",
+   "hiphopsoul"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_k9cvr6tphf",
+  "top": "southern",
+  "next": [
+   "crunk",
+   "poprap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_t0x4aqyw11",
+  "top": "dancepop",
+  "next": [
+   "poprap",
+   "moderntrap"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_fg58v2jdg8",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "dembow"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Venezuelan urban-pop artist; judged from name and year."
+ },
+ {
+  "song": "s_5739hj9mxr",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "bachata"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from name and year only."
+ },
+ {
+  "song": "s_gtpa91jj4r",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "balada"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from name and year only."
+ },
+ {
+  "song": "s_794ptrypsv",
+  "top": "latinpop",
+  "next": [
+   "balada",
+   "rockesp"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from name and year only."
+ },
+ {
+  "song": "s_nr08x1q1q2",
+  "top": "latinpop",
+  "next": [
+   "reggaeton",
+   "balada"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from name and year only."
+ },
+ {
+  "song": "s_g6x8bbgmfm",
+  "top": "reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from name and year only."
+ },
+ {
+  "song": "s_9y2p7dbp61",
+  "top": "nhaco",
+  "next": [
+   "nhacvang",
+   "vpop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_0p68pvk03m",
+  "top": "nhacvang",
+  "next": [
+   "bolero",
+   "balada"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_5s22ksgdy3",
+  "top": "nhacvang",
+  "next": [
+   "folkrev",
+   "vpop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Lê Uyên and Phương were a folk-flavoured duo of the Saigon era; nhac vang is the nearest."
+ },
+ {
+  "song": "s_dhnt3sj6bh",
+  "top": "vpop",
+  "next": [
+   "nhacvang",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_j5e27qs5pp",
+  "top": "vpop",
+  "next": [
+   "dancepop",
+   "softrock"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_mhfc32jkqx",
+  "top": "vpop",
+  "next": [
+   "altpop",
+   "altrnb"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_94e9aqxedz",
+  "top": "tinpan",
+  "next": [
+   "swing",
+   "musichall"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_qpwbwpzfqt",
+  "top": "capejazz",
+  "next": [
+   "modjazz",
+   "freejazz"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ },
+ {
+  "song": "s_qdfxpsepjw",
+  "top": "softrock",
+  "next": [
+   "europop",
+   "tinpan"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "A South African pop band's cover of a European pop ballad; judged from name and year."
+ },
+ {
+  "song": "s_wm1y84t1qd",
+  "top": "mbaqanga",
+  "next": [
+   "bubblegum",
+   "afgospel"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "South African Afro-fusion band; judged from name and year."
+ },
+ {
+  "song": "s_c60tcjm69z",
+  "top": "kwaito",
+  "next": [
+   "maskandi",
+   "afgospel"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from name and year only."
+ },
+ {
+  "song": "s_s4gg6gjcg4",
+  "top": "amapiano",
+  "next": [
+   "afrobeats",
+   "altrnb"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": ""
+ }
+]

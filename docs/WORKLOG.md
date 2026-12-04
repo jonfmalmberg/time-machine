@@ -2,6 +2,13 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-04 (check-in at 06:31: helper work, Hong Kong ingest)
+
+- Helper runs since the last check: H42 (artists' places for the Chinese chart rows) and H43 (genre classifier pilot). Both reports read in full. Evidence reruns: H42 59 of 60 (the miss is 盧廣仲's page, edited since; birthplace unchanged, quote updated); H43 64 of 64. H46 had not run.
+- Built the combine step for H38 (`work/2026-12-04-H38-combine/combine.py`) and taught `tools/ingest_charts.py` the `combined` kind; ingested Hong Kong 1977 to 2026 and mainland China, with H42's places (D59). 8 spelling duplicates merged; 5 stray quote marks removed from China Pop Chart titles. All five suites pass.
+- H43 accepted as a pilot (D60); H48 (missing genres) and H49 (pilot 2 with an accuracy score) queued.
+- `review_marks` on dev: none. Untested: the Hong Kong lists with someone from Hong Kong.
+
 ## 2026-12-03 (check-in at 12:17: helper work)
 
 - One helper run since the restart: H39 (Netherlands, Norway), on issue #74 at 11:06 UTC. The 22:41 run of 2 Dec left nothing on the issue. Read the report and the comment in full; scanned all 1,367 rows for odd week totals, broken credits and duplicates (week totals over 53 are double A-sides counted once each; a song titled "1" is real); reran `tools/check_evidence.py` on every row of five pages: 500 of 500. Accepted and ingested: 94 year lists; 24 spelling duplicates merged. Decisions in D56. H47 queued for Norway before 1994.

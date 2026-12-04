@@ -1,6 +1,20 @@
 {
  "rounds": [
   {
+   "id": "2026-12-04",
+   "date": "2026-12-04",
+   "title": "Hong Kong and mainland China year lists",
+   "note": "From helper runs H38 and H42, checked, combined and ingested by the lead (DECISIONS D56, D59).",
+   "items": [
+    {
+     "id": "m01",
+     "asked": "Chinese-language coverage first on the data track (28 Nov): the app will not land without mainland China, Hong Kong and Taiwan.",
+     "did": "Hong Kong has a year list for every year 1977 to 2026, made from the number ones of the four weekly charts (RTHK, TVB, 903, Metro) and the year-end chart awards; a song on several charts is one entry, those on most charts first. Mainland China has 33 year lists from the Dongfang ten gold songs and the China Pop Chart. Artists' places are recorded for 793 artists, so Made there works: a Hong Kong singer born in Beijing (王菲, 黎明) counts as Hong Kong. Taiwan still has no year list.",
+     "test": "Hong Kong 1985: the playlist opens with 譚詠麟 愛情陷阱, 雨夜的浪漫, 張國榮 不羈的風. Made there drops 蘇芮 (Taiwan). China 1998: 陈明 快乐老家. Please ask someone from Hong Kong whether a year reads right. Not verified: whether the China lists feel right; the Dongfang lists use the ceremony year, which may put a song one year late."
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-h",
    "date": "2026-12-03",
    "title": "Time: one slider with two ends",

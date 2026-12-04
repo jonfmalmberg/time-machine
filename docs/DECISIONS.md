@@ -10,6 +10,21 @@ The lead's standing choices: what was decided, why, and what is not known. One e
 - **Why the marks are in the database and the notes in a file:** the notes are the lead's and belong with the code; the marks are the owner's and must survive a rebuild.
 - **Not known:** the write path has only been run against the test stub, not with the owner's real account.
 
+### D60. The genre classifier after its pilot (lead, 4 Dec; H43)
+- **No second Sonnet opinion on low answers.** In H43 it agreed with the first 52 times in 73 and Opus still changed 21 of those 52 on looking them up: two guesses from a name agree because they make the same guess. Low and none-fits songs go straight to an Opus web lookup. A random tenth of high and medium answers keep a second opinion as a running check.
+- **Missing genres come first.** Soft rock and modern trap swallowed mainstream pop and every national rap scene. H48 proposes the missing genres with evidence; they are added (the owner sees the tree change) before the classifier runs at scale.
+- **Accuracy is measured, not assumed.** H49 scores 100 high and medium answers against genres filed by a source.
+- **`bubblegum`** is already named "Bubblegum (township pop)"; the classifier's brief gives names with ids, so it is not renamed.
+- **A spoken comedy record that charted stays in its year list** (Timm & Gordon, Denmark): it is what people heard. It gets no music genre.
+- **Not known:** what share of high and medium answers is right (H49); how long a full run takes (about a quarter of songs would need an Opus lookup, some 6,000).
+
+### D59. Hong Kong and mainland China year lists, and which place an artist counts for (lead, 4 Dec; H38, H42)
+- **Ingested:** `work/2026-12-04-H38-combine/combine.py` makes one list per country and year from H38's rows by D56's rule; `tools/ingest_charts.py` learned the kind `combined` (each link keeps every chart the song was on, with its own page and quote). Hong Kong 1977 to 2026 (50 year lists, 4,997 songs-in-a-year), mainland China (33 year lists, 537). 2,156 entries were on two or more charts. Taiwan gets nothing from H38 (D56).
+- **Which place counts for Made there:** the place the article's first sentence names the artist a singer or group of (`based`), where H42 recorded one apart from the birthplace; otherwise `country`. This is the same reading as H16 (D28: the first sentence), so 王菲 and 黎明, born in Beijing, count as Hong Kong singers. `tools/ingest_charts.py` and `tools/apply_origins.py` share it (`origin_of`).
+- **Answers to H42's questions:** (1) as above. (2) The four "X籍" nationality phrases (陶喆, 王若琳 US; 吳亦凡 CA; 蔣卓嘉 AU) are kept: H16 also read nationality from the first sentence. 陶喆 therefore counts as American, which is wrong for where he made his music; it is a known case of D28's rule. (3) Republic-of-China-era mainland birthplaces map to CN, the place today, as everywhere on the site. (4) Kinmen maps to TW. (5) The 10 records reached through a disambiguation page are accepted: the rule followed only an entry the page itself describes as a singer or band.
+- **Result:** of the 5,534 entries, 5,065 are home, 314 foreign, 155 with no recorded artist place.
+- **Not known:** whether the order (most charts first, then weeks at number one) reads right to someone from Hong Kong; ceremony years (Dongfang) are used as the list's year, which may put a song a year late; "X人" in 23 records can mean an ancestral home.
+
 ### D58. The playlist's years follow the rigour (owner, 3 Dec 22:17)
 - **Owner:** "Prompt years for now fit based on filter setting: fit data on strict, fit ranges, or allow manual"; made and heard point at what they will use; heard is the placeholder range until made spans are collected. The lead added, and the owner accepted ("Fair"): a fit only narrows the years chosen, never widens them.
 - **Built:** `promptFit()` reads `timeData()` (moved to the page script; cached on place, genre and rigour). Songs: years with songs. Known: presence years, songs included. All: no fit. `stPrompt()` writes the prompt under the fitted years by swapping the year state for that one call; the years chosen, the slider and the views are untouched. A line under the songs says when the years are fitted or when nothing fell inside them.
