@@ -1,0 +1,916 @@
+{
+"pairs": [
+{
+"pair": 3,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967,
+"strength": 0.85
+}
+},
+{
+"pair": 9,
+"genre": "finnishmetal",
+"genre_name": "Finnish metal",
+"genre_home": "Finland",
+"genre_years": [
+1984,
+null
+],
+"sound": null,
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2010,
+"strength": 0.85
+}
+},
+{
+"pair": 10,
+"genre": "finnishmetal",
+"genre_name": "Finnish metal",
+"genre_home": "Finland",
+"genre_years": [
+1984,
+null
+],
+"sound": null,
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2010,
+"strength": 0.7
+}
+},
+{
+"pair": 21,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985,
+"strength": 0.7
+}
+},
+{
+"pair": 22,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026,
+"strength": 0.55
+}
+},
+{
+"pair": 23,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026,
+"strength": 0.85
+}
+},
+{
+"pair": 36,
+"genre": "psych",
+"genre_name": "Psychedelic rock",
+"genre_home": "United States",
+"genre_years": [
+1966,
+1970
+],
+"sound": "Rock stretched by studio effects, long improvised solos and drones, aiming to suggest altered states.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1970,
+"strength": 0.7
+}
+},
+{
+"pair": 38,
+"genre": "punk",
+"genre_name": "Punk",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1980
+],
+"sound": "Fast, short, loud rock with simple chords and shouted vocals, rejecting virtuosity.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1976,
+"to": 1979,
+"strength": 0.55
+}
+},
+{
+"pair": 46,
+"genre": "softrock",
+"genre_name": "Soft rock and AOR",
+"genre_home": "United States",
+"genre_years": [
+1970,
+1985
+],
+"sound": "Polished, mid-tempo rock with clean production, close harmonies and smooth singing, aimed at adult radio.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1985,
+"strength": 0.55
+}
+},
+{
+"pair": 53,
+"genre": "mbira",
+"genre_name": "Shona mbira music",
+"genre_home": "Zimbabwe",
+"genre_years": [
+1000,
+null
+],
+"sound": "Shona ritual music for the mbira lamellophone: repeating, interlocking cycles of plucked metal keys, often with hosho rattles and singing.",
+"place": "MZ",
+"place_name": "Mozambique",
+"record": {
+"kind": "peak",
+"from": 1300,
+"to": 1900,
+"strength": 0.85
+}
+},
+{
+"pair": 71,
+"genre": "gulffolk",
+"genre_name": "Arabian Peninsula folk (ardah, samri, fijiri)",
+"genre_home": "Saudi Arabia",
+"genre_years": [
+1600,
+null
+],
+"sound": "Bedouin and Gulf-coast song and dance: massed male chorus and frame drums in the ardah sword dance, clapping samri, and the pearl divers' fijiri with its low, groaning chant.",
+"place": "QA",
+"place_name": "Qatar",
+"record": {
+"kind": "peak",
+"from": 1750,
+"to": 1960,
+"strength": 0.7
+}
+},
+{
+"pair": 76,
+"genre": "centralafr",
+"genre_name": "Central African polyphony",
+"genre_home": "Central African Republic",
+"genre_years": [
+1000,
+null
+],
+"sound": "Forest song of the Mbuti, Aka and related peoples: dense, interlocking voices, yodels and hocketing parts with clapping or simple drums.",
+"place": "CG",
+"place_name": "Congo",
+"record": {
+"kind": "peak",
+"from": 1000,
+"to": 1950,
+"strength": 0.85
+}
+},
+{
+"pair": 83,
+"genre": "celticfolk",
+"genre_name": "Anglo-Celtic folk ballads",
+"genre_home": "United Kingdom",
+"genre_years": [
+1500,
+null
+],
+"sound": "Traditional ballads and dance tunes of England, Scotland and Ireland: long narrative songs in modal melodies, sung plainly, plus fiddle and pipe jigs and reels.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1600,
+"to": 1850,
+"strength": 0.7
+}
+},
+{
+"pair": 95,
+"genre": "habanera",
+"genre_name": "Habanera and danzón",
+"genre_home": "Cuba",
+"genre_years": [
+1840,
+1940
+],
+"sound": "Elegant Cuban salon dance music: the habanera's lilting dotted rhythm and the danzón's stately orchestral sections.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1860,
+"to": 1930,
+"strength": 0.7
+}
+},
+{
+"pair": 100,
+"genre": "roma",
+"genre_name": "Romani music",
+"genre_home": "Romania",
+"genre_years": [
+1400,
+null
+],
+"sound": "Music of Romani professional musicians across the Balkans and Central Europe: virtuosic violin, cimbalom and accordion bands playing laments and fast dances, often with Romani or local-language song.",
+"place": "HU",
+"place_name": "Hungary",
+"record": {
+"kind": "peak",
+"from": 1800,
+"to": 1940,
+"strength": 0.85
+}
+},
+{
+"pair": 107,
+"genre": "throat",
+"genre_name": "Tuvan and Mongolian throat singing",
+"genre_home": "Russia",
+"genre_years": [
+1200,
+null
+],
+"sound": "One singer produces a drone and a whistling melody above it at the same time, often over horse-head fiddle or lute.",
+"place": "MN",
+"place_name": "Mongolia",
+"record": {
+"kind": "peak",
+"from": 1800,
+"to": 1950,
+"strength": 0.85
+}
+},
+{
+"pair": 109,
+"genre": "baul",
+"genre_name": "Baul",
+"genre_home": "Bangladesh",
+"genre_years": [
+1700,
+null
+],
+"sound": "Bengali mystic minstrel song: a wandering singer with one-string ektara, small drum and ankle bells, singing of the divine within.",
+"place": "IN",
+"place_name": "India",
+"record": {
+"kind": "peak",
+"from": 1800,
+"to": 1900,
+"strength": 0.85
+}
+},
+{
+"pair": 110,
+"genre": "peking",
+"genre_name": "Peking opera",
+"genre_home": "China",
+"genre_years": [
+1790,
+null
+],
+"sound": "Loud, percussive Chinese stage opera: piercing high falsetto or nasal voices over the jinghu fiddle, with gongs, cymbals and clappers punctuating every move.",
+"place": "HK",
+"place_name": "Hong Kong",
+"record": {
+"kind": "peak",
+"from": 1880,
+"to": 1940,
+"strength": 0.85
+}
+},
+{
+"pair": 113,
+"genre": "mugham",
+"genre_name": "Azerbaijani mugham",
+"genre_home": "Azerbaijan",
+"genre_years": [
+1500,
+null
+],
+"sound": "Azerbaijani modal suites: a powerful voice with tar, kamancha and daf, alternating free improvisation with metred song.",
+"place": "IR",
+"place_name": "Iran",
+"record": {
+"kind": "peak",
+"from": 1870,
+"to": 1960,
+"strength": 0.85
+}
+},
+{
+"pair": 119,
+"genre": "swing",
+"genre_name": "Swing",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1946
+],
+"sound": "Big-band jazz for dancing: arranged sections of brass and reeds trading riffs over an even, swinging four-beat rhythm.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1945,
+"strength": 0.55
+}
+},
+{
+"pair": 134,
+"genre": "bhawaiyaandbhatial",
+"genre_name": "Bhawaiya and bhatiali",
+"genre_home": "Bangladesh",
+"genre_years": [
+1600,
+null
+],
+"sound": "Folk song of the Bengal countryside in two strands: bhawaiya from Rangpur, Cooch Behar and Goalpara, sung over the two-string dotara about cart drivers, buffalo herders and women left waiting, and bhatiali, the boatmen's song of the river delta, sung freely in long, high, drawn-out lines.",
+"place": "IN",
+"place_name": "India",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1970,
+"strength": 0.85
+}
+},
+{
+"pair": 141,
+"genre": "porro",
+"genre_name": "Porro",
+"genre_home": "Colombia",
+"genre_years": [
+1900,
+null
+],
+"sound": "Dance music of Colombia's Caribbean plains, born where gaita flute-and-drum groups met military wind bands: a banda pelayera of trumpets, clarinets, trombones and bombardino (euphonium) over bombo, snare and cymbals, in cut time (2/2). The trumpet leads the 'porro' section, the clarinet takes over in the 'bozá' while the bombo player beats a stick on the drum's rim (porro palitiao of the Sinú); in porro tapao of the savannas the bombo player muffles the far head with his hand. From the 1940s big orchestras such as Lucho Bermúdez's and Pacho Galán's dressed it for the ballroom.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1940,
+"to": 1960,
+"strength": 0.85
+}
+},
+{
+"pair": 151,
+"genre": "samba",
+"genre_name": "Samba",
+"genre_home": "Brazil",
+"genre_years": [
+1917,
+null
+],
+"sound": "Afro-Brazilian song and dance in 2/4 with a syncopated surdo, tamborim and cavaquinho groove under sung melody.",
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960,
+"strength": 0.7
+}
+},
+{
+"pair": 177,
+"genre": "sudanesepopularson",
+"genre_name": "Sudanese popular song (golden age)",
+"genre_home": "Sudan",
+"genre_years": [
+1940,
+1989
+],
+"sound": "Urban Sudanese song after haqiba: pentatonic melodies sung over oud, massed violins and accordion, later with electric guitar, horns and synths.",
+"place": "ET",
+"place_name": "Ethiopia",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1989,
+"strength": 0.85
+}
+},
+{
+"pair": 185,
+"genre": "nuevaola",
+"genre_name": "Nueva ola",
+"genre_home": "Argentina",
+"genre_years": [
+1958,
+1970
+],
+"sound": "Spanish America's first teen pop: clean-cut rock and roll, twist and sentimental songs in Spanish, pushed by record labels and TV shows such as El Club del Clan.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1968,
+"strength": 0.85
+}
+},
+{
+"pair": 191,
+"genre": "sungura",
+"genre_name": "Sungura",
+"genre_home": "Zimbabwe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Zimbabwe's fast guitar dance music: Congolese rumba guitars rebuilt with Shona picking, a galloping bass and long, rolling jams.",
+"place": "ZM",
+"place_name": "Zambia",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010,
+"strength": 0.85
+}
+},
+{
+"pair": 193,
+"genre": "thrash",
+"genre_name": "Thrash and extreme metal",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Metal played at punk speed: tight palm-muted riffs, fast drums and aggressive vocals.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1994,
+"strength": 0.7
+}
+},
+{
+"pair": 199,
+"genre": "bluegrass",
+"genre_name": "Bluegrass",
+"genre_home": "United States",
+"genre_years": [
+1945,
+null
+],
+"sound": "Fast acoustic country string band: banjo, mandolin, fiddle, guitar and bass taking turns at virtuosic solos behind high, tight harmony singing.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "later",
+"from": 1970,
+"to": null,
+"strength": null
+}
+},
+{
+"pair": 201,
+"genre": "synthpop",
+"genre_name": "New wave and synth-pop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1978,
+1986
+],
+"sound": "Pop songs built on synthesizers and drum machines, often with cool, detached vocals.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1986,
+"strength": 0.55
+}
+},
+{
+"pair": 218,
+"genre": "softrock",
+"genre_name": "Soft rock and AOR",
+"genre_home": "United States",
+"genre_years": [
+1970,
+1985
+],
+"sound": "Polished, mid-tempo rock with clean production, close harmonies and smooth singing, aimed at adult radio.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1985,
+"strength": 0.55
+}
+},
+{
+"pair": 221,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "CG",
+"place_name": "Congo",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995,
+"strength": 0.55
+}
+},
+{
+"pair": 222,
+"genre": "dalmatianpop",
+"genre_name": "Dalmatian pop",
+"genre_home": "Croatia",
+"genre_years": [
+1961,
+null
+],
+"sound": null,
+"place": "ME",
+"place_name": "Montenegro",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1990,
+"strength": 0.7
+}
+},
+{
+"pair": 225,
+"genre": "frenchhouse",
+"genre_name": "French house",
+"genre_home": "France",
+"genre_years": [
+1996,
+2002
+],
+"sound": "Filtered disco samples looped over house beats, with sidechain pumping and occasional vocoder.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2002,
+"strength": 0.7
+}
+},
+{
+"pair": 234,
+"genre": "indianpop",
+"genre_name": "Indian pop (Indi-pop)",
+"genre_home": "India",
+"genre_years": [
+1981,
+2005
+],
+"sound": "Hindi pop made as albums and music videos rather than for films: drum machines, synths and catchy hooks, sold through the 1990s music-television boom.",
+"place": "BD",
+"place_name": "Bangladesh",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2002,
+"strength": 0.85
+}
+},
+{
+"pair": 235,
+"genre": "teenpop",
+"genre_name": "Teen pop (Max Martin era)",
+"genre_home": "Sweden",
+"genre_years": [
+1997,
+2003
+],
+"sound": "Swedish-built pop maths: polished R&B-lite beats with a huge pre-chorus lift into the chorus.",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2002,
+"strength": 0.55
+}
+},
+{
+"pair": 239,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005,
+"strength": 0.55
+}
+},
+{
+"pair": 243,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "BF",
+"place_name": "Burkina Faso",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015,
+"strength": 0.85
+}
+},
+{
+"pair": 247,
+"genre": "nuevotango",
+"genre_name": "Nuevo tango",
+"genre_home": "Argentina",
+"genre_years": [
+1955,
+1992
+],
+"sound": "Tango rebuilt for the concert stage: bandoneón, violin, electric guitar and piano using fugue, jazz harmony and hard, accented rhythm.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "later",
+"from": 1997,
+"to": null,
+"strength": null
+}
+},
+{
+"pair": 249,
+"genre": "arabpop",
+"genre_name": "Modern Arabic pop (al-jeel)",
+"genre_home": "Egypt",
+"genre_years": [
+1985,
+null
+],
+"sound": "Arabic pop of the 1980s on: short songs, dance rhythms and Western production around Arabic melody.",
+"place": "OM",
+"place_name": "Oman",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015,
+"strength": 0.55
+}
+},
+{
+"pair": 254,
+"genre": "kidandali",
+"genre_name": "Kidandali (Ugandan band music)",
+"genre_home": "Uganda",
+"genre_years": [
+1975,
+null
+],
+"sound": "Uganda's mainstream band pop: Congolese-style guitars and horns, later a ragga-derived drum pattern, under sweet Luganda vocals.",
+"place": "RW",
+"place_name": "Rwanda",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2015,
+"strength": 0.85
+}
+},
+{
+"pair": 256,
+"genre": "braziliangospel",
+"genre_name": "Brazilian gospel",
+"genre_home": "Brazil",
+"genre_years": [
+1968,
+null
+],
+"sound": null,
+"place": "AO",
+"place_name": "Angola",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2026,
+"strength": 0.85
+}
+},
+{
+"pair": 260,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017,
+"strength": 0.7
+}
+},
+{
+"pair": 263,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "TT",
+"place_name": "Trinidad and Tobago",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026,
+"strength": 0.55
+}
+},
+{
+"pair": 266,
+"genre": "arabelec",
+"genre_name": "Arabic and Anatolian electronic",
+"genre_home": "France",
+"genre_years": [
+2010,
+null
+],
+"sound": "Electronic dance music using Arabic and Turkish vocals, scales and instruments, often made for global clubs.",
+"place": "TR",
+"place_name": "Turkey",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2026,
+"strength": 0.7
+}
+},
+{
+"pair": 268,
+"genre": "dembow",
+"genre_name": "Dominican dembow",
+"genre_home": "Dominican Republic",
+"genre_years": [
+2005,
+null
+],
+"sound": "Dominican street music with a fast, relentless looped dembow beat and shouted, slang-heavy chants.",
+"place": "PR",
+"place_name": "Puerto Rico",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026,
+"strength": 0.85
+}
+},
+{
+"pair": 269,
+"genre": "moderntrap",
+"genre_name": "Modern trap (Atlanta sound)",
+"genre_home": "United States",
+"genre_years": [
+2010,
+null
+],
+"sound": "808 sub-bass as the main voice, rapid rolling hi-hats and sparse dark melodies.",
+"place": "UA",
+"place_name": "Ukraine",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2026,
+"strength": 0.55
+}
+},
+{
+"pair": 281,
+"genre": "koreanhiphop",
+"genre_name": "Korean hip hop",
+"genre_home": "South Korea",
+"genre_years": [
+1995,
+null
+],
+"sound": "Rap in Korean, grown from Seoul's club underground into a chart force: boom-bap and later trap beats, sung hooks, and verses that slip between Korean and English.",
+"place": "TH",
+"place_name": "Thailand",
+"record": {
+"kind": "later",
+"from": 2017,
+"to": null,
+"strength": null
+}
+},
+{
+"pair": 296,
+"genre": "agreek",
+"genre_name": "Ancient Greek music",
+"genre_home": "Greece",
+"genre_years": [
+-500,
+400
+],
+"sound": "Single-line song to lyre or aulos, rhythm set by the poetry's long and short syllables; heard today only in scholarly reconstructions.",
+"place": "CY",
+"place_name": "Cyprus",
+"record": {
+"kind": "peak",
+"from": -500,
+"to": -300,
+"strength": 0.7
+}
+}
+]
+}

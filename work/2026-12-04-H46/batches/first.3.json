@@ -1,0 +1,1916 @@
+[
+ {
+  "pair": 3,
+  "genre": "britbeat",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1964,
+    "to": 1968
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Canadian beat groups such as the Guess Who (Shakin' All Over, 1965 chart hit), the Esquires and the Beau-Marks released British-style records."
+  },
+  "wide": {
+   "span": {
+    "from": 1963,
+    "to": 1967
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "The Beatles and other British groups topped Canadian charts and the Beatles filled Maple Leaf Gardens in 1964."
+  },
+  "following": {
+   "span": {
+    "from": 1968,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Beatles and 1960s revival audiences, tribute acts and collectors kept British beat alive in Canada."
+  }
+ },
+ {
+  "pair": 4,
+  "genre": "britbeat",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1966,
+    "to": 1970
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Group Sounds acts (Tigers, Spiders, Blue Comets) recorded British-beat-style songs in Japanese and charted."
+  },
+  "wide": {
+   "span": {
+    "from": 1965,
+    "to": 1967
+   },
+   "rests_on": [
+    "chart",
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "The Beatles played the Budokan in 1966 and British beat singles sold well, though the audience was narrower than in the West."
+  },
+  "following": {
+   "span": {
+    "from": 1968,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Beatles fans and Group Sounds revivalists kept an audience beneath the wide years."
+  }
+ },
+ {
+  "pair": 22,
+  "genre": "kpop",
+  "place": "CA",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I know of no three Canadian acts releasing K-pop, only individual Canadian-born members of Korean groups."
+  },
+  "wide": {
+   "span": {
+    "from": 2012,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Gangnam Style charted in Canada in 2012 and BTS reached the Canadian Hot 100 and played big arenas from 2017."
+  },
+  "following": {
+   "span": {
+    "from": 2000,
+    "to": 2011
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Korean-Canadian communities in Toronto and Vancouver sustained K-pop fandom and events before the mainstream breakthrough."
+  }
+ },
+ {
+  "pair": 28,
+  "genre": "postpunk",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1978,
+    "to": 1990
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Martha and the Muffins (Echo Beach, 1980), the Spoons, Rough Trade and the Pursuit of Happiness released post-punk and charted at home."
+  },
+  "wide": {
+   "span": {
+    "from": 1980,
+    "to": 1990
+   },
+   "rests_on": [
+    "broadcast",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "CFNY-FM Toronto and the CBC played the style regularly, and Echo Beach and Nite Time Flight songs charted."
+  },
+  "following": {
+   "span": {
+    "from": 1979,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Campus radio, indie labels and Toronto, Montreal and Vancouver clubs sustained a lasting audience."
+  }
+ },
+ {
+  "pair": 30,
+  "genre": "postpunk",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1980,
+    "to": 1990
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Swedish post-punk acts such as Reeperbahn and Union Carbide Productions released records, but I cannot name three with certainty."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name a Swedish chart song or regular national broadcast for the genre."
+  },
+  "following": {
+   "span": {
+    "from": 1980,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Independent clubs, labels and fanzines in Stockholm and Gothenburg kept a small lasting audience."
+  }
+ },
+ {
+  "pair": 45,
+  "genre": "softrock",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1975,
+    "to": 1990
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Japanese AOR and city-pop acts such as Tatsuro Yamashita, Casiopea-adjacent session players and Hiroshi Sato made soft-rock-styled records."
+  },
+  "wide": {
+   "span": {
+    "from": 1971,
+    "to": 1985
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "The Carpenters, Chicago, Toto and Air Supply charted on Oricon, were played widely on radio and filled halls in Japan."
+  },
+  "following": {
+   "span": {
+    "from": 1986,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "AOR remained popular among listeners and reissue collectors, and oldies radio kept it on air."
+  }
+ },
+ {
+  "pair": 49,
+  "genre": "thrash",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1984,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Outrage, Doom, Casbah and Sabbat released thrash records from the mid-1980s."
+  },
+  "wide": {
+   "span": {
+    "from": 1986,
+    "to": null
+   },
+   "rests_on": [
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Metallica and other thrash acts played large Japanese halls, but the genre rarely charted or aired on national radio."
+  },
+  "following": {
+   "span": {
+    "from": 1984,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Live houses, specialist shops and magazines like Burrn! sustained the audience."
+  }
+ },
+ {
+  "pair": 55,
+  "genre": "opera",
+  "place": "FR",
+  "made": {
+   "span": {
+    "from": 1671,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Lully, Rameau, Gounod, Bizet and Massenet wrote French opera and French artists recorded it."
+  },
+  "wide": {
+   "span": {
+    "from": 1669,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "The Paris Opera (founded 1669), the Opéra-Comique and French radio presented opera to a wide public."
+  },
+  "following": {
+   "span": {
+    "from": 1645,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Opera held a lasting audience, including after it left the mass bar, in houses and festivals such as Aix."
+  }
+ },
+ {
+  "pair": 58,
+  "genre": "iberianpop",
+  "place": "CU",
+  "made": {
+   "span": {
+    "from": 1550,
+    "to": 1800
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Creole musicians in Havana and Santiago played romances, coplas and the décima, which became punto guajiro, but sources are thin."
+  },
+  "wide": {
+   "span": {
+    "from": 1550,
+    "to": 1800
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Songs and dances were performed in public fiestas and town celebrations, though evidence is sparse."
+  },
+  "following": {
+   "span": {
+    "from": 1511,
+    "to": 1800
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Settlers from Spain and the Canaries kept the repertoire across the colonial era."
+  }
+ },
+ {
+  "pair": 63,
+  "genre": "cefolk",
+  "place": "DE",
+  "made": {
+   "span": {
+    "from": 1650,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Bavarian and Black Forest musicians played Ländler and recorded them in great numbers."
+  },
+  "wide": {
+   "span": {
+    "from": 1750,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Village dances, Oktoberfest tents and Bayerischer Rundfunk's Volksmusik shows kept Alpine dance music public."
+  },
+  "following": {
+   "span": {
+    "from": 1600,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Folk-music circles, Stammtische and Volksmusik festivals sustained a lasting audience."
+  }
+ },
+ {
+  "pair": 64,
+  "genre": "mesop",
+  "place": "IQ",
+  "made": {
+   "span": {
+    "from": -1400,
+    "to": -300
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Babylonian and Assyrian temple musicians performed hymns, as preserved on cuneiform tablets from Nippur and elsewhere."
+  },
+  "wide": {
+   "span": {
+    "from": -1400,
+    "to": -300
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Hymns were sung at temple festivals in Babylon, Ur and Nineveh before large gatherings."
+  },
+  "following": {
+   "span": "unsure",
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "I do not know of a continuous audience after the cuneiform tradition ended."
+  }
+ },
+ {
+  "pair": 65,
+  "genre": "kulintang",
+  "place": "ID",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Related gong-chime traditions exist in Maluku, Sulawesi and Timor, but whether they count as this genre is unclear."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Gong-chime ensembles perform in Indonesian regions, but this genre's own audience is uncertain."
+  },
+  "following": {
+   "span": {
+    "from": 1500,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Sama-Bajau and southern Philippine migrant communities in eastern Indonesia keep gong-chime music."
+  }
+ },
+ {
+  "pair": 67,
+  "genre": "renaiss",
+  "place": "DO",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "The Santo Domingo cathedral had a choir from the 1510s, but I cannot name locally composed polyphony."
+  },
+  "wide": {
+   "span": {
+    "from": 1530,
+    "to": 1600
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Polyphonic masses were sung in the cathedral of Santo Domingo, the first in the Americas."
+  },
+  "following": {
+   "span": "unsure",
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "I cannot say how long a lasting audience continued after the sixteenth century."
+  }
+ },
+ {
+  "pair": 68,
+  "genre": "carnatic",
+  "place": "MY",
+  "made": {
+   "span": {
+    "from": 1920,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Tamil teachers and performers in Kuala Lumpur and Penang taught and performed Carnatic music, and the Temple of Fine Arts was founded in 1981."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Radio Malaysia's Tamil service aired Carnatic music, but I do not know if that meets the national bar."
+  },
+  "following": {
+   "span": {
+    "from": 1880,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Tamil migrants kept Carnatic music in temples, sabhas and dance schools."
+  }
+ },
+ {
+  "pair": 76,
+  "genre": "centralafr",
+  "place": "CG",
+  "made": {
+   "span": {
+    "from": 1000,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Aka communities in northern Congo-Brazzaville sing this polyphony, recorded by Simha Arom and others."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Aka music is performed within forest communities, and I do not know of national-level audiences."
+  },
+  "following": {
+   "span": {
+    "from": 1000,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Aka and neighbouring peoples have kept the tradition as part of village life."
+  }
+ },
+ {
+  "pair": 77,
+  "genre": "kirtan",
+  "place": "IN",
+  "made": {
+   "span": {
+    "from": 1540,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "high",
+   "reason": "Gurus and ragis in Punjab composed and performed gurbani kirtan, from Khadur Sahib and Goindwal onward."
+  },
+  "wide": {
+   "span": {
+    "from": 1604,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Kirtan has been sung daily at the Harmandir Sahib in Amritsar since 1604 and is broadcast to a very large audience."
+  },
+  "following": {
+   "span": {
+    "from": 1540,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Sikh congregations in every gurdwara have kept the tradition as a lasting audience."
+  }
+ },
+ {
+  "pair": 82,
+  "genre": "byzantine",
+  "place": "RU",
+  "made": {
+   "span": {
+    "from": 988,
+    "to": 1700
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "After the 988 conversion, Kievan and Muscovite singers performed Greek-derived chant, developing znamenny chant."
+  },
+  "wide": {
+   "span": {
+    "from": 988,
+    "to": 1700
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Chant was sung in every church and monastery of Rus', so it was heard by the whole population."
+  },
+  "following": {
+   "span": {
+    "from": 1700,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Old Believers and Orthodox choirs have kept chant traditions, though the style diverged into Russian forms."
+  }
+ },
+ {
+  "pair": 83,
+  "genre": "celticfolk",
+  "place": "AU",
+  "made": {
+   "span": {
+    "from": 1788,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Convicts and settlers made Australian bush ballads, later recorded by the Bush Music Club and the Bushwackers."
+  },
+  "wide": {
+   "span": {
+    "from": 1788,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Ballads and tunes were heard in pubs, bush dances and on ABC radio, but I am unsure of the extent."
+  },
+  "following": {
+   "span": {
+    "from": 1788,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Folk clubs, session pubs and festivals sustained a lasting audience."
+  }
+ },
+ {
+  "pair": 87,
+  "genre": "ragtime",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1900,
+    "to": 1920
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Montreal pianist Willie Eckstein and other Canadian players performed and published ragtime."
+  },
+  "wide": {
+   "span": {
+    "from": 1899,
+    "to": 1918
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Ragtime was played in theatres, vaudeville and dance halls across Canada and sold as sheet music."
+  },
+  "following": {
+   "span": {
+    "from": 1919,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Ragtime revival audiences, festivals and societies kept it going after the craze ended."
+  }
+ },
+ {
+  "pair": 91,
+  "genre": "musichall",
+  "place": "US",
+  "made": {
+   "span": {
+    "from": 1880,
+    "to": 1930
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Victor Herbert, Sigmund Romberg and Rudolf Friml wrote operettas, and American vaudeville produced music-hall-style songs."
+  },
+  "wide": {
+   "span": {
+    "from": 1878,
+    "to": 1930
+   },
+   "rests_on": [
+    "public performance",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Gilbert and Sullivan's Pinafore craze of 1878 and the British music-hall tours filled American theatres."
+  },
+  "following": {
+   "span": {
+    "from": 1931,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Gilbert and Sullivan societies and operetta companies kept an audience."
+  }
+ },
+ {
+  "pair": 101,
+  "genre": "ngoma",
+  "place": "MW",
+  "made": {
+   "span": {
+    "from": 1890,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Malawian communities keep drum-and-dance traditions, including beni ngoma, but I cannot confirm the exact scope."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Drum dances were public, but I do not know about national audiences."
+  },
+  "following": {
+   "span": {
+    "from": 1890,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Village drum-dance communities, including Beni and Gule Wamkulu, kept the tradition."
+  }
+ },
+ {
+  "pair": 116,
+  "genre": "bolero",
+  "place": "CO",
+  "made": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Colombian trios, duets and singers recorded bolero from the 1930s."
+  },
+  "wide": {
+   "span": {
+    "from": 1930,
+    "to": 1975
+   },
+   "rests_on": [
+    "broadcast",
+    "chart",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Boleros dominated Colombian radio and record sales, helped by Los Panchos and Cuban stars."
+  },
+  "following": {
+   "span": {
+    "from": 1920,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Romantic-song radio shows, cantinas and bolero nights kept an audience."
+  }
+ },
+ {
+  "pair": 117,
+  "genre": "filmscore",
+  "place": "NL",
+  "made": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Dutch composers such as Rogier van Otterloo and Jurriaan Andriessen scored Dutch films."
+  },
+  "wide": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast",
+    "chart"
+   ],
+   "confidence": "low",
+   "reason": "Cinemas, radio and soundtrack albums brought film score to a broad Dutch public."
+  },
+  "following": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Film-music concerts and soundtrack fans sustained an audience."
+  }
+ },
+ {
+  "pair": 121,
+  "genre": "palmwine",
+  "place": "GH",
+  "made": {
+   "span": {
+    "from": 1925,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Ghanaian guitarists such as Kwaa Mensah and later Koo Nimo played and recorded palm-wine music."
+  },
+  "wide": {
+   "span": {
+    "from": 1930,
+    "to": 1960
+   },
+   "rests_on": [
+    "broadcast",
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Palm-wine was heard in Accra and coastal bars and on Gold Coast radio."
+  },
+  "following": {
+   "span": {
+    "from": 1961,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Koo Nimo and Akan bar musicians kept a lasting audience."
+  }
+ },
+ {
+  "pair": 128,
+  "genre": "jazz",
+  "place": "IT",
+  "made": {
+   "span": {
+    "from": 1925,
+    "to": 1932
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Italian dance bands such as Pippo Barzizza's played jazz and recorded, but I cannot name three with certainty."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Radio EIAR and dance halls aired jazz, but Fascist hostility makes the audience unclear."
+  },
+  "following": {
+   "span": {
+    "from": 1919,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Dance halls and clubs in Milan, Rome and Naples had a jazz audience."
+  }
+ },
+ {
+  "pair": 130,
+  "genre": "son",
+  "place": "VE",
+  "made": {
+   "span": {
+    "from": 1930,
+    "to": 1960
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Venezuelan orchestras such as Billo's Caracas Boys played and recorded son."
+  },
+  "wide": {
+   "span": {
+    "from": 1930,
+    "to": 1960
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Cuban son and visiting orchestras like Sonora Matancera were widely heard on Venezuelan radio and in Caracas halls."
+  },
+  "following": {
+   "span": {
+    "from": 1925,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Caracas dance clubs and salsa fans kept an audience for son."
+  }
+ },
+ {
+  "pair": 137,
+  "genre": "bambuco",
+  "place": "VE",
+  "made": {
+   "span": {
+    "from": 1900,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Andean Venezuelans in Táchira and Mérida played and composed bambucos."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Colombian duets toured and aired in Venezuela, but I do not know the national extent."
+  },
+  "following": {
+   "span": {
+    "from": 1900,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Andean border communities kept bambuco within the region."
+  }
+ },
+ {
+  "pair": 143,
+  "genre": "tinpan",
+  "place": "DK",
+  "made": {
+   "span": {
+    "from": 1920,
+    "to": 1955
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Danish songwriters and dance bands wrote and recorded songs in the American style."
+  },
+  "wide": {
+   "span": {
+    "from": 1920,
+    "to": 1955
+   },
+   "rests_on": [
+    "broadcast",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "American songs were played on Statsradiofonien and dance bands and films spread them."
+  },
+  "following": {
+   "span": {
+    "from": 1910,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Jazz clubs and swing audiences kept the songs alive."
+  }
+ },
+ {
+  "pair": 147,
+  "genre": "celticdance",
+  "place": "AU",
+  "made": {
+   "span": {
+    "from": 1788,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Bush bands and Irish musicians played reels and jigs, and recordings by the Bushwackers and Cobbers followed."
+  },
+  "wide": {
+   "span": {
+    "from": 1830,
+    "to": 1950
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Bush dances and Irish community dances were public events across country Australia."
+  },
+  "following": {
+   "span": {
+    "from": 1788,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Irish and Scottish communities, session pubs and the National Folk Festival kept an audience."
+  }
+ },
+ {
+  "pair": 156,
+  "genre": "cantautori",
+  "place": "CH",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Swiss cantautori beyond Ticino local singers."
+  },
+  "wide": {
+   "span": {
+    "from": 1965,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "RSI Italian-language radio aired cantautori but I am unsure of the extent."
+  },
+  "following": {
+   "span": {
+    "from": 1962,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Italian immigrants and Ticino listeners formed a lasting audience."
+  }
+ },
+ {
+  "pair": 157,
+  "genre": "kabyle",
+  "place": "FR",
+  "made": {
+   "span": {
+    "from": 1945,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Slimane Azem, Cheikh El Hasnaoui and Idir recorded Kabyle songs in Paris."
+  },
+  "wide": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Idir and Matoub Lounès played large Parisian halls and Beur and Berber radio aired the style."
+  },
+  "following": {
+   "span": {
+    "from": 1937,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "The Kabyle community in France kept the music in cafes, festivals and radio."
+  }
+ },
+ {
+  "pair": 159,
+  "genre": "estrada",
+  "place": "AZ",
+  "made": {
+   "span": {
+    "from": 1960,
+    "to": 1991
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Rashid Behbudov, Polad Bülbüloğlu, Yalla and Qaya released estrada and VIA records on Melodiya."
+  },
+  "wide": {
+   "span": {
+    "from": 1955,
+    "to": 1991
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Soviet TV and radio brought Behbudov and Muslim Magomayev to national audiences."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Nostalgia shows and concerts kept an audience after independence."
+  }
+ },
+ {
+  "pair": 162,
+  "genre": "andean",
+  "place": "CL",
+  "made": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Inti-Illimani, Quilapayún, Illapu and Violeta Parra used Andean instruments on many records."
+  },
+  "wide": {
+   "span": {
+    "from": 1965,
+    "to": 1990
+   },
+   "rests_on": [
+    "chart",
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Nueva canción groups with Andean sound filled halls and aired on radio before and under the Allende era."
+  },
+  "following": {
+   "span": {
+    "from": 1900,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Aymara and Quechua migrants, folk peñas and street musicians kept the music alive."
+  }
+ },
+ {
+  "pair": 163,
+  "genre": "dabke",
+  "place": "SY",
+  "made": {
+   "span": {
+    "from": 1700,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Syrian village musicians played dabke and singers like Omar Souleyman recorded it."
+  },
+  "wide": {
+   "span": {
+    "from": 1700,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Weddings and festivals brought dabke to the public, and Syrian TV presented it."
+  },
+  "following": {
+   "span": {
+    "from": 1700,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Village communities and diaspora kept it beneath the wide audience."
+  }
+ },
+ {
+  "pair": 170,
+  "genre": "schlager",
+  "place": "LU",
+  "made": {
+   "span": {
+    "from": 1955,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Luxembourg's Camillo Felgen sang schlager and represented the country at Eurovision."
+  },
+  "wide": {
+   "span": {
+    "from": 1955,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "RTL Luxembourg played schlager regularly on its German-language service."
+  },
+  "following": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "German-speaking Luxembourgers and Radio Luxembourg listeners kept a lasting audience."
+  }
+ },
+ {
+  "pair": 172,
+  "genre": "balada",
+  "place": "PA",
+  "made": {
+   "span": {
+    "from": 1965,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Panamanian singers recorded Latin ballads, but I cannot name acts with certainty."
+  },
+  "wide": {
+   "span": {
+    "from": 1965,
+    "to": 2005
+   },
+   "rests_on": [
+    "broadcast",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Julio Iglesias, José José and Camilo Sesto were widely played in Panama."
+  },
+  "following": {
+   "span": {
+    "from": 2006,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Radio romántica stations and concerts kept an audience."
+  }
+ },
+ {
+  "pair": 173,
+  "genre": "psych",
+  "place": "FI",
+  "made": {
+   "span": {
+    "from": 1967,
+    "to": 1975
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Wigwam, Tasavallan Presidentti, Haikara, Pekka Streng and Blues Section released Finnish psychedelic records."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Finnish psych acts played Ruisrock but I cannot confirm chart or radio extent."
+  },
+  "following": {
+   "span": {
+    "from": 1967,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Clubs, festivals and later revivals such as Kingston Wall kept a lasting audience."
+  }
+ },
+ {
+  "pair": 175,
+  "genre": "highlife",
+  "place": "BJ",
+  "made": {
+   "span": {
+    "from": 1960,
+    "to": 1975
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Beninese orchestras such as Poly-Rythmo played highlife-influenced music, but I cannot name three with certainty."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Ghanaian and Nigerian highlife was heard in Dahomey, but I do not know its national extent."
+  },
+  "following": {
+   "span": {
+    "from": 1950,
+    "to": 1980
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Dance bars in Cotonou and Porto-Novo and Yoruba and Ghanaian communities kept an audience."
+  }
+ },
+ {
+  "pair": 200,
+  "genre": "puntaandpuntarock",
+  "place": "HN",
+  "made": {
+   "span": {
+    "from": 1988,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Banda Blanca's Sopa de Caracol (1990) and other Honduran acts released punta rock."
+  },
+  "wide": {
+   "span": {
+    "from": 1989,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Punta rock hits aired widely in Honduras from the late 1980s."
+  },
+  "following": {
+   "span": {
+    "from": 1797,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "The Garifuna communities of Trujillo and the north coast kept punta from the 1790s."
+  }
+ },
+ {
+  "pair": 203,
+  "genre": "deephouse",
+  "place": "BE",
+  "made": {
+   "span": {
+    "from": 1988,
+    "to": 1995
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Belgian labels were active in house and techno, but I cannot name three deep-house acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "chart",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm deep house charting in Belgium."
+  },
+  "following": {
+   "span": {
+    "from": 1987,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Clubs in Ghent, Antwerp and Brussels had house audiences."
+  }
+ },
+ {
+  "pair": 207,
+  "genre": "cadencelypso",
+  "place": "LC",
+  "made": {
+   "span": {
+    "from": 1975,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Saint Lucian bands played cadence-lypso, but I cannot name them."
+  },
+  "wide": {
+   "span": {
+    "from": 1974,
+    "to": 1990
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Exile One and Grammacks were heard on Saint Lucian radio and festivals."
+  },
+  "following": {
+   "span": {
+    "from": 1973,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Dominican communities and Creole festivals kept an audience."
+  }
+ },
+ {
+  "pair": 210,
+  "genre": "anison",
+  "place": "TW",
+  "made": {
+   "span": {
+    "from": 1980,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Taiwanese Mandarin versions of anime themes were recorded and performed locally."
+  },
+  "wide": {
+   "span": {
+    "from": 1976,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Anime aired on Taiwanese TV and anison singers played Taipei halls."
+  },
+  "following": {
+   "span": {
+    "from": 1976,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Anime fans, conventions and cosplay events kept an audience."
+  }
+ },
+ {
+  "pair": 214,
+  "genre": "rockesp",
+  "place": "UY",
+  "made": {
+   "span": {
+    "from": 1975,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Uruguayan rock groups including No Te Va Gustar, La Vela Puerca and El Cuarteto de Nos released Spanish-language rock."
+  },
+  "wide": {
+   "span": {
+    "from": 1985,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Rock uruguayo and Argentine rock filled stadiums and were widely broadcast."
+  },
+  "following": {
+   "span": {
+    "from": 1967,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Montevideo bars and clubs sustained an audience."
+  }
+ },
+ {
+  "pair": 218,
+  "genre": "softrock",
+  "place": "SG",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Singaporean soft rock acts."
+  },
+  "wide": {
+   "span": {
+    "from": 1972,
+    "to": 1990
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Singapore's English radio played Western AOR regularly."
+  },
+  "following": {
+   "span": {
+    "from": 1991,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Gold 905 and other oldies stations kept an audience."
+  }
+ },
+ {
+  "pair": 240,
+  "genre": "reggaeton",
+  "place": "HN",
+  "made": {
+   "span": {
+    "from": 2005,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Honduran reggaeton acts released records, but I cannot name them."
+  },
+  "wide": {
+   "span": {
+    "from": 2005,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Daddy Yankee, Don Omar and Wisin y Yandel dominated Honduran radio and filled concerts."
+  },
+  "following": {
+   "span": {
+    "from": 1998,
+    "to": 2004
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Underground clubs spread the style before the breakthrough."
+  }
+ },
+ {
+  "pair": 252,
+  "genre": "britpop",
+  "place": "FI",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Finnish Britpop acts."
+  },
+  "wide": {
+   "span": {
+    "from": 1994,
+    "to": 1998
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Oasis and Blur charted in Finland and aired on radio."
+  },
+  "following": {
+   "span": {
+    "from": 1994,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Indie clubs and fans kept the audience."
+  }
+ },
+ {
+  "pair": 263,
+  "genre": "afrobeats",
+  "place": "TT",
+  "made": {
+   "span": {
+    "from": 2016,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Trinidadian soca acts have made Afrobeats-soca fusions."
+  },
+  "wide": {
+   "span": {
+    "from": 2018,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Afrobeats aired on Trinidadian radio and Nigerian stars performed."
+  },
+  "following": {
+   "span": {
+    "from": 2012,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Clubs and parties brought a lasting audience."
+  }
+ },
+ {
+  "pair": 271,
+  "genre": "rkt",
+  "place": "BO",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Bolivian RKT acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "The genre spread through streaming and youth clubs, but chart evidence is unknown to me."
+  },
+  "following": {
+   "span": {
+    "from": 2012,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Parties and clubs in La Paz and Santa Cruz kept an audience."
+  }
+ },
+ {
+  "pair": 281,
+  "genre": "koreanhiphop",
+  "place": "TH",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I know of no Thai acts releasing Korean-language hip hop."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Jay Park and other acts have played Bangkok but I cannot confirm the national bar."
+  },
+  "following": {
+   "span": {
+    "from": 2012,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "K-pop fans in Thailand formed a lasting audience."
+  }
+ },
+ {
+  "pair": 286,
+  "genre": "rabiz",
+  "place": "TR",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Turkey-based rabiz acts."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "I know of no chart or broadcast presence for rabiz in Turkey."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Armenian communities in Istanbul and migrant workers from Armenia kept the music."
+  }
+ }
+]

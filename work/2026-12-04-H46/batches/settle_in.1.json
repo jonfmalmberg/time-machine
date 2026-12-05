@@ -1,0 +1,1190 @@
+[
+{
+"pair": 22,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 2012,
+"to": null
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "medium",
+"reason": "Gangnam Style charted in Canada in 2012 and BTS reached the Canadian Hot 100 and played big arenas from 2017."
+},
+"opinion_b": {
+"span": {
+"from": 2018,
+"to": null
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "medium",
+"reason": "BTS and Blackpink charted in Canada and played Toronto arenas."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 2000,
+"to": 2011
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Korean-Canadian communities in Toronto and Vancouver sustained K-pop fandom and events before the mainstream breakthrough."
+},
+"opinion_b": {
+"span": {
+"from": 2005,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs",
+"halls"
+],
+"confidence": "medium",
+"reason": "Korean-Canadian communities in Toronto and Vancouver kept K-pop alive before the wide years."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I know of no three Canadian acts releasing K-pop, only individual Canadian-born members of Korean groups."
+}
+}
+},
+{
+"pair": 23,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026,
+"strength": 0.85
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1999,
+"to": 2001
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "low",
+"reason": "Before BoA, a Korean-resident community and early fans formed a small audience, but I know little detail."
+},
+"opinion_b": {
+"span": {
+"from": 1998,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Korean community in Japan and fans of Korean music before the 2000s wave."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 2020,
+"to": null
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "medium",
+"reason": "Japan-based K-pop-trained groups such as NiziU and JO1 charted on Oricon, while earlier Japanese K-pop acts were few."
+},
+"wide": {
+"span": {
+"from": 2002,
+"to": null
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "high",
+"reason": "BoA topped Oricon from 2002 and Kara, Girls' Generation, TVXQ, BTS and Twice charted and filled Tokyo Dome."
+}
+}
+},
+{
+"pair": 30,
+"genre": "postpunk",
+"genre_name": "Post-punk and indie",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1990
+],
+"sound": "Guitar music after punk that keeps its independence but uses space, mood and unusual textures, often with prominent bass.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1990,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"chart"
+],
+"confidence": "low",
+"reason": "I cannot name a Swedish chart song or regular national broadcast for the genre."
+},
+"opinion_b": {
+"span": {
+"from": 1984,
+"to": 1990
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Imperiet's albums charted in Sweden in the mid 1980s and P3 played Swedish indie acts, though I rest this on one or two acts."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1980,
+"to": 1990
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Swedish post-punk acts such as Reeperbahn and Union Carbide Productions released records, but I cannot name three with certainty."
+},
+"following": {
+"span": {
+"from": 1980,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Independent clubs, labels and fanzines in Stockholm and Gothenburg kept a small lasting audience."
+}
+}
+},
+{
+"pair": 32,
+"genre": "prog",
+"genre_name": "Progressive rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1969,
+1978
+],
+"sound": "Rock with long composed suites, changing time signatures and virtuoso playing borrowed from classical music and jazz.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1977,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1972,
+"to": 1980
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Japanese prog acts like Kenso, Far East Family Band and Foolish released records."
+},
+"opinion_b": {
+"span": {
+"from": 1973,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Far East Family Band, Kenso, Flied Egg and Speed Glue and Shinki released prog-leaning albums in the 1970s."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1979,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Dedicated fans, record shops and later Japanese prog scene kept it going."
+},
+"opinion_b": {
+"span": {
+"from": 1970,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "A lasting collector and fan audience, with Japanese prog labels and shops, continued after the 1970s."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1972,
+"to": 1978
+},
+"rests_on": [
+"chart",
+"halls",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "King Crimson, Yes and ELP filled halls; ELP had chart success in Japan."
+}
+}
+},
+{
+"pair": 33,
+"genre": "prog",
+"genre_name": "Progressive rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1969,
+1978
+],
+"sound": "Rock with long composed suites, changing time signatures and virtuoso playing borrowed from classical music and jazz.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1977,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1972,
+"to": 1980
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Kaipa, Trettioåriga Kriget, Samla Mammas Manna and Älgarnas Trädgård released prog albums in Sweden in the 1970s."
+},
+"opinion_b": {
+"span": {
+"from": 1971,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Kaipa, Samla Mammas Manna, Älgarnas Trädgård and Bo Hansson made prog records in Sweden."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1973,
+"to": 1977
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "low",
+"reason": "Swedish radio and large halls hosted prog, but I cannot cite a Swedish chart entry for a prog act."
+},
+"following": {
+"span": {
+"from": 1970,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "high",
+"reason": "A lasting Swedish prog audience from the 1970s through the 1990s revival of Änglagård and Anekdoten."
+}
+}
+},
+{
+"pair": 37,
+"genre": "punk",
+"genre_name": "Punk",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1980
+],
+"sound": "Fast, short, loud rock with simple chords and shouted vocals, rejecting virtuosity.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1976,
+"to": 1979,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1977,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "The Diodes, Viletones, Subhumans, D.O.A., Payolas and Forgotten Rebels released punk records."
+},
+"opinion_b": {
+"span": {
+"from": 1977,
+"to": 1980
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "The Diodes, Viletones, Demics, Subhumans, D.O.A. and Skulls released punk records in Toronto and Vancouver."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1978,
+"to": 1980
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "low",
+"reason": "The Clash and Ramones played large Canadian venues and charted, but Canadian punk acts stayed mostly small."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "low",
+"reason": "Canadian punk bands had cult audiences, but I cannot confirm chart or hall-level success in the period."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1976,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "high",
+"reason": "Toronto and Vancouver clubs and independent shops sustained a lasting punk audience."
+}
+}
+},
+{
+"pair": 38,
+"genre": "punk",
+"genre_name": "Punk",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1980
+],
+"sound": "Fast, short, loud rock with simple chords and shouted vocals, rejecting virtuosity.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1976,
+"to": 1979,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1977,
+"to": 1982
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Japanese acts like The Stalin, Friction and the Blue Hearts-era scene released punk."
+},
+"opinion_b": {
+"span": {
+"from": 1977,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Friction, The Stalin, Lizard and later Blue Hearts and Hi-Standard recorded punk in Japan."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1980,
+"to": 1990
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "low",
+"reason": "Sex Pistols and Ramones had only limited audience in the 70s; Blue Hearts charted later."
+},
+"opinion_b": {
+"span": {
+"from": 1987,
+"to": null
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "medium",
+"reason": "Blue Hearts and later Hi-Standard charted and filled halls, but 1976-80 punk was small."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1976,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "high",
+"reason": "Live houses, indie labels and punk fans formed a lasting following."
+}
+}
+},
+{
+"pair": 39,
+"genre": "punk",
+"genre_name": "Punk",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1980
+],
+"sound": "Fast, short, loud rock with simple chords and shouted vocals, rejecting virtuosity.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1976,
+"to": 1979,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1977,
+"to": 1982
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Swedish punk acts such as Ebba Grön, KSMB and Attentat released records from 1977."
+},
+"opinion_b": {
+"span": {
+"from": 1977,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Ebba Gron, Attentat, KSMB, Rude Boys and Kriminella Gitarrer recorded Swedish punk from 1977, followed by Mob 47 and Refused."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1979,
+"to": 1983
+},
+"rests_on": [
+"chart",
+"halls",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Ebba Grön and the Sex Pistols-era wave reached wider audiences through Sveriges Radio P3 and bigger venues."
+},
+"following": {
+"span": {
+"from": 1977,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "high",
+"reason": "A lasting Swedish punk scene of clubs and labels continued with Asta Kask and Mob 47."
+}
+}
+},
+{
+"pair": 40,
+"genre": "reggae",
+"genre_name": "Reggae and dub",
+"genre_home": "Jamaica",
+"genre_years": [
+1968,
+1985
+],
+"sound": "Laid-back Jamaican music built on a heavy bass and drum riddim with offbeat guitar and organ, often carrying Rastafarian and social themes; dub strips it down to bass, drums and echo.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1985,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1975,
+"to": null
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "medium",
+"reason": "Japanese acts like Mute Beat (dub) and Rankin Taxi and Misty Hawk released reggae."
+},
+"opinion_b": {
+"span": {
+"from": 1978,
+"to": 1985
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Sandii and the Sunsetz, Mute Beat (dub) and Rankin Taxi released reggae and dub records."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1976,
+"to": 1985
+},
+"rests_on": [
+"halls",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Bob Marley's 1979 Japan tour and Jamaican Sunsplash festival drew big halls."
+},
+"following": {
+"span": {
+"from": 1972,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "high",
+"reason": "Reggae clubs, shops and Japanese sound-system culture established a lasting following."
+}
+}
+},
+{
+"pair": 41,
+"genre": "rocknroll",
+"genre_name": "Rock and roll",
+"genre_home": "United States",
+"genre_years": [
+1954,
+1960
+],
+"sound": "Fast blues-based dance music for teenagers: electric guitar, piano or saxophone over a strong backbeat, with excited vocals.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1959,
+"strength": 0.85
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1961,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Rockabilly and oldies clubs and revival shows kept a Canadian audience after the first wave."
+},
+"opinion_b": {
+"span": {
+"from": 1955,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Revival and oldies audiences continued afterward."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1956,
+"to": 1960
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "high",
+"reason": "Canadian acts such as the Diamonds ('Little Darlin'', 1957) and Ronnie Hawkins's bands recorded and charted rock and roll."
+},
+"wide": {
+"span": {
+"from": 1956,
+"to": 1960
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "high",
+"reason": "Elvis, Bill Haley and Little Richard hits were on Canadian charts and radio from 1956."
+}
+}
+},
+{
+"pair": 46,
+"genre": "softrock",
+"genre_name": "Soft rock and AOR",
+"genre_home": "United States",
+"genre_years": [
+1970,
+1985
+],
+"sound": "Polished, mid-tempo rock with clean production, close harmonies and smooth singing, aimed at adult radio.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1985,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1975,
+"to": 1990
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Swedish soft pop acts made AOR-leaning records, but I cannot name a clear case."
+},
+"opinion_b": {
+"span": {
+"from": 1983,
+"to": 1990
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Swedish AOR acts such as Treat, Alien and Europe recorded polished melodic rock in the 1980s."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1971,
+"to": 1986
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Eagles, Fleetwood Mac and Toto charted in Sweden and had regular play on Sveriges Radio."
+},
+"opinion_b": {
+"span": {
+"from": 1972,
+"to": null
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Soft rock acts like Fleetwood Mac, Toto and Chicago sold on Swedish charts and radio."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1971,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Adult-oriented radio and fans kept the style heard after 1985."
+},
+"opinion_b": {
+"span": {
+"from": 1986,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"community"
+],
+"confidence": "low",
+"reason": "Nostalgia radio and fans kept it."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 49,
+"genre": "thrash",
+"genre_name": "Thrash and extreme metal",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Metal played at punk speed: tight palm-muted riffs, fast drums and aggressive vocals.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1994,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1986,
+"to": null
+},
+"rests_on": [
+"halls"
+],
+"confidence": "low",
+"reason": "Metallica and other thrash acts played large Japanese halls, but the genre rarely charted or aired on national radio."
+},
+"opinion_b": {
+"span": {
+"from": 1986,
+"to": 1992
+},
+"rests_on": [
+"halls"
+],
+"confidence": "low",
+"reason": "Metallica, Slayer and Megadeth played Japanese halls, though charts were limited."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1984,
+"to": null
+},
+"rests_on": [
+"releases",
+"clubs"
+],
+"confidence": "high",
+"reason": "Outrage, Doom, Casbah and Sabbat released thrash records from the mid-1980s."
+},
+"following": {
+"span": {
+"from": 1984,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "high",
+"reason": "Live houses, specialist shops and magazines like Burrn! sustained the audience."
+}
+}
+},
+{
+"pair": 51,
+"genre": "hymns",
+"genre_name": "Protestant hymns and chorales",
+"genre_home": "Germany",
+"genre_years": [
+1524,
+null
+],
+"sound": "Congregational songs in the local language: rhymed verses sung to one repeated tune, harmonised in four parts, often with organ.",
+"place": "JM",
+"place_name": "Jamaica",
+"record": {
+"kind": "peak",
+"from": 1530,
+"to": 1900,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "I do not know of Jamaican hymn composers well enough to date local composition."
+},
+"opinion_b": {
+"span": {
+"from": 1800,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Baptist, Methodist and Moravian congregations in Jamaica composed and adapted hymns, but I cannot name specific composers."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1530,
+"to": 1753
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Earlier Protestant settlers may have kept hymns in small congregations before the Moravian mission, but I have no named source."
+},
+"opinion_b": {
+"span": {
+"from": 1754,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Congregations kept hymn singing as a lasting practice at every level, including village chapels."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1754,
+"to": null
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Moravian, Methodist, Baptist and Anglican congregations sang hymns in church from the 1750s onwards."
+}
+}
+},
+{
+"pair": 53,
+"genre": "mbira",
+"genre_name": "Shona mbira music",
+"genre_home": "Zimbabwe",
+"genre_years": [
+1000,
+null
+],
+"sound": "Shona ritual music for the mbira lamellophone: repeating, interlocking cycles of plucked metal keys, often with hosho rattles and singing.",
+"place": "MZ",
+"place_name": "Mozambique",
+"record": {
+"kind": "peak",
+"from": 1300,
+"to": 1900,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Ritual performances were communal but I cannot say how widely they reached across Mozambique."
+},
+"opinion_b": {
+"span": {
+"from": 1450,
+"to": 1700
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Mbira at the court of the Mutapa state reached into what is now Mozambique."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1400,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Shona-related communities near the Zimbabwe border kept mbira ritual playing alive."
+},
+"opinion_b": {
+"span": {
+"from": 1500,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Shona communities in Manica kept mbira for spirit ceremonies."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1400,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Ndau, Manyika and Nyungwe people in Manica, Sofala and Tete have played mbira in spirit ceremonies."
+}
+}
+},
+{
+"pair": 54,
+"genre": "tilawa",
+"genre_name": "Qur'anic recitation (tilawa) and the call to prayer",
+"genre_home": "Saudi Arabia",
+"genre_years": [
+610,
+null
+],
+"sound": "Unaccompanied melodic recitation of the Qur'an under the rules of tajwid, from the slow, ornate mujawwad style to the plainer murattal; the adhan calls the faithful to prayer.",
+"place": "PK",
+"place_name": "Pakistan",
+"record": {
+"kind": "peak",
+"from": 700,
+"to": 2026,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1947,
+"to": null
+},
+"rests_on": [
+"local musicians",
+"public performance"
+],
+"confidence": "medium",
+"reason": "Pakistani qaris recite and compete in tilawa contests; Qari Abdul Basit was heard there but local qaris also."
+},
+"opinion_b": {
+"span": {
+"from": 712,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Pakistani qaris such as Qari Waheed Zafar Qasmi recite and record in the tajwid tradition."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1947,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"public performance"
+],
+"confidence": "high",
+"reason": "Radio Pakistan and PTV broadcast tilawa and the adhan daily."
+},
+"opinion_b": {
+"span": {
+"from": 712,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Recitation and the adhan have been heard daily in mosques since the Muslim conquest of Sindh, and Radio Pakistan and PTV broadcast it."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 700,
+"to": 1946
+},
+"rests_on": [
+"community",
+"public performance"
+],
+"confidence": "medium",
+"reason": "Mosques in the Muslim communities of South Asia held recitation lasting centuries."
+},
+"opinion_b": {
+"span": {
+"from": 712,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "The lasting audience is the same Muslim population, so a separate following is hard to separate."
+}
+}
+},
+"agreed": {}
+}
+]

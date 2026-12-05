@@ -1,0 +1,954 @@
+{
+"pairs": [
+{
+"pair": 12,
+"genre": "garage",
+"genre_name": "Garage rock and proto-punk",
+"genre_home": "United States",
+"genre_years": [
+1964,
+1972
+],
+"sound": "Raw, loud, simple rock from amateur bands and art-school outsiders, the direct root of punk.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "later",
+"from": 2000,
+"to": null,
+"strength": null
+}
+},
+{
+"pair": 16,
+"genre": "glamrock",
+"genre_name": "Glam rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1971,
+1975
+],
+"sound": "Stomping, hook-heavy British rock that revived 1950s rock and roll with crunchy guitars, handclaps and theatrical, androgynous style.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1971,
+"to": 1975,
+"strength": 0.7
+}
+},
+{
+"pair": 20,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985,
+"strength": 0.55
+}
+},
+{
+"pair": 23,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026,
+"strength": 0.85
+}
+},
+{
+"pair": 26,
+"genre": "metal",
+"genre_name": "Heavy metal",
+"genre_home": "United Kingdom",
+"genre_years": [
+1970,
+1990
+],
+"sound": "Loud, distorted guitar riff music with heavy drums and powerful or high vocals, descended from blues rock.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1991,
+"strength": 0.7
+}
+},
+{
+"pair": 31,
+"genre": "prog",
+"genre_name": "Progressive rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1969,
+1978
+],
+"sound": "Rock with long composed suites, changing time signatures and virtuoso playing borrowed from classical music and jazz.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1977,
+"strength": 0.7
+}
+},
+{
+"pair": 48,
+"genre": "thrash",
+"genre_name": "Thrash and extreme metal",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Metal played at punk speed: tight palm-muted riffs, fast drums and aggressive vocals.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1994,
+"strength": 0.7
+}
+},
+{
+"pair": 50,
+"genre": "thrash",
+"genre_name": "Thrash and extreme metal",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Metal played at punk speed: tight palm-muted riffs, fast drums and aggressive vocals.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1994,
+"strength": 0.7
+}
+},
+{
+"pair": 51,
+"genre": "hymns",
+"genre_name": "Protestant hymns and chorales",
+"genre_home": "Germany",
+"genre_years": [
+1524,
+null
+],
+"sound": "Congregational songs in the local language: rhymed verses sung to one repeated tune, harmonised in four parts, often with organ.",
+"place": "JM",
+"place_name": "Jamaica",
+"record": {
+"kind": "peak",
+"from": 1530,
+"to": 1900,
+"strength": 0.55
+}
+},
+{
+"pair": 53,
+"genre": "mbira",
+"genre_name": "Shona mbira music",
+"genre_home": "Zimbabwe",
+"genre_years": [
+1000,
+null
+],
+"sound": "Shona ritual music for the mbira lamellophone: repeating, interlocking cycles of plucked metal keys, often with hosho rattles and singing.",
+"place": "MZ",
+"place_name": "Mozambique",
+"record": {
+"kind": "peak",
+"from": 1300,
+"to": 1900,
+"strength": 0.85
+}
+},
+{
+"pair": 62,
+"genre": "vedic",
+"genre_name": "Vedic chant",
+"genre_home": "India",
+"genre_years": [
+-1500,
+null
+],
+"sound": "Ritual recitation of the Sanskrit Vedas by Brahmin priests, on two to three pitches with exact syllabic accents, or sung on a wider scale for the Samaveda.",
+"place": "PK",
+"place_name": "Pakistan",
+"record": {
+"kind": "peak",
+"from": -1200,
+"to": -500,
+"strength": 0.85
+}
+},
+{
+"pair": 73,
+"genre": "arabclass",
+"genre_name": "Arabic classical (maqam)",
+"genre_home": "Iraq",
+"genre_years": [
+750,
+1870
+],
+"sound": "Arab art music in maqam: oud, qanun and ney improvising and playing composed suites in modes with quarter-tones.",
+"place": "SA",
+"place_name": "Saudi Arabia",
+"record": {
+"kind": "peak",
+"from": 790,
+"to": 1050,
+"strength": 0.7
+}
+},
+{
+"pair": 74,
+"genre": "yayue",
+"genre_name": "Chinese ritual and court music",
+"genre_home": "China",
+"genre_years": [
+-1000,
+1911
+],
+"sound": "Slow, solemn ritual music for bronze bells, stone chimes, zithers, flutes and drums, one long note per sung syllable.",
+"place": "VN",
+"place_name": "Vietnam",
+"record": {
+"kind": "later",
+"from": 1437,
+"to": null,
+"strength": null
+}
+},
+{
+"pair": 75,
+"genre": "polynesian",
+"genre_name": "Polynesian chant and dance",
+"genre_home": "French Polynesia",
+"genre_years": [
+1000,
+null
+],
+"sound": "Chanted poetry and dance music from Tahiti and neighbouring islands: fast log-drum ensembles for dance and dense unaccompanied choral hymns.",
+"place": "CK",
+"place_name": "Cook Islands",
+"record": {
+"kind": "peak",
+"from": 1200,
+"to": 1800,
+"strength": 0.7
+}
+},
+{
+"pair": 84,
+"genre": "joik",
+"genre_name": "Sámi joik",
+"genre_home": "Norway",
+"genre_years": [
+1000,
+null
+],
+"sound": "Sámi personal song: a short, circling melody sung to portray a person, animal or place, often with vocables instead of words.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1000,
+"to": 1700,
+"strength": 0.85
+}
+},
+{
+"pair": 88,
+"genre": "zamacueca",
+"genre_name": "Zamacueca, cueca and marinera",
+"genre_home": "Peru",
+"genre_years": [
+1800,
+null
+],
+"sound": "Couple dances of the Pacific coast in 6/8 against 3/4, sung by voices with guitar, harp or piano, with handclaps and shouted calls.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1824,
+"to": 1900,
+"strength": 0.7
+}
+},
+{
+"pair": 107,
+"genre": "throat",
+"genre_name": "Tuvan and Mongolian throat singing",
+"genre_home": "Russia",
+"genre_years": [
+1200,
+null
+],
+"sound": "One singer produces a drone and a whistling melody above it at the same time, often over horse-head fiddle or lute.",
+"place": "MN",
+"place_name": "Mongolia",
+"record": {
+"kind": "peak",
+"from": 1800,
+"to": 1950,
+"strength": 0.85
+}
+},
+{
+"pair": 110,
+"genre": "peking",
+"genre_name": "Peking opera",
+"genre_home": "China",
+"genre_years": [
+1790,
+null
+],
+"sound": "Loud, percussive Chinese stage opera: piercing high falsetto or nasal voices over the jinghu fiddle, with gongs, cymbals and clappers punctuating every move.",
+"place": "HK",
+"place_name": "Hong Kong",
+"record": {
+"kind": "peak",
+"from": 1880,
+"to": 1940,
+"strength": 0.85
+}
+},
+{
+"pair": 124,
+"genre": "mariachi",
+"genre_name": "Mariachi and ranchera",
+"genre_home": "Mexico",
+"genre_years": [
+1900,
+null
+],
+"sound": "Mexican ensemble of violins, trumpets, vihuela and guitarrón backing a powerful solo singer in rancheras and sones.",
+"place": "SV",
+"place_name": "El Salvador",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1965,
+"strength": 0.7
+}
+},
+{
+"pair": 138,
+"genre": "tarantella",
+"genre_name": "Tarantella",
+"genre_home": "Italy",
+"genre_years": [
+1600,
+null
+],
+"sound": "Southern Italian folk dance music in a fast, driving 6/8 or 12/8, led by frame drums with organetto, fiddle, guitar, mandolin or bagpipe, in local forms such as the Salento pizzica, the Campanian tammurriata and the tarantellas of Calabria and Montemarano.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 1900,
+"to": null,
+"strength": null
+}
+},
+{
+"pair": 144,
+"genre": "rebetiko",
+"genre_name": "Rebetiko",
+"genre_home": "Greece",
+"genre_years": [
+1920,
+1955
+],
+"sound": "Greek urban song of the port underworld: bouzouki and baglamas over zeibekiko or hasapiko dance rhythms, with blunt, mournful lyrics.",
+"place": "CY",
+"place_name": "Cyprus",
+"record": {
+"kind": "peak",
+"from": 1932,
+"to": 1955,
+"strength": 0.85
+}
+},
+{
+"pair": 146,
+"genre": "gypsyjazz",
+"genre_name": "Gypsy jazz (jazz manouche)",
+"genre_home": "France",
+"genre_years": [
+1934,
+null
+],
+"sound": "Acoustic string swing: lead guitar and violin over a chugging rhythm guitar and bass, with no drums or horns.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1934,
+"to": 1953,
+"strength": 0.85
+}
+},
+{
+"pair": 149,
+"genre": "candombe",
+"genre_name": "Candombe",
+"genre_home": "Uruguay",
+"genre_years": [
+1800,
+null
+],
+"sound": "Afro-Uruguayan street drumming for three barrel drums, and the songs built on it, with a rolling, interlocking groove.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1940,
+"to": 1975,
+"strength": 0.85
+}
+},
+{
+"pair": 150,
+"genre": "marabi",
+"genre_name": "Marabi and kwela",
+"genre_home": "South Africa",
+"genre_years": [
+1925,
+1960
+],
+"sound": "South African township music: marabi keyboard and dance bands, then kwela pennywhistle jive.",
+"place": "MW",
+"place_name": "Malawi",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960,
+"strength": 0.85
+}
+},
+{
+"pair": 158,
+"genre": "yugopop",
+"genre_name": "Yugoslav zabavna muzika (festival pop)",
+"genre_home": "Croatia",
+"genre_years": [
+1950,
+1991
+],
+"sound": "Yugoslavia's light-entertainment pop: Italian- and French-style festival songs from Opatija, Zagreb and Split, later disco and Eurovision pop.",
+"place": "RS",
+"place_name": "Serbia",
+"record": {
+"kind": "peak",
+"from": 1958,
+"to": 1989,
+"strength": 0.85
+}
+},
+{
+"pair": 161,
+"genre": "gospel",
+"genre_name": "Gospel",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1970
+],
+"sound": "Composed sacred songs sung by soloists, quartets or choirs with piano or organ, built on blues and spiritual harmony.",
+"place": "JM",
+"place_name": "Jamaica",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1965,
+"strength": 0.85
+}
+},
+{
+"pair": 166,
+"genre": "freejazz",
+"genre_name": "Free jazz",
+"genre_home": "United States",
+"genre_years": [
+1959,
+1975
+],
+"sound": "Improvisation freed from fixed chord changes and often from steady meter: collective, raw and frequently loud.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1972,
+"strength": 0.7
+}
+},
+{
+"pair": 171,
+"genre": "afrocubanjazz",
+"genre_name": "Afro-Cuban jazz",
+"genre_home": "United States",
+"genre_years": [
+1943,
+null
+],
+"sound": "Jazz harmony and horn solos over Cuban clave rhythms played on congas, bongos and timbales.",
+"place": "CU",
+"place_name": "Cuba",
+"record": {
+"kind": "peak",
+"from": 1947,
+"to": 1965,
+"strength": 0.85
+}
+},
+{
+"pair": 176,
+"genre": "cumbia",
+"genre_name": "Cumbia",
+"genre_home": "Colombia",
+"genre_years": [
+1850,
+null
+],
+"sound": "Colombian Caribbean dance music: a steady two-beat shuffle carried by drums, maracas and gaita flutes or accordion, later by brass bands.",
+"place": "SV",
+"place_name": "El Salvador",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 2005,
+"strength": 0.7
+}
+},
+{
+"pair": 178,
+"genre": "afghanpopularsong",
+"genre_name": "Afghan popular song (radio era)",
+"genre_home": "Afghanistan",
+"genre_years": [
+1950,
+1979
+],
+"sound": "Dari and Pashto songs made for Radio Kabul: Persian poetry and local folk tunes on harmonium, tabla and rubab, joined in the 1970s by accordion, organ, sax and drum kit.",
+"place": "IR",
+"place_name": "Iran",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1979,
+"strength": 0.7
+}
+},
+{
+"pair": 179,
+"genre": "pashtofolksong",
+"genre_name": "Pashto folk song (charbeta, tappa)",
+"genre_home": "Pakistan",
+"genre_years": [
+1600,
+null
+],
+"sound": "The village and hujra song of the Pashtuns of Khyber Pakhtunkhwa and eastern and southern Afghanistan: two-line tappa verses and fast, chorus-answered charbeta epics, sung over rubab, harmonium, mangai pot drum or tabla and dhol.",
+"place": "AF",
+"place_name": "Afghanistan",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1990,
+"strength": 0.85
+}
+},
+{
+"pair": 185,
+"genre": "nuevaola",
+"genre_name": "Nueva ola",
+"genre_home": "Argentina",
+"genre_years": [
+1958,
+1970
+],
+"sound": "Spanish America's first teen pop: clean-cut rock and roll, twist and sentimental songs in Spanish, pushed by record labels and TV shows such as El Club del Clan.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1968,
+"strength": 0.85
+}
+},
+{
+"pair": 193,
+"genre": "thrash",
+"genre_name": "Thrash and extreme metal",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Metal played at punk speed: tight palm-muted riffs, fast drums and aggressive vocals.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1994,
+"strength": 0.7
+}
+},
+{
+"pair": 223,
+"genre": "bongoflava",
+"genre_name": "Bongo Flava",
+"genre_home": "Tanzania",
+"genre_years": [
+1995,
+null
+],
+"sound": "Tanzanian pop sung and rapped in Swahili, mixing hip hop and R&B beats with taarab melody and later Afropop rhythms.",
+"place": "MZ",
+"place_name": "Mozambique",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2026,
+"strength": 0.55
+}
+},
+{
+"pair": 225,
+"genre": "frenchhouse",
+"genre_name": "French house",
+"genre_home": "France",
+"genre_years": [
+1996,
+2002
+],
+"sound": "Filtered disco samples looped over house beats, with sidechain pumping and occasional vocoder.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2002,
+"strength": 0.7
+}
+},
+{
+"pair": 231,
+"genre": "indiefolk",
+"genre_name": "Indie folk",
+"genre_home": "United States",
+"genre_years": [
+2005,
+null
+],
+"sound": "Hushed acoustic songs with layered harmonies and home-recorded intimacy.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 2007,
+"to": 2016,
+"strength": 0.55
+}
+},
+{
+"pair": 236,
+"genre": "villera",
+"genre_name": "Cumbia villera",
+"genre_home": "Argentina",
+"genre_years": [
+2000,
+null
+],
+"sound": "Buenos Aires shantytown cumbia: cheap keyboards, electronic drums and a slow cumbia beat, with blunt lyrics about street life, drugs and sex.",
+"place": "UY",
+"place_name": "Uruguay",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2006,
+"strength": 0.85
+}
+},
+{
+"pair": 239,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005,
+"strength": 0.55
+}
+},
+{
+"pair": 245,
+"genre": "argentinecumbia",
+"genre_name": "Argentine cumbia",
+"genre_home": "Argentina",
+"genre_years": [
+1955,
+null
+],
+"sound": "Cumbia as Argentina's dance halls remade it: keyboards or accordion, a chugging güiro beat and openly romantic singing, the sound of the bailanta.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2005,
+"strength": 0.7
+}
+},
+{
+"pair": 246,
+"genre": "toimusic",
+"genre_name": "Toi music (Kazakh wedding pop)",
+"genre_home": "Kazakhstan",
+"genre_years": [
+2000,
+null
+],
+"sound": "Central Asian wedding and feast pop: sentimental Kazakh-language songs and dance numbers with synth backing and dombra colour, made for the toi banquet.",
+"place": "KG",
+"place_name": "Kyrgyzstan",
+"record": {
+"kind": "peak",
+"from": 2008,
+"to": 2022,
+"strength": 0.85
+}
+},
+{
+"pair": 247,
+"genre": "nuevotango",
+"genre_name": "Nuevo tango",
+"genre_home": "Argentina",
+"genre_years": [
+1955,
+1992
+],
+"sound": "Tango rebuilt for the concert stage: bandoneón, violin, electric guitar and piano using fugue, jazz harmony and hard, accented rhythm.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "later",
+"from": 1997,
+"to": null,
+"strength": null
+}
+},
+{
+"pair": 251,
+"genre": "turbofolk",
+"genre_name": "Turbo-folk and chalga",
+"genre_home": "Serbia",
+"genre_years": [
+1990,
+null
+],
+"sound": "Balkan folk melodies and ornamented singing over synthesizers and dance-pop beats, with glossy pop production.",
+"place": "BG",
+"place_name": "Bulgaria",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2010,
+"strength": 0.85
+}
+},
+{
+"pair": 253,
+"genre": "afrohouse",
+"genre_name": "Afro house",
+"genre_home": "South Africa",
+"genre_years": [
+1994,
+null
+],
+"sound": null,
+"place": "MZ",
+"place_name": "Mozambique",
+"record": {
+"kind": "peak",
+"from": 2008,
+"to": 2026,
+"strength": 0.85
+}
+},
+{
+"pair": 259,
+"genre": "mahraganat",
+"genre_name": "Mahraganat",
+"genre_home": "Egypt",
+"genre_years": [
+2007,
+null
+],
+"sound": "Egyptian street-wedding music: Auto-Tuned shaabi vocals over loud electronic beats and synth riffs.",
+"place": "KW",
+"place_name": "Kuwait",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2026,
+"strength": 0.7
+}
+},
+{
+"pair": 269,
+"genre": "moderntrap",
+"genre_name": "Modern trap (Atlanta sound)",
+"genre_home": "United States",
+"genre_years": [
+2010,
+null
+],
+"sound": "808 sub-bass as the main voice, rapid rolling hi-hats and sparse dark melodies.",
+"place": "UA",
+"place_name": "Ukraine",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2026,
+"strength": 0.55
+}
+},
+{
+"pair": 270,
+"genre": "altrnb",
+"genre_name": "Alternative R&B",
+"genre_home": "Canada",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Dark, hazy, confessional R&B with reverb, sparse beats and indie or electronic samples.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2017,
+"strength": 0.7
+}
+},
+{
+"pair": 272,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "KZ",
+"place_name": "Kazakhstan",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026,
+"strength": 0.55
+}
+},
+{
+"pair": 274,
+"genre": "citypop",
+"genre_name": "City pop",
+"genre_home": "Japan",
+"genre_years": [
+1975,
+1990
+],
+"sound": "Polished Japanese pop played by session musicians: funk and soft-rock grooves, jazzy chords and bright brass.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "later",
+"from": 2020,
+"to": null,
+"strength": null
+}
+},
+{
+"pair": 282,
+"genre": "tumbados",
+"genre_name": "Corridos tumbados",
+"genre_home": "Mexico",
+"genre_years": [
+2018,
+null
+],
+"sound": "Corridos sung by young singers over sierreño guitars and tuba, with trap slang, mumbled delivery and swagger.",
+"place": "CR",
+"place_name": "Costa Rica",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026,
+"strength": 0.7
+}
+},
+{
+"pair": 284,
+"genre": "frenchhiphop",
+"genre_name": "French hip hop",
+"genre_home": "France",
+"genre_years": [
+1984,
+null
+],
+"sound": "Rap in French from the Paris banlieues and Marseille: literary wordplay over boom bap, later Auto-Tuned cloud and trap.",
+"place": "DZ",
+"place_name": "Algeria",
+"record": {
+"kind": "later",
+"from": 2015,
+"to": null,
+"strength": null
+}
+}
+]
+}

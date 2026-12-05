@@ -1,0 +1,1123 @@
+[
+{
+"pair": 196,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "KR",
+"place_name": "South Korea",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1992,
+"to": null
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "high",
+"reason": "Seo Taiji and Boys, H.O.T., S.E.S., BoA and Girls' Generation charted with dance-pop in Korea."
+},
+"opinion_b": {
+"span": {
+"from": 1986,
+"to": null
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "high",
+"reason": "Kim Wan-sun and Park Nam-jung debuted in the mid 1980s with dance-oriented synth pop, and Seo Taiji and Boys and later K-pop acts followed."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1992,
+"to": null
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "high",
+"reason": "Dance-pop idol groups dominate the Gaon and earlier charts and TV."
+},
+"opinion_b": {
+"span": {
+"from": 1986,
+"to": null
+},
+"rests_on": [
+"chart",
+"broadcast",
+"halls"
+],
+"confidence": "high",
+"reason": "KBS and MBC music shows and charts, and stadium shows, made Korean dance-pop a mainstream sound."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1985,
+"to": 1991
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "Seoul nightclubs played Western dance-pop in the late 1980s."
+},
+"opinion_b": {
+"span": {
+"from": 1983,
+"to": 1985
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "Disco clubs in Seoul had a following for dance-pop before the national chart success."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 197,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1976,
+"to": 1982
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Singaporean acts released disco-styled records, but I cannot name them."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Singaporean disco releases."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1977,
+"to": 1981
+},
+"rests_on": [
+"broadcast",
+"chart"
+],
+"confidence": "medium",
+"reason": "The Bee Gees and Donna Summer were on Singapore radio and charts."
+},
+"following": {
+"span": {
+"from": 1975,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Singapore discotheques kept disco as a lasting scene."
+}
+}
+},
+{
+"pair": 198,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1982,
+"to": 1990
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Breakdance crews and clubs in Brussels and Antwerp."
+},
+"opinion_b": {
+"span": {
+"from": 1979,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Hip hop DJs, breakdance crews and clubs were present."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1984,
+"to": 1988
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Belgian acts released hip hop, such as Benny B in 1989."
+},
+"wide": {
+"span": {
+"from": 1983,
+"to": 1985
+},
+"rests_on": [
+"chart"
+],
+"confidence": "low",
+"reason": "Sugarhill Gang and Grandmaster Flash charted briefly, and break dance craze occurred."
+}
+}
+},
+{
+"pair": 199,
+"genre": "bluegrass",
+"genre_name": "Bluegrass",
+"genre_home": "United States",
+"genre_years": [
+1945,
+null
+],
+"sound": "Fast acoustic country string band: banjo, mandolin, fiddle, guitar and bass taking turns at virtuosic solos behind high, tight harmony singing.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "later",
+"from": 1970,
+"to": null,
+"strength": null
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"chart"
+],
+"confidence": "medium",
+"reason": "Bluegrass was not national chart or radio material though trampská music resembled it."
+},
+"opinion_b": {
+"span": {
+"from": 1970,
+"to": 1995
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "low",
+"reason": "Czech radio and Porta festival audiences were large."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community",
+"public performance"
+],
+"confidence": "high",
+"reason": "The Banjo Jamboree festival in Prague, started 1970s, and country festival Porta brought a lasting audience."
+},
+"opinion_b": {
+"span": {
+"from": 1970,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Festivals, banjo jamborees and tramping scene."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1970,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Czech bluegrass bands like Poutníci, Greenhorns and Zelenáči recorded."
+}
+}
+},
+{
+"pair": 201,
+"genre": "synthpop",
+"genre_name": "New wave and synth-pop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1978,
+1986
+],
+"sound": "Pop songs built on synthesizers and drum machines, often with cool, detached vocals.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1986,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1982,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Filipino acts made new wave records, with few acts known."
+},
+"opinion_b": {
+"span": {
+"from": 1982,
+"to": 1990
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Filipino new wave acts existed but I cannot name them."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1979,
+"to": 1990
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "New wave clubs and discos."
+},
+"opinion_b": {
+"span": {
+"from": 1991,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "Retro clubs."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1980,
+"to": 1986
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Radio in Manila played Duran Duran and Human League, and acts filled halls."
+}
+}
+},
+{
+"pair": 203,
+"genre": "deephouse",
+"genre_name": "Deep house",
+"genre_home": "United States",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Slower, jazzier house with warm chords and restrained soul.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 1995,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1988,
+"to": 1995
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Belgian labels were active in house and techno, but I cannot name three deep-house acts."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Belgian deep house acts firmly."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "unsure",
+"rests_on": [
+"chart",
+"clubs"
+],
+"confidence": "low",
+"reason": "I cannot confirm deep house charting in Belgium."
+},
+"following": {
+"span": {
+"from": 1987,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Clubs in Ghent, Antwerp and Brussels had house audiences."
+}
+}
+},
+{
+"pair": 204,
+"genre": "kenyanswahiliandco",
+"genre_name": "Kenyan Swahili rumba (Wanyika sound)",
+"genre_home": "Kenya",
+"genre_years": [
+1971,
+null
+],
+"sound": null,
+"place": "TZ",
+"place_name": "Tanzania",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1990,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Les Wanyika was formed in Kenya by Tanzanian musicians, but its home was Nairobi."
+},
+"opinion_b": {
+"span": {
+"from": 1971,
+"to": 1980
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Les Wanyika began in Tanga, Tanzania, and recorded there before moving to Kenya."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1975,
+"to": 1995
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Radio Tanzania Dar es Salaam played Kenyan rumba."
+},
+"following": {
+"span": {
+"from": 1975,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Swahili-speaking Tanzanian fans kept it."
+}
+}
+},
+{
+"pair": 206,
+"genre": "cantopop",
+"genre_name": "Cantopop",
+"genre_home": "Hong Kong",
+"genre_years": [
+1975,
+null
+],
+"sound": "Cantonese-language pop from Hong Kong: soft-rock and ballad arrangements with melodies shaped by Cantonese tones.",
+"place": "MO",
+"place_name": "Macau",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1997,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Macanese Cantopop acts."
+},
+"opinion_b": {
+"span": {
+"from": 1980,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Macau acts sang Cantopop, though many were from Hong Kong."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1975,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "high",
+"reason": "Hong Kong television, TVB and radio are widely received in Macau and Cantonese-speaking."
+},
+"following": {
+"span": {
+"from": 1975,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Cantonese-speaking fans in Macau kept the audience."
+}
+}
+},
+{
+"pair": 208,
+"genre": "maskandi",
+"genre_name": "Maskandi",
+"genre_home": "South Africa",
+"genre_years": [
+1930,
+null
+],
+"sound": "Zulu migrant-worker guitar music: a picked solo flourish, then a rolling groove with concertina, bass and rapid spoken praise poetry.",
+"place": "SZ",
+"place_name": "Eswatini",
+"record": {
+"kind": "peak",
+"from": 1980,
+"to": 2015,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1980,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Eswatini guitarists played Zulu-style maskandi, but I cannot name acts."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Swazi maskandi acts."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1980,
+"to": 2015
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Zulu maskandi was likely played on Eswatini radio, as it is close to Zulu-speaking South Africa."
+},
+"opinion_b": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Zulu maskandi stars such as Phuzekhemisi and Shwi noMtekhala are played on Swazi radio."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1970,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Migrant workers and Zulu communities in Eswatini kept maskandi."
+},
+"opinion_b": {
+"span": {
+"from": 1980,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Swazi share Nguni culture and listen to maskandi."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 209,
+"genre": "soca",
+"genre_name": "Soca",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1975,
+null
+],
+"sound": "Up-tempo Trinidadian carnival party music with a driving kick drum, fast bass, horns or synths and chant-along hooks.",
+"place": "KN",
+"place_name": "Saint Kitts and Nevis",
+"record": {
+"kind": "peak",
+"from": 1980,
+"to": 2026,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1976,
+"to": 1980
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Trinidadian carnival music was already followed before the soca wave."
+},
+"opinion_b": {
+"span": {
+"from": 1977,
+"to": null
+},
+"rests_on": [
+"community",
+"festivals"
+],
+"confidence": "medium",
+"reason": "Carnival festivals and diaspora kept soca."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1980,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Kittitian and Nevisian acts such as Nu Vybez and Grand Masters released soca."
+},
+"wide": {
+"span": {
+"from": 1980,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "medium",
+"reason": "Carnival and the St Kitts Music Festival feature soca, with ZIZ radio play."
+}
+}
+},
+{
+"pair": 210,
+"genre": "anison",
+"genre_name": "Anime song (anison)",
+"genre_home": "Japan",
+"genre_years": [
+1963,
+null
+],
+"sound": "Theme songs for Japanese animation: from shouted robot-hero marches and children's choirs to high-drama rock and J-pop openings built to hook in ninety seconds.",
+"place": "TW",
+"place_name": "Taiwan",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2026,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1976,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "medium",
+"reason": "Anime aired on Taiwanese TV and anison singers played Taipei halls."
+},
+"opinion_b": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Anime aired on Taiwanese TV with theme songs widely heard."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1980,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Taiwanese Mandarin versions of anime themes were recorded and performed locally."
+},
+"following": {
+"span": {
+"from": 1976,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Anime fans, conventions and cosplay events kept an audience."
+}
+}
+},
+{
+"pair": 213,
+"genre": "makossa",
+"genre_name": "Makossa",
+"genre_home": "Cameroon",
+"genre_years": [
+1958,
+null
+],
+"sound": "Douala dance music built on a strutting electric bass and bright guitar, sung in Duala; later fused with funk, disco and zouk.",
+"place": "CI",
+"place_name": "Côte d'Ivoire",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1995,
+"strength": 0.7
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1975,
+"to": 1995
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Ivorian radio played Cameroonian makossa such as Sam Fan Thomas."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "I cannot confirm it."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Manu Dibango lived in Abidjan and recorded there, but I cannot confirm Ivorian makossa acts."
+},
+"following": {
+"span": {
+"from": 1972,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Cameroonian migrants and Abidjan clubs kept makossa."
+}
+}
+},
+{
+"pair": 216,
+"genre": "russianrock",
+"genre_name": "Russian rock",
+"genre_home": "Russia",
+"genre_years": [
+1965,
+null
+],
+"sound": "Rock sung in Russian where the words matter most: bard-style poetry over beat, new wave and post-punk backing, spread on home-copied tapes.",
+"place": "LV",
+"place_name": "Latvia",
+"record": {
+"kind": "peak",
+"from": 1981,
+"to": 1996,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1980,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Riga's Russian-speaking bands performed Russian rock."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Latvian-based Russian-language rock acts firmly."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1983,
+"to": 1992
+},
+"rests_on": [
+"halls",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Kino and Akvarium played Riga halls in the Soviet years."
+},
+"opinion_b": {
+"span": {
+"from": 1985,
+"to": 2022
+},
+"rests_on": [
+"halls"
+],
+"confidence": "low",
+"reason": "Kino, Aquarium and later Bi-2 and Nautilus played Riga halls to large Russian-speaking audiences."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1992,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Russian-speaking Latvians kept a lasting audience."
+},
+"opinion_b": {
+"span": {
+"from": 1981,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Latvia's Russian-speaking minority kept Russian rock through tapes and clubs."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 221,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "CG",
+"place_name": "Congo",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995,
+"strength": 0.55
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1984,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Clubs followed zouk."
+},
+"opinion_b": {
+"span": {
+"from": 1996,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "low",
+"reason": "Clubs and fans."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Congo-Brazzaville zouk acts are not known to me."
+},
+"wide": {
+"span": {
+"from": 1985,
+"to": 1995
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Kassav' were popular across Africa and played on radio."
+}
+}
+},
+{
+"pair": 222,
+"genre": "dalmatianpop",
+"genre_name": "Dalmatian pop",
+"genre_home": "Croatia",
+"genre_years": [
+1961,
+null
+],
+"sound": null,
+"place": "ME",
+"place_name": "Montenegro",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1990,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1965,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Montenegrin coast acts took part in the Budva festival but I cannot name them."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "Not enough knowledge to place this."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1962,
+"to": 1991
+},
+"rests_on": [
+"broadcast",
+"public performance"
+],
+"confidence": "medium",
+"reason": "Split and Budva festival acts were widely heard on Yugoslav radio and TV."
+},
+"following": {
+"span": {
+"from": 1992,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Croatian pop remains popular on the Montenegrin coast."
+}
+}
+}
+]

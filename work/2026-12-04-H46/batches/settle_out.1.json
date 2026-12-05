@@ -1,0 +1,436 @@
+[
+ {
+  "pair": 22,
+  "genre": "kpop",
+  "place": "CA",
+  "question": "wide",
+  "span": {
+   "from": 2012,
+   "to": null
+  },
+  "rests_on": [
+   "chart",
+   "halls"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Gangnam_Style",
+  "quote": "In Canada, \"Gangnam Style\" was a big hit just like the rest of the world.",
+  "note": "Wikipedia says Gangnam Style topped the Canadian Hot 100 for seven weeks in 2012, so the start is 2012. The open end rests on later chart and arena success (BTS, Blackpink), which I know but did not read. The years 2013 to 2016 are not sourced."
+ },
+ {
+  "pair": 22,
+  "genre": "kpop",
+  "place": "CA",
+  "question": "following",
+  "span": {
+   "from": 2005,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Korean_Wave",
+  "quote": "Diasporic Korean Canadian youth played a role as early proselytizers of Hallyu, spreading it transnationally.",
+  "note": "The Korean Wave article says Korean-Canadian youth were early spreaders of Hallyu but gives no year. The 2005 start comes from opinion b and is not from anything I read; the following continues alongside the wide years."
+ },
+ {
+  "pair": 23,
+  "genre": "kpop",
+  "place": "JP",
+  "question": "following",
+  "span": {
+   "from": 1999,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found nothing readable on K-pop fans in Japan before BoA. The 1999 start comes from opinion a and is a guess. The end is left open because a fan base continues alongside the agreed wide years from 2002."
+ },
+ {
+  "pair": 30,
+  "genre": "postpunk",
+  "place": "SE",
+  "question": "wide",
+  "span": {
+   "from": 1985,
+   "to": 1988
+  },
+  "rests_on": [
+   "chart",
+   "halls"
+  ],
+  "confidence": "low",
+  "url": "https://sv.wikipedia.org/wiki/Imperiet",
+  "quote": "släpptes i mars 1985 och Imperiet blev ett av Sveriges mest populära band",
+  "note": "Swedish Wikipedia says Imperiet (a post-punk band in English Wikipedia) became one of Sweden's most popular bands with Blå himlen blues in March 1985, and that their single 19hundra80sju spent five weeks on Svensktoppen in 1987. The band split in 1988. This rests on one act, so confidence is low."
+ },
+ {
+  "pair": 32,
+  "genre": "prog",
+  "place": "JP",
+  "question": "made",
+  "span": {
+   "from": 1973,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://ja.wikipedia.org/wiki/KENSO",
+  "quote": "自主制作盤である1stアルバム『KENSO』リリース",
+  "note": "Japanese Wikipedia lists Far Out (later Far East Family Band) releasing an album in 1973 and Yonin Bayashi's major debut in 1974. KENSO's first album came out in 1980, and the band played prog festivals in 2000 and 2005, so Japanese prog releases did not stop in 1980."
+ },
+ {
+  "pair": 32,
+  "genre": "prog",
+  "place": "JP",
+  "question": "following",
+  "span": {
+   "from": 1970,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no readable source on Japanese prog fans, shops or labels. The 1970 start comes from opinion b. The open end is supported indirectly by KENSO self-releasing in 1980 and staying active afterwards."
+ },
+ {
+  "pair": 33,
+  "genre": "prog",
+  "place": "SE",
+  "question": "made",
+  "span": {
+   "from": 1970,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Bo_Hansson",
+  "quote": "in autumn 1970 and became a huge hit",
+  "note": "Bo Hansson (listed as progressive rock) released Sagan om ringen in 1970, and it was a big hit. Kaipa's debut came in 1974 and Änglagård's in the early 1990s, so Swedish prog continued, though the 1980s are thin."
+ },
+ {
+  "pair": 37,
+  "genre": "punk",
+  "place": "CA",
+  "question": "made",
+  "span": {
+   "from": 1977,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Canadian_punk_rock",
+  "quote": "The punk tradition has carried on in Canada right up to modern bands like",
+  "note": "The Diodes released their first single in summer 1977 and their album in October 1977 (from their Wikipedia page). The Canadian punk article says the tradition carried on to modern bands such as Fucked Up and PUP, so the end is open."
+ },
+ {
+  "pair": 37,
+  "genre": "punk",
+  "place": "CA",
+  "question": "wide",
+  "span": {
+   "from": 1979,
+   "to": 1981
+  },
+  "rests_on": [
+   "chart",
+   "halls"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Teenage_Head_(band)",
+  "quote": "It was the band's breakthrough album, making them stars across Canada with the hit singles",
+  "note": "Teenage Head's 1979 debut went gold, and their 1980 album Frantic City made them stars across Canada with hit singles. The band also opened the Heatwave festival in 1980. This rests on one act. I chose the end year of 1981 myself; I did not read it."
+ },
+ {
+  "pair": 38,
+  "genre": "punk",
+  "place": "JP",
+  "question": "made",
+  "span": {
+   "from": 1979,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://ja.wikipedia.org/wiki/日本のパンク・ロック",
+  "quote": "の前身のSEXらは、オムニバス・アルバム『東京NEW WAVE'79』をリリース",
+  "note": "The Japanese punk rock article names the 1979 omnibus Tokyo New Wave '79 and Anarchy's 1980 debut. It then follows Japanese punk through the 1980s hardcore and indie boom, and Hi-Standard was active after that. I did not read a release before 1979."
+ },
+ {
+  "pair": 38,
+  "genre": "punk",
+  "place": "JP",
+  "question": "wide",
+  "span": {
+   "from": 1987,
+   "to": null
+  },
+  "rests_on": [
+   "chart",
+   "halls"
+  ],
+  "confidence": "medium",
+  "url": "https://ja.wikipedia.org/wiki/TRAIN-TRAIN",
+  "quote": "1989年度年間29位（オリコン）",
+  "note": "The Blue Hearts' singles entered Oricon from 1987 (26th, from their singles table), and TRAIN-TRAIN was 29th for the 1989 year. Hi-Standard's single went to number 2 on Oricon in 2000. Anarchy sold more than 100,000 copies in 1980, but I read no chart for them."
+ },
+ {
+  "pair": 39,
+  "genre": "punk",
+  "place": "SE",
+  "question": "made",
+  "span": {
+   "from": 1977,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Punk_in_Sweden",
+  "quote": "In the 2000s many of the first and second wave Swedish punk bands such as Asta Kask, Dia Psalma, Mob 47, Moderat Likvidation and De lyckliga kompisarna reunited.",
+  "note": "The Punk in Sweden article dates punk's arrival to spring 1977 and follows Swedish punk bands through the 1980s, the 1990s hardcore scene and the 2000s, when early bands reunited and released new albums. The 1977 start is from that article's arrival date and the opinions, not a dated release."
+ },
+ {
+  "pair": 40,
+  "genre": "reggae",
+  "place": "JP",
+  "question": "made",
+  "span": {
+   "from": 1978,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Mute_Beat",
+  "quote": "In 1981 he formed Mute Beat with the aim to make dub music",
+  "note": "Japanese Wikipedia says Japanese musicians made reggae-influenced music from the late 1970s; I set 1978 for that myself, and those records only took up reggae (a neighbour). Mute Beat was formed in 1981 to play dub, and Japanese reggae albums topped Oricon in 2006 (MEGARYU, Shonan no Kaze), so the end is open."
+ },
+ {
+  "pair": 41,
+  "genre": "rocknroll",
+  "place": "CA",
+  "question": "following",
+  "span": {
+   "from": 1956,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Ronnie_Hawkins",
+  "quote": "With Helm's graduation from high school, he joined the Hawks and they went to Canada, where the group was successful.",
+  "note": "Ronnie Hawkins's band moved to Canada in the late 1950s and was successful there. He stayed a key figure on the Toronto scene into the 1960s. The 1956 start matches the agreed wide years; the open end for the revival and oldies audience is my own judgement and is not sourced."
+ },
+ {
+  "pair": 46,
+  "genre": "softrock",
+  "place": "SE",
+  "question": "made",
+  "span": {
+   "from": 1985,
+   "to": null
+  },
+  "rests_on": [
+   "releases",
+   "chart"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Alien_(band)",
+  "quote": "The Alien cover reached No. 1 in Sweden and remained there for six weeks.",
+  "note": "Treat (tagged hard rock, AOR) released Scratch and Bite in 1985. Alien (tagged hard rock, AOR) had a six-week Swedish number 1 in 1988 and released an AOR album in 2025. Both are mainly called hard rock, a neighbour, so confidence is low."
+ },
+ {
+  "pair": 46,
+  "genre": "softrock",
+  "place": "SE",
+  "question": "wide",
+  "span": {
+   "from": 1972,
+   "to": null
+  },
+  "rests_on": [
+   "chart",
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "Wikipedia chart tables show Fleetwood Mac's Tango in the Night at number 1 in Sweden in 1987 and Rumours on Swedish year-end album charts from 2020 to 2025. I found no plain-text sentence to quote, and swedishcharts.com refused scripts. The 1972 start comes from opinion b."
+ },
+ {
+  "pair": 46,
+  "genre": "softrock",
+  "place": "SE",
+  "question": "following",
+  "span": {
+   "from": 1971,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found nothing readable. The 1971 start comes from opinion a and runs alongside the wide years; the open end is my own judgement."
+ },
+ {
+  "pair": 49,
+  "genre": "thrash",
+  "place": "JP",
+  "question": "wide",
+  "span": {
+   "from": 1986,
+   "to": null
+  },
+  "rests_on": [
+   "halls"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Loud_Park_Festival",
+  "quote": "It's one of the biggest heavy metal festivals in Japan.",
+  "note": "Loud Park, one of Japan's biggest metal festivals, was held at Makuhari Messe and Saitama Super Arena from 2006 to 2017 and again in 2023 and 2025. Megadeth and Slayer headlined in 2006 (Japanese Wikipedia). Both opinions give the 1986 start; the years 1993 to 2005 are not sourced."
+ },
+ {
+  "pair": 51,
+  "genre": "hymns",
+  "place": "JM",
+  "question": "made",
+  "span": {
+   "from": 1800,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Jamaica",
+  "quote": "he returned to Jamaica with his wife in 1800 and remained in Jamaica until his death.",
+  "note": "The Music of Jamaica article says the Jamaica-born Moravian composer Joseph Jackson returned to Jamaica in 1800. It also names Samuel Felsted as an 18th-century organist in Jamaican parish churches. Neither is named as a hymn writer, so confidence is low."
+ },
+ {
+  "pair": 51,
+  "genre": "hymns",
+  "place": "JM",
+  "question": "following",
+  "span": {
+   "from": 1664,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Christianity_in_Jamaica",
+  "quote": "Anglicanism was introduced by the British in 1664.",
+  "note": "Opinion a's start of 1530 cannot be right: Jamaica was Spanish and Roman Catholic until the English took it. Christianity in Jamaica says Anglicanism was brought in in 1664, so a Protestant congregation (a following below the agreed wide years from 1754) dates from then. Anglican singing then was mostly psalms rather than hymns."
+ },
+ {
+  "pair": 53,
+  "genre": "mbira",
+  "place": "MZ",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no source on mbira at the Mutapa court or other public performance in what is now Mozambique. The definition's examples (court, church, theatre) do not clearly cover the ceremonies that are documented, so I cannot date a wide span."
+ },
+ {
+  "pair": 53,
+  "genre": "mbira",
+  "place": "MZ",
+  "question": "following",
+  "span": {
+   "from": 1400,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Mbira",
+  "quote": "becoming popular among the Shona of Zimbabwe (from which the word mbira comes) and other indigenous groups in Zimbabwe and Mozambique",
+  "note": "The Mbira article says metal-tined mbira became popular among groups in Zimbabwe and Mozambique, and that the matepe comes from the border area. The 1400 start matches the agreed made span and opinion a; it is not from anything I read."
+ },
+ {
+  "pair": 54,
+  "genre": "tilawa",
+  "place": "PK",
+  "question": "made",
+  "span": {
+   "from": 712,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians",
+   "public performance"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Banbhore",
+  "quote": "The eastern part contains ruins of a mosque with an inscription dating to 727 AD, sixteen years after the conquest of Sindh",
+  "note": "The Banbhore article describes a mosque with an inscription dated 727, sixteen years after the Arab conquest of Sindh in 711 to 712, so recitation was performed in the territory from about 712. I count the territory, not the 1947 state. The 712 start comes from opinion b and the conquest date."
+ },
+ {
+  "pair": 54,
+  "genre": "tilawa",
+  "place": "PK",
+  "question": "wide",
+  "span": {
+   "from": 712,
+   "to": null
+  },
+  "rests_on": [
+   "public performance",
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Banbhore",
+  "quote": "The eastern part contains ruins of a mosque with an inscription dating to 727 AD, sixteen years after the conquest of Sindh",
+  "note": "A mosque dated 727 in Sindh means the call to prayer and recitation were heard in public there from soon after the 711 to 712 conquest. Radio Pakistan and PTV continue this after 1947. The 712 start comes from opinion b; the broadcasting is my own knowledge."
+ },
+ {
+  "pair": 54,
+  "genre": "tilawa",
+  "place": "PK",
+  "question": "following",
+  "span": {
+   "from": 712,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The following is the same Muslim community that hears recitation in public, and it did not end in 1946, so the end is open. The 712 start comes from opinion b. The Banbhore mosque quote used for made and wide supports this too."
+ }
+]

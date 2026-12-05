@@ -1,0 +1,425 @@
+[
+ {
+  "pair": 114,
+  "genre": "pansori",
+  "place": "KP",
+  "question": "made",
+  "span": {
+   "from": 1950,
+   "to": 1964
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Pansori was a southern (Jeolla) art; I found no readable page on pansori singers working in the North. From what I know, not from a page I read: some pansori masters (e.g. Park Dong-sil) went north around 1950, and Kim Il Sung's criticism of the pansori voice in the mid-1960s ended it there, so the years are my estimate; the Pyongyang gisaeng schools sang northern folk song (seodo sori), not pansori, so I do not take 1900-1945."
+ },
+ {
+  "pair": 114,
+  "genre": "pansori",
+  "place": "KP",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Pansori",
+  "quote": "North Korea, on comparison, has yet to implement the systematic support of",
+  "note": "The English Wikipedia page says the North never gave pansori state support because Kim Jong Il found its voice too hoarse, which argues against wide broadcast after division; before 1945 I found nothing on public pansori performance in the northern provinces, so unsure."
+ },
+ {
+  "pair": 117,
+  "genre": "filmscore",
+  "place": "NL",
+  "question": "wide",
+  "span": {
+   "from": 1950,
+   "to": null
+  },
+  "rests_on": [
+   "broadcast",
+   "chart"
+  ],
+  "confidence": "medium",
+  "url": "https://nl.wikipedia.org/wiki/Ennio_Morricone",
+  "quote": "zeer intensief in zijn radioprogramma \"Muziek Mozaïek\" gedraaid, waarna de",
+  "note": "Dutch Wikipedia says Willem Duys played Morricone's Once Upon a Time in the West score heavily on national radio, after which the LP sold 800,000 copies in the Netherlands (late 1960s). The 1950 start is opinion b's, not from what I read; cinema showings before that do not meet the bar."
+ },
+ {
+  "pair": 121,
+  "genre": "palmwine",
+  "place": "GH",
+  "question": "made",
+  "span": {
+   "from": 1925,
+   "to": null
+  },
+  "rests_on": [
+   "releases",
+   "local musicians"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Palm-wine_music",
+  "quote": "Agya Koo Nimo is another renowned Ghanaian singer who is popularly referred to as the",
+  "note": "The page names Ghanaian palm-wine makers from Kwame Asare's Kumasi Trio (first recordings 1928) to Koo Nimo and, today, Kyekyeku, so making did not stop in 1965. The 1925 start is from both opinions; the page's first dated recording is 1928."
+ },
+ {
+  "pair": 122,
+  "genre": "svvisa",
+  "place": "NO",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I looked for Norwegian acts recording Swedish visa or schlager and found none on Norwegian Wikipedia's Evert Taube page. Norwegian recordings of Swedish songs would be Norwegian schlager and visesang, a neighbouring style, so I judge it never made in Norway, with low confidence."
+ },
+ {
+  "pair": 122,
+  "genre": "svvisa",
+  "place": "NO",
+  "question": "following",
+  "span": {
+   "from": 1965,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No page found. Following is taken as the years after the agreed wide span (1935-1965); that Taube and Swedish visa kept an audience in Norway afterwards is from what I know, and the 1965 start is opinion b's."
+ },
+ {
+  "pair": 123,
+  "genre": "tarab",
+  "place": "IQ",
+  "question": "made",
+  "span": {
+   "from": 1940,
+   "to": 1975
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Nazem_al-Ghazali",
+  "quote": "He started his career as an actor and taught himself at the same time as a singer, listening to",
+  "note": "Nazem al-Ghazali learned to sing from Umm Kulthum and Abdel Wahab, and Afifa Iskandar worked with Abdel Wahab in Egypt in 1938; but Iraqi popular song and maqam are a neighbouring style, so this is low confidence. The 1940-1975 span is opinion b's."
+ },
+ {
+  "pair": 123,
+  "genre": "tarab",
+  "place": "IQ",
+  "question": "following",
+  "span": {
+   "from": 1976,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No page found on this. Following is taken as the years after the agreed wide span (1930-1975), when Umm Kulthum's songs kept older Iraqi listeners; the 1976 start is opinion b's. I found nothing on 1920s Baghdad cafés to support opinion a's 1920."
+ },
+ {
+  "pair": 124,
+  "genre": "mariachi",
+  "place": "SV",
+  "question": "made",
+  "span": {
+   "from": 1940,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_El_Salvador",
+  "quote": "El Salvadoran musicians created their own versions of these styles.",
+  "note": "The page says early Salvadoran state radio played rancheras among other styles and local musicians made their own versions. It names no mariachi group, and the 1940 start is opinion a's."
+ },
+ {
+  "pair": 124,
+  "genre": "mariachi",
+  "place": "SV",
+  "question": "following",
+  "span": {
+   "from": 1976,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "Spanish Wikipedia lists El Salvador among countries where mariachi groups are popular for celebrations, but the line names no date. Following is taken as the years after the agreed wide span (1935-1975); the 1976 start is opinion a's."
+ },
+ {
+  "pair": 125,
+  "genre": "turkfolk",
+  "place": "AZ",
+  "question": "following",
+  "span": "unsure",
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found nothing on a Turkish folk audience in Soviet Azerbaijan, and reception of Turkish radio would be access, not audience. From 1990 the agreed wide span already covers the years, so there is nothing left to settle."
+ },
+ {
+  "pair": 127,
+  "genre": "sovmass",
+  "place": "MN",
+  "question": "made",
+  "span": {
+   "from": 1935,
+   "to": 1990
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Mongolia",
+  "quote": "and the mass songs, which are written by modern authors in a form of",
+  "note": "The page names mass songs written by modern Mongolian authors in folk-song form as a popular modern genre. That is a Mongolian relative of the Soviet mass song, hence low confidence. The 1935-1990 span (the People's Republic era) is opinion a's, not from the page."
+ },
+ {
+  "pair": 127,
+  "genre": "sovmass",
+  "place": "MN",
+  "question": "wide",
+  "span": {
+   "from": 1934,
+   "to": 1990
+  },
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "From what I know, not a page I read: Mongolian state radio began in 1934 and carried state songs until the end of the socialist period in 1990. The years are opinion a's."
+ },
+ {
+  "pair": 127,
+  "genre": "sovmass",
+  "place": "MN",
+  "question": "following",
+  "span": {
+   "from": 1991,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No page found. Following is taken as the years after the wide span (to 1990), when the songs kept an older audience; the 1991 start is opinion a's."
+ },
+ {
+  "pair": 128,
+  "genre": "jazz",
+  "place": "IT",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast",
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Italian_jazz",
+  "quote": "The first real Italian jazz orchestras and ensembles, however, were formed during the 1930s",
+  "note": "The page dates the first real Italian jazz orchestras to the 1930s, after the early-jazz years. Dance-hall and EIAR play in the 1920s is likely, but I found nothing showing it reached the bar of a national broadcaster or large halls, so unsure."
+ },
+ {
+  "pair": 129,
+  "genre": "hawaiian",
+  "place": "DE",
+  "question": "made",
+  "span": {
+   "from": 1925,
+   "to": 1940
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no named German Hawaiian-guitar act; German Wikipedia names only the touring Moe family, who were not German. The 1925-1940 span is where both opinions overlap, not from what I read."
+ },
+ {
+  "pair": 129,
+  "genre": "hawaiian",
+  "place": "DE",
+  "question": "wide",
+  "span": {
+   "from": 1925,
+   "to": 1940
+  },
+  "rests_on": [
+   "broadcast",
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": "https://de.wikipedia.org/wiki/Lap-Steel-Gitarre",
+  "quote": "Hawaiigitarren gehörten zum Ensemble der Uraufführungen der Oper",
+  "note": "German Wikipedia says Hawaiian guitars were in the premiere ensemble of Weill and Brecht's Mahagonny (1930), and that Hawaiian music became a very popular style worldwide from 1916. The 1925-1940 span is from the opinions; I found nothing on a 1950s German revival."
+ },
+ {
+  "pair": 129,
+  "genre": "hawaiian",
+  "place": "DE",
+  "question": "following",
+  "span": {
+   "from": 1940,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No page found. Following is taken as the years after the wide span (to 1940); the 1940 start is opinion b's, and the steel-guitar clubs are known to me, not from a page I read."
+ },
+ {
+  "pair": 130,
+  "genre": "son",
+  "place": "VE",
+  "question": "following",
+  "span": {
+   "from": 1960,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Venezuela",
+  "quote": "Salsa music arrived in Venezuela in the latter half of the 20th century, primarily influenced by the vibrant salsa scenes of Cuba and Puerto Rico",
+  "note": "Following is taken as the years after the agreed wide span (1930-1960); the 1960 start is opinion b's. The page supports a Caracas salsa scene, but salsa is a neighbour of son, hence low confidence."
+ },
+ {
+  "pair": 131,
+  "genre": "tango",
+  "place": "MX",
+  "question": "made",
+  "span": {
+   "from": 1930,
+   "to": 1955
+  },
+  "rests_on": [
+   "releases",
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://www.todotango.com/english/history/chronicle/217/The-origins-of-tango-in-Mexico-and-its-interpreters/",
+  "quote": "And it was adapted to such an extent that composers and Mexican singers were fully devoted to interpret it",
+  "note": "Todotango quotes Sareli placing tango in Mexico City in the 1930s and names Mexican tango singers on XEB and XEQ (Carlos de Nava, Juan Arvizu, Pedro Vargas) and Mexican tango composers (Agustín Lara, Belisario de Jesús García). The 1955 end is from the genre's years, not from the page."
+ },
+ {
+  "pair": 131,
+  "genre": "tango",
+  "place": "MX",
+  "question": "following",
+  "span": {
+   "from": 1955,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "No page found. Following is taken as the years after the agreed wide span (1930-1955), with Mexico City milongas known to me; the 1955 start is opinion b's."
+ },
+ {
+  "pair": 133,
+  "genre": "corrido",
+  "place": "US",
+  "question": "wide",
+  "span": {
+   "from": 1990,
+   "to": null
+  },
+  "rests_on": [
+   "chart",
+   "halls"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Corrido",
+  "quote": "Since 2023, this subgenre of corridos saw a major boom on the mainstream scene all around the world",
+  "note": "The page supports the corridos tumbados boom from 2023, and the narcocorrido page says US Spanish-language stations play the genre. That Los Tigres del Norte filled arenas from about 1990 is from what I know; the 1990 start is opinion a's. Regional Spanish-language radio before then was not national."
+ },
+ {
+  "pair": 133,
+  "genre": "corrido",
+  "place": "US",
+  "question": "following",
+  "span": {
+   "from": 1901,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Corrido",
+  "quote": "The Ballad of Gregorio Cortez\" narrates the story of",
+  "note": "The page tells the border corrido of Gregorio Cortez, set in Texas in June 1901 and kept among Texas-Mexican communities; the start year is that event. Both opinions put a lasting community audience from 1900 or 1910."
+ },
+ {
+  "pair": 134,
+  "genre": "bhawaiyaandbhatial",
+  "place": "IN",
+  "question": "wide",
+  "span": {
+   "from": 1930,
+   "to": 1990
+  },
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Bhawaiya",
+  "quote": "credited with popularizing Bhawaiya in Assam and the rest of India",
+  "note": "The page credits Pratima Barua Pandey with spreading bhawaiya across Assam and India. Her career ran on into the late 20th century, which argues for 1990 rather than 1970, but the 1930-1990 span is opinion a's, not a date I read."
+ },
+ {
+  "pair": 135,
+  "genre": "valscriollo",
+  "place": "CL",
+  "question": "following",
+  "span": {
+   "from": 1990,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://es.wikipedia.org/wiki/Inmigraci%C3%B3n_peruana_en_Chile",
+  "quote": "Fue la mayor comunidad extranjera residente en Chile entre 1992 a 2015.",
+  "note": "Spanish Wikipedia says Peruvians were Chile's largest foreign community from 1992 to 2015. That they kept criollo music is inferred from what I know, not from the page. The 1990 start is opinion b's; I found nothing for 1966-1989."
+ }
+]

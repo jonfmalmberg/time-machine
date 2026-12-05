@@ -1,0 +1,378 @@
+[
+ {
+  "pair": 196,
+  "genre": "dancepop",
+  "place": "KR",
+  "question": "made",
+  "span": {
+   "from": 1986,
+   "to": null
+  },
+  "rests_on": [
+   "releases",
+   "chart"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Kim_Wan-sun",
+  "quote": "Kim made her official debut in 1986 at the age of 17 with her album",
+  "note": "Kim Wan-sun debuted in 1986 as a dancing singer known as the 'Korean Madonna', unlike the ballad singers then popular; Seo Taiji and Boys and the idol groups followed from 1992. The page does not say 'dance-pop' in so many words, so medium."
+ },
+ {
+  "pair": 196,
+  "genre": "dancepop",
+  "place": "KR",
+  "question": "wide",
+  "span": {
+   "from": 1986,
+   "to": null
+  },
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Kim_Wan-sun",
+  "quote": "She won the Rookie of the Year award at several award ceremonies, including the 1st",
+  "note": "Kim Wan-sun won rookie of the year at the 1st Golden Disc Awards and the 1986 KBS Music Awards, so her dance songs had national broadcast exposure from 1986; dance-pop idols dominated from the 1990s."
+ },
+ {
+  "pair": 196,
+  "genre": "dancepop",
+  "place": "KR",
+  "question": "following",
+  "span": {
+   "from": 1984,
+   "to": 1985
+  },
+  "rests_on": [
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Nothing readable found on Seoul club audiences for dance-pop before 1986; the years come from the record's start (1984) and run to the year before the wide span begins. Both estimators gave low-confidence club spans."
+ },
+ {
+  "pair": 197,
+  "genre": "disco",
+  "place": "SG",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "A National Library Board article on Singapore's discos (biblioasia.nlb.gov.sg, 'When Disco Fever Raged') names local bands playing in discotheques but no Singaporean disco recordings; I found no three local disco acts or a local chart hit."
+ },
+ {
+  "pair": 198,
+  "genre": "hiphop",
+  "place": "BE",
+  "question": "following",
+  "span": {
+   "from": 1982,
+   "to": 1990
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://fr.wikipedia.org/wiki/Rap_belge",
+  "quote": "Pionnier du mouvement hip-hop commercial & underground depuis 1982",
+  "note": "French Wikipedia's Belgian rap page says DJ Daddy K (later of Benny B) was active in hip hop from 1982 (the claim is tagged as needing a source). The end year 1990 is taken from opinion A."
+ },
+ {
+  "pair": 199,
+  "genre": "bluegrass",
+  "place": "CZ",
+  "question": "wide",
+  "span": "never",
+  "rests_on": [
+   "chart",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I looked for Czech bluegrass on national charts or regular national radio and found only niche programming (a weekly bluegrass show on the private Country Radio, per Czech Wikipedia) and festivals, which count as a following. Country acts that drew large crowds (Greenhorns, Porta) are a neighbouring style, so I did not count them."
+ },
+ {
+  "pair": 199,
+  "genre": "bluegrass",
+  "place": "CZ",
+  "question": "following",
+  "span": {
+   "from": 1970,
+   "to": null
+  },
+  "rests_on": [
+   "festivals",
+   "community",
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Czech_bluegrass",
+  "quote": "The first (and now longest-running) Bluegrass festival in Europe began its history in 1972 in",
+  "note": "Europe's first bluegrass festival began in Kopidlno in 1972, and the Czech page says the style still has many followers. The start year 1970 comes from the agreed 'made' span and the record, not from the quote, which shows 1972."
+ },
+ {
+  "pair": 201,
+  "genre": "synthpop",
+  "place": "PH",
+  "question": "made",
+  "span": {
+   "from": 1985,
+   "to": 1990
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/WXB_102",
+  "quote": "bringing new wave music to the Philippine mainstream and inspiring regional rock artists such as",
+  "note": "WXB 102 championed local new wave bands The Dawn, Identity Crisis and Violent Playground; the Pinoy rock page dates the flourishing of new wave bands to the mid-1980s. The end year 1990 comes from opinion B."
+ },
+ {
+  "pair": 201,
+  "genre": "synthpop",
+  "place": "PH",
+  "question": "following",
+  "span": {
+   "from": 1983,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "niche station"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/WXB_102",
+  "quote": "In 1984, new wave began erupting in Manila's dance clubs thanks to the city's",
+  "note": "WXB 102 added UK new wave to its mix by 1983 and new wave filled Manila clubs from 1984; NU 107 took up the format in 1987 and WXB 102 returned as an internet station in 2005, so the audience lasted."
+ },
+ {
+  "pair": 203,
+  "genre": "deephouse",
+  "place": "BE",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Not found: English Wikipedia's deep house page does not mention Belgium, and Belgian house of 1988-95 is mostly new beat and techno, which are neighbouring styles. I cannot name three Belgian deep house acts."
+ },
+ {
+  "pair": 204,
+  "genre": "kenyanswahiliandco",
+  "place": "TZ",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Simba_Wanyika",
+  "quote": "In 1971 the Kinyonga brothers moved to Kenya and created Simba Wanyika.",
+  "note": "The Kinyonga brothers played in Tanzanian bands (Jamhuri Jazz, Arusha Jazz) before 1971 but formed Simba Wanyika in Kenya, and Les Wanyika formed in Nairobi in 1978; that earlier Tanzanian dance music is a neighbouring style. I found no Wanyika-sound recordings made in Tanzania."
+ },
+ {
+  "pair": 206,
+  "genre": "cantopop",
+  "place": "MO",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Macau",
+  "quote": "The pop music in Macau is still in an early period.",
+  "note": "Wikipedia's Music of Macau page calls Macau's own pop music still in an early period and names no Macanese Cantopop acts; I could not find three Macau acts or a Macau chart hit."
+ },
+ {
+  "pair": 208,
+  "genre": "maskandi",
+  "place": "SZ",
+  "question": "made",
+  "span": {
+   "from": 2006,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://musicinafrica.net/directory/fanaza-tsabedze",
+  "quote": "He sings Maskandi music; a music genre unique amongst the Swazi.",
+  "note": "Swazi maskandi singer Fanaza Tsabedze's 2016 profile says he had been in the industry for more than a decade, and Eswatini's SWAMA awards have a Best Maskandi category with several nominees. The start year 2006 is a lower bound from 'more than a decade' before 2016; earlier activity is likely but I did not find it."
+ },
+ {
+  "pair": 208,
+  "genre": "maskandi",
+  "place": "SZ",
+  "question": "wide",
+  "span": {
+   "from": 1990,
+   "to": null
+  },
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": "https://musicinafrica.net/directory/fanaza-tsabedze",
+  "quote": "His two tracks ‘Maskandi’ and ‘KaLobamba’ shot him to stardom.",
+  "note": "A Swazi maskandi singer reached national stardom, which supports wide hearing, but the page gives no year; the start year 1990 comes from opinion B. I found no source on maskandi play by Eswatini radio."
+ },
+ {
+  "pair": 208,
+  "genre": "maskandi",
+  "place": "SZ",
+  "question": "following",
+  "span": {
+   "from": 1980,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Nothing readable found on maskandi audiences in Eswatini before national stardom; the start year 1980 comes from the record and opinion B."
+ },
+ {
+  "pair": 209,
+  "genre": "soca",
+  "place": "KN",
+  "question": "following",
+  "span": {
+   "from": 1977,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "festivals"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Not looked up in depth; decided from the agreed made and wide spans from 1980 and the genre's start in the mid-1970s. The start year 1977 comes from opinion B."
+ },
+ {
+  "pair": 210,
+  "genre": "anison",
+  "place": "TW",
+  "question": "wide",
+  "span": {
+   "from": 1977,
+   "to": null
+  },
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": "https://zh.wikipedia.org/wiki/科學小飛俠",
+  "quote": "1977年12月26日至1978年6月9日",
+  "note": "Chinese Wikipedia lists Science Ninja Team Gatchaman on the national broadcaster CTV on weekdays from 26 December 1977, with a Mandarin version of the original theme song sung by a children's choir; Mazinger Z followed on CTS in 1978. These are local versions of the theme songs, as in the agreed 'made' answer."
+ },
+ {
+  "pair": 213,
+  "genre": "makossa",
+  "place": "CI",
+  "question": "wide",
+  "span": {
+   "from": 1975,
+   "to": 1995
+  },
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": "https://news.abidjan.net/articles/365236/dossier-independances-et-musique-en-cote-divoire-peut-on-parler-deldorado-musical",
+  "quote": "le saxophoniste camerounais Manu Dibango est appelé pour diriger, en 1975, le nouvel orchestre de la Radio Télévision Ivoirienne",
+  "note": "Manu Dibango, makossa's best-known star, led the Ivorian national broadcaster's orchestra from 1975, which points to makossa on Ivorian radio and television. No source I read says directly that makossa records were played there, so low; the end year 1995 comes from opinion A."
+ },
+ {
+  "pair": 216,
+  "genre": "russianrock",
+  "place": "LV",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I looked for Riga-based bands recording rock in Russian and found none named in Russian or English Wikipedia's Russian rock pages; Latvian rock bands of the period mostly sang in Latvian, which does not count here."
+ },
+ {
+  "pair": 216,
+  "genre": "russianrock",
+  "place": "LV",
+  "question": "wide",
+  "span": {
+   "from": 1985,
+   "to": 2022
+  },
+  "rests_on": [
+   "halls"
+  ],
+  "confidence": "low",
+  "url": "https://ru.wikipedia.org/wiki/Аквариум_(группа)",
+  "quote": "171 концерт в Москве, Петербурге, Киеве, Минске, Риге",
+  "note": "Russian Wikipedia's Aquarium page lists Riga among the cities where the BG-Band toured in 1991-92; Latvia's large Russian-speaking population filled halls for Russian rock acts. The years 1985 and 2022 come from opinion B, and the hall-size evidence is from general knowledge, not the quote."
+ },
+ {
+  "pair": 216,
+  "genre": "russianrock",
+  "place": "LV",
+  "question": "following",
+  "span": {
+   "from": 1981,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Nothing readable found; the start year 1981 comes from the record and opinion B (tape culture among Russian speakers before the concert years)."
+ },
+ {
+  "pair": 221,
+  "genre": "zouk",
+  "place": "CG",
+  "question": "following",
+  "span": {
+   "from": 1984,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Nothing readable found on zouk in Congo-Brazzaville; English Wikipedia's Zouk page lists Central Africa as a regional scene. The start year 1984 comes from the record and opinion A, with the agreed wide span 1985-1995."
+ },
+ {
+  "pair": 222,
+  "genre": "dalmatianpop",
+  "place": "ME",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I looked for Montenegrin acts recording Dalmatian pop (Budva festival, coastal pop) and found no readable page naming any; Montenegrin pop and klapa are neighbouring styles, so I could not decide."
+ }
+]

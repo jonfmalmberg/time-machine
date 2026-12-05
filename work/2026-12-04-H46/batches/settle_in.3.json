@@ -1,0 +1,1297 @@
+[
+{
+"pair": 77,
+"genre": "kirtan",
+"genre_name": "Sikh gurbani kirtan",
+"genre_home": "Pakistan",
+"genre_years": [
+1520,
+null
+],
+"sound": "Singing of the Sikh scripture in its prescribed ragas: a lead ragi with harmonium and tabla, the congregation answering, from the Golden Temple's daily round to diaspora gurdwaras.",
+"place": "IN",
+"place_name": "India",
+"record": {
+"kind": "peak",
+"from": 1604,
+"to": 2026,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1540,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Gurus and ragis in Punjab composed and performed gurbani kirtan, from Khadur Sahib and Goindwal onward."
+},
+"opinion_b": {
+"span": {
+"from": 1604,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Kirtan at Harmandir Sahib (Amritsar) and gurdwaras by ragis from the Adi Granth's installation in 1604."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1540,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "high",
+"reason": "Sikh congregations in every gurdwara have kept the tradition as a lasting audience."
+},
+"opinion_b": {
+"span": {
+"from": 1604,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "high",
+"reason": "Sikh gurdwara congregations across India."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1604,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "high",
+"reason": "Kirtan has been sung daily at the Harmandir Sahib in Amritsar since 1604 and is broadcast to a very large audience."
+}
+}
+},
+{
+"pair": 78,
+"genre": "nifolk",
+"genre_name": "North Indian folk",
+"genre_home": "India",
+"genre_years": [
+1000,
+null
+],
+"sound": "Village song of Punjab and the north Indian plains: strong open-throated voices with tumbi, dhol, algoza or harmonium, telling romances and seasonal songs.",
+"place": "NP",
+"place_name": "Nepal",
+"record": {
+"kind": "peak",
+"from": 1750,
+"to": 1947,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1750,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Terai communities such as the Maithili and Bhojpuri speakers sang north Indian plains folk songs."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Madhesi communities in the Nepali Terai have Bhojpuri and Maithili folk songs, but I cannot tie them to the Punjabi tumbi and dhol sound."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1750,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Terai communities and migrants from northern India kept the village song tradition."
+},
+"opinion_b": {
+"span": {
+"from": 1800,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Indian migrants and Terai communities with related Bhojpuri and Punjabi songs kept an audience."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Radio Nepal aired Maithili and Bhojpuri programmes, but I cannot establish the bar."
+}
+}
+},
+{
+"pair": 79,
+"genre": "griot",
+"genre_name": "Griot tradition",
+"genre_home": "Mali",
+"genre_years": [
+1235,
+null
+],
+"sound": "Hereditary Mande bards singing praise, history and genealogy, accompanied by kora harp, balafon or ngoni lute.",
+"place": "CI",
+"place_name": "Côte d'Ivoire",
+"record": {
+"kind": "peak",
+"from": 1235,
+"to": 1600,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1700,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Malinke and Dioula jeli families in northern Côte d'Ivoire, around Kong and Odienné, kept the tradition."
+},
+"opinion_b": {
+"span": {
+"from": 1300,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Mande-speaking Dyula and Malinke groups in northern Côte d'Ivoire have jeli bards."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1700,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Griots sang at courts and ceremonies and appear on Ivorian radio."
+},
+"opinion_b": {
+"span": {
+"from": 1300,
+"to": null
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Griots perform at ceremonies and for patrons in Malinke areas like Odienné and Korhogo."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Mande communities in Abidjan and the north kept a lasting following."
+},
+"opinion_b": {
+"span": {
+"from": 1300,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Mande immigrant and local communities have kept the tradition, with later broadcasts on radio."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 80,
+"genre": "kalevalarunosong",
+"genre_name": "Kalevala runosong (runolaulu)",
+"genre_home": "Finland",
+"genre_years": [
+500,
+null
+],
+"sound": "Finnic oral epic and lyric song in unrhymed, alliterative four-foot trochaic Kalevala metre, a short narrow melody repeated line after line, often sung by a lead singer answered by a second.",
+"place": "EE",
+"place_name": "Estonia",
+"record": {
+"kind": "peak",
+"from": 1000,
+"to": 1850,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1000,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Estonian regilaul, including Seto leelo, shares the Kalevala metre and was sung by local singers for centuries."
+},
+"opinion_b": {
+"span": {
+"from": 500,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Estonian regilaul is the same Finnic tradition, sung by village singers, with Seto leelo as a regional form."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1000,
+"to": 1900
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Sung communally in village ritual and work settings before recording, though little documentation of audiences exists."
+},
+"opinion_b": {
+"span": {
+"from": 1000,
+"to": 1850
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Regilaul was the communal song of Estonian villages at weddings and work."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Revival choirs, Seto leelo festivals and song celebrations kept the tradition."
+},
+"opinion_b": {
+"span": {
+"from": 1850,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Revival, Seto leelo (UNESCO-listed) and folk groups kept a following."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 81,
+"genre": "thaiclass",
+"genre_name": "Thai classical (piphat and mahori)",
+"genre_home": "Thailand",
+"genre_years": [
+1350,
+null
+],
+"sound": "Siamese court and temple music: loud piphat ensembles of gong circles, xylophones and the oboe-like pi, and the softer mahori with strings, playing layered variations of one melody in a seven-tone equal tuning.",
+"place": "LA",
+"place_name": "Laos",
+"record": {
+"kind": "peak",
+"from": 1780,
+"to": 1935,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Laos had its own court music (Lao classical, based on Luang Prabang)."
+},
+"opinion_b": {
+"span": {
+"from": 1353,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Lan Xang and Luang Prabang had court piphat-style ensembles closely related to Siamese and Khmer court music."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1780,
+"to": 1893
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Siamese rule over Lao lands spread court music; Luang Prabang court absorbed Siamese influence."
+},
+"opinion_b": {
+"span": {
+"from": 1779,
+"to": 1975
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "The Luang Prabang royal court maintained piphat-type orchestras for ceremonies under Siamese influence until 1975."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1780,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "low",
+"reason": "Thai classical heard on Thai TV along border and by Thai community."
+},
+"opinion_b": {
+"span": {
+"from": 1975,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "After the monarchy ended, Lao classical ensembles survived through state schools and temple festivals."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 83,
+"genre": "celticfolk",
+"genre_name": "Anglo-Celtic folk ballads",
+"genre_home": "United Kingdom",
+"genre_years": [
+1500,
+null
+],
+"sound": "Traditional ballads and dance tunes of England, Scotland and Ireland: long narrative songs in modal melodies, sung plainly, plus fiddle and pipe jigs and reels.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1600,
+"to": 1850,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1788,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Folk clubs, session pubs and festivals sustained a lasting audience."
+},
+"opinion_b": {
+"span": {
+"from": 1955,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Folk clubs, bush dance societies and Woodford-style festivals."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1788,
+"to": null
+},
+"rests_on": [
+"local musicians",
+"releases"
+],
+"confidence": "high",
+"reason": "Convicts and settlers made Australian bush ballads, later recorded by the Bush Music Club and the Bushwackers."
+},
+"wide": {
+"span": {
+"from": 1788,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Ballads and tunes were heard in pubs, bush dances and on ABC radio, but I am unsure of the extent."
+}
+}
+},
+{
+"pair": 84,
+"genre": "joik",
+"genre_name": "Sámi joik",
+"genre_home": "Norway",
+"genre_years": [
+1000,
+null
+],
+"sound": "Sámi personal song: a short, circling melody sung to portray a person, animal or place, often with vocables instead of words.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1000,
+"to": 1700,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1000,
+"to": 1700
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Joik was open public practice among the Sami before Lutheran and later Laestadian churches suppressed it, and 2014-15 TV appearances by Fjallgren came much later."
+},
+"opinion_b": {
+"span": {
+"from": 2011,
+"to": null
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Jon Henrik Fjällgren won Talang Sverige 2011 and charted with joik-based songs."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1701,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Sami communities kept joik through suppression and festivals like Jokkmokk market, with a revival from the 1970s."
+},
+"opinion_b": {
+"span": {
+"from": 1000,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "A lasting Sámi community audience, despite church suppression."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1000,
+"to": null
+},
+"rests_on": [
+"local musicians",
+"releases"
+],
+"confidence": "high",
+"reason": "Sami in Sweden have joiked for centuries and Sofia Jannok and Jon-Henrik Fjallgren recorded joik-based songs."
+}
+}
+},
+{
+"pair": 86,
+"genre": "kcourt",
+"genre_name": "Korean court music",
+"genre_home": "North Korea",
+"genre_years": [
+1100,
+null
+],
+"sound": "Stately Korean court ensemble music with oboe-like piri, bowed zithers and flutes moving in long, swelling, ornamented notes.",
+"place": "KR",
+"place_name": "South Korea",
+"record": {
+"kind": "peak",
+"from": 1418,
+"to": 1494,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1100,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Court musicians of Goryeo and Joseon and today's National Gugak Center made the genre."
+},
+"opinion_b": {
+"span": {
+"from": 1393,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Joseon court musicians in Seoul performed ritual and banquet music at Jongmyo and the palaces, and the National Gugak Center continues it."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1100,
+"to": 1910
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "high",
+"reason": "The royal court and ritual halls performed it regularly."
+},
+"opinion_b": {
+"span": {
+"from": 1393,
+"to": 1910
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "high",
+"reason": "Court music was performed at royal rites and banquets in Seoul under Joseon."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1910,
+"to": null
+},
+"rests_on": [
+"clubs",
+"broadcast",
+"community"
+],
+"confidence": "high",
+"reason": "The National Gugak Center, KBS Gugak radio and festivals kept a lasting audience."
+}
+}
+},
+{
+"pair": 89,
+"genre": "balkanfolk",
+"genre_name": "Balkan and Bulgarian folk",
+"genre_home": "Bulgaria",
+"genre_years": [
+1000,
+null
+],
+"sound": "Village song and dance of Bulgaria and the Balkans: modal melodies in uneven meters, sung with an open, nasal voice or played on bagpipe, flute and drum.",
+"place": "HR",
+"place_name": "Croatia",
+"record": {
+"kind": "peak",
+"from": 1800,
+"to": 1950,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Croatian traditional music differs from Bulgarian style, so I do not know of local acts in this genre."
+},
+"opinion_b": {
+"span": {
+"from": 1000,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Croatian regional folk traditions differ from Bulgarian ones, so locally made Balkan and Bulgarian folk is limited."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1950,
+"to": 1991
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Yugoslav radio and Zagreb broadcasts included Balkan folk from other republics, but this is not certain."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Yugoslav radio broadcast Balkan folk from Serbia and Macedonia, but Bulgarian folk specifically is uncertain."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1950,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Migrant and Balkan communities have kept Balkan folk in clubs and gatherings."
+}
+}
+},
+{
+"pair": 90,
+"genre": "waltz",
+"genre_name": "Waltz",
+"genre_home": "Austria",
+"genre_years": [
+1790,
+1900
+],
+"sound": "Ballroom dance in triple time for orchestra: lilting melodies over an oom-pah-pah accompaniment, strung together in chains of several tunes.",
+"place": "PE",
+"place_name": "Peru",
+"record": {
+"kind": "peak",
+"from": 1830,
+"to": 1900,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1830,
+"to": 1900
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Peruvian composers wrote waltzes in Lima salons, leading to vals criollo with Felipe Pinglo in the 1890s."
+},
+"opinion_b": {
+"span": {
+"from": 1840,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Peruvian composers made the vals criollo: Felipe Pinglo Alva, Chabuca Granda and later Los Morochucos recorded it."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1830,
+"to": 1900
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "high",
+"reason": "Waltzes were danced at Lima balls and played in theatres and plazas by bands."
+},
+"opinion_b": {
+"span": {
+"from": 1830,
+"to": 1990
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Waltzes were danced in Lima salons from the 1820s, and the vals criollo was a staple of Peruvian radio and the peñas."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "The waltz continued as vals peruano in criollo peñas and dance halls."
+},
+"opinion_b": {
+"span": {
+"from": 1830,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Peñas criollas and the Dia de la Cancion Criolla (31 October) keep waltz audiences lasting."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 92,
+"genre": "romantic",
+"genre_name": "Romantic",
+"genre_home": "Germany",
+"genre_years": [
+1820,
+1910
+],
+"sound": "Expressive, large-scale music: long singing melodies, rich chromatic harmony and big orchestral or virtuoso piano writing.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1830,
+"to": 1900,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1830,
+"to": 1910
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "high",
+"reason": "The Royal Theatre, Musikforeningen concerts and Tivoli presented Romantic repertoire to wide audiences."
+},
+"opinion_b": {
+"span": {
+"from": 1843,
+"to": 1910
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "high",
+"reason": "Royal Danish Theatre concerts and Tivoli (opened 1843)."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1830,
+"to": 1910
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Niels Gade, J.P.E. Hartmann, Lumbye and the young Carl Nielsen composed Romantic music in Denmark."
+},
+"following": {
+"span": {
+"from": 1910,
+"to": null
+},
+"rests_on": [
+"halls",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Romantic works remain a staple of concert halls and classical radio."
+}
+}
+},
+{
+"pair": 93,
+"genre": "polka",
+"genre_name": "Polka",
+"genre_home": "Czechia",
+"genre_years": [
+1830,
+null
+],
+"sound": "Brisk couple dance in 2/4 for accordion, brass and clarinet, with a bouncing oom-pah bass.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1840,
+"to": 1890,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1844,
+"to": null
+},
+"rests_on": [
+"local musicians",
+"releases"
+],
+"confidence": "medium",
+"reason": "British bands and sheet music produced polkas from the 1840s, and later Jimmy Shand's Scottish dance bands."
+},
+"opinion_b": {
+"span": {
+"from": 1840,
+"to": 1890
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "British dance bands and composers wrote polkas such as music for Jullien's concerts."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1844,
+"to": 1900
+},
+"rests_on": [
+"public performance",
+"halls"
+],
+"confidence": "high",
+"reason": "Polkamania in London ballrooms and theatre from 1844; Jullien's concerts."
+},
+"opinion_b": {
+"span": {
+"from": 1840,
+"to": 1890
+},
+"rests_on": [
+"public performance",
+"halls"
+],
+"confidence": "high",
+"reason": "Polka mania of the 1840s swept London ballrooms and concerts, and sheet music sold widely."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1901,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Polish and Czech communities and Scottish country dance bands kept it."
+},
+"opinion_b": {
+"span": {
+"from": 1890,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Polish, Czech and other communities, folk bands and dance clubs kept polka going."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 94,
+"genre": "russromance",
+"genre_name": "Russian romance",
+"genre_home": "Russia",
+"genre_years": [
+1820,
+1930
+],
+"sound": "Sentimental Russian song for voice with piano or guitar, ranging from salon art song to Gypsy-style romances, melancholy and dramatic.",
+"place": "BY",
+"place_name": "Belarus",
+"record": {
+"kind": "peak",
+"from": 1850,
+"to": 1917,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1860,
+"to": 1930
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Musicians in gentry houses and Minsk salons composed romances, but I cannot name Belarusian composers of Russian romance."
+},
+"opinion_b": {
+"span": {
+"from": 1840,
+"to": 1930
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Stanislaw Moniuszko, who worked in Minsk and Vilnius, wrote songs with piano, and Belarusian salons produced romances."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1850,
+"to": 1917
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Romances were sung in salons, theatres and restaurants of Minsk and other imperial towns."
+},
+"opinion_b": {
+"span": {
+"from": 1850,
+"to": 1930
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Romances were sung in Minsk salons, restaurants and theatres under Russian rule."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1918,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Russian-speaking audiences in Belarus kept romance alive through the Soviet period and after."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"community",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Gypsy-style romances kept an audience in Soviet and later Belarus through concerts and radio, but I lack names."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 95,
+"genre": "habanera",
+"genre_name": "Habanera and danzón",
+"genre_home": "Cuba",
+"genre_years": [
+1840,
+1940
+],
+"sound": "Elegant Cuban salon dance music: the habanera's lilting dotted rhythm and the danzón's stately orchestral sections.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1860,
+"to": 1930,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1860,
+"to": 1910
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Bizet's Carmen (1875) and Ravel's Habanera (1895) show French composers writing habaneras."
+},
+"opinion_b": {
+"span": {
+"from": 1850,
+"to": 1930
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "French composers and bands used it, famously Bizet's habanera in Carmen (1875)."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1875,
+"to": 1935
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Carmen at the Opéra-Comique and Parisian salons and dance halls brought habanera and later Cuban orchestras to a wide public."
+},
+"opinion_b": {
+"span": {
+"from": 1860,
+"to": 1930
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Paris theatres, cafes and the 1900 exposition featured habanera and danzon."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1936,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Cuban expatriates and Latin dance clubs in Paris kept danzón and habanera going."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": 1960
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Latin dance halls and Antillean community in Paris kept Cuban dances."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 98,
+"genre": "jewish",
+"genre_name": "Jewish liturgical chant",
+"genre_home": "Israel",
+"genre_years": [
+-500,
+null
+],
+"sound": "Solo chanted scripture and prayer in Hebrew, free-flowing and ornamented, from plain cantillation to the cantor's virtuoso art.",
+"place": "IQ",
+"place_name": "Iraq",
+"record": {
+"kind": "peak",
+"from": 1880,
+"to": 1940,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": -500,
+"to": 1951
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Baghdad's Jewish cantors and the Babylonian community chanted in synagogues until the 1950-51 exodus."
+},
+"opinion_b": {
+"span": {
+"from": -586,
+"to": 1951
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Baghdad's Jewish cantors and the Babylonian tradition."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": -500,
+"to": 1951
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "The Iraqi Jewish community kept liturgical chant through synagogue worship until most left in 1951."
+},
+"opinion_b": {
+"span": {
+"from": -586,
+"to": 1951
+},
+"rests_on": [
+"community"
+],
+"confidence": "high",
+"reason": "Iraqi Jewish communities (Baghdad, Basra) kept chant until the 1950-51 exodus."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "unsure",
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Synagogue chant was public worship for a large Baghdad minority, but it is unclear if it counts as wide in the country."
+}
+}
+}
+]

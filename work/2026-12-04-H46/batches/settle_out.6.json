@@ -1,0 +1,468 @@
+[
+ {
+  "pair": 136,
+  "genre": "modernism",
+  "place": "CZ",
+  "question": "made",
+  "span": {
+   "from": 1910,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians",
+   "releases"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Alois_Hába",
+  "quote": "Hába emerged as a leader of Czech modernist music and became internationally well known",
+  "note": "Hába's quarter-tone works from 1920 and his 1931 opera made him the leader of Czech modernism; later Czech composers continued the line, so no end year. The start year 1910 is taken from the opinions, not from the page."
+ },
+ {
+  "pair": 136,
+  "genre": "modernism",
+  "place": "CZ",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "public performance",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Looked for evidence that Czech radio gave modernist works regular play or that they filled large halls; found only premieres and festival performances, and Hába's 1936 National Theatre production was cancelled. Not enough to meet the bar."
+ },
+ {
+  "pair": 137,
+  "genre": "bambuco",
+  "place": "VE",
+  "question": "made",
+  "span": {
+   "from": 1900,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://es.wikipedia.org/wiki/Bambuco",
+  "quote": "En Venezuela es característico de los Andes venezolanos",
+  "note": "Spanish Wikipedia names Venezuelan bambuco composers (Luis Felipe Ramón y Rivera, Marco Antonio Rivera Useche and others) and calls it characteristic of the Venezuelan Andes. The start year 1900 is from the record and the opinions."
+ },
+ {
+  "pair": 137,
+  "genre": "bambuco",
+  "place": "VE",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The Spanish Wikipedia article shows bambuco as a regional Andean form in Venezuela, played also in Zulia, Lara and Caracas; I found nothing on national radio play or charts."
+ },
+ {
+  "pair": 137,
+  "genre": "bambuco",
+  "place": "VE",
+  "question": "following",
+  "span": {
+   "from": 1900,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://es.wikipedia.org/wiki/Bambuco",
+  "quote": "En Venezuela es característico de los Andes venezolanos",
+  "note": "The Andean states of Táchira, Mérida and Trujillo keep bambuco as their own music, which is a lasting regional audience. The start year 1900 is from the record and opinion A."
+ },
+ {
+  "pair": 138,
+  "genre": "tarantella",
+  "place": "US",
+  "question": "wide",
+  "span": "never",
+  "rests_on": [
+   "chart",
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "Looked on the English Tarantella and Italian Americans pages for national radio play or chart entries and found none; Italian-American pop hits drew on Italian songs but that is not tarantella. Ethnic radio and parish festivals fall under following, not widely heard."
+ },
+ {
+  "pair": 138,
+  "genre": "tarantella",
+  "place": "US",
+  "question": "following",
+  "span": {
+   "from": 1880,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "high",
+  "url": null,
+  "quote": null,
+  "note": "Italian immigrant communities kept tarantella at weddings, feasts and clubs; both opinions agree on this, and they differ only on the start. I chose 1880, opinion A's year, because mass Italian immigration began in the 1880s (from what I know); I found no page to quote."
+ },
+ {
+  "pair": 139,
+  "genre": "uzbeksong",
+  "place": "TJ",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Found no source on Uzbek-language programmes on Tajik radio or other national reach; the Uzbek minority's following is already agreed. Left unsure rather than guess."
+ },
+ {
+  "pair": 140,
+  "genre": "biguine",
+  "place": "GF",
+  "question": "wide",
+  "span": {
+   "from": 1930,
+   "to": 1960
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": "https://fr.wikipedia.org/wiki/Biguine",
+  "quote": "Dans les bals populaires, elle est généralement interprétée comme elle l'était à son âge d'or.",
+  "note": "The French Wikipedia section on Antilles and Guiana says biguine is still played at popular dances as in its golden age, and it is part of Guianese carnival music. The years 1930 to 1960 are from opinion B and the record, not from the page."
+ },
+ {
+  "pair": 140,
+  "genre": "biguine",
+  "place": "GF",
+  "question": "following",
+  "span": {
+   "from": 1930,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://fr.wikipedia.org/wiki/Biguine",
+  "quote": "Aux Antilles françaises et en Guyane, elle continue d'être un style",
+  "note": "French Wikipedia says biguine is still a living style in the French Antilles and French Guiana and part of Guianese carnival music, so the following runs to now. The start year 1930 is from opinion A."
+ },
+ {
+  "pair": 141,
+  "genre": "porro",
+  "place": "VE",
+  "question": "made",
+  "span": {
+   "from": 1940,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://es.wikipedia.org/wiki/Billo%27s_Caracas_Boys",
+  "quote": "que luego les daría un gran éxito en",
+  "note": "Billo's Caracas Boys, a Venezuelan orchestra founded in 1940, played porros among the repertoire that brought them great success in Venezuela and Colombia. No end year: the orchestra kept playing after Billo's death in 1988. Only one act is named in what I read; I relied on its great success in Venezuela, not on three acts."
+ },
+ {
+  "pair": 141,
+  "genre": "porro",
+  "place": "VE",
+  "question": "following",
+  "span": {
+   "from": 1940,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://es.wikipedia.org/wiki/Billo%27s_Caracas_Boys",
+  "quote": "que luego les daría un gran éxito en",
+  "note": "Billo's Caracas Boys had great success in Venezuela with a repertoire that included porros from the 1940s. The audience they reached at dances lasted, so I set no end year. The 1940 start is the orchestra's founding year on the same page."
+ },
+ {
+  "pair": 143,
+  "genre": "tinpan",
+  "place": "DK",
+  "question": "following",
+  "span": {
+   "from": 1920,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Found no page on Danish audiences for American standards. I set the start at 1920 to match the agreed made and wide spans, not from a source. No end year: the standards stayed in Danish jazz repertoire after 1955, which is from what I know."
+ },
+ {
+  "pair": 144,
+  "genre": "rebetiko",
+  "place": "CY",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The English Music of Cyprus and Rebetiko pages say nothing on rebetiko on Cypriot radio or charts before the revival; record sales alone do not meet the bar."
+ },
+ {
+  "pair": 145,
+  "genre": "rara",
+  "place": "DO",
+  "question": "made",
+  "span": {
+   "from": 1920,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://es.wikipedia.org/wiki/Gag%C3%A1",
+  "quote": "Muchos de estos inmigrantes trabajaron en la producción de azúcar en las zonas rurales de la República Dominicana, donde nació el Gagá.",
+  "note": "Spanish Wikipedia says gagá was born among Haitian cane workers in the rural Dominican Republic. It gives no year. I chose 1920, opinion A's year, because Haitian labour migration to the sugar estates grew under the 1916 to 1924 US occupation (from what I know)."
+ },
+ {
+  "pair": 145,
+  "genre": "rara",
+  "place": "DO",
+  "question": "following",
+  "span": {
+   "from": 1920,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "high",
+  "url": "https://es.wikipedia.org/wiki/Gag%C3%A1",
+  "quote": "Muchos de estos inmigrantes trabajaron en la producción de azúcar en las zonas rurales de la República Dominicana, donde nació el Gagá.",
+  "note": "The same page describes gagá processions kept by Haitian-descended cane-worker communities. The start year 1920 is from opinion A, for the same reason as for made."
+ },
+ {
+  "pair": 146,
+  "genre": "gypsyjazz",
+  "place": "BE",
+  "question": "made",
+  "span": {
+   "from": 1975,
+   "to": null
+  },
+  "rests_on": [
+   "releases",
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Fapy_Lafertin",
+  "quote": "is a Belgian guitarist in the Belgian-Dutch",
+  "note": "Fapy Lafertin, a Belgian Manouche guitarist in the Belgian-Dutch gypsy jazz style, is listed as active from 1975 and played with the Piotto Limberger orchestra. Django Reinhardt was born in Belgium, but he made his career in France, so his records do not count. The 1975 start comes from Lafertin's active years; earlier Belgian acts may exist, but I did not find any."
+ },
+ {
+  "pair": 146,
+  "genre": "gypsyjazz",
+  "place": "BE",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "halls",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "French Wikipedia shows Reinhardt played and recorded in Brussels with Belgian bands in 1942. That is not evidence of national chart, radio or stadium reach, so this stays unsure."
+ },
+ {
+  "pair": 146,
+  "genre": "gypsyjazz",
+  "place": "BE",
+  "question": "following",
+  "span": {
+   "from": 1934,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://fr.wikipedia.org/wiki/Django_Reinhardt",
+  "quote": "Les Djangofolllies se déroulent chaque année en janvier dans plusieurs villes de Belgique",
+  "note": "The Djangofolllies festival runs every January in several Belgian cities, and Liberchies, the village where Reinhardt was born, holds a yearly Django festival. These show a lasting following. The start year 1934 is from the record and opinion B, not from the page."
+ },
+ {
+  "pair": 147,
+  "genre": "celticdance",
+  "place": "AU",
+  "question": "made",
+  "span": {
+   "from": 1788,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Bush_dance",
+  "quote": "Tunes are mostly traditional UK and Irish tunes.",
+  "note": "Australian bush dance tunes are mostly traditional UK and Irish tunes (reels, jigs, hornpipes), played by settlers from early colonial times and later by bush bands such as the Bushwackers from 1971. Bush dance music is a near neighbour of the genre, so confidence is medium. The start year 1788 is from opinion A."
+ },
+ {
+  "pair": 147,
+  "genre": "celticdance",
+  "place": "AU",
+  "question": "wide",
+  "span": {
+   "from": 1850,
+   "to": 1950
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Bush_dance",
+  "quote": "Pastoral period 1860–1950 rural woolshed balls and dances in local halls.",
+  "note": "The Bush dance page dates the woolshed balls and local hall dances to 1860 to 1950 and the gold-rush dances to 1850 to 1860. I took 1850 to 1950 from those dates. These dances played UK and Irish tunes, which is a neighbour of the genre."
+ },
+ {
+  "pair": 147,
+  "genre": "celticdance",
+  "place": "AU",
+  "question": "following",
+  "span": {
+   "from": 1788,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Bush_dance",
+  "quote": "popularity 1970–1980 most areas and many social clubs have regular Bushy Balls.",
+  "note": "Irish and Scottish settlers kept the tunes from early colonial times, there was a revival in the 1950s, and social clubs held regular bush balls in the 1970s. The start year 1788 is from opinion A."
+ },
+ {
+  "pair": 150,
+  "genre": "marabi",
+  "place": "MW",
+  "question": "made",
+  "span": {
+   "from": 1972,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Kwela",
+  "quote": "The music was popularised in South Africa and then brought to Malawi, where contemporary Malawian artists have also begun producing kwela music.",
+  "note": "English Wikipedia says kwela was brought to Malawi and that Malawian artists produce it; Donald Kachamba's page lists a 1972 album by the Kachamba Brothers' Band and a 1978 record of kwela from Malawi. The 1972 start is from that page; earlier Malawian recordings may exist but I did not confirm three acts. Marabi itself was not found."
+ },
+ {
+  "pair": 150,
+  "genre": "marabi",
+  "place": "MW",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Found nothing on kwela or marabi in regular Nyasaland or Malawi radio play or on charts; the Kwela page only says it was brought to Malawi."
+ },
+ {
+  "pair": 151,
+  "genre": "samba",
+  "place": "PT",
+  "question": "wide",
+  "span": {
+   "from": 1930,
+   "to": 1960
+  },
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Both opinions start at 1930 on the strength of Carmen Miranda's records and films. I kept the shorter span, ending in 1960, because I found nothing on regular samba play on Portuguese radio after that. The years are taken from the opinions; I found no page to quote."
+ },
+ {
+  "pair": 151,
+  "genre": "samba",
+  "place": "PT",
+  "question": "following",
+  "span": {
+   "from": 1980,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://pt.wikipedia.org/wiki/Carnaval_de_Ovar",
+  "quote": "organizados em escolas de samba, grupos carnavalescos e grupos de passerelle",
+  "note": "Portuguese Wikipedia on the Ovar Carnival dates the arrival of samba to the 1980s, with the Costa de Prata samba school starting in 1983. The town's volunteers are now organised into samba schools. The 1980 start comes from the page's 1980s section; a Brazilian community may have kept samba earlier, but I did not confirm it."
+ },
+ {
+  "pair": 152,
+  "genre": "funk",
+  "place": "AU",
+  "question": "made",
+  "span": {
+   "from": 1973,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Hot_City_Bump_Band",
+  "quote": "were an Australian soul, funk band which formed in late 1973",
+  "note": "Hot City Bump Band formed in Melbourne in late 1973 as a soul and funk band, and their 1975 album charted in Melbourne. I set no end year because Australian funk bands have kept recording, which is from what I know. The other acts the opinions named (Chain, Mother Earth) are blues or soul and do not count."
+ },
+ {
+  "pair": 154,
+  "genre": "rumbacongo",
+  "place": "TG",
+  "question": "wide",
+  "span": {
+   "from": 1960,
+   "to": null
+  },
+  "rests_on": [
+   "broadcast",
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Both opinions agree on 1960 from radio and club play in Lomé, but I found no page to quote. I set no end year because Congolese music is still played widely in West Africa (from what I know); opinion B's 1995 end has no source either."
+ }
+]

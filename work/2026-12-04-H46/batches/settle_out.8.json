@@ -1,0 +1,391 @@
+[
+ {
+  "pair": 173,
+  "genre": "psych",
+  "place": "FI",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "chart",
+   "halls"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no Finnish chart placing or national radio rotation for a psychedelic rock record in 1966-70. The first Ruisrock (1970) drew 38,000 (Finnish Wikipedia), but the foreign acts named, Family, Colosseum and Argent, are prog and rock rather than clearly psychedelic, so it does not settle the question."
+ },
+ {
+  "pair": 174,
+  "genre": "blues",
+  "place": "DK",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": "https://da.wikipedia.org/wiki/Delta_Blues_Band",
+  "quote": "Delta Blues Band er et dansk blues/rock Band",
+  "note": "The Danish act opinion A names (founded 1968) is described as blues-rock, which is a neighbouring style and not Delta, country or classic blues. I could not name three Danish acts recording early-style blues, so I leave it unsure."
+ },
+ {
+  "pair": 174,
+  "genre": "blues",
+  "place": "DK",
+  "question": "following",
+  "span": {
+   "from": 1952,
+   "to": null
+  },
+  "rests_on": [
+   "shops",
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Storyville_Records",
+  "quote": "The label's first releases were 78 rpm reissues featuring Ma Rainey",
+  "note": "Storyville Records of Copenhagen was set up in 1952 (the year comes from the page's category; the text says the 1950s). Its first releases were reissues of the classic blues singer Ma Rainey, and its Storyville Club opened in 1953, so a collectors' audience existed from the early 1950s. The 1962-66 American Folk Blues Festival was also filmed by the Danish national broadcaster."
+ },
+ {
+  "pair": 175,
+  "genre": "highlife",
+  "place": "BJ",
+  "question": "made",
+  "span": {
+   "from": 1968,
+   "to": 1980
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Orchestre_Poly-Rythmo_de_Cotonou",
+  "quote": "still found time to record in just about every style imaginable, from highlife, Afrobeat, and rumba",
+  "note": "Orchestre Poly-Rythmo (formed in 1968) recorded highlife among other styles, and Wikipedia says Gnonnas Pedro also played highlife. Ignacio Blazio Osho is named only as an influential musician of the period, so that gives two named acts, not three. The end year is a judgement: it is when the band's first period of activity ended (1968 to the 1980s)."
+ },
+ {
+  "pair": 175,
+  "genre": "highlife",
+  "place": "BJ",
+  "question": "following",
+  "span": {
+   "from": 1950,
+   "to": 1990
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Benin",
+  "quote": "the country was home to a vibrant and innovative music scene, where native folk music combined with Ghanaian highlife",
+  "note": "The page shows Ghanaian highlife was part of the post-independence scene in Benin. Both opinions start in 1950 and I have nothing to move that. The end year of 1990 is the genre's end year in our data, not something I read."
+ },
+ {
+  "pair": 176,
+  "genre": "cumbia",
+  "place": "SV",
+  "question": "following",
+  "span": {
+   "from": 1955,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_El_Salvador",
+  "quote": "Salvadoran cumbia is a staple in Salvadoran music.",
+  "note": "Cumbia is a staple of Salvadoran music, and the page names local groups and La Sonora Dinamita's Salvadoran singer, so the audience lasts to the present. Opinion A's end in 1959 does not fit that. The start year of 1955 is from the record and opinion B, not from the page."
+ },
+ {
+  "pair": 177,
+  "genre": "sudanesepopularson",
+  "place": "ET",
+  "question": "wide",
+  "span": "never",
+  "rests_on": [
+   "chart",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I looked on the English Wikipedia pages for Mohammed Wardi and for the music of Sudan and found no mention of Sudanese songs on Ethiopian radio or in Ethiopian halls. From what I know, there was no such national presence."
+ },
+ {
+  "pair": 177,
+  "genre": "sudanesepopularson",
+  "place": "ET",
+  "question": "following",
+  "span": "unsure",
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found nothing readable on a Sudanese song audience in Ethiopia. Most refugees in Gambela are South Sudanese, whose music is not this urban Arabic-language song, so I cannot confirm a lasting following."
+ },
+ {
+  "pair": 178,
+  "genre": "afghanpopularsong",
+  "place": "IR",
+  "question": "wide",
+  "span": "never",
+  "rests_on": [
+   "chart",
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "The Afghan music pages I read show influence going from Iran to Afghanistan (Ahmad Zahir covered Iranian songs), not the reverse. I found no Iranian broadcast or hall presence for Afghan radio-era song. The Iranian audience came with refugees after 1979, which counts as a following."
+ },
+ {
+  "pair": 179,
+  "genre": "pashtofolksong",
+  "place": "AF",
+  "question": "made",
+  "span": {
+   "from": 1600,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians",
+   "releases"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Pashto_music",
+  "quote": "In music it is sung with the traditional Afghan musical instruments rubab and mangai",
+  "note": "Tappa and charbeta are sung and composed by Pashtuns on both sides of the border, and Radio Kabul and Afghan Pashto singers later recorded them. The start of 1600 is the genre's start year in our data, not something I read."
+ },
+ {
+  "pair": 179,
+  "genre": "pashtofolksong",
+  "place": "AF",
+  "question": "wide",
+  "span": {
+   "from": 1600,
+   "to": null
+  },
+  "rests_on": [
+   "public performance",
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Pashto_music",
+  "quote": "It is the only song sung in the time of grief and on the occasion of marriage.",
+  "note": "Tappa is sung in public at weddings, at mourning and in the hujra, and from the 1940s Radio Kabul broadcast nationally (music of Afghanistan page). The start year is the genre's start year in our data. Music was banned under the Taliban (1996-2001 and again from 2021), which the open end does not show."
+ },
+ {
+  "pair": 179,
+  "genre": "pashtofolksong",
+  "place": "AF",
+  "question": "following",
+  "span": {
+   "from": 1600,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Pashto_music",
+  "quote": "Be it laborers, peasants, or women, all sentiments find expression in the Tappa.",
+  "note": "Rural Pashtun communities keep the song as everyday music, so a lasting audience exists throughout. It sits inside the 'widely heard' span. I chose a span over 'never' because a wider audience includes this one. The start year is from our data."
+ },
+ {
+  "pair": 180,
+  "genre": "lukthung",
+  "place": "LA",
+  "question": "wide",
+  "span": {
+   "from": 1970,
+   "to": null
+  },
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Both opinions agree that Thai radio and television reaching Lao audiences makes it widely heard. I found no page that dates when that began. The year 1970 is opinion A's, the later and more cautious of the two."
+ },
+ {
+  "pair": 184,
+  "genre": "nuevacancion",
+  "place": "CO",
+  "question": "made",
+  "span": {
+   "from": 1969,
+   "to": 1990
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://es.wikipedia.org/wiki/Ana_y_Jaime",
+  "quote": "el grupo grabó el tema \"Ni chicha ni limoná\", de Víctor Jara",
+  "note": "Ana y Jaime, active from 1969, recorded protest songs, including Víctor Jara's 'Ni chicha ni limoná' and songs by the Colombian songwriter Pablus Gallinazo. The same page links them to Norman y Darío and a folk peña in Bogotá. The end year of 1990 is the genre's end year in our data."
+ },
+ {
+  "pair": 184,
+  "genre": "nuevacancion",
+  "place": "CO",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "From 1969, Ana y Jaime appeared regularly on Colombian television (Spanish Wikipedia), but they sang ballads as well as protest songs, and I found no chart placing for a nueva canción song. So I cannot say the genre reached the national bar."
+ },
+ {
+  "pair": 187,
+  "genre": "electro",
+  "place": "IT",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "chart"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I checked the English Wikipedia pages for 'Planet Rock' and 'Rockit' and neither lists an Italian chart placing. I found no evidence of electro on Italian radio, and I cannot say that it reached the national bar."
+ },
+ {
+  "pair": 189,
+  "genre": "ziglibithy",
+  "place": "BF",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I know of no Burkinabè act that recorded ziglibithy. The Wikipedia pages on ziglibithy and Ernesto Djédjé name only Ivorian musicians. Upper Volta's dance bands of the time are not known for this style."
+ },
+ {
+  "pair": 189,
+  "genre": "ziglibithy",
+  "place": "BF",
+  "question": "following",
+  "span": {
+   "from": 1977,
+   "to": 1995
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Djédjé's records were widely heard in Upper Volta from 1977 (an agreed answer). Opinion A's 'migrants in Côte d'Ivoire' do not count for Burkina Faso, but Ivorian residents and fans there plausibly kept an audience after his death in 1983. Both years are from opinion A, not from anything I read."
+ },
+ {
+  "pair": 190,
+  "genre": "contemporarychrist",
+  "place": "CA",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "chart",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Amy Grant's 'Baby Baby' reached number 2 on the Canadian RPM chart in 1991, but it is a secular pop crossover without explicitly Christian lyrics, so it is a neighbouring style. I found no Canadian chart placing for an explicitly Christian song, and Christian stations are niche, not national."
+ },
+ {
+  "pair": 192,
+  "genre": "salsa",
+  "place": "MX",
+  "question": "made",
+  "span": {
+   "from": 1980,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Salsa_music",
+  "quote": "During the 1980s, several Latin American countries, such as Colombia, Venezuela, Peru, Mexico and Panama, began producing their own salsa music.",
+  "note": "The salsa article names Mexico among the countries that began producing their own salsa in the 1980s. I cannot name the Mexican acts, so the start is the decade the page gives."
+ },
+ {
+  "pair": 192,
+  "genre": "salsa",
+  "place": "MX",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast",
+   "halls"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Spanish Wikipedia says salsa has a large following in Mexico City, the State of Mexico and Veracruz, with a smaller one elsewhere. That describes regional strength, not national chart or broadcast presence, which I could not find."
+ },
+ {
+  "pair": 194,
+  "genre": "vallenato",
+  "place": "PA",
+  "question": "wide",
+  "span": {
+   "from": 1980,
+   "to": null
+  },
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Both opinions agree it was widely heard from 1980 through Panamanian radio. The English Wikipedia pages on Panamanian music and on vallenato say nothing about it, and I found no reason for an end in 2010. Both years are from the opinions, not from anything I read."
+ },
+ {
+  "pair": 194,
+  "genre": "vallenato",
+  "place": "PA",
+  "question": "following",
+  "span": {
+   "from": 1970,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no readable source on vallenato in Panama. I chose opinion A's 1970 over 1960 because it is closer to the 1975 start of the peak in our record. The year comes from the opinion."
+ },
+ {
+  "pair": 195,
+  "genre": "krautrock",
+  "place": "IT",
+  "question": "wide",
+  "span": {
+   "from": 1977,
+   "to": 1977
+  },
+  "rests_on": [
+   "chart"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Kraftwerk's 'Trans-Europe Express' reached number 8 on the Italian album chart in 1977 (chart table on its English Wikipedia page, so I could not copy a quote). Kraftwerk is usually counted as krautrock, but this album is close to electronic pop, so the confidence is low. I found no Italian chart placing for Can or other krautrock bands in 1972-76."
+ }
+]

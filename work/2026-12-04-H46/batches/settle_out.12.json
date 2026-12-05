@@ -1,0 +1,445 @@
+[
+ {
+  "pair": 271,
+  "genre": "rkt",
+  "place": "BO",
+  "question": "following",
+  "span": {
+   "from": 2018,
+   "to": null
+  },
+  "rests_on": [
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "One search found no readable page on RKT in Bolivia. I took 2018 from opinion B: RKT spread beyond Argentina in the late 2010s, and I found nothing for 2012."
+ },
+ {
+  "pair": 272,
+  "genre": "kpop",
+  "place": "KZ",
+  "question": "following",
+  "span": {
+   "from": 2006,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Q-pop",
+  "quote": "which helped the popularization of the K-pop music genre in Kazakhstan",
+  "note": "Wikipedia's Q-pop article says the Korean Wave reached Kazakhstan in the mid-2000s and made K-pop popular there. The year 2006 is my reading of 'mid-2000s'. I found nothing for 2000."
+ },
+ {
+  "pair": 275,
+  "genre": "moroccanhiphop",
+  "place": "DZ",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "Both answers say Algerian rappers make Algerian hip hop, not Moroccan hip hop. Opinion B gave a span, but its own reason says the genre is not made there. I did not look for a source."
+ },
+ {
+  "pair": 276,
+  "genre": "ruspostpunk",
+  "place": "PL",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I searched for Belarusian or Russian post-punk bands that moved to Poland. Molchat Doma moved to Los Angeles, not Poland. I found no act based in Poland, but I cannot rule out exile bands in Warsaw."
+ },
+ {
+  "pair": 277,
+  "genre": "futurebass",
+  "place": "KR",
+  "question": "made",
+  "span": {
+   "from": 2015,
+   "to": 2019
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Euphoria_(BTS_song)",
+  "quote": "Musically, it has been described as a song with \"future bass leanings\" by Billboard",
+  "note": "Billboard called BTS's 'Euphoria' (2018) a song with future bass leanings, and it charted on Korea's Gaon chart. 'Leanings' points to a related style, so confidence is low. The years 2015 to 2019 come from the opinions, not from what I read."
+ },
+ {
+  "pair": 277,
+  "genre": "futurebass",
+  "place": "KR",
+  "question": "wide",
+  "span": {
+   "from": 2016,
+   "to": 2019
+  },
+  "rests_on": [
+   "chart"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Euphoria_(BTS_song)",
+  "quote": "Musically, it has been described as a song with \"future bass leanings\" by Billboard",
+  "note": "'Euphoria' (2018) is a Korean act's song with future bass leanings that reached the Gaon chart (Wikipedia chart table). That supports 2018 only, and the song is a related style, not the genre itself. The 2016 start and 2019 end are my estimate within the opinions."
+ },
+ {
+  "pair": 279,
+  "genre": "phonk",
+  "place": "KZ",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Wikipedia's drift phonk section lists producers from Russia, Ukraine, Belarus and other Eastern European countries, with no Kazakh act. A search for Kazakh phonk producers found none I could confirm."
+ },
+ {
+  "pair": 280,
+  "genre": "emorap",
+  "place": "PL",
+  "question": "wide",
+  "span": {
+   "from": 2018,
+   "to": 2020
+  },
+  "rests_on": [
+   "chart"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Come_Over_When_You%27re_Sober,_Pt._2",
+  "quote": "Polish Albums (ZPAV) [61] 19",
+  "note": "Lil Peep's emo rap album 'Come Over When You're Sober, Pt. 2' (2018) reached number 19 on the Polish albums chart. Juice Wrld's 'Lucid Dreams' reached 45 on Poland's ZPAV airplay chart in 2018. The 2020 end comes from genre_years."
+ },
+ {
+  "pair": 282,
+  "genre": "tumbados",
+  "place": "CR",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "A search for Costa Rican corridos tumbados singers found only Mexican acts touring Costa Rica (Junior H, Peso Pluma) and no local act. This means none was found, not that none exists."
+ },
+ {
+  "pair": 283,
+  "genre": "russianhiphop",
+  "place": "KG",
+  "question": "following",
+  "span": {
+   "from": 2005,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Kyrgyzstan",
+  "quote": "Since the 2010s rap music by local artists in both Kyrgyz and Russian has significantly gained popularity",
+  "note": "Wikipedia's music of Kyrgyzstan article says local rap in Kyrgyz and Russian grew popular from the 2010s. The 2005 start is taken from the agreed 'made' answer, on the reasoning that local acts imply an audience. I read nothing for the 1990s."
+ },
+ {
+  "pair": 286,
+  "genre": "rabiz",
+  "place": "TR",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Neither answer nor Wikipedia's rabiz article names an act based in Turkey. Note for the lead: that article cites an Armenpress report that 'Mi Gna' (Super Sako, 2016) became a top hit in Turkey (2017), which may bear on the agreed 'wide = never'. Armenpress blocked the script, so I could not check the report."
+ },
+ {
+  "pair": 286,
+  "genre": "rabiz",
+  "place": "TR",
+  "question": "following",
+  "span": {
+   "from": 2000,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no readable source on rabiz among Armenians in Istanbul. The 2000 start is from opinion B, matching the arrival of migrant workers from Armenia. Istanbul's older Armenian community does not have rabiz as its own tradition."
+ },
+ {
+  "pair": 291,
+  "genre": "ethiozema",
+  "place": "ER",
+  "question": "made",
+  "span": {
+   "from": 550,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Debre_Bizen",
+  "quote": "Debre Bizen was founded in the 1350s by",
+  "note": "Wikipedia dates the Eritrean monastery of Debre Bizen to the 1350s and says it holds Ge'ez manuscripts. The 550 start is taken from genre_years, because the Eritrean highlands were part of Aksum. The page supports the 1350s, not 550."
+ },
+ {
+  "pair": 291,
+  "genre": "ethiozema",
+  "place": "ER",
+  "question": "following",
+  "span": {
+   "from": 550,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Orthodox congregations in Eritrea have heard zema wherever it was sung, so I matched the agreed 'wide' start (550). Opinion B's diaspora congregations are outside Eritrea and do not count. I found no source for this."
+ },
+ {
+  "pair": 292,
+  "genre": "shashmaqam",
+  "place": "TJ",
+  "question": "wide",
+  "span": {
+   "from": 1750,
+   "to": null
+  },
+  "rests_on": [
+   "public performance",
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Shashmaqam",
+  "quote": "In Tajikistan, the local leadership decided that shashmaqom should form a part of the national traditional heritage",
+  "note": "From the mid-1950s Tajikistan adopted shashmaqom as national heritage, and it is still performed in concert and on radio. I know of no break after 1991, so the span stays open. The 1750 start is from the record."
+ },
+ {
+  "pair": 292,
+  "genre": "shashmaqam",
+  "place": "TJ",
+  "question": "following",
+  "span": {
+   "from": 1750,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Ensembles and maqom schools have kept an audience throughout, alongside the wide audience. The 1750 start is from the record and opinion B. I found no source for this."
+ },
+ {
+  "pair": 293,
+  "genre": "pungmul",
+  "place": "KP",
+  "question": "made",
+  "span": {
+   "from": 1700,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_North_Korea",
+  "quote": "North Korean music includes kinds of both folk and classical, courtly music, including genres like sanjo, pansori, and nongak",
+  "note": "Wikipedia's music of North Korea article lists nongak among the country's folk genres. The 1700 start is from the record and opinion A, for village bands in the northern provinces. I found nothing earlier for the north."
+ },
+ {
+  "pair": 293,
+  "genre": "pungmul",
+  "place": "KP",
+  "question": "wide",
+  "span": {
+   "from": 1700,
+   "to": 1945
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_North_Korea",
+  "quote": "North Korean music includes kinds of both folk and classical, courtly music, including genres like sanjo, pansori, and nongak",
+  "note": "Village festival performance in the north is the basis up to 1945. For the years after, I found nothing on broadcast or large public performance, which fits the agreed 'following' from 1946. The years are from the record and opinion A."
+ },
+ {
+  "pair": 297,
+  "genre": "rumba",
+  "place": "PR",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Neither Wikipedia's rumba article nor a Spanish-language search names Puerto Rican rumberos working in Puerto Rico. Puerto Rico's own Afro-Caribbean drum tradition is bomba, a different genre."
+ },
+ {
+  "pair": 297,
+  "genre": "rumba",
+  "place": "PR",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Opinion A's radio play was of ballroom 'rumba', which is the son-based neighbour style, not the street rumba named here. I found no evidence of the street style being broadcast or charting."
+ },
+ {
+  "pair": 297,
+  "genre": "rumba",
+  "place": "PR",
+  "question": "following",
+  "span": {
+   "from": 1960,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "After 1959, Cuban exiles in Puerto Rico are a likely community to have kept it, as opinion A says, but I found no source. I did not accept 1930, because I found nothing for it."
+ },
+ {
+  "pair": 298,
+  "genre": "zapinandjoget",
+  "place": "BN",
+  "question": "made",
+  "span": {
+   "from": 1900,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Brunei",
+  "quote": "or Zapin dance, performed by six men and women, accompanied by instruments that include the",
+  "note": "Wikipedia says Brunei Malays are known for zapin (jipin), played with gambus, dombak and rebana, and its zapin article lists a 'Zapin Brunei' style. The 1900 start is from the record. I found nothing dated earlier."
+ },
+ {
+  "pair": 298,
+  "genre": "zapinandjoget",
+  "place": "BN",
+  "question": "wide",
+  "span": {
+   "from": 1900,
+   "to": null
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Brunei",
+  "quote": "or Joget Baju Putih, performed during numerous festivals",
+  "note": "Joget Baju Putih is performed at many festivals, and Malay folk music is played at feasts and weddings. That meets the public-performance test. The 1900 start is from the record, not from what I read."
+ },
+ {
+  "pair": 298,
+  "genre": "zapinandjoget",
+  "place": "BN",
+  "question": "following",
+  "span": {
+   "from": 1900,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Brunei",
+  "quote": "or Zapin dance, performed by six men and women, accompanied by instruments that include the",
+  "note": "The Malay community has kept zapin, alongside the wide audience. I found nothing to support a following before 1900, so the start matches 'made' (from the record)."
+ },
+ {
+  "pair": 300,
+  "genre": "guangdongmusic",
+  "place": "HK",
+  "question": "made",
+  "span": {
+   "from": 1932,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians",
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/L%C3%BC_Wencheng",
+  "quote": "In 1932, he moved to Hong Kong, where he lived until his death in 1981",
+  "note": "Lü Wencheng, a leading composer and gaohu player of Guangdong music, moved to Hong Kong in 1932 and lived there until 1981. 1932 is the year read on the page."
+ },
+ {
+  "pair": 300,
+  "genre": "guangdongmusic",
+  "place": "HK",
+  "question": "wide",
+  "span": {
+   "from": 1930,
+   "to": 1975
+  },
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no readable source on radio play of Cantonese instrumental music in Hong Kong. The span is from opinion A: from the early 1930s until Cantopop took over in the 1970s."
+ },
+ {
+  "pair": 300,
+  "genre": "guangdongmusic",
+  "place": "HK",
+  "question": "following",
+  "span": {
+   "from": 1975,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Once the wide audience ended, music societies and Chinese orchestras kept a following. The 1975 start follows the 'wide' end, which is from opinion A. I found no source for this."
+ }
+]

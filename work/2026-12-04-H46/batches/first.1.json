@@ -1,0 +1,1970 @@
+[
+ {
+  "pair": 5,
+  "genre": "britbeat",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1964,
+    "to": 1968
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Hep Stars, the Spotnicks and the Phantoms made beat records and Hep Stars topped Swedish charts."
+  },
+  "wide": {
+   "span": {
+    "from": 1964,
+    "to": 1967
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Beatles and Hep Stars hits on Tio i topp and Hep Stars' packed Folkpark tours."
+  },
+  "following": {
+   "span": {
+    "from": 1963,
+    "to": 1970
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Beat clubs and fan scenes lasted before and after the chart peak."
+  }
+ },
+ {
+  "pair": 6,
+  "genre": "britpop",
+  "place": "CA",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "No Canadian act is known as a Britpop act; Canadian bands of the time were grunge or alt-rock."
+  },
+  "wide": {
+   "span": {
+    "from": 1995,
+    "to": 1997
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Oasis and Blur charted and got alt-rock radio play (Much Music, CFNY) in Canada."
+  },
+  "following": {
+   "span": {
+    "from": 1994,
+    "to": 2000
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Britpop club nights and a British-expat and student audience persisted after the peak."
+  }
+ },
+ {
+  "pair": 8,
+  "genre": "britpop",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1995,
+    "to": 1999
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Swedish bands such as Whale and Shanghai-era acts and The Cardigans-adjacent indie pop borrowed the sound, but acts are few."
+  },
+  "wide": {
+   "span": {
+    "from": 1995,
+    "to": 1997
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Oasis and Blur charted in Sweden and had P3 and TV play."
+  },
+  "following": {
+   "span": {
+    "from": 1994,
+    "to": 2003
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Indie clubs and music press kept an audience beyond the peak."
+  }
+ },
+ {
+  "pair": 10,
+  "genre": "finnishmetal",
+  "place": "SE",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Sweden had its own metal scene; Finnish acts were imports there."
+  },
+  "wide": {
+   "span": {
+    "from": 1999,
+    "to": 2008
+   },
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "HIM, Nightwish and Children of Bodom charted in Sweden and filled mid-size halls."
+  },
+  "following": {
+   "span": {
+    "from": 1993,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Metal clubs, festivals like Sweden Rock and a Finnish community kept an audience."
+  }
+ },
+ {
+  "pair": 15,
+  "genre": "glammetal",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1984,
+    "to": 1992
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Swedish glam acts such as Easy Action, Europe and Mercyful-era Candlemass-adjacent Jerusalem Slim; Europe charted worldwide with The Final Countdown."
+  },
+  "wide": {
+   "span": {
+    "from": 1984,
+    "to": 1991
+   },
+   "rests_on": [
+    "chart",
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Bon Jovi, Mötley Crüe and Europe charted and filled arenas; MTV Europe aired the videos."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Rock clubs and a nostalgic scene including Sweden Rock Festival kept it alive."
+  }
+ },
+ {
+  "pair": 19,
+  "genre": "hiphop",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1982,
+    "to": 1986
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Toronto acts such as Maestro Fresh-Wes came a little later; early releases by Michie Mee and the Dream Warriors followed, so early local output was thin."
+  },
+  "wide": {
+   "span": {
+    "from": 1983,
+    "to": 1986
+   },
+   "rests_on": [
+    "broadcast",
+    "chart"
+   ],
+   "confidence": "low",
+   "reason": "Sugarhill Gang and Run-DMC got chart and Much Music-era play, mostly in Toronto and Montreal."
+  },
+  "following": {
+   "span": {
+    "from": 1979,
+    "to": 1990
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Black and Caribbean clubs and radio shows in Toronto and Montreal kept a following."
+  }
+ },
+ {
+  "pair": 21,
+  "genre": "hiphop",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1984,
+    "to": 1987
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "First Swedish rap records appeared mid-1980s, with few acts."
+  },
+  "wide": {
+   "span": {
+    "from": 1983,
+    "to": 1985
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Grandmaster Flash and Break Dance hit Swedish charts briefly, mostly through the 1984 breakdance craze."
+  },
+  "following": {
+   "span": {
+    "from": 1982,
+    "to": 1988
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Breakdance crews and youth clubs in Stockholm and suburbs formed a following."
+  }
+ },
+ {
+  "pair": 25,
+  "genre": "metal",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1978,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Japanese acts Loudness, Earthshaker, Anthem, Bow Wow and Vow Wow released metal; Loudness charted at home and abroad."
+  },
+  "wide": {
+   "span": {
+    "from": 1979,
+    "to": 1991
+   },
+   "rests_on": [
+    "chart",
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Deep Purple and Judas Priest filled the Budokan; Loudness and Bow Wow sold out halls and charted."
+  },
+  "following": {
+   "span": {
+    "from": 1975,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Metal magazines like Burrn!, shops and clubs have kept a lasting fan base."
+  }
+ },
+ {
+  "pair": 32,
+  "genre": "prog",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1972,
+    "to": 1980
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Japanese prog acts like Kenso, Far East Family Band and Foolish released records."
+  },
+  "wide": {
+   "span": {
+    "from": 1972,
+    "to": 1978
+   },
+   "rests_on": [
+    "chart",
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "King Crimson, Yes and ELP filled halls; ELP had chart success in Japan."
+  },
+  "following": {
+   "span": {
+    "from": 1979,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Dedicated fans, record shops and later Japanese prog scene kept it going."
+  }
+ },
+ {
+  "pair": 34,
+  "genre": "psych",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1967,
+    "to": 1971
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Canadian acts like Mandala, Kensington Market, the Poppy Family and The Collectors made psych records."
+  },
+  "wide": {
+   "span": {
+    "from": 1967,
+    "to": 1970
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Jefferson Airplane, Jimi Hendrix and Cream charted and filled halls in Canada."
+  },
+  "following": {
+   "span": {
+    "from": 1966,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Coffee houses, Vancouver and Toronto Yorkville scenes and later revival audiences."
+  }
+ },
+ {
+  "pair": 38,
+  "genre": "punk",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1977,
+    "to": 1982
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Japanese acts like The Stalin, Friction and the Blue Hearts-era scene released punk."
+  },
+  "wide": {
+   "span": {
+    "from": 1980,
+    "to": 1990
+   },
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Sex Pistols and Ramones had only limited audience in the 70s; Blue Hearts charted later."
+  },
+  "following": {
+   "span": {
+    "from": 1976,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Live houses, indie labels and punk fans formed a lasting following."
+  }
+ },
+ {
+  "pair": 40,
+  "genre": "reggae",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1975,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Japanese acts like Mute Beat (dub) and Rankin Taxi and Misty Hawk released reggae."
+  },
+  "wide": {
+   "span": {
+    "from": 1976,
+    "to": 1985
+   },
+   "rests_on": [
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Bob Marley's 1979 Japan tour and Jamaican Sunsplash festival drew big halls."
+  },
+  "following": {
+   "span": {
+    "from": 1972,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Reggae clubs, shops and Japanese sound-system culture established a lasting following."
+  }
+ },
+ {
+  "pair": 44,
+  "genre": "softrock",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1970,
+    "to": 1985
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Gordon Lightfoot, Anne Murray, Bryan Adams, Loverboy and Chilliwack charted at home."
+  },
+  "wide": {
+   "span": {
+    "from": 1970,
+    "to": 1985
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Soft rock was staple on Canadian radio and charts, with Fleetwood Mac and Toto filling arenas."
+  },
+  "following": {
+   "span": {
+    "from": 1986,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Adult-contemporary stations kept soft rock on air."
+  }
+ },
+ {
+  "pair": 47,
+  "genre": "surfmusic",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1965,
+    "to": 1968
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Japanese groups such as The Ventures-inspired Terry and the Tornados and Takeshi Terauchi and the Blue Jeans released surf-style records."
+  },
+  "wide": {
+   "span": {
+    "from": 1965,
+    "to": 1967
+   },
+   "rests_on": [
+    "chart",
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "The Ventures toured Japan from 1962 and filled halls; eleki boom made it broadly heard."
+  },
+  "following": {
+   "span": {
+    "from": 1968,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Fans, revival bands and Terauchi kept a lasting following."
+  }
+ },
+ {
+  "pair": 54,
+  "genre": "tilawa",
+  "place": "PK",
+  "made": {
+   "span": {
+    "from": 1947,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Pakistani qaris recite and compete in tilawa contests; Qari Abdul Basit was heard there but local qaris also."
+  },
+  "wide": {
+   "span": {
+    "from": 1947,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast",
+    "public performance"
+   ],
+   "confidence": "high",
+   "reason": "Radio Pakistan and PTV broadcast tilawa and the adhan daily."
+  },
+  "following": {
+   "span": {
+    "from": 700,
+    "to": 1946
+   },
+   "rests_on": [
+    "community",
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Mosques in the Muslim communities of South Asia held recitation lasting centuries."
+  }
+ },
+ {
+  "pair": 70,
+  "genre": "ottoman",
+  "place": "MK",
+  "made": {
+   "span": {
+    "from": 1450,
+    "to": 1912
+   },
+   "rests_on": [
+    "local musicians",
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Ottoman towns such as Skopje had local musicians in Ottoman-era courts and Sufi lodges."
+  },
+  "wide": {
+   "span": {
+    "from": 1450,
+    "to": 1912
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Performed in Ottoman konaks, lodges and the Mevlevi tekkes of Skopje and Bitola."
+  },
+  "following": {
+   "span": {
+    "from": 1912,
+    "to": 1960
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Turkish and Albanian communities kept it; later weak."
+  }
+ },
+ {
+  "pair": 81,
+  "genre": "thaiclass",
+  "place": "LA",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Laos had its own court music (Lao classical, based on Luang Prabang)."
+  },
+  "wide": {
+   "span": {
+    "from": 1780,
+    "to": 1893
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Siamese rule over Lao lands spread court music; Luang Prabang court absorbed Siamese influence."
+  },
+  "following": {
+   "span": {
+    "from": 1780,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Thai classical heard on Thai TV along border and by Thai community."
+  }
+ },
+ {
+  "pair": 93,
+  "genre": "polka",
+  "place": "GB",
+  "made": {
+   "span": {
+    "from": 1844,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "British bands and sheet music produced polkas from the 1840s, and later Jimmy Shand's Scottish dance bands."
+  },
+  "wide": {
+   "span": {
+    "from": 1844,
+    "to": 1900
+   },
+   "rests_on": [
+    "public performance",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Polkamania in London ballrooms and theatre from 1844; Jullien's concerts."
+  },
+  "following": {
+   "span": {
+    "from": 1901,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Polish and Czech communities and Scottish country dance bands kept it."
+  }
+ },
+ {
+  "pair": 96,
+  "genre": "brass",
+  "place": "TR",
+  "made": {
+   "span": {
+    "from": 1826,
+    "to": 1930
+   },
+   "rests_on": [
+    "local musicians",
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Ottoman military bands (Mızıka-yı Hümayun) with Donizetti Pasha played marches from 1828."
+  },
+  "wide": {
+   "span": {
+    "from": 1828,
+    "to": 1930
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Ottoman and later Republic military bands played publicly daily, with national radio from 1927."
+  },
+  "following": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Municipal and military bands continued on ceremonies."
+  }
+ },
+ {
+  "pair": 99,
+  "genre": "magyarnota",
+  "place": "AT",
+  "made": {
+   "span": {
+    "from": 1867,
+    "to": 1918
+   },
+   "rests_on": [
+    "local musicians",
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Under the Dual Monarchy Vienna had Hungarian Gypsy bands and composers."
+  },
+  "wide": {
+   "span": {
+    "from": 1867,
+    "to": 1918
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Gypsy orchestras played in Vienna cafés and Heurigen; csárdás was in operetta."
+  },
+  "following": {
+   "span": {
+    "from": 1919,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Hungarian community in Vienna and restaurants kept it."
+  }
+ },
+ {
+  "pair": 104,
+  "genre": "impression",
+  "place": "ES",
+  "made": {
+   "span": {
+    "from": 1900,
+    "to": 1930
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "high",
+   "reason": "Spanish composers Albéniz (Iberia), Falla and Turina composed in an impressionist idiom."
+  },
+  "wide": {
+   "span": {
+    "from": 1900,
+    "to": 1925
+   },
+   "rests_on": [
+    "public performance",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Concerts in Madrid and Barcelona by the Sociedad Nacional de Música performed Debussy and Ravel."
+  },
+  "following": {
+   "span": {
+    "from": 1926,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Concert audiences have kept it in the orchestral repertoire."
+  }
+ },
+ {
+  "pair": 113,
+  "genre": "mugham",
+  "place": "IR",
+  "made": {
+   "span": {
+    "from": 1900,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Iran has its own dastgah music; Azeri performers in Iranian Azerbaijan perform related mugham, but recordings are few."
+  },
+  "wide": {
+   "span": {
+    "from": 1920,
+    "to": 1960
+   },
+   "rests_on": [
+    "broadcast",
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Azerbaijani singers toured Iran and Tabriz radio aired Azeri music."
+  },
+  "following": {
+   "span": {
+    "from": 1870,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Iranian Azeris in Tabriz have kept a following for ashiq and mugham."
+  }
+ },
+ {
+  "pair": 122,
+  "genre": "svvisa",
+  "place": "NO",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Norway had its own visa and revue tradition, and Swedish schlagers were imports."
+  },
+  "wide": {
+   "span": {
+    "from": 1935,
+    "to": 1965
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Swedish songs were heard on NRK radio and Taube was popular in Norway."
+  },
+  "following": {
+   "span": {
+    "from": 1925,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Swedes in Norway and Taube fans kept it."
+  }
+ },
+ {
+  "pair": 132,
+  "genre": "morna",
+  "place": "PT",
+  "made": {
+   "span": {
+    "from": 1950,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Cape Verdean artists in Lisbon, such as Bana and Tito Paris, made morna records in Portugal."
+  },
+  "wide": {
+   "span": {
+    "from": 1990,
+    "to": 2005
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Cesária Évora had hit records and filled Lisbon halls and radio play."
+  },
+  "following": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Large Cape Verdean community in Lisbon kept morna in clubs and bars."
+  }
+ },
+ {
+  "pair": 141,
+  "genre": "porro",
+  "place": "VE",
+  "made": {
+   "span": {
+    "from": 1945,
+    "to": 1960
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Venezuelan orchestras recorded porro, though no distinct acts are cited."
+  },
+  "wide": {
+   "span": {
+    "from": 1950,
+    "to": 1960
+   },
+   "rests_on": [
+    "broadcast",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Lucho Bermúdez and Pacho Galán records were played in Venezuela on radio."
+  },
+  "following": {
+   "span": {
+    "from": 1940,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Colombian community and dance halls kept it."
+  }
+ },
+ {
+  "pair": 153,
+  "genre": "rocknroll",
+  "place": "MX",
+  "made": {
+   "span": {
+    "from": 1956,
+    "to": 1962
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Mexican acts like Los Teen Tops, Los Locos del Ritmo and Enrique Guzmán made Spanish-language rock and roll covers and charted."
+  },
+  "wide": {
+   "span": {
+    "from": 1956,
+    "to": 1962
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Bill Haley and Elvis hits and Spanish-language covers were heard on radio and in film."
+  },
+  "following": {
+   "span": {
+    "from": 1963,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Revival and rockabilly groups kept a following."
+  }
+ },
+ {
+  "pair": 160,
+  "genre": "filmi",
+  "place": "AZ",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Azerbaijani acts did not release filmi; Soviet Azerbaijani music was different."
+  },
+  "wide": {
+   "span": {
+    "from": 1955,
+    "to": 1991
+   },
+   "rests_on": [
+    "public performance",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Indian films such as Awaara and Disco Dancer were shown widely in the USSR, including Baku, filling cinemas."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Bollywood film songs have kept fans through TV."
+  }
+ },
+ {
+  "pair": 174,
+  "genre": "blues",
+  "place": "DK",
+  "made": {
+   "span": {
+    "from": 1965,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Danish blues acts such as Delta Blues Band made blues records."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "low",
+   "reason": "Early blues did not reach chart or broadcast bar in Denmark."
+  },
+  "following": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "American Folk Blues Festival toured Denmark and Copenhagen blues clubs formed."
+  }
+ },
+ {
+  "pair": 180,
+  "genre": "lukthung",
+  "place": "LA",
+  "made": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Lao acts recorded luk thung-style songs; lam luang is a related genre."
+  },
+  "wide": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Thai TV and radio heard across the border in Vientiane."
+  },
+  "following": {
+   "span": {
+    "from": 1964,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Thai luk thung listened to by Lao audiences on border."
+  }
+ },
+ {
+  "pair": 182,
+  "genre": "liedermacher",
+  "place": "AT",
+  "made": {
+   "span": {
+    "from": 1968,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Austrian acts such as Georg Danzer, Wolfgang Ambros, Ludwig Hirsch and STS made Austropop songs."
+  },
+  "wide": {
+   "span": {
+    "from": 1970,
+    "to": 1985
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Reinhard Mey, Wolf Biermann and Austrian Liedermacher were broadcast on ORF and filled halls."
+  },
+  "following": {
+   "span": {
+    "from": 1964,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Kleinkunst venues and festivals kept it."
+  }
+ },
+ {
+  "pair": 183,
+  "genre": "argfolk",
+  "place": "UY",
+  "made": {
+   "span": {
+    "from": 1950,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Uruguayan folk acts played chacarera and zamba alongside local styles."
+  },
+  "wide": {
+   "span": {
+    "from": 1955,
+    "to": 1975
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Atahualpa Yupanqui and Los Chalchaleros toured Uruguay and were heard on radio."
+  },
+  "following": {
+   "span": {
+    "from": 1976,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Peñas and folk clubs kept it."
+  }
+ },
+ {
+  "pair": 190,
+  "genre": "contemporarychrist",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1972,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Canadian acts like Steve Bell, Ginny Owens and later Hillsong-era artists made CCM releases."
+  },
+  "wide": {
+   "span": {
+    "from": 1996,
+    "to": 2005
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Michael W. Smith and Amy Grant had some Canadian airplay."
+  },
+  "following": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Churches, festivals such as Ichthus, and Christian radio kept a lasting following."
+  }
+ },
+ {
+  "pair": 195,
+  "genre": "krautrock",
+  "place": "IT",
+  "made": {
+   "span": {
+    "from": 1971,
+    "to": 1978
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Italian prog scene overlapped with Krautrock, with few comparable acts."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "low",
+   "reason": "Krautrock did not reach Italian charts."
+  },
+  "following": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Italian fans and shops kept Can and Kraftwerk records."
+  }
+ },
+ {
+  "pair": 198,
+  "genre": "hiphop",
+  "place": "BE",
+  "made": {
+   "span": {
+    "from": 1984,
+    "to": 1988
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Belgian acts released hip hop, such as Benny B in 1989."
+  },
+  "wide": {
+   "span": {
+    "from": 1983,
+    "to": 1985
+   },
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "low",
+   "reason": "Sugarhill Gang and Grandmaster Flash charted briefly, and break dance craze occurred."
+  },
+  "following": {
+   "span": {
+    "from": 1982,
+    "to": 1990
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Breakdance crews and clubs in Brussels and Antwerp."
+  }
+ },
+ {
+  "pair": 199,
+  "genre": "bluegrass",
+  "place": "CZ",
+  "made": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Czech bluegrass bands like Poutníci, Greenhorns and Zelenáči recorded."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Bluegrass was not national chart or radio material though trampská music resembled it."
+  },
+  "following": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community",
+    "public performance"
+   ],
+   "confidence": "high",
+   "reason": "The Banjo Jamboree festival in Prague, started 1970s, and country festival Porta brought a lasting audience."
+  }
+ },
+ {
+  "pair": 201,
+  "genre": "synthpop",
+  "place": "PH",
+  "made": {
+   "span": {
+    "from": 1982,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Filipino acts made new wave records, with few acts known."
+  },
+  "wide": {
+   "span": {
+    "from": 1980,
+    "to": 1986
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Radio in Manila played Duran Duran and Human League, and acts filled halls."
+  },
+  "following": {
+   "span": {
+    "from": 1979,
+    "to": 1990
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "New wave clubs and discos."
+  }
+ },
+ {
+  "pair": 205,
+  "genre": "campusfolksong",
+  "place": "MY",
+  "made": {
+   "span": {
+    "from": 1979,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Malaysian Chinese singers made Mandarin campus songs."
+  },
+  "wide": {
+   "span": {
+    "from": 1978,
+    "to": 1985
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Taiwanese campus songs were widely broadcast on Mandarin radio and cassettes in Malaysia."
+  },
+  "following": {
+   "span": {
+    "from": 1977,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Chinese-educated Malaysians kept the songs alive."
+  }
+ },
+ {
+  "pair": 211,
+  "genre": "yugoslavrock",
+  "place": "ME",
+  "made": {
+   "span": {
+    "from": 1975,
+    "to": 1991
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Montenegrin acts such as Dah and Perper from Titograd made rock records."
+  },
+  "wide": {
+   "span": {
+    "from": 1974,
+    "to": 1991
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Bijelo Dugme, Riblja Čorba and Azra played Montenegro and Yugoslav radio."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Fans and nostalgia kept it."
+  }
+ },
+ {
+  "pair": 226,
+  "genre": "popcorn",
+  "place": "MD",
+  "made": {
+   "span": {
+    "from": 2009,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Moldovan acts like Gliță and O-Zone-era acts made Romanian-language dance-pop."
+  },
+  "wide": {
+   "span": {
+    "from": 2009,
+    "to": 2015
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Romanian hits by Inna and Alexandra Stan got airplay in Moldova."
+  },
+  "following": {
+   "span": {
+    "from": 2016,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Romanian-speaking audience continued."
+  }
+ },
+ {
+  "pair": 227,
+  "genre": "pimba",
+  "place": "LU",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Not made in Luxembourg."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "low",
+   "reason": "Luxembourg's charts were not pimba."
+  },
+  "following": {
+   "span": {
+    "from": 1985,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Large Portuguese community of Luxembourg kept pimba at festas and local radio."
+  }
+ },
+ {
+  "pair": 229,
+  "genre": "grunge",
+  "place": "BR",
+  "made": {
+   "span": {
+    "from": 1992,
+    "to": 1999
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Brazilian groups like Raimundos and Pitty were later; some 1990s acts made it."
+  },
+  "wide": {
+   "span": {
+    "from": 1992,
+    "to": 1996
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Nirvana and Pearl Jam got MTV Brasil airplay and Rock in Rio crowds."
+  },
+  "following": {
+   "span": {
+    "from": 1991,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Rock clubs sustained it."
+  }
+ },
+ {
+  "pair": 230,
+  "genre": "banda",
+  "place": "SV",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Salvadoran acts did not make banda sinaloense."
+  },
+  "wide": {
+   "span": {
+    "from": 1995,
+    "to": 2026
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Mexican banda groups tour and get radio play in El Salvador."
+  },
+  "following": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Salvadoran community in the US and Mexican clubs."
+  }
+ },
+ {
+  "pair": 242,
+  "genre": "kapuka",
+  "place": "TZ",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Tanzania had its own Bongo Flava."
+  },
+  "wide": {
+   "span": {
+    "from": 2002,
+    "to": 2008
+   },
+   "rests_on": [
+    "broadcast",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Kenyan kapuka hits were played on Tanzanian radio."
+  },
+  "following": {
+   "span": {
+    "from": 2000,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Some audience in clubs."
+  }
+ },
+ {
+  "pair": 244,
+  "genre": "afgospel",
+  "place": "ZM",
+  "made": {
+   "span": {
+    "from": 1995,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Zambian gospel acts recorded southern African-style choir gospel."
+  },
+  "wide": {
+   "span": {
+    "from": 1995,
+    "to": 2020
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "South African gospel acts such as Rebecca Malope were heard on Zambian radio and TV."
+  },
+  "following": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Churches kept it."
+  }
+ },
+ {
+  "pair": 250,
+  "genre": "bigbeat",
+  "place": "NO",
+  "made": {
+   "span": {
+    "from": 1998,
+    "to": 2003
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Norwegian acts occasionally released breakbeat."
+  },
+  "wide": {
+   "span": {
+    "from": 1997,
+    "to": 2000
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Chemical Brothers, Fatboy Slim and Prodigy charted and played festivals like Quart."
+  },
+  "following": {
+   "span": {
+    "from": 1996,
+    "to": 2005
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Club nights."
+  }
+ },
+ {
+  "pair": 257,
+  "genre": "countrypop",
+  "place": "NZ",
+  "made": {
+   "span": {
+    "from": 1996,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "NZ country pop acts such as Kaylee Bell recorded country."
+  },
+  "wide": {
+   "span": {
+    "from": 1996,
+    "to": 2012
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Shania Twain, Faith Hill and Taylor Swift charted in NZ."
+  },
+  "following": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Gold Guitars and Gore festival."
+  }
+ },
+ {
+  "pair": 265,
+  "genre": "lofihiphop",
+  "place": "CO",
+  "made": {
+   "span": {
+    "from": 2017,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Colombian producers published lo-fi beats on streaming."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Mostly streaming, not on national charts."
+  },
+  "following": {
+   "span": {
+    "from": 2017,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "YouTube and Spotify playlist audience."
+  }
+ },
+ {
+  "pair": 283,
+  "genre": "russianhiphop",
+  "place": "KG",
+  "made": {
+   "span": {
+    "from": 2005,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Kyrgyz rap acts like Ottan and Kyrgyz rappers rapped in Kyrgyz and Russian."
+  },
+  "wide": {
+   "span": {
+    "from": 2015,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Russian rap heard widely by streaming; unsure of broadcast."
+  },
+  "following": {
+   "span": {
+    "from": 2010,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Russian-speaking youth followed it."
+  }
+ },
+ {
+  "pair": 290,
+  "genre": "chinesehiphop",
+  "place": "TW",
+  "made": {
+   "span": {
+    "from": 2000,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Taiwanese acts like MC HotDog, Jolin and Dwagie rap in Mandarin."
+  },
+  "wide": {
+   "span": {
+    "from": 2017,
+    "to": 2026
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "The Rap of China (2017) was heard by Taiwanese; Taiwan's own show Hip Hop show."
+  },
+  "following": {
+   "span": {
+    "from": 2000,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Fans kept it."
+  }
+ },
+ {
+  "pair": 295,
+  "genre": "longsong",
+  "place": "CN",
+  "made": {
+   "span": {
+    "from": 1200,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Inner Mongolia Mongols perform urtiin duu; Inner Mongolian singers record."
+  },
+  "wide": {
+   "span": {
+    "from": 1950,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast",
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Inner Mongolia radio broadcast it and the Ulanhu art troupe."
+  },
+  "following": {
+   "span": {
+    "from": 1200,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Mongol communities in Inner Mongolia kept the tradition."
+  }
+ }
+]

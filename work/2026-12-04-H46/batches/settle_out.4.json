@@ -1,0 +1,582 @@
+[
+ {
+  "pair": 99,
+  "genre": "magyarnota",
+  "place": "AT",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no readable page naming musicians based in present-day Austria who composed or recorded nóta; the Gypsy bands heard in Vienna were largely Hungarian. Searched English and German Wikipedia and the Vienna history wiki without a usable source."
+ },
+ {
+  "pair": 99,
+  "genre": "magyarnota",
+  "place": "AT",
+  "question": "wide",
+  "span": {
+   "from": 1867,
+   "to": 1918
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Hungarian Gypsy bands playing in Viennese cafés and the Prater under the Dual Monarchy is what I know but could not quote; the Vienna history wiki only shows a Hungarian wine house (Czarda) built in the Prater in 1872 without naming its music. Years 1867 to 1918 are taken from opinion a (the Dual Monarchy)."
+ },
+ {
+  "pair": 99,
+  "genre": "magyarnota",
+  "place": "AT",
+  "question": "following",
+  "span": {
+   "from": 1867,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Hungarians in Vienna and, from 1921, in Burgenland are a plausible lasting audience, but I found no page saying they kept nóta. The start year 1867 matches the wide span and is from opinion a, not from a source."
+ },
+ {
+  "pair": 100,
+  "genre": "roma",
+  "place": "HU",
+  "question": "wide",
+  "span": {
+   "from": 1800,
+   "to": null
+  },
+  "rests_on": [
+   "public performance",
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Romani_music",
+  "quote": "In the early 19th century, Romani musicians came to the forefront of national music.",
+  "note": "The page says Romani musicians came to the forefront of Hungary's national music in the early 19th century. I left the end open: opinion a's 1990 end is not supported by anything I read, and the same page says the Rajkó Orchestra has performed in Budapest since 1952; whether it still meets the wide bar today is not verified."
+ },
+ {
+  "pair": 100,
+  "genre": "roma",
+  "place": "HU",
+  "question": "following",
+  "span": {
+   "from": 1700,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Romani_music",
+  "quote": "the other, rendered for Romani audiences (typically sung in Romani)",
+  "note": "The page describes Romani music played among Romani audiences, alongside the music played for outsiders, which is a lasting community audience. The start year 1700 is taken from the agreed 'made' answer and opinion a; the page gives no date."
+ },
+ {
+  "pair": 101,
+  "genre": "ngoma",
+  "place": "MW",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Malawi has its own named drum-and-dance traditions (Gule Wamkulu, Malipenga, Mganda), and Beni, a brass-band genre that borrowed the word ngoma, is recorded in Nyasaland from about 1918. Under the scope given (Tanzanian and coastal Kenyan ngoma, not band genres that borrowed the word), these are neighbours, so I cannot say the genre itself was made there."
+ },
+ {
+  "pair": 101,
+  "genre": "ngoma",
+  "place": "MW",
+  "question": "following",
+  "span": "unsure",
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no source describing a Malawian audience or a community from abroad keeping Tanzanian or coastal Kenyan ngoma specifically; the drum dances I found in Malawi (Malipenga, Beni) are neighbouring genres."
+ },
+ {
+  "pair": 102,
+  "genre": "klezmer",
+  "place": "BY",
+  "question": "made",
+  "span": {
+   "from": 1750,
+   "to": 1941
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Klezmer",
+  "quote": "In Galicia, and Belarus, the smaller string ensemble with cimbalom remained the norm into the twentieth century.",
+  "note": "The Klezmer article says klezmer string ensembles with cimbalom remained the norm in Belarus into the 20th century. The start year 1750 is taken from opinion a. I end the span in 1941 (the German occupation and the Holocaust) because I found no source naming post-1990 Belarusian klezmer groups. A Jewish News article on klezmer in Minsk refused scripts."
+ },
+ {
+  "pair": 102,
+  "genre": "klezmer",
+  "place": "BY",
+  "question": "wide",
+  "span": {
+   "from": 1750,
+   "to": 1941
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Before recording, klezmorim played at weddings and fairs in towns where Jews were often a large share of the population. That is what I know; I found no page I could quote. The years are taken from the 'made' span (opinion a's start); confidence is low because the public was mainly Jewish."
+ },
+ {
+  "pair": 102,
+  "genre": "klezmer",
+  "place": "BY",
+  "question": "following",
+  "span": {
+   "from": 1750,
+   "to": 1941
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "The Jewish community kept klezmer until 1941. I found no readable source for a lasting revival audience after 1945 or 1990, so I did not extend the span; the start year comes from opinion a."
+ },
+ {
+  "pair": 103,
+  "genre": "napoletana",
+  "place": "AR",
+  "question": "made",
+  "span": {
+   "from": 1900,
+   "to": 1960
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found research titles on Neapolitan song in Buenos Aires, such as Ana Cara's 'Napoli in Buenos Aires', but no readable text naming Argentine recordings, so the years 1900 to 1960 are taken from opinion a. Confidence is low because I cannot name the acts."
+ },
+ {
+  "pair": 103,
+  "genre": "napoletana",
+  "place": "AR",
+  "question": "following",
+  "span": {
+   "from": 1880,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "Spanish and English Wikipedia confirm the large southern Italian and Neapolitan immigration from about 1880, but do not say that this community kept Neapolitan song, so I give no quote. The year 1880 matches the record and opinion a."
+ },
+ {
+  "pair": 104,
+  "genre": "impression",
+  "place": "ES",
+  "question": "wide",
+  "span": {
+   "from": 1916,
+   "to": 1925
+  },
+  "rests_on": [
+   "public performance",
+   "halls"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Nights_in_the_Gardens_of_Spain",
+  "quote": "The first performance was given on April 9, 1916, at Madrid's Teatro Real, with the Orquesta Sinfónica de Madrid",
+  "note": "Falla's Noches en los jardines de España had its premiere at Madrid's Teatro Real in 1916 with the Orquesta Sinfónica de Madrid. Earlier Spanish performances are likely, but I did not read a date for them, so the span starts in 1916; the end year 1925 is the genre's end."
+ },
+ {
+  "pair": 104,
+  "genre": "impression",
+  "place": "ES",
+  "question": "following",
+  "span": {
+   "from": 1916,
+   "to": null
+  },
+  "rests_on": [
+   "halls",
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Nights_in_the_Gardens_of_Spain",
+  "quote": "The first performance was given on April 9, 1916, at Madrid's Teatro Real, with the Orquesta Sinfónica de Madrid",
+  "note": "The same 1916 premiere starts a concert audience, and the orchestral repertoire still keeps Falla. That the audience lasted after 1925 is from what I know, not from the quote."
+ },
+ {
+  "pair": 105,
+  "genre": "kuy",
+  "place": "CN",
+  "question": "made",
+  "span": {
+   "from": 1800,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://sandbox.irci.jp/rdb/item/7747",
+  "quote": "The article discusses three schools of kyui performance art of Kazakhs living in China",
+  "note": "The IRCI record of an article by Maulet Ardabi discusses three schools of küy performance among Kazakhs living in China. The start year 1800 is taken from the record and opinion a; the source gives no date."
+ },
+ {
+  "pair": 105,
+  "genre": "kuy",
+  "place": "CN",
+  "question": "wide",
+  "span": "never",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I looked for national broadcast, chart or large-hall exposure of küy across China and found only sources about the Kazakh community in Xinjiang. Küy appears to stay a minority-community music, but I did not prove that it is absent from national media."
+ },
+ {
+  "pair": 106,
+  "genre": "persian",
+  "place": "TJ",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Tajikistan",
+  "quote": "The classical music is shashmaqam, which is also distinctive in Uzbekistan.",
+  "note": "Tajikistan's classical tradition is shashmaqam, a related but different system. I found no Tajik musicians performing Iranian dastgah; the maqom tradition is a neighbour and does not count."
+ },
+ {
+  "pair": 106,
+  "genre": "persian",
+  "place": "TJ",
+  "question": "wide",
+  "span": "never",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I looked for regular Tajik national broadcasts or large-hall audiences for Iranian dastgah and found none. Tajik national media favour shashmaqam and Tajik song."
+ },
+ {
+  "pair": 106,
+  "genre": "persian",
+  "place": "TJ",
+  "question": "following",
+  "span": "unsure",
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Persian-speaking Tajiks listen to Iranian popular music, but I found no source for a lasting specialist audience for dastgah in particular, before or after 1991."
+ },
+ {
+  "pair": 107,
+  "genre": "throat",
+  "place": "MN",
+  "question": "wide",
+  "span": {
+   "from": 1921,
+   "to": null
+  },
+  "rests_on": [
+   "public performance",
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": "https://ich.unesco.org/en/RL/mongolian-traditional-art-of-khoomei-00396",
+  "quote": "Khöömei is performed by Mongolian nomads in a variety of social occasions, from grand state ceremonies to festive household events.",
+  "note": "UNESCO says khöömei is performed on occasions from grand state ceremonies to festive household events. The quote gives no date, so the start year 1921 (the state period of ensembles and radio) is taken from opinion b. The art came from western Mongolia, so whether it reached the whole country earlier is unverified."
+ },
+ {
+  "pair": 107,
+  "genre": "throat",
+  "place": "MN",
+  "question": "following",
+  "span": {
+   "from": 1800,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://ich.unesco.org/en/RL/mongolian-traditional-art-of-khoomei-00396",
+  "quote": "Khöömei is also sung during herding, and inside the yurt to lull babies to sleep.",
+  "note": "UNESCO describes khöömei sung by herders and at home, which is a lasting audience below the national bar. The start year 1800 is taken from the record; the source gives no date."
+ },
+ {
+  "pair": 108,
+  "genre": "akyn",
+  "place": "KG",
+  "question": "made",
+  "span": {
+   "from": 1800,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Kyrgyzstan",
+  "quote": "Travelling musicians and shamans called manaschi are popular for their singing and komuz-playing.",
+  "note": "Manaschi, travelling singers of the Manas epic, are a long-standing Kyrgyz tradition, and Toktogul Satylganov (1864 to 1933) was a Kyrgyz akyn. The tradition is older than 1800, but no source I read gives an earlier date, so 1800 is taken from the record and opinion a."
+ },
+ {
+  "pair": 108,
+  "genre": "akyn",
+  "place": "KG",
+  "question": "wide",
+  "span": {
+   "from": 1800,
+   "to": null
+  },
+  "rests_on": [
+   "public performance",
+   "broadcast"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Kyrgyzstan",
+  "quote": "Travelling musicians and shamans called manaschi are popular for their singing and komuz-playing.",
+  "note": "Before recording, manaschi and akyns performed in public, and the page describes them as popular. As for 'made', the start year 1800 is from the record and opinion a, not from a source."
+ },
+ {
+  "pair": 108,
+  "genre": "akyn",
+  "place": "KG",
+  "question": "following",
+  "span": {
+   "from": 1800,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Kyrgyzstan",
+  "quote": "Travelling musicians and shamans called manaschi are popular for their singing and komuz-playing.",
+  "note": "Village and festival audiences have kept the art alongside its national stage. The start year 1800 is from the record and opinion a."
+ },
+ {
+  "pair": 109,
+  "genre": "baul",
+  "place": "IN",
+  "question": "made",
+  "span": {
+   "from": 1700,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Baul",
+  "quote": "Baul singers performing Santiniketan, West Bengal, India",
+  "note": "Bauls are documented in West Bengal, for example at Santiniketan. The page gives no start date for West Bengal Bauls, so 1700 is the genre's start year and opinion b's answer; the region was part of undivided Bengal."
+ },
+ {
+  "pair": 109,
+  "genre": "baul",
+  "place": "IN",
+  "question": "wide",
+  "span": {
+   "from": 1930,
+   "to": null
+  },
+  "rests_on": [
+   "public performance",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Baul",
+  "quote": "a big yearly gathering called Jaydeb Mela, taking place in Januari in Kenduli, near Bolpur",
+  "note": "The Jaydeb Mela at Kenduli draws Bauls and followers in large numbers. The start year 1930 is taken from opinion a (Tagore's talks and All India Radio Calcutta) and is not dated by the quote. Confidence is low because the audience is mostly Bengal rather than all of India."
+ },
+ {
+  "pair": 110,
+  "genre": "peking",
+  "place": "HK",
+  "question": "made",
+  "span": {
+   "from": 1950,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://zh.wikipedia.org/wiki/京剧",
+  "quote": "1950年代，大批中國大陸難民南下香港，並帶着京劇文化到香港",
+  "note": "Chinese Wikipedia says that in the 1950s many mainland refugees brought Peking opera to Hong Kong; the same page says Yu Zhanyuan opened a Peking opera school there in the 1960s. I did not verify that Hong Kong performers have continued after 1970, the year the page says the school's troupe disbanded."
+ },
+ {
+  "pair": 110,
+  "genre": "peking",
+  "place": "HK",
+  "question": "following",
+  "span": {
+   "from": 1920,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Mandarin-speaking residents and amateur opera societies are a plausible lasting audience, and the agreed answer places Mei Lanfang's visits in the 1920s. I found no readable source for the start, so 1920 is taken from opinion b."
+ },
+ {
+  "pair": 111,
+  "genre": "shokaandgunka",
+  "place": "TW",
+  "question": "made",
+  "span": {
+   "from": 1920,
+   "to": 1945
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://zh.wikipedia.org/wiki/雨夜花",
+  "quote": "1938年日本人將這首歌曲改為鼓勵台灣人民響應「聖戰」",
+  "note": "The 雨夜花 page says that in 1938 the Japanese turned this Taiwanese song into a march urging Taiwanese to support the war, so a Taiwanese tune became a gunka. That the song's composer was Taiwanese comes from the page subject and my own knowledge. I found no Taiwanese composers of school shōka, so the years 1920 to 1945 are from opinion b."
+ },
+ {
+  "pair": 112,
+  "genre": "spirituals",
+  "place": "GB",
+  "question": "made",
+  "span": {
+   "from": 1956,
+   "to": null
+  },
+  "rests_on": [
+   "chart"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Lonnie_Donegan",
+  "quote": "rising to prominence with a hit recording of the American folk song \"Rock Island Line\"",
+  "note": "Lonnie Donegan, a British singer, had a hit in 1956 with Rock Island Line, a song first recorded from a prison work gang (my knowledge, not on this page). His records are skiffle, a neighbouring style, so confidence is low. I found no British acts recording spirituals as such."
+ },
+ {
+  "pair": 112,
+  "genre": "spirituals",
+  "place": "GB",
+  "question": "wide",
+  "span": {
+   "from": 1873,
+   "to": 1940
+  },
+  "rests_on": [
+   "halls",
+   "public performance"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Fisk_Jubilee_Singers",
+  "quote": "In a tour of Great Britain and Europe in 1873, the group, by then with 11 members, performed",
+  "note": "The Fisk Jubilee Singers toured Great Britain in 1873, sang for Queen Victoria and returned until 1878. The end year 1940 is taken from opinion a (Paul Robeson's British concerts in the 1930s), which I did not read."
+ },
+ {
+  "pair": 112,
+  "genre": "spirituals",
+  "place": "GB",
+  "question": "following",
+  "span": {
+   "from": 1873,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "After the 1873 tours, later jubilee troupes and, after the war, Black British churches and choirs kept an audience. That is what I know; I found no page I could quote for the continuity, and the start year follows the tours."
+ },
+ {
+  "pair": 113,
+  "genre": "mugham",
+  "place": "IR",
+  "question": "made",
+  "span": {
+   "from": 1870,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Mugham",
+  "quote": "Such events held in Azerbaijan were attended by khanendes from Karabakh, Baku and Tabriz",
+  "note": "The Mugham article says 19th-century mugham gatherings were attended by khanendes (singers) from Tabriz, so singers from Iran performed it. The start year 1870 is taken from the record and opinion b; the page says only '19th century'."
+ },
+ {
+  "pair": 113,
+  "genre": "mugham",
+  "place": "IR",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no source on national Iranian broadcast or large-hall audiences for Azerbaijani mugham, as distinct from Persian dastgah."
+ },
+ {
+  "pair": 113,
+  "genre": "mugham",
+  "place": "IR",
+  "question": "following",
+  "span": {
+   "from": 1870,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Mugham",
+  "quote": "Such events held in Azerbaijan were attended by khanendes from Karabakh, Baku and Tabriz",
+  "note": "Tabriz khanendes taking part in 19th-century mugham gatherings points to an Iranian Azerbaijani audience that has lasted. The start year 1870 is from the record and opinion b."
+ }
+]

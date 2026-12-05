@@ -1,0 +1,1880 @@
+[
+ {
+  "pair": 12,
+  "genre": "garage",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1965,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Swedish garage bands cut singles in the 1960s and the Hellacopters, Union Carbide Productions and Mando Diao revived the sound from the 1990s."
+  },
+  "wide": {
+   "span": {
+    "from": 2000,
+    "to": 2008
+   },
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "The Hives and Mando Diao had Swedish chart hits and The Hellacopters reached the album chart in the garage-rock revival."
+  },
+  "following": {
+   "span": {
+    "from": 1965,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "A lasting scene of garage and psych collectors, small clubs and labels followed the 1960s bands through to the revival."
+  }
+ },
+ {
+  "pair": 16,
+  "genre": "glamrock",
+  "place": "SE",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Swedish glam acts with certainty, though imitators of Slade and Sweet likely existed."
+  },
+  "wide": {
+   "span": {
+    "from": 1971,
+    "to": 1976
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "T. Rex, Slade, Sweet and Gary Glitter had hits on Swedish charts and Tio i Topp."
+  },
+  "following": {
+   "span": {
+    "from": 1977,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Glam and glam-metal fans kept the sound alive in clubs after the chart run ended."
+  }
+ },
+ {
+  "pair": 20,
+  "genre": "hiphop",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1983,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Tokyo acts such as the Tinnie Punx circle of Fujiwara Hiroshi and Takagi Kan and Itaku-style rappers released records from the mid-1980s."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "No old-school hip hop record was a national hit in Japan before 1986, though the 1983 Wild Style tour got press attention."
+  },
+  "following": {
+   "span": {
+    "from": 1983,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Harajuku break dancers and Tokyo DJs formed a lasting scene after the Wild Style tour."
+  }
+ },
+ {
+  "pair": 23,
+  "genre": "kpop",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 2020,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Japan-based K-pop-trained groups such as NiziU and JO1 charted on Oricon, while earlier Japanese K-pop acts were few."
+  },
+  "wide": {
+   "span": {
+    "from": 2002,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "BoA topped Oricon from 2002 and Kara, Girls' Generation, TVXQ, BTS and Twice charted and filled Tokyo Dome."
+  },
+  "following": {
+   "span": {
+    "from": 1999,
+    "to": 2001
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Before BoA, a Korean-resident community and early fans formed a small audience, but I know little detail."
+  }
+ },
+ {
+  "pair": 26,
+  "genre": "metal",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1978,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Sweden produced Heavy Load, Candlemass, Europe, Bathory and Yngwie Malmsteen, with Europe's The Final Countdown topping charts in 1986."
+  },
+  "wide": {
+   "span": {
+    "from": 1983,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Europe, Iron Maiden, Metallica and later Sabaton and Ghost charted and filled halls and stadiums in Sweden."
+  },
+  "following": {
+   "span": {
+    "from": 1975,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Metal clubs, record shops and festivals like Sweden Rock sustained the audience under the mainstream."
+  }
+ },
+ {
+  "pair": 31,
+  "genre": "prog",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Rush, Saga, FM, Max Webster, Klaatu, Harmonium and Maneige all released progressive rock records."
+  },
+  "wide": {
+   "span": {
+    "from": 1975,
+    "to": 1990
+   },
+   "rests_on": [
+    "chart",
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Rush and Saga charted in Canada, Rush filled arenas, and Harmonium was a Quebec hit."
+  },
+  "following": {
+   "span": {
+    "from": 1969,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "A prog fan base stayed loyal after the wide years, through reissues, tours and festivals."
+  }
+ },
+ {
+  "pair": 48,
+  "genre": "thrash",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1983,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Exciter, Razor, Voivod, Sacrifice and Annihilator released thrash records from Ontario and Quebec."
+  },
+  "wide": {
+   "span": {
+    "from": 1988,
+    "to": null
+   },
+   "rests_on": [
+    "halls",
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Metallica, Slayer and Megadeth filled Canadian arenas and Metallica's 1991 album topped the Canadian chart, with MuchMusic's metal show."
+  },
+  "following": {
+   "span": {
+    "from": 1983,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Local clubs, tape traders and scenes in Toronto and Montreal supported thrash beneath the arena level."
+  }
+ },
+ {
+  "pair": 50,
+  "genre": "thrash",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1985,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Swedish thrash and extreme bands such as Merciless and Hypocrisy released records from the mid-1980s."
+  },
+  "wide": {
+   "span": {
+    "from": 1988,
+    "to": null
+   },
+   "rests_on": [
+    "halls",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Metallica and Slayer toured Sweden to large halls and Metallica charted at home from the late 1980s."
+  },
+  "following": {
+   "span": {
+    "from": 1984,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "A tape-trading and club scene preceded and outlasted the wide period."
+  }
+ },
+ {
+  "pair": 51,
+  "genre": "hymns",
+  "place": "JM",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "I do not know of Jamaican hymn composers well enough to date local composition."
+  },
+  "wide": {
+   "span": {
+    "from": 1754,
+    "to": null
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Moravian, Methodist, Baptist and Anglican congregations sang hymns in church from the 1750s onwards."
+  },
+  "following": {
+   "span": {
+    "from": 1530,
+    "to": 1753
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Earlier Protestant settlers may have kept hymns in small congregations before the Moravian mission, but I have no named source."
+  }
+ },
+ {
+  "pair": 53,
+  "genre": "mbira",
+  "place": "MZ",
+  "made": {
+   "span": {
+    "from": 1400,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Ndau, Manyika and Nyungwe people in Manica, Sofala and Tete have played mbira in spirit ceremonies."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Ritual performances were communal but I cannot say how widely they reached across Mozambique."
+  },
+  "following": {
+   "span": {
+    "from": 1400,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Shona-related communities near the Zimbabwe border kept mbira ritual playing alive."
+  }
+ },
+ {
+  "pair": 62,
+  "genre": "vedic",
+  "place": "PK",
+  "made": {
+   "span": {
+    "from": -1500,
+    "to": -500
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "The Rigveda was composed and recited by priests in the Punjab and Indus region, now mostly in Pakistan."
+  },
+  "wide": {
+   "span": {
+    "from": -1200,
+    "to": -500
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Vedic sacrifices were public ritual performances in the Punjab, though evidence is only textual."
+  },
+  "following": {
+   "span": {
+    "from": -500,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Brahmin and Hindu communities, for example at Taxila in antiquity and Katas Raj later, kept recitation, though it shrank after 1947."
+  }
+ },
+ {
+  "pair": 73,
+  "genre": "arabclass",
+  "place": "SA",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Hejazi singers from Mecca and Medina were famous early, but I cannot place maqam composition in the Hejaz after 750."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "The major courts were in Baghdad, Damascus and Cairo, not the Arabian peninsula."
+  },
+  "following": {
+   "span": {
+    "from": 1800,
+    "to": 1870
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Jeddah and Mecca musical gatherings using Hejazi modes and the sawt tradition kept a related audience."
+  }
+ },
+ {
+  "pair": 74,
+  "genre": "yayue",
+  "place": "VN",
+  "made": {
+   "span": {
+    "from": 1070,
+    "to": 1945
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Vietnamese court musicians performed and adapted Chinese ritual music as nha nhac from the Ly dynasty to the Nguyen court at Hue."
+  },
+  "wide": {
+   "span": {
+    "from": 1437,
+    "to": 1945
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "high",
+   "reason": "Nha nhac was performed at court and in state rituals in Hanoi and Hue until the monarchy ended in 1945."
+  },
+  "following": {
+   "span": {
+    "from": 1946,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "After the monarchy, nha nhac survived through revived ensembles, festivals in Hue and its 2003 UNESCO listing."
+  }
+ },
+ {
+  "pair": 75,
+  "genre": "polynesian",
+  "place": "CK",
+  "made": {
+   "span": {
+    "from": 1200,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "high",
+   "reason": "Rarotongan and Aitutaki drum dance and chant, as well as imene tuki choral singing, were made by Cook Islanders."
+  },
+  "wide": {
+   "span": {
+    "from": 1200,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Chant and drum dance were communal public performance throughout the islands, later also on Cook Islands radio."
+  },
+  "following": {
+   "span": "never",
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "The audience stayed at the wide level throughout, so no separate lower-level following is evident."
+  }
+ },
+ {
+  "pair": 84,
+  "genre": "joik",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1000,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Sami in Sweden have joiked for centuries and Sofia Jannok and Jon-Henrik Fjallgren recorded joik-based songs."
+  },
+  "wide": {
+   "span": {
+    "from": 1000,
+    "to": 1700
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Joik was open public practice among the Sami before Lutheran and later Laestadian churches suppressed it, and 2014-15 TV appearances by Fjallgren came much later."
+  },
+  "following": {
+   "span": {
+    "from": 1701,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Sami communities kept joik through suppression and festivals like Jokkmokk market, with a revival from the 1970s."
+  }
+ },
+ {
+  "pair": 88,
+  "genre": "zamacueca",
+  "place": "AR",
+  "made": {
+   "span": {
+    "from": 1824,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Argentine musicians developed the cueca cuyana and cueca norte\u00f1a in Cuyo and the northwest."
+  },
+  "wide": {
+   "span": {
+    "from": 1824,
+    "to": 1900
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "The zamacueca came from Chile and Peru in the 1820s and was danced publicly in Buenos Aires, Mendoza and elsewhere."
+  },
+  "following": {
+   "span": {
+    "from": 1901,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "The cueca cuyana lived on in Cuyo and in the folklore festivals and clubs of the 20th century."
+  }
+ },
+ {
+  "pair": 107,
+  "genre": "throat",
+  "place": "MN",
+  "made": {
+   "span": {
+    "from": 1200,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Mongolian khoomii singers include Khusugtun, Egschiglen, and Ganbold, with a long local tradition."
+  },
+  "wide": {
+   "span": {
+    "from": 1200,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Khoomii was heard at feasts, Naadam and state broadcasts, and is promoted as a national symbol."
+  },
+  "following": {
+   "span": "never",
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Throat singing reached the national audience level throughout, so no separate lower tier is evident."
+  }
+ },
+ {
+  "pair": 110,
+  "genre": "peking",
+  "place": "HK",
+  "made": {
+   "span": {
+    "from": 1950,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Refugee and local performers formed Peking opera troupes in Hong Kong after 1949."
+  },
+  "wide": {
+   "span": {
+    "from": 1922,
+    "to": 1970
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Mei Lanfang's visits in the 1920s and 1930s and troupe seasons in Hong Kong theatres drew large audiences, though Cantonese opera dominated."
+  },
+  "following": {
+   "span": {
+    "from": 1880,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Amateur societies and Mandarin-speaking communities kept Peking opera going in Hong Kong."
+  }
+ },
+ {
+  "pair": 124,
+  "genre": "mariachi",
+  "place": "SV",
+  "made": {
+   "span": {
+    "from": 1940,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Salvadoran mariachi groups play in San Salvador, but I cannot name them."
+  },
+  "wide": {
+   "span": {
+    "from": 1935,
+    "to": 1975
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Mexican films and radio stations brought Jorge Negrete and Pedro Infante to Salvadoran audiences."
+  },
+  "following": {
+   "span": {
+    "from": 1976,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Mariachi remained a staple at parties and in plazas, with a Mexican-influenced audience."
+  }
+ },
+ {
+  "pair": 138,
+  "genre": "tarantella",
+  "place": "US",
+  "made": {
+   "span": {
+    "from": 1900,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Italian-American bands recorded tarantellas for ethnic labels from the 1900s."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Tarantella stayed within Italian-American audiences, apart from novelty pop uses."
+  },
+  "following": {
+   "span": {
+    "from": 1880,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Italian immigrant communities kept it at weddings, festivals and social clubs."
+  }
+ },
+ {
+  "pair": 144,
+  "genre": "rebetiko",
+  "place": "CY",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Cypriot rebetiko recordings in the genre's first era."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Greek records were heard in Cyprus, but I am unsure about broadcast reach."
+  },
+  "following": {
+   "span": {
+    "from": 1932,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Greek Cypriots followed rebetiko in cafes and later through the revival."
+  }
+ },
+ {
+  "pair": 146,
+  "genre": "gypsyjazz",
+  "place": "BE",
+  "made": {
+   "span": {
+    "from": 1935,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Django Reinhardt was Belgian-born, and Belgian Manouche players such as Fapy Lafertin carry on the style."
+  },
+  "wide": {
+   "span": {
+    "from": 1934,
+    "to": 1953
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Reinhardt performed in Brussels and Belgian radio carried Quintette du Hot Club de France records."
+  },
+  "following": {
+   "span": {
+    "from": 1954,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Roma and Sinti communities and festivals such as Liberchies' Django Reinhardt events keep it alive."
+  }
+ },
+ {
+  "pair": 149,
+  "genre": "candombe",
+  "place": "AR",
+  "made": {
+   "span": {
+    "from": 1800,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Afro-Argentine nations performed candombe in Buenos Aires in the 19th century, with later groups in Buenos Aires."
+  },
+  "wide": {
+   "span": {
+    "from": 1820,
+    "to": 1880
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Candombe was a public street and salon tradition among Afro-Argentines in Buenos Aires until the late 19th century."
+  },
+  "following": {
+   "span": {
+    "from": 1881,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Uruguayan migrants and Afro-Argentines kept candombe in Buenos Aires comparsas and clubs."
+  }
+ },
+ {
+  "pair": 150,
+  "genre": "marabi",
+  "place": "MW",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I do not know of Malawian marabi or kwela acts recording."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Kwela records spread across Central Africa, but I cannot confirm broadcasts in Nyasaland."
+  },
+  "following": {
+   "span": {
+    "from": 1950,
+    "to": 1970
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Malawian migrant workers returning from South Africa likely brought kwela home."
+  }
+ },
+ {
+  "pair": 158,
+  "genre": "yugopop",
+  "place": "RS",
+  "made": {
+   "span": {
+    "from": 1950,
+    "to": 1991
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Belgrade acts took part in Yugoslav festivals and Radio Beograd and Jugoton released their pop records."
+  },
+  "wide": {
+   "span": {
+    "from": 1950,
+    "to": 1991
+   },
+   "rests_on": [
+    "broadcast",
+    "chart",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Radio Beograd, TV Beograd and Beogradsko prole\u0107e festival brought zabavna pop to a national audience."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Nostalgia audiences and ex-Yugoslav communities have kept the songs in circulation."
+  }
+ },
+ {
+  "pair": 161,
+  "genre": "gospel",
+  "place": "JM",
+  "made": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Jamaican gospel acts such as Carlene Davis and Judy Mowatt recorded gospel from the 1970s and 1980s."
+  },
+  "wide": {
+   "span": {
+    "from": 1945,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Church choirs, quartets and radio broadcasts made gospel widely heard, though Jamaican gospel was dominated by local church traditions."
+  },
+  "following": {
+   "span": "unsure",
+   "rests_on": [],
+   "confidence": "low",
+   "reason": "I do not know enough to say."
+  }
+ },
+ {
+  "pair": 166,
+  "genre": "freejazz",
+  "place": "GB",
+  "made": {
+   "span": {
+    "from": 1964,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "John Stevens' Spontaneous Music Ensemble, Evan Parker, Derek Bailey, AMM and Tony Oxley released free improvisation records."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "British free jazz had small audiences and no chart hits or large halls."
+  },
+  "following": {
+   "span": {
+    "from": 1964,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Little Theatre Club, Ronnie Scott's, Incus Records and Company Weeks built a lasting scene."
+  }
+ },
+ {
+  "pair": 171,
+  "genre": "afrocubanjazz",
+  "place": "CU",
+  "made": {
+   "span": {
+    "from": 1943,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Cuban musicians like Bebo Valdes, Armando Romeu and later Irakere played Afro-Cuban jazz."
+  },
+  "wide": {
+   "span": {
+    "from": 1973,
+    "to": null
+   },
+   "rests_on": [
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Irakere was a major Cuban act on national radio and in large venues from 1973."
+  },
+  "following": {
+   "span": {
+    "from": 1943,
+    "to": 1972
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Havana clubs and jam sessions followed the style before Irakere."
+  }
+ },
+ {
+  "pair": 176,
+  "genre": "cumbia",
+  "place": "SV",
+  "made": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Salvadoran dance orchestras such as Los Hermanos Lovo recorded cumbia."
+  },
+  "wide": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Cumbia has been a central dance music on Salvadoran radio and at dances since the 1960s."
+  },
+  "following": {
+   "span": {
+    "from": 1950,
+    "to": 1959
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Colombian records circulated before cumbia became a mass sound."
+  }
+ },
+ {
+  "pair": 178,
+  "genre": "afghanpopularsong",
+  "place": "IR",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Afghan-style songs recorded by Iran-based acts."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Iranian audiences heard Persian and Iranian pop, and Afghan radio-era songs were not on Iranian charts or national broadcasts."
+  },
+  "following": {
+   "span": {
+    "from": 1979,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Afghan refugees in Mashhad and Tehran kept Ahmad Zahir-era songs after 1979."
+  }
+ },
+ {
+  "pair": 179,
+  "genre": "pashtofolksong",
+  "place": "AF",
+  "made": {
+   "span": {
+    "from": 1600,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Pashtun singers in Afghanistan composed and recorded tappa and charbeta, including on Radio Kabul."
+  },
+  "wide": {
+   "span": {
+    "from": 1600,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Hujra performances were communal, and Radio Kabul broadcast Pashto songs from the 1940s."
+  },
+  "following": {
+   "span": "never",
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Pashto folk song reached the national audience level throughout."
+  }
+ },
+ {
+  "pair": 185,
+  "genre": "nuevaola",
+  "place": "CL",
+  "made": {
+   "span": {
+    "from": 1960,
+    "to": 1970
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Chilean acts like Buddy Richard, Peter Rock, Cecilia, Los Ramblers and Fresia Soto recorded nueva ola."
+  },
+  "wide": {
+   "span": {
+    "from": 1960,
+    "to": 1970
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Nueva ola hit radio charts and TV shows in Chile and the Festival de Vina del Mar."
+  },
+  "following": {
+   "span": {
+    "from": 1971,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Nostalgia shows and revival events sustained the audience afterwards."
+  }
+ },
+ {
+  "pair": 193,
+  "genre": "thrash",
+  "place": "BR",
+  "made": {
+   "span": {
+    "from": 1983,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Sepultura, Sarcofago, Vulcano, Korzus and Dorsal Atlantica released thrash records in Brazil."
+  },
+  "wide": {
+   "span": {
+    "from": 1991,
+    "to": null
+   },
+   "rests_on": [
+    "halls",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Sepultura and Metallica filled large venues and Rock in Rio 1991 included heavy metal acts."
+  },
+  "following": {
+   "span": {
+    "from": 1983,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Belo Horizonte and Sao Paulo had a deep underground scene."
+  }
+ },
+ {
+  "pair": 223,
+  "genre": "bongoflava",
+  "place": "MZ",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Mozambican bongo flava acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Swahili-speaking northern Mozambique likely heard it on Tanzanian and local radio, but national reach is unclear."
+  },
+  "following": {
+   "span": {
+    "from": 2000,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Swahili-speaking coastal communities in Cabo Delgado and Nampula kept the genre."
+  }
+ },
+ {
+  "pair": 225,
+  "genre": "frenchhouse",
+  "place": "CH",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I do not know of Swiss French-house acts."
+  },
+  "wide": {
+   "span": {
+    "from": 1997,
+    "to": 2002
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Daft Punk, Stardust and Modjo reached the Swiss charts and radio."
+  },
+  "following": {
+   "span": {
+    "from": 1996,
+    "to": 2005
+   },
+   "rests_on": [
+    "clubs",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Zurich and Geneva clubs and the Street Parade supported house and filtered disco."
+  }
+ },
+ {
+  "pair": 231,
+  "genre": "indiefolk",
+  "place": "NO",
+  "made": {
+   "span": {
+    "from": 2001,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Kings of Convenience of Bergen and Ane Brun released indie folk albums; Declaration of Dependence was a Norwegian number one in 2009."
+  },
+  "wide": {
+   "span": {
+    "from": 2004,
+    "to": 2016
+   },
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Kings of Convenience charted in Norway and Bon Iver and Fleet Foxes had albums on the VG-lista."
+  },
+  "following": {
+   "span": {
+    "from": 2005,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Festivals and small venues sustained an indie-folk audience."
+  }
+ },
+ {
+  "pair": 236,
+  "genre": "villera",
+  "place": "UY",
+  "made": {
+   "span": {
+    "from": 2001,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Uruguayan cumbia groups likely adopted the villera style, but I cannot name them."
+  },
+  "wide": {
+   "span": {
+    "from": 2001,
+    "to": 2008
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Damas Gratis and Pibes Chorros were heard on Uruguayan radio and toured Montevideo."
+  },
+  "following": {
+   "span": {
+    "from": 2009,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Cumbia dance nights in Montevideo kept an audience for the style."
+  }
+ },
+ {
+  "pair": 239,
+  "genre": "y2krnb",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1998,
+    "to": 2006
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Utada Hikaru, Misia, Crystal Kay and Namie Amuro made R&B-styled records that topped Oricon."
+  },
+  "wide": {
+   "span": {
+    "from": 1999,
+    "to": 2006
+   },
+   "rests_on": [
+    "chart",
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Utada's First Love (1999) and Misia's hits were Japanese chart successes."
+  },
+  "following": {
+   "span": "unsure",
+   "rests_on": [],
+   "confidence": "low",
+   "reason": "I do not know enough to say."
+  }
+ },
+ {
+  "pair": 245,
+  "genre": "argentinecumbia",
+  "place": "BO",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Bolivian cumbia groups exist, but I cannot link them clearly to the Argentine style."
+  },
+  "wide": {
+   "span": {
+    "from": 1990,
+    "to": 2008
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Argentine bailanta acts toured Bolivia and were played on Bolivian radio."
+  },
+  "following": {
+   "span": {
+    "from": 1985,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Border and migrant communities kept the Argentine style."
+  }
+ },
+ {
+  "pair": 246,
+  "genre": "toimusic",
+  "place": "KG",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Kyrgyz toi singers exist, but the genre as defined is Kazakh-language."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "I do not know whether Kazakh toi pop reached Kyrgyz national broadcasts."
+  },
+  "following": {
+   "span": {
+    "from": 2005,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "The Kazakh minority in Kyrgyzstan and shared toi culture likely kept it."
+  }
+ },
+ {
+  "pair": 247,
+  "genre": "nuevotango",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Japanese bandoneon players such as Ryota Komatsu released tango nuevo records."
+  },
+  "wide": {
+   "span": {
+    "from": 1986,
+    "to": null
+   },
+   "rests_on": [
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Piazzolla's Tokyo concerts in the 1980s drew large halls and his music was used on Japanese TV."
+  },
+  "following": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Japan has a long-established tango scene with milongas and dance schools."
+  }
+ },
+ {
+  "pair": 251,
+  "genre": "turbofolk",
+  "place": "BG",
+  "made": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Bulgarian chalga acts such as Azis, Preslava, Gloria, Anelia and Desi Slava sold records via Payner."
+  },
+  "wide": {
+   "span": {
+    "from": 1993,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Planeta TV and radio and the Payner label made chalga mainstream."
+  },
+  "following": {
+   "span": {
+    "from": 1988,
+    "to": 1992
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Wedding-orchestra roots and cassette audiences preceded chalga's mainstream rise."
+  }
+ },
+ {
+  "pair": 253,
+  "genre": "afrohouse",
+  "place": "MZ",
+  "made": {
+   "span": {
+    "from": 2010,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Mozambican producers such as DJ Tarico released afro house, including Txopi Tava."
+  },
+  "wide": {
+   "span": {
+    "from": 2015,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Afro house is played on Mozambican radio and TV and at large Maputo events."
+  },
+  "following": {
+   "span": {
+    "from": 2005,
+    "to": 2014
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Maputo clubs supported house before it became mainstream."
+  }
+ },
+ {
+  "pair": 259,
+  "genre": "mahraganat",
+  "place": "KW",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "I know of no Kuwaiti mahraganat acts."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Mahraganat circulated online and was not on Kuwaiti national broadcasts or charts."
+  },
+  "following": {
+   "span": {
+    "from": 2012,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "The large Egyptian community in Kuwait kept the music."
+  }
+ },
+ {
+  "pair": 269,
+  "genre": "moderntrap",
+  "place": "UA",
+  "made": {
+   "span": {
+    "from": 2014,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Ukrainian rappers such as Skofka and Yarmak released trap-influenced records."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Trap was widely streamed, but I cannot confirm national chart or broadcast presence."
+  },
+  "following": {
+   "span": {
+    "from": 2014,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Hip hop clubs and streaming fans formed a lasting audience."
+  }
+ },
+ {
+  "pair": 270,
+  "genre": "altrnb",
+  "place": "NZ",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name New Zealand alternative R&B acts with confidence."
+  },
+  "wide": {
+   "span": {
+    "from": 2013,
+    "to": 2017
+   },
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "The Weeknd and Frank Ocean charted in the New Zealand top 40."
+  },
+  "following": {
+   "span": {
+    "from": 2011,
+    "to": 2018
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "A niche audience of fans and clubs followed alternative R&B."
+  }
+ },
+ {
+  "pair": 272,
+  "genre": "kpop",
+  "place": "KZ",
+  "made": {
+   "span": {
+    "from": 2015,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Ninety One, formed in Almaty in 2015, performs K-pop-style music in Kazakh."
+  },
+  "wide": {
+   "span": {
+    "from": 2016,
+    "to": null
+   },
+   "rests_on": [
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Ninety One and visiting K-pop acts played large venues in Almaty."
+  },
+  "following": {
+   "span": {
+    "from": 2012,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "The Koryo-saram community, cover-dance festivals and fan clubs sustained it."
+  }
+ },
+ {
+  "pair": 274,
+  "genre": "citypop",
+  "place": "PH",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Filipino city-pop acts."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "City pop was not on Philippine charts or radio before streaming interest."
+  },
+  "following": {
+   "span": {
+    "from": 2019,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "YouTube and streaming fans and events formed a niche audience."
+  }
+ },
+ {
+  "pair": 282,
+  "genre": "tumbados",
+  "place": "CR",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Costa Rican corridos tumbados acts."
+  },
+  "wide": {
+   "span": {
+    "from": 2023,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Peso Pluma and Natanael Cano were top streaming acts across Latin America including Costa Rica."
+  },
+  "following": {
+   "span": {
+    "from": 2020,
+    "to": 2022
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Online fans and Mexican residents formed a niche audience before the 2023 boom."
+  }
+ },
+ {
+  "pair": 284,
+  "genre": "frenchhiphop",
+  "place": "DZ",
+  "made": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Algerian acts such as MBS, Intik and Soolking recorded French-language rap."
+  },
+  "wide": {
+   "span": {
+    "from": 2015,
+    "to": null
+   },
+   "rests_on": [
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Soolking, Jul, Naps and Lacrim fill big venues and are heard on Algerian radio."
+  },
+  "following": {
+   "span": {
+    "from": 1990,
+    "to": 2014
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "A French-speaking youth following existed via diaspora ties and cassettes."
+  }
+ }
+]

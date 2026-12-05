@@ -1,0 +1,1051 @@
+[
+{
+"pair": 247,
+"genre": "nuevotango",
+"genre_name": "Nuevo tango",
+"genre_home": "Argentina",
+"genre_years": [
+1955,
+1992
+],
+"sound": "Tango rebuilt for the concert stage: bandoneón, violin, electric guitar and piano using fugue, jazz harmony and hard, accented rhythm.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "later",
+"from": 1997,
+"to": null,
+"strength": null
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Japanese bandoneon players such as Ryota Komatsu released tango nuevo records."
+},
+"opinion_b": {
+"span": {
+"from": 1980,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Japanese tango musicians and bandoneon players play Piazzolla repertoire."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Japan has a long-established tango scene with milongas and dance schools."
+},
+"opinion_b": {
+"span": {
+"from": 1970,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Japan has a large tango scene."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1986,
+"to": null
+},
+"rests_on": [
+"halls"
+],
+"confidence": "low",
+"reason": "Piazzolla's Tokyo concerts in the 1980s drew large halls and his music was used on Japanese TV."
+}
+}
+},
+{
+"pair": 248,
+"genre": "pacreggae",
+"genre_name": "Pacific reggae",
+"genre_home": "New Zealand",
+"genre_years": [
+1979,
+null
+],
+"sound": "Reggae made by Māori and Pacific Island musicians, with roots riddims, smooth vocal harmonies and island or local political themes.",
+"place": "SB",
+"place_name": "Solomon Islands",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2015,
+"strength": 0.7
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1995,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "SIBC plays Pacific reggae such as Herbs and Katchafire."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "I cannot confirm it."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1995,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Solomon Islands reggae bands exist, but I cannot name them."
+},
+"following": {
+"span": {
+"from": 1985,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Island fans and bands kept an audience."
+}
+}
+},
+{
+"pair": 249,
+"genre": "arabpop",
+"genre_name": "Modern Arabic pop (al-jeel)",
+"genre_home": "Egypt",
+"genre_years": [
+1985,
+null
+],
+"sound": "Arabic pop of the 1980s on: short songs, dance rhythms and Western production around Arabic melody.",
+"place": "OM",
+"place_name": "Oman",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015,
+"strength": 0.55
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1985,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Fans and Arab expatriates sustained an audience."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "Not enough knowledge to place this."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Omani singers released Arabic pop recordings, but I cannot name them."
+},
+"wide": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Oman TV and radio played Gulf and Egyptian pop such as Amr Diab."
+}
+}
+},
+{
+"pair": 250,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1998,
+"to": 2003
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Norwegian acts occasionally released breakbeat."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Norwegian big beat acts."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1996,
+"to": 2005
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Club nights."
+},
+"opinion_b": {
+"span": {
+"from": 1995,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Club nights and electronic fans kept a following."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1997,
+"to": 2000
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Chemical Brothers, Fatboy Slim and Prodigy charted and played festivals like Quart."
+}
+}
+},
+{
+"pair": 251,
+"genre": "turbofolk",
+"genre_name": "Turbo-folk and chalga",
+"genre_home": "Serbia",
+"genre_years": [
+1990,
+null
+],
+"sound": "Balkan folk melodies and ornamented singing over synthesizers and dance-pop beats, with glossy pop production.",
+"place": "BG",
+"place_name": "Bulgaria",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2010,
+"strength": 0.85
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1988,
+"to": 1992
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Wedding-orchestra roots and cassette audiences preceded chalga's mainstream rise."
+},
+"opinion_b": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Fans and the Roma community continue."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "high",
+"reason": "Bulgarian chalga acts such as Azis, Preslava, Gloria, Anelia and Desi Slava sold records via Payner."
+},
+"wide": {
+"span": {
+"from": 1993,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"chart"
+],
+"confidence": "high",
+"reason": "Planeta TV and radio and the Payner label made chalga mainstream."
+}
+}
+},
+{
+"pair": 252,
+"genre": "britpop",
+"genre_name": "Britpop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1993,
+1998
+],
+"sound": "British guitar pop with strong melodies and English accents, drawing on 1960s beat groups and 1970s glam.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 1997,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Finnish Britpop acts."
+},
+"opinion_b": {
+"span": {
+"from": 1995,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Finnish britpop-style acts were limited."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1994,
+"to": 1998
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Oasis and Blur charted in Finland and aired on radio."
+},
+"following": {
+"span": {
+"from": 1994,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Indie clubs and fans kept the audience."
+}
+}
+},
+{
+"pair": 253,
+"genre": "afrohouse",
+"genre_name": "Afro house",
+"genre_home": "South Africa",
+"genre_years": [
+1994,
+null
+],
+"sound": null,
+"place": "MZ",
+"place_name": "Mozambique",
+"record": {
+"kind": "peak",
+"from": 2008,
+"to": 2026,
+"strength": 0.85
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 2005,
+"to": 2014
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "Maputo clubs supported house before it became mainstream."
+},
+"opinion_b": {
+"span": {
+"from": 2005,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Clubs and DJ circuits kept a following."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 2010,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Mozambican producers such as DJ Tarico released afro house, including Txopi Tava."
+},
+"wide": {
+"span": {
+"from": 2015,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "medium",
+"reason": "Afro house is played on Mozambican radio and TV and at large Maputo events."
+}
+}
+},
+{
+"pair": 254,
+"genre": "kidandali",
+"genre_name": "Kidandali (Ugandan band music)",
+"genre_home": "Uganda",
+"genre_years": [
+1975,
+null
+],
+"sound": "Uganda's mainstream band pop: Congolese-style guitars and horns, later a ragga-derived drum pattern, under sweet Luganda vocals.",
+"place": "RW",
+"place_name": "Rwanda",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2015,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1995,
+"to": 2015
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Ugandan music reached Rwanda on radio, but I lack specifics."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "Not enough knowledge to place this."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I know of no Rwandan kidandali acts."
+},
+"following": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Rwandans who returned from Uganda in 1994 kept an audience."
+}
+}
+},
+{
+"pair": 256,
+"genre": "braziliangospel",
+"genre_name": "Brazilian gospel",
+"genre_home": "Brazil",
+"genre_years": [
+1968,
+null
+],
+"sound": null,
+"place": "AO",
+"place_name": "Angola",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2026,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Angolan gospel acts exist but I cannot name those in the Brazilian style."
+},
+"opinion_b": {
+"span": {
+"from": 1995,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Angolan evangelical artists record gospel after Brazilian models."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1992,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Universal Church and Record TV carried Brazilian gospel."
+},
+"opinion_b": {
+"span": {
+"from": 1998,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast",
+"halls"
+],
+"confidence": "medium",
+"reason": "Brazilian churches like Igreja Universal and artists like Aline Barros."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Brazilian-linked Pentecostal churches in Angola kept an audience."
+}
+}
+},
+{
+"pair": 259,
+"genre": "mahraganat",
+"genre_name": "Mahraganat",
+"genre_home": "Egypt",
+"genre_years": [
+2007,
+null
+],
+"sound": "Egyptian street-wedding music: Auto-Tuned shaabi vocals over loud electronic beats and synth riffs.",
+"place": "KW",
+"place_name": "Kuwait",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2026,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "I know of no Kuwaiti mahraganat acts."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Kuwaiti acts in mahraganat are not documented."
+}
+},
+"wide": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Mahraganat circulated online and was not on Kuwaiti national broadcasts or charts."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Mahraganat circulates online, and that is access rather than audience."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 2012,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "The large Egyptian community in Kuwait kept the music."
+}
+}
+},
+{
+"pair": 262,
+"genre": "latintrap",
+"genre_name": "Latin trap",
+"genre_home": "Puerto Rico",
+"genre_years": [
+2015,
+null
+],
+"sound": "Atlanta-style trap production under Spanish-language rap and sung hooks, slower and darker than reggaeton.",
+"place": "CR",
+"place_name": "Costa Rica",
+"record": {
+"kind": "peak",
+"from": 2016,
+"to": 2026,
+"strength": 0.55
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 2016,
+"to": 2017
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "Early followers were in clubs."
+},
+"opinion_b": {
+"span": {
+"from": 2016,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Young listeners and clubs."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 2018,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Costa Rican rappers released Latin trap but I cannot name them."
+},
+"wide": {
+"span": {
+"from": 2018,
+"to": null
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Bad Bunny and Anuel AA dominate streaming and radio in Costa Rica."
+}
+}
+},
+{
+"pair": 265,
+"genre": "lofihiphop",
+"genre_name": "Lo-fi hip hop",
+"genre_home": "Japan",
+"genre_years": [
+2013,
+null
+],
+"sound": "Mellow instrumental beats: dusty jazz loops, swung drums, vinyl crackle; study music.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2023,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 2017,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Colombian producers published lo-fi beats on streaming."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Colombian lo-fi acts."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "never",
+"rests_on": [
+"chart"
+],
+"confidence": "medium",
+"reason": "Mostly streaming, not on national charts."
+},
+"following": {
+"span": {
+"from": 2017,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "YouTube and Spotify playlist audience."
+}
+}
+},
+{
+"pair": 266,
+"genre": "arabelec",
+"genre_name": "Arabic and Anatolian electronic",
+"genre_home": "France",
+"genre_years": [
+2010,
+null
+],
+"sound": "Electronic dance music using Arabic and Turkish vocals, scales and instruments, often made for global clubs.",
+"place": "TR",
+"place_name": "Turkey",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2026,
+"strength": 0.7
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 2013,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Turkish pop and TV played oriental-flavoured electronic tracks, but I cannot name specific songs."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "Not enough knowledge to place this."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 2000,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Mercan Dede, Baba Zula and other Istanbul acts released electronic music using Anatolian and Arabic sounds."
+},
+"following": {
+"span": {
+"from": 2005,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Istanbul clubs and festivals kept a lasting audience."
+}
+}
+},
+{
+"pair": 268,
+"genre": "dembow",
+"genre_name": "Dominican dembow",
+"genre_home": "Dominican Republic",
+"genre_years": [
+2005,
+null
+],
+"sound": "Dominican street music with a fast, relentless looped dembow beat and shouted, slang-heavy chants.",
+"place": "PR",
+"place_name": "Puerto Rico",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Puerto Rican reggaeton acts overlap dembow, so it is unclear."
+},
+"opinion_b": {
+"span": {
+"from": 2015,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Puerto Rican artists make dembow but overlap with reggaeton."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 2015,
+"to": null
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "medium",
+"reason": "El Alfa, Rochy RD and Tokischa were heard in Puerto Rico."
+},
+"following": {
+"span": {
+"from": 2005,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "high",
+"reason": "A large Dominican community in Puerto Rico kept dembow."
+}
+}
+},
+{
+"pair": 269,
+"genre": "moderntrap",
+"genre_name": "Modern trap (Atlanta sound)",
+"genre_home": "United States",
+"genre_years": [
+2010,
+null
+],
+"sound": "808 sub-bass as the main voice, rapid rolling hi-hats and sparse dark melodies.",
+"place": "UA",
+"place_name": "Ukraine",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2026,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Trap was widely streamed, but I cannot confirm national chart or broadcast presence."
+},
+"opinion_b": {
+"span": {
+"from": 2016,
+"to": null
+},
+"rests_on": [
+"chart"
+],
+"confidence": "low",
+"reason": "Ukrainian streaming charts."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 2014,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Ukrainian rappers such as Skofka and Yarmak released trap-influenced records."
+},
+"following": {
+"span": {
+"from": 2014,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Hip hop clubs and streaming fans formed a lasting audience."
+}
+}
+}
+]

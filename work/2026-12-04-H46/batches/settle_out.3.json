@@ -1,0 +1,584 @@
+[
+ {
+  "pair": 77,
+  "genre": "kirtan",
+  "place": "IN",
+  "question": "made",
+  "span": {
+   "from": 1540,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Sikh_music",
+  "quote": "Sadu and Badu, both of whom served Guru Amar Das in",
+  "note": "Sikh music names rababi musicians who served Guru Angad at Khadur and Guru Amar Das at Goindwal (both in Indian Punjab), so kirtan was performed by musicians in today's India before 1604. The 1540 start is from opinion A, set by Guru Angad's guruship (1539), which I know rather than read on the page."
+ },
+ {
+  "pair": 77,
+  "genre": "kirtan",
+  "place": "IN",
+  "question": "following",
+  "span": {
+   "from": 1540,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Sikh_music",
+  "quote": "performing kirtan for the Sikh gurus and the Sikh community",
+  "note": "The rababi tradition performed kirtan for the gurus and the Sikh community, starting at Khadur and Goindwal in India. I used the same 1540 start as for made, taken from opinion A."
+ },
+ {
+  "pair": 78,
+  "genre": "nifolk",
+  "place": "NP",
+  "question": "made",
+  "span": {
+   "from": 1750,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Nepal",
+  "quote": "it might have helped other music develop and flourish in India and Nepal",
+  "note": "Maithili folk song of the Mithila region, part of which is in Nepal's Terai, is north Indian plains village song made in Nepal. It is not the Punjabi tumbi-and-dhol branch of the genre, which is why confidence is low. The 1750 start is from record and opinion A. The page says the tradition is very old but gives no date."
+ },
+ {
+  "pair": 78,
+  "genre": "nifolk",
+  "place": "NP",
+  "question": "following",
+  "span": {
+   "from": 1750,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Nepal",
+  "quote": "it might have helped other music develop and flourish in India and Nepal",
+  "note": "The Maithili and Bhojpuri communities of the Terai kept their plains village song. As with made, this is the Mithila branch rather than the Punjabi one. The 1750 start is from record and opinion A, not from the page."
+ },
+ {
+  "pair": 79,
+  "genre": "griot",
+  "place": "CI",
+  "question": "made",
+  "span": {
+   "from": 1500,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://fr.wikipedia.org/wiki/Odienn%C3%A9",
+  "quote": "s'installèrent dans les régions septentrionales, particulièrement autour d'Odienné",
+  "note": "French Wikipedia says Malinke groups arrived in waves in the 15th-16th centuries as the Mali Empire declined, and settled the north around Odienné. Griot families belong to Malinke society, but no page I could read names griots in Côte d'Ivoire, so the 1500 start is my inference from the migration date and lies between the two opinions. Britannica's Côte d'Ivoire arts page returned no readable text."
+ },
+ {
+  "pair": 79,
+  "genre": "griot",
+  "place": "CI",
+  "question": "wide",
+  "span": {
+   "from": 1500,
+   "to": null
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": "https://fr.wikipedia.org/wiki/Odienn%C3%A9",
+  "quote": "s'installèrent dans les régions septentrionales, particulièrement autour d'Odienné",
+  "note": "Before recording, Mande griots performed in public at the courts and ceremonies of the Malinke chiefdoms around Odienné. The start comes from the Malinke migration date, the same inference as for made. I found no page on griot performance in Côte d'Ivoire itself."
+ },
+ {
+  "pair": 79,
+  "genre": "griot",
+  "place": "CI",
+  "question": "following",
+  "span": {
+   "from": 1500,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://fr.wikipedia.org/wiki/Odienn%C3%A9",
+  "quote": "s'installèrent dans les régions septentrionales, particulièrement autour d'Odienné",
+  "note": "The Malinke and Dyula communities of the north kept the griot tradition from the time they settled. The start comes from the 15th-16th century migration date on the Odienné page. That griots came with them is my inference, not something I read."
+ },
+ {
+  "pair": 80,
+  "genre": "kalevalarunosong",
+  "place": "EE",
+  "question": "made",
+  "span": {
+   "from": 1000,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Estonia",
+  "quote": "Runic singing was widespread among Estonians until the 18th century, when it started to be replaced by rhythmic folksongs",
+  "note": "Estonian regilaul is the Finnic runic song in the shared regivärss (Kalevala) metre, so it counts as this genre rather than a neighbour. Local singers carried it, and Setumaa and Kihnu still sing it, so the span has no end. The 1000 start is from record; the page gives no start date."
+ },
+ {
+  "pair": 80,
+  "genre": "kalevalarunosong",
+  "place": "EE",
+  "question": "wide",
+  "span": {
+   "from": 1000,
+   "to": 1850
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Estonia",
+  "quote": "Runic singing was widespread among Estonians until the 18th century, when it started to be replaced by rhythmic folksongs",
+  "note": "The page says runic singing was widespread among Estonians until the 18th century, when rhythmic folksongs began to replace it. The end of 1850 is from record and opinion B, allowing for a gradual decline. The 1000 start is also from record."
+ },
+ {
+  "pair": 80,
+  "genre": "kalevalarunosong",
+  "place": "EE",
+  "question": "following",
+  "span": {
+   "from": 1850,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Estonia",
+  "quote": "singing had largely disappeared from Estonia, with vibrant traditions existing only in",
+  "note": "By the 20th century regilaul had largely gone from Estonia except in Setumaa and Kihnu, and those strongholds continue the lasting audience. The 1850 start follows the end of the wide span and comes from record and opinion B, not from the page."
+ },
+ {
+  "pair": 81,
+  "genre": "thaiclass",
+  "place": "LA",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Laos",
+  "quote": "Historical records indicate that an indigenous classical tradition existed, which was mainly influenced by ancient Khmer traditions",
+  "note": "The Lao court music of Luang Prabang is its own classical tradition, described as indigenous and Khmer-influenced. It is a neighbour of Siamese piphat and mahori, not the same genre, so I did not count it. I found no Lao acts recording Thai classical music."
+ },
+ {
+  "pair": 81,
+  "genre": "thaiclass",
+  "place": "LA",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Both opinions rest on the Luang Prabang court absorbing Siamese influence. Under the rule for neighbours that is Lao court music, not Thai classical. The Music of Laos page says nothing about Siamese ensembles being performed in Laos, so I cannot decide."
+ },
+ {
+  "pair": 81,
+  "genre": "thaiclass",
+  "place": "LA",
+  "question": "following",
+  "span": "unsure",
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Opinion B describes Lao classical ensembles, a neighbouring genre. Opinion A's Thai TV across the border is access rather than audience. I found nothing readable about a lasting Lao audience for Thai classical music."
+ },
+ {
+  "pair": 83,
+  "genre": "celticfolk",
+  "place": "AU",
+  "question": "following",
+  "span": {
+   "from": 1788,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Australian_folk_music",
+  "quote": "These convicts brought songs with them which were rapidly adapted to Australian conditions",
+  "note": "Convicts brought British and Irish songs with them from the start of settlement and kept them, which is a community from abroad keeping the genre. The 1950s folk clubs continued that audience rather than starting it. The 1788 start is the year of first settlement, which I know rather than read on the page."
+ },
+ {
+  "pair": 84,
+  "genre": "joik",
+  "place": "SE",
+  "question": "wide",
+  "span": {
+   "from": 2014,
+   "to": null
+  },
+  "rests_on": [
+   "chart",
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Jon_Henrik_Fj%C3%A4llgren",
+  "quote": "won over viewers with his interpretations of traditional Sami songs",
+  "note": "Fjällgren won Talang Sverige in 2014 with traditional Sami songs, not in 2011 as opinion B said. The discography table on his page lists 'Daniel's Joik' at number 27 on the Swedish chart in 2014. Opinion A's pre-1700 public practice within Sámi communities also has a case, but only one span is allowed, so I chose the one with chart evidence."
+ },
+ {
+  "pair": 84,
+  "genre": "joik",
+  "place": "SE",
+  "question": "following",
+  "span": {
+   "from": 1000,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Joik",
+  "quote": "Despite this suppression, joiking was strongly rooted in the culture and its tradition was maintained",
+  "note": "Despite church suppression, joik stayed strongly rooted in Sámi culture and its tradition was maintained, which gives an unbroken community audience. The 1000 start is from record and opinion B, not from the page."
+ },
+ {
+  "pair": 86,
+  "genre": "kcourt",
+  "place": "KR",
+  "question": "made",
+  "span": {
+   "from": 1394,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Jongmyo_jerye",
+  "quote": "is performed there each year. Musicians, dancers, and scholars would perform Confucian rituals",
+  "note": "Jongmyo jeryeak, the Joseon royal ancestral music, is still performed every year at Jongmyo Shrine in Seoul. The Goryeo court sat at Kaesong, which is now in North Korea, so I started the span when Joseon moved the capital to Seoul in 1394. That date is from what I know, not from the page."
+ },
+ {
+  "pair": 86,
+  "genre": "kcourt",
+  "place": "KR",
+  "question": "wide",
+  "span": {
+   "from": 1394,
+   "to": 1910
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Aak",
+  "quote": "causing the abolishment of the majority of court music pieces, leaving only the Confucian rites",
+  "note": "Court music was performed at the Joseon court in Seoul until the 1910 annexation abolished most of it, leaving only the Confucian rites. The 1910 end is from the page. The 1394 start is from what I know, the same as for made."
+ },
+ {
+  "pair": 89,
+  "genre": "balkanfolk",
+  "place": "HR",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Croatian Dinaric village singing (ganga, ojkanje) is Balkan village song but differs from the Bulgarian style in the genre's sound, and the Music of Croatia page calls ganga a form of singing unique to Croats. That makes it a neighbour at best. I found no Croatian acts recording Bulgarian or Balkan folk in this genre."
+ },
+ {
+  "pair": 89,
+  "genre": "balkanfolk",
+  "place": "HR",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Yugoslav radio carried folk music from other republics, but I found nothing readable showing that this genre, rather than newly composed folk, was regularly broadcast nationally in Croatia."
+ },
+ {
+  "pair": 90,
+  "genre": "waltz",
+  "place": "PE",
+  "question": "made",
+  "span": {
+   "from": 1830,
+   "to": 1900
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Peruvian_waltz",
+  "quote": "the waltz was gradually adapted to the likings of the",
+  "note": "The page says the European waltz reached the Viceroyalty of Peru and was gradually adapted by the Criollos. I counted only the ballroom waltz: the vals criollo of 1900 on, with Pinglo, Chabuca Granda and Los Morochucos, is a derived neighbour genre. Years 1830-1900 are from record and opinion A."
+ },
+ {
+  "pair": 90,
+  "genre": "waltz",
+  "place": "PE",
+  "question": "wide",
+  "span": {
+   "from": 1830,
+   "to": 1900
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Peruvian_waltz",
+  "quote": "the waltz was gradually adapted to the likings of the",
+  "note": "Waltzes were danced at Lima balls in the 19th century. After 1900 the national audience moved to the vals criollo, which is a neighbour genre and was not counted. Years are from record and opinion A; the page dates only the vals criollo."
+ },
+ {
+  "pair": 90,
+  "genre": "waltz",
+  "place": "PE",
+  "question": "following",
+  "span": {
+   "from": 1900,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "After 1900 the European ballroom waltz kept a smaller audience at formal dances. Opinion B's peñas and the Día de la Canción Criolla belong to the vals criollo, so I did not count them. The 1900 start is from opinion A, and I found no page about the ballroom waltz in Peru after 1900."
+ },
+ {
+  "pair": 92,
+  "genre": "romantic",
+  "place": "DK",
+  "question": "wide",
+  "span": {
+   "from": 1836,
+   "to": 1910
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Denmark",
+  "quote": "which had been founded in 1836 with the purpose of extending and improving the understanding of classical music",
+  "note": "Musikforeningen was founded in 1836 to spread classical music, and Gade later conducted it in Copenhagen. Tivoli, from 1843, added a second stage. I chose 1836 as the first dated public concert series I read about. The 1910 end is from both opinions."
+ },
+ {
+  "pair": 93,
+  "genre": "polka",
+  "place": "GB",
+  "question": "made",
+  "span": {
+   "from": 1844,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians",
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Jimmy_Shand",
+  "quote": "he released a single each month in the mid-1950s, including his only top 20 hit in the",
+  "note": "British composers and bands wrote polkas from the 1844 London polkamania on. In 1955 Jimmy Shand's Scottish band had a UK top 20 hit with 'Bluebell Polka', a home chart placing, so the span stays open. The 1844 start is the London craze date from the Polka page."
+ },
+ {
+  "pair": 93,
+  "genre": "polka",
+  "place": "GB",
+  "question": "wide",
+  "span": {
+   "from": 1844,
+   "to": 1890
+  },
+  "rests_on": [
+   "public performance",
+   "halls"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Polka",
+  "quote": "has raged very fiercely amongst us, indeed all over London this year",
+  "note": "A letter dated 14 August 1844, quoted on the Polka page, says polkamania was raging all over London. The 1890 end is from record and opinion B: the page says only that the dance stayed popular until the late 19th century. Shand's 1955 chart hit was a brief return and does not change the span."
+ },
+ {
+  "pair": 93,
+  "genre": "polka",
+  "place": "GB",
+  "question": "following",
+  "span": {
+   "from": 1890,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Jimmy_Shand",
+  "quote": "have left the ground after the game to the sound of Shand's",
+  "note": "Scottish dance bands kept the polka going after its ballroom peak. Since the 1950s the Dunfermline Athletic crowd has left the ground to Shand's 'Bluebell Polka'. The 1890 start is from opinion B and record, not from the page."
+ },
+ {
+  "pair": 94,
+  "genre": "russromance",
+  "place": "BY",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Stanis%C5%82aw_Moniuszko",
+  "quote": "primarily to texts of Polish poets",
+  "note": "Opinion B rested on Moniuszko, but his songs are mainly settings of Polish poets, a neighbour genre, so I did not count them. I found no Belarusian composers or recording artists of Russian romance. Local performance in Minsk salons is likely but undocumented in anything I read."
+ },
+ {
+  "pair": 94,
+  "genre": "russromance",
+  "place": "BY",
+  "question": "wide",
+  "span": {
+   "from": 1850,
+   "to": 1930
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Russian_romance",
+  "quote": "The Russian romance had its heyday in the 1910s and 1920s when the top performers included",
+  "note": "The romance's heyday was the 1910s and 1920s across the Russian Empire and early USSR, which Belarus was part of, so I ended the span at 1930 rather than 1917. The 1850 start is from record. The quote is about the genre as a whole: I found nothing specific to Minsk."
+ },
+ {
+  "pair": 94,
+  "genre": "russromance",
+  "place": "BY",
+  "question": "following",
+  "span": {
+   "from": 1930,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Russian_romance",
+  "quote": "also returned to prominence in the late Soviet years",
+  "note": "Pre-war romance singers came back to prominence in the late Soviet years, and Soviet Belarus shared those audiences. The source is general Soviet history, not Belarus-specific. The 1930 start follows the wide span and comes from opinion B."
+ },
+ {
+  "pair": 95,
+  "genre": "habanera",
+  "place": "FR",
+  "question": "made",
+  "span": {
+   "from": 1875,
+   "to": 1910
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Contradanza",
+  "quote": "It was so well established as a Spanish dance that",
+  "note": "The Contradanza page lists French habaneras by Bizet (Carmen, 1875), Massenet (Le Cid, 1885), Ravel (1895) and Saint-Saëns, and one by Chabrier. That is three or more local composers. The 1910 end is from opinion A. Danzón was not made in France as far as I found."
+ },
+ {
+  "pair": 95,
+  "genre": "habanera",
+  "place": "FR",
+  "question": "wide",
+  "span": {
+   "from": 1875,
+   "to": 1930
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Contradanza",
+  "quote": "The dance was adopted by all classes of society and had its moment in English and French salons",
+  "note": "The habanera had its moment in French salons, and Carmen at the Opéra-Comique from 1875 brought it to a wide public. The start is Carmen's premiere. The 1930 end is from record and opinion B, not from the page."
+ },
+ {
+  "pair": 95,
+  "genre": "habanera",
+  "place": "FR",
+  "question": "following",
+  "span": "unsure",
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Both opinions rest on Latin dance halls and the Antillean community in Paris after 1930. Those halls mostly played rumba and beguine, neighbouring genres, not habanera or danzón. I found nothing readable about a lasting French following for the genre itself."
+ },
+ {
+  "pair": 98,
+  "genre": "jewish",
+  "place": "IQ",
+  "question": "made",
+  "span": {
+   "from": -586,
+   "to": 1951
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/History_of_the_Jews_in_Iraq",
+  "quote": "traces its origins to the early sixth century BCE, when a large number of Judeans from the defeated",
+  "note": "Iraq's Jewish community dates from the Babylonian exile of the early sixth century BCE and kept its liturgy until the mass emigration of 1950-51. The -586 start is the traditional exile date, from opinion B. No source dates liturgical chant itself that early."
+ },
+ {
+  "pair": 98,
+  "genre": "jewish",
+  "place": "IQ",
+  "question": "following",
+  "span": {
+   "from": -586,
+   "to": 1951
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/History_of_the_Jews_in_Iraq",
+  "quote": "including 119,788 between January 1950 and December 1951",
+  "note": "Nearly all of Iraq's Jews, 119,788 people, left between January 1950 and December 1951, which ends the community audience. About 15,000 stayed and dwindled after that. The -586 start is from opinion B, the same as for made."
+ }
+]

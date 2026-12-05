@@ -1,0 +1,306 @@
+[
+ {
+  "pair": 247,
+  "genre": "nuevotango",
+  "place": "JP",
+  "question": "made",
+  "span": {
+   "from": 1990,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians",
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://ja.wikipedia.org/wiki/タンゴ",
+  "quote": "1990年代は日本でもアストル・ピアソラが人気を博したこともあり、ピアソラ・スタイルを表面的に模倣した楽団も見られた",
+  "note": "Japanese Wikipedia (Tango) says that in the 1990s, with Piazzolla popular in Japan, bands imitating the Piazzolla style appeared; the bandoneonist Ryota Komatsu made his major-label debut on Sony Records in 1998 with Piazzolla repertoire (ja.wikipedia, Komatsu). 1990 is the start of the decade the page names, not an exact year."
+ },
+ {
+  "pair": 247,
+  "genre": "nuevotango",
+  "place": "JP",
+  "question": "following",
+  "span": {
+   "from": 1965,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://ja.wikipedia.org/wiki/アストル・ピアソラ",
+  "quote": "日本で初めて発売（1965年、日本ビクター）されたピアソラのアルバム",
+  "note": "A Japanese label (Victor) first issued a Piazzolla album in Japan in 1965, which points to a specialist tango audience buying his records by then; Japan's wider tango scene (Min-On tango series from 1970) carried it. A domestic release is close to access, so confidence is low."
+ },
+ {
+  "pair": 248,
+  "genre": "pacreggae",
+  "place": "SB",
+  "question": "wide",
+  "span": {
+   "from": 1995,
+   "to": null
+  },
+  "rests_on": [
+   "broadcast",
+   "halls"
+  ],
+  "confidence": "low",
+  "url": "https://www.rnz.co.nz/international/pacific-news/397730/heavy-metal-resurrection-in-solomon-islands",
+  "quote": "But a new breed of heavy metal bands in the country is bucking the dominance of reggae.",
+  "note": "RNZ (2019) describes reggae as dominant in the Solomon Islands and the country as known for its own Solomon Islands reggae (Sharzy, Onetox, DMP, Dezine), i.e. Pacific Island reggae. The start year 1995 is taken from the record and opinion A, not from the page; the page does not name the chart or broadcaster."
+ },
+ {
+  "pair": 249,
+  "genre": "arabpop",
+  "place": "OM",
+  "question": "following",
+  "span": {
+   "from": 1985,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No readable page found in the time allowed. Decided from knowledge: Egyptian and Gulf pop reached Omani audiences and its large Arab expatriate community as the genre began; the wide answer is agreed from 1990, so a following just before that is likely. 1985 is the genre's start year and opinion A's year, not something read."
+ },
+ {
+  "pair": 250,
+  "genre": "bigbeat",
+  "place": "NO",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Searched Norwegian Wikipedia-style and press sources (incl. a Mixmag list of Norwegian dance tracks 1995-2005, which does not mention big beat) and found no Norwegian big beat acts; Norwegian dance of the period was house, techno and cosmic disco. Breakbeat in general is a neighbour, not the genre."
+ },
+ {
+  "pair": 250,
+  "genre": "bigbeat",
+  "place": "NO",
+  "question": "following",
+  "span": {
+   "from": 1996,
+   "to": 2002
+  },
+  "rests_on": [
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No readable source; decided from knowledge that big beat club nights followed the 1996-2000 chart wave and faded with the genre early in the 2000s. Years taken from the record (1996) and the genre's end plus a short tail, not read."
+ },
+ {
+  "pair": 251,
+  "genre": "turbofolk",
+  "place": "BG",
+  "question": "following",
+  "span": {
+   "from": 1989,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Chalga",
+  "quote": "contemporary Chalga music first emerged in 1989 after the collapse of the",
+  "note": "Wikipedia dates contemporary chalga to 1989 and describes dedicated chalga clubs ('discotheques') that persist; the audience has continued since. Earlier wedding-band cassette audiences belong to its folk roots rather than the genre itself."
+ },
+ {
+  "pair": 252,
+  "genre": "britpop",
+  "place": "FI",
+  "question": "made",
+  "span": {
+   "from": 1999,
+   "to": 2001
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/The_Crash_(band)",
+  "quote": "decided to leave Warner Finland after 3 very successful domestic-selling albums",
+  "note": "The Crash (Turku) were, per the same page, originally influenced by Britpop, and Finnish Wikipedia says their music turned to stripped-down Britpop in 1997; their Warner Finland debut Comfort Deluxe (1999) sold well at home. Only one act found, and its later records moved to other styles, so confidence is low; the 2001 end is my judgement of when their Britpop phase ended."
+ },
+ {
+  "pair": 253,
+  "genre": "afrohouse",
+  "place": "MZ",
+  "question": "following",
+  "span": {
+   "from": 2005,
+   "to": null
+  },
+  "rests_on": [
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No readable page on Mozambican club audiences found (the English and Portuguese Wikipedia Afro house articles do not mention Mozambique). Afro house is still current there (made and wide agreed open-ended), so the following has not ended; the 2005 start is from both opinions, not read."
+ },
+ {
+  "pair": 254,
+  "genre": "kidandali",
+  "place": "RW",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Wikipedia says Jose Chameleone (named on the Kidandali page) has many fans in Rwanda, which supports a following, not chart, national radio or large-hall presence. I found no source for the wide bar, so unsure."
+ },
+ {
+  "pair": 256,
+  "genre": "braziliangospel",
+  "place": "AO",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Found no Angolan acts recording in the Brazilian gospel style. A UNILAB paper on Angolan gospel stresses Congolese Lingala gospel as the dominant outside influence, not Brazilian, so the claim in opinion B is not supported."
+ },
+ {
+  "pair": 256,
+  "genre": "braziliangospel",
+  "place": "AO",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast",
+   "halls"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "A UNEB paper confirms the Brazilian-led Universal Church (IURD) in Angola from 1992, with TV Record Africa, but church services support a following, not the wide bar. I found no chart, national broadcaster or large-hall evidence for Brazilian gospel acts in Angola."
+ },
+ {
+  "pair": 259,
+  "genre": "mahraganat",
+  "place": "KW",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "Looked for Kuwaiti mahraganat performers and found none; mahraganat performers named in Arab press are Egyptian. Kept as never."
+ },
+ {
+  "pair": 259,
+  "genre": "mahraganat",
+  "place": "KW",
+  "question": "wide",
+  "span": "never",
+  "rests_on": [
+   "chart",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Searched Arabic press for mahraganat stars (Hassan Shakosh, Omar Kamal) performing in Kuwait and found nothing; no sign of Kuwaiti national radio or charts carrying it. Online circulation is access, so never, at low confidence."
+ },
+ {
+  "pair": 262,
+  "genre": "latintrap",
+  "place": "CR",
+  "question": "following",
+  "span": {
+   "from": 2016,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "No lookup needed beyond the agreed answers: Latin trap is still widely heard in Costa Rica (agreed wide from 2018, made from 2018), so the following has not ended. 2016 is both opinions' start year, not read."
+ },
+ {
+  "pair": 265,
+  "genre": "lofihiphop",
+  "place": "CO",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "A web search turned up only freelance beat-makers' profile pages, nothing naming three Colombian lo-fi hip hop acts or a charting one. Likely but not shown, so unsure."
+ },
+ {
+  "pair": 266,
+  "genre": "arabelec",
+  "place": "TR",
+  "question": "wide",
+  "span": {
+   "from": 2004,
+   "to": null
+  },
+  "rests_on": [
+   "chart",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Mercan_Dede",
+  "quote": "was particularly popular in Turkey",
+  "note": "Wikipedia says a track on Mercan Dede's 2004 album Su (electronic music with Anatolian instruments), sung with folk singer Sabahat Akkiraz, was particularly popular in Turkey. It does not name a chart or broadcaster, and this is one act, so confidence is low; the open end is not read."
+ },
+ {
+  "pair": 268,
+  "genre": "dembow",
+  "place": "PR",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Wikipedia's Dominican dembow page sets the style apart from Puerto Rican reggaeton, a neighbouring genre that does not count. I found no source naming Puerto Rican acts releasing Dominican-style dembow, so unsure."
+ },
+ {
+  "pair": 269,
+  "genre": "moderntrap",
+  "place": "UA",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "chart",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Ukrainian Wikipedia on Ukrainian hip hop says rap was niche in the late 2010s and Ukrainian-language rap was still less popular than Russian-language rap; it says nothing of trap on a national chart or broadcaster. Streaming popularity alone is not shown to meet the bar, so unsure."
+ }
+]
