@@ -1,0 +1,758 @@
+[
+ {
+  "year": 1958,
+  "no_songs": 2,
+  "en_songs": 2,
+  "only_no": [
+   [
+    "Billy Vaughn og hans orkester",
+    "Sail Along Silv'ry Moon",
+    "3"
+   ]
+  ],
+  "only_en": [
+   [
+    "Billy Vaughn",
+    "Sail Along Silvery Moon",
+    "3"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1959,
+  "no_songs": 9,
+  "en_songs": 10,
+  "only_no": [],
+  "only_en": [
+   [
+    "Louis Prima",
+    "Buona sera",
+    ""
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1960,
+  "no_songs": 8,
+  "en_songs": 9,
+  "only_no": [
+   [
+    "Elvis Presley",
+    "It's Now Or Never (O Sole Mio)",
+    "6"
+   ]
+  ],
+  "only_en": [
+   [
+    "Emile Ford",
+    "What Do You Want To Make Those Eyes At Me For",
+    ""
+   ],
+   [
+    "Elvis Presley",
+    "It's Now or Never",
+    "6"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1961,
+  "no_songs": 7,
+  "en_songs": 8,
+  "only_no": [
+   [
+    "Lolita",
+    "Seemann, deine Heimat ist das Meer",
+    "9"
+   ],
+   [
+    "Ricky Nelson",
+    "Hello Mary Lou",
+    "14"
+   ]
+  ],
+  "only_en": [
+   [
+    "Elvis Presley",
+    "It's Now or Never",
+    ""
+   ],
+   [
+    "Lolita",
+    "Seemann",
+    "9"
+   ],
+   [
+    "Ricky Nelson",
+    "Hello Mary Lou/Travellin' Man",
+    "14"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1962,
+  "no_songs": 12,
+  "en_songs": 13,
+  "only_no": [
+   [
+    "Bobby Vinton",
+    "Roses Are Red (My Love)",
+    "2"
+   ]
+  ],
+  "only_en": [
+   [
+    "Cliff Richard",
+    "When the Girl in Your Arms Is the Girl in Your Heart",
+    "8"
+   ],
+   [
+    "Bobby Vinton",
+    "Roses Are Red",
+    "2"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1963,
+  "no_songs": 9,
+  "en_songs": 9,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1964,
+  "no_songs": 11,
+  "en_songs": 11,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1965,
+  "no_songs": 15,
+  "en_songs": 15,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1966,
+  "no_songs": 10,
+  "en_songs": 9,
+  "only_no": [
+   [
+    "The Beatles",
+    "Yellow Submarine",
+    "7"
+   ],
+   [
+    "The Beatles",
+    "Eleanor Rigby",
+    "7"
+   ]
+  ],
+  "only_en": [
+   [
+    "The Beatles",
+    "Yellow Submarine/Eleanor Rigby",
+    "7"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1967,
+  "no_songs": 14,
+  "en_songs": 13,
+  "only_no": [
+   [
+    "The Beatles",
+    "Penny Lane",
+    "6"
+   ],
+   [
+    "The Beatles",
+    "Strawberry Fields Forever",
+    "6"
+   ]
+  ],
+  "only_en": [
+   [
+    "The Beatles",
+    "Penny Lane/Strawberry Fields Forever",
+    "6"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1968,
+  "no_songs": 10,
+  "en_songs": 10,
+  "only_no": [
+   [
+    "Gunnar Wiklund",
+    "Vi ska gå hand i hand",
+    "3"
+   ],
+   [
+    "The Beatles",
+    "Hey Jude",
+    "6"
+   ]
+  ],
+  "only_en": [
+   [
+    "Gunnar Wicklund",
+    "Vi skal gå hand i hand",
+    "3"
+   ],
+   [
+    "The Beatles",
+    "Hey Jude/Revolution",
+    "6"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1969,
+  "no_songs": 9,
+  "en_songs": 9,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1970,
+  "no_songs": 10,
+  "en_songs": 10,
+  "only_no": [
+   [
+    "B. J. Thomas",
+    "Raindrops Keep Fallin' on My Head",
+    "4"
+   ],
+   [
+    "Frijid Pink",
+    "House of the Rising Sun",
+    "7"
+   ]
+  ],
+  "only_en": [
+   [
+    "B.J. Thomas",
+    "Raindrops Keep Falling on My Head",
+    "4"
+   ],
+   [
+    "Frijid Pink",
+    "The House of the Rising Sun",
+    "7"
+   ]
+  ],
+  "weeks_differ": [
+   {
+    "title": "En enkel sang om frihet",
+    "no": "6 (8*)",
+    "en": "8"
+   }
+  ]
+ },
+ {
+  "year": 1971,
+  "no_songs": 7,
+  "en_songs": 7,
+  "only_no": [
+   [
+    "Lynn Anderson",
+    "Rose Garden",
+    "14"
+   ]
+  ],
+  "only_en": [
+   [
+    "Lynn Anderson",
+    "(I Never Promised You a) Rose Garden",
+    "14"
+   ]
+  ],
+  "weeks_differ": [
+   {
+    "title": "Soley Soley",
+    "no": "6 (7*)",
+    "en": "7"
+   }
+  ]
+ },
+ {
+  "year": 1972,
+  "no_songs": 8,
+  "en_songs": 8,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1973,
+  "no_songs": 6,
+  "en_songs": 6,
+  "only_no": [
+   [
+    "Wenche Myhre",
+    "Jeg og du og vi to og mange flere",
+    "14"
+   ],
+   [
+    "Albert Hammond",
+    "The Free Electric Band",
+    "7"
+   ]
+  ],
+  "only_en": [
+   [
+    "Wenche Myhre",
+    "Jeg og du og vi to",
+    "14"
+   ],
+   [
+    "Albert Hammond",
+    "Free Electric Band",
+    "7"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1974,
+  "no_songs": 8,
+  "en_songs": 8,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1975,
+  "no_songs": 6,
+  "en_songs": 6,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1976,
+  "no_songs": 5,
+  "en_songs": 5,
+  "only_no": [
+   [
+    "Harpo",
+    "Moviestar",
+    "11"
+   ]
+  ],
+  "only_en": [
+   [
+    "Harpo",
+    "Movie Star",
+    "11"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1977,
+  "no_songs": 6,
+  "en_songs": 6,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1978,
+  "no_songs": 6,
+  "en_songs": 6,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1979,
+  "no_songs": 7,
+  "en_songs": 7,
+  "only_no": [
+   [
+    "Frank Zappa",
+    "Bobby Brown (Goes Down)",
+    "11"
+   ]
+  ],
+  "only_en": [
+   [
+    "Frank Zappa",
+    "Bobby Brown",
+    "11"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1980,
+  "no_songs": 10,
+  "en_songs": 10,
+  "only_no": [
+   [
+    "Pink Floyd",
+    "Another Brick in the Wall",
+    "10"
+   ],
+   [
+    "The Kids",
+    "Forelska i lærer'n",
+    "7"
+   ]
+  ],
+  "only_en": [
+   [
+    "Pink Floyd",
+    "Another Brick in the Wall, Part II",
+    "10"
+   ],
+   [
+    "The Kids",
+    "Hun er forelska i lærer'n",
+    "7"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1981,
+  "no_songs": 11,
+  "en_songs": 9,
+  "only_no": [
+   [
+    "Jon English",
+    "Against the Wind",
+    "3"
+   ],
+   [
+    "Jon English",
+    "Six Ribbons",
+    "3"
+   ],
+   [
+    "Casino Steel og Gary Holton",
+    "Ruby (Don't Take Your Love to Town)",
+    "4"
+   ]
+  ],
+  "only_en": [
+   [
+    "Jon English and Mario Millo",
+    "Against the Wind\"/\"Six Ribbons",
+    "6"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1982,
+  "no_songs": 10,
+  "en_songs": 11,
+  "only_no": [],
+  "only_en": [
+   [
+    "Casino Steel & Gary Holton",
+    "Ruby, Don't Take Your Love to Town",
+    "4"
+   ]
+  ],
+  "weeks_differ": [
+   {
+    "title": "Cat People (Putting Out Fire)",
+    "no": "8",
+    "en": "9"
+   }
+  ]
+ },
+ {
+  "year": 1983,
+  "no_songs": 11,
+  "en_songs": 11,
+  "only_no": [
+   [
+    "Culture Club",
+    "Karma Chameleon",
+    "1"
+   ]
+  ],
+  "only_en": [
+   [
+    null,
+    "Culture Club - \"Karma Chameleon\" ( 1 week)",
+    null
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1984,
+  "no_songs": 10,
+  "en_songs": 10,
+  "only_no": [
+   [
+    "Mel Brooks",
+    "To Be or Not to Be (The Hitler Rap)",
+    "4"
+   ],
+   [
+    "Phil Collins",
+    "Against All Odds (Take a Look at Me Now)",
+    "4"
+   ],
+   [
+    "Limahl",
+    "The NeverEnding Story",
+    "8"
+   ]
+  ],
+  "only_en": [
+   [
+    "Mel Brooks",
+    "To Be or Not To Be",
+    "4"
+   ],
+   [
+    "Phil Collins",
+    "Against All Odds",
+    "4"
+   ],
+   [
+    "Limahl",
+    "Neverending Story",
+    "8"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1985,
+  "no_songs": 13,
+  "en_songs": 13,
+  "only_no": [
+   [
+    "Sandra",
+    "(I'll Never Be) Maria Magdalena",
+    "4"
+   ],
+   [
+    "Eurythmics",
+    "There Must Be an Angel (Playing with My Heart)",
+    "1"
+   ],
+   [
+    "Jennifer Rush",
+    "The Power of Love",
+    "4"
+   ]
+  ],
+  "only_en": [
+   [
+    "Sandra",
+    "Maria Magdalena",
+    "4"
+   ],
+   [
+    "Eurythmics",
+    "There Must Be An Angel",
+    "1"
+   ],
+   [
+    "Jennifer Rush",
+    "Power of Love",
+    "4"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1986,
+  "no_songs": 14,
+  "en_songs": 14,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1987,
+  "no_songs": 14,
+  "en_songs": 14,
+  "only_no": [
+   [
+    "Whitney Houston",
+    "I Wanna Dance with Somebody (Who Loves Me)",
+    "7"
+   ]
+  ],
+  "only_en": [
+   [
+    "Whitney Houston",
+    "I Wanna Dance With Somebody",
+    "7"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1988,
+  "no_songs": 14,
+  "en_songs": 13,
+  "only_no": [
+   [
+    "Prince",
+    "Alphabet Street",
+    "6"
+   ],
+   [
+    "Ofra Haza",
+    "Im nin' alu",
+    "4"
+   ],
+   [
+    "Robin Beck",
+    "First Time",
+    "4"
+   ]
+  ],
+  "only_en": [
+   [
+    "Prince",
+    "Alphabet St.",
+    "6"
+   ],
+   [
+    "Ofra Haza",
+    "Im Nin'Alu",
+    "4"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1989,
+  "no_songs": 10,
+  "en_songs": 11,
+  "only_no": [
+   [
+    "Will To Power",
+    "Baby, I Love Your Way/Freebird Medley",
+    "7"
+   ]
+  ],
+  "only_en": [
+   [
+    "Robin Beck",
+    "First Time",
+    "4"
+   ],
+   [
+    "Will To Power",
+    "Baby, I Love Your Way",
+    "7"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1990,
+  "no_songs": 7,
+  "en_songs": 7,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1991,
+  "no_songs": 11,
+  "en_songs": 10,
+  "only_no": [
+   [
+    "Enigma",
+    "Sadness Part 1",
+    "3"
+   ],
+   [
+    "Cher",
+    "The Shoop Shoop Song (It's in His Kiss)",
+    "4"
+   ],
+   [
+    "George Michael og Elton John",
+    "Don't Let the Sun Go Down on Me",
+    "6"
+   ]
+  ],
+  "only_en": [
+   [
+    "Enigma",
+    "Sadeness (Part I)",
+    "3"
+   ],
+   [
+    "Cher",
+    "The Shoop Shoop Song",
+    "4"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1992,
+  "no_songs": 11,
+  "en_songs": 12,
+  "only_no": [],
+  "only_en": [
+   [
+    "George Michael & Elton John",
+    "Don't Let the Sun Go Down on Me",
+    "6"
+   ]
+  ],
+  "weeks_differ": []
+ },
+ {
+  "year": 1993,
+  "no_songs": 9,
+  "en_songs": 9,
+  "only_no": [],
+  "only_en": [],
+  "weeks_differ": []
+ },
+ {
+  "year": 1994,
+  "no_songs": 8,
+  "en_songs": 9,
+  "only_no": [],
+  "only_en": [
+   [
+    "Rednex",
+    "Cotton Eye Joe",
+    "14"
+   ]
+  ],
+  "weeks_differ": [
+   {
+    "title": "Return to Innocence",
+    "no": "3",
+    "en": "6"
+   }
+  ]
+ }
+]

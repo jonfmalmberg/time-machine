@@ -1,0 +1,116 @@
+[
+ {
+  "id": "no-vglista",
+  "country": "NO",
+  "source": "VG-lista (Norway), weekly number ones, October 1958 to week 40 of 1994",
+  "pattern": "Liste over førsteplasser på den norske singellisten (Norwegian Wikipedia), table \"Førsteplasser gjennom tidene\"",
+  "address": "https://no.wikipedia.org/wiki/Liste_over_f%C3%B8rsteplasser_p%C3%A5_den_norske_singellisten",
+  "what_the_list_is": "every song that reached number one on VG-lista since it began in October 1958, one row per run at number one, with the first and last week (year–week) and the weeks at number one",
+  "measure": "weekly chart of the best-selling singles in Norway in the week before; physical record sales only at first (the same source and id as H39's rows from October 1994)",
+  "measure_kind": "sales",
+  "measure_quotes": [
+   {
+    "url": "https://no.wikipedia.org/wiki/Liste_over_f%C3%B8rsteplasser_p%C3%A5_den_norske_singellisten",
+    "quote": "Tabellen under omfatter samtlige sanger som har toppet VG-lista siden starten i 1958.",
+    "check": "found"
+   },
+   {
+    "url": "https://no.wikipedia.org/wiki/Liste_over_f%C3%B8rsteplasser_p%C3%A5_den_norske_singellisten",
+    "quote": "Hitlisten startet opp i avisen VG i oktober 1958 med en oversikt over de mest solgte singlene i Norge uken i forveien.",
+    "check": "found"
+   },
+   {
+    "url": "https://no.wikipedia.org/wiki/Liste_over_f%C3%B8rsteplasser_p%C3%A5_den_norske_singellisten",
+    "quote": "Dersom en sang har toppet listen i flere omganger, er sangen oppført for hver gang den toppet listen.",
+    "check": "found"
+   },
+   {
+    "url": "https://no.wikipedia.org/wiki/Liste_over_f%C3%B8rsteplasser_p%C3%A5_den_norske_singellisten",
+    "quote": "De første tiårene ble det enkelte uker ikke utarbeidet noen lister, blant annet i påsken og julen.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/VG-lista",
+    "quote": "The singles chart started as a top 10 chart in week 42 of 1958 and was expanded to a top 20 chart in week 5 of 1995",
+    "check": "found"
+   },
+   {
+    "url": "https://no.wikipedia.org/wiki/VG-lista",
+    "quote": "Opprinnelig var bare fysisk platesalg inkludert, men i 2000- og 2010-årene ble beregningsgrunnlaget utvidet til å også omfatte lovlig musikknedlastning og strømming.",
+    "check": "found"
+   }
+  ],
+  "years": [
+   1958,
+   1994
+  ],
+  "years_with_rows": 37,
+  "rows": 384,
+  "reads_with_our_tool": "the table reader of tools/wiki_charts.py (its Tables class) reads the tables; work/2026-12-05-H47/read.py adds the year from the year–week cells, the weeks per year and the quote"
+ },
+ {
+  "id": "no-vglista-entries",
+  "country": "NO",
+  "source": "VG-lista (Norway), singles that entered the chart in a year, ranked by points, 1958 to 1963",
+  "pattern": "VG-lista <year> (English Wikipedia), table \"Top singles of <year>\"",
+  "address": "https://en.wikipedia.org/wiki/VG-lista_<year>",
+  "what_the_list_is": "not a year-end chart: every single that entered VG-lista in that year, ranked by the points it gathered over its whole run (also in later years), with its highest position; the page does not say how points are counted",
+  "measure": "weekly top 10 of record sales (VG-lista), summed as points per single over its whole run",
+  "measure_kind": "sales",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/VG-lista_1958",
+    "quote": "This is a complete list of all the singles that entered the VG-lista - the official Norwegian hit-chart - in 1958, which was the first year of the list.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/VG-lista_1958",
+    "quote": "19 singles entered the VG-lista in 1958 altogether and these are all listed below according to how well they have charted over time.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/VG-lista_1963",
+    "quote": "A total of 65 singles appeared on the VG-lista that year and these are all listed below according to how well they have charted over time.",
+    "check": "found"
+   }
+  ],
+  "years": [
+   1958,
+   1963
+  ],
+  "years_with_rows": 6,
+  "rows": 285,
+  "reads_with_our_tool": "the table reader of tools/wiki_charts.py (its Tables class) reads the tables; work/2026-12-05-H47/read.py adds the year from the year–week cells, the weeks per year and the quote"
+ },
+ {
+  "id": "other pages read",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/VG-lista_1958",
+    "quote": "Detailed listing of number-one hits in 1958",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/VG-lista_1964_to_1994",
+    "quote": "This is a summary list of all the top singles in the VG-lista, the official Norwegian hit-chart, from 1964 to 1994.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/VG-lista_1964_to_1994",
+    "quote": "For detailed listings week by week for number-one positions from 1995 onwards, see List of number-one songs in Norway.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/VG-lista",
+    "quote": "The data is collected by Nielsen Soundscan International and based on the sales in approximately 100 shops in Norway.",
+    "check": "found"
+   },
+   {
+    "url": "https://no.wikipedia.org/wiki/Liste_over_f%C3%B8rsteplasser_p%C3%A5_den_norske_singellisten",
+    "quote": "Engelske skrivemåter som &, remix og feat. er oversatt til norsk med og, remiks og med.",
+    "check": "found"
+   }
+  ],
+  "note": "the English number-one lists for 1958 to 1994 were read and compared with the Norwegian list (comparison.json); no rows are made from them"
+ }
+]

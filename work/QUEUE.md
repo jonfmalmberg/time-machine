@@ -80,7 +80,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `spans.json` (`genre`, `place`, and for each of `made`, `wide`, `following`: `from`, `to` or `never` or `unsure`, `rests_on`, `confidence`, `second`, `settled_by`, and `url` and `quote` where you looked it up), `disagreements.json`. In the report: how often the two Sonnet opinions agreed on the random 40 and by how many years they differed, the share of each answer, ten answers you think most likely wrong and why, where the definitions were hard to apply (name the pairs), and your judgement of whether all the pairs can be done this way.
 
 ## H47. Norway before October 1994 (roadmap 2.21; from H39's question 2)
-- **State:** open
+- **State:** handed back 2026-12-05
 - **Model:** Opus for the run; no sub-agents needed.
 - **Why:** The Norwegian year lists start in 1995 (H39). The English VG-lista article links year-end pages, "VG-lista 1958" to "VG-lista 1963" and "VG-lista 1964 to 1994", that H39 did not read.
 - **Ask:** Read those pages (and the Norwegian article's own lists if they are fuller). Say first what each list is: a year-end ranking, weekly number ones, or something else, with the sentence from the page that says so. Then make rows as H39 did (`work/2026-12-03-H39/read.py` on `dev` shows the year handling and the quotes; its report lists what `tools/wiki_charts.py` misreads). Keep `weeks` as a number.
