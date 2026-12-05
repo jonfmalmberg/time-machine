@@ -1,0 +1,1214 @@
+[
+{
+"pair": 271,
+"genre": "rkt",
+"genre_name": "RKT (cachengue)",
+"genre_home": "Argentina",
+"genre_years": [
+2006,
+null
+],
+"sound": null,
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2024,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 2012,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "Parties and clubs in La Paz and Santa Cruz kept an audience."
+},
+"opinion_b": {
+"span": {
+"from": 2018,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "RKT reached Bolivian youth via social media and parties."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Bolivian RKT acts."
+},
+"wide": {
+"span": "unsure",
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "low",
+"reason": "The genre spread through streaming and youth clubs, but chart evidence is unknown to me."
+}
+}
+},
+{
+"pair": 272,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "KZ",
+"place_name": "Kazakhstan",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026,
+"strength": 0.55
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 2012,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "high",
+"reason": "The Koryo-saram community, cover-dance festivals and fan clubs sustained it."
+},
+"opinion_b": {
+"span": {
+"from": 2000,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "high",
+"reason": "The Koryo-saram community and fan clubs followed K-pop."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 2015,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Ninety One, formed in Almaty in 2015, performs K-pop-style music in Kazakh."
+},
+"wide": {
+"span": {
+"from": 2016,
+"to": null
+},
+"rests_on": [
+"halls"
+],
+"confidence": "low",
+"reason": "Ninety One and visiting K-pop acts played large venues in Almaty."
+}
+}
+},
+{
+"pair": 275,
+"genre": "moroccanhiphop",
+"genre_name": "Moroccan hip hop",
+"genre_home": "Morocco",
+"genre_years": [
+1996,
+null
+],
+"sound": null,
+"place": "DZ",
+"place_name": "Algeria",
+"record": {
+"kind": "peak",
+"from": 2018,
+"to": 2026,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Moroccan hip hop is made by Moroccan artists, and Algeria has its own scene."
+},
+"opinion_b": {
+"span": {
+"from": 2005,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Algerian rappers have their own scene, so Moroccan hip hop is not made there."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Moroccan rappers such as ElGrandeToto are listened to online in Algeria, but I do not know of national broadcast."
+},
+"following": {
+"span": {
+"from": 2018,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Online fans of Moroccan rap in Algeria form a lasting but niche audience."
+}
+}
+},
+{
+"pair": 276,
+"genre": "ruspostpunk",
+"genre_name": "Post-punk revival (Russia and Belarus)",
+"genre_home": "Belarus",
+"genre_years": [
+2015,
+null
+],
+"sound": "Russian-language revival of 1980s Soviet post-punk: drum machine, chorus-laden bass and synth, deep monotone vocals.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 2018,
+"to": 2026,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I know of no Polish acts making Russian-language post-punk."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Belarusian exiles in Poland may have made it, but I cannot name them."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "never",
+"rests_on": [
+"halls"
+],
+"confidence": "medium",
+"reason": "Molchat Doma and similar bands play Warsaw clubs rather than large halls."
+},
+"following": {
+"span": {
+"from": 2018,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Warsaw clubs host Belarusian and Russian bands before Belarusian, Russian and Ukrainian communities."
+}
+}
+},
+{
+"pair": 277,
+"genre": "futurebass",
+"genre_name": "Future bass",
+"genre_home": "Australia",
+"genre_years": [
+2012,
+2018
+],
+"sound": "Wobbly, pitch-bent supersaw chords that swell and chop, over half-time trap drums.",
+"place": "KR",
+"place_name": "South Korea",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2018,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 2015,
+"to": 2019
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Korean producers made future bass in K-pop."
+},
+"opinion_b": {
+"span": {
+"from": 2015,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Korean producers made future bass-leaning tracks, such as Eden Cho and K-pop producers using supersaw sounds."
+}
+},
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"chart"
+],
+"confidence": "low",
+"reason": "Future bass elements appear in K-pop, but I cannot name the charted songs."
+},
+"opinion_b": {
+"span": {
+"from": 2015,
+"to": 2020
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "low",
+"reason": "K-pop songs incorporated future bass, but the genre as such was less widely heard."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 2013,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Seoul clubs and Ultra Korea followed it."
+}
+}
+},
+{
+"pair": 279,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "KZ",
+"place_name": "Kazakhstan",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Kazakh producers made phonk, but I cannot name acts."
+},
+"opinion_b": {
+"span": {
+"from": 2021,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Kazakh producers released phonk tracks."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Phonk is popular with car-video and Russian-speaking youth online, but I cannot confirm national play."
+},
+"following": {
+"span": {
+"from": 2021,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Kazakh car-culture and youth communities kept phonk."
+}
+}
+},
+{
+"pair": 280,
+"genre": "emorap",
+"genre_name": "Emo rap",
+"genre_home": "United States",
+"genre_years": [
+2016,
+2020
+],
+"sound": "Sad, sung melodies from emo and pop-punk over trap drums and guitar loops.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2020,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 2018,
+"to": 2021
+},
+"rests_on": [
+"chart"
+],
+"confidence": "low",
+"reason": "Polish streaming charts show sung-rap, but I cannot name emo rap entries."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"chart"
+],
+"confidence": "low",
+"reason": "Emo rap in Poland may have had some chart presence."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 2017,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Polish rappers such as Szpaku mix sung melodies and trap, but I cannot confirm they are emo rap."
+},
+"following": {
+"span": {
+"from": 2017,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Polish rap scenes follow American emo rap."
+}
+}
+},
+{
+"pair": 282,
+"genre": "tumbados",
+"genre_name": "Corridos tumbados",
+"genre_home": "Mexico",
+"genre_years": [
+2018,
+null
+],
+"sound": "Corridos sung by young singers over sierreño guitars and tuba, with trap slang, mumbled delivery and swagger.",
+"place": "CR",
+"place_name": "Costa Rica",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Costa Rican corridos tumbados acts."
+},
+"opinion_b": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I know of no Costa Rican acts in this style."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 2023,
+"to": null
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "low",
+"reason": "Peso Pluma and Natanael Cano were top streaming acts across Latin America including Costa Rica."
+},
+"following": {
+"span": {
+"from": 2020,
+"to": 2022
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Online fans and Mexican residents formed a niche audience before the 2023 boom."
+}
+}
+},
+{
+"pair": 283,
+"genre": "russianhiphop",
+"genre_name": "Russian hip hop",
+"genre_home": "Russia",
+"genre_years": [
+1990,
+null
+],
+"sound": "Rap in Russian, from 1990s boom-bap crews to dense literary battle rap and the 2010s streaming wave of trap and melodic rap.",
+"place": "KG",
+"place_name": "Kyrgyzstan",
+"record": {
+"kind": "peak",
+"from": 2015,
+"to": 2022,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 2010,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Russian-speaking youth followed it."
+},
+"opinion_b": {
+"span": {
+"from": 1995,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Russian-speaking communities sustain it."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 2005,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Kyrgyz rap acts like Ottan and Kyrgyz rappers rapped in Kyrgyz and Russian."
+},
+"wide": {
+"span": {
+"from": 2015,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Russian rap heard widely by streaming; unsure of broadcast."
+}
+}
+},
+{
+"pair": 286,
+"genre": "rabiz",
+"genre_name": "Rabiz",
+"genre_home": "Armenia",
+"genre_years": [
+1968,
+null
+],
+"sound": "Armenian working-class party and lament music: melismatic vocals in Middle Eastern modes over clarinet, accordion and, later, synth and drum machine.",
+"place": "TR",
+"place_name": "Turkey",
+"record": {
+"kind": "later",
+"from": 2017,
+"to": null,
+"strength": null
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Turkey-based rabiz acts."
+},
+"opinion_b": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "No Turkish rabiz acts known."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1992,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Armenian communities in Istanbul and migrant workers from Armenia kept the music."
+},
+"opinion_b": {
+"span": {
+"from": 2000,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Armenian migrants and Istanbul's Armenian community listen."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "never",
+"rests_on": [
+"chart"
+],
+"confidence": "medium",
+"reason": "I know of no chart or broadcast presence for rabiz in Turkey."
+}
+}
+},
+{
+"pair": 291,
+"genre": "ethiozema",
+"genre_name": "Ethiopian zema chant",
+"genre_home": "Ethiopia",
+"genre_years": [
+550,
+null
+],
+"sound": "Ge'ez-language church chant of the Ethiopian Orthodox Church, sung by trained clergy with drum, sistrum and swaying prayer staffs.",
+"place": "ER",
+"place_name": "Eritrea",
+"record": {
+"kind": "peak",
+"from": 1632,
+"to": 1769,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1000,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Eritrean Orthodox clergy in the highlands chant zema, the church being part of the Ethiopian tradition until 1993."
+},
+"opinion_b": {
+"span": {
+"from": 550,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Eritrean Orthodox clergy and debteras trained and performed zema, as at Debre Bizen monastery."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1000,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Orthodox congregations in the highlands and in exile keep zema."
+},
+"opinion_b": {
+"span": {
+"from": 1970,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Eritrean diaspora Orthodox congregations kept the chant abroad."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 550,
+"to": null
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Zema is sung publicly in Eritrean Orthodox church services and festivals such as Meskel."
+}
+}
+},
+{
+"pair": 292,
+"genre": "shashmaqam",
+"genre_name": "Shashmaqam",
+"genre_home": "Uzbekistan",
+"genre_years": [
+1600,
+null
+],
+"sound": "Bukharan classical suites in six maqams, sung in Tajik and Uzbek with tanbur, dutar, sato and doira, climbing to high vocal peaks.",
+"place": "TJ",
+"place_name": "Tajikistan",
+"record": {
+"kind": "peak",
+"from": 1750,
+"to": 1920,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1750,
+"to": 1991
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Court and city performances were followed by Radio Dushanbe and Soviet concerts of Tajik shashmaqam."
+},
+"opinion_b": {
+"span": {
+"from": 1750,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "high",
+"reason": "Shashmaqam was performed at courts and, in the Soviet era, broadcast on Tajik radio and in concert halls."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1991,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Maqom schools, festivals and dedicated fans in Dushanbe and Khujand kept the tradition."
+},
+"opinion_b": {
+"span": {
+"from": 1750,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "high",
+"reason": "Tajik communities and ensembles continued."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1750,
+"to": null
+},
+"rests_on": [
+"local musicians",
+"releases"
+],
+"confidence": "high",
+"reason": "Tajik maqom masters in Dushanbe, Khujand and Bukhara tradition performed and recorded shashmaqam."
+}
+}
+},
+{
+"pair": 293,
+"genre": "pungmul",
+"genre_name": "Pungmul (nongak)",
+"genre_home": "South Korea",
+"genre_years": [
+1400,
+null
+],
+"sound": "Korean village music: loud outdoor bands of gongs and drums driving dancers in cycling rhythms, and folk songs sung with bending, sobbing voices over an hourglass drum.",
+"place": "KP",
+"place_name": "North Korea",
+"record": {
+"kind": "peak",
+"from": 1700,
+"to": 1900,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1700,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Village nongak bands were part of rural life in the northern provinces."
+},
+"opinion_b": {
+"span": {
+"from": 1400,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Village bands performed pungmul in the peninsula, and North Korean folk troupes adapted nongak."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1700,
+"to": 1945
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Farmers' bands played at festivals such as Daeboreum in public."
+},
+"opinion_b": {
+"span": {
+"from": 1400,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Pungmul was performed at village festivals before 1945 and state folk troupes broadcast it."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1946,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "I do not know the extent of continued village practice."
+}
+}
+},
+{
+"pair": 297,
+"genre": "rumba",
+"genre_name": "Cuban rumba",
+"genre_home": "Cuba",
+"genre_years": [
+1880,
+null
+],
+"sound": "Afro-Cuban street music for voices and percussion only: conga drums, clave and sticks under a lead singer and chorus.",
+"place": "PR",
+"place_name": "Puerto Rico",
+"record": {
+"kind": "peak",
+"from": 1900,
+"to": 1960,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Puerto Rican rumberos performed Cuban rumba."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot confirm Puerto Rican rumba acts."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1930,
+"to": 1960
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Cuban rumba (ballroom) was played on Puerto Rican radio."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "I cannot confirm it."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Cuban immigrants, salsa clubs and events kept a following."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "low",
+"reason": "Cuban expatriates and Puerto Rican percussionists played it."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 298,
+"genre": "zapinandjoget",
+"genre_name": "Zapin and joget",
+"genre_home": "Malaysia",
+"genre_years": [
+1600,
+null
+],
+"sound": "Malay social-dance music of the Straits: zapin pairs the gambus lute and interlocking marwas frame drums with sung pantun verses, often opened by a free gambus solo; joget is quicker, a violin over gong and rebana with a teasing lilt that plays twos against threes.",
+"place": "BN",
+"place_name": "Brunei",
+"record": {
+"kind": "peak",
+"from": 1900,
+"to": 1970,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1700,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Brunei Malays play zapin and joget."
+},
+"opinion_b": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Bruneian Malay zapin and joget performers."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Performed at court, weddings and on RTB."
+},
+"opinion_b": {
+"span": {
+"from": 1957,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"public performance"
+],
+"confidence": "low",
+"reason": "Radio Television Brunei and palace festivals."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1600,
+"to": 1900
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Arab-Malay communities had a following."
+},
+"opinion_b": {
+"span": {
+"from": 1600,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Malay community tradition."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 300,
+"genre": "guangdongmusic",
+"genre_name": "Guangdong music (Cantonese instrumental)",
+"genre_home": "China",
+"genre_years": [
+1920,
+null
+],
+"sound": null,
+"place": "HK",
+"place_name": "Hong Kong",
+"record": {
+"kind": "peak",
+"from": 1920,
+"to": 1940,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1920,
+"to": null
+},
+"rests_on": [
+"releases",
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Hong Kong Cantonese music societies and players recorded Guangdong music."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"local musicians",
+"releases"
+],
+"confidence": "medium",
+"reason": "Hong Kong musicians performed and recorded Cantonese instrumental music."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1930,
+"to": 1975
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Rediffusion and Hong Kong radio broadcast Cantonese instrumental music."
+},
+"opinion_b": {
+"span": {
+"from": 1949,
+"to": 1990
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Hong Kong radio carried Cantonese music."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1975,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Cantonese music societies and Hong Kong Chinese Orchestra kept a following."
+},
+"opinion_b": {
+"span": {
+"from": 1920,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "high",
+"reason": "Tea houses and music clubs kept it."
+}
+}
+},
+"agreed": {}
+}
+]

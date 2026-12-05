@@ -1,0 +1,397 @@
+[
+ {
+  "pair": 155,
+  "genre": "boogaloo",
+  "place": "PA",
+  "question": "following",
+  "span": {
+   "from": 1966,
+   "to": null
+  },
+  "rests_on": [
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Boogaloo",
+  "quote": "Latin music scenes in Peru, Colombia, Panama and elsewhere also embraced the boogaloo.",
+  "note": "The Boogaloo article says Panama's Latin scene embraced the style, which supports at least a following; the start year 1966 is from record and opinion A, and nothing read shows how long the audience lasted, so the open end is from opinion A."
+ },
+ {
+  "pair": 157,
+  "genre": "kabyle",
+  "place": "FR",
+  "question": "wide",
+  "span": {
+   "from": 1976,
+   "to": null
+  },
+  "rests_on": [
+   "halls",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Idir_(singer)",
+  "quote": "Idir was joined by a number of stars and thousands of French fans who turned out to",
+  "note": "Idir's 1976 album A Vava Inouva became a major success and he later filled the Olympia (Récital à l'Olympia, 1980) and the Zénith (2001) with French audiences; no national chart placing was found. Start 1976 is the album year read on his page; the open end rests on his Zénith concerts and 1999 Identités success."
+ },
+ {
+  "pair": 157,
+  "genre": "kabyle",
+  "place": "FR",
+  "question": "following",
+  "span": {
+   "from": 1937,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "high",
+  "url": "https://fr.wikipedia.org/wiki/Cheikh_El_Hasnaoui",
+  "quote": "il produit l'essentiel de son répertoire composé de 29 chansons",
+  "note": "Cheikh El Hasnaoui settled in Paris in 1937 and from 1939 produced most of his repertoire of Kabyle songs there; Slimane Azem sang his first compositions in a Paris café after the Liberation. 1937 is the year read on Hasnaoui's page."
+ },
+ {
+  "pair": 158,
+  "genre": "yugopop",
+  "place": "RS",
+  "question": "wide",
+  "span": {
+   "from": 1957,
+   "to": 1991
+  },
+  "rests_on": [
+   "broadcast",
+   "halls"
+  ],
+  "confidence": "medium",
+  "url": "https://sr.wikipedia.org/wiki/Београдско_пролеће",
+  "quote": "На првом Пролећу наступили су тадашњи најпопуларнији певачи забавне музике у Југославији",
+  "note": "The Beogradsko proleće festival began in Belgrade in April 1961 with the most popular zabavna singers of Yugoslavia, so the bar was met by 1961 at the latest; the start 1957 (Radio Television Belgrade broadcasts) is from opinion B and was not read, and the end 1991 is from both opinions."
+ },
+ {
+  "pair": 160,
+  "genre": "filmi",
+  "place": "AZ",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "Looked for Azerbaijani acts recording Hindi film songs and found none; Soviet Azerbaijani popular music developed from mugham and estrada, not filmi. Decided from knowledge, no page read refutes it directly."
+ },
+ {
+  "pair": 160,
+  "genre": "filmi",
+  "place": "AZ",
+  "question": "following",
+  "span": {
+   "from": 1955,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The Awaara article says the film and its song were hugely popular in the Soviet Union (about 100 million tickets), but nothing read names Azerbaijan. The start 1955 is taken from the agreed wide span; the open end (fans kept the songs through TV after 1991) is from opinion A and not read."
+ },
+ {
+  "pair": 161,
+  "genre": "gospel",
+  "place": "JM",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Searched the Music of Jamaica article, which does not discuss gospel; nothing read shows US-style gospel on a national chart or in regular national broadcast before local gospel acts in the 1970s. Church singing does not count after recording began."
+ },
+ {
+  "pair": 161,
+  "genre": "gospel",
+  "place": "JM",
+  "question": "following",
+  "span": {
+   "from": 1945,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "Jamaican churches, especially Pentecostal ones, kept gospel singing as a lasting audience; no page was found that states it, so this is from knowledge, and the start 1945 is from record and opinion B."
+ },
+ {
+  "pair": 162,
+  "genre": "andean",
+  "place": "CL",
+  "question": "following",
+  "span": {
+   "from": 1900,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The Music of Chile article says northern traditional music between Arica y Parinacota and Coquimbo has been highly influenced by Andean music and the Aymara and Quechua, but no plain-text quote of usable length was found. The start 1900 is from opinion A and not read; the Aymara communities of the north make an early start more likely than 1950."
+ },
+ {
+  "pair": 163,
+  "genre": "dabke",
+  "place": "SY",
+  "question": "wide",
+  "span": {
+   "from": 1700,
+   "to": null
+  },
+  "rests_on": [
+   "public performance",
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Dabke",
+  "quote": "performances have been promoted countrywide by government-sponsored folk dance ensembles",
+  "note": "The Dabke article says it is widely performed at weddings across the Levant and that in Syria government-sponsored ensembles promoted it countrywide in the 20th century. Public performance at village weddings meets the pre-recording bar, so the start 1700 is the genre's start from genre_years and opinion A, not a year read."
+ },
+ {
+  "pair": 164,
+  "genre": "sega",
+  "place": "KM",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The Music of the Comoros article lists twarab and other Comorian styles and presents sega as coming from Mauritius and Réunion; looked for Comorian sega acts or releases and found none."
+ },
+ {
+  "pair": 164,
+  "genre": "sega",
+  "place": "KM",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The Music of the Comoros article says sega is popular there, but gives no chart, broadcast or hall that would meet the widely-heard bar, so this stays unsure."
+ },
+ {
+  "pair": 164,
+  "genre": "sega",
+  "place": "KM",
+  "question": "following",
+  "span": {
+   "from": 1964,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_the_Comoros",
+  "quote": "Sega music from nearby Mauritius and Réunion is also popular",
+  "note": "The article says sega from Mauritius and Réunion is popular in the Comoros, which supports at least a following. The start 1964 is from record and opinion B, not read. The quoted string runs across link text in the raw wikitext (the check found it on the page)."
+ },
+ {
+  "pair": 165,
+  "genre": "modjazz",
+  "place": "SE",
+  "question": "made",
+  "span": {
+   "from": 1951,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Arne_Domnérus",
+  "quote": "typical of the cool, sophisticated, technically accomplished and lyrical style of Swedish modern jazz during the 1950s",
+  "note": "Domnérus's page describes Swedish modern jazz of the 1950s as cool, and Lars Gullin's page shows cool records from 1951 (Domnérus septet, work with Lee Konitz, the 1953 Modern Sounds: Sweden LP); 1951 is from his page. Swedish players went on recording in these styles, so the end is left open as in opinion A."
+ },
+ {
+  "pair": 166,
+  "genre": "freejazz",
+  "place": "GB",
+  "question": "made",
+  "span": {
+   "from": 1966,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Spontaneous_Music_Ensemble",
+  "quote": "The SME began an intensive six nights per week residency at the Little Theatre Club in London in January 1966 and recorded their first album",
+  "note": "Joe Harriott recorded free-form albums in Britain from 1960 (Free Form, Abstract, Movement), and the Spontaneous Music Ensemble recorded Challenge in 1966, with AMM and Evan Parker following; three acts were releasing by about 1966, so 1966 is taken from the SME page (Harriott alone from 1960). British free improvisation continued after 1975, so the end is open."
+ },
+ {
+  "pair": 167,
+  "genre": "bebop",
+  "place": "SE",
+  "question": "made",
+  "span": {
+   "from": 1947,
+   "to": 1955
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "Lars Gullin moved to Stockholm in 1947 and Domnérus, Hallberg (recording with Domnérus from 1949), Rolf Ericson and Åke Persson played bebop-based modern jazz, but Domnérus's page calls Swedish modern jazz of the 1950s cool, so the bebop phase is put at 1947 to 1955. No plain-text quote naming Swedish bebop records was found; both years come from the opinions."
+ },
+ {
+  "pair": 167,
+  "genre": "bebop",
+  "place": "SE",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Charlie Parker toured Sweden in 1950 and Domnérus's group played the large Nalen dance hall, but nothing read shows bebop itself on a chart, in regular national broadcast or filling large halls; left unsure."
+ },
+ {
+  "pair": 168,
+  "genre": "mambo",
+  "place": "PE",
+  "question": "following",
+  "span": {
+   "from": 1949,
+   "to": null
+  },
+  "rests_on": [
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Looked on the Spanish Pérez Prado page for Peru and found nothing. Decided from the agreed wide span (1950 to 1962) and dance clubs keeping the style afterwards; the start 1949 is from record and opinion A, not read."
+ },
+ {
+  "pair": 169,
+  "genre": "lebsong",
+  "place": "JO",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No Jordanian act recording songs in the Rahbani–Fairuz style was found; performing Levantine songs in general does not meet the bar for this genre."
+ },
+ {
+  "pair": 170,
+  "genre": "schlager",
+  "place": "LU",
+  "question": "made",
+  "span": {
+   "from": 1953,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Camillo_Felgen",
+  "quote": "In 1953, he recorded his first German-language record",
+  "note": "Camillo Felgen recorded German schlager from 1953 with hits such as Sag warum (1959); Wikipedia lists only two other German-language Luxembourgish singers (Mariette Kemmer, Désirée Nosbusch), so the three-act bar is not clearly met and confidence is low. The open end is from opinion A."
+ },
+ {
+  "pair": 170,
+  "genre": "schlager",
+  "place": "LU",
+  "question": "following",
+  "span": {
+   "from": 1955,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "German-speaking Luxembourgers and Radio Luxembourg's German service (where Felgen was programme director by 1964) kept an audience; the start 1955 is from record and opinion B, not read, and no source for the 1930s start was found."
+ },
+ {
+  "pair": 172,
+  "genre": "balada",
+  "place": "PA",
+  "question": "made",
+  "span": {
+   "from": 1972,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": "https://es.wikipedia.org/wiki/Basilio_(cantante)",
+  "quote": "En 1972 consiguió el segundo premio en la",
+  "note": "Basilio, a Panamanian balada singer, came second for Panama at the first OTI Festival in 1972 and recorded ballads until his death in 2009; he is the only act found, and his career was mostly in Spain, hence low confidence. 1972 is from his page; the open end is from opinion A."
+ },
+ {
+  "pair": 172,
+  "genre": "balada",
+  "place": "PA",
+  "question": "wide",
+  "span": {
+   "from": 1965,
+   "to": null
+  },
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No source on Panamanian radio or charts was found. Latin ballad singers were broadcast across Latin America from the mid-1960s and the genre stayed mainstream into the 2000s; the start 1965 is from both opinions, and the open end is a judgement, not read."
+ },
+ {
+  "pair": 172,
+  "genre": "balada",
+  "place": "PA",
+  "question": "following",
+  "span": {
+   "from": 1965,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No source found. Romantic-music radio and concerts kept an audience alongside the wide span; the start follows the wide decision (1965, from the opinions), not anything read."
+ }
+]

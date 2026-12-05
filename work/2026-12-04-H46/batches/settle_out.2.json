@@ -1,0 +1,467 @@
+[
+ {
+  "pair": 55,
+  "genre": "opera",
+  "place": "FR",
+  "question": "following",
+  "span": {
+   "from": 1671,
+   "to": null
+  },
+  "rests_on": [
+   "public performance",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/French_opera",
+  "quote": "appeared on stage on 3 March 1671 and was followed a year later by",
+  "note": "Pomone (1671) began a French-language opera that lasted; the Italian operas staged from 1645 met a lukewarm reception and failures in 1660 and 1662, so I do not count a lasting audience before 1671. The open end follows the agreed answers."
+ },
+ {
+  "pair": 58,
+  "genre": "iberianpop",
+  "place": "CU",
+  "question": "made",
+  "span": {
+   "from": 1600,
+   "to": 1800
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Punto_guajiro",
+  "quote": "It became popular in the western and central regions of Cuba in the 17th century",
+  "note": "The page dates Cuban sung décima (punto) from the 17th century, with Andalusian and Canary roots. Punto guajiro is a descendant genre, not the Iberian repertoire itself, so confidence is low; the end year 1800 is taken from the genre's years."
+ },
+ {
+  "pair": 58,
+  "genre": "iberianpop",
+  "place": "CU",
+  "question": "following",
+  "span": {
+   "from": 1550,
+   "to": 1800
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Punto_guajiro",
+  "quote": "It has Andalusian and Canary Islands origins, and it integrated African elements in Cuba.",
+  "note": "Settlers from Andalusia and the Canaries brought and kept the repertoire; the quote is about punto guajiro, a descendant genre, so confidence is low. The start year 1550 is taken from the agreed wide answer and the end 1800 from the genre's years; I do not count punto's later audience as this genre's."
+ },
+ {
+  "pair": 59,
+  "genre": "classical",
+  "place": "CZ",
+  "question": "made",
+  "span": {
+   "from": 1750,
+   "to": 1820
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Josef_Myslive%C4%8Dek",
+  "quote": "(9 March 1737 – 4 February 1781) was a Czech",
+  "note": "Mysliveček, born and trained in Prague, is described on the page as contributing to the formation of late eighteenth-century classicism. The span follows the genre's years (1750 to 1820), not a source; Rejcha and Dussek worked mostly abroad, so I did not extend it to 1830."
+ },
+ {
+  "pair": 59,
+  "genre": "classical",
+  "place": "CZ",
+  "question": "following",
+  "span": {
+   "from": 1830,
+   "to": null
+  },
+  "rests_on": [
+   "halls",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Estates_Theatre",
+  "quote": "The Estates Theatre currently offers performances of dramas, ballets, and operas, with the focus of the opera company on the work of Wolfgang Amadeus Mozart.",
+  "note": "Prague's Estates Theatre still focuses its opera programme on Mozart, a lasting audience for the Classical repertoire. The start year 1830 is taken from the agreed wide answer's end, not from what I read."
+ },
+ {
+  "pair": 62,
+  "genre": "vedic",
+  "place": "PK",
+  "question": "wide",
+  "span": {
+   "from": -1500,
+   "to": -500
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Rigveda",
+  "quote": "Samhita was composed in the northwestern region of the",
+  "note": "The Rigveda was composed in the northwestern subcontinent, c. 1500 to 1000 BCE (the page lists Punjab for Mandala 2), and recited at sacrifices. I set the wide span to the agreed made span; that the rites were public is from what I know, not the quote."
+ },
+ {
+  "pair": 64,
+  "genre": "mesop",
+  "place": "IQ",
+  "question": "made",
+  "span": {
+   "from": -2300,
+   "to": -300
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Mesopotamia",
+  "quote": "wrote a cycle of hymns to the temples of Sumer and Akkad, including devotional hymns for the gods",
+  "note": "Enheduanna, active around 2300 BCE in Akkad (in Iraq), wrote temple hymns, so Mesopotamian hymns were made in Iraq long before the genre's listed start of 1400 BCE. The end year -300 is taken from the genre's years."
+ },
+ {
+  "pair": 64,
+  "genre": "mesop",
+  "place": "IQ",
+  "question": "wide",
+  "span": {
+   "from": -2300,
+   "to": -300
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Mesopotamia",
+  "quote": "In some depictions of religious festivals, musicians were accompanied by dancers, jugglers, and acrobats.",
+  "note": "The page describes music at religious festivals and the Emesal balag and ershemma prayers performed with instruments. The span follows the made answer; the quote gives no dates."
+ },
+ {
+  "pair": 64,
+  "genre": "mesop",
+  "place": "IQ",
+  "question": "following",
+  "span": "unsure",
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found nothing readable on an audience below the temple level after 300 BCE; scribes copying hymns in Seleucid Uruk would be a tradition of texts, not clearly an audience. Left unsure."
+ },
+ {
+  "pair": 65,
+  "genre": "kulintang",
+  "place": "ID",
+  "question": "made",
+  "span": {
+   "from": 1500,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Kulintang",
+  "quote": "The tradition of kulintang music has been waning throughout the Eastern Indonesia, and has become extinct in some places.",
+  "note": "The page counts Eastern Indonesia (Maluku, Sulawesi, Kalimantan, Timor) among the places where kulintang ensembles have played for centuries, under names like kolintang and totobuang, now waning. The start year 1500 is taken from the record and opinion, not from what I read."
+ },
+ {
+  "pair": 66,
+  "genre": "gregorian",
+  "place": "IE",
+  "question": "made",
+  "span": {
+   "from": 1111,
+   "to": 1540
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Celtic_chant",
+  "quote": "which officially supplanted it by the 12th century",
+  "note": "Gregorian chant of the Roman rite replaced Celtic chant in Ireland by the 12th century, and Irish clergy and monks then sang it. The years 1111 (Ráth Breasail) and 1540 (Dissolution) are taken from the opinions; I found no named Irish chant composers."
+ },
+ {
+  "pair": 66,
+  "genre": "gregorian",
+  "place": "IE",
+  "question": "wide",
+  "span": {
+   "from": 1111,
+   "to": 1540
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Celtic_chant",
+  "quote": "which officially supplanted it by the 12th century",
+  "note": "Roman-rite chant became the liturgy of Ireland's churches by the 12th century; Mellifont (1142) had one hundred monks by 1170. The years 1111 and 1540 are taken from the opinions."
+ },
+ {
+  "pair": 67,
+  "genre": "renaiss",
+  "place": "DO",
+  "question": "wide",
+  "span": {
+   "from": 1520,
+   "to": 1600
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I looked for the music of Santo Domingo's cathedral on the English and Spanish Wikipedia pages and found nothing on its choir. The years are taken from the opinions; polyphony at the first cathedral of the Americas is likely but unconfirmed."
+ },
+ {
+  "pair": 67,
+  "genre": "renaiss",
+  "place": "DO",
+  "question": "following",
+  "span": "unsure",
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Nothing readable on polyphony in Santo Domingo after 1600; left unsure."
+ },
+ {
+  "pair": 68,
+  "genre": "carnatic",
+  "place": "MY",
+  "question": "made",
+  "span": {
+   "from": 1920,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Malaysia",
+  "quote": "it is the South Indian Carnatic music which predominates",
+  "note": "The page says Carnatic music predominates among Malaysian Indian classical music, performed true to its origin. It gives no start date; 1920 is taken from opinion A, and I found no page on the Temple of Fine Arts."
+ },
+ {
+  "pair": 69,
+  "genre": "baroque",
+  "place": "PT",
+  "question": "made",
+  "span": {
+   "from": 1700,
+   "to": 1754
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Francisco_Ant%C3%B3nio_de_Almeida",
+  "quote": "He returned to Portugal in 1726, where he became organist of the",
+  "note": "Almeida (c. 1702 to 1754), called one of the greatest names in Portuguese Baroque music, worked in Lisbon from 1726; Seixas served the royal chapel from 1720. The start year 1700 is taken from the opinions, the end from Almeida's death."
+ },
+ {
+  "pair": 69,
+  "genre": "baroque",
+  "place": "PT",
+  "question": "following",
+  "span": {
+   "from": 1960,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no readable source on early-music concerts or festivals in Portugal. A revival audience from about 1960 is the more likely reading than an unbroken one from 1750, but the year is taken from opinion A."
+ },
+ {
+  "pair": 70,
+  "genre": "ottoman",
+  "place": "MK",
+  "question": "made",
+  "span": {
+   "from": 1450,
+   "to": 1912
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Skopje was an Ottoman town until 1912 with Sufi lodges; I could not reach a readable page on its makam musicians (the Music of North Macedonia page does not cover it). Years taken from opinion A and the end of Ottoman rule."
+ },
+ {
+  "pair": 70,
+  "genre": "ottoman",
+  "place": "MK",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Performance in lodges and private houses may not meet the public court, church or theatre bar, and I found no source; left unsure."
+ },
+ {
+  "pair": 70,
+  "genre": "ottoman",
+  "place": "MK",
+  "question": "following",
+  "span": {
+   "from": 1450,
+   "to": 1912
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Sufi lodges and the Ottoman urban class kept an audience while the region was Ottoman; I found no source for an audience after 1912. Years from the opinions and the end of Ottoman rule, not from a page."
+ },
+ {
+  "pair": 71,
+  "genre": "gulffolk",
+  "place": "QA",
+  "question": "made",
+  "span": {
+   "from": 1750,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Qatar",
+  "quote": "Collective singing was integral to each pearling trip, and each boat had a designated singer",
+  "note": "Qatari pearling crews sang work songs led by a boat singer, and fijiri and ardah are still performed. The start year 1750 is taken from the record and opinion A, not from the page."
+ },
+ {
+  "pair": 71,
+  "genre": "gulffolk",
+  "place": "QA",
+  "question": "following",
+  "span": {
+   "from": 1750,
+   "to": null
+  },
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Qatar",
+  "quote": "hosted seafarers, dhow captains (noukhadha), and enthusiasts of folk arts between pearl fishing seasons",
+  "note": "Gatherings of seafarers and folk-art enthusiasts kept a lasting audience beneath the public one, and ardah is still practised. The start year 1750 is taken from the agreed wide answer."
+ },
+ {
+  "pair": 72,
+  "genre": "wadrum",
+  "place": "BF",
+  "question": "made",
+  "span": {
+   "from": 1200,
+   "to": null
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Burkina_Faso",
+  "quote": "to be played in sacred music at the royal courts of",
+  "note": "The bendré drum was played by a head drummer at the Mossi royal courts, and Mossi, Bobo and Lobi drumming continues. The start year 1200 is taken from opinion A, not from the page."
+ },
+ {
+  "pair": 72,
+  "genre": "wadrum",
+  "place": "BF",
+  "question": "wide",
+  "span": {
+   "from": 1200,
+   "to": null
+  },
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Burkina_Faso",
+  "quote": "to be played in sacred music at the royal courts of",
+  "note": "Court drumming of the Mossi kingdoms counts as public performance at court. The start year 1200 is taken from opinion A, not from the page."
+ },
+ {
+  "pair": 73,
+  "genre": "arabclass",
+  "place": "SA",
+  "question": "made",
+  "span": {
+   "from": 750,
+   "to": 850
+  },
+  "rests_on": [
+   "local musicians"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "From what I know, Medina and Mecca remained schools of singing in the early Abbasid years before the centre moved to Baghdad; I found no readable page (no article on Ibn Misjah or Ibn Jami' could be fetched). Years are my estimate."
+ },
+ {
+  "pair": 73,
+  "genre": "arabclass",
+  "place": "SA",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Hejazi singing after 750 is known mostly from private gatherings; the courts were in Baghdad and Damascus. I found no source showing public performance at the wide level."
+ },
+ {
+  "pair": 73,
+  "genre": "arabclass",
+  "place": "SA",
+  "question": "following",
+  "span": "unsure",
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found nothing readable on maqam practice in the Hejaz around 1800 to 1870; the Music of Saudi Arabia page does not cover it."
+ },
+ {
+  "pair": 75,
+  "genre": "polynesian",
+  "place": "CK",
+  "question": "following",
+  "span": {
+   "from": 1200,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "public performance"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Music_of_the_Cook_Islands",
+  "quote": "each island is home to several annual competitions",
+  "note": "Each island holds annual dance competitions, a lasting audience beneath the communal one. The diaspora in New Zealand does not count for the Cook Islands; years are taken from the agreed made and wide answers."
+ }
+]

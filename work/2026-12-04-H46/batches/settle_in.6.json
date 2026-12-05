@@ -1,0 +1,1189 @@
+[
+{
+"pair": 136,
+"genre": "modernism",
+"genre_name": "Modernism",
+"genre_home": "France",
+"genre_years": [
+1910,
+1975
+],
+"sound": "Concert music that breaks with tonal harmony: sharp dissonance, irregular rhythm, atonal or twelve-tone writing.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1960,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1910,
+"to": null
+},
+"rests_on": [
+"releases",
+"local musicians"
+],
+"confidence": "high",
+"reason": "Janáček, Martinů, Hába and Schulhoff wrote modernist concert music."
+},
+"opinion_b": {
+"span": {
+"from": 1910,
+"to": 1990
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Hába, Martinů, Schulhoff, Kabeláč, Ištvan and Eben wrote atonal, quarter-tone and avant-garde music in Czechoslovakia."
+}
+},
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Janáček's operas and Prague Spring concerts were performed, but widespread audience is uncertain."
+},
+"opinion_b": {
+"span": {
+"from": 1920,
+"to": 1975
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Premieres in Prague and Brno, the Prague Spring festival and Czech radio presented modernist works, but audiences were limited."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1910,
+"to": null
+},
+"rests_on": [
+"halls",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Prague Spring festival, ISCM and the Czech Philharmonic gave it a lasting audience."
+}
+}
+},
+{
+"pair": 137,
+"genre": "bambuco",
+"genre_name": "Bambuco",
+"genre_home": "Colombia",
+"genre_years": [
+1820,
+null
+],
+"sound": "The song and dance of the Colombian Andes: a lilting rhythm that slips between 3/4 and 6/8, sung in two-voice duets over tiple, guitar and bandola.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1900,
+"to": 1945,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Andean Venezuelans in Táchira and Mérida played and composed bambucos."
+},
+"opinion_b": {
+"span": {
+"from": 1900,
+"to": 1950
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Venezuelan musicians performed and recorded bambuco, though Venezuelan forms differed."
+}
+},
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Colombian duets toured and aired in Venezuela, but I do not know the national extent."
+},
+"opinion_b": {
+"span": {
+"from": 1920,
+"to": 1950
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Colombian bambuco was heard through radio and records in Venezuela."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Andean border communities kept bambuco within the region."
+},
+"opinion_b": {
+"span": {
+"from": 1950,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Colombian migrants brought bambuco to Venezuela."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 138,
+"genre": "tarantella",
+"genre_name": "Tarantella",
+"genre_home": "Italy",
+"genre_years": [
+1600,
+null
+],
+"sound": "Southern Italian folk dance music in a fast, driving 6/8 or 12/8, led by frame drums with organetto, fiddle, guitar, mandolin or bagpipe, in local forms such as the Salento pizzica, the Campanian tammurriata and the tarantellas of Calabria and Montemarano.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 1900,
+"to": null,
+"strength": null
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Tarantella stayed within Italian-American audiences, apart from novelty pop uses."
+},
+"opinion_b": {
+"span": {
+"from": 1910,
+"to": 1950
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Tarantella was heard at Italian American festivals and on ethnic radio."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1880,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "high",
+"reason": "Italian immigrant communities kept it at weddings, festivals and social clubs."
+},
+"opinion_b": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "high",
+"reason": "Italian American communities kept tarantella at weddings, festivals and clubs."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Italian-American bands recorded tarantellas for ethnic labels from the 1900s."
+}
+}
+},
+{
+"pair": 139,
+"genre": "uzbeksong",
+"genre_name": "Uzbek folk and classical song (katta ashula, lapar, dutar song)",
+"genre_home": "Uzbekistan",
+"genre_years": [
+1750,
+null
+],
+"sound": "Uzbek song outside the full maqom suites: Fergana katta ashula sung into a tray, playful lapar dialogues, and dutar- and doira-accompanied folk and wedding songs.",
+"place": "TJ",
+"place_name": "Tajikistan",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1990,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Uzbek song may have been broadcast in Tajikistan, but I cannot confirm regular national play."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": 1991
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Uzbek-language programmes on Soviet Tajik radio carried Uzbek song to its minority."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Uzbek communities in Khujand and Tajikistan's west performed Uzbek song, but I cannot name acts."
+},
+"following": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Tajikistan's Uzbek minority kept Uzbek folk and wedding song."
+}
+}
+},
+{
+"pair": 140,
+"genre": "biguine",
+"genre_name": "Biguine",
+"genre_home": "Martinique",
+"genre_years": [
+1890,
+1960
+],
+"sound": "Martinican dance-band music of Saint-Pierre and the Paris bals: clarinet, trombone and banjo or piano over a lilting, syncopated two-beat, with Creole lyrics.",
+"place": "GF",
+"place_name": "French Guiana",
+"record": {
+"kind": "peak",
+"from": 1925,
+"to": 1955,
+"strength": 0.7
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "I do not know how widely biguine was broadcast in French Guiana."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": 1960
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Biguine was heard in Cayenne dance halls and on radio during its peak in the French Antilles."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Antillean migrants and French Antillean dance bals kept biguine in Cayenne."
+},
+"opinion_b": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Antillean communities in French Guiana kept biguine as part of the Creole dance repertoire."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1930,
+"to": 1960
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Guianese dance bands likely played biguine but I cannot name any."
+}
+}
+},
+{
+"pair": 141,
+"genre": "porro",
+"genre_name": "Porro",
+"genre_home": "Colombia",
+"genre_years": [
+1900,
+null
+],
+"sound": "Dance music of Colombia's Caribbean plains, born where gaita flute-and-drum groups met military wind bands: a banda pelayera of trumpets, clarinets, trombones and bombardino (euphonium) over bombo, snare and cymbals, in cut time (2/2). The trumpet leads the 'porro' section, the clarinet takes over in the 'bozá' while the bombo player beats a stick on the drum's rim (porro palitiao of the Sinú); in porro tapao of the savannas the bombo player muffles the far head with his hand. From the 1940s big orchestras such as Lucho Bermúdez's and Pacho Galán's dressed it for the ballroom.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1940,
+"to": 1960,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1945,
+"to": 1960
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Venezuelan orchestras recorded porro, though no distinct acts are cited."
+},
+"opinion_b": {
+"span": {
+"from": 1940,
+"to": 1970
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Billo's Caracas Boys and other Venezuelan orchestras recorded porros."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1940,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Colombian community and dance halls kept it."
+},
+"opinion_b": {
+"span": {
+"from": 1966,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Colombian community in Venezuela."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1950,
+"to": 1960
+},
+"rests_on": [
+"broadcast",
+"chart"
+],
+"confidence": "medium",
+"reason": "Lucho Bermúdez and Pacho Galán records were played in Venezuela on radio."
+}
+}
+},
+{
+"pair": 143,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950,
+"strength": 0.55
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1910,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Jazz clubs and swing audiences kept the songs alive."
+},
+"opinion_b": {
+"span": {
+"from": 1955,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "low",
+"reason": "Standards stayed in the repertoire of Danish jazz clubs and singers."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1920,
+"to": 1955
+},
+"rests_on": [
+"local musicians",
+"releases"
+],
+"confidence": "low",
+"reason": "Danish songwriters and dance bands wrote and recorded songs in the American style."
+},
+"wide": {
+"span": {
+"from": 1920,
+"to": 1955
+},
+"rests_on": [
+"broadcast",
+"chart"
+],
+"confidence": "medium",
+"reason": "American songs were played on Statsradiofonien and dance bands and films spread them."
+}
+}
+},
+{
+"pair": 144,
+"genre": "rebetiko",
+"genre_name": "Rebetiko",
+"genre_home": "Greece",
+"genre_years": [
+1920,
+1955
+],
+"sound": "Greek urban song of the port underworld: bouzouki and baglamas over zeibekiko or hasapiko dance rhythms, with blunt, mournful lyrics.",
+"place": "CY",
+"place_name": "Cyprus",
+"record": {
+"kind": "peak",
+"from": 1932,
+"to": 1955,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Greek records were heard in Cyprus, but I am unsure about broadcast reach."
+},
+"opinion_b": {
+"span": {
+"from": 1940,
+"to": 1960
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Greek records were widely sold in Cyprus and the Cyprus Broadcasting Service played Greek songs."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Cypriot rebetiko recordings in the genre's first era."
+},
+"following": {
+"span": {
+"from": 1932,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Greek Cypriots followed rebetiko in cafes and later through the revival."
+}
+}
+},
+{
+"pair": 145,
+"genre": "rara",
+"genre_name": "Rara",
+"genre_home": "Haiti",
+"genre_years": [
+1750,
+null
+],
+"sound": "Haitian street-procession music of Lent and Easter week, best known from Léogâne: bands of single-note bamboo trumpets (vaksin) play interlocking hocket patterns, tapping the tubes with sticks, over strapped marching drums, tin konet horns, scrapers, maracas and rattles made of recycled metal, while singers lead satirical, double-meaning songs in Haitian Creole; Haitian cane workers carry it into the Dominican Republic as gagá.",
+"place": "DO",
+"place_name": "Dominican Republic",
+"record": {
+"kind": "peak",
+"from": 1900,
+"to": 2026,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1920,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Haitian cane workers and Dominican-born descendants in the bateyes made gaga bands."
+},
+"opinion_b": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Dominican-born gaga bands in the sugar-cane bateyes continue the Haitian rara tradition."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1920,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "high",
+"reason": "Haitian-descended communities in the bateyes keep gaga, performed at Easter week festivals."
+},
+"opinion_b": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "high",
+"reason": "Haitian cane-worker communities have kept gaga processions alive in Lent each year."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "never",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Gaga is a regional community tradition and I know of no national chart or regular broadcast."
+}
+}
+},
+{
+"pair": 146,
+"genre": "gypsyjazz",
+"genre_name": "Gypsy jazz (jazz manouche)",
+"genre_home": "France",
+"genre_years": [
+1934,
+null
+],
+"sound": "Acoustic string swing: lead guitar and violin over a chugging rhythm guitar and bass, with no drums or horns.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1934,
+"to": 1953,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1935,
+"to": null
+},
+"rests_on": [
+"releases",
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Django Reinhardt was Belgian-born, and Belgian Manouche players such as Fapy Lafertin carry on the style."
+},
+"opinion_b": {
+"span": {
+"from": 1950,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Belgian manouche players such as Fapy Lafertin and others released gypsy jazz records."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1934,
+"to": 1953
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "low",
+"reason": "Reinhardt performed in Brussels and Belgian radio carried Quintette du Hot Club de France records."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"halls"
+],
+"confidence": "low",
+"reason": "Django Reinhardt, born in Belgium, played Belgian clubs, but I cannot confirm large audiences."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1954,
+"to": null
+},
+"rests_on": [
+"clubs",
+"clubs"
+],
+"confidence": "high",
+"reason": "Roma and Sinti communities and festivals such as Liberchies' Django Reinhardt events keep it alive."
+},
+"opinion_b": {
+"span": {
+"from": 1934,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "high",
+"reason": "Belgian manouche communities and festivals have kept gypsy jazz as a lasting following."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 147,
+"genre": "celticdance",
+"genre_name": "Irish and Scottish dance music (reels, jigs, céilí, Cape Breton)",
+"genre_home": "Ireland",
+"genre_years": [
+1700,
+null
+],
+"sound": "Instrumental dance tunes of Ireland and Scotland (reels, jigs, hornpipes, strathspeys) on fiddle, pipes, flute and accordion, later massed in céilí bands and carried to Cape Breton and America.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1925,
+"to": 1995,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1788,
+"to": null
+},
+"rests_on": [
+"local musicians",
+"releases"
+],
+"confidence": "medium",
+"reason": "Bush bands and Irish musicians played reels and jigs, and recordings by the Bushwackers and Cobbers followed."
+},
+"opinion_b": {
+"span": {
+"from": 1850,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Irish and Scottish immigrant fiddlers and bush bands played the dance tunes in Australia."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1830,
+"to": 1950
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Bush dances and Irish community dances were public events across country Australia."
+},
+"opinion_b": {
+"span": {
+"from": 1850,
+"to": 1930
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Bush dances and Scottish and Irish society concerts were popular."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1788,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "high",
+"reason": "Irish and Scottish communities, session pubs and the National Folk Festival kept an audience."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Irish sessions, Celtic societies and festivals kept a following."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 150,
+"genre": "marabi",
+"genre_name": "Marabi and kwela",
+"genre_home": "South Africa",
+"genre_years": [
+1925,
+1960
+],
+"sound": "South African township music: marabi keyboard and dance bands, then kwela pennywhistle jive.",
+"place": "MW",
+"place_name": "Malawi",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I do not know of Malawian marabi or kwela acts recording."
+},
+"opinion_b": {
+"span": {
+"from": 1950,
+"to": 1965
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Malawian kwela players recorded in the 1950s, but I cannot name them."
+}
+},
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Kwela records spread across Central Africa, but I cannot confirm broadcasts in Nyasaland."
+},
+"opinion_b": {
+"span": {
+"from": 1950,
+"to": 1965
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Kwela records were played on radio in Nyasaland and heard among migrant workers back from South Africa."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1950,
+"to": 1970
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Malawian migrant workers returning from South Africa likely brought kwela home."
+}
+}
+},
+{
+"pair": 151,
+"genre": "samba",
+"genre_name": "Samba",
+"genre_home": "Brazil",
+"genre_years": [
+1917,
+null
+],
+"sound": "Afro-Brazilian song and dance in 2/4 with a syncopated surdo, tamborim and cavaquinho groove under sung melody.",
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960,
+"strength": 0.7
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1930,
+"to": 1975
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Carmen Miranda and Brazilian samba were played on Portuguese radio and cinema."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": 1960
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Carmen Miranda and Brazilian records were played on Portuguese radio and films."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1975,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Brazilian communities and Lisbon samba schools kept a lasting audience."
+},
+"opinion_b": {
+"span": {
+"from": 1961,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Brazilian immigrants, Lisbon samba schools and clubs."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Portuguese samba acts."
+}
+}
+},
+{
+"pair": 152,
+"genre": "funk",
+"genre_name": "Funk",
+"genre_home": "United States",
+"genre_years": [
+1965,
+1980
+],
+"sound": "Dance music built on one or two chord vamps, with interlocking syncopated bass, guitar and drums accented on the first beat.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1967,
+"to": 1979,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1970,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Australian funk acts such as Mighty Kong, Chain and Mandu released records."
+},
+"opinion_b": {
+"span": {
+"from": 1972,
+"to": 1985
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Australian soul and funk bands like Jeff St John and Mother Earth existed, but I cannot name three firmly."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1975,
+"to": 1983
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "James Brown, Kool & the Gang and Earth Wind & Fire charted in Australia and were played on radio and TV."
+},
+"following": {
+"span": {
+"from": 1967,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "high",
+"reason": "Funk nights and DJs kept a lasting audience."
+}
+}
+},
+{
+"pair": 154,
+"genre": "rumbacongo",
+"genre_name": "Congolese rumba and soukous",
+"genre_home": "DR Congo",
+"genre_years": [
+1950,
+null
+],
+"sound": "Kinshasa and Brazzaville dance band music: Cuban-based rhythms, sweet vocal harmonies and intricate electric guitars, ending in a fast sebene.",
+"place": "TG",
+"place_name": "Togo",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1990,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Congolese rumba from Franco, Tabu Ley and others was played on Radio Lomé and in Lomé clubs."
+},
+"opinion_b": {
+"span": {
+"from": 1960,
+"to": 1995
+},
+"rests_on": [
+"broadcast",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Congolese records were played on Radio Lome and in Lome dance clubs as in much of West Africa."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "I cannot name Togolese rumba acts."
+},
+"following": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Congolese migrants and bars kept a following but I cannot name them."
+}
+}
+}
+]

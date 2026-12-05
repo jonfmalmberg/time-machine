@@ -1,6 +1,20 @@
 {
  "rounds": [
   {
+   "id": "2026-12-05",
+   "date": "2026-12-05",
+   "title": "Norway 1959 to 1994",
+   "note": "From helper run H47, checked and ingested by the lead (DECISIONS D62).",
+   "items": [
+    {
+     "id": "n01",
+     "asked": "(Roadmap 2.21: year lists for countries that had none.)",
+     "did": "Norway has a year list for every year from 1959 to 1993 (VG-lista weekly number ones), joining the 1995 to 2026 lists from round 2026-12-03-g. 1994 is still missing: it falls between the two sources and is short in both. I reran the evidence check myself on 60 rows: 60 found.",
+     "test": "Norway, any year 1959 to 1993. Not verified: whether the lists feel right to someone from Norway."
+    }
+   ]
+  },
+  {
    "id": "2026-12-04",
    "date": "2026-12-04",
    "title": "Hong Kong and mainland China year lists",

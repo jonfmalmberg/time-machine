@@ -1,0 +1,1127 @@
+[
+{
+"pair": 155,
+"genre": "boogaloo",
+"genre_name": "Boogaloo",
+"genre_home": "United States",
+"genre_years": [
+1966,
+1969
+],
+"sound": "Party music from New York Latinos mixing Cuban rhythms with R&B and soul, often in English with chanted hooks.",
+"place": "PA",
+"place_name": "Panama",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1969,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1966,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Panama's salsa and Latin dance halls likely kept boogaloo as part of their repertoire."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "I cannot confirm it."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Panama had Latin dance orchestras, but I cannot name boogaloo acts."
+},
+"wide": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Boogaloo records from New York were probably played in Panama, but I cannot confirm regular broadcast."
+}
+}
+},
+{
+"pair": 157,
+"genre": "kabyle",
+"genre_name": "Kabyle song",
+"genre_home": "Algeria",
+"genre_years": [
+1940,
+null
+],
+"sound": "Song in the Kabyle Berber language, from émigré-café chaabi to the guitar-led folk of the 1970s: poetic, often political, built on mandole, derbouka and call-and-response.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1995,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"halls",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Idir and Matoub Lounès played large Parisian halls and Beur and Berber radio aired the style."
+},
+"opinion_b": {
+"span": {
+"from": 1973,
+"to": 2000
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "low",
+"reason": "Idir's 'A Vava Inouva' reached French audiences in 1976 and Kabyle singers filled the Olympia and the Zenith, but not national charts."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1937,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "high",
+"reason": "The Kabyle community in France kept the music in cafes, festivals and radio."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "high",
+"reason": "Kabyle migrants in France from the 1910s kept cafes, labels and radio shows."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1945,
+"to": null
+},
+"rests_on": [
+"releases",
+"community"
+],
+"confidence": "high",
+"reason": "Slimane Azem, Cheikh El Hasnaoui and Idir recorded Kabyle songs in Paris."
+}
+}
+},
+{
+"pair": 158,
+"genre": "yugopop",
+"genre_name": "Yugoslav zabavna muzika (festival pop)",
+"genre_home": "Croatia",
+"genre_years": [
+1950,
+1991
+],
+"sound": "Yugoslavia's light-entertainment pop: Italian- and French-style festival songs from Opatija, Zagreb and Split, later disco and Eurovision pop.",
+"place": "RS",
+"place_name": "Serbia",
+"record": {
+"kind": "peak",
+"from": 1958,
+"to": 1989,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1950,
+"to": 1991
+},
+"rests_on": [
+"broadcast",
+"chart",
+"halls"
+],
+"confidence": "high",
+"reason": "Radio Beograd, TV Beograd and Beogradsko proleće festival brought zabavna pop to a national audience."
+},
+"opinion_b": {
+"span": {
+"from": 1957,
+"to": 1991
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "high",
+"reason": "Radio Television Belgrade and the Beogradsko proleće festival."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1950,
+"to": 1991
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "high",
+"reason": "Belgrade acts took part in Yugoslav festivals and Radio Beograd and Jugoton released their pop records."
+},
+"following": {
+"span": {
+"from": 1992,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Nostalgia audiences and ex-Yugoslav communities have kept the songs in circulation."
+}
+}
+},
+{
+"pair": 160,
+"genre": "filmi",
+"genre_name": "Filmi (Bollywood song)",
+"genre_home": "India",
+"genre_years": [
+1931,
+null
+],
+"sound": "Hindi film songs: playback singers over a film orchestra mixing Indian instruments with strings, brass and later synths and beats.",
+"place": "AZ",
+"place_name": "Azerbaijan",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Azerbaijani acts did not release filmi; Soviet Azerbaijani music was different."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Azerbaijani composers may have written filmi-style songs but it is not documented."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1992,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Bollywood film songs have kept fans through TV."
+},
+"opinion_b": {
+"span": {
+"from": 1950,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Fans kept Bollywood songs alive through later decades."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1955,
+"to": 1991
+},
+"rests_on": [
+"public performance",
+"halls"
+],
+"confidence": "medium",
+"reason": "Indian films such as Awaara and Disco Dancer were shown widely in the USSR, including Baku, filling cinemas."
+}
+}
+},
+{
+"pair": 161,
+"genre": "gospel",
+"genre_name": "Gospel",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1970
+],
+"sound": "Composed sacred songs sung by soloists, quartets or choirs with piano or organ, built on blues and spiritual harmony.",
+"place": "JM",
+"place_name": "Jamaica",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1965,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1945,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Church choirs, quartets and radio broadcasts made gospel widely heard, though Jamaican gospel was dominated by local church traditions."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "American gospel was heard on radio, but I cannot confirm national bar."
+}
+},
+"following": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "I do not know enough to say."
+},
+"opinion_b": {
+"span": {
+"from": 1945,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Jamaican churches kept gospel as a lasting audience."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Jamaican gospel acts such as Carlene Davis and Judy Mowatt recorded gospel from the 1970s and 1980s."
+}
+}
+},
+{
+"pair": 162,
+"genre": "andean",
+"genre_name": "Andean music (huayno, panpipes)",
+"genre_home": "Peru",
+"genre_years": [
+500,
+null
+],
+"sound": "Highland song and dance from Peru and Bolivia: panpipes and quena flutes over charango and bombo drum, often in a lilting huayno rhythm.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1985,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "low",
+"reason": "Aymara and Quechua migrants, folk peñas and street musicians kept the music alive."
+},
+"opinion_b": {
+"span": {
+"from": 1950,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "high",
+"reason": "Peñas and northern Aymara communities."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Inti-Illimani, Quilapayún, Illapu and Violeta Parra used Andean instruments on many records."
+},
+"wide": {
+"span": {
+"from": 1965,
+"to": 1990
+},
+"rests_on": [
+"chart",
+"halls",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Nueva canción groups with Andean sound filled halls and aired on radio before and under the Allende era."
+}
+}
+},
+{
+"pair": 163,
+"genre": "dabke",
+"genre_name": "Levantine dabke",
+"genre_home": "Lebanon",
+"genre_years": [
+1700,
+null
+],
+"sound": "Village line-dance music of the Levant: the double-reed mijwiz and tabl drum drive the stamping steps, and a singer calls out verses that the dancers answer.",
+"place": "SY",
+"place_name": "Syria",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 2026,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1700,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Weddings and festivals brought dabke to the public, and Syrian TV presented it."
+},
+"opinion_b": {
+"span": {
+"from": 1950,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "medium",
+"reason": "Syrian state radio and television broadcast dabke, and it fills halls at weddings and festivals."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1700,
+"to": null
+},
+"rests_on": [
+"local musicians",
+"releases"
+],
+"confidence": "high",
+"reason": "Syrian village musicians played dabke and singers like Omar Souleyman recorded it."
+},
+"following": {
+"span": {
+"from": 1700,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Village communities and diaspora kept it beneath the wide audience."
+}
+}
+},
+{
+"pair": 164,
+"genre": "sega",
+"genre_name": "Sega",
+"genre_home": "Mauritius",
+"genre_years": [
+1750,
+null
+],
+"sound": "Creole dance song of Mauritius, Réunion and the Seychelles, born among enslaved Africans and Malagasy: a swaying 6/8 on ravanne frame drum, shaker and triangle, later with guitars and keyboards.",
+"place": "KM",
+"place_name": "Comoros",
+"record": {
+"kind": "peak",
+"from": 1964,
+"to": 2005,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Comorian music is twarab, mgodro and similar; I do not know of Comorian sega releases."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Comorian music is twarab and mdiwani; I do not know of Comorian sega acts."
+}
+},
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "I do not know if sega was widely heard in the Comoros."
+},
+"opinion_b": {
+"span": "never",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "I know of no national chart or broadcast presence for sega in Comoros."
+}
+},
+"following": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Contact with Mayotte and Réunion suggests some listeners but I lack evidence."
+},
+"opinion_b": {
+"span": {
+"from": 1964,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Contacts with Mauritius, Reunion and Mayotte brought sega to some audiences, but evidence is thin."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 165,
+"genre": "modjazz",
+"genre_name": "Cool, hard bop and modal jazz",
+"genre_home": "United States",
+"genre_years": [
+1955,
+1967
+],
+"sound": "Post-bebop small-group jazz ranging from relaxed cool and bluesy hard bop to spacious modal vamps.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1967,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1955,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Lars Gullin, Bengt Hallberg, Jan Johansson and Monica Zetterlund with Bill Evans (1964) made modern jazz records."
+},
+"opinion_b": {
+"span": {
+"from": 1955,
+"to": 1970
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Swedish jazz musicians like Lars Gullin, Bengt Hallberg and Georg Riedel recorded cool and modal jazz."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1957,
+"to": 1970
+},
+"rests_on": [
+"broadcast",
+"chart"
+],
+"confidence": "medium",
+"reason": "Jan Johansson's Jazz pa svenska (1962) sold widely and Swedish radio broadcast modern jazz."
+},
+"following": {
+"span": {
+"from": 1955,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "high",
+"reason": "Stockholm clubs like Gyllene Cirkeln sustained a lasting audience."
+}
+}
+},
+{
+"pair": 166,
+"genre": "freejazz",
+"genre_name": "Free jazz",
+"genre_home": "United States",
+"genre_years": [
+1959,
+1975
+],
+"sound": "Improvisation freed from fixed chord changes and often from steady meter: collective, raw and frequently loud.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1972,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1964,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "John Stevens' Spontaneous Music Ensemble, Evan Parker, Derek Bailey, AMM and Tony Oxley released free improvisation records."
+},
+"opinion_b": {
+"span": {
+"from": 1965,
+"to": 1975
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Spontaneous Music Ensemble, AMM, Evan Parker and Derek Bailey released records."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "never",
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "medium",
+"reason": "British free jazz had small audiences and no chart hits or large halls."
+},
+"following": {
+"span": {
+"from": 1964,
+"to": null
+},
+"rests_on": [
+"clubs",
+"clubs"
+],
+"confidence": "high",
+"reason": "Little Theatre Club, Ronnie Scott's, Incus Records and Company Weeks built a lasting scene."
+}
+}
+},
+{
+"pair": 167,
+"genre": "bebop",
+"genre_name": "Bebop",
+"genre_home": "United States",
+"genre_years": [
+1944,
+1955
+],
+"sound": "Fast small-group jazz for listening: unison horn themes, complex chord changes and long, rapid improvised lines.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1955,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1947,
+"to": 1955
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Lars Gullin, Arne Domnérus, Bengt Hallberg and Rolf Ericson recorded bebop-influenced jazz in Sweden."
+},
+"opinion_b": {
+"span": {
+"from": 1946,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Lars Gullin, Arne Domnerus, Bengt Hallberg and other Swedes recorded bebop in the late 1940s."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1948,
+"to": 1955
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Swedish radio jazz programmes and concerts, such as Dizzy Gillespie's 1948 visit, reached listeners but bebop was a minority taste."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Swedish radio played jazz, but I am not sure bebop reached widely heard level."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1947,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "high",
+"reason": "Stockholm jazz clubs and Swedish jazz-fan clubs kept a steady bebop audience."
+}
+}
+},
+{
+"pair": 168,
+"genre": "mambo",
+"genre_name": "Mambo and cha-cha-chá",
+"genre_home": "Cuba",
+"genre_years": [
+1938,
+1960
+],
+"sound": "Big-band Cuban dance music with blaring brass riffs over a syncopated rhythm, plus the smoother, mid-tempo cha-cha-chá.",
+"place": "PE",
+"place_name": "Peru",
+"record": {
+"kind": "peak",
+"from": 1949,
+"to": 1958,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1949,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Dance clubs and later salsa venues kept a lasting audience."
+},
+"opinion_b": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "Salsa and Latin dance clubs kept the style going."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1951,
+"to": 1965
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Peruvian dance orchestras recorded mambo and cha-cha-cha, but I cannot name them."
+},
+"wide": {
+"span": {
+"from": 1950,
+"to": 1962
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "medium",
+"reason": "Perez Prado's records and tours and Lima radio and dance halls spread mambo and cha-cha-cha."
+}
+}
+},
+{
+"pair": 169,
+"genre": "lebsong",
+"genre_name": "Lebanese song (Rahbani and Fairuz)",
+"genre_home": "Lebanon",
+"genre_years": [
+1952,
+null
+],
+"sound": "Short, luminous Lebanese songs by the Rahbani brothers for Fairuz: maqam melody and folk dabke rhythms in compact, orchestrated forms.",
+"place": "JO",
+"place_name": "Jordan",
+"record": {
+"kind": "peak",
+"from": 1957,
+"to": 1990,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "I cannot name Jordanian acts in the Rahbani style."
+},
+"opinion_b": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Jordanian singers performed Levantine songs, though Lebanese style originated in Lebanon."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1957,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"public performance"
+],
+"confidence": "high",
+"reason": "Fairuz was a daily staple of Jordanian radio and performed in Amman."
+},
+"following": {
+"span": {
+"from": 1957,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "The Palestinian and Lebanese communities in Jordan kept a particular audience, but I lack specifics."
+}
+}
+},
+{
+"pair": 170,
+"genre": "schlager",
+"genre_name": "Schlager",
+"genre_home": "Germany",
+"genre_years": [
+1920,
+null
+],
+"sound": "German-language popular song built for singing along: simple major-key melodies, sentimental or cheerful lyrics, and polished orchestral, later disco-pop, backing.",
+"place": "LU",
+"place_name": "Luxembourg",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1985,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1955,
+"to": null
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "medium",
+"reason": "Luxembourg's Camillo Felgen sang schlager and represented the country at Eurovision."
+},
+"opinion_b": {
+"span": {
+"from": 1955,
+"to": 1985
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Luxembourg singers such as Camillo Felgen recorded German schlager."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "German-speaking Luxembourgers and Radio Luxembourg listeners kept a lasting audience."
+},
+"opinion_b": {
+"span": {
+"from": 1955,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "German-speaking listeners and fans kept it going."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1955,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "RTL Luxembourg played schlager regularly on its German-language service."
+}
+}
+},
+{
+"pair": 172,
+"genre": "balada",
+"genre_name": "Latin ballad (balada)",
+"genre_home": "Mexico",
+"genre_years": [
+1960,
+null
+],
+"sound": "Romantic Spanish-language ballads for a big, dramatic voice over strings and piano, building to a climactic chorus.",
+"place": "PA",
+"place_name": "Panama",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1990,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1965,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Panamanian singers recorded Latin ballads, but I cannot name acts with certainty."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Panamanian balada acts."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1965,
+"to": 2005
+},
+"rests_on": [
+"broadcast",
+"chart"
+],
+"confidence": "medium",
+"reason": "Julio Iglesias, José José and Camilo Sesto were widely played in Panama."
+},
+"opinion_b": {
+"span": {
+"from": 1965,
+"to": 1990
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Latin ballad singers from Mexico and Spain were broadcast across Latin America."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 2006,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Radio romántica stations and concerts kept an audience."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "I cannot confirm it."
+}
+}
+},
+"agreed": {}
+}
+]

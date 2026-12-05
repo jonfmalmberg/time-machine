@@ -1,0 +1,1089 @@
+[
+{
+"pair": 223,
+"genre": "bongoflava",
+"genre_name": "Bongo Flava",
+"genre_home": "Tanzania",
+"genre_years": [
+1995,
+null
+],
+"sound": "Tanzanian pop sung and rapped in Swahili, mixing hip hop and R&B beats with taarab melody and later Afropop rhythms.",
+"place": "MZ",
+"place_name": "Mozambique",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2026,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Swahili-speaking northern Mozambique likely heard it on Tanzanian and local radio, but national reach is unclear."
+},
+"opinion_b": {
+"span": {
+"from": 2013,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "low",
+"reason": "Diamond Platnumz and other Tanzanian stars are played in northern Mozambique where Swahili is understood."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Mozambican bongo flava acts."
+},
+"following": {
+"span": {
+"from": 2000,
+"to": null
+},
+"rests_on": [
+"community",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Swahili-speaking coastal communities in Cabo Delgado and Nampula kept the genre."
+}
+}
+},
+{
+"pair": 224,
+"genre": "ndombolo",
+"genre_name": "Ndombolo",
+"genre_home": "DR Congo",
+"genre_years": [
+1995,
+null
+],
+"sound": "Soukous sped up and stripped to its dance section: racing guitar sebene, hard snare and an atalaku shouting dance calls.",
+"place": "GA",
+"place_name": "Gabon",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2010,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I know of no Gabonese ndombolo acts."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Gabonese ndombolo acts."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1996,
+"to": 2010
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "low",
+"reason": "Congolese stars such as Koffi Olomidé played the region, but I lack named Gabonese evidence."
+},
+"opinion_b": {
+"span": {
+"from": 1996,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Congolese rumba and ndombolo is heard on Gabonese radio."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1996,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Congolese migrants in Libreville kept a ndombolo audience."
+}
+}
+},
+{
+"pair": 225,
+"genre": "frenchhouse",
+"genre_name": "French house",
+"genre_home": "France",
+"genre_years": [
+1996,
+2002
+],
+"sound": "Filtered disco samples looped over house beats, with sidechain pumping and occasional vocoder.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2002,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I do not know of Swiss French-house acts."
+},
+"opinion_b": {
+"span": "never",
+"rests_on": [],
+"confidence": "low",
+"reason": "No evidence of this."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1996,
+"to": 2005
+},
+"rests_on": [
+"clubs",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Zurich and Geneva clubs and the Street Parade supported house and filtered disco."
+},
+"opinion_b": {
+"span": {
+"from": 2003,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "Clubs."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1997,
+"to": 2002
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Daft Punk, Stardust and Modjo reached the Swiss charts and radio."
+}
+}
+},
+{
+"pair": 227,
+"genre": "pimba",
+"genre_name": "Pimba",
+"genre_home": "Portugal",
+"genre_years": [
+1980,
+null
+],
+"sound": "Portuguese party and festival pop: simple, catchy, accordion- or keyboard-led songs with sentimental or double-meaning lyrics, played at summer village festas.",
+"place": "LU",
+"place_name": "Luxembourg",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2005,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Not made in Luxembourg."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Luxembourg-based pimba acts."
+}
+},
+"wide": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"chart"
+],
+"confidence": "low",
+"reason": "Luxembourg's charts were not pimba."
+},
+"opinion_b": {
+"span": {
+"from": 1995,
+"to": null
+},
+"rests_on": [
+"halls",
+"broadcast"
+],
+"confidence": "low",
+"reason": "Portuguese stars play big festas and halls for Luxembourg's large Portuguese community."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1985,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "high",
+"reason": "Large Portuguese community of Luxembourg kept pimba at festas and local radio."
+}
+}
+},
+{
+"pair": 231,
+"genre": "indiefolk",
+"genre_name": "Indie folk",
+"genre_home": "United States",
+"genre_years": [
+2005,
+null
+],
+"sound": "Hushed acoustic songs with layered harmonies and home-recorded intimacy.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 2007,
+"to": 2016,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 2004,
+"to": 2016
+},
+"rests_on": [
+"chart"
+],
+"confidence": "medium",
+"reason": "Kings of Convenience charted in Norway and Bon Iver and Fleet Foxes had albums on the VG-lista."
+},
+"opinion_b": {
+"span": {
+"from": 2004,
+"to": null
+},
+"rests_on": [
+"chart"
+],
+"confidence": "medium",
+"reason": "Kings of Convenience's album topped the Norwegian chart in 2004."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 2001,
+"to": null
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "high",
+"reason": "Kings of Convenience of Bergen and Ane Brun released indie folk albums; Declaration of Dependence was a Norwegian number one in 2009."
+},
+"following": {
+"span": {
+"from": 2005,
+"to": null
+},
+"rests_on": [
+"clubs",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Festivals and small venues sustained an indie-folk audience."
+}
+}
+},
+{
+"pair": 232,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "LT",
+"place_name": "Lithuania",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Lithuanian pop mostly sings in Lithuanian, so I do not know of local popsa acts."
+},
+"opinion_b": {
+"span": {
+"from": 1993,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Lithuanian popsa-style Russian-language acts were limited."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1993,
+"to": 2022
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "low",
+"reason": "Russian stars toured Lithuania and Russian-language radio and TV played popsa, until the 2022 restrictions."
+},
+"opinion_b": {
+"span": {
+"from": 1993,
+"to": 2005
+},
+"rests_on": [
+"broadcast",
+"chart"
+],
+"confidence": "medium",
+"reason": "Russian pop stars were broadcast and played in Lithuania in the 1990s, but decreased later."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1988,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Lithuania's Russian-speaking community kept popsa."
+}
+}
+},
+{
+"pair": 233,
+"genre": "kizomba",
+"genre_name": "Kizomba",
+"genre_home": "Angola",
+"genre_years": [
+1984,
+null
+],
+"sound": "Slow, sensual Angolan partner-dance music that sets semba rhythms and Portuguese vocals in a smooth zouk-style electronic production.",
+"place": "GW",
+"place_name": "Guinea-Bissau",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2018,
+"strength": 0.7
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 2000,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"clubs"
+],
+"confidence": "low",
+"reason": "Angolan and Cape Verdean kizomba is played on radio and in Bissau clubs, but I lack evidence."
+},
+"opinion_b": {
+"span": {
+"from": 2000,
+"to": 2018
+},
+"rests_on": [
+"broadcast",
+"clubs"
+],
+"confidence": "low",
+"reason": "Kizomba was popular in Lusophone West Africa, played on Bissau radio and in clubs."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "I cannot name Bissau-Guinean kizomba acts."
+},
+"following": {
+"span": {
+"from": 2000,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Kizomba dance nights in Bissau are likely."
+}
+}
+},
+{
+"pair": 234,
+"genre": "indianpop",
+"genre_name": "Indian pop (Indi-pop)",
+"genre_home": "India",
+"genre_years": [
+1981,
+2005
+],
+"sound": "Hindi pop made as albums and music videos rather than for films: drum machines, synths and catchy hooks, sold through the 1990s music-television boom.",
+"place": "BD",
+"place_name": "Bangladesh",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2002,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Bangladeshi acts made Bangla pop, not Hindi Indi-pop."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "Not enough knowledge to place this."
+}
+},
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Alisha Chinai and Daler Mehndi reached Bangladeshis via satellite TV, but the national bar is unclear."
+},
+"opinion_b": {
+"span": {
+"from": 1996,
+"to": 2005
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Indian satellite channels such as Channel V and MTV India were watched in Dhaka."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1993,
+"to": 2005
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Satellite TV viewers and clubs followed it."
+}
+}
+},
+{
+"pair": 235,
+"genre": "teenpop",
+"genre_name": "Teen pop (Max Martin era)",
+"genre_home": "Sweden",
+"genre_years": [
+1997,
+2003
+],
+"sound": "Swedish-built pop maths: polished R&B-lite beats with a huge pre-chorus lift into the chorus.",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2002,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1998,
+"to": 2003
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name South African teen-pop acts."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "Not enough knowledge to place this."
+}
+},
+"following": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "I do not know the later South African audience for teen pop."
+},
+"opinion_b": {
+"span": {
+"from": 2004,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Fans."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1998,
+"to": 2003
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Backstreet Boys, Britney Spears and NSYNC were on South African radio and charts."
+}
+}
+},
+{
+"pair": 236,
+"genre": "villera",
+"genre_name": "Cumbia villera",
+"genre_home": "Argentina",
+"genre_years": [
+2000,
+null
+],
+"sound": "Buenos Aires shantytown cumbia: cheap keyboards, electronic drums and a slow cumbia beat, with blunt lyrics about street life, drugs and sex.",
+"place": "UY",
+"place_name": "Uruguay",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2006,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 2001,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Uruguayan cumbia groups likely adopted the villera style, but I cannot name them."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot name Uruguayan villera acts."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 2009,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Cumbia dance nights in Montevideo kept an audience for the style."
+},
+"opinion_b": {
+"span": {
+"from": 2000,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Fans in Montevideo kept it going."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 2001,
+"to": 2008
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "low",
+"reason": "Damas Gratis and Pibes Chorros were heard on Uruguayan radio and toured Montevideo."
+}
+}
+},
+{
+"pair": 237,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "I cannot name Irish pop-rap acts of the 2000s."
+},
+"opinion_b": {
+"span": {
+"from": 2002,
+"to": 2010
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Irish pop-rap acts were few."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 2000,
+"to": 2010
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "high",
+"reason": "Nelly, Eminem, Black Eyed Peas and 50 Cent were on the Irish singles chart and radio."
+},
+"following": {
+"span": {
+"from": 2005,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "Irish hip hop events and clubs gave a lasting audience."
+}
+}
+},
+{
+"pair": 239,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005,
+"strength": 0.55
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "I do not know enough to say."
+},
+"opinion_b": {
+"span": {
+"from": 2007,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Clubs."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1998,
+"to": 2006
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "high",
+"reason": "Utada Hikaru, Misia, Crystal Kay and Namie Amuro made R&B-styled records that topped Oricon."
+},
+"wide": {
+"span": {
+"from": 1999,
+"to": 2006
+},
+"rests_on": [
+"chart",
+"halls",
+"broadcast"
+],
+"confidence": "high",
+"reason": "Utada's First Love (1999) and Misia's hits were Japanese chart successes."
+}
+}
+},
+{
+"pair": 240,
+"genre": "reggaeton",
+"genre_name": "Reggaeton",
+"genre_home": "Puerto Rico",
+"genre_years": [
+1995,
+null
+],
+"sound": "Puerto Rican Spanish-language rap and singing over the dembow drum pattern taken from Jamaican dancehall.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 2004,
+"to": 2026,
+"strength": 0.55
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1998,
+"to": 2004
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Underground clubs spread the style before the breakthrough."
+},
+"opinion_b": {
+"span": {
+"from": 2000,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Dance clubs."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 2005,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Honduran reggaeton acts released records, but I cannot name them."
+},
+"wide": {
+"span": {
+"from": 2005,
+"to": null
+},
+"rests_on": [
+"chart",
+"broadcast",
+"halls"
+],
+"confidence": "high",
+"reason": "Daddy Yankee, Don Omar and Wisin y Yandel dominated Honduran radio and filled concerts."
+}
+}
+},
+{
+"pair": 242,
+"genre": "kapuka",
+"genre_name": "Kapuka",
+"genre_home": "Kenya",
+"genre_years": [
+1999,
+null
+],
+"sound": null,
+"place": "TZ",
+"place_name": "Tanzania",
+"record": {
+"kind": "peak",
+"from": 2001,
+"to": 2008,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 2002,
+"to": 2008
+},
+"rests_on": [
+"broadcast",
+"chart"
+],
+"confidence": "medium",
+"reason": "Kenyan kapuka hits were played on Tanzanian radio."
+},
+"opinion_b": {
+"span": "never",
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Kapuka was not on Tanzanian charts."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 2000,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "Some audience in clubs."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Kenyan kapuka may have had some listeners in Tanzania."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Tanzania had its own Bongo Flava."
+}
+}
+},
+{
+"pair": 245,
+"genre": "argentinecumbia",
+"genre_name": "Argentine cumbia",
+"genre_home": "Argentina",
+"genre_years": [
+1955,
+null
+],
+"sound": "Cumbia as Argentina's dance halls remade it: keyboards or accordion, a chugging güiro beat and openly romantic singing, the sound of the bailanta.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2005,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Bolivian cumbia groups exist, but I cannot link them clearly to the Argentine style."
+},
+"opinion_b": {
+"span": {
+"from": 1995,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Bolivian cumbia groups played Argentine-style cumbia."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1990,
+"to": 2008
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "medium",
+"reason": "Argentine bailanta acts toured Bolivia and were played on Bolivian radio."
+},
+"following": {
+"span": {
+"from": 1985,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Border and migrant communities kept the Argentine style."
+}
+}
+}
+]

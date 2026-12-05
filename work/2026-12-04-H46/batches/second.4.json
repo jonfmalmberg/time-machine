@@ -1,0 +1,1771 @@
+[
+ {
+  "pair": 20,
+  "genre": "hiphop",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1984,
+    "to": 1985
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Japanese rap releases began around 1984-85 (Tokyo scene around Hiroshi Fujiwara and Tinnie Punx), but I cannot name three acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "The 1983 Wild Style tour of Japan and breakdancing films drew attention, but I know of no chart or regular national broadcast of old-school hip hop."
+  },
+  "following": {
+   "span": {
+    "from": 1983,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Tokyo club and street dance scenes (Harajuku b-boys, Wild Style tour 1983) kept an audience."
+  }
+ },
+ {
+  "pair": 27,
+  "genre": "norwegianblackmeta",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Dissection, Marduk, Dark Funeral, Naglfar and Necrophobic released black metal albums from the early 1990s."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Watain and Dissection later charted or drew large crowds, but I cannot confirm national charting for Norwegian-style black metal."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "A lasting specialist audience of metal shops, clubs and festivals, including Marduk and Dark Funeral tours."
+  }
+ },
+ {
+  "pair": 32,
+  "genre": "prog",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1973,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Far East Family Band, Kenso, Flied Egg and Speed Glue and Shinki released prog-leaning albums in the 1970s."
+  },
+  "wide": {
+   "span": {
+    "from": 1971,
+    "to": 1978
+   },
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "ELP, Yes, King Crimson and Pink Floyd sold strongly in Japan and played Tokyo halls such as Budokan and Nakano Sun Plaza."
+  },
+  "following": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "A lasting collector and fan audience, with Japanese prog labels and shops, continued after the 1970s."
+  }
+ },
+ {
+  "pair": 33,
+  "genre": "prog",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1971,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Kaipa, Samla Mammas Manna, Älgarnas Trädgård and Bo Hansson made prog records in Sweden."
+  },
+  "wide": {
+   "span": {
+    "from": 1972,
+    "to": 1977
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "British prog albums (Pink Floyd, Genesis, Yes) reached Swedish charts and radio, though I cannot cite specifics."
+  },
+  "following": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Swedish prog scene around Kaipa and Samla Mammas Manna, with later revival festivals."
+  }
+ },
+ {
+  "pair": 37,
+  "genre": "punk",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1977,
+    "to": 1980
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "The Diodes, Viletones, Demics, Subhumans, D.O.A. and Skulls released punk records in Toronto and Vancouver."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Canadian punk bands had cult audiences, but I cannot confirm chart or hall-level success in the period."
+  },
+  "following": {
+   "span": {
+    "from": 1976,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Toronto clubs (Horseshoe, Crash'n'Burn) and Vancouver clubs kept a lasting audience."
+  }
+ },
+ {
+  "pair": 40,
+  "genre": "reggae",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1978,
+    "to": 1985
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Sandii and the Sunsetz, Mute Beat (dub) and Rankin Taxi released reggae and dub records."
+  },
+  "wide": {
+   "span": {
+    "from": 1979,
+    "to": 1985
+   },
+   "rests_on": [
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Bob Marley's 1979 Japan tour played large halls, but I cannot confirm charts or regular broadcast."
+  },
+  "following": {
+   "span": {
+    "from": 1972,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Reggae clubs, record shops and a Japanese reggae scene persisted."
+  }
+ },
+ {
+  "pair": 41,
+  "genre": "rocknroll",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1956,
+    "to": 1960
+   },
+   "rests_on": [
+    "chart",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "The Diamonds' 'Little Darlin'' and Paul Anka's hits charted; Ronnie Hawkins and the Hawks recorded rock and roll."
+  },
+  "wide": {
+   "span": {
+    "from": 1955,
+    "to": 1960
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Elvis, Bill Haley and Fats Domino charted in Canada and CHUM and other stations played rock and roll."
+  },
+  "following": {
+   "span": {
+    "from": 1955,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Revival and oldies audiences continued afterward."
+  }
+ },
+ {
+  "pair": 55,
+  "genre": "opera",
+  "place": "FR",
+  "made": {
+   "span": {
+    "from": 1671,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Cambert, Lully, Rameau, Gounod, Bizet and Massenet composed for the Paris Opéra."
+  },
+  "wide": {
+   "span": {
+    "from": 1671,
+    "to": null
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "high",
+   "reason": "Paris Opéra (founded 1669), Opéra-Comique and later broadcasts."
+  },
+  "following": {
+   "span": {
+    "from": 1671,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "A continuing opera-going audience beneath the wide level in provincial houses."
+  }
+ },
+ {
+  "pair": 59,
+  "genre": "classical",
+  "place": "CZ",
+  "made": {
+   "span": {
+    "from": 1750,
+    "to": 1830
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "high",
+   "reason": "Czech composers Mysliveček, Vanhal, Stamitz, Dussek and Rejcha worked in the classical idiom."
+  },
+  "wide": {
+   "span": {
+    "from": 1750,
+    "to": 1830
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "high",
+   "reason": "Prague's public concerts and theatres; Mozart's Don Giovanni premiered there in 1787."
+  },
+  "following": {
+   "span": {
+    "from": 1750,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "A lasting concert and chamber audience continued."
+  }
+ },
+ {
+  "pair": 77,
+  "genre": "kirtan",
+  "place": "IN",
+  "made": {
+   "span": {
+    "from": 1604,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "high",
+   "reason": "Kirtan at Harmandir Sahib (Amritsar) and gurdwaras by ragis from the Adi Granth's installation in 1604."
+  },
+  "wide": {
+   "span": {
+    "from": 1604,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Daily kirtan at the Golden Temple, broadcast live by SGPC and national networks."
+  },
+  "following": {
+   "span": {
+    "from": 1604,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Sikh gurdwara congregations across India."
+  }
+ },
+ {
+  "pair": 80,
+  "genre": "kalevalarunosong",
+  "place": "EE",
+  "made": {
+   "span": {
+    "from": 500,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Estonian regilaul is the same Finnic tradition, sung by village singers, with Seto leelo as a regional form."
+  },
+  "wide": {
+   "span": {
+    "from": 1000,
+    "to": 1850
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Regilaul was the communal song of Estonian villages at weddings and work."
+  },
+  "following": {
+   "span": {
+    "from": 1850,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Revival, Seto leelo (UNESCO-listed) and folk groups kept a following."
+  }
+ },
+ {
+  "pair": 84,
+  "genre": "joik",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1000,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Sámi joikers in Swedish Sápmi; later Jon Henrik Fjällgren and Sofia Jannok released recordings."
+  },
+  "wide": {
+   "span": {
+    "from": 2011,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Jon Henrik Fjällgren won Talang Sverige 2011 and charted with joik-based songs."
+  },
+  "following": {
+   "span": {
+    "from": 1000,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "A lasting Sámi community audience, despite church suppression."
+  }
+ },
+ {
+  "pair": 88,
+  "genre": "zamacueca",
+  "place": "AR",
+  "made": {
+   "span": {
+    "from": 1824,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Zamacueca arrived in the 1820s and developed into Argentine forms including cueca cuyana and the zamba."
+  },
+  "wide": {
+   "span": {
+    "from": 1824,
+    "to": 1900
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Danced in Argentine salons and fiestas in the nineteenth century."
+  },
+  "following": {
+   "span": {
+    "from": 1900,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Cueca cuyana and Cuyo folklore festivals continued."
+  }
+ },
+ {
+  "pair": 92,
+  "genre": "romantic",
+  "place": "DK",
+  "made": {
+   "span": {
+    "from": 1830,
+    "to": 1910
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "high",
+   "reason": "Niels Gade, J.P.E. Hartmann and C.F.E. Horneman composed in the romantic idiom."
+  },
+  "wide": {
+   "span": {
+    "from": 1843,
+    "to": 1910
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "high",
+   "reason": "Royal Danish Theatre concerts and Tivoli (opened 1843)."
+  },
+  "following": {
+   "span": {
+    "from": 1910,
+    "to": null
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "A lasting concert audience for romantic repertoire."
+  }
+ },
+ {
+  "pair": 98,
+  "genre": "jewish",
+  "place": "IQ",
+  "made": {
+   "span": {
+    "from": -586,
+    "to": 1951
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Baghdad's Jewish cantors and the Babylonian tradition."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Synagogue performance may count, but it was for a community, not a national audience."
+  },
+  "following": {
+   "span": {
+    "from": -586,
+    "to": 1951
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Iraqi Jewish communities (Baghdad, Basra) kept chant until the 1950-51 exodus."
+  }
+ },
+ {
+  "pair": 104,
+  "genre": "impression",
+  "place": "ES",
+  "made": {
+   "span": {
+    "from": 1900,
+    "to": 1925
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Albéniz's Iberia, Falla's Noches en los jardines de España and Turina composed in an impressionist idiom."
+  },
+  "wide": {
+   "span": {
+    "from": 1915,
+    "to": 1925
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Concerts in Madrid and Barcelona, though audiences were limited."
+  },
+  "following": {
+   "span": {
+    "from": 1905,
+    "to": null
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "A lasting concert audience for Falla, Albéniz and Mompou."
+  }
+ },
+ {
+  "pair": 112,
+  "genre": "spirituals",
+  "place": "GB",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name British acts recording spirituals."
+  },
+  "wide": {
+   "span": {
+    "from": 1873,
+    "to": 1930
+   },
+   "rests_on": [
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "The Fisk Jubilee Singers' 1873 tours, including a command performance for Queen Victoria, filled halls; later Jubilee troupes toured."
+  },
+  "following": {
+   "span": {
+    "from": 1873,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Black British churches and choirs kept a following."
+  }
+ },
+ {
+  "pair": 114,
+  "genre": "pansori",
+  "place": "KP",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "The tradition was from the south; I do not know about the north."
+  },
+  "wide": {
+   "span": {
+    "from": 1900,
+    "to": 1945
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Pansori was performed in Pyongyang and the north before division."
+  },
+  "following": {
+   "span": "unsure",
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "I do not know what survived in the DPRK."
+  }
+ },
+ {
+  "pair": 123,
+  "genre": "tarab",
+  "place": "IQ",
+  "made": {
+   "span": {
+    "from": 1940,
+    "to": 1975
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Iraqi singers followed Egyptian song, though maqam was the local art."
+  },
+  "wide": {
+   "span": {
+    "from": 1934,
+    "to": 1975
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Umm Kulthum and Abdel Wahab were broadcast on Radio Baghdad and heard on Egyptian radio."
+  },
+  "following": {
+   "span": {
+    "from": 1976,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Umm Kulthum remains beloved among Iraqis."
+  }
+ },
+ {
+  "pair": 124,
+  "genre": "mariachi",
+  "place": "SV",
+  "made": {
+   "span": {
+    "from": 1950,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Salvadoran mariachi groups existed, but I cannot name them."
+  },
+  "wide": {
+   "span": {
+    "from": 1935,
+    "to": 1975
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Mexican films and XEW radio broadcast Jorge Negrete and Pedro Infante across Central America."
+  },
+  "following": {
+   "span": {
+    "from": 1935,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Mariachi continued at restaurants and celebrations."
+  }
+ },
+ {
+  "pair": 125,
+  "genre": "turkfolk",
+  "place": "AZ",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Azerbaijani ashiq music is related but distinct from türkü."
+  },
+  "wide": {
+   "span": {
+    "from": 1991,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Turkish TV and radio reached Azerbaijan after 1991."
+  },
+  "following": {
+   "span": {
+    "from": 1991,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Turkish-Azerbaijani cultural ties kept an audience."
+  }
+ },
+ {
+  "pair": 147,
+  "genre": "celticdance",
+  "place": "AU",
+  "made": {
+   "span": {
+    "from": 1850,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Irish and Scottish immigrant fiddlers and bush bands played the dance tunes in Australia."
+  },
+  "wide": {
+   "span": {
+    "from": 1850,
+    "to": 1930
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Bush dances and Scottish and Irish society concerts were popular."
+  },
+  "following": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Irish sessions, Celtic societies and festivals kept a following."
+  }
+ },
+ {
+  "pair": 155,
+  "genre": "boogaloo",
+  "place": "PA",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I know of no Panamanian boogaloo acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm broadcast or chart in Panama."
+  },
+  "following": {
+   "span": "unsure",
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm it."
+  }
+ },
+ {
+  "pair": 158,
+  "genre": "yugopop",
+  "place": "RS",
+  "made": {
+   "span": {
+    "from": 1955,
+    "to": 1991
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Lola Novaković, Đorđe Marjanović and Radmila Karaklajić made festival pop in Serbia."
+  },
+  "wide": {
+   "span": {
+    "from": 1957,
+    "to": 1991
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Radio Television Belgrade and the Beogradsko proleće festival."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Nostalgia and ex-Yugoslav audiences continued."
+  }
+ },
+ {
+  "pair": 159,
+  "genre": "estrada",
+  "place": "AZ",
+  "made": {
+   "span": {
+    "from": 1955,
+    "to": 1991
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Rashid Behbudov and Muslim Magomayev, from Baku, and Azerbaijani VIA groups."
+  },
+  "wide": {
+   "span": {
+    "from": 1960,
+    "to": 1991
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Soviet television and radio and concerts in Baku."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "A nostalgic audience continued after 1991."
+  }
+ },
+ {
+  "pair": 161,
+  "genre": "gospel",
+  "place": "JM",
+  "made": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Jamaican gospel singers recorded in the 1960s onward, though I cannot name them."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "American gospel was heard on radio, but I cannot confirm national bar."
+  },
+  "following": {
+   "span": {
+    "from": 1945,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Jamaican churches kept gospel as a lasting audience."
+  }
+ },
+ {
+  "pair": 162,
+  "genre": "andean",
+  "place": "CL",
+  "made": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Inti-Illimani, Quilapayún, Illapu and Los Jaivas released Andean-influenced albums."
+  },
+  "wide": {
+   "span": {
+    "from": 1965,
+    "to": 1985
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Nueva canción acts using Andean instruments filled halls and had radio play."
+  },
+  "following": {
+   "span": {
+    "from": 1950,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Peñas and northern Aymara communities."
+  }
+ },
+ {
+  "pair": 166,
+  "genre": "freejazz",
+  "place": "GB",
+  "made": {
+   "span": {
+    "from": 1965,
+    "to": 1975
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Spontaneous Music Ensemble, AMM, Evan Parker and Derek Bailey released records."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "I know of no chart or broadcast breakthrough for free jazz in Britain."
+  },
+  "following": {
+   "span": {
+    "from": 1965,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "The Little Theatre Club and later Incus label audience."
+  }
+ },
+ {
+  "pair": 172,
+  "genre": "balada",
+  "place": "PA",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Panamanian balada acts."
+  },
+  "wide": {
+   "span": {
+    "from": 1965,
+    "to": 1990
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Latin ballad singers from Mexico and Spain were broadcast across Latin America."
+  },
+  "following": {
+   "span": "unsure",
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm it."
+  }
+ },
+ {
+  "pair": 175,
+  "genre": "highlife",
+  "place": "BJ",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Orchestre Poly-Rythmo of Cotonou drew on many styles, but I cannot confirm highlife."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm it."
+  },
+  "following": {
+   "span": {
+    "from": 1950,
+    "to": 1990
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Anglophone West African communities in Benin kept it."
+  }
+ },
+ {
+  "pair": 176,
+  "genre": "cumbia",
+  "place": "SV",
+  "made": {
+   "span": {
+    "from": 1955,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Salvadoran música tropical bands recorded cumbia."
+  },
+  "wide": {
+   "span": {
+    "from": 1955,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Cumbia was a staple on Salvadoran radio and dance halls."
+  },
+  "following": {
+   "span": {
+    "from": 1955,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Cumbia is part of Salvadoran dance culture."
+  }
+ },
+ {
+  "pair": 180,
+  "genre": "lukthung",
+  "place": "LA",
+  "made": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Lao luk thung-style singers exist, but I cannot name them."
+  },
+  "wide": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Thai radio and TV is received in Vientiane."
+  },
+  "following": {
+   "span": {
+    "from": 1960,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Luk thung is popular among Lao and Thai-speaking listeners."
+  }
+ },
+ {
+  "pair": 186,
+  "genre": "juju",
+  "place": "BJ",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Beninese juju bands."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm it."
+  },
+  "following": {
+   "span": {
+    "from": 1965,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Yoruba communities in Porto-Novo and Ketu region kept an audience."
+  }
+ },
+ {
+  "pair": 192,
+  "genre": "salsa",
+  "place": "MX",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Mexican salsa acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Fania All-Stars toured, but I cannot confirm it."
+  },
+  "following": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Mexico City salsa clubs (Salón Los Ángeles) and the Veracruz scene."
+  }
+ },
+ {
+  "pair": 204,
+  "genre": "kenyanswahiliandco",
+  "place": "TZ",
+  "made": {
+   "span": {
+    "from": 1971,
+    "to": 1980
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Les Wanyika began in Tanga, Tanzania, and recorded there before moving to Kenya."
+  },
+  "wide": {
+   "span": {
+    "from": 1975,
+    "to": 1995
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Radio Tanzania played Swahili rumba."
+  },
+  "following": {
+   "span": {
+    "from": 1975,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Swahili-speaking audiences."
+  }
+ },
+ {
+  "pair": 213,
+  "genre": "makossa",
+  "place": "CI",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Ivorian makossa acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm it."
+  },
+  "following": {
+   "span": {
+    "from": 1972,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Cameroonian community and Abidjan clubs played makossa."
+  }
+ },
+ {
+  "pair": 217,
+  "genre": "europop",
+  "place": "NL",
+  "made": {
+   "span": {
+    "from": 1974,
+    "to": 1989
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Teach-In won Eurovision 1975 with 'Ding-a-dong'; Luv' and Mai Tai charted."
+  },
+  "wide": {
+   "span": {
+    "from": 1974,
+    "to": 1989
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "ABBA and Eurovision songs topped the Dutch charts and were heavily broadcast."
+  },
+  "following": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Nostalgia and cover bands."
+  }
+ },
+ {
+  "pair": 219,
+  "genre": "postpunk",
+  "place": "NZ",
+  "made": {
+   "span": {
+    "from": 1979,
+    "to": 1990
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "The Clean, The Chills, The Verlaines, The Bats and Sneaky Feelings on Flying Nun; 'Tally Ho' charted in 1981."
+  },
+  "wide": {
+   "span": {
+    "from": 1981,
+    "to": 1990
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "'Tally Ho' charted and student radio played Flying Nun acts."
+  },
+  "following": {
+   "span": {
+    "from": 1979,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Student radio and club audience."
+  }
+ },
+ {
+  "pair": 224,
+  "genre": "ndombolo",
+  "place": "GA",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Gabonese ndombolo acts."
+  },
+  "wide": {
+   "span": {
+    "from": 1996,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Congolese rumba and ndombolo is heard on Gabonese radio."
+  },
+  "following": {
+   "span": {
+    "from": 1996,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Congolese community and Libreville clubs."
+  }
+ },
+ {
+  "pair": 240,
+  "genre": "reggaeton",
+  "place": "HN",
+  "made": {
+   "span": {
+    "from": 2004,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Honduran reggaeton artists exist, but I cannot name them."
+  },
+  "wide": {
+   "span": {
+    "from": 2004,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Reggaeton from Puerto Rico dominated Honduran radio."
+  },
+  "following": {
+   "span": {
+    "from": 2000,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Dance clubs."
+  }
+ },
+ {
+  "pair": 246,
+  "genre": "toimusic",
+  "place": "KG",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Kyrgyz toi pop is its own variant."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm it."
+  },
+  "following": {
+   "span": {
+    "from": 2008,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Kazakh community and banquet music heard in Kyrgyzstan."
+  }
+ },
+ {
+  "pair": 248,
+  "genre": "pacreggae",
+  "place": "SB",
+  "made": {
+   "span": {
+    "from": 1995,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Solomon Islands reggae bands exist, but I cannot name them."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm it."
+  },
+  "following": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Reggae is popular across Melanesia."
+  }
+ },
+ {
+  "pair": 262,
+  "genre": "latintrap",
+  "place": "CR",
+  "made": {
+   "span": {
+    "from": 2018,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Costa Rican trap artists exist, but I cannot name them."
+  },
+  "wide": {
+   "span": {
+    "from": 2018,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Bad Bunny and Anuel AA appeared on Costa Rican charts and radio."
+  },
+  "following": {
+   "span": {
+    "from": 2016,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Young listeners and clubs."
+  }
+ },
+ {
+  "pair": 270,
+  "genre": "altrnb",
+  "place": "NZ",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name NZ alt R&B acts."
+  },
+  "wide": {
+   "span": {
+    "from": 2013,
+    "to": 2017
+   },
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "The Weeknd and Frank Ocean charted in New Zealand."
+  },
+  "following": {
+   "span": {
+    "from": 2011,
+    "to": 2017
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Alt R&B audiences in Auckland."
+  }
+ },
+ {
+  "pair": 271,
+  "genre": "rkt",
+  "place": "BO",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot name Bolivian RKT acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm it."
+  },
+  "following": {
+   "span": {
+    "from": 2018,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "RKT reached Bolivian youth via social media and parties."
+  }
+ },
+ {
+  "pair": 276,
+  "genre": "ruspostpunk",
+  "place": "PL",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Belarusian exiles in Poland may have made it, but I cannot name them."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "I know of no Polish chart success."
+  },
+  "following": {
+   "span": {
+    "from": 2018,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Molchat Doma played Warsaw, and Poland has a Belarusian community."
+  }
+ },
+ {
+  "pair": 297,
+  "genre": "rumba",
+  "place": "PR",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm Puerto Rican rumba acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "I cannot confirm it."
+  },
+  "following": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Cuban expatriates and Puerto Rican percussionists played it."
+  }
+ },
+ {
+  "pair": 298,
+  "genre": "zapinandjoget",
+  "place": "BN",
+  "made": {
+   "span": {
+    "from": 1900,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Bruneian Malay zapin and joget performers."
+  },
+  "wide": {
+   "span": {
+    "from": 1957,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast",
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Radio Television Brunei and palace festivals."
+  },
+  "following": {
+   "span": {
+    "from": 1600,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Malay community tradition."
+  }
+ }
+]

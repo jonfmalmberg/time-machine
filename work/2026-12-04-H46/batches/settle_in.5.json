@@ -1,0 +1,1165 @@
+[
+{
+"pair": 114,
+"genre": "pansori",
+"genre_name": "Pansori",
+"genre_home": "South Korea",
+"genre_years": [
+1700,
+null
+],
+"sound": "One singer tells a long story in song and speech, with a raw, husky voice, accompanied only by a barrel drum and the drummer's shouts.",
+"place": "KP",
+"place_name": "North Korea",
+"record": {
+"kind": "peak",
+"from": 1800,
+"to": 1930,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1900,
+"to": 1945
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Pansori was taught in Pyongyang-area gisaeng schools before division, but I cannot name northern singers."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "The tradition was from the south; I do not know about the north."
+}
+},
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "North Korea has its own changgeuk-style revival but I do not know if pansori was widely heard there."
+},
+"opinion_b": {
+"span": {
+"from": 1900,
+"to": 1945
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Pansori was performed in Pyongyang and the north before division."
+}
+}
+},
+"agreed": {
+"following": {
+"span": "unsure",
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "I do not know of a lasting pansori audience in the North."
+}
+}
+},
+{
+"pair": 117,
+"genre": "filmscore",
+"genre_name": "Film score",
+"genre_home": "United States",
+"genre_years": [
+1930,
+null
+],
+"sound": "Orchestral music written to picture: themes tied to characters, scored to heighten scenes rather than stand as concert form.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1960,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"chart"
+],
+"confidence": "low",
+"reason": "Cinemas, radio and soundtrack albums brought film score to a broad Dutch public."
+},
+"opinion_b": {
+"span": {
+"from": 1950,
+"to": null
+},
+"rests_on": [
+"broadcast",
+"chart"
+],
+"confidence": "medium",
+"reason": "Film themes charted in the Dutch Top 40 and were broadcast regularly on Dutch radio."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"releases",
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Dutch composers such as Rogier van Otterloo and Jurriaan Andriessen scored Dutch films."
+},
+"following": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Film-music concerts and soundtrack fans sustained an audience."
+}
+}
+},
+{
+"pair": 121,
+"genre": "palmwine",
+"genre_name": "Palm-wine music",
+"genre_home": "Sierra Leone",
+"genre_years": [
+1900,
+1960
+],
+"sound": "Acoustic guitar song from coastal West African bars: fingerpicked guitar, light percussion and relaxed, humorous singing.",
+"place": "GH",
+"place_name": "Ghana",
+"record": {
+"kind": "peak",
+"from": 1925,
+"to": 1960,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1925,
+"to": null
+},
+"rests_on": [
+"releases",
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Ghanaian guitarists such as Kwaa Mensah and later Koo Nimo played and recorded palm-wine music."
+},
+"opinion_b": {
+"span": {
+"from": 1925,
+"to": 1965
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Ghanaian guitar bands such as E.T. Mensah-era acts, Jolly Boys and Kwaa Mensah recorded palm-wine and highlife guitar songs."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1930,
+"to": 1960
+},
+"rests_on": [
+"broadcast",
+"public performance"
+],
+"confidence": "medium",
+"reason": "Palm-wine was heard in Accra and coastal bars and on Gold Coast radio."
+},
+"following": {
+"span": {
+"from": 1961,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Koo Nimo and Akan bar musicians kept a lasting audience."
+}
+}
+},
+{
+"pair": 122,
+"genre": "svvisa",
+"genre_name": "Swedish visa and schlager (svensk visa och schlager)",
+"genre_home": "Sweden",
+"genre_years": [
+1925,
+1965
+],
+"sound": "Swedish popular song from revue, radio and film: Evert Taube's sea-and-archipelago ballads beside waltz and foxtrot schlagers, sung in clear Swedish for the whole family.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1965,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Norway had its own visa and revue tradition, and Swedish schlagers were imports."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": 1965
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Norwegian singers recorded Swedish songs and Norwegian schlager imitators existed."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1925,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "low",
+"reason": "Swedes in Norway and Taube fans kept it."
+},
+"opinion_b": {
+"span": {
+"from": 1965,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Swedish visa fans and Swedish communities kept it afterward."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1935,
+"to": 1965
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Swedish songs were heard on NRK radio and Taube was popular in Norway."
+}
+}
+},
+{
+"pair": 123,
+"genre": "tarab",
+"genre_name": "Egyptian tarab song",
+"genre_home": "Egypt",
+"genre_years": [
+1870,
+1975
+],
+"sound": "Cairo's art-song era: a star singer stretching long songs with an Arab orchestra, building audience ecstasy through repetition and improvisation.",
+"place": "IQ",
+"place_name": "Iraq",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1970,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Iraqi singers performed Egyptian-style songs, but I cannot name acts working in tarab."
+},
+"opinion_b": {
+"span": {
+"from": 1940,
+"to": 1975
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Iraqi singers followed Egyptian song, though maqam was the local art."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1920,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Fans in Baghdad kept Egyptian tarab alive in cafes and later through reissues."
+},
+"opinion_b": {
+"span": {
+"from": 1976,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Umm Kulthum remains beloved among Iraqis."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1930,
+"to": 1975
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "medium",
+"reason": "Umm Kulthum and Abdel Wahab were widely broadcast on Iraqi radio from the 1930s and attracted large audiences."
+}
+}
+},
+{
+"pair": 124,
+"genre": "mariachi",
+"genre_name": "Mariachi and ranchera",
+"genre_home": "Mexico",
+"genre_years": [
+1900,
+null
+],
+"sound": "Mexican ensemble of violins, trumpets, vihuela and guitarrón backing a powerful solo singer in rancheras and sones.",
+"place": "SV",
+"place_name": "El Salvador",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1965,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1940,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Salvadoran mariachi groups play in San Salvador, but I cannot name them."
+},
+"opinion_b": {
+"span": {
+"from": 1950,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Salvadoran mariachi groups existed, but I cannot name them."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1976,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "medium",
+"reason": "Mariachi remained a staple at parties and in plazas, with a Mexican-influenced audience."
+},
+"opinion_b": {
+"span": {
+"from": 1935,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Mariachi continued at restaurants and celebrations."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1935,
+"to": 1975
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Mexican films and radio stations brought Jorge Negrete and Pedro Infante to Salvadoran audiences."
+}
+}
+},
+{
+"pair": 125,
+"genre": "turkfolk",
+"genre_name": "Turkish folk song (türkü and âşık saz)",
+"genre_home": "Turkey",
+"genre_years": [
+1500,
+null
+],
+"sound": "Anatolian village and minstrel song: the long-necked bağlama (saz) under a declaimed or ornamented voice, from Alevi âşık poetry to the regional türküler of radio and the türkü bar.",
+"place": "AZ",
+"place_name": "Azerbaijan",
+"record": {
+"kind": "peak",
+"from": 1940,
+"to": 2000,
+"strength": 0.85
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Kinship of language and ashiq poetry gave an audience for Turkish folk before Soviet collapse."
+},
+"opinion_b": {
+"span": {
+"from": 1991,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Turkish-Azerbaijani cultural ties kept an audience."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "Azerbaijan has its own ashiq tradition and I do not know of Azerbaijani recordings of türkü as such."
+},
+"wide": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Turkish television and Turkish singers touring Baku after independence made türkü widely heard."
+}
+}
+},
+{
+"pair": 127,
+"genre": "sovmass",
+"genre_name": "Soviet mass song (massovaya pesnya)",
+"genre_home": "Russia",
+"genre_years": [
+1925,
+1960
+],
+"sound": "State-backed songs for everyone to sing: marches, anthems and lyrical film and war songs by Dunayevsky, Blanter, Novikov and Solovyov-Sedoy, set for choir, orchestra or a crooner.",
+"place": "MN",
+"place_name": "Mongolia",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1935,
+"to": 1990
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Mongolian composers wrote Soviet-style mass songs for the state."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": 1960
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Mongolian composers wrote songs in Soviet style, and the state used mass-song forms."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1934,
+"to": 1990
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Mongolian state radio and Soviet cultural exchange played mass songs."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": 1960
+},
+"rests_on": [
+"broadcast",
+"public performance"
+],
+"confidence": "medium",
+"reason": "Soviet-aligned Mongolia broadcast songs on radio and used them in state events."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1991,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Soviet-era songs kept older listeners."
+},
+"opinion_b": {
+"span": {
+"from": 1960,
+"to": 1990
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Older audiences kept Soviet songs in later decades."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 128,
+"genre": "jazz",
+"genre_name": "Early jazz",
+"genre_home": "United States",
+"genre_years": [
+1915,
+1932
+],
+"sound": "Small bands improvising together in two-beat rhythm: cornet or trumpet lead, clarinet and trombone weaving around it, banjo and tuba keeping time.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1917,
+"to": 1932,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Radio EIAR and dance halls aired jazz, but Fascist hostility makes the audience unclear."
+},
+"opinion_b": {
+"span": {
+"from": 1925,
+"to": 1932
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Early jazz was heard in Italian dance halls, but fascist cultural policy limited it."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1925,
+"to": 1932
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Italian dance bands such as Pippo Barzizza's played jazz and recorded, but I cannot name three with certainty."
+},
+"following": {
+"span": {
+"from": 1919,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Dance halls and clubs in Milan, Rome and Naples had a jazz audience."
+}
+}
+},
+{
+"pair": 129,
+"genre": "hawaiian",
+"genre_name": "Hawaiian slack-key and steel guitar",
+"genre_home": "United States",
+"genre_years": [
+1890,
+null
+],
+"sound": "Hawaiian guitar music: open-tuned slack-key fingerpicking and sliding steel-guitar melodies, often with falsetto singing.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1915,
+"to": 1940,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1925,
+"to": 1970
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "German Hawaiian guitar groups released records, but I can name no act."
+},
+"opinion_b": {
+"span": {
+"from": 1920,
+"to": 1940
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "German Hawaiian-style ensembles recorded in the 1920s and 1930s."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1925,
+"to": 1960
+},
+"rests_on": [
+"broadcast",
+"public performance"
+],
+"confidence": "low",
+"reason": "Hawaiian guitar had a craze in 1920s-30s German cafes and on radio, and returned in the 1950s."
+},
+"opinion_b": {
+"span": {
+"from": 1925,
+"to": 1940
+},
+"rests_on": [
+"broadcast",
+"public performance"
+],
+"confidence": "medium",
+"reason": "Hawaiian fashion in Weimar and Nazi-era Germany led to radio play and variety shows."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Hawaiian music clubs and festivals continued."
+},
+"opinion_b": {
+"span": {
+"from": 1940,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "low",
+"reason": "Steel-guitar clubs and Hawaiian music fans persisted."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 130,
+"genre": "son",
+"genre_name": "Cuban son",
+"genre_home": "Cuba",
+"genre_years": [
+1900,
+1960
+],
+"sound": "Cuban dance music built on clave, tres guitar, bongo and bass, moving from a sung verse into a call-and-response montuno.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1920,
+"to": 1955,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1925,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Caracas dance clubs and salsa fans kept an audience for son."
+},
+"opinion_b": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Salsa-era clubs and Cuban music fans kept son present."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1930,
+"to": 1960
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Venezuelan orchestras such as Billo's Caracas Boys played and recorded son."
+},
+"wide": {
+"span": {
+"from": 1930,
+"to": 1960
+},
+"rests_on": [
+"broadcast",
+"halls"
+],
+"confidence": "medium",
+"reason": "Cuban son and visiting orchestras like Sonora Matancera were widely heard on Venezuelan radio and in Caracas halls."
+}
+}
+},
+{
+"pair": 131,
+"genre": "tango",
+"genre_name": "Tango",
+"genre_home": "Argentina",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Rioplatense dance music for the orquesta típica: bandoneón, violins, piano and bass marking a strong 2/4 or 4/4 walk, with dramatic sung lyrics.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1925,
+"to": 1955,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1930,
+"to": 1955
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Mexican singers such as Pedro Vargas recorded tangos, but I cannot name a Mexican tango orchestra."
+},
+"opinion_b": {
+"span": {
+"from": 1920,
+"to": 1955
+},
+"rests_on": [
+"releases",
+"local musicians"
+],
+"confidence": "low",
+"reason": "Mexican orchestras and singers recorded tangos and tango appeared in Mexican films."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1920,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Mexico City milongas and tango clubs continue."
+},
+"opinion_b": {
+"span": {
+"from": 1955,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Milongas and tango clubs in Mexico City kept a lasting audience."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1930,
+"to": 1955
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Radio XEW and Golden Age films with Libertad Lamarque put tango on Mexican radio and screens."
+}
+}
+},
+{
+"pair": 133,
+"genre": "corrido",
+"genre_name": "Corrido",
+"genre_home": "Mexico",
+"genre_years": [
+1880,
+null
+],
+"sound": "Narrative Mexican ballads that tell a story verse by verse, about outlaws, heroes, smugglers or events, in a simple waltz or polka meter.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "medium",
+"reason": "Los Tigres del Norte fill arenas and corridos reach Billboard's Regional Mexican charts and, in 2023, Peso Pluma's tracks the Hot 100."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": null
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Narcocorridos and norteño corridos charted on US Latin charts, with Spanish-language radio play."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1910,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "high",
+"reason": "Mexican-American communities kept corridos from the border wars onward."
+},
+"opinion_b": {
+"span": {
+"from": 1900,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "high",
+"reason": "Mexican American communities in the Southwest kept the tradition."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1910,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "Lydia Mendoza, Los Tigres del Norte and others recorded corridos in Texas and California from the 1920s."
+}
+}
+},
+{
+"pair": 134,
+"genre": "bhawaiyaandbhatial",
+"genre_name": "Bhawaiya and bhatiali",
+"genre_home": "Bangladesh",
+"genre_years": [
+1600,
+null
+],
+"sound": "Folk song of the Bengal countryside in two strands: bhawaiya from Rangpur, Cooch Behar and Goalpara, sung over the two-string dotara about cart drivers, buffalo herders and women left waiting, and bhatiali, the boatmen's song of the river delta, sung freely in long, high, drawn-out lines.",
+"place": "IN",
+"place_name": "India",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1970,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1930,
+"to": 1990
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "All India Radio Kolkata and Dhubri broadcast Bhawaiya and bhatiali, though not on a chart."
+},
+"opinion_b": {
+"span": {
+"from": 1930,
+"to": 1970
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Abbasuddin Ahmad and others on All India Radio."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1600,
+"to": null
+},
+"rests_on": [
+"local musicians",
+"releases"
+],
+"confidence": "high",
+"reason": "Cooch Behar and West Bengal singers such as Abbasuddin Ahmed and Pratima Barua Pandey recorded bhawaiya."
+},
+"following": {
+"span": {
+"from": 1600,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Bengali and Goalpara communities kept the songs alive through rural performance."
+}
+}
+},
+{
+"pair": 135,
+"genre": "valscriollo",
+"genre_name": "Música criolla (Peruvian waltz)",
+"genre_home": "Peru",
+"genre_years": [
+1900,
+1980
+],
+"sound": "Lima's urban creole song, chiefly the Peruvian waltz: guitars and cajón in a quick 3/4, with sentimental, nostalgic lyrics.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1940,
+"to": 1970,
+"strength": 0.85
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1940,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Peruvian immigrants in Chile, especially after the 1990s, kept the waltz."
+},
+"opinion_b": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "A large Peruvian community in Santiago has kept criollo music alive since the 1990s."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "I cannot tell whether Chilean artists released Peruvian waltz as distinct from Chilean tonada."
+},
+"wide": {
+"span": {
+"from": 1940,
+"to": 1965
+},
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Peruvian singers toured Chile and records were played on radio."
+}
+}
+}
+]

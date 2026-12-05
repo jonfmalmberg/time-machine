@@ -2,6 +2,13 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-05 (check-in at 06:31: helper work)
+
+- The checkout had been reset to `main` while the session slept; moved the work back to `dev` before anything was written.
+- Helper runs since the last check: H46 (made, widely heard, following: pilot on 300 pairs) and H47 (Norway before 1994). Both reports read in full. Evidence reruns: H46 40 of 40, H47 60 of 60.
+- H47 accepted and ingested (D62): Norway 1959 to 1993. 8 spelling duplicates merged. H46 accepted as a pilot; answers and the next step in D61: H50 queued (made there or not, every pair, no years).
+- `review_marks` on dev: none.
+
 ## 2026-12-04 (check-in at 06:31: helper work, Hong Kong ingest)
 
 - Helper runs since the last check: H42 (artists' places for the Chinese chart rows) and H43 (genre classifier pilot). Both reports read in full. Evidence reruns: H42 59 of 60 (the miss is 盧廣仲's page, edited since; birthplace unchanged, quote updated); H43 64 of 64. H46 had not run.

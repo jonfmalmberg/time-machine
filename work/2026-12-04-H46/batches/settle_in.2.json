@@ -1,0 +1,1184 @@
+[
+{
+"pair": 55,
+"genre": "opera",
+"genre_name": "Opera",
+"genre_home": "Italy",
+"genre_years": [
+1600,
+null
+],
+"sound": "Staged drama sung throughout: trained solo voices projecting over an orchestra in arias, recitatives and ensembles.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1780,
+"to": 1926,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1645,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Opera held a lasting audience, including after it left the mass bar, in houses and festivals such as Aix."
+},
+"opinion_b": {
+"span": {
+"from": 1671,
+"to": null
+},
+"rests_on": [
+"public performance",
+"clubs"
+],
+"confidence": "medium",
+"reason": "A continuing opera-going audience beneath the wide level in provincial houses."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1671,
+"to": null
+},
+"rests_on": [
+"local musicians",
+"releases"
+],
+"confidence": "high",
+"reason": "Lully, Rameau, Gounod, Bizet and Massenet wrote French opera and French artists recorded it."
+},
+"wide": {
+"span": {
+"from": 1669,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast",
+"halls"
+],
+"confidence": "medium",
+"reason": "The Paris Opera (founded 1669), the Opéra-Comique and French radio presented opera to a wide public."
+}
+}
+},
+{
+"pair": 58,
+"genre": "iberianpop",
+"genre_name": "Iberian popular song and guitar (romance, copla, décima)",
+"genre_home": "Spain",
+"genre_years": [
+1500,
+1800
+],
+"sound": "Spanish and Portuguese song and guitar music of the early modern era: ballads (romances), coplas and dance tunes over strummed and plucked strings.",
+"place": "CU",
+"place_name": "Cuba",
+"record": {
+"kind": "peak",
+"from": 1530,
+"to": 1650,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1550,
+"to": 1800
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Creole musicians in Havana and Santiago played romances, coplas and the décima, which became punto guajiro, but sources are thin."
+},
+"opinion_b": {
+"span": {
+"from": 1600,
+"to": 1800
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Cuban poets and guitarists wrote decimas, as in Silvestre de Balboa's Espejo de paciencia (1608), and local players performed romances."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1511,
+"to": 1800
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Settlers from Spain and the Canaries kept the repertoire across the colonial era."
+},
+"opinion_b": {
+"span": {
+"from": 1600,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "The punto guajiro and the decima kept the tradition alive in rural communities after 1800."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1550,
+"to": 1800
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Songs and dances were performed in public fiestas and town celebrations, though evidence is sparse."
+}
+}
+},
+{
+"pair": 59,
+"genre": "classical",
+"genre_name": "Classical period",
+"genre_home": "Austria",
+"genre_years": [
+1750,
+1820
+],
+"sound": "Balanced, clear instrumental music: tuneful themes, simple accompaniments and contrasts of key laid out in sonata form.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 1770,
+"to": 1820,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1750,
+"to": 1820
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Bohemian composers such as Vanhal, Mysliveček, Dussek and the Stamitz family wrote Classical music."
+},
+"opinion_b": {
+"span": {
+"from": 1750,
+"to": 1830
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Czech composers Mysliveček, Vanhal, Stamitz, Dussek and Rejcha worked in the classical idiom."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1830,
+"to": null
+},
+"rests_on": [
+"halls",
+"community"
+],
+"confidence": "medium",
+"reason": "Concert audiences, the Czech Philharmonic and festivals kept the Classical repertoire going."
+},
+"opinion_b": {
+"span": {
+"from": 1750,
+"to": null
+},
+"rests_on": [
+"clubs",
+"public performance"
+],
+"confidence": "low",
+"reason": "A lasting concert and chamber audience continued."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1750,
+"to": 1830
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "high",
+"reason": "Prague's Estates Theatre, courts and churches performed Classical music, including Mozart's Don Giovanni in 1787."
+}
+}
+},
+{
+"pair": 62,
+"genre": "vedic",
+"genre_name": "Vedic chant",
+"genre_home": "India",
+"genre_years": [
+-1500,
+null
+],
+"sound": "Ritual recitation of the Sanskrit Vedas by Brahmin priests, on two to three pitches with exact syllabic accents, or sung on a wider scale for the Samaveda.",
+"place": "PK",
+"place_name": "Pakistan",
+"record": {
+"kind": "peak",
+"from": -1200,
+"to": -500,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": -1200,
+"to": -500
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Vedic sacrifices were public ritual performances in the Punjab, though evidence is only textual."
+},
+"opinion_b": {
+"span": {
+"from": -1500,
+"to": -600
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Ritual recitation at sacrifices in the Punjab area was a public rite, but evidence is archaeological and textual only."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": -1500,
+"to": -500
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "The Rigveda was composed and recited by priests in the Punjab and Indus region, now mostly in Pakistan."
+},
+"following": {
+"span": {
+"from": -500,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Brahmin and Hindu communities, for example at Taxila in antiquity and Katas Raj later, kept recitation, though it shrank after 1947."
+}
+}
+},
+{
+"pair": 64,
+"genre": "mesop",
+"genre_name": "Mesopotamian hymns",
+"genre_home": "Syria",
+"genre_years": [
+-1400,
+-300
+],
+"sound": "Temple hymns to lyre, reconstructed from cuneiform tablets; one sung line with simple lyre accompaniment.",
+"place": "IQ",
+"place_name": "Iraq",
+"record": {
+"kind": "peak",
+"from": -1400,
+"to": -600,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": -1400,
+"to": -300
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Babylonian and Assyrian temple musicians performed hymns, as preserved on cuneiform tablets from Nippur and elsewhere."
+},
+"opinion_b": {
+"span": {
+"from": -2300,
+"to": -300
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Temple hymn texts from Ur, Nippur, Babylon and Nineveh, including Enheduanna's, were composed by local scribes and priests."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": -1400,
+"to": -300
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Hymns were sung at temple festivals in Babylon, Ur and Nineveh before large gatherings."
+},
+"opinion_b": {
+"span": {
+"from": -2300,
+"to": -300
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Hymns were performed in temple rites in Mesopotamian cities, which counts as public performance in a temple."
+}
+},
+"following": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "I do not know of a continuous audience after the cuneiform tradition ended."
+},
+"opinion_b": {
+"span": {
+"from": -300,
+"to": -50
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Scribal schools in Seleucid Babylon and Uruk kept copying and using the hymns after the temples' public role shrank."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 65,
+"genre": "kulintang",
+"genre_name": "Kulintang",
+"genre_home": "Philippines",
+"genre_years": [
+1400,
+null
+],
+"sound": "Gong-chime music of the Muslim southern Philippines and neighbouring islands: a row of eight small knobbed gongs plays the melody over big hanging agung gongs, gandingan gongs and a goblet drum locked in fast, driving rhythmic modes.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 1500,
+"to": 1900,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Related gong-chime traditions exist in Maluku, Sulawesi and Timor, but whether they count as this genre is unclear."
+},
+"opinion_b": {
+"span": {
+"from": 1500,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Gong-chime ensembles related to kulintang exist in Maluku, Sulawesi and Kalimantan, but the exact genre is the Philippine one."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "unsure",
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Gong-chime ensembles perform in Indonesian regions, but this genre's own audience is uncertain."
+},
+"following": {
+"span": {
+"from": 1500,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Sama-Bajau and southern Philippine migrant communities in eastern Indonesia keep gong-chime music."
+}
+}
+},
+{
+"pair": 66,
+"genre": "gregorian",
+"genre_name": "Gregorian chant",
+"genre_home": "France",
+"genre_years": [
+800,
+1200
+],
+"sound": "Latin plainchant of the Western church: one unaccompanied melody, sung in unison, flowing in free rhythm.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 900,
+"to": 1200,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1100,
+"to": 1200
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Irish church musicians sang and copied Roman chant after the twelfth-century reforms, but I cannot name Irish composers."
+},
+"opinion_b": {
+"span": {
+"from": 1100,
+"to": 1500
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Irish clergy composed rhymed offices for Irish saints after the twelfth-century reforms, but I cannot name specific works."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1111,
+"to": 1540
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "After the Synod of Ráth Breasail (1111) chant was the liturgy of Irish cathedrals and monasteries until the Dissolution."
+},
+"opinion_b": {
+"span": {
+"from": 1100,
+"to": 1540
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "After the reform synods of Rathbreasail (1111) and Cashel (1101) and the Cistercian foundation of Mellifont (1142), Roman chant was sung in cathedrals and monasteries."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1540,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "medium",
+"reason": "Catholic liturgy, monasteries and choirs have kept a continuing chant audience."
+}
+}
+},
+{
+"pair": 67,
+"genre": "renaiss",
+"genre_name": "Renaissance polyphony",
+"genre_home": "Belgium",
+"genre_years": [
+1450,
+1600
+],
+"sound": "Flowing vocal counterpoint for four to six voices, each line equal, imitating each other in smooth consonant harmony.",
+"place": "DO",
+"place_name": "Dominican Republic",
+"record": {
+"kind": "peak",
+"from": 1480,
+"to": 1600,
+"strength": 0.55
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1530,
+"to": 1600
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Polyphonic masses were sung in the cathedral of Santo Domingo, the first in the Americas."
+},
+"opinion_b": {
+"span": {
+"from": 1520,
+"to": 1600
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Santo Domingo cathedral, founded 1512, sang polyphonic liturgy for the colonial town."
+}
+},
+"following": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "I cannot say how long a lasting audience continued after the sixteenth century."
+},
+"opinion_b": {
+"span": {
+"from": 1600,
+"to": 1700
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "The cathedral choir probably continued polyphonic practice after 1600, but I cannot verify it."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "unsure",
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "The Santo Domingo cathedral had a choir from the 1510s, but I cannot name locally composed polyphony."
+}
+}
+},
+{
+"pair": 68,
+"genre": "carnatic",
+"genre_name": "Carnatic classical",
+"genre_home": "India",
+"genre_years": [
+1500,
+null
+],
+"sound": "South Indian raga music centred on composed devotional songs (kriti), heavily ornamented, with violin shadowing the voice and mridangam drum.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 1760,
+"to": 1850,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1920,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Tamil teachers and performers in Kuala Lumpur and Penang taught and performed Carnatic music, and the Temple of Fine Arts was founded in 1981."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Malaysian Indian musicians performed Carnatic music after the 1800s but earlier practice is not documented."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": "unsure",
+"rests_on": [
+"broadcast"
+],
+"confidence": "low",
+"reason": "Radio Malaysia's Tamil service aired Carnatic music, but I do not know if that meets the national bar."
+},
+"following": {
+"span": {
+"from": 1880,
+"to": null
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "high",
+"reason": "Tamil migrants kept Carnatic music in temples, sabhas and dance schools."
+}
+}
+},
+{
+"pair": 69,
+"genre": "baroque",
+"genre_name": "Baroque",
+"genre_home": "Italy",
+"genre_years": [
+1600,
+1750
+],
+"sound": "Driving, ornamented music over a continuous bass line, with harpsichord or organ filling chords and instruments trading motifs.",
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 1680,
+"to": 1750,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1700,
+"to": 1760
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Carlos Seixas, Francisco António de Almeida and Domenico Scarlatti in Lisbon composed baroque music for John V's court."
+},
+"opinion_b": {
+"span": {
+"from": 1700,
+"to": 1750
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Church and court musicians in Lisbon under João V, such as Domenico Scarlatti and Portuguese composers like Carlos Seixas, wrote in baroque style."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Early-music groups and festivals give a lasting audience, but I cannot name specifics."
+},
+"opinion_b": {
+"span": {
+"from": 1750,
+"to": null
+},
+"rests_on": [
+"community",
+"public performance"
+],
+"confidence": "low",
+"reason": "Baroque revival and early-music concerts kept an audience in later years."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1700,
+"to": 1755
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "The Lisbon court chapel, the Patriarchal church and the Paço da Ribeira opera house staged baroque music until the 1755 earthquake."
+}
+}
+},
+{
+"pair": 70,
+"genre": "ottoman",
+"genre_name": "Ottoman and Turkish classical",
+"genre_home": "Turkey",
+"genre_years": [
+1450,
+1925
+],
+"sound": "Turkish court and Sufi art music in makam: tanbur, ney, kemençe and kanun playing composed peşrev and saz semaisi and improvised taksim.",
+"place": "MK",
+"place_name": "North Macedonia",
+"record": {
+"kind": "peak",
+"from": 1650,
+"to": 1850,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1450,
+"to": 1912
+},
+"rests_on": [
+"local musicians",
+"public performance"
+],
+"confidence": "medium",
+"reason": "Ottoman towns such as Skopje had local musicians in Ottoman-era courts and Sufi lodges."
+},
+"opinion_b": {
+"span": {
+"from": 1650,
+"to": 1850
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Balkan Muslim towns like Skopje had Ottoman makam musicians and Mevlevi and other Sufi lodges."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1450,
+"to": 1912
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Performed in Ottoman konaks, lodges and the Mevlevi tekkes of Skopje and Bitola."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Ottoman art music was heard in Skopje lodges and cafes, but I cannot say it was widely heard."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1912,
+"to": 1960
+},
+"rests_on": [
+"community",
+"clubs"
+],
+"confidence": "low",
+"reason": "Turkish and Albanian communities kept it; later weak."
+},
+"opinion_b": {
+"span": {
+"from": 1450,
+"to": 1925
+},
+"rests_on": [
+"community",
+"public performance"
+],
+"confidence": "low",
+"reason": "Sufi tekkes and Ottoman urban elite maintained the repertoire."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 71,
+"genre": "gulffolk",
+"genre_name": "Arabian Peninsula folk (ardah, samri, fijiri)",
+"genre_home": "Saudi Arabia",
+"genre_years": [
+1600,
+null
+],
+"sound": "Bedouin and Gulf-coast song and dance: massed male chorus and frame drums in the ardah sword dance, clapping samri, and the pearl divers' fijiri with its low, groaning chant.",
+"place": "QA",
+"place_name": "Qatar",
+"record": {
+"kind": "peak",
+"from": 1750,
+"to": 1960,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1750,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Qatari pearl-diving communities made fijiri and ardah, and performers keep them."
+},
+"opinion_b": {
+"span": {
+"from": 1700,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Qatari pearl divers and Bedouin performed fijiri, ardah and samri."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1750,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Heritage groups and Qatari families maintained a lasting following."
+},
+"opinion_b": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "After pearling ended, heritage festivals and communities kept it."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1750,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Fijiri and ardah are performed in public at weddings and national days and shown on Qatar TV."
+}
+}
+},
+{
+"pair": 72,
+"genre": "wadrum",
+"genre_name": "West African drum and dance",
+"genre_home": "Nigeria",
+"genre_years": [
+1000,
+null
+],
+"sound": "Ensemble drumming for dance and ceremony from West Africa: several drums and bells locked in interlocking cycles, with call-and-response singing.",
+"place": "BF",
+"place_name": "Burkina Faso",
+"record": {
+"kind": "peak",
+"from": 1600,
+"to": 1900,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1200,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Mossi, Bobo, Lobi and other peoples of Burkina Faso play ensemble drumming and dance."
+},
+"opinion_b": {
+"span": {
+"from": 1100,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "medium",
+"reason": "Mossi, Bobo, Lobi and Gurunsi drummers played in courts, funerals and festivals, and Burkinabe ensembles later recorded."
+}
+},
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1200,
+"to": null
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "medium",
+"reason": "Drumming was part of court and ceremonial public life among the Mossi and others."
+},
+"opinion_b": {
+"span": {
+"from": 1100,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Court drummers of the Mossi kingdoms and village ceremonies were heard widely, and national media and the national ballet present them."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Festivals and national ballet groups kept an audience."
+}
+}
+},
+{
+"pair": 73,
+"genre": "arabclass",
+"genre_name": "Arabic classical (maqam)",
+"genre_home": "Iraq",
+"genre_years": [
+750,
+1870
+],
+"sound": "Arab art music in maqam: oud, qanun and ney improvising and playing composed suites in modes with quarter-tones.",
+"place": "SA",
+"place_name": "Saudi Arabia",
+"record": {
+"kind": "peak",
+"from": 790,
+"to": 1050,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Hejazi singers from Mecca and Medina were famous early, but I cannot place maqam composition in the Hejaz after 750."
+},
+"opinion_b": {
+"span": {
+"from": 900,
+"to": 1000
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "low",
+"reason": "Hijaz had court singers in Medina and Mecca, and songs by Ibn Misjah in the early Islamic era."
+}
+},
+"wide": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "The major courts were in Baghdad, Damascus and Cairo, not the Arabian peninsula."
+},
+"opinion_b": {
+"span": {
+"from": 750,
+"to": 1000
+},
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "Early Abbasid and Umayyad singing in Medina and Mecca courts and homes, though classical maqam formed later in Iraq."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1800,
+"to": 1870
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Jeddah and Mecca musical gatherings using Hejazi modes and the sawt tradition kept a related audience."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Later maqam practice in the Hijaz is hard to assess."
+}
+}
+},
+"agreed": {}
+},
+{
+"pair": 75,
+"genre": "polynesian",
+"genre_name": "Polynesian chant and dance",
+"genre_home": "French Polynesia",
+"genre_years": [
+1000,
+null
+],
+"sound": "Chanted poetry and dance music from Tahiti and neighbouring islands: fast log-drum ensembles for dance and dense unaccompanied choral hymns.",
+"place": "CK",
+"place_name": "Cook Islands",
+"record": {
+"kind": "peak",
+"from": 1200,
+"to": 1800,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"public performance"
+],
+"confidence": "low",
+"reason": "The audience stayed at the wide level throughout, so no separate lower-level following is evident."
+},
+"opinion_b": {
+"span": {
+"from": 1960,
+"to": null
+},
+"rests_on": [
+"community"
+],
+"confidence": "low",
+"reason": "Cook Islander communities in New Zealand and Australia keep drum dance groups and competitions."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1200,
+"to": null
+},
+"rests_on": [
+"local musicians"
+],
+"confidence": "high",
+"reason": "Rarotongan and Aitutaki drum dance and chant, as well as imene tuki choral singing, were made by Cook Islanders."
+},
+"wide": {
+"span": {
+"from": 1200,
+"to": null
+},
+"rests_on": [
+"public performance",
+"broadcast"
+],
+"confidence": "high",
+"reason": "Chant and drum dance were communal public performance throughout the islands, later also on Cook Islands radio."
+}
+}
+}
+]

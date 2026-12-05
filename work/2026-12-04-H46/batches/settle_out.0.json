@@ -1,0 +1,228 @@
+[
+ {
+  "pair": 1,
+  "genre": "bossa",
+  "place": "CA",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "Searched English Wikipedia for Canadian bossa nova recordings of the 1960s and found none; Moe Koffman's page says nothing about bossa nova. I cannot name three Canadian acts releasing bossa nova records, so the answer stays unsure."
+ },
+ {
+  "pair": 7,
+  "genre": "britpop",
+  "place": "JP",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The English and Japanese Wikipedia Britpop articles name no Japanese bands, and I know of no Japanese acts clearly releasing Britpop (as against British-influenced guitar pop or Shibuya-kei). Unsure."
+ },
+ {
+  "pair": 8,
+  "genre": "britpop",
+  "place": "SE",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The English and Swedish Wikipedia Britpop articles name no Swedish acts. The Wannadies' page calls them alternative rock and power pop, not Britpop. I cannot name three Swedish Britpop acts, so unsure."
+ },
+ {
+  "pair": 8,
+  "genre": "britpop",
+  "place": "SE",
+  "question": "following",
+  "span": {
+   "from": 1994,
+   "to": null
+  },
+  "rests_on": [
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No readable source found on Swedish Britpop club nights or shops. The answer rests on the agreed 1995 to 1997 chart years: an audience that lasted past them is likely, but I could not confirm when it ended, so the end is left open."
+ },
+ {
+  "pair": 9,
+  "genre": "finnishmetal",
+  "place": "JP",
+  "question": "wide",
+  "span": {
+   "from": 1992,
+   "to": null
+  },
+  "rests_on": [
+   "chart",
+   "halls"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Stratovarius",
+  "quote": "where it reached number 10 in the Best Foreign Albums chart within a few weeks, and peaked at number 43 on the mainstream Japan charts",
+  "note": "Stratovarius's Twilight Time (released 1992) reached the main Japanese chart, and Dreamspace and Episode followed at 26 and 20. The Wikipedia discography tables show Children of Bodom (2003 to 2019) and Nightwish (to 2024) albums on the Oricon chart, so the end is left open."
+ },
+ {
+  "pair": 9,
+  "genre": "finnishmetal",
+  "place": "JP",
+  "question": "following",
+  "span": {
+   "from": 1992,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Stratovarius",
+  "quote": "and in 1993 it became the Best Import Album",
+  "note": "Japanese releases and tours by Stratovarius from 1992, then by Children of Bodom, Sonata Arctica and Nightwish, show an audience in Japan from 1992 that is still there. I found no source for any audience before 1992."
+ },
+ {
+  "pair": 10,
+  "genre": "finnishmetal",
+  "place": "SE",
+  "question": "wide",
+  "span": {
+   "from": 2001,
+   "to": null
+  },
+  "rests_on": [
+   "chart"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Children_of_Bodom",
+  "quote": "reached first place on the Finnish charts, 16th in Germany, 16 in Sweden and 17 in Japan",
+  "note": "The quote is about Are You Dead Yet? (2005). Wikipedia's discography tables show HIM on the Swedish album chart from 2001 (number 44, then 11 in 2003 and 7 in 2005) and Nightwish from 2002 to 2024 (number 3 with Once in 2004, 6 in 2024), so the end is left open. swedishcharts.com refused scripts."
+ },
+ {
+  "pair": 12,
+  "genre": "garage",
+  "place": "SE",
+  "question": "following",
+  "span": {
+   "from": 1982,
+   "to": null
+  },
+  "rests_on": [
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/The_Nomads_(Swedish_band)",
+  "quote": "After releasing a number of records in the 1980s, the Nomads toured extensively and built a large fanbase without any significant rotation on either radio or television.",
+  "note": "The Nomads (formed 1981, first album 1983) built a lasting fan audience without radio play, which shows a following from the early 1980s. I found nothing readable to show that a following lasted from the 1960s through the 1970s."
+ },
+ {
+  "pair": 15,
+  "genre": "glammetal",
+  "place": "SE",
+  "question": "following",
+  "span": {
+   "from": 1983,
+   "to": null
+  },
+  "rests_on": [
+   "clubs",
+   "community"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Glam_metal",
+  "quote": "in Sweden there was a sleaze metal movement attempting to revive the genre",
+  "note": "An audience in Sweden from the start of the agreed chart years runs on through the Sweden Rock Festival (from 1992) to the 2000s sleaze revival the quote describes. The year 1983 is not sourced: it is the first year of our data's estimate for the genre's years in Sweden."
+ },
+ {
+  "pair": 18,
+  "genre": "grunge",
+  "place": "SE",
+  "question": "made",
+  "span": {
+   "from": 1991,
+   "to": null
+  },
+  "rests_on": [
+   "releases",
+   "chart"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Kent_(band)",
+  "quote": "they found mainstream success through their alternative rock albums of the mid-1990s, 2000s and 2010s",
+  "note": "Swedish alternative rock acts released records from about 1990: The Wannadies (album 1990) and Kent (formed 1990, number-one albums from 1996 into the 2010s). They are alt rock rather than grunge proper. The span runs on because Kent kept charting with alternative rock."
+ },
+ {
+  "pair": 19,
+  "genre": "hiphop",
+  "place": "CA",
+  "question": "made",
+  "span": {
+   "from": 1982,
+   "to": 1986
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Canadian_hip-hop",
+  "quote": "which was released three years later in 1982, as the first Canadian rap single",
+  "note": "Canadian rap releases began in 1979 with Mr. Q, then came a 1981 album by Bobby Boyer and Demo Cates and in 1982 the Singing Fools' 'The Bum Rap'. That makes three acts by 1982. I end the span in 1986: the Canadian hits came from 1989 (Maestro Fresh-Wes), after the old-school period."
+ },
+ {
+  "pair": 19,
+  "genre": "hiphop",
+  "place": "CA",
+  "question": "following",
+  "span": {
+   "from": 1979,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Canadian_hip-hop",
+  "quote": "was the first exposure many youths had to the hip-hop genre and provided the first airplay for many Toronto artists",
+  "note": "Toronto's CKLN show The Fantastic Voyage (1983 to 1991), local concerts and Canadian rap singles from 1979 show a lasting niche audience. I found no source for when it ended and the scene continued, so the end is left open."
+ },
+ {
+  "pair": 20,
+  "genre": "hiphop",
+  "place": "JP",
+  "question": "made",
+  "span": {
+   "from": 1985,
+   "to": 1989
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://en.wikipedia.org/wiki/Japanese_hip-hop",
+  "quote": "it was not until the mid 1980s that dedicated publication of hip-hop music would start",
+  "note": "Earlier tracks (Snakeman Show 1981, the Number One Band 1982) were experiments. Dedicated releases began with Seiko Ito in 1985, then Tiny Panx with Ito in 1986 and Haruo Chikada's BPM label. That makes three acts by 1985 to 1986. The span ends at 1989, when Japanese rap moved past the old-school style."
+ },
+ {
+  "pair": 20,
+  "genre": "hiphop",
+  "place": "JP",
+  "question": "wide",
+  "span": "never",
+  "rests_on": [
+   "chart",
+   "broadcast"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "I looked for a Japanese chart placing or regular national broadcast of old-school hip hop. Wikipedia's Japanese hip-hop article mentions only a 1980 Japanese release of 'Rapper's Delight', no chart placing, plus FEN radio (the US forces network), films and tours that drew interest. That is a following, not wide hearing."
+ }
+]

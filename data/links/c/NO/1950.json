@@ -17,5 +17,15 @@
 {"song":"s_rsqqv4hp9b","scope":"c:NO:1950s","role":"foreign","scene":"folk","confidence":"h"},
 {"song":"s_jk9rsbbx42","scope":"c:NO:1950s","role":"foreign","scene":"pop","confidence":"h"},
 {"song":"s_tdq2jv6pj5","scope":"c:NO:1950s","role":"foreign","scene":"pop","confidence":"h"},
-{"song":"s_etgk4d5nf2","scope":"c:NO:1950s","role":"foreign","scene":"rock","confidence":"h"}
+{"song":"s_etgk4d5nf2","scope":"c:NO:1950s","role":"foreign","scene":"rock","confidence":"h"},
+{"song":"s_rsqqv4hp9b","scope":"c:NO:1959","role":"foreign","rank":1,"evidence":["e_m89cy7dqvw"],"scene":"","quote":"Tom Dooley","check":{"result":"found","date":"2026-12-05"},"peak":1,"chart":"weekly number ones","weeks":14,"origin":{"artist":"The Kingston Trio","country":["US"],"evidence":"e_265p1r4ywh"}},
+{"song":"s_ej02syhg5d","scope":"c:NO:1959","role":"foreign","rank":2,"evidence":["e_m89cy7dqvw"],"scene":"","quote":"Petite Fleur","check":{"result":"found","date":"2026-12-05"},"peak":1,"chart":"weekly number ones","weeks":10,"origin":{"artist":"Chris Barber","country":["GB"],"evidence":"e_q6t1g7fzcn"}},
+{"song":"s_1ygh2kdypz","scope":"c:NO:1959","role":"charted","rank":3,"evidence":["e_m89cy7dqvw"],"scene":"","quote":"Living Doll","check":{"result":"found","date":"2026-12-05"},"peak":1,"chart":"weekly number ones","weeks":10},
+{"song":"s_1nk1kavgtx","scope":"c:NO:1959","role":"charted","rank":4,"evidence":["e_m89cy7dqvw"],"scene":"","quote":"En glad calypso om våren","check":{"result":"found","date":"2026-12-05"},"peak":1,"chart":"weekly number ones","weeks":5},
+{"song":"s_2chz9kv765","scope":"c:NO:1959","role":"charted","rank":5,"evidence":["e_m89cy7dqvw"],"scene":"","quote":"Only Sixteen","check":{"result":"found","date":"2026-12-05"},"peak":1,"chart":"weekly number ones","weeks":4},
+{"song":"s_9mxjbytgn4","scope":"c:NO:1959","role":"charted","rank":6,"evidence":["e_m89cy7dqvw"],"scene":"","quote":"Baby Face","check":{"result":"found","date":"2026-12-05"},"peak":1,"chart":"weekly number ones","weeks":3},
+{"song":"s_8y1abz1fw5","scope":"c:NO:1959","role":"foreign","rank":7,"evidence":["e_m89cy7dqvw"],"scene":"","quote":"Travellin' Light","check":{"result":"found","date":"2026-12-05"},"peak":1,"chart":"weekly number ones","weeks":3,"origin":{"artist":"Cliff Richard","country":["GB"],"evidence":"e_wn0tsyge3j"}},
+{"song":"s_77xza06y16","scope":"c:NO:1959","role":"charted","rank":8,"evidence":["e_m89cy7dqvw"],"scene":"","quote":"What Do You Want to Make Those Eyes at Me For?","check":{"result":"found","date":"2026-12-05"},"peak":1,"chart":"weekly number ones","weeks":2},
+{"song":"s_d6nhxp28qq","scope":"c:NO:1959","role":"charted","rank":9,"evidence":["e_m89cy7dqvw"],"scene":"","quote":"Buona Sera","check":{"result":"found","date":"2026-12-05"},"peak":1,"chart":"weekly number ones","weeks":1},
+{"song":"s_w5wqzx8www","scope":"c:NO:1959","role":"foreign","rank":10,"evidence":["e_m89cy7dqvw"],"scene":"","quote":"Carolina Moon","check":{"result":"found","date":"2026-12-05"},"peak":1,"chart":"weekly number ones","weeks":1,"origin":{"artist":"Connie Francis","country":["US"],"evidence":"e_qf1rkx08kp"}}
 ]

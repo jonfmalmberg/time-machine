@@ -232,6 +232,7 @@
 {"id":"s_c63sstf3ww","title":"Devil Woman","credits":[{"artist":"a_wrkrfbs7xv","role":"main"}]},
 {"id":"s_c63whxqzmd","title":"Music","credits":[{"artist":"a_e2nk822syx","role":"main"}]},
 {"id":"s_c66xb7ctff","title":"Threnody to the Victims of Hiroshima","credits":[{"artist":"a_t0wgbtgra9","role":"main"}],"released":{"year":1975},"written":1960,"genre":"modernism","genre_basis":"chosen for the genre"},
+{"id":"s_c670979z91","title":"Moonlight Shadow","credits":[{"artist":"a_nc5kwfmmej","role":"main"}]},
 {"id":"s_c672zp5f2b","title":"That's the Way It Is","credits":[{"artist":"a_44a5w6mr9d","role":"main"}]},
 {"id":"s_c67acax6h3","title":"鴿子情緣","credits":[{"artist":"a_6rqqwv4npn","role":"main"}]},
 {"id":"s_c68j29ekk8","title":"Be Without You","credits":[{"artist":"a_p53jyvq070","role":"main"}]},
@@ -418,6 +419,7 @@
 {"id":"s_cb7n7jyj7k","title":"You'll Never Walk Alone","credits":[{"artist":"a_4wvet1w2t7","role":"main"}]},
 {"id":"s_cb9bpdj30x","title":"Mi Chico","credits":[{"artist":"a_psfmmc5vm6","role":"main"}]},
 {"id":"s_cbezjvbx4v","title":"传奇","credits":[{"artist":"a_nwwpcqwe5a","role":"main"}]},
+{"id":"s_cbfbkg5pcm","title":"Jeg og du og vi to og mange flere","credits":[{"artist":"a_x5xq8fj43b","role":"main"}]},
 {"id":"s_cbfryag6ej","title":"Halleluhwah","credits":[{"artist":"a_9c6v1qrnaf","role":"main"}],"released":{"year":1971,"check":{"by":"wikipedia","state":"checked","year":1971,"basis":"song article","evidence":"e_3xh9epwqdt"}},"genre":"krautrock","genre_basis":"chosen for the genre"},
 {"id":"s_cbfswp1h4c","title":"I Feel Love (1995 Remixes)","credits":[{"artist":"a_hr9v46zxtd","role":"main"}]},
 {"id":"s_cbg9thwa62","title":"Stargaze","credits":[{"artist":"a_hn1psmcxv8","role":"main"}]},
@@ -753,6 +755,7 @@
 {"id":"s_cn5a17wjrn","title":"寵愛","credits":[{"artist":"a_rrrcr4e697","role":"main"}]},
 {"id":"s_cn5p91x039","title":"他不懂","credits":[{"artist":"a_72ka3jp666","role":"main"}]},
 {"id":"s_cn8p5956zh","title":"Mississippi Queen","credits":[{"artist":"a_szvhy4q1m1","role":"main"}]},
+{"id":"s_cn9n2t0ak0","title":"Oh, Julie","credits":[{"artist":"a_nzyey504mr","role":"main"}]},
 {"id":"s_cn9zqk6n2e","title":"仮面舞踏会 (Kamen Butokai)","credits":[{"artist":"a_6hrpqksw8a","role":"main"}],"released":{"year":1985}},
 {"id":"s_cnbc27hynh","title":"我以為","credits":[{"artist":"a_g638qgyftn","role":"main"}]},
 {"id":"s_cnbtxmpec9","title":"Working Class Man","credits":[{"artist":"a_s7vr7ga2xp","role":"main"}],"released":{"year":1985},"genre":"australianpubrock","genre_basis":"chosen for the genre"},
@@ -1136,6 +1139,7 @@
 {"id":"s_czqty2f1ph","title":"El arca de Noé","credits":[{"artist":"a_4nqrwg2wr5","role":"main"}]},
 {"id":"s_czr0x7m6he","title":"刺青","credits":[{"artist":"a_ed2p2scq1e","role":"main"}]},
 {"id":"s_czr2bkcwt3","title":"El Shaddai Adonai","credits":[{"artist":"a_00ypnjyd6m","role":"main"}],"released":{"year":2012},"genre":"afgospel","genre_basis":"chosen for the genre"},
+{"id":"s_czyjya34wh","title":"Over the Hills and Far Away","credits":[{"artist":"a_604xkg06kg","role":"main"}]},
 {"id":"s_czz1pd2taa","title":"Más más más","credits":[{"artist":"a_s9830fzt57","role":"main"}]},
 {"id":"s_czz58afnee","title":"Megamix","credits":[{"artist":"a_pm1gm62fq5","role":"main"}]}
 ]

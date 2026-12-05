@@ -1,0 +1,748 @@
+[
+{
+"pair": 1,
+"genre": "bossa",
+"genre_name": "Bossa nova",
+"genre_home": "Brazil",
+"genre_years": [
+1958,
+1970
+],
+"sound": "Quiet, sophisticated Brazilian song: samba rhythm on nylon guitar with jazz chords and a soft, close-up voice.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1959,
+"to": 1966,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": "unsure",
+"rests_on": [],
+"confidence": "low",
+"reason": "I cannot name Canadian acts who recorded bossa nova in numbers, though jazz players such as Oscar Peterson's circle touched it."
+},
+"opinion_b": {
+"span": {
+"from": 1963,
+"to": 1970
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Canadian jazz players such as Oscar Peterson and Moe Koffman recorded some bossa tunes, but I cannot name three acts working in it."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1962,
+"to": 1966
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Getz and Gilberto's 'The Girl from Ipanema' and Getz's 'Desafinado' were hits on North American charts and radio in 1962-64."
+},
+"following": {
+"span": {
+"from": 1962,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "low",
+"reason": "Jazz clubs and Brazilian communities in Montreal and Toronto have kept bossa nova going, but I cannot cite specific venues."
+}
+}
+},
+{
+"pair": 7,
+"genre": "britpop",
+"genre_name": "Britpop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1993,
+1998
+],
+"sound": "British guitar pop with strong melodies and English accents, drawing on 1960s beat groups and 1970s glam.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 1997,
+"strength": 0.85
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1996,
+"to": 2002
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Japanese guitar-pop bands such as Supercar and Sunny Day Service took British indie influences, but I cannot name clear Britpop releases."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Japanese Britpop-influenced guitar bands existed in the late 1990s but I cannot name three that released recordings in the genre."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1995,
+"to": 1998
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "high",
+"reason": "Oasis and Blur sold albums on the Oricon chart and played Budokan and other large Japanese halls in the mid-1990s."
+},
+"following": {
+"span": {
+"from": 1993,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Britpop club nights and a record-shop audience for Oasis, Blur and Pulp continued in Tokyo after the peak."
+}
+}
+},
+{
+"pair": 8,
+"genre": "britpop",
+"genre_name": "Britpop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1993,
+1998
+],
+"sound": "British guitar pop with strong melodies and English accents, drawing on 1960s beat groups and 1970s glam.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 1997,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1995,
+"to": 1999
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Swedish bands such as Whale and Shanghai-era acts and The Cardigans-adjacent indie pop borrowed the sound, but acts are few."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Swedish guitar-pop acts like The Wannadies charted but sat closer to indie pop than Britpop proper."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1994,
+"to": 2003
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Indie clubs and music press kept an audience beyond the peak."
+},
+"opinion_b": {
+"span": {
+"from": 1993,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "low",
+"reason": "Britpop club nights and Anglophile indie fans persisted in Stockholm and Gothenburg."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1995,
+"to": 1997
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Oasis and Blur charted in Sweden and had P3 and TV play."
+}
+}
+},
+{
+"pair": 9,
+"genre": "finnishmetal",
+"genre_name": "Finnish metal",
+"genre_home": "Finland",
+"genre_years": [
+1984,
+null
+],
+"sound": null,
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2010,
+"strength": 0.85
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1997,
+"to": 2012
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "medium",
+"reason": "Stratovarius, Nightwish and Children of Bodom sold well on the Oricon charts and played Japanese halls."
+},
+"opinion_b": {
+"span": {
+"from": 2002,
+"to": null
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "medium",
+"reason": "Nightwish and Children of Bodom charted on Oricon and played large Tokyo halls and Loud Park."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1990,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Japan's metal fans, shops and festivals like Loud Park kept Finnish metal long after the peak."
+},
+"opinion_b": {
+"span": {
+"from": 1997,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Japanese metal shops, clubs and festivals kept Finnish bands such as Stratovarius and Sonata Arctica."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "high",
+"reason": "No Japanese acts are known as Finnish metal; the genre's artists are Finnish."
+}
+}
+},
+{
+"pair": 10,
+"genre": "finnishmetal",
+"genre_name": "Finnish metal",
+"genre_home": "Finland",
+"genre_years": [
+1984,
+null
+],
+"sound": null,
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2010,
+"strength": 0.7
+},
+"disputed": {
+"wide": {
+"opinion_a": {
+"span": {
+"from": 1999,
+"to": 2008
+},
+"rests_on": [
+"chart",
+"halls"
+],
+"confidence": "medium",
+"reason": "HIM, Nightwish and Children of Bodom charted in Sweden and filled mid-size halls."
+},
+"opinion_b": {
+"span": {
+"from": 2004,
+"to": null
+},
+"rests_on": [
+"chart",
+"broadcast",
+"halls"
+],
+"confidence": "medium",
+"reason": "Nightwish albums charted in Sweden and the band headlined large events; Finnish bands play Sweden Rock."
+}
+}
+},
+"agreed": {
+"made": {
+"span": "never",
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Sweden had its own metal scene; Finnish acts were imports there."
+},
+"following": {
+"span": {
+"from": 1993,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Metal clubs, festivals like Sweden Rock and a Finnish community kept an audience."
+}
+}
+},
+{
+"pair": 12,
+"genre": "garage",
+"genre_name": "Garage rock and proto-punk",
+"genre_home": "United States",
+"genre_years": [
+1964,
+1972
+],
+"sound": "Raw, loud, simple rock from amateur bands and art-school outsiders, the direct root of punk.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "later",
+"from": 2000,
+"to": null,
+"strength": null
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1965,
+"to": null
+},
+"rests_on": [
+"clubs",
+"releases"
+],
+"confidence": "medium",
+"reason": "A lasting scene of garage and psych collectors, small clubs and labels followed the 1960s bands through to the revival."
+},
+"opinion_b": {
+"span": {
+"from": 1982,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "The Nomads, Union Carbide Productions and a garage-fan club circuit gave the style a steady Swedish audience from the 1980s."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1965,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Swedish garage bands cut singles in the 1960s and the Hellacopters, Union Carbide Productions and Mando Diao revived the sound from the 1990s."
+},
+"wide": {
+"span": {
+"from": 2000,
+"to": 2008
+},
+"rests_on": [
+"chart"
+],
+"confidence": "medium",
+"reason": "The Hives and Mando Diao had Swedish chart hits and The Hellacopters reached the album chart in the garage-rock revival."
+}
+}
+},
+{
+"pair": 15,
+"genre": "glammetal",
+"genre_name": "Glam metal (hair metal)",
+"genre_home": "United States",
+"genre_years": [
+1981,
+1992
+],
+"sound": "Heavy metal riffs with pop hooks: party anthems and power ballads from teased-hair bands, made huge by MTV.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1983,
+"to": 1991,
+"strength": 0.7
+},
+"disputed": {
+"following": {
+"opinion_a": {
+"span": {
+"from": 1992,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Rock clubs and a nostalgic scene including Sweden Rock Festival kept it alive."
+},
+"opinion_b": {
+"span": {
+"from": 1983,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Rock clubs, later the Sweden Rock Festival (from 1992) and 2000s revival bands like Crashdiet kept a following."
+}
+}
+},
+"agreed": {
+"made": {
+"span": {
+"from": 1984,
+"to": 1992
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "high",
+"reason": "Swedish glam acts such as Easy Action, Europe and Mercyful-era Candlemass-adjacent Jerusalem Slim; Europe charted worldwide with The Final Countdown."
+},
+"wide": {
+"span": {
+"from": 1984,
+"to": 1991
+},
+"rests_on": [
+"chart",
+"halls",
+"broadcast"
+],
+"confidence": "high",
+"reason": "Bon Jovi, Mötley Crüe and Europe charted and filled arenas; MTV Europe aired the videos."
+}
+}
+},
+{
+"pair": 18,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1991,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Swedish alt-rock acts of the 1990s such as Wannadies and Bob Hund released records, though few were true grunge."
+},
+"opinion_b": {
+"span": {
+"from": 1991,
+"to": 1998
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Swedish bands like Hardcore Superstar or Ginger Wildheart-era acts and Wannadies touched alt rock, but evidence is thin."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1991,
+"to": 1996
+},
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "Nirvana's Nevermind and Pearl Jam's Ten charted in Sweden and Swedish radio played alt rock."
+},
+"following": {
+"span": {
+"from": 1989,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Rock clubs and fans kept a lasting audience for the style after the peak."
+}
+}
+},
+{
+"pair": 19,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985,
+"strength": 0.7
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1982,
+"to": 1986
+},
+"rests_on": [
+"releases",
+"chart"
+],
+"confidence": "medium",
+"reason": "Toronto acts such as Maestro Fresh-Wes came a little later; early releases by Michie Mee and the Dream Warriors followed, so early local output was thin."
+},
+"opinion_b": {
+"span": {
+"from": 1983,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Canadian rap releases began in the early 1980s (e.g. Singing Fools), with national acts such as Maestro Fresh-Wes charting later."
+}
+},
+"following": {
+"opinion_a": {
+"span": {
+"from": 1979,
+"to": 1990
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Black and Caribbean clubs and radio shows in Toronto and Montreal kept a following."
+},
+"opinion_b": {
+"span": {
+"from": 1979,
+"to": null
+},
+"rests_on": [
+"clubs",
+"community"
+],
+"confidence": "medium",
+"reason": "Toronto and Montreal clubs, block parties and Caribbean-Canadian communities kept hip hop going from the late 1970s."
+}
+}
+},
+"agreed": {
+"wide": {
+"span": {
+"from": 1983,
+"to": 1986
+},
+"rests_on": [
+"broadcast",
+"chart"
+],
+"confidence": "low",
+"reason": "Sugarhill Gang and Run-DMC got chart and Much Music-era play, mostly in Toronto and Montreal."
+}
+}
+},
+{
+"pair": 20,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985,
+"strength": 0.55
+},
+"disputed": {
+"made": {
+"opinion_a": {
+"span": {
+"from": 1983,
+"to": null
+},
+"rests_on": [
+"releases"
+],
+"confidence": "medium",
+"reason": "Tokyo acts such as the Tinnie Punx circle of Fujiwara Hiroshi and Takagi Kan and Itaku-style rappers released records from the mid-1980s."
+},
+"opinion_b": {
+"span": {
+"from": 1984,
+"to": 1985
+},
+"rests_on": [
+"releases"
+],
+"confidence": "low",
+"reason": "Japanese rap releases began around 1984-85 (Tokyo scene around Hiroshi Fujiwara and Tinnie Punx), but I cannot name three acts."
+}
+},
+"wide": {
+"opinion_a": {
+"span": "never",
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "medium",
+"reason": "No old-school hip hop record was a national hit in Japan before 1986, though the 1983 Wild Style tour got press attention."
+},
+"opinion_b": {
+"span": "unsure",
+"rests_on": [
+"chart",
+"broadcast"
+],
+"confidence": "low",
+"reason": "The 1983 Wild Style tour of Japan and breakdancing films drew attention, but I know of no chart or regular national broadcast of old-school hip hop."
+}
+}
+},
+"agreed": {
+"following": {
+"span": {
+"from": 1983,
+"to": null
+},
+"rests_on": [
+"clubs"
+],
+"confidence": "medium",
+"reason": "Harajuku break dancers and Tokyo DJs formed a lasting scene after the Wild Style tour."
+}
+}
+}
+]

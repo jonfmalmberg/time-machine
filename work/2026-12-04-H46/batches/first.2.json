@@ -1,0 +1,1890 @@
+[
+ {
+  "pair": 13,
+  "genre": "glammetal",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1983,
+    "to": 1992
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Helix, Honeymoon Suite (charted with 'New Girl Now'), Brighton Rock and Haywire released glam-metal records in Canada."
+  },
+  "wide": {
+   "span": {
+    "from": 1984,
+    "to": 1991
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Bon Jovi, Motley Crue and Def Leppard charted and filled Canadian arenas, with heavy MuchMusic rotation."
+  },
+  "following": {
+   "span": {
+    "from": 1981,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Club bands and later tribute acts and festivals keep a lasting audience beneath the 1980s peak."
+  }
+ },
+ {
+  "pair": 18,
+  "genre": "grunge",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1991,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Swedish alt-rock acts of the 1990s such as Wannadies and Bob Hund released records, though few were true grunge."
+  },
+  "wide": {
+   "span": {
+    "from": 1991,
+    "to": 1996
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Nirvana's Nevermind and Pearl Jam's Ten charted in Sweden and Swedish radio played alt rock."
+  },
+  "following": {
+   "span": {
+    "from": 1989,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Rock clubs and fans kept a lasting audience for the style after the peak."
+  }
+ },
+ {
+  "pair": 24,
+  "genre": "metal",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1974,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Anvil, Exciter, Razor, Voivod, Triumph and Helix released heavy metal records, and Canadian groups sold well at home."
+  },
+  "wide": {
+   "span": {
+    "from": 1979,
+    "to": 1991
+   },
+   "rests_on": [
+    "chart",
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "Iron Maiden, Judas Priest, Black Sabbath and Triumph charted and filled Canadian arenas, with FM radio play."
+  },
+  "following": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Metal clubs, shops and festivals sustained a lasting audience before and after the peak."
+  }
+ },
+ {
+  "pair": 27,
+  "genre": "norwegianblackmeta",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Marduk, Dissection, Dark Funeral, Naglfar and Watain released black metal records in Sweden."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "chart"
+   ],
+   "confidence": "low",
+   "reason": "Some Swedish black metal albums reached the national album chart, but I cannot confirm songs charting or regular broadcast."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "A lasting scene of clubs, labels and festivals with Swedish acts and fans."
+  }
+ },
+ {
+  "pair": 35,
+  "genre": "psych",
+  "place": "JP",
+  "made": {
+   "span": {
+    "from": 1967,
+    "to": 1975
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Flower Travellin' Band, Golden Cups, Les Rallizes Denudes and Group Sounds acts released psychedelic records."
+  },
+  "wide": {
+   "span": {
+    "from": 1967,
+    "to": 1969
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Group Sounds acts like The Tigers and The Mops charted with psych-tinged singles, but few were fully psychedelic."
+  },
+  "following": {
+   "span": {
+    "from": 1967,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "An underground scene from Les Rallizes Denudes to Acid Mothers Temple has kept a lasting audience."
+  }
+ },
+ {
+  "pair": 37,
+  "genre": "punk",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1977,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "The Diodes, Viletones, Subhumans, D.O.A., Payolas and Forgotten Rebels released punk records."
+  },
+  "wide": {
+   "span": {
+    "from": 1978,
+    "to": 1980
+   },
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "The Clash and Ramones played large Canadian venues and charted, but Canadian punk acts stayed mostly small."
+  },
+  "following": {
+   "span": {
+    "from": 1976,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Toronto and Vancouver clubs and independent shops sustained a lasting punk audience."
+  }
+ },
+ {
+  "pair": 52,
+  "genre": "verbunkos",
+  "place": "RO",
+  "made": {
+   "span": {
+    "from": 1780,
+    "to": 1900
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Romani and Hungarian musicians in Transylvania and Banat played verbunkos, and the Romanian lautari absorbed it."
+  },
+  "wide": {
+   "span": {
+    "from": 1780,
+    "to": 1860
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Verbunkos was played at recruiting events, balls and in towns of Transylvania then under Habsburg Hungary."
+  },
+  "following": {
+   "span": {
+    "from": 1760,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "The Hungarian community in Transylvania keeps the verbunk dance and music alive."
+  }
+ },
+ {
+  "pair": 80,
+  "genre": "kalevalarunosong",
+  "place": "EE",
+  "made": {
+   "span": {
+    "from": 1000,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Estonian regilaul, including Seto leelo, shares the Kalevala metre and was sung by local singers for centuries."
+  },
+  "wide": {
+   "span": {
+    "from": 1000,
+    "to": 1900
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Sung communally in village ritual and work settings before recording, though little documentation of audiences exists."
+  },
+  "following": {
+   "span": {
+    "from": 1900,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Revival choirs, Seto leelo festivals and song celebrations kept the tradition."
+  }
+ },
+ {
+  "pair": 89,
+  "genre": "balkanfolk",
+  "place": "HR",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Croatian traditional music differs from Bulgarian style, so I do not know of local acts in this genre."
+  },
+  "wide": {
+   "span": {
+    "from": 1950,
+    "to": 1991
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Yugoslav radio and Zagreb broadcasts included Balkan folk from other republics, but this is not certain."
+  },
+  "following": {
+   "span": {
+    "from": 1950,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Migrant and Balkan communities have kept Balkan folk in clubs and gatherings."
+  }
+ },
+ {
+  "pair": 90,
+  "genre": "waltz",
+  "place": "PE",
+  "made": {
+   "span": {
+    "from": 1830,
+    "to": 1900
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "high",
+   "reason": "Peruvian composers wrote waltzes in Lima salons, leading to vals criollo with Felipe Pinglo in the 1890s."
+  },
+  "wide": {
+   "span": {
+    "from": 1830,
+    "to": 1900
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "high",
+   "reason": "Waltzes were danced at Lima balls and played in theatres and plazas by bands."
+  },
+  "following": {
+   "span": {
+    "from": 1900,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "The waltz continued as vals peruano in criollo pe\u00f1as and dance halls."
+  }
+ },
+ {
+  "pair": 92,
+  "genre": "romantic",
+  "place": "DK",
+  "made": {
+   "span": {
+    "from": 1830,
+    "to": 1910
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "high",
+   "reason": "Niels Gade, J.P.E. Hartmann, Lumbye and the young Carl Nielsen composed Romantic music in Denmark."
+  },
+  "wide": {
+   "span": {
+    "from": 1830,
+    "to": 1910
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "high",
+   "reason": "The Royal Theatre, Musikforeningen concerts and Tivoli presented Romantic repertoire to wide audiences."
+  },
+  "following": {
+   "span": {
+    "from": 1910,
+    "to": null
+   },
+   "rests_on": [
+    "halls",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Romantic works remain a staple of concert halls and classical radio."
+  }
+ },
+ {
+  "pair": 97,
+  "genre": "zarzuela",
+  "place": "PH",
+  "made": {
+   "span": {
+    "from": 1880,
+    "to": 1960
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "high",
+   "reason": "Filipino composers wrote sarswela such as Severino Reyes's Walang Sugat (1902)."
+  },
+  "wide": {
+   "span": {
+    "from": 1878,
+    "to": 1940
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "high",
+   "reason": "Spanish zarzuela companies played in Manila from 1878, followed by Tagalog sarswela theatres."
+  },
+  "following": {
+   "span": {
+    "from": 1940,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Revivals at the Cultural Center and school productions keep a niche audience."
+  }
+ },
+ {
+  "pair": 98,
+  "genre": "jewish",
+  "place": "IQ",
+  "made": {
+   "span": {
+    "from": -500,
+    "to": 1951
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Baghdad's Jewish cantors and the Babylonian community chanted in synagogues until the 1950-51 exodus."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Synagogue chant was public worship for a large Baghdad minority, but it is unclear if it counts as wide in the country."
+  },
+  "following": {
+   "span": {
+    "from": -500,
+    "to": 1951
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "The Iraqi Jewish community kept liturgical chant through synagogue worship until most left in 1951."
+  }
+ },
+ {
+  "pair": 102,
+  "genre": "klezmer",
+  "place": "BY",
+  "made": {
+   "span": {
+    "from": 1750,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Klezmorim played in Minsk, Vitebsk, Mogilev and Pinsk shtetls, and revival groups appeared after 1990."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "low",
+   "reason": "Klezmer was heard at weddings of a large Jewish minority, but it is unclear if that was wide in the country."
+  },
+  "following": {
+   "span": {
+    "from": 1750,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "The Jewish community kept klezmer until 1941, with a festival and revival audience after 1990."
+  }
+ },
+ {
+  "pair": 103,
+  "genre": "napoletana",
+  "place": "AR",
+  "made": {
+   "span": {
+    "from": 1900,
+    "to": 1960
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Italo-Argentine singers and orchestras recorded Neapolitan songs in Buenos Aires, but I cannot name acts."
+  },
+  "wide": {
+   "span": {
+    "from": 1890,
+    "to": 1960
+   },
+   "rests_on": [
+    "halls",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Caruso and other tenors sang Neapolitan songs at Teatro Colon, and Italian-language radio played them."
+  },
+  "following": {
+   "span": {
+    "from": 1880,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Argentina's large Italian immigrant community kept Neapolitan song alive."
+  }
+ },
+ {
+  "pair": 106,
+  "genre": "persian",
+  "place": "TJ",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Tajik musicians perform Persian-language classical forms such as maqom, but dastgah itself is Iranian."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Tajik radio may have played Persian classical music, but I cannot confirm regular broadcast."
+  },
+  "following": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Persian-speaking Tajiks have lasting links to Persian song, though dastgah in particular is niche."
+  }
+ },
+ {
+  "pair": 111,
+  "genre": "shokaandgunka",
+  "place": "TW",
+  "made": {
+   "span": {
+    "from": 1895,
+    "to": 1945
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Taiwanese schoolteachers and some composers wrote shoka under Japanese rule, but I cannot name them."
+  },
+  "wide": {
+   "span": {
+    "from": 1895,
+    "to": 1945
+   },
+   "rests_on": [
+    "broadcast",
+    "public performance"
+   ],
+   "confidence": "high",
+   "reason": "Taiwanese children sang shoka daily in public schools, and gunka were played on Taihoku radio and in parades."
+  },
+  "following": {
+   "span": {
+    "from": 1945,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Older Taiwanese kept singing Japanese school songs after 1945 despite restrictions."
+  }
+ },
+ {
+  "pair": 112,
+  "genre": "spirituals",
+  "place": "GB",
+  "made": {
+   "span": {
+    "from": 1955,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "low",
+   "reason": "British skiffle acts led by Lonnie Donegan charted with work songs, and British gospel choirs sing spirituals."
+  },
+  "wide": {
+   "span": {
+    "from": 1873,
+    "to": 1940
+   },
+   "rests_on": [
+    "halls"
+   ],
+   "confidence": "high",
+   "reason": "The Fisk Jubilee Singers filled British halls from 1873, followed by Orpheus McAdoo's troupe and Paul Robeson at the Albert Hall."
+  },
+  "following": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Black British church choirs and folk clubs kept a lasting audience."
+  }
+ },
+ {
+  "pair": 115,
+  "genre": "hausa",
+  "place": "NE",
+  "made": {
+   "span": {
+    "from": 1400,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "high",
+   "reason": "Hausa emirates in Zinder, Maradi and Gobir had kakaki players and praise singers."
+  },
+  "wide": {
+   "span": {
+    "from": 1700,
+    "to": null
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Court music was heard publicly at the emir's ceremonies, and Radio Niger broadcast Hausa praise singers."
+  },
+  "following": {
+   "span": {
+    "from": 1400,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Hausa communities kept court and praise traditions through weddings and festivals."
+  }
+ },
+ {
+  "pair": 123,
+  "genre": "tarab",
+  "place": "IQ",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Iraqi singers performed Egyptian-style songs, but I cannot name acts working in tarab."
+  },
+  "wide": {
+   "span": {
+    "from": 1930,
+    "to": 1975
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Umm Kulthum and Abdel Wahab were widely broadcast on Iraqi radio from the 1930s and attracted large audiences."
+  },
+  "following": {
+   "span": {
+    "from": 1920,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Fans in Baghdad kept Egyptian tarab alive in cafes and later through reissues."
+  }
+ },
+ {
+  "pair": 126,
+  "genre": "chanson",
+  "place": "CA",
+  "made": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Quebec chansonniers such as Felix Leclerc, Gilles Vigneault, Robert Charlebois and La Bolduc released chanson records."
+  },
+  "wide": {
+   "span": {
+    "from": 1930,
+    "to": 1985
+   },
+   "rests_on": [
+    "broadcast",
+    "chart",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Radio-Canada and Quebec radio broadcast French and Quebec chanson, with Piaf and Aznavour filling Montreal halls."
+  },
+  "following": {
+   "span": {
+    "from": 1900,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Francophone Canadians and boite a chansons clubs kept chanson alive."
+  }
+ },
+ {
+  "pair": 134,
+  "genre": "bhawaiyaandbhatial",
+  "place": "IN",
+  "made": {
+   "span": {
+    "from": 1600,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Cooch Behar and West Bengal singers such as Abbasuddin Ahmed and Pratima Barua Pandey recorded bhawaiya."
+  },
+  "wide": {
+   "span": {
+    "from": 1930,
+    "to": 1990
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "All India Radio Kolkata and Dhubri broadcast Bhawaiya and bhatiali, though not on a chart."
+  },
+  "following": {
+   "span": {
+    "from": 1600,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Bengali and Goalpara communities kept the songs alive through rural performance."
+  }
+ },
+ {
+  "pair": 139,
+  "genre": "uzbeksong",
+  "place": "TJ",
+  "made": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "low",
+   "reason": "Uzbek communities in Khujand and Tajikistan's west performed Uzbek song, but I cannot name acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Uzbek song may have been broadcast in Tajikistan, but I cannot confirm regular national play."
+  },
+  "following": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Tajikistan's Uzbek minority kept Uzbek folk and wedding song."
+  }
+ },
+ {
+  "pair": 145,
+  "genre": "rara",
+  "place": "DO",
+  "made": {
+   "span": {
+    "from": 1920,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Haitian cane workers and Dominican-born descendants in the bateyes made gaga bands."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Gaga is a regional community tradition and I know of no national chart or regular broadcast."
+  },
+  "following": {
+   "span": {
+    "from": 1920,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Haitian-descended communities in the bateyes keep gaga, performed at Easter week festivals."
+  }
+ },
+ {
+  "pair": 152,
+  "genre": "funk",
+  "place": "AU",
+  "made": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Australian funk acts such as Mighty Kong, Chain and Mandu released records."
+  },
+  "wide": {
+   "span": {
+    "from": 1975,
+    "to": 1983
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "James Brown, Kool & the Gang and Earth Wind & Fire charted in Australia and were played on radio and TV."
+  },
+  "following": {
+   "span": {
+    "from": 1967,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Funk nights and DJs kept a lasting audience."
+  }
+ },
+ {
+  "pair": 155,
+  "genre": "boogaloo",
+  "place": "PA",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Panama had Latin dance orchestras, but I cannot name boogaloo acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Boogaloo records from New York were probably played in Panama, but I cannot confirm regular broadcast."
+  },
+  "following": {
+   "span": {
+    "from": 1966,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Panama's salsa and Latin dance halls likely kept boogaloo as part of their repertoire."
+  }
+ },
+ {
+  "pair": 165,
+  "genre": "modjazz",
+  "place": "SE",
+  "made": {
+   "span": {
+    "from": 1955,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Lars Gullin, Bengt Hallberg, Jan Johansson and Monica Zetterlund with Bill Evans (1964) made modern jazz records."
+  },
+  "wide": {
+   "span": {
+    "from": 1957,
+    "to": 1970
+   },
+   "rests_on": [
+    "broadcast",
+    "chart"
+   ],
+   "confidence": "medium",
+   "reason": "Jan Johansson's Jazz pa svenska (1962) sold widely and Swedish radio broadcast modern jazz."
+  },
+  "following": {
+   "span": {
+    "from": 1955,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Stockholm clubs like Gyllene Cirkeln sustained a lasting audience."
+  }
+ },
+ {
+  "pair": 168,
+  "genre": "mambo",
+  "place": "PE",
+  "made": {
+   "span": {
+    "from": 1951,
+    "to": 1965
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Peruvian dance orchestras recorded mambo and cha-cha-cha, but I cannot name them."
+  },
+  "wide": {
+   "span": {
+    "from": 1950,
+    "to": 1962
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Perez Prado's records and tours and Lima radio and dance halls spread mambo and cha-cha-cha."
+  },
+  "following": {
+   "span": {
+    "from": 1949,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Dance clubs and later salsa venues kept a lasting audience."
+  }
+ },
+ {
+  "pair": 177,
+  "genre": "sudanesepopularson",
+  "place": "ET",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Ethiopian artists did not release Sudanese-style songs to my knowledge."
+  },
+  "wide": {
+   "span": "never",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "I know of no regular broadcast or charting in Ethiopia."
+  },
+  "following": {
+   "span": "unsure",
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Sudanese refugees and border communities may have kept the songs, but I cannot confirm."
+  }
+ },
+ {
+  "pair": 192,
+  "genre": "salsa",
+  "place": "MX",
+  "made": {
+   "span": {
+    "from": 1975,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Mexico has salsa bands and a salsa club scene, but I cannot name acts."
+  },
+  "wide": {
+   "span": {
+    "from": 1975,
+    "to": 2000
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Mexico City radio played salsa and stars like Celia Cruz and El Gran Combo filled halls, but I am unsure it was national."
+  },
+  "following": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Mexico City and Veracruz salsa clubs and dance schools have long sustained an audience."
+  }
+ },
+ {
+  "pair": 208,
+  "genre": "maskandi",
+  "place": "SZ",
+  "made": {
+   "span": {
+    "from": 1980,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Eswatini guitarists played Zulu-style maskandi, but I cannot name acts."
+  },
+  "wide": {
+   "span": {
+    "from": 1980,
+    "to": 2015
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Zulu maskandi was likely played on Eswatini radio, as it is close to Zulu-speaking South Africa."
+  },
+  "following": {
+   "span": {
+    "from": 1970,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Migrant workers and Zulu communities in Eswatini kept maskandi."
+  }
+ },
+ {
+  "pair": 212,
+  "genre": "reggaeesp",
+  "place": "CR",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Costa Rica's Limon had reggae acts, but I cannot name Spanish-language dancehall releases."
+  },
+  "wide": {
+   "span": {
+    "from": 1990,
+    "to": 1995
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "El General's records were big across Central America and likely played on Costa Rican radio."
+  },
+  "following": {
+   "span": {
+    "from": 1985,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Limon's Afro-Caribbean community and dancehall clubs kept the sound."
+  }
+ },
+ {
+  "pair": 213,
+  "genre": "makossa",
+  "place": "CI",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Manu Dibango lived in Abidjan and recorded there, but I cannot confirm Ivorian makossa acts."
+  },
+  "wide": {
+   "span": {
+    "from": 1975,
+    "to": 1995
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Ivorian radio played Cameroonian makossa such as Sam Fan Thomas."
+  },
+  "following": {
+   "span": {
+    "from": 1972,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Cameroonian migrants and Abidjan clubs kept makossa."
+  }
+ },
+ {
+  "pair": 228,
+  "genre": "conscious",
+  "place": "IE",
+  "made": {
+   "span": {
+    "from": 1998,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Irish rappers such as Rusangano Family, Kojaque, Lethal Dialect, Messiah J and Denise Chaila released lyric-focused hip hop."
+  },
+  "wide": {
+   "span": {
+    "from": 2012,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Kendrick Lamar and J. Cole charted in Ireland from the 2010s."
+  },
+  "following": {
+   "span": {
+    "from": 1998,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Irish hip hop nights and festivals sustained a lasting audience."
+  }
+ },
+ {
+  "pair": 232,
+  "genre": "popsa",
+  "place": "LT",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Lithuanian pop mostly sings in Lithuanian, so I do not know of local popsa acts."
+  },
+  "wide": {
+   "span": {
+    "from": 1993,
+    "to": 2022
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "low",
+   "reason": "Russian stars toured Lithuania and Russian-language radio and TV played popsa, until the 2022 restrictions."
+  },
+  "following": {
+   "span": {
+    "from": 1988,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Lithuania's Russian-speaking community kept popsa."
+  }
+ },
+ {
+  "pair": 238,
+  "genre": "hiphopsoul",
+  "place": "JM",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Jamaican singers mixed R&B with reggae, but I cannot name acts in this style."
+  },
+  "wide": {
+   "span": {
+    "from": 1993,
+    "to": 2000
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "US R&B was played on Jamaican radio such as Irie FM, but dancehall dominated."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Jamaican R&B fans and sound systems kept a lasting audience."
+  }
+ },
+ {
+  "pair": 249,
+  "genre": "arabpop",
+  "place": "OM",
+  "made": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Omani singers released Arabic pop recordings, but I cannot name them."
+  },
+  "wide": {
+   "span": {
+    "from": 1990,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Oman TV and radio played Gulf and Egyptian pop such as Amr Diab."
+  },
+  "following": {
+   "span": {
+    "from": 1985,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Fans and Arab expatriates sustained an audience."
+  }
+ },
+ {
+  "pair": 255,
+  "genre": "trance",
+  "place": "FI",
+  "made": {
+   "span": {
+    "from": 1996,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Darude's Sandstorm (1999) topped the Finnish chart, with Super8 & Tab and Jori Hulkkonen also making trance."
+  },
+  "wide": {
+   "span": {
+    "from": 1998,
+    "to": 2004
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "high",
+   "reason": "Darude and international trance acts charted in Finland and were played on radio."
+  },
+  "following": {
+   "span": {
+    "from": 1992,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Finnish clubs, DJs and festivals have sustained a lasting trance audience."
+  }
+ },
+ {
+  "pair": 261,
+  "genre": "synthrevival",
+  "place": "ZA",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "South African acts used 1980s synth sounds, but I cannot name synth-pop revival acts."
+  },
+  "wide": {
+   "span": {
+    "from": 2014,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "The Weeknd and Dua Lipa charted in South Africa and got radio play on 5FM and Metro FM."
+  },
+  "following": {
+   "span": {
+    "from": 2014,
+    "to": null
+   },
+   "rests_on": [
+    "clubs"
+   ],
+   "confidence": "low",
+   "reason": "Pop fans and DJs kept an audience."
+  }
+ },
+ {
+  "pair": 266,
+  "genre": "arabelec",
+  "place": "TR",
+  "made": {
+   "span": {
+    "from": 2000,
+    "to": null
+   },
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Mercan Dede, Baba Zula and other Istanbul acts released electronic music using Anatolian and Arabic sounds."
+  },
+  "wide": {
+   "span": {
+    "from": 2013,
+    "to": null
+   },
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Turkish pop and TV played oriental-flavoured electronic tracks, but I cannot name specific songs."
+  },
+  "following": {
+   "span": {
+    "from": 2005,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Istanbul clubs and festivals kept a lasting audience."
+  }
+ },
+ {
+  "pair": 273,
+  "genre": "soundcloud",
+  "place": "RU",
+  "made": {
+   "span": {
+    "from": 2015,
+    "to": null
+   },
+   "rests_on": [
+    "releases",
+    "chart"
+   ],
+   "confidence": "high",
+   "reason": "Face, Pharaoh, Boulevard Depo, Morgenshtern and Yung Trappa released SoundCloud-style rap."
+  },
+  "wide": {
+   "span": {
+    "from": 2017,
+    "to": 2022
+   },
+   "rests_on": [
+    "chart",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Morgenshtern and Face reached Russian charts and filled large venues."
+  },
+  "following": {
+   "span": {
+    "from": 2014,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "high",
+   "reason": "Underground rap nights and online fans kept a lasting audience."
+  }
+ },
+ {
+  "pair": 275,
+  "genre": "moroccanhiphop",
+  "place": "DZ",
+  "made": {
+   "span": "never",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "medium",
+   "reason": "Moroccan hip hop is made by Moroccan artists, and Algeria has its own scene."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Moroccan rappers such as ElGrandeToto are listened to online in Algeria, but I do not know of national broadcast."
+  },
+  "following": {
+   "span": {
+    "from": 2018,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Online fans of Moroccan rap in Algeria form a lasting but niche audience."
+  }
+ },
+ {
+  "pair": 279,
+  "genre": "phonk",
+  "place": "KZ",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Kazakh producers made phonk, but I cannot name acts."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Phonk is popular with car-video and Russian-speaking youth online, but I cannot confirm national play."
+  },
+  "following": {
+   "span": {
+    "from": 2021,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Kazakh car-culture and youth communities kept phonk."
+  }
+ },
+ {
+  "pair": 287,
+  "genre": "punjabipop",
+  "place": "AE",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Some Punjabi artists are Dubai-based, but I cannot name UAE-made releases."
+  },
+  "wide": {
+   "span": {
+    "from": 2018,
+    "to": null
+   },
+   "rests_on": [
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Diljit Dosanjh, AP Dhillon and Badshah have played large Dubai arenas."
+  },
+  "following": {
+   "span": {
+    "from": 2005,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "South Asian expatriates in the UAE have kept Punjabi pop."
+  }
+ },
+ {
+  "pair": 289,
+  "genre": "altpop",
+  "place": "BR",
+  "made": {
+   "span": "unsure",
+   "rests_on": [
+    "releases"
+   ],
+   "confidence": "low",
+   "reason": "Brazil has indie pop acts, but I cannot name minimal alt-pop acts."
+  },
+  "wide": {
+   "span": {
+    "from": 2018,
+    "to": null
+   },
+   "rests_on": [
+    "chart",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Billie Eilish and Lorde charted in Brazil and were played on radio."
+  },
+  "following": {
+   "span": {
+    "from": 2013,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Streaming and indie club audiences sustained interest."
+  }
+ },
+ {
+  "pair": 291,
+  "genre": "ethiozema",
+  "place": "ER",
+  "made": {
+   "span": {
+    "from": 1000,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Eritrean Orthodox clergy in the highlands chant zema, the church being part of the Ethiopian tradition until 1993."
+  },
+  "wide": {
+   "span": {
+    "from": 550,
+    "to": null
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Zema is sung publicly in Eritrean Orthodox church services and festivals such as Meskel."
+  },
+  "following": {
+   "span": {
+    "from": 1000,
+    "to": null
+   },
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Orthodox congregations in the highlands and in exile keep zema."
+  }
+ },
+ {
+  "pair": 292,
+  "genre": "shashmaqam",
+  "place": "TJ",
+  "made": {
+   "span": {
+    "from": 1750,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Tajik maqom masters in Dushanbe, Khujand and Bukhara tradition performed and recorded shashmaqam."
+  },
+  "wide": {
+   "span": {
+    "from": 1750,
+    "to": 1991
+   },
+   "rests_on": [
+    "public performance",
+    "broadcast"
+   ],
+   "confidence": "medium",
+   "reason": "Court and city performances were followed by Radio Dushanbe and Soviet concerts of Tajik shashmaqam."
+  },
+  "following": {
+   "span": {
+    "from": 1991,
+    "to": null
+   },
+   "rests_on": [
+    "clubs",
+    "community"
+   ],
+   "confidence": "medium",
+   "reason": "Maqom schools, festivals and dedicated fans in Dushanbe and Khujand kept the tradition."
+  }
+ },
+ {
+  "pair": 294,
+  "genre": "currulao",
+  "place": "EC",
+  "made": {
+   "span": {
+    "from": 1700,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians",
+    "releases"
+   ],
+   "confidence": "high",
+   "reason": "Esmeraldas marimba groups such as Papa Roncon and Bambazu made and released recordings."
+  },
+  "wide": {
+   "span": "unsure",
+   "rests_on": [
+    "broadcast"
+   ],
+   "confidence": "low",
+   "reason": "Marimba esmeraldena is well known in Esmeraldas province, but I cannot confirm national broadcast."
+  },
+  "following": {
+   "span": {
+    "from": 1700,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "high",
+   "reason": "Afro-Ecuadorian communities in Esmeraldas keep currulao in festivals."
+  }
+ },
+ {
+  "pair": 296,
+  "genre": "agreek",
+  "place": "CY",
+  "made": {
+   "span": {
+    "from": -500,
+    "to": 400
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Cypriot city-kingdoms such as Salamis and Kition had local musicians, and Stasinus of Cyprus was credited with the Cypria."
+  },
+  "wide": {
+   "span": {
+    "from": -500,
+    "to": 400
+   },
+   "rests_on": [
+    "public performance"
+   ],
+   "confidence": "medium",
+   "reason": "Music was performed in public in the theatre at Kourion and in festivals."
+  },
+  "following": {
+   "span": "unsure",
+   "rests_on": [
+    "community"
+   ],
+   "confidence": "low",
+   "reason": "Only occasional scholarly reconstructions today, so I cannot judge a following."
+  }
+ },
+ {
+  "pair": 299,
+  "genre": "russfolk",
+  "place": "BY",
+  "made": {
+   "span": {
+    "from": 1930,
+    "to": null
+   },
+   "rests_on": [
+    "local musicians"
+   ],
+   "confidence": "medium",
+   "reason": "Belarus's folk orchestras and choirs performed Russian folk songs and balalaika music, including the Belarusian State Folk Orchestra."
+  },
+  "wide": {
+   "span": {
+    "from": 1930,
+    "to": 1991
+   },
+   "rests_on": [
+    "broadcast",
+    "halls"
+   ],
+   "confidence": "medium",
+   "reason": "Soviet broadcasts and concert halls in Minsk presented Russian folk choirs and orchestras."
+  },
+  "following": {
+   "span": {
+    "from": 1991,
+    "to": null
+   },
+   "rests_on": [
+    "community",
+    "clubs"
+   ],
+   "confidence": "medium",
+   "reason": "Russian communities and festivals such as Slavianski Bazaar keep the repertoire."
+  }
+ }
+]

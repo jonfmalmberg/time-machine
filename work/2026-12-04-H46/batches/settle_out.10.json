@@ -1,0 +1,362 @@
+[
+ {
+  "pair": 223,
+  "genre": "bongoflava",
+  "place": "MZ",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "English Wikipedia's Music of Mozambique and Bongo Flava pages do not mention Bongo Flava in Mozambique, and a search found no readable page on its radio play or concerts there. Swahili is spoken mainly in the far north, so reach across the country (the bar for widely heard) is unclear."
+ },
+ {
+  "pair": 224,
+  "genre": "ndombolo",
+  "place": "GA",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The Music of Gabon page says Gabonese musicians drew on Congolese rumba and soukous but names no Gabonese ndombolo act; the Ndombolo page does not mention Gabon. I cannot rule it out, so unsure."
+ },
+ {
+  "pair": 224,
+  "genre": "ndombolo",
+  "place": "GA",
+  "question": "wide",
+  "span": {
+   "from": 1996,
+   "to": null
+  },
+  "rests_on": [
+   "broadcast",
+   "halls"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No page I read covers ndombolo on Gabonese radio or in its concert halls. From general knowledge, Congolese dance music is a staple of Libreville radio and concerts. The 1996 start comes from the record and the opinions, and the open end from opinion b, not from a source."
+ },
+ {
+  "pair": 225,
+  "genre": "frenchhouse",
+  "place": "CH",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The French house page does not mention Switzerland, and I know of no Swiss act releasing French house. Without a search of Swiss sources I cannot say never."
+ },
+ {
+  "pair": 225,
+  "genre": "frenchhouse",
+  "place": "CH",
+  "question": "following",
+  "span": {
+   "from": 1997,
+   "to": 2005
+  },
+  "rests_on": [
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No source was read. The 1997 start comes from the record (and the agreed widely-heard span); the 2005 end comes from opinion a. The idea that Swiss house clubs kept an audience for a few years after the peak is my own judgement."
+ },
+ {
+  "pair": 227,
+  "genre": "pimba",
+  "place": "LU",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The Portuguese Wikipedia page on pimba says it is extremely popular among Portuguese emigrants but names no act based in Luxembourg. I found none either, so unsure."
+ },
+ {
+  "pair": 227,
+  "genre": "pimba",
+  "place": "LU",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "halls",
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "A search found Portuguese singers booked at the Rockhal (the act I saw listed there, Tony Carreira, is romantic pop rather than pimba), but I read no source on pimba in large halls, on the Luxembourg charts or on a national broadcaster. The community following is agreed; whether pimba met the widely-heard bar is not shown."
+ },
+ {
+  "pair": 231,
+  "genre": "indiefolk",
+  "place": "NO",
+  "question": "wide",
+  "span": {
+   "from": 2004,
+   "to": null
+  },
+  "rests_on": [
+   "chart"
+  ],
+  "confidence": "high",
+  "url": "https://en.wikipedia.org/wiki/Riot_on_an_Empty_Street",
+  "quote": "It peaked at number 2 in Norway, number 3 in Italy",
+  "note": "Kings of Convenience's 2004 album reached number 2 in Norway. The Peace or Love page's chart table shows the 2021 album at number 4 in Norway, which supports leaving the span open."
+ },
+ {
+  "pair": 232,
+  "genre": "popsa",
+  "place": "LT",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The Russians in Lithuania page lists Sasha Son but does not say he made Russian-language dance-pop, and I found no list of Lithuanian popsa acts. Unsure."
+ },
+ {
+  "pair": 232,
+  "genre": "popsa",
+  "place": "LT",
+  "question": "wide",
+  "span": {
+   "from": 1993,
+   "to": 2022
+  },
+  "rests_on": [
+   "broadcast",
+   "halls"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No source was read on chart or broadcast reach. The Russian pop Wikipedia page says Russian-language pop was also produced in the Baltic states. The 1993 start comes from the record and the 2022 end (restrictions on Russian media) from opinion a, not from a source."
+ },
+ {
+  "pair": 233,
+  "genre": "kizomba",
+  "place": "GW",
+  "question": "wide",
+  "span": {
+   "from": 2000,
+   "to": null
+  },
+  "rests_on": [
+   "broadcast",
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The Music of Guinea-Bissau page mentions Angolan kizomba but says nothing on its play in Bissau. Both opinions agree it was heard from 2000. The 2000 start comes from the record and the opinions; I left the end open because the genre is still current, and no source gives an end year."
+ },
+ {
+  "pair": 234,
+  "genre": "indianpop",
+  "place": "BD",
+  "question": "made",
+  "span": "never",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": null,
+  "quote": null,
+  "note": "The Music of Bangladesh page and the Indian pop page name no Bangladeshi act making Hindi Indi-pop. Bangladeshi pop of the period was sung in Bangla, a neighbouring style that does not count here."
+ },
+ {
+  "pair": 234,
+  "genre": "indianpop",
+  "place": "BD",
+  "question": "wide",
+  "span": "never",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no evidence that the genre had regular play on a Bangladeshi national broadcaster, a national chart placing or large concerts. Viewing Indian satellite channels is access to the music, which the definition does not count; the agreed following covers that audience."
+ },
+ {
+  "pair": 235,
+  "genre": "teenpop",
+  "place": "ZA",
+  "question": "made",
+  "span": "unsure",
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The Teen pop page does not mention South Africa, and I cannot name a South African act that released records in this style; I did not search further."
+ },
+ {
+  "pair": 235,
+  "genre": "teenpop",
+  "place": "ZA",
+  "question": "following",
+  "span": "unsure",
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I read nothing on a lasting South African audience after the genre's chart years, and opinion b gives no basis for one."
+ },
+ {
+  "pair": 236,
+  "genre": "villera",
+  "place": "UY",
+  "question": "made",
+  "span": {
+   "from": 2001,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "medium",
+  "url": "https://es.wikipedia.org/wiki/Cumbia_villera",
+  "quote": "En Uruguay los grupos de cumbia villera son",
+  "note": "Spanish Wikipedia lists Uruguayan cumbia villera groups (La Clave among them) and says such groups formed after the Argentine bands toured there. The 2001 start is opinion a's year, in line with the 2001 tours the page describes; the page gives no year for the first Uruguayan release."
+ },
+ {
+  "pair": 236,
+  "genre": "villera",
+  "place": "UY",
+  "question": "following",
+  "span": {
+   "from": 2001,
+   "to": null
+  },
+  "rests_on": [
+   "community",
+   "clubs"
+  ],
+  "confidence": "medium",
+  "url": "https://es.wikipedia.org/wiki/Cumbia_villera",
+  "quote": "Jackita con el grupo La Zorra y Gigaboys, que siguen sonando en Uruguay",
+  "note": "The page dates the Argentine bands' first Uruguay tours to 2001 and says the bands that had hits in 2009 are still played there."
+ },
+ {
+  "pair": 237,
+  "genre": "poprap",
+  "place": "IE",
+  "question": "made",
+  "span": {
+   "from": 2004,
+   "to": 2010
+  },
+  "rests_on": [
+   "chart"
+  ],
+  "confidence": "low",
+  "url": "https://en.wikipedia.org/wiki/Irish_hip-hop",
+  "quote": "releasing songs like Not Tonight (reached number 12 in the Irish charts in December 2004)",
+  "note": "Cork rapper GMC reached number 12 in the Irish charts in 2004, which meets the one-act-that-charted rule. The page does not label it pop-rap, so the genre match is uncertain and confidence is low. The 2010 end is the genre's end year."
+ },
+ {
+  "pair": 239,
+  "genre": "y2krnb",
+  "place": "JP",
+  "question": "following",
+  "span": {
+   "from": 1998,
+   "to": null
+  },
+  "rests_on": [
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "No source was read. The 1998 start is the agreed start of Japanese production. That an R&B club audience lasted after the chart years is my own judgement, so confidence is low."
+ },
+ {
+  "pair": 240,
+  "genre": "reggaeton",
+  "place": "HN",
+  "question": "following",
+  "span": {
+   "from": 2000,
+   "to": null
+  },
+  "rests_on": [
+   "clubs"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The Reggaeton page lists Honduras among countries where the genre grew popular, but gives no year. The 2000 start comes from opinion b. An audience has lasted alongside the agreed widely-heard span from 2005."
+ },
+ {
+  "pair": 242,
+  "genre": "kapuka",
+  "place": "TZ",
+  "question": "wide",
+  "span": "unsure",
+  "rests_on": [
+   "broadcast"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "The kapuka (Boomba music) and Genge pages do not mention Tanzania, and I found no source on Kenyan kapuka on Tanzanian radio or charts. The opinions conflict outright, so unsure."
+ },
+ {
+  "pair": 242,
+  "genre": "kapuka",
+  "place": "TZ",
+  "question": "following",
+  "span": "unsure",
+  "rests_on": [
+   "community"
+  ],
+  "confidence": "low",
+  "url": null,
+  "quote": null,
+  "note": "I found no source on a lasting Tanzanian audience for kapuka; the local Bongo Flava scene makes it hard to say either way."
+ },
+ {
+  "pair": 245,
+  "genre": "argentinecumbia",
+  "place": "BO",
+  "question": "made",
+  "span": {
+   "from": 2003,
+   "to": null
+  },
+  "rests_on": [
+   "releases"
+  ],
+  "confidence": "low",
+  "url": "https://es.wikipedia.org/wiki/Cumbia_boliviana",
+  "quote": "algunos años después grupos como América Brass, Los Sigmas, Expreso, Balcanes, Florida y",
+  "note": "Spanish Wikipedia says Bolivian cumbia drew on Argentine cumbia and that, some years after Argentine cumbia villera arrived in the early 2000s, Bolivian groups played a fusion with it called chicha villera. That is a hybrid rather than Argentine cumbia itself, so confidence is low. 2003 is my reading of 'some years after' the early 2000s; the page gives no exact year."
+ }
+]

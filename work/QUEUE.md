@@ -6,7 +6,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 
 ---
 
-**Order (lead, 3 Dec; two runs a day from 3 Dec, owner's instruction):** H46, H48, H40, H45, H49, H41, H44, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). Song data first, then genre data. Eighteen assignments, a little over a week at two a day.
+**Order (lead, 3 Dec; two runs a day from 3 Dec, owner's instruction):** H50, H48, H40, H45, H49, H41, H44, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). Song data first, then genre data. Nineteen assignments, a little over a week at two a day.
 
 **Models (owner, 2 Dec; test in `work/2026-12-03-model-eval/`):** the run is Opus. Sonnet sub-agents do the large repetitive parts: pulling rows from a page already chosen, assigning songs to genres, first-pass judging. Opus chooses sources, settles anything a Sonnet sub-agent marks low confidence or two sub-agents disagree on, and writes the report. Details in `README.md`, Models.
 
@@ -72,7 +72,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `assignments.json` (`song` id, `top`, `next`, `confidence`, `second` where there was a second opinion, `settled_by`: sonnet, sonnet twice, opus), `none_fits.json` with the reason for each, `disagreements.json`. In the report: how often the two Sonnet opinions agreed on the random 40, how many songs each genre got, which genres swallowed songs that belong elsewhere, the genres the songs called for that we do not have, and your judgement of whether the whole of the year lists can be done this way.
 
 ## H46. Made, widely heard, had a following: pilot on 300 genre-and-country pairs (roadmap 6.13; decision D54; owner, 3 Dec: "kpop is heard in Canada recently but not made here really at all")
-- **State:** open
+- **State:** accepted as a pilot 2026-12-05 (branch `helper/2026-12-04-h46`); nothing goes into `data/` from it. The lead reran the evidence check on 40 random quotes: 40 found. Answers to its questions and the plan that follows in D61; H50 follows from it.
 - **Model:** Opus for the run. Sonnet sub-agents do the estimating, 50 pairs each; Opus settles what they leave open.
 - **Why:** `data/presence.json` says a genre was present in a country in some years (5,545 records, every one a first estimate). It does not say whether the music was made there or only listened to, nor by how many. The place filter has Made there and Heard there and today both show the same genres. The owner and the lead agreed definitions on 3 Dec (D54); this pilot tries them.
 - **Definitions (D54), to be given to every sub-agent word for word:** The test is audience, not access: that a recording could be reached (imports, the internet) does not count. **Widely heard** in a country in the years when any one of these held: a song of the genre was on the national chart; it had regular play on a national broadcaster; its acts filled large halls or stadiums there; before recording, it was performed in public there (court, church, theatre). **Had a following**: a lasting audience below that bar: specialist clubs, shops, niche stations, festivals, or a community from abroad that kept it. **Made**: artists of that country released recordings in the genre, three acts or more, or one that charted at home; before recording, composed or performed by local musicians.
@@ -80,7 +80,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `spans.json` (`genre`, `place`, and for each of `made`, `wide`, `following`: `from`, `to` or `never` or `unsure`, `rests_on`, `confidence`, `second`, `settled_by`, and `url` and `quote` where you looked it up), `disagreements.json`. In the report: how often the two Sonnet opinions agreed on the random 40 and by how many years they differed, the share of each answer, ten answers you think most likely wrong and why, where the definitions were hard to apply (name the pairs), and your judgement of whether all the pairs can be done this way.
 
 ## H47. Norway before October 1994 (roadmap 2.21; from H39's question 2)
-- **State:** open
+- **State:** accepted 2026-12-05 (branch `helper/2026-12-05-h47`). The lead reran the evidence check on 60 random rows: 60 found. Ingested through `work/2026-12-05-H47-ingest/` (D62): Norway 1959 to 1994, 36 year lists.
 - **Model:** Opus for the run; no sub-agents needed.
 - **Why:** The Norwegian year lists start in 1995 (H39). The English VG-lista article links year-end pages, "VG-lista 1958" to "VG-lista 1963" and "VG-lista 1964 to 1994", that H39 did not read.
 - **Ask:** Read those pages (and the Norwegian article's own lists if they are fuller). Say first what each list is: a year-end ranking, weekly number ones, or something else, with the sentence from the page that says so. Then make rows as H39 did (`work/2026-12-03-H39/read.py` on `dev` shows the year handling and the quotes; its report lists what `tools/wiki_charts.py` misreads). Keep `weeks` as a number.
@@ -99,6 +99,13 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Why:** H43 showed that a second Sonnet opinion does not catch Sonnet's wrong low answers, and that agreement on high and medium answers is not proof they are right.
 - **Ask:** 300 new songs by H43's `select.py` rule with a new seed, spread across decades as well as countries. Sonnet first pass as in H43's `brief.md`, giving genre names with ids. Every low or none-fits song goes straight to an Opus lookup (no second Sonnet). Then, to score: for 100 of the high and medium answers chosen at random, find the song's genre as filed by a source (the song's or album's Wikipedia infobox, or a page about the song) and record it with a quote; mark each Sonnet answer right, near (a parent or child of the filed genre on our tree), or wrong.
 - **Hand back:** as H43, plus `score.json` (song, Sonnet answer, filed genre, url, quote, verdict). In the report: right, near and wrong out of 100, the genres most often wrong, and the time the Opus lookups took per 25 songs.
+
+## H50. Made there or not: every genre-and-country pair, no years (roadmap 6.13; decisions D54, D61)
+- **State:** open
+- **Model:** Opus for the run. Sonnet sub-agents answer, 50 pairs each; no Opus lookups.
+- **Why:** The place filter's Made there and Heard there show the same genres at Known, because `data/presence.json` does not say which. H46 found that two Sonnet opinions rarely agree on years but almost always agree on the kind of answer (115 of 120). The filter needs the kind: was the genre made in that country at all. Years stay those of the presence record.
+- **Ask:** Every country-level record in `data/presence.json` outside the genre's home country (3,593; H46's `select.py` rule 1). For each, a Sonnet sub-agent answers `made`: `yes`, `no` or `unsure`, by D54's definition of made as sharpened in D61 (copy both into the brief word for word), with confidence and one sentence of reason, no web. Give each sub-agent the genre's name, home, years and sound sentence, as H46 did. A random tenth of pairs go to a second Sonnet that has not seen the first answer; record agreement. Staged: a first 500 pairs, which you read in full and from which you tighten the brief, then the rest in groups of about 600, checked between groups. Leave out the pairs H46 already settled and copy H46's answers for them.
+- **Hand back:** `made.json` (`genre`, `place`, `made`, `confidence`, `reason`, `second` where given), the brief as used, and in the report: the share of yes, no and unsure; agreement on the random tenth; twenty answers you think most likely wrong, and the genres that gave most trouble.
 
 ## H40. Year lists by script: Czech Republic, Slovakia, Hungary, Uruguay, the Philippines, Thailand (roadmap 2.21; H29 items 3 to 9)
 - **State:** open
