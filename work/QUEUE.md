@@ -101,7 +101,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** as H43, plus `score.json` (song, Sonnet answer, filed genre, url, quote, verdict). In the report: right, near and wrong out of 100, the genres most often wrong, and the time the Opus lookups took per 25 songs.
 
 ## H50. Made there or not: every genre-and-country pair, no years (roadmap 6.13; decisions D54, D61)
-- **State:** open
+- **State:** handed back 2026-12-06
 - **Model:** Opus for the run. Sonnet sub-agents answer, 50 pairs each; no Opus lookups.
 - **Why:** The place filter's Made there and Heard there show the same genres at Known, because `data/presence.json` does not say which. H46 found that two Sonnet opinions rarely agree on years but almost always agree on the kind of answer (115 of 120). The filter needs the kind: was the genre made in that country at all. Years stay those of the presence record.
 - **Ask:** Every country-level record in `data/presence.json` outside the genre's home country (3,593; H46's `select.py` rule 1). For each, a Sonnet sub-agent answers `made`: `yes`, `no` or `unsure`, by D54's definition of made as sharpened in D61 (copy both into the brief word for word), with confidence and one sentence of reason, no web. Give each sub-agent the genre's name, home, years and sound sentence, as H46 did. A random tenth of pairs go to a second Sonnet that has not seen the first answer; record agreement. Staged: a first 500 pairs, which you read in full and from which you tighten the brief, then the rest in groups of about 600, checked between groups. Leave out the pairs H46 already settled and copy H46's answers for them.

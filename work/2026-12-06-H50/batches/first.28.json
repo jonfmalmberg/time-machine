@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "gospel",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Not enough known about Dutch gospel acts before 1970."
+ },
+ {
+  "genre": "filmscore",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Indian film composers such as Ravi Shankar (Pather Panchali) and Bombay studio orchestras scored films."
+ },
+ {
+  "genre": "jazz",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "German bands such as the Weintraub Syncopators and Bernard Ett\u00e9 recorded jazz-style dance music in the 1920s."
+ },
+ {
+  "genre": "postminimal",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "No Swedish act in this style can be named with confidence."
+ },
+ {
+  "genre": "edmpop",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spanish acts such as Juan Mag\u00e1n made festival-shaped dance pop in these years."
+ },
+ {
+  "genre": "electro",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgian electronic acts of the 1980s were mostly synth-pop and EBM, not clearly funk electro."
+ },
+ {
+  "genre": "sertanejo",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Paraguayan border scenes may have played it but no acts can be named."
+ },
+ {
+  "genre": "nuevacancion",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean exiles Quilapay\u00fan were based in Paris and recorded nueva canci\u00f3n there."
+ },
+ {
+  "genre": "crunk",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "No Australian crunk acts can be named with confidence."
+ },
+ {
+  "genre": "zarzuela",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Buenos Aires theatres staged zarzuela with local companies, plus the Argentine zarzuela criolla."
+ },
+ {
+  "genre": "israelipsytrance",
+  "place": "BR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; Brazilian psytrance acts are not called Israeli psytrance."
+ },
+ {
+  "genre": "swing",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian big bands such as Fud Candrix and Stan Brenders recorded swing."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "IS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Of Monsters and Men and \u00d3lafur Arnalds-era Icelandic acts such as S\u00f3ley recorded indie folk."
+ },
+ {
+  "genre": "metal",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Krokus and Celtic Frost recorded heavy metal in Switzerland."
+ },
+ {
+  "genre": "punk",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss punk scene in Zurich included Kleenex and other local bands in 1977-79."
+ },
+ {
+  "genre": "amapiano",
+  "place": "UG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Some Ugandan producers may make amapiano but none can be named with confidence."
+ },
+ {
+  "genre": "latintrap",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Paraguayan trap acts exist but cannot be named with confidence."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Not enough known about Honduran dancehall in Spanish in this period."
+ },
+ {
+  "genre": "merengue",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Puerto Rican acts such as Olga Ta\u00f1\u00f3n, Elvis Crespo and Grupo Man\u00eda recorded merengue."
+ },
+ {
+  "genre": "nordicjazz",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Finnish drummer Edward Vesala and Iro Haarla recorded for ECM in this style."
+ },
+ {
+  "genre": "countrypop",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian acts such as Lee Kernaghan and Keith Urban (early career) made pop-leaning country."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch acts such as Boef, Lil Kleine and Josylvio make Atlanta-style trap."
+ },
+ {
+  "genre": "soca",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Trinidadian-Canadian community in Toronto produced soca artists; Mighty Sparrow lived in Toronto."
+ },
+ {
+  "genre": "celticdance",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Irish-American fiddlers such as Michael Coleman and James Morrison recorded reels and jigs in New York."
+ },
+ {
+  "genre": "norteno",
+  "place": "GT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Guatemalan norte\u00f1o groups likely exist but none can be named with confidence."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Celly Campello and Tony Campello recorded Brazilian rock and roll in the late 1950s."
+ },
+ {
+  "genre": "dancehall",
+  "place": "UG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ugandan dancehall artists such as Bebe Cool and Ragga Dee."
+ },
+ {
+  "genre": "melodic",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "No Irish melodic-rap acts of 2008-14 can be named with confidence."
+ },
+ {
+  "genre": "electropop",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Not enough known about South African electropop in 2008-12."
+ },
+ {
+  "genre": "pacreggae",
+  "place": "TO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Tongan reggae acts are likely but cannot be named with confidence."
+ },
+ {
+  "genre": "gfunk",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Some British G-funk imitation may exist but no acts can be named with confidence."
+ },
+ {
+  "genre": "disco",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Polish pop acts recorded disco-style songs in the late 1970s, though no single act can be named confidently."
+ },
+ {
+  "genre": "vallenato",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Colombian communities in Spain may play it but no acts can be named."
+ },
+ {
+  "genre": "swing",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Finnish swing bands such as Metronomi and Georg Malmst\u00e9n recorded swing."
+ },
+ {
+  "genre": "filmi",
+  "place": "TT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Trinidadian Indo-Caribbean singers covered Hindi film songs, but whether that counts as made filmi is unclear."
+ },
+ {
+  "genre": "merengue",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dominican-American acts based in New York such as Milly Quezada and Los Vecinos recorded merengue."
+ },
+ {
+  "genre": "citypop",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indonesian 1980s pop was similar in style but not clearly city pop as described."
+ },
+ {
+  "genre": "baroque",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Purcell, Handel in London and John Blow composed baroque music in Britain."
+ },
+ {
+  "genre": "edmtrap",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "No New Zealand EDM trap acts can be named with confidence."
+ },
+ {
+  "genre": "soulpop",
+  "place": "BE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after Britain; no Belgian acts were known by that label."
+ },
+ {
+  "genre": "tropical",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Lost Frequencies charted at number one with tropical house track Are You with Me in 2014."
+ },
+ {
+  "genre": "hymns",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Hungarian Reformed and Lutheran churches sang Hungarian-language hymns and psalms, e.g. Szenci Moln\u00e1r Albert psalter."
+ },
+ {
+  "genre": "technocumbia",
+  "place": "GT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Guatemalan grupos likely played it but none can be named with confidence."
+ },
+ {
+  "genre": "electropop",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "No Colombian electropop acts in 2008-12 can be named with confidence."
+ },
+ {
+  "genre": "dancepop",
+  "place": "MY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Malaysian pop singers such as Ziana Zain and Ning Baizura recorded dance-pop."
+ },
+ {
+  "genre": "svvisa",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finland-Swedish singers performed Swedish song but no specific acts can be named."
+ },
+ {
+  "genre": "poprap",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "French acts such as Sexion d'Assaut, Diam's and La Fouine made radio rap with sung hooks."
+ },
+ {
+  "genre": "britbeat",
+  "place": "BE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after Britain; Belgian beat bands were local beat groups not called British beat."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "KR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Not sure whether Korean acts made it as a distinct 1980s-revival mainstream style."
+ },
+ {
+  "genre": "folkrev",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Hannes Wader, Reinhard Mey and Zupfgeigenhansel played German folk revival and songwriter music."
+ }
+]

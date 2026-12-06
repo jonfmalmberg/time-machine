@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "synthrevival",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Not enough knowledge of an Argentine scene rebuilding 1980s synth-pop in this period."
+ },
+ {
+  "genre": "russianrock",
+  "place": "EE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Estonian rock was mostly sung in Estonian; unsure whether Russian-speaking local acts played this style."
+ },
+ {
+  "genre": "andean",
+  "place": "EC",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ecuadorian groups such as Ñanda Mañachi and Los Hermanos Miranda played Andean panpipe and quena music."
+ },
+ {
+  "genre": "soca",
+  "place": "GY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Guyanese acts such as Terry Gajraj and Mighty Rebel recorded soca."
+ },
+ {
+  "genre": "zouk",
+  "place": "CD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Congolese rumba and soukous dominate; unsure of local acts that made zouk itself."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "GB",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; British acts played house but I know of none billed as French house."
+ },
+ {
+  "genre": "merengue",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Merengue was popular in Colombia but unsure whether local acts recorded Dominican-style merengue."
+ },
+ {
+  "genre": "disco",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Norwegian disco acts likely existed but I cannot name any with confidence."
+ },
+ {
+  "genre": "brass",
+  "place": "GH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Gold Coast military and mission brass bands, including Gold Coast Regiment bands, played marches before 1930."
+ },
+ {
+  "genre": "nuevacancion",
+  "place": "NI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Carlos and Luis Enrique Mejía Godoy and Los de Palacagüina made Nicaraguan nueva canción."
+ },
+ {
+  "genre": "baroque",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch composers such as Sweelinck, Constantijn Huygens and Unico Wilhelm van Wassenaer wrote baroque music."
+ },
+ {
+  "genre": "altrnb",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American acts such as Frank Ocean, Kelela and SZA made alternative R&B."
+ },
+ {
+  "genre": "norteno",
+  "place": "NI",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Norteño was heard in Nicaragua through Mexican imports, but no Nicaraguan acts known to have played it."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brazilian acts such as Anitta have released reggaeton recordings."
+ },
+ {
+  "genre": "turkpop",
+  "place": "KZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; Kazakh pop is sung in Kazakh and Russian, and Turkish pop was heard through imports."
+ },
+ {
+  "genre": "southern",
+  "place": "AU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Australian hip hop is its own scene; no local acts known as Dirty South rap."
+ },
+ {
+  "genre": "krautrock",
+  "place": "FR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; French experimental acts like Magma and Heldon are not called Krautrock."
+ },
+ {
+  "genre": "afrobeat",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Antibalas and Budos Band-style Brooklyn groups play Afrobeat in the United States."
+ },
+ {
+  "genre": "neuedeutscheharte",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Not sure of any Swiss acts playing Neue Deutsche Härte."
+ },
+ {
+  "genre": "habanera",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Habanera shaped tango and milonga in Argentina, but unsure of acts playing it as described."
+ },
+ {
+  "genre": "disco",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "A Mexican disco scene existed in the 1970s, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "waltz",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Spanish composers and salon and theatre orchestras wrote and played waltzes in the 19th century."
+ },
+ {
+  "genre": "zouk",
+  "place": "GA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "No knowledge of Gabonese acts making zouk."
+ },
+ {
+  "genre": "latinpop",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ricky Martin, Chayanne and Menudo made Latin pop in Puerto Rico."
+ },
+ {
+  "genre": "merengue",
+  "place": "NI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Merengue was popular in Nicaragua but I cannot confirm local acts recording it."
+ },
+ {
+  "genre": "filmscore",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Chile had a film industry in these years with local composers scoring pictures, though I cannot name them."
+ },
+ {
+  "genre": "britpop",
+  "place": "IE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; Irish acts were not called Britpop."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Unsure whether Norwegian acts made this style of R&B."
+ },
+ {
+  "genre": "melodic",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch rappers used Auto-Tune but unsure of acts making this specific style."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "IE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; Irish house acts were not called French house."
+ },
+ {
+  "genre": "softrock",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgian soft rock acts likely existed but I cannot name any."
+ },
+ {
+  "genre": "bebop",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British bebop was made by Ronnie Scott, Johnny Dankworth, Tubby Hayes and Victor Feldman."
+ },
+ {
+  "genre": "glamrock",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Skyhooks and Hush made glam rock in Australia."
+ },
+ {
+  "genre": "metal",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Czech bands Arakain, Törr and Citron played heavy metal in the 1980s."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Not sure of Paraguayan reggaeton acts."
+ },
+ {
+  "genre": "emorap",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Not sure of Austrian emo rap acts."
+ },
+ {
+  "genre": "russfolk",
+  "place": "UA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ukrainian folk is its own tradition; unsure of local acts playing Russian-style folk orchestras and choirs."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Portuguese acts may have made reggaeton but I cannot name any."
+ },
+ {
+  "genre": "tinpan",
+  "place": "NZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a place; New Zealand songwriters were not known as Tin Pan Alley."
+ },
+ {
+  "genre": "son",
+  "place": "CI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cuban son was heard in West Africa, but I cannot name Ivorian acts playing it."
+ },
+ {
+  "genre": "yeye",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Turkish pop singers such as Ajda Pekkan recorded French-style yé-yé songs in the 1960s."
+ },
+ {
+  "genre": "ukhouse",
+  "place": "AU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; Australian house acts were not known as UK house revival."
+ },
+ {
+  "genre": "nanguan",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Hokkien-descended communities in Manila keep nanyin amateur clubs playing the repertoire."
+ },
+ {
+  "genre": "ethiopop",
+  "place": "ER",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Eritreans sang in Amharic in the imperial era, but I am unsure of acts making this style."
+ },
+ {
+  "genre": "dubstep",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australian bass acts exist but I cannot name any who made UK-style dubstep."
+ },
+ {
+  "genre": "enka",
+  "place": "TW",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Taiwanese-language singers recorded enka-style ballads, and Teresa Teng recorded Japanese enka."
+ },
+ {
+  "genre": "tropical",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Czech tropical house producers likely existed but I cannot name any."
+ },
+ {
+  "genre": "russromance",
+  "place": "KZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Russian settlers in Kazakh towns may have sung romances, but I am not sure."
+ },
+ {
+  "genre": "son",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cuban son groups played in the UK after 1997, but unsure whether any local acts count as the genre."
+ },
+ {
+  "genre": "rave",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch hardcore was a related scene, but unsure of Dutch acts making UK breakbeat hardcore."
+ }
+]

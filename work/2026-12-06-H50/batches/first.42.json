@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "tropical",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish acts who made tropical house in 2014-2017."
+ },
+ {
+  "genre": "edm",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Canadian EDM acts such as deadmau5 and Felix Cartal worked in festival house, though not all strictly big room."
+ },
+ {
+  "genre": "merengue",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican tropical groups played merengue, but I cannot name a Mexican act I am sure recorded it as the genre."
+ },
+ {
+  "genre": "britbeat",
+  "place": "AT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Austrian beat bands existed but were not called British beat; the name carries the place."
+ },
+ {
+  "genre": "sovmass",
+  "place": "LV",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Latvian SSR composers and choirs produced and performed Soviet mass songs, notably for song festivals."
+ },
+ {
+  "genre": "estrada",
+  "place": "UZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Uzbek acts such as the VIA band Yalla and singer Sherali Jo'rayev performed Soviet estrada and VIA."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "AU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Australian country acts like Slim Dusty were not called Nashville sound; the name carries the city."
+ },
+ {
+  "genre": "blues",
+  "place": "GB",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "British blues began in the 1950s-60s; no British acts recorded early Delta or classic blues in its own years."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Dutch R&B acts such as Re-Play recorded in the glossy early-2000s R&B style, though I am not certain of the exact fit."
+ },
+ {
+  "genre": "modjazz",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Finnish jazz musicians such as Eero Koivistoinen recorded hard bop and modal jazz in the 1960s."
+ },
+ {
+  "genre": "gregorian",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Austrian monasteries such as Kremsmuenster, Melk and Salzburg's St Peter sang and copied Gregorian chant."
+ },
+ {
+  "genre": "rabiz",
+  "place": "GE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Georgia's large Armenian community in Tbilisi and Javakheti has a local rabiz scene, though I cannot name acts."
+ },
+ {
+  "genre": "altpop",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Finnish acts making minimal, whispered alt-pop in this style."
+ },
+ {
+  "genre": "poprap",
+  "place": "GR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Greek rap existed in the 2000s but I cannot confirm a hook-driven pop-rap scene by named acts."
+ },
+ {
+  "genre": "yugoslavnewwave",
+  "place": "MK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Skopje new wave bands such as Badmingtons and Mizar were part of the Yugoslav novi val."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "ZA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "South African country acts were not known as Nashville sound; the name carries the city."
+ },
+ {
+  "genre": "dancepop",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian acts such as Sabrina Salerno, Spagna and Alexia made dance-pop for the charts."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "UK acts such as Section Boyz and Headie One made trap with 808 bass and rolling hi-hats."
+ },
+ {
+  "genre": "byzantine",
+  "place": "SY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Syrian Greek Orthodox (Antiochian) churches sang Byzantine chant in Greek and Arabic."
+ },
+ {
+  "genre": "poprap",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spanish rappers such as La Mala Rodriguez recorded rap with sung hooks in the 2000s."
+ },
+ {
+  "genre": "ukhouse",
+  "place": "NZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries the UK; I know of no New Zealand acts called UK house revival."
+ },
+ {
+  "genre": "samba",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Montevideo has had samba groups and escolas de samba, though I cannot name acts with confidence."
+ },
+ {
+  "genre": "malaysianrock",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Singapore's Malay-language rock bands existed, but I cannot say any were called Malaysian rock."
+ },
+ {
+  "genre": "postminimal",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French composer-pianist Yann Tiersen makes spare, repetitive neo-classical music."
+ },
+ {
+  "genre": "postminimal",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish acts such as Hania Rani and Jacaszek make neo-classical and post-minimal music."
+ },
+ {
+  "genre": "nuevotango",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Paris-based accordionist Richard Galliano plays New Tango in the Piazzolla line."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss rock and roll bands existed in the late 1950s but I cannot name them."
+ },
+ {
+  "genre": "uzbekpop",
+  "place": "KG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Uzbek-speaking communities in southern Kyrgyzstan have singers, but I cannot name acts."
+ },
+ {
+  "genre": "baroque",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish composers such as Adam Jarzebski, Mikolaj Zielenski and Gorczycki wrote Baroque music."
+ },
+ {
+  "genre": "filmi",
+  "place": "MU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hindi film songs are widely sung in Mauritius, but I cannot confirm local filmi recordings."
+ },
+ {
+  "genre": "magyarnota",
+  "place": "RO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Hungarian communities in Transylvania had Gypsy orchestras playing nota in cafes and restaurants."
+ },
+ {
+  "genre": "bossa",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Uruguayan musicians such as Eduardo Mateo worked with bossa nova styles."
+ },
+ {
+  "genre": "arabelec",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "British-Arab and Turkish producers surely exist, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "modernism",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss composers Arthur Honegger, Frank Martin and Heinz Holliger wrote modernist concert music."
+ },
+ {
+  "genre": "opera",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish composers such as Albeniz and Granados wrote operas, and Spain had opera houses and singers."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Thai acts making 1980s-style synth-pop revival."
+ },
+ {
+  "genre": "russromance",
+  "place": "RO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Russian emigre singers performed romances in Romania, but I cannot confirm a local scene."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "ES",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries France; I know of no Spanish acts called French house."
+ },
+ {
+  "genre": "afgospel",
+  "place": "BW",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Botswana has local gospel choirs and artists in the Southern African style, though I cannot name them."
+ },
+ {
+  "genre": "phonk",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "American phonk producers exist, but I cannot name acts of the drift phonk style."
+ },
+ {
+  "genre": "techno",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Chilean producers such as Dandy Jack made techno in Chile."
+ },
+ {
+  "genre": "lundu",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Lundus were composed and performed in Lisbon salons in the late 1700s and 1800s."
+ },
+ {
+  "genre": "yugoslavnewwave",
+  "place": "BA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Sarajevo acts such as Zabranjeno pusenje, Plavi orkestar and Elvis J. Kurtovic."
+ },
+ {
+  "genre": "romabrass",
+  "place": "SI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Roma brass bands in Slovenia."
+ },
+ {
+  "genre": "yugoslavnewwave",
+  "place": "RS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgrade acts such as Elektricni orgazam, Idoli and Sarlo Akrobata."
+ },
+ {
+  "genre": "ukdrill",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Brooklyn acts such as Pop Smoke and Fivio Foreign made UK-style drill."
+ },
+ {
+  "genre": "qawwali",
+  "place": "PK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Nusrat Fateh Ali Khan and the Sabri Brothers recorded qawwali in Pakistan."
+ },
+ {
+  "genre": "waltz",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Argentine salon composers wrote and played waltzes in the 1800s."
+ },
+ {
+  "genre": "emorap",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swedish cloud-rap acts like Yung Lean are near, but I am not sure they are emo rap."
+ },
+ {
+  "genre": "frenchhiphop",
+  "place": "MA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Moroccan rap is mainly in Darija and is not called French hip hop; the name carries France."
+ }
+]

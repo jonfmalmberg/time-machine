@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "salsa",
+  "place": "DO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Dominican musicians such as Cuco Valoy recorded salsa alongside merengue, and a local salsa scene existed."
+ },
+ {
+  "genre": "softrock",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Thai soft rock acts of 1970-85 to say."
+ },
+ {
+  "genre": "nuevacancion",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Inti-Illimani, Chilean exiles based in Italy from 1973, recorded nueva canci\u00f3n there."
+ },
+ {
+  "genre": "funana",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The Cape Verdean community in Rotterdam had local bands playing funan\u00e1, though I cannot name one with certainty."
+ },
+ {
+  "genre": "dancehall",
+  "place": "BB",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Barbadian deejays and acts such as Rupee worked in dancehall-style music, though much was blended with soca."
+ },
+ {
+  "genre": "boombap",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Spanish crews such as Violadores del Verso and 7 Notas 7 Colores rapped over sampled boom bap beats in the 1990s."
+ },
+ {
+  "genre": "dancehall",
+  "place": "TT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Trinidadian deejays and ragga-soca acts recorded Jamaican-style dancehall, though I cannot name specific acts with certainty."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Belgian R&B in 1998-2006 to say."
+ },
+ {
+  "genre": "bolero",
+  "place": "HN",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Honduran trios and singers performed and recorded boleros in the mid-century, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "agreek",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Greek colonies of Magna Graecia in southern Italy and Sicily had local Greek musicians and poets, such as Taranto's Aristoxenus the theorist."
+ },
+ {
+  "genre": "bhangra",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Punjabi communities in Vancouver and Toronto had bhangra bands mixing dhol with electronics, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "bard",
+  "place": "LV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Latvia's Russian-speaking circles likely had bard singers, but I cannot say enough."
+ },
+ {
+  "genre": "boombap",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Maestro Fresh Wes, Dream Warriors and Ghetto Concept made boom bap rap in Canada."
+ },
+ {
+  "genre": "house",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Swiss house acts in 1984-90 well enough to say."
+ },
+ {
+  "genre": "filmi",
+  "place": "GY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indo-Guyanese singers performed film songs, but whether they recorded filmi itself is unclear to me."
+ },
+ {
+  "genre": "nifolk",
+  "place": "PK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Pakistani Punjab produced folk singers such as Reshma, Tufail Niazi and Alam Lohar."
+ },
+ {
+  "genre": "fusion",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Hermeto Pascoal, Azymuth and Egberto Gismonti made Brazilian jazz fusion in the 1970s."
+ },
+ {
+  "genre": "bhangra",
+  "place": "PK",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Pakistani Punjabi pop acts of the 1990s and 2000s made bhangra-style dance records, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "grunge",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand alt rock bands such as Straitjacket Fits and Bailter Space recorded in the genre's years."
+ },
+ {
+  "genre": "afgospel",
+  "place": "MW",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Malawian gospel choirs sing in Chichewa in the same choir-and-band style, such as Ndirande Anglican Voices."
+ },
+ {
+  "genre": "metal",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish heavy metal bands such as Turbo, TSA and Kat recorded in the 1980s."
+ },
+ {
+  "genre": "jazz",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dance bands of the 1920s existed, but I do not know enough about local early jazz to say."
+ },
+ {
+  "genre": "marabi",
+  "place": "ZM",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Zambian players on the Copperbelt took up pennywhistle kwela in the 1950s, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "disco",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Nigerian acts such as Christy Essien-Igbokwe and the Funkees recorded disco-influenced dance music in the late 1970s."
+ },
+ {
+  "genre": "edmpop",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Argentine EDM-pop acts of 2011-15 to say."
+ },
+ {
+  "genre": "cantopop",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Hong Kong immigrant communities in Vancouver and Toronto had Cantonese-language singers, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "brostep",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Excision and Datsik, both Canadian, made brostep."
+ },
+ {
+  "genre": "tilawa",
+  "place": "ML",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Malian Muslim reciters and muezzins have performed Qur'anic recitation and the adhan for centuries, as in Timbuktu and Djenn\u00e9."
+ },
+ {
+  "genre": "trance",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Australian clubs and DJs produced trance in the late 1990s and 2000s, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "latintrap",
+  "place": "GT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Guatemalan Latin trap acts to say."
+ },
+ {
+  "genre": "techno",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Norwegian producers Biosphere and Bj\u00f8rn Torske made techno from the early 1990s."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Japanese acts such as Perfume made 1980s-style synth pop in these years, though they are not mainstream-revival specifically."
+ },
+ {
+  "genre": "zouglou",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ivorian artists based in France, such as Magic System, performed zouglou there."
+ },
+ {
+  "genre": "rai",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgium has a Maghrebi community, but I do not know enough about local ra\u00ef acts to say."
+ },
+ {
+  "genre": "nepalisong",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Nepali-speaking singers in Darjeeling, Sikkim and Assam, such as Aruna Lama, recorded Nepali modern songs."
+ },
+ {
+  "genre": "bard",
+  "place": "IL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Russian-speaking immigrants in Israel from the 1970s and especially 1990s kept bard song alive with local performers and festivals."
+ },
+ {
+  "genre": "highlife",
+  "place": "GM",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Gambian dance bands of the 1960s and 70s played highlife-influenced music, such as Super Eagles."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Colombian pop of 2014-23 to say."
+ },
+ {
+  "genre": "balada",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Colombian singers such as Claudia de Colombia recorded Spanish-language romantic ballads."
+ },
+ {
+  "genre": "swing",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch swing bands such as The Ramblers and Johnny and Jones recorded in the 1930s and 1940s."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "NZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a city; I know of no New Zealand acts known by that name."
+ },
+ {
+  "genre": "chicagoblues",
+  "place": "FR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a city; I know of no French acts known as playing Chicago blues by that name."
+ },
+ {
+  "genre": "hymns",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German Lutheran and Moravian congregations in America composed, sang and printed chorales from the 1700s."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "DK",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; I know of no Danish acts called French house."
+ },
+ {
+  "genre": "boombap",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch rap acts such as The Postmen and Extince made sample-based hip hop in the early 1990s."
+ },
+ {
+  "genre": "tango",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Uruguayan composers and singers such as Gerardo Matos Rodr\u00edguez and Julio Sosa made tango."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "TZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Congolese musicians resident in Tanzania, such as Orchestre Maquis, played Congolese rumba in Dar es Salaam."
+ },
+ {
+  "genre": "anison",
+  "place": "HK",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Hong Kong singers recorded Cantonese theme songs for imported anime on local television, though I cannot name them with certainty."
+ },
+ {
+  "genre": "balada",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazilian romantic singers recorded in Portuguese, and I cannot say whether that counts as this Spanish-language genre."
+ },
+ {
+  "genre": "australiancountrya",
+  "place": "NZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; New Zealand country acts are a separate local scene, not known as Australian country."
+ }
+]

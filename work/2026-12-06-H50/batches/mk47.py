@@ -1,0 +1,61 @@
+import json
+R=[
+("softrock","AR","yes","medium","Argentine singer-songwriters such as Alejandro Lerner made polished adult-radio pop-rock in the late 1970s and 1980s."),
+("koreanballad","VN","no","medium","Vietnamese ballads draw on Korean dramas but Vietnamese acts did not make a scene that was called Korean ballad."),
+("jewish","BY","yes","medium","Cantors served the large Jewish communities of Minsk, Vitebsk and other Belarusian towns in the synagogue tradition."),
+("brass","US","yes","high","American wind bands such as Sousa's band and countless town and military bands played marches in this period."),
+("shaabi","JO","unsure","low","Egyptian shaabi was heard in Jordan but I do not know of Jordanian acts who made it."),
+("brass","IT","yes","high","Italian municipal and military bande played marches throughout the period."),
+("waltz","PL","yes","high","Polish composers such as Chopin and Moniuszko wrote waltzes and Polish ballroom orchestras played them."),
+("synthrevival","FR","unsure","low","French acts like M83 used 1980s synth sounds but I cannot say they made mainstream synth-pop revival as described."),
+("grunge","CL","unsure","low","I do not know of Chilean grunge bands as distinct from general rock groups."),
+("medpoly","AT","yes","medium","Oswald von Wolkenstein and the Monk of Salzburg made polyphonic songs in the Austrian lands."),
+("poprap","DK","yes","medium","Danish acts such as L.O.C. and Outlandish made hook-led pop-rap in the 2000s."),
+("latinpop","NL","unsure","low","I do not know of Dutch acts making Spanish-language pop for international radio."),
+("nhacvang","US","yes","high","Vietnamese-American singers such as Khanh Ly and Nhat Truong recorded nhac vang for the diaspora, and Asia and Paris By Night productions were based there."),
+("mandepop","SN","unsure","low","Senegalese bands like Orchestra Baobab used Cuban rhythms but I am not sure they were Mande-style dance bands."),
+("postminimal","NL","yes","high","Joep Beving makes calm neo-classical piano music and is based in the Netherlands."),
+("iranpop","TJ","unsure","low","Tajik pop is Persian-language with Western arrangements but it is not clear it counts as Iranian pop."),
+("y2krnb","DK","unsure","low","I do not know of Danish acts making Timbaland-style Y2K R&B."),
+("mandepop","SL","unsure","low","Sierra Leonean bands played Krio and palm-wine dance music, but I am not sure they made Mande dance-band pop."),
+("jazz","JP","yes","high","Japanese jazz and dance bands played in Kobe, Osaka and Tokyo dance halls in the 1920s."),
+("nuevatrova","CO","unsure","low","I do not know enough about Colombian protest singer-songwriters to say if they made this."),
+("troubadour","IT","yes","high","Italian troubadours such as Sordello of Mantua and Lanfranc Cigala wrote Occitan songs."),
+("indiefolk","NL","yes","low","Dutch acts such as Douwe Bob made hushed acoustic folk songs in the 2010s."),
+("techno","IE","yes","medium","Dublin had a techno scene from the early 1990s with local DJs and producers such as Sunil Sharpe."),
+("afrobeat","CM","unsure","low","Cameroonian music of the period was mostly makossa and I do not know of local afrobeat acts."),
+("kpop","RU","unsure","low","Russian fans formed K-pop cover groups, but I cannot name local acts called K-pop."),
+("iberianpop","FR","unsure","low","Spanish-style song may have been made in French Catalonia and the Basque country, but I cannot confirm it."),
+("synthwave","US","yes","high","American producers such as Com Truise and Lazerhawk make synthwave."),
+("puntaandpuntarock","GT","yes","low","The Garifuna community of Livingston and the Caribbean coast makes punta."),
+("edmpop","TR","unsure","low","Turkish pop stars used festival-style dance production but I cannot name specific EDM-pop acts."),
+("ruspostpunk","CL","no","medium","Russian-language revival of Soviet post-punk was not made by Chilean acts."),
+("electro","JP","yes","medium","Yellow Magic Orchestra and Haruomi Hosono made synth and drum-machine funk in the early 1980s."),
+("marabi","LS","unsure","low","Lesotho's own music was mainly famo accordion music, and I do not know of local marabi or kwela acts."),
+("mbube","LS","unsure","low","Basotho have their own choral traditions but I do not know of local mbube groups."),
+("kulintang","BN","yes","medium","Brunei Malay court and village ensembles play gulintangan gong-chime music."),
+("klezmer","US","yes","high","Immigrant bandleaders such as Naftule Brandwein and Dave Tarras recorded klezmer in New York."),
+("glammetal","AU","yes","low","Australian bands such as Kings of the Sun played glam-flavoured hard rock in the late 1980s."),
+("ndombolo","KE","unsure","low","Congolese musicians lived in Nairobi, but I am not sure of local acts playing ndombolo."),
+("nuevaola","MX","yes","high","Mexican singers such as Enrique Guzman, Cesar Costa and Angelica Maria were teen-pop stars in the 1960s."),
+("jazz","NL","yes","medium","Dutch dance bands such as the Ramblers played jazz in the late 1920s."),
+("dalmatianpop","RS","no","medium","Dalmatian pop is tied to a Croatian region and I know of no Serbian acts playing it under that name."),
+("eurodance","IT","yes","high","Italian acts such as Corona, Gala and Eiffel 65 made Eurodance."),
+("rockesp","CL","yes","high","Chilean bands such as Los Prisioneros, Los Jaivas and La Ley sang rock in Spanish."),
+("kpop","IT","no","medium","K-pop is named for Korea and Italian acts were not called K-pop."),
+("emorap","CZ","unsure","low","I do not know of Czech acts making emo rap."),
+("dancepop","CH","yes","high","DJ Bobo is a Swiss artist who charted at home with dance-pop."),
+("byzantine","RO","yes","high","Romanian chanters such as Macarie the Hieromonk and Anton Pann wrote and taught Byzantine chant."),
+("moderntrap","NZ","yes","low","New Zealand rap acts such as Church & AP use trap production."),
+("zamacueca","CL","yes","high","Chilean cueca is made by acts such as Violeta Parra and Los Huasos Quincheros."),
+("mambo","JP","yes","high","The Tokyo Cuban Boys played mambo in Japan in the 1950s."),
+("frenchhouse","SE","no","medium","French house is named for France and I know of no Swedish acts called that."),
+]
+inp=json.load(open("/tmp/claude-0/-home-claude-time-machine/61bb12c8-f4dd-5731-afdc-7137dac9be3d/scratchpad/tm/work/2026-12-06-H50/batches/in.47.json"))["pairs"]
+assert len(inp)==len(R)
+out=[]
+for p,r in zip(inp,R):
+    assert p["genre"]==r[0] and p["place"]==r[1],(p,r)
+    out.append(dict(genre=r[0],place=r[1],made=r[2],confidence=r[3],reason=r[4]))
+json.dump(out,open("/tmp/claude-0/-home-claude-time-machine/61bb12c8-f4dd-5731-afdc-7137dac9be3d/scratchpad/tm/work/2026-12-06-H50/batches/first.47.json","w"),indent=1)
+print(len(out))

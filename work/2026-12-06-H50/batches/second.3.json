@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "britpop",
+  "place": "NO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Britpop is a nation-named movement and I know of no Norwegian acts billed as Britpop."
+ },
+ {
+  "genre": "britbeat",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch beat groups such as the Golden Earrings, Q65 and the Motions played this guitar-group sound in the 1960s (called nederbeat)."
+ },
+ {
+  "genre": "baroque",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Danish royal court and Copenhagen churches had composers and musicians playing baroque music, such as Johann Ernst Hartmann."
+ },
+ {
+  "genre": "ethiojazz",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Arat Kilo, a Paris-based band, plays Ethio-jazz in the Mulatu Astatke manner."
+ },
+ {
+  "genre": "coupe",
+  "place": "BJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Beninese club music to say whether local acts made coupe-decale."
+ },
+ {
+  "genre": "guoyue",
+  "place": "SG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Singapore has long had Chinese orchestras such as the People's Association Chinese Orchestra and the Singapore Chinese Orchestra playing modern Chinese national music."
+ },
+ {
+  "genre": "zamrock",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name US acts playing Zamrock itself, though reissues drew attention there."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss rappers such as Lugatti & 9Millimeter and Monet192 have made trap in the Atlanta mould."
+ },
+ {
+  "genre": "baroque",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Manuel de Sumaya and Ignacio Jerusalem composed baroque music at Mexico City cathedral."
+ },
+ {
+  "genre": "phonk",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "There may be Argentine drift phonk producers but I cannot name any with confidence."
+ },
+ {
+  "genre": "ragtime",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of no Belgian ragtime composers or recordings, but cannot rule them out."
+ },
+ {
+  "genre": "mambo",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German dance orchestras probably recorded mambo in the 1950s but I cannot name acts with confidence."
+ },
+ {
+  "genre": "guoyue",
+  "place": "HK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Hong Kong Chinese Orchestra (founded 1977) and earlier local Chinese music ensembles play modern Chinese national music."
+ },
+ {
+  "genre": "melodic",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish rappers used Auto-Tune in these years but I cannot name any who made this melodic 808s style."
+ },
+ {
+  "genre": "emorap",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I am not sure of Australian emo rap acts in 2016-2020."
+ },
+ {
+  "genre": "chicagoblues",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "John Mayall, Alexis Korner, Cyril Davies and the early Rolling Stones played electric Chicago-style blues in Britain."
+ },
+ {
+  "genre": "europop",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finland sent Eurovision entries but I cannot name Finnish acts making English-language Europop in these years."
+ },
+ {
+  "genre": "salsa",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Oscar D'Leon, Dimension Latina and Federico y su Combo Latino made salsa in Venezuela."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Indonesian acts making this specific 1980s-rebuilding pop."
+ },
+ {
+  "genre": "calypso",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Harry Belafonte and New York-based Trinidadian calypsonians such as Lord Invader recorded calypso in the US."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "RO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Romanian pop acts have used reggaeton rhythms but I cannot name any who made the genre."
+ },
+ {
+  "genre": "eurodance",
+  "place": "UA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Ukrainian Eurodance acts of the 1990s with confidence."
+ },
+ {
+  "genre": "salsa",
+  "place": "NI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Luis Enrique Mejia (Nicaraguan singer called the Prince of Salsa) made salsa."
+ },
+ {
+  "genre": "vaporwave",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazil has a strong future funk scene but I cannot name Brazilian vaporwave acts in this period with confidence."
+ },
+ {
+  "genre": "ndombolo",
+  "place": "CI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Congolese musicians worked in Abidjan but I cannot name Ivorian-based ndombolo acts."
+ },
+ {
+  "genre": "nuevacancion",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Quilapayun, exiled Chilean nueva cancion group, was based in Paris from 1973."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "IS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Of Monsters and Men, Asgeir and Mugison made indie folk in Iceland."
+ },
+ {
+  "genre": "punk",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss punk bands of 1977-80 such as the Nasal Boys and Kleenex made punk in Zurich."
+ },
+ {
+  "genre": "amapiano",
+  "place": "UG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ugandan artists have released amapiano-style tracks but I cannot name them with confidence."
+ },
+ {
+  "genre": "soca",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Toronto's Caribbean community around Caribana has a local soca scene, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "gfunk",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of no British G-funk acts with confidence."
+ },
+ {
+  "genre": "folkrev",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Burg Waldeck festival singers Hannes Wader, Reinhard Mey and Franz Josef Degenhardt made German folk revival songs."
+ },
+ {
+  "genre": "ukdrill",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "A Swedish drill scene exists in Stockholm and Gothenburg, but I cannot name acts with certainty."
+ },
+ {
+  "genre": "arabpop",
+  "place": "BH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Bahraini pop singers such as Khalid Al Sheikh recorded Arabic pop, though I am unsure of the details."
+ },
+ {
+  "genre": "highlife",
+  "place": "CM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Anglophone Cameroon had highlife bands but I cannot name any."
+ },
+ {
+  "genre": "glamrock",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch glam rock acts of 1971-75 with confidence."
+ },
+ {
+  "genre": "amapiano",
+  "place": "SZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Eswatini is next to South Africa and likely has amapiano producers, but I cannot name any."
+ },
+ {
+  "genre": "mahraganat",
+  "place": "JO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether Jordanian acts made mahraganat itself."
+ },
+ {
+  "genre": "dancepop",
+  "place": "LB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Lebanese pop stars such as Nancy Ajram and Myriam Fares made dance-floor pop."
+ },
+ {
+  "genre": "mariachi",
+  "place": "RS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Serbian mariachi ensembles with confidence."
+ },
+ {
+  "genre": "thrash",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bulldozer and Necrodeath made thrash and extreme metal in Italy."
+ },
+ {
+  "genre": "kpop",
+  "place": "TW",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is a nation-named genre and Taiwan's acts are Mandopop; I know of no Taiwan-based acts called K-pop."
+ },
+ {
+  "genre": "mariachi",
+  "place": "BO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Bolivian mariachi ensembles with confidence."
+ },
+ {
+  "genre": "latinpop",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Luis Miguel, Thalia and Paulina Rubio made Latin pop in Mexico."
+ },
+ {
+  "genre": "kizomba",
+  "place": "ST",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Santomean music is linked to Angola's, but I cannot name kizomba acts there."
+ },
+ {
+  "genre": "classical",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Moravian composer Johann Friedrich Peter and others such as Alexander Reinagle and Francis Hopkinson composed in the classical style in the US."
+ },
+ {
+  "genre": "ukdrill",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Toronto has a drill scene with local rappers, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "GB",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Nashville sound is a place-named style and I know of no British acts called that."
+ },
+ {
+  "genre": "rnb",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "British R&B acts of the 1960s played Chicago blues, not jump bands, and I cannot name UK jump-band acts."
+ },
+ {
+  "genre": "tinpan",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch songwriters wrote popular songs in this era but I cannot say any made Tin Pan Alley style."
+ }
+]

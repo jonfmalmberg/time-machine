@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "ska",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Millie Small, The Specials, Madness and The Selecter recorded ska."
+ },
+ {
+  "genre": "bloghouse",
+  "place": "SE",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Heard through blogs, but I know of no Swedish acts called blog house or French electro."
+ },
+ {
+  "genre": "nuevatrova",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican singer-songwriters like Amparo Ochoa worked in nueva canción, but I cannot say any were called nueva trova."
+ },
+ {
+  "genre": "bebop",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian jazzmen such as Bobby Jaspar, Toots Thielemans and René Thomas played and recorded bebop."
+ },
+ {
+  "genre": "hymns",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Protestant congregations in Canada sang and composed local hymns, though I cannot name composers."
+ },
+ {
+  "genre": "russianhiphop",
+  "place": "UA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ukrainian rappers have rapped in Russian, but I cannot confirm any were counted as Russian hip hop."
+ },
+ {
+  "genre": "bachata",
+  "place": "CO",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Heard in Colombia through Dominican and US stars, but I know of no Colombian bachata acts."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "MY",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Heard through global pop, but I know of no Malaysian acts making this style."
+ },
+ {
+  "genre": "mariachi",
+  "place": "DO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Mexican mariachi was heard through records and film, but no Dominican acts played it as a genre."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "NO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "A genre named after a city; Norwegian country singers existed but I know of none called Nashville sound."
+ },
+ {
+  "genre": "romantic",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch composers such as Johannes Verhulst, Julius Röntgen and Alphons Diepenbrock wrote Romantic music."
+ },
+ {
+  "genre": "bolero",
+  "place": "BO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Bolivian trios and singers recorded boleros in the mid-century, but I cannot name them."
+ },
+ {
+  "genre": "filmscore",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brazilian composers such as Radamés Gnattali and Remo Usai scored Brazilian films."
+ },
+ {
+  "genre": "malaypop",
+  "place": "MY",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Malaysian acts such as P. Ramlee, Sudirman and Siti Nurhaliza recorded Malay pop."
+ },
+ {
+  "genre": "tamangselo",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Tamang communities in Darjeeling and Sikkim sing and record Tamang selo."
+ },
+ {
+  "genre": "synthpop",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canadian acts such as Men Without Hats, Rational Youth, Images in Vogue and Platinum Blonde made synth-pop."
+ },
+ {
+  "genre": "melodic",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Yung Lean and the Sad Boys made Auto-Tuned melodic rap in Sweden from 2013."
+ },
+ {
+  "genre": "waltz",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German composers such as Weber (Invitation to the Dance) and Joseph Gungl wrote waltzes."
+ },
+ {
+  "genre": "hiphop",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Early São Paulo crews such as Thaíde & DJ Hum and Nelson Triunfo's breakers made hip hop in the 1980s."
+ },
+ {
+  "genre": "gregorian",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Spanish monasteries such as Silos copied and composed Gregorian chant after the Roman rite replaced Mozarabic chant."
+ },
+ {
+  "genre": "punjabipop",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "US-based Punjabi artists such as Bohemia recorded Punjabi pop and rap."
+ },
+ {
+  "genre": "arabpop",
+  "place": "KW",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kuwaiti singers such as Nabeel Shaeel, Abdullah Al-Rowaished and Hussain Al-Jasmi recorded Arabic pop."
+ },
+ {
+  "genre": "waltz",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Czech composers such as Smetana and Dvořák wrote waltzes, and Czech dance orchestras played them."
+ },
+ {
+  "genre": "calypso",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Caribbean communities in Toronto and Montreal had local calypsonians, though I cannot name them."
+ },
+ {
+  "genre": "opera",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ferenc Erkel wrote Hungarian operas such as Bánk bán."
+ },
+ {
+  "genre": "hymns",
+  "place": "KE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Kenyan churches sang and composed hymns in Gikuyu, Luo and other languages."
+ },
+ {
+  "genre": "sovmass",
+  "place": "MD",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Moldovan SSR composers wrote mass songs in the Soviet period, but I cannot name them."
+ },
+ {
+  "genre": "napoletana",
+  "place": "UY",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a city; Uruguay heard it through Italian immigrants, but I know of no local acts called Canzone napoletana."
+ },
+ {
+  "genre": "opera",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mexican composers such as Melesio Morales and Ricardo Castro wrote operas."
+ },
+ {
+  "genre": "hymns",
+  "place": "GH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ephraim Amu and other Ghanaian composers wrote hymns and choral songs in Twi and other languages."
+ },
+ {
+  "genre": "italodisco",
+  "place": "CH",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Heard in Switzerland, but I know of no Swiss acts called Italo disco."
+ },
+ {
+  "genre": "campursari",
+  "place": "SR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Javanese Surinamese singers perform Javanese pop in Suriname, but I cannot name them."
+ },
+ {
+  "genre": "estrada",
+  "place": "MD",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Moldovan SSR groups such as Plai (Mihai Dolgan) and composer Eugen Doga made Soviet estrada and VIA music."
+ },
+ {
+  "genre": "synthwave",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "I believe Russian producers make synthwave but cannot name any."
+ },
+ {
+  "genre": "hiphop",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian crews such as Sound Unlimited Posse made hip hop from the mid-1980s."
+ },
+ {
+  "genre": "britpop",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; I know of no German acts called Britpop."
+ },
+ {
+  "genre": "soca",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Caribbean artists in New York and the US Virgin Islands recorded soca."
+ },
+ {
+  "genre": "teenpop",
+  "place": "HK",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for the Swedish Max Martin era; Hong Kong pop was not called that."
+ },
+ {
+  "genre": "highlife",
+  "place": "SL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Sierra Leonean acts such as E.T. Mensah-style bands and Ebenezer Calendar played highlife."
+ },
+ {
+  "genre": "bachata",
+  "place": "GT",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Heard in Guatemala, but I know of no Guatemalan bachata acts."
+ },
+ {
+  "genre": "polka",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Brazilian composers such as Chiquinha Gonzaga wrote polkas."
+ },
+ {
+  "genre": "synthpop",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian acts such as Telex and Polyphonic Size made synth-pop and new wave."
+ },
+ {
+  "genre": "softrock",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Brazilian acts such as Roupa Nova made soft rock, though I am not sure how close they were to the genre."
+ },
+ {
+  "genre": "dancehall",
+  "place": "KE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kenyan acts such as Redsan and Wyre recorded dancehall."
+ },
+ {
+  "genre": "bachata",
+  "place": "PA",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Heard in Panama, but I know of no Panamanian bachata acts."
+ },
+ {
+  "genre": "psych",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Os Mutantes and other Brazilian bands made psychedelic rock."
+ },
+ {
+  "genre": "poprap",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Japanese acts such as Rip Slyme, m-flo and Teriyaki Boyz made pop-rap."
+ },
+ {
+  "genre": "joik",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Sámi on the Kola Peninsula performed joik locally."
+ },
+ {
+  "genre": "anatolianpsych",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Altın Gün, an Amsterdam band, plays Turkish folk with psych rock."
+ },
+ {
+  "genre": "tinpan",
+  "place": "FR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a New York street; French songwriters were influenced but not called Tin Pan Alley."
+ }
+]

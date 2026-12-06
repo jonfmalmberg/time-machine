@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "afrobeat",
+  "place": "GH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ghanaian bands such as Ebo Taylor and Pat Thomas played Fela-influenced afrobeat from the 1970s."
+ },
+ {
+  "genre": "brass",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British brass and colliery bands such as Black Dyke Mills and Besses o' th' Barn played marches from the mid-1800s."
+ },
+ {
+  "genre": "folkrev",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British folk revival artists such as Martin Carthy, Bert Jansch, Sandy Denny and Nick Drake recorded in the style."
+ },
+ {
+  "genre": "romantic",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Hungarian composers Liszt, Ferenc Erkel and Mihály Mosonyi wrote Romantic music."
+ },
+ {
+  "genre": "trance",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Brazil had local trance and psytrance DJs and producers such as Ritmo, but I cannot name three acts with certainty."
+ },
+ {
+  "genre": "edm",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brazilian DJs such as Alok, Vintage Culture and Dubdogz played and released festival main-stage house."
+ },
+ {
+  "genre": "jazz",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spanish dance bands in Madrid and Barcelona recorded jazz in the 1920s, but I cannot name them with confidence."
+ },
+ {
+  "genre": "turkfolk",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Turkish migrant musicians in Germany recorded türkü and saz songs on Cologne labels such as Türkofon from the 1960s and 1970s."
+ },
+ {
+  "genre": "kpop",
+  "place": "SA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is heard and followed in Saudi Arabia, but I know of no Saudi acts releasing it."
+ },
+ {
+  "genre": "yugoslavnewwave",
+  "place": "ME",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Montenegro had rock bands in the early 1980s but I cannot say which played new wave."
+ },
+ {
+  "genre": "emorap",
+  "place": "CH",
+  "made": "no",
+  "confidence": "low",
+  "reason": "I know of no Swiss emo rap acts; the scene was heard there through streaming."
+ },
+ {
+  "genre": "disco",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Czechoslovak singers such as Hana Zagorová, Helena Vondráčková and Karel Gott recorded disco-styled songs in the late 1970s."
+ },
+ {
+  "genre": "soca",
+  "place": "JM",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Jamaica's carnival scene has local soca acts, but I cannot name them reliably."
+ },
+ {
+  "genre": "postminimal",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian composers Ola Gjeilo and Ketil Bjørnstad write calm, consonant, neo-classical music."
+ },
+ {
+  "genre": "amapiano",
+  "place": "KE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Kenyan producers and DJs have released amapiano tracks since about 2020, but I cannot name them."
+ },
+ {
+  "genre": "ukrainianpop",
+  "place": "MD",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Ukrainian pop is heard in Moldova but I know of no Moldovan acts making Ukrainian-language pop."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Russian rappers such as Big Baby Tape, Scriptonite, Kizaru and Feduk released trap."
+ },
+ {
+  "genre": "nuevacancion",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mexican artists such as Amparo Ochoa, Óscar Chávez and Los Folkloristas recorded nueva canción."
+ },
+ {
+  "genre": "centralafr",
+  "place": "CM",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Baka of Cameroon's forest sing this interlocking polyphony."
+ },
+ {
+  "genre": "ottoman",
+  "place": "EG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Egypt was Ottoman and Turkish-style court music was played in Cairo, but I do not know of local makers of the Ottoman classical repertoire."
+ },
+ {
+  "genre": "latintrap",
+  "place": "IT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Italian trap is sung in Italian; I know of no Italian acts releasing Latin trap."
+ },
+ {
+  "genre": "edm",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japan had EDM DJs, but I cannot say which made big-room festival EDM."
+ },
+ {
+  "genre": "postpunk",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kino, Zvuki Mu and Akvarium were Soviet post-punk and indie acts."
+ },
+ {
+  "genre": "tilawa",
+  "place": "TN",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Tunisian reciters and muezzins of the Zaytuna mosque performed recitation and the adhan for centuries."
+ },
+ {
+  "genre": "emorap",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of New Zealand emo rap acts."
+ },
+ {
+  "genre": "disco",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Indian acts such as Biddu, Nazia Hassan and Bappi Lahiri recorded disco."
+ },
+ {
+  "genre": "miamibass",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Early Brazilian funk carioca records of the late 1980s followed Miami bass, but it was soon its own style."
+ },
+ {
+  "genre": "rockesp",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "US Latino bands such as Los Lobos, Ozomatli and Los Illegals recorded rock in Spanish."
+ },
+ {
+  "genre": "kpop",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of no clear French K-pop group, though some have been announced."
+ },
+ {
+  "genre": "estrada",
+  "place": "UA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ukrainian acts such as Sofia Rotaru, Smerichka and Vodohray performed and recorded Soviet estrada and VIA."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "NG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Nashville sound records were heard in Nigeria but no Nigerian acts recorded it."
+ },
+ {
+  "genre": "brostep",
+  "place": "DK",
+  "made": "no",
+  "confidence": "low",
+  "reason": "I know of no Danish brostep acts."
+ },
+ {
+  "genre": "shangaanelectrotso",
+  "place": "MZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The style is tied to Tsonga communities and some Mozambican Tsonga musicians may have recorded it, but I cannot name them."
+ },
+ {
+  "genre": "punk",
+  "place": "IS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Icelandic punk bands such as Fræbbblarnir, Utangarðsmenn and Purrkur Pillnikk recorded in 1978 to 1981."
+ },
+ {
+  "genre": "bluegrass",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canada had bluegrass bands from the 1960s, such as the Dixie Flyers."
+ },
+ {
+  "genre": "altrnb",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Danish acts recording alternative R&B."
+ },
+ {
+  "genre": "brostep",
+  "place": "PL",
+  "made": "no",
+  "confidence": "low",
+  "reason": "I know of no Polish brostep acts."
+ },
+ {
+  "genre": "cantopop",
+  "place": "TW",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Taiwanese pop was in Mandarin and Taiwanese; Cantopop was made by Hong Kong acts and heard in Taiwan."
+ },
+ {
+  "genre": "mahraganat",
+  "place": "LY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mahraganat spread in the Arab world but I do not know of Libyan acts making it."
+ },
+ {
+  "genre": "trapsoul",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australian R&B acts used trap beats but I cannot name those who made trap soul."
+ },
+ {
+  "genre": "gregorian",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish cathedrals and monasteries such as Ribe and Roskilde sang plainchant, including local offices for St Knud."
+ },
+ {
+  "genre": "honkytonk",
+  "place": "IE",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Irish country acts played a different style; I know of no Irish honky-tonk acts."
+ },
+ {
+  "genre": "kpop",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Thai members train in Korean groups, but I cannot name Thailand-based acts that made K-pop."
+ },
+ {
+  "genre": "zouglou",
+  "place": "BJ",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Zouglou was heard in Benin, but I know of no Beninese acts recording it."
+ },
+ {
+  "genre": "lebsong",
+  "place": "IQ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Fairuz and the Rahbanis were heard in Iraq but no Iraqi acts recorded this style."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "ES",
+  "made": "no",
+  "confidence": "low",
+  "reason": "I know of no Spanish big beat acts."
+ },
+ {
+  "genre": "trance",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ireland had trance DJs but I cannot name acts that released trance."
+ },
+ {
+  "genre": "bongoflava",
+  "place": "ZM",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Bongo Flava was heard in Zambia but I know of no Zambian acts making it."
+ },
+ {
+  "genre": "varietefrancaise",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss singers such as Patrick Juvet and Stephan Eicher recorded French-language pop."
+ },
+ {
+  "genre": "conscious",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "South African acts such as Pitch Black Afro, Hip Hop Pantsula and Reason made lyrical and conscious rap."
+ }
+]

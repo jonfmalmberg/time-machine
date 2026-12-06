@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "filmi",
+  "place": "NP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say whether Nepali acts recorded Hindi-style film songs as a distinct body of work, as opposed to Nepali-language film songs."
+ },
+ {
+  "genre": "rkt",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Paraguayan acts playing the Argentine RKT style, though its neighbour's dance scene may have produced some."
+ },
+ {
+  "genre": "balada",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Sandro, Leonardo Favio and Sergio Denis recorded Spanish-language romantic ballads in Argentina, and Sandro and Palito Ortega charted at home."
+ },
+ {
+  "genre": "edmtrap",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Hudson Mohawke of Glasgow, in TNGHT and solo, made festival-scaled trap with 808s in the genre's years."
+ },
+ {
+  "genre": "arabelec",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Turkish and Arab communities in Germany have a club scene that mixed Arabic and Turkish vocals with electronic dance music, though I cannot name acts."
+ },
+ {
+  "genre": "gregorian",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Medieval Swedish church musicians in Uppsala, Lund and the cathedral and monastic schools sang Gregorian chant from the Christianisation of the 11th century."
+ },
+ {
+  "genre": "britbeat",
+  "place": "HK",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Hong Kong bands such as the Playboys and the Chopsticks played Shadows and Beatles style beat, but the style is named for Britain and they were not known as British beat."
+ },
+ {
+  "genre": "gospel",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French vocal groups sang spirituals in the 1950s and 60s, but I cannot say that three acts or a chart entry made gospel as described."
+ },
+ {
+  "genre": "eurodance",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British acts such as N-Trance, Rozalla and Dario G recorded Eurodance in the 1990s and charted at home."
+ },
+ {
+  "genre": "canzone",
+  "place": "RU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Russian singers covered Italian songs, but the style is named for Italy and I know of no Russian acts called canzone."
+ },
+ {
+  "genre": "fado",
+  "place": "AO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Fado was sung in Luanda by Portuguese settlers, but I cannot name Angola-based acts or say it was a lasting local scene."
+ },
+ {
+  "genre": "bolero",
+  "place": "SV",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Salvadoran trios and singers took up the bolero from the 1930s, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "opera",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Smetana, Dvorak and Janacek composed operas that were staged in Prague and Brno."
+ },
+ {
+  "genre": "psych",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Moğollar, Erkin Koray, Baris Manco and Cem Karaca made Turkish psychedelic rock in the late 1960s."
+ },
+ {
+  "genre": "turkpop",
+  "place": "BG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bulgaria's Turkish minority has singers, but I cannot say they made Turkish pop by that name."
+ },
+ {
+  "genre": "calypso",
+  "place": "DM",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dominica had a local calypso tradition with calypsonians such as Lord Tokyo and Ophelia."
+ },
+ {
+  "genre": "bard",
+  "place": "BY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Author-song guitar poets and bard clubs existed across Soviet Belarus, though I cannot name the performers confidently."
+ },
+ {
+  "genre": "jfusion",
+  "place": "US",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Japanese fusion is heard in the US through reissues and tours, but no US-based acts played it as a Japanese style."
+ },
+ {
+  "genre": "europop",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Brotherhood of Man (Eurovision 1976 winners) and Bucks Fizz (1981) made bright group pop of this kind and topped the UK chart."
+ },
+ {
+  "genre": "popcorn",
+  "place": "RU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Popcorn is named for its Romanian origin, and I know of no Russian acts called that."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "KR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Korean beatmakers certainly make lo-fi beats, but I cannot name acts I am sure about."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "RO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Romanian pop acts have used dembow, but I cannot name acts that made reggaeton as described."
+ },
+ {
+  "genre": "merengue",
+  "place": "HN",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Honduran dance bands played merengue from the 1970s, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "romantic",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Fredrik Pacius, Robert Kajanus and the young Sibelius composed Romantic music in Finland."
+ },
+ {
+  "genre": "eurodance",
+  "place": "UA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Ukraine's 1990s dance-pop scene to say it made Eurodance."
+ },
+ {
+  "genre": "latintrap",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Peru has a Spanish-language trap scene, though I cannot name its acts with confidence."
+ },
+ {
+  "genre": "salsa",
+  "place": "NI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Luis Enrique, the Nicaraguan singer known as the Prince of Salsa, made salsa recordings."
+ },
+ {
+  "genre": "europop",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Russian synth-pop dance acts of the late 1980s such as Mirage and Kar-Men sounded like this."
+ },
+ {
+  "genre": "vaporwave",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Brazil has an active vaporwave and future funk scene, though I cannot name its acts with confidence."
+ },
+ {
+  "genre": "ragtime",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Parisian composers such as Debussy (Golliwogg's Cakewalk) and Satie (Ragtime du paquebot) wrote ragtime pieces, and Paris music halls had cakewalk bands."
+ },
+ {
+  "genre": "ndombolo",
+  "place": "CI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Congolese musicians in Abidjan may have played it, but Ivorian coupé-décalé is a separate style and I cannot say."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Plantashun Boiz and Remedies recorded Nigerian R&B and hip hop in the 1990s."
+ },
+ {
+  "genre": "vallenato",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Celso Piña of Monterrey played accordion in the vallenato manner, but I cannot name three acts."
+ },
+ {
+  "genre": "latinpop",
+  "place": "HN",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Honduran singers such as Polache made Spanish-language pop, but I cannot say how far it was built for international radio."
+ },
+ {
+  "genre": "gypsyjazz",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Sinti guitarists such as the Schnuckenack Reinhardt Quintet, Häns'che Weiss, Wawau Adler and Lulo Reinhardt play jazz manouche in Germany."
+ },
+ {
+  "genre": "modernism",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Stravinsky, Prokofiev, Roslavets, Schnittke, Denisov and Gubaidulina composed modernist concert music in Russia."
+ },
+ {
+  "genre": "hunbeat",
+  "place": "PL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The style is named for Hungary, and Polish beat bands played Polish big beat, not Hungarian beat."
+ },
+ {
+  "genre": "griot",
+  "place": "SN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mandinka jali families in southern Senegal sing praise and genealogy with kora and balafon, alongside the Wolof gewel."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "CF",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bangui had dance bands in the Congolese style, but I cannot name any."
+ },
+ {
+  "genre": "chanson",
+  "place": "MA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French communities lived in Morocco, but I cannot name local acts who made French chanson."
+ },
+ {
+  "genre": "altpop",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Canadian acts such as Tei Shi and the early Weeknd made sparse, dark pop, though I cannot be sure they fit the whispered style."
+ },
+ {
+  "genre": "prog",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Focus, Ekseption, Kayak, Earth and Fire and Trace made progressive rock in the Netherlands."
+ },
+ {
+  "genre": "tinpan",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Australian songwriters such as Jack O'Hagan wrote American-style popular songs for crooners and dance bands, but the name belongs to New York."
+ },
+ {
+  "genre": "synthwave",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish synthwave acts with confidence."
+ },
+ {
+  "genre": "disco",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "As Frenéticas, Lady Zu and the Dzi Croquettes made disco in Brazil in the late 1970s."
+ },
+ {
+  "genre": "kizomba",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Spain has a kizomba dance scene from Angolan and Cape Verdean communities, but I cannot name acts."
+ },
+ {
+  "genre": "edmpop",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Portuguese acts that made EDM-pop in these years."
+ },
+ {
+  "genre": "brocountry",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian country acts such as Dallas Smith and Dean Brody released party country with rock guitars and loops."
+ },
+ {
+  "genre": "bolero",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Leo Marini and other Argentine singers recorded boleros from the 1940s."
+ },
+ {
+  "genre": "grunge",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Italian bands such as Marlene Kuntz, Afterhours and Verdena played grunge-influenced alternative rock in the 1990s."
+ }
+]

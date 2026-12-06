@@ -1,0 +1,904 @@
+{
+"pairs": [
+{
+"pair": 951,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+}
+},
+{
+"pair": 952,
+"genre": "psych",
+"genre_name": "Psychedelic rock",
+"genre_home": "United States",
+"genre_years": [
+1966,
+1970
+],
+"sound": "Rock stretched by studio effects, long improvised solos and drones, aiming to suggest altered states.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1970
+}
+},
+{
+"pair": 953,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+}
+},
+{
+"pair": 954,
+"genre": "twotone",
+"genre_name": "2 Tone ska revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1984
+],
+"sound": "British bands fusing Jamaican ska with punk energy and social commentary.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1981
+}
+},
+{
+"pair": 955,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+}
+},
+{
+"pair": 956,
+"genre": "fusion",
+"genre_name": "Jazz fusion",
+"genre_home": "United States",
+"genre_years": [
+1969,
+1985
+],
+"sound": "Jazz improvisation on electric instruments over rock and funk rhythms, often loud and virtuosic.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1980
+}
+},
+{
+"pair": 957,
+"genre": "chicha",
+"genre_name": "Chicha (Peruvian cumbia)",
+"genre_home": "Peru",
+"genre_years": [
+1968,
+1995
+],
+"sound": "Peruvian cumbia played on electric guitars and organ, mixing Colombian cumbia with Andean huayno melodies and surf and psych tone.",
+"place": "EC",
+"place_name": "Ecuador",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1990
+}
+},
+{
+"pair": 958,
+"genre": "merengue",
+"genre_name": "Merengue",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1850,
+null
+],
+"sound": "Fast Dominican dance music in a driving two-beat, led by tambora drum and güira with accordion or brass.",
+"place": "PE",
+"place_name": "Peru",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1995
+}
+},
+{
+"pair": 959,
+"genre": "krautrock",
+"genre_name": "Krautrock",
+"genre_home": "Germany",
+"genre_years": [
+1968,
+1978
+],
+"sound": "West German experimental rock built on long repetitive grooves, often with electronics and tape treatment instead of blues soloing.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1977
+}
+},
+{
+"pair": 960,
+"genre": "soulpop",
+"genre_name": "British retro soul-pop",
+"genre_home": "United Kingdom",
+"genre_years": [
+2006,
+2016
+],
+"sound": "1960s soul and gospel songwriting for modern pop radio: piano or band, powerhouse vocal.",
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 2007,
+"to": 2016
+}
+},
+{
+"pair": 961,
+"genre": "gregorian",
+"genre_name": "Gregorian chant",
+"genre_home": "France",
+"genre_years": [
+800,
+1200
+],
+"sound": "Latin plainchant of the Western church: one unaccompanied melody, sung in unison, flowing in free rhythm.",
+"place": "SI",
+"place_name": "Slovenia",
+"record": {
+"kind": "peak",
+"from": 900,
+"to": 1200
+}
+},
+{
+"pair": 962,
+"genre": "cantopop",
+"genre_name": "Cantopop",
+"genre_home": "Hong Kong",
+"genre_years": [
+1975,
+null
+],
+"sound": "Cantonese-language pop from Hong Kong: soft-rock and ballad arrangements with melodies shaped by Cantonese tones.",
+"place": "CN",
+"place_name": "China",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1997
+}
+},
+{
+"pair": 963,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "PE",
+"place_name": "Peru",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+}
+},
+{
+"pair": 964,
+"genre": "waltz",
+"genre_name": "Waltz",
+"genre_home": "Austria",
+"genre_years": [
+1790,
+1900
+],
+"sound": "Ballroom dance in triple time for orchestra: lilting melodies over an oom-pah-pah accompaniment, strung together in chains of several tunes.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1830,
+"to": 1900
+}
+},
+{
+"pair": 965,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "UA",
+"place_name": "Ukraine",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026
+}
+},
+{
+"pair": 966,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+}
+},
+{
+"pair": 967,
+"genre": "shaabi",
+"genre_name": "Egyptian shaabi",
+"genre_home": "Egypt",
+"genre_years": [
+1972,
+null
+],
+"sound": "Cairo working-class pop: brash, humorous songs with accordion, organ and tabla, sung in street dialect for weddings and cassettes.",
+"place": "SD",
+"place_name": "Sudan",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2005
+}
+},
+{
+"pair": 968,
+"genre": "klezmer",
+"genre_name": "Klezmer",
+"genre_home": "Ukraine",
+"genre_years": [
+1600,
+null
+],
+"sound": "Instrumental dance and wedding music of Eastern European Jews, led by clarinet or violin over a bouncy rhythm section.",
+"place": "LT",
+"place_name": "Lithuania",
+"record": {
+"kind": "peak",
+"from": 1850,
+"to": 1925
+}
+},
+{
+"pair": 969,
+"genre": "postpunk",
+"genre_name": "Post-punk and indie",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1990
+],
+"sound": "Guitar music after punk that keeps its independence but uses space, mood and unusual textures, often with prominent bass.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1990
+}
+},
+{
+"pair": 970,
+"genre": "hokkienpop",
+"genre_name": "Taiwanese Hokkien pop (Taiyu ge)",
+"genre_home": "Taiwan",
+"genre_years": [
+1932,
+null
+],
+"sound": "Popular song in Taiwanese Hokkien: Japanese-era ballads, then enka-shaped songs of heartbreak, drink and the harbour, and later band and indie takes, in a language long squeezed off the airwaves.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 2000
+}
+},
+{
+"pair": 971,
+"genre": "brass",
+"genre_name": "Brass bands and marches",
+"genre_home": "Germany",
+"genre_years": [
+1820,
+1930
+],
+"sound": "Military and civic wind bands playing marches: brass and woodwinds over snare and bass drum, in strict tempo for parading.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1850,
+"to": 1914
+}
+},
+{
+"pair": 972,
+"genre": "soulpop",
+"genre_name": "British retro soul-pop",
+"genre_home": "United Kingdom",
+"genre_years": [
+2006,
+2016
+],
+"sound": "1960s soul and gospel songwriting for modern pop radio: piano or band, powerhouse vocal.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 2007,
+"to": 2016
+}
+},
+{
+"pair": 973,
+"genre": "brass",
+"genre_name": "Brass bands and marches",
+"genre_home": "Germany",
+"genre_years": [
+1820,
+1930
+],
+"sound": "Military and civic wind bands playing marches: brass and woodwinds over snare and bass drum, in strict tempo for parading.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1850,
+"to": 1914
+}
+},
+{
+"pair": 974,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "MD",
+"place_name": "Moldova",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+}
+},
+{
+"pair": 975,
+"genre": "tilawa",
+"genre_name": "Qur'anic recitation (tilawa) and the call to prayer",
+"genre_home": "Saudi Arabia",
+"genre_years": [
+610,
+null
+],
+"sound": "Unaccompanied melodic recitation of the Qur'an under the rules of tajwid, from the slow, ornate mujawwad style to the plainer murattal; the adhan calls the faithful to prayer.",
+"place": "IQ",
+"place_name": "Iraq",
+"record": {
+"kind": "peak",
+"from": 700,
+"to": 2026
+}
+},
+{
+"pair": 976,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "UG",
+"place_name": "Uganda",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+}
+},
+{
+"pair": 977,
+"genre": "kurdish",
+"genre_name": "Kurdish song (dengbêj to Kurdish pop)",
+"genre_home": "Iraq",
+"genre_years": [
+1950,
+null
+],
+"sound": "Song in Kurmanji and Sorani, from the dengbêj storytellers' unaccompanied laments to radio song and the saz-and-synth pop of the diaspora and Iraqi Kurdistan.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "later",
+"from": 1990,
+"to": null
+}
+},
+{
+"pair": 978,
+"genre": "freejazz",
+"genre_name": "Free jazz",
+"genre_home": "United States",
+"genre_years": [
+1959,
+1975
+],
+"sound": "Improvisation freed from fixed chord changes and often from steady meter: collective, raw and frequently loud.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1972
+}
+},
+{
+"pair": 979,
+"genre": "synthrevival",
+"genre_name": "Synth-pop revival",
+"genre_home": "United States",
+"genre_years": [
+2014,
+null
+],
+"sound": "Mainstream pop that rebuilds the 1980s: gated drums, analogue synths, sax.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2023
+}
+},
+{
+"pair": 980,
+"genre": "muzicausoara",
+"genre_name": "Muzică ușoară (Romanian easy music)",
+"genre_home": "Romania",
+"genre_years": [
+1945,
+1990
+],
+"sound": "Romanian state-era light pop: melodic, danceable songs with radio-orchestra arrangements, close to schlager and Italian canzone.",
+"place": "MD",
+"place_name": "Moldova",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1989
+}
+},
+{
+"pair": 981,
+"genre": "marabi",
+"genre_name": "Marabi and kwela",
+"genre_home": "South Africa",
+"genre_years": [
+1925,
+1960
+],
+"sound": "South African township music: marabi keyboard and dance bands, then kwela pennywhistle jive.",
+"place": "ZW",
+"place_name": "Zimbabwe",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+}
+},
+{
+"pair": 982,
+"genre": "arabelec",
+"genre_name": "Arabic and Anatolian electronic",
+"genre_home": "France",
+"genre_years": [
+2010,
+null
+],
+"sound": "Electronic dance music using Arabic and Turkish vocals, scales and instruments, often made for global clubs.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2026
+}
+},
+{
+"pair": 983,
+"genre": "opera",
+"genre_name": "Opera",
+"genre_home": "Italy",
+"genre_years": [
+1600,
+null
+],
+"sound": "Staged drama sung throughout: trained solo voices projecting over an orchestra in arias, recitatives and ensembles.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1780,
+"to": 1926
+}
+},
+{
+"pair": 984,
+"genre": "rumbacongo",
+"genre_name": "Congolese rumba and soukous",
+"genre_home": "DR Congo",
+"genre_years": [
+1950,
+null
+],
+"sound": "Kinshasa and Brazzaville dance band music: Cuban-based rhythms, sweet vocal harmonies and intricate electric guitars, ending in a fast sebene.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1990
+}
+},
+{
+"pair": 985,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "LS",
+"place_name": "Lesotho",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+}
+},
+{
+"pair": 986,
+"genre": "techno",
+"genre_name": "Techno",
+"genre_home": "United States",
+"genre_years": [
+1985,
+null
+],
+"sound": "Futurist machine music from Detroit: repetitive, synthetic, hypnotic.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 2005
+}
+},
+{
+"pair": 987,
+"genre": "thrash",
+"genre_name": "Thrash and extreme metal",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Metal played at punk speed: tight palm-muted riffs, fast drums and aggressive vocals.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1994
+}
+},
+{
+"pair": 988,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+}
+},
+{
+"pair": 989,
+"genre": "tilawa",
+"genre_name": "Qur'anic recitation (tilawa) and the call to prayer",
+"genre_home": "Saudi Arabia",
+"genre_years": [
+610,
+null
+],
+"sound": "Unaccompanied melodic recitation of the Qur'an under the rules of tajwid, from the slow, ornate mujawwad style to the plainer murattal; the adhan calls the faithful to prayer.",
+"place": "SN",
+"place_name": "Senegal",
+"record": {
+"kind": "peak",
+"from": 700,
+"to": 2026
+}
+},
+{
+"pair": 990,
+"genre": "afroperuvianmusic",
+"genre_name": "Afro-Peruvian music (festejo, landó)",
+"genre_home": "Peru",
+"genre_years": [
+1956,
+null
+],
+"sound": null,
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 1995,
+"to": null
+}
+},
+{
+"pair": 991,
+"genre": "dansband",
+"genre_name": "Dansband (Swedish dance-band music)",
+"genre_home": "Sweden",
+"genre_years": [
+1965,
+null
+],
+"sound": "Swedish couples-dance music: a tight band of guitar, keyboards and sax playing schlager melodies over foxtrot, bugg and waltz beats, for dance halls and folkparks.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1995
+}
+},
+{
+"pair": 992,
+"genre": "andean",
+"genre_name": "Andean music (huayno, panpipes)",
+"genre_home": "Peru",
+"genre_years": [
+500,
+null
+],
+"sound": "Highland song and dance from Peru and Bolivia: panpipes and quena flutes over charango and bombo drum, often in a lilting huayno rhythm.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1985
+}
+},
+{
+"pair": 993,
+"genre": "mexcumbia",
+"genre_name": "Mexican cumbia and sonidera",
+"genre_home": "Mexico",
+"genre_years": [
+1960,
+null
+],
+"sound": "Cumbia as Mexico made it: keyboard, accordion or guacharaca over a steady, rolling groove, spread by sonidero sound systems.",
+"place": "SV",
+"place_name": "El Salvador",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 2005
+}
+},
+{
+"pair": 994,
+"genre": "bebop",
+"genre_name": "Bebop",
+"genre_home": "United States",
+"genre_years": [
+1944,
+1955
+],
+"sound": "Fast small-group jazz for listening: unison horn themes, complex chord changes and long, rapid improvised lines.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1955
+}
+},
+{
+"pair": 995,
+"genre": "twotone",
+"genre_name": "2 Tone ska revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1984
+],
+"sound": "British bands fusing Jamaican ska with punk energy and social commentary.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "later",
+"from": 1990,
+"to": null
+}
+},
+{
+"pair": 996,
+"genre": "tilawa",
+"genre_name": "Qur'anic recitation (tilawa) and the call to prayer",
+"genre_home": "Saudi Arabia",
+"genre_years": [
+610,
+null
+],
+"sound": "Unaccompanied melodic recitation of the Qur'an under the rules of tajwid, from the slow, ornate mujawwad style to the plainer murattal; the adhan calls the faithful to prayer.",
+"place": "JO",
+"place_name": "Jordan",
+"record": {
+"kind": "peak",
+"from": 700,
+"to": 2026
+}
+},
+{
+"pair": 997,
+"genre": "twotone",
+"genre_name": "2 Tone ska revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1984
+],
+"sound": "British bands fusing Jamaican ska with punk energy and social commentary.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "later",
+"from": 1988,
+"to": null
+}
+},
+{
+"pair": 998,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+}
+},
+{
+"pair": 999,
+"genre": "krautrock",
+"genre_name": "Krautrock",
+"genre_home": "Germany",
+"genre_years": [
+1968,
+1978
+],
+"sound": "West German experimental rock built on long repetitive grooves, often with electronics and tape treatment instead of blues soloing.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1977
+}
+},
+{
+"pair": 1000,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012
+}
+}
+]
+}

@@ -1,0 +1,2454 @@
+{
+"items": [
+{
+"pair": 2089,
+"genre": "afgospel",
+"genre_name": "Southern African gospel",
+"genre_home": "South Africa",
+"genre_years": [
+1960,
+null
+],
+"sound": "Choir-driven praise music of South Africa and its neighbours: mission-hymn harmony in Zulu, Xhosa and Sotho, fired up with American gospel vocals, keyboards and a live band.",
+"place": "BW",
+"place_name": "Botswana",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Botswana has local gospel choirs and artists in the Southern African style, though I cannot name them."
+}
+},
+{
+"pair": 1620,
+"genre": "afgospel",
+"genre_name": "Southern African gospel",
+"genre_home": "South Africa",
+"genre_years": [
+1960,
+null
+],
+"sound": "Choir-driven praise music of South Africa and its neighbours: mission-hymn harmony in Zulu, Xhosa and Sotho, fired up with American gospel vocals, keyboards and a live band.",
+"place": "MW",
+"place_name": "Malawi",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Malawian gospel choirs sing in Chichewa in the same choir-and-band style, such as Ndirande Anglican Voices."
+}
+},
+{
+"pair": 1469,
+"genre": "afrikaanspop",
+"genre_name": "Afrikaans pop",
+"genre_home": "South Africa",
+"genre_years": [
+1930,
+null
+],
+"sound": null,
+"place": "NA",
+"place_name": "Namibia",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Namibia has a large Afrikaans-speaking community and local Afrikaans pop singers, but I cannot name them with certainty."
+}
+},
+{
+"pair": 2324,
+"genre": "afrobeat",
+"genre_name": "Afrobeat",
+"genre_home": "Nigeria",
+"genre_years": [
+1970,
+null
+],
+"sound": "Long Lagos funk-jazz jams: interlocking guitars, a big horn section, and a steady drum groove under political chant and call and response.",
+"place": "CM",
+"place_name": "Cameroon",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cameroonian music of the period was mostly makossa and I do not know of local afrobeat acts."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of specific Cameroonian afrobeat acts and cannot rule out a local scene."
+}
+},
+{
+"pair": 3027,
+"genre": "afrobeat",
+"genre_name": "Afrobeat",
+"genre_home": "Nigeria",
+"genre_years": [
+1970,
+null
+],
+"sound": "Long Lagos funk-jazz jams: interlocking guitars, a big horn section, and a steady drum groove under political chant and call and response.",
+"place": "TG",
+"place_name": "Togo",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Togolese bands to say whether they played Afrobeat."
+}
+},
+{
+"pair": 2156,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "later",
+"from": 2019,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Toronto's Nigerian-Canadian community has an Afrobeats scene, but I am not sure of named acts."
+}
+},
+{
+"pair": 2530,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "CI",
+"place_name": "Côte d'Ivoire",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ivorian pop is mostly coupé-décalé and zouglou, and I cannot say local acts made Afrobeats as described."
+}
+},
+{
+"pair": 2664,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "IN",
+"place_name": "India",
+"record": {
+"kind": "later",
+"from": 2022,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know whether India-based acts made Afrobeats rather than just borrowing from it."
+}
+},
+{
+"pair": 391,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "JM",
+"place_name": "Jamaica",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Jamaican artists have collaborated with Afrobeats stars, but I cannot name Jamaican acts who made Afrobeats itself."
+}
+},
+{
+"pair": 2018,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "LR",
+"place_name": "Liberia",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Liberian artists such as Takun J have recorded Afrobeats-influenced pop, though they work chiefly in Liberian hip-co."
+}
+},
+{
+"pair": 2478,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Dutch Ghanaian and Nigerian communities have produced Afrobeats acts, but I cannot name any with certainty."
+}
+},
+{
+"pair": 621,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "SL",
+"place_name": "Sierra Leone",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Sierra Leonean pop acts such as Emerson Bockarie have used afrobeats production, but I do not know the scene well enough to say."
+}
+},
+{
+"pair": 2485,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 2019,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "US-based Nigerian and Ghanaian artists have released Afrobeats, but I cannot name specific acts with certainty."
+}
+},
+{
+"pair": 2580,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "South African acts have been influenced by Afrobeats, but I cannot name any who made it."
+}
+},
+{
+"pair": 2241,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "ZM",
+"place_name": "Zambia",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Afrobeats was popular in Zambia but I cannot say whether local acts made it as opposed to Zambian pop and hip hop."
+}
+},
+{
+"pair": 2684,
+"genre": "afrohouse",
+"genre_name": "Afro house",
+"genre_home": "South Africa",
+"genre_years": [
+1994,
+null
+],
+"sound": null,
+"place": "BW",
+"place_name": "Botswana",
+"record": {
+"kind": "peak",
+"from": 2008,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Botswana's house scene to name Afro house acts."
+}
+},
+{
+"pair": 2544,
+"genre": "afrohouse",
+"genre_name": "Afro house",
+"genre_home": "South Africa",
+"genre_years": [
+1994,
+null
+],
+"sound": null,
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "later",
+"from": 2018,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Afro house is played in German clubs, but I cannot name German acts making it."
+}
+},
+{
+"pair": 1081,
+"genre": "afrohouse",
+"genre_name": "Afro house",
+"genre_home": "South Africa",
+"genre_years": [
+1994,
+null
+],
+"sound": null,
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "later",
+"from": 2015,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot confirm British acts who made Afro house as opposed to playing it."
+}
+},
+{
+"pair": 825,
+"genre": "afrohouse",
+"genre_name": "Afro house",
+"genre_home": "South Africa",
+"genre_years": [
+1994,
+null
+],
+"sound": null,
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "later",
+"from": 2010,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Lisbon's Afro-Portuguese producers have made Afro house, but I cannot name acts with certainty."
+}
+},
+{
+"pair": 990,
+"genre": "afroperuvianmusic",
+"genre_name": "Afro-Peruvian music (festejo, landó)",
+"genre_home": "Peru",
+"genre_years": [
+1956,
+null
+],
+"sound": null,
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 1995,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Peruvian communities in the US may have Afro-Peruvian performers but I cannot name any."
+}
+},
+{
+"pair": 2033,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Australian pop acts have used sparse beats and whispered vocals but I cannot say a local scene made this style."
+}
+},
+{
+"pair": 758,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgian pop acts exist, but I cannot name any making this minimal whispered style."
+}
+},
+{
+"pair": 1341,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Canadian acts such as Tei Shi and the early Weeknd made sparse, dark pop, though I cannot be sure they fit the whispered style."
+}
+},
+{
+"pair": 1094,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German pop includes sparse alt-pop acts but I cannot name any I am sure fit."
+}
+},
+{
+"pair": 1834,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Danish pop acts such as MØ exist, but I cannot name ones making minimal alt-pop."
+}
+},
+{
+"pair": 2063,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know Finnish acts making minimal, whispered alt-pop in this style."
+}
+},
+{
+"pair": 880,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot say which French acts made this minimal whispered pop."
+}
+},
+{
+"pair": 3157,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "UK acts such as FKA twigs touch this sparse, whispered pop, but I cannot say the style is theirs as described."
+}
+},
+{
+"pair": 484,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ireland has many pop acts but I cannot name one making this minimal, whispered style with confidence."
+}
+},
+{
+"pair": 1235,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Mexican acts playing minimal alt-pop."
+}
+},
+{
+"pair": 1267,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dutch acts like Sevdaliza touch on dark minimal pop, but I cannot say three made this style."
+}
+},
+{
+"pair": 753,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Norwegian pop is plentiful but I cannot say which acts made this sparse, whispered style."
+}
+},
+{
+"pair": 1232,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Filipino acts playing minimal alt-pop in the style described."
+}
+},
+{
+"pair": 1046,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Polish acts making minimal alt-pop as described."
+}
+},
+{
+"pair": 2367,
+"genre": "altrnb",
+"genre_name": "Alternative R&B",
+"genre_home": "Canada",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Dark, hazy, confessional R&B with reverb, sparse beats and indie or electronic samples.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know Belgian acts clearly in alternative R&B."
+}
+},
+{
+"pair": 2211,
+"genre": "altrnb",
+"genre_name": "Alternative R&B",
+"genre_home": "Canada",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Dark, hazy, confessional R&B with reverb, sparse beats and indie or electronic samples.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I know of German R&B acts but cannot say whether three or more made the hazy alternative R&B style."
+}
+},
+{
+"pair": 186,
+"genre": "altrnb",
+"genre_name": "Alternative R&B",
+"genre_home": "Canada",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Dark, hazy, confessional R&B with reverb, sparse beats and indie or electronic samples.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Danish singer and producer Soleima makes hazy, electronic R&B, but I am not sure of a wider scene."
+}
+},
+{
+"pair": 671,
+"genre": "altrnb",
+"genre_name": "Alternative R&B",
+"genre_home": "Canada",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Dark, hazy, confessional R&B with reverb, sparse beats and indie or electronic samples.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "France has R&B and electronic acts in this period but I cannot say any made alternative R&B in this sense."
+}
+},
+{
+"pair": 2993,
+"genre": "altrnb",
+"genre_name": "Alternative R&B",
+"genre_home": "Canada",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Dark, hazy, confessional R&B with reverb, sparse beats and indie or electronic samples.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Irish acts worked in R&B and hip hop, but I cannot name any who made alternative R&B as described."
+}
+},
+{
+"pair": 290,
+"genre": "altrnb",
+"genre_name": "Alternative R&B",
+"genre_home": "Canada",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Dark, hazy, confessional R&B with reverb, sparse beats and indie or electronic samples.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Norwegian acts making alternative R&B in these years."
+}
+},
+{
+"pair": 1131,
+"genre": "altrnb",
+"genre_name": "Alternative R&B",
+"genre_home": "Canada",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Dark, hazy, confessional R&B with reverb, sparse beats and indie or electronic samples.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Filipino R&B acts exist but I cannot confirm any made this dark, hazy style."
+}
+},
+{
+"pair": 131,
+"genre": "altrnb",
+"genre_name": "Alternative R&B",
+"genre_home": "Canada",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Dark, hazy, confessional R&B with reverb, sparse beats and indie or electronic samples.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swedish R&B and soul acts exist but I cannot name ones clearly in the alternative R&B style."
+}
+},
+{
+"pair": 2247,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "London-based DJs and producers have a UK amapiano scene, but I cannot name acts with confidence."
+}
+},
+{
+"pair": 165,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "KE",
+"place_name": "Kenya",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "I am fairly sure Nairobi producers and artists have made amapiano since 2020, but I cannot name them with confidence."
+}
+},
+{
+"pair": 985,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "LS",
+"place_name": "Lesotho",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Lesotho likely has amapiano producers but I cannot name any."
+}
+},
+{
+"pair": 311,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "MW",
+"place_name": "Malawi",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Amapiano spread across Africa, but I do not know of Malawian producers I could name."
+}
+},
+{
+"pair": 3140,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "NA",
+"place_name": "Namibia",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Namibian DJs and producers have made amapiano, though I cannot name them confidently."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Namibian DJs and producers have made amapiano since about 2019, but I cannot name specific acts with confidence."
+}
+},
+{
+"pair": 1467,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "SZ",
+"place_name": "Eswatini",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Amapiano is likely made by DJs in Eswatini but I know of no named acts."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Eswatini is next to South Africa and likely has amapiano producers, but I cannot name any."
+}
+},
+{
+"pair": 1265,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "TZ",
+"place_name": "Tanzania",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Tanzanian producers and artists such as Diamond Platnumz's circle have made amapiano-style tracks."
+}
+},
+{
+"pair": 1366,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "UG",
+"place_name": "Uganda",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Some Ugandan producers may make amapiano but none can be named with confidence."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ugandan artists have released amapiano-style tracks but I cannot name them with confidence."
+}
+},
+{
+"pair": 1916,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Amapiano reached American DJs and diaspora scenes but I cannot name local producers with confidence."
+}
+},
+{
+"pair": 1231,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "ZM",
+"place_name": "Zambia",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Zambian producers have made amapiano since about 2020 but I cannot name acts firmly."
+}
+},
+{
+"pair": 1495,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "ZW",
+"place_name": "Zimbabwe",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Zimbabwean DJs and producers make amapiano, though I cannot name acts with certainty."
+}
+},
+{
+"pair": 2635,
+"genre": "amazighbands",
+"genre_name": "Amazigh band music (tazenzart and tagroupit)",
+"genre_home": "Morocco",
+"genre_years": [
+1972,
+null
+],
+"sound": "Amazigh band music of Morocco's Sous: young bands, from Ousmane and Izenzaren in the 1970s, set written Tashelhit poetry and reworked rways poems to banjo, guitar, violin and hand drums, the band answering the lead singer in chorus. Its styles are named tazenzart, after Izenzaren, and tagroupit or tiroubba, the banjo-and-electric-guitar wedding bands such as Archach and Oudaden that followed; fusion bands since the 2000s add rock and ribab.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "later",
+"from": 1977,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Amazigh communities live in France, but I cannot name bands in this style."
+}
+},
+{
+"pair": 2811,
+"genre": "ambient",
+"genre_name": "Ambient",
+"genre_home": "United Kingdom",
+"genre_years": [
+1975,
+null
+],
+"sound": "Slow, quiet, textural music without beat or drama, designed to be heard in the background or listened to closely.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Sweden surely had ambient musicians but I cannot name acts I am confident of."
+}
+},
+{
+"pair": 2195,
+"genre": "anatolianpsych",
+"genre_name": "Anatolian psych rock",
+"genre_home": "Turkey",
+"genre_years": [
+1968,
+1980
+],
+"sound": "Turkish folk songs and their modes played by electric rock bands, with fuzz guitar, organ and bağlama.",
+"place": "CY",
+"place_name": "Cyprus",
+"record": {
+"kind": "peak",
+"from": 1968,
+"to": 1977
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Turkish Cypriot rock bands may have played it, but I cannot name any."
+}
+},
+{
+"pair": 2622,
+"genre": "anatolianpsych",
+"genre_name": "Anatolian psych rock",
+"genre_home": "Turkey",
+"genre_years": [
+1968,
+1980
+],
+"sound": "Turkish folk songs and their modes played by electric rock bands, with fuzz guitar, organ and bağlama.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1968,
+"to": 1977
+},
+"why_settled": "second opinion differs or is low",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Hamburg-based Derya Yıldırım & Grup Şimşek play Anatolian psych as a revival."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Turkish musicians lived in Germany in these years but I cannot name a band playing Anatolian psych there before 1980."
+}
+},
+{
+"pair": 249,
+"genre": "anatolianpsych",
+"genre_name": "Anatolian psych rock",
+"genre_home": "Turkey",
+"genre_years": [
+1968,
+1980
+],
+"sound": "Turkish folk songs and their modes played by electric rock bands, with fuzz guitar, organ and bağlama.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "later",
+"from": 2018,
+"to": null
+},
+"why_settled": "second opinion differs or is low",
+"first": {
+"made": "yes",
+"confidence": "high",
+"reason": "Amsterdam band Altın Gün plays Turkish folk songs on electric rock instruments."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Amsterdam band Altın Gün, formed in 2016, is a revival of Anatolian psych, but I am unsure it meets the three-act or chart bar."
+}
+},
+{
+"pair": 927,
+"genre": "anison",
+"genre_name": "Anime song (anison)",
+"genre_home": "Japan",
+"genre_years": [
+1963,
+null
+],
+"sound": "Theme songs for Japanese animation: from shouted robot-hero marches and children's choirs to high-drama rock and J-pop openings built to hook in ninety seconds.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "later",
+"from": 1995,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Brazilian singers recorded Portuguese anime openings and a local fan scene performed anison, but I cannot name acts firmly."
+}
+},
+{
+"pair": 1817,
+"genre": "anison",
+"genre_name": "Anime song (anison)",
+"genre_home": "Japan",
+"genre_years": [
+1963,
+null
+],
+"sound": "Theme songs for Japanese animation: from shouted robot-hero marches and children's choirs to high-drama rock and J-pop openings built to hook in ninety seconds.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French singers recorded French-language anime themes, but whether this counts as anison is unclear."
+}
+},
+{
+"pair": 1648,
+"genre": "anison",
+"genre_name": "Anime song (anison)",
+"genre_home": "Japan",
+"genre_years": [
+1963,
+null
+],
+"sound": "Theme songs for Japanese animation: from shouted robot-hero marches and children's choirs to high-drama rock and J-pop openings built to hook in ninety seconds.",
+"place": "HK",
+"place_name": "Hong Kong",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Hong Kong singers recorded Cantonese theme songs for imported anime on local television, though I cannot name them with certainty."
+}
+},
+{
+"pair": 374,
+"genre": "anison",
+"genre_name": "Anime song (anison)",
+"genre_home": "Japan",
+"genre_years": [
+1963,
+null
+],
+"sound": "Theme songs for Japanese animation: from shouted robot-hero marches and children's choirs to high-drama rock and J-pop openings built to hook in ninety seconds.",
+"place": "KR",
+"place_name": "South Korea",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Korean animation had its own theme songs and Korean singers covered Japanese anime themes, but I cannot say that this is anison as described."
+}
+},
+{
+"pair": 2048,
+"genre": "anison",
+"genre_name": "Anime song (anison)",
+"genre_home": "Japan",
+"genre_years": [
+1963,
+null
+],
+"sound": "Theme songs for Japanese animation: from shouted robot-hero marches and children's choirs to high-drama rock and J-pop openings built to hook in ninety seconds.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "later",
+"from": 1995,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Mexican acts such as Make Up recorded Spanish-language anime theme songs, though these are dubbed versions of Japanese originals."
+}
+},
+{
+"pair": 1544,
+"genre": "anison",
+"genre_name": "Anime song (anison)",
+"genre_home": "Japan",
+"genre_years": [
+1963,
+null
+],
+"sound": "Theme songs for Japanese animation: from shouted robot-hero marches and children's choirs to high-drama rock and J-pop openings built to hook in ninety seconds.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Filipino acts recorded versions of anime themes, but I cannot name them with confidence."
+}
+},
+{
+"pair": 1028,
+"genre": "anison",
+"genre_name": "Anime song (anison)",
+"genre_home": "Japan",
+"genre_years": [
+1963,
+null
+],
+"sound": "Theme songs for Japanese animation: from shouted robot-hero marches and children's choirs to high-drama rock and J-pop openings built to hook in ninety seconds.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 2000,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name American acts known for anime theme songs in this style."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "US fans and English dubs used anime songs, but I cannot name US acts making them as the genre is described."
+}
+},
+{
+"pair": 1039,
+"genre": "arabclass",
+"genre_name": "Arabic classical (maqam)",
+"genre_home": "Iraq",
+"genre_years": [
+750,
+1870
+],
+"sound": "Arab art music in maqam: oud, qanun and ney improvising and playing composed suites in modes with quarter-tones.",
+"place": "IR",
+"place_name": "Iran",
+"record": {
+"kind": "peak",
+"from": 790,
+"to": 1050
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Arab communities in Khuzestan may have used maqam, but I cannot confirm this."
+}
+},
+{
+"pair": 853,
+"genre": "arabelec",
+"genre_name": "Arabic and Anatolian electronic",
+"genre_home": "France",
+"genre_years": [
+2010,
+null
+],
+"sound": "Electronic dance music using Arabic and Turkish vocals, scales and instruments, often made for global clubs.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgium has large Turkish and Moroccan communities, but I cannot name local acts making this style."
+}
+},
+{
+"pair": 982,
+"genre": "arabelec",
+"genre_name": "Arabic and Anatolian electronic",
+"genre_home": "France",
+"genre_years": [
+2010,
+null
+],
+"sound": "Electronic dance music using Arabic and Turkish vocals, scales and instruments, often made for global clubs.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Turkish and Arab communities in Switzerland may have electronic acts but I cannot name any."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Turkish and Arab communities in Switzerland exist, but I cannot name local electronic acts in this style."
+}
+},
+{
+"pair": 1305,
+"genre": "arabelec",
+"genre_name": "Arabic and Anatolian electronic",
+"genre_home": "France",
+"genre_years": [
+2010,
+null
+],
+"sound": "Electronic dance music using Arabic and Turkish vocals, scales and instruments, often made for global clubs.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Turkish and Arab communities in Germany have a club scene that mixed Arabic and Turkish vocals with electronic dance music, though I cannot name acts."
+}
+},
+{
+"pair": 2083,
+"genre": "arabelec",
+"genre_name": "Arabic and Anatolian electronic",
+"genre_home": "France",
+"genre_years": [
+2010,
+null
+],
+"sound": "Electronic dance music using Arabic and Turkish vocals, scales and instruments, often made for global clubs.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "British-Arab and Turkish producers surely exist, but I cannot name acts with confidence."
+}
+},
+{
+"pair": 1282,
+"genre": "arabelec",
+"genre_name": "Arabic and Anatolian electronic",
+"genre_home": "France",
+"genre_years": [
+2010,
+null
+],
+"sound": "Electronic dance music using Arabic and Turkish vocals, scales and instruments, often made for global clubs.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dutch Turkish and Moroccan communities likely made some, but I cannot name acts."
+}
+},
+{
+"pair": 722,
+"genre": "arabesk",
+"genre_name": "Arabesk",
+"genre_home": "Turkey",
+"genre_years": [
+1968,
+1995
+],
+"sound": "Turkish urban laments: a sobbing voice with a large string section, bağlama and darbuka, mixing Turkish folk, Arabic film song and pop.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Turkish communities in Austria had Turkish musicians, but I cannot name arabesk acts based there."
+}
+},
+{
+"pair": 97,
+"genre": "arabesk",
+"genre_name": "Arabesk",
+"genre_home": "Turkey",
+"genre_years": [
+1968,
+1995
+],
+"sound": "Turkish urban laments: a sobbing voice with a large string section, bağlama and darbuka, mixing Turkish folk, Arabic film song and pop.",
+"place": "AZ",
+"place_name": "Azerbaijan",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Turkish arabesk was widely heard in Azerbaijan, but I do not know of local acts playing it."
+}
+},
+{
+"pair": 553,
+"genre": "arabesk",
+"genre_name": "Arabesk",
+"genre_home": "Turkey",
+"genre_years": [
+1968,
+1995
+],
+"sound": "Turkish urban laments: a sobbing voice with a large string section, bağlama and darbuka, mixing Turkish folk, Arabic film song and pop.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Turkish musicians lived in Belgium, but I do not know of arabesk acts based there."
+}
+},
+{
+"pair": 69,
+"genre": "arabesk",
+"genre_name": "Arabesk",
+"genre_home": "Turkey",
+"genre_years": [
+1968,
+1995
+],
+"sound": "Turkish urban laments: a sobbing voice with a large string section, bağlama and darbuka, mixing Turkish folk, Arabic film song and pop.",
+"place": "CY",
+"place_name": "Cyprus",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Arabesk was popular among Turkish Cypriots, but I cannot confirm local acts."
+}
+},
+{
+"pair": 699,
+"genre": "arabesk",
+"genre_name": "Arabesk",
+"genre_home": "Turkey",
+"genre_years": [
+1968,
+1995
+],
+"sound": "Turkish urban laments: a sobbing voice with a large string section, bağlama and darbuka, mixing Turkish folk, Arabic film song and pop.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Turkish communities in the Netherlands held arabesk audiences but I cannot name local acts."
+}
+},
+{
+"pair": 1429,
+"genre": "arabpop",
+"genre_name": "Modern Arabic pop (al-jeel)",
+"genre_home": "Egypt",
+"genre_years": [
+1985,
+null
+],
+"sound": "Arabic pop of the 1980s on: short songs, dance rhythms and Western production around Arabic melody.",
+"place": "BH",
+"place_name": "Bahrain",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Bahraini singers worked in Gulf and Arabic pop from the 1980s, though I cannot name them with confidence."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Bahraini pop singers such as Khalid Al Sheikh recorded Arabic pop, though I am unsure of the details."
+}
+},
+{
+"pair": 2513,
+"genre": "arabpop",
+"genre_name": "Modern Arabic pop (al-jeel)",
+"genre_home": "Egypt",
+"genre_years": [
+1985,
+null
+],
+"sound": "Arabic pop of the 1980s on: short songs, dance rhythms and Western production around Arabic melody.",
+"place": "DZ",
+"place_name": "Algeria",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Algerian pop-raï singers such as Khaled and Cheb Mami made dance-rhythm pop with Western production."
+}
+},
+{
+"pair": 2421,
+"genre": "arabpop",
+"genre_name": "Modern Arabic pop (al-jeel)",
+"genre_home": "Egypt",
+"genre_years": [
+1985,
+null
+],
+"sound": "Arabic pop of the 1980s on: short songs, dance rhythms and Western production around Arabic melody.",
+"place": "QA",
+"place_name": "Qatar",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Qatari singers such as Fahad Al Kubaisi recorded Gulf pop of this type, though I am less sure of the production style."
+}
+},
+{
+"pair": 1173,
+"genre": "arabpop",
+"genre_name": "Modern Arabic pop (al-jeel)",
+"genre_home": "Egypt",
+"genre_years": [
+1985,
+null
+],
+"sound": "Arabic pop of the 1980s on: short songs, dance rhythms and Western production around Arabic melody.",
+"place": "SD",
+"place_name": "Sudan",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Sudan has its own popular song traditions, but I cannot say whether local acts made al-jeel-style Arabic pop."
+}
+},
+{
+"pair": 1863,
+"genre": "arabpop",
+"genre_name": "Modern Arabic pop (al-jeel)",
+"genre_home": "Egypt",
+"genre_years": [
+1985,
+null
+],
+"sound": "Arabic pop of the 1980s on: short songs, dance rhythms and Western production around Arabic melody.",
+"place": "YE",
+"place_name": "Yemen",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Yemeni pop existed but I do not know enough to say local acts made al-jeel style pop."
+}
+},
+{
+"pair": 2591,
+"genre": "argentinecumbia",
+"genre_name": "Argentine cumbia",
+"genre_home": "Argentina",
+"genre_years": [
+1955,
+null
+],
+"sound": "Cumbia as Argentina's dance halls remade it: keyboards or accordion, a chugging güiro beat and openly romantic singing, the sound of the bailanta.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "later",
+"from": 2000,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Latin American communities in Spain play cumbia, but I cannot name acts in the bailanta style."
+}
+},
+{
+"pair": 2114,
+"genre": "argentinecumbia",
+"genre_name": "Argentine cumbia",
+"genre_home": "Argentina",
+"genre_years": [
+1955,
+null
+],
+"sound": "Cumbia as Argentina's dance halls remade it: keyboards or accordion, a chugging güiro beat and openly romantic singing, the sound of the bailanta.",
+"place": "PY",
+"place_name": "Paraguay",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Paraguay had cumbia and bailanta-style dance bands, but I cannot confirm they made the Argentine style."
+}
+},
+{
+"pair": 1554,
+"genre": "argentinecumbia",
+"genre_name": "Argentine cumbia",
+"genre_home": "Argentina",
+"genre_years": [
+1955,
+null
+],
+"sound": "Cumbia as Argentina's dance halls remade it: keyboards or accordion, a chugging güiro beat and openly romantic singing, the sound of the bailanta.",
+"place": "UY",
+"place_name": "Uruguay",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2005
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Uruguayan bailanta-style cumbia groups such as Karibe con K recorded and charted at home."
+}
+},
+{
+"pair": 25,
+"genre": "argfolk",
+"genre_name": "Argentine folklore (zamba, chacarera)",
+"genre_home": "Argentina",
+"genre_years": [
+1850,
+null
+],
+"sound": "Argentine rural song forms such as zamba and chacarera: guitar and bombo legüero behind a sung melody, slow and elegiac or brisk and stamping.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Tarija in southern Bolivia shares chaqueno traditions with northern Argentina, including zamba and chacarera, though I cannot name acts."
+}
+},
+{
+"pair": 558,
+"genre": "argfolk",
+"genre_name": "Argentine folklore (zamba, chacarera)",
+"genre_home": "Argentina",
+"genre_years": [
+1850,
+null
+],
+"sound": "Argentine rural song forms such as zamba and chacarera: guitar and bombo legüero behind a sung melody, slow and elegiac or brisk and stamping.",
+"place": "PY",
+"place_name": "Paraguay",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Paraguay has its own guarania and polka, and I do not know whether local acts made zamba or chacarera."
+}
+},
+{
+"pair": 1921,
+"genre": "asianunder",
+"genre_name": "Asian Underground",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2005
+],
+"sound": "British South Asian electronic music mixing drum and bass, dub and breakbeats with tabla, sitar and Indian vocals.",
+"place": "IN",
+"place_name": "India",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2003
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Indian groups such as Midival Punditz mixed electronic beats with tabla and Indian vocals around 2000."
+}
+},
+{
+"pair": 1092,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bachata is popular in Chile but I cannot name Chilean acts making it."
+}
+},
+{
+"pair": 207,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bachata is popular in Colombia but I cannot say that Colombian acts recorded it."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bachata is popular in Colombia, but I cannot name Colombian acts that played Dominican-style guitar bachata."
+}
+},
+{
+"pair": 2670,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "CR",
+"place_name": "Costa Rica",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bachata is popular in Costa Rica, but I do not know of Costa Rican acts who made it."
+}
+},
+{
+"pair": 732,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "EC",
+"place_name": "Ecuador",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bachata is popular in Ecuador but I cannot name Ecuadorian bachata acts."
+}
+},
+{
+"pair": 1991,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Spain has a large Dominican community and a bachata scene but I cannot name local acts."
+}
+},
+{
+"pair": 240,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "GT",
+"place_name": "Guatemala",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bachata is popular in Guatemala but I cannot say local acts recorded it."
+}
+},
+{
+"pair": 2786,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bachata is played in Honduras but I cannot name Honduran acts that made it."
+}
+},
+{
+"pair": 1233,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mexican artists have recorded bachata but I cannot name acts I am sure of."
+}
+},
+{
+"pair": 245,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "PA",
+"place_name": "Panama",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bachata is popular in Panama but I cannot say local acts recorded it."
+}
+},
+{
+"pair": 2515,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "PE",
+"place_name": "Peru",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bachata is heard in Peru, but I cannot name Peruvian acts playing it."
+}
+},
+{
+"pair": 2753,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "PR",
+"place_name": "Puerto Rico",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bachata is popular in Puerto Rico through the Dominican community, but I cannot name local acts recording it."
+}
+},
+{
+"pair": 2737,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "SV",
+"place_name": "El Salvador",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot confirm Salvadoran bachata acts."
+}
+},
+{
+"pair": 2951,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bachata was popular in Venezuela from the 1990s, but I cannot name Venezuelan acts who recorded it."
+}
+}
+]
+}

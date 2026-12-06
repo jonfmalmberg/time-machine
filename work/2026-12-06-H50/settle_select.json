@@ -1,0 +1,26 @@
+{
+ "mixed_genres": [
+  "argentinecumbia",
+  "bhangra",
+  "britbeat",
+  "canzone",
+  "chicagoblues",
+  "iranpop",
+  "krautrock",
+  "neuedeutschewelle",
+  "nordicjazz",
+  "nuevatrova",
+  "popsa",
+  "russianrock",
+  "soulpop",
+  "tarab",
+  "tinpan",
+  "turkpop",
+  "venezuelansalsa"
+ ],
+ "counts": {
+  "low": 1420,
+  "second opinion differs or is low": 18,
+  "name rule applied unevenly across this genre": 26
+ }
+}

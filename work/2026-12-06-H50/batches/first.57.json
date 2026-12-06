@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "mariachi",
+  "place": "PA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Panama's mariachi scene to say whether local ensembles recorded it."
+ },
+ {
+  "genre": "renaiss",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Orlande de Lassus at Munich, Hans Leo Hassler and Ludwig Senfl composed and performed Renaissance polyphony at German courts and churches."
+ },
+ {
+  "genre": "kankyo",
+  "place": "US",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "American ambient artists were influenced by it and reissues came later, but no US acts made kankyo ongaku itself in its own years."
+ },
+ {
+  "genre": "iberianpop",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Spanish settlers and mestizo musicians in colonial Peru played vihuela and guitar and sang romances and coplas."
+ },
+ {
+  "genre": "tarab",
+  "place": "PS",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Palestinian musicians such as oud player Rawhi al-Khammash and the Palestine Broadcasting Service's Arab orchestra in Jerusalem performed tarab-style song."
+ },
+ {
+  "genre": "fusion",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch groups such as Association P.C. and Jasper van 't Hof's Pork Pie played jazz fusion in the 1970s."
+ },
+ {
+  "genre": "deephouse",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italy had a large house scene but I cannot say which local acts made deep house itself in 1985-95."
+ },
+ {
+  "genre": "jazz",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian dance bands such as Frank Coughlan's and Jim Davidson's played and recorded early jazz in the 1920s."
+ },
+ {
+  "genre": "electropop",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Empire of the Sun and Havana Brown made synth-driven electropop in 2008-2012."
+ },
+ {
+  "genre": "dancepop",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canadian acts such as Nelly Furtado, Carly Rae Jepsen, Justin Bieber and early Alanis Morissette made dance-pop."
+ },
+ {
+  "genre": "ambient",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sweden surely had ambient musicians but I cannot name acts I am confident of."
+ },
+ {
+  "genre": "edmtrap",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German producers likely made festival trap, but I cannot name any I am sure of."
+ },
+ {
+  "genre": "edmpop",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Danish DJ Kato had festival-style pop tracks with vocalists in the early 2010s."
+ },
+ {
+  "genre": "musichall",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian composers such as Calixa Lavallee and Oscar Telgmann wrote operettas, and music-hall and vaudeville theatres hosted local performers."
+ },
+ {
+  "genre": "klezmer",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Jewish klezmorim played at weddings in Warsaw, Krakow and the shtetls of Poland, and the revival band Kroke followed."
+ },
+ {
+  "genre": "pagode",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazilian communities in Portugal likely play pagode, but I cannot name local acts."
+ },
+ {
+  "genre": "britbeat",
+  "place": "IL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Israeli beat bands such as the Churchills were influenced by British groups but were not called British beat."
+ },
+ {
+  "genre": "dubstep",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ireland had a dubstep club scene but I cannot name Irish producers I am sure of."
+ },
+ {
+  "genre": "filmi",
+  "place": "TZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Hindi film songs were heard widely in Tanzania and covered in taarab, but Tanzanian acts did not make Hindi film music."
+ },
+ {
+  "genre": "soulpop",
+  "place": "BR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Brazilian acts did not make British retro soul-pop; it was heard through British imports."
+ },
+ {
+  "genre": "soca",
+  "place": "LC",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Saint Lucian soca artists such as Teddyson John and Ricky T record for Carnival."
+ },
+ {
+  "genre": "reggae",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British reggae acts such as Steel Pulse, Aswad, Matumbi and dub poet Linton Kwesi Johnson recorded in the UK."
+ },
+ {
+  "genre": "poprap",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Polish rap acts like Sokol with Marysia Starosta and Pezet made radio rap with sung hooks in the 2000s."
+ },
+ {
+  "genre": "grunge",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Philippine bands such as Wolfgang and Greyhoundz played grunge and alternative rock in the 1990s."
+ },
+ {
+  "genre": "jungle",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ireland had a drum and bass scene but I cannot name Irish acts I am sure of."
+ },
+ {
+  "genre": "filmscore",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French film composers such as Maurice Jaubert, Georges Auric, Georges Delerue and Michel Legrand wrote orchestral scores."
+ },
+ {
+  "genre": "synthpop",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Norwegian acts a-ha and Fra Lippo Lippi made synth-pop in the 1980s."
+ },
+ {
+  "genre": "salsa",
+  "place": "CR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Costa Rica has a salsa scene but I cannot name local acts I am sure of."
+ },
+ {
+  "genre": "mezwed",
+  "place": "LY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Libyan musicians play a bagpipe-led mizwid music similar to the Tunisian style, but I cannot name acts."
+ },
+ {
+  "genre": "postminimal",
+  "place": "IS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Icelandic composers Olafur Arnalds, Johann Johannsson and Hildur Gudnadottir make post-minimal and neo-classical music."
+ },
+ {
+  "genre": "griot",
+  "place": "GW",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mandinka griots (djidius) of Guinea-Bissau, in the old Gabu kingdom and since, sing praise and history with kora and balafon."
+ },
+ {
+  "genre": "house",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian acts such as Technotronic recorded house in 1989-90."
+ },
+ {
+  "genre": "tamilfilm",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Singapore's Tamil community has local productions, but I do not know of Singapore-based Tamil film song makers."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "RU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Russian acts that made 1980s-styled synth-pop revival songs."
+ },
+ {
+  "genre": "countrypop",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Denmark has a country scene but I cannot name acts that made country pop crossover."
+ },
+ {
+  "genre": "italianhiphop",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italian-speaking Switzerland likely has rappers, but I cannot name any I am sure of."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German rappers and producers such as RAF Camora, Ufo361, Luciano and Capital Bra made trap with 808s and rolling hi-hats."
+ },
+ {
+  "genre": "samba",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Argentina had Brazilian-influenced dance music, but I cannot say which local acts recorded samba."
+ },
+ {
+  "genre": "soul",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Dusty Springfield, Geno Washington and the Ram Jam Band, and Georgie Fame, recorded soul."
+ },
+ {
+  "genre": "synthpop",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Irish acts I am sure made synth-pop or new wave of this sound."
+ },
+ {
+  "genre": "poprap",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian acts such as Articolo 31 (J-Ax), Club Dogo and Fabri Fibra made radio rap with big hooks."
+ },
+ {
+  "genre": "countrypop",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swedish singer Jill Johnson made country pop and charted at home."
+ },
+ {
+  "genre": "nuevacancion",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Alfredo Zitarrosa, Daniel Viglietti and Los Olimare\u00f1os made Uruguayan nueva cancion."
+ },
+ {
+  "genre": "psych",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian band Junipher Greene played psychedelic rock around 1969."
+ },
+ {
+  "genre": "jungle",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "I am fairly sure a Czech drum and bass scene exists, but I cannot name acts."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The Netherlands had 1990s R&B acts, but I cannot say which made this sound."
+ },
+ {
+  "genre": "dancepop",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "South African artists such as Brenda Fassie made dance-floor pop with drum machines and synths from the 1980s."
+ },
+ {
+  "genre": "crunk",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Canadian crunk acts and cannot rule out a scene."
+ },
+ {
+  "genre": "postpunk",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch acts The Ex and Minny Pops made post-punk."
+ },
+ {
+  "genre": "desertblues",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French-based Malian and Tuareg musicians may have made it, but I cannot name acts."
+ }
+]

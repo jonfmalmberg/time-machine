@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "modjazz",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish jazz players such as Niels-Henning Orsted Pedersen and the Copenhagen Montmartre scene played hard bop and cool jazz."
+ },
+ {
+  "genre": "soulpop",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Norwegian acts making British-style retro soul-pop in this decade."
+ },
+ {
+  "genre": "mesop",
+  "place": "TR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hittite-era Anatolia used Mesopotamian cuneiform and Hurrian ritual song, but I cannot say Mesopotamian hymns were performed by local musicians."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "TW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Taiwanese pop adopted R&B mostly after 2000, and I cannot name 1990s acts doing hip hop soul."
+ },
+ {
+  "genre": "mbube",
+  "place": "SZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Swazi male choirs sing in the isicathamiya manner, though I cannot name specific groups."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Vienna's Yung Hurn made cloud and SoundCloud-style rap from 2016."
+ },
+ {
+  "genre": "bard",
+  "place": "UA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Kyiv and other Ukrainian cities had author-song clubs with local guitar poets, though I cannot name specific ones."
+ },
+ {
+  "genre": "mariachi",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Colombia had local mariachi ensembles and rancheras recorded by Colombian singers, though I cannot name specific acts."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French beatmakers made jazzy instrumental hip hop but I cannot name acts in this specific lo-fi style."
+ },
+ {
+  "genre": "filmi",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Hausa film songs from northern Nigeria widely reworked Hindi film tunes, but I cannot name acts in a filmi sound proper."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "BO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Bolivia has had a local reggaeton scene since the mid-2000s, though I cannot name specific acts."
+ },
+ {
+  "genre": "iberianpop",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Portuguese court and church musicians of Gil Vicente's era and the cancioneiros made romances, vilancicos and guitar music."
+ },
+ {
+  "genre": "nuevatrova",
+  "place": "CL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Chile's singer-songwriters (Victor Jara, Violeta Parra) made nueva cancion chilena, a separate movement not called nueva trova."
+ },
+ {
+  "genre": "sovmass",
+  "place": "AZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Azerbaijani composers such as Uzeyir Hajibeyov and Tofig Guliyev wrote Soviet mass songs, sung by Muslim Magomayev."
+ },
+ {
+  "genre": "habanera",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Montevideo composers and dance bands wrote habaneras in the 19th century as part of the River Plate salon repertoire."
+ },
+ {
+  "genre": "trance",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish dance producers worked in trance in the late 1990s, but I cannot name acts confidently."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "DO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dominican dembow and merengue-rap scenes grew in this period, but I do not know of acts doing Spanish dancehall as Panama's did."
+ },
+ {
+  "genre": "dancehall",
+  "place": "PA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Panamanian deejays Nando Boom and Renato recorded dancehall, from Colon's Jamaican-descended community."
+ },
+ {
+  "genre": "bubblegum",
+  "place": "LS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough of 1980s Lesotho pop to say whether local acts made township bubblegum."
+ },
+ {
+  "genre": "modjazz",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese jazz musicians such as Sadao Watanabe and Toshiko Akiyoshi recorded hard bop and cool jazz."
+ },
+ {
+  "genre": "swing",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Chilean big bands such as Orquesta Huambaly played swing in the 1940s."
+ },
+ {
+  "genre": "yeye",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Dutch teen idols of the 1960s such as Willeke Alberti recorded European beat-pop songs of this kind."
+ },
+ {
+  "genre": "nordicjazz",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish musicians such as Bobo Stenson and the Esbjorn Svensson Trio made spacious Nordic jazz, partly for ECM."
+ },
+ {
+  "genre": "melodic",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belgian rappers doing Auto-Tuned melodic rap in these years."
+ },
+ {
+  "genre": "argfolk",
+  "place": "BO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Tarija in southern Bolivia shares chaqueno traditions with northern Argentina, including zamba and chacarera, though I cannot name acts."
+ },
+ {
+  "genre": "surfmusic",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian instrumental surf bands such as The Atlantics (Bombora) and The Denvermen recorded surf music in the early 1960s."
+ },
+ {
+  "genre": "kpop",
+  "place": "ES",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "I know of no Spanish acts known as K-pop groups; the genre is Korean idol pop, heard in Spain through imports and tours."
+ },
+ {
+  "genre": "cumbia",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mexican acts such as Los Angeles Azules and Rigo Tovar recorded cumbia."
+ },
+ {
+  "genre": "house",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian house acts such as Black Box and Cappella charted with house records by 1989."
+ },
+ {
+  "genre": "dansi",
+  "place": "KE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Kenyan bands played Swahili rumba of their own, but the Tanzanian state-sponsored dansi bands are specific to Tanzania."
+ },
+ {
+  "genre": "teenpop",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American acts Britney Spears, Backstreet Boys and N Sync recorded Max Martin-written teen pop in the United States."
+ },
+ {
+  "genre": "jazz",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "New Zealand dance bands of the 1920s played jazz, though I cannot name specific bands with confidence."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "NI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Nicaragua's Caribbean coast has reggae, but I do not know of Spanish-language reggae acts there in these years."
+ },
+ {
+  "genre": "disco",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Austrian disco acts existed but I cannot name Austria-based ones with confidence."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese rappers KOHH and Awich made trap in the 2010s."
+ },
+ {
+  "genre": "opera",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Russian composers Glinka, Tchaikovsky and Mussorgsky wrote operas."
+ },
+ {
+  "genre": "popindo",
+  "place": "MY",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Malaysia had its own pop, and acts were not called pop Indonesia, a genre named by nation."
+ },
+ {
+  "genre": "bolero",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mexican composer Agustin Lara and trios such as Los Panchos recorded boleros."
+ },
+ {
+  "genre": "synthpop",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Zurich's Yello made synth-pop and new wave."
+ },
+ {
+  "genre": "brass",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Brazilian military and civic bands, such as the Corpo de Bombeiros band under Anacleto de Medeiros, played marches and dobrados."
+ },
+ {
+  "genre": "postpunk",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian post-punk acts include Diaframma, CCCP Fedeli alla linea and Litfiba."
+ },
+ {
+  "genre": "arabpop",
+  "place": "AE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Emirati singers such as Hussain Al Jassmi and Ahlam recorded Arabic pop."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "EC",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "An Ecuadorian reggaeton scene has existed since the mid-2000s, though I cannot name specific acts."
+ },
+ {
+  "genre": "punk",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian punk acts include The Saints and Radio Birdman."
+ },
+ {
+  "genre": "hawaiian",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Australian players and bands performed Hawaiian steel guitar music in the 1920s and 1930s, though I cannot name them."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "AT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "French house is a style named for its country, and I know of no Austrian acts called French house."
+ },
+ {
+  "genre": "melodic",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Filipino acts doing Auto-Tuned melodic rap in these years."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Irish acts such as Villagers, Fionn Regan and Glen Hansard make indie folk."
+ },
+ {
+  "genre": "prog",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French progressive rock bands include Magma, Ange and Gong."
+ },
+ {
+  "genre": "turbofolk",
+  "place": "HR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Croatian singers such as Severina released turbo-folk-flavoured pop in the 1990s and after."
+ }
+]

@@ -1,0 +1,904 @@
+{
+"pairs": [
+{
+"pair": 2251,
+"genre": "guqin",
+"genre_name": "Guqin music",
+"genre_home": "China",
+"genre_years": [
+-500,
+null
+],
+"sound": "Quiet solo seven-string zither music built from plucked notes, sliding pitches and bell-like harmonics.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "later",
+"from": 1677,
+"to": null
+}
+},
+{
+"pair": 2252,
+"genre": "minimal",
+"genre_name": "Minimalism",
+"genre_home": "United States",
+"genre_years": [
+1964,
+null
+],
+"sound": "Composed music built from short consonant patterns repeated over a steady pulse, changing slowly by small shifts.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1985
+}
+},
+{
+"pair": 2253,
+"genre": "bossa",
+"genre_name": "Bossa nova",
+"genre_home": "Brazil",
+"genre_years": [
+1958,
+1970
+],
+"sound": "Quiet, sophisticated Brazilian song: samba rhythm on nylon guitar with jazz chords and a soft, close-up voice.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1959,
+"to": 1966
+}
+},
+{
+"pair": 2254,
+"genre": "teenpop",
+"genre_name": "Teen pop (Max Martin era)",
+"genre_home": "Sweden",
+"genre_years": [
+1997,
+2003
+],
+"sound": "Swedish-built pop maths: polished R&B-lite beats with a huge pre-chorus lift into the chorus.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2002
+}
+},
+{
+"pair": 2255,
+"genre": "loversrock",
+"genre_name": "Lovers rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1975,
+null
+],
+"sound": null,
+"place": "JM",
+"place_name": "Jamaica",
+"record": {
+"kind": "peak",
+"from": 1977,
+"to": 1985
+}
+},
+{
+"pair": 2256,
+"genre": "byzantine",
+"genre_name": "Byzantine chant",
+"genre_home": "Turkey",
+"genre_years": [
+400,
+null
+],
+"sound": "Greek Orthodox chant: a solo or unison choir line over a held drone, slow and ornate, using modes with intervals outside the piano scale.",
+"place": "CY",
+"place_name": "Cyprus",
+"record": {
+"kind": "peak",
+"from": 850,
+"to": 1453
+}
+},
+{
+"pair": 2257,
+"genre": "polka",
+"genre_name": "Polka",
+"genre_home": "Czechia",
+"genre_years": [
+1830,
+null
+],
+"sound": "Brisk couple dance in 2/4 for accordion, brass and clarinet, with a bouncing oom-pah bass.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1840,
+"to": 1890
+}
+},
+{
+"pair": 2258,
+"genre": "psych",
+"genre_name": "Psychedelic rock",
+"genre_home": "United States",
+"genre_years": [
+1966,
+1970
+],
+"sound": "Rock stretched by studio effects, long improvised solos and drones, aiming to suggest altered states.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1970
+}
+},
+{
+"pair": 2259,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+}
+},
+{
+"pair": 2260,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012
+}
+},
+{
+"pair": 2261,
+"genre": "frenchhouse",
+"genre_name": "French house",
+"genre_home": "France",
+"genre_years": [
+1996,
+2002
+],
+"sound": "Filtered disco samples looped over house beats, with sidechain pumping and occasional vocoder.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2002
+}
+},
+{
+"pair": 2262,
+"genre": "merengue",
+"genre_name": "Merengue",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1850,
+null
+],
+"sound": "Fast Dominican dance music in a driving two-beat, led by tambora drum and güira with accordion or brass.",
+"place": "EC",
+"place_name": "Ecuador",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1995
+}
+},
+{
+"pair": 2263,
+"genre": "malaysianrock",
+"genre_name": "Malaysian rock (rock kapak)",
+"genre_home": "Malaysia",
+"genre_years": [
+1980,
+null
+],
+"sound": null,
+"place": "BN",
+"place_name": "Brunei",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1993
+}
+},
+{
+"pair": 2264,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+}
+},
+{
+"pair": 2265,
+"genre": "kompa",
+"genre_name": "Kompa",
+"genre_home": "Haiti",
+"genre_years": [
+1955,
+null
+],
+"sound": "Haitian dance music with a steady, rolling mid-tempo groove, chiming guitars and smooth vocals.",
+"place": "GP",
+"place_name": "Guadeloupe",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1995
+}
+},
+{
+"pair": 2266,
+"genre": "cantopop",
+"genre_name": "Cantopop",
+"genre_home": "Hong Kong",
+"genre_years": [
+1975,
+null
+],
+"sound": "Cantonese-language pop from Hong Kong: soft-rock and ballad arrangements with melodies shaped by Cantonese tones.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1997
+}
+},
+{
+"pair": 2267,
+"genre": "softrock",
+"genre_name": "Soft rock and AOR",
+"genre_home": "United States",
+"genre_years": [
+1970,
+1985
+],
+"sound": "Polished, mid-tempo rock with clean production, close harmonies and smooth singing, aimed at adult radio.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1985
+}
+},
+{
+"pair": 2268,
+"genre": "jazz",
+"genre_name": "Early jazz",
+"genre_home": "United States",
+"genre_years": [
+1915,
+1932
+],
+"sound": "Small bands improvising together in two-beat rhythm: cornet or trumpet lead, clarinet and trombone weaving around it, banjo and tuba keeping time.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1917,
+"to": 1932
+}
+},
+{
+"pair": 2269,
+"genre": "brass",
+"genre_name": "Brass bands and marches",
+"genre_home": "Germany",
+"genre_years": [
+1820,
+1930
+],
+"sound": "Military and civic wind bands playing marches: brass and woodwinds over snare and bass drum, in strict tempo for parading.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1850,
+"to": 1914
+}
+},
+{
+"pair": 2270,
+"genre": "triphop",
+"genre_name": "Trip hop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1991,
+1999
+],
+"sound": "Slow, smoky Bristol music: hip hop breakbeats, dub bass, cinematic samples.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1999
+}
+},
+{
+"pair": 2271,
+"genre": "filmi",
+"genre_name": "Filmi (Bollywood song)",
+"genre_home": "India",
+"genre_years": [
+1931,
+null
+],
+"sound": "Hindi film songs: playback singers over a film orchestra mixing Indian instruments with strings, brass and later synths and beats.",
+"place": "RU",
+"place_name": "Russia",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975
+}
+},
+{
+"pair": 2272,
+"genre": "rocknroll",
+"genre_name": "Rock and roll",
+"genre_home": "United States",
+"genre_years": [
+1954,
+1960
+],
+"sound": "Fast blues-based dance music for teenagers: electric guitar, piano or saxophone over a strong backbeat, with excited vocals.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1959
+}
+},
+{
+"pair": 2273,
+"genre": "kizomba",
+"genre_name": "Kizomba",
+"genre_home": "Angola",
+"genre_years": [
+1984,
+null
+],
+"sound": "Slow, sensual Angolan partner-dance music that sets semba rhythms and Portuguese vocals in a smooth zouk-style electronic production.",
+"place": "LU",
+"place_name": "Luxembourg",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2018
+}
+},
+{
+"pair": 2274,
+"genre": "thrash",
+"genre_name": "Thrash and extreme metal",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Metal played at punk speed: tight palm-muted riffs, fast drums and aggressive vocals.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1994
+}
+},
+{
+"pair": 2275,
+"genre": "funk",
+"genre_name": "Funk",
+"genre_home": "United States",
+"genre_years": [
+1965,
+1980
+],
+"sound": "Dance music built on one or two chord vamps, with interlocking syncopated bass, guitar and drums accented on the first beat.",
+"place": "ET",
+"place_name": "Ethiopia",
+"record": {
+"kind": "peak",
+"from": 1967,
+"to": 1979
+}
+},
+{
+"pair": 2276,
+"genre": "fusion",
+"genre_name": "Jazz fusion",
+"genre_home": "United States",
+"genre_years": [
+1969,
+1985
+],
+"sound": "Jazz improvisation on electric instruments over rock and funk rhythms, often loud and virtuosic.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1980
+}
+},
+{
+"pair": 2277,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012
+}
+},
+{
+"pair": 2278,
+"genre": "koreanminyo",
+"genre_name": "Korean folk song (minyo)",
+"genre_home": "South Korea",
+"genre_years": [
+1756,
+null
+],
+"sound": "Korean folk song: strophic songs with a refrain, from anonymous village and work songs to the polished popular repertoire of professional singers, set to cycling rhythmic patterns (jangdan) and sung in sharply different regional styles.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "later",
+"from": 1910,
+"to": null
+}
+},
+{
+"pair": 2279,
+"genre": "tango",
+"genre_name": "Tango",
+"genre_home": "Argentina",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Rioplatense dance music for the orquesta típica: bandoneón, violins, piano and bass marking a strong 2/4 or 4/4 walk, with dramatic sung lyrics.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 1925,
+"to": 1955
+}
+},
+{
+"pair": 2280,
+"genre": "triphop",
+"genre_name": "Trip hop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1991,
+1999
+],
+"sound": "Slow, smoky Bristol music: hip hop breakbeats, dub bass, cinematic samples.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1999
+}
+},
+{
+"pair": 2281,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+}
+},
+{
+"pair": 2282,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+}
+},
+{
+"pair": 2283,
+"genre": "cuarteto",
+"genre_name": "Cuarteto",
+"genre_home": "Argentina",
+"genre_years": [
+1943,
+null
+],
+"sound": "Córdoba's own dance music: a relentless, bouncing 'tunga-tunga' two-beat from piano and bass, grown from immigrant pasodoble and tarantella bands and later sped up with merengue and tropical brass.",
+"place": "PY",
+"place_name": "Paraguay",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2025
+}
+},
+{
+"pair": 2284,
+"genre": "doowop",
+"genre_name": "Doo-wop",
+"genre_home": "United States",
+"genre_years": [
+1948,
+1963
+],
+"sound": "Street-corner vocal group harmony: a high tenor lead over wordless backing syllables and a booming bass voice, singing teenage love songs.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1954,
+"to": 1961
+}
+},
+{
+"pair": 2285,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985
+}
+},
+{
+"pair": 2286,
+"genre": "porro",
+"genre_name": "Porro",
+"genre_home": "Colombia",
+"genre_years": [
+1900,
+null
+],
+"sound": "Dance music of Colombia's Caribbean plains, born where gaita flute-and-drum groups met military wind bands: a banda pelayera of trumpets, clarinets, trombones and bombardino (euphonium) over bombo, snare and cymbals, in cut time (2/2). The trumpet leads the 'porro' section, the clarinet takes over in the 'bozá' while the bombo player beats a stick on the drum's rim (porro palitiao of the Sinú); in porro tapao of the savannas the bombo player muffles the far head with his hand. From the 1940s big orchestras such as Lucho Bermúdez's and Pacho Galán's dressed it for the ballroom.",
+"place": "EC",
+"place_name": "Ecuador",
+"record": {
+"kind": "peak",
+"from": 1940,
+"to": 1960
+}
+},
+{
+"pair": 2287,
+"genre": "estrada",
+"genre_name": "Soviet estrada and VIA",
+"genre_home": "Russia",
+"genre_years": [
+1955,
+1991
+],
+"sound": "The Soviet Union's official light music: polished singers with orchestra, and state-approved guitar bands (VIA) playing beat-style pop.",
+"place": "BY",
+"place_name": "Belarus",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1988
+}
+},
+{
+"pair": 2288,
+"genre": "reggaeton",
+"genre_name": "Reggaeton",
+"genre_home": "Puerto Rico",
+"genre_years": [
+1995,
+null
+],
+"sound": "Puerto Rican Spanish-language rap and singing over the dembow drum pattern taken from Jamaican dancehall.",
+"place": "DO",
+"place_name": "Dominican Republic",
+"record": {
+"kind": "peak",
+"from": 2004,
+"to": 2026
+}
+},
+{
+"pair": 2289,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+}
+},
+{
+"pair": 2290,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+}
+},
+{
+"pair": 2291,
+"genre": "thaiclass",
+"genre_name": "Thai classical (piphat and mahori)",
+"genre_home": "Thailand",
+"genre_years": [
+1350,
+null
+],
+"sound": "Siamese court and temple music: loud piphat ensembles of gong circles, xylophones and the oboe-like pi, and the softer mahori with strings, playing layered variations of one melody in a seven-tone equal tuning.",
+"place": "KH",
+"place_name": "Cambodia",
+"record": {
+"kind": "peak",
+"from": 1780,
+"to": 1935
+}
+},
+{
+"pair": 2292,
+"genre": "tango",
+"genre_name": "Tango",
+"genre_home": "Argentina",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Rioplatense dance music for the orquesta típica: bandoneón, violins, piano and bass marking a strong 2/4 or 4/4 walk, with dramatic sung lyrics.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1925,
+"to": 1955
+}
+},
+{
+"pair": 2293,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+}
+},
+{
+"pair": 2294,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+}
+},
+{
+"pair": 2295,
+"genre": "futurebass",
+"genre_name": "Future bass",
+"genre_home": "Australia",
+"genre_years": [
+2012,
+2018
+],
+"sound": "Wobbly, pitch-bent supersaw chords that swell and chop, over half-time trap drums.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2018
+}
+},
+{
+"pair": 2296,
+"genre": "glamrock",
+"genre_name": "Glam rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1971,
+1975
+],
+"sound": "Stomping, hook-heavy British rock that revived 1950s rock and roll with crunchy guitars, handclaps and theatrical, androgynous style.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 1971,
+"to": 1975
+}
+},
+{
+"pair": 2297,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+}
+},
+{
+"pair": 2298,
+"genre": "electropop",
+"genre_name": "Electropop",
+"genre_home": "United States",
+"genre_years": [
+2008,
+2012
+],
+"sound": "Hard synth riffs and four-on-the-floor beats under robotic, catchy party hooks.",
+"place": "RU",
+"place_name": "Russia",
+"record": {
+"kind": "peak",
+"from": 2008,
+"to": 2012
+}
+},
+{
+"pair": 2299,
+"genre": "jfree",
+"genre_name": "Japanese free jazz",
+"genre_home": "Japan",
+"genre_years": [
+1969,
+1985
+],
+"sound": "Japanese free improvisation: piano, saxophone and percussion in explosive, high-energy or sparse abstract playing.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1969,
+"to": 1980
+}
+},
+{
+"pair": 2300,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "AM",
+"place_name": "Armenia",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+}
+}
+]
+}

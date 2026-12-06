@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "teenpop",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish acts reliably tied to this Max Martin style of teen pop."
+ },
+ {
+  "genre": "classical",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Haydn's court orchestra at Eszterh\u00e1za (now Fert\u0151d) and local Hungarian court and church musicians composed and played Classical-period music."
+ },
+ {
+  "genre": "conscious",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian rappers such as Cezinando, Karpe and Lars Vaular made lyric-first rap with personal and social themes."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "British rappers were influenced by the style, but I cannot name UK acts who made SoundCloud rap as described."
+ },
+ {
+  "genre": "bolero",
+  "place": "UY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Uruguay had romantic song traditions but I cannot confirm local acts recording Cuban-style bolero."
+ },
+ {
+  "genre": "tropical",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian producers such as Thomas Jack released tropical house in 2014-2017."
+ },
+ {
+  "genre": "crnb",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Toshinobu Kubota and other Japanese R&B artists recorded new jack swing in the late 1980s and early 1990s."
+ },
+ {
+  "genre": "edm",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Italian producers such as Merk & Kremont and Benny Benassi released festival main-stage house in the 2010s."
+ },
+ {
+  "genre": "grupera",
+  "place": "SV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Salvadoran groups making grupera as distinct from imported Mexican acts."
+ },
+ {
+  "genre": "tango",
+  "place": "PE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Peru had tango audiences and some local players, but I cannot name acts I am sure recorded it."
+ },
+ {
+  "genre": "griot",
+  "place": "MR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mauritanian iggawen and Soninke griot families, such as Dimi Mint Abba, practise hereditary praise-singing with tidinit and ardin."
+ },
+ {
+  "genre": "balada",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Uruguayan group Los Iracundos recorded Latin romantic ballads and were hugely popular in the region."
+ },
+ {
+  "genre": "bhangra",
+  "place": "US",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Britain; American Punjabi acts made bhangra but not under the British bhangra name."
+ },
+ {
+  "genre": "contemporarychrist",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian acts such as Hillsong United, Planetshakers and Darlene Zschech made Christian pop and worship music."
+ },
+ {
+  "genre": "chamame",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chamam\u00e9 is heard in southern Paraguay, but I cannot confirm Paraguayan acts recording it as such."
+ },
+ {
+  "genre": "soul",
+  "place": "CI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ivorian bands of the 1960s-70s played soul covers, but I cannot name acts I am confident about."
+ },
+ {
+  "genre": "tinpan",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian bandleaders and singers such as Guy Lombardo and Percy Faith performed Tin Pan Alley songs in the genre's years."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish acts such as First Aid Kit and The Tallest Man on Earth made hushed acoustic indie folk."
+ },
+ {
+  "genre": "synthpop",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish acts such as Mecano, Alaska y Dinarama and Azul y Negro made synth-pop and new wave."
+ },
+ {
+  "genre": "tumbados",
+  "place": "NI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Nicaraguan acts making corridos tumbados."
+ },
+ {
+  "genre": "zouk",
+  "place": "SN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zouk was heard in Senegal but I cannot name Senegalese acts recording it."
+ },
+ {
+  "genre": "tilawa",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Nigerian Muslim reciters and muezzins, from Hausa and Yoruba communities, have performed Qur'anic recitation and the adhan for centuries."
+ },
+ {
+  "genre": "electropop",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch acts who clearly made this electropop."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "ZM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zambian bands drew on Congolese rumba, but I cannot confirm acts playing it as described."
+ },
+ {
+  "genre": "latinpop",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Venezuelan artists such as Franco de Vita, Carlos Baute and Chino y Nacho made Latin pop."
+ },
+ {
+  "genre": "country",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian hillbilly singers such as Tex Morton, Buddy Williams and Smoky Dawson recorded in the 1930s-40s."
+ },
+ {
+  "genre": "bolero",
+  "place": "CR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot confirm Costa Rican acts recording Cuban-style trova and bolero."
+ },
+ {
+  "genre": "anison",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name American acts known for anime theme songs in this style."
+ },
+ {
+  "genre": "technocumbia",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Tejano and Mexican-American groups such as Selena y Los Dinos and A.B. Quintanilla's Kumbia Kings made technocumbia."
+ },
+ {
+  "genre": "synthpop",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch acts such as Time Bandits made synth-pop and new wave in the early 1980s."
+ },
+ {
+  "genre": "bebop",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "French jazz musicians such as Martial Solal and Django Reinhardt played bebop in 1940s-50s Paris."
+ },
+ {
+  "genre": "kwaito",
+  "place": "SZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Kwaito was heard in Eswatini but I cannot name Swazi acts."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish acts clearly making mainstream 1980s-revival synth-pop."
+ },
+ {
+  "genre": "mesop",
+  "place": "IR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Elam in today's Iran was in contact with Mesopotamia, but I cannot say local musicians made these cuneiform-based hymns."
+ },
+ {
+  "genre": "swing",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mexican dance orchestras such as Luis Arcaraz's played big-band swing in the 1930s-40s."
+ },
+ {
+  "genre": "reggae",
+  "place": "ET",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ethiopia had reggae listeners, but I cannot confirm local acts recording reggae in the period."
+ },
+ {
+  "genre": "koreanhiphop",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Korean American rappers exist, but I cannot confirm acts known as Korean hip hop in the US."
+ },
+ {
+  "genre": "dubstep",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand producers such as Truth and Mt Eden Dubstep made dubstep."
+ },
+ {
+  "genre": "arabclass",
+  "place": "IR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Arab communities in Khuzestan may have used maqam, but I cannot confirm this."
+ },
+ {
+  "genre": "europop",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss acts such as Peter, Sue & Marc made Eurovision-style pop in the 1970s."
+ },
+ {
+  "genre": "synthpop",
+  "place": "GR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Greek new wave and electronic acts of the early 1980s made synth-pop, though I cannot name them with certainty."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "CA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries France, and I know of no Canadian acts called French house."
+ },
+ {
+  "genre": "edmpop",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Singaporean acts making EDM-pop."
+ },
+ {
+  "genre": "punk",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Irish acts such as The Radiators from Space, The Boomtown Rats and The Blades made punk."
+ },
+ {
+  "genre": "softrock",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Chris de Burgh and other Irish-based acts made polished adult-radio rock."
+ },
+ {
+  "genre": "altpop",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish acts making minimal alt-pop as described."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "IT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries France, and I know of no Italian acts called French house."
+ },
+ {
+  "genre": "jazz",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canadian dance bands played jazz in the 1920s, but I cannot name early-jazz acts with confidence."
+ },
+ {
+  "genre": "folkrev",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese folk singers such as Takada Wataru, Okabayashi Nobuyasu and the Folk Crusaders emerged in the 1960s."
+ },
+ {
+  "genre": "gangsta",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "New Zealand hip hop began in this period, but I cannot confirm gangsta rap acts."
+ }
+]

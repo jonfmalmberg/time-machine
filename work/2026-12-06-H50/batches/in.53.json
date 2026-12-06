@@ -1,0 +1,904 @@
+{
+"pairs": [
+{
+"pair": 2601,
+"genre": "russianchanson",
+"genre_name": "Russian chanson (blatnaya pesnya)",
+"genre_home": "Ukraine",
+"genre_years": [
+1920,
+null
+],
+"sound": "Russian underworld and prison song: gravel-voiced story ballads over guitar, accordion or restaurant-band keyboards.",
+"place": "RU",
+"place_name": "Russia",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2010
+}
+},
+{
+"pair": 2602,
+"genre": "postpunk",
+"genre_name": "Post-punk and indie",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1990
+],
+"sound": "Guitar music after punk that keeps its independence but uses space, mood and unusual textures, often with prominent bass.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1990
+}
+},
+{
+"pair": 2603,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "RU",
+"place_name": "Russia",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+}
+},
+{
+"pair": 2604,
+"genre": "conscious",
+"genre_name": "Conscious and lyrical rap",
+"genre_home": "United States",
+"genre_years": [
+1998,
+null
+],
+"sound": "Lyric-first rap about the self or society, over soulful, jazzy or sample-based beats.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2017
+}
+},
+{
+"pair": 2605,
+"genre": "technocumbia",
+"genre_name": "Technocumbia (tecnocumbia)",
+"genre_home": "Mexico",
+"genre_years": [
+1985,
+null
+],
+"sound": "Cumbia rebuilt on synthesizers, drum machines and electric bass: bright, bouncy and pop-minded, first by Mexican and Tejano grupos, then by Peruvian and Ecuadorian bands.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "later",
+"from": 1998,
+"to": null
+}
+},
+{
+"pair": 2606,
+"genre": "freejazz",
+"genre_name": "Free jazz",
+"genre_home": "United States",
+"genre_years": [
+1959,
+1975
+],
+"sound": "Improvisation freed from fixed chord changes and often from steady meter: collective, raw and frequently loud.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1972
+}
+},
+{
+"pair": 2607,
+"genre": "morenadaanddiablad",
+"genre_name": "Morenada and diablada",
+"genre_home": "Bolivia",
+"genre_years": [
+1800,
+null
+],
+"sound": "The brass-band dance music of the Oruro Carnival and the Andean fiestas of Bolivia, Peru's Puno and northern Chile. The morenada is a slow, heavy dance march for trumpets, tubas, bass drum and cymbals, with the dancers' matraca rattles grinding over it. The diablada, the devil dance, comes in two parts: a march, then the devil's mecapaqueña. Both were once played on sikus and are now played by bronze bands; Oruro alone has about 150 bands. Andean folk groups also record both as named pieces.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 2026
+}
+},
+{
+"pair": 2608,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+}
+},
+{
+"pair": 2609,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+}
+},
+{
+"pair": 2610,
+"genre": "boombap",
+"genre_name": "Golden age and boom bap",
+"genre_home": "United States",
+"genre_years": [
+1986,
+1997
+],
+"sound": "Dense rhymes over sampled jazz, soul and funk loops with hard, punchy drums.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 1997
+}
+},
+{
+"pair": 2611,
+"genre": "soundcloud",
+"genre_name": "SoundCloud rap",
+"genre_home": "United States",
+"genre_years": [
+2015,
+2018
+],
+"sound": "Loud, lo-fi, punk-energy rap: distorted 808s and short chanted hooks.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2016,
+"to": 2018
+}
+},
+{
+"pair": 2612,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+}
+},
+{
+"pair": 2613,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "SN",
+"place_name": "Senegal",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015
+}
+},
+{
+"pair": 2614,
+"genre": "mbaqanga",
+"genre_name": "Mbaqanga",
+"genre_home": "South Africa",
+"genre_years": [
+1960,
+1990
+],
+"sound": "South African township jive: driving electric bass, chopping guitars and accordion or sax, with a growling male voice and a female vocal group.",
+"place": "BW",
+"place_name": "Botswana",
+"record": {
+"kind": "peak",
+"from": 1964,
+"to": 1980
+}
+},
+{
+"pair": 2615,
+"genre": "gregorian",
+"genre_name": "Gregorian chant",
+"genre_home": "France",
+"genre_years": [
+800,
+1200
+],
+"sound": "Latin plainchant of the Western church: one unaccompanied melody, sung in unison, flowing in free rhythm.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 900,
+"to": 1200
+}
+},
+{
+"pair": 2616,
+"genre": "pagode",
+"genre_name": "Pagode",
+"genre_home": "Brazil",
+"genre_years": [
+1978,
+null
+],
+"sound": "Informal samba from Rio's backyard parties, with banjo, tantã and repique de mão replacing the big school drums.",
+"place": "AO",
+"place_name": "Angola",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 2026
+}
+},
+{
+"pair": 2617,
+"genre": "melodic",
+"genre_name": "Melodic rap (the 808s line)",
+"genre_home": "United States",
+"genre_years": [
+2008,
+2014
+],
+"sound": "Rappers singing through Auto-Tune over minimal 808 beats about loneliness and doubt.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2009,
+"to": 2014
+}
+},
+{
+"pair": 2618,
+"genre": "teenpop",
+"genre_name": "Teen pop (Max Martin era)",
+"genre_home": "Sweden",
+"genre_years": [
+1997,
+2003
+],
+"sound": "Swedish-built pop maths: polished R&B-lite beats with a huge pre-chorus lift into the chorus.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2002
+}
+},
+{
+"pair": 2619,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+}
+},
+{
+"pair": 2620,
+"genre": "tango",
+"genre_name": "Tango",
+"genre_home": "Argentina",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Rioplatense dance music for the orquesta típica: bandoneón, violins, piano and bass marking a strong 2/4 or 4/4 walk, with dramatic sung lyrics.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1925,
+"to": 1955
+}
+},
+{
+"pair": 2621,
+"genre": "indiefolk",
+"genre_name": "Indie folk",
+"genre_home": "United States",
+"genre_years": [
+2005,
+null
+],
+"sound": "Hushed acoustic songs with layered harmonies and home-recorded intimacy.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 2007,
+"to": 2016
+}
+},
+{
+"pair": 2622,
+"genre": "anatolianpsych",
+"genre_name": "Anatolian psych rock",
+"genre_home": "Turkey",
+"genre_years": [
+1968,
+1980
+],
+"sound": "Turkish folk songs and their modes played by electric rock bands, with fuzz guitar, organ and bağlama.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1968,
+"to": 1977
+}
+},
+{
+"pair": 2623,
+"genre": "punk",
+"genre_name": "Punk",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1980
+],
+"sound": "Fast, short, loud rock with simple chords and shouted vocals, rejecting virtuosity.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "later",
+"from": 1995,
+"to": null
+}
+},
+{
+"pair": 2624,
+"genre": "hindustani",
+"genre_name": "Hindustani classical",
+"genre_home": "India",
+"genre_years": [
+1250,
+null
+],
+"sound": "North Indian raga music: a slow unmetred exploration of a raga, then composed and improvised sections over a tabla rhythmic cycle.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "later",
+"from": 1966,
+"to": null
+}
+},
+{
+"pair": 2625,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+}
+},
+{
+"pair": 2626,
+"genre": "filmi",
+"genre_name": "Filmi (Bollywood song)",
+"genre_home": "India",
+"genre_years": [
+1931,
+null
+],
+"sound": "Hindi film songs: playback singers over a film orchestra mixing Indian instruments with strings, brass and later synths and beats.",
+"place": "AE",
+"place_name": "United Arab Emirates",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975
+}
+},
+{
+"pair": 2627,
+"genre": "altrnb",
+"genre_name": "Alternative R&B",
+"genre_home": "Canada",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Dark, hazy, confessional R&B with reverb, sparse beats and indie or electronic samples.",
+"place": "KR",
+"place_name": "South Korea",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2017
+}
+},
+{
+"pair": 2628,
+"genre": "synthwave",
+"genre_name": "Synthwave",
+"genre_home": "France",
+"genre_years": [
+2006,
+null
+],
+"sound": "Retro-futurist instrumental music rebuilt from 80s film and synth-pop sounds.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2020
+}
+},
+{
+"pair": 2629,
+"genre": "iramamalaysia",
+"genre_name": "Irama Malaysia (pop etnik)",
+"genre_home": "Malaysia",
+"genre_years": [
+1990,
+null
+],
+"sound": null,
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2003
+}
+},
+{
+"pair": 2630,
+"genre": "volkstumlichemusik",
+"genre_name": "Volkstümliche Musik",
+"genre_home": "Germany",
+"genre_years": [
+1960,
+null
+],
+"sound": "Commercial Alpine folk-pop: newly written, sentimental sing-alongs with accordion, brass and dialect touches, made for television.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1981,
+"to": 2005
+}
+},
+{
+"pair": 2631,
+"genre": "pacreggae",
+"genre_name": "Pacific reggae",
+"genre_home": "New Zealand",
+"genre_years": [
+1979,
+null
+],
+"sound": "Reggae made by Māori and Pacific Island musicians, with roots riddims, smooth vocal harmonies and island or local political themes.",
+"place": "WS",
+"place_name": "Samoa",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2015
+}
+},
+{
+"pair": 2632,
+"genre": "ziglibithy",
+"genre_name": "Ziglibithy",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+1975,
+null
+],
+"sound": null,
+"place": "BJ",
+"place_name": "Benin",
+"record": {
+"kind": "peak",
+"from": 1977,
+"to": 1983
+}
+},
+{
+"pair": 2633,
+"genre": "triphop",
+"genre_name": "Trip hop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1991,
+1999
+],
+"sound": "Slow, smoky Bristol music: hip hop breakbeats, dub bass, cinematic samples.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1999
+}
+},
+{
+"pair": 2634,
+"genre": "finnishmetal",
+"genre_name": "Finnish metal",
+"genre_home": "Finland",
+"genre_years": [
+1984,
+null
+],
+"sound": null,
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2010
+}
+},
+{
+"pair": 2635,
+"genre": "amazighbands",
+"genre_name": "Amazigh band music (tazenzart and tagroupit)",
+"genre_home": "Morocco",
+"genre_years": [
+1972,
+null
+],
+"sound": "Amazigh band music of Morocco's Sous: young bands, from Ousmane and Izenzaren in the 1970s, set written Tashelhit poetry and reworked rways poems to banjo, guitar, violin and hand drums, the band answering the lead singer in chorus. Its styles are named tazenzart, after Izenzaren, and tagroupit or tiroubba, the banjo-and-electric-guitar wedding bands such as Archach and Oudaden that followed; fusion bands since the 2000s add rock and ribab.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "later",
+"from": 1977,
+"to": null
+}
+},
+{
+"pair": 2636,
+"genre": "kizomba",
+"genre_name": "Kizomba",
+"genre_home": "Angola",
+"genre_years": [
+1984,
+null
+],
+"sound": "Slow, sensual Angolan partner-dance music that sets semba rhythms and Portuguese vocals in a smooth zouk-style electronic production.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2018
+}
+},
+{
+"pair": 2637,
+"genre": "pakistanipop",
+"genre_name": "Pakistani pop",
+"genre_home": "Pakistan",
+"genre_years": [
+1966,
+null
+],
+"sound": "Urdu pop from Karachi and Lahore: Western beat, disco and soft rock joined to ghazal-style melody, carried first by film and television, later by bands and Coke Studio.",
+"place": "BD",
+"place_name": "Bangladesh",
+"record": {
+"kind": "peak",
+"from": 1981,
+"to": 2000
+}
+},
+{
+"pair": 2638,
+"genre": "cumbia",
+"genre_name": "Cumbia",
+"genre_home": "Colombia",
+"genre_years": [
+1850,
+null
+],
+"sound": "Colombian Caribbean dance music: a steady two-beat shuffle carried by drums, maracas and gaita flutes or accordion, later by brass bands.",
+"place": "CR",
+"place_name": "Costa Rica",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 2005
+}
+},
+{
+"pair": 2639,
+"genre": "calypso",
+"genre_name": "Calypso",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1900,
+1980
+],
+"sound": "Witty, topical sung verses over a lilting syncopated two-beat band rhythm from Trinidad's carnival tents.",
+"place": "SL",
+"place_name": "Sierra Leone",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+}
+},
+{
+"pair": 2640,
+"genre": "rocknroll",
+"genre_name": "Rock and roll",
+"genre_home": "United States",
+"genre_years": [
+1954,
+1960
+],
+"sound": "Fast blues-based dance music for teenagers: electric guitar, piano or saxophone over a strong backbeat, with excited vocals.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1959
+}
+},
+{
+"pair": 2641,
+"genre": "balkanfolk",
+"genre_name": "Balkan and Bulgarian folk",
+"genre_home": "Bulgaria",
+"genre_years": [
+1000,
+null
+],
+"sound": "Village song and dance of Bulgaria and the Balkans: modal melodies in uneven meters, sung with an open, nasal voice or played on bagpipe, flute and drum.",
+"place": "RS",
+"place_name": "Serbia",
+"record": {
+"kind": "peak",
+"from": 1800,
+"to": 1950
+}
+},
+{
+"pair": 2642,
+"genre": "punk",
+"genre_name": "Punk",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1980
+],
+"sound": "Fast, short, loud rock with simple chords and shouted vocals, rejecting virtuosity.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "later",
+"from": 1982,
+"to": null
+}
+},
+{
+"pair": 2643,
+"genre": "soul",
+"genre_name": "Soul and Motown",
+"genre_home": "United States",
+"genre_years": [
+1959,
+1975
+],
+"sound": "Gospel singing applied to secular love and social songs, over a tight rhythm section with horns or strings.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1973
+}
+},
+{
+"pair": 2644,
+"genre": "electropop",
+"genre_name": "Electropop",
+"genre_home": "United States",
+"genre_years": [
+2008,
+2012
+],
+"sound": "Hard synth riffs and four-on-the-floor beats under robotic, catchy party hooks.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2008,
+"to": 2012
+}
+},
+{
+"pair": 2645,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+}
+},
+{
+"pair": 2646,
+"genre": "romantic",
+"genre_name": "Romantic",
+"genre_home": "Germany",
+"genre_years": [
+1820,
+1910
+],
+"sound": "Expressive, large-scale music: long singing melodies, rich chromatic harmony and big orchestral or virtuoso piano writing.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1830,
+"to": 1900
+}
+},
+{
+"pair": 2647,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+}
+},
+{
+"pair": 2648,
+"genre": "marabi",
+"genre_name": "Marabi and kwela",
+"genre_home": "South Africa",
+"genre_years": [
+1925,
+1960
+],
+"sound": "South African township music: marabi keyboard and dance bands, then kwela pennywhistle jive.",
+"place": "BW",
+"place_name": "Botswana",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+}
+},
+{
+"pair": 2649,
+"genre": "rocknroll",
+"genre_name": "Rock and roll",
+"genre_home": "United States",
+"genre_years": [
+1954,
+1960
+],
+"sound": "Fast blues-based dance music for teenagers: electric guitar, piano or saxophone over a strong backbeat, with excited vocals.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1959
+}
+},
+{
+"pair": 2650,
+"genre": "rocknroll",
+"genre_name": "Rock and roll",
+"genre_home": "United States",
+"genre_years": [
+1954,
+1960
+],
+"sound": "Fast blues-based dance music for teenagers: electric guitar, piano or saxophone over a strong backbeat, with excited vocals.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1959
+}
+}
+]
+}

@@ -1,0 +1,2285 @@
+{
+"items": [
+{
+"pair": 3090,
+"genre": "hyperpop",
+"genre_name": "Hyperpop",
+"genre_home": "United Kingdom",
+"genre_years": [
+2013,
+null
+],
+"sound": "Pop pushed to extremes: pitched-up vocals, glossy or distorted synths, sudden genre swerves.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2024
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Irish hyperpop acts with confidence."
+}
+},
+{
+"pair": 2326,
+"genre": "iberianpop",
+"genre_name": "Iberian popular song and guitar (romance, copla, décima)",
+"genre_home": "Spain",
+"genre_years": [
+1500,
+1800
+],
+"sound": "Spanish and Portuguese song and guitar music of the early modern era: ballads (romances), coplas and dance tunes over strummed and plucked strings.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1530,
+"to": 1650
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Spanish-style song may have been made in French Catalonia and the Basque country, but I cannot confirm it."
+}
+},
+{
+"pair": 147,
+"genre": "iberianpop",
+"genre_name": "Iberian popular song and guitar (romance, copla, décima)",
+"genre_home": "Spain",
+"genre_years": [
+1500,
+1800
+],
+"sound": "Spanish and Portuguese song and guitar music of the early modern era: ballads (romances), coplas and dance tunes over strummed and plucked strings.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1530,
+"to": 1650
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Spanish rule left Iberian song traditions in Naples, Sicily and Sardinia but I cannot name musicians."
+}
+},
+{
+"pair": 1715,
+"genre": "idm",
+"genre_name": "IDM",
+"genre_home": "United Kingdom",
+"genre_years": [
+1992,
+null
+],
+"sound": "Electronic music for listening, not dancing: intricate, glitchy rhythms and melodies.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 2002
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgium's R&S label put out intelligent techno, but I cannot name Belgian IDM acts with confidence."
+}
+},
+{
+"pair": 1541,
+"genre": "idm",
+"genre_name": "IDM",
+"genre_home": "United Kingdom",
+"genre_years": [
+1992,
+null
+],
+"sound": "Electronic music for listening, not dancing: intricate, glitchy rhythms and melodies.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 2002
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name French IDM acts with confidence."
+}
+},
+{
+"pair": 3238,
+"genre": "indianpop",
+"genre_name": "Indian pop (Indi-pop)",
+"genre_home": "India",
+"genre_years": [
+1981,
+2005
+],
+"sound": "Hindi pop made as albums and music videos rather than for films: drum machines, synths and catchy hooks, sold through the 1990s music-television boom.",
+"place": "AE",
+"place_name": "United Arab Emirates",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2002
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The Indian community in the Emirates is large, but I do not know of locally based Indi-pop acts."
+}
+},
+{
+"pair": 2322,
+"genre": "indiefolk",
+"genre_name": "Indie folk",
+"genre_home": "United States",
+"genre_years": [
+2005,
+null
+],
+"sound": "Hushed acoustic songs with layered harmonies and home-recorded intimacy.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2007,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Dutch acts such as Douwe Bob made hushed acoustic folk songs in the 2010s."
+}
+},
+{
+"pair": 2316,
+"genre": "iranpop",
+"genre_name": "Iranian pop",
+"genre_home": "Iran",
+"genre_years": [
+1960,
+null
+],
+"sound": "Persian-language pop: Western band and orchestra arrangements around Persian melodies and emotional vocals.",
+"place": "TJ",
+"place_name": "Tajikistan",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1979
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Tajik pop is Persian-language with Western arrangements but it is not clear it counts as Iranian pop."
+}
+},
+{
+"pair": 3174,
+"genre": "iranpop",
+"genre_name": "Iranian pop",
+"genre_home": "Iran",
+"genre_years": [
+1960,
+null
+],
+"sound": "Persian-language pop: Western band and orchestra arrangements around Persian melodies and emotional vocals.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 1979,
+"to": null
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "high",
+"reason": "Los Angeles Iranian exiles such as Dariush, Ebi, Andy and Kouros recorded Persian pop there."
+}
+},
+{
+"pair": 542,
+"genre": "iraqipastasong",
+"genre_name": "Iraqi pasta song (pesteh)",
+"genre_home": "Iraq",
+"genre_years": [
+1925,
+null
+],
+"sound": null,
+"place": "KW",
+"place_name": "Kuwait",
+"record": {
+"kind": "peak",
+"from": 1940,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Kuwaiti or resident Iraqi acts recording pasta songs."
+}
+},
+{
+"pair": 1468,
+"genre": "iraqipastasong",
+"genre_name": "Iraqi pasta song (pesteh)",
+"genre_home": "Iraq",
+"genre_years": [
+1925,
+null
+],
+"sound": null,
+"place": "SY",
+"place_name": "Syria",
+"record": {
+"kind": "peak",
+"from": 1940,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know whether Syrian acts recorded the Iraqi pesteh song style."
+}
+},
+{
+"pair": 2798,
+"genre": "irishshow",
+"genre_name": "Irish showband",
+"genre_home": "Ireland",
+"genre_years": [
+1955,
+1980
+],
+"sound": "Seven- or eight-piece Irish dance bands with brass and guitars that toured the ballrooms playing the charts, rock and roll, country and Dixieland for dancers.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Irish showbands toured British ballrooms, but I am unsure whether locally based emigrant showbands existed."
+}
+},
+{
+"pair": 2836,
+"genre": "italianhiphop",
+"genre_name": "Italian hip hop",
+"genre_home": "Italy",
+"genre_years": [
+1990,
+null
+],
+"sound": null,
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 2015,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Italian-speaking Switzerland likely has rappers, but I cannot name any I am sure of."
+}
+},
+{
+"pair": 2893,
+"genre": "italodance",
+"genre_name": "Italo dance",
+"genre_home": "Italy",
+"genre_years": [
+1996,
+null
+],
+"sound": null,
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Austrian acts making Italo dance."
+}
+},
+{
+"pair": 2364,
+"genre": "italodance",
+"genre_name": "Italo dance",
+"genre_home": "Italy",
+"genre_years": [
+1996,
+null
+],
+"sound": null,
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know Swiss acts making Italo dance."
+}
+},
+{
+"pair": 1881,
+"genre": "italodance",
+"genre_name": "Italo dance",
+"genre_home": "Italy",
+"genre_years": [
+1996,
+null
+],
+"sound": null,
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Germany had a big Eurodance scene, but I cannot say local acts made Italo dance specifically."
+}
+},
+{
+"pair": 2501,
+"genre": "italodance",
+"genre_name": "Italo dance",
+"genre_home": "Italy",
+"genre_years": [
+1996,
+null
+],
+"sound": null,
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Spanish acts playing Italo dance as such, though Spain had a large Eurodance scene."
+},
+"second": {
+"made": "no",
+"confidence": "medium",
+"reason": "Named after a nation; Italo dance was heard in Spain, but Spanish acts were making their own Eurodance and makina."
+}
+},
+{
+"pair": 887,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Austrian acts who made Italo disco."
+}
+},
+{
+"pair": 2997,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Italo disco was widely heard in Belgium, but I cannot name Belgian acts who made it."
+}
+},
+{
+"pair": 816,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "BG",
+"place_name": "Bulgaria",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know whether Bulgarian acts made Italo disco; its synth pop scene is a neighbouring style."
+}
+},
+{
+"pair": 231,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Swiss acts making Italo disco in particular."
+}
+},
+{
+"pair": 590,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Italo disco was heard in Czechoslovakia, but I cannot name local acts that made it."
+}
+},
+{
+"pair": 2230,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Italo disco was heard in Spain but I cannot name Spanish acts that made it."
+}
+},
+{
+"pair": 1536,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I am not sure of Finnish acts that made Italo disco."
+}
+},
+{
+"pair": 615,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French Euro-disco and synth pop existed (Rose Laurens' Africa, for example), but I cannot say whether it counts as Italo disco."
+}
+},
+{
+"pair": 614,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "GR",
+"place_name": "Greece",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Greek acts who made Italo disco as described, though Greek pop of the time used synthesizers."
+}
+},
+{
+"pair": 1295,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "HU",
+"place_name": "Hungary",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Hungarian synth pop existed but I cannot say local acts made Italo disco."
+}
+},
+{
+"pair": 120,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "KZ",
+"place_name": "Kazakhstan",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Kazakh acts making Italo disco and cannot rule it out."
+}
+},
+{
+"pair": 2854,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Mexican acts recording Italo disco itself, though Mexican synth pop was close."
+}
+},
+{
+"pair": 3218,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Polish 1980s dance and synth-pop acts were influenced by Italo disco, but I cannot name any that made it."
+}
+},
+{
+"pair": 1209,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Portuguese acts making Italo disco in the 1980s."
+}
+},
+{
+"pair": 1055,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "RU",
+"place_name": "Russia",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Soviet synth-pop acts like Mirage drew on Italo disco but I cannot confirm they count as the genre."
+}
+},
+{
+"pair": 2499,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swedish synth acts existed but I cannot confirm any made Italo disco."
+}
+},
+{
+"pair": 1175,
+"genre": "jazz",
+"genre_name": "Early jazz",
+"genre_home": "United States",
+"genre_years": [
+1915,
+1932
+],
+"sound": "Small bands improvising together in two-beat rhythm: cornet or trumpet lead, clarinet and trombone weaving around it, banjo and tuba keeping time.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1917,
+"to": 1932
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Buenos Aires jazz bands of the 1920s, such as Adolfo Carabelli's and Osvaldo Fresedo's jazz-band formations, played early jazz."
+}
+},
+{
+"pair": 917,
+"genre": "jazz",
+"genre_name": "Early jazz",
+"genre_home": "United States",
+"genre_years": [
+1915,
+1932
+],
+"sound": "Small bands improvising together in two-beat rhythm: cornet or trumpet lead, clarinet and trombone weaving around it, banjo and tuba keeping time.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1917,
+"to": 1932
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Vienna had local dance and jazz bands in the 1920s, but I cannot name them with confidence."
+}
+},
+{
+"pair": 1048,
+"genre": "jazz",
+"genre_name": "Early jazz",
+"genre_home": "United States",
+"genre_years": [
+1915,
+1932
+],
+"sound": "Small bands improvising together in two-beat rhythm: cornet or trumpet lead, clarinet and trombone weaving around it, banjo and tuba keeping time.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1917,
+"to": 1932
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Canadian dance bands played jazz in the 1920s, but I cannot name early-jazz acts with confidence."
+}
+},
+{
+"pair": 346,
+"genre": "jazz",
+"genre_name": "Early jazz",
+"genre_home": "United States",
+"genre_years": [
+1915,
+1932
+],
+"sound": "Small bands improvising together in two-beat rhythm: cornet or trumpet lead, clarinet and trombone weaving around it, banjo and tuba keeping time.",
+"place": "CN",
+"place_name": "China",
+"record": {
+"kind": "peak",
+"from": 1917,
+"to": 1932
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Chinese musicians in Shanghai dance bands played jazz in the 1920s and 1930s, and Li Jinhui's songs drew on it."
+}
+},
+{
+"pair": 157,
+"genre": "jazz",
+"genre_name": "Early jazz",
+"genre_home": "United States",
+"genre_years": [
+1915,
+1932
+],
+"sound": "Small bands improvising together in two-beat rhythm: cornet or trumpet lead, clarinet and trombone weaving around it, banjo and tuba keeping time.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1917,
+"to": 1932
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "I am fairly sure Spanish jazz bands played and recorded in Madrid and Barcelona cabarets in the 1920s, but cannot name them with confidence."
+}
+},
+{
+"pair": 1622,
+"genre": "jazz",
+"genre_name": "Early jazz",
+"genre_home": "United States",
+"genre_years": [
+1915,
+1932
+],
+"sound": "Small bands improvising together in two-beat rhythm: cornet or trumpet lead, clarinet and trombone weaving around it, banjo and tuba keeping time.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 1917,
+"to": 1932
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dance bands of the 1920s existed, but I do not know enough about local early jazz to say."
+}
+},
+{
+"pair": 32,
+"genre": "jazz",
+"genre_name": "Early jazz",
+"genre_home": "United States",
+"genre_years": [
+1915,
+1932
+],
+"sound": "Small bands improvising together in two-beat rhythm: cornet or trumpet lead, clarinet and trombone weaving around it, banjo and tuba keeping time.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 1917,
+"to": 1932
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "New Zealand dance bands of the 1920s played jazz, though I cannot name specific bands with confidence."
+}
+},
+{
+"pair": 248,
+"genre": "joik",
+"genre_name": "Sámi joik",
+"genre_home": "Norway",
+"genre_years": [
+1000,
+null
+],
+"sound": "Sámi personal song: a short, circling melody sung to portray a person, animal or place, often with vocables instead of words.",
+"place": "RU",
+"place_name": "Russia",
+"record": {
+"kind": "peak",
+"from": 1000,
+"to": 1700
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Kola Sámi in Russia have their own song tradition, and I cannot say whether it counts as joik."
+}
+},
+{
+"pair": 133,
+"genre": "juju",
+"genre_name": "Jùjú",
+"genre_home": "Nigeria",
+"genre_years": [
+1932,
+null
+],
+"sound": "Yoruba guitar band music: layered electric guitars, talking drums and percussion, with praise singing and call and response.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Nigerian musicians based in London made juju in the 1970s and 80s, but I cannot name bands firmly."
+}
+},
+{
+"pair": 3088,
+"genre": "jungle",
+"genre_name": "Jungle and drum and bass",
+"genre_home": "United Kingdom",
+"genre_years": [
+1992,
+null
+],
+"sound": "Fast chopped breakbeats at 160 to 175 BPM over deep reggae-derived sub-bass.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 2002
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Canadian drum and bass producers, for example from Toronto, made jungle in the 1990s."
+}
+},
+{
+"pair": 2845,
+"genre": "jungle",
+"genre_name": "Jungle and drum and bass",
+"genre_home": "United Kingdom",
+"genre_years": [
+1992,
+null
+],
+"sound": "Fast chopped breakbeats at 160 to 175 BPM over deep reggae-derived sub-bass.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "later",
+"from": 2005,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "I am fairly sure a Czech drum and bass scene exists, but I cannot name acts."
+}
+},
+{
+"pair": 2825,
+"genre": "jungle",
+"genre_name": "Jungle and drum and bass",
+"genre_home": "United Kingdom",
+"genre_years": [
+1992,
+null
+],
+"sound": "Fast chopped breakbeats at 160 to 175 BPM over deep reggae-derived sub-bass.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 2002
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ireland had a drum and bass scene but I cannot name Irish acts I am sure of."
+}
+},
+{
+"pair": 1490,
+"genre": "kalindula",
+"genre_name": "Kalindula",
+"genre_home": "Zambia",
+"genre_years": [
+1975,
+null
+],
+"sound": null,
+"place": "MW",
+"place_name": "Malawi",
+"record": {
+"kind": "peak",
+"from": 1983,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Malawian acts that played kalindula."
+}
+},
+{
+"pair": 2943,
+"genre": "kantrum",
+"genre_name": "Kantrum",
+"genre_home": "Thailand",
+"genre_years": [
+1985,
+null
+],
+"sound": null,
+"place": "KH",
+"place_name": "Cambodia",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Kantrum is a Khmer-language style of Thailand's Surin region, and I do not know if Cambodian acts made it."
+}
+},
+{
+"pair": 585,
+"genre": "kapuka",
+"genre_name": "Kapuka",
+"genre_home": "Kenya",
+"genre_years": [
+1999,
+null
+],
+"sound": null,
+"place": "UG",
+"place_name": "Uganda",
+"record": {
+"kind": "peak",
+"from": 2001,
+"to": 2008
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Kapuka spread from Kenya, but I do not know of Ugandan acts called by that name."
+}
+},
+{
+"pair": 1714,
+"genre": "kayokyoku",
+"genre_name": "Kayōkyoku",
+"genre_home": "Japan",
+"genre_years": [
+1930,
+1990
+],
+"sound": "Japanese mainstream pop before J-pop: Western band or orchestra with Japanese melodies, from early ballads to 1970s and 80s idol songs.",
+"place": "TW",
+"place_name": "Taiwan",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1988
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Taiwan under Japanese rule and after had Japanese-style songs, but I cannot say local acts were called kayokyoku."
+}
+},
+{
+"pair": 82,
+"genre": "kazakhhiphop",
+"genre_name": "Kazakh hip hop",
+"genre_home": "Kazakhstan",
+"genre_years": [
+1995,
+null
+],
+"sound": null,
+"place": "RU",
+"place_name": "Russia",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot say whether Kazakh-language rappers worked based in Russia."
+}
+},
+{
+"pair": 588,
+"genre": "kenyanswahiliandco",
+"genre_name": "Kenyan Swahili rumba (Wanyika sound)",
+"genre_home": "Kenya",
+"genre_years": [
+1971,
+null
+],
+"sound": null,
+"place": "UG",
+"place_name": "Uganda",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ugandan musicians played rumba, but I cannot say they made the Kenyan Wanyika sound."
+}
+},
+{
+"pair": 3001,
+"genre": "khaleeji",
+"genre_name": "Khaleeji (Gulf Arabic song and pop)",
+"genre_home": "Kuwait",
+"genre_years": [
+1965,
+null
+],
+"sound": "Gulf Arabic song that set Saudi and Kuwaiti folk rhythms and oud to string orchestras, later studio pop: the sound of Gulf radio and weddings.",
+"place": "OM",
+"place_name": "Oman",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Omani singers worked in Gulf Arabic pop and wedding song, though I cannot name particular acts with confidence."
+}
+},
+{
+"pair": 2636,
+"genre": "kizomba",
+"genre_name": "Kizomba",
+"genre_home": "Angola",
+"genre_years": [
+1984,
+null
+],
+"sound": "Slow, sensual Angolan partner-dance music that sets semba rhythms and Portuguese vocals in a smooth zouk-style electronic production.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2018
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "An Angolan community lives in Belgium, but I cannot name local kizomba acts."
+}
+},
+{
+"pair": 1346,
+"genre": "kizomba",
+"genre_name": "Kizomba",
+"genre_home": "Angola",
+"genre_years": [
+1984,
+null
+],
+"sound": "Slow, sensual Angolan partner-dance music that sets semba rhythms and Portuguese vocals in a smooth zouk-style electronic production.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2018
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Spain has a kizomba dance scene from Angolan and Cape Verdean communities, but I cannot name acts."
+}
+},
+{
+"pair": 2273,
+"genre": "kizomba",
+"genre_name": "Kizomba",
+"genre_home": "Angola",
+"genre_years": [
+1984,
+null
+],
+"sound": "Slow, sensual Angolan partner-dance music that sets semba rhythms and Portuguese vocals in a smooth zouk-style electronic production.",
+"place": "LU",
+"place_name": "Luxembourg",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2018
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Luxembourg has large Portuguese and Cape Verdean communities that dance kizomba, but I cannot name local acts."
+}
+},
+{
+"pair": 2163,
+"genre": "kizomba",
+"genre_name": "Kizomba",
+"genre_home": "Angola",
+"genre_years": [
+1984,
+null
+],
+"sound": "Slow, sensual Angolan partner-dance music that sets semba rhythms and Portuguese vocals in a smooth zouk-style electronic production.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2018
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "The Angolan and Cape Verdean community in Rotterdam and Amsterdam has kizomba artists, but I cannot name them confidently."
+}
+},
+{
+"pair": 1516,
+"genre": "kizomba",
+"genre_name": "Kizomba",
+"genre_home": "Angola",
+"genre_years": [
+1984,
+null
+],
+"sound": "Slow, sensual Angolan partner-dance music that sets semba rhythms and Portuguese vocals in a smooth zouk-style electronic production.",
+"place": "ST",
+"place_name": "São Tomé and Príncipe",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2018
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Kizomba is popular in the Lusophone world, but I cannot name São Toméan acts with confidence."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Santomean music is linked to Angola's, but I cannot name kizomba acts there."
+}
+},
+{
+"pair": 2991,
+"genre": "kompa",
+"genre_name": "Kompa",
+"genre_home": "Haiti",
+"genre_years": [
+1955,
+null
+],
+"sound": "Haitian dance music with a steady, rolling mid-tempo groove, chiming guitars and smooth vocals.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Montreal has a large Haitian community with its own kompa bands, but I cannot name them with confidence."
+}
+},
+{
+"pair": 2199,
+"genre": "kompa",
+"genre_name": "Kompa",
+"genre_home": "Haiti",
+"genre_years": [
+1955,
+null
+],
+"sound": "Haitian dance music with a steady, rolling mid-tempo groove, chiming guitars and smooth vocals.",
+"place": "CV",
+"place_name": "Cape Verde",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cape Verdean musicians heard kompa, but I cannot confirm local acts played it."
+}
+},
+{
+"pair": 2101,
+"genre": "kompa",
+"genre_name": "Kompa",
+"genre_home": "Haiti",
+"genre_years": [
+1955,
+null
+],
+"sound": "Haitian dance music with a steady, rolling mid-tempo groove, chiming guitars and smooth vocals.",
+"place": "DM",
+"place_name": "Dominica",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dominica's cadence-lypso (Exile One, Grammacks) borrowed from kompa but is its own style, and I cannot confirm local kompa acts."
+}
+},
+{
+"pair": 1405,
+"genre": "kompa",
+"genre_name": "Kompa",
+"genre_home": "Haiti",
+"genre_years": [
+1955,
+null
+],
+"sound": "Haitian dance music with a steady, rolling mid-tempo groove, chiming guitars and smooth vocals.",
+"place": "GF",
+"place_name": "French Guiana",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French Guiana has a large Haitian community, but I cannot name local kompa bands."
+}
+},
+{
+"pair": 2265,
+"genre": "kompa",
+"genre_name": "Kompa",
+"genre_home": "Haiti",
+"genre_years": [
+1955,
+null
+],
+"sound": "Haitian dance music with a steady, rolling mid-tempo groove, chiming guitars and smooth vocals.",
+"place": "GP",
+"place_name": "Guadeloupe",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Guadeloupe had Haitian compas heard and Haitian communities, but its local bands mostly played zouk and gwo ka, and I cannot name local kompa acts."
+}
+},
+{
+"pair": 1981,
+"genre": "kompa",
+"genre_name": "Kompa",
+"genre_home": "Haiti",
+"genre_years": [
+1955,
+null
+],
+"sound": "Haitian dance music with a steady, rolling mid-tempo groove, chiming guitars and smooth vocals.",
+"place": "MQ",
+"place_name": "Martinique",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Kompa was popular in Martinique but local dance bands mostly played biguine and zouk; I cannot name kompa acts."
+}
+},
+{
+"pair": 1037,
+"genre": "koreanhiphop",
+"genre_name": "Korean hip hop",
+"genre_home": "South Korea",
+"genre_years": [
+1995,
+null
+],
+"sound": "Rap in Korean, grown from Seoul's club underground into a chart force: boom-bap and later trap beats, sung hooks, and verses that slip between Korean and English.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 2015,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Korean American rappers exist, but I cannot confirm acts known as Korean hip hop in the US."
+}
+},
+{
+"pair": 2278,
+"genre": "koreanminyo",
+"genre_name": "Korean folk song (minyo)",
+"genre_home": "South Korea",
+"genre_years": [
+1756,
+null
+],
+"sound": "Korean folk song: strophic songs with a refrain, from anonymous village and work songs to the polished popular repertoire of professional singers, set to cycling rhythmic patterns (jangdan) and sung in sharply different regional styles.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "later",
+"from": 1910,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "The Korean community in Japan (Zainichi) has kept folk song and its performers going, though I cannot name specific acts."
+}
+},
+{
+"pair": 551,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazil has a large K-pop fan scene and some local cover and idol-style groups, but I cannot name local acts known as K-pop."
+}
+},
+{
+"pair": 2435,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "no",
+"confidence": "low",
+"reason": "A name that carries its country; Chilean fan groups cover K-pop but I know of no local acts called K-pop."
+}
+},
+{
+"pair": 1247,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "CN",
+"place_name": "China",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Chinese idol groups exist but I cannot say any were called K-pop."
+}
+},
+{
+"pair": 1224,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Indonesian idol groups imitate K-pop style, but I cannot say any were called K-pop."
+}
+},
+{
+"pair": 951,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Mexican acts that were billed as K-pop, though a local fan and cover scene exists."
+}
+},
+{
+"pair": 1664,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Malaysian idol groups modelled on K-pop exist, but I cannot confirm any called K-pop by that name."
+},
+"second": {
+"made": "no",
+"confidence": "medium",
+"reason": "The name carries Korea; Malaysian acts mostly work as local pop or M-pop, and K-pop is heard there through Korean imports and tours."
+}
+},
+{
+"pair": 2325,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "RU",
+"place_name": "Russia",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Russian fans formed K-pop cover groups, but I cannot name local acts called K-pop."
+}
+},
+{
+"pair": 2771,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "US-based groups such as KATSEYE use the K-pop idol system, but I am unsure they were called K-pop and count as three acts."
+}
+},
+{
+"pair": 1242,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "VN",
+"place_name": "Vietnam",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Vietnamese groups copy the K-pop style but I cannot say any were called K-pop."
+}
+},
+{
+"pair": 1909,
+"genre": "krautrock",
+"genre_name": "Krautrock",
+"genre_home": "Germany",
+"genre_years": [
+1968,
+1978
+],
+"sound": "West German experimental rock built on long repetitive grooves, often with electronics and tape treatment instead of blues soloing.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1977
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgian experimental rock existed but I cannot name acts that played Krautrock as described."
+}
+},
+{
+"pair": 959,
+"genre": "krautrock",
+"genre_name": "Krautrock",
+"genre_home": "Germany",
+"genre_years": [
+1968,
+1978
+],
+"sound": "West German experimental rock built on long repetitive grooves, often with electronics and tape treatment instead of blues soloing.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1977
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Swiss-based bands such as Brainticket and Island are grouped with krautrock, though I am not sure they were called that locally."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Swiss band Brainticket, along with Island and others, is often grouped with krautrock, though the name carries Germany."
+}
+},
+{
+"pair": 2554,
+"genre": "kuduro",
+"genre_name": "Kuduro",
+"genre_home": "Angola",
+"genre_years": [
+1996,
+null
+],
+"sound": "Angolan electronic dance music: fast, hard techno-like beats with Angolan rhythms and shouted vocals.",
+"place": "CV",
+"place_name": "Cape Verde",
+"record": {
+"kind": "peak",
+"from": 2004,
+"to": 2014
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cape Verdean acts and the diaspora in Portugal may have recorded kuduro, but I cannot name any."
+}
+},
+{
+"pair": 821,
+"genre": "kuduro",
+"genre_name": "Kuduro",
+"genre_home": "Angola",
+"genre_years": [
+1996,
+null
+],
+"sound": "Angolan electronic dance music: fast, hard techno-like beats with Angolan rhythms and shouted vocals.",
+"place": "MZ",
+"place_name": "Mozambique",
+"record": {
+"kind": "peak",
+"from": 2004,
+"to": 2014
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Mozambican DJs and dancers in Maputo took up kuduro from Angola, but I cannot name acts."
+}
+},
+{
+"pair": 66,
+"genre": "kunqu",
+"genre_name": "Kunqu and Chinese opera",
+"genre_home": "China",
+"genre_years": [
+1550,
+null
+],
+"sound": "Refined Chinese stage opera sung in long, ornamented melodic lines over bamboo flute, with soft clappers and drums.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 1570,
+"to": 1780
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Chinese opera troupes in Penang and Kuala Lumpur, mainly Cantonese and Teochew, have performed there for over a century."
+}
+},
+{
+"pair": 570,
+"genre": "kwaito",
+"genre_name": "Kwaito",
+"genre_home": "South Africa",
+"genre_years": [
+1992,
+2008
+],
+"sound": "Slowed-down South African house with heavy bass, chanted or shouted vocals in township slang.",
+"place": "BW",
+"place_name": "Botswana",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Kwaito was heard in Botswana, and I am unsure whether local acts made it in numbers."
+}
+},
+{
+"pair": 1493,
+"genre": "kwaito",
+"genre_name": "Kwaito",
+"genre_home": "South Africa",
+"genre_years": [
+1992,
+2008
+],
+"sound": "Slowed-down South African house with heavy bass, chanted or shouted vocals in township slang.",
+"place": "LS",
+"place_name": "Lesotho",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Lesotho acts that made kwaito."
+}
+},
+{
+"pair": 1032,
+"genre": "kwaito",
+"genre_name": "Kwaito",
+"genre_home": "South Africa",
+"genre_years": [
+1992,
+2008
+],
+"sound": "Slowed-down South African house with heavy bass, chanted or shouted vocals in township slang.",
+"place": "SZ",
+"place_name": "Eswatini",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Kwaito was heard in Eswatini but I cannot name Swazi acts."
+}
+},
+{
+"pair": 1584,
+"genre": "kwaito",
+"genre_name": "Kwaito",
+"genre_home": "South Africa",
+"genre_years": [
+1992,
+2008
+],
+"sound": "Slowed-down South African house with heavy bass, chanted or shouted vocals in township slang.",
+"place": "ZW",
+"place_name": "Zimbabwe",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Zimbabwean kwaito acts."
+}
+},
+{
+"pair": 2891,
+"genre": "laiko",
+"genre_name": "Laïko",
+"genre_home": "Greece",
+"genre_years": [
+1955,
+null
+],
+"sound": "Greek popular song that grew from rebetiko: bouzouki-led, emotional, for taverns and records.",
+"place": "CY",
+"place_name": "Cyprus",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Cypriot bouzouki clubs and singers performed laïko, though I cannot name specific acts."
+}
+},
+{
+"pair": 594,
+"genre": "laiko",
+"genre_name": "Laïko",
+"genre_home": "Greece",
+"genre_years": [
+1955,
+null
+],
+"sound": "Greek popular song that grew from rebetiko: bouzouki-led, emotional, for taverns and records.",
+"place": "IL",
+"place_name": "Israel",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Greek musicians such as Aris San worked in Israel and performed laiko there."
+}
+},
+{
+"pair": 3243,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bolivian pop singers exist, but I cannot name any who made Latin pop for international radio."
+}
+},
+{
+"pair": 253,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "CR",
+"place_name": "Costa Rica",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Costa Rican singer Debi Nova made Spanish and English pop for international radio, though I know few other acts."
+}
+},
+{
+"pair": 1589,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "DO",
+"place_name": "Dominican Republic",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dominican pop is mostly merengue and bachata, and I cannot name acts in this style."
+}
+},
+{
+"pair": 2918,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The Gipsy Kings of Arles sang in Spanish, but I cannot say they made Latin pop as described."
+}
+},
+{
+"pair": 523,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of UK-based acts making Spanish-language or bilingual Latin pop."
+}
+},
+{
+"pair": 1334,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Honduran singers such as Polache made Spanish-language pop, but I cannot say how far it was built for international radio."
+}
+},
+{
+"pair": 373,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "NI",
+"place_name": "Nicaragua",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Nicaraguan acts making Latin pop for international radio well enough to say."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Nicaragua has folk and pop singers such as Luis Enrique Mejía Godoy, but I cannot name acts in international Latin pop."
+}
+},
+{
+"pair": 2312,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Dutch acts making Spanish-language pop for international radio."
+}
+},
+{
+"pair": 916,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "PY",
+"place_name": "Paraguay",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough Paraguayan pop to name acts making international Latin pop."
+}
+}
+]
+}

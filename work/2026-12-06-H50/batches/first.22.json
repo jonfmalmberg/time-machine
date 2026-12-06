@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "filmscore",
+  "place": "EG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Egyptian film composers such as Andre Ryder and Fuad el-Zahery scored the golden-age film industry."
+ },
+ {
+  "genre": "postpunk",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish post-punk acts such as Sort Sol and Kliché recorded in the genre's years."
+ },
+ {
+  "genre": "bhangra2",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British Punjabi acts such as Alaap, Heera and Apna Sangeet recorded bhangra in Britain."
+ },
+ {
+  "genre": "desertblues",
+  "place": "NE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Niger's Tuareg guitarists Bombino and Mdou Moctar, and the group Etran Finatawa, play it."
+ },
+ {
+  "genre": "italodisco",
+  "place": "RU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Soviet synth-pop acts like Mirage drew on Italo disco but I cannot confirm they count as the genre."
+ },
+ {
+  "genre": "postminimal",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Max Richter, Michael Nyman and Gavin Bryars worked in this style in Britain."
+ },
+ {
+  "genre": "softrock",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "German acts such as Münchener Freiheit made polished adult-radio rock, though I am not certain of the AOR fit."
+ },
+ {
+  "genre": "psych",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Pink Floyd, Soft Machine and Tomorrow recorded British psychedelic rock in 1966-1970."
+ },
+ {
+  "genre": "britpop",
+  "place": "NO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Britpop is named after a nation and I know of no Norwegian acts called Britpop."
+ },
+ {
+  "genre": "edmpop",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "American acts like the Black Eyed Peas and Flo Rida released chart pop built on festival-style builds and drops."
+ },
+ {
+  "genre": "mariachi",
+  "place": "EC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ecuador heard mariachi and ranchera widely, but I cannot say local acts recorded it."
+ },
+ {
+  "genre": "latintrap",
+  "place": "SV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Salvadoran urban music to say whether local acts made Latin trap."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French rap took in trap and cloud sounds but I cannot name acts that played SoundCloud rap itself."
+ },
+ {
+  "genre": "brocountry",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australian country acts exist but I cannot confirm any made bro-country as described."
+ },
+ {
+  "genre": "folkrev",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Joni Mitchell, Gordon Lightfoot, Ian and Sylvia and Leonard Cohen were Canadian folk revival singer-songwriters."
+ },
+ {
+  "genre": "citypop",
+  "place": "KR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Korean 1980s pop had similar polished sounds, and a later revival, but I cannot name acts clearly in the style."
+ },
+ {
+  "genre": "britbeat",
+  "place": "PL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "British beat is named after a nation; Polish groups like Czerwono-Czarni played 'bigbit', not under the British beat name."
+ },
+ {
+  "genre": "tumbados",
+  "place": "GT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Guatemalan acts making corridos tumbados."
+ },
+ {
+  "genre": "romantic",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Verdi, Bellini, Donizetti and Puccini worked in Italy in the Romantic period."
+ },
+ {
+  "genre": "latinpop",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish acts such as Julio Iglesias, Enrique Iglesias, Alejandro Sanz and Mecano made Latin pop."
+ },
+ {
+  "genre": "disco",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British disco acts such as Hot Chocolate, Imagination and Heatwave charted in the 1970s."
+ },
+ {
+  "genre": "waltz",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian composers such as Calixa Lavallée and local orchestras wrote and played waltzes in the 19th century."
+ },
+ {
+  "genre": "synthwave",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "London duo Gunship and other British acts made synthwave."
+ },
+ {
+  "genre": "chillwave",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chillwave was mostly American and I cannot confirm British acts in it."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australian R&B acts such as Jade MacRae existed but I cannot confirm they made this specific sound."
+ },
+ {
+  "genre": "britbeat",
+  "place": "NL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "British beat is named after a nation; Dutch groups such as Q65 and The Outsiders were called Nederbeat."
+ },
+ {
+  "genre": "mbalax",
+  "place": "GM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Gambia shares Wolof music with Senegal but I cannot name Gambian mbalax acts."
+ },
+ {
+  "genre": "britbeat",
+  "place": "ZA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "British beat is named after a nation; South African groups played local beat and were not called British beat."
+ },
+ {
+  "genre": "banda",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "US-based Mexican-American acts such as Jenni Rivera and Lupillo Rivera recorded and charted banda in Los Angeles."
+ },
+ {
+  "genre": "britbeat",
+  "place": "MY",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "British beat is named after a nation; Malaysian groups played pop yeh-yeh, not under the British beat name."
+ },
+ {
+  "genre": "afrohouse",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot confirm British acts who made Afro house as opposed to playing it."
+ },
+ {
+  "genre": "hymns",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch Reformed psalm and hymn settings by composers such as Sweelinck and Datheen were sung in the Netherlands."
+ },
+ {
+  "genre": "fusion",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German fusion bands Passport (Klaus Doldinger), Eberhard Weber and Volker Kriegel recorded in the 1970s."
+ },
+ {
+  "genre": "amapiano",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Nigerian artists such as Asake and Young Jonn released amapiano-style songs with log-drum bass."
+ },
+ {
+  "genre": "filmscore",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "South African composers such as Philip Miller scored local films."
+ },
+ {
+  "genre": "reggae",
+  "place": "CI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Alpha Blondy, Tiken Jah Fakoly and Serge Kassy made reggae in Côte d'Ivoire."
+ },
+ {
+  "genre": "futurebass",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canadian electronic producers such as Ryan Hemsworth overlap with the sound but I cannot confirm they made future bass."
+ },
+ {
+  "genre": "reggae",
+  "place": "ZW",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "A Zimbabwean reggae scene existed after Bob Marley played independence in 1980, though I cannot name its acts with certainty."
+ },
+ {
+  "genre": "funana",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cape Verdean artists based in Lisbon, such as Dino D'Santiago, have recorded funaná."
+ },
+ {
+  "genre": "musichall",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Chilean theatre music to say."
+ },
+ {
+  "genre": "prog",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Wigwam, Tasavallan Presidentti and Kalevala played Finnish progressive rock."
+ },
+ {
+  "genre": "bachata",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bachata is popular in Chile but I cannot name Chilean acts making it."
+ },
+ {
+  "genre": "chanson",
+  "place": "IL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Israeli singers took from French chanson but I cannot name acts who made it as described."
+ },
+ {
+  "genre": "altpop",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German pop includes sparse alt-pop acts but I cannot name any I am sure fit."
+ },
+ {
+  "genre": "salsa",
+  "place": "SV",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Salvadoran dance orchestras played salsa in the 1970s and later, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "pimba",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "A Portuguese community lives in Switzerland but I cannot name local pimba acts."
+ },
+ {
+  "genre": "mpb",
+  "place": "UY",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Uruguayan acts played canto popular and candombe, and MPB was Brazilian popular song heard there."
+ },
+ {
+  "genre": "electropop",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Thai pop of 2008-2012 used electronic sounds but I cannot name acts clearly in electropop."
+ },
+ {
+  "genre": "baroque",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Composers of the Copenhagen court chapel, such as Melchior Borchgrevinck and Mogens Pedersøn, wrote in the Baroque style."
+ },
+ {
+  "genre": "qasidahmodern",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malaysia has qasidah and nasyid groups but I cannot confirm they made the modern qasidah style."
+ }
+]

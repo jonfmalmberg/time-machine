@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "disco",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Cerrone, Ottawan and Amanda Lear recorded disco in France, and Dalida had a disco hit."
+ },
+ {
+  "genre": "mexbolero",
+  "place": "VE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Venezuelan singers such as Alfredo Sadel recorded boleros, but I cannot say they made the Mexican trio style specifically."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "US",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; American house acts of the time were not called French house."
+ },
+ {
+  "genre": "kuduro",
+  "place": "CV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cape Verdean acts and the diaspora in Portugal may have recorded kuduro, but I cannot name any."
+ },
+ {
+  "genre": "ukdrill",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "A Dutch drill scene exists from the late 2010s, but I cannot name its acts with confidence."
+ },
+ {
+  "genre": "chinarock",
+  "place": "TW",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Defined as mainland Mandarin rock; Taiwan's rock scene is a separate scene with its own history."
+ },
+ {
+  "genre": "turkpop",
+  "place": "TM",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; Turkmen pop is sung in Turkmen and not called Turkish pop."
+ },
+ {
+  "genre": "soul",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Tim Maia, Cassiano and Banda Black Rio recorded Brazilian soul in the 1970s."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Yung Lean and Swedish acts such as Yasin and Einar recorded trap-based rap."
+ },
+ {
+  "genre": "calypso",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Calypso was a craze in 1950s Germany, but I cannot name German acts that made real calypso."
+ },
+ {
+  "genre": "dangdut",
+  "place": "BN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brunei shares Malay pop culture with Indonesia, but I know of no Bruneian dangdut acts."
+ },
+ {
+  "genre": "volkstumlichemusik",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Austrian acts such as Zillertaler Schürzenjäger and Hansi Hinterseer recorded this television folk-pop."
+ },
+ {
+  "genre": "twotone",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japanese ska bands such as Tokyo Ska Paradise Orchestra began only in 1985, after the genre's years."
+ },
+ {
+  "genre": "latintrap",
+  "place": "BR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is Spanish-language; Brazilian trap is in Portuguese and is a separate scene."
+ },
+ {
+  "genre": "hawaiian",
+  "place": "ID",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Hawaiian guitar was taken up by local musicians and Indo-European bands in the Dutch East Indies in the 1920s and 1930s."
+ },
+ {
+  "genre": "boombap",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "IAM, Suprême NTM, MC Solaar and Assassin made golden-age style French rap."
+ },
+ {
+  "genre": "britpop",
+  "place": "PH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; I know of no Filipino acts called Britpop."
+ },
+ {
+  "genre": "malaysianrock",
+  "place": "ID",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Rock kapak is named after Malaysia; Indonesian rock bands were an influence on it rather than part of it."
+ },
+ {
+  "genre": "norwegianblackmeta",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; German black metal acts are not called Norwegian black metal."
+ },
+ {
+  "genre": "dancepop",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Sandra, Modern Talking, Culture Beat and Cascada made dance-pop in Germany."
+ },
+ {
+  "genre": "tango",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Italian orchestras such as Pippo Barzizza's and Cinico Angelini's recorded tangos in the 1930s and 1940s."
+ },
+ {
+  "genre": "disco",
+  "place": "PK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Nazia and Zoheb Hassan recorded disco in Pakistan, as on Disco Deewane (1981)."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Culcha Candela, a Berlin group, mixed reggaeton with dancehall and hip hop."
+ },
+ {
+  "genre": "emorap",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Powfu, a Canadian artist, made sad sung emo rap over trap drums."
+ },
+ {
+  "genre": "bongoflava",
+  "place": "CD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swahili rap and pop exist in eastern DR Congo, but I cannot say whether it was Bongo Flava."
+ },
+ {
+  "genre": "mexcumbia",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Honduran groups play cumbia, but I cannot say they made this Mexican style."
+ },
+ {
+  "genre": "trance",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Austria had a club scene, but I cannot name Austrian trance acts."
+ },
+ {
+  "genre": "ottoman",
+  "place": "SY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Mevlevi lodges and musicians of Aleppo and Damascus performed Ottoman makam repertoire under Ottoman rule."
+ },
+ {
+  "genre": "eurodance",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Czech pop acts of the 1990s used dance beats, but I cannot name a Czech Eurodance act."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South African acts have been influenced by Afrobeats, but I cannot name any who made it."
+ },
+ {
+  "genre": "postpunk",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Sielun Veljet and Hassisen Kone made Finnish post-punk and new wave."
+ },
+ {
+  "genre": "poprap",
+  "place": "IL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Subliminal and other Israeli rappers made radio rap with sung hooks in the 2000s."
+ },
+ {
+  "genre": "salsa",
+  "place": "SN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Orchestra Baobab and Star Band played Afro-Cuban dance music in Dakar, and Senegalese singers took part in Africando."
+ },
+ {
+  "genre": "romantic",
+  "place": "UA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mykola Lysenko and Semen Hulak-Artemovsky composed Romantic music in Ukraine."
+ },
+ {
+  "genre": "filmi",
+  "place": "IR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Hindi film songs were heard in Iran, but Iranian film music is a separate Persian tradition."
+ },
+ {
+  "genre": "rockesp",
+  "place": "CR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Costa Rican bands such as Gandhi made Spanish-language rock."
+ },
+ {
+  "genre": "nuevacancion",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Joan Manuel Serrat, Paco Ibáñez, Lluís Llach and Víctor Manuel made protest song in Spain."
+ },
+ {
+  "genre": "soul",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Denmark had soul-influenced bands in the 1960s, but I cannot name a Danish soul act with confidence."
+ },
+ {
+  "genre": "mahraganat",
+  "place": "AE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Egyptian expatriates and fans are in the UAE, but I know of no UAE-based mahraganat acts."
+ },
+ {
+  "genre": "bebop",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Swiss jazz players such as Flavio Ambrosetti played modern jazz in the 1950s."
+ },
+ {
+  "genre": "argentinecumbia",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Latin American communities in Spain play cumbia, but I cannot name acts in the bailanta style."
+ },
+ {
+  "genre": "modernism",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Humphrey Searle, Elisabeth Lutyens, Peter Maxwell Davies and Harrison Birtwistle composed modernist music in Britain."
+ },
+ {
+  "genre": "tango",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dajos Béla and Barnabás von Géczy led German orchestras that recorded tangos in the 1920s and 1930s."
+ },
+ {
+  "genre": "grupera",
+  "place": "GT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican grupera was popular in Guatemala, but I cannot name local acts."
+ },
+ {
+  "genre": "yayue",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Korean court musicians performed aak, the ritual music received from China in 1116."
+ },
+ {
+  "genre": "trap",
+  "place": "CA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Canadian rap in 2003 to 2010 was not Southern-style trap; that scene came later."
+ },
+ {
+  "genre": "calypso",
+  "place": "BB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mighty Gabby, Lord Radio and Grynner made Barbadian calypso."
+ },
+ {
+  "genre": "rai",
+  "place": "AE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Raï was heard through imports, but I know of no UAE-based raï acts."
+ },
+ {
+  "genre": "funk",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Japan had funk and jazz-funk bands in the 1970s, but I cannot name them with confidence."
+ },
+ {
+  "genre": "brostep",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "New Zealand has a dubstep scene, but I cannot say its acts made brostep."
+ }
+]

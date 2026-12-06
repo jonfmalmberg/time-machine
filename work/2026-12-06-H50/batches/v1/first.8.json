@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "rumbacongo",
+  "place": "MW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Malawian acts who recorded Congolese rumba or soukous, though it was widely heard there."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "ZW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Country was loved in Rhodesia and Zimbabwe, but I cannot name local acts recording the Nashville sound."
+ },
+ {
+  "genre": "bolero",
+  "place": "VN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Vietnamese bolero (nh\u1ea1c v\u00e0ng) grew from the 1950s, with composers and singers such as Lam Ph\u01b0\u01a1ng and Ho\u00e0ng Thi Th\u01a1 recording it."
+ },
+ {
+  "genre": "poprap",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australian rap acts existed in the 2000s, but I cannot name any who were pop-rap with big sung hooks."
+ },
+ {
+  "genre": "rockesp",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Colombian rock in Spanish was made by Aterciopelados, Estados Unidos and Kraken, among others."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss R&B existed but I do not know of local acts in the 1990s hip hop soul style."
+ },
+ {
+  "genre": "mahraganat",
+  "place": "SA",
+  "made": "no",
+  "confidence": "low",
+  "reason": "It spread widely online and at Gulf weddings, but I know of no Saudi acts making mahraganat."
+ },
+ {
+  "genre": "visualkei",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "A French scene of visual kei-inspired bands exists, but I cannot name the acts with confidence."
+ },
+ {
+  "genre": "boombap",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian rap crews of the 1990s such as Tungtvann and Warlocks used sample-based boom bap production."
+ },
+ {
+  "genre": "disco",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Soviet estrada and VIA acts recorded disco-styled songs in the late 1970s, but I cannot name specific acts with confidence."
+ },
+ {
+  "genre": "fusion",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian jazz-rock fusion bands such as Perigeo, Area and Napoli Centrale recorded in the 1970s."
+ },
+ {
+  "genre": "swing",
+  "place": "CU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cuban big bands such as Orquesta Casino de la Playa and the Hermanos Castro orchestra played swing-influenced dance band jazz in the 1930s and 40s."
+ },
+ {
+  "genre": "tarab",
+  "place": "OM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Omani singers recording in the Cairo tarab style."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Many German beatmakers have released lo-fi hip hop, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "dancepop",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Portuguese pop acts such as Ana Malhoa and Anjos recorded dance-oriented pop with club production."
+ },
+ {
+  "genre": "glammetal",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "German glam and hair metal bands such as Bonfire, Victory and Zed Yago recorded in the 1980s."
+ },
+ {
+  "genre": "hiphop",
+  "place": "NO",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Norwegian rap only began to be recorded in the later 1980s, after the old-school period."
+ },
+ {
+  "genre": "gregorian",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Iberian churches and monasteries, including the Braga rite, sang and notated plainchant, with local chant composed and copied by Portuguese clergy."
+ },
+ {
+  "genre": "braziliangospel",
+  "place": "PT",
+  "made": "no",
+  "confidence": "low",
+  "reason": "The genre is named for Brazil; Brazilian churches and singers are heard there, but I know of no Portuguese acts called Brazilian gospel."
+ },
+ {
+  "genre": "countrypop",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "British country acts such as Ward Thomas appeared around this time, but I cannot place a clear country-pop scene in the 1995 to 2012 period."
+ },
+ {
+  "genre": "varietefrancaise",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Quebec singers such as Celine Dion, Roch Voisine and Natasha St-Pier recorded French-language mainstream pop and charted at home."
+ },
+ {
+  "genre": "bloghouse",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Toronto duo MSTRKRFT made distorted electro-house in the blog house sound around 2006 to 2009."
+ },
+ {
+  "genre": "latinpop",
+  "place": "NI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Nicaragua has had pop singers in Spanish, but I cannot name acts in the international Latin pop style."
+ },
+ {
+  "genre": "anison",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "South Korean animation themes were recorded for local cartoons such as Taekwon V from the 1970s, though I cannot name the singers."
+ },
+ {
+  "genre": "afrohouse",
+  "place": "AO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Angolan DJs and producers such as DJ Satelite and Dj Malvado have released afro house."
+ },
+ {
+  "genre": "andalusi",
+  "place": "MA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Morocco has its own Andalusi tradition (gharnati and al-ala) performed by local orchestras and conservatories."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swedish acts such as Robyn made glossy R&B-leaning pop with American producers in the late 1990s and early 2000s."
+ },
+ {
+  "genre": "manele",
+  "place": "MD",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Moldovan Roma and wedding musicians perform manele-style songs, but I cannot name specific acts."
+ },
+ {
+  "genre": "opera",
+  "place": "KZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kazakh composers wrote national operas such as Kyz Zhibek (1934) and Abai (1944), performed in Almaty."
+ },
+ {
+  "genre": "garage",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian 1960s garage bands such as The Missing Links, The Masters Apprentices and The Saints recorded raw garage rock and proto-punk."
+ },
+ {
+  "genre": "futurebass",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Japanese producers such as Yunomi and Snail's House released future bass in the 2010s."
+ },
+ {
+  "genre": "bomba",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Puerto Rican musicians in New York, such as Los Pleneros de la 21, have played bomba there."
+ },
+ {
+  "genre": "merengue",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Venezuelan bands such as Billo's Caracas Boys and Los Mel\u00f3dicos recorded merengue."
+ },
+ {
+  "genre": "rnb",
+  "place": "TT",
+  "made": "no",
+  "confidence": "low",
+  "reason": "American R&B was heard in Trinidad through imports and radio, but I know of no local acts recording it in that period."
+ },
+ {
+  "genre": "poprap",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican rap acts existed in the 2000s, but I cannot name any who made radio pop-rap."
+ },
+ {
+  "genre": "nuevotango",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italian musicians have played nuevo tango, but I cannot name local acts with confidence."
+ },
+ {
+  "genre": "malaypop",
+  "place": "ID",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Malay pop is a Malaysian and Singaporean style; Indonesian pop is its own genre, and I know of no Indonesian acts called Malay pop."
+ },
+ {
+  "genre": "russianhiphop",
+  "place": "KZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Russian-language rappers from Kazakhstan, such as Scriptonite, have been widely heard in Russia, but whether they count as Russian hip hop acts is uncertain."
+ },
+ {
+  "genre": "vallenato",
+  "place": "US",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Vallenato is heard in Colombian communities in the US, but I know of no US-based acts of note recording it."
+ },
+ {
+  "genre": "eurodance",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss singer DJ Bobo charted widely with Eurodance in the 1990s."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "JM",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Jamaican artists have collaborated with Afrobeats stars, but I know of no local acts who made the genre itself."
+ },
+ {
+  "genre": "ukdrill",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dublin drill acts such as Offica and Fada recorded drill and charted at home."
+ },
+ {
+  "genre": "disco",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canadian acts such as Patsy Gallant, Gino Soccio and Claudja Barry recorded disco and charted."
+ },
+ {
+  "genre": "afghanpopularsong",
+  "place": "TJ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is tied to Radio Kabul, and Tajik acts played their own Tajik pop, not Afghan popular song."
+ },
+ {
+  "genre": "uzbekpop",
+  "place": "TJ",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Uzbek pop was heard among Uzbek communities in Tajikistan, but I know of no local acts recording it."
+ },
+ {
+  "genre": "coupe",
+  "place": "GN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Coup\u00e9-d\u00e9cal\u00e9 was widely heard in West Africa, but I cannot name Guinean acts making it."
+ },
+ {
+  "genre": "bongoflava",
+  "place": "MW",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Heard in Malawi through imports, but I know of no Malawian acts making Swahili-language Bongo Flava."
+ },
+ {
+  "genre": "makossa",
+  "place": "GQ",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Makossa was heard in Equatorial Guinea via Cameroon, but I cannot name local acts recording it."
+ },
+ {
+  "genre": "teenpop",
+  "place": "NZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is the Swedish-built Max Martin sound; I know of no New Zealand acts with that production."
+ },
+ {
+  "genre": "dikirbarat",
+  "place": "TH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Malay communities in southern Thailand, in Pattani and Narathiwat, perform dikir barat with local groups."
+ }
+]

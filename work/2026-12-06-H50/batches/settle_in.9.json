@@ -1,0 +1,2401 @@
+{
+"items": [
+{
+"pair": 2616,
+"genre": "pagode",
+"genre_name": "Pagode",
+"genre_home": "Brazil",
+"genre_years": [
+1978,
+null
+],
+"sound": "Informal samba from Rio's backyard parties, with banjo, tantã and repique de mão replacing the big school drums.",
+"place": "AO",
+"place_name": "Angola",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazilian pagode was heard in Angola, but I do not know local pagode acts."
+}
+},
+{
+"pair": 2816,
+"genre": "pagode",
+"genre_name": "Pagode",
+"genre_home": "Brazil",
+"genre_years": [
+1978,
+null
+],
+"sound": "Informal samba from Rio's backyard parties, with banjo, tantã and repique de mão replacing the big school drums.",
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazilian communities in Portugal likely play pagode, but I cannot name local acts."
+}
+},
+{
+"pair": 110,
+"genre": "pakistanipop",
+"genre_name": "Pakistani pop",
+"genre_home": "Pakistan",
+"genre_years": [
+1966,
+null
+],
+"sound": "Urdu pop from Karachi and Lahore: Western beat, disco and soft rock joined to ghazal-style melody, carried first by film and television, later by bands and Coke Studio.",
+"place": "AE",
+"place_name": "United Arab Emirates",
+"record": {
+"kind": "peak",
+"from": 1981,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Pakistani expatriates in the UAE may have recorded Urdu pop but I cannot name acts."
+}
+},
+{
+"pair": 2521,
+"genre": "palmwine",
+"genre_name": "Palm-wine music",
+"genre_home": "Sierra Leone",
+"genre_years": [
+1900,
+1960
+],
+"sound": "Acoustic guitar song from coastal West African bars: fingerpicked guitar, light percussion and relaxed, humorous singing.",
+"place": "LR",
+"place_name": "Liberia",
+"record": {
+"kind": "peak",
+"from": 1925,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Kru and other Liberian guitarists played palm-wine style music in Monrovia and the coast, though I cannot name acts."
+}
+},
+{
+"pair": 1683,
+"genre": "persian",
+"genre_name": "Persian classical (dastgah)",
+"genre_home": "Iran",
+"genre_years": [
+600,
+null
+],
+"sound": "Iranian classical music: unmetred vocal or instrumental improvisation through a dastgah's modal sections, answered by tar, setar, kamancheh or santur.",
+"place": "AF",
+"place_name": "Afghanistan",
+"record": {
+"kind": "peak",
+"from": 1880,
+"to": 1979
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Herat and Kabul court musicians had Persian-language traditions, but I do not know that they played dastgah itself."
+}
+},
+{
+"pair": 252,
+"genre": "phlengphueachiwit",
+"genre_name": "Songs for life (phleng phuea chiwit)",
+"genre_home": "Thailand",
+"genre_years": [
+1973,
+null
+],
+"sound": "Thai protest song born in the 1973 student uprising: acoustic folk at first, then electric folk-rock, about workers, farmers and the poor.",
+"place": "LA",
+"place_name": "Laos",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Lao acts playing Thai-style songs for life after 1975."
+}
+},
+{
+"pair": 1177,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Drift phonk is heard widely in Argentina, but I cannot name Argentine producers who made it."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "There may be Argentine drift phonk producers but I cannot name any with confidence."
+}
+},
+{
+"pair": 2651,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Brazil has a large local drift-phonk scene of funk-phonk producers, though I cannot name specific acts with confidence."
+}
+},
+{
+"pair": 1256,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "BY",
+"place_name": "Belarus",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know whether Belarusian producers made drift phonk."
+}
+},
+{
+"pair": 2460,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Drift phonk is global online and German producers likely made it, but I cannot name any."
+}
+},
+{
+"pair": 2392,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mexican drift phonk producers may exist, but I cannot name any."
+}
+},
+{
+"pair": 493,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Drift phonk spread worldwide through video platforms and Poland likely has producers, but I cannot name any."
+}
+},
+{
+"pair": 965,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "UA",
+"place_name": "Ukraine",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ukrainian producers may have made drift phonk but I cannot name any with confidence."
+}
+},
+{
+"pair": 2090,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "American phonk producers exist, but I cannot name acts of the drift phonk style."
+}
+},
+{
+"pair": 1096,
+"genre": "pimba",
+"genre_name": "Pimba",
+"genre_home": "Portugal",
+"genre_years": [
+1980,
+null
+],
+"sound": "Portuguese party and festival pop: simple, catchy, accordion- or keyboard-led songs with sentimental or double-meaning lyrics, played at summer village festas.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "A Portuguese community lives in Switzerland but I cannot name local pimba acts."
+}
+},
+{
+"pair": 1942,
+"genre": "pimba",
+"genre_name": "Pimba",
+"genre_home": "Portugal",
+"genre_years": [
+1980,
+null
+],
+"sound": "Portuguese party and festival pop: simple, catchy, accordion- or keyboard-led songs with sentimental or double-meaning lyrics, played at summer village festas.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Portuguese emigrants in France heard pimba but I cannot name acts based there."
+}
+},
+{
+"pair": 2484,
+"genre": "polynesian",
+"genre_name": "Polynesian chant and dance",
+"genre_home": "French Polynesia",
+"genre_years": [
+1000,
+null
+],
+"sound": "Chanted poetry and dance music from Tahiti and neighbouring islands: fast log-drum ensembles for dance and dense unaccompanied choral hymns.",
+"place": "AS",
+"place_name": "American Samoa",
+"record": {
+"kind": "peak",
+"from": 1200,
+"to": 1800
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "American Samoa has Samoan chant and dance, but I cannot say it counts as this Tahitian-style genre."
+}
+},
+{
+"pair": 597,
+"genre": "popcorn",
+"genre_name": "Popcorn (Romanian dance-pop)",
+"genre_home": "Romania",
+"genre_years": [
+2008,
+null
+],
+"sound": null,
+"place": "BG",
+"place_name": "Bulgaria",
+"record": {
+"kind": "peak",
+"from": 2009,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Romanian popcorn was heard in Bulgaria, but I cannot name Bulgarian acts who made it."
+}
+},
+{
+"pair": 592,
+"genre": "popcorn",
+"genre_name": "Popcorn (Romanian dance-pop)",
+"genre_home": "Romania",
+"genre_years": [
+2008,
+null
+],
+"sound": null,
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 2009,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Popcorn hits were heard in France, but I cannot name French acts who made it."
+}
+},
+{
+"pair": 2423,
+"genre": "popindo",
+"genre_name": "Indonesian pop (pop Indonesia)",
+"genre_home": "Indonesia",
+"genre_years": [
+1969,
+null
+],
+"sound": "Indonesian-language pop from Koes Plus's beat songs to the lush ballads of Chrisye and the 1980s city pop of Jakarta.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1995
+},
+"why_settled": "second opinion differs or is low",
+"first": {
+"made": "no",
+"confidence": "medium",
+"reason": "A genre named after a nation; Singapore's acts made Mandarin and Malay pop rather than Indonesian pop."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Singapore's Malay pop is close to Indonesian pop, but I cannot say whether local acts made that style."
+}
+},
+{
+"pair": 2550,
+"genre": "popmelayu",
+"genre_name": "Pop Melayu (Indonesia)",
+"genre_home": "Indonesia",
+"genre_years": [
+2005,
+null
+],
+"sound": null,
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 2007,
+"to": 2011
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Malaysia has its own Malay pop, and I cannot say whether local acts made Indonesian Pop Melayu as such."
+}
+},
+{
+"pair": 1299,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Argentine hip hop existed but I cannot say local acts made pop-rap in this period."
+}
+},
+{
+"pair": 2937,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Austrian hip hop exists, but I cannot name acts making radio pop-rap in 2000-2010."
+}
+},
+{
+"pair": 354,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Australian hip hop existed in the 2000s, but I cannot say which acts made hook-driven radio pop-rap as described."
+}
+},
+{
+"pair": 647,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgian hip hop acts such as Starflam and Stikstof existed, but I cannot say they made radio pop-rap with sung hooks."
+}
+},
+{
+"pair": 873,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazilian rap is strong, but I cannot say local acts made hook-led radio pop-rap of this kind."
+}
+},
+{
+"pair": 1478,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Chile had a hip hop scene in the 2000s but I do not know of acts in the radio pop-rap style."
+}
+},
+{
+"pair": 429,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Colombian hip hop existed in the 2000s, but I cannot say any of it was pop-rap as described."
+}
+},
+{
+"pair": 441,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Czech rappers such as Ektor reached a wide audience in the 2000s, though I am less sure of the pop-rap fit."
+}
+},
+{
+"pair": 2070,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Spanish rappers such as La Mala Rodriguez recorded rap with sung hooks in the 2000s."
+}
+},
+{
+"pair": 2064,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "GR",
+"place_name": "Greece",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Greek rap existed in the 2000s but I cannot confirm a hook-driven pop-rap scene by named acts."
+}
+},
+{
+"pair": 2759,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "IN",
+"place_name": "India",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Indian rappers of the 2000s such as Baba Sehgal existed, but I am not sure they made this radio pop-rap style."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Indian pop-rap acts such as Baba Sehgal existed but I am unsure of this exact style in 2000-2010."
+}
+},
+{
+"pair": 385,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mexican hip hop grew in the 2000s, but I cannot say whether acts made hook-driven pop-rap as described."
+}
+},
+{
+"pair": 1258,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Malaysian hip hop acts such as Too Phat made radio rap with sung hooks in this period."
+}
+},
+{
+"pair": 2823,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Polish rap acts like Sokol with Marysia Starosta and Pezet made radio rap with sung hooks in the 2000s."
+}
+},
+{
+"pair": 413,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know Singapore's 2000s rap scene well enough to say."
+}
+},
+{
+"pair": 2139,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "South African hip hop and kwaito existed but I cannot name acts making this pop-rap style."
+}
+},
+{
+"pair": 2300,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "AM",
+"place_name": "Armenia",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Armenian pop singers made dance-pop in the 1990s and 2000s, but I cannot say whether it was in Russian-language popsa form."
+}
+},
+{
+"pair": 3151,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "AZ",
+"place_name": "Azerbaijan",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Azerbaijani pop is mostly in Azeri, and I cannot tell which local acts made Russian-language popsa."
+}
+},
+{
+"pair": 2872,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "BY",
+"place_name": "Belarus",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Belarusian pop acts singing in Russian, such as Alexander Solodukha and Natalia Podolskaya, worked in this estrada style."
+}
+},
+{
+"pair": 879,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "EE",
+"place_name": "Estonia",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Estonia had a Russian-speaking audience, but I cannot name local acts making Russian-language popsa."
+}
+},
+{
+"pair": 3239,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "KG",
+"place_name": "Kyrgyzstan",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Kyrgyz singers often work in Russian, but I cannot say whether local acts made popsa as described."
+}
+},
+{
+"pair": 1583,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "KZ",
+"place_name": "Kazakhstan",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Kazakhstan-born performers such as Batyrkhan Shukenov of A'Studio made Russian-language pop."
+}
+},
+{
+"pair": 2237,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "LV",
+"place_name": "Latvia",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Russian-language pop was made by Russian-speaking Latvian acts and by Latvian-born singers such as Laima Vaikule, though I am not sure of the exact scene."
+}
+},
+{
+"pair": 298,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "MD",
+"place_name": "Moldova",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Moldovan acts sang Russian-language pop, but I cannot name any with confidence."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Moldovan acts sang Russian-language pop, but I cannot name any who were called popsa."
+}
+},
+{
+"pair": 3104,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "UA",
+"place_name": "Ukraine",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "high",
+"reason": "Ukrainian pop acts such as Verka Serduchka, Ani Lorak and Natalia Mogilevskaya recorded Russian-language dance-pop."
+}
+},
+{
+"pair": 1272,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "UZ",
+"place_name": "Uzbekistan",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Uzbek pop is mostly in Uzbek, and I cannot name Russian-language popsa acts there."
+}
+},
+{
+"pair": 2286,
+"genre": "porro",
+"genre_name": "Porro",
+"genre_home": "Colombia",
+"genre_years": [
+1900,
+null
+],
+"sound": "Dance music of Colombia's Caribbean plains, born where gaita flute-and-drum groups met military wind bands: a banda pelayera of trumpets, clarinets, trombones and bombardino (euphonium) over bombo, snare and cymbals, in cut time (2/2). The trumpet leads the 'porro' section, the clarinet takes over in the 'bozá' while the bombo player beats a stick on the drum's rim (porro palitiao of the Sinú); in porro tapao of the savannas the bombo player muffles the far head with his hand. From the 1940s big orchestras such as Lucho Bermúdez's and Pacho Galán's dressed it for the ballroom.",
+"place": "EC",
+"place_name": "Ecuador",
+"record": {
+"kind": "peak",
+"from": 1940,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ecuadorian orchestras may have played porro in the 1940s to 1960s but I cannot name any."
+}
+},
+{
+"pair": 2916,
+"genre": "porro",
+"genre_name": "Porro",
+"genre_home": "Colombia",
+"genre_years": [
+1900,
+null
+],
+"sound": "Dance music of Colombia's Caribbean plains, born where gaita flute-and-drum groups met military wind bands: a banda pelayera of trumpets, clarinets, trombones and bombardino (euphonium) over bombo, snare and cymbals, in cut time (2/2). The trumpet leads the 'porro' section, the clarinet takes over in the 'bozá' while the bombo player beats a stick on the drum's rim (porro palitiao of the Sinú); in porro tapao of the savannas the bombo player muffles the far head with his hand. From the 1940s big orchestras such as Lucho Bermúdez's and Pacho Galán's dressed it for the ballroom.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1940,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mexican orchestras played tropical dance music, but I cannot name Mexican acts playing porro itself."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Porro was popular in Mexico but I cannot name Mexican acts playing it."
+}
+},
+{
+"pair": 3267,
+"genre": "postminimal",
+"genre_name": "Post-minimal and neo-classical",
+"genre_home": "Estonia",
+"genre_years": [
+1976,
+null
+],
+"sound": "Slow, consonant, often spiritual classical music built on simple chords and repetition, now heavily streamed as calm piano and strings.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 2004,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Danish composers working in simple, consonant, repetitive styles exist, but I cannot name clear examples."
+}
+},
+{
+"pair": 1354,
+"genre": "postminimal",
+"genre_name": "Post-minimal and neo-classical",
+"genre_home": "Estonia",
+"genre_years": [
+1976,
+null
+],
+"sound": "Slow, consonant, often spiritual classical music built on simple chords and repetition, now heavily streamed as calm piano and strings.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 2004,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "No Swedish act in this style can be named with confidence."
+}
+},
+{
+"pair": 952,
+"genre": "psych",
+"genre_name": "Psychedelic rock",
+"genre_home": "United States",
+"genre_years": [
+1966,
+1970
+],
+"sound": "Rock stretched by studio effects, long improvised solos and drones, aiming to suggest altered states.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1970
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Indonesian beat bands of the late 1960s may have played psychedelic rock but I cannot name any with confidence."
+}
+},
+{
+"pair": 3229,
+"genre": "psych",
+"genre_name": "Psychedelic rock",
+"genre_home": "United States",
+"genre_years": [
+1966,
+1970
+],
+"sound": "Rock stretched by studio effects, long improvised solos and drones, aiming to suggest altered states.",
+"place": "TH",
+"place_name": "Thailand",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1970
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Thai groups of the late 1960s played Western-style rock, but I do not know enough to say any made psychedelic rock."
+}
+},
+{
+"pair": 2981,
+"genre": "psych",
+"genre_name": "Psychedelic rock",
+"genre_home": "United States",
+"genre_years": [
+1966,
+1970
+],
+"sound": "Rock stretched by studio effects, long improvised solos and drones, aiming to suggest altered states.",
+"place": "VN",
+"place_name": "Vietnam",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1970
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Saigon had rock bands in the late 1960s, but I cannot say whether any made psychedelic rock as described."
+},
+"second": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Saigon rock bands such as CBC Band played psychedelic-tinged rock in the late 1960s."
+}
+},
+{
+"pair": 799,
+"genre": "punjabipop",
+"genre_name": "Punjabi pop and desi hip hop",
+"genre_home": "India",
+"genre_years": [
+2005,
+null
+],
+"sound": "Punjabi-language pop and rap: dhol and tumbi samples over hip hop or trap beats, swaggering vocals about status and roots.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Punjabi communities in Melbourne and Sydney have local acts making Punjabi pop, though I cannot name them with confidence."
+}
+},
+{
+"pair": 1868,
+"genre": "punjabipop",
+"genre_name": "Punjabi pop and desi hip hop",
+"genre_home": "India",
+"genre_years": [
+2005,
+null
+],
+"sound": "Punjabi-language pop and rap: dhol and tumbi samples over hip hop or trap beats, swaggering vocals about status and roots.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "A Punjabi community lives in New Zealand, but I cannot name local acts making this style."
+}
+},
+{
+"pair": 1290,
+"genre": "punk",
+"genre_name": "Punk",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1980
+],
+"sound": "Fast, short, loud rock with simple chords and shouted vocals, rejecting virtuosity.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "later",
+"from": 1980,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Polish punk bands such as Deadlock and Tilt emerged around 1979 to 1980."
+}
+},
+{
+"pair": 2328,
+"genre": "puntaandpuntarock",
+"genre_name": "Punta and punta rock",
+"genre_home": "Belize",
+"genre_years": [
+1978,
+null
+],
+"sound": null,
+"place": "GT",
+"place_name": "Guatemala",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "The Garifuna community of Livingston and the Caribbean coast makes punta."
+}
+},
+{
+"pair": 840,
+"genre": "puntaandpuntarock",
+"genre_name": "Punta and punta rock",
+"genre_home": "Belize",
+"genre_years": [
+1978,
+null
+],
+"sound": null,
+"place": "NI",
+"place_name": "Nicaragua",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Nicaragua has a Garifuna community on the Caribbean coast, but I cannot confirm punta recordings."
+}
+},
+{
+"pair": 1100,
+"genre": "qasidahmodern",
+"genre_name": "Qasidah modern",
+"genre_home": "Indonesia",
+"genre_years": [
+1975,
+null
+],
+"sound": null,
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 1980,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Malaysia has qasidah and nasyid groups but I cannot confirm they made the modern qasidah style."
+}
+},
+{
+"pair": 2244,
+"genre": "qawwali",
+"genre_name": "Qawwali",
+"genre_home": "India",
+"genre_years": [
+1290,
+null
+],
+"sound": "Sufi devotional song: a lead singer and chorus with harmonium, tabla and handclaps, repeating lines to build toward ecstasy.",
+"place": "BD",
+"place_name": "Bangladesh",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Qawwali was probably performed in Dhaka's Urdu-speaking communities but I cannot name acts."
+}
+},
+{
+"pair": 269,
+"genre": "rabiz",
+"genre_name": "Rabiz",
+"genre_home": "Armenia",
+"genre_years": [
+1968,
+null
+],
+"sound": "Armenian working-class party and lament music: melismatic vocals in Middle Eastern modes over clarinet, accordion and, later, synth and drum machine.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "later",
+"from": 2018,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Armenian communities in France may have made rabiz, but I cannot name acts."
+}
+},
+{
+"pair": 2062,
+"genre": "rabiz",
+"genre_name": "Rabiz",
+"genre_home": "Armenia",
+"genre_years": [
+1968,
+null
+],
+"sound": "Armenian working-class party and lament music: melismatic vocals in Middle Eastern modes over clarinet, accordion and, later, synth and drum machine.",
+"place": "GE",
+"place_name": "Georgia",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 2018
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Georgia's large Armenian community in Tbilisi and Javakheti has a local rabiz scene, though I cannot name acts."
+}
+},
+{
+"pair": 2133,
+"genre": "rabiz",
+"genre_name": "Rabiz",
+"genre_home": "Armenia",
+"genre_years": [
+1968,
+null
+],
+"sound": "Armenian working-class party and lament music: melismatic vocals in Middle Eastern modes over clarinet, accordion and, later, synth and drum machine.",
+"place": "RU",
+"place_name": "Russia",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 2018
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Armenian communities in Russia, such as in Moscow and Krasnodar, had rabiz singers and bands."
+}
+},
+{
+"pair": 2931,
+"genre": "rabiz",
+"genre_name": "Rabiz",
+"genre_home": "Armenia",
+"genre_years": [
+1968,
+null
+],
+"sound": "Armenian working-class party and lament music: melismatic vocals in Middle Eastern modes over clarinet, accordion and, later, synth and drum machine.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 2018
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "The Armenian community in Los Angeles has a rabiz scene with local singers and bands."
+}
+},
+{
+"pair": 1151,
+"genre": "rage",
+"genre_name": "Rage",
+"genre_home": "United States",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mosh-pit rap over buzzing trance-like synth leads and distorted 808s.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Rage is a recent American style and I cannot confidently name Australian acts who made it."
+}
+},
+{
+"pair": 3141,
+"genre": "rage",
+"genre_name": "Rage",
+"genre_home": "United States",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mosh-pit rap over buzzing trance-like synth leads and distorted 808s.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Canadian rage rappers to say."
+}
+},
+{
+"pair": 2983,
+"genre": "rage",
+"genre_name": "Rage",
+"genre_home": "United States",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mosh-pit rap over buzzing trance-like synth leads and distorted 808s.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German rappers have followed American rage, but I cannot name acts I am sure made it."
+}
+},
+{
+"pair": 61,
+"genre": "rage",
+"genre_name": "Rage",
+"genre_home": "United States",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mosh-pit rap over buzzing trance-like synth leads and distorted 808s.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "British rap acts adopting rage production exist but I cannot name any with confidence."
+}
+},
+{
+"pair": 2941,
+"genre": "ragtime",
+"genre_name": "Ragtime",
+"genre_home": "United States",
+"genre_years": [
+1893,
+1918
+],
+"sound": "Composed, syncopated piano music in march form: a jumping melody in the right hand over a steady oom-pah left hand.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1899,
+"to": 1917
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Australian pianists and composers published ragtime pieces in the 1900s-10s."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Australian pianists and bands played and published ragtime in the 1900s and 1910s."
+}
+},
+{
+"pair": 1181,
+"genre": "ragtime",
+"genre_name": "Ragtime",
+"genre_home": "United States",
+"genre_years": [
+1893,
+1918
+],
+"sound": "Composed, syncopated piano music in march form: a jumping melody in the right hand over a steady oom-pah left hand.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1899,
+"to": 1917
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ragtime was heard in Belgium, but I cannot name Belgian composers or bands who made it."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I know of no Belgian ragtime composers or recordings, but cannot rule them out."
+}
+},
+{
+"pair": 3244,
+"genre": "ragtime",
+"genre_name": "Ragtime",
+"genre_home": "United States",
+"genre_years": [
+1893,
+1918
+],
+"sound": "Composed, syncopated piano music in march form: a jumping melody in the right hand over a steady oom-pah left hand.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1899,
+"to": 1917
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German composers wrote cakewalks and rags around 1900, but I cannot name any with confidence."
+}
+},
+{
+"pair": 1884,
+"genre": "ragtime",
+"genre_name": "Ragtime",
+"genre_home": "United States",
+"genre_years": [
+1893,
+1918
+],
+"sound": "Composed, syncopated piano music in march form: a jumping melody in the right hand over a steady oom-pah left hand.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1899,
+"to": 1917
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "British composers and bandleaders wrote ragtime numbers in the 1910s, though I cannot name one with certainty."
+}
+},
+{
+"pair": 889,
+"genre": "ragtime",
+"genre_name": "Ragtime",
+"genre_home": "United States",
+"genre_years": [
+1893,
+1918
+],
+"sound": "Composed, syncopated piano music in march form: a jumping melody in the right hand over a steady oom-pah left hand.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1899,
+"to": 1917
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot say whether Dutch musicians composed or recorded ragtime in its years."
+}
+},
+{
+"pair": 2598,
+"genre": "rai",
+"genre_name": "Raï",
+"genre_home": "Algeria",
+"genre_years": [
+1930,
+null
+],
+"sound": "Oran's song of the street and cabaret: frank lyrics over a rolling Maghrebi beat, moving from flute and drum to synths and electric bass.",
+"place": "AE",
+"place_name": "United Arab Emirates",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 2000
+},
+"why_settled": "second opinion differs or is low",
+"first": {
+"made": "no",
+"confidence": "medium",
+"reason": "Raï was heard through imports, but I know of no UAE-based raï acts."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of local Emirati acts playing raï, though Maghrebi migrants may have performed it."
+}
+},
+{
+"pair": 1634,
+"genre": "rai",
+"genre_name": "Raï",
+"genre_home": "Algeria",
+"genre_years": [
+1930,
+null
+],
+"sound": "Oran's song of the street and cabaret: frank lyrics over a rolling Maghrebi beat, moving from flute and drum to synths and electric bass.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgium has a Maghrebi community, but I do not know enough about local raï acts to say."
+}
+},
+{
+"pair": 299,
+"genre": "rai",
+"genre_name": "Raï",
+"genre_home": "Algeria",
+"genre_years": [
+1930,
+null
+],
+"sound": "Oran's song of the street and cabaret: frank lyrics over a rolling Maghrebi beat, moving from flute and drum to synths and electric bass.",
+"place": "IL",
+"place_name": "Israel",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Israeli acts of North African origin may have played rai, but I cannot name any."
+}
+},
+{
+"pair": 1990,
+"genre": "rai",
+"genre_name": "Raï",
+"genre_home": "Algeria",
+"genre_years": [
+1930,
+null
+],
+"sound": "Oran's song of the street and cabaret: frank lyrics over a rolling Maghrebi beat, moving from flute and drum to synths and electric bass.",
+"place": "LY",
+"place_name": "Libya",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Rai was heard in Libya but I know of no Libyan acts who made it."
+}
+},
+{
+"pair": 2982,
+"genre": "rai",
+"genre_name": "Raï",
+"genre_home": "Algeria",
+"genre_years": [
+1930,
+null
+],
+"sound": "Oran's song of the street and cabaret: frank lyrics over a rolling Maghrebi beat, moving from flute and drum to synths and electric bass.",
+"place": "TN",
+"place_name": "Tunisia",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Raï was widely heard in Tunisia, but I cannot name Tunisian acts who made it."
+}
+},
+{
+"pair": 646,
+"genre": "rave",
+"genre_name": "Breakbeat hardcore and rave",
+"genre_home": "United Kingdom",
+"genre_years": [
+1990,
+1993
+],
+"sound": "UK rave music: sped-up hip hop breakbeats, piano stabs, sirens and sampled vocals at 130–150 BPM.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgium had its own new beat and hardcore techno scene, but I cannot say it made UK-style breakbeat hardcore."
+}
+},
+{
+"pair": 148,
+"genre": "rave",
+"genre_name": "Breakbeat hardcore and rave",
+"genre_home": "United Kingdom",
+"genre_years": [
+1990,
+1993
+],
+"sound": "UK rave music: sped-up hip hop breakbeats, piano stabs, sirens and sampled vocals at 130–150 BPM.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German rave was mostly techno and trance, and I cannot name acts making UK-style breakbeat hardcore."
+}
+},
+{
+"pair": 3266,
+"genre": "rave",
+"genre_name": "Breakbeat hardcore and rave",
+"genre_home": "United Kingdom",
+"genre_years": [
+1990,
+1993
+],
+"sound": "UK rave music: sped-up hip hop breakbeats, piano stabs, sirens and sampled vocals at 130–150 BPM.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ireland had a rave scene in the early 1990s, but I cannot name local acts releasing breakbeat hardcore."
+}
+},
+{
+"pair": 1800,
+"genre": "rave",
+"genre_name": "Breakbeat hardcore and rave",
+"genre_home": "United Kingdom",
+"genre_years": [
+1990,
+1993
+],
+"sound": "UK rave music: sped-up hip hop breakbeats, piano stabs, sirens and sampled vocals at 130–150 BPM.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dutch hardcore was a related scene, but unsure of Dutch acts making UK breakbeat hardcore."
+}
+},
+{
+"pair": 711,
+"genre": "reggae",
+"genre_name": "Reggae and dub",
+"genre_home": "Jamaica",
+"genre_years": [
+1968,
+1985
+],
+"sound": "Laid-back Jamaican music built on a heavy bass and drum riddim with offbeat guitar and organ, often carrying Rastafarian and social themes; dub strips it down to bass, drums and echo.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Germany had reggae fans and clubs in this period but I cannot name German acts that recorded it before 1985."
+}
+},
+{
+"pair": 1036,
+"genre": "reggae",
+"genre_name": "Reggae and dub",
+"genre_home": "Jamaica",
+"genre_years": [
+1968,
+1985
+],
+"sound": "Laid-back Jamaican music built on a heavy bass and drum riddim with offbeat guitar and organ, often carrying Rastafarian and social themes; dub strips it down to bass, drums and echo.",
+"place": "ET",
+"place_name": "Ethiopia",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ethiopia had reggae listeners, but I cannot confirm local acts recording reggae in the period."
+}
+},
+{
+"pair": 1194,
+"genre": "reggae",
+"genre_name": "Reggae and dub",
+"genre_home": "Jamaica",
+"genre_years": [
+1968,
+1985
+],
+"sound": "Laid-back Jamaican music built on a heavy bass and drum riddim with offbeat guitar and organ, often carrying Rastafarian and social themes; dub strips it down to bass, drums and echo.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Reggae was followed in France in this period, but I cannot confidently name French acts that recorded it."
+}
+},
+{
+"pair": 1725,
+"genre": "reggae",
+"genre_name": "Reggae and dub",
+"genre_home": "Jamaica",
+"genre_years": [
+1968,
+1985
+],
+"sound": "Laid-back Jamaican music built on a heavy bass and drum riddim with offbeat guitar and organ, often carrying Rastafarian and social themes; dub strips it down to bass, drums and echo.",
+"place": "GH",
+"place_name": "Ghana",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Reggae was heard in Ghana in these years, but I cannot name local acts who recorded it before 1985."
+}
+},
+{
+"pair": 2400,
+"genre": "reggae",
+"genre_name": "Reggae and dub",
+"genre_home": "Jamaica",
+"genre_years": [
+1968,
+1985
+],
+"sound": "Laid-back Jamaican music built on a heavy bass and drum riddim with offbeat guitar and organ, often carrying Rastafarian and social themes; dub strips it down to bass, drums and echo.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Dutch and Surinamese-Dutch reggae bands played in the Netherlands, but I cannot name them with confidence."
+}
+},
+{
+"pair": 2527,
+"genre": "reggae",
+"genre_name": "Reggae and dub",
+"genre_home": "Jamaica",
+"genre_years": [
+1968,
+1985
+],
+"sound": "Laid-back Jamaican music built on a heavy bass and drum riddim with offbeat guitar and organ, often carrying Rastafarian and social themes; dub strips it down to bass, drums and echo.",
+"place": "SN",
+"place_name": "Senegal",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Senegal had a reggae scene, but I cannot name acts with confidence."
+}
+},
+{
+"pair": 1088,
+"genre": "reggae",
+"genre_name": "Reggae and dub",
+"genre_home": "Jamaica",
+"genre_years": [
+1968,
+1985
+],
+"sound": "Laid-back Jamaican music built on a heavy bass and drum riddim with offbeat guitar and organ, often carrying Rastafarian and social themes; dub strips it down to bass, drums and echo.",
+"place": "ZW",
+"place_name": "Zimbabwe",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "A Zimbabwean reggae scene existed after Bob Marley played independence in 1980, though I cannot name its acts with certainty."
+}
+},
+{
+"pair": 537,
+"genre": "reggaeesp",
+"genre_name": "Reggae en español",
+"genre_home": "Panama",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Panamanian Spanish-language versions of Jamaican dancehall, the bridge into reggaeton.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The genre is a Panamanian form and I do not know of Colombian acts in it."
+}
+},
+{
+"pair": 17,
+"genre": "reggaeesp",
+"genre_name": "Reggae en español",
+"genre_home": "Panama",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Panamanian Spanish-language versions of Jamaican dancehall, the bridge into reggaeton.",
+"place": "DO",
+"place_name": "Dominican Republic",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dominican dembow and merengue-rap scenes grew in this period, but I do not know of acts doing Spanish dancehall as Panama's did."
+}
+},
+{
+"pair": 1368,
+"genre": "reggaeesp",
+"genre_name": "Reggae en español",
+"genre_home": "Panama",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Panamanian Spanish-language versions of Jamaican dancehall, the bridge into reggaeton.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Not enough known about Honduran dancehall in Spanish in this period."
+}
+},
+{
+"pair": 3056,
+"genre": "reggaeesp",
+"genre_name": "Reggae en español",
+"genre_home": "Panama",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Panamanian Spanish-language versions of Jamaican dancehall, the bridge into reggaeton.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I know of no Mexican acts in Panama-style Spanish dancehall in these years, but cannot rule it out."
+}
+},
+{
+"pair": 33,
+"genre": "reggaeesp",
+"genre_name": "Reggae en español",
+"genre_home": "Panama",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Panamanian Spanish-language versions of Jamaican dancehall, the bridge into reggaeton.",
+"place": "NI",
+"place_name": "Nicaragua",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Nicaragua's Caribbean coast has reggae, but I do not know of Spanish-language reggae acts there in these years."
+}
+},
+{
+"pair": 1227,
+"genre": "reggaeesp",
+"genre_name": "Reggae en español",
+"genre_home": "Panama",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Panamanian Spanish-language versions of Jamaican dancehall, the bridge into reggaeton.",
+"place": "PR",
+"place_name": "Puerto Rico",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Puerto Rican artists such as DJ Playero's circle with Daddy Yankee made Spanish-language dancehall in the early 1990s."
+}
+},
+{
+"pair": 2963,
+"genre": "reggaeesp",
+"genre_name": "Reggae en español",
+"genre_home": "Panama",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Panamanian Spanish-language versions of Jamaican dancehall, the bridge into reggaeton.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Panamanian reggae en español was recorded in New York, but I cannot say whether United States based acts made it as distinct from visiting Panamanians."
+}
+},
+{
+"pair": 2730,
+"genre": "reggaeesp",
+"genre_name": "Reggae en español",
+"genre_home": "Panama",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Panamanian Spanish-language versions of Jamaican dancehall, the bridge into reggaeton.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Venezuelan reggae in Spanish is possible, but I cannot name acts from 1985-95."
+}
+}
+]
+}

@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "lofihiphop",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Lo-fi hip hop was a global bedroom-producer scene and I cannot name Mexican acts with confidence."
+ },
+ {
+  "genre": "futurebass",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sweden has many electronic producers but I cannot name ones making this future-bass sound."
+ },
+ {
+  "genre": "filmi",
+  "place": "FJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Fiji's Indian community loved Hindi film songs, but I do not know of local acts recording filmi-style songs."
+ },
+ {
+  "genre": "arabclass",
+  "place": "SY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Aleppo and Damascus musicians sustained maqam, suites and muwashshah repertoire in the court and Sufi traditions."
+ },
+ {
+  "genre": "kompa",
+  "place": "GF",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French Guiana has a large Haitian community, but I cannot name local kompa bands."
+ },
+ {
+  "genre": "venezuelansalsa",
+  "place": "PA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Panamanian salsa, as by Ruben Blades, is Panamanian salsa and not called Venezuelan salsa."
+ },
+ {
+  "genre": "balada",
+  "place": "SV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Salvadoran singers surely sang romantic ballads, but I cannot name acts to rely on."
+ },
+ {
+  "genre": "wadrum",
+  "place": "LR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kpelle, Bassa, Vai and Dan communities in Liberia keep ensemble drum-and-dance traditions with bells and call-and-response."
+ },
+ {
+  "genre": "jazz",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "French bands such as Gregor et ses Gregorians and Jean Wiener's circle played early jazz in 1920s Paris."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot confidently name Dutch big beat acts."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "UG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Afrigo Band and other Kampala bands played Congolese-influenced dance music, with Congolese musicians resident in Uganda."
+ },
+ {
+  "genre": "grunge",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Argentine rock was large, but I cannot name bands that were specifically grunge or alt rock."
+ },
+ {
+  "genre": "kankyo",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "German interest came through reissues and listening after 2018; no German acts made kankyo ongaku."
+ },
+ {
+  "genre": "synthpop",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Nena, Ideal, Alphaville, Propaganda and Camouflage made German new wave and synth-pop."
+ },
+ {
+  "genre": "ukdrill",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Swedish drill-influenced rappers such as Einar worked in this style, though I am not certain of the fit."
+ },
+ {
+  "genre": "folkrev",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mani Matter and the Berner Troubadours wrote acoustic topical songs with guitar in the 1960s and 70s."
+ },
+ {
+  "genre": "balada",
+  "place": "DO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dominican singers such as Victor Victor recorded romantic balada."
+ },
+ {
+  "genre": "arabpop",
+  "place": "PS",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Palestinian singers such as Mohammed Assaf work in Arabic pop with Western production."
+ },
+ {
+  "genre": "opera",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Uruguayan composers wrote operas, such as Tomas Giribaldi's La Parisina, and local houses staged them."
+ },
+ {
+  "genre": "eurodance",
+  "place": "GR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Greek dance pop existed but I cannot name acts that were eurodance."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Filipino acts clearly in the 1980s-revival pop sound."
+ },
+ {
+  "genre": "musichall",
+  "place": "RO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Romanian composers such as Ciprian Porumbescu and Eduard Caudella wrote operettas performed in Bucharest and Iasi."
+ },
+ {
+  "genre": "bolero",
+  "place": "DO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Dominican trios and singers recorded boleros in the mid-century, though I cannot name acts firmly."
+ },
+ {
+  "genre": "wadrum",
+  "place": "DO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Afro-Dominican drumming exists but is largely Central African in root and not clearly this West African genre."
+ },
+ {
+  "genre": "calypso",
+  "place": "GD",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Grenada has a long carnival calypso tradition with local calypsonians, though I cannot name them firmly."
+ },
+ {
+  "genre": "deephouse",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japan had a house scene but I cannot name acts making deep house by 1995."
+ },
+ {
+  "genre": "grunge",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch alt-rock acts such as Bettie Serveert recorded guitar-driven alternative rock."
+ },
+ {
+  "genre": "funkcarioca",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "US producers like Diplo used baile funk, but I do not know of US-based acts making the genre itself."
+ },
+ {
+  "genre": "arabpop",
+  "place": "BH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Bahraini singers worked in Gulf and Arabic pop from the 1980s, though I cannot name them with confidence."
+ },
+ {
+  "genre": "trance",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name French acts that made trance."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch acts clearly in this style."
+ },
+ {
+  "genre": "metal",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bar\u00f3n Rojo, Obus, Angeles del Infierno and Saratoga were Spanish heavy metal bands."
+ },
+ {
+  "genre": "latintrap",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Venezuelan trap artists such as Neutro Shorty rap over trap beats in Spanish."
+ },
+ {
+  "genre": "latinpop",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Shakira, Carlos Vives and Juanes made Spanish-language pop for international radio."
+ },
+ {
+  "genre": "postpunk",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Argentine bands such as Sumo and Virus made post-punk and new-wave guitar music in the 1980s."
+ },
+ {
+  "genre": "koreanballad",
+  "place": "TH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is named for Korea, and Thai acts are not known as making Korean ballad; it is heard there through K-drama."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "CU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Cuban reggaeton came from Gente de Zona and Chocolate MC, among others."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Austrian acts clearly in this style."
+ },
+ {
+  "genre": "classical",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian composers such as Cimarosa, Paisiello, Clementi and Salieri's Italian circle wrote classical-period music."
+ },
+ {
+  "genre": "soulpop",
+  "place": "IE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is defined as British retro soul-pop and I know of no Irish acts known by that name."
+ },
+ {
+  "genre": "son",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cuban son was popular in Mexico, but I am unsure which Mexican acts played it as such."
+ },
+ {
+  "genre": "bebop",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian modernist jazz players such as Bryce Rohde played bebop in Sydney and Melbourne clubs."
+ },
+ {
+  "genre": "thrash",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Artillery was a Danish thrash metal band."
+ },
+ {
+  "genre": "highlife",
+  "place": "CM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cameroon's main dance music was makossa, and I am unsure of local highlife acts."
+ },
+ {
+  "genre": "conscious",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Freundeskreis, Advanced Chemistry and Samy Deluxe made German lyric-led rap."
+ },
+ {
+  "genre": "ambient",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "French artists such as Richard Pinhas and Hector Zazou made ambient music."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "New Zealand synth-pop acts such as Yumi Zouma and The Naked and Famous come close to this sound."
+ },
+ {
+  "genre": "house",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "M|A|R|R|S, S'Express and Bomb the Bass made British house records that charted."
+ },
+ {
+  "genre": "techno",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Patrick Pulsinger and the Vienna scene produced techno."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belgian acts making 90s R&B and hip hop soul."
+ }
+]

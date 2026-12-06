@@ -1,0 +1,2564 @@
+{
+"items": [
+{
+"pair": 275,
+"genre": "genge",
+"genre_name": "Genge",
+"genre_home": "Kenya",
+"genre_years": [
+2000,
+null
+],
+"sound": "Nairobi rap in Sheng slang over bouncy, dancehall-leaning beats from the Calif Records studio; reborn in 2018 as gengetone.",
+"place": "UG",
+"place_name": "Uganda",
+"record": {
+"kind": "peak",
+"from": 2002,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Genge is a Nairobi style; I do not know of Ugandan acts playing it."
+}
+},
+{
+"pair": 2715,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Austrian hip hop of the 1990s existed, but I do not know of any G-funk acts."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Austrian acts making G-funk."
+}
+},
+{
+"pair": 104,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Australian hip hop of the 1990s existed but I cannot name acts playing G-funk."
+}
+},
+{
+"pair": 3115,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgian rap existed but I cannot name any G-funk acts."
+}
+},
+{
+"pair": 95,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Canadian west-coast-style rappers existed, but I cannot name any G-funk acts."
+}
+},
+{
+"pair": 467,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swiss hip hop existed in the 1990s but I cannot name Swiss acts playing G-funk."
+}
+},
+{
+"pair": 2140,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German hip hop had US influence but I cannot name German g-funk acts."
+}
+},
+{
+"pair": 642,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Danish hip hop existed in the 1990s, but I do not know of acts who made G-funk."
+}
+},
+{
+"pair": 3015,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name French acts that made G-funk itself rather than general rap."
+}
+},
+{
+"pair": 1381,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Some British G-funk imitation may exist but no acts can be named with confidence."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I know of no British G-funk acts with confidence."
+}
+},
+{
+"pair": 2137,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Japanese hip hop had West Coast influence but I cannot name acts who made g-funk."
+}
+},
+{
+"pair": 101,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Dutch acts that made G-funk as described."
+}
+},
+{
+"pair": 1139,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Norwegian acts making G-funk."
+}
+},
+{
+"pair": 3112,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about New Zealand rap to say whether any act made G-funk."
+}
+},
+{
+"pair": 572,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swedish rap existed in the 1990s, but I cannot name G-funk acts."
+}
+},
+{
+"pair": 2691,
+"genre": "ghazal",
+"genre_name": "Ghazal (Urdu)",
+"genre_home": "India",
+"genre_years": [
+1750,
+null
+],
+"sound": "Sung Urdu love poetry: a solo voice with harmonium, tabla and sarangi or strings, phrasing each couplet with restrained ornament.",
+"place": "AF",
+"place_name": "Afghanistan",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Kabul musicians trained in Hindustani music, but I do not know whether they sang Urdu ghazal."
+}
+},
+{
+"pair": 103,
+"genre": "ghazal",
+"genre_name": "Ghazal (Urdu)",
+"genre_home": "India",
+"genre_years": [
+1750,
+null
+],
+"sound": "Sung Urdu love poetry: a solo voice with harmonium, tabla and sarangi or strings, phrasing each couplet with restrained ornament.",
+"place": "BD",
+"place_name": "Bangladesh",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bengali ghazal existed in Dhaka but I am unsure about Urdu ghazal singers based there."
+}
+},
+{
+"pair": 479,
+"genre": "ghazal",
+"genre_name": "Ghazal (Urdu)",
+"genre_home": "India",
+"genre_years": [
+1750,
+null
+],
+"sound": "Sung Urdu love poetry: a solo voice with harmonium, tabla and sarangi or strings, phrasing each couplet with restrained ornament.",
+"place": "NP",
+"place_name": "Nepal",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Nepal has Nepali-language ghazal singers but I do not know of local acts performing Urdu ghazal as described."
+}
+},
+{
+"pair": 62,
+"genre": "ghiwane",
+"genre_name": "Ghiwane movement (Nass El Ghiwane, Jil Jilala)",
+"genre_home": "Morocco",
+"genre_years": [
+1971,
+1990
+],
+"sound": "Moroccan folk-revival bands from Casablanca's Hay Mohammadi: banjo, guembri, bendir and tbila under a unison chorus, setting Sufi, malhun and gnawa material to protest-tinged colloquial poetry.",
+"place": "TN",
+"place_name": "Tunisia",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The name belongs to the Moroccan movement, and I know of no Tunisian group called by it."
+}
+},
+{
+"pair": 2336,
+"genre": "glammetal",
+"genre_name": "Glam metal (hair metal)",
+"genre_home": "United States",
+"genre_years": [
+1981,
+1992
+],
+"sound": "Heavy metal riffs with pop hooks: party anthems and power ballads from teased-hair bands, made huge by MTV.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1983,
+"to": 1991
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Australian bands such as Kings of the Sun played glam-flavoured hard rock in the late 1980s."
+}
+},
+{
+"pair": 366,
+"genre": "glammetal",
+"genre_name": "Glam metal (hair metal)",
+"genre_home": "United States",
+"genre_years": [
+1981,
+1992
+],
+"sound": "Heavy metal riffs with pop hooks: party anthems and power ballads from teased-hair bands, made huge by MTV.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1983,
+"to": 1991
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Bonfire and a few other German bands played polished melodic hard rock with glam looks in the 1980s, though the fit is partial."
+}
+},
+{
+"pair": 1738,
+"genre": "glamrock",
+"genre_name": "Glam rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1971,
+1975
+],
+"sound": "Stomping, hook-heavy British rock that revived 1950s rock and roll with crunchy guitars, handclaps and theatrical, androgynous style.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1971,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German pop in these years had glam fashions, but I cannot name acts who made this British style."
+}
+},
+{
+"pair": 787,
+"genre": "glamrock",
+"genre_name": "Glam rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1971,
+1975
+],
+"sound": "Stomping, hook-heavy British rock that revived 1950s rock and roll with crunchy guitars, handclaps and theatrical, androgynous style.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1971,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Irish rock bands existed in the early 1970s, but I cannot name any that were glam rock."
+}
+},
+{
+"pair": 1454,
+"genre": "glamrock",
+"genre_name": "Glam rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1971,
+1975
+],
+"sound": "Stomping, hook-heavy British rock that revived 1950s rock and roll with crunchy guitars, handclaps and theatrical, androgynous style.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1971,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dutch bands may have played glam in 1971-75 but I cannot name any I am sure of."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Dutch glam rock acts of 1971-75 with confidence."
+}
+},
+{
+"pair": 674,
+"genre": "gnawa",
+"genre_name": "Gnawa",
+"genre_home": "Morocco",
+"genre_years": [
+1600,
+null
+],
+"sound": "Moroccan trance-healing music of a Sufi brotherhood of sub-Saharan origin: guembri bass lute, iron qraqeb castanets and call-and-response chant.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Moroccan communities in France hold gnawa performances and groups such as Gnawa Diffusion work there, though that band blends styles."
+}
+},
+{
+"pair": 2219,
+"genre": "gospel",
+"genre_name": "Gospel",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1970
+],
+"sound": "Composed sacred songs sung by soloists, quartets or choirs with piano or organ, built on blues and spiritual harmony.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Black Baptist choirs and quartets in Nova Scotia and Ontario sang composed gospel, and Canadian gospel quartets recorded it, though I cannot name acts with certainty."
+}
+},
+{
+"pair": 302,
+"genre": "gospel",
+"genre_name": "Gospel",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1970
+],
+"sound": "Composed sacred songs sung by soloists, quartets or choirs with piano or organ, built on blues and spiritual harmony.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Danish gospel acts in 1945-1970 to say whether three or more recorded it."
+}
+},
+{
+"pair": 1308,
+"genre": "gospel",
+"genre_name": "Gospel",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1970
+],
+"sound": "Composed sacred songs sung by soloists, quartets or choirs with piano or organ, built on blues and spiritual harmony.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French vocal groups sang spirituals in the 1950s and 60s, but I cannot say that three acts or a chart entry made gospel as described."
+}
+},
+{
+"pair": 630,
+"genre": "gospel",
+"genre_name": "Gospel",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1970
+],
+"sound": "Composed sacred songs sung by soloists, quartets or choirs with piano or organ, built on blues and spiritual harmony.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "British churches and groups sang gospel in these decades, but I cannot name acts that made American-style gospel before the 1970s."
+}
+},
+{
+"pair": 1351,
+"genre": "gospel",
+"genre_name": "Gospel",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1970
+],
+"sound": "Composed sacred songs sung by soloists, quartets or choirs with piano or organ, built on blues and spiritual harmony.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Not enough known about Dutch gospel acts before 1970."
+}
+},
+{
+"pair": 1451,
+"genre": "gospel",
+"genre_name": "Gospel",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1970
+],
+"sound": "Composed sacred songs sung by soloists, quartets or choirs with piano or organ, built on blues and spiritual harmony.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Norwegian gospel quartets or choirs recording in 1930-1970; the well-known Norwegian gospel choirs came later."
+}
+},
+{
+"pair": 1297,
+"genre": "gospel",
+"genre_name": "Gospel",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1970
+],
+"sound": "Composed sacred songs sung by soloists, quartets or choirs with piano or organ, built on blues and spiritual harmony.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Swedish gospel choirs and groups existed, but I cannot name them with certainty."
+}
+},
+{
+"pair": 575,
+"genre": "grime",
+"genre_name": "Grime",
+"genre_home": "United Kingdom",
+"genre_years": [
+2002,
+null
+],
+"sound": "London rap at about 140 BPM over sparse, cold synth and bass patterns, with MCs spitting fast in local accents.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2018
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Irish rappers existed, but I cannot say which acts made grime as described."
+}
+},
+{
+"pair": 1412,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Argentine rock was large, but I cannot name bands that were specifically grunge or alt rock."
+}
+},
+{
+"pair": 2154,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of specific Austrian grunge acts, though local alternative bands existed."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Austrian rock of the 1990s to say whether any local band played grunge as described."
+}
+},
+{
+"pair": 2450,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swiss alt-rock bands existed in the 1990s but I cannot name grunge acts with confidence."
+}
+},
+{
+"pair": 2309,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Chilean grunge bands as distinct from general rock groups."
+}
+},
+{
+"pair": 2468,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Czech rock bands existed in the early 1990s, but I cannot say any were grunge."
+}
+},
+{
+"pair": 729,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Danish rock bands of the 1990s showed grunge influence but I cannot say any were grunge."
+}
+},
+{
+"pair": 1915,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Finland had alternative rock bands in the 1990s but I cannot say any were grunge as described."
+}
+},
+{
+"pair": 1243,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French rock bands existed in this period but I cannot name any who were grunge."
+}
+},
+{
+"pair": 1146,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Irish alternative rock acts such as Whipping Boy existed, but I am not sure any were grunge."
+}
+},
+{
+"pair": 955,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Norway had alt-rock bands in the 1990s but I cannot name three that were grunge as described."
+}
+},
+{
+"pair": 2873,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Poland had alternative rock bands in the 1990s but I cannot name any that were clearly grunge."
+}
+},
+{
+"pair": 3099,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Portuguese alt rock bands such as Blind Zero followed the 1990s alt rock wave."
+}
+},
+{
+"pair": 2594,
+"genre": "grupera",
+"genre_name": "Grupera",
+"genre_home": "Mexico",
+"genre_years": [
+1970,
+null
+],
+"sound": "Mexican working-class group pop: small electric bands with keyboards and guitars playing slow romantic ballads and easy cumbias.",
+"place": "GT",
+"place_name": "Guatemala",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mexican grupera was popular in Guatemala, but I cannot name local acts."
+}
+},
+{
+"pair": 2497,
+"genre": "grupera",
+"genre_name": "Grupera",
+"genre_home": "Mexico",
+"genre_years": [
+1970,
+null
+],
+"sound": "Mexican working-class group pop: small electric bands with keyboards and guitars playing slow romantic ballads and easy cumbias.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Honduran gruperas."
+}
+},
+{
+"pair": 1009,
+"genre": "grupera",
+"genre_name": "Grupera",
+"genre_home": "Mexico",
+"genre_years": [
+1970,
+null
+],
+"sound": "Mexican working-class group pop: small electric bands with keyboards and guitars playing slow romantic ballads and easy cumbias.",
+"place": "SV",
+"place_name": "El Salvador",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Salvadoran groups making grupera as distinct from imported Mexican acts."
+}
+},
+{
+"pair": 1488,
+"genre": "grupera",
+"genre_name": "Grupera",
+"genre_home": "Mexico",
+"genre_years": [
+1970,
+null
+],
+"sound": "Mexican working-class group pop: small electric bands with keyboards and guitars playing slow romantic ballads and easy cumbias.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Mexican-American groups in the US, such as the Tejano band La Mafia, played grupera-style ballads and cumbias."
+}
+},
+{
+"pair": 3066,
+"genre": "guajira",
+"genre_name": "Música guajira and punto cubano",
+"genre_home": "Cuba",
+"genre_years": [
+1700,
+null
+],
+"sound": "The sung poetry of Cuba's farmers: a singer improvises or sings a learned décima, ten eight-syllable lines with a fixed rhyme, over an unvarying tune picked on guitar, tres, laúd and tiple, with clave, güiro and the metal guayo. Laúd runs between stanzas give the singer time to make the next verse, and pairs of singers compete in improvised controversias. The composed guajira (from 1899) and the guajira-son of Guillermo Portabales, Celina González and Ramón Veloz keep its lilting hemiola rhythm and its idealised country themes.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "later",
+"from": 1935,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "The Canary Islands keep a punto cubano tradition from Cuban emigrants, though I cannot name acts."
+}
+},
+{
+"pair": 2514,
+"genre": "gulffolk",
+"genre_name": "Arabian Peninsula folk (ardah, samri, fijiri)",
+"genre_home": "Saudi Arabia",
+"genre_years": [
+1600,
+null
+],
+"sound": "Bedouin and Gulf-coast song and dance: massed male chorus and frame drums in the ardah sword dance, clapping samri, and the pearl divers' fijiri with its low, groaning chant.",
+"place": "YE",
+"place_name": "Yemen",
+"record": {
+"kind": "peak",
+"from": 1750,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Yemen has its own rich folk traditions, but I do not know whether ardah, samri or fijiri as described were made there."
+}
+},
+{
+"pair": 1770,
+"genre": "habanera",
+"genre_name": "Habanera and danzón",
+"genre_home": "Cuba",
+"genre_years": [
+1840,
+1940
+],
+"sound": "Elegant Cuban salon dance music: the habanera's lilting dotted rhythm and the danzón's stately orchestral sections.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1860,
+"to": 1930
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Habanera shaped tango and milonga in Argentina, but unsure of acts playing it as described."
+}
+},
+{
+"pair": 15,
+"genre": "habanera",
+"genre_name": "Habanera and danzón",
+"genre_home": "Cuba",
+"genre_years": [
+1840,
+1940
+],
+"sound": "Elegant Cuban salon dance music: the habanera's lilting dotted rhythm and the danzón's stately orchestral sections.",
+"place": "UY",
+"place_name": "Uruguay",
+"record": {
+"kind": "peak",
+"from": 1860,
+"to": 1930
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Montevideo composers and dance bands wrote habaneras in the 19th century as part of the River Plate salon repertoire."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The habanera was danced and played in Montevideo and fed into tango and milonga, but I cannot name Uruguayan composers or recordings in the style."
+}
+},
+{
+"pair": 2117,
+"genre": "hardstyle",
+"genre_name": "Hardstyle",
+"genre_home": "Netherlands",
+"genre_years": [
+1999,
+null
+],
+"sound": "Dutch and Italian hard dance at about 150 BPM, built on a distorted, pitched 'reverse bass' kick, with trance-style melodies, breakdowns and MC shouts for huge festival crowds.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 2005,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Italian hard dance has links to hardstyle but I cannot name Italian hardstyle acts."
+}
+},
+{
+"pair": 45,
+"genre": "hawaiian",
+"genre_name": "Hawaiian slack-key and steel guitar",
+"genre_home": "United States",
+"genre_years": [
+1890,
+null
+],
+"sound": "Hawaiian guitar music: open-tuned slack-key fingerpicking and sliding steel-guitar melodies, often with falsetto singing.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1915,
+"to": 1940
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Australian players and bands performed Hawaiian steel guitar music in the 1920s and 1930s, though I cannot name them."
+}
+},
+{
+"pair": 2892,
+"genre": "hawaiian",
+"genre_name": "Hawaiian slack-key and steel guitar",
+"genre_home": "United States",
+"genre_years": [
+1890,
+null
+],
+"sound": "Hawaiian guitar music: open-tuned slack-key fingerpicking and sliding steel-guitar melodies, often with falsetto singing.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1915,
+"to": 1940
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Hawaiian guitar was fashionable in Canada in the 1920s and 1930s but I cannot name local recording players."
+}
+},
+{
+"pair": 2565,
+"genre": "hawaiian",
+"genre_name": "Hawaiian slack-key and steel guitar",
+"genre_home": "United States",
+"genre_years": [
+1890,
+null
+],
+"sound": "Hawaiian guitar music: open-tuned slack-key fingerpicking and sliding steel-guitar melodies, often with falsetto singing.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 1915,
+"to": 1940
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Hawaiian guitar was taken up by local musicians and Indo-European bands in the Dutch East Indies in the 1920s and 1930s."
+}
+},
+{
+"pair": 1852,
+"genre": "hawaiian",
+"genre_name": "Hawaiian slack-key and steel guitar",
+"genre_home": "United States",
+"genre_years": [
+1890,
+null
+],
+"sound": "Hawaiian guitar music: open-tuned slack-key fingerpicking and sliding steel-guitar melodies, often with falsetto singing.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1915,
+"to": 1940
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Hawaiian guitar groups, many of them Indo-Dutch, played in the Netherlands in the 1920s and 1930s, though I cannot name one with certainty."
+}
+},
+{
+"pair": 125,
+"genre": "hawaiian",
+"genre_name": "Hawaiian slack-key and steel guitar",
+"genre_home": "United States",
+"genre_years": [
+1890,
+null
+],
+"sound": "Hawaiian guitar music: open-tuned slack-key fingerpicking and sliding steel-guitar melodies, often with falsetto singing.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "peak",
+"from": 1915,
+"to": 1940
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Hawaiian guitar was popular in the Philippines but I cannot name local acts."
+}
+},
+{
+"pair": 1114,
+"genre": "highlife",
+"genre_name": "Highlife",
+"genre_home": "Ghana",
+"genre_years": [
+1920,
+1990
+],
+"sound": "Ghanaian and Nigerian dance-band music: lilting guitars or horns over a relaxed, swinging beat, with bright major-key melodies.",
+"place": "CI",
+"place_name": "Côte d'Ivoire",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ghanaian highlife bands toured Côte d'Ivoire, but I cannot confirm Ivorian acts played it."
+}
+},
+{
+"pair": 1444,
+"genre": "highlife",
+"genre_name": "Highlife",
+"genre_home": "Ghana",
+"genre_years": [
+1920,
+1990
+],
+"sound": "Ghanaian and Nigerian dance-band music: lilting guitars or horns over a relaxed, swinging beat, with bright major-key melodies.",
+"place": "CM",
+"place_name": "Cameroon",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cameroon's main dance music was makossa, and I am unsure of local highlife acts."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Anglophone Cameroon had highlife bands but I cannot name any."
+}
+},
+{
+"pair": 1637,
+"genre": "highlife",
+"genre_name": "Highlife",
+"genre_home": "Ghana",
+"genre_years": [
+1920,
+1990
+],
+"sound": "Ghanaian and Nigerian dance-band music: lilting guitars or horns over a relaxed, swinging beat, with bright major-key melodies.",
+"place": "GM",
+"place_name": "Gambia",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Gambian dance bands of the 1960s and 70s played highlife-influenced music, such as Super Eagles."
+}
+},
+{
+"pair": 2396,
+"genre": "highlife",
+"genre_name": "Highlife",
+"genre_home": "Ghana",
+"genre_years": [
+1920,
+1990
+],
+"sound": "Ghanaian and Nigerian dance-band music: lilting guitars or horns over a relaxed, swinging beat, with bright major-key melodies.",
+"place": "LR",
+"place_name": "Liberia",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Highlife dance bands played in Liberia, though I cannot name them."
+}
+},
+{
+"pair": 291,
+"genre": "highlife",
+"genre_name": "Highlife",
+"genre_home": "Ghana",
+"genre_years": [
+1920,
+1990
+],
+"sound": "Ghanaian and Nigerian dance-band music: lilting guitars or horns over a relaxed, swinging beat, with bright major-key melodies.",
+"place": "TG",
+"place_name": "Togo",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Togolese dance bands in Lome played highlife in the Ghanaian manner, though I cannot name them."
+}
+},
+{
+"pair": 235,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Australian hip hop began in the early 1980s, but I cannot confirm three acts recorded before 1986."
+}
+},
+{
+"pair": 219,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazilian hip hop began with breakdancing in São Paulo around 1983 to 1985, but I do not know of recordings by three acts in those years."
+}
+},
+{
+"pair": 3014,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swiss hip hop began in the mid-1980s and I cannot say whether acts recorded it within these years."
+}
+},
+{
+"pair": 2186,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German breakdance and rap scenes began in the early 1980s, but I cannot name early acts."
+}
+},
+{
+"pair": 1460,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Denmark had an early 1980s breakdance and rap scene but I cannot name acts that recorded old-school hip hop by 1985."
+}
+},
+{
+"pair": 2973,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Spain had early breakdance and rap interest in the mid-1980s, but I do not know of Spanish acts who released recordings by 1985."
+}
+},
+{
+"pair": 949,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Italian hip hop began in the 1980s, but I cannot name acts before 1985."
+}
+},
+{
+"pair": 114,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Early Dutch rap acts such as Extince recorded in the 1980s, though I am not sure how many were old-school."
+}
+},
+{
+"pair": 367,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Norwegian breakdance and hip hop culture reached Oslo in the early 1980s, but I cannot say whether local acts recorded old-school rap then."
+}
+},
+{
+"pair": 2710,
+"genre": "hiphop",
+"genre_name": "Old-school hip hop",
+"genre_home": "United States",
+"genre_years": [
+1973,
+1985
+],
+"sound": "Party MCs rhyming over disco and funk breaks, played by a DJ or replayed by a studio band.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "New Zealand had early breakdance and rap interest in the early 1980s, but I cannot name local old-school recordings."
+}
+},
+{
+"pair": 1450,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Belgian acts making 90s R&B and hip hop soul."
+}
+},
+{
+"pair": 1458,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazilian R&B and soul acts existed in the 1990s but I do not know of ones in this specific hip hop soul style."
+}
+},
+{
+"pair": 356,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Swiss 1990s R&B acts well enough to name any or rule them out."
+}
+},
+{
+"pair": 533,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Danish acts that made 1990s hip hop soul."
+}
+},
+{
+"pair": 2718,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "GH",
+"place_name": "Ghana",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ghana's own hiplife and highlife dominated; I cannot name acts making 90s US-style R&B."
+}
+},
+{
+"pair": 2677,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "HK",
+"place_name": "Hong Kong",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Hong Kong Cantopop in the 1990s borrowed R&B touches, but I cannot name acts who made hip hop soul."
+}
+},
+{
+"pair": 953,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Indonesian R&B-leaning pop singers existed in the 1990s but I cannot confirm any worked in the hip hop soul style."
+}
+},
+{
+"pair": 1804,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Irish 1990s R&B acts to say."
+}
+},
+{
+"pair": 2846,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The Netherlands had 1990s R&B acts, but I cannot say which made this sound."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dutch R&B acts existed in the 1990s but I cannot name any with confidence."
+}
+},
+{
+"pair": 1966,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Norway had R&B-leaning pop in the 1990s but I cannot name acts that made this style."
+}
+},
+{
+"pair": 938,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Swedish R&B artists such as Titiyo recorded in the 1990s, though a full hip hop soul scene is unclear."
+}
+},
+{
+"pair": 1934,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Singapore had R&B-influenced pop but I cannot name acts from the 1990s with confidence."
+}
+},
+{
+"pair": 4,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "TW",
+"place_name": "Taiwan",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Taiwanese pop adopted R&B mostly after 2000, and I cannot name 1990s acts doing hip hop soul."
+},
+"second": {
+"made": "yes",
+"confidence": "medium",
+"reason": "David Tao (Tao Zhe) released his R&B debut in Taipei in 1997 and was the leading Mandopop R&B act of the late 1990s."
+}
+},
+{
+"pair": 2725,
+"genre": "hiphopsoul",
+"genre_name": "Hip hop soul and 90s R&B",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1999
+],
+"sound": "R&B singing over boom bap beats and samples, plus slow jams and vocal groups.",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "South African R&B existed, but I cannot name 1990s acts clearly in this style."
+}
+},
+{
+"pair": 2687,
+"genre": "hiplife",
+"genre_name": "Hiplife",
+"genre_home": "Ghana",
+"genre_years": [
+1994,
+null
+],
+"sound": "Rap in Twi, Ga and pidgin over hip hop beats threaded with highlife guitar lines and sung choruses.",
+"place": "TG",
+"place_name": "Togo",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ewe musicians live on both sides of the Ghana border, but I do not know of Togolese hiplife acts."
+}
+},
+{
+"pair": 2867,
+"genre": "hokkienpop",
+"genre_name": "Taiwanese Hokkien pop (Taiyu ge)",
+"genre_home": "Taiwan",
+"genre_years": [
+1932,
+null
+],
+"sound": "Popular song in Taiwanese Hokkien: Japanese-era ballads, then enka-shaped songs of heartbreak, drink and the harbour, and later band and indie takes, in a language long squeezed off the airwaves.",
+"place": "CN",
+"place_name": "China",
+"record": {
+"kind": "later",
+"from": 1990,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Hokkien-language songs exist in Fujian, but I cannot say whether they count as this Taiwanese genre."
+}
+},
+{
+"pair": 1971,
+"genre": "hokkienpop",
+"genre_name": "Taiwanese Hokkien pop (Taiyu ge)",
+"genre_home": "Taiwan",
+"genre_years": [
+1932,
+null
+],
+"sound": "Popular song in Taiwanese Hokkien: Japanese-era ballads, then enka-shaped songs of heartbreak, drink and the harbour, and later band and indie takes, in a language long squeezed off the airwaves.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Hokkien-speaking Malaysians sang Hokkien songs, but I cannot name local acts making Taiwanese-style taiyu ge."
+}
+},
+{
+"pair": 970,
+"genre": "hokkienpop",
+"genre_name": "Taiwanese Hokkien pop (Taiyu ge)",
+"genre_home": "Taiwan",
+"genre_years": [
+1932,
+null
+],
+"sound": "Popular song in Taiwanese Hokkien: Japanese-era ballads, then enka-shaped songs of heartbreak, drink and the harbour, and later band and indie takes, in a language long squeezed off the airwaves.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Singapore had a Hokkien-language song and getai scene that recorded Hokkien pop, though I cannot name acts with certainty."
+}
+},
+{
+"pair": 332,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Austrian house producers from 1985 to 1990."
+}
+},
+{
+"pair": 998,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Australian clubs had local house producers from the late 1980s, though I cannot name specific acts with certainty."
+}
+},
+{
+"pair": 1965,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Toronto and Montreal had house scenes late in the decade, but I cannot name Canadian house acts for 1984-1990."
+}
+},
+{
+"pair": 1614,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Swiss house acts in 1984-90 well enough to say."
+}
+},
+{
+"pair": 2388,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Denmark had electronic acts in this period, but I cannot confirm house acts."
+}
+},
+{
+"pair": 124,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Spanish house and acid scenes formed in Ibiza and Valencia in the late 1980s, with Chimo Bayo among the early names."
+}
+},
+{
+"pair": 1939,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Finnish house acts of the late 1980s are not known to me."
+}
+},
+{
+"pair": 569,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "House reached French clubs in the late 1980s, but I cannot name French house acts from before 1990."
+}
+},
+{
+"pair": 1960,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dublin had a club scene from the late 1980s but I cannot name Irish acts who recorded house in 1984-1990."
+}
+},
+{
+"pair": 1736,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "The Netherlands had a house scene from the late 1980s, though I cannot name specific acts with confidence."
+}
+},
+{
+"pair": 800,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Norwegian club music was small before the 1990s and I cannot confirm local house acts in these years."
+}
+},
+{
+"pair": 2548,
+"genre": "house",
+"genre_name": "House",
+"genre_home": "United States",
+"genre_years": [
+1984,
+1990
+],
+"sound": "Disco rebuilt on drum machines: steady four-on-the-floor kick, gospel and disco vocals.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Sweden had a dance scene by 1990, but I cannot name Swedish house acts in this period."
+}
+},
+{
+"pair": 1117,
+"genre": "hunbeat",
+"genre_name": "Hungarian beat and rock",
+"genre_home": "Hungary",
+"genre_years": [
+1962,
+null
+],
+"sound": "Beat and rock sung in Hungarian: the Illés, Metró and Omega generation, then LGT's polished 1970s rock and the harder bands of the 1980s.",
+"place": "SK",
+"place_name": "Slovakia",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Slovakia has a Hungarian minority with bands, but I cannot name acts playing Hungarian beat and rock."
+}
+}
+]
+}

@@ -1,0 +1,688 @@
+[
+ {
+  "genre": "pagode",
+  "place": "AO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Angolan acts recording pagode itself, as distinct from semba or kizomba."
+ },
+ {
+  "genre": "pagode",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name pagode groups based in Portugal, though Brazilians there may play it."
+ },
+ {
+  "genre": "pakistanipop",
+  "place": "AE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Pakistani pop acts based in the UAE who recorded there."
+ },
+ {
+  "genre": "palmwine",
+  "place": "LR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Kru guitarists and sailors of the Liberian coast were among the first players of the palm-wine guitar style."
+ },
+ {
+  "genre": "persian",
+  "place": "AF",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Afghan art music in Kabul is largely Hindustani-derived, and I cannot say Afghan musicians performed Persian dastgah music."
+ },
+ {
+  "genre": "phlengphueachiwit",
+  "place": "LA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Lao acts making songs for life."
+ },
+ {
+  "genre": "phonk",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Argentine drift phonk producers."
+ },
+ {
+  "genre": "phonk",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Brazil has a large scene of local phonk producers, though I cannot name drift phonk acts with confidence."
+ },
+ {
+  "genre": "phonk",
+  "place": "BY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belarusian drift phonk producers."
+ },
+ {
+  "genre": "phonk",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German drift phonk producers."
+ },
+ {
+  "genre": "phonk",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Mexican drift phonk producers."
+ },
+ {
+  "genre": "phonk",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish drift phonk producers."
+ },
+ {
+  "genre": "phonk",
+  "place": "UA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Ukrainian drift phonk producers."
+ },
+ {
+  "genre": "phonk",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "American producers made earlier phonk, but I cannot name US acts in the drift phonk style."
+ },
+ {
+  "genre": "pimba",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name pimba acts based in Switzerland."
+ },
+ {
+  "genre": "pimba",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name pimba acts based in France."
+ },
+ {
+  "genre": "polynesian",
+  "place": "AS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Samoan chant and dance is its own Polynesian tradition, and I cannot say it counts as this Tahitian-centred genre."
+ },
+ {
+  "genre": "popcorn",
+  "place": "BG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Bulgarian acts who made Romanian popcorn."
+ },
+ {
+  "genre": "popcorn",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name French acts who made Romanian popcorn."
+ },
+ {
+  "genre": "popindo",
+  "place": "SG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Indonesian pop is named for its nation, and Singapore's acts of 1970-1995 made Malay, Mandarin and English pop, not acts called Indonesian pop."
+ },
+ {
+  "genre": "popmelayu",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malaysia has its own Malay pop, and I cannot say local acts made the Indonesian Pop Melayu band style."
+ },
+ {
+  "genre": "poprap",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Argentine acts making radio pop-rap with sung hooks in 2000-2010."
+ },
+ {
+  "genre": "poprap",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Austrian acts making radio pop-rap in 2000-2010."
+ },
+ {
+  "genre": "poprap",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australian hip hop was strong in the 2000s, but I cannot name acts I am sure fit this hook-driven pop-rap style."
+ },
+ {
+  "genre": "poprap",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belgian acts making radio pop-rap with sung hooks in 2000-2010."
+ },
+ {
+  "genre": "poprap",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Brazilian acts I am sure made hook-led radio pop-rap in 2000-2010."
+ },
+ {
+  "genre": "poprap",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Chilean acts I am sure made radio pop-rap in 2000-2010."
+ },
+ {
+  "genre": "poprap",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Colombian acts making radio pop-rap in 2000-2010."
+ },
+ {
+  "genre": "poprap",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Czech acts I am sure made hook-driven radio pop-rap in 2000-2010."
+ },
+ {
+  "genre": "poprap",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Spanish rap of the 2000s existed, but I cannot name acts I am sure made hook-driven radio pop-rap."
+ },
+ {
+  "genre": "poprap",
+  "place": "GR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Goin' Through were a commercially successful Greek rap group of the 2000s with sung pop hooks."
+ },
+ {
+  "genre": "poprap",
+  "place": "IN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Indian acts I am sure made this radio pop-rap style within 2000-2010."
+ },
+ {
+  "genre": "poprap",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Mexican acts making radio pop-rap in 2000-2010."
+ },
+ {
+  "genre": "poprap",
+  "place": "MY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Too Phat, a Kuala Lumpur hip hop duo, had radio rap hits with sung hooks in the early 2000s."
+ },
+ {
+  "genre": "poprap",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Polish rap of the 2000s included hook-led radio songs, such as Sokol with Marysia Starosta, though I am less sure of the fit."
+ },
+ {
+  "genre": "poprap",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Singapore's 2000s rap scene well enough to say."
+ },
+ {
+  "genre": "poprap",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name South African acts I am sure made this radio pop-rap style."
+ },
+ {
+  "genre": "popsa",
+  "place": "AM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Armenia-based acts making Russian-language dance-pop."
+ },
+ {
+  "genre": "popsa",
+  "place": "AZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Azerbaijani pop is mostly in Azeri, and I cannot name Baku-based acts making Russian-language popsa."
+ },
+ {
+  "genre": "popsa",
+  "place": "BY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belarus-based Alexander Solodukha recorded Russian-language estrada pop, and much Belarusian pop is in Russian."
+ },
+ {
+  "genre": "popsa",
+  "place": "EE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Estonia-based acts making Russian-language popsa."
+ },
+ {
+  "genre": "popsa",
+  "place": "KG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Kyrgyz acts making Russian-language popsa."
+ },
+ {
+  "genre": "popsa",
+  "place": "KZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Batyrkhan Shukenov, formerly of A'Studio, made Russian-language pop as a solo artist based in Almaty."
+ },
+ {
+  "genre": "popsa",
+  "place": "LV",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Laima Vaikule, based in Latvia, sang Russian-language pop, though her style is closer to cabaret pop than dance-pop."
+ },
+ {
+  "genre": "popsa",
+  "place": "MD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Moldova-based acts making Russian-language popsa."
+ },
+ {
+  "genre": "popsa",
+  "place": "UA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kyiv-based acts such as VIA Gra, Ani Lorak and Verka Serduchka recorded Russian-language dance-pop."
+ },
+ {
+  "genre": "popsa",
+  "place": "UZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Uzbek pop is mostly in Uzbek, and I cannot name Russian-language popsa acts there."
+ },
+ {
+  "genre": "porro",
+  "place": "EC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Ecuadorian orchestras playing porro."
+ },
+ {
+  "genre": "porro",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Porro was popular in Mexico, but I cannot name Mexican acts playing it."
+ },
+ {
+  "genre": "postminimal",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Danish composers I am sure work in this slow, consonant post-minimal style."
+ },
+ {
+  "genre": "postminimal",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swedish composers or acts I am sure work in this style."
+ },
+ {
+  "genre": "psych",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indonesian beat bands of the late 1960s existed, but I cannot name one I am sure made psychedelic rock."
+ },
+ {
+  "genre": "psych",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Thai groups I am sure made psychedelic rock in 1966-1970."
+ },
+ {
+  "genre": "psych",
+  "place": "VN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Saigon had rock bands such as CBC Band in the late 1960s, but I cannot say they made psychedelic rock as described."
+ },
+ {
+  "genre": "punjabipop",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Australia-based Punjabi pop acts with confidence."
+ },
+ {
+  "genre": "punjabipop",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name New Zealand-based Punjabi pop acts."
+ },
+ {
+  "genre": "punk",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Polish punk bands such as Kryzys, Tilt and Deadlock were playing by 1979-1980, though their records came out after the genre's end year."
+ },
+ {
+  "genre": "puntaandpuntarock",
+  "place": "GT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Garifuna communities around Livingston on Guatemala's Caribbean coast perform punta."
+ },
+ {
+  "genre": "puntaandpuntarock",
+  "place": "NI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Nicaragua has a small Garifuna community, but I cannot confirm local punta acts."
+ },
+ {
+  "genre": "qasidahmodern",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say Malaysian groups made the Indonesian qasidah modern style."
+ },
+ {
+  "genre": "qawwali",
+  "place": "BD",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Qawwali is sung at Sufi shrines in Dhaka, though I cannot name performers with confidence."
+ },
+ {
+  "genre": "rabiz",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name rabiz acts based in France."
+ },
+ {
+  "genre": "rabiz",
+  "place": "GE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name rabiz acts among Georgia's Armenians."
+ },
+ {
+  "genre": "rabiz",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Large Armenian communities in Russia had rabiz singers at weddings and restaurants, though I cannot name them with confidence."
+ },
+ {
+  "genre": "rabiz",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Los Angeles Armenian singers such as Harout Pamboukjian recorded music in this style."
+ },
+ {
+  "genre": "rage",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Australian rage rappers."
+ },
+ {
+  "genre": "rage",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Canadian rage rappers."
+ },
+ {
+  "genre": "rage",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German rage rappers."
+ },
+ {
+  "genre": "rage",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name British rage rappers."
+ },
+ {
+  "genre": "ragtime",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Australian pianists and publishers issued local ragtime pieces in the 1900s-1910s, though I cannot name one with confidence."
+ },
+ {
+  "genre": "ragtime",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belgian ragtime composers or recordings."
+ },
+ {
+  "genre": "ragtime",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German ragtime composers with confidence."
+ },
+ {
+  "genre": "ragtime",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "British composers and dance bands wrote and recorded ragtime numbers in the 1910s craze, though I cannot name one with certainty."
+ },
+ {
+  "genre": "ragtime",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch ragtime composers or recordings."
+ },
+ {
+  "genre": "rai",
+  "place": "AE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of raï acts based in the UAE."
+ },
+ {
+  "genre": "rai",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name raï acts based in Belgium."
+ },
+ {
+  "genre": "rai",
+  "place": "IL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Israeli acts who made raï."
+ },
+ {
+  "genre": "rai",
+  "place": "LY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Libyan raï acts."
+ },
+ {
+  "genre": "rai",
+  "place": "TN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Tunisian raï acts."
+ },
+ {
+  "genre": "rave",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgium had new beat and hardcore techno, but I cannot name Belgian acts making UK-style breakbeat hardcore."
+ },
+ {
+  "genre": "rave",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German acts making UK-style breakbeat hardcore."
+ },
+ {
+  "genre": "rave",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Irish acts releasing breakbeat hardcore."
+ },
+ {
+  "genre": "rave",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch hardcore was a related but separate style, and I cannot name Dutch breakbeat hardcore acts."
+ },
+ {
+  "genre": "reggae",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German acts that recorded reggae before 1985."
+ },
+ {
+  "genre": "reggae",
+  "place": "ET",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Ethiopian acts that recorded reggae before 1985."
+ },
+ {
+  "genre": "reggae",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Serge Gainsbourg's reggae album Aux armes et caetera (1979) was a French hit, though recorded in Jamaica with Jamaican players."
+ },
+ {
+  "genre": "reggae",
+  "place": "GH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Ghanaian acts that recorded reggae before 1985."
+ },
+ {
+  "genre": "reggae",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch or Surinamese-Dutch reggae bands of 1972-1985 with confidence."
+ },
+ {
+  "genre": "reggae",
+  "place": "SN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Senegalese acts that recorded reggae before 1985."
+ },
+ {
+  "genre": "reggae",
+  "place": "ZW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Zimbabwean acts that recorded reggae before 1985."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Colombian acts in Spanish-language dancehall in 1985-1995."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "DO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dominican acts in Panama-style Spanish dancehall in 1985-1995."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Honduran acts in Spanish dancehall in 1985-1995."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Mexican acts in Spanish dancehall in 1985-1995."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "NI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Nicaraguan acts in Spanish dancehall in 1985-1995."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Puerto Rico's early-1990s underground, such as DJ Playero's mixtapes, was Spanish-language dancehall often called reggae, though under its own name."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "El General, a Panamanian living in New York, recorded his reggae en español hits there around 1990-1991."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "VE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Venezuelan acts in Spanish dancehall in 1985-1995."
+ }
+]

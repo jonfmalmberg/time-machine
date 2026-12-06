@@ -1,0 +1,2555 @@
+{
+"items": [
+{
+"pair": 1847,
+"genre": "byzantine",
+"genre_name": "Byzantine chant",
+"genre_home": "Turkey",
+"genre_years": [
+400,
+null
+],
+"sound": "Greek Orthodox chant: a solo or unison choir line over a held drone, slow and ornate, using modes with intervals outside the piano scale.",
+"place": "GE",
+"place_name": "Georgia",
+"record": {
+"kind": "peak",
+"from": 850,
+"to": 1453
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Georgian church chant is a distinct tradition, so I cannot say whether Byzantine chant was made there."
+}
+},
+{
+"pair": 784,
+"genre": "cadencelypso",
+"genre_name": "Cadence-lypso",
+"genre_home": "Dominica",
+"genre_years": [
+1973,
+null
+],
+"sound": null,
+"place": "HT",
+"place_name": "Haiti",
+"record": {
+"kind": "peak",
+"from": 1974,
+"to": 1982
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Haitian compas bands shared the Antillean scene, but I cannot say any made cadence-lypso itself."
+}
+},
+{
+"pair": 3145,
+"genre": "cadencelypso",
+"genre_name": "Cadence-lypso",
+"genre_home": "Dominica",
+"genre_years": [
+1973,
+null
+],
+"sound": null,
+"place": "MQ",
+"place_name": "Martinique",
+"record": {
+"kind": "peak",
+"from": 1974,
+"to": 1982
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cadence-lypso was played across the Antilles but I cannot name Martinican acts firmly."
+}
+},
+{
+"pair": 2560,
+"genre": "calypso",
+"genre_name": "Calypso",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1900,
+1980
+],
+"sound": "Witty, topical sung verses over a lilting syncopated two-beat band rhythm from Trinidad's carnival tents.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Calypso was a craze in 1950s Germany, but I cannot name German acts that made real calypso."
+}
+},
+{
+"pair": 1425,
+"genre": "calypso",
+"genre_name": "Calypso",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1900,
+1980
+],
+"sound": "Witty, topical sung verses over a lilting syncopated two-beat band rhythm from Trinidad's carnival tents.",
+"place": "GD",
+"place_name": "Grenada",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Grenada has a long carnival calypso tradition with local calypsonians, though I cannot name them firmly."
+}
+},
+{
+"pair": 489,
+"genre": "calypso",
+"genre_name": "Calypso",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1900,
+1980
+],
+"sound": "Witty, topical sung verses over a lilting syncopated two-beat band rhythm from Trinidad's carnival tents.",
+"place": "GH",
+"place_name": "Ghana",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Ghanaian highlife bands such as E.T. Mensah's Tempos played calypso numbers, but I am not certain they count as calypso."
+}
+},
+{
+"pair": 790,
+"genre": "calypso",
+"genre_name": "Calypso",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1900,
+1980
+],
+"sound": "Witty, topical sung verses over a lilting syncopated two-beat band rhythm from Trinidad's carnival tents.",
+"place": "NG",
+"place_name": "Nigeria",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Nigerian singer Roy Chicago is remembered for calypso-style records in the 1950s, though I know little else."
+}
+},
+{
+"pair": 2356,
+"genre": "calypso",
+"genre_name": "Calypso",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1900,
+1980
+],
+"sound": "Witty, topical sung verses over a lilting syncopated two-beat band rhythm from Trinidad's carnival tents.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Caribbean communities in the Netherlands may have played calypso, but I cannot name local acts or confirm a scene."
+}
+},
+{
+"pair": 2639,
+"genre": "calypso",
+"genre_name": "Calypso",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1900,
+1980
+],
+"sound": "Witty, topical sung verses over a lilting syncopated two-beat band rhythm from Trinidad's carnival tents.",
+"place": "SL",
+"place_name": "Sierra Leone",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Sierra Leonean palm-wine and maringa bands took in calypso, but I am not sure about calypso as such."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Calypso was known in Freetown but I cannot name local acts."
+}
+},
+{
+"pair": 232,
+"genre": "campursari",
+"genre_name": "Campursari",
+"genre_home": "Indonesia",
+"genre_years": [
+1993,
+null
+],
+"sound": "Javanese-language pop that mixes gamelan instruments and scales with keyboard, bass and kroncong or dangdut rhythm; songs of heartbreak for weddings and village stages.",
+"place": "SR",
+"place_name": "Suriname",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2020
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Suriname has a large Javanese community that sings campursari, but I cannot name acts confidently."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Suriname has a large Javanese community with gamelan and Javanese-language pop, which very likely produced campursari-style recordings."
+}
+},
+{
+"pair": 2799,
+"genre": "campusfolksong",
+"genre_name": "Campus folk song (xiaoyuan minge)",
+"genre_home": "Taiwan",
+"genre_years": [
+1975,
+1990
+],
+"sound": "Taiwanese student songs of the 1970s: clear young voices over acoustic guitar, with poetic Mandarin lyrics, written under the slogan 'sing our own songs'.",
+"place": "HK",
+"place_name": "Hong Kong",
+"record": {
+"kind": "peak",
+"from": 1977,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Hong Kong had its own student and Cantopop folk of the period, but I cannot say whether it counts as this Taiwanese genre."
+}
+},
+{
+"pair": 1999,
+"genre": "cantopop",
+"genre_name": "Cantopop",
+"genre_home": "Hong Kong",
+"genre_years": [
+1975,
+null
+],
+"sound": "Cantonese-language pop from Hong Kong: soft-rock and ballad arrangements with melodies shaped by Cantonese tones.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cantonese-speaking communities in Sydney and Melbourne probably produced some Cantopop, but I cannot name acts."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Australia has a large Cantonese-speaking community, but I cannot name local acts who recorded Cantopop."
+}
+},
+{
+"pair": 1626,
+"genre": "cantopop",
+"genre_name": "Cantopop",
+"genre_home": "Hong Kong",
+"genre_years": [
+1975,
+null
+],
+"sound": "Cantonese-language pop from Hong Kong: soft-rock and ballad arrangements with melodies shaped by Cantonese tones.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Hong Kong immigrant communities in Vancouver and Toronto had Cantonese-language singers, though I cannot name acts with certainty."
+}
+},
+{
+"pair": 2266,
+"genre": "cantopop",
+"genre_name": "Cantopop",
+"genre_home": "Hong Kong",
+"genre_years": [
+1975,
+null
+],
+"sound": "Cantonese-language pop from Hong Kong: soft-rock and ballad arrangements with melodies shaped by Cantonese tones.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Malaysia has Cantonese-speaking Chinese communities and some Cantonese-language singers, but I cannot name acts I am sure of."
+}
+},
+{
+"pair": 1503,
+"genre": "cantopop",
+"genre_name": "Cantopop",
+"genre_home": "Hong Kong",
+"genre_years": [
+1975,
+null
+],
+"sound": "Cantonese-language pop from Hong Kong: soft-rock and ballad arrangements with melodies shaped by Cantonese tones.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Singapore's Chinese-language pop was mostly Mandarin, and I am not sure of local Cantonese-language acts."
+}
+},
+{
+"pair": 773,
+"genre": "canzone",
+"genre_name": "Italian canzone (musica leggera)",
+"genre_home": "Italy",
+"genre_years": [
+1930,
+null
+],
+"sound": "Italian light popular song from radio to the Sanremo festival: melodic, orchestral and sung for everyone, with a crooner's warmth and a big final chorus.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1951,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Argentina had a large Italian community and Italian songs were popular, but I cannot name local acts recording canzone."
+}
+},
+{
+"pair": 3231,
+"genre": "canzone",
+"genre_name": "Italian canzone (musica leggera)",
+"genre_home": "Italy",
+"genre_years": [
+1930,
+null
+],
+"sound": "Italian light popular song from radio to the Sanremo festival: melodic, orchestral and sung for everyone, with a crooner's warmth and a big final chorus.",
+"place": "MT",
+"place_name": "Malta",
+"record": {
+"kind": "peak",
+"from": 1951,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Maltese singers performed Italian-style festival songs, often in Italian, from the 1950s on, though I cannot name them with confidence."
+}
+},
+{
+"pair": 2866,
+"genre": "canzone",
+"genre_name": "Italian canzone (musica leggera)",
+"genre_home": "Italy",
+"genre_years": [
+1930,
+null
+],
+"sound": "Italian light popular song from radio to the Sanremo festival: melodic, orchestral and sung for everyone, with a crooner's warmth and a big final chorus.",
+"place": "SM",
+"place_name": "San Marino",
+"record": {
+"kind": "peak",
+"from": 1951,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "San Marino has few recording acts and I cannot say any made Italian canzone in this sense."
+}
+},
+{
+"pair": 2196,
+"genre": "chamame",
+"genre_name": "Chamamé",
+"genre_home": "Argentina",
+"genre_years": [
+1930,
+null
+],
+"sound": "Accordion dance music from Argentina's Corrientes region: a lilting 6/8 couple dance, with guitars, bandoneón and the sapucay shout.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Accordionists in southern Brazil, such as in Rio Grande do Sul, play chamamé, though I cannot name acts."
+}
+},
+{
+"pair": 1015,
+"genre": "chamame",
+"genre_name": "Chamamé",
+"genre_home": "Argentina",
+"genre_years": [
+1930,
+null
+],
+"sound": "Accordion dance music from Argentina's Corrientes region: a lilting 6/8 couple dance, with guitars, bandoneón and the sapucay shout.",
+"place": "PY",
+"place_name": "Paraguay",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1975
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Chamamé is heard in southern Paraguay, but I cannot confirm Paraguayan acts recording it as such."
+}
+},
+{
+"pair": 735,
+"genre": "chanson",
+"genre_name": "Chanson",
+"genre_home": "France",
+"genre_years": [
+1900,
+null
+],
+"sound": "French song where the lyric comes first: a dramatic or intimate voice over accordion, piano, guitar or small orchestra.",
+"place": "DZ",
+"place_name": "Algeria",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Enrico Macias, from Constantine, and Algiers cabaret singers such as Lili Boniche sang song in French before independence."
+}
+},
+{
+"pair": 1093,
+"genre": "chanson",
+"genre_name": "Chanson",
+"genre_home": "France",
+"genre_years": [
+1900,
+null
+],
+"sound": "French song where the lyric comes first: a dramatic or intimate voice over accordion, piano, guitar or small orchestra.",
+"place": "IL",
+"place_name": "Israel",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Israeli singers took from French chanson but I cannot name acts who made it as described."
+}
+},
+{
+"pair": 3202,
+"genre": "chanson",
+"genre_name": "Chanson",
+"genre_home": "France",
+"genre_years": [
+1900,
+null
+],
+"sound": "French song where the lyric comes first: a dramatic or intimate voice over accordion, piano, guitar or small orchestra.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Italian cantautori like Gino Paoli and Luigi Tenco were chanson-influenced, but whether that counts as the French chanson itself is unclear."
+}
+},
+{
+"pair": 1988,
+"genre": "chanson",
+"genre_name": "Chanson",
+"genre_home": "France",
+"genre_years": [
+1900,
+null
+],
+"sound": "French song where the lyric comes first: a dramatic or intimate voice over accordion, piano, guitar or small orchestra.",
+"place": "LB",
+"place_name": "Lebanon",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Lebanon has a francophone culture but I cannot name Lebanese acts who made French-style chanson."
+}
+},
+{
+"pair": 2118,
+"genre": "chanson",
+"genre_name": "Chanson",
+"genre_home": "France",
+"genre_years": [
+1900,
+null
+],
+"sound": "French song where the lyric comes first: a dramatic or intimate voice over accordion, piano, guitar or small orchestra.",
+"place": "LU",
+"place_name": "Luxembourg",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "second opinion differs or is low",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Luxembourg singers such as Camillo Felgen recorded French-language chanson, often on Radio Luxembourg."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Luxembourg singers such as Camillo Felgen performed French-language song, but the scene was small."
+}
+},
+{
+"pair": 1340,
+"genre": "chanson",
+"genre_name": "Chanson",
+"genre_home": "France",
+"genre_years": [
+1900,
+null
+],
+"sound": "French song where the lyric comes first: a dramatic or intimate voice over accordion, piano, guitar or small orchestra.",
+"place": "MA",
+"place_name": "Morocco",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French communities lived in Morocco, but I cannot name local acts who made French chanson."
+}
+},
+{
+"pair": 655,
+"genre": "chanson",
+"genre_name": "Chanson",
+"genre_home": "France",
+"genre_years": [
+1900,
+null
+],
+"sound": "French song where the lyric comes first: a dramatic or intimate voice over accordion, piano, guitar or small orchestra.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Polish lyric-first songwriters such as Ewa Demarczyk and Wojciech Mlynarski worked in a close equivalent of the chanson, sometimes labelled Polish chanson."
+}
+},
+{
+"pair": 261,
+"genre": "chanson",
+"genre_name": "Chanson",
+"genre_home": "France",
+"genre_years": [
+1900,
+null
+],
+"sound": "French song where the lyric comes first: a dramatic or intimate voice over accordion, piano, guitar or small orchestra.",
+"place": "TN",
+"place_name": "Tunisia",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about French-language song in Tunisia to say whether local acts made chanson."
+}
+},
+{
+"pair": 780,
+"genre": "chanson",
+"genre_name": "Chanson",
+"genre_home": "France",
+"genre_years": [
+1900,
+null
+],
+"sound": "French song where the lyric comes first: a dramatic or intimate voice over accordion, piano, guitar or small orchestra.",
+"place": "VN",
+"place_name": "Vietnam",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French music was heard in colonial Vietnam, but I cannot name local acts who recorded French-style chanson."
+}
+},
+{
+"pair": 2539,
+"genre": "chicagoblues",
+"genre_name": "Chicago blues",
+"genre_home": "United States",
+"genre_years": [
+1947,
+1965
+],
+"sound": "Delta blues electrified in Chicago: full band, amplified guitar and harmonica.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "later",
+"from": 1963,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German blues bands existed, but I cannot say whether any played Chicago blues in its own years."
+}
+},
+{
+"pair": 1248,
+"genre": "chicagoblues",
+"genre_name": "Chicago blues",
+"genre_home": "United States",
+"genre_years": [
+1947,
+1965
+],
+"sound": "Delta blues electrified in Chicago: full band, amplified guitar and harmonica.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "later",
+"from": 1962,
+"to": null
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "high",
+"reason": "British acts such as Alexis Korner, Cyril Davies and the early Rolling Stones played Chicago blues."
+},
+"second": {
+"made": "yes",
+"confidence": "high",
+"reason": "John Mayall, Alexis Korner, Cyril Davies and the early Rolling Stones played electric Chicago-style blues in Britain."
+}
+},
+{
+"pair": 3032,
+"genre": "chicha",
+"genre_name": "Chicha (Peruvian cumbia)",
+"genre_home": "Peru",
+"genre_years": [
+1968,
+1995
+],
+"sound": "Peruvian cumbia played on electric guitars and organ, mixing Colombian cumbia with Andean huayno melodies and surf and psych tone.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bolivian cumbia bands existed but I do not know whether they played Peruvian-style chicha."
+}
+},
+{
+"pair": 957,
+"genre": "chicha",
+"genre_name": "Chicha (Peruvian cumbia)",
+"genre_home": "Peru",
+"genre_years": [
+1968,
+1995
+],
+"sound": "Peruvian cumbia played on electric guitars and organ, mixing Colombian cumbia with Andean huayno melodies and surf and psych tone.",
+"place": "EC",
+"place_name": "Ecuador",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Ecuador has its own electric-guitar Andean cumbia, often called chicha, played by local highland and Amazon groups, though I cannot name acts with certainty."
+}
+},
+{
+"pair": 1742,
+"genre": "chillwave",
+"genre_name": "Chillwave",
+"genre_home": "United States",
+"genre_years": [
+2009,
+2012
+],
+"sound": "Hazy, filtered synth-pop that sounds like a half-remembered summer.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2009,
+"to": 2011
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Canadian indie acts were close to this scene, but I cannot name any who made chillwave."
+}
+},
+{
+"pair": 1074,
+"genre": "chillwave",
+"genre_name": "Chillwave",
+"genre_home": "United States",
+"genre_years": [
+2009,
+2012
+],
+"sound": "Hazy, filtered synth-pop that sounds like a half-remembered summer.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2009,
+"to": 2011
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Chillwave was mostly American and I cannot confirm British acts in it."
+}
+},
+{
+"pair": 1547,
+"genre": "chipmunk",
+"genre_name": "Chipmunk soul",
+"genre_home": "United States",
+"genre_years": [
+2001,
+2005
+],
+"sound": "Rap over 60s and 70s soul vocals sped up until they squeak, with warm drums.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2001,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Canadian chipmunk soul acts."
+}
+},
+{
+"pair": 2745,
+"genre": "chipmunk",
+"genre_name": "Chipmunk soul",
+"genre_home": "United States",
+"genre_years": [
+2001,
+2005
+],
+"sound": "Rap over 60s and 70s soul vocals sped up until they squeak, with warm drums.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2001,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name British acts who made sped-up-soul rap."
+}
+},
+{
+"pair": 123,
+"genre": "chutney",
+"genre_name": "Chutney",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1970,
+null
+],
+"sound": "Indo-Caribbean wedding and party songs in Bhojpuri, Hindi or English over dholak, dhantal and harmonium, later fused with soca beats.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Toronto's Indo-Caribbean community has performed chutney and chutney-soca since the 1990s, but I cannot name acts firmly."
+}
+},
+{
+"pair": 2209,
+"genre": "chutney",
+"genre_name": "Chutney",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1970,
+null
+],
+"sound": "Indo-Caribbean wedding and party songs in Bhojpuri, Hindi or English over dholak, dhantal and harmonium, later fused with soca beats.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "The Surinamese Hindustani community in The Hague and Rotterdam has a live scene of Indo-Caribbean wedding and party songs, though I cannot name acts with confidence."
+}
+},
+{
+"pair": 403,
+"genre": "chutney",
+"genre_name": "Chutney",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1970,
+null
+],
+"sound": "Indo-Caribbean wedding and party songs in Bhojpuri, Hindi or English over dholak, dhantal and harmonium, later fused with soca beats.",
+"place": "SR",
+"place_name": "Suriname",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Indo-Surinamese communities have a Hindustani wedding and party song scene with chutney-style records, though I cannot name acts."
+}
+},
+{
+"pair": 1387,
+"genre": "citypop",
+"genre_name": "City pop",
+"genre_home": "Japan",
+"genre_years": [
+1975,
+1990
+],
+"sound": "Polished Japanese pop played by session musicians: funk and soft-rock grooves, jazzy chords and bright brass.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "later",
+"from": 2019,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Indonesian 1980s pop was similar in style but not clearly city pop as described."
+}
+},
+{
+"pair": 1066,
+"genre": "citypop",
+"genre_name": "City pop",
+"genre_home": "Japan",
+"genre_years": [
+1975,
+1990
+],
+"sound": "Polished Japanese pop played by session musicians: funk and soft-rock grooves, jazzy chords and bright brass.",
+"place": "KR",
+"place_name": "South Korea",
+"record": {
+"kind": "later",
+"from": 2018,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Korean 1980s pop had similar polished sounds, and a later revival, but I cannot name acts clearly in the style."
+}
+},
+{
+"pair": 2875,
+"genre": "classical",
+"genre_name": "Classical period",
+"genre_home": "Austria",
+"genre_years": [
+1750,
+1820
+],
+"sound": "Balanced, clear instrumental music: tuneful themes, simple accompaniments and contrasts of key laid out in sonata form.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1770,
+"to": 1820
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Swiss composers such as Hans Georg Nägeli and Xaver Schnyder von Wartensee worked in the Classical style, as did monastery musicians at Einsiedeln."
+}
+},
+{
+"pair": 2213,
+"genre": "cloudrap",
+"genre_name": "Cloud rap",
+"genre_home": "United States",
+"genre_years": [
+2009,
+2014
+],
+"sound": "Slow, dreamy rap over hazy, reverb-soaked ambient samples.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2014
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Canada had many rappers in this period but I cannot confirm three that made the hazy cloud rap sound."
+}
+},
+{
+"pair": 2417,
+"genre": "cloudrap",
+"genre_name": "Cloud rap",
+"genre_home": "United States",
+"genre_years": [
+2009,
+2014
+],
+"sound": "Slow, dreamy rap over hazy, reverb-soaked ambient samples.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2014
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German rappers touched cloud rap but I cannot name acts with confidence."
+}
+},
+{
+"pair": 3249,
+"genre": "cloudrap",
+"genre_name": "Cloud rap",
+"genre_home": "United States",
+"genre_years": [
+2009,
+2014
+],
+"sound": "Slow, dreamy rap over hazy, reverb-soaked ambient samples.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2014
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "British rappers have used cloud-rap production, but I cannot name any I am sure of."
+}
+},
+{
+"pair": 625,
+"genre": "coladeira",
+"genre_name": "Coladeira",
+"genre_home": "Cape Verde",
+"genre_years": [
+1930,
+null
+],
+"sound": null,
+"place": "GW",
+"place_name": "Guinea-Bissau",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Guinea-Bissau has its own gumbe and tina, and I do not know whether local or Cape Verdean musicians there made coladeira."
+}
+},
+{
+"pair": 627,
+"genre": "coladeira",
+"genre_name": "Coladeira",
+"genre_home": "Cape Verde",
+"genre_years": [
+1930,
+null
+],
+"sound": null,
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "The large Cape Verdean community in Rotterdam had local bands and recordings playing coladeira and morna."
+}
+},
+{
+"pair": 3113,
+"genre": "colombiansalsa",
+"genre_name": "Colombian salsa",
+"genre_home": "Colombia",
+"genre_years": [
+1970,
+null
+],
+"sound": "Salsa as Colombia remade it: faster and brighter than New York, with sharp brass, a light, driving rhythm section and a touch of the Caribbean coast.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1980,
+"to": 1998
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mexico had salsa groups but I cannot say any played the Colombian-style sound."
+}
+},
+{
+"pair": 772,
+"genre": "colombiansalsa",
+"genre_name": "Colombian salsa",
+"genre_home": "Colombia",
+"genre_years": [
+1970,
+null
+],
+"sound": "Salsa as Colombia remade it: faster and brighter than New York, with sharp brass, a light, driving rhythm section and a touch of the Caribbean coast.",
+"place": "PE",
+"place_name": "Peru",
+"record": {
+"kind": "peak",
+"from": 1980,
+"to": 1998
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Peru has its own salsa scene, but I cannot say it made the Colombian-style sound described."
+}
+},
+{
+"pair": 2176,
+"genre": "colombiansalsa",
+"genre_name": "Colombian salsa",
+"genre_home": "Colombia",
+"genre_years": [
+1970,
+null
+],
+"sound": "Salsa as Colombia remade it: faster and brighter than New York, with sharp brass, a light, driving rhythm section and a touch of the Caribbean coast.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1980,
+"to": 1998
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Colombian musicians lived in New York and Miami, but I cannot name acts playing the Colombian style there."
+}
+},
+{
+"pair": 2750,
+"genre": "conscious",
+"genre_name": "Conscious and lyrical rap",
+"genre_home": "United States",
+"genre_years": [
+1998,
+null
+],
+"sound": "Lyric-first rap about the self or society, over soulful, jazzy or sample-based beats.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Swiss rappers such as Greis and Stress have made lyric-led rap."
+}
+},
+{
+"pair": 2604,
+"genre": "conscious",
+"genre_name": "Conscious and lyrical rap",
+"genre_home": "United States",
+"genre_years": [
+1998,
+null
+],
+"sound": "Lyric-first rap about the self or society, over soulful, jazzy or sample-based beats.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Danish hip hop scene exists but I cannot confidently name acts that were specifically conscious rap."
+}
+},
+{
+"pair": 1919,
+"genre": "copla",
+"genre_name": "Copla (canción española)",
+"genre_home": "Spain",
+"genre_years": [
+1917,
+null
+],
+"sound": "Spain's dramatic popular song of the variety stage and the musical film: one singer with a powerful, vibrato-rich voice, usually in an Andalusian accent and flamenco-coloured but without the depth of cante jondo, tells a short story of passion, jealousy or ruin over a theatre orchestra. Much of it was written by the trio Quintero, León and Quiroga, in pasodoble, zambra, tango or bolero rhythms.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "later",
+"from": 1955,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Spanish exiles and Mexican singers performed canción española but I cannot name local acts with confidence."
+}
+},
+{
+"pair": 2246,
+"genre": "country",
+"genre_name": "Early country (hillbilly)",
+"genre_home": "United States",
+"genre_years": [
+1922,
+1945
+],
+"sound": "Rural string-band music and ballads from Appalachia and the South, first recorded in the 1920s.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 1927,
+"to": 1945
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "New Zealanders played and recorded hillbilly-style songs in the 1930s and 40s but I cannot name acts based there with certainty."
+}
+},
+{
+"pair": 895,
+"genre": "countrypop",
+"genre_name": "Country pop crossover",
+"genre_home": "United States",
+"genre_years": [
+1995,
+2012
+],
+"sound": "Nashville storytelling with pop hooks and rock drums; fiddle and banjo as colour.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Swiss acts making country pop crossover."
+}
+},
+{
+"pair": 2835,
+"genre": "countrypop",
+"genre_name": "Country pop crossover",
+"genre_home": "United States",
+"genre_years": [
+1995,
+2012
+],
+"sound": "Nashville storytelling with pop hooks and rock drums; fiddle and banjo as colour.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Denmark has a country scene but I cannot name acts that made country pop crossover."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Danish country acts existed but I cannot name any making country pop crossover."
+}
+},
+{
+"pair": 370,
+"genre": "countrypop",
+"genre_name": "Country pop crossover",
+"genre_home": "United States",
+"genre_years": [
+1995,
+2012
+],
+"sound": "Nashville storytelling with pop hooks and rock drums; fiddle and banjo as colour.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "British country acts exist, but I cannot confirm any that made Nashville-style country pop crossover in 1995-2012."
+}
+},
+{
+"pair": 1596,
+"genre": "countrypop",
+"genre_name": "Country pop crossover",
+"genre_home": "United States",
+"genre_years": [
+1995,
+2012
+],
+"sound": "Nashville storytelling with pop hooks and rock drums; fiddle and banjo as colour.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Norway has country acts but I cannot name any in this style."
+}
+},
+{
+"pair": 321,
+"genre": "countrypop",
+"genre_name": "Country pop crossover",
+"genre_home": "United States",
+"genre_years": [
+1995,
+2012
+],
+"sound": "Nashville storytelling with pop hooks and rock drums; fiddle and banjo as colour.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The Philippines has country-music fans and singers, but I cannot name local country-pop crossover acts."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The Philippines has had country music fans, but I cannot name Filipino acts that made Nashville-style country pop."
+}
+},
+{
+"pair": 1111,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "BJ",
+"place_name": "Benin",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Beninese acts were influenced by Ivorian coupé-décalé, but I cannot name any who made it."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Beninese club music to say whether local acts made coupe-decale."
+}
+},
+{
+"pair": 3204,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "CD",
+"place_name": "DR Congo",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Congolese musicians supplied the beats coupé-décalé borrowed, but I do not know of Congolese acts who played it by that name."
+}
+},
+{
+"pair": 3208,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "CG",
+"place_name": "Congo",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazzaville has strong Congolese dance-music scenes, but I do not know of local coupé-décalé acts."
+}
+},
+{
+"pair": 1665,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "CM",
+"place_name": "Cameroon",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cameroonian artists took up coupe-decale in the 2000s, but I cannot name acts."
+}
+},
+{
+"pair": 1882,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "GA",
+"place_name": "Gabon",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Coupé-décalé was popular in Gabon, but I cannot name Gabonese acts making it."
+}
+},
+{
+"pair": 396,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "GN",
+"place_name": "Guinea",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Guinean popular music to say whether local acts made coupe-decale."
+}
+},
+{
+"pair": 2218,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "ML",
+"place_name": "Mali",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Coupé-décalé was danced to widely in Mali but I cannot name Malian acts that made it."
+}
+},
+{
+"pair": 2613,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "SN",
+"place_name": "Senegal",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Not enough knowledge of Senegalese acts playing coupé-décalé."
+}
+},
+{
+"pair": 506,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "TG",
+"place_name": "Togo",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Togo was part of the coupé-décalé circuit but I cannot name Togolese acts that made it."
+}
+},
+{
+"pair": 766,
+"genre": "crnb",
+"genre_name": "New jack swing",
+"genre_home": "United States",
+"genre_years": [
+1987,
+1993
+],
+"sound": "R&B vocals over swung, hip hop drum machines and synth stabs (Teddy Riley).",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Rockmelons and a few other Australian pop-R&B acts made new jack swing style records around 1990, though I cannot name more with certainty."
+}
+},
+{
+"pair": 445,
+"genre": "crnb",
+"genre_name": "New jack swing",
+"genre_home": "United States",
+"genre_years": [
+1987,
+1993
+],
+"sound": "R&B vocals over swung, hip hop drum machines and synth stabs (Teddy Riley).",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Belgian new jack swing acts well enough to say."
+}
+},
+{
+"pair": 1887,
+"genre": "crnb",
+"genre_name": "New jack swing",
+"genre_home": "United States",
+"genre_years": [
+1987,
+1993
+],
+"sound": "R&B vocals over swung, hip hop drum machines and synth stabs (Teddy Riley).",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Canada had R&B acts in these years, but I cannot name any making new jack swing."
+}
+},
+{
+"pair": 648,
+"genre": "crnb",
+"genre_name": "New jack swing",
+"genre_home": "United States",
+"genre_years": [
+1987,
+1993
+],
+"sound": "R&B vocals over swung, hip hop drum machines and synth stabs (Teddy Riley).",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German pop and R&B acts of the period borrowed from new jack swing, but I cannot name any that made it."
+}
+},
+{
+"pair": 785,
+"genre": "crnb",
+"genre_name": "New jack swing",
+"genre_home": "United States",
+"genre_years": [
+1987,
+1993
+],
+"sound": "R&B vocals over swung, hip hop drum machines and synth stabs (Teddy Riley).",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French R&B and dance acts existed in the early 1990s, but I cannot name any making new jack swing."
+}
+},
+{
+"pair": 2704,
+"genre": "crnb",
+"genre_name": "New jack swing",
+"genre_home": "United States",
+"genre_years": [
+1987,
+1993
+],
+"sound": "R&B vocals over swung, hip hop drum machines and synth stabs (Teddy Riley).",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "British R&B acts of 1988-93 touched new jack swing, but I cannot name any who clearly played it."
+}
+},
+{
+"pair": 1542,
+"genre": "crnb",
+"genre_name": "New jack swing",
+"genre_home": "United States",
+"genre_years": [
+1987,
+1993
+],
+"sound": "R&B vocals over swung, hip hop drum machines and synth stabs (Teddy Riley).",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Dutch acts that made new jack swing with confidence."
+}
+},
+{
+"pair": 3042,
+"genre": "crnb",
+"genre_name": "New jack swing",
+"genre_home": "United States",
+"genre_years": [
+1987,
+1993
+],
+"sound": "R&B vocals over swung, hip hop drum machines and synth stabs (Teddy Riley).",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 1993
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Swedish acts that made new jack swing."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Swedish acts playing new jack swing."
+}
+},
+{
+"pair": 1359,
+"genre": "crunk",
+"genre_name": "Crunk",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2006
+],
+"sound": "Shouted club chants over booming 808s and simple, insistent synth riffs.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2002,
+"to": 2006
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "No Australian crunk acts can be named with confidence."
+}
+},
+{
+"pair": 2848,
+"genre": "crunk",
+"genre_name": "Crunk",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2006
+],
+"sound": "Shouted club chants over booming 808s and simple, insistent synth riffs.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2002,
+"to": 2006
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Canadian crunk acts and cannot rule out a scene."
+}
+},
+{
+"pair": 1913,
+"genre": "crunk",
+"genre_name": "Crunk",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2006
+],
+"sound": "Shouted club chants over booming 808s and simple, insistent synth riffs.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2002,
+"to": 2006
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German rap acts were influenced by Southern US rap but I cannot say any made crunk."
+}
+},
+{
+"pair": 342,
+"genre": "crunk",
+"genre_name": "Crunk",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2006
+],
+"sound": "Shouted club chants over booming 808s and simple, insistent synth riffs.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2002,
+"to": 2006
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Crunk was heard in British clubs, but I cannot name UK acts who made it."
+}
+},
+{
+"pair": 3086,
+"genre": "crunk",
+"genre_name": "Crunk",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2006
+],
+"sound": "Shouted club chants over booming 808s and simple, insistent synth riffs.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 2002,
+"to": 2006
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name New Zealand acts that made crunk."
+}
+},
+{
+"pair": 2283,
+"genre": "cuarteto",
+"genre_name": "Cuarteto",
+"genre_home": "Argentina",
+"genre_years": [
+1943,
+null
+],
+"sound": "Córdoba's own dance music: a relentless, bouncing 'tunga-tunga' two-beat from piano and bass, grown from immigrant pasodoble and tarantella bands and later sped up with merengue and tropical brass.",
+"place": "PY",
+"place_name": "Paraguay",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2025
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cuarteto was heard in Paraguay but I cannot say Paraguayan acts played it."
+}
+},
+{
+"pair": 1928,
+"genre": "cuarteto",
+"genre_name": "Cuarteto",
+"genre_home": "Argentina",
+"genre_years": [
+1943,
+null
+],
+"sound": "Córdoba's own dance music: a relentless, bouncing 'tunga-tunga' two-beat from piano and bass, grown from immigrant pasodoble and tarantella bands and later sped up with merengue and tropical brass.",
+"place": "UY",
+"place_name": "Uruguay",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2025
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cuarteto is tied to Córdoba and I cannot name Uruguayan acts that played it."
+}
+},
+{
+"pair": 2638,
+"genre": "cumbia",
+"genre_name": "Cumbia",
+"genre_home": "Colombia",
+"genre_years": [
+1850,
+null
+],
+"sound": "Colombian Caribbean dance music: a steady two-beat shuffle carried by drums, maracas and gaita flutes or accordion, later by brass bands.",
+"place": "CR",
+"place_name": "Costa Rica",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cumbia was popular in Costa Rica, but I cannot name local acts."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cumbia was popular in Costa Rica but I cannot name Costa Rican acts recording it."
+}
+},
+{
+"pair": 3132,
+"genre": "cumbia",
+"genre_name": "Cumbia",
+"genre_home": "Colombia",
+"genre_years": [
+1850,
+null
+],
+"sound": "Colombian Caribbean dance music: a steady two-beat shuffle carried by drums, maracas and gaita flutes or accordion, later by brass bands.",
+"place": "GT",
+"place_name": "Guatemala",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Guatemalan dance groups and marimba orchestras played cumbia, though I cannot name specific acts."
+}
+},
+{
+"pair": 1831,
+"genre": "cumbia",
+"genre_name": "Cumbia",
+"genre_home": "Colombia",
+"genre_years": [
+1850,
+null
+],
+"sound": "Colombian Caribbean dance music: a steady two-beat shuffle carried by drums, maracas and gaita flutes or accordion, later by brass bands.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Honduran cumbia acts."
+}
+},
+{
+"pair": 2959,
+"genre": "cumbia",
+"genre_name": "Cumbia",
+"genre_home": "Colombia",
+"genre_years": [
+1850,
+null
+],
+"sound": "Colombian Caribbean dance music: a steady two-beat shuffle carried by drums, maracas and gaita flutes or accordion, later by brass bands.",
+"place": "NI",
+"place_name": "Nicaragua",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cumbia was heard widely in Nicaragua, but I cannot name Nicaraguan acts who made it."
+}
+},
+{
+"pair": 714,
+"genre": "cumbia",
+"genre_name": "Cumbia",
+"genre_home": "Colombia",
+"genre_years": [
+1850,
+null
+],
+"sound": "Colombian Caribbean dance music: a steady two-beat shuffle carried by drums, maracas and gaita flutes or accordion, later by brass bands.",
+"place": "PA",
+"place_name": "Panama",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Panama has its own cumbia tradition with local conjuntos, though I cannot name the acts with confidence."
+}
+},
+{
+"pair": 877,
+"genre": "cumbia",
+"genre_name": "Cumbia",
+"genre_home": "Colombia",
+"genre_years": [
+1850,
+null
+],
+"sound": "Colombian Caribbean dance music: a steady two-beat shuffle carried by drums, maracas and gaita flutes or accordion, later by brass bands.",
+"place": "PY",
+"place_name": "Paraguay",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Paraguay had a local cumbia scene with its own bands, though I cannot name acts with certainty."
+}
+},
+{
+"pair": 64,
+"genre": "dabke",
+"genre_name": "Levantine dabke",
+"genre_home": "Lebanon",
+"genre_years": [
+1700,
+null
+],
+"sound": "Village line-dance music of the Levant: the double-reed mijwiz and tabl drum drive the stamping steps, and a singer calls out verses that the dancers answer.",
+"place": "IQ",
+"place_name": "Iraq",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Iraq has its own related line dances such as the Kurdish chobi, and I do not know of local Levantine dabke acts."
+}
+},
+{
+"pair": 2996,
+"genre": "dalmatianpop",
+"genre_name": "Dalmatian pop",
+"genre_home": "Croatia",
+"genre_years": [
+1961,
+null
+],
+"sound": null,
+"place": "BA",
+"place_name": "Bosnia and Herzegovina",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The genre is named after a Croatian region, and I do not know of Bosnian acts called Dalmatian pop."
+}
+},
+{
+"pair": 121,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "AG",
+"place_name": "Antigua and Barbuda",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Antigua has a local dancehall scene alongside soca and calypso, though I cannot name acts firmly."
+}
+},
+{
+"pair": 1605,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "BB",
+"place_name": "Barbados",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Barbadian deejays and acts such as Rupee worked in dancehall-style music, though much was blended with soca."
+}
+},
+{
+"pair": 929,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "BS",
+"place_name": "Bahamas",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bahamian artists may have recorded dancehall, but I do not know enough to name them."
+}
+},
+{
+"pair": 563,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "BZ",
+"place_name": "Belize",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Belize has a local dancehall scene with Belizean artists, though I cannot name acts with confidence."
+}
+},
+{
+"pair": 3193,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "CR",
+"place_name": "Costa Rica",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Limon's Afro-Caribbean community had reggae and dancehall scenes, but I cannot name acts."
+}
+},
+{
+"pair": 457,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "GD",
+"place_name": "Grenada",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Grenada has soca and some local dancehall deejays but I cannot name any acts with confidence."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Grenadian DJs perform dancehall and soca-dancehall, such as Mr Killa, though my knowledge of the scene is thin."
+}
+},
+{
+"pair": 260,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "GY",
+"place_name": "Guyana",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Guyana has had a local dancehall deejay scene since the 1980s, but I cannot name acts with confidence."
+}
+},
+{
+"pair": 1507,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "LC",
+"place_name": "Saint Lucia",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Saint Lucia had a Caribbean dance-music scene, but I cannot name local dancehall acts with confidence."
+}
+},
+{
+"pair": 2762,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Surinamese, Antillean and Dutch artists in Amsterdam and Rotterdam have made dancehall, though I cannot name acts with certainty."
+}
+},
+{
+"pair": 1607,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "TT",
+"place_name": "Trinidad and Tobago",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Trinidadian deejays and ragga-soca acts recorded Jamaican-style dancehall, though I cannot name specific acts with certainty."
+}
+},
+{
+"pair": 1662,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "VC",
+"place_name": "Saint Vincent",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Vincentian artists likely deejayed over dancehall riddims, but I cannot name acts."
+}
+},
+{
+"pair": 824,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "South African ragga and dancehall acts have recorded in Cape Town and Johannesburg, though I cannot name them with confidence."
+}
+}
+]
+}

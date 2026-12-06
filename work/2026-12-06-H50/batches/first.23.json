@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "mariachi",
+  "place": "CU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Mexican mariachi was heard in Cuba through records and films, but Cuban acts did not make it."
+ },
+ {
+  "genre": "mpb",
+  "place": "AR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "MPB was heard in Argentina through imports, but Argentine acts played rock nacional and folklore, not MPB."
+ },
+ {
+  "genre": "tamilfilm",
+  "place": "JP",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Tamil film songs are known in Japan through fans of Tamil cinema, but no Japan-based acts made them."
+ },
+ {
+  "genre": "popindo",
+  "place": "BN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Indonesian pop is heard in Brunei, but Bruneian acts sing Malay pop, not Indonesian pop."
+ },
+ {
+  "genre": "synthpop",
+  "place": "HR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Croatian acts such as Film and Denis and Denis made new wave and synth-pop in Zagreb around 1980."
+ },
+ {
+  "genre": "punk",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Norwegian punk bands such as Kjøtt and The Aller Værste! recorded in the late 1970s."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Finnish trap acts such as Gettomasa and Mikael Gabriel release 808-driven trap."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South African R&B existed in this period but I cannot say any act made this Timbaland-style sound."
+ },
+ {
+  "genre": "dancepop",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish dance-pop acts such as Mandaryna and Reni Jusis released club-built pop."
+ },
+ {
+  "genre": "ethiojazz",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Paris band Arat Kilo plays Ethio-jazz in the style of Mulatu Astatke."
+ },
+ {
+  "genre": "coupe",
+  "place": "BJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Beninese acts were influenced by Ivorian coupé-décalé, but I cannot name any who made it."
+ },
+ {
+  "genre": "varietefrancaise",
+  "place": "LU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Luxembourg was a hub for French-language radio but I cannot name local acts making variété."
+ },
+ {
+  "genre": "swing",
+  "place": "KR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Jazz-influenced popular songs and bands existed in colonial-era Korea, but I do not know enough to name swing big bands."
+ },
+ {
+  "genre": "highlife",
+  "place": "CI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ghanaian highlife bands toured Côte d'Ivoire, but I cannot confirm Ivorian acts played it."
+ },
+ {
+  "genre": "ghazal",
+  "place": "PK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Pakistani singers Mehdi Hassan, Farida Khanum and Iqbal Bano were leading Urdu ghazal performers."
+ },
+ {
+  "genre": "son",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cuban musicians and fans have formed son groups in Germany, but I cannot name one confidently."
+ },
+ {
+  "genre": "hunbeat",
+  "place": "SK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Slovakia has a Hungarian minority with bands, but I cannot name acts playing Hungarian beat and rock."
+ },
+ {
+  "genre": "guoyue",
+  "place": "SG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Singapore Chinese Orchestra and local Chinese orchestras play modern Chinese national music."
+ },
+ {
+  "genre": "dalmatianpop",
+  "place": "SI",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Dalmatian pop is a Croatian coastal style and Slovene acts did not make it."
+ },
+ {
+  "genre": "fado",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Fado is heard in Spain, mostly near the Portuguese border, but I cannot name Spanish fadistas."
+ },
+ {
+  "genre": "malaypop",
+  "place": "BN",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Brunei has a local Malay-language pop scene, but I cannot name its acts confidently."
+ },
+ {
+  "genre": "hymns",
+  "place": "TO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Tongan Methodist and other church choirs sing hymns in Tongan; the Free Wesleyan Church is central."
+ },
+ {
+  "genre": "yeye",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japanese teen pop of the 1960s drew on French and Western idols, but I cannot say acts were yé-yé."
+ },
+ {
+  "genre": "latinpop",
+  "place": "BR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Brazilian pop is in Portuguese, and Brazilian acts did not make Spanish-language Latin pop."
+ },
+ {
+  "genre": "calypso",
+  "place": "JM",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Jamaican acts such as Lord Flea and His Calypsonians and Lord Composer recorded calypso in the 1950s."
+ },
+ {
+  "genre": "kpop",
+  "place": "KH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is named for Korea, and I know of no Cambodian acts called K-pop."
+ },
+ {
+  "genre": "synthpop",
+  "place": "SI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Slovenian acts such as Videosex played synth-pop and new wave around 1980."
+ },
+ {
+  "genre": "soca",
+  "place": "GD",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Grenadian soca acts such as Mr. Killa and Tallpree release soca for Spicemas."
+ },
+ {
+  "genre": "zamrock",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of US-based acts playing Zamrock, only reissues and revival interest."
+ },
+ {
+  "genre": "kizomba",
+  "place": "CV",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cape Verdean acts record kizomba and the related cabo zouk."
+ },
+ {
+  "genre": "altrnb",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Filipino R&B acts exist but I cannot confirm any made this dark, hazy style."
+ },
+ {
+  "genre": "teenpop",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Spain had teen pop acts around 1999, but I cannot say they made the Max Martin style."
+ },
+ {
+  "genre": "metal",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean heavy metal bands such as Pentagram recorded in the 1980s."
+ },
+ {
+  "genre": "mambo",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Venezuelan orchestras such as Los Melódicos played mambo and cha-cha-chá."
+ },
+ {
+  "genre": "rockesp",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is Latin American and Spanish rock, and German acts did not make it."
+ },
+ {
+  "genre": "ottoman",
+  "place": "CY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Turkish Cypriot musicians played Ottoman makam music during Ottoman rule from 1571."
+ },
+ {
+  "genre": "poprap",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Nigerian acts such as Naeto C and Ruggedman recorded radio-friendly rap in the 2000s."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "A Swiss trap scene exists in Swiss German and French rap, but I cannot name its acts confidently."
+ },
+ {
+  "genre": "gfunk",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Norwegian acts making G-funk."
+ },
+ {
+  "genre": "postpunk",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mexican bands such as Caifanes and Rostros Ocultos played post-punk and new wave in the 1980s."
+ },
+ {
+  "genre": "ndombolo",
+  "place": "TZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Tanzanian dance bands such as African Stars (Twanga Pepeta) played ndombolo-based dance music."
+ },
+ {
+  "genre": "kurdish",
+  "place": "IR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kurdish singers from Iran such as Shahram Nazeri and Ali Akbar Moradi made Kurdish song."
+ },
+ {
+  "genre": "baroque",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Composers at Mexico City Cathedral such as Manuel de Zumaya and Ignacio Jerusalem wrote baroque music."
+ },
+ {
+  "genre": "edmpop",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Irish acts that made festival-shaped EDM-pop."
+ },
+ {
+  "genre": "boogaloo",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Venezuelan Latin dance bands such as Federico y su Combo Latino played boogaloo in the late 1960s."
+ },
+ {
+  "genre": "grunge",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Irish alternative rock acts such as Whipping Boy existed, but I am not sure any were grunge."
+ },
+ {
+  "genre": "bard",
+  "place": "KZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Kazakhstan's Russian-speaking bard clubs in Almaty and Karaganda had local bards, but I cannot name them."
+ },
+ {
+  "genre": "sega",
+  "place": "SC",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Seychellois acts such as Patrick Victor recorded sega."
+ },
+ {
+  "genre": "softrock",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand acts such as Dragon and Sharon O'Neill recorded polished soft rock in the 1970s and 80s."
+ },
+ {
+  "genre": "amapiano",
+  "place": "BW",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Botswana artists such as Charma Gal make amapiano."
+ }
+]

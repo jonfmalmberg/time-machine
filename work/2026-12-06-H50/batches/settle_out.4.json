@@ -1,0 +1,737 @@
+[
+ {
+  "genre": "electropop",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Austrian acts who made this hard-synth party electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgian dance-pop of 2008-2012 existed, but I cannot name an act I am sure fits this electropop sound."
+ },
+ {
+  "genre": "electropop",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swiss acts who made this electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Colombian acts who made this electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Madrid duo Fangoria (Alaska and Nacho Canut) made electropop through 2008-2012 and topped the Spanish album chart."
+ },
+ {
+  "genre": "electropop",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish acts who made this hard-synth party electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Indonesian acts who made this electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Irish acts who made this electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Italian acts who made this electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Guadalajara band Belanova made electropop that charted in Mexico in these years."
+ },
+ {
+  "genre": "electropop",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Malaysian pop of 2008-2012 well enough to name electropop acts."
+ },
+ {
+  "genre": "electropop",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch acts I am sure made this electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Philippine acts who made this electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish acts I am sure made this electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Singaporean acts who made this electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Thai acts who made this electropop in 2008-2012."
+ },
+ {
+  "genre": "electropop",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Cape Town duo Locnville made electro-pop that charted in South Africa around 2010."
+ },
+ {
+  "genre": "emorap",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Austrian cloud rap such as Yung Hurn is near but not emo rap, and I know no Austrian emo rap acts."
+ },
+ {
+  "genre": "emorap",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The Kid LAROI is Australian and made emo rap, but he was based in Los Angeles for most of his releases, and I know no other Australian acts."
+ },
+ {
+  "genre": "emorap",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know no Belgian emo rap acts."
+ },
+ {
+  "genre": "emorap",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know no Swiss emo rap acts."
+ },
+ {
+  "genre": "emorap",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know no Czech emo rap acts."
+ },
+ {
+  "genre": "emorap",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German acts I am sure made emo rap as described."
+ },
+ {
+  "genre": "emorap",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know no Danish emo rap acts."
+ },
+ {
+  "genre": "emorap",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish acts who made emo rap."
+ },
+ {
+  "genre": "emorap",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name British acts I am sure made emo rap."
+ },
+ {
+  "genre": "emorap",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know no Irish emo rap acts."
+ },
+ {
+  "genre": "emorap",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch acts I am sure made emo rap."
+ },
+ {
+  "genre": "emorap",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know no Norwegian emo rap acts."
+ },
+ {
+  "genre": "emorap",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know no New Zealand emo rap acts."
+ },
+ {
+  "genre": "emorap",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Yung Lean and the Sad Boys made Swedish cloud rap, a near style, but I am not sure it is emo rap as described."
+ },
+ {
+  "genre": "estrada",
+  "place": "KG",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The Kyrgyz SSR had its own state estrada singers and ensembles, as every Soviet republic did, but I cannot name them."
+ },
+ {
+  "genre": "estrada",
+  "place": "TM",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Ashgabat VIA Gunesh was the Turkmen SSR's leading state guitar band."
+ },
+ {
+  "genre": "ethiojazz",
+  "place": "ER",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Asmara had a busy 1960s-70s band scene, but I cannot name Eritrean acts who played Ethio-jazz as described."
+ },
+ {
+  "genre": "ethiopop",
+  "place": "ER",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Asmara's bands mainly sang Tigrinya song, and I cannot name Eritrea-based acts who made Amharic popular song."
+ },
+ {
+  "genre": "eurodance",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Austrian Eurodance acts I am sure of."
+ },
+ {
+  "genre": "eurodance",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Czech Eurodance acts."
+ },
+ {
+  "genre": "eurodance",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spain had a local 1990s dance-pop scene that made Eurodance, but I cannot name three acts I am sure of."
+ },
+ {
+  "genre": "eurodance",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Waldo's People made Eurodance in Finland in the late 1990s and charted at home (Sunblock, named by a reader, is Swedish and later)."
+ },
+ {
+  "genre": "eurodance",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name France-based Eurodance acts I am sure of."
+ },
+ {
+  "genre": "eurodance",
+  "place": "GR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Greek Eurodance acts."
+ },
+ {
+  "genre": "eurodance",
+  "place": "IL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Israeli Eurodance acts."
+ },
+ {
+  "genre": "eurodance",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Norwegian singer Stella Getz made Eurodance and charted at home in the early 1990s."
+ },
+ {
+  "genre": "eurodance",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish Eurodance acts I am sure of."
+ },
+ {
+  "genre": "eurodance",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Portuguese Eurodance acts."
+ },
+ {
+  "genre": "eurodance",
+  "place": "UA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Ukrainian Eurodance acts of the 1990s."
+ },
+ {
+  "genre": "europop",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finland sent Eurovision entries, but I cannot name Finnish acts who made this English-language pan-European pop."
+ },
+ {
+  "genre": "europop",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ireland is outside continental Europe and its Eurovision entrants such as Johnny Logan sang ballads, so I cannot say they made this style."
+ },
+ {
+  "genre": "europop",
+  "place": "RU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mirage and Kar-Men were late-1980s Soviet synth disco, a different style, and I cannot name Russian acts who made this Europop."
+ },
+ {
+  "genre": "exotica",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know no Canadian exotica acts of 1957-1965."
+ },
+ {
+  "genre": "exotica",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Haruomi Hosono's exotica albums came after 1965, and I do not know Japanese acts who made exotica within the genre's years."
+ },
+ {
+  "genre": "fado",
+  "place": "AO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Settlers in Luanda sang fado, but I cannot name Angola-based fado acts."
+ },
+ {
+  "genre": "fado",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Portuguese immigrants in Brazil sang fado, but I cannot name Brazil-based fado acts I am sure of."
+ },
+ {
+  "genre": "fado",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Spain-based fadistas."
+ },
+ {
+  "genre": "fado",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The large Portuguese community in France had its own fado singers in its associations and restaurants, but I cannot name them."
+ },
+ {
+  "genre": "fado",
+  "place": "MZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Settlers in Lourenco Marques probably sang fado, but I cannot name Mozambique-based fado acts."
+ },
+ {
+  "genre": "filmi",
+  "place": "FJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indo-Fijians loved Hindi film songs, but I cannot name local acts who recorded them."
+ },
+ {
+  "genre": "filmi",
+  "place": "GY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indo-Guyanese singers performed film songs, but I cannot name local acts who recorded filmi."
+ },
+ {
+  "genre": "filmi",
+  "place": "KE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Kenyan Asian acts who recorded Hindi film songs."
+ },
+ {
+  "genre": "filmi",
+  "place": "LK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sinhala film songs reused Hindi film tunes in Sinhala, and I cannot say whether that counts as Hindi filmi made in Sri Lanka."
+ },
+ {
+  "genre": "filmi",
+  "place": "MU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hindi film songs are widely sung in Mauritius, but I cannot name local acts who recorded them."
+ },
+ {
+  "genre": "filmi",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malay film songs drew on Hindi film music, but I cannot say whether that counts as Hindi filmi made in Malaysia."
+ },
+ {
+  "genre": "filmi",
+  "place": "NG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hausa film songs reworked Hindi film tunes in Hausa, mostly after 1990, and I cannot say whether that counts as Hindi filmi."
+ },
+ {
+  "genre": "filmi",
+  "place": "NP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Nepali film songs are in Nepali, and I cannot say whether Nepal-based acts recorded Hindi film songs."
+ },
+ {
+  "genre": "filmi",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Singapore-based acts who recorded Hindi film songs."
+ },
+ {
+  "genre": "filmi",
+  "place": "SR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ramdew Chaitoe, named by both readers, is known for baithak gana and Bhojpuri folk song, not film song, and I cannot name Surinamese filmi acts."
+ },
+ {
+  "genre": "filmi",
+  "place": "TJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say whether Tajik acts recorded Hindi film songs."
+ },
+ {
+  "genre": "filmi",
+  "place": "TM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say whether Turkmen acts recorded Hindi film songs."
+ },
+ {
+  "genre": "filmi",
+  "place": "TT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indo-Trinidadian singers covered Hindi film songs, but I cannot name local acts who recorded them."
+ },
+ {
+  "genre": "filmi",
+  "place": "UZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hindi film songs were very popular in Soviet Uzbekistan, but I cannot name Uzbek acts who recorded them."
+ },
+ {
+  "genre": "filmscore",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Chile Films and other studios made feature films in the 1940s with local composers' scores, but I cannot name the composers."
+ },
+ {
+  "genre": "filmscore",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Colombian film composers of 1935-1960."
+ },
+ {
+  "genre": "filmscore",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Bolivar Films made Venezuelan features in the 1940s and 1950s with scores by local composers, but I cannot name them."
+ },
+ {
+  "genre": "folkrev",
+  "place": "TW",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Taiwan's campus folk movement began within the genre's last year, with Yang Hsien's 1975 concert of new songs and Hu Te-fu's folk singing."
+ },
+ {
+  "genre": "frenchhiphop",
+  "place": "BE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Belgian francophone rappers such as Starflam are called Belgian rap, not French hip hop, so the naming rule gives no."
+ },
+ {
+  "genre": "frenchhiphop",
+  "place": "CA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Quebec rappers such as Dubmatique are called Quebec rap, not French hip hop, so the naming rule gives no."
+ },
+ {
+  "genre": "frenchhiphop",
+  "place": "CH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Swiss francophone rappers such as Sens Unik are called Swiss (Romand) rap, not French hip hop, so the naming rule gives no."
+ },
+ {
+  "genre": "frenchhiphop",
+  "place": "LU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Luxembourg's rap scene well enough to say."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "AU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "I know no Australian acts called French house in 1996-2002, so the naming rule gives no."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "JP",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "I know no Japanese acts called French house in 1996-2002, so the naming rule gives no."
+ },
+ {
+  "genre": "fuji",
+  "place": "BJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Benin has Yoruba-speaking communities, but I know no Benin-based fuji acts."
+ },
+ {
+  "genre": "funana",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The Cape Verdean community in Rotterdam had local bands who played funana, but I cannot name one I am sure of."
+ },
+ {
+  "genre": "funk",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Belgian groups Chakachas (Jungle Fever) and Marc Moulin's Placebo recorded funk in the early 1970s."
+ },
+ {
+  "genre": "funk",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Toronto band Crack of Dawn recorded funk in the 1970s."
+ },
+ {
+  "genre": "funk",
+  "place": "CM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cameroonian makossa acts used funk, but much was recorded in Paris and I cannot name Cameroon-based funk acts."
+ },
+ {
+  "genre": "funk",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "German jazz-rock bands such as Passport played funk grooves, but I cannot name three acts I am sure made funk itself."
+ },
+ {
+  "genre": "funk",
+  "place": "JM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Jamaican bands touched funk, but I cannot name any that made it as a genre."
+ },
+ {
+  "genre": "funk",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Japan had funk and jazz-funk bands in the 1970s, but I cannot name them with confidence."
+ },
+ {
+  "genre": "funk",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch funk acts of these years."
+ },
+ {
+  "genre": "funk",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swedish funk bands of these years."
+ },
+ {
+  "genre": "funk",
+  "place": "ZM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "WITCH and Rikki Ililonga mixed funk into Zamrock, but they are rock acts, and I cannot name Zambian funk acts."
+ },
+ {
+  "genre": "funkcarioca",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know no Mexican acts who made baile funk."
+ },
+ {
+  "genre": "funkcarioca",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Baile funk is heard in Lisbon, but I cannot name Portugal-based acts who made it."
+ },
+ {
+  "genre": "funkcarioca",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Diplo used baile funk, but I know no US-based acts who made the genre itself."
+ },
+ {
+  "genre": "futurebass",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ryan Hemsworth is near the sound, but I cannot say Canadian acts made future bass as described."
+ },
+ {
+  "genre": "futurebass",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German future bass acts."
+ },
+ {
+  "genre": "futurebass",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Glasgow's Hudson Mohawke and Rustie are credited with shaping the sound, but I am not sure their 2012-2018 work is future bass as described."
+ },
+ {
+  "genre": "futurebass",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Dutch producer San Holo made future bass, such as Light (2016)."
+ },
+ {
+  "genre": "futurebass",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name New Zealand future bass acts."
+ },
+ {
+  "genre": "futurebass",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swedish future bass acts."
+ },
+ {
+  "genre": "gangsta",
+  "place": "AU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Australian hip hop of 1986-1992 was small and none of it was called West Coast gangsta rap, so the naming rule gives no."
+ },
+ {
+  "genre": "gangsta",
+  "place": "CA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Canadian rap of these years, such as Maestro Fresh-Wes, was not called West Coast gangsta rap, so the naming rule gives no."
+ },
+ {
+  "genre": "gangsta",
+  "place": "GB",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "British hardcore rap such as Hijack and Gunshot was not called West Coast gangsta rap, so the naming rule gives no."
+ },
+ {
+  "genre": "gangsta",
+  "place": "NZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "New Zealand hip hop of these years, such as Upper Hutt Posse, was not called West Coast gangsta rap, so the naming rule gives no."
+ },
+ {
+  "genre": "garbaanddandiyaraa",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The British Gujarati community holds Navratri garba nights with local singers and bands, but I cannot name them."
+ }
+]

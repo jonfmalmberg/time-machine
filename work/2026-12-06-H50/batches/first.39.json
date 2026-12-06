@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "filmscore",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss composers such as Robert Blum scored Swiss feature films from the 1930s onward."
+ },
+ {
+  "genre": "boombap",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swedish hip hop acts such as Just D and Infinite Mass released sample-based rap in the late 1980s and 1990s."
+ },
+ {
+  "genre": "poprap",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Finnish rappers such as Elastinen and Cheek made hook-led radio rap in the 2000s."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "RW",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Rwandan dance bands such as Orchestre Impala of Kigali played Congolese-style rumba, though I cannot be certain of the detail."
+ },
+ {
+  "genre": "edm",
+  "place": "ID",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Indonesian DJs and producers such as Dipha Barus worked in the festival dance scene of the early 2010s."
+ },
+ {
+  "genre": "eurodance",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Hungarian dance acts such as Compact Disco and Bonanza Banzai made Eurodance-style pop in the 1990s."
+ },
+ {
+  "genre": "jazz",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish bands such as Valdemar Eiberg's and Kai Ewans's orchestras played early jazz in the 1920s."
+ },
+ {
+  "genre": "funk",
+  "place": "JM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know Jamaican bands touched funk but cannot say any played it as a genre in its own right."
+ },
+ {
+  "genre": "krautrock",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgian experimental rock existed but I cannot name acts that played Krautrock as described."
+ },
+ {
+  "genre": "fado",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The large Portuguese community in France sang fado in its own associations and venues, though I cannot name acts."
+ },
+ {
+  "genre": "tilawa",
+  "place": "ID",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Indonesian qari and qariah such as Muammar ZA and Hajjah Maria Ulfah are renowned reciters."
+ },
+ {
+  "genre": "gregorian",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Benedictine houses such as Pannonhalma and the cathedral at Esztergom sang and copied plainchant from the early Christian kingdom."
+ },
+ {
+  "genre": "crunk",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German rap acts were influenced by Southern US rap but I cannot say any made crunk."
+ },
+ {
+  "genre": "modjazz",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian musicians such as Karin Krog and Jan Garbarek played post-bop and modal jazz in the 1960s."
+ },
+ {
+  "genre": "grunge",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finland had alternative rock bands in the 1990s but I cannot say any were grunge as described."
+ },
+ {
+  "genre": "amapiano",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Amapiano reached American DJs and diaspora scenes but I cannot name local producers with confidence."
+ },
+ {
+  "genre": "soul",
+  "place": "JM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Jamaican singers such as Ken Boothe and Alton Ellis sang soul-influenced songs, but they were usually rocksteady, not soul as described."
+ },
+ {
+  "genre": "cumbia",
+  "place": "EC",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ecuadorian groups such as Los Hispanos and singers such as Sharon la Hechicera made Ecuadorian cumbia."
+ },
+ {
+  "genre": "copla",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Spanish exiles and Mexican singers performed canci\u00f3n espa\u00f1ola but I cannot name local acts with confidence."
+ },
+ {
+  "genre": "teenpop",
+  "place": "IT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Italian pop of those years followed its own local song tradition; the Max Martin sound was Swedish-built."
+ },
+ {
+  "genre": "asianunder",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Indian groups such as Midival Punditz mixed electronic beats with tabla and Indian vocals around 2000."
+ },
+ {
+  "genre": "brass",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Argentine military and civic bands played marches throughout the 19th century and early 20th century."
+ },
+ {
+  "genre": "classical",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German composers such as the Mannheim School's Johann Stamitz and C. P. E. Bach wrote Classical-period music."
+ },
+ {
+  "genre": "batuku",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cape Verdean communities in Lisbon, including singers such as Lura, have performed batuku and neo-batuku."
+ },
+ {
+  "genre": "ukhouse",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries the UK; German deep house acts such as Robin Schulz were not called UK house revival."
+ },
+ {
+  "genre": "latinpop",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Uruguayan acts such as Natalia Oreiro released Spanish-language dance-pop for the wider Latin market."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Weeknd from Toronto charted at home and abroad with 1980s-styled synth-pop such as Blinding Lights."
+ },
+ {
+  "genre": "cuarteto",
+  "place": "UY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cuarteto is tied to C\u00f3rdoba and I cannot name Uruguayan acts that played it."
+ },
+ {
+  "genre": "banglarock",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Kolkata Bengali-language bands such as Fossils, Cactus and Chandrabindoo play Bangla band music."
+ },
+ {
+  "genre": "salsa",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Colombian bands such as Grupo Niche, Fruko y sus Tesos and Joe Arroyo are major salsa acts."
+ },
+ {
+  "genre": "mandepop",
+  "place": "NE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Niger has its own musical traditions and I cannot confirm any Mande-style dance band there."
+ },
+ {
+  "genre": "australianpubrock",
+  "place": "NZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Australia; New Zealand rock bands were not called Australian pub rock."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "BI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Congolese bands played in Bujumbura but I cannot name Burundian acts that made it."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Singapore had R&B-influenced pop but I cannot name acts from the 1990s with confidence."
+ },
+ {
+  "genre": "softrock",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Austrian pop-rock acts such as Opus existed but I cannot say they were soft rock or AOR."
+ },
+ {
+  "genre": "ska",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Japanese bands such as Tokyo Ska Paradise Orchestra play ska in the Jamaican tradition."
+ },
+ {
+  "genre": "trance",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Japanese DJs and producers such as Tsuyoshi Suzuki made Goa and psytrance in Tokyo in the 1990s."
+ },
+ {
+  "genre": "son",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Colombian orchestras played Cuban dance music but I cannot confirm Colombian acts that played son itself."
+ },
+ {
+  "genre": "house",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finnish house acts of the late 1980s are not known to me."
+ },
+ {
+  "genre": "tilawa",
+  "place": "MY",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Malaysian qari and qariah compete nationally and are celebrated reciters of Qur'an."
+ },
+ {
+  "genre": "teenpop",
+  "place": "NO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Norwegian pop of the period was not Max Martin-style teen pop, which was built in Stockholm studios."
+ },
+ {
+  "genre": "pimba",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Portuguese emigrants in France heard pimba but I cannot name acts based there."
+ },
+ {
+  "genre": "ukhouse",
+  "place": "IE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries the UK; I know of no Irish acts called UK house revival."
+ },
+ {
+  "genre": "electropop",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish acts such as Alphabeat and Medina made synth-driven electropop in 2008-2012."
+ },
+ {
+  "genre": "pasillo",
+  "place": "EC",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ecuadorian singers such as Julio Jaramillo and the Duo Benitez-Valencia made the pasillo the national song."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spanish beatmakers took part in the worldwide lo-fi hip hop scene, though I cannot name specific acts."
+ },
+ {
+  "genre": "idm",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "American electronic producers such as Richard Devine and Prefuse 73 released IDM."
+ },
+ {
+  "genre": "romabrass",
+  "place": "BG",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Roma wedding and brass bands in Bulgaria played Balkan brass dances, though I cannot name them."
+ },
+ {
+  "genre": "edm",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South African house producers were active but I cannot say any made big room EDM."
+ },
+ {
+  "genre": "metal",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand metal bands such as Shihad and earlier 1980s groups played heavy metal."
+ }
+]

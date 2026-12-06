@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "popsa",
+  "place": "AZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Azerbaijani pop is mostly in Azeri, and I cannot tell which local acts made Russian-language popsa."
+ },
+ {
+  "genre": "hymns",
+  "place": "ID",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch-mission churches in Batak, Minahasa, Ambon and Java produced congregational hymnals in local languages, sung and composed by local musicians."
+ },
+ {
+  "genre": "russromance",
+  "place": "LV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Riga had a large Russian community and cabaret scene, but I cannot name local romance acts within 1820-1930."
+ },
+ {
+  "genre": "funkcarioca",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Portugal's Brazilian and Afro-Portuguese scenes picked up baile funk, but I cannot name Portuguese acts that made it as described."
+ },
+ {
+  "genre": "rai",
+  "place": "LB",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Rai was heard in Lebanon through imports, but Lebanese acts did not record it."
+ },
+ {
+  "genre": "britpop",
+  "place": "BE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Britpop is a nation-named genre and I know of no Belgian acts called Britpop."
+ },
+ {
+  "genre": "altpop",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "UK acts such as FKA twigs touch this sparse, whispered pop, but I cannot say the style is theirs as described."
+ },
+ {
+  "genre": "novokomp",
+  "place": "SI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Slovenia's own folk-pop is narodnozabavna, and I cannot say whether local or Balkan-migrant acts recorded novokomponovana there."
+ },
+ {
+  "genre": "funkcarioca",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Baile funk reached Mexican clubs recently, but I cannot name Mexican acts that made it."
+ },
+ {
+  "genre": "coladeira",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Cape Verdean musicians in Lisbon, such as Bana, Tito Paris and Paulino Vieira, recorded coladeira in Portugal."
+ },
+ {
+  "genre": "tango",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Turkey had a 1930s-40s scene of local orchestras and composers recording Turkish-language tango, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "renaiss",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Portuguese composers Manuel Cardoso, Duarte Lobo and Filipe de Magalhães wrote Renaissance polyphony."
+ },
+ {
+  "genre": "deephouse",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French house producers of the 1990s sometimes used deep-house sounds, but I cannot say who made it within 1985-1995."
+ },
+ {
+  "genre": "electropop",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belgian acts who made hard-synth electropop in 2008-2012."
+ },
+ {
+  "genre": "kayokyoku",
+  "place": "HK",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Hong Kong's Cantopop covered Japanese songs, but it was Cantopop, and no local acts were called kayokyoku."
+ },
+ {
+  "genre": "turbofolk",
+  "place": "SI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Turbo-folk had Slovenian listeners, but I cannot say whether local acts made it."
+ },
+ {
+  "genre": "gregorian",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Anglo-Saxon and Norman monasteries and cathedrals such as Canterbury and Salisbury sang and composed plainchant."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian rappers such as Hamza and Damso made trap with 808 bass and rolling hi-hats."
+ },
+ {
+  "genre": "britbeat",
+  "place": "MX",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "British beat is a nation-named genre, and Mexican beat groups were called by Mexican names, not British beat."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "BE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "French house is a nation-named genre and I know of no Belgian acts called that."
+ },
+ {
+  "genre": "celticfolk",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Irish traditional singers and fiddlers, from the ballad tradition to the Dubliners and the Chieftains, made it."
+ },
+ {
+  "genre": "balada",
+  "place": "EC",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ecuador had local balada singers from the 1960s onward, including Juan Fernando Velasco in later years."
+ },
+ {
+  "genre": "estrada",
+  "place": "GE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Georgian VIAs such as Orera, Iveria and Mgzavrebi, and singers like Nani Bregvadze, made Soviet estrada."
+ },
+ {
+  "genre": "iranpop",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Los Angeles Iranian exiles such as Dariush, Ebi, Andy and Kouros recorded Persian pop there."
+ },
+ {
+  "genre": "metal",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian metal acts such as Death SS, Bulldozer, Vanadium and Strana Officina recorded in 1979-1990."
+ },
+ {
+  "genre": "tinpan",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swedish dance-band songwriters wrote American-style songs, but I cannot say they made Tin Pan Alley itself."
+ },
+ {
+  "genre": "twotone",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "American ska bands such as The Untouchables and The Toasters played 2 Tone-style ska from the early 1980s."
+ },
+ {
+  "genre": "teenpop",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canadian pop acts of 1997-2003 were varied, and I cannot name any who made Max Martin-style teen pop."
+ },
+ {
+  "genre": "metal",
+  "place": "GR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Greek heavy metal bands of the 1980s such as Rotting Christ, Necromantia and Varathron recorded then."
+ },
+ {
+  "genre": "andalusi",
+  "place": "TN",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Tunisian malouf ensembles and the Rashidiyya Institute perform the Andalusi nuba tradition."
+ },
+ {
+  "genre": "makossa",
+  "place": "NG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Makossa was a Cameroonian style and I know of no Nigerian acts that recorded it."
+ },
+ {
+  "genre": "edmpop",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian acts such as Nervo and Havana Brown made festival-shaped pop in 2011-2015."
+ },
+ {
+  "genre": "highlife",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Nigerian highlife bands such as Victor Olaiya, Rex Lawson, Celestine Ukwu and Osita Osadebe recorded it."
+ },
+ {
+  "genre": "colombiansalsa",
+  "place": "PA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Panamanian salsa acts played salsa, but not the Colombian-style salsa this describes."
+ },
+ {
+  "genre": "countrypop",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch acts such as Ilse DeLange, Waylon and The Common Linnets made country-pop."
+ },
+ {
+  "genre": "edm",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Argentine club DJs were active in 2010-2016, but I cannot say who made big-room EDM."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "GT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Guatemala has had reggaeton scenes, but I cannot name local acts."
+ },
+ {
+  "genre": "tinpan",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Japanese ryuko-ka composers like Ryoichi Hattori wrote American-style dance-band songs sung by Dick Mine and others."
+ },
+ {
+  "genre": "bhangra2",
+  "place": "PK",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Pakistani Punjab has a tradition of bhangra song and dance, though I cannot name recording acts with certainty."
+ },
+ {
+  "genre": "ukdrill",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "French drill acts such as Freeze Corleone and Ashe 22 have recorded in the drill style since the late 2010s."
+ },
+ {
+  "genre": "dancepop",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Austria had pop acts in 1983-2012, but I cannot name ones who made dance-pop as described."
+ },
+ {
+  "genre": "triphop",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Norwegian electronic acts of the 1990s touched trip-hop sounds, but I cannot name any who made it."
+ },
+ {
+  "genre": "dancehall",
+  "place": "CR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Limon's Afro-Caribbean community had reggae and dancehall scenes, but I cannot name acts."
+ },
+ {
+  "genre": "soul",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch 1960s beat bands covered soul, but I cannot name local acts that made it as described."
+ },
+ {
+  "genre": "sudanesepopularson",
+  "place": "SS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Southern Sudanese musicians worked within Sudanese urban song, but I cannot name any."
+ },
+ {
+  "genre": "psych",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean bands such as Los Blops, Los Jaivas and Los Vidrios Quebrados played psychedelic rock in 1966-1970."
+ },
+ {
+  "genre": "synthpop",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish acts such as Secret Service recorded synth-pop in the early 1980s."
+ },
+ {
+  "genre": "postpunk",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish bands such as Gabinete Caligari, Parálisis Permanente and Aviador Dro made post-punk."
+ },
+ {
+  "genre": "twotone",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Irish bands who played 2 Tone-style ska in 1979-1984."
+ },
+ {
+  "genre": "bolero",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Peruvian bolero singers such as Lucho Barrios recorded in the style."
+ }
+]

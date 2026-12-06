@@ -1,0 +1,2579 @@
+{
+"items": [
+{
+"pair": 3191,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Austria had pop acts in 1983-2012, but I cannot name ones who made dance-pop as described."
+}
+},
+{
+"pair": 2913,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Chilean pop since 1983 to name dance-pop acts."
+}
+},
+{
+"pair": 3241,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "NG",
+"place_name": "Nigeria",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Nigerian pop includes dance-oriented acts, but I cannot say which fit dance-pop rather than Afropop."
+}
+},
+{
+"pair": 365,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012
+},
+"why_settled": "second opinion differs or is low",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Portuguese acts such as Excesso and Anjos made dance-oriented pop from the 1990s onward."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Portuguese pop acts such as Anjos and Ana Malhoa recorded club-style dance-pop, though I am less sure of the 1980s and 1990s."
+}
+},
+{
+"pair": 2378,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Singaporean acts clearly in dance-pop."
+}
+},
+{
+"pair": 1859,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Venezuelan pop existed in these years but I cannot name acts making dance-pop as described."
+}
+},
+{
+"pair": 2561,
+"genre": "dangdut",
+"genre_name": "Dangdut",
+"genre_home": "Indonesia",
+"genre_years": [
+1970,
+null
+],
+"sound": "Indonesian dance-pop with a tabla-style drum pattern, bamboo flute and electric guitar under a melismatic vocal.",
+"place": "BN",
+"place_name": "Brunei",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brunei shares Malay pop culture with Indonesia, but I know of no Bruneian dangdut acts."
+}
+},
+{
+"pair": 696,
+"genre": "dangdutkoplo",
+"genre_name": "Dangdut koplo",
+"genre_home": "Indonesia",
+"genre_years": [
+2000,
+null
+],
+"sound": "Faster, harder East Javanese dangdut: a galloping double-time kendang pattern drives pop covers and Javanese songs, with shouted crowd calls.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 2015,
+"to": 2022
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Malaysia has dangdut singers but I cannot say any made the koplo style."
+}
+},
+{
+"pair": 1522,
+"genre": "dansband",
+"genre_name": "Dansband (Swedish dance-band music)",
+"genre_home": "Sweden",
+"genre_years": [
+1965,
+null
+],
+"sound": "Swedish couples-dance music: a tight band of guitar, keyboards and sax playing schlager melodies over foxtrot, bugg and waltz beats, for dance halls and folkparks.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Denmark had dance-band and schlager acts, but I am not sure any played Swedish-style dansband music."
+}
+},
+{
+"pair": 2914,
+"genre": "dansband",
+"genre_name": "Dansband (Swedish dance-band music)",
+"genre_home": "Sweden",
+"genre_years": [
+1965,
+null
+],
+"sound": "Swedish couples-dance music: a tight band of guitar, keyboards and sax playing schlager melodies over foxtrot, bugg and waltz beats, for dance halls and folkparks.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Finland-Swedish and Finnish dance bands exist, but I cannot say they were called dansband."
+}
+},
+{
+"pair": 1183,
+"genre": "deephouse",
+"genre_name": "Deep house",
+"genre_home": "United States",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Slower, jazzier house with warm chords and restrained soul.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Spain had a strong club scene, but I cannot name Spanish deep house acts of 1985-1995."
+}
+},
+{
+"pair": 3163,
+"genre": "deephouse",
+"genre_name": "Deep house",
+"genre_home": "United States",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Slower, jazzier house with warm chords and restrained soul.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French house producers of the 1990s sometimes used deep-house sounds, but I cannot say who made it within 1985-1995."
+}
+},
+{
+"pair": 2807,
+"genre": "deephouse",
+"genre_name": "Deep house",
+"genre_home": "United States",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Slower, jazzier house with warm chords and restrained soul.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Italy had a large house scene but I cannot say which local acts made deep house itself in 1985-95."
+}
+},
+{
+"pair": 1426,
+"genre": "deephouse",
+"genre_name": "Deep house",
+"genre_home": "United States",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Slower, jazzier house with warm chords and restrained soul.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Japan had a house scene but I cannot name acts making deep house by 1995."
+}
+},
+{
+"pair": 1957,
+"genre": "deephouse",
+"genre_name": "Deep house",
+"genre_home": "United States",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Slower, jazzier house with warm chords and restrained soul.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dutch house producers existed in 1985-95, but I cannot confirm three deep house acts or a chart act."
+}
+},
+{
+"pair": 715,
+"genre": "deephouse",
+"genre_name": "Deep house",
+"genre_home": "United States",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Slower, jazzier house with warm chords and restrained soul.",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "later",
+"from": 2000,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "South African deep house exists, but it is a later and distinct scene and I cannot say it counts as this genre in its years."
+}
+},
+{
+"pair": 1719,
+"genre": "dembow",
+"genre_name": "Dominican dembow",
+"genre_home": "Dominican Republic",
+"genre_years": [
+2005,
+null
+],
+"sound": "Dominican street music with a fast, relentless looped dembow beat and shouted, slang-heavy chants.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dominican communities live in Spain, but I cannot say local acts made Dominican dembow rather than Spanish reggaeton."
+}
+},
+{
+"pair": 2896,
+"genre": "dembow",
+"genre_name": "Dominican dembow",
+"genre_home": "Dominican Republic",
+"genre_years": [
+2005,
+null
+],
+"sound": "Dominican street music with a fast, relentless looped dembow beat and shouted, slang-heavy chants.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "New York's Dominican community likely made dembow but I cannot name acts for the period."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dominican communities in New York made dembow-related music but I cannot name acts with confidence."
+}
+},
+{
+"pair": 2850,
+"genre": "desertblues",
+"genre_name": "Desert blues",
+"genre_home": "Mali",
+"genre_years": [
+1980,
+null
+],
+"sound": "Saharan and Malian guitar music: hypnotic electric guitar riffs over hand drums and handclaps, with group vocals and modal, blues-like melodies.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French-based Malian and Tuareg musicians may have made it, but I cannot name acts."
+}
+},
+{
+"pair": 3124,
+"genre": "desertblues",
+"genre_name": "Desert blues",
+"genre_home": "Mali",
+"genre_years": [
+1980,
+null
+],
+"sound": "Saharan and Malian guitar music: hypnotic electric guitar riffs over hand drums and handclaps, with group vocals and modal, blues-like melodies.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "British musicians collaborated with Malian guitarists, but I cannot name a local desert blues act."
+}
+},
+{
+"pair": 325,
+"genre": "desertblues",
+"genre_name": "Desert blues",
+"genre_home": "Mali",
+"genre_years": [
+1980,
+null
+],
+"sound": "Saharan and Malian guitar music: hypnotic electric guitar riffs over hand drums and handclaps, with group vocals and modal, blues-like melodies.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "US musicians have collaborated with Malian and Tuareg guitarists, but I cannot name US-based acts who played desert blues itself."
+}
+},
+{
+"pair": 54,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Argentina had a late-1970s local disco scene, though I cannot name acts with confidence."
+}
+},
+{
+"pair": 34,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Austrian disco acts existed but I cannot name Austria-based ones with confidence."
+}
+},
+{
+"pair": 2403,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "A Swiss disco scene is plausible but I cannot name acts with confidence."
+}
+},
+{
+"pair": 1750,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Chile had pop acts in the disco years, but I cannot name any who made disco as described."
+}
+},
+{
+"pair": 3011,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Colombian disco recordings to say."
+}
+},
+{
+"pair": 717,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Finnish pop acts recorded disco in the late 1970s, but I cannot name them with confidence."
+}
+},
+{
+"pair": 2915,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "GR",
+"place_name": "Greece",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Greek pop acts of the late 1970s, such as Anna Vissi, recorded disco-styled songs."
+}
+},
+{
+"pair": 3006,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Irish disco acts with confidence."
+}
+},
+{
+"pair": 1771,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "A Mexican disco scene existed in the 1970s, but I cannot name acts with confidence."
+}
+},
+{
+"pair": 1758,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Norwegian disco acts likely existed but I cannot name any with confidence."
+}
+},
+{
+"pair": 1382,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Polish pop acts recorded disco-style songs in the late 1970s, though no single act can be named confidently."
+}
+},
+{
+"pair": 360,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "RU",
+"place_name": "Russia",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Soviet pop and VIA ensembles borrowed disco beats, but I cannot say who made true disco within its years."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Soviet disco was heard widely, but I cannot name Russia-based acts that recorded disco before 1981."
+}
+},
+{
+"pair": 560,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Disco was popular in Venezuela, but I cannot name local disco acts."
+}
+},
+{
+"pair": 2284,
+"genre": "doowop",
+"genre_name": "Doo-wop",
+"genre_home": "United States",
+"genre_years": [
+1948,
+1963
+],
+"sound": "Street-corner vocal group harmony: a high tenor lead over wordless backing syllables and a booming bass voice, singing teenage love songs.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1954,
+"to": 1961
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "British vocal groups existed in the late 1950s but I cannot say any sang true doo-wop."
+}
+},
+{
+"pair": 528,
+"genre": "doowop",
+"genre_name": "Doo-wop",
+"genre_home": "United States",
+"genre_years": [
+1948,
+1963
+],
+"sound": "Street-corner vocal group harmony: a high tenor lead over wordless backing syllables and a booming bass voice, singing teenage love songs.",
+"place": "JM",
+"place_name": "Jamaica",
+"record": {
+"kind": "peak",
+"from": 1954,
+"to": 1961
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Jamaican vocal groups were influenced by American R&B, but I cannot say any made doo-wop as described."
+}
+},
+{
+"pair": 1795,
+"genre": "dubstep",
+"genre_name": "UK dubstep",
+"genre_home": "United Kingdom",
+"genre_years": [
+2003,
+2009
+],
+"sound": "Dark, spacious, half-time London bass music with deep sub-bass.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "later",
+"from": 2010,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Australian bass acts exist but I cannot name any who made UK-style dubstep."
+}
+},
+{
+"pair": 2818,
+"genre": "dubstep",
+"genre_name": "UK dubstep",
+"genre_home": "United Kingdom",
+"genre_years": [
+2003,
+2009
+],
+"sound": "Dark, spacious, half-time London bass music with deep sub-bass.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 2005,
+"to": 2009
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ireland had a dubstep club scene but I cannot name Irish producers I am sure of."
+}
+},
+{
+"pair": 2731,
+"genre": "dubstep",
+"genre_name": "UK dubstep",
+"genre_home": "United Kingdom",
+"genre_years": [
+2003,
+2009
+],
+"sound": "Dark, spacious, half-time London bass music with deep sub-bass.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 2010,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "US dubstep arrived mostly after 2009; I cannot name US acts in the original UK sound within its years."
+}
+},
+{
+"pair": 3136,
+"genre": "duranguense",
+"genre_name": "Duranguense",
+"genre_home": "United States",
+"genre_years": [
+1994,
+null
+],
+"sound": null,
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2008
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The style grew among Durango migrants in Chicago and I cannot name Mexican-based acts."
+}
+},
+{
+"pair": 3186,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Argentine club DJs were active in 2010-2016, but I cannot say who made big-room EDM."
+}
+},
+{
+"pair": 1501,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Austrian acts who made big-room festival EDM in 2010-2016."
+}
+},
+{
+"pair": 2052,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Canadian EDM acts such as deadmau5 and Felix Cartal worked in festival house, though not all strictly big room."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Canada had a big EDM scene, but I cannot say which Canadian acts played big-room as the sound describes it."
+}
+},
+{
+"pair": 3232,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Swiss dance acts such as DJ Antoine and Remady made charting commercial dance and house in the 2010s."
+},
+"second": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Swiss DJs such as DJ Antoine and Remady released festival-style house and charted at home in the early 2010s."
+}
+},
+{
+"pair": 2714,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Chile has a large festival scene, but I cannot name local big-room producers."
+}
+},
+{
+"pair": 2965,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Colombia had large EDM festivals, but I cannot name Colombian acts I am sure made big room house."
+}
+},
+{
+"pair": 405,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I know of no Finnish big-room acts well enough to say."
+}
+},
+{
+"pair": 1905,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Indonesian DJs and producers such as Dipha Barus worked in the festival dance scene of the early 2010s."
+},
+"second": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Indonesian producers such as Dipha Barus and later Weird Genius released festival-style EDM."
+}
+},
+{
+"pair": 2681,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Irish big-room acts."
+}
+},
+{
+"pair": 172,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Japan had a large EDM festival scene, but I cannot name local acts making big room house with confidence."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Japan had a festival EDM scene in the 2010s, but I cannot name Japanese acts that made main-stage big room house."
+}
+},
+{
+"pair": 1838,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "KR",
+"place_name": "South Korea",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "South Korean EDM producers existed, but I cannot name big-room acts with confidence."
+}
+},
+{
+"pair": 2795,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mexico has a large festival scene, but I cannot name Mexican acts that made big room EDM."
+}
+},
+{
+"pair": 2236,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Big room EDM was played at Malaysian festivals but I cannot name local producers who made it."
+}
+},
+{
+"pair": 59,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of New Zealand big-room acts of 2010 to 2016."
+}
+},
+{
+"pair": 2720,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The Philippines has a big festival scene, but I cannot name local big-room acts."
+}
+},
+{
+"pair": 2956,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Poland had a large festival scene and DJs, but I cannot name Polish producers I am sure made big room house."
+}
+},
+{
+"pair": 1263,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Singapore had a large festival scene but I cannot name local acts making big room."
+}
+},
+{
+"pair": 2500,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "TH",
+"place_name": "Thailand",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Thai DJs played festival EDM but I cannot name acts."
+}
+},
+{
+"pair": 2390,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "TW",
+"place_name": "Taiwan",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Taiwan has a festival scene, but I cannot name local big-room acts."
+}
+},
+{
+"pair": 1949,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "South African house producers were active but I cannot say any made big room EDM."
+}
+},
+{
+"pair": 2535,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "AE",
+"place_name": "United Arab Emirates",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about local pop in the UAE to say."
+}
+},
+{
+"pair": 1625,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Argentine EDM-pop acts of 2011-15 to say."
+}
+},
+{
+"pair": 1476,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Austrian acts making EDM-pop in 2011-2015."
+}
+},
+{
+"pair": 2690,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazilian pop and EDM stars existed in these years, but I cannot say which acts made festival-shaped pop songs."
+}
+},
+{
+"pair": 593,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Canadian pop acts used EDM production, but I cannot name one for certain."
+}
+},
+{
+"pair": 339,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Chilean acts that made EDM-pop in 2011 to 2015."
+}
+},
+{
+"pair": 345,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "CN",
+"place_name": "China",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Chinese acts making EDM-pop in this period."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "China had a growing EDM and pop scene, but I cannot name Chinese acts that released EDM-shaped pop in these years."
+}
+},
+{
+"pair": 966,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Colombian pop artists used EDM production in the 2010s but I cannot name one clear EDM-pop act."
+}
+},
+{
+"pair": 768,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Czech pop has dance-influenced acts, but I cannot name any making build-and-drop EDM-pop."
+}
+},
+{
+"pair": 2813,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Danish DJ Kato had festival-style pop tracks with vocalists in the early 2010s."
+}
+},
+{
+"pair": 1355,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Spanish acts such as Juan Magán made festival-shaped dance pop in these years."
+}
+},
+{
+"pair": 2886,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Finnish acts clearly making festival-shaped EDM-pop in these years."
+}
+},
+{
+"pair": 3213,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Indonesian pop has used EDM production, but I cannot name acts that fit this genre."
+}
+},
+{
+"pair": 1144,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Irish acts that made festival-shaped EDM-pop."
+}
+},
+{
+"pair": 274,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "IN",
+"place_name": "India",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Indian acts who made festival-shaped EDM-pop in 2011-2015."
+}
+},
+{
+"pair": 115,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Italian dance producers exist but I cannot name Italian acts making festival-shaped pop in 2011-2015."
+}
+},
+{
+"pair": 3290,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Japanese pop producers used electro styles, but I cannot name acts making verse-build-drop pop."
+}
+},
+{
+"pair": 475,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mexican pop acts used electronic production in 2011 to 2015 but I cannot name any making festival-shaped verse-build-drop songs."
+}
+},
+{
+"pair": 829,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Malaysian pop and DJs may have used the verse-build-drop form, but I cannot name acts."
+}
+},
+{
+"pair": 1718,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "New Zealand had pop acts in these years, but I cannot name any who made festival-shaped EDM-pop."
+}
+},
+{
+"pair": 2533,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Filipino pop acts followed global trends, but I cannot name any making EDM-pop as described."
+}
+},
+{
+"pair": 2234,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I know Polish dance-pop but cannot confirm acts making festival-shaped build-and-drop pop."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Polish acts that made EDM-pop as described."
+}
+},
+{
+"pair": 1347,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Portuguese acts that made EDM-pop in these years."
+}
+},
+{
+"pair": 2547,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "RU",
+"place_name": "Russia",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Russian pop acts used dance production, but I cannot name any clearly making EDM-pop."
+}
+},
+{
+"pair": 1043,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Singaporean acts making EDM-pop."
+}
+},
+{
+"pair": 1732,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "TH",
+"place_name": "Thailand",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Thailand had dance-flavoured pop in these years, but I cannot name acts who made this style."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Thai pop of 2011-2015 took on EDM touches, but I cannot name Thai acts clearly making festival-shaped pop."
+}
+},
+{
+"pair": 2329,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "TR",
+"place_name": "Turkey",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Turkish pop stars used festival-style dance production but I cannot name specific EDM-pop acts."
+}
+},
+{
+"pair": 1822,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name South African acts that made EDM-pop in this sense."
+}
+},
+{
+"pair": 2812,
+"genre": "edmtrap",
+"genre_name": "EDM trap",
+"genre_home": "United States",
+"genre_years": [
+2012,
+2016
+],
+"sound": "Trap drums and 808s scaled up for festivals, mostly instrumental.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German producers likely made festival trap, but I cannot name any I am sure of."
+}
+},
+{
+"pair": 1192,
+"genre": "edmtrap",
+"genre_name": "EDM trap",
+"genre_home": "United States",
+"genre_years": [
+2012,
+2016
+],
+"sound": "Trap drums and 808s scaled up for festivals, mostly instrumental.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French dance acts were active in the 2010s, but I cannot confidently name French EDM trap acts."
+}
+},
+{
+"pair": 1389,
+"genre": "edmtrap",
+"genre_name": "EDM trap",
+"genre_home": "United States",
+"genre_years": [
+2012,
+2016
+],
+"sound": "Trap drums and 808s scaled up for festivals, mostly instrumental.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "No New Zealand EDM trap acts can be named with confidence."
+}
+},
+{
+"pair": 2619,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know Austrian electro acts of the 1980s."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot say whether Austrian acts recorded 1980s electro of this kind."
+}
+},
+{
+"pair": 3052,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Australian electro and breakdance records existed, but I cannot name acts with confidence."
+}
+},
+{
+"pair": 1356,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgian electronic acts of the 1980s were mostly synth-pop and EBM, not clearly funk electro."
+}
+},
+{
+"pair": 867,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "later",
+"from": 1989,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazil had a 1980s breakdance and electro scene, but I cannot say local acts recorded the genre."
+}
+},
+{
+"pair": 1969,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Canada had synth-pop acts in the 1980s but I cannot name acts who made electro as described."
+}
+},
+{
+"pair": 1551,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about a Swiss electro scene to say."
+}
+},
+{
+"pair": 1217,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "A West German electro and breakdance scene existed in the mid-1980s, though I cannot name acts firmly."
+}
+},
+{
+"pair": 2405,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Danish electro acts of the 1980s are plausible but I cannot name any with confidence."
+}
+},
+{
+"pair": 1496,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Spain had synthpop acts but I do not know of electro acts in the funk and hip hop style."
+}
+},
+{
+"pair": 2281,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Finland had synth acts in the 1980s but I cannot say any made electro of this funk and hip hop kind."
+}
+},
+{
+"pair": 527,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about 1980s French electro to name acts."
+}
+},
+{
+"pair": 2297,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The Netherlands had a 1980s breakdance and electronic scene but I cannot name acts I am sure made electro then."
+}
+},
+{
+"pair": 664,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Norway had a small dance and synth scene in the 1980s but I cannot say local acts made electro."
+}
+},
+{
+"pair": 2446,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swedish electro acts of the 1980s are plausible but I cannot name any with confidence."
+}
+}
+]
+}

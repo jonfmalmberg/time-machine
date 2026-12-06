@@ -1,0 +1,303 @@
+[
+ {
+  "genre": "gregorian",
+  "place": "MX",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "No Latin church or local chant-singing musicians existed in what is now Mexico between 800 and 1200."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "IN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Indian acts playing mainstream 1980s-style synth revival pop in the 2010s."
+ },
+ {
+  "genre": "funk",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Tim Maia, Cassiano and Banda Black Rio recorded Brazilian funk in the 1970s."
+ },
+ {
+  "genre": "postpunk",
+  "place": "IS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Icelandic post-punk bands such as Þeyr, Purrkur Pillnikk, Tappi Tíkarrass and the Sugarcubes recorded in the genre."
+ },
+ {
+  "genre": "soul",
+  "place": "GH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ghanaian highlife bands took some American soul influence, but I cannot name local acts playing soul as such."
+ },
+ {
+  "genre": "thrash",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Finnish thrash acts such as Stone and Airdash released records in the 1980s."
+ },
+ {
+  "genre": "dancehall",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Nigerian acts such as Daddy Showkey, Eedris Abdulkareem and later Patoranking and Timaya recorded dancehall."
+ },
+ {
+  "genre": "funk",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sweden had jazz-rock and soul-influenced bands in the 1970s but I cannot name a local funk scene."
+ },
+ {
+  "genre": "synthpop",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand acts such as Blam Blam Blam, Pop Mechanix and Split Enz in their new-wave phase recorded in the style."
+ },
+ {
+  "genre": "waltz",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Russian composers such as Glinka and Tchaikovsky wrote concert and ballroom waltzes."
+ },
+ {
+  "genre": "latintrap",
+  "place": "DO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dominican acts such as Amenazzy and Lary Over recorded Latin trap."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "AO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Luanda bands of the 1960s-70s were influenced by Congolese rumba, but I cannot name acts playing it as that genre."
+ },
+ {
+  "genre": "soulpop",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swedish soul-leaning pop singers such as Seinabo Sey exist, but I am unsure they fit the retro-soul sound."
+ },
+ {
+  "genre": "metal",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Irish metal bands such as Sweet Savage and Mama's Boys recorded in the 1980s."
+ },
+ {
+  "genre": "swing",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canadian big bands such as Guy Lombardo's Royal Canadians and Mart Kenney's Western Gentlemen recorded swing."
+ },
+ {
+  "genre": "rave",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ireland had a rave scene in the early 1990s, but I cannot name local acts releasing breakbeat hardcore."
+ },
+ {
+  "genre": "postminimal",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish composers working in simple, consonant, repetitive styles exist, but I cannot name clear examples."
+ },
+ {
+  "genre": "roma",
+  "place": "GR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Roma clarinet and violin players in Epirus, Thessaly and Macedonia, such as Petroloukas Chalkias, played Romani professional music."
+ },
+ {
+  "genre": "napoletana",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Corsican-born Tino Rossi and Italian emigrant singers in France recorded Neapolitan songs."
+ },
+ {
+  "genre": "electropop",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian acts such as Donkeyboy and Annie released electropop in 2008-2012."
+ },
+ {
+  "genre": "latintrap",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean acts such as Pailita and Polimá Westcoast released Latin trap."
+ },
+ {
+  "genre": "folkrev",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Filipino folk singer-songwriters such as Freddie Aguilar and the band Asin made acoustic protest and personal songs in the 1970s."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "New Zealand had young rappers on SoundCloud in 2016-2018, but I cannot name any I am sure played this style."
+ },
+ {
+  "genre": "lamovidamadrilena",
+  "place": "MX",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name is tied to Madrid, and I know of no Mexican acts called La Movida."
+ },
+ {
+  "genre": "rockesp",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Venezuelan acts such as Desorden Público, Zapato 3 and Sentimiento Muerto recorded rock in Spanish."
+ },
+ {
+  "genre": "filmi",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Singapore's Indian community consumed Hindi film songs, but I cannot name local acts recording filmi."
+ },
+ {
+  "genre": "arabesk",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Turkish musicians living in Germany recorded arabesk for Cologne labels such as Türküola."
+ },
+ {
+  "genre": "filmscore",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Danish film composers such as Sven Gyldmark and Kai Normann Andersen scored films from the 1930s."
+ },
+ {
+  "genre": "krautrock",
+  "place": "GB",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Germany, and I know of no British acts called krautrock."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss R&B and soul acts exist, but I cannot name any I am sure recorded in this Timbaland-style sound."
+ },
+ {
+  "genre": "vaporwave",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canadian vaporwave producers likely existed, but I cannot name any I am confident of."
+ },
+ {
+  "genre": "eurodance",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Danish acts such as Aqua and Cut 'N' Move had Eurodance hits in the 1990s."
+ },
+ {
+  "genre": "loversrock",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japan has a strong reggae scene, but I cannot name local acts known for lovers rock."
+ },
+ {
+  "genre": "poprap",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Korean acts such as Drunken Tiger and Epik High released rap built on sung hooks in the 2000s."
+ },
+ {
+  "genre": "ethiojazz",
+  "place": "ER",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Asmara had active bands in the 1960s-70s, but I cannot name Eritrean acts playing Ethio-jazz."
+ },
+ {
+  "genre": "son",
+  "place": "DO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cuban son was widely played in the Dominican Republic, but I cannot name local acts who recorded it."
+ },
+ {
+  "genre": "venezuelansalsa",
+  "place": "PR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name is tied to Venezuela, and Puerto Rican salsa acts were not called Venezuelan salsa."
+ },
+ {
+  "genre": "funk",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "German bands such as Passport and Dieter Reith's groups played jazz-funk, though a wider scene is uncertain."
+ },
+ {
+  "genre": "altpop",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swedish acts such as Lykke Li and Tove Styrke made sparse, dark pop with close vocals."
+ },
+ {
+  "genre": "edmpop",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japanese pop producers used electro styles, but I cannot name acts making verse-build-drop pop."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Danish rappers such as Gilli and Branco released trap with 808 bass and rolling hi-hats."
+ },
+ {
+  "genre": "edm",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "American producers such as Deorro and Steve Aoki released big-room festival tracks in 2011-2016."
+ },
+ {
+  "genre": "brass",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Finnish military and civic bands, including the Guards' band in Helsinki, played marches, as did Salvation Army bands."
+ }
+]

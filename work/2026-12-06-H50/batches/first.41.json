@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "rumba",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cuban and Puerto Rican musicians in New York played rumba, for example Totico y sus Rumberos and Patato Valdés's groups."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "MZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of no Mozambican acts clearly playing Congolese rumba or soukous as opposed to marrabenta or local dance bands."
+ },
+ {
+  "genre": "soulpop",
+  "place": "CA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Britain, and I know of no Canadian acts called British retro soul-pop."
+ },
+ {
+  "genre": "soca",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Caribbean-British artists in London and Birmingham carnival scenes recorded soca for the Notting Hill Carnival audience."
+ },
+ {
+  "genre": "puntaandpuntarock",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Garifuna community in New York, Los Angeles and elsewhere makes punta and punta rock with local bands."
+ },
+ {
+  "genre": "turkpop",
+  "place": "IR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after Turkey; I know of no Iranian acts playing Turkish pop by that name, and Iranian Azeri pop is a separate scene."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "VE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Venezuelan rock and roll bands appeared in the late 1950s but I cannot name them with confidence."
+ },
+ {
+  "genre": "tarab",
+  "place": "BH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Bahraini music of the era was sawt and khaleeji song; Egyptian tarab was heard there on records and radio but not made by local acts."
+ },
+ {
+  "genre": "thrash",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian thrash bands such as Cyclone and later Evil Invaders recorded thrash metal."
+ },
+ {
+  "genre": "classical",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish composers such as Józef Elsner, Karol Kurpiński and Maria Szymanowska wrote in the Classical style."
+ },
+ {
+  "genre": "bongoflava",
+  "place": "KE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Bongo Flava is a Tanzanian-named style; Kenyan acts made their own genge and Swahili pop rather than being called Bongo Flava."
+ },
+ {
+  "genre": "boombap",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese hip hop acts such as Buddha Brand, Shakkazombie and Rhymester made sample-based boom bap rap in the 1990s."
+ },
+ {
+  "genre": "softrock",
+  "place": "TW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Taiwanese pop in the 1970s and 80s was often soft in style but I cannot say local acts made soft rock as defined."
+ },
+ {
+  "genre": "tarab",
+  "place": "LB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Lebanese singers such as Wadih El Safi and Sabah sang in the tarab style with Arab orchestras."
+ },
+ {
+  "genre": "latintrap",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Colombian acts such as Blessd and Ryan Castro recorded Spanish-language trap."
+ },
+ {
+  "genre": "centralafr",
+  "place": "GA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Baka and related forest peoples in northern Gabon sing this interlocking polyphony."
+ },
+ {
+  "genre": "ukrainianpop",
+  "place": "BY",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after Ukraine; I know of no Belarus-based acts making Ukrainian-language pop, apart from the odd Ukrainian expatriate."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "LR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Liberian artists such as Takun J have recorded Afrobeats-influenced pop, though they work chiefly in Liberian hip-co."
+ },
+ {
+  "genre": "latinpop",
+  "place": "PH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Filipino pop is mostly in English and Tagalog, and I know of no local acts making Spanish-language international pop."
+ },
+ {
+  "genre": "tinpan",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Filipino songwriters and Manila dance bands played American-style songs before 1955 but I cannot confirm specific acts."
+ },
+ {
+  "genre": "iberianpop",
+  "place": "BO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Spanish and mestizo musicians in colonial Potosí, La Plata and Charcas performed romances, villancicos and guitar music."
+ },
+ {
+  "genre": "contemporarychrist",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Delirious?, Matt Redman and Tim Hughes made Christian pop and worship rock."
+ },
+ {
+  "genre": "jewish",
+  "place": "LT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Vilna's Jewish community had cantors and a synagogue choral tradition, as in the Great Synagogue of Vilna."
+ },
+ {
+  "genre": "trance",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spain had a trance scene of local DJs and producers in Ibiza and the Valencia clubs, but I cannot name the acts with confidence."
+ },
+ {
+  "genre": "mbira",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dumisani Maraire taught Shona mbira in Seattle from 1968, and American groups and Zimbabwean immigrants have played it since."
+ },
+ {
+  "genre": "ruspostpunk",
+  "place": "BR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is a Russian-language revival from Russia and Belarus, and I know of no Brazilian acts playing it."
+ },
+ {
+  "genre": "synthpop",
+  "place": "IL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "An Israeli new wave scene existed in the early 1980s, with acts such as Mashina, though I am not sure how far it was synth-pop."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "KE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Congolese bands based in Nairobi such as Super Mazembe and Orchestra Virunga played soukous, and Kenyan bands followed."
+ },
+ {
+  "genre": "dancehall",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Smiley Culture, Tippa Irie, Apache Indian and Maxi Priest recorded dancehall."
+ },
+ {
+  "genre": "calypso",
+  "place": "GY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Guyana has its own calypso tradition, with calypsonians such as Lord Canary."
+ },
+ {
+  "genre": "popsa",
+  "place": "GE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after Russia; Georgian pop acts mostly sang in Georgian, and I know of none known as Russian popsa."
+ },
+ {
+  "genre": "krautrock",
+  "place": "AT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Krautrock is the German-named scene, and I know of no Austrian acts called that."
+ },
+ {
+  "genre": "altpop",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australian pop acts have used sparse beats and whispered vocals but I cannot say a local scene made this style."
+ },
+ {
+  "genre": "waltz",
+  "place": "CU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cuban salon composers such as Ignacio Cervantes and local orchestras wrote and played waltzes in the 1800s."
+ },
+ {
+  "genre": "tilawa",
+  "place": "NE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Nigerien Muslim reciters and muezzins in Niamey, Zinder and Agadez recite the Qur'an and give the adhan."
+ },
+ {
+  "genre": "habanera",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish composers such as Sebastián Iradier wrote habaneras, and Catalan and Torrevieja habanera traditions took hold."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish big beat acts with confidence."
+ },
+ {
+  "genre": "jpop",
+  "place": "KR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after Japan; Korean acts working in Korea are called K-pop, not J-pop."
+ },
+ {
+  "genre": "psych",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian bands such as the Wallace Collection played psychedelic rock around 1968 to 1970."
+ },
+ {
+  "genre": "qawwali",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British Pakistani communities in Bradford, Birmingham and London have local qawwali parties that perform and record it."
+ },
+ {
+  "genre": "gangsta",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australian hip hop began in the late 1980s but I cannot say whether local acts made West Coast style gangsta rap."
+ },
+ {
+  "genre": "benga",
+  "place": "TZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Luo communities in Tanzania's Mara region may have played benga but I cannot name acts."
+ },
+ {
+  "genre": "salsa",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Puerto Rican acts such as El Gran Combo and Cheo Feliciano recorded salsa."
+ },
+ {
+  "genre": "boogaloo",
+  "place": "PE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Peruvian dance bands played Latin and soul-influenced styles in the 1960s, but I cannot confirm boogaloo."
+ },
+ {
+  "genre": "synthpop",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish acts such as Laid Back and Kliché recorded synth-driven new wave in the early 1980s."
+ },
+ {
+  "genre": "kurdish",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kurdish diaspora musicians in Germany, including Şivan Perwer who lived there, recorded Kurdish song."
+ },
+ {
+  "genre": "balada",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Honduran singers likely recorded romantic balada but I cannot name them."
+ },
+ {
+  "genre": "anison",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Mexican acts such as Make Up recorded Spanish-language anime theme songs, though these are dubbed versions of Japanese originals."
+ },
+ {
+  "genre": "tumbados",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mexican-American acts such as Eslabon Armado, from Yakima, play corridos tumbados and sierreño."
+ },
+ {
+  "genre": "arabpop",
+  "place": "TN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Tunisian singers such as Latifa Arfaoui and Saber Rebai recorded Arabic pop."
+ }
+]

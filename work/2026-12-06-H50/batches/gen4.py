@@ -1,0 +1,61 @@
+import json
+R=[
+("afrobeat","GH","yes","medium","Ghanaian musicians such as Ebo Taylor and Pat Thomas played Fela-influenced funk-jazz with horns and chant, and Ghana hosted Fela's early tours."),
+("brass","GB","yes","high","British brass bands such as Black Dyke Mills, Besses o' th' Barn and the Grimethorpe tradition, plus many military bands, played marches."),
+("folkrev","GB","yes","high","British folk-revival and singer-songwriter acts such as Martin Carthy, Bert Jansch, Donovan and Nick Drake recorded this music."),
+("romantic","HU","yes","high","Ferenc Liszt, Ferenc Erkel and Mihaly Mosonyi composed Romantic music in Hungary."),
+("trance","BR","yes","low","I am sure Brazil had a local trance and psytrance club scene in the 1990s and early 2000s, but I cannot name acts with confidence."),
+("edm","BR","yes","medium","Brazilian producers such as Alok and Dubdogz made festival-style big room tracks in the 2010s."),
+("jazz","ES","yes","low","I am fairly sure Spanish jazz bands played and recorded in Madrid and Barcelona cabarets in the 1920s, but cannot name them with confidence."),
+("turkfolk","DE","yes","high","Turkish saz players and asiks living in Germany, including Alevi musicians such as Kemal Kahraman, performed and recorded turku and asik song for the community."),
+("kpop","SA","no","medium","Saudi Arabia has K-pop fans and events, but I know of no local acts called K-pop, a name that carries the place."),
+("yugoslavnewwave","ME","unsure","low","I do not know enough about Montenegrin bands of the early 1980s to say whether any played novi val."),
+("emorap","CH","unsure","low","Swiss rappers existed in this period, but I do not know enough to say whether any made emo rap."),
+("disco","CZ","yes","medium","Czechoslovak pop acts such as Michal David and Hana Zagorova recorded disco-styled dance songs in the late 1970s."),
+("soca","JM","yes","low","I am fairly sure Jamaica has a local soca scene around its carnival, but I cannot name acts with confidence."),
+("postminimal","NO","yes","high","Norwegian composers and pianists such as Ola Gjeilo and Ketil Bjornstad made calm, consonant post-minimal and neo-classical music."),
+("amapiano","KE","yes","low","I am fairly sure Nairobi producers and artists have made amapiano since 2020, but I cannot name them with confidence."),
+("ukrainianpop","MD","unsure","low","Moldova has a Ukrainian minority, but I do not know enough to say whether local acts made Ukrainian-language pop."),
+("moderntrap","RU","yes","high","Russian rappers and producers such as Scriptonite, Big Baby Tape, Kizaru and Morgenshtern made 808-driven trap."),
+("nuevacancion","MX","yes","high","Mexican singers such as Oscar Chavez, Amparo Ochoa and Gabino Palomares, and the group Los Folkloristas, made protest and folk song."),
+("centralafr","CM","yes","high","The Baka people of southeastern Cameroon sing interlocking forest polyphony of this kind."),
+("ottoman","EG","yes","low","Egypt's Ottoman-era and Muhammad Ali dynasty courts kept Turkish-style makam musicians, though I cannot name specific players."),
+("latintrap","IT","no","medium","Italian trap is an Italian-language scene of its own; I know of no Italy-based acts making Spanish-language Latin trap."),
+("edm","JP","unsure","low","Japan had a large EDM festival scene, but I cannot name local acts making big room house with confidence."),
+("postpunk","RU","yes","high","Kino, Akvarium, Zvuki Mu and Televizor in Leningrad and Moscow played post-punk and new wave rock in the 1980s."),
+("tilawa","TN","yes","high","Tunisian reciters and muezzins, including those of the Zitouna Mosque, practise tilawa and the adhan."),
+("emorap","NZ","unsure","low","I do not know enough about New Zealand's hip hop scene of 2017 to 2020 to say whether any local acts made emo rap."),
+("disco","IN","yes","high","Bappi Lahiri, with songs like those in Disco Dancer, made Indian film disco in the late 1970s and 1980s."),
+("miamibass","BR","yes","medium","Early Rio funk by DJ Marlboro and the Furacao 2000 circle was built on Miami bass records and beats with local MCs."),
+("rockesp","US","yes","medium","Spanish-singing rock acts based in the US, such as Los Illegals, Ozomatli and Los Lobos, belong to the Latino rock scene."),
+("kpop","FR","no","medium","France has K-pop fans and events, but I know of no French-based acts called K-pop, a name that carries the place."),
+("estrada","UA","yes","high","Sofia Rotaru, Volodymyr Ivasyuk and the VIA ensembles such as Smerichka and Vodohray were Ukrainian Soviet pop acts."),
+("nashvillesound","NG","no","medium","The Nashville sound was heard in Nigeria through records, but I know of no Nigerian acts called that."),
+("brostep","DK","unsure","low","Denmark had dubstep producers, but I do not know enough to say whether any made brostep."),
+("shangaanelectrotso","MZ","unsure","low","Tsonga is spoken in southern Mozambique, but I do not know of local acts playing this disco or electro style."),
+("punk","IS","yes","high","Icelandic punk bands such as Fraebbblarnir, Utangardsmenn and Tappi Tikarrass formed in 1978 to 1980."),
+("bluegrass","CA","yes","low","I am fairly sure Canadian bluegrass bands existed by the 1960s, but I cannot name them with confidence."),
+("altrnb","DK","yes","low","Danish singer and producer Soleima makes hazy, electronic R&B, but I am not sure of a wider scene."),
+("brostep","PL","unsure","low","Poland had dubstep producers, but I do not know enough to say whether any made brostep."),
+("cantopop","TW","no","medium","Taiwan's pop is Mandarin and Taiwanese-language; Cantopop was heard there from Hong Kong but local acts did not make it."),
+("mahraganat","LY","unsure","low","Libya had Egyptian mahraganat on its streets, but I do not know whether local acts made it."),
+("trapsoul","AU","unsure","low","Australian R&B acts exist, but I do not know enough to say whether any made trap soul."),
+("gregorian","DK","yes","medium","Medieval Danish cathedrals and monasteries such as Lund, Roskilde and Ribe sang Gregorian chant."),
+("honkytonk","IE","no","medium","Irish country music grew in the 1960s after honky-tonk's years and was not a revival of it."),
+("kpop","TH","no","medium","Thailand has K-pop fans, and Lisa works in Korea, but I know of no Thailand-based acts called K-pop."),
+("zouglou","BJ","unsure","low","I do not know enough about Beninese music to say whether local acts made zouglou."),
+("lebsong","IQ","no","medium","Rahbani-Fairuz songs were widely heard in Iraq, but Iraqi acts made Iraqi maqam and pop, not this style."),
+("bigbeat","ES","unsure","low","I do not know enough about Spanish dance acts of the late 1990s to say whether any made big beat."),
+("trance","IE","yes","medium","Irish producer and DJ Bryan Kearney made trance, and Ireland had a club scene around it."),
+("bongoflava","ZM","no","medium","Bongo Flava was heard in Zambia, but Zambian acts made Zambian hip hop and pop in other languages."),
+("varietefrancaise","CH","yes","medium","Swiss French-language singers such as Patrick Juvet and Stephan Eicher made French-language pop."),
+("conscious","ZA","yes","medium","South African acts such as Prophets of da City and Tumi and the Volume made lyric-first, socially aware rap."),
+]
+pairs=json.load(open('/tmp/claude-0/-home-claude-time-machine/61bb12c8-f4dd-5731-afdc-7137dac9be3d/scratchpad/tm/work/2026-12-06-H50/batches/in.4.json'))['pairs']
+assert len(pairs)==len(R)
+out=[]
+for p,r in zip(pairs,R):
+    assert p['genre']==r[0] and p['place']==r[1],(p['pair'],r)
+    out.append(dict(genre=r[0],place=r[1],made=r[2],confidence=r[3],reason=r[4]))
+json.dump(out,open('/tmp/claude-0/-home-claude-time-machine/61bb12c8-f4dd-5731-afdc-7137dac9be3d/scratchpad/tm/work/2026-12-06-H50/batches/first.4.json','w'),indent=1)
+print(len(out))

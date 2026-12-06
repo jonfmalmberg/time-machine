@@ -1,0 +1,2594 @@
+{
+"items": [
+{
+"pair": 86,
+"genre": "balada",
+"genre_name": "Latin ballad (balada)",
+"genre_home": "Mexico",
+"genre_years": [
+1960,
+null
+],
+"sound": "Romantic Spanish-language ballads for a big, dramatic voice over strings and piano, building to a climactic chorus.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Bolivia had local romantic balada singers in the 1970s and 1980s, but I cannot name them with confidence."
+}
+},
+{
+"pair": 1649,
+"genre": "balada",
+"genre_name": "Latin ballad (balada)",
+"genre_home": "Mexico",
+"genre_years": [
+1960,
+null
+],
+"sound": "Romantic Spanish-language ballads for a big, dramatic voice over strings and piano, building to a climactic chorus.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazilian romantic singers recorded in Portuguese, and I cannot say whether that counts as this Spanish-language genre."
+}
+},
+{
+"pair": 349,
+"genre": "balada",
+"genre_name": "Latin ballad (balada)",
+"genre_home": "Mexico",
+"genre_years": [
+1960,
+null
+],
+"sound": "Romantic Spanish-language ballads for a big, dramatic voice over strings and piano, building to a climactic chorus.",
+"place": "CR",
+"place_name": "Costa Rica",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know Costa Rican balada singers for certain."
+}
+},
+{
+"pair": 2047,
+"genre": "balada",
+"genre_name": "Latin ballad (balada)",
+"genre_home": "Mexico",
+"genre_years": [
+1960,
+null
+],
+"sound": "Romantic Spanish-language ballads for a big, dramatic voice over strings and piano, building to a climactic chorus.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Honduran singers likely recorded romantic balada but I cannot name them."
+}
+},
+{
+"pair": 1188,
+"genre": "balada",
+"genre_name": "Latin ballad (balada)",
+"genre_home": "Mexico",
+"genre_years": [
+1960,
+null
+],
+"sound": "Romantic Spanish-language ballads for a big, dramatic voice over strings and piano, building to a climactic chorus.",
+"place": "NI",
+"place_name": "Nicaragua",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Latin ballads were heard in Nicaragua, but I cannot name local balada acts."
+}
+},
+{
+"pair": 2726,
+"genre": "balada",
+"genre_name": "Latin ballad (balada)",
+"genre_home": "Mexico",
+"genre_years": [
+1960,
+null
+],
+"sound": "Romantic Spanish-language ballads for a big, dramatic voice over strings and piano, building to a climactic chorus.",
+"place": "PY",
+"place_name": "Paraguay",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Paraguay likely had romantic singers, but I cannot name any in this style."
+}
+},
+{
+"pair": 1407,
+"genre": "balada",
+"genre_name": "Latin ballad (balada)",
+"genre_home": "Mexico",
+"genre_years": [
+1960,
+null
+],
+"sound": "Romantic Spanish-language ballads for a big, dramatic voice over strings and piano, building to a climactic chorus.",
+"place": "SV",
+"place_name": "El Salvador",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Salvadoran singers surely sang romantic ballads, but I cannot name acts to rely on."
+}
+},
+{
+"pair": 1651,
+"genre": "balkanfolk",
+"genre_name": "Balkan and Bulgarian folk",
+"genre_home": "Bulgaria",
+"genre_years": [
+1000,
+null
+],
+"sound": "Village song and dance of Bulgaria and the Balkans: modal melodies in uneven meters, sung with an open, nasal voice or played on bagpipe, flute and drum.",
+"place": "RO",
+"place_name": "Romania",
+"record": {
+"kind": "peak",
+"from": 1800,
+"to": 1950
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Romanian village bands and lautari and the Bulgarian community in the Banat played Balkan modal dance and song, though no named act is relied on."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "The Bulgarian community in the Banat (Dudestii Vechi) kept and performed Bulgarian village song, and Romania's southern border regions share Balkan repertoire."
+}
+},
+{
+"pair": 1666,
+"genre": "banda",
+"genre_name": "Banda sinaloense",
+"genre_home": "Mexico",
+"genre_years": [
+1890,
+null
+],
+"sound": "Sinaloan brass band: clarinets, trumpets and trombones over tuba bass and tambora drum, playing rancheras, cumbias and ballads.",
+"place": "GT",
+"place_name": "Guatemala",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mexican banda is popular in Guatemala, but I cannot name Guatemalan banda groups."
+}
+},
+{
+"pair": 1482,
+"genre": "banda",
+"genre_name": "Banda sinaloense",
+"genre_home": "Mexico",
+"genre_years": [
+1890,
+null
+],
+"sound": "Sinaloan brass band: clarinets, trumpets and trombones over tuba bass and tambora drum, playing rancheras, cumbias and ballads.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Banda is widely heard in Honduras but I do not know of Honduran brass bands in this style."
+}
+},
+{
+"pair": 87,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "AM",
+"place_name": "Armenia",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Armenian guitar-poets of the Soviet era to say."
+}
+},
+{
+"pair": 1164,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "BG",
+"place_name": "Bulgaria",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bulgaria had author-song clubs influenced by Soviet bards, but I cannot name acts or say they played it as described."
+}
+},
+{
+"pair": 1317,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "BY",
+"place_name": "Belarus",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Author-song guitar poets and bard clubs existed across Soviet Belarus, though I cannot name the performers confidently."
+}
+},
+{
+"pair": 2721,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "EE",
+"place_name": "Estonia",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Estonia had Russian-language and Estonian guitar-poets, but I cannot confirm a bard scene by name."
+}
+},
+{
+"pair": 562,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "GE",
+"place_name": "Georgia",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Soviet bard song spread to Georgia, but I cannot name Georgian bards for certain."
+}
+},
+{
+"pair": 1147,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "KZ",
+"place_name": "Kazakhstan",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Kazakhstan's Russian-speaking bard clubs in Almaty and Karaganda had local bards, but I cannot name them."
+}
+},
+{
+"pair": 1612,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "LV",
+"place_name": "Latvia",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Latvia's Russian-speaking circles likely had bard singers, but I cannot say enough."
+}
+},
+{
+"pair": 974,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "MD",
+"place_name": "Moldova",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Moldova was in the Soviet Union and likely had bard-song singers, but I cannot name any."
+}
+},
+{
+"pair": 7,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "UA",
+"place_name": "Ukraine",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Kyiv and other Ukrainian cities had author-song clubs with local guitar poets, though I cannot name specific ones."
+}
+},
+{
+"pair": 2457,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "UZ",
+"place_name": "Uzbekistan",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Russian-language guitar poets may have performed in Tashkent, but I cannot name local bards."
+}
+},
+{
+"pair": 2590,
+"genre": "bebop",
+"genre_name": "Bebop",
+"genre_home": "United States",
+"genre_years": [
+1944,
+1955
+],
+"sound": "Fast small-group jazz for listening: unison horn themes, complex chord changes and long, rapid improvised lines.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1955
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Swiss jazz players such as Flavio Ambrosetti played modern jazz in the 1950s."
+}
+},
+{
+"pair": 2414,
+"genre": "bebop",
+"genre_name": "Bebop",
+"genre_home": "United States",
+"genre_years": [
+1944,
+1955
+],
+"sound": "Fast small-group jazz for listening: unison horn themes, complex chord changes and long, rapid improvised lines.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1955
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Norwegian jazz players took up bop in the 1950s but I cannot name three acts with confidence."
+}
+},
+{
+"pair": 2042,
+"genre": "benga",
+"genre_name": "Benga",
+"genre_home": "Kenya",
+"genre_years": [
+1970,
+null
+],
+"sound": "Kenyan Luo guitar dance music: fast, bright guitars picking out lyre-like patterns over a hopping, melodic bass line.",
+"place": "TZ",
+"place_name": "Tanzania",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Luo communities in Tanzania's Mara region may have played benga but I cannot name acts."
+}
+},
+{
+"pair": 1271,
+"genre": "benga",
+"genre_name": "Benga",
+"genre_home": "Kenya",
+"genre_years": [
+1970,
+null
+],
+"sound": "Kenyan Luo guitar dance music: fast, bright guitars picking out lyre-like patterns over a hopping, melodic bass line.",
+"place": "UG",
+"place_name": "Uganda",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1990
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Benga was heard in Uganda, but I cannot say Ugandan acts played it by that name."
+}
+},
+{
+"pair": 1611,
+"genre": "bhangra",
+"genre_name": "British bhangra",
+"genre_home": "United Kingdom",
+"genre_years": [
+1985,
+2005
+],
+"sound": "British Punjabi dance music: dhol and tumbi folk riffs welded to drum machines, synths and bass for weddings and clubs.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Punjabi communities in Vancouver and Toronto had bhangra bands mixing dhol with electronics, though I cannot name acts with certainty."
+}
+},
+{
+"pair": 2122,
+"genre": "bhangra",
+"genre_name": "British bhangra",
+"genre_home": "United Kingdom",
+"genre_years": [
+1985,
+2005
+],
+"sound": "British Punjabi dance music: dhol and tumbi folk riffs welded to drum machines, synths and bass for weddings and clubs.",
+"place": "IN",
+"place_name": "India",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2005
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Punjabi acts in India such as Daler Mehndi fused dhol-led bhangra with drum machines and synths for weddings and clubs."
+}
+},
+{
+"pair": 1618,
+"genre": "bhangra",
+"genre_name": "British bhangra",
+"genre_home": "United Kingdom",
+"genre_years": [
+1985,
+2005
+],
+"sound": "British Punjabi dance music: dhol and tumbi folk riffs welded to drum machines, synths and bass for weddings and clubs.",
+"place": "PK",
+"place_name": "Pakistan",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Pakistani Punjabi pop acts of the 1990s and 2000s made bhangra-style dance records, though I cannot name acts with certainty."
+}
+},
+{
+"pair": 3189,
+"genre": "bhangra2",
+"genre_name": "Bhangra (Punjab-side)",
+"genre_home": "India",
+"genre_years": [
+1960,
+null
+],
+"sound": null,
+"place": "PK",
+"place_name": "Pakistan",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Pakistani Punjab has a tradition of bhangra song and dance, though I cannot name recording acts with certainty."
+}
+},
+{
+"pair": 802,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I know of no Austrian big beat acts and cannot rule out a small scene."
+}
+},
+{
+"pair": 2756,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Big beat was played in Australian clubs, but I cannot name local acts that made it."
+}
+},
+{
+"pair": 1199,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgium had a large dance scene, but I cannot confidently name Belgian big beat acts."
+}
+},
+{
+"pair": 740,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Big beat was heard in Canada but I cannot name Canadian acts who made it."
+}
+},
+{
+"pair": 748,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Big beat was heard in Swiss clubs but I cannot name Swiss acts who made it."
+}
+},
+{
+"pair": 2541,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Big beat was heard in Germany, but I cannot name German acts playing it."
+}
+},
+{
+"pair": 2502,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Danish big beat acts, only that the style was heard there."
+}
+},
+{
+"pair": 196,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Spanish dance acts of the late 1990s to say whether any made big beat."
+}
+},
+{
+"pair": 2037,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Finnish big beat acts with confidence."
+}
+},
+{
+"pair": 2481,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French electronic acts existed but I cannot confirm any made big beat."
+}
+},
+{
+"pair": 1533,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Irish big beat acts with confidence."
+}
+},
+{
+"pair": 3067,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "IS",
+"place_name": "Iceland",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Icelandic electronic acts existed but I cannot confirm any made big beat."
+}
+},
+{
+"pair": 2645,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Italian big beat acts."
+}
+},
+{
+"pair": 1410,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot confidently name Dutch big beat acts."
+}
+},
+{
+"pair": 757,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "New Zealand had dance and drum and bass acts in the late 1990s, but I cannot confirm any playing big beat."
+}
+},
+{
+"pair": 827,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I know of no Swedish big beat acts and cannot rule out a small scene."
+}
+},
+{
+"pair": 2170,
+"genre": "bikutsi",
+"genre_name": "Bikutsi",
+"genre_home": "Cameroon",
+"genre_years": [
+1950,
+null
+],
+"sound": null,
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "later",
+"from": 1987,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cameroonian musicians lived in Paris, but I cannot confirm bikutsi acts based in France."
+}
+},
+{
+"pair": 866,
+"genre": "bikutsi",
+"genre_name": "Bikutsi",
+"genre_home": "Cameroon",
+"genre_years": [
+1950,
+null
+],
+"sound": null,
+"place": "GA",
+"place_name": "Gabon",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Fang communities span Cameroon and Gabon, but I cannot say that Gabonese acts recorded bikutsi."
+}
+},
+{
+"pair": 1741,
+"genre": "bikutsi",
+"genre_name": "Bikutsi",
+"genre_home": "Cameroon",
+"genre_years": [
+1950,
+null
+],
+"sound": null,
+"place": "GQ",
+"place_name": "Equatorial Guinea",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Fang and Beti peoples span the border with Cameroon, but I cannot say local acts played bikutsi."
+}
+},
+{
+"pair": 2692,
+"genre": "bloghouse",
+"genre_name": "Blog house and French electro",
+"genre_home": "France",
+"genre_years": [
+2006,
+2010
+],
+"sound": "Distorted, compressed French electro with rock attitude, spread by MP3 blogs.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2006,
+"to": 2009
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The Netherlands had a strong electro house scene, but I cannot name Dutch acts of the French blog-house sound."
+}
+},
+{
+"pair": 202,
+"genre": "bloghouse",
+"genre_name": "Blog house and French electro",
+"genre_home": "France",
+"genre_years": [
+2006,
+2010
+],
+"sound": "Distorted, compressed French electro with rock attitude, spread by MP3 blogs.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 2006,
+"to": 2009
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Sweden had a big electro-house scene but I cannot say local acts made this distorted French-style blog house."
+}
+},
+{
+"pair": 185,
+"genre": "bluegrass",
+"genre_name": "Bluegrass",
+"genre_home": "United States",
+"genre_years": [
+1945,
+null
+],
+"sound": "Fast acoustic country string band: banjo, mandolin, fiddle, guitar and bass taking turns at virtuosic solos behind high, tight harmony singing.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1946,
+"to": 1965
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "I am fairly sure Canadian bluegrass bands existed by the 1960s, but I cannot name them with confidence."
+}
+},
+{
+"pair": 1894,
+"genre": "blues",
+"genre_name": "Early blues (Delta, country, classic)",
+"genre_home": "United States",
+"genre_years": [
+1900,
+1950
+],
+"sound": "The first recorded blues: solo Delta guitarists and the classic women blues singers.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "later",
+"from": 1962,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French blues acts began after the 1960s, and I cannot say any count as a revival of early Delta blues."
+},
+"second": {
+"made": "no",
+"confidence": "medium",
+"reason": "Early blues was heard in France through imported records and visiting Americans, but French blues acts only appear after the period."
+}
+},
+{
+"pair": 2166,
+"genre": "blues",
+"genre_name": "Early blues (Delta, country, classic)",
+"genre_home": "United States",
+"genre_years": [
+1900,
+1950
+],
+"sound": "The first recorded blues: solo Delta guitarists and the classic women blues singers.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "later",
+"from": 1975,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Japanese blues players exist, but I cannot say they were a revival of the early acoustic style."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Japan has later blues players, but I cannot say whether any were a revival of the early Delta and classic style."
+}
+},
+{
+"pair": 212,
+"genre": "bolero",
+"genre_name": "Trova and bolero",
+"genre_home": "Cuba",
+"genre_years": [
+1885,
+1960
+],
+"sound": "Slow, romantic Cuban song for voice and guitar or small band, with lyrical melodies over a gentle bolero rhythm.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bolivian singers certainly recorded boleros, but I cannot name acts or judge how large the scene was."
+}
+},
+{
+"pair": 1027,
+"genre": "bolero",
+"genre_name": "Trova and bolero",
+"genre_home": "Cuba",
+"genre_years": [
+1885,
+1960
+],
+"sound": "Slow, romantic Cuban song for voice and guitar or small band, with lyrical melodies over a gentle bolero rhythm.",
+"place": "CR",
+"place_name": "Costa Rica",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot confirm Costa Rican acts recording Cuban-style trova and bolero."
+}
+},
+{
+"pair": 1423,
+"genre": "bolero",
+"genre_name": "Trova and bolero",
+"genre_home": "Cuba",
+"genre_years": [
+1885,
+1960
+],
+"sound": "Slow, romantic Cuban song for voice and guitar or small band, with lyrical melodies over a gentle bolero rhythm.",
+"place": "DO",
+"place_name": "Dominican Republic",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Dominican trios and singers recorded boleros in the mid-century, though I cannot name acts firmly."
+}
+},
+{
+"pair": 2144,
+"genre": "bolero",
+"genre_name": "Trova and bolero",
+"genre_home": "Cuba",
+"genre_years": [
+1885,
+1960
+],
+"sound": "Slow, romantic Cuban song for voice and guitar or small band, with lyrical melodies over a gentle bolero rhythm.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Spanish singers recorded boleros in the 1940s and 1950s, though I cannot name them with certainty."
+}
+},
+{
+"pair": 637,
+"genre": "bolero",
+"genre_name": "Trova and bolero",
+"genre_home": "Cuba",
+"genre_years": [
+1885,
+1960
+],
+"sound": "Slow, romantic Cuban song for voice and guitar or small band, with lyrical melodies over a gentle bolero rhythm.",
+"place": "GT",
+"place_name": "Guatemala",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Guatemalan trios and singers probably recorded boleros in these years, but I cannot name them."
+}
+},
+{
+"pair": 1609,
+"genre": "bolero",
+"genre_name": "Trova and bolero",
+"genre_home": "Cuba",
+"genre_years": [
+1885,
+1960
+],
+"sound": "Slow, romantic Cuban song for voice and guitar or small band, with lyrical melodies over a gentle bolero rhythm.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Honduran trios and singers performed and recorded boleros in the mid-century, though I cannot name acts with certainty."
+}
+},
+{
+"pair": 702,
+"genre": "bolero",
+"genre_name": "Trova and bolero",
+"genre_home": "Cuba",
+"genre_years": [
+1885,
+1960
+],
+"sound": "Slow, romantic Cuban song for voice and guitar or small band, with lyrical melodies over a gentle bolero rhythm.",
+"place": "NI",
+"place_name": "Nicaragua",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Latin American bolero reached Nicaragua but I cannot name Nicaraguan acts who played the Cuban style."
+}
+},
+{
+"pair": 547,
+"genre": "bolero",
+"genre_name": "Trova and bolero",
+"genre_home": "Cuba",
+"genre_years": [
+1885,
+1960
+],
+"sound": "Slow, romantic Cuban song for voice and guitar or small band, with lyrical melodies over a gentle bolero rhythm.",
+"place": "PA",
+"place_name": "Panama",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Panamanian singers such as Alfredo de Saint Malo recorded romantic boleros."
+}
+},
+{
+"pair": 1312,
+"genre": "bolero",
+"genre_name": "Trova and bolero",
+"genre_home": "Cuba",
+"genre_years": [
+1885,
+1960
+],
+"sound": "Slow, romantic Cuban song for voice and guitar or small band, with lyrical melodies over a gentle bolero rhythm.",
+"place": "SV",
+"place_name": "El Salvador",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Salvadoran trios and singers took up the bolero from the 1930s, but I cannot name acts with confidence."
+}
+},
+{
+"pair": 1005,
+"genre": "bolero",
+"genre_name": "Trova and bolero",
+"genre_home": "Cuba",
+"genre_years": [
+1885,
+1960
+],
+"sound": "Slow, romantic Cuban song for voice and guitar or small band, with lyrical melodies over a gentle bolero rhythm.",
+"place": "UY",
+"place_name": "Uruguay",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Uruguay had romantic song traditions but I cannot confirm local acts recording Cuban-style bolero."
+}
+},
+{
+"pair": 2789,
+"genre": "bongoflava",
+"genre_name": "Bongo Flava",
+"genre_home": "Tanzania",
+"genre_years": [
+1995,
+null
+],
+"sound": "Tanzanian pop sung and rapped in Swahili, mixing hip hop and R&B beats with taarab melody and later Afropop rhythms.",
+"place": "BI",
+"place_name": "Burundi",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Burundian pop was influenced by Tanzanian music, but I cannot name acts that made Bongo Flava itself."
+}
+},
+{
+"pair": 2575,
+"genre": "bongoflava",
+"genre_name": "Bongo Flava",
+"genre_home": "Tanzania",
+"genre_years": [
+1995,
+null
+],
+"sound": "Tanzanian pop sung and rapped in Swahili, mixing hip hop and R&B beats with taarab melody and later Afropop rhythms.",
+"place": "CD",
+"place_name": "DR Congo",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swahili rap and pop exist in eastern DR Congo, but I cannot say whether it was Bongo Flava."
+}
+},
+{
+"pair": 397,
+"genre": "bongoflava",
+"genre_name": "Bongo Flava",
+"genre_home": "Tanzania",
+"genre_years": [
+1995,
+null
+],
+"sound": "Tanzanian pop sung and rapped in Swahili, mixing hip hop and R&B beats with taarab melody and later Afropop rhythms.",
+"place": "MW",
+"place_name": "Malawi",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Malawian hip hop and pop exist, but I cannot say whether any Malawian acts made Swahili bongo flava."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The name carries Dar es Salaam, and I cannot name Malawian acts called Bongo Flava, though Swahili-influenced Malawian hip hop may exist."
+}
+},
+{
+"pair": 2351,
+"genre": "bongoflava",
+"genre_name": "Bongo Flava",
+"genre_home": "Tanzania",
+"genre_years": [
+1995,
+null
+],
+"sound": "Tanzanian pop sung and rapped in Swahili, mixing hip hop and R&B beats with taarab melody and later Afropop rhythms.",
+"place": "RW",
+"place_name": "Rwanda",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Rwandan pop and hip hop acts (Riderman, Tom Close) exist, but I cannot say they were called or counted as Bongo Flava."
+}
+},
+{
+"pair": 327,
+"genre": "bongoflava",
+"genre_name": "Bongo Flava",
+"genre_home": "Tanzania",
+"genre_years": [
+1995,
+null
+],
+"sound": "Tanzanian pop sung and rapped in Swahili, mixing hip hop and R&B beats with taarab melody and later Afropop rhythms.",
+"place": "UG",
+"place_name": "Uganda",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ugandan acts mostly made their own pop in Luganda and English, and I cannot say whether any made Swahili bongo flava."
+},
+"second": {
+"made": "no",
+"confidence": "medium",
+"reason": "Bongo Flava is named for Dar es Salaam and heard in Uganda, but Ugandan acts made their own Kadongo Kamu and Ugandan pop, not Bongo Flava."
+}
+},
+{
+"pair": 2044,
+"genre": "boogaloo",
+"genre_name": "Boogaloo",
+"genre_home": "United States",
+"genre_years": [
+1966,
+1969
+],
+"sound": "Party music from New York Latinos mixing Cuban rhythms with R&B and soul, often in English with chanted hooks.",
+"place": "PE",
+"place_name": "Peru",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1969
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Peruvian dance bands played Latin and soul-influenced styles in the 1960s, but I cannot confirm boogaloo."
+}
+},
+{
+"pair": 289,
+"genre": "boogaloo",
+"genre_name": "Boogaloo",
+"genre_home": "United States",
+"genre_years": [
+1966,
+1969
+],
+"sound": "Party music from New York Latinos mixing Cuban rhythms with R&B and soul, often in English with chanted hooks.",
+"place": "PR",
+"place_name": "Puerto Rico",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1969
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Puerto Rican bandleaders recorded boogaloo in the late 1960s, though the scene centred on New York."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Boogaloo was made mainly by New York Puerto Ricans, and I cannot name island-based acts that recorded it."
+}
+},
+{
+"pair": 1145,
+"genre": "boogaloo",
+"genre_name": "Boogaloo",
+"genre_home": "United States",
+"genre_years": [
+1966,
+1969
+],
+"sound": "Party music from New York Latinos mixing Cuban rhythms with R&B and soul, often in English with chanted hooks.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1969
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Venezuelan Latin dance bands such as Federico y su Combo Latino played boogaloo in the late 1960s."
+}
+},
+{
+"pair": 1540,
+"genre": "boombap",
+"genre_name": "Golden age and boom bap",
+"genre_home": "United States",
+"genre_years": [
+1986,
+1997
+],
+"sound": "Dense rhymes over sampled jazz, soul and funk loops with hard, punchy drums.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1986,
+"to": 1997
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Finnish rap in 1986-1997 to name boom bap acts."
+}
+},
+{
+"pair": 1994,
+"genre": "bossa",
+"genre_name": "Bossa nova",
+"genre_home": "Brazil",
+"genre_years": [
+1958,
+1970
+],
+"sound": "Quiet, sophisticated Brazilian song: samba rhythm on nylon guitar with jazz chords and a soft, close-up voice.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1959,
+"to": 1966
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bossa nova was popular in Buenos Aires but I cannot name Argentine acts who recorded it in the 1960s."
+}
+},
+{
+"pair": 578,
+"genre": "bossa",
+"genre_name": "Bossa nova",
+"genre_home": "Brazil",
+"genre_years": [
+1958,
+1970
+],
+"sound": "Quiet, sophisticated Brazilian song: samba rhythm on nylon guitar with jazz chords and a soft, close-up voice.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1959,
+"to": 1966
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bossa nova was covered in Germany, but I cannot name German acts for certain."
+}
+},
+{
+"pair": 2253,
+"genre": "bossa",
+"genre_name": "Bossa nova",
+"genre_home": "Brazil",
+"genre_years": [
+1958,
+1970
+],
+"sound": "Quiet, sophisticated Brazilian song: samba rhythm on nylon guitar with jazz chords and a soft, close-up voice.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1959,
+"to": 1966
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Spanish pop acts may have recorded bossa nova in the 1960s but I cannot name any I am sure of."
+}
+},
+{
+"pair": 491,
+"genre": "bossa",
+"genre_name": "Bossa nova",
+"genre_home": "Brazil",
+"genre_years": [
+1958,
+1970
+],
+"sound": "Quiet, sophisticated Brazilian song: samba rhythm on nylon guitar with jazz chords and a soft, close-up voice.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1959,
+"to": 1966
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "British singers and jazz players covered bossa nova in the 1960s but I cannot name clear local recordings with confidence."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "British jazz musicians such as John Dankworth and Georgie Fame recorded bossa nova in the 1960s, though I cannot name many dedicated acts."
+}
+},
+{
+"pair": 2165,
+"genre": "bossa",
+"genre_name": "Bossa nova",
+"genre_home": "Brazil",
+"genre_years": [
+1958,
+1970
+],
+"sound": "Quiet, sophisticated Brazilian song: samba rhythm on nylon guitar with jazz chords and a soft, close-up voice.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1959,
+"to": 1966
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mexican singers recorded some bossa nova in the 1960s, but I cannot name acts confidently."
+}
+},
+{
+"pair": 845,
+"genre": "bossa",
+"genre_name": "Bossa nova",
+"genre_home": "Brazil",
+"genre_years": [
+1958,
+1970
+],
+"sound": "Quiet, sophisticated Brazilian song: samba rhythm on nylon guitar with jazz chords and a soft, close-up voice.",
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 1959,
+"to": 1966
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bossa nova was well known in Portugal, but I cannot name Portuguese acts who recorded it."
+}
+},
+{
+"pair": 2082,
+"genre": "bossa",
+"genre_name": "Bossa nova",
+"genre_home": "Brazil",
+"genre_years": [
+1958,
+1970
+],
+"sound": "Quiet, sophisticated Brazilian song: samba rhythm on nylon guitar with jazz chords and a soft, close-up voice.",
+"place": "UY",
+"place_name": "Uruguay",
+"record": {
+"kind": "peak",
+"from": 1959,
+"to": 1966
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Uruguayan musicians such as Eduardo Mateo worked with bossa nova styles."
+}
+},
+{
+"pair": 369,
+"genre": "braziliangospel",
+"genre_name": "Brazilian gospel",
+"genre_home": "Brazil",
+"genre_years": [
+1968,
+null
+],
+"sound": null,
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazilian churches and congregations exist in Portugal, but I cannot name acts that recorded Brazilian gospel there."
+}
+},
+{
+"pair": 2498,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Argentine beat groups such as Los Gatos and Los Beatniks played guitar group songs in 1960s Buenos Aires."
+}
+},
+{
+"pair": 501,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "German beat groups such as The Rattles and The Lords played British-style beat in the 1960s."
+}
+},
+{
+"pair": 2134,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Spanish beat groups such as Los Brincos and Los Bravos played British-style beat in the 1960s."
+}
+},
+{
+"pair": 293,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "HU",
+"place_name": "Hungary",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Hungarian beat groups like Illes and Metro played similar music, but I do not know they were called British beat."
+}
+},
+{
+"pair": 404,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "high",
+"reason": "Indonesian groups such as Koes Bersaudara and Dara Puspita recorded Beatles-style beat music in the 1960s."
+}
+},
+{
+"pair": 1552,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "IS",
+"place_name": "Iceland",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Icelandic beat groups of the 1960s such as Hljómar, Dátar and Flowers played beat in Icelandic."
+}
+},
+{
+"pair": 1076,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+},
+"why_settled": "second opinion differs or is low",
+"first": {
+"made": "no",
+"confidence": "medium",
+"reason": "British beat is named after a nation; Dutch groups such as Q65 and The Outsiders were called Nederbeat."
+},
+"second": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Dutch beat groups such as the Golden Earrings, Q65 and the Motions played this guitar-group sound in the 1960s (called nederbeat)."
+}
+},
+{
+"pair": 427,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "RS",
+"place_name": "Serbia",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+},
+"why_settled": "second opinion differs or is low",
+"first": {
+"made": "yes",
+"confidence": "high",
+"reason": "Belgrade groups such as Siluete, Elipse and Crveni Koralji recorded beat music in the 1960s."
+},
+"second": {
+"made": "no",
+"confidence": "medium",
+"reason": "Yugoslav beat groups of the 1960s such as Elipse, Siluete and Crveni Koralji played beat, but a nation-named genre counts elsewhere only for acts called British beat, which I do not know of."
+}
+},
+{
+"pair": 1064,
+"genre": "brocountry",
+"genre_name": "Bro-country",
+"genre_home": "United States",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Party country with rock guitars, hip hop drum loops and trucks-and-beer lyrics.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Australian country acts exist but I cannot confirm any made bro-country as described."
+}
+},
+{
+"pair": 2970,
+"genre": "brostep",
+"genre_name": "Brostep",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2014
+],
+"sound": "American dubstep: loud, aggressive, metal-like drops of growling midrange bass.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2013
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Australian dance acts were part of the bass scene, but I cannot name Australian-based acts I am sure made brostep."
+}
+},
+{
+"pair": 2922,
+"genre": "brostep",
+"genre_name": "Brostep",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2014
+],
+"sound": "American dubstep: loud, aggressive, metal-like drops of growling midrange bass.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2013
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgium has a big dance scene, but I cannot name acts making brostep specifically."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgian dubstep acts existed but I cannot name brostep ones."
+}
+},
+{
+"pair": 102,
+"genre": "brostep",
+"genre_name": "Brostep",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2014
+],
+"sound": "American dubstep: loud, aggressive, metal-like drops of growling midrange bass.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2013
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German dubstep producers existed but I cannot name acts making American-style brostep."
+}
+},
+{
+"pair": 182,
+"genre": "brostep",
+"genre_name": "Brostep",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2014
+],
+"sound": "American dubstep: loud, aggressive, metal-like drops of growling midrange bass.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2013
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Denmark had dubstep producers, but I do not know enough to say whether any made brostep."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Denmark had a dubstep and bass scene, but I cannot name Danish acts making brostep specifically."
+}
+},
+{
+"pair": 1699,
+"genre": "brostep",
+"genre_name": "Brostep",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2014
+],
+"sound": "American dubstep: loud, aggressive, metal-like drops of growling midrange bass.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2013
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dutch dubstep and bass producers exist, but I cannot name any brostep acts."
+}
+},
+{
+"pair": 1580,
+"genre": "brostep",
+"genre_name": "Brostep",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2014
+],
+"sound": "American dubstep: loud, aggressive, metal-like drops of growling midrange bass.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2013
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Norwegian brostep acts."
+}
+},
+{
+"pair": 2600,
+"genre": "brostep",
+"genre_name": "Brostep",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2014
+],
+"sound": "American dubstep: loud, aggressive, metal-like drops of growling midrange bass.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2013
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "New Zealand has a dubstep scene, but I cannot say its acts made brostep."
+}
+},
+{
+"pair": 187,
+"genre": "brostep",
+"genre_name": "Brostep",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2014
+],
+"sound": "American dubstep: loud, aggressive, metal-like drops of growling midrange bass.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2013
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Poland had dubstep producers, but I do not know enough to say whether any made brostep."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Poland had dubstep producers in the 2010s, but I cannot name any who made brostep specifically."
+}
+},
+{
+"pair": 509,
+"genre": "brostep",
+"genre_name": "Brostep",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2014
+],
+"sound": "American dubstep: loud, aggressive, metal-like drops of growling midrange bass.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2013
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Swedish acts that made brostep as defined, though Sweden has a large electronic scene."
+}
+},
+{
+"pair": 2950,
+"genre": "bubblegum",
+"genre_name": "Bubblegum (township pop)",
+"genre_home": "South Africa",
+"genre_years": [
+1983,
+1993
+],
+"sound": "Township disco of the 1980s: drum machines, bright synth bass and keyboards under sing-along, call-and-response hooks.",
+"place": "BW",
+"place_name": "Botswana",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1992
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Botswana's pop scene of the 1980s to say."
+}
+},
+{
+"pair": 19,
+"genre": "bubblegum",
+"genre_name": "Bubblegum (township pop)",
+"genre_home": "South Africa",
+"genre_years": [
+1983,
+1993
+],
+"sound": "Township disco of the 1980s: drum machines, bright synth bass and keyboards under sing-along, call-and-response hooks.",
+"place": "LS",
+"place_name": "Lesotho",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1992
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough of 1980s Lesotho pop to say whether local acts made township bubblegum."
+}
+},
+{
+"pair": 67,
+"genre": "bubblegum",
+"genre_name": "Bubblegum (township pop)",
+"genre_home": "South Africa",
+"genre_years": [
+1983,
+1993
+],
+"sound": "Township disco of the 1980s: drum machines, bright synth bass and keyboards under sing-along, call-and-response hooks.",
+"place": "MW",
+"place_name": "Malawi",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1992
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Malawian acts playing township disco."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I know of no Malawian acts recording township-disco bubblegum, but I do not know Malawi's 1980s pop well enough to rule it out."
+}
+},
+{
+"pair": 673,
+"genre": "bubblegum",
+"genre_name": "Bubblegum (township pop)",
+"genre_home": "South Africa",
+"genre_years": [
+1983,
+1993
+],
+"sound": "Township disco of the 1980s: drum machines, bright synth bass and keyboards under sing-along, call-and-response hooks.",
+"place": "MZ",
+"place_name": "Mozambique",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1992
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mozambique heard South African township pop but I do not know of local acts making it."
+}
+},
+{
+"pair": 98,
+"genre": "bubblegum",
+"genre_name": "Bubblegum (township pop)",
+"genre_home": "South Africa",
+"genre_years": [
+1983,
+1993
+],
+"sound": "Township disco of the 1980s: drum machines, bright synth bass and keyboards under sing-along, call-and-response hooks.",
+"place": "NA",
+"place_name": "Namibia",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1992
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Namibian acts making township disco."
+}
+},
+{
+"pair": 1575,
+"genre": "bubblegum",
+"genre_name": "Bubblegum (township pop)",
+"genre_home": "South Africa",
+"genre_years": [
+1983,
+1993
+],
+"sound": "Township disco of the 1980s: drum machines, bright synth bass and keyboards under sing-along, call-and-response hooks.",
+"place": "SZ",
+"place_name": "Eswatini",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1992
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Eswatini acts in township bubblegum."
+}
+},
+{
+"pair": 1274,
+"genre": "bubblegum",
+"genre_name": "Bubblegum (township pop)",
+"genre_home": "South Africa",
+"genre_years": [
+1983,
+1993
+],
+"sound": "Township disco of the 1980s: drum machines, bright synth bass and keyboards under sing-along, call-and-response hooks.",
+"place": "ZM",
+"place_name": "Zambia",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1992
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Zambia had its own popular styles but I do not know of local bubblegum acts."
+}
+},
+{
+"pair": 285,
+"genre": "bubblegum",
+"genre_name": "Bubblegum (township pop)",
+"genre_home": "South Africa",
+"genre_years": [
+1983,
+1993
+],
+"sound": "Township disco of the 1980s: drum machines, bright synth bass and keyboards under sing-along, call-and-response hooks.",
+"place": "ZW",
+"place_name": "Zimbabwe",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1992
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Zimbabwe had sungura and chimurenga; I do not know of local acts in township bubblegum."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Zimbabwean 1980s pop included disco-influenced groups, but I cannot name any that made township bubblegum."
+}
+}
+]
+}

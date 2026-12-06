@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "kurdish",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kurdish musicians based in Germany, such as Sivan Perwer (resident there since the 1970s), recorded dengb\u00eaj-rooted and Kurdish pop song."
+ },
+ {
+  "genre": "edm",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canada had a big EDM scene, but I cannot say which Canadian acts played big-room as the sound describes it."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "ZA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a city; I know of no South African acts called Nashville sound, though country was heard there."
+ },
+ {
+  "genre": "dancepop",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian acts such as Spagna and Sabrina Salerno recorded club-ready dance-pop in the 1980s."
+ },
+ {
+  "genre": "byzantine",
+  "place": "SY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Greek Orthodox cantors of the Patriarchate of Antioch in Syria sang Byzantine chant, including in Arabic."
+ },
+ {
+  "genre": "nuevotango",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Paris hosted Piazzolla and later accordionist Richard Galliano played his style, but I cannot say French acts made nuevo tango in its years."
+ },
+ {
+  "genre": "modernism",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss composers Frank Martin, Arthur Honegger and Heinz Holliger wrote atonal and dissonant concert music."
+ },
+ {
+  "genre": "russromance",
+  "place": "RO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Russian emigre singers in Romania, such as Alexander Vertinsky in Bessarabia in the early 1920s, performed Russian romances; Romania also had a Lipovan Russian community."
+ },
+ {
+  "genre": "techno",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Chile had its own techno scene from the 1990s, with local DJs and producers such as Dandy Jack."
+ },
+ {
+  "genre": "waltz",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Local composers and salon musicians in Buenos Aires wrote and played ballroom waltzes through the 1800s."
+ },
+ {
+  "genre": "filmscore",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Finnish composers such as Heikki Aaltoila and Einar Englund scored Finnish films."
+ },
+ {
+  "genre": "swing",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Manila dance bands and Filipino jazz musicians played big-band swing in the 1930s and 1940s."
+ },
+ {
+  "genre": "chanson",
+  "place": "LU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Luxembourg singers such as Camillo Felgen performed French-language song, but the scene was small."
+ },
+ {
+  "genre": "techno",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian producers such as Frank De Wulf and Praga Khan made techno, and R&S Records was based in Ghent."
+ },
+ {
+  "genre": "grunge",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Austrian rock of the 1990s to say whether any local band played grunge as described."
+ },
+ {
+  "genre": "blues",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japan has later blues players, but I cannot say whether any were a revival of the early Delta and classic style."
+ },
+ {
+  "genre": "tropical",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spanish-based singer Alvaro Soler had a tropical-house hit in 2015, but he is partly Berlin-based and I am unsure of a wider scene."
+ },
+ {
+  "genre": "punk",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French bands such as Metal Urbain, Stinky Toys and Asphalt Jungle played punk in the late 1970s."
+ },
+ {
+  "genre": "romabrass",
+  "place": "MK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kocani Orkestar and Suto Orkestar are Roma brass bands from North Macedonia."
+ },
+ {
+  "genre": "khmerrock",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Los Angeles band Dengue Fever and Cambodian community musicians in Long Beach revived Cambodian rock."
+ },
+ {
+  "genre": "edmpop",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish acts that made EDM-pop as described."
+ },
+ {
+  "genre": "techno",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Finnish acts such as Jori Hulkkonen, Vladislav Delay and Pan Sonic made techno."
+ },
+ {
+  "genre": "britbeat",
+  "place": "SG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Singapore groups like The Quests played in a similar style but were called pop yeh yeh, not British beat."
+ },
+ {
+  "genre": "minimal",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British composers Michael Nyman and Gavin Bryars wrote minimalist music from the late 1960s."
+ },
+ {
+  "genre": "triphop",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch acts that made trip hop with confidence."
+ },
+ {
+  "genre": "kpop",
+  "place": "SG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; Korean pop was heard in Singapore, but I know of no local acts called K-pop."
+ },
+ {
+  "genre": "jfree",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; Japanese free jazz was heard in Germany, but I know of no local acts playing it by that name."
+ },
+ {
+  "genre": "waltz",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish composers such as Chopin and Moniuszko wrote waltzes in the 1800s."
+ },
+ {
+  "genre": "afrobeat",
+  "place": "CM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of specific Cameroonian afrobeat acts and cannot rule out a local scene."
+ },
+ {
+  "genre": "ndombolo",
+  "place": "KE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Congolese bands based in Nairobi played Congolese dance music, but I cannot name one for ndombolo itself."
+ },
+ {
+  "genre": "dancepop",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss acts such as DJ BoBo and the duo Double made dance-pop."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say which Spanish acts rebuilt the 1980s sound in mainstream pop as described."
+ },
+ {
+  "genre": "mbube",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zulu choirs toured the UK, but I do not know of UK-based groups singing mbube."
+ },
+ {
+  "genre": "salsa",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Peru had a local salsa scene with bands in Lima, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "soul",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about 1960s and early 1970s Norwegian groups to say any played soul."
+ },
+ {
+  "genre": "visualkei",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Brazil, with its large Japanese-descended community, has had local visual kei bands, but I cannot name them."
+ },
+ {
+  "genre": "popcorn",
+  "place": "TR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Romanian dance-pop was heard in Turkey, but I know of no Turkish acts making popcorn."
+ },
+ {
+  "genre": "popindo",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Singapore's Malay pop is close to Indonesian pop, but I cannot say whether local acts made that style."
+ },
+ {
+  "genre": "emorap",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finland has a rap scene, but I cannot name acts that made emo rap."
+ },
+ {
+  "genre": "romanianrock",
+  "place": "MD",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; Moldovan bands such as Gandul Matei play rock in Romanian, but are not called Romanian rock."
+ },
+ {
+  "genre": "mpb",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "MPB was heard in Portugal, but I cannot say whether local acts or resident Brazilians made it."
+ },
+ {
+  "genre": "neuedeutschewelle",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss band Grauzone, with the hit Eisbar in 1981, and Liliput made German-language new wave."
+ },
+ {
+  "genre": "synthpop",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish acts such as Kombi, Papa Dance and Lombard recorded synth-based new wave in the 1980s."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Brazil has a local scene of lo-fi hip hop beatmakers, but I cannot name them with confidence."
+ },
+ {
+  "genre": "latintrap",
+  "place": "BO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bolivia has a young trap scene, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "italodance",
+  "place": "ES",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a nation; Italo dance was heard in Spain, but Spanish acts were making their own Eurodance and makina."
+ },
+ {
+  "genre": "villera",
+  "place": "BO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cumbia villera was heard in Bolivia, but I do not know of local acts."
+ },
+ {
+  "genre": "teenpop",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Korean teen idol acts such as S.E.S., Fin.K.L and BoA made polished teen pop in those years."
+ },
+ {
+  "genre": "techno",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Surgeon, Regis and Luke Slater made techno."
+ },
+ {
+  "genre": "thrash",
+  "place": "GR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Greek bands such as Suicidal Angels play thrash and Rotting Christ play extreme metal."
+ }
+]
