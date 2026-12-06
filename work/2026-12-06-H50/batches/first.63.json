@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "zouk",
+  "place": "GF",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of French Guianese zouk acts."
+ },
+ {
+  "genre": "disco",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "South African disco and dance acts such as Margaret Singana recorded in the genre in the late 1970s."
+ },
+ {
+  "genre": "mambo",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch Latin dance bands may have played mambo, but I cannot name any."
+ },
+ {
+  "genre": "popsa",
+  "place": "UA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ukrainian pop acts such as Verka Serduchka, Ani Lorak and Natalia Mogilevskaya recorded Russian-language dance-pop."
+ },
+ {
+  "genre": "renaiss",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French composers such as Cl\u00e9ment Janequin, Claudin de Sermisy and Claude Le Jeune wrote polyphony in this style."
+ },
+ {
+  "genre": "trance",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sweden had a club scene but I cannot name trance acts with confidence."
+ },
+ {
+  "genre": "tinpan",
+  "place": "BE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries the place; Belgian musicians played American songs but no local acts were called Tin Pan Alley."
+ },
+ {
+  "genre": "kazakhhiphop",
+  "place": "KG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Genre named after a nation; Kyrgyz rappers make Kyrgyz hip hop, not Kazakh hip hop."
+ },
+ {
+  "genre": "waltz",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Brazilian composers such as Chiquinha Gonzaga wrote waltzes for salon and orchestra in the 19th century."
+ },
+ {
+  "genre": "russianchanson",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Emigre singers in Brighton Beach, such as Willi Tokarev and Mikhail Shufutinsky, recorded Russian chanson while based in the US."
+ },
+ {
+  "genre": "latinpop",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Argentine acts such as Diego Torres recorded Spanish-language pop for international radio."
+ },
+ {
+  "genre": "gfunk",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about New Zealand rap to say whether any act made G-funk."
+ },
+ {
+  "genre": "colombiansalsa",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexico had salsa groups but I cannot say any played the Colombian-style sound."
+ },
+ {
+  "genre": "polka",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian dance musicians and folk fiddlers played polka widely in the 19th century and later in gammeldans."
+ },
+ {
+  "genre": "gfunk",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgian rap existed but I cannot name any G-funk acts."
+ },
+ {
+  "genre": "boombap",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian hip hop acts such as Hilltop Hoods and Koolism made sample-based boom bap."
+ },
+ {
+  "genre": "merengue",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dominican communities in Spain likely played merengue, but I cannot name local acts."
+ },
+ {
+  "genre": "mahraganat",
+  "place": "SD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Sudanese mahraganat acts, though Sudanese youth music borrows from it."
+ },
+ {
+  "genre": "tarab",
+  "place": "SA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for Egyptian tarab; Saudi singers heard Cairo's stars on record and radio but their own song was a Gulf style."
+ },
+ {
+  "genre": "britpop",
+  "place": "IT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Genre named after a nation; Italian guitar bands were influenced but were not called Britpop."
+ },
+ {
+  "genre": "kpop",
+  "place": "IN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for a nation; Indian acts have drawn on K-pop but none is known as K-pop by that name."
+ },
+ {
+  "genre": "southern",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Canadian rap of the period to say."
+ },
+ {
+  "genre": "edm",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British producers such as Calvin Harris made festival main-stage house in these years."
+ },
+ {
+  "genre": "desertblues",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "British musicians collaborated with Malian guitarists, but I cannot name a local desert blues act."
+ },
+ {
+  "genre": "kurdish",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kurdish singers in Turkey such as Aram Tigran and \u015eivan Perwer, and dengb\u00eaj storytellers, sang in Kurmanji."
+ },
+ {
+  "genre": "soulpop",
+  "place": "FR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for Britain; French pop acts were not known as British retro soul-pop."
+ },
+ {
+  "genre": "emorap",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name British acts who made emo rap."
+ },
+ {
+  "genre": "roma",
+  "place": "MK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Esma Redzepova and Romani brass bands and zurna players in Skopje and Shuto Orizari made Romani music."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish pop used 1980s synths but I cannot name acts firmly."
+ },
+ {
+  "genre": "arabpop",
+  "place": "IQ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Iraqi singers such as Kadim Al Sahir recorded Arabic pop with Western production."
+ },
+ {
+  "genre": "bloghouse",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "German producers such as Boys Noize made distorted electro in these years."
+ },
+ {
+  "genre": "cumbia",
+  "place": "GT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Guatemalan dance groups and marimba orchestras played cumbia, though I cannot name specific acts."
+ },
+ {
+  "genre": "hymns",
+  "place": "EE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Estonian Lutheran congregations sang hymns in Estonian from the 16th century onward, with local hymnals and organists."
+ },
+ {
+  "genre": "gypsyjazz",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch Sinti guitarists such as Stochelo Rosenberg and the Rosenberg Trio play jazz manouche."
+ },
+ {
+  "genre": "conscious",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British rappers such as Akala and Lowkey make lyric-first rap."
+ },
+ {
+  "genre": "duranguense",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The style grew among Durango migrants in Chicago and I cannot name Mexican-based acts."
+ },
+ {
+  "genre": "nhacvang",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "A Vietnamese community lives in France but I cannot name nhac vang acts based there."
+ },
+ {
+  "genre": "russromance",
+  "place": "UA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Singers from Kyiv such as Alexander Vertinsky and Ukrainian salon and Gypsy-style performers took part in the romance tradition."
+ },
+ {
+  "genre": "nuevatrova",
+  "place": "VE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Venezuelan nueva canci\u00f3n acts such as Ali Primera are a neighbouring style, not Cuban nueva trova."
+ },
+ {
+  "genre": "amapiano",
+  "place": "NA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Namibian DJs and producers have made amapiano, though I cannot name them confidently."
+ },
+ {
+  "genre": "rage",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Canadian rage rappers to say."
+ },
+ {
+  "genre": "boombap",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian rap acts such as Sangue Misto and Colle der Fomento made sample-based rap in the 1990s."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Chilean synth-pop revival acts with confidence."
+ },
+ {
+  "genre": "griot",
+  "place": "BF",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mande jeli bards and other hereditary praise singers are active in Burkina Faso, including among the Bobo and Dyula."
+ },
+ {
+  "genre": "cadencelypso",
+  "place": "MQ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cadence-lypso was played across the Antilles but I cannot name Martinican acts firmly."
+ },
+ {
+  "genre": "iranpop",
+  "place": "AF",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for Iran; Afghan Dari-language pop was a separate style, not called Iranian pop."
+ },
+ {
+  "genre": "ngoma",
+  "place": "KE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mijikenda and other coastal Kenyan communities perform ngoma drum and dance."
+ },
+ {
+  "genre": "latintrap",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German-based Latin trap acts."
+ },
+ {
+  "genre": "mandepop",
+  "place": "GM",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Gambian bands such as Ifang Bondi and the Super Eagles played Mande dance-band music."
+ },
+ {
+  "genre": "synthpop",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican pop had 1980s synth acts but I cannot name them firmly."
+ }
+]

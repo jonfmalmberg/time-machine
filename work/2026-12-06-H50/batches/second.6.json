@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "brass",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish military and civic wind bands played marches throughout the 1800s, including regimental bands in all three partitions."
+ },
+ {
+  "genre": "disco",
+  "place": "PK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Nazia and Zoheb Hassan of Karachi recorded the disco album Disco Deewane in 1981 and charted widely at home."
+ },
+ {
+  "genre": "yayue",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Korean court musicians at the Jongmyo and Munmyo shrines performed Chinese-derived ritual music (aak) from the 12th century."
+ },
+ {
+  "genre": "calypso",
+  "place": "BB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Barbadian calypsonians such as Mighty Gabby and Grynner recorded and performed calypso for Crop Over."
+ },
+ {
+  "genre": "rai",
+  "place": "AE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of local Emirati acts playing ra\u00ef, though Maghrebi migrants may have performed it."
+ },
+ {
+  "genre": "electro",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say whether Austrian acts recorded 1980s electro of this kind."
+ },
+ {
+  "genre": "anatolianpsych",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Turkish musicians lived in Germany in these years but I cannot name a band playing Anatolian psych there before 1980."
+ },
+ {
+  "genre": "filmi",
+  "place": "AE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Hindi film songs were made in Indian studios and heard in the UAE through imports, with no Emirati film-song industry."
+ },
+ {
+  "genre": "altrnb",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Korean acts such as Dean, Crush, Zion.T and Heize released alternative R&B recordings in the 2010s."
+ },
+ {
+  "genre": "cumbia",
+  "place": "CR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cumbia was popular in Costa Rica but I cannot name Costa Rican acts recording it."
+ },
+ {
+  "genre": "calypso",
+  "place": "SL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Calypso was known in Freetown but I cannot name local acts."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Tommy Steele, Cliff Richard and Billy Fury recorded rock and roll in the late 1950s."
+ },
+ {
+  "genre": "marabi",
+  "place": "BW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Botswana's township-style pennywhistle scene to say."
+ },
+ {
+  "genre": "blues",
+  "place": "SE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Swedish blues bands emerged from the 1960s, after this early-blues genre had ended, and were not early-blues revivals as such."
+ },
+ {
+  "genre": "neuedeutscheharte",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Austrian acts known as Neue Deutsche H\u00e4rte."
+ },
+ {
+  "genre": "ukdrill",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German drill scenes emerged in the late 2010s but I cannot name acts playing the UK style with confidence."
+ },
+ {
+  "genre": "gfunk",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Austrian acts making G-funk."
+ },
+ {
+  "genre": "tinpan",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finnish songwriters wrote iskelm\u00e4 in parallel, but I cannot say they wrote songs in the Tin Pan Alley style as such."
+ },
+ {
+  "genre": "poprap",
+  "place": "IN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indian pop-rap acts such as Baba Sehgal existed but I am unsure of this exact style in 2000-2010."
+ },
+ {
+  "genre": "grunge",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bush, from London, were a British grunge-influenced band that charted in the 1990s."
+ },
+ {
+  "genre": "nuevacancion",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Chilean exiles in Sweden and Swedish singers such as Arja Saijonmaa performed nueva canci\u00f3n in the 1970s."
+ },
+ {
+  "genre": "soulpop",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Brazilian acts making British-style retro soul-pop."
+ },
+ {
+  "genre": "filmscore",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French composers such as Maurice Jaubert, Georges Delerue and Maurice Jarre wrote orchestral film scores."
+ },
+ {
+  "genre": "countrypop",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish country acts existed but I cannot name any making country pop crossover."
+ },
+ {
+  "genre": "synthpop",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Irish new wave acts such as The Atrix played in the early 1980s synth and new wave scene."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch R&B acts existed in the 1990s but I cannot name any with confidence."
+ },
+ {
+  "genre": "samba",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brazilian musicians living in the US, such as Carmen Miranda, recorded samba there from the 1940s."
+ },
+ {
+  "genre": "soul",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish soul acts from the 1960s and 1970s."
+ },
+ {
+  "genre": "dembow",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dominican communities in New York made dembow-related music but I cannot name acts with confidence."
+ },
+ {
+  "genre": "soul",
+  "place": "KE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Kenyan acts playing soul in this period."
+ },
+ {
+  "genre": "cloudrap",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Yung Lean and the Sad Boys from Stockholm made cloud rap in the early 2010s."
+ },
+ {
+  "genre": "mexbolero",
+  "place": "CU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cuba is the home of the parent bolero, and I cannot say whether Cuban trios played the Mexican style as defined."
+ },
+ {
+  "genre": "porro",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Porro was popular in Mexico but I cannot name Mexican acts playing it."
+ },
+ {
+  "genre": "brostep",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgian dubstep acts existed but I cannot name brostep ones."
+ },
+ {
+  "genre": "tejano",
+  "place": "GT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Tejano is named for Texas and I know of no Guatemalan acts called Tejano."
+ },
+ {
+  "genre": "celticfolk",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British and Irish settlers in New Zealand from the 1840s performed their ballads and dance tunes."
+ },
+ {
+  "genre": "ragtime",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Australian pianists and bands played and published ragtime in the 1900s and 1910s."
+ },
+ {
+  "genre": "jpop",
+  "place": "SG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "J-pop is named for Japan, and Singapore's pop acts sang Mandopop or English-language pop, not J-pop."
+ },
+ {
+  "genre": "funk",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Nigerian acts such as William Onyeabor and Ofege recorded funk in the 1970s."
+ },
+ {
+  "genre": "psych",
+  "place": "VN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Saigon rock bands such as CBC Band played psychedelic-tinged rock in the late 1960s."
+ },
+ {
+  "genre": "teenpop",
+  "place": "TW",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The Max Martin sound was built in Sweden and Taiwanese pop acts of the era made Mandopop, not this style."
+ },
+ {
+  "genre": "zouk",
+  "place": "DM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zouk was popular in Dominica, but I cannot name local acts recording it."
+ },
+ {
+  "genre": "norwegianblackmeta",
+  "place": "FI",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Finnish black metal acts such as Beherit and Impaled Nazarene played their own scene, not called Norwegian black metal."
+ },
+ {
+  "genre": "britbeat",
+  "place": "PH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Filipino groups imitated British beat bands but were not called British beat."
+ },
+ {
+  "genre": "poprap",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Portuguese rap acts such as Da Weasel made hook-driven radio rap in the 2000s."
+ },
+ {
+  "genre": "crnb",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swedish acts playing new jack swing."
+ },
+ {
+  "genre": "opera",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Turkish composer Ahmed Adnan Saygun wrote the opera \u00d6zsoy in 1934 and Istanbul had local opera performances."
+ },
+ {
+  "genre": "filmscore",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German composers such as Werner Richard Heymann and Giuseppe Becce wrote film scores."
+ },
+ {
+  "genre": "tinpan",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say whether Norwegian songwriters wrote in this style."
+ },
+ {
+  "genre": "kidandali",
+  "place": "TZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Kidandali is a Ugandan style, and Tanzanian acts played their own dansi and bongo styles."
+ }
+]

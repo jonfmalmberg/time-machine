@@ -1,0 +1,912 @@
+{
+"items": [
+{
+"pair": 1075,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Australian R&B acts such as Jade MacRae existed but I cannot confirm they made this specific sound."
+}
+},
+{
+"pair": 1608,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Belgian R&B in 1998-2006 to say."
+}
+},
+{
+"pair": 2946,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Canadian R&B acts such as Deborah Cox released polished R&B in these years."
+}
+},
+{
+"pair": 3280,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swiss R&B and soul acts exist, but I cannot name any I am sure recorded in this Timbaland-style sound."
+}
+},
+{
+"pair": 3060,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "German R&B acts such as Sabrina Setlur and Xavier Naidoo worked with glossy, syncopated beats around 2000."
+}
+},
+{
+"pair": 2317,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Danish acts making Timbaland-style Y2K R&B."
+}
+},
+{
+"pair": 679,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ireland had pop acts in this period but I cannot name Irish acts making this R&B."
+}
+},
+{
+"pair": 2059,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Dutch R&B acts such as Re-Play recorded in the glossy early-2000s R&B style, though I am not certain of the exact fit."
+}
+},
+{
+"pair": 1778,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Unsure whether Norwegian acts made this style of R&B."
+}
+},
+{
+"pair": 1108,
+"genre": "y2krnb",
+"genre_name": "Y2K R&B",
+"genre_home": "United States",
+"genre_years": [
+1998,
+2006
+],
+"sound": "Glossy, futuristic R&B on stuttering, syncopated beats (Timbaland, Neptunes, Darkchild).",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "peak",
+"from": 1999,
+"to": 2005
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "South African R&B existed in this period but I cannot say any act made this Timbaland-style sound."
+}
+},
+{
+"pair": 1688,
+"genre": "yeye",
+"genre_name": "Yé-yé",
+"genre_home": "France",
+"genre_years": [
+1962,
+1968
+],
+"sound": "French and European teen pop of the 1960s: simple, bright beat songs sung by young idols.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1962,
+"to": 1968
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Salvatore Adamo and other Belgian pop singers of the 1960s sang in the era's style, though I am less sure they are ye-ye as such."
+}
+},
+{
+"pair": 2961,
+"genre": "yeye",
+"genre_name": "Yé-yé",
+"genre_home": "France",
+"genre_years": [
+1962,
+1968
+],
+"sound": "French and European teen pop of the 1960s: simple, bright beat songs sung by young idols.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1962,
+"to": 1968
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swiss beat bands existed in the 1960s, but I cannot name Swiss acts who made yé-yé teen pop."
+}
+},
+{
+"pair": 1123,
+"genre": "yeye",
+"genre_name": "Yé-yé",
+"genre_home": "France",
+"genre_years": [
+1962,
+1968
+],
+"sound": "French and European teen pop of the 1960s: simple, bright beat songs sung by young idols.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1962,
+"to": 1968
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Japanese teen pop of the 1960s drew on French and Western idols, but I cannot say acts were yé-yé."
+}
+},
+{
+"pair": 1954,
+"genre": "yeye",
+"genre_name": "Yé-yé",
+"genre_home": "France",
+"genre_years": [
+1962,
+1968
+],
+"sound": "French and European teen pop of the 1960s: simple, bright beat songs sung by young idols.",
+"place": "LU",
+"place_name": "Luxembourg",
+"record": {
+"kind": "peak",
+"from": 1962,
+"to": 1968
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Luxembourg was a hub for yé-yé through Radio Luxembourg, but I do not know of resident acts who recorded it."
+}
+},
+{
+"pair": 22,
+"genre": "yeye",
+"genre_name": "Yé-yé",
+"genre_home": "France",
+"genre_years": [
+1962,
+1968
+],
+"sound": "French and European teen pop of the 1960s: simple, bright beat songs sung by young idols.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1962,
+"to": 1968
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Dutch teen idols of the 1960s such as Willeke Alberti recorded European beat-pop songs of this kind."
+}
+},
+{
+"pair": 3247,
+"genre": "yugopop",
+"genre_name": "Yugoslav zabavna muzika (festival pop)",
+"genre_home": "Croatia",
+"genre_years": [
+1950,
+1991
+],
+"sound": "Yugoslavia's light-entertainment pop: Italian- and French-style festival songs from Opatija, Zagreb and Split, later disco and Eurovision pop.",
+"place": "ME",
+"place_name": "Montenegro",
+"record": {
+"kind": "peak",
+"from": 1958,
+"to": 1989
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Montenegrin singers took part in Yugoslav festival pop, for instance at the Budva festival, though I cannot name them."
+}
+},
+{
+"pair": 160,
+"genre": "yugoslavnewwave",
+"genre_name": "Yugoslav new wave (novi val)",
+"genre_home": "Croatia",
+"genre_years": [
+1978,
+null
+],
+"sound": null,
+"place": "ME",
+"place_name": "Montenegro",
+"record": {
+"kind": "peak",
+"from": 1980,
+"to": 1984
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Montenegrin bands of the early 1980s to say whether any played novi val."
+}
+},
+{
+"pair": 1129,
+"genre": "zamrock",
+"genre_name": "Zamrock",
+"genre_home": "Zambia",
+"genre_years": [
+1972,
+null
+],
+"sound": null,
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 2012,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of US-based acts playing Zamrock, only reissues and revival interest."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name US acts playing Zamrock itself, though reissues drew attention there."
+}
+},
+{
+"pair": 2632,
+"genre": "ziglibithy",
+"genre_name": "Ziglibithy",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+1975,
+null
+],
+"sound": null,
+"place": "BJ",
+"place_name": "Benin",
+"record": {
+"kind": "peak",
+"from": 1977,
+"to": 1983
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know whether Beninese acts played this Ivorian style."
+}
+},
+{
+"pair": 2976,
+"genre": "zoblazo",
+"genre_name": "Zoblazo",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+1990,
+null
+],
+"sound": null,
+"place": "BF",
+"place_name": "Burkina Faso",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ivorian zoblazo had an audience among Burkinabè in Côte d'Ivoire and Burkina Faso, but I cannot name Burkinabè acts who made it."
+}
+},
+{
+"pair": 586,
+"genre": "zoblazo",
+"genre_name": "Zoblazo",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+1990,
+null
+],
+"sound": null,
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ivorian communities live in France, but I cannot name acts who made zoblazo there."
+}
+},
+{
+"pair": 713,
+"genre": "zouglou",
+"genre_name": "Zouglou",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+1990,
+null
+],
+"sound": "Ivorian student music: witty, slangy commentary on hard times chanted over hand percussion and, later, bright guitars and synths.",
+"place": "BF",
+"place_name": "Burkina Faso",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 2008
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Burkina Faso has a large Ivorian community and Ivorian music reached it, but I cannot name Burkinabe zouglou acts."
+}
+},
+{
+"pair": 194,
+"genre": "zouglou",
+"genre_name": "Zouglou",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+1990,
+null
+],
+"sound": "Ivorian student music: witty, slangy commentary on hard times chanted over hand percussion and, later, bright guitars and synths.",
+"place": "BJ",
+"place_name": "Benin",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 2008
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know enough about Beninese music to say whether local acts made zouglou."
+}
+},
+{
+"pair": 2191,
+"genre": "zouglou",
+"genre_name": "Zouglou",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+1990,
+null
+],
+"sound": "Ivorian student music: witty, slangy commentary on hard times chanted over hand percussion and, later, bright guitars and synths.",
+"place": "ML",
+"place_name": "Mali",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 2008
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Malian acts who played zouglou."
+}
+},
+{
+"pair": 496,
+"genre": "zouglou",
+"genre_name": "Zouglou",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+1990,
+null
+],
+"sound": "Ivorian student music: witty, slangy commentary on hard times chanted over hand percussion and, later, bright guitars and synths.",
+"place": "TG",
+"place_name": "Togo",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 2008
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Zouglou was heard in Togo but I do not know of Togolese acts playing it."
+}
+},
+{
+"pair": 706,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "AO",
+"place_name": "Angola",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Angolan kizomba and zouk-love acts drew on zouk but they play a slower style, so I cannot say a local scene made the fast carnival zouk."
+}
+},
+{
+"pair": 1829,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "BJ",
+"place_name": "Benin",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Beninese zouk acts."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Zouk was popular in West Africa, but I do not know enough about Beninese acts to say they recorded it."
+}
+},
+{
+"pair": 1755,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "CD",
+"place_name": "DR Congo",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Congolese rumba and soukous dominate; unsure of local acts that made zouk itself."
+}
+},
+{
+"pair": 3050,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "CI",
+"place_name": "Côte d'Ivoire",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Ivorian singers recorded zouk-influenced songs, though I cannot name acts with confidence."
+}
+},
+{
+"pair": 2385,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "CM",
+"place_name": "Cameroon",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cameroonian pop has Antillean influences, but I cannot name zouk acts."
+}
+},
+{
+"pair": 2998,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "DM",
+"place_name": "Dominica",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dominica's Creole-speaking bands were near the French Antilles, but I cannot say any made zouk as distinct from cadence-lypso."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Zouk was popular in Dominica, but I cannot name local acts recording it."
+}
+},
+{
+"pair": 1773,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "GA",
+"place_name": "Gabon",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "No knowledge of Gabonese acts making zouk."
+}
+},
+{
+"pair": 3101,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "GF",
+"place_name": "French Guiana",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of French Guianese zouk acts."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Zouk was popular in French Guiana through Kassav' and Antillean acts, but I cannot name Guianese zouk acts with confidence."
+}
+},
+{
+"pair": 2860,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "HT",
+"place_name": "Haiti",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Haitian kompa is a separate style and I do not know whether Haitian acts recorded zouk as such."
+}
+},
+{
+"pair": 2427,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "LC",
+"place_name": "Saint Lucia",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Saint Lucian bands played Antillean-style dance music but I cannot name zouk acts with confidence."
+}
+},
+{
+"pair": 1021,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "SN",
+"place_name": "Senegal",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Zouk was heard in Senegal but I cannot name Senegalese acts recording it."
+}
+},
+{
+"pair": 2510,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "TG",
+"place_name": "Togo",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Zouk was widely heard in West Africa, but I cannot name Togolese acts playing it."
+}
+}
+]
+}

@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "khaleeji",
+  "place": "SA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Saudi singers such as Mohammed Abdu, Talal Maddah and Abdulmajeed Abdullah recorded Gulf song."
+ },
+ {
+  "genre": "filmscore",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand composers such as Douglas Lilburn wrote scores for local films in this period."
+ },
+ {
+  "genre": "chutney",
+  "place": "SR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Indo-Surinamese singers record chutney in Surinamese Hindustani, a major local scene."
+ },
+ {
+  "genre": "britbeat",
+  "place": "ID",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Indonesian groups like Koes Bersaudara played beat style but were not called British beat."
+ },
+ {
+  "genre": "edm",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish acts in big-room EDM with confidence."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "ZW",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Congolese bands toured and settled there, but I know of no Zimbabwean acts recording it as such."
+ },
+ {
+  "genre": "napoletana",
+  "place": "ES",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Neapolitan song was heard in Spain through tours and records, but Spanish acts did not make it as a genre."
+ },
+ {
+  "genre": "modjazz",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch musicians such as Pim Jacobs, Rob Madna and Piet Noordijk recorded cool and hard bop."
+ },
+ {
+  "genre": "klezmer",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German revival bands such as Aufwind, Kolot and Khupe record klezmer."
+ },
+ {
+  "genre": "countrypop",
+  "place": "DE",
+  "made": "no",
+  "confidence": "low",
+  "reason": "German country acts like Truck Stop played country, not Nashville pop crossover."
+ },
+ {
+  "genre": "soca",
+  "place": "VC",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Vincentian soca acts such as Kevin Lyttle, who charted with Turn Me On, and Problem Child."
+ },
+ {
+  "genre": "poprap",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Turkish rappers such as Ceza and Norm Ender made hook-driven radio rap."
+ },
+ {
+  "genre": "poprap",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Singapore had local rap acts but I cannot name any in this pop-rap style."
+ },
+ {
+  "genre": "britpop",
+  "place": "ES",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Britpop is named after a nation and I know of no Spanish acts called Britpop."
+ },
+ {
+  "genre": "mbube",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zulu groups toured and lived in the US, but I cannot name American acts in the style."
+ },
+ {
+  "genre": "metal",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American acts such as Metallica, Van Halen and Mötley Crüe recorded heavy metal."
+ },
+ {
+  "genre": "arabpop",
+  "place": "MA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Moroccan singers such as Samira Said and Latifa Raafat made Arabic pop."
+ },
+ {
+  "genre": "eurodance",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Austrian Eurodance acts with confidence."
+ },
+ {
+  "genre": "gregorian",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bohemian monasteries and cathedrals such as Prague sang the chant with local clergy."
+ },
+ {
+  "genre": "amapiano",
+  "place": "MZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Mozambican DJs and producers make amapiano, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "folkrev",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Korean acts such as Han Dae-soo, Kim Min-ki and Yang Hee-eun recorded folk and singer-songwriter music."
+ },
+ {
+  "genre": "iberianpop",
+  "place": "DO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spanish settlers and local musicians in Santo Domingo sang romances and coplas, though documentation is thin."
+ },
+ {
+  "genre": "soulpop",
+  "place": "AT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is named for Britain and I know of no Austrian acts called British soul-pop."
+ },
+ {
+  "genre": "filmi",
+  "place": "PK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Lahore studios and composers like Ghulam Haider made Hindi and Urdu film songs before and after 1947."
+ },
+ {
+  "genre": "cantopop",
+  "place": "VN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Cantopop was heard in Vietnam through imports and covers, but no Vietnamese acts recorded it as a genre."
+ },
+ {
+  "genre": "jazz",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian bands played early jazz in the 1920s and recorded it."
+ },
+ {
+  "genre": "britbeat",
+  "place": "RS",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Belgrade beat groups played the style but were not called British beat."
+ },
+ {
+  "genre": "futurebass",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German future bass acts with confidence."
+ },
+ {
+  "genre": "poprap",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Colombia has rap acts but I cannot name any in this pop-rap style."
+ },
+ {
+  "genre": "kpop",
+  "place": "TR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is named after a nation and I know of no Turkish acts called K-pop."
+ },
+ {
+  "genre": "electropop",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canadian acts such as Carly Rae Jepsen, Lights and Grimes made electropop."
+ },
+ {
+  "genre": "edmpop",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Korean pop acts such as Big Bang and 2NE1 released EDM-shaped pop songs."
+ },
+ {
+  "genre": "rnb",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Canadian jump-band R&B acts of that era with confidence."
+ },
+ {
+  "genre": "tamilfilm",
+  "place": "LK",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Sri Lankan Tamil musicians made film songs for Tamil-language films there, though the scale was small."
+ },
+ {
+  "genre": "britpop",
+  "place": "DK",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Britpop is named after a nation and I know of no Danish acts called Britpop."
+ },
+ {
+  "genre": "koreanballad",
+  "place": "CN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Korean ballad is named after a nation; Chinese singers covered it, but I know of no local acts called that."
+ },
+ {
+  "genre": "medpoly",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Tournai Cathedral and Low Countries singers composed and sang medieval polyphony such as the Tournai Mass."
+ },
+ {
+  "genre": "soulpop",
+  "place": "MX",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is named for Britain and I know of no Mexican acts called British soul-pop."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Argentine acts such as Duki, Cazzu and Paulo Londra made trap."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "GH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after a city; country was heard in Ghana, but I know of no local acts called Nashville sound."
+ },
+ {
+  "genre": "poprap",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Czech rappers made hook-driven radio rap in the 2000s, but I cannot name acts precisely."
+ },
+ {
+  "genre": "bard",
+  "place": "LT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Lithuanian bard Vytautas Kernagis and others performed their own verse with guitar in the Soviet period."
+ },
+ {
+  "genre": "teenpop",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finland had teen pop acts but I cannot name any I am sure of."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indonesian lo-fi producers likely exist but I cannot name any with confidence."
+ },
+ {
+  "genre": "crnb",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belgian new jack swing acts with confidence."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "GR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Greek synth-pop revival acts with confidence."
+ },
+ {
+  "genre": "conscious",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese acts such as Nujabes, Shing02 and Rhymester made lyric-first rap."
+ },
+ {
+  "genre": "nanguan",
+  "place": "TW",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Taiwan has long-established nanguan clubs, such as in Lukang, with local players and singers."
+ },
+ {
+  "genre": "ambient",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American artists such as Laraaji and Steve Roach released ambient music."
+ },
+ {
+  "genre": "shashmaqam",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bukharian Jewish musicians in New York, such as the Malakov family, perform shashmaqam."
+ }
+]

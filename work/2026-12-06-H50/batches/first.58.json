@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "filmi",
+  "place": "TJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say whether Tajik acts recorded Hindi-style film songs rather than only covering or hearing them."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "German acts such as Xavier Naidoo, Glashaus and Sabrina Setlur recorded R&B and soul over hip hop beats in the 1990s."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand acts such as Che Fu released hip hop soul and R&B records in the late 1990s."
+ },
+ {
+  "genre": "italodisco",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Mexican acts recording Italo disco itself, though Mexican synth pop was close."
+ },
+ {
+  "genre": "verbunkos",
+  "place": "SK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Upper Hungary, now Slovakia, had Romani bands playing verbunkos, such as the violinist Panna Cinka of the Gemer region."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "I am fairly sure Russian producers made lo-fi hip hop beats, but I cannot name one with confidence."
+ },
+ {
+  "genre": "bloghouse",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Bloody Beetroots, Bassano del Grappa's Sir Bob Cornelius Rifo, made distorted electro house in this period."
+ },
+ {
+  "genre": "yugopop",
+  "place": "MK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Macedonian singers and bands such as Zafir Had\u017eimanov took part in Yugoslav festival pop at events like Skopje Fest."
+ },
+ {
+  "genre": "samba",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brazilian musicians based in the United States, such as S\u00e9rgio Mendes in Los Angeles and Carmen Miranda in Hollywood, recorded samba."
+ },
+ {
+  "genre": "zouk",
+  "place": "HT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Haitian kompa is a separate style and I do not know whether Haitian acts recorded zouk as such."
+ },
+ {
+  "genre": "triphop",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian band Hooverphonic recorded trip hop and charted at home in the 1990s."
+ },
+ {
+  "genre": "electropop",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Korean acts such as f(x), 2NE1 and Brown Eyed Girls released synth-driven electropop in these years."
+ },
+ {
+  "genre": "ottoman",
+  "place": "GR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Greek musicians in Ottoman-ruled Thessaloniki, Ioannina and elsewhere in what is now Greece played the court and fasil repertoire."
+ },
+ {
+  "genre": "polka",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Danish composers such as Hans Christian Lumbye wrote and conducted polkas at Tivoli in Copenhagen."
+ },
+ {
+  "genre": "norteno",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Los Tigres del Norte, based in California, and Texas groups such as Intocable recorded norte\u00f1o."
+ },
+ {
+  "genre": "canzone",
+  "place": "SM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "San Marino has few recording acts and I cannot say any made Italian canzone in this sense."
+ },
+ {
+  "genre": "hokkienpop",
+  "place": "CN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hokkien-language songs exist in Fujian, but I cannot say whether they count as this Taiwanese genre."
+ },
+ {
+  "genre": "hymns",
+  "place": "IS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Icelandic Lutheran church produced Gu\u00f0brandur \u00deorl\u00e1ksson's 1589 hymnal and Hallgr\u00edmur P\u00e9tursson's Passion Hymns."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "CA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Canadian country acts were not known as Nashville sound artists, and the name carries the place."
+ },
+ {
+  "genre": "ruspostpunk",
+  "place": "UA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Ukrainian acts playing Russian-language post-punk revival under this name."
+ },
+ {
+  "genre": "dancehall",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Jamaican-American acts based in New York, such as Shaggy and Super Cat, recorded dancehall."
+ },
+ {
+  "genre": "popsa",
+  "place": "BY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belarusian pop acts singing in Russian, such as Alexander Solodukha and Natalia Podolskaya, worked in this estrada style."
+ },
+ {
+  "genre": "grunge",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Poland had alternative rock bands in the 1990s but I cannot name any that were clearly grunge."
+ },
+ {
+  "genre": "triphop",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Italian acts such as Almamegretta mixed dub and hip hop beats in the mid-1990s."
+ },
+ {
+  "genre": "classical",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Swiss composers such as Hans Georg N\u00e4geli and Xaver Schnyder von Wartensee worked in the Classical style, as did monastery musicians at Einsiedeln."
+ },
+ {
+  "genre": "hymns",
+  "place": "MG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Malagasy Protestant congregations, after the London Missionary Society arrived in 1818, wrote and sang hymns in Malagasy."
+ },
+ {
+  "genre": "waltz",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Juventino Rosas composed the waltz Sobre las olas in Mexico in the 1880s."
+ },
+ {
+  "genre": "doowop",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Toronto groups The Crew-Cuts and The Diamonds recorded doo-wop and charted."
+ },
+ {
+  "genre": "synthpop",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Hungarian acts such as Neoton Fam\u00edlia and Bonanza Banzai recorded synth-based pop and new wave in the 1980s."
+ },
+ {
+  "genre": "tropical",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Italian DJs and producers such as Gabry Ponte and Merk & Kremont released tropical-house tracks, though I am less sure of specifics."
+ },
+ {
+  "genre": "teenpop",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Argentine teen acts such as Erreway released polished pop in these years, though not necessarily Max Martin style."
+ },
+ {
+  "genre": "trance",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mauro Picotto and Gigi D'Agostino's circle made trance in Italy and charted."
+ },
+ {
+  "genre": "soul",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Finnish acts recording soul in the 1960s and 1970s."
+ },
+ {
+  "genre": "mariachi",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mariachi was heard in Spain through Mexican films, but I do not know of Spanish mariachi recordings."
+ },
+ {
+  "genre": "koreanballad",
+  "place": "JP",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Korea and Japanese acts were not known as playing Korean ballads."
+ },
+ {
+  "genre": "edmpop",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish acts clearly making festival-shaped EDM-pop in these years."
+ },
+ {
+  "genre": "metal",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch bands such as Vandenberg, Picture and Vengeance recorded heavy metal in the 1980s."
+ },
+ {
+  "genre": "wadrum",
+  "place": "ML",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mande and Bambara drum ensembles with jeli singers, along with Dogon and Songhai groups, are central to Mali's music."
+ },
+ {
+  "genre": "prog",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian bands Machiavel, Univers Zero and Cos recorded progressive rock in the 1970s."
+ },
+ {
+  "genre": "musichall",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "New Zealand theatres in Auckland and Wellington staged local variety and music hall acts, though I cannot name performers."
+ },
+ {
+  "genre": "laiko",
+  "place": "CY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Cypriot bouzouki clubs and singers performed la\u00efko, though I cannot name specific acts."
+ },
+ {
+  "genre": "hawaiian",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hawaiian guitar was fashionable in Canada in the 1920s and 1930s but I cannot name local recording players."
+ },
+ {
+  "genre": "italodance",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Austrian acts making Italo dance."
+ },
+ {
+  "genre": "mariachi",
+  "place": "GT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Guatemala has mariachi groups in clubs and at events but I do not know of recordings."
+ },
+ {
+  "genre": "trance",
+  "place": "UA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ukraine had a club trance scene but I cannot name acts with confidence."
+ },
+ {
+  "genre": "dembow",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "New York's Dominican community likely made dembow but I cannot name acts for the period."
+ },
+ {
+  "genre": "kpop",
+  "place": "PE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Korea and Peruvian groups were fans or cover dancers rather than called K-pop acts."
+ },
+ {
+  "genre": "malhun",
+  "place": "DZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Algerian melhun poetry in the tradition of Sidi Lakhdar Benkhlouf of Mostaganem was sung in Algeria."
+ },
+ {
+  "genre": "soul",
+  "place": "KE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Kenyan pop of the period was mostly benga and rumba and I do not know of clear soul acts."
+ },
+ {
+  "genre": "mariachi",
+  "place": "VE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mariachi groups play in Caracas but I do not know of Venezuelan recordings."
+ }
+]

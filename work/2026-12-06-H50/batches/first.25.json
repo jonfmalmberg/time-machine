@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "dancepop",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish acts such as Robyn, Army of Lovers and Alcazar made dance-pop and charted at home."
+ },
+ {
+  "genre": "neosoul",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Dutch neo-soul acts within 1995-2005, though the style's sound reached the Netherlands."
+ },
+ {
+  "genre": "zouk",
+  "place": "CV",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cape Verdean artists such as Suzana Lubrano and Grace Evora recorded zouk-based dance music (cabo zouk, zouk love)."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "NI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Nicaragua has a local reggaeton scene but I cannot name acts with confidence."
+ },
+ {
+  "genre": "arabpop",
+  "place": "JO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Jordanian singers such as Diana Karazon and Hani Mitwasi recorded Arabic pop in the al-jeel mould."
+ },
+ {
+  "genre": "guoyue",
+  "place": "HK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Hong Kong Chinese Orchestra and local Chinese-orchestra composers and ensembles made modern Chinese national music."
+ },
+ {
+  "genre": "cumbia",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Uruguayan cumbia acts such as Karibe con K recorded and charted at home."
+ },
+ {
+  "genre": "tilawa",
+  "place": "MA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Moroccan Qur'an reciters and muezzins have practised recitation and the adhan for centuries."
+ },
+ {
+  "genre": "italodisco",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Portuguese acts making Italo disco in the 1980s."
+ },
+ {
+  "genre": "iberianpop",
+  "place": "EC",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Spanish colonial and local musicians in Ecuador performed romances, coplas and guitar music in the colonial era."
+ },
+ {
+  "genre": "mariachi",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mariachi groups and ranchera singers existed in Chile but I cannot name acts I am sure of."
+ },
+ {
+  "genre": "freejazz",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish musicians such as Pierre Dorge and the Cadentia Nova Danica big band played free jazz in the late 1960s and 1970s."
+ },
+ {
+  "genre": "psych",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Argentine acts such as Almendra, Manal and Los Beatniks-era groups made psychedelic rock in the late 1960s."
+ },
+ {
+  "genre": "gregorian",
+  "place": "DO",
+  "made": "no",
+  "confidence": "high",
+  "reason": "The territory had no Christian church or chant tradition between 800 and 1200, before European contact."
+ },
+ {
+  "genre": "jpop",
+  "place": "CN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "J-pop is a nation-named label; Chinese acts were not called J-pop, though Japanese pop was heard there."
+ },
+ {
+  "genre": "son",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japanese bands played Cuban dance music, but I cannot confirm acts playing son itself in 1900-1960."
+ },
+ {
+  "genre": "electro",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "A West German electro and breakdance scene existed in the mid-1980s, though I cannot name acts firmly."
+ },
+ {
+  "genre": "softrock",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Italian band Pooh made polished mid-tempo soft rock for radio in the 1970s and 1980s."
+ },
+ {
+  "genre": "dancepop",
+  "place": "GR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Greek acts such as Sakis Rouvas, Despina Vandi and Elena Paparizou recorded charting dance-pop."
+ },
+ {
+  "genre": "balada",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean acts such as Los Angeles Negros, Los Galos and Fernando Ubiergo recorded romantic baladas."
+ },
+ {
+  "genre": "hiplife",
+  "place": "LR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Liberian hip hop (hipco) is its own style; Liberian acts did not make Ghanaian hiplife."
+ },
+ {
+  "genre": "postminimal",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American composers such as Philip Glass, John Adams and Steve Reich built music from simple repeated consonant patterns."
+ },
+ {
+  "genre": "kidandali",
+  "place": "KE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Kidandali is Ugandan band pop; Kenyan acts played their own benga and Congolese-style pop, not kidandali."
+ },
+ {
+  "genre": "kpop",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indonesian idol groups imitate K-pop style, but I cannot say any were called K-pop."
+ },
+ {
+  "genre": "boombap",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss rappers such as Black Tiger and Sens Unik made boom bap-style hip hop in the 1990s."
+ },
+ {
+  "genre": "brass",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "New Zealand brass bands such as the Wellington Garrison Band and Woolston Band played marches from the 1850s."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Puerto Rican artists such as DJ Playero's circle with Daddy Yankee made Spanish-language dancehall in the early 1990s."
+ },
+ {
+  "genre": "shangaanelectrotso",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of no British acts playing Shangaan electro and cannot rule it out."
+ },
+ {
+  "genre": "gregorian",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch monasteries and churches such as those at Utrecht and Egmond sang chant by local clergy and monks."
+ },
+ {
+  "genre": "disco",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Munich-based acts such as Boney M, Silver Convention and Donna Summer's producers made charting disco."
+ },
+ {
+  "genre": "amapiano",
+  "place": "ZM",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Zambian producers have made amapiano since about 2020 but I cannot name acts firmly."
+ },
+ {
+  "genre": "altpop",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Filipino acts playing minimal alt-pop in the style described."
+ },
+ {
+  "genre": "bachata",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican artists have recorded bachata but I cannot name acts I am sure of."
+ },
+ {
+  "genre": "staifi",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Algerian communities in France likely had Setif-style singers but I cannot name any."
+ },
+ {
+  "genre": "altpop",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Mexican acts playing minimal alt-pop."
+ },
+ {
+  "genre": "edmpop",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian acts such as Lost Frequencies and Dimitri Vegas and Like Mike made festival-shaped pop."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French acts such as Johnny Hallyday, Eddy Mitchell and Les Chaussettes Noires recorded rock and roll around 1960."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Irish SoundCloud rap acts with confidence."
+ },
+ {
+  "genre": "thrash",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Argentine bands such as Hermetica and Horcas played thrash and heavy metal."
+ },
+ {
+  "genre": "melodic",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish rappers used Auto-Tune but I cannot name acts in this specific 808s style."
+ },
+ {
+  "genre": "reggae",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "New Zealand acts such as Herbs and Katchafire recorded reggae and charted at home."
+ },
+ {
+  "genre": "kpop",
+  "place": "VN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Vietnamese groups copy the K-pop style but I cannot say any were called K-pop."
+ },
+ {
+  "genre": "grunge",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French rock bands existed in this period but I cannot name any who were grunge."
+ },
+ {
+  "genre": "emorap",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian rapper The Kid LAROI made emo-tinged sung rap that charted at home."
+ },
+ {
+  "genre": "magyarnota",
+  "place": "SK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Hungarian communities in southern Slovakia had Gypsy bands and singers performing nota in cafes and restaurants."
+ },
+ {
+  "genre": "boombap",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as London Posse, Gunshot and Hijack made boom bap-style hip hop."
+ },
+ {
+  "genre": "kpop",
+  "place": "CN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chinese idol groups exist but I cannot say any were called K-pop."
+ },
+ {
+  "genre": "chicagoblues",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Alexis Korner, Cyril Davies and the early Rolling Stones played Chicago blues."
+ },
+ {
+  "genre": "modjazz",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French jazz musicians such as Martial Solal and Barney Wilen recorded hard bop and modal jazz."
+ },
+ {
+  "genre": "rockesp",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Puerto Rican bands such as Fiel a la Vega recorded Spanish-language rock."
+ }
+]

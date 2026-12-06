@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "tilawa",
+  "place": "KW",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kuwaiti reciters such as Mishary Rashid Alafasy have recorded and led recitation there."
+ },
+ {
+  "genre": "bolero",
+  "place": "NI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Latin American bolero reached Nicaragua but I cannot name Nicaraguan acts who played the Cuban style."
+ },
+ {
+  "genre": "afrocubanjazz",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Puerto Rican jazz musicians such as Charlie Sepulveda and Humberto Ramirez have played jazz over Afro-Cuban rhythms."
+ },
+ {
+  "genre": "venezuelansalsa",
+  "place": "PE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Peruvian salsa acts played salsa, but the name carries Venezuela and I know of no Peruvian acts called Venezuelan salsa."
+ },
+ {
+  "genre": "byzantine",
+  "place": "BG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bulgarian Orthodox church singers and medieval chanters such as Ioan Kukuzel sang Byzantine chant in Bulgarian lands."
+ },
+ {
+  "genre": "zouk",
+  "place": "AO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Angolan kizomba and zouk-love acts drew on zouk but they play a slower style, so I cannot say a local scene made the fast carnival zouk."
+ },
+ {
+  "genre": "mambo",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mambo was a craze in 1950s Brazil but I cannot confidently name Brazilian acts who recorded it."
+ },
+ {
+  "genre": "soul",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Rocky Roberts, based in Italy, recorded soul and charted at home, alongside Italian groups playing soul covers."
+ },
+ {
+  "genre": "brostep",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British dubstep producers such as Rusko, Flux Pavilion and Doctor P made loud brostep-style drops."
+ },
+ {
+  "genre": "techno",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish producers such as Oscar Mulero made techno from the early 1990s."
+ },
+ {
+  "genre": "reggae",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Germany had reggae fans and clubs in this period but I cannot name German acts that recorded it before 1985."
+ },
+ {
+  "genre": "kpop",
+  "place": "AU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is heard and followed in Australia, but I know of no Australian-based acts called K-pop."
+ },
+ {
+  "genre": "zouglou",
+  "place": "BF",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Burkina Faso has a large Ivorian community and Ivorian music reached it, but I cannot name Burkinabe zouglou acts."
+ },
+ {
+  "genre": "cumbia",
+  "place": "PA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Panama has its own cumbia tradition with local conjuntos, though I cannot name the acts with confidence."
+ },
+ {
+  "genre": "deephouse",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South African deep house exists, but it is a later and distinct scene and I cannot say it counts as this genre in its years."
+ },
+ {
+  "genre": "altrnb",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Sevdaliza, based in the Netherlands, makes dark, hazy alternative R&B."
+ },
+ {
+  "genre": "disco",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Finnish pop acts recorded disco in the late 1970s, but I cannot name them with confidence."
+ },
+ {
+  "genre": "uzbekpop",
+  "place": "KZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Uzbek communities live in Kazakhstan but I cannot name Uzbek-pop acts based there."
+ },
+ {
+  "genre": "rkt",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chile has its own reggaeton and cumbia-pop scenes but I cannot say Chilean acts made RKT."
+ },
+ {
+  "genre": "tarab",
+  "place": "SY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Syrian singers such as Sabah Fakhri and the Aleppo singers made tarab song with Arab orchestras."
+ },
+ {
+  "genre": "gregorian",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German monasteries such as Reichenau and Fulda sang and copied Gregorian chant."
+ },
+ {
+  "genre": "arabesk",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Turkish communities in Austria had Turkish musicians, but I cannot name arabesk acts based there."
+ },
+ {
+  "genre": "salsa",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Orquesta de la Luz, Japan's salsa band, made salsa and sold well at home."
+ },
+ {
+  "genre": "musette",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Belgian accordionists played bal-musette dance music, though I cannot name the acts with confidence."
+ },
+ {
+  "genre": "nordicjazz",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Danish musicians such as trumpeter Palle Mikkelborg and guitarist Jakob Bro recorded spacious jazz for ECM."
+ },
+ {
+  "genre": "electro",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British acts such as Freeez, who charted at home, made electro-funk on drum machines and synthesizers."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "KE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Kenyan artists such as Otile Brown and Bien made afrobeats-style pop."
+ },
+ {
+  "genre": "mambo",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mambo was danced in Chile in the 1950s but I cannot name Chilean acts who recorded it."
+ },
+ {
+  "genre": "grunge",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish rock bands of the 1990s showed grunge influence but I cannot say any were grunge."
+ },
+ {
+  "genre": "mexbolero",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Trio Los Panchos formed in New York and Mexican-American trios sang trio romantico boleros there."
+ },
+ {
+  "genre": "soul",
+  "place": "SN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Senegalese bands of the era mixed Cuban music and early mbalax, and I cannot say any played soul."
+ },
+ {
+  "genre": "bachata",
+  "place": "EC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bachata is popular in Ecuador but I cannot name Ecuadorian bachata acts."
+ },
+ {
+  "genre": "byzantine",
+  "place": "GR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Greek church psaltes such as Petros Lampadarios and Iakovos Nafpliotis sang and taught Byzantine chant."
+ },
+ {
+  "genre": "pacreggae",
+  "place": "FJ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Fijian bands such as Rosiloa play reggae with Pacific themes."
+ },
+ {
+  "genre": "chanson",
+  "place": "DZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Enrico Macias, from Constantine, and Algiers cabaret singers such as Lili Boniche sang song in French before independence."
+ },
+ {
+  "genre": "tilawa",
+  "place": "SD",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Sudanese Qur'an reciters in Omdurman and across the country practise tilawa and the adhan."
+ },
+ {
+  "genre": "opera",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Vienna's court and state opera and composers such as Mozart and Johann Strauss II made opera there."
+ },
+ {
+  "genre": "britbeat",
+  "place": "CL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Chilean beat groups such as Los Mac's played local beat, but none were called British beat."
+ },
+ {
+  "genre": "brass",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Czech military bands and composers such as Julius Fucik wrote and played marches."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Big beat was heard in Canada but I cannot name Canadian acts who made it."
+ },
+ {
+  "genre": "deutschrap",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss rappers such as Bligg and Lo & Leduc rap in Swiss German and chart at home."
+ },
+ {
+  "genre": "eurodance",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Poland had dance-pop acts in the 1990s but I cannot confirm Polish Eurodance acts."
+ },
+ {
+  "genre": "postminimal",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Wim Mertens, based in Belgium, is a leading post-minimal composer."
+ },
+ {
+  "genre": "techno",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Zurich's club and Street Parade scene had local techno DJs and producers, though I cannot name them with confidence."
+ },
+ {
+  "genre": "sonjarocho",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mexican-American groups such as Quetzal and Las Cafeteras in Los Angeles play son jarocho."
+ },
+ {
+  "genre": "grunge",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Silverchair of Newcastle charted at home as a grunge band, and Australian acts such as Magic Dirt played it too."
+ },
+ {
+  "genre": "filmscore",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Colombian film was small in these years and I cannot name Colombian film composers of the period."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Big beat was heard in Swiss clubs but I cannot name Swiss acts who made it."
+ },
+ {
+  "genre": "nuevotango",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Piazzolla spent time in New York, but I cannot name US-based acts who played nuevo tango in its years."
+ },
+ {
+  "genre": "opera",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Purcell, Britten and the Royal Opera made opera in Britain."
+ }
+]

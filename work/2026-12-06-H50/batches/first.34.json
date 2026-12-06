@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "balkanfolk",
+  "place": "RO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Romanian village bands and lautari and the Bulgarian community in the Banat played Balkan modal dance and song, though no named act is relied on."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Deni Hines and other Australian R&B singers released 90s R&B in this style."
+ },
+ {
+  "genre": "nuevatrova",
+  "place": "PE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Peruvian singer-songwriters worked in the wider nueva cancion movement, not as a Cuban-style nueva trova scene."
+ },
+ {
+  "genre": "folkrev",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand folk singers such as Rod Derrett and Phil Garland recorded in the revival style."
+ },
+ {
+  "genre": "soul",
+  "place": "TT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Trinidad had dance bands covering soul, but I cannot name local acts that recorded it."
+ },
+ {
+  "genre": "ukrainianpop",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ukrainian communities live in Poland, but I cannot name local acts working in Ukrainian-language pop."
+ },
+ {
+  "genre": "makossa",
+  "place": "CD",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Congolese acts played rumba and soukous; makossa was heard there through Cameroonian imports, not recorded by local acts."
+ },
+ {
+  "genre": "mbaqanga",
+  "place": "SZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swazi bands played township jive in the Mbaqanga style, but I cannot name them."
+ },
+ {
+  "genre": "technocumbia",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Paraguay had cumbia and tropical groups with synthesizers, but I cannot confirm named acts."
+ },
+ {
+  "genre": "neosoul",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Omar and Floetry, London-based acts, recorded neo-soul."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch-Antillean and Surinamese artists in the Netherlands have made Spanish-language urban music, but I cannot name reggaeton acts."
+ },
+ {
+  "genre": "dancehall",
+  "place": "VC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Vincentian artists likely deejayed over dancehall riddims, but I cannot name acts."
+ },
+ {
+  "genre": "zamacueca",
+  "place": "BO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bolivia has its own cueca; Los Kjarkas and Chuquisaca ensembles perform the cueca."
+ },
+ {
+  "genre": "kpop",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malaysian idol groups modelled on K-pop exist, but I cannot confirm any called K-pop by that name."
+ },
+ {
+  "genre": "coupe",
+  "place": "CM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cameroonian artists took up coupe-decale in the 2000s, but I cannot name acts."
+ },
+ {
+  "genre": "banda",
+  "place": "GT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican banda is popular in Guatemala, but I cannot name Guatemalan banda groups."
+ },
+ {
+  "genre": "dikirbarat",
+  "place": "SG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Singapore's Malay community has dikir barat groups that perform and compete."
+ },
+ {
+  "genre": "conscious",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Hilltop Hoods and Seth Sentry made lyric-first Australian rap."
+ },
+ {
+  "genre": "thrash",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Loudblast and Massacra were French thrash and death metal bands."
+ },
+ {
+  "genre": "hindustani",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ali Akbar Khan taught and recorded in California, and Zakir Hussain performed and taught in the Bay Area."
+ },
+ {
+  "genre": "byzantine",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Greek Orthodox and Italo-Albanian Byzantine-rite communities in southern Italy, with chanters at Grottaferrata, sang Byzantine chant."
+ },
+ {
+  "genre": "jungle",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "DJ Marky, XRS and Patife are Brazilian drum and bass acts."
+ },
+ {
+  "genre": "conscious",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Oxmo Puccino, MC Solaar and Medine made lyric-first French rap."
+ },
+ {
+  "genre": "estrada",
+  "place": "LT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Lithuanian VIA bands such as Aistes and Nerija, and singers like Vytautas Kernagis, performed under the Soviet estrada system."
+ },
+ {
+  "genre": "exotica",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Haruomi Hosono recorded exotica-styled albums, but those fall after the genre's years and I am unsure of local acts in them."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Johnny Devlin was New Zealand's first rock and roll star."
+ },
+ {
+  "genre": "tarab",
+  "place": "TN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Tunisian singers such as Ali Riahi and Hedi Jouini recorded Egyptian-style art song with Arab orchestras."
+ },
+ {
+  "genre": "rai",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Rai musicians in France include Faudel, Rachid Taha and Khaled, who settled there."
+ },
+ {
+  "genre": "verbunkos",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Viennese composers and Romani bands played verbunkos-style music, as did Burgenland's Hungarian-speaking musicians."
+ },
+ {
+  "genre": "kizomba",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Kaysha and other Lusophone African musicians in France produced kizomba."
+ },
+ {
+  "genre": "folkrev",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Finnish folk-revival singers such as Pekka Streng and Kaj Chydenius recorded acoustic songs."
+ },
+ {
+  "genre": "estrada",
+  "place": "KZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Kazakh VIA Dos-Mukasan and singer Roza Rymbayeva performed Soviet estrada."
+ },
+ {
+  "genre": "persian",
+  "place": "AF",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Herat and Kabul court musicians had Persian-language traditions, but I do not know that they played dastgah itself."
+ },
+ {
+  "genre": "baroque",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dublin composers such as Thomas Roseingrave and the cathedral choirs and musical societies there made baroque music."
+ },
+ {
+  "genre": "klezmer",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Budapest's Di Naye Kapelye plays klezmer."
+ },
+ {
+  "genre": "filmscore",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Maurice Blackburn, Eldon Rathburn and Louis Applebaum wrote scores for the National Film Board and other films."
+ },
+ {
+  "genre": "iberianpop",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Spanish colonists and local musicians in Cartagena and Bogota sang romances and coplas."
+ },
+ {
+  "genre": "yeye",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Salvatore Adamo and other Belgian pop singers of the 1960s sang in the era's style, though I am less sure they are ye-ye as such."
+ },
+ {
+  "genre": "softrock",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Alan Parsons Project, 10cc and Gerry Rafferty made polished adult rock."
+ },
+ {
+  "genre": "polynesian",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Hawaiian chanters and hula dancers, and Polynesian communities there, perform chant and dance."
+ },
+ {
+  "genre": "folkrev",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Hugues Aufray and Graeme Allwright worked in France, and Alan Stivell led the Breton folk revival."
+ },
+ {
+  "genre": "tropical",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss DJs may have made tropical house, but I cannot name any."
+ },
+ {
+  "genre": "disco",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Marcia Hines and John Paul Young recorded disco hits in Australia."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Czech pop acts may have used 80s synth sounds, but I cannot name any."
+ },
+ {
+  "genre": "modjazz",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Tubby Hayes, Stan Tracey and Joe Harriott led British hard bop and modal jazz."
+ },
+ {
+  "genre": "opera",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Marcos Portugal and Alfredo Keil composed operas, staged at Lisbon's Sao Carlos theatre."
+ },
+ {
+  "genre": "tropical",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Polish producers may have made tropical house, but I cannot confirm any acts."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgian acts may have worked in this style, but I cannot name any."
+ },
+ {
+  "genre": "brostep",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch dubstep and bass producers exist, but I cannot name any brostep acts."
+ },
+ {
+  "genre": "hymns",
+  "place": "WS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Samoan congregations sing Protestant hymns, introduced by the London Missionary Society and now locally led."
+ }
+]

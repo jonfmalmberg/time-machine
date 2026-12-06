@@ -1,0 +1,2605 @@
+{
+"items": [
+{
+"pair": 1343,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Australian songwriters such as Jack O'Hagan wrote American-style popular songs for crooners and dance bands, but the name belongs to New York."
+}
+},
+{
+"pair": 1017,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "second opinion differs or is low",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Canadian bandleaders and singers such as Guy Lombardo and Percy Faith performed Tin Pan Alley songs in the genre's years."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Canadian bandleaders Guy Lombardo and Percy Faith performed Tin Pan Alley songs, though they were often US-based."
+}
+},
+{
+"pair": 320,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Chilean dance bands recorded foxtrots and American-style songs, but I cannot say they made Tin Pan Alley songs as described."
+}
+},
+{
+"pair": 2509,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German popular song of the era was Schlager and cabaret, and I cannot say whether any local acts made Tin Pan Alley songs as such."
+}
+},
+{
+"pair": 2719,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Finnish popular song of the era drew on foreign songs, but I do not know that it was Tin Pan Alley in the same sense."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Finnish songwriters wrote iskelmä in parallel, but I cannot say they wrote songs in the Tin Pan Alley style as such."
+}
+},
+{
+"pair": 451,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "British songwriters and dance bands of Denmark Street wrote and recorded Tin Pan Alley-style songs, for example Noel Gay, Ray Noble and Lew Stone."
+}
+},
+{
+"pair": 3188,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Japanese ryuko-ka composers like Ryoichi Hattori wrote American-style dance-band songs sung by Dick Mine and others."
+},
+"second": {
+"made": "no",
+"confidence": "medium",
+"reason": "The name carries the New York place and trade; Japanese popular song of the period (ryūkōka, Japanese jazz songs) was its own style and no acts were called Tin Pan Alley."
+}
+},
+{
+"pair": 1570,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Dutch songwriters working in the Tin Pan Alley style."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dutch songwriters wrote popular songs in this era but I cannot say any made Tin Pan Alley style."
+}
+},
+{
+"pair": 3098,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Norwegian singers such as Jens Book-Jenssen recorded American-style popular songs in these years."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot say whether Norwegian songwriters wrote in this style."
+}
+},
+{
+"pair": 2020,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Filipino songwriters and Manila dance bands played American-style songs before 1955 but I cannot confirm specific acts."
+}
+},
+{
+"pair": 3176,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swedish dance-band songwriters wrote American-style songs, but I cannot say they made Tin Pan Alley itself."
+}
+},
+{
+"pair": 1528,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know whether South African songwriters worked in the Tin Pan Alley style in a way I can name."
+}
+},
+{
+"pair": 1491,
+"genre": "toimusic",
+"genre_name": "Toi music (Kazakh wedding pop)",
+"genre_home": "Kazakhstan",
+"genre_years": [
+2000,
+null
+],
+"sound": "Central Asian wedding and feast pop: sentimental Kazakh-language songs and dance numbers with synth backing and dombra colour, made for the toi banquet.",
+"place": "UZ",
+"place_name": "Uzbekistan",
+"record": {
+"kind": "peak",
+"from": 2008,
+"to": 2022
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Uzbek wedding pop is a separate Uzbek-language style, and I do not know of Kazakh-language toi acts in Uzbekistan."
+}
+},
+{
+"pair": 689,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Argentina had a strong electronic scene around 1997-2004 but I cannot name trance acts."
+}
+},
+{
+"pair": 2577,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Austria had a club scene, but I cannot name Austrian trance acts."
+}
+},
+{
+"pair": 1629,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Australian clubs and DJs produced trance in the late 1990s and 2000s, though I cannot name acts with certainty."
+},
+"second": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Australian trance producers such as Tydi and Sydney and Melbourne club DJs made and released trance in the 1990s and 2000s."
+}
+},
+{
+"pair": 155,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "I am sure Brazil had a local trance and psytrance club scene in the 1990s and early 2000s, but I cannot name acts with confidence."
+}
+},
+{
+"pair": 341,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Switzerland had a large club scene, but I cannot name Swiss trance acts."
+}
+},
+{
+"pair": 1260,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I believe Czech clubs had a trance scene but cannot name local acts."
+}
+},
+{
+"pair": 16,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Danish dance producers worked in trance in the late 1990s, but I cannot name acts confidently."
+}
+},
+{
+"pair": 2024,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Spain had a trance scene of local DJs and producers in Ibiza and the Valencia clubs, but I cannot name the acts with confidence."
+}
+},
+{
+"pair": 1430,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name French acts that made trance."
+}
+},
+{
+"pair": 1886,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "HU",
+"place_name": "Hungary",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Hungary had a club scene in these years, but I cannot name local trance acts."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Hungary had a club and festival scene, but I cannot name Hungarian trance acts of the 1990s-2000s."
+}
+},
+{
+"pair": 518,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Mexico has had a trance club scene with local DJs, though I cannot name acts with confidence."
+}
+},
+{
+"pair": 1895,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Norway had a dance scene, but I cannot name local trance acts."
+}
+},
+{
+"pair": 63,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Poland had a local trance club scene in the late 1990s, but I cannot name acts with confidence."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Poland had an active late-1990s and 2000s trance scene with local DJs and producers, but I cannot name acts with certainty."
+}
+},
+{
+"pair": 3106,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Sweden had a club scene but I cannot name trance acts with confidence."
+}
+},
+{
+"pair": 2895,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "UA",
+"place_name": "Ukraine",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ukraine had a club trance scene but I cannot name acts with confidence."
+}
+},
+{
+"pair": 190,
+"genre": "trapsoul",
+"genre_name": "Trap soul",
+"genre_home": "United States",
+"genre_years": [
+2015,
+null
+],
+"sound": "R&B singing over trap drums, with rap-like cadences in the melody.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2015,
+"to": 2022
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Australian R&B acts exist, but I do not know enough to say whether any made trap soul."
+}
+},
+{
+"pair": 751,
+"genre": "trapsoul",
+"genre_name": "Trap soul",
+"genre_home": "United States",
+"genre_years": [
+2015,
+null
+],
+"sound": "R&B singing over trap drums, with rap-like cadences in the melody.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2015,
+"to": 2022
+},
+"why_settled": "second opinion differs or is low",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "British R&B acts such as Jorja Smith and Mahalia sing over trap-leaning drums with rap-like cadences."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "British R&B acts exist, but I cannot confidently name any as trap soul."
+}
+},
+{
+"pair": 2633,
+"genre": "triphop",
+"genre_name": "Trip hop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1991,
+1999
+],
+"sound": "Slow, smoky Bristol music: hip hop breakbeats, dub bass, cinematic samples.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Australian acts confidently in trip hop."
+}
+},
+{
+"pair": 2131,
+"genre": "triphop",
+"genre_name": "Trip hop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1991,
+1999
+],
+"sound": "Slow, smoky Bristol music: hip hop breakbeats, dub bass, cinematic samples.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swiss electronic acts existed but I cannot name Swiss trip hop acts."
+}
+},
+{
+"pair": 3246,
+"genre": "triphop",
+"genre_name": "Trip hop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1991,
+1999
+],
+"sound": "Slow, smoky Bristol music: hip hop breakbeats, dub bass, cinematic samples.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German and Austrian downtempo acts existed in the 1990s, but I cannot name any German trip hop act with confidence."
+}
+},
+{
+"pair": 2874,
+"genre": "triphop",
+"genre_name": "Trip hop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1991,
+1999
+],
+"sound": "Slow, smoky Bristol music: hip hop breakbeats, dub bass, cinematic samples.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Italian acts such as Almamegretta mixed dub and hip hop beats in the mid-1990s."
+}
+},
+{
+"pair": 2280,
+"genre": "triphop",
+"genre_name": "Trip hop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1991,
+1999
+],
+"sound": "Slow, smoky Bristol music: hip hop breakbeats, dub bass, cinematic samples.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dutch acts may have made trip hop in the 1990s but I cannot name any I am sure of."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Dutch acts that made trip hop with confidence."
+}
+},
+{
+"pair": 3192,
+"genre": "triphop",
+"genre_name": "Trip hop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1991,
+1999
+],
+"sound": "Slow, smoky Bristol music: hip hop breakbeats, dub bass, cinematic samples.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Norwegian electronic acts of the 1990s touched trip-hop sounds, but I cannot name any who made it."
+}
+},
+{
+"pair": 1525,
+"genre": "triphop",
+"genre_name": "Trip hop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1991,
+1999
+],
+"sound": "Slow, smoky Bristol music: hip hop breakbeats, dub bass, cinematic samples.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Swedish acts that made Bristol-style trip hop with confidence."
+}
+},
+{
+"pair": 2270,
+"genre": "triphop",
+"genre_name": "Trip hop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1991,
+1999
+],
+"sound": "Slow, smoky Bristol music: hip hop breakbeats, dub bass, cinematic samples.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1999
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "American acts such as Thievery Corporation made downtempo with hip hop beats and dub bass in the 1990s, though few were strictly trip hop."
+}
+},
+{
+"pair": 812,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Canadian dance producers worked in house in the 2010s, but I cannot say who made tropical house."
+}
+},
+{
+"pair": 1692,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swiss DJs may have made tropical house, but I cannot name any."
+}
+},
+{
+"pair": 1797,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Czech tropical house producers likely existed but I cannot name any."
+}
+},
+{
+"pair": 1154,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Tropical house was widely heard in Denmark, but I cannot confidently name Danish acts who made it."
+}
+},
+{
+"pair": 2182,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Spanish-linked acts such as Alvaro Soler made tropical-flavoured pop, though not clearly tropical house."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Spanish-based singer Alvaro Soler had a tropical-house hit in 2015, but he is partly Berlin-based and I am unsure of a wider scene."
+}
+},
+{
+"pair": 2051,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Finnish acts who made tropical house in 2014-2017."
+}
+},
+{
+"pair": 111,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Irish producers likely made tropical house but I cannot name any with confidence."
+}
+},
+{
+"pair": 2880,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Italian DJs and producers such as Gabry Ponte and Merk & Kremont released tropical-house tracks, though I am less sure of specifics."
+}
+},
+{
+"pair": 3021,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name New Zealand acts that made tropical house."
+}
+},
+{
+"pair": 1697,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Polish producers may have made tropical house, but I cannot confirm any acts."
+}
+},
+{
+"pair": 919,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Sweden had many house producers in 2014-2017, but I cannot name ones making tropical house with confidence."
+}
+},
+{
+"pair": 1532,
+"genre": "tropical",
+"genre_name": "Tropical house",
+"genre_home": "Norway",
+"genre_years": [
+2014,
+2017
+],
+"sound": "Mid-tempo, sunny house with marimba, steel-drum and pan-flute plucks.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2017
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name American acts who clearly made tropical house in 2014-2017."
+}
+},
+{
+"pair": 1161,
+"genre": "tsugaru",
+"genre_name": "Tsugaru shamisen",
+"genre_home": "Japan",
+"genre_years": [
+1900,
+null
+],
+"sound": "Fast, percussive solo playing on the thick-necked shamisen, the plectrum slapping the skin as much as the strings.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 2003,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "American-based players such as Kevin Kmetz and Japanese-American taiko and shamisen groups perform Tsugaru shamisen, though I am unsure of three acts."
+}
+},
+{
+"pair": 815,
+"genre": "tumbados",
+"genre_name": "Corridos tumbados",
+"genre_home": "Mexico",
+"genre_years": [
+2018,
+null
+],
+"sound": "Corridos sung by young singers over sierreño guitars and tuba, with trap slang, mumbled delivery and swagger.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Colombian acts playing corridos tumbados as the sound describes it."
+}
+},
+{
+"pair": 818,
+"genre": "tumbados",
+"genre_name": "Corridos tumbados",
+"genre_home": "Mexico",
+"genre_years": [
+2018,
+null
+],
+"sound": "Corridos sung by young singers over sierreño guitars and tuba, with trap slang, mumbled delivery and swagger.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Spanish acts playing corridos tumbados as described."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The style is streamed in Spain, but I cannot name Spain-based acts making corridos tumbados."
+}
+},
+{
+"pair": 1068,
+"genre": "tumbados",
+"genre_name": "Corridos tumbados",
+"genre_home": "Mexico",
+"genre_years": [
+2018,
+null
+],
+"sound": "Corridos sung by young singers over sierreño guitars and tuba, with trap slang, mumbled delivery and swagger.",
+"place": "GT",
+"place_name": "Guatemala",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Guatemalan acts making corridos tumbados."
+}
+},
+{
+"pair": 876,
+"genre": "tumbados",
+"genre_name": "Corridos tumbados",
+"genre_home": "Mexico",
+"genre_years": [
+2018,
+null
+],
+"sound": "Corridos sung by young singers over sierreño guitars and tuba, with trap slang, mumbled delivery and swagger.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Honduran acts making corridos tumbados."
+}
+},
+{
+"pair": 1020,
+"genre": "tumbados",
+"genre_name": "Corridos tumbados",
+"genre_home": "Mexico",
+"genre_years": [
+2018,
+null
+],
+"sound": "Corridos sung by young singers over sierreño guitars and tuba, with trap slang, mumbled delivery and swagger.",
+"place": "NI",
+"place_name": "Nicaragua",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Nicaraguan acts making corridos tumbados."
+}
+},
+{
+"pair": 264,
+"genre": "tumbados",
+"genre_name": "Corridos tumbados",
+"genre_home": "Mexico",
+"genre_years": [
+2018,
+null
+],
+"sound": "Corridos sung by young singers over sierreño guitars and tuba, with trap slang, mumbled delivery and swagger.",
+"place": "SV",
+"place_name": "El Salvador",
+"record": {
+"kind": "peak",
+"from": 2020,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Salvadoran corridos tumbados acts, though the style spread to Central America."
+}
+},
+{
+"pair": 350,
+"genre": "turbofolk",
+"genre_name": "Turbo-folk and chalga",
+"genre_home": "Serbia",
+"genre_years": [
+1990,
+null
+],
+"sound": "Balkan folk melodies and ornamented singing over synthesizers and dance-pop beats, with glossy pop production.",
+"place": "ME",
+"place_name": "Montenegro",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Montenegrin-born singers such as Šako Polumenta recorded pop-folk music."
+}
+},
+{
+"pair": 3166,
+"genre": "turbofolk",
+"genre_name": "Turbo-folk and chalga",
+"genre_home": "Serbia",
+"genre_years": [
+1990,
+null
+],
+"sound": "Balkan folk melodies and ornamented singing over synthesizers and dance-pop beats, with glossy pop production.",
+"place": "SI",
+"place_name": "Slovenia",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2010
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Turbo-folk had Slovenian listeners, but I cannot say whether local acts made it."
+}
+},
+{
+"pair": 1315,
+"genre": "turkpop",
+"genre_name": "Turkish pop",
+"genre_home": "Turkey",
+"genre_years": [
+1970,
+null
+],
+"sound": "Western-style pop sung in Turkish, often with Turkish melodic turns and percussion.",
+"place": "BG",
+"place_name": "Bulgaria",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bulgaria's Turkish minority has singers, but I cannot say they made Turkish pop by that name."
+}
+},
+{
+"pair": 1959,
+"genre": "turkpop",
+"genre_name": "Turkish pop",
+"genre_home": "Turkey",
+"genre_years": [
+1970,
+null
+],
+"sound": "Western-style pop sung in Turkish, often with Turkish melodic turns and percussion.",
+"place": "CY",
+"place_name": "Cyprus",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Turkish Cypriot singers in the north of the island make pop in Turkish, though I cannot name specific acts with certainty."
+}
+},
+{
+"pair": 2159,
+"genre": "turkpop",
+"genre_name": "Turkish pop",
+"genre_home": "Turkey",
+"genre_years": [
+1970,
+null
+],
+"sound": "Western-style pop sung in Turkish, often with Turkish melodic turns and percussion.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 2026
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Turkish musicians in Germany recorded Turkish-language pop, much of it released on the Cologne label Türküola."
+}
+},
+{
+"pair": 2380,
+"genre": "turkpop",
+"genre_name": "Turkish pop",
+"genre_home": "Turkey",
+"genre_years": [
+1970,
+null
+],
+"sound": "Western-style pop sung in Turkish, often with Turkish melodic turns and percussion.",
+"place": "MK",
+"place_name": "North Macedonia",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "There is a Turkish minority in North Macedonia, but I cannot name local acts called Turkish pop."
+}
+},
+{
+"pair": 454,
+"genre": "twotone",
+"genre_name": "2 Tone ska revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1984
+],
+"sound": "British bands fusing Jamaican ska with punk energy and social commentary.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1981
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Belgium had some ska and new wave bands around 1980 but I cannot name any that played 2 Tone-style ska."
+}
+},
+{
+"pair": 954,
+"genre": "twotone",
+"genre_name": "2 Tone ska revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1984
+],
+"sound": "British bands fusing Jamaican ska with punk energy and social commentary.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1981
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German ska bands such as the Busters came from the later wave and I cannot confirm 2 Tone revival acts there in 1979-84."
+}
+},
+{
+"pair": 130,
+"genre": "twotone",
+"genre_name": "2 Tone ska revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1984
+],
+"sound": "British bands fusing Jamaican ska with punk energy and social commentary.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1981
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I recall a French ska scene in the 1980s but cannot name acts playing 2 Tone revival."
+}
+},
+{
+"pair": 3199,
+"genre": "twotone",
+"genre_name": "2 Tone ska revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1984
+],
+"sound": "British bands fusing Jamaican ska with punk energy and social commentary.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1981
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Irish bands who played 2 Tone-style ska in 1979-1984."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "The 2 Tone sound reached Ireland in 1979-81, but I cannot name Irish bands who played it by that name."
+}
+},
+{
+"pair": 2563,
+"genre": "twotone",
+"genre_name": "2 Tone ska revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1984
+],
+"sound": "British bands fusing Jamaican ska with punk energy and social commentary.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "later",
+"from": 1985,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Japanese ska bands such as Tokyo Ska Paradise Orchestra began only in 1985, after the genre's years."
+}
+},
+{
+"pair": 995,
+"genre": "twotone",
+"genre_name": "2 Tone ska revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1984
+],
+"sound": "British bands fusing Jamaican ska with punk energy and social commentary.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "later",
+"from": 1990,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Mexican ska bands of the 1980s-90s were later-wave and I cannot confirm any as 2 Tone revival."
+}
+},
+{
+"pair": 292,
+"genre": "twotone",
+"genre_name": "2 Tone ska revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1984
+],
+"sound": "British bands fusing Jamaican ska with punk energy and social commentary.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1981
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dutch ska revival bands may have existed but I cannot name any."
+}
+},
+{
+"pair": 1526,
+"genre": "ukdrill",
+"genre_name": "UK and Brooklyn drill",
+"genre_home": "United Kingdom",
+"genre_years": [
+2016,
+null
+],
+"sound": "Drill rebuilt in London with gliding 808 bass and skippy, syncopated drums; exported to Brooklyn.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2026
+},
+"why_settled": "second opinion differs or is low",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Toronto rappers such as Pressa and Smoke Dawg released drill-influenced rap."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Toronto has a drill scene with local rappers, though I cannot name acts with certainty."
+}
+},
+{
+"pair": 2713,
+"genre": "ukdrill",
+"genre_name": "UK and Brooklyn drill",
+"genre_home": "United Kingdom",
+"genre_years": [
+2016,
+null
+],
+"sound": "Drill rebuilt in London with gliding 808 bass and skippy, syncopated drums; exported to Brooklyn.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German rap has drill-influenced acts, but I cannot confirm any playing UK-style drill by that name."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "German drill scenes emerged in the late 2010s but I cannot name acts playing the UK style with confidence."
+}
+},
+{
+"pair": 2555,
+"genre": "ukdrill",
+"genre_name": "UK and Brooklyn drill",
+"genre_home": "United Kingdom",
+"genre_years": [
+2016,
+null
+],
+"sound": "Drill rebuilt in London with gliding 808 bass and skippy, syncopated drums; exported to Brooklyn.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "A Dutch drill scene exists from the late 2010s, but I cannot name its acts with confidence."
+}
+},
+{
+"pair": 1415,
+"genre": "ukdrill",
+"genre_name": "UK and Brooklyn drill",
+"genre_home": "United Kingdom",
+"genre_years": [
+2016,
+null
+],
+"sound": "Drill rebuilt in London with gliding 808 bass and skippy, syncopated drums; exported to Brooklyn.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Swedish drill-influenced rappers such as Einar worked in this style, though I am not certain of the fit."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "A Swedish drill scene exists in Stockholm and Gothenburg, but I cannot name acts with certainty."
+}
+},
+{
+"pair": 763,
+"genre": "ukhouse",
+"genre_name": "UK house revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+2012,
+2016
+],
+"sound": "House and garage grooves under pop and soul vocal hooks; sold at the time as \"deep house\".",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2016
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Dutch deep-house producers such as Oliver Heldens are close, but I am not sure they made this UK-style garage-pop sound."
+}
+},
+{
+"pair": 166,
+"genre": "ukrainianpop",
+"genre_name": "Ukrainian pop",
+"genre_home": "Ukraine",
+"genre_years": [
+1968,
+null
+],
+"sound": "Ukrainian-language pop, from Carpathian-tinged Soviet ensembles to post-1989 festival pop and Eurovision-era folk-electronic hits.",
+"place": "MD",
+"place_name": "Moldova",
+"record": {
+"kind": "peak",
+"from": 1989,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Moldova has a Ukrainian minority, but I do not know enough to say whether local acts made Ukrainian-language pop."
+},
+"second": {
+"made": "no",
+"confidence": "medium",
+"reason": "Moldova's pop was in Romanian or Russian, and I know of no Moldova-based acts recording Ukrainian-language pop under this name."
+}
+},
+{
+"pair": 1656,
+"genre": "ukrainianpop",
+"genre_name": "Ukrainian pop",
+"genre_home": "Ukraine",
+"genre_years": [
+1968,
+null
+],
+"sound": "Ukrainian-language pop, from Carpathian-tinged Soviet ensembles to post-1989 festival pop and Eurovision-era folk-electronic hits.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1989,
+"to": 2026
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ukrainian communities live in Poland, but I cannot name local acts working in Ukrainian-language pop."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Ukrainians live and work in Poland, especially since 2014 and 2022, but I cannot name local acts recording Ukrainian-language pop there."
+}
+},
+{
+"pair": 2078,
+"genre": "uzbekpop",
+"genre_name": "Uzbek pop (estrada)",
+"genre_home": "Uzbekistan",
+"genre_years": [
+1990,
+null
+],
+"sound": "Post-Soviet Uzbek-language pop: Soviet estrada stagecraft and synth production joined to Uzbek folk melody, doira rhythms and wedding dance songs.",
+"place": "KG",
+"place_name": "Kyrgyzstan",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Uzbek-speaking communities in southern Kyrgyzstan have singers, but I cannot name acts."
+}
+},
+{
+"pair": 718,
+"genre": "uzbekpop",
+"genre_name": "Uzbek pop (estrada)",
+"genre_home": "Uzbekistan",
+"genre_years": [
+1990,
+null
+],
+"sound": "Post-Soviet Uzbek-language pop: Soviet estrada stagecraft and synth production joined to Uzbek folk melody, doira rhythms and wedding dance songs.",
+"place": "KZ",
+"place_name": "Kazakhstan",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Uzbek communities live in Kazakhstan but I cannot name Uzbek-pop acts based there."
+}
+},
+{
+"pair": 395,
+"genre": "uzbekpop",
+"genre_name": "Uzbek pop (estrada)",
+"genre_home": "Uzbekistan",
+"genre_years": [
+1990,
+null
+],
+"sound": "Post-Soviet Uzbek-language pop: Soviet estrada stagecraft and synth production joined to Uzbek folk melody, doira rhythms and wedding dance songs.",
+"place": "TJ",
+"place_name": "Tajikistan",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Tajikistan has an Uzbek minority, but I cannot name Uzbek-language pop acts based there."
+}
+},
+{
+"pair": 3097,
+"genre": "vallenato",
+"genre_name": "Vallenato",
+"genre_home": "Colombia",
+"genre_years": [
+1910,
+null
+],
+"sound": "Accordion song from Colombia's Caribbean interior: diatonic accordion, caja drum and guacharaca scraper behind a storytelling singer.",
+"place": "EC",
+"place_name": "Ecuador",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot confirm Ecuadorian acts making vallenato."
+}
+},
+{
+"pair": 1383,
+"genre": "vallenato",
+"genre_name": "Vallenato",
+"genre_home": "Colombia",
+"genre_years": [
+1910,
+null
+],
+"sound": "Accordion song from Colombia's Caribbean interior: diatonic accordion, caja drum and guacharaca scraper behind a storytelling singer.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Colombian communities in Spain may play it but no acts can be named."
+}
+},
+{
+"pair": 1333,
+"genre": "vallenato",
+"genre_name": "Vallenato",
+"genre_home": "Colombia",
+"genre_years": [
+1910,
+null
+],
+"sound": "Accordion song from Colombia's Caribbean interior: diatonic accordion, caja drum and guacharaca scraper behind a storytelling singer.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Celso Piña of Monterrey played accordion in the vallenato manner, but I cannot name three acts."
+}
+},
+{
+"pair": 1577,
+"genre": "vallenato",
+"genre_name": "Vallenato",
+"genre_home": "Colombia",
+"genre_years": [
+1910,
+null
+],
+"sound": "Accordion song from Colombia's Caribbean interior: diatonic accordion, caja drum and guacharaca scraper behind a storytelling singer.",
+"place": "PE",
+"place_name": "Peru",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Peruvian vallenato acts."
+}
+},
+{
+"pair": 389,
+"genre": "vallenato",
+"genre_name": "Vallenato",
+"genre_home": "Colombia",
+"genre_years": [
+1910,
+null
+],
+"sound": "Accordion song from Colombia's Caribbean interior: diatonic accordion, caja drum and guacharaca scraper behind a storytelling singer.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Colombian migrants in the US surely played vallenato, but I cannot name US-based acts with confidence."
+}
+},
+{
+"pair": 122,
+"genre": "vallenato",
+"genre_name": "Vallenato",
+"genre_home": "Colombia",
+"genre_years": [
+1910,
+null
+],
+"sound": "Accordion song from Colombia's Caribbean interior: diatonic accordion, caja drum and guacharaca scraper behind a storytelling singer.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Venezuela's border regions had vallenato groups but I cannot name them."
+}
+},
+{
+"pair": 3024,
+"genre": "valscriollo",
+"genre_name": "Música criolla (Peruvian waltz)",
+"genre_home": "Peru",
+"genre_years": [
+1900,
+1980
+],
+"sound": "Lima's urban creole song, chiefly the Peruvian waltz: guitars and cajón in a quick 3/4, with sentimental, nostalgic lyrics.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 1940,
+"to": 1970
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I do not know of Bolivian acts that made the Peruvian waltz."
+}
+},
+{
+"pair": 3045,
+"genre": "vaporwave",
+"genre_name": "Vaporwave",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2015
+],
+"sound": "Slowed, looped samples of 80s and 90s muzak, smooth jazz and city pop, with irony and nostalgia. Its offshoot future funk speeds up city pop instead.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Australian vaporwave or future funk acts with confidence."
+}
+},
+{
+"pair": 1329,
+"genre": "vaporwave",
+"genre_name": "Vaporwave",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2015
+],
+"sound": "Slowed, looped samples of 80s and 90s muzak, smooth jazz and city pop, with irony and nostalgia. Its offshoot future funk speeds up city pop instead.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Brazil has an active vaporwave and future funk scene, though I cannot name its acts with confidence."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Brazil has a strong future funk scene but I cannot name Brazilian vaporwave acts in this period with confidence."
+}
+},
+{
+"pair": 3281,
+"genre": "vaporwave",
+"genre_name": "Vaporwave",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2015
+],
+"sound": "Slowed, looped samples of 80s and 90s muzak, smooth jazz and city pop, with irony and nostalgia. Its offshoot future funk speeds up city pop instead.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Canadian vaporwave producers likely existed, but I cannot name any I am confident of."
+}
+},
+{
+"pair": 2429,
+"genre": "vaporwave",
+"genre_name": "Vaporwave",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2015
+],
+"sound": "Slowed, looped samples of 80s and 90s muzak, smooth jazz and city pop, with irony and nostalgia. Its offshoot future funk speeds up city pop instead.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "British vaporwave producers likely existed but I cannot name them with confidence."
+}
+},
+{
+"pair": 1112,
+"genre": "varietefrancaise",
+"genre_name": "Variété française",
+"genre_home": "France",
+"genre_years": [
+1968,
+null
+],
+"sound": "Mainstream French-language pop: chanson's care for words set to radio-friendly international pop production.",
+"place": "LU",
+"place_name": "Luxembourg",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 2000
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Luxembourg was a hub for French-language radio but I cannot name local acts making variété."
+}
+},
+{
+"pair": 1975,
+"genre": "venezuelansalsa",
+"genre_name": "Venezuelan salsa",
+"genre_home": "Venezuela",
+"genre_years": [
+1972,
+null
+],
+"sound": null,
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1985
+},
+"why_settled": "name rule applied unevenly across this genre",
+"first": {
+"made": "yes",
+"confidence": "medium",
+"reason": "Judged as salsa: Colombian acts such as Fruko y sus Tesos and Grupo Niche recorded salsa from the 1970s."
+}
+},
+{
+"pair": 2506,
+"genre": "villera",
+"genre_name": "Cumbia villera",
+"genre_home": "Argentina",
+"genre_years": [
+2000,
+null
+],
+"sound": "Buenos Aires shantytown cumbia: cheap keyboards, electronic drums and a slow cumbia beat, with blunt lyrics about street life, drugs and sex.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2006
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Bolivian cumbia scenes existed but I cannot say whether any played villera as described."
+},
+"second": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Cumbia villera was heard in Bolivia, but I do not know of local acts."
+}
+},
+{
+"pair": 2452,
+"genre": "villera",
+"genre_name": "Cumbia villera",
+"genre_home": "Argentina",
+"genre_years": [
+2000,
+null
+],
+"sound": "Buenos Aires shantytown cumbia: cheap keyboards, electronic drums and a slow cumbia beat, with blunt lyrics about street life, drugs and sex.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2006
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Chile had its own cumbia scene but I cannot confirm local acts playing the Buenos Aires villera style."
+}
+},
+{
+"pair": 2432,
+"genre": "villera",
+"genre_name": "Cumbia villera",
+"genre_home": "Argentina",
+"genre_years": [
+2000,
+null
+],
+"sound": "Buenos Aires shantytown cumbia: cheap keyboards, electronic drums and a slow cumbia beat, with blunt lyrics about street life, drugs and sex.",
+"place": "PY",
+"place_name": "Paraguay",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2006
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Paraguay has a strong cumbia scene but I cannot say local acts played the villera style."
+}
+},
+{
+"pair": 2415,
+"genre": "visualkei",
+"genre_name": "Visual kei",
+"genre_home": "Japan",
+"genre_years": [
+1982,
+null
+],
+"sound": "Japanese rock defined by its look as much as its sound: speed metal, goth and glam played by bands in elaborate hair, make-up and costume, swinging between thrash and piano ballad.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "later",
+"from": 2006,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "A Brazilian visual kei fan scene with local bands exists but I cannot name acts with confidence."
+},
+"second": {
+"made": "yes",
+"confidence": "low",
+"reason": "Brazil, with its large Japanese-descended community, has had local visual kei bands, but I cannot name them."
+}
+},
+{
+"pair": 1567,
+"genre": "visualkei",
+"genre_name": "Visual kei",
+"genre_home": "Japan",
+"genre_years": [
+1982,
+null
+],
+"sound": "Japanese rock defined by its look as much as its sound: speed metal, goth and glam played by bands in elaborate hair, make-up and costume, swinging between thrash and piano ballad.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "later",
+"from": 2006,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Finnish acts that played visual kei as such."
+}
+},
+{
+"pair": 358,
+"genre": "visualkei",
+"genre_name": "Visual kei",
+"genre_home": "Japan",
+"genre_years": [
+1982,
+null
+],
+"sound": "Japanese rock defined by its look as much as its sound: speed metal, goth and glam played by bands in elaborate hair, make-up and costume, swinging between thrash and piano ballad.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "later",
+"from": 2005,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "French fans of visual kei exist, but I cannot confidently name French bands who played it as described."
+}
+},
+{
+"pair": 888,
+"genre": "visualkei",
+"genre_name": "Visual kei",
+"genre_home": "Japan",
+"genre_years": [
+1982,
+null
+],
+"sound": "Japanese rock defined by its look as much as its sound: speed metal, goth and glam played by bands in elaborate hair, make-up and costume, swinging between thrash and piano ballad.",
+"place": "KR",
+"place_name": "South Korea",
+"record": {
+"kind": "later",
+"from": 1998,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "I cannot name Korean bands that played visual kei as Japan defines it."
+}
+},
+{
+"pair": 2370,
+"genre": "visualkei",
+"genre_name": "Visual kei",
+"genre_home": "Japan",
+"genre_years": [
+1982,
+null
+],
+"sound": "Japanese rock defined by its look as much as its sound: speed metal, goth and glam played by bands in elaborate hair, make-up and costume, swinging between thrash and piano ballad.",
+"place": "TW",
+"place_name": "Taiwan",
+"record": {
+"kind": "later",
+"from": 1998,
+"to": null
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Taiwan may have visual kei-influenced bands, but I cannot name any."
+}
+},
+{
+"pair": 1424,
+"genre": "wadrum",
+"genre_name": "West African drum and dance",
+"genre_home": "Nigeria",
+"genre_years": [
+1000,
+null
+],
+"sound": "Ensemble drumming for dance and ceremony from West Africa: several drums and bells locked in interlocking cycles, with call-and-response singing.",
+"place": "DO",
+"place_name": "Dominican Republic",
+"record": {
+"kind": "peak",
+"from": 1600,
+"to": 1900
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Afro-Dominican drumming exists but is largely Central African in root and not clearly this West African genre."
+}
+},
+{
+"pair": 2471,
+"genre": "waltz",
+"genre_name": "Waltz",
+"genre_home": "Austria",
+"genre_years": [
+1790,
+1900
+],
+"sound": "Ballroom dance in triple time for orchestra: lilting melodies over an oom-pah-pah accompaniment, strung together in chains of several tunes.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1830,
+"to": 1900
+},
+"why_settled": "low",
+"first": {
+"made": "yes",
+"confidence": "low",
+"reason": "Belgian ballroom and theatre orchestras certainly played waltzes in the 19th century, but I cannot name composers."
+}
+},
+{
+"pair": 964,
+"genre": "waltz",
+"genre_name": "Waltz",
+"genre_home": "Austria",
+"genre_years": [
+1790,
+1900
+],
+"sound": "Ballroom dance in triple time for orchestra: lilting melodies over an oom-pah-pah accompaniment, strung together in chains of several tunes.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1830,
+"to": 1900
+},
+"why_settled": "low",
+"first": {
+"made": "unsure",
+"confidence": "low",
+"reason": "Swiss orchestras played waltzes but I cannot name Swiss composers known for them in 1790-1900."
+}
+}
+]
+}

@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "funk",
+  "place": "GH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ghanaian acts such as Gyedu-Blay Ambolley and Ebo Taylor's circle recorded funk-based highlife in the 1970s."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Susanne Sundfør's 2015 album Ten Love Songs is 1980s-style synth-pop made in Norway."
+ },
+ {
+  "genre": "son",
+  "place": "CG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cuban son was heard in Brazzaville, but I cannot separate local son from the neighbouring Congolese rumba."
+ },
+ {
+  "genre": "disco",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Argentina had a late-1970s local disco scene, though I cannot name acts with confidence."
+ },
+ {
+  "genre": "folkrev",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Dubliners, the Clancy Brothers, Planxty and Christy Moore made the Irish folk revival."
+ },
+ {
+  "genre": "classical",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French composers Gossec, Méhul and Grétry wrote Classical-period music."
+ },
+ {
+  "genre": "swing",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand dance bands such as Ossie Cheesman's orchestra played swing in the 1930s and 1940s."
+ },
+ {
+  "genre": "liedermacher",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss songwriters Mani Matter and Linard Bardill performed their own songs in German-language dialect."
+ },
+ {
+  "genre": "edm",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of New Zealand big-room acts of 2010 to 2016."
+ },
+ {
+  "genre": "edmpop",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch producers Afrojack, Tiësto and Martin Garrix made festival-shaped pop tracks in these years."
+ },
+ {
+  "genre": "rage",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "British rap acts adopting rage production exist but I cannot name any with confidence."
+ },
+ {
+  "genre": "ghiwane",
+  "place": "TN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The name belongs to the Moroccan movement, and I know of no Tunisian group called by it."
+ },
+ {
+  "genre": "trance",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Poland had a local trance club scene in the late 1990s, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "dabke",
+  "place": "IQ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Iraq has its own related line dances such as the Kurdish chobi, and I do not know of local Levantine dabke acts."
+ },
+ {
+  "genre": "shaabi",
+  "place": "LY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Egyptian shaabi was widely heard in Libya, but I do not know whether Libyan acts recorded it."
+ },
+ {
+  "genre": "kunqu",
+  "place": "MY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Chinese opera troupes in Penang and Kuala Lumpur, mainly Cantonese and Teochew, have performed there for over a century."
+ },
+ {
+  "genre": "bubblegum",
+  "place": "MW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Malawian acts playing township disco."
+ },
+ {
+  "genre": "teenpop",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Mexican teen pop groups such as Kabah made polished pop in these years, though not clearly in the Max Martin mould."
+ },
+ {
+  "genre": "arabesk",
+  "place": "CY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Arabesk was popular among Turkish Cypriots, but I cannot confirm local acts."
+ },
+ {
+  "genre": "romantic",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Berlioz, Gounod, Saint-Saëns and Bizet wrote Romantic music in France."
+ },
+ {
+  "genre": "mariachi",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mariachi groups may play in Honduras, but I do not know enough to say."
+ },
+ {
+  "genre": "dancehall",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Gentleman and Seeed recorded dancehall in Germany."
+ },
+ {
+  "genre": "baroque",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Lully, Charpentier, Couperin and Rameau composed French Baroque music."
+ },
+ {
+  "genre": "folkrev",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Fabrizio De André, Francesco Guccini and the Nuovo Canzoniere Italiano were Italian folk-revival and singer-songwriter acts."
+ },
+ {
+  "genre": "rebetiko",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Greek musicians in Smyrna and Constantinople played the cafe-aman songs that rebetiko grew from, before the 1922 exchange."
+ },
+ {
+  "genre": "impression",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cyril Scott, Frank Bridge and Delius wrote music in an impressionist style in Britain."
+ },
+ {
+  "genre": "technocumbia",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Peruvian acts such as Rossy War and Grupo 5 made technocumbia."
+ },
+ {
+  "genre": "reggae",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brazilian reggae grew in Maranhão and elsewhere in the 1970s and 1980s, with Gilberto Gil recording reggae in 1979 and 1980."
+ },
+ {
+  "genre": "chinarock",
+  "place": "HK",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Hong Kong rock such as Beyond sang in Cantonese and belongs to a separate scene from mainland Mandarin Chinese rock."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dua Lipa, Years & Years and Hurts made 1980s-style synth-pop in Britain."
+ },
+ {
+  "genre": "metal",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "V8, Rata Blanca and Hermética were Argentine heavy metal bands."
+ },
+ {
+  "genre": "kazakhhiphop",
+  "place": "RU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say whether Kazakh-language rappers worked based in Russia."
+ },
+ {
+  "genre": "britpop",
+  "place": "NL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Dutch guitar bands were influenced by Britpop but were not called Britpop acts."
+ },
+ {
+  "genre": "zapinandjoget",
+  "place": "SG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Singapore's Malay community made joget and zapin in the studio era of P. Ramlee and Zubir Said and in local dance troupes."
+ },
+ {
+  "genre": "neuedeutscheharte",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Polish bands playing Neue Deutsche Härte under that name."
+ },
+ {
+  "genre": "balada",
+  "place": "BO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Bolivia had local romantic balada singers in the 1970s and 1980s, but I cannot name them with confidence."
+ },
+ {
+  "genre": "bard",
+  "place": "AM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Armenian guitar-poets of the Soviet era to say."
+ },
+ {
+  "genre": "freejazz",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Masayuki Takayanagi, Yosuke Yamashita, Masahiko Togashi and Kaoru Abe played Japanese free jazz in the 1960s and 1970s."
+ },
+ {
+  "genre": "poprap",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swedish acts such as Petter and Adam Tensta made hook-based pop and club rap in the 2000s."
+ },
+ {
+  "genre": "sovmass",
+  "place": "AM",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Armenian Soviet composers such as Arno Babajanian wrote songs for the Soviet mass repertoire."
+ },
+ {
+  "genre": "koreanhiphop",
+  "place": "JP",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is named for Korea, and I know of no Japan-based acts called Korean hip hop."
+ },
+ {
+  "genre": "eurodance",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "France had Eurodance acts in the early 1990s, but I cannot name them with confidence."
+ },
+ {
+  "genre": "britbeat",
+  "place": "BR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Brazilian Jovem Guarda bands were inspired by British beat but were not called by that name."
+ },
+ {
+  "genre": "russromance",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Russian romances were performed in Poland by Russian emigrés, but I cannot confirm local acts."
+ },
+ {
+  "genre": "gfunk",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canadian west-coast-style rappers existed, but I cannot name any G-funk acts."
+ },
+ {
+  "genre": "minimal",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Simeon ten Holt's Canto Ostinato and Louis Andriessen's early pulse-driven works were Dutch minimal music."
+ },
+ {
+  "genre": "arabesk",
+  "place": "AZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Turkish arabesk was widely heard in Azerbaijan, but I do not know of local acts playing it."
+ },
+ {
+  "genre": "bubblegum",
+  "place": "NA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Namibian acts making township disco."
+ },
+ {
+  "genre": "ruspostpunk",
+  "place": "MX",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is defined as Russian-language revival, and Mexican post-punk bands do not play it."
+ },
+ {
+  "genre": "kirtan",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Sikh ragi jathas have sung gurbani at Canadian gurdwaras since the Khalsa Diwan Society's Vancouver gurdwara of 1908."
+ }
+]

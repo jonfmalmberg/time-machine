@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "reggaeton",
+  "place": "GR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Greek acts that made reggaeton as such."
+ },
+ {
+  "genre": "mexbolero",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bolero trios were loved in Japan, but I cannot name Japanese acts playing the Mexican trio style."
+ },
+ {
+  "genre": "disco",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "A Swiss disco scene is plausible but I cannot name acts with confidence."
+ },
+ {
+  "genre": "string",
+  "place": "LA",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Lao pop follows its own path and the Thai 'String' label is not used for Lao acts."
+ },
+ {
+  "genre": "electro",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish electro acts of the 1980s are plausible but I cannot name any with confidence."
+ },
+ {
+  "genre": "hawaiian",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Maori and New Zealand steel-guitar and Hawaiian-style groups recorded this music in the 1920s to 1940s."
+ },
+ {
+  "genre": "soul",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Norwegian 1960s soul bands are plausible but I cannot name them with confidence."
+ },
+ {
+  "genre": "italodisco",
+  "place": "BY",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Heard through imports and Soviet-era tapes, but no Belarusian acts made Italo disco."
+ },
+ {
+  "genre": "latinpop",
+  "place": "EC",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ecuadorian pop singers such as Juan Fernando Velasco and Paulina Tamayo recorded Spanish-language pop for radio."
+ },
+ {
+  "genre": "hindustani",
+  "place": "NP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Nepali court and Kathmandu musicians trained in and performed Hindustani raga music for centuries."
+ },
+ {
+  "genre": "ambient",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian artist Dirk Serries (as Vidna Obmana) made ambient albums from the 1980s."
+ },
+ {
+  "genre": "opera",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American companies such as the Metropolitan Opera staged and American composers wrote operas, for example Gershwin's Porgy and Bess."
+ },
+ {
+  "genre": "pasodoble",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bandas in south-western France and Nimes bullring bands play and compose pasodobles, and French accordion bands recorded them."
+ },
+ {
+  "genre": "bebop",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Norwegian jazz players took up bop in the 1950s but I cannot name three acts with confidence."
+ },
+ {
+  "genre": "visualkei",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "A Brazilian visual kei fan scene with local bands exists but I cannot name acts with confidence."
+ },
+ {
+  "genre": "popcorn",
+  "place": "TR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "A Romanian dance-pop label; Turkish pop of the time was not called popcorn and I know of no local acts."
+ },
+ {
+  "genre": "cloudrap",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German rappers touched cloud rap but I cannot name acts with confidence."
+ },
+ {
+  "genre": "romantic",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Tchaikovsky, Rachmaninoff and Glinka wrote Romantic music in Russia."
+ },
+ {
+  "genre": "filmi",
+  "place": "EG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Hindi films were popular in Egypt but Egyptian acts did not make Hindi film songs."
+ },
+ {
+  "genre": "prog",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss prog bands such as Island, Toad and Circus recorded in the 1970s."
+ },
+ {
+  "genre": "arabpop",
+  "place": "QA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Qatari singers such as Fahad Al Kubaisi recorded Gulf pop of this type, though I am less sure of the production style."
+ },
+ {
+  "genre": "freejazz",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Misha Mengelberg, Han Bennink and the Instant Composers Pool played free jazz in the Netherlands."
+ },
+ {
+  "genre": "popindo",
+  "place": "SG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "A genre named after a nation; Singapore's acts made Mandarin and Malay pop rather than Indonesian pop."
+ },
+ {
+  "genre": "emorap",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finnish rappers may have made emo rap but I cannot name acts with confidence."
+ },
+ {
+  "genre": "synthpop",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Virus, Soda Stereo and Los Twist made new wave and synth-pop in Argentina."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian acts such as Bony King of Nowhere made hushed indie folk."
+ },
+ {
+  "genre": "zouk",
+  "place": "LC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Saint Lucian bands played Antillean-style dance music but I cannot name zouk acts with confidence."
+ },
+ {
+  "genre": "celticfolk",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Cape Breton fiddlers and Newfoundland balladeers carried these songs and tunes, and acts like the Rankin Family recorded them."
+ },
+ {
+  "genre": "vaporwave",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "British vaporwave producers likely existed but I cannot name them with confidence."
+ },
+ {
+  "genre": "filmi",
+  "place": "KZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Hindi film songs were widely heard in the Soviet Union but Kazakh acts did not make them."
+ },
+ {
+  "genre": "techno",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Budapest had a techno scene from the 1990s but I cannot name acts with confidence."
+ },
+ {
+  "genre": "villera",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Paraguay has a strong cumbia scene but I cannot say local acts played the villera style."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "South African singers and bands played rock and roll in the late 1950s but I cannot name them with confidence."
+ },
+ {
+  "genre": "polynesian",
+  "place": "TO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Tongan communities perform lakalaka, ma'ulu'ulu and tau'olunga with chant and drums."
+ },
+ {
+  "genre": "kpop",
+  "place": "CL",
+  "made": "no",
+  "confidence": "low",
+  "reason": "A name that carries its country; Chilean fan groups cover K-pop but I know of no local acts called K-pop."
+ },
+ {
+  "genre": "son",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cuban exiles and French fans may have formed son groups but I cannot name them."
+ },
+ {
+  "genre": "merengue",
+  "place": "PA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Panama has its own merengue panameno tradition but I cannot name acts playing the Dominican style."
+ },
+ {
+  "genre": "gangsta",
+  "place": "JP",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Japanese hip hop acts did not make West Coast gangsta rap as such."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canadian acts such as Great Lake Swimmers and Basia Bulat made indie folk."
+ },
+ {
+  "genre": "hardstyle",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian DJ Coone and other Belgian producers released hardstyle."
+ },
+ {
+  "genre": "tilawa",
+  "place": "DZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Algerian reciters and mosque muezzins recite the Qur'an and give the adhan daily."
+ },
+ {
+  "genre": "synthwave",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Australian synthwave producers released albums in the 2010s but I cannot name them with confidence."
+ },
+ {
+  "genre": "romanianrock",
+  "place": "MD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Moldovan bands such as Zdob si Zdub play rock in Romanian but I do not know if they were called Romanian rock."
+ },
+ {
+  "genre": "hymns",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Norwegian Lutheran congregations sang chorales, with hymnwriters such as Landstad."
+ },
+ {
+  "genre": "salsa",
+  "place": "PA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ruben Blades and other Panamanian salsa singers and bands recorded salsa."
+ },
+ {
+  "genre": "electro",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swedish electro acts of the 1980s are plausible but I cannot name any with confidence."
+ },
+ {
+  "genre": "filmscore",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Turkish Yesilcam film composers such as Metin Bukey wrote film scores."
+ },
+ {
+  "genre": "zarzuela",
+  "place": "CU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Gonzalo Roig's Cecilia Valdes and Ernesto Lecuona's works were Cuban zarzuelas."
+ },
+ {
+  "genre": "nordicjazz",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "A genre named for a region; German ECM players are mostly not considered part of it."
+ },
+ {
+  "genre": "grunge",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss alt-rock bands existed in the 1990s but I cannot name grunge acts with confidence."
+ }
+]

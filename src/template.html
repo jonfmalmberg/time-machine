@@ -1238,10 +1238,14 @@ const fmtY=y=>{ y=Math.round(y); return y<0?`${-y} BCE`:(y<1000?`${y} CE`:String
 function stVis(id){ return !STV||STV.has(id); }
 function knownIn(id,r,y){ const st=STD[id]; if(st[2].includes(r)) return true; const ly=st[3][r]; return ly!=null&&ly<=y; }
 // is this movement known in the chosen place by year y?
-function placeKnown(id,y,p=STP){
-  if(!p) return true; if(p.k==='multi') return p.items.some(q=>placeKnown(id,y,q)); if(p.k==='reg') return knownIn(id,p.reg,y);
-  const c=CNT[id]; if(!c) return knownIn(id,isoReg(p.iso),y);
-  if(c[1].includes(p.iso)) return true; const ly=c[2][p.iso]; return ly!=null&&ly<=y;
+/* Is a genre present in a place by a year? With made (the Made in slot), also: was it made there: the genre's home, or a
+   country the records answer "made: yes" for (D63; a model's judgement, no source). "no" and "unsure" count as heard only. */
+function placeKnown(id,y,p=STP,made=p===STP&&FPL==='made'||!!STP2&&p===STP2&&FPL!=='made'){
+  if(!p) return true; if(p.k==='multi') return p.items.some(q=>placeKnown(id,y,q,made)); const c=CNT[id];
+  if(p.k==='reg') return knownIn(id,p.reg,y)&&(!made||!c||isoReg(c[0])===p.reg||(c[3]||[]).some(i=>isoReg(i)===p.reg));
+  const iso=p.k==='city'?CITIES[p.i].iso2:p.iso; if(!c) return !made&&knownIn(id,isoReg(iso),y);
+  if(made&&c[0]===iso) return true; if(made&&!(c[3]||[]).includes(iso)) return false;
+  if(c[1].includes(iso)) return true; const ly=c[2][iso]; return ly!=null&&ly<=y;
 }
 function placeName(p=STP){ if(!p) return ''; if(p.k==='multi'){ const n=p.items.map(q=>placeName(q).split(', ')[0]); return n.length>4?n.slice(0,3).join(', ')+' and '+(n.length-3)+' more':n.slice(0,-1).join(', ')+' and '+n[n.length-1]; } if(p.k==='reg') return regName[p.reg]; if(p.k==='cty') return isoName(p.iso);
   const c=CITIES[p.i]; return `${cityName(c,STY)}, ${isoName(c.iso2)}`; }

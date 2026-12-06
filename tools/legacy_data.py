@@ -207,7 +207,7 @@ def legacy_data(data_dir):
     presence = _load(os.path.join(D, 'presence.json'))
     region_ids = {r[0] for r in regions}
     st = {g: [None, None, [], {}] for g in gid}
-    cnt = {g: [G[g]['origin']['country'], [], {}] for g in gid}
+    cnt = {g: [G[g]['origin']['country'], [], {}, []] for g in gid}   # home, peak countries, later countries, countries where it was made (D63)
     for p in presence:
         g, place = p['genre'], p['place']
         if p['kind'] == 'peak':
@@ -216,6 +216,8 @@ def legacy_data(data_dir):
             (st[g][2] if place in region_ids else cnt[g][1]).append(place)
         elif p['kind'] == 'later':
             (st[g][3] if place in region_ids else cnt[g][2])[place] = p['from']
+        if p.get('made') == 'yes':
+            cnt[g][3].append(place)
 
     defs, playlists = {}, {}
     for g in _ordered(lo['defs'], [g for g in gid if 'definition' in G[g]]):

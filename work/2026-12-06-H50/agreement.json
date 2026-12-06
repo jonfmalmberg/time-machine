@@ -1,0 +1,15 @@
+{
+ "agreement": {
+  "unsure/yes": 20,
+  "yes/unsure": 13,
+  "yes/yes": 151,
+  "unsure/unsure": 97,
+  "no/no": 30,
+  "unsure/no": 12,
+  "yes/no": 2,
+  "no/yes": 1,
+  "no/unsure": 4
+ },
+ "n": 330,
+ "same": 278
+}

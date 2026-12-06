@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "khaleeji",
+  "place": "OM",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Omani singers worked in Gulf Arabic pop and wedding song, though I cannot name particular acts with confidence."
+ },
+ {
+  "genre": "kizomba",
+  "place": "MZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mozambican singers such as Dama do Bling recorded kizomba and a kizomba dance scene exists in Maputo."
+ },
+ {
+  "genre": "jazz",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Finnish dance orchestras such as Dallap\u00e9 played and recorded 1920s jazz."
+ },
+ {
+  "genre": "rockesp",
+  "place": "EC",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ecuadorian rock bands such as Sal y Mileto and Rocola Bacalao sang rock in Spanish."
+ },
+ {
+  "genre": "boogaloo",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Colombian salsa bands such as Fruko y sus Tesos recorded boogaloo-style tracks in the late 1960s."
+ },
+ {
+  "genre": "disco",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Irish disco acts with confidence."
+ },
+ {
+  "genre": "eurodance",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Finnish acts such as Sunblock released Eurodance in the 1990s, but I am not certain of them."
+ },
+ {
+  "genre": "romantic",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American composers such as Edward MacDowell, Amy Beach and Louis Moreau Gottschalk wrote Romantic music."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian acts such as Johnny O'Keefe and Col Joye recorded rock and roll and charted at home."
+ },
+ {
+  "genre": "ambient",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese artists such as Haruomi Hosono, Hiroshi Yoshimura and Midori Takada made ambient music."
+ },
+ {
+  "genre": "disco",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Colombian disco recordings to say."
+ },
+ {
+  "genre": "norwegianblackmeta",
+  "place": "FI",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Finnish black metal bands played black metal but were not known as Norwegian black metal."
+ },
+ {
+  "genre": "mexbolero",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Argentine singers such as Leo Marini recorded bolero in the Mexican manner."
+ },
+ {
+  "genre": "hiphop",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss hip hop began in the mid-1980s and I cannot say whether acts recorded it within these years."
+ },
+ {
+  "genre": "gfunk",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name French acts that made G-funk itself rather than general rap."
+ },
+ {
+  "genre": "tilawa",
+  "place": "BH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bahraini reciters and muezzins practise tilawa and the adhan in mosques, as in every Muslim community."
+ },
+ {
+  "genre": "russfolk",
+  "place": "KZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Russian communities in Kazakhstan, including Cossack choirs, kept up Russian folk song and ensembles."
+ },
+ {
+  "genre": "poprap",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch rappers such as Ali B and Lange Frans & Baas B made hook-led radio rap."
+ },
+ {
+  "genre": "britbeat",
+  "place": "PH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Filipino beat groups played in a similar style but were not called British beat."
+ },
+ {
+  "genre": "frenchhiphop",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Quebec rappers such as Dubmatique rap in French, but the genre is named after France and I do not know it was called that there."
+ },
+ {
+  "genre": "tropical",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name New Zealand acts that made tropical house."
+ },
+ {
+  "genre": "folkrev",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish singers such as Povl Dissing and Lars Lilholt sang folk-revival songs with guitar."
+ },
+ {
+  "genre": "marrabenta",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mozambican migrants lived in South Africa but I do not know of marrabenta recorded there."
+ },
+ {
+  "genre": "valscriollo",
+  "place": "BO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Bolivian acts that made the Peruvian waltz."
+ },
+ {
+  "genre": "baroque",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bach Collegium Japan under Masaaki Suzuki records Baroque music on period instruments."
+ },
+ {
+  "genre": "frenchhiphop",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French-speaking Swiss rap acts such as Sens Unik exist, but the genre is named after France."
+ },
+ {
+  "genre": "afrobeat",
+  "place": "TG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Togolese bands to say whether they played Afrobeat."
+ },
+ {
+  "genre": "freejazz",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German musicians such as Peter Brotzmann and Alexander von Schlippenbach made free jazz."
+ },
+ {
+  "genre": "renaiss",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bohemian composers such as Jan Trojan Turnovsky and Krystof Harant wrote polyphony, and Prague court and church choirs sang it."
+ },
+ {
+  "genre": "ska",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "American third-wave ska bands such as Operation Ivy and The Mighty Mighty Bosstones revived ska."
+ },
+ {
+  "genre": "dancepop",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian acts such as Margaret Berger recorded dance-pop."
+ },
+ {
+  "genre": "chicha",
+  "place": "BO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bolivian cumbia bands existed but I do not know whether they played Peruvian-style chicha."
+ },
+ {
+  "genre": "southern",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say whether New Zealand rappers made Southern-style rap."
+ },
+ {
+  "genre": "metal",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Brazilian bands such as Viper, Dorsal Atlantica and Sepultura played heavy metal."
+ },
+ {
+  "genre": "jazz",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian bands such as Kristian Hauger's orchestra played jazz in the 1920s."
+ },
+ {
+  "genre": "impression",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Russian composers such as Nikolai Tcherepnin and the early Stravinsky wrote in an impressionist style."
+ },
+ {
+  "genre": "waltz",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French composers such as Emile Waldteufel wrote waltzes for orchestra."
+ },
+ {
+  "genre": "poprap",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Portuguese rappers such as Boss AC and Da Weasel made hook-led pop rap."
+ },
+ {
+  "genre": "romabrass",
+  "place": "BA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Roma musicians in Bosnia surely played brass, but I cannot name bands."
+ },
+ {
+  "genre": "techno",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Russian producers and club scenes in Moscow and St Petersburg made techno."
+ },
+ {
+  "genre": "brass",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Philippine town bands and the Philippine Constabulary Band played marches."
+ },
+ {
+  "genre": "crnb",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swedish acts that made new jack swing."
+ },
+ {
+  "genre": "morna",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Cape Verdean musicians in Paris, such as Mayra Andrade, perform morna."
+ },
+ {
+  "genre": "synthwave",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish producer Mitch Murder made synthwave."
+ },
+ {
+  "genre": "vaporwave",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Australian vaporwave or future funk acts with confidence."
+ },
+ {
+  "genre": "sudanesepopularson",
+  "place": "ER",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether Eritrean musicians made this Sudanese style."
+ },
+ {
+  "genre": "dancepop",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Filipino pop acts such as Sarah Geronimo and Jolina Magdangal recorded dance-pop."
+ },
+ {
+  "genre": "electropop",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Little Boots and La Roux made electropop."
+ },
+ {
+  "genre": "soul",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Filipino bands covered soul in the 1960s, but I cannot name acts that made it."
+ },
+ {
+  "genre": "zouk",
+  "place": "CI",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Ivorian singers recorded zouk-influenced songs, though I cannot name acts with confidence."
+ }
+]

@@ -130,6 +130,15 @@ def states(pw):
     p.evaluate("FR=3; stApply()")
     assert not p.evaluate("stPrompt().fitted.fit")
     assert not errs, errs
+    b.close()
+    # made there (D63): K-pop was heard in Canada in 2015 and not made there
+    b, p, errs = open_('?v=tree&p=cty:CA&y=2015&s=0&pm=heard')
+    assert p.evaluate("STV.has('kpop')&&!STV.get('kpop').anc"), 'K-pop not heard in Canada in 2015'
+    heard = p.evaluate("[...STV.values()].filter(v=>!v.anc).length")
+    p.evaluate("FPL='made'; stApply()")
+    assert not p.evaluate("STV.has('kpop')&&!STV.get('kpop').anc"), 'K-pop shown as made in Canada'
+    assert p.evaluate("[...STV.values()].filter(v=>!v.anc).length") < heard
+    assert not errs, errs
     print('ok genre states')
 
 def legs(pw):

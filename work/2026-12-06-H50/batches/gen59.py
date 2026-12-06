@@ -1,0 +1,61 @@
+import json
+R=[
+("swing","IE","yes","low","Irish dance bands of the 1930s-40s, such as Mick Delahunty's, played swing-style arrangements."),
+("bolero","EC","yes","high","Ecuadorian singer Julio Jaramillo recorded boleros widely and was a star at home."),
+("cloudrap","SE","yes","high","Yung Lean and Sad Boys of Stockholm made cloud rap from 2013."),
+("mezwed","FR","unsure","low","A Tunisian community lives in France, but I cannot name mezwed acts based there."),
+("electropop","MY","unsure","low","I do not know enough about Malaysian pop of 2008-2012 to say whether acts made this hard electropop."),
+("estrada","TJ","yes","medium","Tajik Soviet-era estrada singers and VIA bands such as Avesto performed state-approved pop."),
+("russromance","LT","unsure","low","Russian romances were sung in Lithuania under the empire, but I cannot name local musicians who made them."),
+("electropop","IT","unsure","low","I cannot name Italian acts making this specific hard-synth electropop in 2008-2012."),
+("mexbolero","CU","unsure","low","Cuba had its own bolero and trios, but I cannot say they made the Mexican trio style as described."),
+("hymns","BB","yes","medium","Barbadian Anglican and Moravian congregations sang chorales and hymns led by local organists and choirs."),
+("electropop","IE","unsure","low","I cannot confidently name Irish acts making this hard-synth electropop in 2008-2012."),
+("britbeat","AU","no","medium","The name carries the place, and I know of no Australian acts called British beat, though local beat groups like The Easybeats played a parallel style."),
+("dancepop","CL","unsure","low","I do not know enough about Chilean pop since 1983 to name dance-pop acts."),
+("dansband","FI","unsure","low","Finland-Swedish and Finnish dance bands exist, but I cannot say they were called dansband."),
+("disco","GR","yes","low","Greek pop acts of the late 1970s, such as Anna Vissi, recorded disco-styled songs."),
+("porro","MX","unsure","low","Mexican orchestras played tropical dance music, but I cannot name Mexican acts playing porro itself."),
+("chanson","BE","yes","high","Belgian singers Jacques Brel, Annie Cordy and Julos Beaucarne made chanson."),
+("latinpop","FR","unsure","low","The Gipsy Kings of Arles sang in Spanish, but I cannot say they made Latin pop as described."),
+("nuevatrova","UY","yes","low","Uruguayans Daniel Viglietti and Alfredo Zitarrosa made political voice-and-guitar songs close to nueva trova."),
+("filmscore","CU","yes","high","Cuban composer Leo Brouwer scored many films for the state film institute ICAIC."),
+("yeye","PT","yes","high","Portuguese ie-ie acts such as Quarteto 1111 and Os Sheiks recorded teen beat songs in the 1960s."),
+("brostep","BE","unsure","low","Belgium has a big dance scene, but I cannot name acts making brostep specifically."),
+("electropop","BR","yes","high","Cansei de Ser Sexy (CSS) of São Paulo made synth electropop in these years."),
+("turkpop","UZ","no","medium","The name carries the place and the sound is sung in Turkish; I know of no Uzbek acts called Turkish pop."),
+("roma","TR","yes","high","Turkish Romani musicians, such as clarinettist Selim Sesler and the bands of Istanbul's Sulukule, are a long-established tradition."),
+("kpop","EG","no","medium","K-pop is heard and followed in Egypt, but I know of no Egyptian acts called K-pop."),
+("tejano","GT","no","medium","The name carries the place and I know of no Guatemalan acts playing Tejano."),
+("ukgarage","IE","no","medium","The name carries the place and I know of no Irish acts called UK garage."),
+("thrash","AU","yes","high","Australian thrash bands include Mortal Sin, Hobbs' Angel of Death and Armoured Angel."),
+("trance","CA","yes","medium","Canadian acts such as Delerium of Vancouver made trance in the 1990s."),
+("rabiz","US","yes","low","The Armenian community in Los Angeles has a rabiz scene with local singers and bands."),
+("rocksteady","GB","yes","medium","Symarip and other Jamaican-British musicians in London recorded rocksteady in the late 1960s."),
+("celticfolk","NZ","yes","medium","Settlers from Britain and Ireland sang ballads and played fiddle and pipe tunes in New Zealand colonial communities."),
+("tilawa","LB","yes","medium","Lebanese mosque reciters and muezzins perform Qur'anic recitation and the adhan."),
+("techno","IT","yes","high","Italian techno producers such as Giorgio Gigli, Gaetano Parisio and Donato Dozzy released techno."),
+("popcorn","PL","no","medium","The name carries Romanian place; I know of no Polish acts called popcorn."),
+("poprap","AT","unsure","low","Austrian hip hop exists, but I cannot name acts making radio pop-rap in 2000-2010."),
+("koreanballad","TW","no","medium","The name carries the place; Taiwanese acts make Mandopop ballads, not Korean ballads."),
+("polka","HU","yes","medium","Hungarian composer Béla Kéler wrote polkas and Hungarian bands played them."),
+("sovmass","UA","yes","medium","Ukrainian Soviet composers such as Platon Maiboroda wrote mass songs for choirs and orchestras."),
+("ragtime","AU","yes","low","Australian pianists and composers published ragtime pieces in the 1900s-10s."),
+("crnb","KR","yes","medium","Seo Taiji and Boys and Hyun Jin-young brought new jack swing into Korean pop from 1992."),
+("kantrum","KH","unsure","low","Kantrum is a Khmer-language style of Thailand's Surin region, and I do not know if Cambodian acts made it."),
+("renaiss","ES","yes","high","Spanish composers Cristóbal de Morales, Francisco Guerrero and Tomás Luis de Victoria wrote polyphony."),
+("waltz","FI","yes","medium","Finnish composers and orchestras wrote and played waltzes in the 19th century."),
+("y2krnb","CA","yes","low","Canadian R&B acts such as Deborah Cox released polished R&B in these years."),
+("polka","US","yes","high","American polka bands such as Frankie Yankovic's recorded polka for immigrant communities."),
+("latintrap","AR","yes","high","Argentine trap acts Duki, Khea and Cazzu make Spanish-language trap."),
+("jungle","AU","yes","high","Australian acts such as Pendulum of Perth made drum and bass."),
+("bubblegum","BW","unsure","low","I do not know enough about Botswana's pop scene of the 1980s to say."),
+]
+ins=json.load(open("/tmp/claude-0/-home-claude-time-machine/61bb12c8-f4dd-5731-afdc-7137dac9be3d/scratchpad/tm/work/2026-12-06-H50/batches/in.59.json"))["pairs"]
+assert len(ins)==len(R)==50
+out=[]
+for p,r in zip(ins,R):
+    assert p["genre"]==r[0] and p["place"]==r[1],(p["genre"],r)
+    out.append(dict(genre=r[0],place=r[1],made=r[2],confidence=r[3],reason=r[4]))
+json.dump(out,open("/tmp/claude-0/-home-claude-time-machine/61bb12c8-f4dd-5731-afdc-7137dac9be3d/scratchpad/tm/work/2026-12-06-H50/batches/first.59.json","w"),indent=1)
+print(len(out))

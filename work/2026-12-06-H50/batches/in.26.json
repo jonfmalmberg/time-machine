@@ -1,0 +1,904 @@
+{
+"pairs": [
+{
+"pair": 1251,
+"genre": "synthrevival",
+"genre_name": "Synth-pop revival",
+"genre_home": "United States",
+"genre_years": [
+2014,
+null
+],
+"sound": "Mainstream pop that rebuilds the 1980s: gated drums, analogue synths, sax.",
+"place": "TR",
+"place_name": "Turkey",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2023
+}
+},
+{
+"pair": 1252,
+"genre": "romabrass",
+"genre_name": "Balkan Roma brass",
+"genre_home": "Serbia",
+"genre_years": [
+1850,
+null
+],
+"sound": "Balkan Romani brass bands playing fast dances: trumpets, flugelhorns and tubas over drums, with heavy ornamentation and odd meters.",
+"place": "RO",
+"place_name": "Romania",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 2010
+}
+},
+{
+"pair": 1253,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012
+}
+},
+{
+"pair": 1254,
+"genre": "trapsoul",
+"genre_name": "Trap soul",
+"genre_home": "United States",
+"genre_years": [
+2015,
+null
+],
+"sound": "R&B singing over trap drums, with rap-like cadences in the melody.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2015,
+"to": 2022
+}
+},
+{
+"pair": 1255,
+"genre": "byzantine",
+"genre_name": "Byzantine chant",
+"genre_home": "Turkey",
+"genre_years": [
+400,
+null
+],
+"sound": "Greek Orthodox chant: a solo or unison choir line over a held drone, slow and ornate, using modes with intervals outside the piano scale.",
+"place": "RS",
+"place_name": "Serbia",
+"record": {
+"kind": "peak",
+"from": 850,
+"to": 1453
+}
+},
+{
+"pair": 1256,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "BY",
+"place_name": "Belarus",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026
+}
+},
+{
+"pair": 1257,
+"genre": "europop",
+"genre_name": "Europop (ABBA-era Eurovision pop)",
+"genre_home": "Sweden",
+"genre_years": [
+1972,
+1989
+],
+"sound": "Bright, polished pop made in continental Europe for a pan-European market, mostly sung in English: big group choruses, glam and schlager beats, spread by Eurovision.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1974,
+"to": 1985
+}
+},
+{
+"pair": 1258,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+}
+},
+{
+"pair": 1259,
+"genre": "punjabipop",
+"genre_name": "Punjabi pop and desi hip hop",
+"genre_home": "India",
+"genre_years": [
+2005,
+null
+],
+"sound": "Punjabi-language pop and rap: dhol and tumbi samples over hip hop or trap beats, swaggering vocals about status and roots.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2026
+}
+},
+{
+"pair": 1260,
+"genre": "trance",
+"genre_name": "Trance",
+"genre_home": "Germany",
+"genre_years": [
+1990,
+2005
+],
+"sound": "Euphoric 130–140 BPM club music with long builds, breakdowns and arpeggiated synths.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 1997,
+"to": 2004
+}
+},
+{
+"pair": 1261,
+"genre": "reggaeton",
+"genre_name": "Reggaeton",
+"genre_home": "Puerto Rico",
+"genre_years": [
+1995,
+null
+],
+"sound": "Puerto Rican Spanish-language rap and singing over the dembow drum pattern taken from Jamaican dancehall.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 2004,
+"to": 2026
+}
+},
+{
+"pair": 1262,
+"genre": "flamenco",
+"genre_name": "Flamenco",
+"genre_home": "Spain",
+"genre_years": [
+1780,
+null
+],
+"sound": "Andalusian Gitano song, guitar and dance: a raw, melismatic voice over flamenco guitar, handclaps and footwork in fixed rhythmic cycles.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "later",
+"from": 1970,
+"to": null
+}
+},
+{
+"pair": 1263,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+}
+},
+{
+"pair": 1264,
+"genre": "rumbaflam",
+"genre_name": "Rumba flamenca and rumba catalana",
+"genre_home": "Spain",
+"genre_years": [
+1955,
+null
+],
+"sound": "Gitano party music from Barcelona and Andalusia: flamenco guitar strummed in a Cuban son pulse, with handclaps, sing-along choruses and Latin pop hooks.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1995
+}
+},
+{
+"pair": 1265,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "TZ",
+"place_name": "Tanzania",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+}
+},
+{
+"pair": 1266,
+"genre": "emorap",
+"genre_name": "Emo rap",
+"genre_home": "United States",
+"genre_years": [
+2016,
+2020
+],
+"sound": "Sad, sung melodies from emo and pop-punk over trap drums and guitar loops.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2020
+}
+},
+{
+"pair": 1267,
+"genre": "altpop",
+"genre_name": "Minimal alt-pop",
+"genre_home": "New Zealand",
+"genre_years": [
+2013,
+null
+],
+"sound": "Minimal, dark pop: sparse hip hop-derived beats and close, whispered vocals.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2020
+}
+},
+{
+"pair": 1268,
+"genre": "salsa",
+"genre_name": "Salsa",
+"genre_home": "United States",
+"genre_years": [
+1965,
+null
+],
+"sound": "New York and Puerto Rican reworking of Cuban son and mambo with brass, piano montunos and a hard-driving clave rhythm.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1995
+}
+},
+{
+"pair": 1269,
+"genre": "romantic",
+"genre_name": "Romantic",
+"genre_home": "Germany",
+"genre_years": [
+1820,
+1910
+],
+"sound": "Expressive, large-scale music: long singing melodies, rich chromatic harmony and big orchestral or virtuoso piano writing.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "later",
+"from": 1920,
+"to": null
+}
+},
+{
+"pair": 1270,
+"genre": "wadrum",
+"genre_name": "West African drum and dance",
+"genre_home": "Nigeria",
+"genre_years": [
+1000,
+null
+],
+"sound": "Ensemble drumming for dance and ceremony from West Africa: several drums and bells locked in interlocking cycles, with call-and-response singing.",
+"place": "GM",
+"place_name": "Gambia",
+"record": {
+"kind": "peak",
+"from": 1600,
+"to": 1900
+}
+},
+{
+"pair": 1271,
+"genre": "benga",
+"genre_name": "Benga",
+"genre_home": "Kenya",
+"genre_years": [
+1970,
+null
+],
+"sound": "Kenyan Luo guitar dance music: fast, bright guitars picking out lyre-like patterns over a hopping, melodic bass line.",
+"place": "UG",
+"place_name": "Uganda",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1990
+}
+},
+{
+"pair": 1272,
+"genre": "popsa",
+"genre_name": "Russian pop (popsa)",
+"genre_home": "Russia",
+"genre_years": [
+1988,
+null
+],
+"sound": "Post-Soviet dance-pop in Russian: drum-machine and synth backing under minor-key, romance-style melodies, built for radio, TV and the stage.",
+"place": "UZ",
+"place_name": "Uzbekistan",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2010
+}
+},
+{
+"pair": 1273,
+"genre": "moderntrap",
+"genre_name": "Modern trap (Atlanta sound)",
+"genre_home": "United States",
+"genre_years": [
+2010,
+null
+],
+"sound": "808 sub-bass as the main voice, rapid rolling hi-hats and sparse dark melodies.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2026
+}
+},
+{
+"pair": 1274,
+"genre": "bubblegum",
+"genre_name": "Bubblegum (township pop)",
+"genre_home": "South Africa",
+"genre_years": [
+1983,
+1993
+],
+"sound": "Township disco of the 1980s: drum machines, bright synth bass and keyboards under sing-along, call-and-response hooks.",
+"place": "ZM",
+"place_name": "Zambia",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1992
+}
+},
+{
+"pair": 1275,
+"genre": "agreek",
+"genre_name": "Ancient Greek music",
+"genre_home": "Greece",
+"genre_years": [
+-500,
+400
+],
+"sound": "Single-line song to lyre or aulos, rhythm set by the poetry's long and short syllables; heard today only in scholarly reconstructions.",
+"place": "TR",
+"place_name": "Turkey",
+"record": {
+"kind": "peak",
+"from": -500,
+"to": -300
+}
+},
+{
+"pair": 1276,
+"genre": "moderntrap",
+"genre_name": "Modern trap (Atlanta sound)",
+"genre_home": "United States",
+"genre_years": [
+2010,
+null
+],
+"sound": "808 sub-bass as the main voice, rapid rolling hi-hats and sparse dark melodies.",
+"place": "DO",
+"place_name": "Dominican Republic",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2026
+}
+},
+{
+"pair": 1277,
+"genre": "thrash",
+"genre_name": "Thrash and extreme metal",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Metal played at punk speed: tight palm-muted riffs, fast drums and aggressive vocals.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1994
+}
+},
+{
+"pair": 1278,
+"genre": "tarab",
+"genre_name": "Egyptian tarab song",
+"genre_home": "Egypt",
+"genre_years": [
+1870,
+1975
+],
+"sound": "Cairo's art-song era: a star singer stretching long songs with an Arab orchestra, building audience ecstasy through repetition and improvisation.",
+"place": "YE",
+"place_name": "Yemen",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1970
+}
+},
+{
+"pair": 1279,
+"genre": "moderntrap",
+"genre_name": "Modern trap (Atlanta sound)",
+"genre_home": "United States",
+"genre_years": [
+2010,
+null
+],
+"sound": "808 sub-bass as the main voice, rapid rolling hi-hats and sparse dark melodies.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2026
+}
+},
+{
+"pair": 1280,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+}
+},
+{
+"pair": 1281,
+"genre": "mbaqanga",
+"genre_name": "Mbaqanga",
+"genre_home": "South Africa",
+"genre_years": [
+1960,
+1990
+],
+"sound": "South African township jive: driving electric bass, chopping guitars and accordion or sax, with a growling male voice and a female vocal group.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "later",
+"from": 1987,
+"to": null
+}
+},
+{
+"pair": 1282,
+"genre": "arabelec",
+"genre_name": "Arabic and Anatolian electronic",
+"genre_home": "France",
+"genre_years": [
+2010,
+null
+],
+"sound": "Electronic dance music using Arabic and Turkish vocals, scales and instruments, often made for global clubs.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2013,
+"to": 2026
+}
+},
+{
+"pair": 1283,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "HU",
+"place_name": "Hungary",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+}
+},
+{
+"pair": 1284,
+"genre": "synthrevival",
+"genre_name": "Synth-pop revival",
+"genre_home": "United States",
+"genre_years": [
+2014,
+null
+],
+"sound": "Mainstream pop that rebuilds the 1980s: gated drums, analogue synths, sax.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2023
+}
+},
+{
+"pair": 1285,
+"genre": "koreanballad",
+"genre_name": "Korean ballad",
+"genre_home": "South Korea",
+"genre_years": [
+1985,
+null
+],
+"sound": "Slow Korean love song built on piano and strings, rising to a big held-note climax; the staple of television drama soundtracks.",
+"place": "PH",
+"place_name": "Philippines",
+"record": {
+"kind": "later",
+"from": 2010,
+"to": null
+}
+},
+{
+"pair": 1286,
+"genre": "renaiss",
+"genre_name": "Renaissance polyphony",
+"genre_home": "Belgium",
+"genre_years": [
+1450,
+1600
+],
+"sound": "Flowing vocal counterpoint for four to six voices, each line equal, imitating each other in smooth consonant harmony.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1480,
+"to": 1600
+}
+},
+{
+"pair": 1287,
+"genre": "soca",
+"genre_name": "Soca",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1975,
+null
+],
+"sound": "Up-tempo Trinidadian carnival party music with a driving kick drum, fast bass, horns or synths and chant-along hooks.",
+"place": "AG",
+"place_name": "Antigua and Barbuda",
+"record": {
+"kind": "peak",
+"from": 1980,
+"to": 2026
+}
+},
+{
+"pair": 1288,
+"genre": "eurodance",
+"genre_name": "Eurodance",
+"genre_home": "Germany",
+"genre_years": [
+1989,
+2000
+],
+"sound": "Pan-European club pop of the early 1990s: four-on-the-floor beats, big synth riffs, a sung diva chorus and a rapped verse, made in German, Dutch, Belgian, Italian and Swedish studios.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+}
+},
+{
+"pair": 1289,
+"genre": "habanera",
+"genre_name": "Habanera and danzón",
+"genre_home": "Cuba",
+"genre_years": [
+1840,
+1940
+],
+"sound": "Elegant Cuban salon dance music: the habanera's lilting dotted rhythm and the danzón's stately orchestral sections.",
+"place": "PR",
+"place_name": "Puerto Rico",
+"record": {
+"kind": "peak",
+"from": 1860,
+"to": 1930
+}
+},
+{
+"pair": 1290,
+"genre": "punk",
+"genre_name": "Punk",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1980
+],
+"sound": "Fast, short, loud rock with simple chords and shouted vocals, rejecting virtuosity.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "later",
+"from": 1980,
+"to": null
+}
+},
+{
+"pair": 1291,
+"genre": "estrada",
+"genre_name": "Soviet estrada and VIA",
+"genre_home": "Russia",
+"genre_years": [
+1955,
+1991
+],
+"sound": "The Soviet Union's official light music: polished singers with orchestra, and state-approved guitar bands (VIA) playing beat-style pop.",
+"place": "LV",
+"place_name": "Latvia",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1988
+}
+},
+{
+"pair": 1292,
+"genre": "reggaeton",
+"genre_name": "Reggaeton",
+"genre_home": "Puerto Rico",
+"genre_years": [
+1995,
+null
+],
+"sound": "Puerto Rican Spanish-language rap and singing over the dembow drum pattern taken from Jamaican dancehall.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 2004,
+"to": 2026
+}
+},
+{
+"pair": 1293,
+"genre": "swing",
+"genre_name": "Swing",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1946
+],
+"sound": "Big-band jazz for dancing: arranged sections of brass and reeds trading riffs over an even, swinging four-beat rhythm.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1945
+}
+},
+{
+"pair": 1294,
+"genre": "changga",
+"genre_name": "Changga",
+"genre_home": "South Korea",
+"genre_years": [
+1900,
+null
+],
+"sound": "Korea's first Western-style songs: simple melodies in Western major and minor scales, very often borrowed (Protestant hymns, Scottish and American tunes such as Auld Lang Syne and Georgia March, Japan's Railway Song), set to Korean words in fixed syllable counts, 4·4 at first and 7·5 later, and sung verse after verse in unison by schoolchildren, church congregations and independence volunteers. Words urge study, strength and independence. In the 1920s yuhaeng changga carried the same plain melodic style into songs of parting and sorrow, such as 희망가 and the waltz 사의 찬미.",
+"place": "KP",
+"place_name": "North Korea",
+"record": {
+"kind": "peak",
+"from": 1905,
+"to": 1930
+}
+},
+{
+"pair": 1295,
+"genre": "italodisco",
+"genre_name": "Italo disco",
+"genre_home": "Italy",
+"genre_years": [
+1978,
+1988
+],
+"sound": "European disco made mostly in Italy with synthesizers and drum machines, simple melodies and accented English vocals.",
+"place": "HU",
+"place_name": "Hungary",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1987
+}
+},
+{
+"pair": 1296,
+"genre": "sevdah",
+"genre_name": "Sevdalinka and starogradska (Bosnian and Yugoslav urban song)",
+"genre_home": "Bosnia and Herzegovina",
+"genre_years": [
+1800,
+null
+],
+"sound": "Slow, ornamented Bosnian love songs in Ottoman-tinged modes, sung with deep longing over saz and later accordion, violin and small kafana bands; starogradska is its gentler, Central European-leaning cousin.",
+"place": "RS",
+"place_name": "Serbia",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1985
+}
+},
+{
+"pair": 1297,
+"genre": "gospel",
+"genre_name": "Gospel",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1970
+],
+"sound": "Composed sacred songs sung by soloists, quartets or choirs with piano or organ, built on blues and spiritual harmony.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1965
+}
+},
+{
+"pair": 1298,
+"genre": "calypso",
+"genre_name": "Calypso",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1900,
+1980
+],
+"sound": "Witty, topical sung verses over a lilting syncopated two-beat band rhythm from Trinidad's carnival tents.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+}
+},
+{
+"pair": 1299,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+}
+},
+{
+"pair": 1300,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+}
+}
+]
+}

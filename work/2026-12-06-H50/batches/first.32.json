@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "electro",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about a Swiss electro scene to say."
+ },
+ {
+  "genre": "britbeat",
+  "place": "IS",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Icelandic beat groups of the 1960s such as Hljómar, Dátar and Flowers played beat in Icelandic."
+ },
+ {
+  "genre": "rnb",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British acts such as Georgie Fame and the Blue Flames, and later Jools Holland's Rhythm and Blues Orchestra, played jump-band R&B."
+ },
+ {
+  "genre": "argentinecumbia",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Uruguayan bailanta-style cumbia groups such as Karibe con K recorded and charted at home."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "PA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Panamanian Spanish reggae and reggaeton artists such as El General, Nando Boom, Flex and Joey Montana."
+ },
+ {
+  "genre": "russianchanson",
+  "place": "BY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belarusian chanson acts with confidence."
+ },
+ {
+  "genre": "kroncong",
+  "place": "MY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Malaysian keroncong singers such as Rafeah Buang and radio keroncong orchestras recorded it."
+ },
+ {
+  "genre": "synthpop",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Brazilian synth-pop acts such as Metrô, Ritchie and Kid Abelha."
+ },
+ {
+  "genre": "poprap",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British acts such as N-Dubz, Tinchy Stryder and Chipmunk made rap with sung hooks and R&B guests."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Japanese R&B acts such as Misia, Double and Utada Hikaru debuted in the 1990s."
+ },
+ {
+  "genre": "fusion",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swedish jazz-rock bands such as Rena Rama and Egba played jazz fusion in the 1970s."
+ },
+ {
+  "genre": "polynesian",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Easter Island (Rapa Nui) is Chilean territory and its people sing and dance Polynesian chant."
+ },
+ {
+  "genre": "hunbeat",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Hungarian beat is named for a nation, and I know of no German acts called by that name."
+ },
+ {
+  "genre": "cumbia",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "US-based acts such as Selena y Los Dinos and the Brooklyn cumbia scene played cumbia."
+ },
+ {
+  "genre": "garbaanddandiyaraa",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The British Gujarati community holds Navratri garba nights with local live singers and bands."
+ },
+ {
+  "genre": "thrash",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch thrash bands such as Pestilence, Sacrosanct and Thanatos."
+ },
+ {
+  "genre": "visualkei",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish acts that played visual kei as such."
+ },
+ {
+  "genre": "jewish",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German synagogue cantors and composers such as Louis Lewandowski in Berlin."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "CI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Congolese musicians worked in Abidjan but I cannot name Ivorian acts playing it."
+ },
+ {
+  "genre": "tinpan",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Dutch songwriters working in the Tin Pan Alley style."
+ },
+ {
+  "genre": "son",
+  "place": "SN",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Dakar dance bands of the 1950s to 1970s, such as Star Band and Orchestra Baobab, played Cuban son."
+ },
+ {
+  "genre": "dancepop",
+  "place": "TH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Thai pop acts such as Bird Thongchai and Tata Young made dance-pop."
+ },
+ {
+  "genre": "salsa",
+  "place": "GT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Guatemalan salsa acts with confidence."
+ },
+ {
+  "genre": "mariachi",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mariachi groups may exist there but I cannot name any."
+ },
+ {
+  "genre": "bubblegum",
+  "place": "SZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Eswatini acts in township bubblegum."
+ },
+ {
+  "genre": "baroque",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Moravian composers in colonial Pennsylvania such as Johann Friedrich Peter and John Antes wrote baroque-style music."
+ },
+ {
+  "genre": "vallenato",
+  "place": "PE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Peruvian vallenato acts."
+ },
+ {
+  "genre": "dancepop",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese acts such as Namie Amuro, Ayumi Hamasaki and Perfume."
+ },
+ {
+  "genre": "plains",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Plains Cree, Blackfoot and other First Nations drum groups sing powwow songs in Canada."
+ },
+ {
+  "genre": "brostep",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Norwegian brostep acts."
+ },
+ {
+  "genre": "classical",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish composers such as Antonio Soler, Juan Crisóstomo Arriaga and Fernando Sor."
+ },
+ {
+  "genre": "filmscore",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish film composers such as Cristóbal Halffter, Carmelo Bernaola and later Alberto Iglesias."
+ },
+ {
+  "genre": "popsa",
+  "place": "KZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Kazakhstan-born performers such as Batyrkhan Shukenov of A'Studio made Russian-language pop."
+ },
+ {
+  "genre": "kwaito",
+  "place": "ZW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Zimbabwean kwaito acts."
+ },
+ {
+  "genre": "ukdrill",
+  "place": "KE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Nairobi drill acts such as Ethic Entertainment made drill in the late 2010s."
+ },
+ {
+  "genre": "altrnb",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian acts such as Ngaiire and Kilter made hazy alternative R&B."
+ },
+ {
+  "genre": "bluegrass",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese bluegrass bands such as Bluegrass 45 and the Lonesome River Boys have played for decades."
+ },
+ {
+  "genre": "teenpop",
+  "place": "BR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The style is Swedish-built Max Martin pop, and Brazilian teen pop of the time was a different style."
+ },
+ {
+  "genre": "latinpop",
+  "place": "DO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dominican pop is mostly merengue and bachata, and I cannot name acts in this style."
+ },
+ {
+  "genre": "prog",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Danish bands such as Culpeper's Orchard, Secret Oyster and Burnin Red Ivanhoe."
+ },
+ {
+  "genre": "son",
+  "place": "CD",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Congolese bands such as Wendo Kolosoy's and African Jazz covered and adapted Cuban son in the 1940s and 1950s."
+ },
+ {
+  "genre": "softrock",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish soft-rock acts."
+ },
+ {
+  "genre": "altrnb",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as FKA twigs, Sampha, Jamie Woon and Kwabs."
+ },
+ {
+  "genre": "campusfolksong",
+  "place": "CN",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mainland campus folk of the 1990s by Gao Xiaosong and Lao Lang."
+ },
+ {
+  "genre": "ruspostpunk",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belarusian bands toured Germany but I cannot name German-based acts."
+ },
+ {
+  "genre": "countrypop",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Norway has country acts but I cannot name any in this style."
+ },
+ {
+  "genre": "polka",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Austrian composers such as Johann Strauss and bands in Vienna wrote and played polkas."
+ },
+ {
+  "genre": "minimal",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "German composers such as Peter Michael Hamel wrote minimalist-influenced music."
+ },
+ {
+  "genre": "kwaito",
+  "place": "NA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Namibian kwaito acts such as Gazza and Exit."
+ },
+ {
+  "genre": "kizomba",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Lisbon's Angolan and Cape Verdean community acts record and perform kizomba."
+ }
+]

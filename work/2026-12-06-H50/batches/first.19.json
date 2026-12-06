@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "napoletana",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italian immigrant communities in Sao Paulo kept Neapolitan song alive, but I cannot name local acts that recorded it."
+ },
+ {
+  "genre": "tilawa",
+  "place": "BD",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bangladeshi qaris and muezzins have recited the Qur'an and called the adhan in mosques and madrasas for centuries."
+ },
+ {
+  "genre": "polka",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch village brass and accordion bands, notably in Limburg and Brabant, played polkas for dancing."
+ },
+ {
+  "genre": "soul",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "New Zealand had R&B-leaning beat and showband acts in the 1960s, but I cannot name three that were truly soul."
+ },
+ {
+  "genre": "edm",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "German producers such as Zedd (based in Germany early on) and Felix Jaehn-era festival acts made big-room tracks in 2010-2016."
+ },
+ {
+  "genre": "romanianfolk",
+  "place": "MD",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Moldovan folk singers such as Doina and Ion Aldea-Teodorovici sang in the Romanian folk-song style in the 1980s."
+ },
+ {
+  "genre": "chanson",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch chanson singers such as Ramses Shaffy, Liesbeth List and Herman van Veen recorded lyric-first songs."
+ },
+ {
+  "genre": "mbaqanga",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South African exiles and African bands lived in London, but I do not know of local acts playing mbaqanga as described."
+ },
+ {
+  "genre": "softrock",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss acts were mostly hard rock or pop in these years, and I cannot name soft rock acts with confidence."
+ },
+ {
+  "genre": "poprap",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss rappers Bligg and Stress made hook-driven pop-rap that charted at home in the 2000s."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Crystal Method of Los Angeles recorded big beat albums and charted in the late 1990s."
+ },
+ {
+  "genre": "brass",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Norwegian military and civic wind bands, such as those of Oslo and Bergen, played marches throughout the 19th century."
+ },
+ {
+  "genre": "britbeat",
+  "place": "FI",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Finnish beat groups played beat music under their own name, and I know of no local acts called British beat."
+ },
+ {
+  "genre": "afgospel",
+  "place": "ZW",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Zimbabwean gospel artists Charles Charamba, Fungisai Zvakavapano and Mathias Mhere made choir-and-band praise music."
+ },
+ {
+  "genre": "opera",
+  "place": "CU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Cuban composers such as Eduardo Sanchez de Fuentes and Gonzalo Roig wrote operas staged at Havana's Teatro Tacon."
+ },
+ {
+  "genre": "latinpop",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough Paraguayan pop to name acts making international Latin pop."
+ },
+ {
+  "genre": "jazz",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Vienna had local dance and jazz bands in the 1920s, but I cannot name them with confidence."
+ },
+ {
+  "genre": "sovmass",
+  "place": "BY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belarusian Soviet composers such as Nikolai Aladov and Yevgeny Tikotsky wrote mass songs for choir and orchestra."
+ },
+ {
+  "genre": "tropical",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sweden had many house producers in 2014-2017, but I cannot name ones making tropical house with confidence."
+ },
+ {
+  "genre": "swing",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Japanese dance-hall big bands and arrangers such as Ryoichi Hattori's circle recorded swing in the 1930s and 1940s."
+ },
+ {
+  "genre": "filmscore",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Austrian film composers such as Anton Profes scored Viennese films in the 1930s to 1950s."
+ },
+ {
+  "genre": "ukhouse",
+  "place": "BE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries the UK, and I know of no Belgian acts called UK house revival."
+ },
+ {
+  "genre": "soul",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "French artists such as Nino Ferrer made soul-influenced records in the 1960s, but a full local scene is uncertain."
+ },
+ {
+  "genre": "altpop",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Billie Eilish and other American acts made sparse, whispered, beat-led pop."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Colombian rappers in Medellin and Bogota made trap in the 2010s, though I am unsure of specific acts."
+ },
+ {
+  "genre": "metal",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Norwegian heavy metal bands TNT, Artch and Stage Dolls recorded in the 1980s."
+ },
+ {
+  "genre": "anison",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Brazilian singers recorded Portuguese anime openings and a local fan scene performed anison, but I cannot name acts firmly."
+ },
+ {
+  "genre": "softrock",
+  "place": "HK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hong Kong had Cantopop and English-language pop bands, but I cannot say whether any made soft rock as described."
+ },
+ {
+  "genre": "dancehall",
+  "place": "BS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bahamian artists may have recorded dancehall, but I do not know enough to name them."
+ },
+ {
+  "genre": "algchaabi",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dahmane El Harrachi, based in France, recorded chaabi, and the Algerian community there supported others."
+ },
+ {
+  "genre": "carnatic",
+  "place": "LK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Sri Lankan Tamil musicians in Jaffna and Colombo performed Carnatic music in temples and concerts."
+ },
+ {
+  "genre": "filmi",
+  "place": "LK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sinhala film songs borrowed from Hindi film music, but I cannot say local acts made Hindi-style filmi itself."
+ },
+ {
+  "genre": "modjazz",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss jazz musicians George Gruntz, Irene Schweizer and Franco Ambrosetti played post-bop in the 1950s and 1960s."
+ },
+ {
+  "genre": "electropop",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Philippine pop acts used synths in 2008-2012, but I cannot name electropop acts firmly."
+ },
+ {
+  "genre": "dancepop",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brazilian pop acts such as Kelly Key and Wanessa made dance-floor pop with club production."
+ },
+ {
+  "genre": "russianchanson",
+  "place": "KZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Russian-speaking communities in Kazakhstan likely had chanson performers, but I cannot name any."
+ },
+ {
+  "genre": "thrash",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mexican thrash bands Transmetal and Brujeria recorded in the late 1980s and 1990s."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Swedish R&B artists such as Titiyo recorded in the 1990s, though a full hip hop soul scene is unclear."
+ },
+ {
+  "genre": "taarab",
+  "place": "KE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mombasa taarab groups such as Maulidi Musical Party and Zuhura and Party recorded and performed it."
+ },
+ {
+  "genre": "balkanfolk",
+  "place": "AL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Albanian village musicians played Balkan modal song and dance on clarinet, flute and drum."
+ },
+ {
+  "genre": "dancepop",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Russian acts such as t.A.T.u. and Ivanushki International made dance-floor pop."
+ },
+ {
+  "genre": "disco",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Turkish pop singers such as Ajda Pekkan recorded disco in the late 1970s."
+ },
+ {
+  "genre": "punk",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German punk acts Die Toten Hosen, Slime and Male recorded in the late 1970s and 1980s."
+ },
+ {
+  "genre": "metal",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Austrian metal was mostly extreme metal, and I cannot name heavy metal acts of 1970-1990."
+ },
+ {
+  "genre": "edm",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish producer Martin Jensen made festival-style house in the 2010s."
+ },
+ {
+  "genre": "yeye",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish pop singers such as Karina and the group Los Brincos recorded 1960s teen pop."
+ },
+ {
+  "genre": "kpop",
+  "place": "AR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Korea, and I know of no Argentine acts called K-pop."
+ },
+ {
+  "genre": "bolero",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean singers such as Lucho Gatica recorded boleros in the 1950s."
+ },
+ {
+  "genre": "hiphop",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italian hip hop began in the 1980s, but I cannot name acts before 1985."
+ },
+ {
+  "genre": "classical",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Russian composers Dmitry Bortniansky, Maxim Berezovsky and Yevstigney Fomin wrote in the classical style."
+ }
+]

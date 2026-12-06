@@ -1,0 +1,904 @@
+{
+"pairs": [
+{
+"pair": 1059,
+"genre": "britpop",
+"genre_name": "Britpop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1993,
+1998
+],
+"sound": "British guitar pop with strong melodies and English accents, drawing on 1960s beat groups and 1970s glam.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 1997
+}
+},
+{
+"pair": 1076,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+}
+},
+{
+"pair": 1099,
+"genre": "baroque",
+"genre_name": "Baroque",
+"genre_home": "Italy",
+"genre_years": [
+1600,
+1750
+],
+"sound": "Driving, ornamented music over a continuous bass line, with harpsichord or organ filling chords and instruments trading motifs.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1680,
+"to": 1750
+}
+},
+{
+"pair": 1110,
+"genre": "ethiojazz",
+"genre_name": "Ethio-jazz",
+"genre_home": "Ethiopia",
+"genre_years": [
+1969,
+null
+],
+"sound": "Jazz and funk band playing Ethiopian pentatonic modes, with vibraphone, organ, brass and loping rhythms.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "later",
+"from": 1998,
+"to": null
+}
+},
+{
+"pair": 1111,
+"genre": "coupe",
+"genre_name": "Coupé-décalé",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+2002,
+null
+],
+"sound": "Ivorian club music: fast, programmed Congolese-derived beats with atalaku shouted animation, dance-move instructions and boasting.",
+"place": "BJ",
+"place_name": "Benin",
+"record": {
+"kind": "peak",
+"from": 2003,
+"to": 2015
+}
+},
+{
+"pair": 1118,
+"genre": "guoyue",
+"genre_name": "Guoyue (modern Chinese national music)",
+"genre_home": "China",
+"genre_years": [
+1920,
+null
+],
+"sound": null,
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1990
+}
+},
+{
+"pair": 1129,
+"genre": "zamrock",
+"genre_name": "Zamrock",
+"genre_home": "Zambia",
+"genre_years": [
+1972,
+null
+],
+"sound": null,
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 2012,
+"to": null
+}
+},
+{
+"pair": 1138,
+"genre": "moderntrap",
+"genre_name": "Modern trap (Atlanta sound)",
+"genre_home": "United States",
+"genre_years": [
+2010,
+null
+],
+"sound": "808 sub-bass as the main voice, rapid rolling hi-hats and sparse dark melodies.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2026
+}
+},
+{
+"pair": 1143,
+"genre": "baroque",
+"genre_name": "Baroque",
+"genre_home": "Italy",
+"genre_years": [
+1600,
+1750
+],
+"sound": "Driving, ornamented music over a continuous bass line, with harpsichord or organ filling chords and instruments trading motifs.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1680,
+"to": 1750
+}
+},
+{
+"pair": 1177,
+"genre": "phonk",
+"genre_name": "Drift phonk",
+"genre_home": "Russia",
+"genre_years": [
+2020,
+null
+],
+"sound": "Mostly instrumental tracks built from Memphis rap samples, cowbell melodies and heavy bass; car-video music.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 2021,
+"to": 2026
+}
+},
+{
+"pair": 1181,
+"genre": "ragtime",
+"genre_name": "Ragtime",
+"genre_home": "United States",
+"genre_years": [
+1893,
+1918
+],
+"sound": "Composed, syncopated piano music in march form: a jumping melody in the right hand over a steady oom-pah left hand.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1899,
+"to": 1917
+}
+},
+{
+"pair": 1190,
+"genre": "mambo",
+"genre_name": "Mambo and cha-cha-chá",
+"genre_home": "Cuba",
+"genre_years": [
+1938,
+1960
+],
+"sound": "Big-band Cuban dance music with blaring brass riffs over a syncopated rhythm, plus the smoother, mid-tempo cha-cha-chá.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1949,
+"to": 1958
+}
+},
+{
+"pair": 1206,
+"genre": "guoyue",
+"genre_name": "Guoyue (modern Chinese national music)",
+"genre_home": "China",
+"genre_years": [
+1920,
+null
+],
+"sound": null,
+"place": "HK",
+"place_name": "Hong Kong",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1990
+}
+},
+{
+"pair": 1240,
+"genre": "melodic",
+"genre_name": "Melodic rap (the 808s line)",
+"genre_home": "United States",
+"genre_years": [
+2008,
+2014
+],
+"sound": "Rappers singing through Auto-Tune over minimal 808 beats about loneliness and doubt.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 2009,
+"to": 2014
+}
+},
+{
+"pair": 1244,
+"genre": "emorap",
+"genre_name": "Emo rap",
+"genre_home": "United States",
+"genre_years": [
+2016,
+2020
+],
+"sound": "Sad, sung melodies from emo and pop-punk over trap drums and guitar loops.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2020
+}
+},
+{
+"pair": 1248,
+"genre": "chicagoblues",
+"genre_name": "Chicago blues",
+"genre_home": "United States",
+"genre_years": [
+1947,
+1965
+],
+"sound": "Delta blues electrified in Chicago: full band, amplified guitar and harmonica.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "later",
+"from": 1962,
+"to": null
+}
+},
+{
+"pair": 1257,
+"genre": "europop",
+"genre_name": "Europop (ABBA-era Eurovision pop)",
+"genre_home": "Sweden",
+"genre_years": [
+1972,
+1989
+],
+"sound": "Bright, polished pop made in continental Europe for a pan-European market, mostly sung in English: big group choruses, glam and schlager beats, spread by Eurovision.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1974,
+"to": 1985
+}
+},
+{
+"pair": 1268,
+"genre": "salsa",
+"genre_name": "Salsa",
+"genre_home": "United States",
+"genre_years": [
+1965,
+null
+],
+"sound": "New York and Puerto Rican reworking of Cuban son and mambo with brass, piano montunos and a hard-driving clave rhythm.",
+"place": "VE",
+"place_name": "Venezuela",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1995
+}
+},
+{
+"pair": 1284,
+"genre": "synthrevival",
+"genre_name": "Synth-pop revival",
+"genre_home": "United States",
+"genre_years": [
+2014,
+null
+],
+"sound": "Mainstream pop that rebuilds the 1980s: gated drums, analogue synths, sax.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2023
+}
+},
+{
+"pair": 1298,
+"genre": "calypso",
+"genre_name": "Calypso",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1900,
+1980
+],
+"sound": "Witty, topical sung verses over a lilting syncopated two-beat band rhythm from Trinidad's carnival tents.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+}
+},
+{
+"pair": 1322,
+"genre": "reggaeton",
+"genre_name": "Reggaeton",
+"genre_home": "Puerto Rico",
+"genre_years": [
+1995,
+null
+],
+"sound": "Puerto Rican Spanish-language rap and singing over the dembow drum pattern taken from Jamaican dancehall.",
+"place": "RO",
+"place_name": "Romania",
+"record": {
+"kind": "peak",
+"from": 2004,
+"to": 2026
+}
+},
+{
+"pair": 1325,
+"genre": "eurodance",
+"genre_name": "Eurodance",
+"genre_home": "Germany",
+"genre_years": [
+1989,
+2000
+],
+"sound": "Pan-European club pop of the early 1990s: four-on-the-floor beats, big synth riffs, a sung diva chorus and a rapped verse, made in German, Dutch, Belgian, Italian and Swedish studios.",
+"place": "UA",
+"place_name": "Ukraine",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+}
+},
+{
+"pair": 1327,
+"genre": "salsa",
+"genre_name": "Salsa",
+"genre_home": "United States",
+"genre_years": [
+1965,
+null
+],
+"sound": "New York and Puerto Rican reworking of Cuban son and mambo with brass, piano montunos and a hard-driving clave rhythm.",
+"place": "NI",
+"place_name": "Nicaragua",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1995
+}
+},
+{
+"pair": 1329,
+"genre": "vaporwave",
+"genre_name": "Vaporwave",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2015
+],
+"sound": "Slowed, looped samples of 80s and 90s muzak, smooth jazz and city pop, with irony and nostalgia. Its offshoot future funk speeds up city pop instead.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+}
+},
+{
+"pair": 1331,
+"genre": "ndombolo",
+"genre_name": "Ndombolo",
+"genre_home": "DR Congo",
+"genre_years": [
+1995,
+null
+],
+"sound": "Soukous sped up and stripped to its dance section: racing guitar sebene, hard snare and an atalaku shouting dance calls.",
+"place": "CI",
+"place_name": "Côte d'Ivoire",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2010
+}
+},
+{
+"pair": 1358,
+"genre": "nuevacancion",
+"genre_name": "Nueva canción",
+"genre_home": "Chile",
+"genre_years": [
+1965,
+1990
+],
+"sound": "Latin American protest and folk song: Andean and folk instruments with acoustic guitar, carrying political and social lyrics.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1985
+}
+},
+{
+"pair": 1363,
+"genre": "indiefolk",
+"genre_name": "Indie folk",
+"genre_home": "United States",
+"genre_years": [
+2005,
+null
+],
+"sound": "Hushed acoustic songs with layered harmonies and home-recorded intimacy.",
+"place": "IS",
+"place_name": "Iceland",
+"record": {
+"kind": "peak",
+"from": 2007,
+"to": 2016
+}
+},
+{
+"pair": 1365,
+"genre": "punk",
+"genre_name": "Punk",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1980
+],
+"sound": "Fast, short, loud rock with simple chords and shouted vocals, rejecting virtuosity.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1976,
+"to": 1979
+}
+},
+{
+"pair": 1366,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "UG",
+"place_name": "Uganda",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+}
+},
+{
+"pair": 1373,
+"genre": "soca",
+"genre_name": "Soca",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1975,
+null
+],
+"sound": "Up-tempo Trinidadian carnival party music with a driving kick drum, fast bass, horns or synths and chant-along hooks.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1980,
+"to": 2026
+}
+},
+{
+"pair": 1381,
+"genre": "gfunk",
+"genre_name": "G-funk",
+"genre_home": "United States",
+"genre_years": [
+1992,
+1997
+],
+"sound": "Laid-back West Coast rap riding slow Parliament-Funkadelic grooves with a high, whining synth lead.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+}
+},
+{
+"pair": 1400,
+"genre": "folkrev",
+"genre_name": "Folk revival and singer-songwriter",
+"genre_home": "United States",
+"genre_years": [
+1950,
+1975
+],
+"sound": "Acoustic songs, traditional or newly written, sung plainly with guitar or banjo, moving from protest and topical songs to personal songwriting.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1958,
+"to": 1973
+}
+},
+{
+"pair": 1415,
+"genre": "ukdrill",
+"genre_name": "UK and Brooklyn drill",
+"genre_home": "United Kingdom",
+"genre_years": [
+2016,
+null
+],
+"sound": "Drill rebuilt in London with gliding 808 bass and skippy, syncopated drums; exported to Brooklyn.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2026
+}
+},
+{
+"pair": 1429,
+"genre": "arabpop",
+"genre_name": "Modern Arabic pop (al-jeel)",
+"genre_home": "Egypt",
+"genre_years": [
+1985,
+null
+],
+"sound": "Arabic pop of the 1980s on: short songs, dance rhythms and Western production around Arabic melody.",
+"place": "BH",
+"place_name": "Bahrain",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015
+}
+},
+{
+"pair": 1444,
+"genre": "highlife",
+"genre_name": "Highlife",
+"genre_home": "Ghana",
+"genre_years": [
+1920,
+1990
+],
+"sound": "Ghanaian and Nigerian dance-band music: lilting guitars or horns over a relaxed, swinging beat, with bright major-key melodies.",
+"place": "CM",
+"place_name": "Cameroon",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975
+}
+},
+{
+"pair": 1454,
+"genre": "glamrock",
+"genre_name": "Glam rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1971,
+1975
+],
+"sound": "Stomping, hook-heavy British rock that revived 1950s rock and roll with crunchy guitars, handclaps and theatrical, androgynous style.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1971,
+"to": 1975
+}
+},
+{
+"pair": 1467,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "SZ",
+"place_name": "Eswatini",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+}
+},
+{
+"pair": 1473,
+"genre": "mahraganat",
+"genre_name": "Mahraganat",
+"genre_home": "Egypt",
+"genre_years": [
+2007,
+null
+],
+"sound": "Egyptian street-wedding music: Auto-Tuned shaabi vocals over loud electronic beats and synth riffs.",
+"place": "JO",
+"place_name": "Jordan",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2026
+}
+},
+{
+"pair": 1474,
+"genre": "dancepop",
+"genre_name": "Dance-pop",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Pop songs built for the dance floor on club drum machines and synths.",
+"place": "LB",
+"place_name": "Lebanon",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 2012
+}
+},
+{
+"pair": 1480,
+"genre": "mariachi",
+"genre_name": "Mariachi and ranchera",
+"genre_home": "Mexico",
+"genre_years": [
+1900,
+null
+],
+"sound": "Mexican ensemble of violins, trumpets, vihuela and guitarrón backing a powerful solo singer in rancheras and sones.",
+"place": "RS",
+"place_name": "Serbia",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1965
+}
+},
+{
+"pair": 1486,
+"genre": "thrash",
+"genre_name": "Thrash and extreme metal",
+"genre_home": "United States",
+"genre_years": [
+1983,
+null
+],
+"sound": "Metal played at punk speed: tight palm-muted riffs, fast drums and aggressive vocals.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1994
+}
+},
+{
+"pair": 1506,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "TW",
+"place_name": "Taiwan",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+}
+},
+{
+"pair": 1509,
+"genre": "mariachi",
+"genre_name": "Mariachi and ranchera",
+"genre_home": "Mexico",
+"genre_years": [
+1900,
+null
+],
+"sound": "Mexican ensemble of violins, trumpets, vihuela and guitarrón backing a powerful solo singer in rancheras and sones.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1965
+}
+},
+{
+"pair": 1514,
+"genre": "latinpop",
+"genre_name": "Latin pop",
+"genre_home": "United States",
+"genre_years": [
+1984,
+null
+],
+"sound": "Spanish-language or bilingual pop built for international radio, mixing dance-pop production with Latin rhythms.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+}
+},
+{
+"pair": 1516,
+"genre": "kizomba",
+"genre_name": "Kizomba",
+"genre_home": "Angola",
+"genre_years": [
+1984,
+null
+],
+"sound": "Slow, sensual Angolan partner-dance music that sets semba rhythms and Portuguese vocals in a smooth zouk-style electronic production.",
+"place": "ST",
+"place_name": "São Tomé and Príncipe",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2018
+}
+},
+{
+"pair": 1519,
+"genre": "classical",
+"genre_name": "Classical period",
+"genre_home": "Austria",
+"genre_years": [
+1750,
+1820
+],
+"sound": "Balanced, clear instrumental music: tuneful themes, simple accompaniments and contrasts of key laid out in sonata form.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 1850,
+"to": null
+}
+},
+{
+"pair": 1526,
+"genre": "ukdrill",
+"genre_name": "UK and Brooklyn drill",
+"genre_home": "United Kingdom",
+"genre_years": [
+2016,
+null
+],
+"sound": "Drill rebuilt in London with gliding 808 bass and skippy, syncopated drums; exported to Brooklyn.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2026
+}
+},
+{
+"pair": 1531,
+"genre": "nashvillesound",
+"genre_name": "Nashville sound",
+"genre_home": "United States",
+"genre_years": [
+1957,
+1972
+],
+"sound": "Country smoothed for pop radio: strings, backing choirs and crooned vocals.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1957,
+"to": 1970
+}
+},
+{
+"pair": 1553,
+"genre": "rnb",
+"genre_name": "Rhythm and blues",
+"genre_home": "United States",
+"genre_years": [
+1945,
+1960
+],
+"sound": "Small jump bands playing blues forms with a swing shuffle, honking saxophone and shouted vocals for Black dance audiences.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "later",
+"from": 1962,
+"to": null
+}
+},
+{
+"pair": 1570,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+}
+}
+]
+}

@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "synthrevival",
+  "place": "TR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Turkish pop in the 2010s to say whether acts made 1980s-style synth revival."
+ },
+ {
+  "genre": "romabrass",
+  "place": "RO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Romanian Roma brass bands such as Fanfare Ciocarlia and Fanfare Zece Prajini of Zece Prajini village made this music."
+ },
+ {
+  "genre": "dancepop",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "French acts such as Mylene Farmer and Alizee released dance-floor pop that charted at home."
+ },
+ {
+  "genre": "trapsoul",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canadian acts such as The Weeknd and PartyNextDoor sing R&B over trap drums."
+ },
+ {
+  "genre": "byzantine",
+  "place": "RS",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Medieval Serbian monasteries such as Hilandar-linked Serbian churches composed and sang Byzantine chant, with composers like Kir Stefan the Serb."
+ },
+ {
+  "genre": "phonk",
+  "place": "BY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether Belarusian producers made drift phonk."
+ },
+ {
+  "genre": "europop",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finland sent Eurovision entries, but I cannot say that Finnish acts made this English-language group pop style."
+ },
+ {
+  "genre": "poprap",
+  "place": "MY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Malaysian hip hop acts such as Too Phat made radio rap with sung hooks in this period."
+ },
+ {
+  "genre": "punjabipop",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British Punjabi acts such as Panjabi MC, Bally Sagoo, Rishi Rich and Jay Sean made Punjabi pop and desi hip hop."
+ },
+ {
+  "genre": "trance",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I believe Czech clubs had a trance scene but cannot name local acts."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "US-based acts such as Pitbull in Miami and New York Latino rappers recorded reggaeton."
+ },
+ {
+  "genre": "flamenco",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japan has a long-established flamenco scene with local guitarists and dancers such as Shoji Kojima."
+ },
+ {
+  "genre": "edm",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Singapore had a large festival scene but I cannot name local acts making big room."
+ },
+ {
+  "genre": "rumbaflam",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Gipsy Kings from Arles and Montpellier, Manitas de Plata and Chico and the Gypsies were French-based Gitano acts."
+ },
+ {
+  "genre": "amapiano",
+  "place": "TZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Tanzanian producers and artists such as Diamond Platnumz's circle have made amapiano-style tracks."
+ },
+ {
+  "genre": "emorap",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know German acts clearly in the emo rap style."
+ },
+ {
+  "genre": "altpop",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch acts like Sevdaliza touch on dark minimal pop, but I cannot say three made this style."
+ },
+ {
+  "genre": "salsa",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Venezuelan salsa bands such as Oscar D'Leon, Dimension Latina and Federico y su Combo Latino."
+ },
+ {
+  "genre": "romantic",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Japanese composers such as Kosaku Yamada and Rentaro Taki wrote in the German Romantic manner."
+ },
+ {
+  "genre": "wadrum",
+  "place": "GM",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Gambian Mandinka and Wolof drummers play sabar and djembe ensemble music in ceremony and dance."
+ },
+ {
+  "genre": "benga",
+  "place": "UG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Benga was heard in Uganda, but I cannot say Ugandan acts played it by that name."
+ },
+ {
+  "genre": "popsa",
+  "place": "UZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Uzbek pop is mostly in Uzbek, and I cannot name Russian-language popsa acts there."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mexican trap acts such as Alem\u00e1n, C-Kan and Millonario released trap recordings."
+ },
+ {
+  "genre": "bubblegum",
+  "place": "ZM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zambia had its own popular styles but I do not know of local bubblegum acts."
+ },
+ {
+  "genre": "agreek",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ionian Greek cities on Anatolia's coast such as Miletus produced musicians like Timotheus of Miletus."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "DO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dominican trap acts such as Messiah and Amenazzy released trap recordings."
+ },
+ {
+  "genre": "thrash",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish thrash bands such as Angelus Apatrida, Legion and Crisix."
+ },
+ {
+  "genre": "tarab",
+  "place": "YE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Yemen had its own Hadrami and Sanaani song traditions and I cannot say whether local singers made Cairo-style tarab."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Norway has a local trap scene in the 2010s, though I cannot name acts with confidence."
+ },
+ {
+  "genre": "latinpop",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Germany-based Lou Bega made Latin pop with Spanish-language elements and topped the German chart."
+ },
+ {
+  "genre": "mbaqanga",
+  "place": "FR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Heard in France through tours and imported records, but no French-based acts played mbaqanga."
+ },
+ {
+  "genre": "arabelec",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch Turkish and Moroccan communities likely made some, but I cannot name acts."
+ },
+ {
+  "genre": "disco",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Hungarian disco acts such as Neoton Familia and Dolly Roll."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Indonesian pop to say."
+ },
+ {
+  "genre": "koreanballad",
+  "place": "PH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Korean ballads were heard in the Philippines, but Filipino acts have their own ballad tradition rather than Korean ballad."
+ },
+ {
+  "genre": "renaiss",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish composers such as Waclaw z Szamotul, Mikolaj Gomolka and Mikolaj Zielenski wrote Renaissance polyphony."
+ },
+ {
+  "genre": "soca",
+  "place": "AG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Antiguan acts such as Burning Flames, Swallow and Short Shirt recorded soca."
+ },
+ {
+  "genre": "eurodance",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish acts such as Ace of Base, Dr. Alban, E-Type and Rednex made Eurodance."
+ },
+ {
+  "genre": "habanera",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Puerto Rican composers such as Juan Morel Campos wrote danzas and habanera-type salon dances."
+ },
+ {
+  "genre": "punk",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Polish punk bands such as Deadlock and Tilt emerged around 1979 to 1980."
+ },
+ {
+  "genre": "estrada",
+  "place": "LV",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Latvian estrada and VIA figures such as Raimonds Pauls, Larisa Mondrus and Aija Kukule."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish acts such as Bad Gyal and Quevedo recorded reggaeton."
+ },
+ {
+  "genre": "swing",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss swing bands such as Teddy Stauffer's Original Teddies and Hazy Osterwald played big-band swing."
+ },
+ {
+  "genre": "changga",
+  "place": "KP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Pyongyang's mission schools and churches had local schoolchildren and congregations singing changga."
+ },
+ {
+  "genre": "italodisco",
+  "place": "HU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hungarian synth pop existed but I cannot say local acts made Italo disco."
+ },
+ {
+  "genre": "sevdah",
+  "place": "RS",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Serbian starogradska singers such as Silvana Armenulic performed this style in the Yugoslav era."
+ },
+ {
+  "genre": "gospel",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Swedish gospel choirs and groups existed, but I cannot name them with certainty."
+ },
+ {
+  "genre": "calypso",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "US-based acts such as Harry Belafonte and Trinidadian singers living in New York recorded calypso."
+ },
+ {
+  "genre": "poprap",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Argentine hip hop existed but I cannot say local acts made pop-rap in this period."
+ },
+ {
+  "genre": "poprap",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German acts such as Fettes Brot, Culcha Candela and Sido made pop-rap with big hooks."
+ }
+]

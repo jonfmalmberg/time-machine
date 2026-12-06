@@ -1,0 +1,261 @@
+[
+ {
+  "genre": "y2krnb",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Australian R&B acts such as Selwyn and Jade MacRae recorded charting R&B in these years, though how closely they match the stuttering Timbaland-style sound is not certain."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Belgian R&B of 1998-2006 well enough to name acts in this sound."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian R&B singers Keshia Chante and Jully Black released glossy, beat-driven R&B that charted in Canada in the early 2000s."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swiss acts I am sure recorded this sound."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Sarah Connor's early R&B-pop singles (2001) charted in Germany, and Joy Denalane and Cassandra Steen were part of a German R&B scene in these years."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Christine Milton had a Danish number one with the R&B-pop song \"Superstar\" (2003), though how far it fits the futuristic production sound is not certain."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Samantha Mumba's R&B-pop singles such as \"Gotta Tell You\" (2000) charted in Ireland."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch acts I am sure recorded this sound in these years."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Norwegian R&B of these years well enough to name acts."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "South Africa had a local R&B-pop scene in these years (Danny K, Loyiso), though how closely it matched this production sound is not certain."
+ },
+ {
+  "genre": "yeye",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Belgium's French-speaking pop scene took part in 1960s yé-yé teen pop, though I cannot name an act I am sure belongs to it; Adamo is a chanson singer rather than yé-yé."
+ },
+ {
+  "genre": "yeye",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swiss acts who made yé-yé teen pop."
+ },
+ {
+  "genre": "yeye",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japanese singers covered French yé-yé hits in the 1960s, but I cannot say local acts made the genre itself rather than Japanese pop."
+ },
+ {
+  "genre": "yeye",
+  "place": "LU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Luxembourg was a broadcasting hub for yé-yé, but I know of no resident acts who recorded it."
+ },
+ {
+  "genre": "yeye",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch teen idols of the 1960s such as Rob de Nijs and Willeke Alberti recorded bright beat-pop songs for a young audience."
+ },
+ {
+  "genre": "yugopop",
+  "place": "ME",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Montenegrin singers took part in Yugoslav festival pop, though I cannot name one I am sure of."
+ },
+ {
+  "genre": "yugoslavnewwave",
+  "place": "ME",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Montenegrin bands of the early 1980s well enough to say whether any played novi val."
+ },
+ {
+  "genre": "zamrock",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Interest in the US came through reissues; I know of no US-based acts playing Zamrock itself."
+ },
+ {
+  "genre": "ziglibithy",
+  "place": "BJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether Beninese acts played ziglibithy."
+ },
+ {
+  "genre": "zoblazo",
+  "place": "BF",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Burkinabe acts who made zoblazo."
+ },
+ {
+  "genre": "zoblazo",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name acts based in France who made zoblazo."
+ },
+ {
+  "genre": "zouglou",
+  "place": "BF",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Burkinabe zouglou acts."
+ },
+ {
+  "genre": "zouglou",
+  "place": "BJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether Beninese acts recorded zouglou."
+ },
+ {
+  "genre": "zouglou",
+  "place": "ML",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Malian acts who played zouglou."
+ },
+ {
+  "genre": "zouglou",
+  "place": "TG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Togolese acts who played zouglou."
+ },
+ {
+  "genre": "zouk",
+  "place": "AO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Angolan acts took up zouk in the 1980s on the way to kizomba, but I cannot say they made the fast carnival zouk rather than the slower style."
+ },
+ {
+  "genre": "zouk",
+  "place": "BJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Beninese acts who recorded zouk."
+ },
+ {
+  "genre": "zouk",
+  "place": "CD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Congolese acts who made zouk itself rather than rumba or soukous."
+ },
+ {
+  "genre": "zouk",
+  "place": "CI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Ivorian acts I am sure recorded zouk."
+ },
+ {
+  "genre": "zouk",
+  "place": "CM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cameroonian pop drew on Antillean music, but I cannot name Cameroonian zouk acts."
+ },
+ {
+  "genre": "zouk",
+  "place": "DM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dominica's bands played cadence-lypso and later bouyon; I cannot name local acts who recorded zouk itself."
+ },
+ {
+  "genre": "zouk",
+  "place": "GA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Gabon-based acts who recorded zouk. (Settled by the run itself: the settling sub-agent left this item out.)"
+ },
+ {
+  "genre": "zouk",
+  "place": "GF",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "French Guiana shared the French Antilles zouk scene and had local zouk singers, though I cannot name one I am sure of."
+ },
+ {
+  "genre": "zouk",
+  "place": "HT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Haitian acts played kompa, a separate style; I do not know whether any recorded zouk as such."
+ },
+ {
+  "genre": "zouk",
+  "place": "LC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Saint Lucian acts who recorded zouk."
+ },
+ {
+  "genre": "zouk",
+  "place": "SN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Senegalese acts who recorded zouk."
+ },
+ {
+  "genre": "zouk",
+  "place": "TG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Togolese acts who recorded zouk."
+ }
+]

@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "postminimal",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ludovico Einaudi and Giovanni Allevi are Italian pianists making calm, consonant neo-classical music."
+ },
+ {
+  "genre": "prog",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Austrian progressive rock existed in the 1970s, for example Eela Craig."
+ },
+ {
+  "genre": "ska",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mexican ska bands such as Maldita Vecindad and Panteón Rococó play ska as a revival of the Jamaican style."
+ },
+ {
+  "genre": "crnb",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "British R&B acts of 1988-93 touched new jack swing, but I cannot name any who clearly played it."
+ },
+ {
+  "genre": "rabindra",
+  "place": "BD",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bangladeshi singers and the Chhayanaut school in Dhaka sing Tagore's songs."
+ },
+ {
+  "genre": "teenpop",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Malaysian acts working in this specific Swedish-built pop style."
+ },
+ {
+  "genre": "jewish",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cantors at the Moscow Choral Synagogue and the Great Synagogue in St Petersburg chanted the liturgy."
+ },
+ {
+  "genre": "indonesianrock",
+  "place": "MY",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Malaysia has its own rock scene, but it is named Malaysian, not Indonesian rock; no Malaysian acts were called that."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian rappers such as Hooligan Hefs and Tkay Maidza have released trap-based records."
+ },
+ {
+  "genre": "hiphop",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "New Zealand had early breakdance and rap interest in the early 1980s, but I cannot name local old-school recordings."
+ },
+ {
+  "genre": "latinpop",
+  "place": "GT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ricardo Arjona is a Guatemalan Latin pop star."
+ },
+ {
+  "genre": "latinpop",
+  "place": "SV",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Álvaro Torres is a Salvadoran singer of Latin pop and romantic ballads."
+ },
+ {
+  "genre": "ukdrill",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German rap has drill-influenced acts, but I cannot confirm any playing UK-style drill by that name."
+ },
+ {
+  "genre": "edm",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chile has a large festival scene, but I cannot name local big-room producers."
+ },
+ {
+  "genre": "gfunk",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Austrian hip hop of the 1990s existed, but I do not know of any G-funk acts."
+ },
+ {
+  "genre": "filmscore",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ennio Morricone, Nino Rota and Piero Piccioni scored Italian films."
+ },
+ {
+  "genre": "modernism",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Karlheinz Stockhausen, Hans Werner Henze and Arnold Schoenberg's Berlin circle wrote modernist concert music in Germany."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "GH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ghana's own hiplife and highlife dominated; I cannot name acts making 90s US-style R&B."
+ },
+ {
+  "genre": "tinpan",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finnish popular song of the era drew on foreign songs, but I do not know that it was Tin Pan Alley in the same sense."
+ },
+ {
+  "genre": "edm",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The Philippines has a big festival scene, but I cannot name local big-room acts."
+ },
+ {
+  "genre": "bard",
+  "place": "EE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Estonia had Russian-language and Estonian guitar-poets, but I cannot confirm a bard scene by name."
+ },
+ {
+  "genre": "jazz",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British dance bands such as Jack Hylton's and the Savoy Havana Band played jazz-influenced music in the 1920s."
+ },
+ {
+  "genre": "rai",
+  "place": "SA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Raï is heard in Saudi Arabia through imports but no Saudi acts performed it."
+ },
+ {
+  "genre": "disco",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "ABBA recorded disco-style songs such as Dancing Queen, and Swedish studios made disco."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South African R&B existed, but I cannot name 1990s acts clearly in this style."
+ },
+ {
+  "genre": "balada",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Paraguay likely had romantic singers, but I cannot name any in this style."
+ },
+ {
+  "genre": "filmscore",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian composers such as Sverre Bergh and Arne Nordheim wrote film music."
+ },
+ {
+  "genre": "rockesp",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Peruvian rock bands such as Los Saicos, Frágil and Libido sang in Spanish."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name an Irish act in this 1980s-rebuilding pop style."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "VE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Venezuelan reggae in Spanish is possible, but I cannot name acts from 1985-95."
+ },
+ {
+  "genre": "dubstep",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "US dubstep arrived mostly after 2009; I cannot name US acts in the original UK sound within its years."
+ },
+ {
+  "genre": "burgerhighlife",
+  "place": "GH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Daddy Lumba, Nana Acheampong and Charles Amoah made burger-highlife and are Ghanaian."
+ },
+ {
+  "genre": "metal",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Pokolgép, Ossian and Moby Dick are Hungarian heavy metal bands."
+ },
+ {
+  "genre": "vedic",
+  "place": "NP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brahmin priests in the Kathmandu Valley recite the Vedas."
+ },
+ {
+  "genre": "klezmer",
+  "place": "RO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Jewish lăutari ensembles in Moldavia and Wallachia, for example in Iași, played klezmer."
+ },
+ {
+  "genre": "balada",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Raphael, Julio Iglesias and Camilo Sesto were Spanish stars of the romantic ballad."
+ },
+ {
+  "genre": "bachata",
+  "place": "SV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot confirm Salvadoran bachata acts."
+ },
+ {
+  "genre": "folkrev",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Lillebjørn Nilsen, Ole Paus and Alf Cranner were Norwegian folk-revival singer-songwriters."
+ },
+ {
+  "genre": "mambo",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Lucho Bermúdez and Pacho Galán led Colombian big bands that played mambo-influenced dance music."
+ },
+ {
+  "genre": "tropical",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Alok and Vintage Culture are Brazilian producers who made tropical house."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Australian acts such as Confidence Man made 1980s-styled synth pop."
+ },
+ {
+  "genre": "techno",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "A Czech techno scene with local producers and parties existed from the early 1990s, though I cannot name acts."
+ },
+ {
+  "genre": "balkanfolk",
+  "place": "BA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Village singers and dance ensembles in Bosnia played Balkan modal village music."
+ },
+ {
+  "genre": "pacreggae",
+  "place": "PG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Papua New Guinea has reggae bands, but I cannot name acts confidently."
+ },
+ {
+  "genre": "chipmunk",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name British acts who made sped-up-soul rap."
+ },
+ {
+  "genre": "joropo",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Cholo Valderrama and Los Torrealberos play joropo on the Colombian plains."
+ },
+ {
+  "genre": "morenadaanddiablad",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Puno's bronze bands and dance fraternities play morenada and diablada."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "SE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Swedish country acts exist, but none were known by the Nashville sound name."
+ },
+ {
+  "genre": "mariachi",
+  "place": "HR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mariachi groups may exist in Croatia but I cannot name any."
+ },
+ {
+  "genre": "conscious",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Swiss rappers such as Greis and Stress have made lyric-led rap."
+ }
+]

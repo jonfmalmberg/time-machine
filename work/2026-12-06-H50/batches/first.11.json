@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "britbeat",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "German beat groups such as The Rattles and The Lords played British-style beat in the 1960s."
+ },
+ {
+  "genre": "frenchhiphop",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgian francophone acts such as Starflam rap in French, but I am unsure they were called French hip hop."
+ },
+ {
+  "genre": "wadrum",
+  "place": "TG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ewe and other Togolese communities have long played ensemble drum-and-dance traditions such as agbadza."
+ },
+ {
+  "genre": "celticdance",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Scottish dance bands such as Jimmy Shand's and Scottish and Northern Irish fiddlers and pipers recorded and played reels and jigs."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough of Portuguese pop to name acts making 1980s-style synth pop."
+ },
+ {
+  "genre": "coupe",
+  "place": "TG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Togo was part of the coupé-décalé circuit but I cannot name Togolese acts that made it."
+ },
+ {
+  "genre": "romantic",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish Romantic composers include Franz Berwald, Wilhelm Stenhammar and Hugo Alfvén."
+ },
+ {
+  "genre": "rockesp",
+  "place": "GT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Guatemalan bands such as Alux Nahual and Bohemia Suburbana played rock in Spanish."
+ },
+ {
+  "genre": "brostep",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swedish acts that made brostep as defined, though Sweden has a large electronic scene."
+ },
+ {
+  "genre": "tarab",
+  "place": "IL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Arabic-language musicians in Israel, including the Israel Radio Arabic orchestra and Iraqi- and Arab-born performers, played Egyptian-style tarab song."
+ },
+ {
+  "genre": "idm",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German acts such as Mouse on Mars, Oval, Pole and Funkstörung made IDM."
+ },
+ {
+  "genre": "teenpop",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Swiss acts making Max Martin-style teen pop."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say whether Japanese acts made French house as described rather than general house."
+ },
+ {
+  "genre": "calypso",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Caribbean musicians in London such as Lord Kitchener and Lord Beginner recorded calypso there."
+ },
+ {
+  "genre": "shidaiqu",
+  "place": "MO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Macau's popular music is mostly Cantonese and Portuguese-linked and I do not know of local Mandopop acts."
+ },
+ {
+  "genre": "danishrock",
+  "place": "FO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Faroese bands sing in Faroese or English and are not known as Danish-language rock."
+ },
+ {
+  "genre": "visualkei",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "German band Cinema Bizarre played in a visual kei style."
+ },
+ {
+  "genre": "trance",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Mexico has had a trance club scene with local DJs, though I cannot name acts with confidence."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "South African rappers such as Cassper Nyovest and Nasty C have made trap-based records that charted at home."
+ },
+ {
+  "genre": "minimal",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Éliane Radigue made slowly shifting minimalist electronic and drone music in France."
+ },
+ {
+  "genre": "kumidaiko",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "San Francisco Taiko Dojo and many other American ensemble taiko groups formed from the 1960s on."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Australian acts that made French house as described."
+ },
+ {
+  "genre": "latinpop",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of UK-based acts making Spanish-language or bilingual Latin pop."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Irish showbands such as the Royal Showband with Brendan Bowyer played rock and roll in the late 1950s."
+ },
+ {
+  "genre": "sevdah",
+  "place": "ME",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Bosniak singers in Montenegro's Sandžak towns such as Rožaje and Plav performed sevdalinka."
+ },
+ {
+  "genre": "hardstyle",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "German acts such as Da Tweekaz made hardstyle."
+ },
+ {
+  "genre": "electro",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about 1980s French electro to name acts."
+ },
+ {
+  "genre": "doowop",
+  "place": "JM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Jamaican vocal groups were influenced by American R&B, but I cannot say any made doo-wop as described."
+ },
+ {
+  "genre": "tarab",
+  "place": "DZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Algeria's classical and popular music differs from Cairo tarab and I cannot name local acts in that style."
+ },
+ {
+  "genre": "impression",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian composer Joseph Jongen wrote music influenced by French Impressionism."
+ },
+ {
+  "genre": "lebsong",
+  "place": "PS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Palestinian acts making Rahbani-style Lebanese songs."
+ },
+ {
+  "genre": "hymns",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish hymns date from Olaus Petri's 1530s hymnals through the 1695 Swedish psalm book."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Danish acts that made 1990s hip hop soul."
+ },
+ {
+  "genre": "zouk",
+  "place": "MQ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Martinican singers such as Edith Lefel recorded zouk."
+ },
+ {
+  "genre": "baroque",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Johan Helmich Roman and the Düben circle's court musicians worked in Swedish Baroque music."
+ },
+ {
+  "genre": "dancepop",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian acts such as Kate Ryan and Lio made dance-pop that charted at home."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The genre is a Panamanian form and I do not know of Colombian acts in it."
+ },
+ {
+  "genre": "colombiansalsa",
+  "place": "VE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Venezuelan salsa, such as Oscar D'León and Dimensión Latina, has its own Caracas sound rather than the Colombian style described."
+ },
+ {
+  "genre": "filmscore",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian composers such as Frédéric Devreese scored films."
+ },
+ {
+  "genre": "romantic",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Austrian composers such as Bruckner, Schubert's successors and Johann Strauss II wrote Romantic music."
+ },
+ {
+  "genre": "filmscore",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese composers such as Akira Ifukube and Fumio Hayasaka scored films."
+ },
+ {
+  "genre": "iraqipastasong",
+  "place": "KW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Kuwaiti or resident Iraqi acts recording pasta songs."
+ },
+ {
+  "genre": "modjazz",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian jazz musicians such as Enrico Rava and Giorgio Gaslini played modern jazz in the 1960s."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Congolese musicians living in Brussels played Congolese rumba, though I cannot name specific acts."
+ },
+ {
+  "genre": "softrock",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Chilean 1970s pop-rock to say."
+ },
+ {
+  "genre": "spanish1960slights",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Mexican acts such as Angélica María and Los Teen Tops made 1960s light pop and yé-yé-style songs."
+ },
+ {
+  "genre": "bolero",
+  "place": "PA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Panamanian singers such as Alfredo de Saint Malo recorded romantic boleros."
+ },
+ {
+  "genre": "mexbolero",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cuban- and Mexican-born singers performed boleros in Spain but I cannot name Spain-based acts in the Mexican style."
+ },
+ {
+  "genre": "futurebass",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name UK acts that made future bass as described."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Venezuelan duo Chino y Nacho made reggaeton that charted at home."
+ }
+]

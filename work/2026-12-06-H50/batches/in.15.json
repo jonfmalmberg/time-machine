@@ -1,0 +1,904 @@
+{
+"pairs": [
+{
+"pair": 701,
+"genre": "tilawa",
+"genre_name": "Qur'anic recitation (tilawa) and the call to prayer",
+"genre_home": "Saudi Arabia",
+"genre_years": [
+610,
+null
+],
+"sound": "Unaccompanied melodic recitation of the Qur'an under the rules of tajwid, from the slow, ornate mujawwad style to the plainer murattal; the adhan calls the faithful to prayer.",
+"place": "KW",
+"place_name": "Kuwait",
+"record": {
+"kind": "peak",
+"from": 700,
+"to": 2026
+}
+},
+{
+"pair": 702,
+"genre": "bolero",
+"genre_name": "Trova and bolero",
+"genre_home": "Cuba",
+"genre_years": [
+1885,
+1960
+],
+"sound": "Slow, romantic Cuban song for voice and guitar or small band, with lyrical melodies over a gentle bolero rhythm.",
+"place": "NI",
+"place_name": "Nicaragua",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+}
+},
+{
+"pair": 703,
+"genre": "afrocubanjazz",
+"genre_name": "Afro-Cuban jazz",
+"genre_home": "United States",
+"genre_years": [
+1943,
+null
+],
+"sound": "Jazz harmony and horn solos over Cuban clave rhythms played on congas, bongos and timbales.",
+"place": "PR",
+"place_name": "Puerto Rico",
+"record": {
+"kind": "peak",
+"from": 1947,
+"to": 1965
+}
+},
+{
+"pair": 704,
+"genre": "venezuelansalsa",
+"genre_name": "Venezuelan salsa",
+"genre_home": "Venezuela",
+"genre_years": [
+1972,
+null
+],
+"sound": null,
+"place": "PE",
+"place_name": "Peru",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1985
+}
+},
+{
+"pair": 705,
+"genre": "byzantine",
+"genre_name": "Byzantine chant",
+"genre_home": "Turkey",
+"genre_years": [
+400,
+null
+],
+"sound": "Greek Orthodox chant: a solo or unison choir line over a held drone, slow and ornate, using modes with intervals outside the piano scale.",
+"place": "BG",
+"place_name": "Bulgaria",
+"record": {
+"kind": "peak",
+"from": 850,
+"to": 1453
+}
+},
+{
+"pair": 706,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "AO",
+"place_name": "Angola",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+}
+},
+{
+"pair": 707,
+"genre": "mambo",
+"genre_name": "Mambo and cha-cha-chá",
+"genre_home": "Cuba",
+"genre_years": [
+1938,
+1960
+],
+"sound": "Big-band Cuban dance music with blaring brass riffs over a syncopated rhythm, plus the smoother, mid-tempo cha-cha-chá.",
+"place": "BR",
+"place_name": "Brazil",
+"record": {
+"kind": "peak",
+"from": 1949,
+"to": 1958
+}
+},
+{
+"pair": 708,
+"genre": "soul",
+"genre_name": "Soul and Motown",
+"genre_home": "United States",
+"genre_years": [
+1959,
+1975
+],
+"sound": "Gospel singing applied to secular love and social songs, over a tight rhythm section with horns or strings.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1973
+}
+},
+{
+"pair": 709,
+"genre": "brostep",
+"genre_name": "Brostep",
+"genre_home": "United States",
+"genre_years": [
+2010,
+2014
+],
+"sound": "American dubstep: loud, aggressive, metal-like drops of growling midrange bass.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 2010,
+"to": 2013
+}
+},
+{
+"pair": 710,
+"genre": "techno",
+"genre_name": "Techno",
+"genre_home": "United States",
+"genre_years": [
+1985,
+null
+],
+"sound": "Futurist machine music from Detroit: repetitive, synthetic, hypnotic.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 2005
+}
+},
+{
+"pair": 711,
+"genre": "reggae",
+"genre_name": "Reggae and dub",
+"genre_home": "Jamaica",
+"genre_years": [
+1968,
+1985
+],
+"sound": "Laid-back Jamaican music built on a heavy bass and drum riddim with offbeat guitar and organ, often carrying Rastafarian and social themes; dub strips it down to bass, drums and echo.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1972,
+"to": 1985
+}
+},
+{
+"pair": 712,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+}
+},
+{
+"pair": 713,
+"genre": "zouglou",
+"genre_name": "Zouglou",
+"genre_home": "Côte d'Ivoire",
+"genre_years": [
+1990,
+null
+],
+"sound": "Ivorian student music: witty, slangy commentary on hard times chanted over hand percussion and, later, bright guitars and synths.",
+"place": "BF",
+"place_name": "Burkina Faso",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 2008
+}
+},
+{
+"pair": 714,
+"genre": "cumbia",
+"genre_name": "Cumbia",
+"genre_home": "Colombia",
+"genre_years": [
+1850,
+null
+],
+"sound": "Colombian Caribbean dance music: a steady two-beat shuffle carried by drums, maracas and gaita flutes or accordion, later by brass bands.",
+"place": "PA",
+"place_name": "Panama",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 2005
+}
+},
+{
+"pair": 715,
+"genre": "deephouse",
+"genre_name": "Deep house",
+"genre_home": "United States",
+"genre_years": [
+1985,
+1995
+],
+"sound": "Slower, jazzier house with warm chords and restrained soul.",
+"place": "ZA",
+"place_name": "South Africa",
+"record": {
+"kind": "later",
+"from": 2000,
+"to": null
+}
+},
+{
+"pair": 716,
+"genre": "altrnb",
+"genre_name": "Alternative R&B",
+"genre_home": "Canada",
+"genre_years": [
+2011,
+2017
+],
+"sound": "Dark, hazy, confessional R&B with reverb, sparse beats and indie or electronic samples.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2017
+}
+},
+{
+"pair": 717,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+}
+},
+{
+"pair": 718,
+"genre": "uzbekpop",
+"genre_name": "Uzbek pop (estrada)",
+"genre_home": "Uzbekistan",
+"genre_years": [
+1990,
+null
+],
+"sound": "Post-Soviet Uzbek-language pop: Soviet estrada stagecraft and synth production joined to Uzbek folk melody, doira rhythms and wedding dance songs.",
+"place": "KZ",
+"place_name": "Kazakhstan",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2015
+}
+},
+{
+"pair": 719,
+"genre": "rkt",
+"genre_name": "RKT (cachengue)",
+"genre_home": "Argentina",
+"genre_years": [
+2006,
+null
+],
+"sound": null,
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2024
+}
+},
+{
+"pair": 720,
+"genre": "tarab",
+"genre_name": "Egyptian tarab song",
+"genre_home": "Egypt",
+"genre_years": [
+1870,
+1975
+],
+"sound": "Cairo's art-song era: a star singer stretching long songs with an Arab orchestra, building audience ecstasy through repetition and improvisation.",
+"place": "SY",
+"place_name": "Syria",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1970
+}
+},
+{
+"pair": 721,
+"genre": "gregorian",
+"genre_name": "Gregorian chant",
+"genre_home": "France",
+"genre_years": [
+800,
+1200
+],
+"sound": "Latin plainchant of the Western church: one unaccompanied melody, sung in unison, flowing in free rhythm.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 900,
+"to": 1200
+}
+},
+{
+"pair": 722,
+"genre": "arabesk",
+"genre_name": "Arabesk",
+"genre_home": "Turkey",
+"genre_years": [
+1968,
+1995
+],
+"sound": "Turkish urban laments: a sobbing voice with a large string section, bağlama and darbuka, mixing Turkish folk, Arabic film song and pop.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1990
+}
+},
+{
+"pair": 723,
+"genre": "salsa",
+"genre_name": "Salsa",
+"genre_home": "United States",
+"genre_years": [
+1965,
+null
+],
+"sound": "New York and Puerto Rican reworking of Cuban son and mambo with brass, piano montunos and a hard-driving clave rhythm.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1995
+}
+},
+{
+"pair": 724,
+"genre": "musette",
+"genre_name": "Bal-musette (Paris accordion dance music)",
+"genre_home": "France",
+"genre_years": [
+1880,
+1960
+],
+"sound": "Paris dance-hall music where Auvergnat bagpipe dances met Italian accordionists: quick valses, javas and polkas on a bright, wavering accordion, later swung by Manouche guitarists.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1920,
+"to": 1960
+}
+},
+{
+"pair": 725,
+"genre": "nordicjazz",
+"genre_name": "Nordic jazz (ECM)",
+"genre_home": "Norway",
+"genre_years": [
+1970,
+null
+],
+"sound": "Spacious, reverb-rich jazz with folk and hymn-like melodies, long sustained tones and quiet dynamics.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1985
+}
+},
+{
+"pair": 726,
+"genre": "electro",
+"genre_name": "Electro",
+"genre_home": "United States",
+"genre_years": [
+1982,
+1988
+],
+"sound": "Funk and hip hop played on drum machines and synthesizers, with robotic vocals and Kraftwerk-style melodies.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 1986
+}
+},
+{
+"pair": 727,
+"genre": "afrobeats",
+"genre_name": "Afrobeats",
+"genre_home": "Nigeria",
+"genre_years": [
+2008,
+null
+],
+"sound": "West African pop: mid-tempo syncopated drum programming, log drums or percussion, smooth melodic vocals in English, pidgin and Yoruba.",
+"place": "KE",
+"place_name": "Kenya",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+}
+},
+{
+"pair": 728,
+"genre": "mambo",
+"genre_name": "Mambo and cha-cha-chá",
+"genre_home": "Cuba",
+"genre_years": [
+1938,
+1960
+],
+"sound": "Big-band Cuban dance music with blaring brass riffs over a syncopated rhythm, plus the smoother, mid-tempo cha-cha-chá.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1949,
+"to": 1958
+}
+},
+{
+"pair": 729,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+}
+},
+{
+"pair": 730,
+"genre": "mexbolero",
+"genre_name": "Mexican bolero and trío romántico",
+"genre_home": "Mexico",
+"genre_years": [
+1928,
+1970
+],
+"sound": "The Cuban bolero slowed and sweetened in Mexico: Agustín Lara's piano songs, then three-voice guitar trios with a high, picked requinto lead.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1965
+}
+},
+{
+"pair": 731,
+"genre": "soul",
+"genre_name": "Soul and Motown",
+"genre_home": "United States",
+"genre_years": [
+1959,
+1975
+],
+"sound": "Gospel singing applied to secular love and social songs, over a tight rhythm section with horns or strings.",
+"place": "SN",
+"place_name": "Senegal",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1973
+}
+},
+{
+"pair": 732,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "EC",
+"place_name": "Ecuador",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+}
+},
+{
+"pair": 733,
+"genre": "byzantine",
+"genre_name": "Byzantine chant",
+"genre_home": "Turkey",
+"genre_years": [
+400,
+null
+],
+"sound": "Greek Orthodox chant: a solo or unison choir line over a held drone, slow and ornate, using modes with intervals outside the piano scale.",
+"place": "GR",
+"place_name": "Greece",
+"record": {
+"kind": "peak",
+"from": 850,
+"to": 1453
+}
+},
+{
+"pair": 734,
+"genre": "pacreggae",
+"genre_name": "Pacific reggae",
+"genre_home": "New Zealand",
+"genre_years": [
+1979,
+null
+],
+"sound": "Reggae made by Māori and Pacific Island musicians, with roots riddims, smooth vocal harmonies and island or local political themes.",
+"place": "FJ",
+"place_name": "Fiji",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2015
+}
+},
+{
+"pair": 735,
+"genre": "chanson",
+"genre_name": "Chanson",
+"genre_home": "France",
+"genre_years": [
+1900,
+null
+],
+"sound": "French song where the lyric comes first: a dramatic or intimate voice over accordion, piano, guitar or small orchestra.",
+"place": "DZ",
+"place_name": "Algeria",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1965
+}
+},
+{
+"pair": 736,
+"genre": "tilawa",
+"genre_name": "Qur'anic recitation (tilawa) and the call to prayer",
+"genre_home": "Saudi Arabia",
+"genre_years": [
+610,
+null
+],
+"sound": "Unaccompanied melodic recitation of the Qur'an under the rules of tajwid, from the slow, ornate mujawwad style to the plainer murattal; the adhan calls the faithful to prayer.",
+"place": "SD",
+"place_name": "Sudan",
+"record": {
+"kind": "peak",
+"from": 700,
+"to": 2026
+}
+},
+{
+"pair": 737,
+"genre": "opera",
+"genre_name": "Opera",
+"genre_home": "Italy",
+"genre_years": [
+1600,
+null
+],
+"sound": "Staged drama sung throughout: trained solo voices projecting over an orchestra in arias, recitatives and ensembles.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1780,
+"to": 1926
+}
+},
+{
+"pair": 738,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "CL",
+"place_name": "Chile",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+}
+},
+{
+"pair": 739,
+"genre": "brass",
+"genre_name": "Brass bands and marches",
+"genre_home": "Germany",
+"genre_years": [
+1820,
+1930
+],
+"sound": "Military and civic wind bands playing marches: brass and woodwinds over snare and bass drum, in strict tempo for parading.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 1850,
+"to": 1914
+}
+},
+{
+"pair": 740,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+}
+},
+{
+"pair": 741,
+"genre": "deutschrap",
+"genre_name": "Deutschrap (German hip hop)",
+"genre_home": "Germany",
+"genre_years": [
+1991,
+null
+],
+"sound": "Rap in German, from the early 1990s party and conscious crews to the street, trap and cloud styles that now top the German charts.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+}
+},
+{
+"pair": 742,
+"genre": "eurodance",
+"genre_name": "Eurodance",
+"genre_home": "Germany",
+"genre_years": [
+1989,
+2000
+],
+"sound": "Pan-European club pop of the early 1990s: four-on-the-floor beats, big synth riffs, a sung diva chorus and a rapped verse, made in German, Dutch, Belgian, Italian and Swedish studios.",
+"place": "PL",
+"place_name": "Poland",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+}
+},
+{
+"pair": 743,
+"genre": "postminimal",
+"genre_name": "Post-minimal and neo-classical",
+"genre_home": "Estonia",
+"genre_years": [
+1976,
+null
+],
+"sound": "Slow, consonant, often spiritual classical music built on simple chords and repetition, now heavily streamed as calm piano and strings.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 2004,
+"to": 2026
+}
+},
+{
+"pair": 744,
+"genre": "techno",
+"genre_name": "Techno",
+"genre_home": "United States",
+"genre_years": [
+1985,
+null
+],
+"sound": "Futurist machine music from Detroit: repetitive, synthetic, hypnotic.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 2005
+}
+},
+{
+"pair": 745,
+"genre": "sonjarocho",
+"genre_name": "Son jarocho",
+"genre_home": "Mexico",
+"genre_years": [
+1750,
+null
+],
+"sound": "Fast string-band music from southern Veracruz: jarana guitars, a picked requinto and harp, with dancers stamping on a wooden platform.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 1990,
+"to": null
+}
+},
+{
+"pair": 746,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+}
+},
+{
+"pair": 747,
+"genre": "filmscore",
+"genre_name": "Film score",
+"genre_home": "United States",
+"genre_years": [
+1930,
+null
+],
+"sound": "Orchestral music written to picture: themes tied to characters, scored to heighten scenes rather than stand as concert form.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1960
+}
+},
+{
+"pair": 748,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+}
+},
+{
+"pair": 749,
+"genre": "nuevotango",
+"genre_name": "Nuevo tango",
+"genre_home": "Argentina",
+"genre_years": [
+1955,
+1992
+],
+"sound": "Tango rebuilt for the concert stage: bandoneón, violin, electric guitar and piano using fugue, jazz harmony and hard, accented rhythm.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 1997,
+"to": null
+}
+},
+{
+"pair": 750,
+"genre": "opera",
+"genre_name": "Opera",
+"genre_home": "Italy",
+"genre_years": [
+1600,
+null
+],
+"sound": "Staged drama sung throughout: trained solo voices projecting over an orchestra in arias, recitatives and ensembles.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1780,
+"to": 1926
+}
+}
+]
+}

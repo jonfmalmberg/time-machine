@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "bongoflava",
+  "place": "RW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Rwandan pop and hip hop acts (Riderman, Tom Close) exist, but I cannot say they were called or counted as Bongo Flava."
+ },
+ {
+  "genre": "baroque",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Heinrich Biber at Kroměříž, Jan Dismas Zelenka in Prague and Adam Michna composed Baroque music in Bohemia and Moravia."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Korean R&B-and-hip hop acts such as Solid and Deux recorded 90s R&B in Seoul."
+ },
+ {
+  "genre": "mesoamerican",
+  "place": "SV",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Pipil (Nahua) and Maya peoples of present-day El Salvador, around sites like Chalchuapa and Cihuatán, made ritual music, and indigenous dances survive."
+ },
+ {
+  "genre": "electropop",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Austrian acts that made this 2008-2012 sound."
+ },
+ {
+  "genre": "calypso",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Caribbean communities in the Netherlands may have played calypso, but I cannot name local acts or confirm a scene."
+ },
+ {
+  "genre": "andean",
+  "place": "BO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Los Kjarkas, Savia Andina and Grupo Aymara are Bolivian acts playing panpipe and charango highland music."
+ },
+ {
+  "genre": "gregorian",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Monks and cantors at Belgian abbeys such as Stavelot, Lobbes and Liège cathedral sang plainchant in these centuries."
+ },
+ {
+  "genre": "jewish",
+  "place": "MA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Moroccan Jewish cantors (hazzanim) in communities such as Fez, Marrakesh and Casablanca chanted liturgy."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "There is probably an Argentine lo-fi beat scene online, but I cannot name acts."
+ },
+ {
+  "genre": "dancepop",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch acts such as Twenty 4 Seven and 2 Unlimited made club-oriented pop from the late 80s on."
+ },
+ {
+  "genre": "trance",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British DJs and producers such as Paul Oakenfold, Sasha, Way Out West and Hybrid made trance."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swedish pop is strong and synth-minded, but I cannot name acts doing this specific 80s rebuild."
+ },
+ {
+  "genre": "italodance",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Swiss acts making Italo dance."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Canada surely has a local lo-fi beatmaker scene, though I cannot name acts with confidence."
+ },
+ {
+  "genre": "melodic",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French rappers used Auto-Tune in this period, but I cannot name acts matching the 808s-style loneliness sound before 2014."
+ },
+ {
+  "genre": "altrnb",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Belgian acts clearly in alternative R&B."
+ },
+ {
+  "genre": "taarab",
+  "place": "KM",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Taarab is an established Comorian tradition, with orchestras and singers in Moroni and Mutsamudu."
+ },
+ {
+  "genre": "europop",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Tommy Seebach (Eurovision 1979) and the Olsen Brothers made pan-European pop sung in English or Danish."
+ },
+ {
+  "genre": "visualkei",
+  "place": "TW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Taiwan may have visual kei-influenced bands, but I cannot name any."
+ },
+ {
+  "genre": "grunge",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Spanish alternative rock bands such as Dover played grunge-influenced alt rock in the 1990s."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Spanish acts matching this mainstream 80s revival sound."
+ },
+ {
+  "genre": "musichall",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Vienna was the capital of operetta, with Johann Strauss II, Franz Lehár and Carl Millöcker."
+ },
+ {
+  "genre": "hymns",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Korean Protestant churches have sung hymns in Korean since the 1890s, with congregations and local hymn writers."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish trap acts such as Mata, Bedoes, Young Igi and White 2115 released 808-based trap."
+ },
+ {
+  "genre": "mbube",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zulu groups toured the UK, but I cannot say whether UK-resident acts made it."
+ },
+ {
+  "genre": "puntaandpuntarock",
+  "place": "SV",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Punta is Garifuna music, and El Salvador has no significant Garifuna community or local punta acts."
+ },
+ {
+  "genre": "dancepop",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Singaporean acts clearly in dance-pop."
+ },
+ {
+  "genre": "technocumbia",
+  "place": "SV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Salvadoran cumbia and tropical groups exist, but I cannot confirm technocumbia acts."
+ },
+ {
+  "genre": "turkpop",
+  "place": "MK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "There is a Turkish minority in North Macedonia, but I cannot name local acts called Turkish pop."
+ },
+ {
+  "genre": "chutney",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Indo-Caribbean community in Queens and Brooklyn has its own chutney singers, such as Sonny Mann."
+ },
+ {
+  "genre": "swing",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Argentine jazz musicians such as Oscar Alemán led swing groups in 1930s-40s Buenos Aires."
+ },
+ {
+  "genre": "merengue",
+  "place": "SV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Salvadoran tropical bands probably played merengue, but I cannot name them."
+ },
+ {
+  "genre": "soulpop",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Lukas Graham and similar Danish acts made soul-flavoured pop, though not clearly retro British-style."
+ },
+ {
+  "genre": "zouk",
+  "place": "CM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cameroonian pop has Antillean influences, but I cannot name zouk acts."
+ },
+ {
+  "genre": "yugopop",
+  "place": "SI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Slovenian singers such as Marjana Deržaj and Lado Leskovar performed zabavna songs at Yugoslav festivals."
+ },
+ {
+  "genre": "softrock",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indonesian pop acts like Chrisye are close, but I cannot confirm soft rock or AOR acts."
+ },
+ {
+  "genre": "house",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Denmark had electronic acts in this period, but I cannot confirm house acts."
+ },
+ {
+  "genre": "mbaqanga",
+  "place": "ZW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zimbabwean bands drew on South African jive, but I cannot confirm any played mbaqanga."
+ },
+ {
+  "genre": "edm",
+  "place": "TW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Taiwan has a festival scene, but I cannot name local big-room acts."
+ },
+ {
+  "genre": "tilawa",
+  "place": "OM",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Omani mosque reciters and muezzins have recited the Qur'an and given the adhan for centuries."
+ },
+ {
+  "genre": "phonk",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican drift phonk producers may exist, but I cannot name any."
+ },
+ {
+  "genre": "glamrock",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "New York Dolls, Alice Cooper, Kiss and Todd Rundgren were American glam rock acts."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "PE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Peruvian acts in this genre."
+ },
+ {
+  "genre": "funk",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch funk acts in these years with confidence."
+ },
+ {
+  "genre": "highlife",
+  "place": "LR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Highlife dance bands played in Liberia, though I cannot name them."
+ },
+ {
+  "genre": "europop",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Sandra Kim won Eurovision 1986 for Belgium and Belgian acts made pan-European pop."
+ },
+ {
+  "genre": "krautrock",
+  "place": "NL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Dutch rock acts of the era played prog and psychedelia, not under the Krautrock label."
+ },
+ {
+  "genre": "salsa",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Peru had a local salsa scene, but I cannot name acts confidently."
+ },
+ {
+  "genre": "reggae",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Dutch and Surinamese-Dutch reggae bands played in the Netherlands, but I cannot name them with confidence."
+ }
+]

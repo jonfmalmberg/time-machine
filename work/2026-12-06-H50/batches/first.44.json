@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "mambo",
+  "place": "PA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Panamanian acts that recorded mambo or cha-cha-ch\u00e1, though dance bands were active there."
+ },
+ {
+  "genre": "techno",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian acts such as Technotronic and Praga Khan released techno and related records from the late 1980s."
+ },
+ {
+  "genre": "bloghouse",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "American acts such as Steve Aoki and Designer Drugs made distorted electro in the blog-house era."
+ },
+ {
+  "genre": "grunge",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of specific Austrian grunge acts, though local alternative bands existed."
+ },
+ {
+  "genre": "tarab",
+  "place": "QA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Tarab was heard in the Gulf, but I do not know of Qatari singers recording Egyptian-style tarab."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Toronto's Nigerian-Canadian community has an Afrobeats scene, but I am not sure of named acts."
+ },
+ {
+  "genre": "bloghouse",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian act Soulwax and the 2manydjs of Ghent made rock-edged electro in the blog-house years."
+ },
+ {
+  "genre": "nuevacancion",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Chilean and Latin American exile groups lived and performed in East and West Germany in the 1970s and 1980s."
+ },
+ {
+  "genre": "turkpop",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Turkish musicians in Germany recorded Turkish-language pop, much of it released on the Cologne label T\u00fcrk\u00fcola."
+ },
+ {
+  "genre": "tango",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese tango orchestras such as Orquesta T\u00edpica Tokio and singer Ranko Fujisawa recorded tango."
+ },
+ {
+  "genre": "electropop",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish acts such as Icona Pop and Alesso-era producers had synth party hits in 2008 to 2012."
+ },
+ {
+  "genre": "reggae",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American Johnny Nash recorded reggae hits such as I Can See Clearly Now, and Jamaican-American communities had local bands."
+ },
+ {
+  "genre": "kizomba",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The Angolan and Cape Verdean community in Rotterdam and Amsterdam has kizomba artists, but I cannot name them confidently."
+ },
+ {
+  "genre": "russianchanson",
+  "place": "IL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Russian-speaking immigrants in Israel since 1990 had local chanson singers, though I cannot name them."
+ },
+ {
+  "genre": "bossa",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican singers recorded some bossa nova in the 1960s, but I cannot name acts confidently."
+ },
+ {
+  "genre": "blues",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japanese blues players exist, but I cannot say they were a revival of the early acoustic style."
+ },
+ {
+  "genre": "byzantine",
+  "place": "LB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Lebanon's Antiochian Orthodox churches have chanters who sing Byzantine chant, in Arabic and Greek."
+ },
+ {
+  "genre": "poprap",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian duo Madcon had a chart hit with Beggin in 2007 and others made radio rap."
+ },
+ {
+  "genre": "edmpop",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish acts Avicii and Swedish House Mafia made festival-shaped pop with build and drop."
+ },
+ {
+  "genre": "bikutsi",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cameroonian musicians lived in Paris, but I cannot confirm bikutsi acts based in France."
+ },
+ {
+  "genre": "futurebass",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American producers such as Illenium, Louis the Child and Seven Lions made future bass."
+ },
+ {
+  "genre": "eurodance",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Portuguese eurodance acts to say."
+ },
+ {
+  "genre": "idm",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch producers such as Speedy J worked in the electronic-listening style in the 1990s."
+ },
+ {
+  "genre": "eurodance",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch acts such as 2 Unlimited and Twenty 4 Seven made eurodance hits."
+ },
+ {
+  "genre": "soulpop",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German soul-pop singers exist, but I cannot tie them to this British retro style."
+ },
+ {
+  "genre": "colombiansalsa",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Colombian musicians lived in New York and Miami, but I cannot name acts playing the Colombian style there."
+ },
+ {
+  "genre": "mizikrasin",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Haitian communities in New York and Miami had Haitian bands, but I cannot confirm mizik rasin acts based there."
+ },
+ {
+  "genre": "iramamalaysia",
+  "place": "BN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is named after Malaysia, and I know of no Bruneian acts called Irama Malaysia."
+ },
+ {
+  "genre": "ndombolo",
+  "place": "UG",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Congolese bands lived in Kampala in the 1990s and 2000s, but I cannot name them."
+ },
+ {
+  "genre": "shibuyakei",
+  "place": "KR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Shibuya-kei is named after a Tokyo district, and I know of no Korean acts called that."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Chilean acts such as Peter Rock and Los Ramblers recorded rock and roll in the late 1950s."
+ },
+ {
+  "genre": "tropical",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spanish-linked acts such as Alvaro Soler made tropical-flavoured pop, though not clearly tropical house."
+ },
+ {
+  "genre": "musichall",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dublin music halls such as the Empire Palace staged Irish performers and songwriters such as Percy French."
+ },
+ {
+  "genre": "mariachi",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Los Angeles groups such as Mariachi Los Camperos de Nati Cano performed mariachi and ranchera."
+ },
+ {
+  "genre": "trance",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Russian producers such as Arty made trance and charted in the genre's later years."
+ },
+ {
+  "genre": "hiphop",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German breakdance and rap scenes began in the early 1980s, but I cannot name early acts."
+ },
+ {
+  "genre": "soul",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian acts such as Eric Mercury and the Mynah Birds recorded soul in the 1960s."
+ },
+ {
+  "genre": "hymns",
+  "place": "LV",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Latvian Lutheran congregations sang hymns and chorales in Latvian from the sixteenth century."
+ },
+ {
+  "genre": "kpop",
+  "place": "MN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is named after Korea, and I know of no Mongolian acts called K-pop."
+ },
+ {
+  "genre": "magyarnota",
+  "place": "RS",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Vojvodina's Hungarian community sang Magyar n\u00f3ta with local Gypsy orchestras."
+ },
+ {
+  "genre": "zouglou",
+  "place": "ML",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Malian acts who played zouglou."
+ },
+ {
+  "genre": "jpop",
+  "place": "TH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "J-pop is named after Japan, and I know of no Thai acts called J-pop."
+ },
+ {
+  "genre": "filmscore",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British composers such as William Walton and Malcolm Arnold wrote film scores."
+ },
+ {
+  "genre": "medpoly",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "English church and court musicians composed polyphony, including the Worcester fragments and Sumer is icumen in."
+ },
+ {
+  "genre": "anatolianpsych",
+  "place": "CY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Turkish Cypriot rock bands may have played it, but I cannot name any."
+ },
+ {
+  "genre": "chamame",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Accordionists in southern Brazil, such as in Rio Grande do Sul, play chamam\u00e9, though I cannot name acts."
+ },
+ {
+  "genre": "arabpop",
+  "place": "SY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Syrian singers George Wassouf and Assala Nasri recorded Arabic pop."
+ },
+ {
+  "genre": "techno",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Poland had a techno club scene from the 1990s, but I cannot name acts confidently."
+ },
+ {
+  "genre": "kompa",
+  "place": "CV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cape Verdean musicians heard kompa, but I cannot confirm local acts played it."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finnish rappers surely used SoundCloud, but I cannot name acts in this style."
+ }
+]

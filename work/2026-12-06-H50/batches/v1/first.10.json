@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "tinpan",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British songwriters and bandleaders such as Noel Gay and Ray Noble wrote and recorded Tin Pan Alley-style songs, and London's Denmark Street was called Britain's Tin Pan Alley."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Argentine acts such as Billy Cafaro and Los Wawancó recorded local rock and roll in the late 1950s."
+ },
+ {
+  "genre": "boombap",
+  "place": "SN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Senegalese rap groups such as Positive Black Soul and Daara J rapped over sample-based beats in the 1990s."
+ },
+ {
+  "genre": "twotone",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgium had some ska-revival bands in the early 1980s, but I cannot name them or say they were a 2 Tone sound."
+ },
+ {
+  "genre": "metal",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Filipino heavy metal bands such as Razorback and Wolfgang recorded and played to a local following from the 1980s."
+ },
+ {
+  "genre": "brock",
+  "place": "AR",
+  "made": "no",
+  "confidence": "high",
+  "reason": "Named after Brazil's 1980s rock; Argentine rock en español of the time was a separate scene, not called BRock."
+ },
+ {
+  "genre": "dancehall",
+  "place": "GD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Grenada had a following for dancehall and soca-dancehall, but I cannot name local acts who recorded it."
+ },
+ {
+  "genre": "softrock",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch pop-rock acts such as Pussycat and Kayak were close to the style, but I cannot say they were soft rock or AOR."
+ },
+ {
+  "genre": "argfolk",
+  "place": "CL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named after Argentina; Chilean folk of the period was cueca and nueva canción, and local acts were not playing zamba or chacarera as their own genre."
+ },
+ {
+  "genre": "bossa",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American musicians such as Stan Getz, Charlie Byrd and Herbie Mann recorded bossa nova from 1962 onward."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French rappers such as Booba, PNL and Ninho recorded trap and charted at home."
+ },
+ {
+  "genre": "sega",
+  "place": "RE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Séga is a living tradition on Réunion, played by local musicians among the island's enslaved and Creole communities and later recorded by island bands."
+ },
+ {
+  "genre": "opera",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German composers and houses made opera for centuries, from Weber and Wagner to Strauss."
+ },
+ {
+  "genre": "neuedeutscheharte",
+  "place": "NL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "A genre named after Germany; I know of no Dutch acts who were called Neue Deutsche Härte."
+ },
+ {
+  "genre": "sudanesepopularson",
+  "place": "TD",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "A genre named after Sudan; Chadian acts of the time were not playing it by that name."
+ },
+ {
+  "genre": "gypsyjazz",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American gypsy jazz groups such as Pearl Django and the Hot Club of San Francisco have recorded it for decades."
+ },
+ {
+  "genre": "gfunk",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss hip hop of the 1990s existed, but I cannot say any act made G-funk specifically."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Korean rappers such as Keith Ape, Dok2 and Zico released trap records that charted at home."
+ },
+ {
+  "genre": "electropop",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spanish acts such as La Casa Azul and Fangoria made synth-led electropop, though I am not sure they fit the 2008-2012 sound."
+ },
+ {
+  "genre": "ottoman",
+  "place": "BG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bulgaria was Ottoman territory and had Turkish and Romani musicians in the tradition, but I cannot name any."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Polish beatmakers have released lo-fi hip hop on streaming channels, but I cannot name them."
+ },
+ {
+  "genre": "hyperpop",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American acts such as 100 gecs and Dorian Electra recorded hyperpop."
+ },
+ {
+  "genre": "thrash",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish thrash bands such as Vader, Acid Drinkers and Turbo recorded and charted in the 1980s and 90s."
+ },
+ {
+  "genre": "softrock",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican pop and rock en español of the period overlapped with soft rock, but I cannot name acts that were soft rock or AOR."
+ },
+ {
+  "genre": "edmpop",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican pop acts used dance production in these years, but I cannot name any who made EDM-pop."
+ },
+ {
+  "genre": "hymns",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "South African composers such as Tiyo Soga and Enoch Sontonga wrote hymns in Xhosa, and mission choirs sang them."
+ },
+ {
+  "genre": "psych",
+  "place": "KH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Cambodian acts such as Sinn Sisamouth, Ros Serey Sothea and Yol Aularong recorded psychedelic rock in the late 1960s."
+ },
+ {
+  "genre": "soul",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Nigerian bands such as the Funkees and Segun Bucknor's Assembly played soul in the late 1960s and 1970s."
+ },
+ {
+  "genre": "ghazal",
+  "place": "NP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ghazal singing is known in Nepal, but I cannot say Nepali musicians made Urdu ghazals specifically."
+ },
+ {
+  "genre": "countrypop",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Irish acts such as Daniel O'Donnell and Nathan Carter made country records with pop hooks that charted at home."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malaysian pop had R&B influence in the 1990s, but I cannot name acts who made hip hop soul."
+ },
+ {
+  "genre": "schlager",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Austrian singers such as Udo Jürgens and Peter Alexander were major schlager stars."
+ },
+ {
+  "genre": "dabke",
+  "place": "PS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Palestinian dabke is a village tradition played by local musicians, with troupes such as El-Funoun and singers such as Mohammed Assaf."
+ },
+ {
+  "genre": "altpop",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Irish indie and pop acts exist, but I cannot name any that made minimal alt-pop."
+ },
+ {
+  "genre": "salsa",
+  "place": "EC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Salsa was widely danced in Ecuador, but I cannot name Ecuadorian salsa bands that recorded."
+ },
+ {
+  "genre": "roma",
+  "place": "UA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Romani musicians, especially in Transcarpathia and the south, played violin and cimbalom bands in Ukraine."
+ },
+ {
+  "genre": "colombiansalsa",
+  "place": "EC",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "A genre named after Colombia; I know of no Ecuadorian acts called Colombian salsa."
+ },
+ {
+  "genre": "poprap",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Filipino rappers such as Gloc-9 and Andrew E recorded hook-driven rap that charted at home."
+ },
+ {
+  "genre": "calypso",
+  "place": "GH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ghanaian highlife bands such as E.T. Mensah's Tempos played and recorded calypso numbers."
+ },
+ {
+  "genre": "edmtrap",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian producers such as Flume and Hermitude made festival-scale trap-influenced electronic music."
+ },
+ {
+  "genre": "bossa",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British singers such as Matt Monro recorded bossa nova in the 1960s."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Czech rappers such as Yzomandias, Ektor and Calin released trap records that charted at home."
+ },
+ {
+  "genre": "phonk",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Drift phonk is widely heard in Poland, but I cannot name Polish producers who made it."
+ },
+ {
+  "genre": "electro",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Dalvanius Prime's 1984 hit Poi E used drum machines and hip hop influence, though it is not clearly electro."
+ },
+ {
+  "genre": "pakistanipop",
+  "place": "IN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "A genre named after Pakistan; Indian pop acts were not called Pakistani pop."
+ },
+ {
+  "genre": "zouglou",
+  "place": "TG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zouglou had a following in West Africa, but I do not know of Togolese acts who recorded it."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swedish beatmakers may have released lo-fi hip hop, but I cannot name them."
+ },
+ {
+  "genre": "roma",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Austrian Roma musicians such as the guitarist Harri Stojka and Burgenland Roma ensembles have played and recorded Romani music."
+ },
+ {
+  "genre": "europop",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian acts such as Bobbysocks, who won Eurovision in 1985, made bright Eurovision-style pop."
+ },
+ {
+  "genre": "psych",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand bands such as Human Instinct recorded psychedelic rock in the late 1960s."
+ }
+]

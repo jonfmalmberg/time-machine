@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "kpop",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Mexican acts that were billed as K-pop, though a local fan and cover scene exists."
+ },
+ {
+  "genre": "psych",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indonesian beat bands of the late 1960s may have played psychedelic rock but I cannot name any with confidence."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indonesian R&B-leaning pop singers existed in the 1990s but I cannot confirm any worked in the hip hop soul style."
+ },
+ {
+  "genre": "twotone",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German ska bands such as the Busters came from the later wave and I cannot confirm 2 Tone revival acts there in 1979-84."
+ },
+ {
+  "genre": "grunge",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Norway had alt-rock bands in the 1990s but I cannot name three that were grunge as described."
+ },
+ {
+  "genre": "fusion",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish jazz-rock bands such as Secret Oyster recorded electric jazz fusion in the 1970s."
+ },
+ {
+  "genre": "chicha",
+  "place": "EC",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Ecuador has its own electric-guitar Andean cumbia, often called chicha, played by local highland and Amazon groups, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "merengue",
+  "place": "PE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Peruvian tropical groups may have recorded merengue but I cannot name any that played it as described."
+ },
+ {
+  "genre": "krautrock",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Swiss-based bands such as Brainticket and Island are grouped with krautrock, though I am not sure they were called that locally."
+ },
+ {
+  "genre": "soulpop",
+  "place": "PT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Britain and I know of no Portuguese acts known as British retro soul-pop."
+ },
+ {
+  "genre": "gregorian",
+  "place": "SI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Medieval monasteries such as Sti\u010dna Abbey and the church of Aquileia-linked Slovene lands sang Gregorian chant."
+ },
+ {
+  "genre": "cantopop",
+  "place": "CN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Hong Kong is part of China today, and artists such as Sam Hui and Roman Tam made Cantopop there, with Guangzhou acts following in the 1980s."
+ },
+ {
+  "genre": "latinpop",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Peruvian singers such as Gian Marco recorded Spanish-language pop for international radio."
+ },
+ {
+  "genre": "waltz",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss orchestras played waltzes but I cannot name Swiss composers known for them in 1790-1900."
+ },
+ {
+  "genre": "phonk",
+  "place": "UA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ukrainian producers may have made drift phonk but I cannot name any with confidence."
+ },
+ {
+  "genre": "edmpop",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Colombian pop artists used EDM production in the 2010s but I cannot name one clear EDM-pop act."
+ },
+ {
+  "genre": "shaabi",
+  "place": "SD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sudan has its own popular song styles and I am not sure whether local acts played Egyptian shaabi as such."
+ },
+ {
+  "genre": "klezmer",
+  "place": "LT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Jewish klezmorim played at weddings in Vilnius, Kaunas and the shtetls of Lithuania."
+ },
+ {
+  "genre": "postpunk",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian acts such as The Names, Siglo XX and Front 242 released post-punk recordings."
+ },
+ {
+  "genre": "hokkienpop",
+  "place": "SG",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Singapore had a Hokkien-language song and getai scene that recorded Hokkien pop, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "brass",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch fanfares, harmonies and military bands such as the Koninklijke Militaire Kapel played marches."
+ },
+ {
+  "genre": "soulpop",
+  "place": "FI",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Britain and I know of no Finnish acts known as British retro soul-pop."
+ },
+ {
+  "genre": "brass",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Austrian military bands and composers such as Carl Michael Ziehrer and Josef Wagner made march music."
+ },
+ {
+  "genre": "bard",
+  "place": "MD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Moldova was in the Soviet Union and likely had bard-song singers, but I cannot name any."
+ },
+ {
+  "genre": "tilawa",
+  "place": "IQ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Iraqi qaris in Baghdad, Najaf and Karbala recited the Qur'an and gave the adhan."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "UG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ugandan artists such as Eddy Kenzo and Sheebah record Afrobeats-style pop."
+ },
+ {
+  "genre": "kurdish",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kurdish exiles in Sweden, such as singer Ciwan Haco, recorded Kurdish song there."
+ },
+ {
+  "genre": "freejazz",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French musicians such as Fran\u00e7ois Tusques, Jef Gilson and Michel Portal played free jazz in the 1960s."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swiss acts in the 1980s-style mainstream synth-pop revival."
+ },
+ {
+  "genre": "muzicausoara",
+  "place": "MD",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Soviet Moldavian pop acts such as Mihai Dolgan and the group Noroc performed light Romanian-language pop."
+ },
+ {
+  "genre": "marabi",
+  "place": "ZW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zimbabwean township bands may have played kwela-style jive but I cannot name any."
+ },
+ {
+  "genre": "arabelec",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Turkish and Arab communities in Switzerland may have electronic acts but I cannot name any."
+ },
+ {
+  "genre": "opera",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean composers such as Eliodoro Ortiz de Z\u00e1rate wrote operas, staged at Santiago's Teatro Municipal."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "CO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Colombian champeta drew on soukous records but is its own style, and I know of no Colombian acts playing Congolese rumba."
+ },
+ {
+  "genre": "amapiano",
+  "place": "LS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Lesotho likely has amapiano producers but I cannot name any."
+ },
+ {
+  "genre": "techno",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Sydney and Melbourne had techno producers and DJs from the early 1990s, though I cannot name specific acts with certainty."
+ },
+ {
+  "genre": "thrash",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean bands Pentagram and Criminal played thrash and extreme metal."
+ },
+ {
+  "genre": "disco",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish acts such as Tommy Seebach recorded disco-styled pop in the late 1970s."
+ },
+ {
+  "genre": "tilawa",
+  "place": "SN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Senegalese reciters in Touba and Tijani communities recite the Qur'an and give the adhan."
+ },
+ {
+  "genre": "afroperuvianmusic",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Peruvian communities in the US may have Afro-Peruvian performers but I cannot name any."
+ },
+ {
+  "genre": "dansband",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Norwegian dansband acts such as Ole Ivars have played the style since the 1960s."
+ },
+ {
+  "genre": "andean",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Northwest Argentine musicians such as charango player Jaime Torres played Andean music."
+ },
+ {
+  "genre": "mexcumbia",
+  "place": "SV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Salvadoran cumbia groups exist but I cannot confirm they played Mexican-style cumbia and sonidero."
+ },
+ {
+  "genre": "bebop",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese jazz musicians such as Toshiko Akiyoshi and Sadao Watanabe played bebop in the 1950s."
+ },
+ {
+  "genre": "twotone",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexican ska bands of the 1980s-90s were later-wave and I cannot confirm any as 2 Tone revival."
+ },
+ {
+  "genre": "tilawa",
+  "place": "JO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Jordanian reciters in mosques recite the Qur'an and give the adhan."
+ },
+ {
+  "genre": "twotone",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Argentine bands such as Los Fabulosos Cadillacs started as 2 Tone-influenced ska acts."
+ },
+ {
+  "genre": "house",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Australian clubs had local house producers from the late 1980s, though I cannot name specific acts with certainty."
+ },
+ {
+  "genre": "krautrock",
+  "place": "US",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Germany and I know of no American acts called krautrock."
+ },
+ {
+  "genre": "dancepop",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mexican pop acts such as Gloria Trevi, Paulina Rubio and Timbiriche made dance-pop."
+ }
+]

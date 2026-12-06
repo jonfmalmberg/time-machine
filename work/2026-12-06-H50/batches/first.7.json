@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "schlager",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch-based Heintje Simons recorded German-language schlager and topped German charts, and other Dutch acts recorded German schlager."
+ },
+ {
+  "genre": "gospel",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Danish gospel acts in 1945-1970 to say whether three or more recorded it."
+ },
+ {
+  "genre": "classical",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Joseph Martin Kraus, court composer in Stockholm, wrote Classical-period symphonies and operas, as did Johan Helmich Roman's successors and Francesco Uttini's circle."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "BJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Beninese bands like Orchestre Poly-Rythmo played Afro-funk and highlife; I cannot say they played Congolese rumba or soukous as described."
+ },
+ {
+  "genre": "latintrap",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The Netherlands has Spanish-speaking and Antillean communities, but I cannot name Dutch-based Latin trap acts."
+ },
+ {
+  "genre": "mambo",
+  "place": "CD",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Joseph Kabasele's African Jazz and Franco's OK Jazz recorded Cuban-style cha-cha-chá and mambo numbers in Léopoldville, such as 'Indépendance Cha Cha'."
+ },
+ {
+  "genre": "countrypop",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canadian acts Shania Twain, Terri Clark and Paul Brandt charted at home with Nashville-style country-pop."
+ },
+ {
+  "genre": "punjabipop",
+  "place": "PK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Pakistani Punjabi pop singer Abrar-ul-Haq and rapper Bohemia, who started in Karachi, made Punjabi pop and desi hip hop."
+ },
+ {
+  "genre": "makossa",
+  "place": "CG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Makossa was heard in Brazzaville, but I do not know of local acts playing it rather than Congolese rumba."
+ },
+ {
+  "genre": "electropop",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indonesian pop acts used synths in this period, but I cannot name any that fit this electropop sound."
+ },
+ {
+  "genre": "amapiano",
+  "place": "MW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Amapiano spread across Africa, but I do not know of Malawian producers I could name."
+ },
+ {
+  "genre": "filmscore",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Filipino film composers such as Tito Arevalo, Ernani Cuenco and Lucio San Pedro scored films of the studio era."
+ },
+ {
+  "genre": "synthpop",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian acts Real Life ('Send Me an Angel'), Pseudo Echo and Icehouse recorded synth-pop and new wave and charted at home."
+ },
+ {
+  "genre": "modjazz",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German musicians Albert Mangelsdorff, Hans Koller and Joki Freund recorded cool and modern jazz in the late 1950s and 1960s."
+ },
+ {
+  "genre": "turkishhiphop",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Turkish rappers Ceza and Sagopa Kajmer, and groups like Nefret, released Turkish-language hip hop at home."
+ },
+ {
+  "genre": "emorap",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Norwegian emo rap acts for certain."
+ },
+ {
+  "genre": "boombap",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish rap groups Malk de Koijn and Den Gale Pose made sample-based hip hop in Danish in the early 1990s."
+ },
+ {
+  "genre": "soul",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "South African singers such as Margaret Singana and Sipho Mabuse's band Harari recorded soul and funk in the 1970s."
+ },
+ {
+  "genre": "tarab",
+  "place": "KW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Kuwait had its own sawt and art song; I do not know whether acts made Egyptian-style tarab as described."
+ },
+ {
+  "genre": "tinpan",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chilean dance bands recorded foxtrots and American-style songs, but I cannot say they made Tin Pan Alley songs as described."
+ },
+ {
+  "genre": "countrypop",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The Philippines has country-music fans and singers, but I cannot name local country-pop crossover acts."
+ },
+ {
+  "genre": "nubianmusic",
+  "place": "SD",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Nubians live in northern Sudan with their own songs and drumming, so a local scene is likely, but I cannot name acts."
+ },
+ {
+  "genre": "schlager",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss singer Vico Torriani was a major German-language schlager star, and others like Peter Hinnen recorded schlager."
+ },
+ {
+  "genre": "wadrum",
+  "place": "GN",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Guinean ensembles such as Les Ballets Africains and drummers like Mamady Keïta played djembe and dundun ensemble music."
+ },
+ {
+  "genre": "desertblues",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "US musicians have collaborated with Malian and Tuareg guitarists, but I cannot name US-based acts who played desert blues itself."
+ },
+ {
+  "genre": "waltz",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "American parlor and dance composers of the 19th century published and played waltzes for American ballrooms and orchestras."
+ },
+ {
+  "genre": "bongoflava",
+  "place": "UG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ugandan acts mostly made their own pop in Luganda and English, and I cannot say whether any made Swahili bongo flava."
+ },
+ {
+  "genre": "shashmaqam",
+  "place": "IL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Bukharan Jewish community in Israel kept and performed shashmaqam, with Bukharan musicians giving concerts there."
+ },
+ {
+  "genre": "iberianpop",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Spanish settlers and Mexican musicians in New Spain sang romances and coplas with guitars, and the décima took root in Mexican son traditions."
+ },
+ {
+  "genre": "jazz",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Pixinguinha's Oito Batutas and Rio's jazz bands played jazz-band music in the 1920s."
+ },
+ {
+  "genre": "hindustani",
+  "place": "BD",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Allauddin Khan, Ayet Ali Khan and Khadem Hossain Khan came from what is now Bangladesh and made Hindustani classical music."
+ },
+ {
+  "genre": "house",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Austrian house producers from 1985 to 1990."
+ },
+ {
+  "genre": "pacreggae",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Pacific Islander communities live in Australia, but I cannot name acts who made Pacific reggae there."
+ },
+ {
+  "genre": "norteno",
+  "place": "SV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Salvadorans heard norteño, but I do not know of local acts playing it."
+ },
+ {
+  "genre": "modernism",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Arnold Schoenberg, Alban Berg and Anton Webern of the Second Viennese School wrote atonal and twelve-tone music in Vienna."
+ },
+ {
+  "genre": "bloghouse",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British acts Simian Mobile Disco and Does It Offend You, Yeah? made distorted electro in the French-electro style."
+ },
+ {
+  "genre": "eurodance",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Russian acts such as Ruki Vverh! and Na-Na released Eurodance-style pop in the late 1990s."
+ },
+ {
+  "genre": "classical",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian composers such as Pieter van Maldere wrote Classical-period symphonies in Brussels."
+ },
+ {
+  "genre": "edmpop",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Chilean acts that made EDM-pop in 2011 to 2015."
+ },
+ {
+  "genre": "bengalisong",
+  "place": "BD",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bangladeshi singers Abdul Alim, Sabina Yasmin and Runa Laila recorded Bengali modern song for radio and film."
+ },
+ {
+  "genre": "trance",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Switzerland had a large club scene, but I cannot name Swiss trance acts."
+ },
+ {
+  "genre": "crunk",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Crunk was heard in British clubs, but I cannot name UK acts who made it."
+ },
+ {
+  "genre": "folkrev",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Seekers, Gary Shearston and Declan Affley were Australian folk-revival acts of the 1960s."
+ },
+ {
+  "genre": "latintrap",
+  "place": "PA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Panamanian artist Sech records Latin trap and reggaeton and has charted."
+ },
+ {
+  "genre": "edmpop",
+  "place": "CN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Chinese acts making EDM-pop in this period."
+ },
+ {
+  "genre": "jazz",
+  "place": "CN",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Chinese musicians in Shanghai dance bands played jazz in the 1920s and 1930s, and Li Jinhui's songs drew on it."
+ },
+ {
+  "genre": "medpoly",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Church musicians in Prague and other Czech centres sang polyphony in the 14th century, though sources are thin."
+ },
+ {
+  "genre": "lebsong",
+  "place": "SY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say that Syrian acts made compact orchestrated songs like the Rahbani sound."
+ },
+ {
+  "genre": "balada",
+  "place": "CR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Costa Rican balada singers for certain."
+ },
+ {
+  "genre": "turbofolk",
+  "place": "ME",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Montenegrin-born singers such as Šako Polumenta recorded pop-folk music."
+ }
+]

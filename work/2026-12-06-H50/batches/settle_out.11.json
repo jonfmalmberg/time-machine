@@ -1,0 +1,667 @@
+[
+ {
+  "genre": "softrock",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Opus and the Austropop singers made pop rock and song, and I cannot say any made soft rock or AOR as described."
+ },
+ {
+  "genre": "softrock",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belgian soft rock or AOR acts of 1970-85."
+ },
+ {
+  "genre": "softrock",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss rock of the period I know is hard rock such as Krokus; I cannot name soft rock acts."
+ },
+ {
+  "genre": "softrock",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Chilean pop-rock of 1970-85 well enough to say."
+ },
+ {
+  "genre": "softrock",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Münchener Freiheit was 1980s German pop, and I cannot name German acts I am sure made soft rock or AOR."
+ },
+ {
+  "genre": "softrock",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Danish soft rock or AOR acts of the period."
+ },
+ {
+  "genre": "softrock",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say which Spanish bands of 1970-85 made soft rock or AOR as described."
+ },
+ {
+  "genre": "softrock",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish soft rock acts of the period."
+ },
+ {
+  "genre": "softrock",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name French acts playing soft rock or AOR as described."
+ },
+ {
+  "genre": "softrock",
+  "place": "HK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say whether Hong Kong acts made soft rock as described rather than Cantopop."
+ },
+ {
+  "genre": "softrock",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chrisye and his peers made Indonesian pop, and I cannot confirm soft rock or AOR acts."
+ },
+ {
+  "genre": "softrock",
+  "place": "KR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name South Korean acts of 1970-85 who made soft rock or AOR as described."
+ },
+ {
+  "genre": "softrock",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Mexican acts playing soft rock or AOR as described, apart from balladeers in their own style."
+ },
+ {
+  "genre": "softrock",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say Malaysian bands of the period made soft rock or AOR."
+ },
+ {
+  "genre": "softrock",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Jan Eggum is a Norwegian singer-songwriter (vise), not soft rock, and I cannot name Norwegian soft rock acts."
+ },
+ {
+  "genre": "softrock",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Thai soft rock acts of 1970-85."
+ },
+ {
+  "genre": "softrock",
+  "place": "TW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Taiwanese pop of the period was soft in style, but I cannot say local acts made soft rock as described."
+ },
+ {
+  "genre": "softrock",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South African pop-rock acts such as Rabbitt and Clout existed, but I cannot say they made soft rock or AOR as described."
+ },
+ {
+  "genre": "son",
+  "place": "CD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Congolese bands such as Wendo Kolosoy's and African Jazz built Congolese rumba from son records, a neighbouring style, and I cannot separate son itself."
+ },
+ {
+  "genre": "son",
+  "place": "CG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazzaville bands played Congolese rumba drawn from son, and I cannot separate local son itself."
+ },
+ {
+  "genre": "son",
+  "place": "CI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Ivorian acts who played Cuban son before 1960."
+ },
+ {
+  "genre": "son",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Colombian orchestras of the period played porro and Cuban dance music, but I cannot name Colombian groups playing son itself."
+ },
+ {
+  "genre": "son",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The record is after 1997; I cannot name German-based groups known as a son revival."
+ },
+ {
+  "genre": "son",
+  "place": "DO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Son was taken up in Santo Domingo early in the twentieth century and local son groups played it, though I cannot name one with certainty."
+ },
+ {
+  "genre": "son",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Cuban musicians based in Paris in the 1930s, such as Don Barreto's orchestra, recorded son and rumba there."
+ },
+ {
+  "genre": "son",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Edmundo Ros's London band played Latin dance music, but I cannot name UK-based acts playing son itself."
+ },
+ {
+  "genre": "son",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The Tokyo Cuban Boys (from 1949) played Cuban dance music, mostly mambo and rumba, and I cannot say they played son itself."
+ },
+ {
+  "genre": "son",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Cubans based in Mexico, Benny Moré among them in the late 1940s, recorded son there, and Mexico City had sonora groups."
+ },
+ {
+  "genre": "son",
+  "place": "PA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Panamanian groups that played son itself before 1960."
+ },
+ {
+  "genre": "son",
+  "place": "SN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Star Band and Orchestra Baobab played Afro-Cuban music after 1960, beyond the genre's end and not as a revival; I know no earlier Senegalese son acts."
+ },
+ {
+  "genre": "soul",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belgian soul acts of the 1960s and early 1970s."
+ },
+ {
+  "genre": "soul",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swiss soul acts of the period."
+ },
+ {
+  "genre": "soul",
+  "place": "CI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Ivorian soul acts of the period."
+ },
+ {
+  "genre": "soul",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Joy Fleming's band Joy Unlimited played soul in late-1960s Germany; Roberto Blanco was a schlager singer and does not count."
+ },
+ {
+  "genre": "soul",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Danish soul acts of the period."
+ },
+ {
+  "genre": "soul",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish soul acts of the 1960s and early 1970s."
+ },
+ {
+  "genre": "soul",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Nino Ferrer recorded soul-styled songs in the 1960s, and French singers covered soul hits, though I cannot name three French soul acts."
+ },
+ {
+  "genre": "soul",
+  "place": "GH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ghanaian highlife bands took soul influence, but I cannot name acts playing soul as such."
+ },
+ {
+  "genre": "soul",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Irish showbands covered soul, but I cannot name Irish acts I am sure recorded soul."
+ },
+ {
+  "genre": "soul",
+  "place": "JM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ken Boothe, Alton Ellis and Delroy Wilson sang soul songs mostly in rocksteady style, a neighbouring genre."
+ },
+ {
+  "genre": "soul",
+  "place": "KE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Kenyan soul acts of the period."
+ },
+ {
+  "genre": "soul",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch beat bands covered soul, but I cannot name Dutch soul acts."
+ },
+ {
+  "genre": "soul",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Norwegian soul acts of the period."
+ },
+ {
+  "genre": "soul",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name New Zealand acts of the period that were soul rather than beat or showband."
+ },
+ {
+  "genre": "soul",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Filipino bands covered soul, but I cannot name acts that made it."
+ },
+ {
+  "genre": "soul",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swedish soul acts of the period."
+ },
+ {
+  "genre": "soul",
+  "place": "SN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Senegalese bands of the era played Afro-Cuban music, and I cannot say any played soul."
+ },
+ {
+  "genre": "soul",
+  "place": "TT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Trinidadian acts that recorded soul."
+ },
+ {
+  "genre": "soulpop",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Austrian retro soul-pop acts."
+ },
+ {
+  "genre": "soulpop",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Brazilian acts making retro 1960s soul-pop in 2006-16, but cannot rule them out."
+ },
+ {
+  "genre": "soulpop",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German acts making retro 1960s soul-pop in this period."
+ },
+ {
+  "genre": "soulpop",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Lukas Graham made soul-flavoured modern pop, not 1960s retro soul as described."
+ },
+ {
+  "genre": "soulpop",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Italian acts making retro 1960s soul-pop in this period."
+ },
+ {
+  "genre": "soulpop",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Mexican retro soul-pop acts."
+ },
+ {
+  "genre": "soulpop",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Caro Emerald made retro jazz-pop, not soul; I cannot name Dutch retro soul-pop acts."
+ },
+ {
+  "genre": "soulpop",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Norwegian retro soul-pop acts of 2006-16."
+ },
+ {
+  "genre": "soulpop",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Aaradhna's album Treble & Reverb (2012) was 1960s-styled soul-pop and was widely recognised in New Zealand."
+ },
+ {
+  "genre": "soulpop",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish retro soul-pop acts."
+ },
+ {
+  "genre": "soulpop",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Seinabo Sey made modern soul-pop, and I cannot say any Swedish act made the 1960s retro sound."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name local acts I am sure made the lo-fi SoundCloud rap sound in 2015-18."
+ },
+ {
+  "genre": "southern",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Canadian rappers who made Southern hip hop."
+ },
+ {
+  "genre": "southern",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name New Zealand rappers who made Southern hip hop."
+ },
+ {
+  "genre": "sovmass",
+  "place": "GE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Georgian SSR composers wrote state songs, among them Otar Taktakishvili's anthem of the Georgian SSR (1946)."
+ },
+ {
+  "genre": "sovmass",
+  "place": "LT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Lithuanian SSR composers wrote state songs, among them Balys Dvarionas's anthem of the Lithuanian SSR (1950)."
+ },
+ {
+  "genre": "sovmass",
+  "place": "MD",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Moldavian SSR composers wrote state songs, among them Ștefan Neaga's anthem of the Moldavian SSR."
+ },
+ {
+  "genre": "spanish1960slights",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Angélica María and Mexican nueva ola singers made 1960s light pop in Mexico's own parallel scene, and I cannot say it was the Spanish canción ligera or yé-yé."
+ },
+ {
+  "genre": "staifi",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name staifi singers based in France."
+ },
+ {
+  "genre": "string",
+  "place": "LA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "String is the Thai name for Thai-language pop; Lao pop by Lao-based acts is not called that."
+ },
+ {
+  "genre": "sudanesepopularson",
+  "place": "ER",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Western Eritrean music shares ground with Sudanese song, but I cannot name Eritrean acts who made it."
+ },
+ {
+  "genre": "sudanesepopularson",
+  "place": "SO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Somali acts who made Sudanese popular song."
+ },
+ {
+  "genre": "sudanesepopularson",
+  "place": "SS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name musicians from what is now South Sudan who made this Khartoum-centred song."
+ },
+ {
+  "genre": "sudanesepopularson",
+  "place": "TD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Chadian acts recording Sudanese popular song."
+ },
+ {
+  "genre": "sungura",
+  "place": "MZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Mozambican sungura acts."
+ },
+ {
+  "genre": "svvisa",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finland-Swedish singers performed Swedish song, but I cannot name acts I am sure made it."
+ },
+ {
+  "genre": "swing",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Irish dance bands such as Mick Delahunty's orchestra played big-band swing arrangements in the 1930s and 1940s."
+ },
+ {
+  "genre": "swing",
+  "place": "KR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Jazz songs were recorded in colonial Korea, but I cannot name swing big bands there."
+ },
+ {
+  "genre": "synthpop",
+  "place": "GR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Greek synth-pop or new wave acts of 1978-86 with confidence."
+ },
+ {
+  "genre": "synthpop",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Irish new wave acts included the Boomtown Rats (from Dún Laoghaire, number ones at home), The Atrix and The Blades."
+ },
+ {
+  "genre": "synthpop",
+  "place": "IL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Mashina began in 1983 in Israel's new wave scene, though I cannot name three Israeli new wave acts with certainty."
+ },
+ {
+  "genre": "synthpop",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mexican new wave and synth-pop bands of the early 1980s included Size and Casino Shanghai."
+ }
+]

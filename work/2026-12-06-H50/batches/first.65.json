@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "bebop",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Copenhagen jazz musicians such as Max Brüel and Svend Asmussen's circle played bebop in the late 1940s and early 1950s, and Kenny Drew and others later settled there."
+ },
+ {
+  "genre": "chanson",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italian cantautori like Gino Paoli and Luigi Tenco were chanson-influenced, but whether that counts as the French chanson itself is unclear."
+ },
+ {
+  "genre": "turkpop",
+  "place": "BA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Bosnian pop with Turkish touches (sevdah-pop) is its own style, and I know of no Bosnian acts called Turkish pop."
+ },
+ {
+  "genre": "coupe",
+  "place": "CD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Congolese musicians supplied the beats coupé-décalé borrowed, but I do not know of Congolese acts who played it by that name."
+ },
+ {
+  "genre": "cumbia",
+  "place": "BO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bolivia has its own cumbia scene, with groups such as Los Ronaldos and Maroyu."
+ },
+ {
+  "genre": "highlife",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ghanaian musicians in Hamburg made 'burger highlife' in the 1980s, such as George Darko."
+ },
+ {
+  "genre": "kpop",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is heard in Germany, but I know of no German-based acts called K-pop."
+ },
+ {
+  "genre": "coupe",
+  "place": "CG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazzaville has strong Congolese dance-music scenes, but I do not know of local coupé-décalé acts."
+ },
+ {
+  "genre": "latintrap",
+  "place": "UY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Uruguay likely has trap acts rapping in Spanish, but I cannot name any I am sure of."
+ },
+ {
+  "genre": "tarab",
+  "place": "MA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Moroccan modern song of the 1950s to 70s, by singers such as Ahmed El Bidaoui and Abdelwahab Doukkali, was modelled on Cairo's orchestral art song."
+ },
+ {
+  "genre": "neosoul",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Les Nubians, a Bordeaux-based duo, released neo-soul albums from 1998 that charted in France and abroad."
+ },
+ {
+  "genre": "biguine",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Martinican musicians living in Paris, such as Alexandre Stellio and Sam Castandet, recorded biguine for the Paris bals antillais."
+ },
+ {
+  "genre": "edmpop",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indonesian pop has used EDM production, but I cannot name acts that fit this genre."
+ },
+ {
+  "genre": "estrada",
+  "place": "TM",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Turkmen SSR had state-run estrada singers and VIA ensembles like every Soviet republic, but I cannot name them."
+ },
+ {
+  "genre": "polka",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Finnish fiddlers and dance bands played polkka from the 1840s on, a core part of the folk repertoire in places like Kaustinen."
+ },
+ {
+  "genre": "synthwave",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canadian acts such as Electric Youth (Toronto) and FM-84 released synthwave records."
+ },
+ {
+  "genre": "sovmass",
+  "place": "LT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Lithuanian SSR composers and choirs wrote and performed Soviet mass songs in the 1940s and 50s, though I cannot name particular songs with confidence."
+ },
+ {
+  "genre": "italodisco",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Polish 1980s dance and synth-pop acts were influenced by Italo disco, but I cannot name any that made it."
+ },
+ {
+  "genre": "popcorn",
+  "place": "GR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Popcorn was heard in Greece through Romanian hits, but I know of no Greek acts who made it."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Belgian bands and singers were playing rock and roll by the late 1950s, though I cannot name them with confidence."
+ },
+ {
+  "genre": "jungle",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "New Zealand drum and bass acts Concord Dawn and Shapeshifter built a large local scene."
+ },
+ {
+  "genre": "pacreggae",
+  "place": "VU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Vanuatu has a local reggae scene, but I cannot name its bands confidently."
+ },
+ {
+  "genre": "waltz",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian dance fiddlers, military bands and dance orchestras played and composed waltzes (vals) through the 19th century."
+ },
+ {
+  "genre": "swing",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Czech big bands such as Karel Vlach, Gustav Brom and R. A. Dvorský's orchestra played swing in the 1930s and 40s."
+ },
+ {
+  "genre": "kulintang",
+  "place": "MY",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bajau, Suluk, Iranun and Kadazandusun communities in Sabah play kulintangan gong-chime ensembles."
+ },
+ {
+  "genre": "wadrum",
+  "place": "CI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Baoulé, Senufo, Dan and other peoples of Côte d'Ivoire have long played ensemble drum-and-dance music."
+ },
+ {
+  "genre": "hymns",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Zürich and Geneva reformers and their church musicians produced Reformed hymns and psalm settings, such as the Genevan Psalter of Bourgeois and Goudimel."
+ },
+ {
+  "genre": "brass",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canadian military regimental bands and civic bands played marches through the 19th century."
+ },
+ {
+  "genre": "psych",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Thai groups of the late 1960s played Western-style rock, but I do not know enough to say any made psychedelic rock."
+ },
+ {
+  "genre": "norteno",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Norteño was popular in Honduras, but I do not know of local norteño acts."
+ },
+ {
+  "genre": "canzone",
+  "place": "MT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Maltese singers performed Italian-style festival songs, often in Italian, from the 1950s on, though I cannot name them with confidence."
+ },
+ {
+  "genre": "edm",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Swiss dance acts such as DJ Antoine and Remady made charting commercial dance and house in the 2010s."
+ },
+ {
+  "genre": "ngoma",
+  "place": "UG",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Baganda drum ensembles at the Buganda court played tuned ngoma drums for dance, though the sense differs somewhat from the Tanzanian scope."
+ },
+ {
+  "genre": "postminimal",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Montreal pianist Jean-Michel Blais and Chilly Gonzales (Canadian) released neo-classical piano albums."
+ },
+ {
+  "genre": "folkrev",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Austrian singer-songwriters such as Wolfgang Ambros and Georg Danzer wrote acoustic songs in the early 1970s."
+ },
+ {
+  "genre": "southern",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Dirty South rap was heard in Germany, but German rappers made their own styles and I know of no acts making southern hip hop."
+ },
+ {
+  "genre": "eurodance",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spain had local Eurodance acts in the 1990s, such as Rebeca, though I am not certain of the list."
+ },
+ {
+  "genre": "indianpop",
+  "place": "AE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The Indian community in the Emirates is large, but I do not know of locally based Indi-pop acts."
+ },
+ {
+  "genre": "popsa",
+  "place": "KG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Kyrgyz singers often work in Russian, but I cannot say whether local acts made popsa as described."
+ },
+ {
+  "genre": "tilawa",
+  "place": "IR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Iranian reciters (qaris) such as Hamid Shakernejad perform tilawa, and the adhan is sung in Iran every day."
+ },
+ {
+  "genre": "dancepop",
+  "place": "NG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Nigerian pop includes dance-oriented acts, but I cannot say which fit dance-pop rather than Afropop."
+ },
+ {
+  "genre": "hymns",
+  "place": "FJ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Fijian Methodist and other Protestant congregations have sung hymns and choir music in Fijian since the 1830s."
+ },
+ {
+  "genre": "latinpop",
+  "place": "BO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bolivian pop singers exist, but I cannot name any who made Latin pop for international radio."
+ },
+ {
+  "genre": "ragtime",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German composers wrote cakewalks and rags around 1900, but I cannot name any with confidence."
+ },
+ {
+  "genre": "swing",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "South African bands such as the Merry Blackbirds, Jazz Maniacs and Woody Woodpeckers played swing."
+ },
+ {
+  "genre": "triphop",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German and Austrian downtempo acts existed in the 1990s, but I cannot name any German trip hop act with confidence."
+ },
+ {
+  "genre": "yugopop",
+  "place": "ME",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Montenegrin singers took part in Yugoslav festival pop, for instance at the Budva festival, though I cannot name them."
+ },
+ {
+  "genre": "estrada",
+  "place": "KG",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Kyrgyz SSR had Soviet estrada singers and VIA ensembles, but I cannot name them."
+ },
+ {
+  "genre": "cloudrap",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "British rappers have used cloud-rap production, but I cannot name any I am sure of."
+ },
+ {
+  "genre": "technocumbia",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chile has a cumbia scene, but I do not know whether it made synthesizer technocumbia as described."
+ }
+]

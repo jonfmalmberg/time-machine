@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "tamilfilm",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malaysian Tamil communities loved Tamil film songs, but I cannot name local acts making Tamil film music proper."
+ },
+ {
+  "genre": "rockesp",
+  "place": "BO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bolivian rock bands such as Octavia sang rock in Spanish from the late 1980s and 1990s."
+ },
+ {
+  "genre": "emorap",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Danish acts in emo rap."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Irish 1990s R&B acts to say."
+ },
+ {
+  "genre": "bolero",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Venezuelan singers Alfredo Sadel and Felipe Pirela recorded boleros and were stars of the form."
+ },
+ {
+  "genre": "minimal",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian composers Wim Mertens and Karel Goeyvaerts wrote minimalist music."
+ },
+ {
+  "genre": "britpop",
+  "place": "AU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Britpop is a place-named genre, and I know of no Australian acts called Britpop."
+ },
+ {
+  "genre": "nuevaola",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Colombian acts such as Los Flippers and Los Yetis recorded teen pop and rock and roll in Spanish in the 1960s."
+ },
+ {
+  "genre": "synthpop",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "South African band Via Afrika made synth-pop in Johannesburg in the 1980s."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "IE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The Nashville sound was named for the city, and Irish country acts were not called by that name."
+ },
+ {
+  "genre": "emorap",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Irish emo rap acts."
+ },
+ {
+  "genre": "soul",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German soul acts of the 1960s existed, but I cannot name ones I am sure of."
+ },
+ {
+  "genre": "soulpop",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch retro-soul acts existed, but I cannot name any that fit this sound with confidence."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Colombian acts J Balvin, Maluma and Karol G made reggaeton."
+ },
+ {
+  "genre": "mambo",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Tito Puente and Machito led mambo bands in New York."
+ },
+ {
+  "genre": "shidaiqu",
+  "place": "SG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Singaporean Mandopop singers Stefanie Sun, JJ Lin and Kit Chan."
+ },
+ {
+  "genre": "anison",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French singers recorded French-language anime themes, but whether this counts as anison is unclear."
+ },
+ {
+  "genre": "polka",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German brass bands such as Ernst Mosch and his Egerländer Musikanten played polka."
+ },
+ {
+  "genre": "techno",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Berlin and Frankfurt acts such as Paul van Dyk, Westbam and Sven Väth made techno."
+ },
+ {
+  "genre": "hymns",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "English hymn writers Isaac Watts and Charles Wesley and the Church of England wrote congregational hymns."
+ },
+ {
+  "genre": "folkrev",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Flemish singers such as Wannes Van de Velde and Willem Vermandere sang folk-revival songs."
+ },
+ {
+  "genre": "edmpop",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name South African acts that made EDM-pop in this sense."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "CR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Costa Rican reggaeton acts with confidence."
+ },
+ {
+  "genre": "filmscore",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Argentine composers Lalo Schifrin and Luis Bacalov wrote film scores."
+ },
+ {
+  "genre": "eurodance",
+  "place": "IL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Israeli dance acts of the 1990s existed, but I cannot name any eurodance act with confidence."
+ },
+ {
+  "genre": "latintrap",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French Latin trap acts are unknown to me."
+ },
+ {
+  "genre": "cefolk",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bohemian and Moravian village musicians played turning dances in triple time."
+ },
+ {
+  "genre": "latintrap",
+  "place": "US",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Latin trap scenes in Miami and New York with US-based acts existed, but I cannot name one with confidence."
+ },
+ {
+  "genre": "zouk",
+  "place": "BJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Beninese zouk acts."
+ },
+ {
+  "genre": "neuedeutscheharte",
+  "place": "RU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Neue Deutsche Härte is a place-named genre, and I know of no Russian acts called that."
+ },
+ {
+  "genre": "cumbia",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Honduran cumbia acts."
+ },
+ {
+  "genre": "troubadour",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Portuguese trovadores and King Dinis wrote cantigas in the medieval court tradition."
+ },
+ {
+  "genre": "arabclass",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Al-Andalus musicians such as Ziryab practised Arab art music in Córdoba."
+ },
+ {
+  "genre": "altpop",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish pop acts such as MØ exist, but I cannot name ones making minimal alt-pop."
+ },
+ {
+  "genre": "tilawa",
+  "place": "AE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Emirati reciters and muezzins have recited the Qur'an and called the adhan since Islam reached the area."
+ },
+ {
+  "genre": "russianrock",
+  "place": "KZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Russian-language rock existed in Kazakhstan, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "braziliangospel",
+  "place": "MZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Brazilian gospel is a place-named genre, and I know of no Mozambican acts called that."
+ },
+ {
+  "genre": "edm",
+  "place": "KR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South Korean EDM producers existed, but I cannot name big-room acts with confidence."
+ },
+ {
+  "genre": "emorap",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Belgian emo rap acts."
+ },
+ {
+  "genre": "ngoma",
+  "place": "ZM",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The scope of this ngoma is Tanzania and coastal Kenya, and Zambian drumming is a different tradition."
+ },
+ {
+  "genre": "psych",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian bands The Masters Apprentices, Tamam Shud and Tully played psychedelic rock."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish SoundCloud rap acts with confidence."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "NO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "French house is a place-named genre, and I know of no Norwegian acts called that."
+ },
+ {
+  "genre": "gangsta",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canadian rap in this period was mostly not West Coast gangsta, but I cannot be sure."
+ },
+ {
+  "genre": "swing",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Django Reinhardt and the Quintette du Hot Club de France, and Ray Ventura's band, played swing."
+ },
+ {
+  "genre": "sevdah",
+  "place": "HR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bosnian performers worked in Croatia, but I cannot name Croatian sevdah acts with confidence."
+ },
+ {
+  "genre": "byzantine",
+  "place": "GE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Georgian church chant is a distinct tradition, so I cannot say whether Byzantine chant was made there."
+ },
+ {
+  "genre": "honkytonk",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian country singer Hank Snow recorded in the honky-tonk style and charted at home."
+ },
+ {
+  "genre": "polka",
+  "place": "PY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Paraguayan polca musicians such as Félix Pérez Cardozo played polka-derived dance music."
+ },
+ {
+  "genre": "trance",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "American DJs such as Christopher Lawrence made trance."
+ }
+]

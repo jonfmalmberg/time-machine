@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "gfunk",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch acts that made G-funk as described."
+ },
+ {
+  "genre": "brostep",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German dubstep producers existed but I cannot name acts making American-style brostep."
+ },
+ {
+  "genre": "ghazal",
+  "place": "BD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bengali ghazal existed in Dhaka but I am unsure about Urdu ghazal singers based there."
+ },
+ {
+  "genre": "gfunk",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australian hip hop of the 1990s existed but I cannot name acts playing G-funk."
+ },
+ {
+  "genre": "blues",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "German blues began in the 1960s revival, after this genre's years, with no local acts recording it before 1950."
+ },
+ {
+  "genre": "funk",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cortex recorded French funk in the 1970s and Manu Dibango, based in Paris, made funk records there."
+ },
+ {
+  "genre": "romabrass",
+  "place": "ME",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Montenegro has Roma and local brass traditions but I cannot name Roma brass bands there."
+ },
+ {
+  "genre": "grunge",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mexican alt-rock acts of the 1990s such as Zurdok, Café Tacvba and Molotov played in the alternative rock part of this genre."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish acts clearly making 1980s-style synth-pop revival pop."
+ },
+ {
+  "genre": "pakistanipop",
+  "place": "AE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Pakistani expatriates in the UAE may have recorded Urdu pop but I cannot name acts."
+ },
+ {
+  "genre": "tropical",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Irish producers likely made tropical house but I cannot name any with confidence."
+ },
+ {
+  "genre": "romantic",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian Romantic composers include César Franck, Henri Vieuxtemps and Peter Benoit."
+ },
+ {
+  "genre": "hymns",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bohemian Brethren and Czech Protestant hymnals produced Czech-language congregational songs from the 1500s."
+ },
+ {
+  "genre": "hiphop",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Early Dutch rap acts such as Extince recorded in the 1980s, though I am not sure how many were old-school."
+ },
+ {
+  "genre": "edmpop",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italian dance producers exist but I cannot name Italian acts making festival-shaped pop in 2011-2015."
+ },
+ {
+  "genre": "byzantine",
+  "place": "MK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Orthodox churches and monasteries around Ohrid, home of the Ohrid Literary School, chanted and composed Byzantine-style chant locally."
+ },
+ {
+  "genre": "ndombolo",
+  "place": "CM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ndombolo was heard in Cameroon but I cannot name local acts that made it."
+ },
+ {
+  "genre": "synthwave",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "A German synthwave scene likely exists but I cannot name acts with confidence."
+ },
+ {
+  "genre": "swing",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian swing bands of the 1930s and 40s included Rowland Greenberg and Robert Normann's groups."
+ },
+ {
+  "genre": "italodisco",
+  "place": "KZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Kazakh acts making Italo disco and cannot rule it out."
+ },
+ {
+  "genre": "dancehall",
+  "place": "AG",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Antigua has a local dancehall scene alongside soca and calypso, though I cannot name acts firmly."
+ },
+ {
+  "genre": "vallenato",
+  "place": "VE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Venezuela's border regions had vallenato groups but I cannot name them."
+ },
+ {
+  "genre": "chutney",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Toronto's Indo-Caribbean community has performed chutney and chutney-soca since the 1990s, but I cannot name acts firmly."
+ },
+ {
+  "genre": "house",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spanish house and acid scenes formed in Ibiza and Valencia in the late 1980s, with Chimo Bayo among the early names."
+ },
+ {
+  "genre": "hawaiian",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hawaiian guitar was popular in the Philippines but I cannot name local acts."
+ },
+ {
+  "genre": "filmi",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malay film music imitated Hindi film songs but I am unsure it counts as filmi made in Malaysia."
+ },
+ {
+  "genre": "mbaqanga",
+  "place": "LS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Lesotho's famo accordion music is related but I cannot say local acts made mbaqanga as described."
+ },
+ {
+  "genre": "trance",
+  "place": "IL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Israeli acts such as Astral Projection, Infected Mushroom and Skazi made trance from the 1990s."
+ },
+ {
+  "genre": "levenslied",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Flemish singers Will Tura, Eddy Wally and Willy Sommers recorded sentimental sing-along songs in this style."
+ },
+ {
+  "genre": "twotone",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I recall a French ska scene in the 1980s but cannot name acts playing 2 Tone revival."
+ },
+ {
+  "genre": "altrnb",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swedish R&B and soul acts exist but I cannot name ones clearly in the alternative R&B style."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss singer-songwriter Sophie Hunger and other acts made hushed indie folk."
+ },
+ {
+  "genre": "juju",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Nigerian musicians based in London made juju in the 1970s and 80s, but I cannot name bands firmly."
+ },
+ {
+  "genre": "marrabenta",
+  "place": "SZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Marrabenta was heard across the border but I cannot say Eswatini acts made it."
+ },
+ {
+  "genre": "mexbolero",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Puerto Rican trios such as Trío Vegabajeño and singers like Bobby Capó recorded Mexican-style bolero and trío romántico."
+ },
+ {
+  "genre": "filmscore",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian composers such as Alfred Hill scored Australian films in the 1930s and later."
+ },
+ {
+  "genre": "jpop",
+  "place": "TW",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Taiwanese pop is called Mandopop; it is not called J-pop, so local acts did not make the genre by that name."
+ },
+ {
+  "genre": "polynesian",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Māori communities performed chant, haka and waiata, Polynesian chant and dance, in New Zealand."
+ },
+ {
+  "genre": "neuedeutschewelle",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Austrian acts such as Falco and Drahdiwaberl were part of the German-language new wave of the early 1980s."
+ },
+ {
+  "genre": "mariachi",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Mariachi and ranchera groups perform in Lima and Peruvian singers recorded rancheras, but I cannot name acts firmly."
+ },
+ {
+  "genre": "dancepop",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Irish acts such as Samantha Mumba and B*Witched made dance-pop records."
+ },
+ {
+  "genre": "romabrass",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "France has Balkan-style brass bands but I cannot name Roma brass acts there."
+ },
+ {
+  "genre": "classical",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Composers working in the Netherlands, such as Johann Wilhelm Wilms and Joseph Schmitt, wrote Classical-period music."
+ },
+ {
+  "genre": "metal",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian metal bands such as Killer, Acid and Ostrogoth recorded in the 1980s."
+ },
+ {
+  "genre": "filmi",
+  "place": "UZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hindi film songs were hugely popular in Soviet Uzbekistan but I cannot name local acts making them."
+ },
+ {
+  "genre": "nuevaola",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Uruguayan acts such as Los Iracundos and Los Mockers were part of the nueva ola era."
+ },
+ {
+  "genre": "iberianpop",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Spanish rule left Iberian song traditions in Naples, Sicily and Sardinia but I cannot name musicians."
+ },
+ {
+  "genre": "rave",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German rave was mostly techno and trance, and I cannot name acts making UK-style breakbeat hardcore."
+ },
+ {
+  "genre": "yugoslavnewwave",
+  "place": "SI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Slovenian bands Pankrti, Lačni Franz, Buldožer and Laibach were part of novi val."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "CM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Congolese rumba was heard in Cameroon but I cannot name local bands who played it as described."
+ }
+]

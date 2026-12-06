@@ -1,6 +1,20 @@
 {
  "rounds": [
   {
+   "id": "2026-12-06",
+   "date": "2026-12-06",
+   "title": "Made there and Heard there now differ",
+   "note": "From helper run H50, applied by the lead (DECISIONS D63).",
+   "items": [
+    {
+     "id": "p01",
+     "asked": "At level 2, made and heard show the same; that ought to be corrected. K-pop is heard in Canada recently but not made here at all.",
+     "did": "For every genre in every country where our records place it (3,593 pairs outside the genre's home), the data now says whether it was made there: yes 2,081, no 410, unsure 1,102. Made in, at Known, keeps only the genre's home and the yes answers. K-pop in Canada is heard, not made. Canada in 2015: 113 genres heard, 78 made. These answers are a model's judgement without sources, so they are a better first estimate, not a sourced finding.",
+     "test": "Canada 2015, switch between Made there and Heard there on the tree: K-pop, Reggaeton and other imports should drop out under Made there. Say if something you know was made in Canada is missing: 'unsure' answers are hidden under Made there."
+    }
+   ]
+  },
+  {
    "id": "2026-12-05",
    "date": "2026-12-05",
    "title": "Norway 1959 to 1994",

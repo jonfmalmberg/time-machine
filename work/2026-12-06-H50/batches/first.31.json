@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "edm",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Austrian acts who made big-room festival EDM in 2010-2016."
+ },
+ {
+  "genre": "grunge",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Guano Apes of Göttingen played alt rock with grunge-style dynamics and charted at home."
+ },
+ {
+  "genre": "cantopop",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Singapore's Chinese-language pop was mostly Mandarin, and I am not sure of local Cantonese-language acts."
+ },
+ {
+  "genre": "melodic",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Finnish rap in 2008-2014 to name Auto-Tune melodic rappers."
+ },
+ {
+  "genre": "melodic",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Australian rappers who made Auto-Tuned 808s melodic rap in these years with confidence."
+ },
+ {
+  "genre": "kpop",
+  "place": "TW",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is named for Korea, and Taiwanese idol groups are not called K-pop; Taiwanese members of Korean groups worked in Korea."
+ },
+ {
+  "genre": "dancehall",
+  "place": "LC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Saint Lucia had a Caribbean dance-music scene, but I cannot name local dancehall acts with confidence."
+ },
+ {
+  "genre": "psych",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian psychedelic acts such as Le Stelle di Mario Schifano and Balletto di Bronzo recorded in 1967-1970."
+ },
+ {
+  "genre": "mariachi",
+  "place": "BO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether Bolivian musicians recorded mariachi and ranchera in the genre's years."
+ },
+ {
+  "genre": "conscious",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish rap acts such as Promoe, Looptroop Rockers and Timbuktu made lyric-first rap."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German acts such as Peter Kraus, Ted Herold and Bill Ramsey recorded rock and roll in the late 1950s."
+ },
+ {
+  "genre": "morna",
+  "place": "GW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cape Verdean communities lived in Guinea-Bissau, but I cannot name morna acts there with confidence."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I am not sure which German rappers fit the lo-fi SoundCloud sound as described."
+ },
+ {
+  "genre": "latinpop",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mexican acts such as Luis Miguel, Thalía and Paulina Rubio made Spanish-language international pop."
+ },
+ {
+  "genre": "latintrap",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Canadian acts making Spanish-language trap with confidence."
+ },
+ {
+  "genre": "kizomba",
+  "place": "ST",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Kizomba is popular in the Lusophone world, but I cannot name São Toméan acts with confidence."
+ },
+ {
+  "genre": "conscious",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand rappers such as King Kapisi and Home Brew made lyric-first rap."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Tielman Brothers, an Indo-Dutch band in the Netherlands, played rock and roll in the 1950s."
+ },
+ {
+  "genre": "classical",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "American composers such as Alexander Reinagle and the Moravian composer Johann Friedrich Peter wrote Classical-style music before 1820."
+ },
+ {
+  "genre": "psych",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mexican bands such as Los Dug Dug's recorded psychedelic rock in the late 1960s."
+ },
+ {
+  "genre": "metal",
+  "place": "ID",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Indonesian bands such as Elpamas and Roxx played heavy metal in the 1980s."
+ },
+ {
+  "genre": "dansband",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Denmark had dance-band and schlager acts, but I am not sure any played Swedish-style dansband music."
+ },
+ {
+  "genre": "postpunk",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brazilian post-punk acts such as Fellini and Mercenárias recorded in the 1980s."
+ },
+ {
+  "genre": "argentinecumbia",
+  "place": "CL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Chile has its own cumbia, but I know of no Chilean acts called Argentine cumbia or playing the bailanta style."
+ },
+ {
+  "genre": "triphop",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swedish acts that made Bristol-style trip hop with confidence."
+ },
+ {
+  "genre": "ukdrill",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Toronto rappers such as Pressa and Smoke Dawg released drill-influenced rap."
+ },
+ {
+  "genre": "romantic",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Edvard Grieg and Johan Svendsen composed Romantic music in Norway."
+ },
+ {
+  "genre": "tinpan",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether South African songwriters worked in the Tin Pan Alley style in a way I can name."
+ },
+ {
+  "genre": "teenpop",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Australian group Bardot made polished teen pop around 1999-2001."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand acts such as Aldous Harding and Tiny Ruins make hushed acoustic folk."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "GB",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for a city; British country acts were not called Nashville sound, which was heard through American records."
+ },
+ {
+  "genre": "tropical",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name American acts who clearly made tropical house in 2014-2017."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Irish big beat acts with confidence."
+ },
+ {
+  "genre": "bossa",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Pierre Barouh and his Saravah label recorded bossa nova-influenced French songs in the 1960s."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "NL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for a city; Dutch acts were not called Nashville sound, which came through imports."
+ },
+ {
+  "genre": "italodisco",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I am not sure of Finnish acts that made Italo disco."
+ },
+ {
+  "genre": "romantic",
+  "place": "KR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Korea had no Western Romantic composers before 1910; later composers are not a revival of the genre."
+ },
+ {
+  "genre": "balkanfolk",
+  "place": "ME",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Montenegrin village singers and gusle players made Balkan folk song and dance."
+ },
+ {
+  "genre": "zamrock",
+  "place": "GB",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for Zambia; British acts are not known as playing Zamrock by that name."
+ },
+ {
+  "genre": "boombap",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Finnish rap in 1986-1997 to name boom bap acts."
+ },
+ {
+  "genre": "idm",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name French IDM acts with confidence."
+ },
+ {
+  "genre": "crnb",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch acts that made new jack swing with confidence."
+ },
+ {
+  "genre": "mbaqanga",
+  "place": "MZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mozambique had its own marrabenta, and I cannot confirm local mbaqanga acts."
+ },
+ {
+  "genre": "anison",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Filipino acts recorded versions of anime themes, but I cannot name them with confidence."
+ },
+ {
+  "genre": "swing",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British big bands such as Ted Heath, Geraldo and Joe Loss played swing."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Austrian rock and roll acts of the 1950s with confidence."
+ },
+ {
+  "genre": "chipmunk",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Canadian chipmunk soul acts."
+ },
+ {
+  "genre": "hymns",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Finnish Lutheran church sang vernacular hymns from Agricola's time on."
+ },
+ {
+  "genre": "opera",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian composer Alfred Hill wrote operas, and Nellie Melba sang in Australia."
+ },
+ {
+  "genre": "wadrum",
+  "place": "SL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mende and Temne drum ensembles and Sierra Leone's national dance troupe play West African drumming."
+ }
+]

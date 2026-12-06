@@ -1,0 +1,544 @@
+{
+"pairs": [
+{
+"pair": 3101,
+"genre": "zouk",
+"genre_name": "Zouk",
+"genre_home": "Guadeloupe",
+"genre_years": [
+1980,
+null
+],
+"sound": "Fast, synth-driven carnival dance music from the French Antilles, with Creole vocals and a pounding beat.",
+"place": "GF",
+"place_name": "French Guiana",
+"record": {
+"kind": "peak",
+"from": 1984,
+"to": 1995
+}
+},
+{
+"pair": 3108,
+"genre": "kazakhhiphop",
+"genre_name": "Kazakh hip hop",
+"genre_home": "Kazakhstan",
+"genre_years": [
+1995,
+null
+],
+"sound": null,
+"place": "KG",
+"place_name": "Kyrgyzstan",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2026
+}
+},
+{
+"pair": 3118,
+"genre": "mahraganat",
+"genre_name": "Mahraganat",
+"genre_home": "Egypt",
+"genre_years": [
+2007,
+null
+],
+"sound": "Egyptian street-wedding music: Auto-Tuned shaabi vocals over loud electronic beats and synth riffs.",
+"place": "SD",
+"place_name": "Sudan",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2026
+}
+},
+{
+"pair": 3119,
+"genre": "tarab",
+"genre_name": "Egyptian tarab song",
+"genre_home": "Egypt",
+"genre_years": [
+1870,
+1975
+],
+"sound": "Cairo's art-song era: a star singer stretching long songs with an Arab orchestra, building audience ecstasy through repetition and improvisation.",
+"place": "SA",
+"place_name": "Saudi Arabia",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1970
+}
+},
+{
+"pair": 3133,
+"genre": "hymns",
+"genre_name": "Protestant hymns and chorales",
+"genre_home": "Germany",
+"genre_years": [
+1524,
+null
+],
+"sound": "Congregational songs in the local language: rhymed verses sung to one repeated tune, harmonised in four parts, often with organ.",
+"place": "EE",
+"place_name": "Estonia",
+"record": {
+"kind": "peak",
+"from": 1530,
+"to": 1900
+}
+},
+{
+"pair": 3137,
+"genre": "nhacvang",
+"genre_name": "Nhạc vàng (Saigon golden music)",
+"genre_home": "Vietnam",
+"genre_years": [
+1955,
+null
+],
+"sound": "South Vietnamese sentimental song: slow bolero rhythms and chanson-style ballads about love, war and separation.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "later",
+"from": 1976,
+"to": null
+}
+},
+{
+"pair": 3140,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "NA",
+"place_name": "Namibia",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+}
+},
+{
+"pair": 3148,
+"genre": "latintrap",
+"genre_name": "Latin trap",
+"genre_home": "Puerto Rico",
+"genre_years": [
+2015,
+null
+],
+"sound": "Atlanta-style trap production under Spanish-language rap and sung hooks, slower and darker than reggaeton.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2016,
+"to": 2026
+}
+},
+{
+"pair": 3154,
+"genre": "funkcarioca",
+"genre_name": "Funk carioca (baile funk)",
+"genre_home": "Brazil",
+"genre_years": [
+1989,
+null
+],
+"sound": "Rio favela dance music: Portuguese chanted vocals over drum-machine rhythms, from Miami bass to the later tamborzão beat.",
+"place": "PT",
+"place_name": "Portugal",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2026
+}
+},
+{
+"pair": 3167,
+"genre": "gregorian",
+"genre_name": "Gregorian chant",
+"genre_home": "France",
+"genre_years": [
+800,
+1200
+],
+"sound": "Latin plainchant of the Western church: one unaccompanied melody, sung in unison, flowing in free rhythm.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 900,
+"to": 1200
+}
+},
+{
+"pair": 3173,
+"genre": "estrada",
+"genre_name": "Soviet estrada and VIA",
+"genre_home": "Russia",
+"genre_years": [
+1955,
+1991
+],
+"sound": "The Soviet Union's official light music: polished singers with orchestra, and state-approved guitar bands (VIA) playing beat-style pop.",
+"place": "GE",
+"place_name": "Georgia",
+"record": {
+"kind": "peak",
+"from": 1965,
+"to": 1988
+}
+},
+{
+"pair": 3183,
+"genre": "highlife",
+"genre_name": "Highlife",
+"genre_home": "Ghana",
+"genre_years": [
+1920,
+1990
+],
+"sound": "Ghanaian and Nigerian dance-band music: lilting guitars or horns over a relaxed, swinging beat, with bright major-key melodies.",
+"place": "NG",
+"place_name": "Nigeria",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975
+}
+},
+{
+"pair": 3188,
+"genre": "tinpan",
+"genre_name": "Tin Pan Alley",
+"genre_home": "United States",
+"genre_years": [
+1890,
+1955
+],
+"sound": "Professionally written American songs in verse-and-chorus form, sung by crooners or show singers over dance band or orchestra.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1910,
+"to": 1950
+}
+},
+{
+"pair": 3199,
+"genre": "twotone",
+"genre_name": "2 Tone ska revival",
+"genre_home": "United Kingdom",
+"genre_years": [
+1979,
+1984
+],
+"sound": "British bands fusing Jamaican ska with punk energy and social commentary.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1981
+}
+},
+{
+"pair": 3203,
+"genre": "turkpop",
+"genre_name": "Turkish pop",
+"genre_home": "Turkey",
+"genre_years": [
+1970,
+null
+],
+"sound": "Western-style pop sung in Turkish, often with Turkish melodic turns and percussion.",
+"place": "BA",
+"place_name": "Bosnia and Herzegovina",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 2026
+}
+},
+{
+"pair": 3211,
+"genre": "neosoul",
+"genre_name": "Neo-soul",
+"genre_home": "United States",
+"genre_years": [
+1995,
+2005
+],
+"sound": "Live-band soul with jazz harmony and loose, behind-the-beat grooves.",
+"place": "FR",
+"place_name": "France",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2003
+}
+},
+{
+"pair": 3221,
+"genre": "jungle",
+"genre_name": "Jungle and drum and bass",
+"genre_home": "United Kingdom",
+"genre_years": [
+1992,
+null
+],
+"sound": "Fast chopped breakbeats at 160 to 175 BPM over deep reggae-derived sub-bass.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "later",
+"from": 2005,
+"to": null
+}
+},
+{
+"pair": 3224,
+"genre": "swing",
+"genre_name": "Swing",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1946
+],
+"sound": "Big-band jazz for dancing: arranged sections of brass and reeds trading riffs over an even, swinging four-beat rhythm.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1945
+}
+},
+{
+"pair": 3225,
+"genre": "kulintang",
+"genre_name": "Kulintang",
+"genre_home": "Philippines",
+"genre_years": [
+1400,
+null
+],
+"sound": "Gong-chime music of the Muslim southern Philippines and neighbouring islands: a row of eight small knobbed gongs plays the melody over big hanging agung gongs, gandingan gongs and a goblet drum locked in fast, driving rhythmic modes.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 1500,
+"to": 1900
+}
+},
+{
+"pair": 3230,
+"genre": "norteno",
+"genre_name": "Norteño",
+"genre_home": "Mexico",
+"genre_years": [
+1930,
+null
+],
+"sound": "Northern Mexican and border dance music: button accordion and bajo sexto over bass and drums, playing polkas, rancheras and corridos.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 2010
+}
+},
+{
+"pair": 3232,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "CH",
+"place_name": "Switzerland",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+}
+},
+{
+"pair": 3235,
+"genre": "folkrev",
+"genre_name": "Folk revival and singer-songwriter",
+"genre_home": "United States",
+"genre_years": [
+1950,
+1975
+],
+"sound": "Acoustic songs, traditional or newly written, sung plainly with guitar or banjo, moving from protest and topical songs to personal songwriting.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1958,
+"to": 1973
+}
+},
+{
+"pair": 3251,
+"genre": "gregorian",
+"genre_name": "Gregorian chant",
+"genre_home": "France",
+"genre_years": [
+800,
+1200
+],
+"sound": "Latin plainchant of the Western church: one unaccompanied melody, sung in unison, flowing in free rhythm.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 900,
+"to": 1200
+}
+},
+{
+"pair": 3258,
+"genre": "funk",
+"genre_name": "Funk",
+"genre_home": "United States",
+"genre_years": [
+1965,
+1980
+],
+"sound": "Dance music built on one or two chord vamps, with interlocking syncopated bass, guitar and drums accented on the first beat.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1967,
+"to": 1979
+}
+},
+{
+"pair": 3261,
+"genre": "latintrap",
+"genre_name": "Latin trap",
+"genre_home": "Puerto Rico",
+"genre_years": [
+2015,
+null
+],
+"sound": "Atlanta-style trap production under Spanish-language rap and sung hooks, slower and darker than reggaeton.",
+"place": "DO",
+"place_name": "Dominican Republic",
+"record": {
+"kind": "peak",
+"from": 2016,
+"to": 2026
+}
+},
+{
+"pair": 3264,
+"genre": "metal",
+"genre_name": "Heavy metal",
+"genre_home": "United Kingdom",
+"genre_years": [
+1970,
+1990
+],
+"sound": "Loud, distorted guitar riff music with heavy drums and powerful or high vocals, descended from blues rock.",
+"place": "IE",
+"place_name": "Ireland",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1991
+}
+},
+{
+"pair": 3282,
+"genre": "eurodance",
+"genre_name": "Eurodance",
+"genre_home": "Germany",
+"genre_years": [
+1989,
+2000
+],
+"sound": "Pan-European club pop of the early 1990s: four-on-the-floor beats, big synth riffs, a sung diva chorus and a rapped verse, made in German, Dutch, Belgian, Italian and Swedish studios.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+}
+},
+{
+"pair": 3285,
+"genre": "ethiojazz",
+"genre_name": "Ethio-jazz",
+"genre_home": "Ethiopia",
+"genre_years": [
+1969,
+null
+],
+"sound": "Jazz and funk band playing Ethiopian pentatonic modes, with vibraphone, organ, brass and loping rhythms.",
+"place": "ER",
+"place_name": "Eritrea",
+"record": {
+"kind": "peak",
+"from": 1969,
+"to": 1975
+}
+},
+{
+"pair": 3286,
+"genre": "son",
+"genre_name": "Cuban son",
+"genre_home": "Cuba",
+"genre_years": [
+1900,
+1960
+],
+"sound": "Cuban dance music built on clave, tres guitar, bongo and bass, moving from a sung verse into a call-and-response montuno.",
+"place": "DO",
+"place_name": "Dominican Republic",
+"record": {
+"kind": "peak",
+"from": 1920,
+"to": 1955
+}
+},
+{
+"pair": 3292,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+}
+}
+]
+}

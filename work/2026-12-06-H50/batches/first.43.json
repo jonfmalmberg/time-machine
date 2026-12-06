@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "kompa",
+  "place": "DM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dominica's cadence-lypso (Exile One, Grammacks) borrowed from kompa but is its own style, and I cannot confirm local kompa acts."
+ },
+ {
+  "genre": "soulpop",
+  "place": "AU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is named for British acts; Australian retro-soul singers were not known by that label."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "CG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Brazzaville bands such as Les Bantous de la Capitale and artists like Franklin Boukaka and Zao played Congolese rumba and soukous."
+ },
+ {
+  "genre": "rockesp",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish rock acts such as H\u00e9roes del Silencio, Radio Futura and Los Secretos recorded rock in Spanish."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "SV",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "A local Salvadoran reggaeton scene exists, though I cannot name particular acts with confidence."
+ },
+ {
+  "genre": "renaiss",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Habsburg court composers such as Paul Hofhaimer in Innsbruck and the Vienna court chapel wrote Renaissance polyphony."
+ },
+ {
+  "genre": "gregorian",
+  "place": "HR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Croatian cathedrals and monasteries such as Zagreb and Zadar sang Roman plainchant, with local chant manuscripts."
+ },
+ {
+  "genre": "filmscore",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Finnish composers such as Tauno Pylkk\u00e4nen, Nils-Eric Fougstedt and Heikki Aaltoila wrote orchestral film scores."
+ },
+ {
+  "genre": "renaiss",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Palestrina, Marenzio and Gesualdo were Italian composers of Renaissance polyphony."
+ },
+ {
+  "genre": "roma",
+  "place": "MD",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Romani l\u0103utari bands, professional Romani violin and cimbalom players, have long played in Moldova."
+ },
+ {
+  "genre": "exotica",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of no Canadian exotica acts and cannot rule them out."
+ },
+ {
+  "genre": "tejano",
+  "place": "MX",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Tejano is a Texas-Mexican American style; Mexican acts played grupera and norte\u00f1o, not Tejano by that name."
+ },
+ {
+  "genre": "swing",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Manila hotel and dance-hall big bands played swing in the 1930s and 1940s."
+ },
+ {
+  "genre": "argentinecumbia",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Paraguay had cumbia and bailanta-style dance bands, but I cannot confirm they made the Argentine style."
+ },
+ {
+  "genre": "mandepop",
+  "place": "BF",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Bands of Bobo-Dioulasso and Ouagadougou such as Volta Jazz and Super Volta played electrified Mande dance-band music."
+ },
+ {
+  "genre": "synthpop",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Finnish acts such as Aavikko made synth-based pop in the early 1980s."
+ },
+ {
+  "genre": "hardstyle",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italian hard dance has links to hardstyle but I cannot name Italian hardstyle acts."
+ },
+ {
+  "genre": "chanson",
+  "place": "LU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Luxembourg singers such as Camillo Felgen recorded French-language chanson, often on Radio Luxembourg."
+ },
+ {
+  "genre": "hyperpop",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian artists such as Grimes and Allie X are linked to hyperpop."
+ },
+ {
+  "genre": "ambient",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German artists such as Tangerine Dream, Michael Hoenig and Wolfgang Voigt (Gas) made ambient music."
+ },
+ {
+  "genre": "bebop",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German jazz musicians such as Albert Mangelsdorff, Hans Koller and Jutta Hipp played bebop."
+ },
+ {
+  "genre": "bhangra",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Punjabi acts in India such as Daler Mehndi fused dhol-led bhangra with drum machines and synths for weddings and clubs."
+ },
+ {
+  "genre": "pacreggae",
+  "place": "NC",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Kanak reggae artists such as Gurejele and Paul Wamo recorded reggae in New Caledonia."
+ },
+ {
+  "genre": "punk",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian punk acts such as The Kids and Hoax played punk, and Plastic Bertrand charted."
+ },
+ {
+  "genre": "softrock",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malaysian rock bands of the era existed but I cannot say they made soft rock or AOR."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "CM",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cameroonian artists such as Locko and Mr Leo record Afrobeats-style pop."
+ },
+ {
+  "genre": "electropop",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Singapore had a pop scene but I cannot name local electropop acts."
+ },
+ {
+  "genre": "soulpop",
+  "place": "ES",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is a British label; Spanish pop acts were not known as retro soul-pop."
+ },
+ {
+  "genre": "sungura",
+  "place": "MZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mozambique's own styles such as marrabenta dominate and I cannot confirm local sungura acts."
+ },
+ {
+  "genre": "melodic",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "New Zealand had Auto-Tune rap acts but I cannot name any who made this style."
+ },
+ {
+  "genre": "triphop",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss electronic acts existed but I cannot name Swiss trip hop acts."
+ },
+ {
+  "genre": "wadrum",
+  "place": "GH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ewe, Dagomba, Ga and Akan drum ensembles in Ghana play interlocking dance and ceremonial drumming."
+ },
+ {
+  "genre": "rabiz",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Armenian communities in Russia, such as in Moscow and Krasnodar, had rabiz singers and bands."
+ },
+ {
+  "genre": "britbeat",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Spanish beat groups such as Los Brincos and Los Bravos played British-style beat in the 1960s."
+ },
+ {
+  "genre": "tarab",
+  "place": "AE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Egyptian tarab was heard in the Gulf through records, but Emirati musicians played local Khaleeji styles."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Finnish acts such as Lau Nau and Islaja made hushed acoustic folk songs."
+ },
+ {
+  "genre": "gfunk",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japanese hip hop had West Coast influence but I cannot name acts who made g-funk."
+ },
+ {
+  "genre": "tanchaz",
+  "place": "RO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Hungarians in Transylvania, with Zolt\u00e1n Kall\u00f3s's collecting and bands such as Sz\u00e1szcs\u00e1v\u00e1s, kept the dance-house tradition."
+ },
+ {
+  "genre": "poprap",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South African hip hop and kwaito existed but I cannot name acts making this pop-rap style."
+ },
+ {
+  "genre": "gfunk",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German hip hop had US influence but I cannot name German g-funk acts."
+ },
+ {
+  "genre": "melodic",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss rap existed but I cannot name acts who made this melodic style."
+ },
+ {
+  "genre": "latintrap",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swiss Spanish-language trap acts may exist but I cannot confirm any."
+ },
+ {
+  "genre": "edmpop",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German producers Robin Schulz, Felix Jaehn and Alle Farben charted with pop songs built on build and drop."
+ },
+ {
+  "genre": "bolero",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spanish singers recorded boleros in the 1940s and 1950s, though I cannot name them with certainty."
+ },
+ {
+  "genre": "metal",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Portuguese bands such as Tarantula played heavy metal in the 1980s."
+ },
+ {
+  "genre": "turbofolk",
+  "place": "MK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "North Macedonia has a pop-folk scene with synthesizer-driven folk-pop singers."
+ },
+ {
+  "genre": "poprap",
+  "place": "TH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Thai hip hop acts such as Thaitanium made radio rap in the 2000s."
+ },
+ {
+  "genre": "musichall",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Theatres in Cape Town and Johannesburg staged music hall, but I cannot confirm local performers."
+ },
+ {
+  "genre": "nuevatrova",
+  "place": "AR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Argentine singer-songwriters belonged to nueva canci\u00f3n, not to Cuban nueva trova."
+ },
+ {
+  "genre": "tilawa",
+  "place": "AF",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Afghan qaris recite the Qur'an in mosques and the muezzin gives the adhan across the country."
+ }
+]

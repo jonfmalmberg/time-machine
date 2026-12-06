@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "funk",
+  "place": "GH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ghanaian 1970s bands such as Edikanfo and Hedzoleh Soundz, and Ebo Taylor's circle, fused highlife with funk and recorded it."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Norwegian pop acts used 1980s synth sounds, but I cannot name local acts who fit this revival."
+ },
+ {
+  "genre": "son",
+  "place": "CG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazzaville bands of the 1950s played Cuban-influenced rumba and may have played son, but I cannot name acts that did."
+ },
+ {
+  "genre": "disco",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Argentine pop and tropical acts released disco-styled records in the late 1970s, though I cannot name specific ones with confidence."
+ },
+ {
+  "genre": "folkrev",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Clancy Brothers, the Dubliners, Christy Moore and Planxty made and recorded Irish folk revival songs, and Van Morrison wrote as a singer-songwriter."
+ },
+ {
+  "genre": "classical",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Gossec, Gr\u00e9try, M\u00e9hul and Cherubini composed Classical-period music in France."
+ },
+ {
+  "genre": "swing",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand dance bands of the late 1930s and 1940s played swing in hotels and on radio."
+ },
+ {
+  "genre": "liedermacher",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss singer-songwriters such as Mani Matter wrote and recorded Mundart songs in the Liedermacher tradition."
+ },
+ {
+  "genre": "edm",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of no New Zealand big-room acts that I can name with confidence."
+ },
+ {
+  "genre": "edmpop",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch DJs Afrojack, Hardwell, Ti\u00ebsto and Martin Garrix made and charted festival-shaped pop tracks in these years."
+ },
+ {
+  "genre": "rage",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Some UK rappers adopted rage beats after 2021, but I cannot name acts that clearly made it."
+ },
+ {
+  "genre": "ghiwane",
+  "place": "TN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for a Moroccan movement; Tunisian folk-revival groups existed but were not called Ghiwane."
+ },
+ {
+  "genre": "trance",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Polish DJs and producers made trance in the late 1990s and 2000s, but I cannot name them with confidence."
+ },
+ {
+  "genre": "dabke",
+  "place": "IQ",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Iraq has its own folk line-dances (chobi) and Levantine dabke is heard there, but I know of no Iraqi acts recording it as dabke."
+ },
+ {
+  "genre": "shaabi",
+  "place": "LY",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for Egypt; Libyan pop was influenced by it but I know of no local acts called shaabi."
+ },
+ {
+  "genre": "kunqu",
+  "place": "MY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Local Chinese troupes in Malaysia have performed Cantonese, Hokkien and Teochew opera for generations, though kunqu itself is rare."
+ },
+ {
+  "genre": "bubblegum",
+  "place": "MW",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Heard through South African imports, but I know of no Malawian acts recording bubblegum."
+ },
+ {
+  "genre": "teenpop",
+  "place": "MX",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Mexican teen pop acts such as Kabah and OV7 made local pop, not the Swedish Max Martin style."
+ },
+ {
+  "genre": "arabesk",
+  "place": "CY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Turkish Cypriot singers performed arabesk in the north of the island, though I cannot name them with confidence."
+ },
+ {
+  "genre": "romantic",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Berlioz, Saint-Sa\u00ebns, Faur\u00e9 and Franck composed Romantic music in France."
+ },
+ {
+  "genre": "mariachi",
+  "place": "HN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Mexican mariachi was heard in Honduras through films and records, but I know of no Honduran mariachi acts recording it."
+ },
+ {
+  "genre": "dancehall",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Seeed, Gentleman and Culcha Candela recorded dancehall in Germany and charted at home."
+ },
+ {
+  "genre": "baroque",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Lully, Couperin, Charpentier and Rameau composed Baroque music in France."
+ },
+ {
+  "genre": "folkrev",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Francesco Guccini, Fabrizio De Andr\u00e9, the Nuovo Canzoniere Italiano and Giovanna Marini made folk-revival and cantautori songs."
+ },
+ {
+  "genre": "rebetiko",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Greek musicians in Smyrna (today \u0130zmir) played the Smyrna-school forerunner of rebetiko in the 1910s and early 1920s."
+ },
+ {
+  "genre": "impression",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Delius, Cyril Scott, Bax and Frank Bridge wrote music influenced by French Impressionism in Britain."
+ },
+ {
+  "genre": "technocumbia",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Peruvian groups such as Rossy War, Agua Bella and Grupo 5 recorded tecnocumbia."
+ },
+ {
+  "genre": "reggae",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Brazilian acts such as Cidade Negra, Edson Gomes and Gilberto Gil recorded reggae."
+ },
+ {
+  "genre": "chinarock",
+  "place": "HK",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for mainland rock; Hong Kong bands like Beyond played Cantonese rock, which is a different scene."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dua Lipa, Calvin Harris and the 1975 made 1980s-styled synth pop that charted in the UK."
+ },
+ {
+  "genre": "metal",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "V8, Rata Blanca, Herm\u00e9tica and Riff recorded heavy metal in Argentina."
+ },
+ {
+  "genre": "kazakhhiphop",
+  "place": "RU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for Kazakhstan; I know of no Russian acts called Kazakh hip hop."
+ },
+ {
+  "genre": "britpop",
+  "place": "NL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for Britain; Dutch bands were influenced but I know of none called Britpop."
+ },
+ {
+  "genre": "zapinandjoget",
+  "place": "SG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Singapore's Malay community has performed zapin and joget since the colonial era, including in the Singapore Malay film studios of the 1950s."
+ },
+ {
+  "genre": "neuedeutscheharte",
+  "place": "PL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for Germany; Polish metal bands exist but I know of none called Neue Deutsche H\u00e4rte."
+ },
+ {
+  "genre": "balada",
+  "place": "BO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Latin ballads were heard in Bolivia but I cannot name Bolivian balada acts."
+ },
+ {
+  "genre": "bard",
+  "place": "AM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bard song spread across the USSR, but I cannot name Armenian bards with confidence."
+ },
+ {
+  "genre": "freejazz",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Masayuki Takayanagi, Yosuke Yamashita and Masahiko Togashi recorded free jazz in Japan."
+ },
+ {
+  "genre": "poprap",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swedish rappers such as Petter and Adam Tensta released hook-driven rap that charted at home."
+ },
+ {
+  "genre": "sovmass",
+  "place": "AM",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Armenian composers wrote mass songs and film songs in Soviet Armenia, and Armenian singers recorded them."
+ },
+ {
+  "genre": "koreanhiphop",
+  "place": "JP",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for Korea; Korean acts tour in Japan but Japanese acts are not called Korean hip hop."
+ },
+ {
+  "genre": "eurodance",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French acts were active in the dance scene, but I cannot name French Eurodance acts with confidence."
+ },
+ {
+  "genre": "britbeat",
+  "place": "BR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for Britain; Brazilian Jovem Guarda acts covered beat songs but were not called British beat."
+ },
+ {
+  "genre": "russromance",
+  "place": "PL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Named for Russia; Polish song traditions are separate and I know of no local acts called Russian romance."
+ },
+ {
+  "genre": "gfunk",
+  "place": "CA",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Heard through US imports; I know of no Canadian acts making G-funk."
+ },
+ {
+  "genre": "minimal",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Simeon ten Holt and Louis Andriessen wrote Dutch minimalist works such as Canto Ostinato."
+ },
+ {
+  "genre": "arabesk",
+  "place": "AZ",
+  "made": "no",
+  "confidence": "low",
+  "reason": "Turkish arabesk was heard in Azerbaijan, but I know of no local acts recording it."
+ },
+ {
+  "genre": "bubblegum",
+  "place": "NA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Namibia lay close to South African pop but I cannot name Namibian bubblegum acts."
+ },
+ {
+  "genre": "ruspostpunk",
+  "place": "MX",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "A Russian-language revival; Mexican post-punk bands exist but are not part of it."
+ },
+ {
+  "genre": "kirtan",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canada's Sikh community has local ragis and jathas performing gurbani kirtan in its gurdwaras."
+ }
+]

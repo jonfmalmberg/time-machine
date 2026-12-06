@@ -1,0 +1,904 @@
+{
+"pairs": [
+{
+"pair": 401,
+"genre": "khaleeji",
+"genre_name": "Khaleeji (Gulf Arabic song and pop)",
+"genre_home": "Kuwait",
+"genre_years": [
+1965,
+null
+],
+"sound": "Gulf Arabic song that set Saudi and Kuwaiti folk rhythms and oud to string orchestras, later studio pop: the sound of Gulf radio and weddings.",
+"place": "SA",
+"place_name": "Saudi Arabia",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2020
+}
+},
+{
+"pair": 402,
+"genre": "filmscore",
+"genre_name": "Film score",
+"genre_home": "United States",
+"genre_years": [
+1930,
+null
+],
+"sound": "Orchestral music written to picture: themes tied to characters, scored to heighten scenes rather than stand as concert form.",
+"place": "NZ",
+"place_name": "New Zealand",
+"record": {
+"kind": "peak",
+"from": 1935,
+"to": 1960
+}
+},
+{
+"pair": 403,
+"genre": "chutney",
+"genre_name": "Chutney",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1970,
+null
+],
+"sound": "Indo-Caribbean wedding and party songs in Bhojpuri, Hindi or English over dholak, dhantal and harmonium, later fused with soca beats.",
+"place": "SR",
+"place_name": "Suriname",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2010
+}
+},
+{
+"pair": 404,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+}
+},
+{
+"pair": 405,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+}
+},
+{
+"pair": 406,
+"genre": "rumbacongo",
+"genre_name": "Congolese rumba and soukous",
+"genre_home": "DR Congo",
+"genre_years": [
+1950,
+null
+],
+"sound": "Kinshasa and Brazzaville dance band music: Cuban-based rhythms, sweet vocal harmonies and intricate electric guitars, ending in a fast sebene.",
+"place": "ZW",
+"place_name": "Zimbabwe",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1990
+}
+},
+{
+"pair": 407,
+"genre": "napoletana",
+"genre_name": "Canzone napoletana",
+"genre_home": "Italy",
+"genre_years": [
+1835,
+1970
+],
+"sound": "Sentimental songs in Neapolitan dialect for a strong, operatic tenor voice over mandolin, guitar or orchestra.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1880,
+"to": 1930
+}
+},
+{
+"pair": 408,
+"genre": "modjazz",
+"genre_name": "Cool, hard bop and modal jazz",
+"genre_home": "United States",
+"genre_years": [
+1955,
+1967
+],
+"sound": "Post-bebop small-group jazz ranging from relaxed cool and bluesy hard bop to spacious modal vamps.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1955,
+"to": 1967
+}
+},
+{
+"pair": 409,
+"genre": "klezmer",
+"genre_name": "Klezmer",
+"genre_home": "Ukraine",
+"genre_years": [
+1600,
+null
+],
+"sound": "Instrumental dance and wedding music of Eastern European Jews, led by clarinet or violin over a bouncy rhythm section.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "later",
+"from": 1985,
+"to": null
+}
+},
+{
+"pair": 410,
+"genre": "countrypop",
+"genre_name": "Country pop crossover",
+"genre_home": "United States",
+"genre_years": [
+1995,
+2012
+],
+"sound": "Nashville storytelling with pop hooks and rock drums; fiddle and banjo as colour.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1995,
+"to": 2012
+}
+},
+{
+"pair": 411,
+"genre": "soca",
+"genre_name": "Soca",
+"genre_home": "Trinidad and Tobago",
+"genre_years": [
+1975,
+null
+],
+"sound": "Up-tempo Trinidadian carnival party music with a driving kick drum, fast bass, horns or synths and chant-along hooks.",
+"place": "VC",
+"place_name": "Saint Vincent",
+"record": {
+"kind": "peak",
+"from": 1980,
+"to": 2026
+}
+},
+{
+"pair": 412,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "TR",
+"place_name": "Turkey",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+}
+},
+{
+"pair": 413,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "SG",
+"place_name": "Singapore",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+}
+},
+{
+"pair": 414,
+"genre": "britpop",
+"genre_name": "Britpop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1993,
+1998
+],
+"sound": "British guitar pop with strong melodies and English accents, drawing on 1960s beat groups and 1970s glam.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 1997
+}
+},
+{
+"pair": 415,
+"genre": "mbube",
+"genre_name": "Mbube and isicathamiya",
+"genre_home": "South Africa",
+"genre_years": [
+1939,
+null
+],
+"sound": "Zulu male choral singing: unaccompanied voices with a booming bass section, a high lead and tight harmonies, later the soft isicathamiya style.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1995
+}
+},
+{
+"pair": 416,
+"genre": "metal",
+"genre_name": "Heavy metal",
+"genre_home": "United Kingdom",
+"genre_years": [
+1970,
+1990
+],
+"sound": "Loud, distorted guitar riff music with heavy drums and powerful or high vocals, descended from blues rock.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1991
+}
+},
+{
+"pair": 417,
+"genre": "arabpop",
+"genre_name": "Modern Arabic pop (al-jeel)",
+"genre_home": "Egypt",
+"genre_years": [
+1985,
+null
+],
+"sound": "Arabic pop of the 1980s on: short songs, dance rhythms and Western production around Arabic melody.",
+"place": "MA",
+"place_name": "Morocco",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2015
+}
+},
+{
+"pair": 418,
+"genre": "eurodance",
+"genre_name": "Eurodance",
+"genre_home": "Germany",
+"genre_years": [
+1989,
+2000
+],
+"sound": "Pan-European club pop of the early 1990s: four-on-the-floor beats, big synth riffs, a sung diva chorus and a rapped verse, made in German, Dutch, Belgian, Italian and Swedish studios.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1992,
+"to": 1997
+}
+},
+{
+"pair": 419,
+"genre": "gregorian",
+"genre_name": "Gregorian chant",
+"genre_home": "France",
+"genre_years": [
+800,
+1200
+],
+"sound": "Latin plainchant of the Western church: one unaccompanied melody, sung in unison, flowing in free rhythm.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 900,
+"to": 1200
+}
+},
+{
+"pair": 420,
+"genre": "amapiano",
+"genre_name": "Amapiano",
+"genre_home": "South Africa",
+"genre_years": [
+2012,
+null
+],
+"sound": "South African house slowed to about 110 BPM, with jazzy piano, deep log-drum bass and laid-back vocals.",
+"place": "MZ",
+"place_name": "Mozambique",
+"record": {
+"kind": "peak",
+"from": 2019,
+"to": 2026
+}
+},
+{
+"pair": 421,
+"genre": "folkrev",
+"genre_name": "Folk revival and singer-songwriter",
+"genre_home": "United States",
+"genre_years": [
+1950,
+1975
+],
+"sound": "Acoustic songs, traditional or newly written, sung plainly with guitar or banjo, moving from protest and topical songs to personal songwriting.",
+"place": "KR",
+"place_name": "South Korea",
+"record": {
+"kind": "peak",
+"from": 1958,
+"to": 1973
+}
+},
+{
+"pair": 422,
+"genre": "iberianpop",
+"genre_name": "Iberian popular song and guitar (romance, copla, décima)",
+"genre_home": "Spain",
+"genre_years": [
+1500,
+1800
+],
+"sound": "Spanish and Portuguese song and guitar music of the early modern era: ballads (romances), coplas and dance tunes over strummed and plucked strings.",
+"place": "DO",
+"place_name": "Dominican Republic",
+"record": {
+"kind": "peak",
+"from": 1530,
+"to": 1650
+}
+},
+{
+"pair": 423,
+"genre": "soulpop",
+"genre_name": "British retro soul-pop",
+"genre_home": "United Kingdom",
+"genre_years": [
+2006,
+2016
+],
+"sound": "1960s soul and gospel songwriting for modern pop radio: piano or band, powerhouse vocal.",
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 2007,
+"to": 2016
+}
+},
+{
+"pair": 424,
+"genre": "filmi",
+"genre_name": "Filmi (Bollywood song)",
+"genre_home": "India",
+"genre_years": [
+1931,
+null
+],
+"sound": "Hindi film songs: playback singers over a film orchestra mixing Indian instruments with strings, brass and later synths and beats.",
+"place": "PK",
+"place_name": "Pakistan",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975
+}
+},
+{
+"pair": 425,
+"genre": "cantopop",
+"genre_name": "Cantopop",
+"genre_home": "Hong Kong",
+"genre_years": [
+1975,
+null
+],
+"sound": "Cantonese-language pop from Hong Kong: soft-rock and ballad arrangements with melodies shaped by Cantonese tones.",
+"place": "VN",
+"place_name": "Vietnam",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1997
+}
+},
+{
+"pair": 426,
+"genre": "jazz",
+"genre_name": "Early jazz",
+"genre_home": "United States",
+"genre_years": [
+1915,
+1932
+],
+"sound": "Small bands improvising together in two-beat rhythm: cornet or trumpet lead, clarinet and trombone weaving around it, banjo and tuba keeping time.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1917,
+"to": 1932
+}
+},
+{
+"pair": 427,
+"genre": "britbeat",
+"genre_name": "British beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1962,
+1967
+],
+"sound": "British guitar groups playing short, tuneful songs drawn from rock and roll and R&B, with group harmony vocals.",
+"place": "RS",
+"place_name": "Serbia",
+"record": {
+"kind": "peak",
+"from": 1963,
+"to": 1967
+}
+},
+{
+"pair": 428,
+"genre": "futurebass",
+"genre_name": "Future bass",
+"genre_home": "Australia",
+"genre_years": [
+2012,
+2018
+],
+"sound": "Wobbly, pitch-bent supersaw chords that swell and chop, over half-time trap drums.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2018
+}
+},
+{
+"pair": 429,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "CO",
+"place_name": "Colombia",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+}
+},
+{
+"pair": 430,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "TR",
+"place_name": "Turkey",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+}
+},
+{
+"pair": 431,
+"genre": "electropop",
+"genre_name": "Electropop",
+"genre_home": "United States",
+"genre_years": [
+2008,
+2012
+],
+"sound": "Hard synth riffs and four-on-the-floor beats under robotic, catchy party hooks.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 2008,
+"to": 2012
+}
+},
+{
+"pair": 432,
+"genre": "edmpop",
+"genre_name": "EDM-pop",
+"genre_home": "France",
+"genre_years": [
+2011,
+2015
+],
+"sound": "Pop songs shaped like festival tracks: verse, build, drop.",
+"place": "KR",
+"place_name": "South Korea",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2015
+}
+},
+{
+"pair": 433,
+"genre": "rnb",
+"genre_name": "Rhythm and blues",
+"genre_home": "United States",
+"genre_years": [
+1945,
+1960
+],
+"sound": "Small jump bands playing blues forms with a swing shuffle, honking saxophone and shouted vocals for Black dance audiences.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1946,
+"to": 1958
+}
+},
+{
+"pair": 434,
+"genre": "tamilfilm",
+"genre_name": "Tamil film music (Kollywood)",
+"genre_home": "India",
+"genre_years": [
+1935,
+null
+],
+"sound": "South Indian film song from Madras: Carnatic-rooted melody fused with Tamil folk, Western orchestration and later synths, sung by playback singers for the Tamil screen.",
+"place": "LK",
+"place_name": "Sri Lanka",
+"record": {
+"kind": "peak",
+"from": 1976,
+"to": 2005
+}
+},
+{
+"pair": 435,
+"genre": "britpop",
+"genre_name": "Britpop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1993,
+1998
+],
+"sound": "British guitar pop with strong melodies and English accents, drawing on 1960s beat groups and 1970s glam.",
+"place": "DK",
+"place_name": "Denmark",
+"record": {
+"kind": "peak",
+"from": 1994,
+"to": 1997
+}
+},
+{
+"pair": 436,
+"genre": "koreanballad",
+"genre_name": "Korean ballad",
+"genre_home": "South Korea",
+"genre_years": [
+1985,
+null
+],
+"sound": "Slow Korean love song built on piano and strings, rising to a big held-note climax; the staple of television drama soundtracks.",
+"place": "CN",
+"place_name": "China",
+"record": {
+"kind": "later",
+"from": 2002,
+"to": null
+}
+},
+{
+"pair": 437,
+"genre": "medpoly",
+"genre_name": "Medieval polyphony",
+"genre_home": "France",
+"genre_years": [
+1170,
+1400
+],
+"sound": "Early church and court polyphony: two to four voices over a slow chant tenor, open fifths and octaves, bouncing rhythmic patterns.",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1170,
+"to": 1380
+}
+},
+{
+"pair": 438,
+"genre": "soulpop",
+"genre_name": "British retro soul-pop",
+"genre_home": "United Kingdom",
+"genre_years": [
+2006,
+2016
+],
+"sound": "1960s soul and gospel songwriting for modern pop radio: piano or band, powerhouse vocal.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 2007,
+"to": 2016
+}
+},
+{
+"pair": 439,
+"genre": "moderntrap",
+"genre_name": "Modern trap (Atlanta sound)",
+"genre_home": "United States",
+"genre_years": [
+2010,
+null
+],
+"sound": "808 sub-bass as the main voice, rapid rolling hi-hats and sparse dark melodies.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2026
+}
+},
+{
+"pair": 440,
+"genre": "nashvillesound",
+"genre_name": "Nashville sound",
+"genre_home": "United States",
+"genre_years": [
+1957,
+1972
+],
+"sound": "Country smoothed for pop radio: strings, backing choirs and crooned vocals.",
+"place": "GH",
+"place_name": "Ghana",
+"record": {
+"kind": "peak",
+"from": 1957,
+"to": 1970
+}
+},
+{
+"pair": 441,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "CZ",
+"place_name": "Czechia",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+}
+},
+{
+"pair": 442,
+"genre": "bard",
+"genre_name": "Soviet bard song",
+"genre_home": "Russia",
+"genre_years": [
+1960,
+1990
+],
+"sound": "Soviet poet-singers performing their own verse with one acoustic guitar, intimate or hoarse, often spread on home tape copies.",
+"place": "LT",
+"place_name": "Lithuania",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1985
+}
+},
+{
+"pair": 443,
+"genre": "teenpop",
+"genre_name": "Teen pop (Max Martin era)",
+"genre_home": "Sweden",
+"genre_years": [
+1997,
+2003
+],
+"sound": "Swedish-built pop maths: polished R&B-lite beats with a huge pre-chorus lift into the chorus.",
+"place": "FI",
+"place_name": "Finland",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2002
+}
+},
+{
+"pair": 444,
+"genre": "lofihiphop",
+"genre_name": "Lo-fi hip hop",
+"genre_home": "Japan",
+"genre_years": [
+2013,
+null
+],
+"sound": "Mellow instrumental beats: dusty jazz loops, swung drums, vinyl crackle; study music.",
+"place": "ID",
+"place_name": "Indonesia",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2023
+}
+},
+{
+"pair": 445,
+"genre": "crnb",
+"genre_name": "New jack swing",
+"genre_home": "United States",
+"genre_years": [
+1987,
+1993
+],
+"sound": "R&B vocals over swung, hip hop drum machines and synth stabs (Teddy Riley).",
+"place": "BE",
+"place_name": "Belgium",
+"record": {
+"kind": "peak",
+"from": 1988,
+"to": 1993
+}
+},
+{
+"pair": 446,
+"genre": "synthrevival",
+"genre_name": "Synth-pop revival",
+"genre_home": "United States",
+"genre_years": [
+2014,
+null
+],
+"sound": "Mainstream pop that rebuilds the 1980s: gated drums, analogue synths, sax.",
+"place": "GR",
+"place_name": "Greece",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2023
+}
+},
+{
+"pair": 447,
+"genre": "conscious",
+"genre_name": "Conscious and lyrical rap",
+"genre_home": "United States",
+"genre_years": [
+1998,
+null
+],
+"sound": "Lyric-first rap about the self or society, over soulful, jazzy or sample-based beats.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2017
+}
+},
+{
+"pair": 448,
+"genre": "nanguan",
+"genre_name": "Nanguan / nanyin (Hokkien chamber music)",
+"genre_home": "China",
+"genre_years": [
+1600,
+null
+],
+"sound": "The chamber music of the Minnan (Hokkien) people of southern Fujian, played in temple-linked amateur clubs: a singer beating a wooden clapper sings slow, ornate songs in Quanzhou dialect over four instruments, the pipa held horizontally, the three-string sanxian, the vertical dongxiao flute and the erxian fiddle. The repertoire runs from long instrumental zhi suites and purely instrumental pu to thousands of short sung qu.",
+"place": "TW",
+"place_name": "Taiwan",
+"record": {
+"kind": "peak",
+"from": 1982,
+"to": 2010
+}
+},
+{
+"pair": 449,
+"genre": "ambient",
+"genre_name": "Ambient",
+"genre_home": "United Kingdom",
+"genre_years": [
+1975,
+null
+],
+"sound": "Slow, quiet, textural music without beat or drama, designed to be heard in the background or listened to closely.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 1995
+}
+},
+{
+"pair": 450,
+"genre": "shashmaqam",
+"genre_name": "Shashmaqam",
+"genre_home": "Uzbekistan",
+"genre_years": [
+1600,
+null
+],
+"sound": "Bukharan classical suites in six maqams, sung in Tajik and Uzbek with tanbur, dutar, sato and doira, climbing to high vocal peaks.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 1990,
+"to": null
+}
+}
+]
+}

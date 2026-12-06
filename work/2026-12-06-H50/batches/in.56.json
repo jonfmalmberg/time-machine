@@ -1,0 +1,904 @@
+{
+"pairs": [
+{
+"pair": 2751,
+"genre": "eurobeatandparapar",
+"genre_name": "Eurobeat and para para",
+"genre_home": "Japan",
+"genre_years": [
+1990,
+null
+],
+"sound": null,
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 1993,
+"to": 2001
+}
+},
+{
+"pair": 2752,
+"genre": "habanera",
+"genre_name": "Habanera and danzón",
+"genre_home": "Cuba",
+"genre_years": [
+1840,
+1940
+],
+"sound": "Elegant Cuban salon dance music: the habanera's lilting dotted rhythm and the danzón's stately orchestral sections.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 1860,
+"to": 1930
+}
+},
+{
+"pair": 2753,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "PR",
+"place_name": "Puerto Rico",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+}
+},
+{
+"pair": 2754,
+"genre": "gospel",
+"genre_name": "Gospel",
+"genre_home": "United States",
+"genre_years": [
+1930,
+1970
+],
+"sound": "Composed sacred songs sung by soloists, quartets or choirs with piano or organ, built on blues and spiritual harmony.",
+"place": "DE",
+"place_name": "Germany",
+"record": {
+"kind": "peak",
+"from": 1945,
+"to": 1965
+}
+},
+{
+"pair": 2755,
+"genre": "ukdrill",
+"genre_name": "UK and Brooklyn drill",
+"genre_home": "United Kingdom",
+"genre_years": [
+2016,
+null
+],
+"sound": "Drill rebuilt in London with gliding 808 bass and skippy, syncopated drums; exported to Brooklyn.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 2017,
+"to": 2026
+}
+},
+{
+"pair": 2756,
+"genre": "bigbeat",
+"genre_name": "Big beat",
+"genre_home": "United Kingdom",
+"genre_years": [
+1995,
+2000
+],
+"sound": "Heavy breakbeats, acid lines and rock riffs for rave and festival crowds.",
+"place": "AU",
+"place_name": "Australia",
+"record": {
+"kind": "peak",
+"from": 1996,
+"to": 2000
+}
+},
+{
+"pair": 2757,
+"genre": "reggaeton",
+"genre_name": "Reggaeton",
+"genre_home": "Puerto Rico",
+"genre_years": [
+1995,
+null
+],
+"sound": "Puerto Rican Spanish-language rap and singing over the dembow drum pattern taken from Jamaican dancehall.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 2004,
+"to": 2026
+}
+},
+{
+"pair": 2758,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+}
+},
+{
+"pair": 2759,
+"genre": "poprap",
+"genre_name": "2000s pop-rap and club rap",
+"genre_home": "United States",
+"genre_years": [
+2000,
+2010
+],
+"sound": "Radio rap built around big sung or chanted hooks, often with an R&B singer.",
+"place": "IN",
+"place_name": "India",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2010
+}
+},
+{
+"pair": 2760,
+"genre": "frenchhiphop",
+"genre_name": "French hip hop",
+"genre_home": "France",
+"genre_years": [
+1984,
+null
+],
+"sound": "Rap in French from the Paris banlieues and Marseille: literary wordplay over boom bap, later Auto-Tuned cloud and trap.",
+"place": "LU",
+"place_name": "Luxembourg",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 2026
+}
+},
+{
+"pair": 2761,
+"genre": "synthpop",
+"genre_name": "New wave and synth-pop",
+"genre_home": "United Kingdom",
+"genre_years": [
+1978,
+1986
+],
+"sound": "Pop songs built on synthesizers and drum machines, often with cool, detached vocals.",
+"place": "JP",
+"place_name": "Japan",
+"record": {
+"kind": "peak",
+"from": 1979,
+"to": 1986
+}
+},
+{
+"pair": 2762,
+"genre": "dancehall",
+"genre_name": "Dancehall",
+"genre_home": "Jamaica",
+"genre_years": [
+1980,
+null
+],
+"sound": "Jamaican digital-era riddims with sparse drum and bass loops under a DJ who toasts or sing-jays in patois.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1985,
+"to": 2010
+}
+},
+{
+"pair": 2763,
+"genre": "soundcloud",
+"genre_name": "SoundCloud rap",
+"genre_home": "United States",
+"genre_years": [
+2015,
+2018
+],
+"sound": "Loud, lo-fi, punk-energy rap: distorted 808s and short chanted hooks.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 2016,
+"to": 2018
+}
+},
+{
+"pair": 2764,
+"genre": "prog",
+"genre_name": "Progressive rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1969,
+1978
+],
+"sound": "Rock with long composed suites, changing time signatures and virtuoso playing borrowed from classical music and jazz.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1977
+}
+},
+{
+"pair": 2765,
+"genre": "opera",
+"genre_name": "Opera",
+"genre_home": "Italy",
+"genre_years": [
+1600,
+null
+],
+"sound": "Staged drama sung throughout: trained solo voices projecting over an orchestra in arias, recitatives and ensembles.",
+"place": "MN",
+"place_name": "Mongolia",
+"record": {
+"kind": "peak",
+"from": 1780,
+"to": 1926
+}
+},
+{
+"pair": 2766,
+"genre": "shidaiqu",
+"genre_name": "Shidaiqu and Mandopop",
+"genre_home": "China",
+"genre_years": [
+1927,
+null
+],
+"sound": "Mandarin popular song: Chinese melodies with jazz, Hollywood and later soft-pop arrangements, sung in a light, clear voice.",
+"place": "MY",
+"place_name": "Malaysia",
+"record": {
+"kind": "peak",
+"from": 1978,
+"to": 2026
+}
+},
+{
+"pair": 2767,
+"genre": "grunge",
+"genre_name": "Grunge and alt rock",
+"genre_home": "United States",
+"genre_years": [
+1988,
+1997
+],
+"sound": "Heavy, distorted guitar rock from punk and metal roots, with loud and quiet dynamics and raw, unglamorous vocals.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1991,
+"to": 1996
+}
+},
+{
+"pair": 2768,
+"genre": "conscious",
+"genre_name": "Conscious and lyrical rap",
+"genre_home": "United States",
+"genre_years": [
+1998,
+null
+],
+"sound": "Lyric-first rap about the self or society, over soulful, jazzy or sample-based beats.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2017
+}
+},
+{
+"pair": 2769,
+"genre": "centralafr",
+"genre_name": "Central African polyphony",
+"genre_home": "Central African Republic",
+"genre_years": [
+1000,
+null
+],
+"sound": "Forest song of the Mbuti, Aka and related peoples: dense, interlocking voices, yodels and hocketing parts with clapping or simple drums.",
+"place": "CD",
+"place_name": "DR Congo",
+"record": {
+"kind": "peak",
+"from": 1000,
+"to": 1950
+}
+},
+{
+"pair": 2770,
+"genre": "rnb",
+"genre_name": "Rhythm and blues",
+"genre_home": "United States",
+"genre_years": [
+1945,
+1960
+],
+"sound": "Small jump bands playing blues forms with a swing shuffle, honking saxophone and shouted vocals for Black dance audiences.",
+"place": "BS",
+"place_name": "Bahamas",
+"record": {
+"kind": "peak",
+"from": 1946,
+"to": 1958
+}
+},
+{
+"pair": 2771,
+"genre": "kpop",
+"genre_name": "K-pop",
+"genre_home": "South Korea",
+"genre_years": [
+1992,
+null
+],
+"sound": "Korean idol pop: trained groups singing and rapping over high-gloss dance tracks that switch styles within one song.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "peak",
+"from": 2012,
+"to": 2026
+}
+},
+{
+"pair": 2772,
+"genre": "dabke",
+"genre_name": "Levantine dabke",
+"genre_home": "Lebanon",
+"genre_years": [
+1700,
+null
+],
+"sound": "Village line-dance music of the Levant: the double-reed mijwiz and tabl drum drive the stamping steps, and a singer calls out verses that the dancers answer.",
+"place": "JO",
+"place_name": "Jordan",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 2026
+}
+},
+{
+"pair": 2773,
+"genre": "opera",
+"genre_name": "Opera",
+"genre_home": "Italy",
+"genre_years": [
+1600,
+null
+],
+"sound": "Staged drama sung throughout: trained solo voices projecting over an orchestra in arias, recitatives and ensembles.",
+"place": "AR",
+"place_name": "Argentina",
+"record": {
+"kind": "peak",
+"from": 1780,
+"to": 1926
+}
+},
+{
+"pair": 2774,
+"genre": "cadencelypso",
+"genre_name": "Cadence-lypso",
+"genre_home": "Dominica",
+"genre_years": [
+1973,
+null
+],
+"sound": null,
+"place": "GP",
+"place_name": "Guadeloupe",
+"record": {
+"kind": "peak",
+"from": 1974,
+"to": 1982
+}
+},
+{
+"pair": 2775,
+"genre": "weimarcabaret",
+"genre_name": "Weimar cabaret (Kabarett)",
+"genre_home": "Germany",
+"genre_years": [
+1920,
+null
+],
+"sound": null,
+"place": "AT",
+"place_name": "Austria",
+"record": {
+"kind": "peak",
+"from": 1920,
+"to": 1933
+}
+},
+{
+"pair": 2776,
+"genre": "tilawa",
+"genre_name": "Qur'anic recitation (tilawa) and the call to prayer",
+"genre_home": "Saudi Arabia",
+"genre_years": [
+610,
+null
+],
+"sound": "Unaccompanied melodic recitation of the Qur'an under the rules of tajwid, from the slow, ornate mujawwad style to the plainer murattal; the adhan calls the faithful to prayer.",
+"place": "SY",
+"place_name": "Syria",
+"record": {
+"kind": "peak",
+"from": 700,
+"to": 2026
+}
+},
+{
+"pair": 2777,
+"genre": "sertanejo",
+"genre_name": "Sertanejo",
+"genre_home": "Brazil",
+"genre_years": [
+1929,
+null
+],
+"sound": "Brazilian country music sung by duos in close harmony, from rural viola caipira songs to slick romantic pop.",
+"place": "BO",
+"place_name": "Bolivia",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+}
+},
+{
+"pair": 2778,
+"genre": "polka",
+"genre_name": "Polka",
+"genre_home": "Czechia",
+"genre_years": [
+1830,
+null
+],
+"sound": "Brisk couple dance in 2/4 for accordion, brass and clarinet, with a bouncing oom-pah bass.",
+"place": "SK",
+"place_name": "Slovakia",
+"record": {
+"kind": "peak",
+"from": 1840,
+"to": 1890
+}
+},
+{
+"pair": 2779,
+"genre": "disco",
+"genre_name": "Disco",
+"genre_home": "United States",
+"genre_years": [
+1974,
+1981
+],
+"sound": "Dance music with a steady four-on-the-floor kick, open hi-hats, strings and soul vocals, built for club DJs.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1975,
+"to": 1980
+}
+},
+{
+"pair": 2780,
+"genre": "garbaanddandiyaraa",
+"genre_name": "Garba and dandiya raas",
+"genre_home": "India",
+"genre_years": [
+1500,
+null
+],
+"sound": "Gujarat's Navratri circle-dance song: devotional and Krishna songs to the Mother goddess, sung by a lead voice over dhol and clapping as dancers circle a lamp-lit pot or clash dandiya sticks.",
+"place": "US",
+"place_name": "United States",
+"record": {
+"kind": "later",
+"from": 1985,
+"to": null
+}
+},
+{
+"pair": 2781,
+"genre": "moderntrap",
+"genre_name": "Modern trap (Atlanta sound)",
+"genre_home": "United States",
+"genre_years": [
+2010,
+null
+],
+"sound": "808 sub-bass as the main voice, rapid rolling hi-hats and sparse dark melodies.",
+"place": "IT",
+"place_name": "Italy",
+"record": {
+"kind": "peak",
+"from": 2014,
+"to": 2026
+}
+},
+{
+"pair": 2782,
+"genre": "tilawa",
+"genre_name": "Qur'anic recitation (tilawa) and the call to prayer",
+"genre_home": "Saudi Arabia",
+"genre_years": [
+610,
+null
+],
+"sound": "Unaccompanied melodic recitation of the Qur'an under the rules of tajwid, from the slow, ornate mujawwad style to the plainer murattal; the adhan calls the faithful to prayer.",
+"place": "LY",
+"place_name": "Libya",
+"record": {
+"kind": "peak",
+"from": 700,
+"to": 2026
+}
+},
+{
+"pair": 2783,
+"genre": "jewish",
+"genre_name": "Jewish liturgical chant",
+"genre_home": "Israel",
+"genre_years": [
+-500,
+null
+],
+"sound": "Solo chanted scripture and prayer in Hebrew, free-flowing and ornamented, from plain cantillation to the cantor's virtuoso art.",
+"place": "HU",
+"place_name": "Hungary",
+"record": {
+"kind": "peak",
+"from": 1880,
+"to": 1940
+}
+},
+{
+"pair": 2784,
+"genre": "conscious",
+"genre_name": "Conscious and lyrical rap",
+"genre_home": "United States",
+"genre_years": [
+1998,
+null
+],
+"sound": "Lyric-first rap about the self or society, over soulful, jazzy or sample-based beats.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 1998,
+"to": 2017
+}
+},
+{
+"pair": 2785,
+"genre": "fusion",
+"genre_name": "Jazz fusion",
+"genre_home": "United States",
+"genre_years": [
+1969,
+1985
+],
+"sound": "Jazz improvisation on electric instruments over rock and funk rhythms, often loud and virtuosic.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1980
+}
+},
+{
+"pair": 2786,
+"genre": "bachata",
+"genre_name": "Bachata",
+"genre_home": "Dominican Republic",
+"genre_years": [
+1960,
+null
+],
+"sound": "Dominican guitar music about heartbreak, with picked lead guitar lines over bongo and güira.",
+"place": "HN",
+"place_name": "Honduras",
+"record": {
+"kind": "peak",
+"from": 1990,
+"to": 2026
+}
+},
+{
+"pair": 2787,
+"genre": "celticdance",
+"genre_name": "Irish and Scottish dance music (reels, jigs, céilí, Cape Breton)",
+"genre_home": "Ireland",
+"genre_years": [
+1700,
+null
+],
+"sound": "Instrumental dance tunes of Ireland and Scotland (reels, jigs, hornpipes, strathspeys) on fiddle, pipes, flute and accordion, later massed in céilí bands and carried to Cape Breton and America.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1925,
+"to": 1995
+}
+},
+{
+"pair": 2788,
+"genre": "brass",
+"genre_name": "Brass bands and marches",
+"genre_home": "Germany",
+"genre_years": [
+1820,
+1930
+],
+"sound": "Military and civic wind bands playing marches: brass and woodwinds over snare and bass drum, in strict tempo for parading.",
+"place": "ES",
+"place_name": "Spain",
+"record": {
+"kind": "peak",
+"from": 1850,
+"to": 1914
+}
+},
+{
+"pair": 2789,
+"genre": "bongoflava",
+"genre_name": "Bongo Flava",
+"genre_home": "Tanzania",
+"genre_years": [
+1995,
+null
+],
+"sound": "Tanzanian pop sung and rapped in Swahili, mixing hip hop and R&B beats with taarab melody and later Afropop rhythms.",
+"place": "BI",
+"place_name": "Burundi",
+"record": {
+"kind": "peak",
+"from": 2000,
+"to": 2026
+}
+},
+{
+"pair": 2790,
+"genre": "hawaiian",
+"genre_name": "Hawaiian slack-key and steel guitar",
+"genre_home": "United States",
+"genre_years": [
+1890,
+null
+],
+"sound": "Hawaiian guitar music: open-tuned slack-key fingerpicking and sliding steel-guitar melodies, often with falsetto singing.",
+"place": "IN",
+"place_name": "India",
+"record": {
+"kind": "peak",
+"from": 1915,
+"to": 1940
+}
+},
+{
+"pair": 2791,
+"genre": "marabi",
+"genre_name": "Marabi and kwela",
+"genre_home": "South Africa",
+"genre_years": [
+1925,
+1960
+],
+"sound": "South African township music: marabi keyboard and dance bands, then kwela pennywhistle jive.",
+"place": "SZ",
+"place_name": "Eswatini",
+"record": {
+"kind": "peak",
+"from": 1930,
+"to": 1960
+}
+},
+{
+"pair": 2792,
+"genre": "prog",
+"genre_name": "Progressive rock",
+"genre_home": "United Kingdom",
+"genre_years": [
+1969,
+1978
+],
+"sound": "Rock with long composed suites, changing time signatures and virtuoso playing borrowed from classical music and jazz.",
+"place": "NO",
+"place_name": "Norway",
+"record": {
+"kind": "peak",
+"from": 1970,
+"to": 1977
+}
+},
+{
+"pair": 2793,
+"genre": "nuevacancion",
+"genre_name": "Nueva canción",
+"genre_home": "Chile",
+"genre_years": [
+1965,
+1990
+],
+"sound": "Latin American protest and folk song: Andean and folk instruments with acoustic guitar, carrying political and social lyrics.",
+"place": "SE",
+"place_name": "Sweden",
+"record": {
+"kind": "peak",
+"from": 1966,
+"to": 1985
+}
+},
+{
+"pair": 2794,
+"genre": "mambo",
+"genre_name": "Mambo and cha-cha-chá",
+"genre_home": "Cuba",
+"genre_years": [
+1938,
+1960
+],
+"sound": "Big-band Cuban dance music with blaring brass riffs over a syncopated rhythm, plus the smoother, mid-tempo cha-cha-chá.",
+"place": "PR",
+"place_name": "Puerto Rico",
+"record": {
+"kind": "peak",
+"from": 1949,
+"to": 1958
+}
+},
+{
+"pair": 2795,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "MX",
+"place_name": "Mexico",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+}
+},
+{
+"pair": 2796,
+"genre": "filmi",
+"genre_name": "Filmi (Bollywood song)",
+"genre_home": "India",
+"genre_years": [
+1931,
+null
+],
+"sound": "Hindi film songs: playback singers over a film orchestra mixing Indian instruments with strings, brass and later synths and beats.",
+"place": "KE",
+"place_name": "Kenya",
+"record": {
+"kind": "peak",
+"from": 1950,
+"to": 1975
+}
+},
+{
+"pair": 2797,
+"genre": "funk",
+"genre_name": "Funk",
+"genre_home": "United States",
+"genre_years": [
+1965,
+1980
+],
+"sound": "Dance music built on one or two chord vamps, with interlocking syncopated bass, guitar and drums accented on the first beat.",
+"place": "CA",
+"place_name": "Canada",
+"record": {
+"kind": "peak",
+"from": 1967,
+"to": 1979
+}
+},
+{
+"pair": 2798,
+"genre": "irishshow",
+"genre_name": "Irish showband",
+"genre_home": "Ireland",
+"genre_years": [
+1955,
+1980
+],
+"sound": "Seven- or eight-piece Irish dance bands with brass and guitars that toured the ballrooms playing the charts, rock and roll, country and Dixieland for dancers.",
+"place": "GB",
+"place_name": "United Kingdom",
+"record": {
+"kind": "peak",
+"from": 1960,
+"to": 1975
+}
+},
+{
+"pair": 2799,
+"genre": "campusfolksong",
+"genre_name": "Campus folk song (xiaoyuan minge)",
+"genre_home": "Taiwan",
+"genre_years": [
+1975,
+1990
+],
+"sound": "Taiwanese student songs of the 1970s: clear young voices over acoustic guitar, with poetic Mandarin lyrics, written under the slogan 'sing our own songs'.",
+"place": "HK",
+"place_name": "Hong Kong",
+"record": {
+"kind": "peak",
+"from": 1977,
+"to": 1985
+}
+},
+{
+"pair": 2800,
+"genre": "edm",
+"genre_name": "Big room and festival EDM",
+"genre_home": "Sweden",
+"genre_years": [
+2010,
+2016
+],
+"sound": "Festival main-stage house: huge supersaw leads, long builds and a minimal drop.",
+"place": "NL",
+"place_name": "Netherlands",
+"record": {
+"kind": "peak",
+"from": 2011,
+"to": 2016
+}
+}
+]
+}

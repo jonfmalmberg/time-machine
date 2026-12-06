@@ -1,0 +1,521 @@
+[
+ {
+  "id": "poprock",
+  "name": "Pop rock and mainstream pop",
+  "region": "nam",
+  "family": "westpop",
+  "tradition": "anglopop",
+  "began": 1958,
+  "began_basis": "estimate ('late 1950s')",
+  "ended": null,
+  "origin": {
+   "text": "United States (the sources give no city; New York is a judgement)",
+   "lat": 40.76,
+   "lon": -73.98,
+   "country": "US"
+  },
+  "definition": {
+   "window": "late 1950s onward",
+   "sound": "Tuneful, professionally written songs played by a rock band of electric guitars, bass and drums, often with ballad-like verses that lift into a louder chorus, made for the radio rather than the club or the adult easy-listening station."
+  },
+  "subgenres": [
+   "Power pop",
+   "Jangle pop"
+  ],
+  "aliases": [
+   "Pop/rock",
+   "Pop-rock"
+  ],
+  "line": "A song goes here when it is mainstream pop or band pop with no stronger home. It goes to dancepop instead when its beat is programmed for the dance floor; to softrock instead when it is mellow, soft-dynamic music aimed at adult radio (the sources still file 1990s ballads such as Mr. Big's 'To Be with You' and Bryan Adams's '(Everything I Do)' as soft rock); to teenpop, britbeat, britpop or a national pop record when one of those fits its time and place.",
+  "evidence": {
+   "definition": [
+    "poprock:0",
+    "poprock:3",
+    "poprock:4"
+   ],
+   "began": [
+    "poprock:1"
+   ],
+   "line": [
+    "poprock:5",
+    "poprock:6"
+   ],
+   "subgenres": [
+    "poprock:11"
+   ]
+  }
+ },
+ {
+  "id": "greekhiphop",
+  "name": "Greek hip hop",
+  "region": "eur",
+  "family": "hiphop",
+  "tradition": "hiphopt",
+  "began": 1987,
+  "began_basis": "attested (FF.C maxi-single)",
+  "ended": null,
+  "origin": {
+   "text": "Athens",
+   "lat": 37.98,
+   "lon": 23.73,
+   "country": "GR"
+  },
+  "definition": {
+   "window": "1987 onward; Greek-language albums from the early 1990s",
+   "sound": "Rap in Greek over beats taken from American hip hop, from 1990s boom-bap groups to the trap of today, sometimes crossed with éntekhno."
+  },
+  "subgenres": [
+   "Greek trap"
+  ],
+  "aliases": [
+   "Ελληνικό χιπ χοπ"
+  ],
+  "evidence": {
+   "name": [
+    "greekhiphop:0"
+   ],
+   "began": [
+    "greekhiphop:1",
+    "greekhiphop:2"
+   ]
+  }
+ },
+ {
+  "id": "exyuhiphop",
+  "name": "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+  "region": "eur",
+  "family": "hiphop",
+  "tradition": "hiphopt",
+  "began": 1990,
+  "began_basis": "estimate ('late 1980s and early 1990s'; first Croatian album 1992)",
+  "ended": null,
+  "origin": {
+   "text": "Belgrade",
+   "lat": 44.82,
+   "lon": 20.46,
+   "country": "RS"
+  },
+  "definition": {
+   "window": "early 1990s onward; trap from 2014",
+   "sound": "Rap in Serbian, Croatian and Bosnian over boom-bap and, since the mid-2010s, trap and dancehall-tinged beats, sold to one audience across the former Yugoslav countries."
+  },
+  "subgenres": [
+   "Serbian hip hop",
+   "Croatian hip hop",
+   "Bosnian hip hop"
+  ],
+  "aliases": [
+   "Ex-Yu rap"
+  ],
+  "evidence": {
+   "name": [
+    "exyuhiphop:0",
+    "exyuhiphop:3"
+   ],
+   "began": [
+    "exyuhiphop:0",
+    "exyuhiphop:4"
+   ],
+   "regional": [
+    "exyuhiphop:2",
+    "exyuhiphop:5"
+   ],
+   "trap": [
+    "exyuhiphop:1"
+   ]
+  }
+ },
+ {
+  "id": "romanianhiphop",
+  "name": "Romanian hip hop",
+  "region": "eur",
+  "family": "hiphop",
+  "tradition": "hiphopt",
+  "began": 1991,
+  "began_basis": "estimate ('early 1990s')",
+  "ended": null,
+  "origin": {
+   "text": "Bucharest",
+   "lat": 44.43,
+   "lon": 26.1,
+   "country": "RO"
+  },
+  "definition": {
+   "window": "early 1990s onward; trap the main current since 2015",
+   "sound": "Rap in Romanian from Bucharest and Craiova, first over boom-bap beats, since 2015 mostly trap, sometimes crossed with manele."
+  },
+  "subgenres": [
+   "Romanian trap"
+  ],
+  "aliases": [
+   "Hip hop românesc"
+  ],
+  "evidence": {
+   "began": [
+    "romanianhiphop:0"
+   ],
+   "origin": [
+    "romanianhiphop:1"
+   ],
+   "trap": [
+    "romanianhiphop:2",
+    "romanianhiphop:3"
+   ]
+  }
+ },
+ {
+  "id": "swedishhiphop",
+  "name": "Swedish hip hop",
+  "region": "eur",
+  "family": "hiphop",
+  "tradition": "hiphopt",
+  "began": 1984,
+  "began_basis": "attested (Jan Fex, Utanför mitt liv)",
+  "ended": null,
+  "origin": {
+   "text": "Stockholm and Malmö",
+   "lat": 59.33,
+   "lon": 18.07,
+   "country": "SE"
+  },
+  "definition": {
+   "window": "1984 onward",
+   "sound": "Rap tied to Sweden by language or artist, first mostly in English, later in Swedish and suburban slang, including Swedish gangster rap."
+  },
+  "subgenres": [
+   "Svensk gangsterrap"
+  ],
+  "aliases": [
+   "Svensk hiphop"
+  ],
+  "evidence": {
+   "began": [
+    "swedishhiphop:0",
+    "swedishhiphop:1"
+   ],
+   "name": [
+    "swedishhiphop:2"
+   ],
+   "subgenres": [
+    "swedishhiphop:3"
+   ]
+  }
+ },
+ {
+  "id": "norwegianhiphop",
+  "name": "Norwegian hip hop",
+  "region": "eur",
+  "family": "hiphop",
+  "tradition": "hiphopt",
+  "began": 1984,
+  "began_basis": "attested (arrival with Beat Street, 10 July 1984); the first Norwegian rap record is not dated in the sources",
+  "ended": null,
+  "origin": {
+   "text": "Oslo",
+   "lat": 59.91,
+   "lon": 10.75,
+   "country": "NO"
+  },
+  "definition": {
+   "window": "1984 onward; in Norwegian and its dialects from the early 2000s",
+   "sound": "Rap that began in English and turned in the 2000s to Norwegian and its dialects, from Tommy Tee's productions to Karpe and Undergrunn."
+  },
+  "subgenres": [],
+  "aliases": [
+   "Norsk hiphop",
+   "Norsk rap"
+  ],
+  "evidence": {
+   "began": [
+    "norwegianhiphop:0",
+    "norwegianhiphop:2"
+   ],
+   "language": [
+    "norwegianhiphop:3"
+   ],
+   "artists": [
+    "norwegianhiphop:1"
+   ]
+  }
+ },
+ {
+  "id": "danishhiphop",
+  "name": "Danish hip hop",
+  "region": "eur",
+  "family": "hiphop",
+  "tradition": "hiphopt",
+  "began": 1988,
+  "began_basis": "attested (first Danish rap albums: MC Einar 1988, Rockers By Choice 1989)",
+  "ended": null,
+  "origin": {
+   "text": "Copenhagen (judgement: the sources name no city for the first albums)",
+   "lat": 55.68,
+   "lon": 12.57,
+   "country": "DK"
+  },
+  "definition": {
+   "window": "1988 onward",
+   "sound": "Rap by Danish artists over a beat, mostly in Danish, which at home has sold as well as or better than Danish rap in English."
+  },
+  "subgenres": [],
+  "aliases": [
+   "Dansk rap",
+   "Dansk hiphop"
+  ],
+  "evidence": {
+   "name": [
+    "danishhiphop:0"
+   ],
+   "began": [
+    "danishhiphop:1"
+   ],
+   "language": [
+    "danishhiphop:2"
+   ]
+  }
+ },
+ {
+  "id": "brazilianhiphop",
+  "name": "Brazilian hip hop (rap nacional) and Brazilian trap",
+  "region": "latam",
+  "family": "hiphop",
+  "tradition": "hiphopt",
+  "began": 1988,
+  "began_basis": "attested (Hip Hop, Cultura De Rua, September 1988)",
+  "ended": null,
+  "origin": {
+   "text": "São Paulo (São Bento station)",
+   "lat": -23.55,
+   "lon": -46.63,
+   "country": "BR"
+  },
+  "definition": {
+   "window": "1988 onward; trap one of its fastest-growing styles in recent years",
+   "sound": "Portuguese-language rap from São Paulo outward, from the Racionais MC's era to today's trap with aggressive beats and heavy Auto-Tune."
+  },
+  "subgenres": [
+   "Trap brasileiro"
+  ],
+  "aliases": [
+   "Rap nacional",
+   "Rap brasileiro"
+  ],
+  "evidence": {
+   "began": [
+    "brazilianhiphop:0",
+    "brazilianhiphop:1"
+   ],
+   "trap": [
+    "brazilianhiphop:2",
+    "brazilianhiphop:3"
+   ]
+  }
+ },
+ {
+  "id": "childrenspop",
+  "name": "Children's pop (songs recorded for children)",
+  "region": "nam",
+  "family": "pop",
+  "tradition": "popsong",
+  "began": 1930,
+  "began_basis": "attested (first popular Disney song, 'Minnie's Yoo Hoo', 1930); a judgement that the recorded genre starts there",
+  "ended": null,
+  "origin": {
+   "text": "Los Angeles (Disney); judgement",
+   "lat": 34.15,
+   "lon": -118.33,
+   "country": "US"
+  },
+  "definition": {
+   "window": "1930 onward",
+   "sound": "Simple, repetitive songs with catchy melodies written by adults for children, sung by child groups, TV and film characters or specialist children's entertainers."
+  },
+  "subgenres": [
+   "Kids' music",
+   "Children's TV songs"
+  ],
+  "aliases": [
+   "Children's music",
+   "Música infantil"
+  ],
+  "note": "Dōyō (doyo) is Japan's own literary children's song and stays separate.",
+  "evidence": {
+   "name": [
+    "childrenspop:0"
+   ],
+   "began": [
+    "childrenspop:2",
+    "childrenspop:3"
+   ],
+   "sound": [
+    "childrenspop:4"
+   ],
+   "artists": [
+    "childrenspop:5"
+   ]
+  }
+ },
+ {
+  "id": "nasheed",
+  "name": "Nasheed (Islamic devotional song)",
+  "region": "seasia",
+  "family": "pop",
+  "tradition": "n_islamicrecitationanddevo",
+  "began": 1996,
+  "began_basis": "estimate: the earliest dated mass-market nasheed album found (Raihan, Puji-Pujian, October 1996); older a cappella nasheed is not dated in the sources read",
+  "ended": null,
+  "origin": {
+   "text": "Kuala Lumpur (for the modern recorded form; a judgement)",
+   "lat": 3.14,
+   "lon": 101.69,
+   "country": "MY"
+  },
+  "definition": {
+   "window": "modern recorded form from the 1990s",
+   "sound": "Islamic vocal music, sung a cappella or, in the new generation, with a full range of instruments, in Arabic and many other languages."
+  },
+  "subgenres": [],
+  "aliases": [
+   "Nashid",
+   "Anasheed",
+   "Islamic pop"
+  ],
+  "note": "H34 also has a Nasheed record to research in full; this entry is the minimum the classifier needs, and H34 should replace it.",
+  "evidence": {
+   "name": [
+    "nasheed:0"
+   ],
+   "modern": [
+    "nasheed:1"
+   ],
+   "began": [
+    "nasheed:2"
+   ]
+  }
+ },
+ {
+  "id": "conga",
+  "name": "Conga (Cuban carnival comparsa music)",
+  "region": "carib",
+  "family": "afrocuban",
+  "tradition": "cuban",
+  "began": 1847,
+  "began_basis": "attested (earliest mention of the 'tumba' ensemble at Santiago festivals)",
+  "ended": null,
+  "origin": {
+   "text": "Santiago de Cuba",
+   "lat": 20.02,
+   "lon": -75.82,
+   "country": "CU"
+  },
+  "definition": {
+   "window": "1847 onward; in Cuban popular music from the early 20th century",
+   "sound": "Neighbourhood carnival bands marching through the street: drums, bells and struck metal under the reedy corneta china in Santiago, or trumpets and trombones in Havana, with the crowd dancing behind."
+  },
+  "subgenres": [
+   "Conga santiaguera",
+   "Conga habanera",
+   "Comparsa"
+  ],
+  "aliases": [
+   "Conga de comparsa",
+   "Comparsa conga"
+  ],
+  "evidence": {
+   "name": [
+    "conga:0",
+    "conga:5"
+   ],
+   "began": [
+    "conga:1"
+   ],
+   "sound": [
+    "conga:4"
+   ],
+   "popular": [
+    "conga:2",
+    "conga:3"
+   ]
+  }
+ },
+ {
+  "id": "bubblegumpop",
+  "name": "Bubblegum pop (US, late 1960s)",
+  "region": "nam",
+  "family": "westpop",
+  "tradition": "anglopop",
+  "began": 1967,
+  "began_basis": "attested (Kasenetz and Katz, December 1967; the genre is usually traced to 1968)",
+  "ended": 1972,
+  "origin": {
+   "text": "New York (Buddah Records; a judgement)",
+   "lat": 40.76,
+   "lon": -73.98,
+   "country": "US"
+  },
+  "definition": {
+   "window": "1967 to the early 1970s; peak 1968-1972",
+   "sound": "Catchy, upbeat studio pop made for children and young teens by producers and session players: simple lyrics, lively rhythm and a chorus repeated again and again."
+  },
+  "subgenres": [
+   "Cartoon rock"
+  ],
+  "aliases": [
+   "Bubblegum music",
+   "Bubblegum rock"
+  ],
+  "note": "Not the existing 'bubblegum' record, which is South African township pop.",
+  "evidence": {
+   "definition": [
+    "bubblegumpop:0",
+    "bubblegumpop:4"
+   ],
+   "began": [
+    "bubblegumpop:1",
+    "bubblegumpop:3"
+   ],
+   "ended": [
+    "bubblegumpop:2"
+   ]
+  }
+ },
+ {
+  "id": "safropop",
+  "name": "South African Afro-pop",
+  "region": "afr",
+  "family": "pop",
+  "tradition": "southafr",
+  "began": 1998,
+  "began_basis": "attested (Brenda Fassie, Memeza, 1998)",
+  "ended": null,
+  "origin": {
+   "text": "Johannesburg (judgement: the source names no city)",
+   "lat": -26.2,
+   "lon": 28.04,
+   "country": "ZA"
+  },
+  "definition": {
+   "window": "1998 onward",
+   "sound": "South African dance-pop that grew beside kwaito and house but is sung and melodic, fusing soul and jazz with local styles, as in Brenda Fassie, Mafikizolo and Freshlyground."
+  },
+  "subgenres": [],
+  "aliases": [
+   "Afro pop",
+   "Afropop"
+  ],
+  "evidence": {
+   "began": [
+    "safropop:0"
+   ],
+   "line": [
+    "safropop:1"
+   ],
+   "sound": [
+    "safropop:2"
+   ],
+   "current": [
+    "safropop:3"
+   ]
+  }
+ }
+]

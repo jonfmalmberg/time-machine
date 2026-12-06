@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "italodance",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Spanish acts playing Italo dance as such, though Spain had a large Eurodance scene."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Danish big beat acts, only that the style was heard there."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australian rappers used SoundCloud, but I cannot name acts in this specific lo-fi punk-rap style."
+ },
+ {
+  "genre": "funk",
+  "place": "BJ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Orchestre Poly-Rythmo de Cotonou and Gnonnas Pedro recorded funk-driven dance music in Benin in the late 1960s and 1970s."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italian beatmakers made lo-fi hip hop, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "villera",
+  "place": "BO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bolivian cumbia scenes existed but I cannot say whether any played villera as described."
+ },
+ {
+  "genre": "nuevaola",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Venezuelan teen singers such as Mirla Castellanos recorded Spanish-language nueva ola pop in the 1960s."
+ },
+ {
+  "genre": "balada",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Venezuelan singers such as José Luis Rodríguez 'El Puma' and Guillermo Dávila recorded romantic baladas and charted at home."
+ },
+ {
+  "genre": "tinpan",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German popular song of the era was Schlager and cabaret, and I cannot say whether any local acts made Tin Pan Alley songs as such."
+ },
+ {
+  "genre": "zouk",
+  "place": "TG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zouk was widely heard in West Africa, but I cannot name Togolese acts playing it."
+ },
+ {
+  "genre": "dancepop",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand acts such as Stellar* recorded dance-pop and charted at home."
+ },
+ {
+  "genre": "teenpop",
+  "place": "KR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Korean pop of the late 1990s drew on similar polished pop, but I cannot say local acts made this Swedish-built style."
+ },
+ {
+  "genre": "arabpop",
+  "place": "DZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Algerian pop-raï singers such as Khaled and Cheb Mami made dance-rhythm pop with Western production."
+ },
+ {
+  "genre": "gulffolk",
+  "place": "YE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Yemen has its own rich folk traditions, but I do not know whether ardah, samri or fijiri as described were made there."
+ },
+ {
+  "genre": "bachata",
+  "place": "PE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bachata is heard in Peru, but I cannot name Peruvian acts playing it."
+ },
+ {
+  "genre": "nuevacancion",
+  "place": "BO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Los Jairas, Savia Andina and Matilde Casazola recorded Bolivian nueva canción with Andean instruments."
+ },
+ {
+  "genre": "morna",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The large Cape Verdean community in Rotterdam has musicians who perform and record morna, though I cannot name acts with confidence."
+ },
+ {
+  "genre": "techno",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Surgeon, Regis, Dave Clarke and Luke Slater released techno records."
+ },
+ {
+  "genre": "britbeat",
+  "place": "NO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Norwegian beat groups existed, but the name British beat carries the place and they were not called that."
+ },
+ {
+  "genre": "moroccanhiphop",
+  "place": "FR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Moroccan-origin rappers in France are known as French rap acts, not under the name Moroccan hip hop."
+ },
+ {
+  "genre": "palmwine",
+  "place": "LR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Kru and other Liberian guitarists played palm-wine style music in Monrovia and the coast, though I cannot name acts."
+ },
+ {
+  "genre": "filmscore",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Silvestre Revueltas, Manuel Esperón and Raúl Lavista scored Mexican films from the 1930s on."
+ },
+ {
+  "genre": "psych",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "French groups such as Moving Gelatine Plasters and Dynastie Crisis recorded psychedelic rock in the late 1960s."
+ },
+ {
+  "genre": "filmscore",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Irish composers such as Bill Whelan and Stephen McKeon have scored films, though early decades were thin."
+ },
+ {
+  "genre": "timba",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cuban musicians live in Spain, but I cannot name a timba group based there."
+ },
+ {
+  "genre": "israelipsytrance",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries the nation; German psytrance acts were not called Israeli psytrance."
+ },
+ {
+  "genre": "reggae",
+  "place": "SN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Senegal had a reggae scene, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "edm",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian producers such as Kygo, Alan Walker and Matoma made festival EDM that charted at home."
+ },
+ {
+  "genre": "thrash",
+  "place": "GR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Greek bands such as Suicidal Angels and Nightfall recorded thrash and extreme metal."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "CI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ivorian pop is mostly coupé-décalé and zouglou, and I cannot say local acts made Afrobeats as described."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Craig David, Sugababes, Mis-Teeq and Ms Dynamite made glossy R&B that charted at home."
+ },
+ {
+  "genre": "napoletana",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Italian-American performers in New York such as Eduardo Migliaccio (Farfariello) and Gilda Mignonette sang Neapolitan songs."
+ },
+ {
+  "genre": "edmpop",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Filipino pop acts followed global trends, but I cannot name any making EDM-pop as described."
+ },
+ {
+  "genre": "hymns",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "German Lutheran communities in South Australia and Protestant churches across Australia sang and composed chorales and hymns."
+ },
+ {
+  "genre": "edmpop",
+  "place": "AE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about local pop in the UAE to say."
+ },
+ {
+  "genre": "roma",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Moscow's Romani choirs and the Teatr Romen, with performers such as Ivan Rom-Lebedev, made Romani music."
+ },
+ {
+  "genre": "chutney",
+  "place": "GY",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Guyanese acts such as Terry Gajraj and Rakesh Yankarran recorded chutney and charted locally."
+ },
+ {
+  "genre": "techno",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French artists such as Laurent Garnier and Manu le Malin released techno records."
+ },
+ {
+  "genre": "chicagoblues",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German blues bands existed, but I cannot say whether any played Chicago blues in its own years."
+ },
+ {
+  "genre": "nigerianreggae",
+  "place": "GH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries the nation, and Ghanaian reggae acts are not called Nigerian reggae."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Big beat was heard in Germany, but I cannot name German acts playing it."
+ },
+ {
+  "genre": "electropop",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "French acts such as Yelle and Uffie made electropop around 2008 to 2012."
+ },
+ {
+  "genre": "rumbacongo",
+  "place": "GA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Congolese bands were heard in Gabon, but I cannot say whether Gabonese acts played this style."
+ },
+ {
+  "genre": "afrohouse",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Afro house is played in German clubs, but I cannot name German acts making it."
+ },
+ {
+  "genre": "sertanejo",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazilian communities live in Portugal, but I cannot name acts making sertanejo there."
+ },
+ {
+  "genre": "brass",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish military and civic wind bands played marches throughout the 19th century."
+ },
+ {
+  "genre": "edmpop",
+  "place": "RU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Russian pop acts used dance production, but I cannot name any clearly making EDM-pop."
+ },
+ {
+  "genre": "house",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sweden had a dance scene by 1990, but I cannot name Swedish house acts in this period."
+ },
+ {
+  "genre": "britbeat",
+  "place": "FR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "French yé-yé groups played similar music but were not called British beat."
+ },
+ {
+  "genre": "popmelayu",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malaysia has its own Malay pop, and I cannot say whether local acts made Indonesian Pop Melayu as such."
+ }
+]

@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "kpop",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazil has a large K-pop fan scene and some local cover and idol-style groups, but I cannot name local acts known as K-pop."
+ },
+ {
+  "genre": "gregorian",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Chant was sung in Polish cathedrals and Benedictine houses such as Tyniec after the Christianisation of 966."
+ },
+ {
+  "genre": "arabesk",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Turkish musicians lived in Belgium, but I do not know of arabesk acts based there."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Switzerland has a Latin community and some reggaeton artists, but I cannot name them."
+ },
+ {
+  "genre": "dancehall",
+  "place": "GH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ghanaian acts such as Shatta Wale, Stonebwoy and Samini recorded dancehall."
+ },
+ {
+  "genre": "teenpop",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German pop acts of the era used similar production, but I cannot say any made this specific style."
+ },
+ {
+  "genre": "latinpop",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Chilean singers such as Myriam Hernandez recorded Spanish-language pop for the international Latin market."
+ },
+ {
+  "genre": "argfolk",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Paraguay has its own guarania and polka, and I do not know whether local acts made zamba or chacarera."
+ },
+ {
+  "genre": "punk",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish punk bands such as Kaka de Luxe, La Banda Trapera del Rio and Zero recorded in the late 1970s."
+ },
+ {
+  "genre": "disco",
+  "place": "VE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Disco was popular in Venezuela, but I cannot name local disco acts."
+ },
+ {
+  "genre": "tarab",
+  "place": "SD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sudanese singers were influenced by Cairo song, but I do not know enough to say they made tarab as described."
+ },
+ {
+  "genre": "bard",
+  "place": "GE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Soviet bard song spread to Georgia, but I cannot name Georgian bards for certain."
+ },
+ {
+  "genre": "dancehall",
+  "place": "BZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Belize has a local dancehall scene with Belizean artists, though I cannot name acts with confidence."
+ },
+ {
+  "genre": "punk",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Sex Pistols, The Clash and The Damned recorded punk in Britain."
+ },
+ {
+  "genre": "sovmass",
+  "place": "EE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Estonian composers such as Gustav Ernesaks wrote choral mass songs in the Soviet period."
+ },
+ {
+  "genre": "impression",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American composers such as Charles Griffes and Charles Tomlinson Griffes wrote impressionist works."
+ },
+ {
+  "genre": "filmscore",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish composers such as Erik Nordgren and Lars-Erik Larsson wrote scores for Swedish films."
+ },
+ {
+  "genre": "asianunder",
+  "place": "FR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Asian Underground was a British scene; French acts of the time were not part of it."
+ },
+ {
+  "genre": "house",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "House reached French clubs in the late 1980s, but I cannot name French house acts from before 1990."
+ },
+ {
+  "genre": "kwaito",
+  "place": "BW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Kwaito was heard in Botswana, and I am unsure whether local acts made it in numbers."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mexican acts such as Sofia Reyes and Danna Paola have recorded reggaeton-style songs."
+ },
+ {
+  "genre": "gfunk",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swedish rap existed in the 1990s, but I cannot name G-funk acts."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Mumford and Sons, Laura Marling and Noah and the Whale recorded indie folk."
+ },
+ {
+  "genre": "synthpop",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Austrian acts such as Falco recorded synth-driven new wave pop in the early 1980s."
+ },
+ {
+  "genre": "grime",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Irish rappers existed, but I cannot say which acts made grime as described."
+ },
+ {
+  "genre": "glammetal",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Def Leppard and other British bands recorded glam metal in the 1980s."
+ },
+ {
+  "genre": "teenpop",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japanese pop had similar polish, but I cannot say any act made this specific style."
+ },
+ {
+  "genre": "bossa",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bossa nova was covered in Germany, but I cannot name German acts for certain."
+ },
+ {
+  "genre": "throat",
+  "place": "CN",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Inner Mongolian and Xinjiang Mongol and Tuvan musicians sing throat song, as in the band Hanggai."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Portuguese rappers such as Plutonio and Dillaz recorded trap."
+ },
+ {
+  "genre": "punjabipop",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canada-based Punjabi artists such as Karan Aujla, AP Dhillon and Shubh released Punjabi hip hop and pop."
+ },
+ {
+  "genre": "mahraganat",
+  "place": "PS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mahraganat spread across Arab countries, but I cannot name Palestinian acts."
+ },
+ {
+  "genre": "arabpop",
+  "place": "LB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Lebanese singers such as Nancy Ajram, Elissa and Haifa Wehbe made Arabic pop."
+ },
+ {
+  "genre": "tarab",
+  "place": "JO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Jordan had Arabic radio and singers influenced by Cairo, but I cannot say they made tarab song."
+ },
+ {
+  "genre": "kapuka",
+  "place": "UG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Kapuka spread from Kenya, but I do not know of Ugandan acts called by that name."
+ },
+ {
+  "genre": "zoblazo",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ivorian communities live in France, but I cannot name acts who made zoblazo there."
+ },
+ {
+  "genre": "ska",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Argentine bands Los Fabulosos Cadillacs, Los Pericos and Los Autenticos Decadentes played ska as a revival."
+ },
+ {
+  "genre": "kenyanswahiliandco",
+  "place": "UG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ugandan musicians played rumba, but I cannot say they made the Kenyan Wanyika sound."
+ },
+ {
+  "genre": "idm",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Venetian Snares from Winnipeg and other Canadian artists made IDM."
+ },
+ {
+  "genre": "italodisco",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italo disco was heard in Czechoslovakia, but I cannot name local acts that made it."
+ },
+ {
+  "genre": "synthpop",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Portuguese bands such as Herois do Mar, Ban and Setima Legiao recorded new wave and synth pop."
+ },
+ {
+  "genre": "popcorn",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Popcorn hits were heard in France, but I cannot name French acts who made it."
+ },
+ {
+  "genre": "edmpop",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canadian pop acts used EDM production, but I cannot name one for certain."
+ },
+ {
+  "genre": "laiko",
+  "place": "IL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Greek musicians such as Aris San worked in Israel and performed laiko there."
+ },
+ {
+  "genre": "neosoul",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian singers such as Divine Brown and Jully Black recorded neo-soul-leaning R&B."
+ },
+ {
+  "genre": "europop",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Austrian acts such as Udo Jurgens and Falco recorded polished pop for the European market."
+ },
+ {
+  "genre": "popcorn",
+  "place": "BG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Romanian popcorn was heard in Bulgaria, but I cannot name Bulgarian acts who made it."
+ },
+ {
+  "genre": "hiphop",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French acts such as Dee Nasty and Sidney made early hip hop in the 1980s."
+ },
+ {
+  "genre": "softrock",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Soft rock was heard in South Africa, but I cannot name local acts for certain."
+ },
+ {
+  "genre": "baroque",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish composers such as Sebastian Duron, Antonio Literes and Juan Cabanilles wrote baroque music."
+ }
+]

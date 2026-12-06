@@ -142,6 +142,8 @@ for p in load(os.path.join(D, 'presence.json')):
         bad('reference', w, 'place is neither a country nor a region')
     if p.get('kind') not in ('origin', 'peak', 'later'):
         bad('presence', w, 'kind %r' % p.get('kind'))
+    if 'made' in p and (p['made'] not in ('yes', 'no', 'unsure') or 'made_basis' not in p or p.get('place') in regions):
+        bad('presence', w, 'made %r: yes, no or unsure, with made_basis, on a country record only' % p.get('made'))
 
 # ---- songs and releases: credits ----
 CREDIT_ROLES = {'main', 'featured', 'with'}

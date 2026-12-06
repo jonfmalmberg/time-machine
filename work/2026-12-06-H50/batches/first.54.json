@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "phonk",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Brazil has a large local drift-phonk scene of funk-phonk producers, though I cannot name specific acts with confidence."
+ },
+ {
+  "genre": "gregorian",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Roman singers' schools and monasteries such as Monte Cassino sang and composed plainchant, and Guido d'Arezzo taught it."
+ },
+ {
+  "genre": "opera",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Danish composers wrote and staged opera at the Royal Danish Theatre, for example Carl Nielsen's Maskarade."
+ },
+ {
+  "genre": "synthpop",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American acts such as Devo, Berlin and Missing Persons recorded new wave and synth-pop in these years."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Puerto Rican artists such as Anuel AA, Myke Towers and Bryant Myers record trap built on 808 bass and rolling hi-hats."
+ },
+ {
+  "genre": "toimusic",
+  "place": "TM",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Turkmen wedding pop is its own Turkmen-language style, and the small Kazakh minority there is not known for toi-pop acts."
+ },
+ {
+  "genre": "mpb",
+  "place": "AO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Angolan musicians (Bonga, Ruy Mingas) worked in semba and Angolan song, not in a style called MPB or Tropicália."
+ },
+ {
+  "genre": "hawaiian",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Japan has had a long-running local Hawaiian music scene of steel-guitar, ukulele and hula bands since the 1920s and 30s."
+ },
+ {
+  "genre": "mexcumbia",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mexican-American acts such as Selena y Los Dinos and Grupo Mazz, and Los Angeles sonideros, made Mexican-style cumbia in the US."
+ },
+ {
+  "genre": "baroque",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss church organists, town musicians and Basel and Zurich collegia musica composed and played baroque music, and Einsiedeln and St Gallen abbeys kept baroque music."
+ },
+ {
+  "genre": "rai",
+  "place": "EG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Raï was heard in Egypt through Algerian stars, but Egyptian acts made Egyptian pop and shaabi rather than raï."
+ },
+ {
+  "genre": "russromance",
+  "place": "GE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Tbilisi had a Russian-speaking community that sang romances, but I do not know of specific local performers."
+ },
+ {
+  "genre": "blues",
+  "place": "SE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "No Swedish artists recorded early blues before 1950; Swedish blues began with the 1960s revival and electric blues."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "IN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether India-based acts made Afrobeats rather than just borrowing from it."
+ },
+ {
+  "genre": "edmpop",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Calvin Harris, Clean Bandit and Rudimental made verse-build-drop pop in 2011 to 2015."
+ },
+ {
+  "genre": "thrash",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British thrash bands included Sabbat, Xentrix, Acid Reign and Onslaught."
+ },
+ {
+  "genre": "softrock",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Spain had pop and rock bands in these years, but I cannot say which were soft rock or AOR in the American sense."
+ },
+ {
+  "genre": "ndombolo",
+  "place": "ZM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zambian music was influenced by Congolese rumba and soukous, but I do not know of Zambian ndombolo acts."
+ },
+ {
+  "genre": "boombap",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Brazilian rap acts such as Racionais MC's, Thaíde & DJ Hum and Gabriel o Pensador rapped over sampled loops in this period."
+ },
+ {
+  "genre": "bachata",
+  "place": "CR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bachata is popular in Costa Rica, but I do not know of Costa Rican acts who made it."
+ },
+ {
+  "genre": "dancepop",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Indian acts such as Alisha Chinai (Made in India), Baba Sehgal and Remo Fernandes recorded dance-pop with drum machines and synths."
+ },
+ {
+  "genre": "brass",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Garde républicaine band and many municipal harmonies and fanfares played marches in France."
+ },
+ {
+  "genre": "balkanfolk",
+  "place": "GR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Greek Macedonia and Thrace have village traditions in uneven meters with bagpipe, clarinet and drum that overlap the Balkan style."
+ },
+ {
+  "genre": "chanson",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Alexander Vertinsky's cabaret songs and later bards such as Bulat Okudzhava put the lyric first, though Russian shanson is a separate style."
+ },
+ {
+  "genre": "brass",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish military and civic wind bands and Salvation Army bands played marches."
+ },
+ {
+  "genre": "nordicjazz",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japan had a strong jazz scene, but I do not know of acts working in this ECM-type sound."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "HK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hong Kong Cantopop in the 1990s borrowed R&B touches, but I cannot name acts who made hip hop soul."
+ },
+ {
+  "genre": "neuedeutscheharte",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The name carries Germany; Austrian industrial metal bands such as Stahlhammer exist, but I do not know of them being called Neue Deutsche Härte."
+ },
+ {
+  "genre": "techno",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish producers such as Kölsch and Trentemøller have released techno."
+ },
+ {
+  "genre": "edm",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Spanish producers such as Sak Noel made festival-style electro and big-room house in the early 2010s."
+ },
+ {
+  "genre": "edm",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Irish big-room acts."
+ },
+ {
+  "genre": "citypop",
+  "place": "US",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Japan, and I know of no US acts called city pop; the US interest is listening and reissues."
+ },
+ {
+  "genre": "gulffolk",
+  "place": "BH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bahraini fijiri troupes of Muharraq and Bahraini ardah and samri performers belong to this tradition."
+ },
+ {
+  "genre": "afrohouse",
+  "place": "BW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Botswana's house scene to name Afro house acts."
+ },
+ {
+  "genre": "tropical",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "French DJ Kungs had a number one with This Girl in 2016, a tropical-house-leaning track."
+ },
+ {
+  "genre": "sovmass",
+  "place": "KZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Kazakh Soviet composers such as Mukan Tulebayev and Akhmet Zhubanov wrote state-backed songs in the Kazakh SSR."
+ },
+ {
+  "genre": "hiplife",
+  "place": "TG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ewe musicians live on both sides of the Ghana border, but I do not know of Togolese hiplife acts."
+ },
+ {
+  "genre": "varietefrancaise",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian French-language acts such as Salvatore Adamo, Plastic Bertrand, Maurane and Axelle Red made mainstream French-language pop."
+ },
+ {
+  "genre": "brass",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Danish military bands such as the Royal Life Guards band and the Tivoli Guards played marches."
+ },
+ {
+  "genre": "edmpop",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazilian pop and EDM stars existed in these years, but I cannot say which acts made festival-shaped pop songs."
+ },
+ {
+  "genre": "ghazal",
+  "place": "AF",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Kabul musicians trained in Hindustani music, but I do not know whether they sang Urdu ghazal."
+ },
+ {
+  "genre": "bloghouse",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The Netherlands had a strong electro house scene, but I cannot name Dutch acts of the French blog-house sound."
+ },
+ {
+  "genre": "romantic",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss-born and Swiss-based composers such as Hans Huber and Friedrich Hegar wrote Romantic music, and Joachim Raff was born in Switzerland."
+ },
+ {
+  "genre": "balada",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "US-based Spanish-language balladeers such as Jon Secada and Gloria Estefan recorded dramatic Latin ballads in Miami."
+ },
+ {
+  "genre": "polka",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Argentine polca is played in the Litoral and Misiones and by immigrant communities of European origin."
+ },
+ {
+  "genre": "wadrum",
+  "place": "BJ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Fon royal drummers of Dahomey, Yoruba Gelede and other Beninese ensembles play interlocking drum cycles."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Brazilian trap artists such as Matuê, Filipe Ret and Sidoka record 808-driven trap."
+ },
+ {
+  "genre": "italodisco",
+  "place": "UA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Italo disco was made mostly in Italy, and I know of no Ukrainian acts working in it in the 1980s."
+ },
+ {
+  "genre": "tejano",
+  "place": "SV",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Texas, and I know of no Salvadoran acts called Tejano."
+ },
+ {
+  "genre": "classical",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Composers working in Copenhagen such as Schulz, Kunzen and Weyse wrote in the Classical-period style."
+ }
+]

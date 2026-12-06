@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "lofihiphop",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Indian bedroom producers made lo-fi beat tapes for study playlists, though I cannot name specific acts."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of no Austrian big beat acts and cannot rule out a small scene."
+ },
+ {
+  "genre": "britbeat",
+  "place": "NZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "New Zealand groups such as Ray Columbus and the Invaders played beat music, but not under the name British beat."
+ },
+ {
+  "genre": "nuevatrova",
+  "place": "ES",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Spanish cantautores such as Serrat were a separate tradition, and no local acts played Cuban nueva trova as such."
+ },
+ {
+  "genre": "tilawa",
+  "place": "QA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Qatari reciters and muezzins at the mosques of Doha and elsewhere have performed tilawa and the adhan for centuries."
+ },
+ {
+  "genre": "brass",
+  "place": "TH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Siamese royal military bands, trained by European bandmasters from the 1850s, played marches, and Thai bandmaster Phra Chen Duriyang composed for them."
+ },
+ {
+  "genre": "edm",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian producers such as Will Sparks made festival big-room tracks in the 2010s."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian rappers and producers in Toronto and Montreal, such as Killy, made trap with 808 bass and rolling hi-hats."
+ },
+ {
+  "genre": "balada",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Puerto Rican singers such as Jose Feliciano, Lucecita Benitez and later Chayanne recorded Spanish-language romantic ballads."
+ },
+ {
+  "genre": "soulpop",
+  "place": "CH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is a British scene, and I know of no Swiss acts called or working as retro soul-pop."
+ },
+ {
+  "genre": "sambacancao",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazilian samba-can\u00e7\u00e3o was heard in Portugal, but I do not know of Portuguese acts recording it."
+ },
+ {
+  "genre": "tropical",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canadian dance producers worked in house in the 2010s, but I cannot say who made tropical house."
+ },
+ {
+  "genre": "funk",
+  "place": "ZM",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Zambian 1970s bands such as WITCH and Rikki Ililonga mixed funk grooves into Zamrock, though they are better described as rock."
+ },
+ {
+  "genre": "kurdish",
+  "place": "SY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Syrian Kurds in Qamishli and Afrin kept dengbej singing, and singers such as Aram Tigran recorded Kurdish songs."
+ },
+ {
+  "genre": "tumbados",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Colombian acts playing corridos tumbados as the sound describes it."
+ },
+ {
+  "genre": "italodisco",
+  "place": "BG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether Bulgarian acts made Italo disco; its synth pop scene is a neighbouring style."
+ },
+ {
+  "genre": "dancepop",
+  "place": "CO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Colombian artists such as Shakira and Fanny Lu released dance-pop that charted at home."
+ },
+ {
+  "genre": "tumbados",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Spanish acts playing corridos tumbados as described."
+ },
+ {
+  "genre": "metal",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Russian and Soviet bands such as Aria, Master and Cruise made heavy metal in the 1980s."
+ },
+ {
+  "genre": "kankyo",
+  "place": "GB",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Kankyo ongaku names a Japanese music, and British acts only discovered and reissued it after 2017."
+ },
+ {
+  "genre": "kuduro",
+  "place": "MZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Mozambican DJs and dancers in Maputo took up kuduro from Angola, but I cannot name acts."
+ },
+ {
+  "genre": "soca",
+  "place": "DM",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dominican carnival singers such as Ophelia Marie have recorded soca alongside the local bouyon and calypso."
+ },
+ {
+  "genre": "emorap",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of Dutch rappers who used emo melody but cannot confirm a Dutch emo rap scene."
+ },
+ {
+  "genre": "dancehall",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "South African ragga and dancehall acts have recorded in Cape Town and Johannesburg, though I cannot name them with confidence."
+ },
+ {
+  "genre": "afrohouse",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Lisbon's Afro-Portuguese producers have made Afro house, but I cannot name acts with certainty."
+ },
+ {
+  "genre": "kpop",
+  "place": "CO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is heard through fandoms in Colombia, but I know of no Colombian acts called K-pop."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of no Swedish big beat acts and cannot rule out a small scene."
+ },
+ {
+  "genre": "afghanpopularsong",
+  "place": "PK",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is named for Afghanistan and Radio Kabul, and Pakistani Pashto singers belong to their own tradition."
+ },
+ {
+  "genre": "edmpop",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malaysian pop and DJs may have used the verse-build-drop form, but I cannot name acts."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Singaporean acts making 1980s-style synth-pop revival."
+ },
+ {
+  "genre": "brass",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mexican military and municipal bands played marches and dances from the 1800s, and Juventino Rosas wrote for them."
+ },
+ {
+  "genre": "boombap",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand acts such as Upper Hutt Posse and Dam Native recorded hip hop in the 1980s-90s over sampled loops."
+ },
+ {
+  "genre": "modjazz",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Austrian jazz musicians such as Fatty George and Friedrich Gulda played modern post-bop in the 1950s-60s."
+ },
+ {
+  "genre": "techno",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Buenos Aires had a techno scene from the early 1990s, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish rappers worked in trap, but I cannot confirm a Danish SoundCloud rap scene."
+ },
+ {
+  "genre": "gregorian",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian cathedral and monastery clergy, such as at Nidaros, sang plainchant in the Middle Ages."
+ },
+ {
+  "genre": "poprap",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "New Zealand acts such as Savage and Scribe made hook-led radio rap that charted at home in the 2000s."
+ },
+ {
+  "genre": "campusfolksong",
+  "place": "SG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Singapore's xinyao singers, such as Liang Wern Fook, wrote Mandarin student songs on acoustic guitar in the same style."
+ },
+ {
+  "genre": "modjazz",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian jazz musicians such as Oscar Peterson, Moe Koffman and Phil Nimmons played small-group post-bop in the 1950s-60s."
+ },
+ {
+  "genre": "puntaandpuntarock",
+  "place": "NI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Nicaragua has a Garifuna community on the Caribbean coast, but I cannot confirm punta recordings."
+ },
+ {
+  "genre": "polynesian",
+  "place": "WS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Samoan performers of siva and fiafia dance and choral song have made Polynesian music for centuries."
+ },
+ {
+  "genre": "russianrock",
+  "place": "UA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The genre is named for Russia, and Ukrainian rock bands such as Vopli Vidopliassova are known by other names."
+ },
+ {
+  "genre": "technocumbia",
+  "place": "EC",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ecuadorian tecnocumbia groups recorded and charted in the 1990s and 2000s."
+ },
+ {
+  "genre": "teenpop",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Indonesian teen pop existed around 1998-2002, but I cannot say it matched Max Martin-style pop."
+ },
+ {
+  "genre": "bossa",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bossa nova was well known in Portugal, but I cannot name Portuguese acts who recorded it."
+ },
+ {
+  "genre": "southern",
+  "place": "GB",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "British rap of the period followed other styles, not Southern hip hop."
+ },
+ {
+  "genre": "romfolk",
+  "place": "MD",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Moldovan performers such as Nicolae Sulac and the Fluieras orchestra played doina and hora."
+ },
+ {
+  "genre": "techno",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese producers such as Ken Ishii, Takkyu Ishino and Fumiya Tanaka released techno."
+ },
+ {
+  "genre": "tarab",
+  "place": "LY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Libyan singers took from Egyptian song, but I cannot say whether they made tarab."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Latin communities in Toronto and Montreal may have local reggaeton acts, but I cannot name any."
+ }
+]

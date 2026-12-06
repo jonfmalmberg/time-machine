@@ -2,6 +2,13 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-06 (check-in at 06:31: helper work)
+
+- Helper runs since the last check: H48 (missing genres) and H50 (made there or not, every pair). Both reports read in full. H48 evidence rerun: 69 of 69. H50 has no sources (no web, as asked).
+- H50 accepted and applied (D63): `made` on 3,593 presence records; Made in at Known now uses it. Six H46 rows aligned with D61 (2).
+- H48 accepted (D64); the lead adds the 13 records to the tree next, pictures to the owner before any push.
+- `review_marks` on dev: none.
+
 ## 2026-12-05 (check-in at 06:31: helper work)
 
 - The checkout had been reset to `main` while the session slept; moved the work back to `dev` before anything was written.

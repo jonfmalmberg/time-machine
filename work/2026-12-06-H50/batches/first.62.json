@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "electropop",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Miranda! made Gaga-era party electropop in Buenos Aires from 2007."
+ },
+ {
+  "genre": "electro",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australian electro and breakdance records existed, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "salsa",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Honduran tropical bands surely played salsa, but I cannot name any."
+ },
+ {
+  "genre": "opera",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Ankara State Opera, Leyla Gencer and Adnan Saygun's opera Ozsoy are Turkish opera."
+ },
+ {
+  "genre": "calypso",
+  "place": "AG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Antiguan calypsonians such as Mighty Swallow and Short Shirt recorded and performed calypso."
+ },
+ {
+  "genre": "reggaeesp",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of no Mexican acts in Panama-style Spanish dancehall in these years, but cannot rule it out."
+ },
+ {
+  "genre": "mandepop",
+  "place": "CI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Abidjan hosted many Mande musicians, but I cannot name Ivorian dance bands in this style."
+ },
+ {
+  "genre": "italodisco",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Fancy (Manfred Thienel) and other German-based producers made Italo disco in the 1980s."
+ },
+ {
+  "genre": "romabrass",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Balkan Roma and Balkan-style brass bands, such as Bubamara Brass Band, play in Germany."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "German R&B acts such as Sabrina Setlur and Xavier Naidoo worked with glossy, syncopated beats around 2000."
+ },
+ {
+  "genre": "polka",
+  "place": "SI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Slavko Avsenik and his Ensemble and Lojze Slak made Slovenian polka."
+ },
+ {
+  "genre": "teenpop",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "B*Witched and Samantha Mumba made polished Irish teen pop in these years."
+ },
+ {
+  "genre": "swing",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian dance bands such as Frank Coughlan's and the ABC Dance Band played and recorded swing."
+ },
+ {
+  "genre": "sufikafi",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Wadali Brothers and other Indian Punjabi singers sing Bulleh Shah's kafis."
+ },
+ {
+  "genre": "synthpop",
+  "place": "RS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Idoli, Elektricni Orgazam and Lacni Franz made new wave and synth-pop in Belgrade."
+ },
+ {
+  "genre": "guajira",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The Canary Islands keep a punto cubano tradition from Cuban emigrants, though I cannot name acts."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "IS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Icelandic electronic acts existed but I cannot confirm any made big beat."
+ },
+ {
+  "genre": "teenpop",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Danish pop acts such as Aqua and Creamy made polished teen pop in these years."
+ },
+ {
+  "genre": "tango",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French singers and orchestras such as Fred Gouin, Lucienne Delyle and Tino Rossi recorded tango."
+ },
+ {
+  "genre": "chanson",
+  "place": "US",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "French chanson was heard in the US through imports and tours, but no American acts made it."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ta-ku and other Australian beatmakers made mellow jazzy instrumental beats."
+ },
+ {
+  "genre": "melodic",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German rappers used Auto-Tune, but I cannot name any who made this melancholy 808s style."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Adeaze and Aaradhna made R&B in New Zealand in the early 2000s."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Peter Belli and Otto Brandenburg were among Danish rock and roll singers of the late 1950s."
+ },
+ {
+  "genre": "latintrap",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Honduran trap scenes likely exist but I cannot name acts."
+ },
+ {
+  "genre": "musichall",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Imre Kalman and Budapest's operetta theatres made operetta, with Hungarian cabaret and music hall."
+ },
+ {
+  "genre": "latintrap",
+  "place": "EC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot confirm Ecuadorian acts making Latin trap."
+ },
+ {
+  "genre": "soulpop",
+  "place": "US",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "British retro soul-pop is named for its place, and I know of no US acts called that."
+ },
+ {
+  "genre": "sega",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mauritian and Reunionnais communities in France play sega, but I cannot name acts."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "PH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Nashville sound is a place-named style and Filipino country acts were not called that."
+ },
+ {
+  "genre": "kpop",
+  "place": "HK",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is a place-named style, and Hong Kong's pop was Cantopop rather than K-pop acts."
+ },
+ {
+  "genre": "valscriollo",
+  "place": "EC",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Ecuador's own song is the pasillo, and Ecuadorian acts did not make Lima's Peruvian waltz."
+ },
+ {
+  "genre": "techno",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Gui Boratto and other Brazilian producers made techno."
+ },
+ {
+  "genre": "musichall",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mistinguett, Maurice Chevalier and the Folies Bergere made French music hall and Offenbach operetta."
+ },
+ {
+  "genre": "calypso",
+  "place": "KN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Kittitian calypsonians performed calypso in the island's carnival competitions."
+ },
+ {
+  "genre": "crunk",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name New Zealand acts that made crunk."
+ },
+ {
+  "genre": "poprap",
+  "place": "ID",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Saykoji and other Indonesian rappers made pop-rap in the 2000s."
+ },
+ {
+  "genre": "jungle",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Canadian drum and bass producers, for example from Toronto, made jungle in the 1990s."
+ },
+ {
+  "genre": "wadrum",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Babatunde Olatunji and other West African drummers in the US played this music."
+ },
+ {
+  "genre": "hyperpop",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Irish hyperpop acts with confidence."
+ },
+ {
+  "genre": "sovmass",
+  "place": "GE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Georgian Soviet composers wrote mass songs for choirs and orchestras, though I cannot name them."
+ },
+ {
+  "genre": "deephouse",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Boris Dlugosch made deep house in Germany in the 1990s."
+ },
+ {
+  "genre": "britbeat",
+  "place": "IE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "British beat is a place-named style, and Irish groups of the time were showbands rather than called this."
+ },
+ {
+  "genre": "filmscore",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Peter Kreuder, Michael Jary and Peter Thomas composed German film scores."
+ },
+ {
+  "genre": "psych",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Shin Joong-hyun and Kim Jung-mi made Korean psychedelic rock."
+ },
+ {
+  "genre": "klezmer",
+  "place": "LV",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Jewish wedding musicians in Riga and Latvian towns played klezmer."
+ },
+ {
+  "genre": "vallenato",
+  "place": "EC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot confirm Ecuadorian acts making vallenato."
+ },
+ {
+  "genre": "tinpan",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Norwegian singers such as Jens Book-Jenssen recorded American-style popular songs in these years."
+ },
+ {
+  "genre": "grunge",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Portuguese alt rock bands such as Blind Zero followed the 1990s alt rock wave."
+ },
+ {
+  "genre": "kidandali",
+  "place": "TZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Tanzania has its own dansi and bongo music, and Ugandan kidandali was not made by Tanzanian acts."
+ }
+]

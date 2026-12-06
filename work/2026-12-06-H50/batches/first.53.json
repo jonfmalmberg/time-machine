@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "russianchanson",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mikhail Krug and Vika Tsyganova recorded blatnaya pesnya in Russia and charted at home in the 1990s."
+ },
+ {
+  "genre": "postpunk",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Irish post-punk acts include the Virgin Prunes, Microdisney and early U2."
+ },
+ {
+  "genre": "britbeat",
+  "place": "RU",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Britain; Soviet beat groups played in the style but were not called British beat."
+ },
+ {
+  "genre": "conscious",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish hip hop scene exists but I cannot confidently name acts that were specifically conscious rap."
+ },
+ {
+  "genre": "technocumbia",
+  "place": "BO",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Bolivian tecnocumbia groups such as Los Ronish from Cochabamba are what I recall, but I am not certain."
+ },
+ {
+  "genre": "freejazz",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish free jazz was made by Bernt Rosengren, Bengt 'Frippe' Nordström and Don Cherry's Stockholm-based circle."
+ },
+ {
+  "genre": "morenadaanddiablad",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Northern Chile's fiestas such as La Tirana feature morenada and diablada played by bronze bands in Tarapacá."
+ },
+ {
+  "genre": "britbeat",
+  "place": "US",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Britain, and American groups were not called British beat."
+ },
+ {
+  "genre": "britbeat",
+  "place": "IT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Italian beat groups like the Equipe 84 and the Rokes were called beat, not British beat."
+ },
+ {
+  "genre": "boombap",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Polish rap acts such as Kaliber 44 and WWO made sample-based hip hop in the 1990s."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch acts specifically known as SoundCloud rap."
+ },
+ {
+  "genre": "tropical",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch DJ Sam Feldt made tropical house and charted at home with 'Show Me Love' in 2015."
+ },
+ {
+  "genre": "coupe",
+  "place": "SN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Not enough knowledge of Senegalese acts playing coupé-décalé."
+ },
+ {
+  "genre": "mbaqanga",
+  "place": "BW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Botswana had bands in the region's jive styles, but I cannot say they played mbaqanga as such."
+ },
+ {
+  "genre": "gregorian",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss monasteries such as St Gall and Einsiedeln sang and composed chant, with the monk Notker."
+ },
+ {
+  "genre": "pagode",
+  "place": "AO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazilian pagode was heard in Angola, but I do not know local pagode acts."
+ },
+ {
+  "genre": "melodic",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Drake of Toronto sang and rapped through Auto-Tune over minimal beats and charted at home."
+ },
+ {
+  "genre": "teenpop",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Filipino teen pop existed but I cannot say it followed this Max Martin style."
+ },
+ {
+  "genre": "electro",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Austrian electro acts of the 1980s."
+ },
+ {
+  "genre": "tango",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Polish tango was made in the 1930s by Henryk Wars, Mieczysław Fogg and Eugeniusz Bodo."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish act Choir of Young Believers made hushed, harmonised indie folk."
+ },
+ {
+  "genre": "anatolianpsych",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Hamburg-based Derya Yıldırım & Grup Şimşek play Anatolian psych as a revival."
+ },
+ {
+  "genre": "punk",
+  "place": "ID",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Indonesian punk, such as Superman Is Dead and Marjinal, started in the 1990s, after the genre's own years."
+ },
+ {
+  "genre": "hindustani",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British-based Indian classical musicians such as sitarist Baluji Shrivastav performed it from the 1960s."
+ },
+ {
+  "genre": "edmpop",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss acts DJ Antoine and Remady charted at home with festival-shaped pop."
+ },
+ {
+  "genre": "filmi",
+  "place": "AE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Film songs were heard through imported Indian films, but I know of no Emirati-based acts recording them."
+ },
+ {
+  "genre": "altrnb",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Korean acts Crush, Dean and Zion.T made hazy alternative R&B."
+ },
+ {
+  "genre": "synthwave",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch producer Timecop1983 makes synthwave."
+ },
+ {
+  "genre": "iramamalaysia",
+  "place": "SG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Malaysia, and I know of no Singaporean acts called that."
+ },
+ {
+  "genre": "volkstumlichemusik",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss acts Francine Jordi, Melanie Oesch and Beatrice Egli made Volkstümliche Musik."
+ },
+ {
+  "genre": "pacreggae",
+  "place": "WS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Samoan reggae acts."
+ },
+ {
+  "genre": "ziglibithy",
+  "place": "BJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether Beninese acts played this Ivorian style."
+ },
+ {
+  "genre": "triphop",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Australian acts confidently in trip hop."
+ },
+ {
+  "genre": "finnishmetal",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Finland, and German metal bands are not called Finnish metal."
+ },
+ {
+  "genre": "amazighbands",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Amazigh communities live in France, but I cannot name bands in this style."
+ },
+ {
+  "genre": "kizomba",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "An Angolan community lives in Belgium, but I cannot name local kizomba acts."
+ },
+ {
+  "genre": "pakistanipop",
+  "place": "BD",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Pakistan, and Bangladeshi acts made their own Bengali pop."
+ },
+ {
+  "genre": "cumbia",
+  "place": "CR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cumbia was popular in Costa Rica, but I cannot name local acts."
+ },
+ {
+  "genre": "calypso",
+  "place": "SL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sierra Leonean palm-wine and maringa bands took in calypso, but I am not sure about calypso as such."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts Tommy Steele, Marty Wilde and Billy Fury recorded rock and roll."
+ },
+ {
+  "genre": "balkanfolk",
+  "place": "RS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Serbian village singers and musicians played Balkan modal song and dance, including pipers and kolo players."
+ },
+ {
+  "genre": "punk",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brazilian punk began in 1978 and 1979 with bands such as Restos de Nada and AI-5."
+ },
+ {
+  "genre": "soul",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belgian soul acts of the 1960s and 1970s."
+ },
+ {
+  "genre": "electropop",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Cascada, fronted by Natalie Horler, made Eurodance-style electropop and charted at home."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Italian big beat acts."
+ },
+ {
+  "genre": "romantic",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Frédéric Chopin and Stanisław Moniuszko composed Polish Romantic music."
+ },
+ {
+  "genre": "grunge",
+  "place": "ID",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Indonesian bands Puppen and Pas Band from Bandung played grunge in the 1990s."
+ },
+ {
+  "genre": "marabi",
+  "place": "BW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know Botswana acts in marabi or kwela."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Polish rock and roll groups such as Rhythm and Blues from Gdańsk appeared in 1959, but I am not certain."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finnish rock and roll in the late 1950s existed but I cannot name acts with confidence."
+ }
+]

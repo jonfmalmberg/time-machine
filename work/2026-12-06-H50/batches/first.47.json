@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "softrock",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Argentine singer-songwriters such as Alejandro Lerner made polished adult-radio pop-rock in the late 1970s and 1980s."
+ },
+ {
+  "genre": "koreanballad",
+  "place": "VN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Vietnamese ballads draw on Korean dramas but Vietnamese acts did not make a scene that was called Korean ballad."
+ },
+ {
+  "genre": "jewish",
+  "place": "BY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cantors served the large Jewish communities of Minsk, Vitebsk and other Belarusian towns in the synagogue tradition."
+ },
+ {
+  "genre": "brass",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American wind bands such as Sousa's band and countless town and military bands played marches in this period."
+ },
+ {
+  "genre": "shaabi",
+  "place": "JO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Egyptian shaabi was heard in Jordan but I do not know of Jordanian acts who made it."
+ },
+ {
+  "genre": "brass",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian municipal and military bande played marches throughout the period."
+ },
+ {
+  "genre": "waltz",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish composers such as Chopin and Moniuszko wrote waltzes and Polish ballroom orchestras played them."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French acts like M83 used 1980s synth sounds but I cannot say they made mainstream synth-pop revival as described."
+ },
+ {
+  "genre": "grunge",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Chilean grunge bands as distinct from general rock groups."
+ },
+ {
+  "genre": "medpoly",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Oswald von Wolkenstein and the Monk of Salzburg made polyphonic songs in the Austrian lands."
+ },
+ {
+  "genre": "poprap",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Danish acts such as L.O.C. and Outlandish made hook-led pop-rap in the 2000s."
+ },
+ {
+  "genre": "latinpop",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Dutch acts making Spanish-language pop for international radio."
+ },
+ {
+  "genre": "nhacvang",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Vietnamese-American singers such as Khanh Ly and Nhat Truong recorded nhac vang for the diaspora, and Asia and Paris By Night productions were based there."
+ },
+ {
+  "genre": "mandepop",
+  "place": "SN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Senegalese bands like Orchestra Baobab used Cuban rhythms but I am not sure they were Mande-style dance bands."
+ },
+ {
+  "genre": "postminimal",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Joep Beving makes calm neo-classical piano music and is based in the Netherlands."
+ },
+ {
+  "genre": "iranpop",
+  "place": "TJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Tajik pop is Persian-language with Western arrangements but it is not clear it counts as Iranian pop."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Danish acts making Timbaland-style Y2K R&B."
+ },
+ {
+  "genre": "mandepop",
+  "place": "SL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Sierra Leonean bands played Krio and palm-wine dance music, but I am not sure they made Mande dance-band pop."
+ },
+ {
+  "genre": "jazz",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Japanese jazz and dance bands played in Kobe, Osaka and Tokyo dance halls in the 1920s."
+ },
+ {
+  "genre": "nuevatrova",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Colombian protest singer-songwriters to say if they made this."
+ },
+ {
+  "genre": "troubadour",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian troubadours such as Sordello of Mantua and Lanfranc Cigala wrote Occitan songs."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Dutch acts such as Douwe Bob made hushed acoustic folk songs in the 2010s."
+ },
+ {
+  "genre": "techno",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dublin had a techno scene from the early 1990s with local DJs and producers such as Sunil Sharpe."
+ },
+ {
+  "genre": "afrobeat",
+  "place": "CM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cameroonian music of the period was mostly makossa and I do not know of local afrobeat acts."
+ },
+ {
+  "genre": "kpop",
+  "place": "RU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Russian fans formed K-pop cover groups, but I cannot name local acts called K-pop."
+ },
+ {
+  "genre": "iberianpop",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Spanish-style song may have been made in French Catalonia and the Basque country, but I cannot confirm it."
+ },
+ {
+  "genre": "synthwave",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American producers such as Com Truise and Lazerhawk make synthwave."
+ },
+ {
+  "genre": "puntaandpuntarock",
+  "place": "GT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The Garifuna community of Livingston and the Caribbean coast makes punta."
+ },
+ {
+  "genre": "edmpop",
+  "place": "TR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Turkish pop stars used festival-style dance production but I cannot name specific EDM-pop acts."
+ },
+ {
+  "genre": "ruspostpunk",
+  "place": "CL",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Russian-language revival of Soviet post-punk was not made by Chilean acts."
+ },
+ {
+  "genre": "electro",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Yellow Magic Orchestra and Haruomi Hosono made synth and drum-machine funk in the early 1980s."
+ },
+ {
+  "genre": "marabi",
+  "place": "LS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Lesotho's own music was mainly famo accordion music, and I do not know of local marabi or kwela acts."
+ },
+ {
+  "genre": "mbube",
+  "place": "LS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Basotho have their own choral traditions but I do not know of local mbube groups."
+ },
+ {
+  "genre": "kulintang",
+  "place": "BN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brunei Malay court and village ensembles play gulintangan gong-chime music."
+ },
+ {
+  "genre": "klezmer",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Immigrant bandleaders such as Naftule Brandwein and Dave Tarras recorded klezmer in New York."
+ },
+ {
+  "genre": "glammetal",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Australian bands such as Kings of the Sun played glam-flavoured hard rock in the late 1980s."
+ },
+ {
+  "genre": "ndombolo",
+  "place": "KE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Congolese musicians lived in Nairobi, but I am not sure of local acts playing ndombolo."
+ },
+ {
+  "genre": "nuevaola",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mexican singers such as Enrique Guzman, Cesar Costa and Angelica Maria were teen-pop stars in the 1960s."
+ },
+ {
+  "genre": "jazz",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch dance bands such as the Ramblers played jazz in the late 1920s."
+ },
+ {
+  "genre": "dalmatianpop",
+  "place": "RS",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Dalmatian pop is tied to a Croatian region and I know of no Serbian acts playing it under that name."
+ },
+ {
+  "genre": "eurodance",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian acts such as Corona, Gala and Eiffel 65 made Eurodance."
+ },
+ {
+  "genre": "rockesp",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean bands such as Los Prisioneros, Los Jaivas and La Ley sang rock in Spanish."
+ },
+ {
+  "genre": "kpop",
+  "place": "IT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is named for Korea and Italian acts were not called K-pop."
+ },
+ {
+  "genre": "emorap",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Czech acts making emo rap."
+ },
+ {
+  "genre": "dancepop",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "DJ Bobo is a Swiss artist who charted at home with dance-pop."
+ },
+ {
+  "genre": "byzantine",
+  "place": "RO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Romanian chanters such as Macarie the Hieromonk and Anton Pann wrote and taught Byzantine chant."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "New Zealand rap acts such as Church & AP use trap production."
+ },
+ {
+  "genre": "zamacueca",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean cueca is made by acts such as Violeta Parra and Los Huasos Quincheros."
+ },
+ {
+  "genre": "mambo",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Tokyo Cuban Boys played mambo in Japan in the 1950s."
+ },
+ {
+  "genre": "frenchhouse",
+  "place": "SE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "French house is named for France and I know of no Swedish acts called that."
+ }
+]

@@ -1,0 +1,737 @@
+[
+ {
+  "genre": "dancepop",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Austrian acts such as Edelweiss (\"Bring Me Edelweiss\", 1988) and Bingoboys (\"How to Dance\", 1991) released charting synth-and-drum-machine dance-pop."
+ },
+ {
+  "genre": "dancepop",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Chilean girl group Supernova, formed in the late 1990s, made charting teen dance-pop on synths and drum machines."
+ },
+ {
+  "genre": "dancepop",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Nigerian 1980s acts such as Dizzy K Falola, Steve Monite and Onyeka Onwenu recorded synth and drum-machine dance pop distinct from later Afropop."
+ },
+ {
+  "genre": "dancepop",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Portuguese group Santamaria had dance-pop hits from the late 1990s, and Ana Malhoa recorded club-style dance-pop in the 2000s."
+ },
+ {
+  "genre": "dancepop",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Singapore-based acts I am sure made dance-pop as described; local pop was mostly ballad-led Mandopop."
+ },
+ {
+  "genre": "dancepop",
+  "place": "VE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Venezuelan acts I am sure made synth-and-drum-machine dance-pop."
+ },
+ {
+  "genre": "dangdut",
+  "place": "BN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brunei shares Malay pop with its neighbours, but I know of no Bruneian dangdut acts."
+ },
+ {
+  "genre": "dangdutkoplo",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malaysia has dangdut singers, but I cannot name Malaysian acts who made the East Javanese koplo style."
+ },
+ {
+  "genre": "dansband",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Kandis and Bjørn & Okay are Danish bands described by that name (dansband/danseorkester) who played schlager melodies for couples dancing."
+ },
+ {
+  "genre": "dansband",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Swedish-speaking Ostrobothnia in Finland has a dansband scene playing in the Swedish manner, though I cannot name its bands with certainty."
+ },
+ {
+  "genre": "deephouse",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Spain had a large club scene in 1985-1995, but I cannot name Spanish deep house producers of those years."
+ },
+ {
+  "genre": "deephouse",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "St Germain (Ludovic Navarre), Shazz and Laurent Garnier released deep house on F Communications in Paris in 1993-1995."
+ },
+ {
+  "genre": "deephouse",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Italian producer Don Carlos released deep house records such as \"Ah Ah Ah\" in the early 1990s, within a wider Italian deep house output."
+ },
+ {
+  "genre": "deephouse",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Tokyo producers Soichi Terada and Shinichiro Yokota released deep house in the early 1990s."
+ },
+ {
+  "genre": "deephouse",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch house producers were active in 1985-1995, but I cannot name Dutch deep house acts of those years."
+ },
+ {
+  "genre": "deephouse",
+  "place": "ZA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "South African dance music of 1985-1995 was bubblegum and early kwaito; its deep house scene (Black Coffee and others) began after 2000 as a new local scene, not a revival within the genre's years."
+ },
+ {
+  "genre": "dembow",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dominican communities live in Spain, but I cannot name Spain-based acts who made Dominican dembow."
+ },
+ {
+  "genre": "dembow",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dominican communities in New York likely made dembow, but I cannot name US-based acts with confidence."
+ },
+ {
+  "genre": "desertblues",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The Tuareg band Toumast was formed and based in France and released desert blues records in the 2000s; I know of no other France-based acts."
+ },
+ {
+  "genre": "desertblues",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "British musicians such as Justin Adams worked with Saharan players, but I cannot name a UK-based act that played desert blues itself."
+ },
+ {
+  "genre": "desertblues",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "US musicians have collaborated with Tuareg and Malian guitarists, but I cannot name US-based desert blues acts."
+ },
+ {
+  "genre": "disco",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Argentine disco acts of 1974-1981 with confidence."
+ },
+ {
+  "genre": "disco",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Viennese space-disco band Ganymed and Kurt Hauenstein's Supermax (\"Lovemachine\", 1977) were Austrian disco acts."
+ },
+ {
+  "genre": "disco",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swiss disco acts of 1974-1981 with confidence."
+ },
+ {
+  "genre": "disco",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Chilean acts who made disco in 1974-1981."
+ },
+ {
+  "genre": "disco",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Colombian disco recordings of 1974-1981 to say."
+ },
+ {
+  "genre": "disco",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Finnish pop of the late 1970s took up disco, for example Katri Helena's 1979 Eurovision song, though I cannot name dedicated disco acts with certainty."
+ },
+ {
+  "genre": "disco",
+  "place": "GR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Greek pop singers may have recorded disco-styled songs in the late 1970s, but I cannot name them with confidence."
+ },
+ {
+  "genre": "disco",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Irish disco acts of 1974-1981."
+ },
+ {
+  "genre": "disco",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Mexican pop of the late 1970s, such as Yuri's first records, used disco arrangements, though I cannot name dedicated disco acts with certainty."
+ },
+ {
+  "genre": "disco",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Norwegian disco acts of 1974-1981."
+ },
+ {
+  "genre": "disco",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish acts I am sure recorded disco in 1974-1981."
+ },
+ {
+  "genre": "disco",
+  "place": "RU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Soviet pop and VIA ensembles borrowed disco beats, but I cannot name Russia-based acts that recorded disco itself before 1981."
+ },
+ {
+  "genre": "disco",
+  "place": "VE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Disco was popular in Venezuela, but I cannot name local disco acts."
+ },
+ {
+  "genre": "doowop",
+  "place": "GB",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "British vocal groups of the 1950s such as The Mudlarks, The Stargazers and The Kaye Sisters sang close-harmony pop, not street-corner doo-wop."
+ },
+ {
+  "genre": "doowop",
+  "place": "JM",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Derrick Harriott's Jamaican group The Jiving Juniors recorded doo-wop-styled vocal harmony around 1958-1961."
+ },
+ {
+  "genre": "dubstep",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Australian producers of the original dark half-time sound within 2003-2009."
+ },
+ {
+  "genre": "dubstep",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ireland had dubstep club nights, but I cannot name Irish producers of 2003-2009 I am sure of."
+ },
+ {
+  "genre": "dubstep",
+  "place": "US",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Philadelphia's Starkey released dubstep in 2007-2009 and DJ Joe Nice ran early US dubstep nights, but I cannot name three US producers of the original sound."
+ },
+ {
+  "genre": "duranguense",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Duranguense grew among Durango migrants in Chicago, and I cannot name Mexico-based duranguense acts with confidence."
+ },
+ {
+  "genre": "edm",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Argentine producers of big room festival house in 2010-2016."
+ },
+ {
+  "genre": "edm",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Austrian big room producers of 2010-2016."
+ },
+ {
+  "genre": "edm",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Toronto duo Dzeko & Torres released big room house on Spinnin' in 2013-2015; deadmau5 and Felix Cartal played other styles of house."
+ },
+ {
+  "genre": "edm",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss DJs Mike Candys and DJ Antoine charted at home in 2011-2013 with festival-style electro house of supersaw leads and builds."
+ },
+ {
+  "genre": "edm",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Chilean big room producers."
+ },
+ {
+  "genre": "edm",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Colombian big room producers."
+ },
+ {
+  "genre": "edm",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish big room producers of 2010-2016."
+ },
+ {
+  "genre": "edm",
+  "place": "ID",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Jakarta's Angger Dimas released electro and big room house on international labels around 2011-2014; Dipha Barus and Weird Genius made later future-bass pop, not big room."
+ },
+ {
+  "genre": "edm",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Irish big room producers."
+ },
+ {
+  "genre": "edm",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japan had EDM festivals, but I cannot name Japanese acts that made main-stage big room house."
+ },
+ {
+  "genre": "edm",
+  "place": "KR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name South Korean big room producers with confidence."
+ },
+ {
+  "genre": "edm",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Mexican big room producers of 2010-2016."
+ },
+ {
+  "genre": "edm",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Malaysian big room producers."
+ },
+ {
+  "genre": "edm",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name New Zealand big room producers of 2010-2016."
+ },
+ {
+  "genre": "edm",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Filipino big room producers."
+ },
+ {
+  "genre": "edm",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish producers I am sure made big room house in 2010-2016."
+ },
+ {
+  "genre": "edm",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Singaporean big room producers."
+ },
+ {
+  "genre": "edm",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Thai big room producers."
+ },
+ {
+  "genre": "edm",
+  "place": "TW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Taiwanese big room producers."
+ },
+ {
+  "genre": "edm",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South African house producers were active, but I cannot name any who made big room."
+ },
+ {
+  "genre": "edmpop",
+  "place": "AE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about UAE-based pop of 2011-2015 to say."
+ },
+ {
+  "genre": "edmpop",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Argentine acts that made festival-shaped pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Austrian acts that made EDM-pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Brazilian acts that made verse-build-drop pop within 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canadian pop used dance production in these years, but I cannot name a Canada-based act I am sure made festival-shaped pop."
+ },
+ {
+  "genre": "edmpop",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Chilean EDM-pop acts of 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "CN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Chinese acts that released festival-shaped pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Colombian acts that made EDM-pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Czech acts that made build-and-drop pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Danish DJ Kato had home number ones with vocal festival-style tracks such as \"Turn the Lights Off\" in the early 2010s."
+ },
+ {
+  "genre": "edmpop",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Spanish acts such as Juan Magán and Sak Noel (\"Loca People\", 2011) charted with house-built dance pop, though not all of it follows the build-and-drop shape."
+ },
+ {
+  "genre": "edmpop",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish acts that made festival-shaped pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "ID",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Indonesian acts that made EDM-pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Irish acts that made EDM-pop."
+ },
+ {
+  "genre": "edmpop",
+  "place": "IN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Indian acts that made festival-shaped pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Italian producer Benny Benassi released the vocal EDM-pop song \"Cinema\" with Gary Go in 2011."
+ },
+ {
+  "genre": "edmpop",
+  "place": "JP",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Japanese pop producers used electronic styles, but I cannot name acts I am sure made verse-build-drop pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Mexican acts that made festival-shaped pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Malaysian EDM-pop acts."
+ },
+ {
+  "genre": "edmpop",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name New Zealand acts that made EDM-pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Filipino acts that made EDM-pop as described."
+ },
+ {
+  "genre": "edmpop",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Polish acts that made festival-shaped pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "PT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Portuguese acts that made EDM-pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "RU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Russia-based acts I am sure made festival-shaped pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Singaporean EDM-pop acts."
+ },
+ {
+  "genre": "edmpop",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Thai pop took on EDM touches, but I cannot name Thai acts clearly making festival-shaped pop."
+ },
+ {
+  "genre": "edmpop",
+  "place": "TR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Turkish acts that made EDM-pop in 2011-2015."
+ },
+ {
+  "genre": "edmpop",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name South African acts that made EDM-pop in 2011-2015."
+ },
+ {
+  "genre": "edmtrap",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German festival trap producers of 2012-2016."
+ },
+ {
+  "genre": "edmtrap",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Paris producer DJ Snake made festival trap, including \"Turn Down for What\" (2013) and \"Bird Machine\" (2013)."
+ },
+ {
+  "genre": "edmtrap",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name New Zealand EDM trap producers."
+ },
+ {
+  "genre": "electro",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Austrian electro acts of 1982-1988."
+ },
+ {
+  "genre": "electro",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Australia had breakdance records in the 1980s, but I cannot name local electro acts with confidence."
+ },
+ {
+  "genre": "electro",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgian electronic acts of the 1980s were mostly synth-pop and EBM; I cannot name funk-based electro acts."
+ },
+ {
+  "genre": "electro",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazil's later Miami-bass and funk carioca scene came after 1988; I cannot name Brazilian electro acts within 1982-1988."
+ },
+ {
+  "genre": "electro",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Canadian acts who made electro of the funk and hip hop kind in 1982-1988."
+ },
+ {
+  "genre": "electro",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Yello's early tracks such as \"Bostich\" fed into electro but came before 1982 and are synth-pop; I cannot name Swiss electro acts within the genre's years."
+ },
+ {
+  "genre": "electro",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Kraftwerk's \"Tour de France\" (1983) was made and played as electro in the breakdance scene, though I cannot name three German electro acts."
+ },
+ {
+  "genre": "electro",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Danish electro acts of 1982-1988."
+ },
+ {
+  "genre": "electro",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Spanish electro acts of the funk and hip hop kind in 1982-1988."
+ },
+ {
+  "genre": "electro",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Finnish electro acts of 1982-1988."
+ },
+ {
+  "genre": "electro",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name French electro acts of 1982-1988 with confidence."
+ },
+ {
+  "genre": "electro",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch acts I am sure made electro in 1982-1988."
+ },
+ {
+  "genre": "electro",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Norwegian electro acts of 1982-1988."
+ },
+ {
+  "genre": "electro",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swedish electro acts of 1982-1988 with confidence."
+ }
+]

@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "europop",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dschinghis Khan, Boney M. (Frank Farian's Germany-based group) and Modern Talking made Euro pop in Germany."
+ },
+ {
+  "genre": "hawaiian",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Hawaiian guitar groups, many of them Indo-Dutch, played in the Netherlands in the 1920s and 1930s, though I cannot name one with certainty."
+ },
+ {
+  "genre": "mambo",
+  "place": "DO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dominican dance orchestras such as Luis Alberti's played mambo and cha-cha-chá in the 1950s."
+ },
+ {
+  "genre": "entekhno",
+  "place": "CY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Greek Cypriot composers such as Marios Tokas wrote art-song in the Theodorakis and Hadjidakis mould."
+ },
+ {
+  "genre": "musichall",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian vaudeville and music hall performers worked the Tivoli circuit, and J.C. Williamson's companies staged operetta with local casts."
+ },
+ {
+  "genre": "soulpop",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know of no Italian acts clearly making British-style retro soul-pop of this period."
+ },
+ {
+  "genre": "opera",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch composers such as Johan Wagenaar wrote operas, and Dutch opera companies performed them."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgian rappers used SoundCloud, but I cannot say any made this lo-fi style."
+ },
+ {
+  "genre": "dancepop",
+  "place": "VE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Venezuelan pop existed in these years but I cannot name acts making dance-pop as described."
+ },
+ {
+  "genre": "salsa",
+  "place": "CW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Curaçao had a Latin dance scene, but I cannot name local salsa acts with confidence."
+ },
+ {
+  "genre": "modernism",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "American composers such as Charles Ives, Elliott Carter and Milton Babbitt wrote atonal and dissonant concert music."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazilian trap and rap scenes grew on SoundCloud, but I cannot say who made this specific style."
+ },
+ {
+  "genre": "arabpop",
+  "place": "YE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Yemeni pop existed but I do not know enough to say local acts made al-jeel style pop."
+ },
+ {
+  "genre": "triphop",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "French acts such as Télépopmusik made trip hop in the late 1990s."
+ },
+ {
+  "genre": "latinpop",
+  "place": "PT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Portuguese pop is sung in Portuguese, and Spanish-language Latin pop was heard there through imports rather than made by local acts."
+ },
+ {
+  "genre": "arabelec",
+  "place": "LB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Lebanese electronic musicians such as Zeid Hamdan make electronic music with Arabic vocals and scales."
+ },
+ {
+  "genre": "disco",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Japanese acts such as Pink Lady and Junko Ohashi released disco recordings in the late 1970s."
+ },
+ {
+  "genre": "punjabipop",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "A Punjabi community lives in New Zealand, but I cannot name local acts making this style."
+ },
+ {
+  "genre": "pacreggae",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Hawaii-based and Pacific Islander American bands such as Common Kings and Hawaiian reggae acts made Pacific reggae."
+ },
+ {
+  "genre": "dancepop",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Czech pop singers such as Lucie Vondráčková and Ewa Farna released dance-pop recordings."
+ },
+ {
+  "genre": "postpunk",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French post-punk acts include Marquis de Sade, Kas Product and Mathématiques Modernes."
+ },
+ {
+  "genre": "mezwed",
+  "place": "DZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The mezwed is Tunisian, and I do not know enough about Algerian acts playing it by that name."
+ },
+ {
+  "genre": "latintrap",
+  "place": "NI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Nicaraguan trap artists probably exist but I cannot name any with confidence."
+ },
+ {
+  "genre": "merengue",
+  "place": "GT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Merengue was popular in Guatemala, but I cannot name local acts playing Dominican merengue."
+ },
+ {
+  "genre": "bolero",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Puerto Rican composers and singers such as Rafael Hernández, Pedro Flores and Bobby Capó made boleros."
+ },
+ {
+  "genre": "tango",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Tango was danced and recorded widely in the United States, but I cannot name local acts with confidence."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canadian rappers used SoundCloud, but I cannot say any made this specific lo-fi style."
+ },
+ {
+  "genre": "morna",
+  "place": "ST",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cape Verdean contract workers lived in São Tomé, but I do not know of local acts recording morna."
+ },
+ {
+  "genre": "gypsyjazz",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British guitarists such as Diz Disley played in the Django Reinhardt style."
+ },
+ {
+  "genre": "swing",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brazilian big bands such as Severino Araújo's Orquestra Tabajara played swing-style arrangements in the 1940s."
+ },
+ {
+  "genre": "italodance",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Germany had a big Eurodance scene, but I cannot say local acts made Italo dance specifically."
+ },
+ {
+  "genre": "coupe",
+  "place": "GA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Coupé-décalé was popular in Gabon, but I cannot name Gabonese acts making it."
+ },
+ {
+  "genre": "opera",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian composers such as Grétry, Peter Benoit and Jan Blockx wrote operas, staged at La Monnaie."
+ },
+ {
+  "genre": "ragtime",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "British composers and bandleaders wrote ragtime numbers in the 1910s, though I cannot name one with certainty."
+ },
+ {
+  "genre": "waltz",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British composers such as Charles Coote and Dan Godfrey wrote waltzes for ballrooms and bands."
+ },
+ {
+  "genre": "trance",
+  "place": "HU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hungary had a club scene in these years, but I cannot name local trance acts."
+ },
+ {
+  "genre": "crnb",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canada had R&B acts in these years, but I cannot name any making new jack swing."
+ },
+ {
+  "genre": "novokomp",
+  "place": "MK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Newly composed folk was widely heard in Macedonia, but I cannot name local acts with confidence."
+ },
+ {
+  "genre": "britpop",
+  "place": "SG",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries the place, and I know of no Singaporean acts who were called Britpop."
+ },
+ {
+  "genre": "teenpop",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Singapore had pop acts then, but I cannot say any made Max Martin-style teen pop."
+ },
+ {
+  "genre": "trance",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian trance acts include Push (M.I.K.E.) and Yves Deruyter."
+ },
+ {
+  "genre": "yeye",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Quebec yé-yé singers include Michèle Richard, Pierre Lalonde and Joël Denis."
+ },
+ {
+  "genre": "soca",
+  "place": "BB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Barbadian soca acts include Rupee, Alison Hinds and Krosfyah."
+ },
+ {
+  "genre": "blues",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French blues acts began after the 1960s, and I cannot say any count as a revival of early Delta blues."
+ },
+ {
+  "genre": "trance",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Norway had a dance scene, but I cannot name local trance acts."
+ },
+ {
+  "genre": "palmwine",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Nigerian guitarists such as Tunde King recorded palm-wine style guitar songs."
+ },
+ {
+  "genre": "italodisco",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Dutch act Laserdance made synthesizer Italo-style disco in the mid-1980s."
+ },
+ {
+  "genre": "soul",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Switzerland had beat and soul-influenced bands, but I cannot name any with confidence."
+ },
+ {
+  "genre": "thrash",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Czech thrash metal acts include Arakain and Törr."
+ },
+ {
+  "genre": "psych",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German psychedelic acts include Amon Düül, Xhol Caravan and Guru Guru."
+ }
+]

@@ -1,0 +1,730 @@
+[
+ {
+  "genre": "byzantine",
+  "place": "GE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Georgian hymnographers translated Byzantine hymns, but Georgian church chant became its own tradition and I cannot say Greek Orthodox chant as described was sung there."
+ },
+ {
+  "genre": "cadencelypso",
+  "place": "HT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Haitian bands of the period played compas and cadence rampa; cadence-lypso was the Dominican fusion of Exile One and the Grammacks."
+ },
+ {
+  "genre": "cadencelypso",
+  "place": "MQ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Martinican bands played cadence in the 1970s, but I cannot name any that played the Dominican cadence-lypso fusion itself."
+ },
+ {
+  "genre": "calypso",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The 1950s German calypso craze produced Schlager pastiches, and I cannot say any German act made calypso as described."
+ },
+ {
+  "genre": "calypso",
+  "place": "GD",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Grenada has held its own carnival calypso competitions with local calypsonians, though I cannot name acts I am sure of."
+ },
+ {
+  "genre": "calypso",
+  "place": "GH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "E.T. Mensah and the Tempos recorded calypsos alongside highlife in the 1950s."
+ },
+ {
+  "genre": "calypso",
+  "place": "NG",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Bobby Benson's band in Lagos played calypso in the 1950s, though I am less sure of other Nigerian acts."
+ },
+ {
+  "genre": "calypso",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch-based acts who recorded calypso."
+ },
+ {
+  "genre": "calypso",
+  "place": "SL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Calypso fed into Freetown's palm-wine and maringa music, but I cannot name local acts who recorded calypso itself."
+ },
+ {
+  "genre": "campursari",
+  "place": "SR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Suriname's Javanese community has its own Javanese-language pop and campursari stage scene, though I cannot name acts I am sure of."
+ },
+ {
+  "genre": "campusfolksong",
+  "place": "HK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hong Kong had its own student and Cantonese folk songs, and I cannot say any act there made the Taiwanese campus folk song."
+ },
+ {
+  "genre": "cantopop",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Australian-based acts who released Cantopop."
+ },
+ {
+  "genre": "cantopop",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Many Cantopop singers had ties to Vancouver and Toronto, but I cannot name acts based there who released Cantopop locally."
+ },
+ {
+  "genre": "cantopop",
+  "place": "MY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malaysian Chinese singers mostly worked in Mandarin or moved to Hong Kong, and I cannot name local Cantonese-language pop acts I am sure of."
+ },
+ {
+  "genre": "cantopop",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Singapore's Chinese-language pop was mostly Mandarin and I cannot name local Cantopop acts."
+ },
+ {
+  "genre": "canzone",
+  "place": "AR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italian songs were popular in Argentina, but I cannot name Argentine acts who recorded Italian canzone."
+ },
+ {
+  "genre": "canzone",
+  "place": "MT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Malta's song festivals followed the Sanremo model, but I cannot name Maltese acts known as singers of Italian canzone."
+ },
+ {
+  "genre": "canzone",
+  "place": "SM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of San Marino-based recording acts in Italian canzone."
+ },
+ {
+  "genre": "chamame",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Chamamé is played in Rio Grande do Sul and Mato Grosso do Sul, where Renato Borghetti has recorded chamamés."
+ },
+ {
+  "genre": "chamame",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chamamé is heard in southern Paraguay, but I cannot name Paraguayan acts who recorded it rather than polca or guarania."
+ },
+ {
+  "genre": "chanson",
+  "place": "DZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Enrico Macias made his chanson career in France after 1961, and Algiers singers such as Lili Boniche sang franco-Arab song, so I cannot name acts who made chanson in Algeria."
+ },
+ {
+  "genre": "chanson",
+  "place": "IL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Israeli singers translated and borrowed from French chanson, but I cannot say any were called chanson singers."
+ },
+ {
+  "genre": "chanson",
+  "place": "IT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Italian cantautori such as Gino Paoli and Luigi Tenco were influenced by chanson but are known as cantautori, not as makers of French chanson."
+ },
+ {
+  "genre": "chanson",
+  "place": "LB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Lebanese acts who made French chanson."
+ },
+ {
+  "genre": "chanson",
+  "place": "LU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Luxembourg singers sang in French at times, but I cannot name local acts I am sure made chanson."
+ },
+ {
+  "genre": "chanson",
+  "place": "MA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Morocco-based acts who made French chanson."
+ },
+ {
+  "genre": "chanson",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Polish piosenka literacka (Ewa Demarczyk, Wojciech Młynarski) is close to chanson, but I cannot say it was called chanson by that name."
+ },
+ {
+  "genre": "chanson",
+  "place": "TN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about French-language song in Tunisia."
+ },
+ {
+  "genre": "chanson",
+  "place": "VN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Vietnamese singers sang French songs with Vietnamese lyrics, but I cannot say local acts made chanson itself."
+ },
+ {
+  "genre": "chicagoblues",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "No German band played Chicago blues before 1965; German blues bands came later and played blues rock."
+ },
+ {
+  "genre": "chicagoblues",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Alexis Korner's Blues Incorporated, Cyril Davies and his R&B All Stars and the early Rolling Stones played and were described as playing Chicago blues in the early 1960s."
+ },
+ {
+  "genre": "chicha",
+  "place": "BO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bolivia had cumbia bands, but I cannot say any played Peruvian-style chicha."
+ },
+ {
+  "genre": "chicha",
+  "place": "EC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ecuador's own 'chicha' is a different local cumbia style, and I cannot name Ecuadorian acts who played Peruvian chicha."
+ },
+ {
+  "genre": "chillwave",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Canadian chillwave acts."
+ },
+ {
+  "genre": "chillwave",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name British chillwave acts."
+ },
+ {
+  "genre": "chipmunk",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Canadian chipmunk soul acts."
+ },
+ {
+  "genre": "chipmunk",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name British acts who made sped-up-soul rap in 2001-2005."
+ },
+ {
+  "genre": "chutney",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Toronto's Indo-Caribbean community has had chutney and chutney-soca singers since the 1990s, though I cannot name acts I am sure of."
+ },
+ {
+  "genre": "chutney",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Surinamese Hindustani musicians in the Netherlands mostly play baithak gana, and I cannot name acts who made Trinidadian chutney."
+ },
+ {
+  "genre": "chutney",
+  "place": "SR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Suriname's Hindustani song tradition is baithak gana, and I cannot name Surinamese acts who made chutney as such."
+ },
+ {
+  "genre": "citypop",
+  "place": "ID",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Fariz RM's late-1970s and 1980s records are widely called Indonesian city pop."
+ },
+ {
+  "genre": "citypop",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Kim Hyun-chul's late-1980s records are called Korean city pop, and Yubin and Yukika made city pop revival songs in 2018-2019."
+ },
+ {
+  "genre": "classical",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Hans Georg Nägeli of Zurich composed and published in the Classical period."
+ },
+ {
+  "genre": "cloudrap",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Canadian cloud rap acts of 2009-2014."
+ },
+ {
+  "genre": "cloudrap",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German cloud rap (LGoony) took off around 2015, at the edge of the genre's years, and I cannot name three German acts within them."
+ },
+ {
+  "genre": "cloudrap",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name British cloud rap acts."
+ },
+ {
+  "genre": "coladeira",
+  "place": "GW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether musicians in Guinea-Bissau recorded coladeira."
+ },
+ {
+  "genre": "coladeira",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Rotterdam's Cape Verdean community had local bands and labels that recorded morna and coladeira, though I cannot name acts I am sure of."
+ },
+ {
+  "genre": "colombiansalsa",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Mexican salsa groups that played the Colombian style."
+ },
+ {
+  "genre": "colombiansalsa",
+  "place": "PE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Peru has its own salsa scene, but I cannot say it played the Colombian style described."
+ },
+ {
+  "genre": "colombiansalsa",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name US-based acts playing Colombian-style salsa."
+ },
+ {
+  "genre": "conscious",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Greis and Sens Unik are Swiss rappers known for lyric-led, socially minded rap."
+ },
+ {
+  "genre": "conscious",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Danish conscious rap acts with confidence."
+ },
+ {
+  "genre": "copla",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Spanish copla singers performed in Mexico, but I cannot name Mexico-based acts who recorded it."
+ },
+ {
+  "genre": "country",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "New Zealanders played hillbilly-style songs, but I cannot name acts based there who recorded before 1945."
+ },
+ {
+  "genre": "countrypop",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swiss country pop crossover acts."
+ },
+ {
+  "genre": "countrypop",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Danish country pop crossover acts."
+ },
+ {
+  "genre": "countrypop",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name British country pop acts before 2012."
+ },
+ {
+  "genre": "countrypop",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Norwegian country pop crossover acts."
+ },
+ {
+  "genre": "countrypop",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Filipino country pop crossover acts."
+ },
+ {
+  "genre": "coupe",
+  "place": "BJ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Coupé-décalé was danced to across the region, but I cannot name Beninese acts who made it."
+ },
+ {
+  "genre": "coupe",
+  "place": "CD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Coupé-décalé was danced to across the region, but I cannot name Congolese (DRC) acts who made it."
+ },
+ {
+  "genre": "coupe",
+  "place": "CG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Coupé-décalé was danced to across the region, but I cannot name Congolese (Brazzaville) acts who made it."
+ },
+ {
+  "genre": "coupe",
+  "place": "CM",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Coupé-décalé was danced to across the region, but I cannot name Cameroonian acts who made it."
+ },
+ {
+  "genre": "coupe",
+  "place": "GA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Coupé-décalé was danced to across the region, but I cannot name Gabonese acts who made it."
+ },
+ {
+  "genre": "coupe",
+  "place": "GN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Coupé-décalé was danced to across the region, but I cannot name Guinean acts who made it."
+ },
+ {
+  "genre": "coupe",
+  "place": "ML",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Coupé-décalé was danced to across the region, but I cannot name Malian acts who made it."
+ },
+ {
+  "genre": "coupe",
+  "place": "SN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Coupé-décalé was danced to across the region, but I cannot name Senegalese acts who made it."
+ },
+ {
+  "genre": "coupe",
+  "place": "TG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Coupé-décalé was danced to across the region, but I cannot name Togolese acts who made it."
+ },
+ {
+  "genre": "crnb",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Australian acts who clearly made new jack swing."
+ },
+ {
+  "genre": "crnb",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belgian acts who clearly made new jack swing."
+ },
+ {
+  "genre": "crnb",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Canadian acts who clearly made new jack swing."
+ },
+ {
+  "genre": "crnb",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German acts who clearly made new jack swing."
+ },
+ {
+  "genre": "crnb",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name French acts who clearly made new jack swing."
+ },
+ {
+  "genre": "crnb",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name British acts who clearly made new jack swing."
+ },
+ {
+  "genre": "crnb",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch acts who clearly made new jack swing."
+ },
+ {
+  "genre": "crnb",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swedish acts who clearly made new jack swing."
+ },
+ {
+  "genre": "crunk",
+  "place": "AU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Australian crunk acts."
+ },
+ {
+  "genre": "crunk",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Canadian crunk acts."
+ },
+ {
+  "genre": "crunk",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German crunk acts."
+ },
+ {
+  "genre": "crunk",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name British crunk acts."
+ },
+ {
+  "genre": "crunk",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name New Zealand crunk acts."
+ },
+ {
+  "genre": "cuarteto",
+  "place": "PY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Paraguayan acts who played cuarteto."
+ },
+ {
+  "genre": "cuarteto",
+  "place": "UY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Uruguayan acts who played cuarteto."
+ },
+ {
+  "genre": "cumbia",
+  "place": "CR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Cumbia was popular in Costa Rica, but I cannot name local acts."
+ },
+ {
+  "genre": "cumbia",
+  "place": "GT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Guatemalan dance orchestras and marimba bands played cumbia widely, though I cannot name acts I am sure of."
+ },
+ {
+  "genre": "cumbia",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Honduran cumbia acts."
+ },
+ {
+  "genre": "cumbia",
+  "place": "NI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Nicaraguan cumbia acts."
+ },
+ {
+  "genre": "cumbia",
+  "place": "PA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Panama has its own cumbia tradition played by local conjuntos, though I cannot name acts I am sure of."
+ },
+ {
+  "genre": "cumbia",
+  "place": "PY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Paraguay has a local cumbia scene with its own bands, though I cannot name acts I am sure of."
+ },
+ {
+  "genre": "dabke",
+  "place": "IQ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Iraq has related line dances such as the Kurdish chopi, and I cannot name Iraqi acts who made Levantine dabke."
+ },
+ {
+  "genre": "dalmatianpop",
+  "place": "BA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Dalmatian pop is named after the Croatian coast, and Bosnian pop acts were not called Dalmatian pop."
+ },
+ {
+  "genre": "dancehall",
+  "place": "AG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Antiguan dancehall acts I am sure of."
+ },
+ {
+  "genre": "dancehall",
+  "place": "BB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Barbadian dancehall acts I am sure of."
+ },
+ {
+  "genre": "dancehall",
+  "place": "BS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Bahamian dancehall acts I am sure of."
+ },
+ {
+  "genre": "dancehall",
+  "place": "BZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Belizean dancehall acts I am sure of."
+ },
+ {
+  "genre": "dancehall",
+  "place": "CR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Costa Rican dancehall acts I am sure of."
+ },
+ {
+  "genre": "dancehall",
+  "place": "GD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Grenadian dancehall acts I am sure of."
+ },
+ {
+  "genre": "dancehall",
+  "place": "GY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Guyanese dancehall acts I am sure of."
+ },
+ {
+  "genre": "dancehall",
+  "place": "LC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Saint Lucian dancehall acts I am sure of."
+ },
+ {
+  "genre": "dancehall",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Dutch dancehall acts I am sure of."
+ },
+ {
+  "genre": "dancehall",
+  "place": "TT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Trinidad has had local deejays recording over dancehall riddims alongside ragga soca, though I cannot name acts I am sure of."
+ },
+ {
+  "genre": "dancehall",
+  "place": "VC",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Vincentian dancehall acts I am sure of."
+ },
+ {
+  "genre": "dancehall",
+  "place": "ZA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name South African dancehall acts I am sure of."
+ }
+]

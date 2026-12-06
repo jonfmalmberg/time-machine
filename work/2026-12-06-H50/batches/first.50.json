@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "filmi",
+  "place": "AF",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Afghan singers such as Ahmad Zahir sang in Dari with Indian influence, but I know of no Afghan acts recording Hindi film songs as filmi."
+ },
+ {
+  "genre": "villera",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chile had its own cumbia scene but I cannot confirm local acts playing the Buenos Aires villera style."
+ },
+ {
+  "genre": "mpb",
+  "place": "PT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Brazilian MPB and Tropic\u00e1lia were heard in Portugal, but Portuguese acts made their own m\u00fasica popular portuguesa rather than MPB."
+ },
+ {
+  "genre": "tango",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Finnish dance orchestras such as Dallap\u00e9 and singers like Olavi Virta recorded tangos from the 1930s on."
+ },
+ {
+  "genre": "dancepop",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Turkish acts such as Tarkan, Sertab Erener and Hadise released dance-floor pop on synths and drum machines."
+ },
+ {
+  "genre": "romabrass",
+  "place": "HR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I know little about Roma brass bands in Croatia and cannot name any."
+ },
+ {
+  "genre": "bard",
+  "place": "UZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Russian-language guitar poets may have performed in Tashkent, but I cannot name local bards."
+ },
+ {
+  "genre": "neuedeutschewelle",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swiss acts Grauzone (Eisb\u00e4r) and Yello were part of German-language new wave."
+ },
+ {
+  "genre": "synthpop",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish acts such as Kombi, Lombard and Papa Dance released synth-based pop in the early 1980s."
+ },
+ {
+  "genre": "phonk",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Drift phonk is global online and German producers likely made it, but I cannot name any."
+ },
+ {
+  "genre": "kroncong",
+  "place": "SG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Singapore's Malay community had kroncong orchestras that played on radio and recorded from the 1930s to the 1960s."
+ },
+ {
+  "genre": "kpop",
+  "place": "PH",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Filipino groups trained in the Korean idol system are called P-pop, not K-pop, so no local acts were called K-pop."
+ },
+ {
+  "genre": "metal",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian metal bands such as Mortal Sin and Hobbs' Angel of Death released heavy metal recordings in the 1980s."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "I am fairly sure Brazilian beatmakers make lo-fi hip hop, but I cannot name specific acts."
+ },
+ {
+  "genre": "gangsta",
+  "place": "DE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "German rap of 1988 to 1992 was mostly party and early German-language rap; West Coast gangsta rap was heard by imports only."
+ },
+ {
+  "genre": "britpop",
+  "place": "FR",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Britpop was heard in France, but I know of no French acts called Britpop."
+ },
+ {
+  "genre": "waltz",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Hungarian composers and Budapest orchestras wrote and played waltzes in the 19th century."
+ },
+ {
+  "genre": "grunge",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Czech rock bands existed in the early 1990s, but I cannot say any were grunge."
+ },
+ {
+  "genre": "funk",
+  "place": "ZA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "South African groups such as Harari and Hawk played funk-influenced township soul in the 1970s."
+ },
+ {
+  "genre": "jewish",
+  "place": "RO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Romania's large Jewish communities had synagogue cantors in cities such as Ia\u0219i and Bucharest."
+ },
+ {
+  "genre": "waltz",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Belgian ballroom and theatre orchestras certainly played waltzes in the 19th century, but I cannot name composers."
+ },
+ {
+  "genre": "punk",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "New Zealand punk acts such as The Scavengers, Suburban Reptiles and Toy Love released records in 1977 to 1980."
+ },
+ {
+  "genre": "zarzuela",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mexico City theatres staged local zarzuela companies and Mexican composers wrote zarzuelas from the 1850s to the 1930s."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "KE",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The Nashville sound was heard in Kenya through records, but no Kenyan acts played it."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "IS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Icelandic dance bands covered rock and roll in the late 1950s, but I cannot name acts."
+ },
+ {
+  "genre": "cefolk",
+  "place": "SI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Slovenian alpine ensembles such as Avsenik's group played waltzes and L\u00e4ndler-type dances with accordion."
+ },
+ {
+  "genre": "balada",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Peruvian pop singers such as Gianmarco and Pedro Su\u00e1rez-V\u00e9rtiz recorded Spanish-language romantic ballads."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Dutch Ghanaian and Nigerian communities have produced Afrobeats acts, but I cannot name any with certainty."
+ },
+ {
+  "genre": "electropop",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swiss acts playing this party electropop in 2008 to 2012."
+ },
+ {
+  "genre": "cumbia",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Peruvian bands such as Los Mirlos and Juaneco y su Combo made Peruvian cumbia and chicha."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "French electronic acts existed but I cannot confirm any made big beat."
+ },
+ {
+  "genre": "roma",
+  "place": "RS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Serbian Roma brass bands such as Boban Markovi\u0107 Orchestra and Roma singers in Vranje made Romani music."
+ },
+ {
+  "genre": "bolero",
+  "place": "PY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Paraguayan trios such as Los Paraguayos recorded boleros in the 1940s to 1960s."
+ },
+ {
+  "genre": "polynesian",
+  "place": "AS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "American Samoa has Samoan chant and dance, but I cannot say it counts as this Tahitian-style genre."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "US",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "US-based Nigerian and Ghanaian artists have released Afrobeats, but I cannot name specific acts with certainty."
+ },
+ {
+  "genre": "jewish",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish cantors such as Gershon Sirota at the Warsaw Great Synagogue were famous."
+ },
+ {
+  "genre": "renaiss",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Jan Pieterszoon Sweelinck in Amsterdam wrote Renaissance vocal polyphony, and Dutch church choirs sang it."
+ },
+ {
+  "genre": "coupe",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Paris's Ivorian community had coup\u00e9-d\u00e9cal\u00e9 acts and nights from the early 2000s."
+ },
+ {
+  "genre": "rocknroll",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Filipino bands covered rock and roll in the 1950s, but I cannot name acts."
+ },
+ {
+  "genre": "son",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cuban musicians in New York such as Trio Matamoros and Machito's band recorded son there."
+ },
+ {
+  "genre": "europop",
+  "place": "IE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Ireland's Eurovision entrants like Johnny Logan sang pop and ballads, but I cannot say they made this style."
+ },
+ {
+  "genre": "dancepop",
+  "place": "IL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Israeli acts such as Dana International made dance-pop."
+ },
+ {
+  "genre": "nashvillesound",
+  "place": "LK",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Sri Lankan listeners heard Nashville records, but no local acts played the Nashville sound."
+ },
+ {
+  "genre": "afrobeat",
+  "place": "BJ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Orchestre Poly-Rythmo de Cotonou played funk and Afrobeat-influenced music."
+ },
+ {
+  "genre": "latintrap",
+  "place": "BO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bolivian trap scenes exist but I cannot name acts."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name German acts rebuilding 1980s synth pop in this style."
+ },
+ {
+  "genre": "grupera",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Honduran gruperas."
+ },
+ {
+  "genre": "britbeat",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Argentine beat groups such as Los Gatos and Los Beatniks played guitar group songs in 1960s Buenos Aires."
+ },
+ {
+  "genre": "italodisco",
+  "place": "SE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Swedish synth acts existed but I cannot confirm any made Italo disco."
+ },
+ {
+  "genre": "edm",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Thai DJs played festival EDM but I cannot name acts."
+ }
+]

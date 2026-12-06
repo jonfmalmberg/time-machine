@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "celticfolk",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Appalachian and colonial-era ballad singers in the US kept and made Anglo-Celtic ballads and fiddle tunes, as collected by Cecil Sharp and others."
+ },
+ {
+  "genre": "punk",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dutch punk bands such as The Ex, Rondos and Nasmak released punk records in the late 1970s."
+ },
+ {
+  "genre": "cantautori",
+  "place": "SM",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Cantautori is an Italian scene, and San Marino has no singer-songwriter scene known to have played in this style."
+ },
+ {
+  "genre": "dohori",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Nepali-speaking communities in Darjeeling, Sikkim and Assam sing dohori duets and have local performers."
+ },
+ {
+  "genre": "swing",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish big bands such as Thore Ehrling's orchestra and Seymour Österwall's recorded swing in the 1930s and 40s."
+ },
+ {
+  "genre": "filmi",
+  "place": "BD",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Bangladesh's film industry made Bengali-language songs, and Hindi film songs were heard there but not made by local artists."
+ },
+ {
+  "genre": "cumbia",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Argentine cumbia is a large local scene, with acts such as Los Wawancó, Ráfaga and Damas Gratis."
+ },
+ {
+  "genre": "balada",
+  "place": "PT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Portuguese singers recorded in Portuguese, and the Spanish-language balada was heard there but not made by local acts."
+ },
+ {
+  "genre": "classical",
+  "place": "JP",
+  "made": "no",
+  "confidence": "high",
+  "reason": "Japan had no local Western-style classical composing in 1750-1820, when the country was largely closed to Western music."
+ },
+ {
+  "genre": "gulffolk",
+  "place": "AE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Emirati communities and pearl-diving crews perform ardah, samri and fijiri as local tradition."
+ },
+ {
+  "genre": "country",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Canadian hillbilly acts such as Wilf Carter and Hank Snow recorded in the 1930s and early 40s."
+ },
+ {
+  "genre": "rai",
+  "place": "IN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Raï was heard in India through imports, but no Indian acts are known to have recorded it."
+ },
+ {
+  "genre": "electropop",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mexico had electronic pop acts in these years, but I cannot say they made this hard party style."
+ },
+ {
+  "genre": "kayokyoku",
+  "place": "TW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Taiwan under Japanese rule and after had Japanese-style songs, but I cannot say local acts were called kayokyoku."
+ },
+ {
+  "genre": "idm",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgium's R&S label put out intelligent techno, but I cannot name Belgian IDM acts with confidence."
+ },
+ {
+  "genre": "schlager",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Flemish schlager acts such as Will Tura, Bobbejaan Schoepen and Dana Winner recorded and charted in Belgium."
+ },
+ {
+  "genre": "idm",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Japanese electronic artists such as Tetsu Inoue and Aoki Takamasa released IDM in the 1990s."
+ },
+ {
+  "genre": "edmpop",
+  "place": "NZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "New Zealand had pop acts in these years, but I cannot name any who made festival-shaped EDM-pop."
+ },
+ {
+  "genre": "dembow",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dominican communities live in Spain, but I cannot say local acts made Dominican dembow rather than Spanish reggaeton."
+ },
+ {
+  "genre": "griot",
+  "place": "GM",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Gambian jalis such as Jali Nyama Suso, Foday Musa Suso and Sona Jobarteh play kora and sing as hereditary griots."
+ },
+ {
+  "genre": "mesoamerican",
+  "place": "HN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Maya communities at Copán and indigenous peoples of western Honduras made ritual music with conch, flutes and drums."
+ },
+ {
+  "genre": "psych",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Danish bands such as The Savage Rose, Burnin Red Ivanhoe and Culpeper's Orchard recorded psychedelic rock in the late 1960s."
+ },
+ {
+  "genre": "rnb",
+  "place": "JM",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Jamaican artists such as Laurel Aitken and Theophilus Beckford recorded rhythm and blues, the basis of the local shuffle sound."
+ },
+ {
+  "genre": "tango",
+  "place": "RO",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Romanian singers and orchestras such as Jean Moscopol and Cristian Vasile recorded tango in the 1930s and 40s."
+ },
+ {
+  "genre": "reggae",
+  "place": "GH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Reggae was heard in Ghana in these years, but I cannot name local acts who recorded it before 1985."
+ },
+ {
+  "genre": "tilawa",
+  "place": "TR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Turkish hafizes and reciters, including the Ottoman and Republic-era tradition of mevlit and Qur'an reading, made it locally."
+ },
+ {
+  "genre": "chicha",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Chicha Libre in Brooklyn plays Peruvian psychedelic cumbia in the manner of the original chicha bands."
+ },
+ {
+  "genre": "polka",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish village bands and composers such as Stanisław Moniuszko played and wrote polkas."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "IT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Italian artists have made reggaeton-influenced pop, but I cannot name acts who played it as described."
+ },
+ {
+  "genre": "metal",
+  "place": "DK",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Danish bands Mercyful Fate, King Diamond and Pretty Maids recorded heavy metal in the 1980s."
+ },
+ {
+  "genre": "synthpop",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean bands Los Prisioneros, Electrodomésticos and Aparato Raro made synth-based new wave in the 1980s."
+ },
+ {
+  "genre": "edmpop",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Thailand had dance-flavoured pop in these years, but I cannot name acts who made this style."
+ },
+ {
+  "genre": "jewish",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British synagogues, including Bevis Marks and the Great Synagogue, had cantors who chanted the liturgy."
+ },
+ {
+  "genre": "softrock",
+  "place": "KR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South Korea had folk and ballad pop in these years, but I cannot say acts made soft rock or AOR as described."
+ },
+ {
+  "genre": "roma",
+  "place": "BG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bulgaria's Roma musicians, such as Ivo Papasov and Ibryam Ibryamov, play wedding bands and local Romani music."
+ },
+ {
+  "genre": "house",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "The Netherlands had a house scene from the late 1980s, though I cannot name specific acts with confidence."
+ },
+ {
+  "genre": "bebop",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Dutch jazz players such as Piet Noordijk and Rita Reys played bebop in the 1950s."
+ },
+ {
+  "genre": "glamrock",
+  "place": "DE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "German pop in these years had glam fashions, but I cannot name acts who made this British style."
+ },
+ {
+  "genre": "postpunk",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian bands The Go-Betweens, The Birthday Party and The Triffids made post-punk and indie."
+ },
+ {
+  "genre": "dancepop",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Finnish pop acts such as Nylon Beat and Anna Abreu released and charted dance-pop."
+ },
+ {
+  "genre": "bikutsi",
+  "place": "GQ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Fang and Beti peoples span the border with Cameroon, but I cannot say local acts played bikutsi."
+ },
+ {
+  "genre": "chillwave",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Canadian indie acts were close to this scene, but I cannot name any who made chillwave."
+ },
+ {
+  "genre": "soundcloud",
+  "place": "CZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Czech trap acts emerged in these years, but I cannot say they made this lo-fi punk-energy style."
+ },
+ {
+  "genre": "peking",
+  "place": "TW",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Taiwan's Guoguang Opera Company and Fu Hsing school have performed Peking opera since 1949."
+ },
+ {
+  "genre": "ruspostpunk",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name any US-based acts who played this Russian-language revival."
+ },
+ {
+  "genre": "postpunk",
+  "place": "NO",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Norwegian bands such as Kjøtt and Bel Canto made post-punk and indie in the 1980s."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Latin communities in Britain have scenes, but I cannot name local acts who made reggaeton."
+ },
+ {
+  "genre": "mariachi",
+  "place": "NI",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Nicaraguan mariachi ensembles play rancheras in Managua and other cities, though I cannot name particular groups."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Filipino singers Jay-R and Kyla released and charted R&B in the early 2000s."
+ },
+ {
+  "genre": "disco",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chile had pop acts in the disco years, but I cannot name any who made disco as described."
+ }
+]

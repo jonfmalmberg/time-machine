@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "gospel",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Norwegian gospel quartets or choirs recording in 1930-1970; the well-known Norwegian gospel choirs came later."
+ },
+ {
+  "genre": "classical",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British composers such as Thomas Arne, William Boyce and Samuel Wesley wrote classical-period music."
+ },
+ {
+  "genre": "jazz",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Swiss dance and jazz bands of the 1920s, such as Fred Böhler's orchestra, played early jazz."
+ },
+ {
+  "genre": "glamrock",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch bands may have played glam in 1971-75 but I cannot name any I am sure of."
+ },
+ {
+  "genre": "maloya",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Réunion is part of France today, and Granmoun Lélé and Danyèl Waro recorded maloya there, with Réunionnais communities in mainland France."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "NL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Dutch beatmakers have released lo-fi hip hop on streaming platforms, though I cannot name one with certainty."
+ },
+ {
+  "genre": "edm",
+  "place": "IN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Indian producers such as Lost Stories and Zaeden made festival-style big room tracks in the 2010s."
+ },
+ {
+  "genre": "hiphopsoul",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazilian R&B and soul acts existed in the 1990s but I do not know of ones in this specific hip hop soul style."
+ },
+ {
+  "genre": "ethiojazz",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Debo Band of Boston plays Ethiopian jazz and funk, and other US-based Ethiopian-American groups perform it."
+ },
+ {
+  "genre": "hiphop",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Denmark had an early 1980s breakdance and rap scene but I cannot name acts that recorded old-school hip hop by 1985."
+ },
+ {
+  "genre": "novokomp",
+  "place": "HR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Croatian-based singers such as Ivica Šerfezi recorded newly composed folk songs for Yugoslav radio and records."
+ },
+ {
+  "genre": "folkrev",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Swedish acts such as Fred Åkerström, Cornelis Vreeswijk and Mikael Wiehe made folk-revival and singer-songwriter records."
+ },
+ {
+  "genre": "makossa",
+  "place": "GA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Makossa was heard in Gabon but I do not know of Gabonese acts who recorded it."
+ },
+ {
+  "genre": "postminimal",
+  "place": "KR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Yiruma and other Korean pianists make charting calm neo-classical piano music."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "A Peruvian reggaeton scene exists, but I cannot name its acts with confidence."
+ },
+ {
+  "genre": "yugoslavrock",
+  "place": "RS",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Serbian bands such as Riblja Čorba, Smak, Električni Orgazam and Ekatarina Velika made Yugoslav rock."
+ },
+ {
+  "genre": "amapiano",
+  "place": "SZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Amapiano is likely made by DJs in Eswatini but I know of no named acts."
+ },
+ {
+  "genre": "iraqipastasong",
+  "place": "SY",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know whether Syrian acts recorded the Iraqi pesteh song style."
+ },
+ {
+  "genre": "afrikaanspop",
+  "place": "NA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Namibia has a large Afrikaans-speaking community and local Afrikaans pop singers, but I cannot name them with certainty."
+ },
+ {
+  "genre": "mexbolero",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Chilean singers such as Lucho Gatica and Antonio Prieto were bolero stars, though much of their trio-era work was recorded in Mexico."
+ },
+ {
+  "genre": "bhangra2",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Punjabi Canadian acts such as Jazzy B and Raghav in Vancouver and Toronto made bhangra records."
+ },
+ {
+  "genre": "yugopop",
+  "place": "BA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Sarajevo-based singers Kemal Monteno and Zdravko Čolić had festival-pop hits across Yugoslavia."
+ },
+ {
+  "genre": "mahraganat",
+  "place": "JO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mahraganat is heard in Jordan but I do not know of Jordanian acts making it."
+ },
+ {
+  "genre": "dancepop",
+  "place": "LB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Lebanese pop stars such as Nancy Ajram and Haifa Wehbe recorded dance-floor pop."
+ },
+ {
+  "genre": "impression",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ottorino Respighi and early Alfredo Casella wrote hazy, colourful Impressionist-style music."
+ },
+ {
+  "genre": "edmpop",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Austrian acts making EDM-pop in 2011-2015."
+ },
+ {
+  "genre": "jazz",
+  "place": "CZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Original Prague Syncopated Orchestra and other Czech 1920s bands played early jazz, with Jaroslav Ježek soon after."
+ },
+ {
+  "genre": "poprap",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chile had a hip hop scene in the 2000s but I do not know of acts in the radio pop-rap style."
+ },
+ {
+  "genre": "latintrap",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish acts such as Yung Beef and Rels B made Spanish-language trap in the late 2010s."
+ },
+ {
+  "genre": "mariachi",
+  "place": "RS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgrade may have a mariachi ensemble but I cannot confirm one."
+ },
+ {
+  "genre": "teenpop",
+  "place": "CO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Colombian acts that made Max Martin-style teen pop in 1997-2003."
+ },
+ {
+  "genre": "banda",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Banda is widely heard in Honduras but I do not know of Honduran brass bands in this style."
+ },
+ {
+  "genre": "mambo",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Argentine dance and tango orchestras played mambo in the 1950s, but I cannot name one with certainty."
+ },
+ {
+  "genre": "ndombolo",
+  "place": "AO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Congolese ndombolo was popular in Angola but I cannot name Angolan acts that made it."
+ },
+ {
+  "genre": "garage",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Troggs, the Pretty Things and Pink Fairies played raw garage rock and proto-punk."
+ },
+ {
+  "genre": "thrash",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian thrash acts include Bulldozer, Necrodeath and Sabotage."
+ },
+ {
+  "genre": "waltz",
+  "place": "VE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Venezuelan composers such as Teresa Carreño wrote waltzes in the 19th century."
+ },
+ {
+  "genre": "grupera",
+  "place": "US",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Mexican-American groups in the US, such as the Tejano band La Mafia, played grupera-style ballads and cumbias."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "French-based artists such as Willy William have made reggaeton-influenced tracks, but I am unsure of dedicated acts."
+ },
+ {
+  "genre": "kalindula",
+  "place": "MW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Malawian acts that played kalindula."
+ },
+ {
+  "genre": "toimusic",
+  "place": "UZ",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Uzbek wedding pop is a separate Uzbek-language style, and I do not know of Kazakh-language toi acts in Uzbekistan."
+ },
+ {
+  "genre": "estrada",
+  "place": "AM",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Armenian composer Arno Babajanyan and singer Ruben Matevosyan made Soviet estrada."
+ },
+ {
+  "genre": "kwaito",
+  "place": "LS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Lesotho acts that made kwaito."
+ },
+ {
+  "genre": "kuduro",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Buraka Som Sistema from Lisbon made kuduro, among other Lisbon-based Angolan artists."
+ },
+ {
+  "genre": "amapiano",
+  "place": "ZW",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Zimbabwean DJs and producers make amapiano, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "electro",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Spain had synthpop acts but I do not know of electro acts in the funk and hip hop style."
+ },
+ {
+  "genre": "rockesp",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Mexican bands such as Caifanes, Maná, El Tri and Café Tacvba played rock en español."
+ },
+ {
+  "genre": "modernism",
+  "place": "HU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Béla Bartók, György Kurtág and Zoltán Kodály wrote modernist concert music in Hungary."
+ },
+ {
+  "genre": "estrada",
+  "place": "EE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Estonian singers such as Anne Veski, Jaak Joala and Tõnis Mägi performed Soviet estrada and VIA pop."
+ },
+ {
+  "genre": "cumbia",
+  "place": "CL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Chilean cumbia acts include Los Vikings 5, Sonora Palacios and La Sonora de Tommy Rey."
+ }
+]

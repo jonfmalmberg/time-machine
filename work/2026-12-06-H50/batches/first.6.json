@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "indianpop",
+  "place": "PK",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Pakistani Urdu pop acts such as Nazia and Zoheb, Vital Signs, Awaz and Strings released synth-driven pop albums and music videos in the same 1980s-90s mould."
+ },
+ {
+  "genre": "phlengphueachiwit",
+  "place": "LA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Lao acts playing Thai-style songs for life after 1975."
+ },
+ {
+  "genre": "latinpop",
+  "place": "CR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Costa Rican singer Debi Nova made Spanish and English pop for international radio, though I know few other acts."
+ },
+ {
+  "genre": "moderntrap",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Spanish trap acts such as C. Tangana, Yung Beef, Bad Gyal and Dellafuente built 808-led trap in Madrid and Barcelona."
+ },
+ {
+  "genre": "metal",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French heavy metal bands Trust, Sortilege, ADX and Warning recorded in the 1980s."
+ },
+ {
+  "genre": "shaabi",
+  "place": "SA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Egyptian shaabi was heard in Saudi Arabia through cassettes and migrant workers, but Saudi acts did not record it."
+ },
+ {
+  "genre": "schlager",
+  "place": "DK",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Danish singers like Gitte Haenning recorded German schlager, but they worked mainly in Germany, so I cannot say a Danish scene made it."
+ },
+ {
+  "genre": "softrock",
+  "place": "IS",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Icelandic bands such as Mannakorn and Brimkl\u00f3 played polished, harmony-led mid-tempo rock for radio in the 1970s and 80s."
+ },
+ {
+  "genre": "opera",
+  "place": "SE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "The Royal Swedish Opera in Stockholm and Swedish composers such as Franz Berwald and Wilhelm Stenhammar made opera."
+ },
+ {
+  "genre": "dancehall",
+  "place": "GY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Guyana has had a local dancehall deejay scene since the 1980s, but I cannot name acts with confidence."
+ },
+ {
+  "genre": "chanson",
+  "place": "TN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about French-language song in Tunisia to say whether local acts made chanson."
+ },
+ {
+  "genre": "salsa",
+  "place": "ES",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Latin American and Cuban musicians based in Madrid and Barcelona have long formed local salsa bands, though I cannot name them with certainty."
+ },
+ {
+  "genre": "waltz",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian composers and ballroom orchestras wrote waltzes in the 19th century, such as Luigi Arditi's Il bacio."
+ },
+ {
+  "genre": "tumbados",
+  "place": "SV",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Salvadoran corridos tumbados acts, though the style spread to Central America."
+ },
+ {
+  "genre": "ndombolo",
+  "place": "CG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Brazzaville acts such as Extra Musica and Roga Roga made ndombolo-style soukous."
+ },
+ {
+  "genre": "latintrap",
+  "place": "PT",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Portuguese trap is in Portuguese; Spanish-language Latin trap was heard there but not made by Portuguese acts."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Brazilian acts making 1980s-styled synth pop in this mainstream sense."
+ },
+ {
+  "genre": "spanish1960slights",
+  "place": "AR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Argentine nueva ola singers such as Palito Ortega, Violeta Rivas and Johnny Tedesco made the same light Spanish-language beat pop."
+ },
+ {
+  "genre": "rabiz",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Armenian communities in France may have made rabiz, but I cannot name acts."
+ },
+ {
+  "genre": "eurodance",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Belgian producers and acts such as Technotronic and Lasgo made Eurodance."
+ },
+ {
+  "genre": "synthpop",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "French acts such as Indochine, Taxi Girl, Mylene Farmer and Jean-Michel Jarre made synth-driven new wave pop."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Australian acts such as Angus and Julia Stone, Boy and Bear and Husky made hushed indie folk."
+ },
+ {
+  "genre": "wadrum",
+  "place": "SN",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Senegalese sabar and tama drum ensembles perform interlocking drum cycles with call-and-response singing."
+ },
+ {
+  "genre": "edmpop",
+  "place": "IN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Indian acts who made festival-shaped EDM-pop in 2011-2015."
+ },
+ {
+  "genre": "genge",
+  "place": "UG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Genge is a Nairobi style; I do not know of Ugandan acts playing it."
+ },
+ {
+  "genre": "funk",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British funk acts such as Cymande, Hi-Tension, Light of the World and Freeez made funk in the 1970s."
+ },
+ {
+  "genre": "meykhana",
+  "place": "RU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Azerbaijani communities in Russia may perform meykhana, but I cannot name acts."
+ },
+ {
+  "genre": "mambo",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Edmundo Ros, based in London, led a Latin dance band playing mambo and cha-cha-cha, with British dance bands following."
+ },
+ {
+  "genre": "mambo",
+  "place": "PH",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Filipino dance bands of the 1950s played mambo and cha-cha-cha, and a mambo craze produced local songs."
+ },
+ {
+  "genre": "soul",
+  "place": "IE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Irish soul and R&B showbands and groups such as the Chosen Few played soul in the 1960s, though I cannot confirm details."
+ },
+ {
+  "genre": "dancepop",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Kylie Minogue, Dannii Minogue and Sophie Monk made Australian dance-pop."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "CL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Chilean beatmakers may have made lo-fi hip hop but I cannot name any."
+ },
+ {
+  "genre": "mandepop",
+  "place": "LR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Liberian dance bands in the Mande electrified-griot style."
+ },
+ {
+  "genre": "teenpop",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "British acts such as Five, S Club 7, Steps and Billie Piper made polished teen pop in the same years."
+ },
+ {
+  "genre": "bubblegum",
+  "place": "ZW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Zimbabwe had sungura and chimurenga; I do not know of local acts in township bubblegum."
+ },
+ {
+  "genre": "mambo",
+  "place": "MX",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Perez Prado, based in Mexico City, and Mexican bandleaders such as Luis Alcaraz recorded mambo."
+ },
+ {
+  "genre": "nhacvang",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "The Vietnamese community in Australia, centred on Cabramatta and Footscray, recorded nhac vang, though I cannot name specific acts."
+ },
+ {
+  "genre": "nuevatrova",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Roy Brown, Antonio Caban Vale and Haciendo Punto en Otro Son made Puerto Rican nueva cancion in the nueva trova mould."
+ },
+ {
+  "genre": "boogaloo",
+  "place": "PR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Puerto Rican bandleaders recorded boogaloo in the late 1960s, though the scene centred on New York."
+ },
+ {
+  "genre": "altrnb",
+  "place": "NO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Norwegian acts making alternative R&B in these years."
+ },
+ {
+  "genre": "highlife",
+  "place": "TG",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Togolese dance bands in Lome played highlife in the Ghanaian manner, though I cannot name them."
+ },
+ {
+  "genre": "twotone",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Dutch ska revival bands may have existed but I cannot name any."
+ },
+ {
+  "genre": "britbeat",
+  "place": "HU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Hungarian beat groups like Illes and Metro played similar music, but I do not know they were called British beat."
+ },
+ {
+  "genre": "yugoslavrock",
+  "place": "SI",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Slovenian acts such as Buldozer, Pankrti, Laibach and Lacni Franz were part of Yugoslav rock."
+ },
+ {
+  "genre": "maloya",
+  "place": "MU",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mauritius has its own sega tradition, and I do not know whether local acts played maloya."
+ },
+ {
+  "genre": "outlaw",
+  "place": "CA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Canadian acts firmly in the outlaw country style."
+ },
+ {
+  "genre": "mexcumbia",
+  "place": "GT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Guatemalan cumbia groups exist, but I cannot say they played the Mexican sonidera style."
+ },
+ {
+  "genre": "popsa",
+  "place": "MD",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Moldovan acts sang Russian-language pop, but I cannot name any with confidence."
+ },
+ {
+  "genre": "rai",
+  "place": "IL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Israeli acts of North African origin may have played rai, but I cannot name any."
+ },
+ {
+  "genre": "tropical",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German acts Robin Schulz, Felix Jaehn and Alle Farben made tropical house."
+ }
+]

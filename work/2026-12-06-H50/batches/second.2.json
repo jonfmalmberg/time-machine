@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "bomba",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Puerto Rican communities in New York and elsewhere kept bomba going with groups such as Los Pleneros de la 21 and Viva Bomba."
+ },
+ {
+  "genre": "rnb",
+  "place": "TT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Trinidad heard American R&B on records and radio, but I do not know of local jump-band acts recording it."
+ },
+ {
+  "genre": "bongoflava",
+  "place": "MW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The name carries Dar es Salaam, and I cannot name Malawian acts called Bongo Flava, though Swahili-influenced Malawian hip hop may exist."
+ },
+ {
+  "genre": "filmscore",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand composers such as Douglas Lilburn and Edwin Carr scored films, including National Film Unit productions, in the 1940s and 1950s."
+ },
+ {
+  "genre": "mbube",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "South African groups toured the US, but I cannot name US-based acts singing mbube or isicathamiya."
+ },
+ {
+  "genre": "cantopop",
+  "place": "VN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Cantopop is named for Cantonese-language Hong Kong pop and was heard in Vietnam through imports, with no Vietnamese acts known to have made it under that name."
+ },
+ {
+  "genre": "britbeat",
+  "place": "RS",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Yugoslav beat groups of the 1960s such as Elipse, Siluete and Crveni Koralji played beat, but a nation-named genre counts elsewhere only for acts called British beat, which I do not know of."
+ },
+ {
+  "genre": "bard",
+  "place": "LT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Vytautas Kernagis in Lithuania performed his own verse with acoustic guitar from the 1960s in the Soviet bard manner."
+ },
+ {
+  "genre": "teenpop",
+  "place": "FI",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Finnish pop acts of 1997-2003 existed, but I cannot confidently name any that made Max Martin-style teen pop."
+ },
+ {
+  "genre": "lofihiphop",
+  "place": "ID",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "A lo-fi beat scene exists in Indonesia among bedroom producers on streaming platforms, though I cannot name acts with confidence."
+ },
+ {
+  "genre": "boombap",
+  "place": "SN",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Senegalese rap groups such as Positive Black Soul, Daara J and Pee Froiss rapped in Wolof from the late 1980s over sample-based beats."
+ },
+ {
+  "genre": "dancehall",
+  "place": "GD",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Grenadian DJs perform dancehall and soca-dancehall, such as Mr Killa, though my knowledge of the scene is thin."
+ },
+ {
+  "genre": "opera",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "German composers and houses made opera throughout: Mozart's Singspiele, Weber, Wagner and Richard Strauss."
+ },
+ {
+  "genre": "psych",
+  "place": "KH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Cambodian 1960s acts such as Sinn Sisamouth, Ros Serey Sothea, Yol Aularong and Drakkar recorded psychedelic-tinged rock."
+ },
+ {
+  "genre": "bossa",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "British jazz musicians such as John Dankworth and Georgie Fame recorded bossa nova in the 1960s, though I cannot name many dedicated acts."
+ },
+ {
+  "genre": "roma",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Romani musicians in Austria, such as the Burgenland Roma and later Harri Stojka, played in this tradition."
+ },
+ {
+  "genre": "kumidaiko",
+  "place": "US",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "San Francisco Taiko Dojo, San Jose Taiko and Kinnara Taiko are US-based kumi-daiko ensembles."
+ },
+ {
+  "genre": "dancepop",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian acts such as Lasgo and Milk Inc recorded dance-pop for the home market and abroad."
+ },
+ {
+  "genre": "romantic",
+  "place": "AT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Schubert, Bruckner, Johann Strauss II and Mahler composed Romantic music in Austria."
+ },
+ {
+  "genre": "mexbolero",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Bolero was popular in Spain through Antonio Machin and Mexican trios, but I cannot name Spanish acts playing this Mexican trio style."
+ },
+ {
+  "genre": "sovmass",
+  "place": "EE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Estonian composers of the Soviet period such as Gustav Ernesaks and Eugen Kapp wrote mass songs for choirs and radio."
+ },
+ {
+  "genre": "mahraganat",
+  "place": "PS",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Mahraganat is heard widely among Palestinians, but I do not know of local acts making it."
+ },
+ {
+  "genre": "tarab",
+  "place": "JO",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Jordan's radio had orchestras and singers in the Arab song tradition, but I cannot say that local acts made Egyptian-style tarab."
+ },
+ {
+  "genre": "glammetal",
+  "place": "FI",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Finland's Hanoi Rocks played glam-flavoured hard rock in the early 1980s, and Peer Gunt and others followed."
+ },
+ {
+  "genre": "fado",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Portuguese immigrants and tours brought fado to Brazil, but I cannot name Brazil-based fado acts."
+ },
+ {
+  "genre": "medpoly",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Italian Trecento composers Francesco Landini and Jacopo da Bologna wrote polyphony for the court and church."
+ },
+ {
+  "genre": "filmi",
+  "place": "SR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Hindustani singers in Suriname such as Ramdew Chaitoe performed and recorded Hindi film songs and related styles."
+ },
+ {
+  "genre": "modernism",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Polish composers Szymanowski, Lutoslawski, Penderecki and Gorecki wrote modernist concert music."
+ },
+ {
+  "genre": "mambo",
+  "place": "BR",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Brazilian dance bands recorded mambos in the 1950s during the mambo craze, though I cannot name specific acts with confidence."
+ },
+ {
+  "genre": "musette",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Belgian accordionists played bal-musette in Belgian dance halls, and Gus Viseur was Belgian-born, but I am unsure of the scene's details."
+ },
+ {
+  "genre": "eurodance",
+  "place": "PL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Poland had dance acts in the 1990s, but I cannot confidently name Polish eurodance groups."
+ },
+ {
+  "genre": "trapsoul",
+  "place": "GB",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "British R&B acts exist, but I cannot confidently name any as trap soul."
+ },
+ {
+  "genre": "norteno",
+  "place": "CO",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Norteno was heard in Colombia through Mexican records, and I know of no Colombian acts playing it."
+ },
+ {
+  "genre": "turkpop",
+  "place": "AZ",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Azerbaijani pop is sung in Azerbaijani, and the genre is named for Turkey, so there are no local acts known as Turkish pop."
+ },
+ {
+  "genre": "tumbados",
+  "place": "ES",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "The style is streamed in Spain, but I cannot name Spain-based acts making corridos tumbados."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "SG",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know enough about Singapore pop to name acts making 1980s-style synth-pop."
+ },
+ {
+  "genre": "boombap",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "New Zealand hip hop crews such as Upper Hutt Posse recorded from 1988, and Dalvanius's Poi E in 1984 was an early hip hop-tinged hit."
+ },
+ {
+  "genre": "modjazz",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian jazz musicians including Paul Bley, Moe Koffman and Phil Nimmons played in the post-bop and modal manner."
+ },
+ {
+  "genre": "russianrock",
+  "place": "UA",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "The name carries Russia, and Ukrainian rock acts of the time such as Vopli Vidopliassova sang in Ukrainian or were not called Russian rock."
+ },
+ {
+  "genre": "teenpop",
+  "place": "TH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Thai singer Tata Young made teen pop in the late 1990s and early 2000s."
+ },
+ {
+  "genre": "romantic",
+  "place": "CN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "China had no Romantic composers before 1910, and later Chinese composers writing in that idiom are not a revival of the genre."
+ },
+ {
+  "genre": "electropop",
+  "place": "PH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Philippine pop existed in 2008-2012, but I cannot name acts making electropop."
+ },
+ {
+  "genre": "krautrock",
+  "place": "CH",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Swiss band Brainticket, along with Island and others, is often grouped with krautrock, though the name carries Germany."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "UG",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ugandan artists such as Eddy Kenzo, Sheebah and Fik Fameica make Afrobeats-influenced pop."
+ },
+ {
+  "genre": "marabi",
+  "place": "ZW",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Township music reached Southern Rhodesia, but I cannot name Zimbabwean acts playing marabi or kwela."
+ },
+ {
+  "genre": "arabelec",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Turkish and Arab communities in Switzerland exist, but I cannot name local electronic acts in this style."
+ },
+ {
+  "genre": "techno",
+  "place": "AU",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Australian techno acts such as Itch-E and Scratch-E and a Melbourne and Sydney club scene made techno from the early 1990s."
+ },
+ {
+  "genre": "tinpan",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Canadian bandleaders Guy Lombardo and Percy Faith performed Tin Pan Alley songs, though they were often US-based."
+ },
+ {
+  "genre": "electropop",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot confidently name Dutch acts making electropop in 2008-2012."
+ },
+ {
+  "genre": "anison",
+  "place": "US",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "US fans and English dubs used anime songs, but I cannot name US acts making them as the genre is described."
+ }
+]

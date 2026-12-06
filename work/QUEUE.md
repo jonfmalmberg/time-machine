@@ -87,21 +87,21 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `chart.rows.json` in H39's shape, `sources.json`, the results of `tools/check_evidence.py` and `tools/check_chart_rows.py` on every row, `unverified.json`. In the report: rows and distinct songs per decade, years with nothing, every page the tool misread.
 
 ## H48. Genres the classifier pilot found missing: proposals with evidence (roadmap 2.19; decision D60)
-- **State:** open
+- **State:** accepted 2026-12-06 (branch `helper/2026-12-05-h48`). The lead reran the evidence check on all 69 quotes: 69 found. Answers in D64. The lead adds the records to the tree; the owner sees the tree before it is pushed. H49 is open from now.
 - **Model:** Opus; no sub-agents needed.
 - **Why:** In H43, songs with no fitting genre fell into catch-alls: soft rock took every mainstream pop ballad of any decade, modern trap took all rap from countries with no hip hop genre of their own. Running the classifier on 25,000 songs before these exist would file thousands wrongly.
 - **Ask:** For each candidate, write one entry in the shape of `data/genres.json` (read five existing entries first, including `softrock`, `moderntrap` and `bubblegum`), with where it sits in the tree (`parent` from `data/parentage.json`'s shape), began and ended years, a one-sentence sound, and two sources with quotes that `tools/check_evidence.py` finds. Candidates: (1) mainstream pop and pop rock, as distinct from soft rock and dance-pop, with a rule for where the line falls; (2) national hip hop scenes: Greek, former Yugoslav, Romanian, Scandinavian, Brazilian trap (say for each whether the literature treats it as a scene of its own; propose only those that it does); (3) children's pop; (4) nasheed; (5) Cuban conga; (6) 1960s US orchestral and bubblegum pop; (7) South African Afro-pop. Rap rock and folk rock are in H33; do not repeat them.
 - **Hand back:** `genres.proposed.json`, `sources.json` with the check's results, and in the report for each candidate: propose or not, why, and three songs from `work/2026-12-04-H43/assignments.json` that would move to it.
 
 ## H49. Classifier pilot 2: the changed method, and an accuracy score (roadmap 2.19; decision D60)
-- **State:** open (after H48 is accepted)
+- **State:** open
 - **Model:** Opus for the run. Sonnet sub-agents classify, 50 songs each; Opus sub-agents look up every low or none-fits song on the web.
 - **Why:** H43 showed that a second Sonnet opinion does not catch Sonnet's wrong low answers, and that agreement on high and medium answers is not proof they are right.
 - **Ask:** 300 new songs by H43's `select.py` rule with a new seed, spread across decades as well as countries. Sonnet first pass as in H43's `brief.md`, giving genre names with ids. Every low or none-fits song goes straight to an Opus lookup (no second Sonnet). Then, to score: for 100 of the high and medium answers chosen at random, find the song's genre as filed by a source (the song's or album's Wikipedia infobox, or a page about the song) and record it with a quote; mark each Sonnet answer right, near (a parent or child of the filed genre on our tree), or wrong.
 - **Hand back:** as H43, plus `score.json` (song, Sonnet answer, filed genre, url, quote, verdict). In the report: right, near and wrong out of 100, the genres most often wrong, and the time the Opus lookups took per 25 songs.
 
 ## H50. Made there or not: every genre-and-country pair, no years (roadmap 6.13; decisions D54, D61)
-- **State:** open
+- **State:** accepted 2026-12-06 (branch `helper/2026-12-06-h50`). No sources to check (no web, as asked). Applied to `data/presence.json` through `work/2026-12-06-H50-ingest/apply.py`; answers to its questions in D63.
 - **Model:** Opus for the run. Sonnet sub-agents answer, 50 pairs each; no Opus lookups.
 - **Why:** The place filter's Made there and Heard there show the same genres at Known, because `data/presence.json` does not say which. H46 found that two Sonnet opinions rarely agree on years but almost always agree on the kind of answer (115 of 120). The filter needs the kind: was the genre made in that country at all. Years stay those of the presence record.
 - **Ask:** Every country-level record in `data/presence.json` outside the genre's home country (3,593; H46's `select.py` rule 1). For each, a Sonnet sub-agent answers `made`: `yes`, `no` or `unsure`, by D54's definition of made as sharpened in D61 (copy both into the brief word for word), with confidence and one sentence of reason, no web. Give each sub-agent the genre's name, home, years and sound sentence, as H46 did. A random tenth of pairs go to a second Sonnet that has not seen the first answer; record agreement. Staged: a first 500 pairs, which you read in full and from which you tighten the brief, then the rest in groups of about 600, checked between groups. Leave out the pairs H46 already settled and copy H46's answers for them.

@@ -1,0 +1,352 @@
+[
+ {
+  "genre": "morna",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Cape Verdean American communities in New Bedford, Boston and Providence recorded and performed morna from the early twentieth century."
+ },
+ {
+  "genre": "poprap",
+  "place": "CA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Canadian acts such as Kardinal Offishall and Drake made hook-driven radio rap in the 2000s."
+ },
+ {
+  "genre": "arabelec",
+  "place": "BE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Belgium has large Turkish and Moroccan communities, but I cannot name local acts making this style."
+ },
+ {
+  "genre": "modjazz",
+  "place": "PL",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Krzysztof Komeda, Andrzej Trzaskowski and Michal Urbaniak played post-bop and modal-leaning jazz in Poland."
+ },
+ {
+  "genre": "khaleeji",
+  "place": "BH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bahraini singers such as Ali Bahar and Khalid Al Sheikh recorded Gulf Arabic song."
+ },
+ {
+  "genre": "latinpop",
+  "place": "IT",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Laura Pausini, based in Italy, recorded Spanish-language pop albums that charted in Latin markets."
+ },
+ {
+  "genre": "russianhiphop",
+  "place": "BY",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belarus-based rappers such as Max Korzh rap in Russian and chart at home."
+ },
+ {
+  "genre": "mandepop",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Mande musicians based in Paris, such as Mory Kante and Salif Keita, recorded electrified griot dance-band music there."
+ },
+ {
+  "genre": "teenpop",
+  "place": "TH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Thai acts making this specific Max Martin-style sound."
+ },
+ {
+  "genre": "y2krnb",
+  "place": "FR",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "French R&B acts such as Leslie and Matt Houston made glossy R&B in this period."
+ },
+ {
+  "genre": "dancepop",
+  "place": "ID",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Indonesian pop acts such as Agnes Monica recorded dance-floor pop."
+ },
+ {
+  "genre": "techno",
+  "place": "PT",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Portugal had a Lisbon and Porto techno club scene with local DJs and producers, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "bigbeat",
+  "place": "JP",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Boom Boom Satellites, a Japanese duo, played breakbeat-and-rock electronic music in the big beat mould."
+ },
+ {
+  "genre": "nuevacancion",
+  "place": "PE",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Peruvian folk and protest singers took part in the Andean nueva cancion movement, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "arabpop",
+  "place": "SA",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Saudi singers such as Mohammed Abdu and Rabeh Saqer recorded modern Arabic pop."
+ },
+ {
+  "genre": "bikutsi",
+  "place": "GA",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Fang communities span Cameroon and Gabon, but I cannot say that Gabonese acts recorded bikutsi."
+ },
+ {
+  "genre": "electro",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazil had a 1980s breakdance and electro scene, but I cannot say local acts recorded the genre."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "RW",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Rwandan artists such as Meddy and Bruce Melodie record Afrobeats-style pop."
+ },
+ {
+  "genre": "novokomp",
+  "place": "BA",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Bosnian singers such as Hanka Paldum, Halid Beslic and Safet Isovic recorded newly composed folk."
+ },
+ {
+  "genre": "kpop",
+  "place": "MM",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "K-pop is named for its nation, and I know of no Myanmar acts billed as K-pop."
+ },
+ {
+  "genre": "electropop",
+  "place": "NZ",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Ladyhawke, from New Zealand, released synth-driven electropop in 2008."
+ },
+ {
+  "genre": "brass",
+  "place": "RU",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Russian regimental bands and composers such as Vasily Agapkin, who wrote the march Farewell of Slavianka, played military marches."
+ },
+ {
+  "genre": "poprap",
+  "place": "BR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Brazilian rap is strong, but I cannot say local acts made hook-led radio pop-rap of this kind."
+ },
+ {
+  "genre": "romantic",
+  "place": "CN",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Chinese composers working in Western Romantic style came after 1910, when the genre had ended."
+ },
+ {
+  "genre": "indiefolk",
+  "place": "DE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "German acts such as Mighty Oaks played hushed indie folk."
+ },
+ {
+  "genre": "tumbados",
+  "place": "HN",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Honduran acts making corridos tumbados."
+ },
+ {
+  "genre": "cumbia",
+  "place": "PY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Paraguay had a local cumbia scene with its own bands, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "mbaqanga",
+  "place": "US",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Mbaqanga reached the United States through records and tours, but I know of no US-based acts playing it."
+ },
+ {
+  "genre": "popsa",
+  "place": "EE",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Estonia had a Russian-speaking audience, but I cannot name local acts making Russian-language popsa."
+ },
+ {
+  "genre": "altpop",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say which French acts made this minimal whispered pop."
+ },
+ {
+  "genre": "afrohouse",
+  "place": "US",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Louie Vega of Masters at Work in New York makes Afro-influenced house."
+ },
+ {
+  "genre": "synthrevival",
+  "place": "MX",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say which Mexican acts made 1980s-revival mainstream pop in this period."
+ },
+ {
+  "genre": "edm",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Dimitri Vegas and Like Mike, from Belgium, were a main-stage festival EDM act, with Tomorrowland as their home festival."
+ },
+ {
+  "genre": "klezmer",
+  "place": "MD",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Jewish klezmer musicians played at weddings in Kishinev and across Bessarabia."
+ },
+ {
+  "genre": "teenpop",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I do not know of Austrian acts making this Max Martin-style sound."
+ },
+ {
+  "genre": "filmi",
+  "place": "ID",
+  "made": "no",
+  "confidence": "medium",
+  "reason": "Indonesia listened to Hindi film songs and made dangdut from them, but Indonesian acts did not make Hindi filmi."
+ },
+ {
+  "genre": "italodisco",
+  "place": "AT",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Austrian acts who made Italo disco."
+ },
+ {
+  "genre": "visualkei",
+  "place": "KR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Korean bands that played visual kei as Japan defines it."
+ },
+ {
+  "genre": "ragtime",
+  "place": "NL",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot say whether Dutch musicians composed or recorded ragtime in its years."
+ },
+ {
+  "genre": "tropical",
+  "place": "GB",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "British acts such as Jonas Blue and Sigala charted with tropical house."
+ },
+ {
+  "genre": "grunge",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian bands such as dEUS recorded alternative rock in the 1990s."
+ },
+ {
+  "genre": "calypso",
+  "place": "LC",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Saint Lucian carnival calypsonians such as Mighty Pep performed calypso."
+ },
+ {
+  "genre": "boombap",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian rap acts such as Starflam recorded boom bap-style hip hop in the 1990s."
+ },
+ {
+  "genre": "nanguan",
+  "place": "SG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Singapore's Siong Leng Musical Association and Hokkien clan associations play nanguan."
+ },
+ {
+  "genre": "countrypop",
+  "place": "CH",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "I cannot name Swiss acts making country pop crossover."
+ },
+ {
+  "genre": "afrobeats",
+  "place": "GH",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Ghanaian artists such as Stonebwoy and Kuami Eugene record Afrobeats."
+ },
+ {
+  "genre": "reggaeton",
+  "place": "UY",
+  "made": "yes",
+  "confidence": "low",
+  "reason": "Uruguay has a local reggaeton scene, though I cannot name acts with certainty."
+ },
+ {
+  "genre": "arabclass",
+  "place": "EG",
+  "made": "yes",
+  "confidence": "high",
+  "reason": "Cairo court and concert musicians such as Abduh al-Hamuli performed maqam."
+ },
+ {
+  "genre": "jungle",
+  "place": "BE",
+  "made": "yes",
+  "confidence": "medium",
+  "reason": "Belgian drum and bass producers such as Netsky work in the style."
+ },
+ {
+  "genre": "rways",
+  "place": "FR",
+  "made": "unsure",
+  "confidence": "low",
+  "reason": "Tashelhit singers have a Moroccan diaspora in France, but I cannot name rways acts working there."
+ }
+]
