@@ -87,7 +87,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `chart.rows.json` in H39's shape, `sources.json`, the results of `tools/check_evidence.py` and `tools/check_chart_rows.py` on every row, `unverified.json`. In the report: rows and distinct songs per decade, years with nothing, every page the tool misread.
 
 ## H48. Genres the classifier pilot found missing: proposals with evidence (roadmap 2.19; decision D60)
-- **State:** open
+- **State:** handed back 2026-12-05
 - **Model:** Opus; no sub-agents needed.
 - **Why:** In H43, songs with no fitting genre fell into catch-alls: soft rock took every mainstream pop ballad of any decade, modern trap took all rap from countries with no hip hop genre of their own. Running the classifier on 25,000 songs before these exist would file thousands wrongly.
 - **Ask:** For each candidate, write one entry in the shape of `data/genres.json` (read five existing entries first, including `softrock`, `moderntrap` and `bubblegum`), with where it sits in the tree (`parent` from `data/parentage.json`'s shape), began and ended years, a one-sentence sound, and two sources with quotes that `tools/check_evidence.py` finds. Candidates: (1) mainstream pop and pop rock, as distinct from soft rock and dance-pop, with a rule for where the line falls; (2) national hip hop scenes: Greek, former Yugoslav, Romanian, Scandinavian, Brazilian trap (say for each whether the literature treats it as a scene of its own; propose only those that it does); (3) children's pop; (4) nasheed; (5) Cuban conga; (6) 1960s US orchestral and bubblegum pop; (7) South African Afro-pop. Rap rock and folk rock are in H33; do not repeat them.

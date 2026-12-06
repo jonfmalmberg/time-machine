@@ -1,0 +1,20 @@
+[
+{"to": "poprock", "song": "s_pg8fp61yna", "artist": "Harry Styles", "title": "Watermelon Sugar", "year": 2020, "country": "AU", "now": "softrock", "why": "its page files it as pop rock"},
+{"to": "poprock", "song": "s_bmnfd4cym0", "artist": "Wilson Phillips", "title": "Hold On", "year": 1990, "country": "US", "now": "softrock", "why": "1990 mainstream pop single; its page says Pop"},
+{"to": "poprock", "song": "s_qb2y1pa5z7", "artist": "Clay Aiken", "title": "Solitaire", "year": 2004, "country": "CA", "now": "softrock", "why": "2004 pop ballad (a Sedaka song the page calls a ballad, genre Pop)"},
+{"to": "greekhiphop", "song": "s_345ssdwhb4", "artist": "Sicario", "title": "FWTIA", "year": 2025, "country": "GR", "now": "moderntrap", "why": "Greek rapper; the only Greek rap song in the sample"},
+{"to": "exyuhiphop", "song": "s_mjr9qn2rfc", "artist": "Nucci", "title": "Crno oko", "year": 2022, "country": "HR", "now": "moderntrap", "why": "Serbian trap rapper (H43 note)"},
+{"to": "exyuhiphop", "song": "s_xvg5erw55w", "artist": "Devito featuring Breskvica", "title": "Tu tu tu", "year": 2023, "country": "HR", "now": "moderntrap", "why": "Serbian trap rapper (H43 note)"},
+{"to": "exyuhiphop", "song": "s_rj07w71jvj", "artist": "Grše", "title": "Mamma mia", "year": 2023, "country": "HR", "now": "moderntrap", "why": "Croatian rapper (H43 note)"},
+{"to": "romanianhiphop", "song": "s_mqzmw3w670", "artist": "Bogdan DLP and Ian", "title": "Roma", "year": 2023, "country": "RO", "now": "moderntrap", "why": "Ian is named among the Romanian trap rappers on the page quoted"},
+{"to": "danishhiphop", "song": "s_ecytnr2sza", "artist": "Lolo featuring Gilli", "title": "Kiki", "year": 2020, "country": "DK", "now": "moderntrap", "why": "Danish rap single (H43 note)"},
+{"to": "norwegianhiphop", "song": "s_heywyr2wg5", "artist": "Undergrunn", "title": "Tenke sjæl", "year": 2024, "country": "NO", "now": "melodic", "why": "Undergrunn is named among the important Norwegian hip hop acts on snl.no"},
+{"to": "brazilianhiphop", "song": "s_edz0k88mvz", "artist": "Xamã", "title": "Malvadão 3", "year": 2022, "country": "BR", "now": "funkcarioca", "why": "possible only: Xamã is a rapper, but the page H43 read calls the song rap mixed with funk, so funk carioca may stay right"},
+{"to": "childrenspop", "song": "s_dq2g968zfg", "artist": "Parchís", "title": "El baile de los pajaritos", "year": 1981, "country": "AR", "now": "polka", "why": "Parchís is a Spanish children's group"},
+{"to": "childrenspop", "song": "s_gccgwxrvbz", "artist": "31 Minutos", "title": "Mi muñeca me habló", "year": 2003, "country": "CL", "now": "rockesp", "why": "song from a Chilean children's puppet show"},
+{"to": "nasheed", "song": "s_wd8vtgefhc", "artist": "Sami Yusuf", "title": "Al-Muallim", "year": 2003, "country": "EG", "now": "arabpop", "why": "Sami Yusuf, the title song of his nasheed debut"},
+{"to": "conga", "song": "s_13zjwy737r", "artist": "Surcaribe", "title": "Añoranza por la conga", "year": 2005, "country": "CU", "now": "timba", "why": "Santiago band, a song about the conga"},
+{"to": "bubblegumpop", "song": "s_sawbxhx9tf", "artist": "Lou Christie", "title": "I'm Gonna Make You Mine", "year": 1969, "country": "GB", "now": "rocknroll", "why": "its page files it as bubblegum pop"},
+{"to": "bubblegumpop", "song": "s_3b20ypnfh3", "artist": "The Mixtures", "title": "The Pushbike Song", "year": 1971, "country": "NZ", "now": "britbeat", "why": "its page files it as bubblegum pop"},
+{"to": "safropop", "song": "s_wm1y84t1qd", "artist": "Bayete", "title": "Mmalo-We", "year": 1994, "country": "ZA", "now": "mbaqanga", "why": "Jabu Khanyile is filed Afro pop, but the record is from 1993 or 1994, before the 1998 start the source gives"}
+]
