@@ -108,7 +108,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `made.json` (`genre`, `place`, `made`, `confidence`, `reason`, `second` where given), the brief as used, and in the report: the share of yes, no and unsure; agreement on the random tenth; twenty answers you think most likely wrong, and the genres that gave most trouble.
 
 ## H40. Year lists by script: Czech Republic, Slovakia, Hungary, Uruguay, the Philippines, Thailand (roadmap 2.21; H29 items 3 to 9)
-- **State:** open
+- **State:** handed back 2026-12-07
 - **Model:** Opus for the run; Sonnet sub-agents may pull rows from pages you have already chosen and checked one of.
 - **Why:** H29 found these readable now or after a small change. None has a year list on the site.
 - **Ask:** As H39 for the sources H29 lists for these six countries. Three use pages that cover a decade, which `tools/wiki_charts.py` dates by the decade in the title: do not change the tool; copy it into your folder as `wiki_charts_decade.py`, make the copy take each row's year from its date column, and say in the report exactly what you changed so the lead can move it into `tools/`. The Philippines page also holds top-ten tables: keep number ones and top tens apart in `kind`.
