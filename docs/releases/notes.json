@@ -1,6 +1,20 @@
 {
  "rounds": [
   {
+   "id": "2026-12-07",
+   "date": "2026-12-07",
+   "title": "Czech Republic, Hungary, Slovakia, Uruguay, Thailand",
+   "note": "From helper run H40, checked and ingested by the lead (DECISIONS D66).",
+   "items": [
+    {
+     "id": "q01",
+     "asked": "(Roadmap 2.21: year lists for countries that had none.)",
+     "did": "New year lists from each country's main chart, number ones only: Czech Republic and Hungary 2002 to 2026, Slovakia 17 years from 2007, Uruguay 2017 to 2023, Thailand 2025. 76 year lists. The Philippines is left out: its general charts are too thin and its others are limited to Filipino songs, Korean songs or one genre. I reran the evidence check myself on 60 rows: 60 found.",
+     "test": "Czech Republic or Hungary, any year from 2002; Uruguay 2019. Not verified: whether the lists feel right to someone from these countries. These are airplay charts in Central Europe, so most number ones are international hits; Made there will be short."
+    }
+   ]
+  },
+  {
    "id": "2026-12-06",
    "date": "2026-12-06",
    "title": "Made there and Heard there now differ",

@@ -1,0 +1,602 @@
+[
+ {
+  "song": "s_cw3yntkxr4",
+  "artist": "Ismail Marzuki",
+  "title": "Selamat Datang Pahlawan Muda",
+  "year": 1949,
+  "country": "ID",
+  "role": "home",
+  "first_opinion": {
+   "top": "kroncong",
+   "top_name": "Kroncong",
+   "next": [
+    "brass",
+    "popindo"
+   ],
+   "next_names": [
+    "Brass bands and marches",
+    "Indonesian pop (pop Indonesia)"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the composer and the year; a patriotic march-like song of the revolution."
+  }
+ },
+ {
+  "song": "s_ydvwtms81x",
+  "artist": "Thái Thanh",
+  "title": "Đêm đông",
+  "year": 1939,
+  "country": "VN",
+  "role": "home",
+  "first_opinion": {
+   "top": "nhacvang",
+   "top_name": "Nhạc vàng (Saigon golden music)",
+   "next": [
+    "nhaco",
+    "bolero"
+   ],
+   "next_names": [
+    "Nhạc đỏ (red music)",
+    "Trova and bolero"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": true,
+   "why": "Pre-war Vietnamese romantic song (tien chien), the forerunner of nhac vang; no pre-war Vietnamese song genre is listed."
+  }
+ },
+ {
+  "song": "s_kc2wnmtgb7",
+  "artist": "Kurt Foss & Reidar Bøe",
+  "title": "Grønlandsvisa",
+  "year": 1947,
+  "country": "NO",
+  "role": "home",
+  "first_opinion": {
+   "top": "svvisa",
+   "top_name": "Swedish visa and schlager (svensk visa och schlager)",
+   "next": [
+    "tinpan",
+    "musichall"
+   ],
+   "next_names": [
+    "Tin Pan Alley",
+    "Music hall and operetta"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": true,
+   "why": "Norwegian popular visa duet of 1947; the list has no Norwegian visa genre, and the Swedish visa genre is the nearest."
+  }
+ },
+ {
+  "song": "s_a9xje5ptmr",
+  "artist": "María Victoria",
+  "title": "Soy feliz",
+  "year": 1950,
+  "country": "MX",
+  "role": "home",
+  "first_opinion": {
+   "top": "mexbolero",
+   "top_name": "Mexican bolero and trío romántico",
+   "next": [
+    "mariachi",
+    "mambo"
+   ],
+   "next_names": [
+    "Mariachi and ranchera",
+    "Mambo and cha-cha-chá"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the name and year."
+  }
+ },
+ {
+  "song": "s_xe2jhfkj6z",
+  "artist": "Kurt Foss & Reidar Bøe",
+  "title": "Blåveispiken",
+  "year": 1950,
+  "country": "NO",
+  "role": "home",
+  "first_opinion": {
+   "top": "schlager",
+   "top_name": "Schlager",
+   "next": [
+    "svvisa",
+    "musichall"
+   ],
+   "next_names": [
+    "Swedish visa and schlager (svensk visa och schlager)",
+    "Music hall and operetta"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Norwegian light song of the period, judged from the year."
+  }
+ },
+ {
+  "song": "s_tmztg8ebsb",
+  "artist": "Sylvia La Torre",
+  "title": "Waray-Waray",
+  "year": 1954,
+  "country": "PH",
+  "role": "home",
+  "first_opinion": {
+   "top": "kundiman",
+   "top_name": "Kundiman",
+   "next": [
+    "harana",
+    "opm"
+   ],
+   "next_names": [
+    "Harana (serenade)",
+    "Manila sound and OPM"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": true,
+   "why": "A Visayan folk song sung in a light vocal style; the list has no Filipino folk song genre and kundiman is only the nearest."
+  }
+ },
+ {
+  "song": "s_1e8fp7csmn",
+  "artist": "Pepe Blanco, Carmen Morell",
+  "title": "Me debes un beso",
+  "year": 1958,
+  "country": "ES",
+  "role": "home",
+  "first_opinion": {
+   "top": "copla",
+   "top_name": "Copla (canción española)",
+   "next": [
+    "pasodoble",
+    "spanish1960slights"
+   ],
+   "next_names": [
+    "Pasodoble",
+    "Spanish 1960s light song and yé-yé (canción ligera)"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Spanish light song of 1958, judged from the names and year."
+  }
+ },
+ {
+  "song": "s_m42h0kv0aq",
+  "artist": "Rita Chao (凌雲)",
+  "title": "Happy Happy Birthday",
+  "year": 1966,
+  "country": "MY",
+  "role": "home",
+  "first_opinion": {
+   "top": "yeye",
+   "top_name": "Yé-yé",
+   "next": [
+    "shidaiqu",
+    "malaypop"
+   ],
+   "next_names": [
+    "Shidaiqu and Mandopop",
+    "Malay pop (pop yeh-yeh to Malaysian pop)"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "An English-language go-go style pop song from Hong Kong or Malaysia; judged from the year."
+  }
+ },
+ {
+  "song": "s_tfr8cawkjy",
+  "artist": "Eduardo Farrell",
+  "title": "Única",
+  "year": 1962,
+  "country": "PE",
+  "role": "charted",
+  "first_opinion": {
+   "top": "balada",
+   "top_name": "Latin ballad (balada)",
+   "next": [
+    "valscriollo",
+    "bolero"
+   ],
+   "next_names": [
+    "Música criolla (Peruvian waltz)",
+    "Trova and bolero"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Peruvian sentimental song of 1962, judged from the name and year."
+  }
+ },
+ {
+  "song": "s_j8yeew975d",
+  "artist": "David Rose",
+  "title": "The Stripper",
+  "year": 1962,
+  "country": "NZ",
+  "role": "foreign",
+  "first_opinion": {
+   "top": "swing",
+   "top_name": "Swing",
+   "next": [
+    "filmscore",
+    "tinpan"
+   ],
+   "next_names": [
+    "Film score",
+    "Tin Pan Alley"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": true,
+   "why": "A brassy instrumental burlesque piece for orchestra; the list has no easy-listening orchestral genre and swing is the nearest."
+  }
+ },
+ {
+  "song": "s_t0tjsnyjey",
+  "artist": "Carlos Mendes",
+  "title": "Verão",
+  "year": 1968,
+  "country": "PT",
+  "role": "home",
+  "first_opinion": {
+   "top": "balada",
+   "top_name": "Latin ballad (balada)",
+   "next": [
+    "iberianpop",
+    "spanish1960slights"
+   ],
+   "next_names": [
+    "Iberian popular song and guitar (romance, copla, décima)",
+    "Spanish 1960s light song and yé-yé (canción ligera)"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Portuguese light pop of 1968, judged from the name and year."
+  }
+ },
+ {
+  "song": "s_xv60vz0rtg",
+  "artist": "Sonora Palacios",
+  "title": "El caminante",
+  "year": 1963,
+  "country": "CL",
+  "role": "home",
+  "first_opinion": {
+   "top": "cumbia",
+   "top_name": "Cumbia",
+   "next": [
+    "porro",
+    "tonada"
+   ],
+   "next_names": [
+    "Porro",
+    "Chilean tonada and música típica"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the group's name and the year."
+  }
+ },
+ {
+  "song": "s_13h6s9xcdm",
+  "artist": "郭颂",
+  "title": "乌苏里船歌 (Wusuli chuange)",
+  "year": 1962,
+  "country": "CN",
+  "role": "home",
+  "first_opinion": {
+   "top": "guoyue",
+   "top_name": "Guoyue (modern Chinese national music)",
+   "next": [
+    "sovmass",
+    "huaer"
+   ],
+   "next_names": [
+    "Soviet mass song (massovaya pesnya)",
+    "Hua'er"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": true,
+   "why": "A socialist-era art song built on Hezhe folk melody; the list has no Chinese state folk-song genre and guoyue is only the nearest."
+  }
+ },
+ {
+  "song": "s_m6weg85wb5",
+  "artist": "Timur Selçuk",
+  "title": "Ayrılanlar İçin",
+  "year": 1967,
+  "country": "TR",
+  "role": "home",
+  "first_opinion": {
+   "top": "turkpop",
+   "top_name": "Turkish pop",
+   "next": [
+    "arabesk",
+    "ottoman"
+   ],
+   "next_names": [
+    "Arabesk",
+    "Ottoman and Turkish classical"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year."
+  }
+ },
+ {
+  "song": "s_za6r8btr7n",
+  "artist": "Otto Brandenburg",
+  "title": "Søren Banjomus",
+  "year": 1969,
+  "country": "DK",
+  "role": "home",
+  "first_opinion": {
+   "top": "musichall",
+   "top_name": "Music hall and operetta",
+   "next": [
+    "childrenspop",
+    "svvisa"
+   ],
+   "next_names": [
+    "Children's pop (songs recorded for children)",
+    "Swedish visa and schlager (svensk visa och schlager)"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "A Danish comic novelty song; judged from the title and year."
+  }
+ },
+ {
+  "song": "s_rry02y25fq",
+  "artist": "Νίκος Ξυλούρης",
+  "title": "Πότε θα κάνει ξαστεριά (Pote tha kanei xasteria)",
+  "year": 1971,
+  "country": "GR",
+  "role": "home",
+  "first_opinion": {
+   "top": "entekhno",
+   "top_name": "Éntekhno (Greek art-popular song)",
+   "next": [
+    "laiko",
+    "balkanfolk"
+   ],
+   "next_names": [
+    "Laïko",
+    "Balkan and Bulgarian folk"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": true,
+   "why": "Cretan song with lyra and lute that the list has no genre for; nearest is Greek art-popular song."
+  }
+ },
+ {
+  "song": "s_5hvg63svnh",
+  "artist": "Santo & Johnny",
+  "title": "Il padrino",
+  "year": 1972,
+  "country": "IT",
+  "role": "foreign",
+  "first_opinion": {
+   "top": "hawaiian",
+   "top_name": "Hawaiian slack-key and steel guitar",
+   "next": [
+    "exotica",
+    "filmscore"
+   ],
+   "next_names": [
+    "Exotica",
+    "Film score"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Steel-guitar instrumental of the Godfather theme; sound is judged from the duo's known style."
+  }
+ },
+ {
+  "song": "s_w7zyg03ncg",
+  "artist": "Blue Boys",
+  "title": "Døllefjælde-Musse",
+  "year": 1972,
+  "country": "DK",
+  "role": "home",
+  "first_opinion": {
+   "top": "schlager",
+   "top_name": "Schlager",
+   "next": [
+    "polka",
+    "svvisa"
+   ],
+   "next_names": [
+    "Polka",
+    "Swedish visa and schlager (svensk visa och schlager)"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the title and year only."
+  }
+ },
+ {
+  "song": "s_wwzrxxwfrf",
+  "artist": "徐小明",
+  "title": "草原英雄",
+  "year": 1977,
+  "country": "HK",
+  "role": "home",
+  "first_opinion": {
+   "top": "cantopop",
+   "top_name": "Cantopop",
+   "next": [
+    "shidaiqu",
+    "poprock"
+   ],
+   "next_names": [
+    "Shidaiqu and Mandopop",
+    "Pop rock and mainstream pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the artist and year only."
+  }
+ },
+ {
+  "song": "s_yq5f6neygq",
+  "artist": "李谷一",
+  "title": "边疆的泉水清又纯 (Bianjiang de quanshui qing you chun)",
+  "year": 1977,
+  "country": "CN",
+  "role": "home",
+  "first_opinion": {
+   "top": "shidaiqu",
+   "top_name": "Shidaiqu and Mandopop",
+   "next": [
+    "guoyue",
+    "filmscore"
+   ],
+   "next_names": [
+    "Guoyue (modern Chinese national music)",
+    "Film score"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": true,
+   "why": "Mainland Chinese 1970s song style that the list does not name well."
+  }
+ },
+ {
+  "song": "s_2qzfvp2nc4",
+  "artist": "Jive Bunny and the Mastermixers",
+  "title": "Swing the Mood",
+  "year": 1989,
+  "country": "AT",
+  "role": "foreign",
+  "first_opinion": {
+   "top": "swing",
+   "top_name": "Swing",
+   "next": [
+    "rocknroll",
+    "dancepop"
+   ],
+   "next_names": [
+    "Rock and roll",
+    "Dance-pop"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": true,
+   "why": "Megamix medley of swing and rock and roll records over a dance beat; no genre in the list covers the medley form."
+  }
+ },
+ {
+  "song": "s_krf0rhkpes",
+  "artist": "غلامعلی کویتی‌پور (Gholamali Kouitipour)",
+  "title": "ممد نبودی (Mamad Nabudi)",
+  "year": 1982,
+  "country": "IR",
+  "role": "home",
+  "first_opinion": {
+   "top": "iranpop",
+   "top_name": "Iranian pop",
+   "next": [
+    "iranianrock",
+    "persian"
+   ],
+   "next_names": [
+    "Iranian rock",
+    "Persian classical (dastgah)"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year only."
+  }
+ },
+ {
+  "song": "s_as3yn3zq5d",
+  "artist": "Starsound",
+  "title": "Stars on 45",
+  "year": 1981,
+  "country": "GB",
+  "role": "charted",
+  "first_opinion": {
+   "top": "disco",
+   "top_name": "Disco",
+   "next": [
+    "dancepop",
+    "rocknroll"
+   ],
+   "next_names": [
+    "Dance-pop",
+    "Rock and roll"
+   ],
+   "confidence": "medium",
+   "known": "yes",
+   "none_fits": true,
+   "why": "Hit-record medley of pop songs mixed over a disco beat; the list has no genre for medleys."
+  }
+ },
+ {
+  "song": "s_t52n0mm96k",
+  "artist": "Bobby McFerrin",
+  "title": "Don't Worry, Be Happy",
+  "year": 1989,
+  "country": "AT",
+  "role": "foreign",
+  "first_opinion": {
+   "top": "poprock",
+   "top_name": "Pop rock and mainstream pop",
+   "next": [
+    "reggae",
+    "dancepop"
+   ],
+   "next_names": [
+    "Reggae and dub",
+    "Dance-pop"
+   ],
+   "confidence": "low",
+   "known": "yes",
+   "none_fits": true,
+   "why": "A cappella pop song with a light reggae lilt; no genre fits cleanly."
+  }
+ },
+ {
+  "song": "s_ag9safrf07",
+  "artist": "Ngọc Lan",
+  "title": "Dòng sông tuổi nhỏ",
+  "year": 1985,
+  "country": "VN",
+  "role": "home",
+  "first_opinion": {
+   "top": "nhacvang",
+   "top_name": "Nhạc vàng (Saigon golden music)",
+   "next": [
+    "vpop",
+    "nhaco"
+   ],
+   "next_names": [
+    "V-pop",
+    "Nhạc đỏ (red music)"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the name and year; a Vietnamese song of the 1980s, possibly diaspora."
+  }
+ }
+]

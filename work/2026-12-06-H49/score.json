@@ -1,0 +1,2903 @@
+[
+ {
+  "song": "s_e5s72w9eh7",
+  "artist": "Uma2rman",
+  "title": "Проститься (Prostitsya)",
+  "year": 2005,
+  "country": "RU",
+  "sonnet": {
+   "top": "russianrock",
+   "name": "Russian rock",
+   "confidence": "medium",
+   "next": [
+    "popsa",
+    "poprock"
+   ],
+   "known": "no"
+  },
+  "filed": "альтернативный рок, поп-рок",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "album",
+  "url": "https://ru.wikipedia.org/wiki/В_городе_N",
+  "quote": "Жанры альтернативный рок , поп-рок",
+  "infobox": true,
+  "scorer_note": "Filed on the infobox of the album В городе N (2004), which lists «Проститься» as track 13 and a single; альтернативный рок has no exact match (nearest is grunge, Grunge and alt rock), поп-рок maps to poprock.",
+  "verdict": "wrong",
+  "nearest": null,
+  "verdict_basis": "Album filed alternative rock and pop rock; Russian rock in our definition is the poetic rock scene, not tree-linked to pop rock."
+ },
+ {
+  "song": "s_fgj42v3eay",
+  "artist": "Celia Cruz, La Sonora Matancera",
+  "title": "Burundanga",
+  "year": 1953,
+  "country": "CU",
+  "sonnet": {
+   "top": "son",
+   "name": "Cuban son",
+   "confidence": "high",
+   "next": [
+    "rumba",
+    "conga"
+   ],
+   "known": "yes"
+  },
+  "filed": "Bembe",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://frontera.library.ucla.edu/es/recordings/burundanga-1",
+  "quote": "Género Bembe",
+  "infobox": true,
+  "scorer_note": "The Strachwitz Frontera Collection catalogue record for the Seeco 78 (508-B) files it as Bembe; we have no bembé genre, nearest is rumba (Cuban rumba) or son.",
+  "verdict": "no counterpart",
+  "nearest": null,
+  "verdict_basis": "Filed as bembé, which we do not have; the source page also returned HTTP 502 at the evidence check, so this item is not scored."
+ },
+ {
+  "song": "s_sprv02c1j1",
+  "artist": "ABBA",
+  "title": "Dancing Queen",
+  "year": 1976,
+  "country": "IN",
+  "sonnet": {
+   "top": "europop",
+   "name": "Europop (ABBA-era Eurovision pop)",
+   "confidence": "high",
+   "next": [
+    "disco",
+    "dancepop"
+   ],
+   "known": "yes"
+  },
+  "filed": "Eurodisco, Europop",
+  "filed_ids": [
+   "europop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Dancing_Queen",
+  "quote": "\"Dancing Queen\" is a Europop version of American disco music.",
+  "infobox": false,
+  "scorer_note": "Infobox genre is Eurodisco and Europop; Europop maps to europop, Eurodisco has no exact match (nearest disco).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_tthnejzgqx",
+  "artist": "竹山逸郎, 中村耕造",
+  "title": "異国の丘 (Ikoku no Oka)",
+  "year": 1948,
+  "country": "JP",
+  "sonnet": {
+   "top": "kayokyoku",
+   "name": "Kayōkyoku",
+   "confidence": "medium",
+   "next": [
+    "enka",
+    "shokaandgunka"
+   ],
+   "known": "yes"
+  },
+  "filed": "歌謡曲",
+  "filed_ids": [
+   "kayokyoku"
+  ],
+  "level": "song",
+  "url": "https://ja.wikipedia.org/wiki/異国の丘",
+  "quote": "シベリア抑留の兵士の間で歌われていた日本の歌謡曲の楽曲であり",
+  "infobox": false,
+  "scorer_note": "The article's opening sentence calls it a Japanese kayōkyoku song (no genre row in its infobox).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_emzgd5she0",
+  "artist": "East 17",
+  "title": "It's Alright",
+  "year": 1994,
+  "country": "IE",
+  "sonnet": {
+   "top": "dancepop",
+   "name": "Dance-pop",
+   "confidence": "high",
+   "next": [
+    "eurodance",
+    "hiphopsoul"
+   ],
+   "known": "no"
+  },
+  "filed": "Dance-pop",
+  "filed_ids": [
+   "dancepop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/It%27s_Alright_(East_17_song)",
+  "quote": "Genre Dance-pop",
+  "infobox": true,
+  "scorer_note": "Infobox genre of the East 17 song is Dance-pop alone.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_pn5v7td9vh",
+  "artist": "Wham!",
+  "title": "Wake Me Up Before You Go-Go",
+  "year": 1984,
+  "country": "NL",
+  "sonnet": {
+   "top": "dancepop",
+   "name": "Dance-pop",
+   "confidence": "high",
+   "next": [
+    "synthpop",
+    "poprock"
+   ],
+   "known": "yes"
+  },
+  "filed": "Dance-pop, bubblegum",
+  "filed_ids": [
+   "dancepop",
+   "bubblegumpop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Wake_Me_Up_Before_You_Go-Go",
+  "quote": "Genre Dance-pop bubblegum",
+  "infobox": true,
+  "scorer_note": "bubblegum links to Bubblegum music, mapped to bubblegumpop (Bubblegum pop, US late 1960s) by name; the lead may judge a 1984 song under that id a stretch.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "Filed dance-pop (and bubblegum, which the scorer mapped to our US 1960s bubblegum pop; that second mapping is a stretch but does not change the verdict)."
+ },
+ {
+  "song": "s_mqn0sjgeee",
+  "artist": "Trini Lopez",
+  "title": "If I Had a Hammer",
+  "year": 1964,
+  "country": "PE",
+  "sonnet": {
+   "top": "folkrev",
+   "name": "Folk revival and singer-songwriter",
+   "confidence": "high",
+   "next": [
+    "latinpop",
+    "rocknroll"
+   ],
+   "known": "yes"
+  },
+  "filed": "Folk rock",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/If_I_Had_a_Hammer",
+  "quote": "Folk rock",
+  "infobox": true,
+  "scorer_note": "Taken from the Trini Lopez single's infobox on the song's page (other versions there are filed Folk, and Pop/chanson/surf rock); we have no folk rock genre, nearest is folkrev.",
+  "verdict": "no counterpart",
+  "nearest": true,
+  "verdict_basis": "Filed folk rock, which we lack (H33 plans it); folk revival is our nearest."
+ },
+ {
+  "song": "s_nft54qgw6q",
+  "artist": "Finger 5",
+  "title": "Koi no Dial 6700",
+  "year": 1974,
+  "country": "JP",
+  "sonnet": {
+   "top": "kayokyoku",
+   "name": "Kayōkyoku",
+   "confidence": "high",
+   "next": [
+    "groupsounds",
+    "jpop"
+   ],
+   "known": "yes"
+  },
+  "filed": "アイドル歌謡曲",
+  "filed_ids": [
+   "kayokyoku"
+  ],
+  "level": "song",
+  "url": "https://ja.wikipedia.org/wiki/恋のダイヤル6700",
+  "quote": "アイドル歌謡曲",
+  "infobox": true,
+  "scorer_note": "Filed as idol kayōkyoku, mapped to kayokyoku as its parent; we have no idol-specific genre.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_wab875xx9z",
+  "artist": "Carlos Gardel",
+  "title": "Volver",
+  "year": 1935,
+  "country": "CL",
+  "sonnet": {
+   "top": "tango",
+   "name": "Tango",
+   "confidence": "high",
+   "next": [
+    "habanera",
+    "zamacueca"
+   ],
+   "known": "yes"
+  },
+  "filed": "Tango",
+  "filed_ids": [
+   "tango"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Volver_(song)",
+  "quote": "Volver is a tango song created in 1934 by Carlos Gardel and Alfredo Le Pera.",
+  "infobox": false,
+  "scorer_note": "Infobox genre Tango and the opening sentence agree.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_dwbb2d3nhp",
+  "artist": "Elvis Presley",
+  "title": "Jailhouse Rock",
+  "year": 1957,
+  "country": "DK",
+  "sonnet": {
+   "top": "rocknroll",
+   "name": "Rock and roll",
+   "confidence": "high",
+   "next": [
+    "rnb",
+    "country"
+   ],
+   "known": "yes"
+  },
+  "filed": "Rock and roll",
+  "filed_ids": [
+   "rocknroll"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Jailhouse_Rock_(song)",
+  "quote": "\"Jailhouse Rock\" is a rock and roll song recorded by American singer Elvis Presley",
+  "infobox": false,
+  "scorer_note": "Infobox genre Rock and roll and the opening sentence agree.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_qmhzyv09k1",
+  "artist": "George Michael",
+  "title": "Careless Whisper",
+  "year": 1984,
+  "country": "PH",
+  "sonnet": {
+   "top": "softrock",
+   "name": "Soft rock and AOR",
+   "confidence": "medium",
+   "next": [
+    "dancepop",
+    "poprock"
+   ],
+   "known": "yes"
+  },
+  "filed": "Pop, soul, R&B, quiet storm, sophisti-pop",
+  "filed_ids": [
+   "soul"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Careless_Whisper",
+  "quote": "Genre Pop soul R&B quiet storm sophisti-pop",
+  "infobox": true,
+  "scorer_note": "Only soul maps (soul, Soul and Motown); Pop has no exact match (nearest poprock), R&B links Contemporary R&B (nearest hiphopsoul, not rnb which is 1940s-50s rhythm and blues), quiet storm and sophisti-pop have none.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_8kmf1t0mp2",
+  "artist": "Bing Crosby",
+  "title": "Swinging on a Star",
+  "year": 1944,
+  "country": "IE",
+  "sonnet": {
+   "top": "tinpan",
+   "name": "Tin Pan Alley",
+   "confidence": "high",
+   "next": [
+    "swing",
+    "musichall"
+   ],
+   "known": "yes"
+  },
+  "filed": "Traditional pop",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Swinging_on_a_Star",
+  "quote": "Genre Traditional pop",
+  "infobox": true,
+  "scorer_note": "We have no traditional pop genre; nearest is tinpan (Tin Pan Alley).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "Filed traditional pop; for a 1944 crooner record our counterpart is Tin Pan Alley, whose definition is that sound."
+ },
+ {
+  "song": "s_487krbxzk4",
+  "artist": "Svenne & Lotta",
+  "title": "Bang en boomerang",
+  "year": 1975,
+  "country": "SE",
+  "sonnet": {
+   "top": "svvisa",
+   "name": "Swedish visa and schlager (svensk visa och schlager)",
+   "confidence": "medium",
+   "next": [
+    "europop",
+    "dansband"
+   ],
+   "known": "no"
+  },
+  "filed": "Schlager",
+  "filed_ids": [
+   "schlager",
+   "svvisa"
+  ],
+  "level": "song",
+  "url": "https://sv.wikipedia.org/wiki/Bang_en_boomerang",
+  "quote": "Genre Schlager",
+  "infobox": true,
+  "scorer_note": "Infobox of the Svenne & Lotta single on Swedish Wikipedia; Schlager matches schlager by name and svvisa (Swedish visa and schlager) for a Swedish record.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_17mdmg3vfn",
+  "artist": "Rauli Badding Somerjoki",
+  "title": "Fiilaten ja höyläten",
+  "year": 1973,
+  "country": "FI",
+  "sonnet": {
+   "top": "iskelma",
+   "name": "Finnish iskelmä and Finnish tango",
+   "confidence": "medium",
+   "next": [
+    "suomirock",
+    "rocknroll"
+   ],
+   "known": "no"
+  },
+  "filed": "rock (Finnish rock classic)",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://fi.wikipedia.org/wiki/Fiilaten_ja_höyläten",
+  "quote": "kaikkien aikojen suomalaisten rockklassikoiden listauksessa ”Fiilaten ja höyläten” ylsi kymmenennelle sijalle",
+  "infobox": false,
+  "scorer_note": "The article has no genre row; it names the song a Finnish rock classic (10th in Radio Suomi's 2010 all-time list); we have no generic rock genre, nearest is suomirock, whose movement began later in the 1970s.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "Called a Finnish rock classic; our counterpart is suomirock (the classifier's second choice), a child of iskelma."
+ },
+ {
+  "song": "s_5a0sv9mgv4",
+  "artist": "Nelly featuring Jaheim",
+  "title": "Flap Your Wings",
+  "year": 2004,
+  "country": "AU",
+  "sonnet": {
+   "top": "poprap",
+   "name": "2000s pop-rap and club rap",
+   "confidence": "medium",
+   "next": [
+    "southern",
+    "y2krnb"
+   ],
+   "known": "yes"
+  },
+  "filed": "Hip-hop",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Flap_Your_Wings_(song)",
+  "quote": "Genre Hip-hop",
+  "infobox": true,
+  "scorer_note": "We have no generic hip hop genre; nearest is poprap (2000s pop-rap and club rap).",
+  "verdict": "no counterpart",
+  "nearest": true,
+  "verdict_basis": "Filed plain hip hop; we have no general hip hop record for the 2000s (hiphop is old-school); pop-rap is the nearest."
+ },
+ {
+  "song": "s_yyk0f9mv7e",
+  "artist": "Enrique Iglesias, Descemer Bueno, Gente De Zona",
+  "title": "Bailando",
+  "year": 2014,
+  "country": "CU",
+  "sonnet": {
+   "top": "latinpop",
+   "name": "Latin pop",
+   "confidence": "high",
+   "next": [
+    "reggaeton",
+    "timba"
+   ],
+   "known": "yes"
+  },
+  "filed": "Latin pop, flamenco, dance",
+  "filed_ids": [
+   "latinpop",
+   "flamenco"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Bailando_(Enrique_Iglesias_song)",
+  "quote": "Genre Latin pop flamenco dance",
+  "infobox": true,
+  "scorer_note": "Latin pop and flamenco map; dance (dance music) has no exact match.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_r814ct3t8q",
+  "artist": "羅文",
+  "title": "家變",
+  "year": 1977,
+  "country": "HK",
+  "sonnet": {
+   "top": "cantopop",
+   "name": "Cantopop",
+   "confidence": "medium",
+   "next": [
+    "poprock",
+    "kayokyoku"
+   ],
+   "known": "no"
+  },
+  "filed": "粵語流行音樂",
+  "filed_ids": [
+   "cantopop"
+  ],
+  "level": "album",
+  "url": "https://zh.wikipedia.org/wiki/家變_(羅文專輯)",
+  "quote": "粵語流行音樂",
+  "infobox": true,
+  "scorer_note": "Filed on the infobox of Roman Tam's 1977 album 家變, whose title song this is; 粵語流行音樂 is Cantopop.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_vshp0kqnbd",
+  "artist": "محمد منير",
+  "title": "شبابيك (Shababeek)",
+  "year": 1981,
+  "country": "EG",
+  "sonnet": {
+   "top": "arabpop",
+   "name": "Modern Arabic pop (al-jeel)",
+   "confidence": "medium",
+   "next": [
+    "tarab",
+    "nubianmusic"
+   ],
+   "known": "no"
+  },
+  "filed": "Egyptian pop music, Nubian classics, blues, jazz, reggae",
+  "filed_ids": [
+   "nubianmusic",
+   "reggae"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Mohamed_Mounir",
+  "quote": "Genres Egyptian pop music Nubian classics blues jazz reggae",
+  "infobox": true,
+  "scorer_note": "The Shababeek album page has an empty genre row, so this is the artist's infobox; Egyptian pop has no exact match (nearest arabpop), blues and jazz map only to our early forms so are left out.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "Artist filed Egyptian pop music first; our counterpart is modern Arabic pop (artist level only)."
+ },
+ {
+  "song": "s_yfcv7zytsz",
+  "artist": "Freddy Quinn",
+  "title": "Rosalie",
+  "year": 1956,
+  "country": "DE",
+  "sonnet": {
+   "top": "schlager",
+   "name": "Schlager",
+   "confidence": "medium",
+   "next": [
+    "country",
+    "volkstumlichemusik"
+   ],
+   "known": "yes"
+  },
+  "filed": "Schlager",
+  "filed_ids": [
+   "schlager"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Freddy_Quinn",
+  "quote": "He is often associated with the Schlager scene.",
+  "infobox": false,
+  "scorer_note": "No page about the song or its single found on Wikipedia; this is the artist page.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_2phejqhkvr",
+  "artist": "فرامرز اصلانی (Faramarz Aslani)",
+  "title": "اگه یه روز (Age Ye Rooz)",
+  "year": 1973,
+  "country": "IR",
+  "sonnet": {
+   "top": "iranpop",
+   "name": "Iranian pop",
+   "confidence": "medium",
+   "next": [
+    "folkrev",
+    "persian"
+   ],
+   "known": "no"
+  },
+  "filed": "Persian pop, Folk",
+  "filed_ids": [
+   "iranpop"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Faramarz_Aslani",
+  "quote": "Genres Persian pop , Folk",
+  "infobox": true,
+  "scorer_note": "No song page found; the artist page names Age Ye Rooz as his best-known hit and files him under Persian pop (iranpop) and Folk (no exact match).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_7s9dv2t5gg",
+  "artist": "Peter Koelewijn",
+  "title": "Kom van dat dak af",
+  "year": 1959,
+  "country": "NL",
+  "sonnet": {
+   "top": "rocknroll",
+   "name": "Rock and roll",
+   "confidence": "high",
+   "next": [
+    "levenslied",
+    "britbeat"
+   ],
+   "known": "yes"
+  },
+  "filed": "rock and roll",
+  "filed_ids": [
+   "rocknroll"
+  ],
+  "level": "song",
+  "url": "https://nl.wikipedia.org/wiki/Kom_van_dat_dak_af",
+  "quote": "Genre rock and roll",
+  "infobox": true,
+  "scorer_note": "Infobox genre on the Dutch article about the Peter en zijn Rockets single.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_0bcj500067",
+  "artist": "沢田研二",
+  "title": "勝手にしやがれ (Katte ni Shiyagare)",
+  "year": 1977,
+  "country": "JP",
+  "sonnet": {
+   "top": "kayokyoku",
+   "name": "Kayōkyoku",
+   "confidence": "high",
+   "next": [
+    "citypop",
+    "poprock"
+   ],
+   "known": "yes"
+  },
+  "filed": "ロック",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://ja.wikipedia.org/wiki/勝手にしやがれ_(沢田研二の曲)",
+  "quote": "ロック",
+  "infobox": true,
+  "scorer_note": "Filed as rock; we have no generic rock genre (nearest kayokyoku or groupsounds, neither a match).",
+  "verdict": "no counterpart",
+  "nearest": false,
+  "verdict_basis": "Filed rock; we have no general rock record. Pop rock is nearer than kayokyoku for a record filed as rock."
+ },
+ {
+  "song": "s_8eb1h59c7r",
+  "artist": "Laurel Aitken",
+  "title": "Boogie in My Bones",
+  "year": 1959,
+  "country": "JM",
+  "sonnet": {
+   "top": "ska",
+   "name": "Ska",
+   "confidence": "medium",
+   "next": [
+    "rnb",
+    "mento"
+   ],
+   "known": "yes"
+  },
+  "filed": "Ska, rocksteady",
+  "filed_ids": [
+   "ska",
+   "rocksteady"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Laurel_Aitken",
+  "quote": "Genres Ska , rocksteady",
+  "infobox": true,
+  "scorer_note": "No song page found (Discogs-type pages refused with a bot check); the artist page files him under ska and rocksteady, both later than this 1959 record, and calls his other singles of the period Jamaican rhythm and blues.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_9frbw9rd86",
+  "artist": "K. L. Saigal",
+  "title": "Jab Dil Hi Toot Gaya",
+  "year": 1946,
+  "country": "IN",
+  "sonnet": {
+   "top": "filmi",
+   "name": "Filmi (Bollywood song)",
+   "confidence": "high",
+   "next": [
+    "ghazal",
+    "hindustani"
+   ],
+   "known": "yes"
+  },
+  "filed": "Hindi Film Music",
+  "filed_ids": [
+   "filmi"
+  ],
+  "level": "song",
+  "url": "https://cinemasangeet.com/hindi-film-music/down-melody-lane/jab-dil-hi-toot-gaya.html",
+  "quote": "Hindi Film Music",
+  "infobox": false,
+  "scorer_note": "Cinema Sangeet's article on the song (from the film Shah Jehan, 1946, composer Naushad) is filed in its Hindi Film Music section; that is a site section, not a stated genre.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_wv35p4whwf",
+  "artist": "Vicentico",
+  "title": "Los caminos de la vida",
+  "year": 2002,
+  "country": "AR",
+  "sonnet": {
+   "top": "latinpop",
+   "name": "Latin pop",
+   "confidence": "medium",
+   "next": [
+    "balada",
+    "rockesp"
+   ],
+   "known": "yes"
+  },
+  "filed": "Pop rock, Ska",
+  "filed_ids": [
+   "poprock",
+   "ska"
+  ],
+  "level": "album",
+  "url": "https://es.wikipedia.org/wiki/Los_rayos_(álbum_de_Vicentico)",
+  "quote": "Género(s) Pop rock Ska",
+  "infobox": true,
+  "scorer_note": "Filed on the album Los rayos (2004), opening track and named as one of its two most popular songs; the input year 2002 differs from the album's 2004.",
+  "verdict": "wrong",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_nqh6cg8pdx",
+  "artist": "Via Verdi",
+  "title": "Diamond",
+  "year": 1986,
+  "country": "IT",
+  "sonnet": {
+   "top": "italodisco",
+   "name": "Italo disco",
+   "confidence": "high",
+   "next": [
+    "synthpop",
+    "dancepop"
+   ],
+   "known": "no"
+  },
+  "filed": "Italo disco",
+  "filed_ids": [
+   "italodisco"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Via_Verdi",
+  "quote": "Via Verdi are an Italian Italo disco musical group formed in 1983.",
+  "infobox": false,
+  "scorer_note": "No page about the song or its album was found; the band's English Wikipedia article files the group under Italo disco and names Diamond as its biggest hit.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_r8tgbg0858",
+  "artist": "Carlos Vives",
+  "title": "Volví a nacer",
+  "year": 2012,
+  "country": "CO",
+  "sonnet": {
+   "top": "vallenato",
+   "name": "Vallenato",
+   "confidence": "medium",
+   "next": [
+    "latinpop",
+    "cumbia"
+   ],
+   "known": "yes"
+  },
+  "filed": "Tropipop",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Volv%C3%AD_a_Nacer",
+  "quote": "Genre Tropipop",
+  "infobox": true,
+  "scorer_note": "The song's infobox gives Tropipop only, which we do not have; the nearest of ours is latinpop.",
+  "verdict": "no counterpart",
+  "nearest": true,
+  "verdict_basis": "Filed tropipop, which we lack; it is vallenato-pop, so vallenato or Latin pop are equally near."
+ },
+ {
+  "song": "s_qrswhx6xkp",
+  "artist": "Dámaso Pérez Prado",
+  "title": "Mambo No. 5",
+  "year": 1949,
+  "country": "CO",
+  "sonnet": {
+   "top": "mambo",
+   "name": "Mambo and cha-cha-chá",
+   "confidence": "high",
+   "next": [
+    "afrocubanjazz",
+    "swing"
+   ],
+   "known": "yes"
+  },
+  "filed": "Mambo, jive",
+  "filed_ids": [
+   "mambo"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Mambo_No._5",
+  "quote": "Genre Mambo jive",
+  "infobox": true,
+  "scorer_note": "The infobox for Pérez Prado's 1949 original gives Mambo and jive; Mambo maps to mambo and jive (the dance) has no match of ours.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_y06e7f645h",
+  "artist": "Kurt Darren",
+  "title": "Meisie Meisie",
+  "year": 2001,
+  "country": "ZA",
+  "sonnet": {
+   "top": "afrikaanspop",
+   "name": "Afrikaans pop",
+   "confidence": "high",
+   "next": [
+    "schlager",
+    "polka"
+   ],
+   "known": "no"
+  },
+  "filed": "Pop, dance-pop, pop rock",
+  "filed_ids": [
+   "poprock",
+   "dancepop"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Kurt_Darren",
+  "quote": "Genres Pop dance-pop pop rock",
+  "infobox": true,
+  "scorer_note": "No page about the song or an album holding it was found; Pop and pop rock map to poprock (our Pop rock and mainstream pop), dance-pop to dancepop, and the page does not say Afrikaans pop.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "Artist filed pop, dance-pop, pop rock; for an Afrikaans singer our counterpart of pop is Afrikaans pop (artist level only)."
+ },
+ {
+  "song": "s_tj1hvjj8yg",
+  "artist": "Roxy Music",
+  "title": "Virginia Plain",
+  "year": 1972,
+  "country": "GB",
+  "sonnet": {
+   "top": "glamrock",
+   "name": "Glam rock",
+   "confidence": "high",
+   "next": [
+    "prog",
+    "poprock"
+   ],
+   "known": "yes"
+  },
+  "filed": "Glam rock, art rock, avant-pop, progressive pop",
+  "filed_ids": [
+   "glamrock"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Virginia_Plain",
+  "quote": "Genre Glam rock art rock avant-pop progressive pop",
+  "infobox": true,
+  "scorer_note": "Glam rock maps to glamrock; art rock, avant-pop and progressive pop have no match of ours (nearest prog for the last).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_rsez5317th",
+  "artist": "Lalo Ebratt featuring J Balvin and Trapical",
+  "title": "Mocca (Remix)",
+  "year": 2018,
+  "country": "PA",
+  "sonnet": {
+   "top": "latintrap",
+   "name": "Latin trap",
+   "confidence": "medium",
+   "next": [
+    "reggaeton",
+    "latinpop"
+   ],
+   "known": "yes"
+  },
+  "filed": "Reggaeton",
+  "filed_ids": [
+   "reggaeton"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Lalo_Ebratt",
+  "quote": "better known by his stage name Lalo Ebratt, is a Colombian reggaeton singer.",
+  "infobox": false,
+  "scorer_note": "No Wikipedia page about Mocca or its remix exists, and the El Heraldo interview about the song names no genre, so this is the artist's article.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_d27rgc4spp",
+  "artist": "許冠英",
+  "title": "懷念著你",
+  "year": 1977,
+  "country": "HK",
+  "sonnet": {
+   "top": "cantopop",
+   "name": "Cantopop",
+   "confidence": "medium",
+   "next": [
+    "poprock",
+    "folkrev"
+   ],
+   "known": "no"
+  },
+  "filed": "粵語流行音樂 (Cantonese popular music)",
+  "filed_ids": [
+   "cantopop"
+  ],
+  "level": "artist",
+  "url": "https://zh.wikipedia.org/wiki/%E8%A8%B1%E5%86%A0%E8%8B%B1",
+  "quote": "粵語流行音樂",
+  "infobox": true,
+  "scorer_note": "No page about the song was found; Ricky Hui's Chinese Wikipedia article lists it among his songs and gives his music genre as Cantonese popular music, which is our cantopop.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_abv5bz4ay6",
+  "artist": "The Rolling Stones",
+  "title": "Paint It Black",
+  "year": 1990,
+  "country": "NL",
+  "sonnet": {
+   "top": "psych",
+   "name": "Psychedelic rock",
+   "confidence": "medium",
+   "next": [
+    "britbeat",
+    "garage"
+   ],
+   "known": "yes"
+  },
+  "filed": "Raga rock, psychedelia, psychedelic rock",
+  "filed_ids": [
+   "psych"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Paint_It_Black",
+  "quote": "Genre Raga rock psychedelia psychedelic rock",
+  "infobox": true,
+  "scorer_note": "Psychedelic rock maps to psych; raga rock and psychedelia (the broad style) have no exact match of ours, psych being nearest.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_w6zqaswjds",
+  "artist": "Bituin Escalante",
+  "title": "Kung Ako Na Lang Sana",
+  "year": 2002,
+  "country": "PH",
+  "sonnet": {
+   "top": "opm",
+   "name": "Manila sound and OPM",
+   "confidence": "high",
+   "next": [
+    "kundiman",
+    "balada"
+   ],
+   "known": "no"
+  },
+  "filed": "Pop",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Bituin_Escalante",
+  "quote": "Genre Pop",
+  "infobox": true,
+  "scorer_note": "The English Wikipedia page titled Kung Ako na Lang Sana is about the 2003 film named after the song and gives no music genre, so this is the singer's article; Pop is matched to our Pop rock and mainstream pop, and the page does not say OPM.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "Artist filed pop; for a Filipino singer our counterpart is Manila sound and OPM (artist level only)."
+ },
+ {
+  "song": "s_ra3e9gj8t0",
+  "artist": "Karan Aujla",
+  "title": "Tauba Tauba",
+  "year": 2024,
+  "country": "IN",
+  "sonnet": {
+   "top": "punjabipop",
+   "name": "Punjabi pop and desi hip hop",
+   "confidence": "high",
+   "next": [
+    "bhangra2",
+    "filmi"
+   ],
+   "known": "yes"
+  },
+  "filed": "Feature film soundtrack",
+  "filed_ids": [
+   "filmi"
+  ],
+  "level": "album",
+  "url": "https://en.wikipedia.org/wiki/Bad_Newz",
+  "quote": "Genre Feature film soundtrack",
+  "infobox": true,
+  "scorer_note": "The song's own article has an empty genre row, so this is the Bad Newz soundtrack infobox; a Hindi feature film soundtrack is our filmi, though the page does not use the word filmi or Punjabi pop.",
+  "verdict": "wrong",
+  "nearest": null,
+  "verdict_basis": "Filed only through the film soundtrack album (feature film soundtrack -> filmi); the song is a Punjabi pop number. Strict reading kept; arguable."
+ },
+ {
+  "song": "s_za5401ggq6",
+  "artist": "Marshmello featuring Kane Brown",
+  "title": "One Thing Right",
+  "year": 2019,
+  "country": "AU",
+  "sonnet": {
+   "top": "countrypop",
+   "name": "Country pop crossover",
+   "confidence": "high",
+   "next": [
+    "edmpop",
+    "edm"
+   ],
+   "known": "yes"
+  },
+  "filed": "EDM, country pop, pop punk",
+  "filed_ids": [
+   "edm",
+   "countrypop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/One_Thing_Right",
+  "quote": "Genre EDM country pop pop punk",
+  "infobox": true,
+  "scorer_note": "EDM (linked to electronic dance music in general) is mapped to our edm, which is the narrower big-room sense; country pop maps to countrypop; pop punk has no match, punk being nearest.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_t600mfgqtc",
+  "artist": "Grace Jones",
+  "title": "I've Seen That Face Before (Libertango)",
+  "year": 1981,
+  "country": "BE",
+  "sonnet": {
+   "top": "synthpop",
+   "name": "New wave and synth-pop",
+   "confidence": "medium",
+   "next": [
+    "disco",
+    "nuevotango"
+   ],
+   "known": "yes"
+  },
+  "filed": "Tango, reggae, chanson",
+  "filed_ids": [
+   "tango",
+   "reggae",
+   "chanson"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/I%27ve_Seen_That_Face_Before_(Libertango)",
+  "quote": "Genre Tango reggae chanson",
+  "infobox": true,
+  "scorer_note": "All three filed genres have a match of ours.",
+  "verdict": "wrong",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_wdzbfqcr28",
+  "artist": "Gottlieb Wendehals (a.k.a. Werner Böhm)",
+  "title": "Polonäse Blankenese",
+  "year": 1981,
+  "country": "DE",
+  "sonnet": {
+   "top": "schlager",
+   "name": "Schlager",
+   "confidence": "high",
+   "next": [
+    "volkstumlichemusik",
+    "neuedeutschewelle"
+   ],
+   "known": "yes"
+  },
+  "filed": "Schlager, Stimmungslied",
+  "filed_ids": [
+   "schlager"
+  ],
+  "level": "song",
+  "url": "https://de.wikipedia.org/wiki/Polon%C3%A4se_Blankenese",
+  "quote": "Genre Schlager Stimmungslied",
+  "infobox": true,
+  "scorer_note": "Schlager maps to schlager; Stimmungslied (party sing-along song) has no match of ours.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_s4ecsv8j7a",
+  "artist": "Eddie Santiago",
+  "title": "Tú me quemas",
+  "year": 1986,
+  "country": "CO",
+  "sonnet": {
+   "top": "salsa",
+   "name": "Salsa",
+   "confidence": "medium",
+   "next": [
+    "balada",
+    "latinpop"
+   ],
+   "known": "no"
+  },
+  "filed": "Salsa",
+  "filed_ids": [
+   "salsa"
+  ],
+  "level": "album",
+  "url": "https://en.wikipedia.org/wiki/Atrevido_y_diferente",
+  "quote": "is the debut solo studio album recorded by Puerto Rican-American salsa singer-songwriter Eddie Santiago",
+  "infobox": false,
+  "scorer_note": "No song page exists; the album Atrevido y diferente, whose track list opens with Tú Me Quemas, has Salsa in its infobox and the page says it marked salsa's turn to salsa romántica.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_wbf2zz12fk",
+  "artist": "Antonio Tormo",
+  "title": "El rancho 'e la Cambicha",
+  "year": 1950,
+  "country": "AR",
+  "sonnet": {
+   "top": "chamame",
+   "name": "Chamamé",
+   "confidence": "medium",
+   "next": [
+    "argfolk",
+    "cuarteto"
+   ],
+   "known": "yes"
+  },
+  "filed": "Folklore argentino, rasguido doble",
+  "filed_ids": [
+   "argfolk"
+  ],
+  "level": "song",
+  "url": "https://es.wikipedia.org/wiki/El_rancho%27e_la_Cambicha",
+  "quote": "Género Folklore argentino rasguido doble",
+  "infobox": true,
+  "scorer_note": "Folklore argentino maps to argfolk; rasguido doble has no match of ours, chamame being nearest.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_c5h2jc9j76",
+  "artist": "Pink",
+  "title": "Get the Party Started",
+  "year": 2002,
+  "country": "ES",
+  "sonnet": {
+   "top": "dancepop",
+   "name": "Dance-pop",
+   "confidence": "high",
+   "next": [
+    "electropop",
+    "poprock"
+   ],
+   "known": "yes"
+  },
+  "filed": "Dance-pop, pop rock, electro, boogie",
+  "filed_ids": [
+   "dancepop",
+   "poprock",
+   "electro"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Get_the_Party_Started",
+  "quote": "is a dance-pop, pop rock, electro and boogie song, composed by former 4 Non Blondes frontwoman Linda Perry.",
+  "infobox": false,
+  "scorer_note": "Dance-pop, pop rock and electro map to ours; boogie has no match.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_r96vjjhqqh",
+  "artist": "Udit Narayan & Alka Yagnik",
+  "title": "Kuch Kuch Hota Hai",
+  "year": 1998,
+  "country": "IR",
+  "sonnet": {
+   "top": "filmi",
+   "name": "Filmi (Bollywood song)",
+   "confidence": "high",
+   "next": [
+    "indianpop",
+    "ghazal"
+   ],
+   "known": "yes"
+  },
+  "filed": "Feature film soundtrack",
+  "filed_ids": [
+   "filmi"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai_(song)",
+  "quote": "Genre Feature film soundtrack",
+  "infobox": true,
+  "scorer_note": "A Hindi feature film soundtrack song is our filmi, though the page does not use the word filmi.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_w3kbtbv65d",
+  "artist": "The Miracles",
+  "title": "Love Machine",
+  "year": 1976,
+  "country": "US",
+  "sonnet": {
+   "top": "disco",
+   "name": "Disco",
+   "confidence": "high",
+   "next": [
+    "soul",
+    "funk"
+   ],
+   "known": "yes"
+  },
+  "filed": "Disco",
+  "filed_ids": [
+   "disco"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Love_Machine_(The_Miracles_song)",
+  "quote": "Genre Disco",
+  "infobox": true,
+  "scorer_note": "The infobox gives Disco alone and the article says the lyrics are delivered over a disco beat.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_cdqkv0zpzr",
+  "artist": "Europe",
+  "title": "The Final Countdown",
+  "year": 1986,
+  "country": "TR",
+  "sonnet": {
+   "top": "glammetal",
+   "name": "Glam metal (hair metal)",
+   "confidence": "high",
+   "next": [
+    "metal",
+    "synthpop"
+   ],
+   "known": "yes"
+  },
+  "filed": "Hard rock, arena rock, glam metal, synth-rock",
+  "filed_ids": [
+   "glammetal"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/The_Final_Countdown_(song)",
+  "quote": "Genre Hard rock arena rock glam metal synth-rock",
+  "infobox": true,
+  "scorer_note": "Glam metal maps to glammetal; hard rock, arena rock and synth-rock have no match of ours (metal and softrock are nearest).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_by5qgxnr4s",
+  "artist": "James Blunt",
+  "title": "Bonfire Heart",
+  "year": 2013,
+  "country": "SI",
+  "sonnet": {
+   "top": "poprock",
+   "name": "Pop rock and mainstream pop",
+   "confidence": "high",
+   "next": [
+    "softrock",
+    "indiefolk"
+   ],
+   "known": "yes"
+  },
+  "filed": "Pop rock, folk rock",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Bonfire_Heart",
+  "quote": "Genre Pop rock folk rock",
+  "infobox": true,
+  "scorer_note": "Pop rock maps to poprock; folk rock has no match of ours, folkrev being nearest.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_a8nzxm23fh",
+  "artist": "Владимир Высоцкий",
+  "title": "Песня о друге (Pesnya o druge)",
+  "year": 1967,
+  "country": "RU",
+  "sonnet": {
+   "top": "bard",
+   "name": "Soviet bard song",
+   "confidence": "high",
+   "next": [
+    "russianchanson",
+    "russfolk"
+   ],
+   "known": "yes"
+  },
+  "filed": "Авторская песня (bard song)",
+  "filed_ids": [
+   "bard"
+  ],
+  "level": "artist",
+  "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%81%D0%BE%D1%86%D0%BA%D0%B8%D0%B9,_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+  "quote": "Как поэт Высоцкий реализовал себя, прежде всего, в жанре авторской песни.",
+  "infobox": false,
+  "scorer_note": "The Russian title Песня о друге (Высоцкий) only redirects to his discography, so this is his article, which files him under авторская песня, our bard.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_2nfys4nywc",
+  "artist": "Wisin ft. Ozuna",
+  "title": "Quisiera alejarme",
+  "year": 2018,
+  "country": "VE",
+  "sonnet": {
+   "top": "reggaeton",
+   "name": "Reggaeton",
+   "confidence": "medium",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "known": "no"
+  },
+  "filed": "Reguetón, Trap latino, Balada, Dance-Pop",
+  "filed_ids": [
+   "reggaeton",
+   "latintrap",
+   "balada",
+   "dancepop"
+  ],
+  "level": "album",
+  "url": "https://es.wikipedia.org/wiki/Victory_(%C3%A1lbum_de_Wisin)",
+  "quote": "Género(s) Reguetón, Trap latino, Balada, Dance-Pop",
+  "infobox": true,
+  "scorer_note": "No song page exists; the album Victory, which lists Quisiera alejarme as track 9, gives these four genres, each with a match of ours.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_rv9w4f1bsy",
+  "artist": "Roberto Carlos",
+  "title": "Detalhes",
+  "year": 1971,
+  "country": "PT",
+  "sonnet": {
+   "top": "balada",
+   "name": "Latin ballad (balada)",
+   "confidence": "high",
+   "next": [
+    "jovemguarda",
+    "brega"
+   ],
+   "known": "yes"
+  },
+  "filed": "MPB, Música romântica, rock, soul, funk, blues",
+  "filed_ids": [
+   "mpb",
+   "soul",
+   "funk",
+   "blues"
+  ],
+  "level": "album",
+  "url": "https://pt.wikipedia.org/wiki/Roberto_Carlos_(%C3%A1lbum_de_1971)",
+  "quote": "Gêneros MPB, Música romântica, rock, soul, funk, blues",
+  "infobox": true,
+  "scorer_note": "The song's own Portuguese article has an empty genre row, so this is the 1971 album it opens; música romântica and rock have no exact match (balada and poprock nearest), and blues is mapped to our blues.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "Album filed MPB, música romântica, rock, soul and more; música romântica is the Brazilian counterpart of the balada, though our record is Spanish-language."
+ },
+ {
+  "song": "s_2bk8696kkt",
+  "artist": "Ángela Carrasco",
+  "title": "Ahora o nunca",
+  "year": 1981,
+  "country": "AR",
+  "sonnet": {
+   "top": "balada",
+   "name": "Latin ballad (balada)",
+   "confidence": "high",
+   "next": [
+    "latinpop",
+    "canzone"
+   ],
+   "known": "no"
+  },
+  "filed": "Pop latino, Balada romántica",
+  "filed_ids": [
+   "latinpop",
+   "balada"
+  ],
+  "level": "artist",
+  "url": "https://es.wikipedia.org/wiki/%C3%81ngela_Carrasco",
+  "quote": "Género Pop latino Balada romántica",
+  "infobox": true,
+  "scorer_note": "No page about the song or an album holding it was found; her Spanish article lists Ahora o nunca among her singles.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_c1sp4c9bmj",
+  "artist": "قمرالملوک وزیری (Qamar-ol-Molouk Vaziri)",
+  "title": "مرغ سحر (Morgh-e Sahar)",
+  "year": 1927,
+  "country": "IR",
+  "sonnet": {
+   "top": "persian",
+   "name": "Persian classical (dastgah)",
+   "confidence": "high",
+   "next": [
+    "arabclass",
+    "ottoman"
+   ],
+   "known": "yes"
+  },
+  "filed": "موسیقی سنتی ایرانی (Persian traditional music)",
+  "filed_ids": [
+   "persian"
+  ],
+  "level": "song",
+  "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%B1%D8%BA_%D8%B3%D8%AD%D8%B1",
+  "quote": "موسیقی سنتی ایرانی",
+  "infobox": true,
+  "scorer_note": "The song's Persian article files it under Iranian traditional music, our persian, and says the music is in dastgah Mahur.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_p3bczapdbh",
+  "artist": "Nacho, Joey Montana and Yandel featuring Sebastián Yatra",
+  "title": "Ya No Más",
+  "year": 2019,
+  "country": "PA",
+  "sonnet": {
+   "top": "reggaeton",
+   "name": "Reggaeton",
+   "confidence": "medium",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "known": "no"
+  },
+  "filed": "Reggaeton, Latin pop, merengue, hip hop",
+  "filed_ids": [
+   "reggaeton",
+   "latinpop",
+   "merengue"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Nacho_(singer)",
+  "quote": "Reggaeton",
+  "infobox": true,
+  "scorer_note": "No song or album page found (en/es Wikipedia searched); filed from the infobox of Nacho, the first-named artist; hip hop has no exact match of ours (nearest hiphop, which is old-school only).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_dsdj0pm1nh",
+  "artist": "Shabba Ranks",
+  "title": "Mr. Loverman",
+  "year": 1992,
+  "country": "JM",
+  "sonnet": {
+   "top": "dancehall",
+   "name": "Dancehall",
+   "confidence": "high",
+   "next": [
+    "reggae",
+    "hiphopsoul"
+   ],
+   "known": "yes"
+  },
+  "filed": "R&B, reggae fusion, dancehall",
+  "filed_ids": [
+   "dancehall"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Mr._Loverman",
+  "quote": "reggae fusion",
+  "infobox": true,
+  "scorer_note": "R&B links to Contemporary R&B, which ours (rnb, classic rhythm and blues) does not match exactly (nearest hiphopsoul); reggae fusion has no exact match (nearest reggae).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_d5ry1hqrfk",
+  "artist": "Silvio Rodríguez",
+  "title": "Ojalá",
+  "year": 1978,
+  "country": "CU",
+  "sonnet": {
+   "top": "nuevatrova",
+   "name": "Nueva trova",
+   "confidence": "high",
+   "next": [
+    "folkrev",
+    "bolero"
+   ],
+   "known": "yes"
+  },
+  "filed": "Nueva trova",
+  "filed_ids": [
+   "nuevatrova"
+  ],
+  "level": "album",
+  "url": "https://es.wikipedia.org/wiki/Al_final_de_este_viaje",
+  "quote": "Nueva trova",
+  "infobox": true,
+  "scorer_note": "The song's own es.wikipedia page has no genre, so filed from its album Al final de este viaje (estilo row).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_hd4fv86mtp",
+  "artist": "Nik & Jay",
+  "title": "Hot",
+  "year": 2002,
+  "country": "DK",
+  "sonnet": {
+   "top": "danishhiphop",
+   "name": "Danish hip hop",
+   "confidence": "medium",
+   "next": [
+    "poprap",
+    "dancepop"
+   ],
+   "known": "no"
+  },
+  "filed": "Hip Hop, Pop",
+  "filed_ids": [],
+  "level": "album",
+  "url": "https://da.wikipedia.org/wiki/Nik_%26_Jay_(album)",
+  "quote": "Hip Hop",
+  "infobox": true,
+  "scorer_note": "Hot is the second single from the album Nik & Jay; neither name matches ours exactly (nearest danishhiphop and poprock).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "Album filed hip hop and pop; for a Danish rap duo our counterpart is Danish hip hop."
+ },
+ {
+  "song": "s_6jwzvq2gsa",
+  "artist": "Jacques Dutronc",
+  "title": "Et moi, et moi, et moi",
+  "year": 1966,
+  "country": "FR",
+  "sonnet": {
+   "top": "yeye",
+   "name": "Yé-yé",
+   "confidence": "high",
+   "next": [
+    "varietefrancaise",
+    "britbeat"
+   ],
+   "known": "yes"
+  },
+  "filed": "Chanson française, variété française, rock'n'roll, rock psychédélique",
+  "filed_ids": [
+   "chanson",
+   "varietefrancaise",
+   "rocknroll",
+   "psych"
+  ],
+  "level": "song",
+  "url": "https://fr.wikipedia.org/wiki/Et_moi,_et_moi,_et_moi_(chanson)",
+  "quote": "variété française",
+  "infobox": true,
+  "scorer_note": "French page used because it gives more than the English one, which files the song only as French rock (no exact match of ours).",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_eysaxaqht5",
+  "artist": "Γιάννης Πάριος",
+  "title": "Πιο καλή η μοναξιά (Pio kali i monaxia)",
+  "year": 1984,
+  "country": "GR",
+  "sonnet": {
+   "top": "laiko",
+   "name": "Laïko",
+   "confidence": "medium",
+   "next": [
+    "entekhno",
+    "rebetiko"
+   ],
+   "known": "no"
+  },
+  "filed": "Éntekhno, folk",
+  "filed_ids": [
+   "entekhno"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Yiannis_Parios",
+  "quote": "Éntekhno",
+  "infobox": true,
+  "scorer_note": "No song or album page found (el and en Wikipedia); filed from the artist infobox; folk is too general to match any one of ours.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_3gmtj3f0tv",
+  "artist": "刘慧芳",
+  "title": "让我们荡起双桨 (Rang women dangqi shuangjiang)",
+  "year": 1955,
+  "country": "CN",
+  "sonnet": {
+   "top": "childrenspop",
+   "name": "Children's pop (songs recorded for children)",
+   "confidence": "medium",
+   "next": [
+    "sovmass",
+    "guoyue"
+   ],
+   "known": "no"
+  },
+  "filed": "儿童歌曲 (children's song)",
+  "filed_ids": [
+   "childrenspop"
+  ],
+  "level": "song",
+  "url": "https://zh.wikipedia.org/wiki/让我们荡起双桨",
+  "quote": "中國大陸儿童歌曲，乔羽作词，刘炽作曲",
+  "infobox": false,
+  "scorer_note": "The lead sentence calls it a mainland Chinese children's song written for the 1955 film; ours childrenspop (songs recorded for children) is the matching genre.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_wfvv4ke6r7",
+  "artist": "Johnny Kraaykamp & Rijk de Gooyer",
+  "title": "De Bostella",
+  "year": 1967,
+  "country": "NL",
+  "sonnet": {
+   "top": "levenslied",
+   "name": "Dutch levenslied (Nederlandstalig sing-along song)",
+   "confidence": "medium",
+   "next": [
+    "musichall",
+    "polka"
+   ],
+   "known": "no"
+  },
+  "filed": "Nederpop, feestmuziek, bostella",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://nl.wikipedia.org/wiki/De_bostella",
+  "quote": "Nederpop",
+  "infobox": true,
+  "scorer_note": "None of the three names matches ours exactly; nearest is levenslied (Dutch sing-along song) for feestmuziek.",
+  "verdict": "no counterpart",
+  "nearest": true,
+  "verdict_basis": "Filed Nederpop, feestmuziek and bostella, none of which we have; levenslied is our nearest for Dutch party sing-along."
+ },
+ {
+  "song": "s_h3jyyb7w5g",
+  "artist": "Céline Dion",
+  "title": "My Heart Will Go On",
+  "year": 1997,
+  "country": "VN",
+  "sonnet": {
+   "top": "poprock",
+   "name": "Pop rock and mainstream pop",
+   "confidence": "medium",
+   "next": [
+    "softrock",
+    "filmscore"
+   ],
+   "known": "yes"
+  },
+  "filed": "Pop",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/My_Heart_Will_Go_On",
+  "quote": "Pop",
+  "infobox": true,
+  "scorer_note": "Plain pop has no exact match of ours (nearest poprock, pop rock and mainstream pop).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "Filed pop; our counterpart for English-language mainstream pop is pop rock and mainstream pop."
+ },
+ {
+  "song": "s_812yfatts5",
+  "artist": "Adalberto Álvarez y Su Son",
+  "title": "¿Y qué tú quieres que te den?",
+  "year": 1992,
+  "country": "CU",
+  "sonnet": {
+   "top": "timba",
+   "name": "Timba",
+   "confidence": "high",
+   "next": [
+    "son",
+    "salsa"
+   ],
+   "known": "no"
+  },
+  "filed": "Son, Salsa",
+  "filed_ids": [
+   "son",
+   "salsa"
+  ],
+  "level": "artist",
+  "url": "https://es.wikipedia.org/wiki/Adalberto_Álvarez",
+  "quote": "Son",
+  "infobox": true,
+  "scorer_note": "No song or album page found; filed from the artist infobox on es.wikipedia.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_cctqb42mr0",
+  "artist": "Mel & Kim",
+  "title": "Showing Out (Get Fresh at the Weekend)",
+  "year": 1987,
+  "country": "BE",
+  "sonnet": {
+   "top": "dancepop",
+   "name": "Dance-pop",
+   "confidence": "high",
+   "next": [
+    "synthpop",
+    "crnb"
+   ],
+   "known": "yes"
+  },
+  "filed": "House",
+  "filed_ids": [
+   "house"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Showing_Out_(Get_Fresh_at_the_Weekend)",
+  "quote": "House",
+  "infobox": true,
+  "scorer_note": "Infobox genre is House, which matches ours exactly.",
+  "verdict": "wrong",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_wdqpxy2zsz",
+  "artist": "أم كلثوم",
+  "title": "سلوا قلبي (Salou Qalbi)",
+  "year": 1946,
+  "country": "EG",
+  "sonnet": {
+   "top": "tarab",
+   "name": "Egyptian tarab song",
+   "confidence": "high",
+   "next": [
+    "arabclass",
+    "taarab"
+   ],
+   "known": "yes"
+  },
+  "filed": "Egyptian music, classical",
+  "filed_ids": [
+   "tarab"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Umm_Kulthum",
+  "quote": "Egyptian music",
+  "infobox": true,
+  "scorer_note": "The song's ar.wikipedia page names no genre (only that it is a qasida); the artist's 'classical' links to Tarab, so mapped to tarab; 'Egyptian music' has no single match.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_8kaztcyy9p",
+  "artist": "North & South",
+  "title": "I'm a Man Not a Boy",
+  "year": 1997,
+  "country": "GB",
+  "sonnet": {
+   "top": "teenpop",
+   "name": "Teen pop (Max Martin era)",
+   "confidence": "medium",
+   "next": [
+    "dancepop",
+    "crnb"
+   ],
+   "known": "no"
+  },
+  "filed": "Dance-pop, electronic pop",
+  "filed_ids": [
+   "dancepop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/I%27m_a_Man_Not_a_Boy_(North_%26_South_song)",
+  "quote": "electronic pop",
+  "infobox": true,
+  "scorer_note": "Electronic pop has no exact match of ours (nearest electropop).",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_xvjtw0zkwk",
+  "artist": "The MASH",
+  "title": "Theme from MASH",
+  "year": 1980,
+  "country": "IE",
+  "sonnet": {
+   "top": "softrock",
+   "name": "Soft rock and AOR",
+   "confidence": "medium",
+   "next": [
+    "filmscore",
+    "folkrev"
+   ],
+   "known": "yes"
+  },
+  "filed": null,
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Suicide_Is_Painless",
+  "quote": "",
+  "infobox": false,
+  "scorer_note": "The song page's infobox for The Mash version has an empty genre row (only the Manic Street Preachers cover is filed, as alternative and soft rock); no The Mash or soundtrack album page found.",
+  "verdict": "nothing filed",
+  "nearest": null,
+  "verdict_basis": "The page files only a later cover; nothing for this version."
+ },
+ {
+  "song": "s_4vx4jnaex8",
+  "artist": "Danny Doyle",
+  "title": "Whiskey on a Sunday",
+  "year": 1967,
+  "country": "IE",
+  "sonnet": {
+   "top": "celticfolk",
+   "name": "Anglo-Celtic folk ballads",
+   "confidence": "high",
+   "next": [
+    "folkrev",
+    "irishshow"
+   ],
+   "known": "yes"
+  },
+  "filed": "British folk revival",
+  "filed_ids": [
+   "folkrev"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Whiskey_on_a_Sunday_(song)",
+  "quote": "which became popular during the second British folk revival",
+  "infobox": false,
+  "scorer_note": "The page places the song in the second British folk revival rather than an infobox genre; nearest of ours is folkrev.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_69sq08afyh",
+  "artist": "Wilf Carter",
+  "title": "There's a Love Knot in My Lariat",
+  "year": 1937,
+  "country": "CA",
+  "sonnet": {
+   "top": "country",
+   "name": "Early country (hillbilly)",
+   "confidence": "medium",
+   "next": [
+    "honkytonk",
+    "australiancountrya"
+   ],
+   "known": "yes"
+  },
+  "filed": "Country, western",
+  "filed_ids": [
+   "country"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Wilf_Carter_(musician)",
+  "quote": "Country",
+  "infobox": true,
+  "scorer_note": "The song page's genre row is empty, so filed from the artist infobox; 'Country' mapped to our early country (hillbilly) for a 1937 record, and western has no match of its own.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_254mpmwj9a",
+  "artist": "James Brown",
+  "title": "Super Bad",
+  "year": 1970,
+  "country": "NG",
+  "sonnet": {
+   "top": "funk",
+   "name": "Funk",
+   "confidence": "high",
+   "next": [
+    "soul",
+    "rnb"
+   ],
+   "known": "yes"
+  },
+  "filed": "Funk",
+  "filed_ids": [
+   "funk"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Super_Bad_(song)",
+  "quote": "Funk",
+  "infobox": true,
+  "scorer_note": "Infobox genre is Funk, which matches ours exactly.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_pew7012tp2",
+  "artist": "John Newman",
+  "title": "Love Me Again",
+  "year": 2013,
+  "country": "SI",
+  "sonnet": {
+   "top": "soulpop",
+   "name": "British retro soul-pop",
+   "confidence": "medium",
+   "next": [
+    "edmpop",
+    "ukhouse"
+   ],
+   "known": "yes"
+  },
+  "filed": "Northern soul, dance-pop, breakbeat",
+  "filed_ids": [
+   "dancepop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Love_Me_Again_(John_Newman_song)",
+  "quote": "Northern soul",
+  "infobox": true,
+  "scorer_note": "Northern soul has no exact match (nearest soul); breakbeat has no exact match (nearest bigbeat).",
+  "verdict": "wrong",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_5p3p86z7yt",
+  "artist": "Gülşen",
+  "title": "Yurtta Aşk Cihanda Aşk",
+  "year": 2006,
+  "country": "TR",
+  "sonnet": {
+   "top": "turkpop",
+   "name": "Turkish pop",
+   "confidence": "high",
+   "next": [
+    "arabelec",
+    "turkfolk"
+   ],
+   "known": "no"
+  },
+  "filed": "Pop, electropop",
+  "filed_ids": [
+   "electropop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Yurtta_Aşk_Cihanda_Aşk",
+  "quote": "electropop",
+  "infobox": true,
+  "scorer_note": "Plain pop has no exact match (nearest turkpop for this Turkish song).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "Filed pop and electropop; for a Turkish pop song our counterpart of pop is Turkish pop."
+ },
+ {
+  "song": "s_a87p8xqq2j",
+  "artist": "Justin Timberlake",
+  "title": "Mirrors",
+  "year": 2013,
+  "country": "SI",
+  "sonnet": {
+   "top": "dancepop",
+   "name": "Dance-pop",
+   "confidence": "medium",
+   "next": [
+    "altrnb",
+    "electropop"
+   ],
+   "known": "yes"
+  },
+  "filed": "Pop, progressive pop, R&B",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Mirrors_(Justin_Timberlake_song)",
+  "quote": "progressive pop",
+  "infobox": true,
+  "scorer_note": "None matches exactly: pop (nearest poprock), progressive pop (no near match), R&B links to contemporary R&B (nearest hiphopsoul).",
+  "verdict": "wrong",
+  "nearest": null,
+  "verdict_basis": "Filed pop, progressive pop and R&B; pop maps to pop rock and mainstream pop, which is not tree-linked to dance-pop."
+ },
+ {
+  "song": "s_x4kv9x6sp1",
+  "artist": "B'z",
+  "title": "今夜月の見える丘に (Konya Tsuki no Mieru Oka ni)",
+  "year": 2000,
+  "country": "JP",
+  "sonnet": {
+   "top": "jpop",
+   "name": "J-pop",
+   "confidence": "medium",
+   "next": [
+    "poprock",
+    "softrock"
+   ],
+   "known": "no"
+  },
+  "filed": "ロック, ハードロック, J-POP",
+  "filed_ids": [
+   "jpop"
+  ],
+  "level": "song",
+  "url": "https://ja.wikipedia.org/wiki/今夜月の見える丘に",
+  "quote": "ハードロック",
+  "infobox": true,
+  "scorer_note": "Rock and hard rock have no exact match of ours (nearest poprock and metal).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_5tfdqw4fyk",
+  "artist": "Garland Jeffreys",
+  "title": "Matador",
+  "year": 1980,
+  "country": "BE",
+  "sonnet": {
+   "top": "poprock",
+   "name": "Pop rock and mainstream pop",
+   "confidence": "medium",
+   "next": [
+    "garage",
+    "rocknroll"
+   ],
+   "known": "yes"
+  },
+  "filed": "Rock",
+  "filed_ids": [],
+  "level": "album",
+  "url": "https://en.wikipedia.org/wiki/American_Boy_%26_Girl",
+  "quote": "Rock",
+  "infobox": true,
+  "scorer_note": "No song page; filed from the album American Boy & Girl, which includes Matador; plain rock has no exact match (nearest poprock).",
+  "verdict": "no counterpart",
+  "nearest": true,
+  "verdict_basis": "Album filed plain rock; pop rock is our nearest."
+ },
+ {
+  "song": "s_s9y9mv8cq4",
+  "artist": "Sven-Ingvars",
+  "title": "Kristina från Vilhelmina",
+  "year": 1966,
+  "country": "SE",
+  "sonnet": {
+   "top": "dansband",
+   "name": "Dansband (Swedish dance-band music)",
+   "confidence": "medium",
+   "next": [
+    "svvisa",
+    "britbeat"
+   ],
+   "known": "no"
+  },
+  "filed": "Dansbandsmusik",
+  "filed_ids": [
+   "dansband"
+  ],
+  "level": "song",
+  "url": "https://sv.wikipedia.org/wiki/Kristina_från_Vilhelmina",
+  "quote": "Dansbandsmusik",
+  "infobox": true,
+  "scorer_note": "Infobox genre is dansband music, which matches ours.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_y7sajm05e2",
+  "artist": "Sandie Shaw/Al Hirt/Caravelli/Bingo Reyna/ Violeta Rivas/Las 4 Voces/Susanita Ramos",
+  "title": "Puppet on a String",
+  "year": 1967,
+  "country": "AR",
+  "sonnet": {
+   "top": "poprock",
+   "name": "Pop rock and mainstream pop",
+   "confidence": "medium",
+   "next": [
+    "britbeat",
+    "schlager"
+   ],
+   "known": "yes"
+  },
+  "filed": "Europop, easy listening",
+  "filed_ids": [
+   "europop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Puppet_on_a_String_(Sandie_Shaw_song)",
+  "quote": "easy listening",
+  "infobox": true,
+  "scorer_note": "Filed for the Sandie Shaw original (the input lists several artists); easy listening has no match of ours.",
+  "verdict": "wrong",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_zcc55y56ch",
+  "artist": "Tzancă Uraganu",
+  "title": "Alo baza baza",
+  "year": 2023,
+  "country": "RO",
+  "sonnet": {
+   "top": "manele",
+   "name": "Manele",
+   "confidence": "high",
+   "next": [
+    "romfolk",
+    "popcorn"
+   ],
+   "known": "no"
+  },
+  "filed": "Dance-pop, manele, hip hop, trap, pop, rock",
+  "filed_ids": [
+   "dancepop",
+   "manele"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Tzancă_Uraganu",
+  "quote": "manele",
+  "infobox": true,
+  "scorer_note": "No song page found; filed from the artist infobox; hip hop, trap, pop and rock have no exact match (nearest romanianhiphop, moderntrap, poprock).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_dpjckyx17t",
+  "artist": "姚莉",
+  "title": "玫瑰玫瑰我爱你 (Meigui meigui wo ai ni)",
+  "year": 1940,
+  "country": "CN",
+  "sonnet": {
+   "top": "shidaiqu",
+   "name": "Shidaiqu and Mandopop",
+   "confidence": "high",
+   "next": [
+    "hokkienpop",
+    "cantopop"
+   ],
+   "known": "yes"
+  },
+  "filed": "Mandopop, shidaiqu",
+  "filed_ids": [
+   "shidaiqu"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Rose,_Rose,_I_Love_You",
+  "quote": "Mandopop, shidaiqu",
+  "infobox": true,
+  "scorer_note": "Both filed names fall under our single genre shidaiqu (Shidaiqu and Mandopop); the infobox is for Yao Lee's 1940 original.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_pwtr98f170",
+  "artist": "UB40",
+  "title": "Red Red Wine",
+  "year": 1983,
+  "country": "ZA",
+  "sonnet": {
+   "top": "reggae",
+   "name": "Reggae and dub",
+   "confidence": "high",
+   "next": [
+    "loversrock",
+    "poprock"
+   ],
+   "known": "yes"
+  },
+  "filed": "Reggae",
+  "filed_ids": [
+   "reggae"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Red_Red_Wine",
+  "quote": "Reggae",
+  "infobox": true,
+  "scorer_note": "The article has two infoboxes; Reggae is the genre in the UB40 version's infobox (the Neil Diamond original is filed soft rock and folk rock).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_7smmtyhbcb",
+  "artist": "عمرو دياب",
+  "title": "راجعين (Ragein)",
+  "year": 1995,
+  "country": "EG",
+  "sonnet": {
+   "top": "arabpop",
+   "name": "Modern Arabic pop (al-jeel)",
+   "confidence": "high",
+   "next": [
+    "arabelec",
+    "shaabi"
+   ],
+   "known": "no"
+  },
+  "filed": "Arabic pop, dance-pop",
+  "filed_ids": [
+   "arabpop",
+   "dancepop"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Amr_Diab",
+  "quote": "Arabic pop, dance-pop",
+  "infobox": true,
+  "scorer_note": "The Arabic album page for Ragein (ar.wikipedia.org/wiki/راجعين_(ألبوم)) leaves its genre row empty and no song page exists, so this is the artist's infobox.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_nq8da5p8td",
+  "artist": "Ednita Nazario",
+  "title": "No Pienso Volver",
+  "year": 2020,
+  "country": "PR",
+  "sonnet": {
+   "top": "balada",
+   "name": "Latin ballad (balada)",
+   "confidence": "medium",
+   "next": [
+    "latinpop",
+    "poprock"
+   ],
+   "known": "no"
+  },
+  "filed": "balada",
+  "filed_ids": [
+   "balada"
+  ],
+  "level": "song",
+  "url": "https://observador.cr/ednita-nazario-lanza-un-nuevo-tema-no-pienso-volver/",
+  "quote": "Esta poderosa balada viene acompañada de un video musical",
+  "infobox": false,
+  "scorer_note": "A Costa Rican news page on the 2020 single calls it a balada; mapped to our Latin ballad (balada).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_7d5wyzcjc0",
+  "artist": "Sean Paul",
+  "title": "Temperature",
+  "year": 2005,
+  "country": "JM",
+  "sonnet": {
+   "top": "dancehall",
+   "name": "Dancehall",
+   "confidence": "high",
+   "next": [
+    "reggaeton",
+    "poprap"
+   ],
+   "known": "yes"
+  },
+  "filed": "Dancehall",
+  "filed_ids": [
+   "dancehall"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Temperature_(Sean_Paul_song)",
+  "quote": "Dancehall",
+  "infobox": true,
+  "scorer_note": "Infobox genre of the song article.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_49h2c768bt",
+  "artist": "A-Lin",
+  "title": "A Kind of Sorrow",
+  "year": 2019,
+  "country": "SG",
+  "sonnet": {
+   "top": "shidaiqu",
+   "name": "Shidaiqu and Mandopop",
+   "confidence": "medium",
+   "next": [
+    "poprock",
+    "balada"
+   ],
+   "known": "no"
+  },
+  "filed": "Mandopop, pop, rock, R&B",
+  "filed_ids": [
+   "shidaiqu",
+   "poprock",
+   "rnb"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/A-Lin",
+  "quote": "Mandopop, pop, rock, R&B",
+  "infobox": true,
+  "scorer_note": "No song or album page files the genre (the zh film page names it the theme song only); rock has no exact match of ours, pop is mapped to poprock (Pop rock and mainstream pop) and R&B to rnb.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_w9xz19wx49",
+  "artist": "이수영 (Lee Soo-young)",
+  "title": "라라라 (La La La)",
+  "year": 2002,
+  "country": "KR",
+  "sonnet": {
+   "top": "koreanballad",
+   "name": "Korean ballad",
+   "confidence": "high",
+   "next": [
+    "kpop",
+    "poprock"
+   ],
+   "known": "no"
+  },
+  "filed": "발라드, 댄스 팝",
+  "filed_ids": [
+   "koreanballad",
+   "dancepop"
+  ],
+  "level": "album",
+  "url": "https://ko.wikipedia.org/wiki/My_Stay_In_Sendai",
+  "quote": "발라드, 댄스 팝",
+  "infobox": true,
+  "scorer_note": "Album infobox of the 4th album, whose title song is 라라라; 발라드 (ballad, linked to the general pop-ballad article) has no exact match and is mapped to the nearest, koreanballad.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_dknxq5g2ke",
+  "artist": "Παντελής Παντελίδης",
+  "title": "Άλλη μια ευκαιρία (Alli mia efkairia)",
+  "year": 2016,
+  "country": "GR",
+  "sonnet": {
+   "top": "entekhno",
+   "name": "Éntekhno (Greek art-popular song)",
+   "confidence": "medium",
+   "next": [
+    "laiko",
+    "poprock"
+   ],
+   "known": "no"
+  },
+  "filed": "λαϊκό τραγούδι",
+  "filed_ids": [
+   "laiko"
+  ],
+  "level": "artist",
+  "url": "https://el.wikipedia.org/wiki/Παντελής_Παντελίδης",
+  "quote": "ήταν Έλληνας τραγουδιστής, συνθέτης και στιχουργός του λαϊκού τραγουδιού",
+  "infobox": false,
+  "scorer_note": "No song or album page found; the Greek artist article calls him a singer-songwriter of laiko song.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_g4tz4ksaay",
+  "artist": "Anita Ward",
+  "title": "Ring My Bell",
+  "year": 1979,
+  "country": "NZ",
+  "sonnet": {
+   "top": "disco",
+   "name": "Disco",
+   "confidence": "high",
+   "next": [
+    "dancepop",
+    "soul"
+   ],
+   "known": "yes"
+  },
+  "filed": "Disco, dance",
+  "filed_ids": [
+   "disco"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Ring_My_Bell",
+  "quote": "Disco, dance",
+  "infobox": true,
+  "scorer_note": "Infobox of Anita Ward's original lists Disco and dance (bulleted); dance (dance music) has no exact match of ours.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_q2z8qey54w",
+  "artist": "Bob Marley & The Wailers",
+  "title": "Is This Love",
+  "year": 1978,
+  "country": "JM",
+  "sonnet": {
+   "top": "reggae",
+   "name": "Reggae and dub",
+   "confidence": "high",
+   "next": [
+    "loversrock",
+    "rocksteady"
+   ],
+   "known": "yes"
+  },
+  "filed": "Reggae",
+  "filed_ids": [
+   "reggae"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Is_This_Love_(Bob_Marley_and_the_Wailers_song)",
+  "quote": "Reggae",
+  "infobox": true,
+  "scorer_note": "First infobox (Bob Marley and the Wailers original); a later cover infobox says tropical house.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_rma04g3zt4",
+  "artist": "Lesti",
+  "title": "Bawa Aku Ke Penghulu",
+  "year": 2021,
+  "country": "ID",
+  "sonnet": {
+   "top": "dangdut",
+   "name": "Dangdut",
+   "confidence": "medium",
+   "next": [
+    "dangdutkoplo",
+    "popindo"
+   ],
+   "known": "no"
+  },
+  "filed": "Dangdut",
+  "filed_ids": [
+   "dangdut"
+  ],
+  "level": "song",
+  "url": "https://id.wikipedia.org/wiki/Bawa_Aku_ke_Penghulu",
+  "quote": "Dangdut",
+  "infobox": true,
+  "scorer_note": "Infobox genre of the Indonesian song article.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_r7q5w4h19e",
+  "artist": "Gary Puckett & The Union Gap",
+  "title": "Young Girl",
+  "year": 1968,
+  "country": "NO",
+  "sonnet": {
+   "top": "softrock",
+   "name": "Soft rock and AOR",
+   "confidence": "high",
+   "next": [
+    "poprock",
+    "tinpan"
+   ],
+   "known": "yes"
+  },
+  "filed": "Pop",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Young_Girl_(song)",
+  "quote": "Pop",
+  "infobox": true,
+  "scorer_note": "Filed as Pop (pop music); no exact match, mapped to poprock (Pop rock and mainstream pop) as the nearest.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_0d6dsamcef",
+  "artist": "Vicky Sampson",
+  "title": "African Dream",
+  "year": 1996,
+  "country": "ZA",
+  "sonnet": {
+   "top": "safropop",
+   "name": "South African Afro-pop",
+   "confidence": "medium",
+   "next": [
+    "afgospel",
+    "bubblegum"
+   ],
+   "known": "yes"
+  },
+  "filed": "pop (best pop album award)",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "album",
+  "url": "https://sahistory.org.za/people/vicky-sampson",
+  "quote": "won 4 SAMAs in 1996, namely: best pop album, best video",
+  "infobox": false,
+  "scorer_note": "No Wikipedia page exists for the song or singer; SA History Online says its album Zai won the SAMA for best pop album, mapped to the nearest, poprock (no exact match).",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "Only source: the album won a pop award; South African Afro-pop is the South African pop record but begins in 1998, after this 1996 song."
+ },
+ {
+  "song": "s_c6cejfx29n",
+  "artist": "Mirkelam",
+  "title": "Her Gece",
+  "year": 1995,
+  "country": "TR",
+  "sonnet": {
+   "top": "turkpop",
+   "name": "Turkish pop",
+   "confidence": "medium",
+   "next": [
+    "turkishrock",
+    "arabesk"
+   ],
+   "known": "no"
+  },
+  "filed": "Pop, Pop Rock",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "artist",
+  "url": "https://tr.wikipedia.org/wiki/Mirkelam",
+  "quote": "Pop, Pop Rock",
+  "infobox": true,
+  "scorer_note": "The Turkish album page Mirkelam (albüm) has no infobox (only the category Pop albümleri), so this is the artist infobox (Tarz); Pop and Pop Rock both map to poprock, turkpop being the regional alternative.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "Artist filed pop and pop rock; for a Turkish singer our counterpart of pop is Turkish pop (artist level only)."
+ },
+ {
+  "song": "s_qg1m83hs52",
+  "artist": "Michael Jackson",
+  "title": "Black or White",
+  "year": 1991,
+  "country": "ES",
+  "sonnet": {
+   "top": "poprock",
+   "name": "Pop rock and mainstream pop",
+   "confidence": "medium",
+   "next": [
+    "dancepop",
+    "crnb"
+   ],
+   "known": "yes"
+  },
+  "filed": "Pop rock, new jack swing",
+  "filed_ids": [
+   "poprock",
+   "crnb"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Black_or_White",
+  "quote": "Pop rock, new jack swing",
+  "infobox": true,
+  "scorer_note": "Infobox genres (bulleted list) of the song article.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_n6hymnv7yp",
+  "artist": "Bridie Gallagher",
+  "title": "A Mother's Love's a Blessing",
+  "year": 1956,
+  "country": "IE",
+  "sonnet": {
+   "top": "celticfolk",
+   "name": "Anglo-Celtic folk ballads",
+   "confidence": "medium",
+   "next": [
+    "irishshow",
+    "musichall"
+   ],
+   "known": "no"
+  },
+  "filed": "Irish",
+  "filed_ids": [],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Bridie_Gallagher",
+  "quote": "Irish",
+  "infobox": true,
+  "scorer_note": "No song page; the artist infobox gives only Irish, which has no exact match (nearest of ours: celticfolk).",
+  "verdict": "no counterpart",
+  "nearest": true,
+  "verdict_basis": "Artist filed only \"Irish\"; Anglo-Celtic folk ballads is our nearest for Irish ballads of the 1950s."
+ },
+ {
+  "song": "s_vfdcnjvp52",
+  "artist": "Marshmello and Bastille",
+  "title": "Happier",
+  "year": 2018,
+  "country": "SG",
+  "sonnet": {
+   "top": "edmpop",
+   "name": "EDM-pop",
+   "confidence": "high",
+   "next": [
+    "futurebass",
+    "electropop"
+   ],
+   "known": "yes"
+  },
+  "filed": "Dance-pop, EDM trap",
+  "filed_ids": [
+   "dancepop",
+   "edmtrap"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Happier_(Marshmello_and_Bastille_song)",
+  "quote": "Dance-pop, EDM trap",
+  "infobox": true,
+  "scorer_note": "Infobox genres (bulleted list) of the song article.",
+  "verdict": "wrong",
+  "nearest": null,
+  "verdict_basis": "Filed dance-pop and EDM trap; EDM-pop is a grandchild of dance-pop through electropop, not a parent or child. Strict reading kept; arguable."
+ },
+ {
+  "song": "s_vmvj01hr2r",
+  "artist": "Elton John",
+  "title": "Believe",
+  "year": 1995,
+  "country": "CA",
+  "sonnet": {
+   "top": "softrock",
+   "name": "Soft rock and AOR",
+   "confidence": "high",
+   "next": [
+    "poprock",
+    "dancepop"
+   ],
+   "known": "no"
+  },
+  "filed": "Pop rock",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "album",
+  "url": "https://en.wikipedia.org/wiki/Made_in_England_(Elton_John_album)",
+  "quote": "Pop rock",
+  "infobox": true,
+  "scorer_note": "The song article's genre row is empty, so this is the infobox of the album Made in England.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_7s13c4gdjh",
+  "artist": "Henry Theel",
+  "title": "Liljankukka",
+  "year": 1945,
+  "country": "FI",
+  "sonnet": {
+   "top": "iskelma",
+   "name": "Finnish iskelmä and Finnish tango",
+   "confidence": "medium",
+   "next": [
+    "humppa",
+    "schlager"
+   ],
+   "known": "no"
+  },
+  "filed": "tango",
+  "filed_ids": [
+   "tango"
+  ],
+  "level": "song",
+  "url": "https://fi.wikipedia.org/wiki/Liljankukka_(kappale)",
+  "quote": "Liljankukka on Toivo Kärjen säveltämä ja Kerttu Mustosen sanoittama tangolaulu vuodelta 1945.",
+  "infobox": false,
+  "scorer_note": "Filed as a tango song, linked to the general tango article; it is a Finnish tango, which our list also covers under iskelma (Finnish iskelmä and Finnish tango).",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "Filed tango; a Finnish tango, which our list places in Finnish iskelmä and Finnish tango."
+ },
+ {
+  "song": "s_z3mtpwqf7c",
+  "artist": "Madonna",
+  "title": "Like a Virgin",
+  "year": 1984,
+  "country": "BR",
+  "sonnet": {
+   "top": "dancepop",
+   "name": "Dance-pop",
+   "confidence": "high",
+   "next": [
+    "synthpop",
+    "poprock"
+   ],
+   "known": "yes"
+  },
+  "filed": "Dance-rock",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Like_a_Virgin_(song)",
+  "quote": "Dance-rock",
+  "infobox": true,
+  "scorer_note": "Dance-rock has no exact match of ours; nearest are dancepop and synthpop.",
+  "verdict": "no counterpart",
+  "nearest": true,
+  "verdict_basis": "Filed dance-rock, which we lack; dance-pop is our nearest."
+ },
+ {
+  "song": "s_r0j3q2gjb4",
+  "artist": "Los Bravos",
+  "title": "Black Is Black",
+  "year": 1966,
+  "country": "CU",
+  "sonnet": {
+   "top": "britbeat",
+   "name": "British beat",
+   "confidence": "high",
+   "next": [
+    "garage",
+    "rockesp"
+   ],
+   "known": "yes"
+  },
+  "filed": "Beat, psychedelic rock",
+  "filed_ids": [
+   "britbeat",
+   "psych"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Black_Is_Black",
+  "quote": "Beat, psychedelic rock",
+  "infobox": true,
+  "scorer_note": "Los Bravos infobox (the article also has Johnny Hallyday and La Belle Epoque versions); Beat (beat music) is mapped to britbeat, our only beat genre, though Los Bravos were Spanish.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_98fgj93fmf",
+  "artist": "James Blunt",
+  "title": "1973",
+  "year": 2007,
+  "country": "AT",
+  "sonnet": {
+   "top": "poprock",
+   "name": "Pop rock and mainstream pop",
+   "confidence": "high",
+   "next": [
+    "softrock",
+    "dancepop"
+   ],
+   "known": "yes"
+  },
+  "filed": "Pop rock",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/1973_(song)",
+  "quote": "Pop rock",
+  "infobox": true,
+  "scorer_note": "Infobox genre of the song article.",
+  "verdict": "right",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_1w4198r51p",
+  "artist": "Celal İnce",
+  "title": "Mehtaba Sitem",
+  "year": 1941,
+  "country": "TR",
+  "sonnet": {
+   "top": "ottoman",
+   "name": "Ottoman and Turkish classical",
+   "confidence": "medium",
+   "next": [
+    "turkfolk",
+    "turkpop"
+   ],
+   "known": "no"
+  },
+  "filed": "tango",
+  "filed_ids": [
+   "tango"
+  ],
+  "level": "song",
+  "url": "https://www.biyografiler.com/kimdir/celal-ince",
+  "quote": "“Mehtaba Sitem” adlı tangoyu seslendirmişti",
+  "infobox": false,
+  "scorer_note": "No Wikipedia page for singer or song; a Turkish biography page calls the song a tango (a Turkish tango; we have no Turkish tango genre).",
+  "verdict": "wrong",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_tdq2jv6pj5",
+  "artist": "Cliff Richard",
+  "title": "Living Doll",
+  "year": 1959,
+  "country": "SE",
+  "sonnet": {
+   "top": "rocknroll",
+   "name": "Rock and roll",
+   "confidence": "medium",
+   "next": [
+    "britbeat",
+    "poprock"
+   ],
+   "known": "yes"
+  },
+  "filed": "Country",
+  "filed_ids": [
+   "country"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Living_Doll_(song)",
+  "quote": "Country",
+  "infobox": true,
+  "scorer_note": "First infobox (Cliff Richard 1959); Country is mapped to our country (Early country), which is the nearest; a later infobox for the 1986 remake says pop, novelty.",
+  "verdict": "near",
+  "nearest": null,
+  "verdict_basis": "mechanical"
+ },
+ {
+  "song": "s_hsk5qfc9w0",
+  "artist": "Dido",
+  "title": "Thank You",
+  "year": 2001,
+  "country": "PT",
+  "sonnet": {
+   "top": "poprock",
+   "name": "Pop rock and mainstream pop",
+   "confidence": "medium",
+   "next": [
+    "triphop",
+    "softrock"
+   ],
+   "known": "yes"
+  },
+  "filed": "Soft pop",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Thank_You_(Dido_song)",
+  "quote": "Soft pop",
+  "infobox": true,
+  "scorer_note": "Soft pop has no exact match of ours; nearest are softrock and poprock.",
+  "verdict": "no counterpart",
+  "nearest": true,
+  "verdict_basis": "Filed soft pop, which we lack; pop rock and mainstream pop is our nearest."
+ }
+]

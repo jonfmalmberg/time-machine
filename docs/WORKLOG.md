@@ -2,6 +2,13 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-07 (check-in at 06:31: helper work)
+
+- Helper runs since the last check: H49 (classifier pilot 2) and H40 (six countries' year lists). Both reports read in full. Evidence reruns: H49 40 of 40, H40 60 of 60.
+- H40 accepted and ingested (D66): 76 year lists for the Czech Republic, Hungary, Slovakia, Uruguay and Thailand; the Philippines left out. Its year fix moved into `tools/wiki_charts.py`. 17 duplicates merged.
+- H49 accepted as a pilot (D65); H51 queued (the remaining missing genres).
+- The 13 H48 genres still wait on local branch `lead/h48-genres` for the owner's look at the tree. `review_marks` on dev: none.
+
 ## 2026-12-06 (check-in at 06:31: helper work)
 
 - Helper runs since the last check: H48 (missing genres) and H50 (made there or not, every pair). Both reports read in full. H48 evidence rerun: 69 of 69. H50 has no sources (no web, as asked).

@@ -6,7 +6,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 
 ---
 
-**Order (lead, 3 Dec; two runs a day from 3 Dec, owner's instruction):** H50, H48, H40, H45, H49, H41, H44, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). Song data first, then genre data. Nineteen assignments, a little over a week at two a day.
+**Order (lead, 7 Dec; two runs a day from 3 Dec, owner's instruction):** H45, H51, H41, H44, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). Song data first, then genre data. Nineteen assignments, a little over a week at two a day.
 
 **Models (owner, 2 Dec; test in `work/2026-12-03-model-eval/`):** the run is Opus. Sonnet sub-agents do the large repetitive parts: pulling rows from a page already chosen, assigning songs to genres, first-pass judging. Opus chooses sources, settles anything a Sonnet sub-agent marks low confidence or two sub-agents disagree on, and writes the report. Details in `README.md`, Models.
 
@@ -94,7 +94,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `genres.proposed.json`, `sources.json` with the check's results, and in the report for each candidate: propose or not, why, and three songs from `work/2026-12-04-H43/assignments.json` that would move to it.
 
 ## H49. Classifier pilot 2: the changed method, and an accuracy score (roadmap 2.19; decision D60)
-- **State:** open
+- **State:** accepted as a pilot 2026-12-07 (branch `helper/2026-12-06-h49`); nothing goes into `data/` from it. The lead reran the evidence check on 40 quotes: 40 found. Answers in D65; H51 follows.
 - **Model:** Opus for the run. Sonnet sub-agents classify, 50 songs each; Opus sub-agents look up every low or none-fits song on the web.
 - **Why:** H43 showed that a second Sonnet opinion does not catch Sonnet's wrong low answers, and that agreement on high and medium answers is not proof they are right.
 - **Ask:** 300 new songs by H43's `select.py` rule with a new seed, spread across decades as well as countries. Sonnet first pass as in H43's `brief.md`, giving genre names with ids. Every low or none-fits song goes straight to an Opus lookup (no second Sonnet). Then, to score: for 100 of the high and medium answers chosen at random, find the song's genre as filed by a source (the song's or album's Wikipedia infobox, or a page about the song) and record it with a quote; mark each Sonnet answer right, near (a parent or child of the filed genre on our tree), or wrong.
@@ -108,7 +108,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `made.json` (`genre`, `place`, `made`, `confidence`, `reason`, `second` where given), the brief as used, and in the report: the share of yes, no and unsure; agreement on the random tenth; twenty answers you think most likely wrong, and the genres that gave most trouble.
 
 ## H40. Year lists by script: Czech Republic, Slovakia, Hungary, Uruguay, the Philippines, Thailand (roadmap 2.21; H29 items 3 to 9)
-- **State:** open
+- **State:** accepted 2026-12-07 (branch `helper/2026-12-07-h40`). The lead reran the evidence check on 60 rows: 60 found. Ingested through `work/2026-12-07-H40-ingest/` (D66): Czech Republic, Hungary, Slovakia, Uruguay, Thailand; the Philippines left out. Its year fix is now in `tools/wiki_charts.py`.
 - **Model:** Opus for the run; Sonnet sub-agents may pull rows from pages you have already chosen and checked one of.
 - **Why:** H29 found these readable now or after a small change. None has a year list on the site.
 - **Ask:** As H39 for the sources H29 lists for these six countries. Three use pages that cover a decade, which `tools/wiki_charts.py` dates by the decade in the title: do not change the tool; copy it into your folder as `wiki_charts_decade.py`, make the copy take each row's year from its date column, and say in the report exactly what you changed so the lead can move it into `tools/`. The Philippines page also holds top-ten tables: keep number ones and top tens apart in `kind`.
@@ -127,6 +127,13 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Why:** India has no year list before 2021 except Binaca Geetmala (1953 to 1993 as annual lists; check the last year yourself, the two Wikipedia articles disagree). Israel's annual Hebrew song chart runs from 1969.
 - **Ask:** Write a small reader in your folder for each: Binaca Geetmala annual lists (the year is a column and the artist column is "Singer(s)"; record the film as well, since a Hindi film song is known by its film), and the Israeli Annual Hebrew Song Chart (the English page for the song of the year, then the Hebrew decade pages for the full parades if a script can read them). Record what each measures with the sentence that says so.
 - **Hand back:** as H39, with `film` as an extra field for India, and the two readers.
+
+## H51. Genres still missing after the second classifier pilot: proposals with evidence (roadmap 2.19; decision D65)
+- **State:** open
+- **Model:** Opus; no sub-agents needed.
+- **Why:** H49's songs with no fitting genre, and its scoring, named gaps. The full classifier run waits for them, as it waited for H48.
+- **Ask:** As H48 (read its `brief.md` and `REPORT.md`, and its 13 records on branch `helper/2026-12-05-h48`, which are not on `dev` yet: treat them as present). Candidates: (1) Finnish, Polish and Dutch hip hop; (2) a general hip hop record for the years after old school, for songs that are filed plain "hip hop" and are neither pop-rap, Southern nor gangsta rap; (3) Greek pop of the 1980s and 1990s; (4) PRC new folk song and PRC film song; (5) Shia noha; (6) Vietnamese pre-war song and Vietnamese diaspora pop; (7) sierreño; (8) easy-listening instrumental; (9) tropipop; (10) dance-rock. Folk rock is H33's; do not repeat it. For each, say first whether the literature treats it as a genre of its own, and propose only those it does.
+- **Hand back:** as H48: `genres.proposed.json`, `parentage.proposed.json`, `sources.json` with the check's results, and in the report for each candidate: propose or not, why, and the songs from `work/2026-12-06-H49/none_fits.json` or `assignments.json` that would move to it.
 
 ## H44. First-pass listener check of "Made there" lists (roadmap 2.20; the judge the owner asked for, 2 Dec)
 - **State:** open

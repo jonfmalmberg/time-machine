@@ -1,0 +1,534 @@
+[
+ {
+  "id": "cz-radio-top100",
+  "country": "CZ",
+  "source": "Rádio Top 100 Oficiální (IFPI Czech Republic), number ones",
+  "pattern": "List of number-one songs of the <decade> (Czech Republic)",
+  "address": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_the_2000s_%28Czech_Republic%29",
+  "measure": "radio airplay, weekly",
+  "measure_kind": "airplay",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_the_2000s_%28Czech_Republic%29",
+    "quote": "Rádio Top 100 Oficiální is the official chart of the top ranking songs as based on airplay in the Czech Republic, compiled and published weekly by IFPI Czech Republic",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_the_2010s_%28Czech_Republic%29",
+    "quote": "Rádio Top 100 Oficiální is the official chart of the top ranking songs as based on airplay in the Czech Republic, compiled and published weekly by IFPI Czech Republic",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_the_2020s_%28Czech_Republic%29",
+    "quote": "Rádio Top 100 Oficiální is the official chart of the top ranking songs as based on airplay in the Czech Republic, compiled and published weekly by IFPI Czech Republic",
+    "check": "found"
+   }
+  ],
+  "years": [
+   2002,
+   2026
+  ],
+  "years_with_rows": [
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "rows": 358,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "sk-radio-top100",
+  "country": "SK",
+  "source": "Rádio Top 100 Oficiálna (Slovakia), number ones",
+  "pattern": "List of number-one songs of the <decade> (Slovakia)",
+  "address": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_the_2000s_%28Slovakia%29",
+  "measure": "radio airplay, weekly",
+  "measure_kind": "airplay",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_the_2000s_%28Slovakia%29",
+    "quote": "Rádio Top 100 Oficiálna is the official chart of Slovakia, ranking the top songs based on radio airplay as compiled and published weekly by the Slovak national section",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_the_2000s_%28Slovakia%29",
+    "quote": "Below are the songs that reached number one on the chart from September 2006 through December 2009.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_the_2010s_%28Slovakia%29",
+    "quote": "Below are the songs that reached number one on the chart from 2010, 2012 to April 2013 and October 2016 to December 2019.",
+    "check": "found"
+   }
+  ],
+  "years": [
+   2006,
+   2026
+  ],
+  "years_with_rows": [
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2012,
+   2013,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "rows": 219,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "hu-radios-top40",
+  "country": "HU",
+  "source": "Mahasz Rádiós Top 40, number ones",
+  "pattern": "List of number-one singles of the <decade> (Hungary)",
+  "address": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_the_2000s_%28Hungary%29",
+  "measure": "radio airplay, weekly",
+  "measure_kind": "airplay",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_the_2000s_%28Hungary%29",
+    "quote": "This is a list of the songs that have reached number one on the Mahasz Rádiós Top 40 airplay chart during the 2000s.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_the_2010s_%28Hungary%29",
+    "quote": "The issue date is the date the song began its run at number one.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_the_2000s_%28Hungary%29",
+    "quote": "the first issue was on 13 May 2002",
+    "check": "found"
+   }
+  ],
+  "years": [
+   2002,
+   2026
+  ],
+  "years_with_rows": [
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "rows": 355,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "uy-monitor-latino",
+  "country": "UY",
+  "source": "Monitor Latino, Uruguay airplay number ones",
+  "pattern": "List of airplay number-one singles of <year> (Uruguay)",
+  "address": "https://en.wikipedia.org/wiki/List_of_airplay_number-one_singles_of_<year>_%28Uruguay%29",
+  "measure": "radio airplay, weekly",
+  "measure_kind": "airplay",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_airplay_number-one_singles_of_2017_%28Uruguay%29",
+    "quote": "Singles chart Monitor Latino ranks the songs which received the most airplay per week on radio station in Latin America, including Uruguay.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_airplay_number-one_singles_of_2024_%28Uruguay%29",
+    "quote": "In 2024, in that country, two songs have so far topped the chart.",
+    "check": "found"
+   }
+  ],
+  "years": [
+   2017,
+   2024
+  ],
+  "years_with_rows": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "rows": 92,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "th-official",
+  "country": "TH",
+  "source": "Official Thailand Chart (IFPI and TECA), number ones",
+  "pattern": "one page",
+  "address": "https://en.wikipedia.org/wiki/Official_Thailand_Chart",
+  "measure": "streaming, weekly (the 20 most-streamed songs)",
+  "measure_kind": "streaming",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Official_Thailand_Chart",
+    "quote": "Based on data from BMAT , the chart reflects the 20 most- streamed songs in Thailand .",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Official_Thailand_Chart",
+    "quote": "The chart is a rebrand of the existing TECA Chart in Thailand.",
+    "check": "found"
+   }
+  ],
+  "years": [
+   2025,
+   2026
+  ],
+  "years_with_rows": [
+   2025,
+   2026
+  ],
+  "rows": 23,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-hot100",
+  "country": "PH",
+  "source": "Billboard Philippines Hot 100, number ones",
+  "pattern": "one page (Philippines Hot 100), first table",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "streaming, downloads and video plays (2017 to 2018); streaming and sales (from 2024)",
+  "measure_kind": "streaming and sales",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+    "quote": "From 2017 to 2018, the Philippine Hot 100 used compiled data from Nielsen Music based on localized music streaming data, digital downloads , and video plays",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+    "quote": "Philippines Hot 100 was discontinued in 2018. There were no music charts in the Philippines until 2022 when Billboard launched Philippines Songs. Philippines Hot 100 was relaunched on July 6, 2024.",
+    "check": "found"
+   }
+  ],
+  "years": [
+   2017,
+   2026
+  ],
+  "years_with_rows": [
+   2017,
+   2024,
+   2025,
+   2026
+  ],
+  "rows": 23,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-top-philippine-songs",
+  "country": "PH",
+  "source": "Top Philippine Songs (Billboard Philippines), number ones; Filipino songs only",
+  "pattern": "one page (Philippines Hot 100), section \"Top Philippine Songs\"",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "streaming and sales; Filipino songs only",
+  "measure_kind": "streaming and sales (local songs only)",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+    "quote": "Top Philippine Songs is the country's all-Filipino music chart which focuses exclusively on Filipino songs.",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+    "quote": "it ranks the top 25 local tracks in the country based on streaming and sales activity from leading music services in the territory",
+    "check": "found"
+   }
+  ],
+  "years": [
+   2024,
+   2026
+  ],
+  "years_with_rows": [
+   2024,
+   2025,
+   2026
+  ],
+  "rows": 9,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-songs",
+  "country": "PH",
+  "source": "Billboard Philippines Songs (Hits of the World), number ones",
+  "pattern": "one page",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Songs",
+  "measure": "downloads and streaming, weekly",
+  "measure_kind": "downloads and streaming",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Philippines_Songs",
+    "quote": "Chart rankings were based on digital downloads from full-service digital music retailers",
+    "check": "found"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Philippines_Songs",
+    "quote": "Philippines Songs was a music record chart in the Philippines , compiled by Billboard since February 2022.",
+    "check": "found"
+   }
+  ],
+  "years": [
+   2022,
+   2024
+  ],
+  "years_with_rows": [
+   2022,
+   2023,
+   2024
+  ],
+  "rows": 35,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-philippine-top-20",
+  "country": "PH",
+  "source": "Philippine Top 20 (Billboard Philippines, defunct), number ones; Filipino artists only",
+  "pattern": "one page (Philippines Hot 100), section \"Philippine Top 20\"",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "the top 20 songs by Filipino artists on the Philippines Hot 100, so as the Hot 100 (2017 to 2018)",
+  "measure_kind": "streaming, downloads and video plays (local artists only)",
+  "measure_quotes": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+    "quote": "The top 20 tracks by Filipino artists on the Philippines Hot 100 were also listed on a separate chart called the Philippine Top 20.",
+    "check": "found"
+   }
+  ],
+  "years": [
+   2017,
+   2017
+  ],
+  "years_with_rows": [
+   2017
+  ],
+  "rows": 4,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-catalog-chart",
+  "country": "PH",
+  "source": "Catalog Chart (Billboard Philippines, defunct), number ones",
+  "pattern": "one page (Philippines Hot 100), section \"Catalog Chart\"",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "not stated on the page",
+  "measure_kind": "not known",
+  "measure_quotes": [],
+  "years": [
+   2017,
+   2017
+  ],
+  "years_with_rows": [
+   2017
+  ],
+  "rows": 5,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-k-pop-top-5",
+  "country": "PH",
+  "source": "K-Pop Top 5 (Billboard Philippines, defunct), number ones",
+  "pattern": "one page (Philippines Hot 100), section \"K-Pop Top 5\"",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "not stated on the page",
+  "measure_kind": "not known",
+  "measure_quotes": [],
+  "years": [
+   2017,
+   2018
+  ],
+  "years_with_rows": [
+   2017,
+   2018
+  ],
+  "rows": 6,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-monthly-p-pop-songs",
+  "country": "PH",
+  "source": "Billboard Philippines monthly P-Pop Songs, top ten (2025)",
+  "pattern": "one page (Philippines Hot 100), section \"Monthly charts\", \"P-Pop Songs\"",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "not stated on the page",
+  "measure_kind": "not known",
+  "measure_quotes": [],
+  "years": [
+   2025,
+   2025
+  ],
+  "years_with_rows": [
+   2025
+  ],
+  "rows": 20,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-monthly-rock-songs",
+  "country": "PH",
+  "source": "Billboard Philippines monthly Rock Songs, top ten (2025)",
+  "pattern": "one page (Philippines Hot 100), section \"Monthly charts\", \"Rock Songs\"",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "not stated on the page",
+  "measure_kind": "not known",
+  "measure_quotes": [],
+  "years": [
+   2025,
+   2025
+  ],
+  "years_with_rows": [
+   2025
+  ],
+  "rows": 30,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-monthly-hip-hop-songs",
+  "country": "PH",
+  "source": "Billboard Philippines monthly Hip-Hop Songs, top ten (2025)",
+  "pattern": "one page (Philippines Hot 100), section \"Monthly charts\", \"Hip-Hop Songs\"",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "not stated on the page",
+  "measure_kind": "not known",
+  "measure_quotes": [],
+  "years": [
+   2025,
+   2025
+  ],
+  "years_with_rows": [
+   2025
+  ],
+  "rows": 30,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-monthly-ballad-songs",
+  "country": "PH",
+  "source": "Billboard Philippines monthly Ballad Songs, top ten (2025)",
+  "pattern": "one page (Philippines Hot 100), section \"Monthly charts\", \"Ballad Songs\"",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "not stated on the page",
+  "measure_kind": "not known",
+  "measure_quotes": [],
+  "years": [
+   2025,
+   2025
+  ],
+  "years_with_rows": [
+   2025
+  ],
+  "rows": 18,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-monthly-r-b-songs",
+  "country": "PH",
+  "source": "Billboard Philippines monthly R&B Songs, top ten (2025)",
+  "pattern": "one page (Philippines Hot 100), section \"Monthly charts\", \"R&B Songs\"",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "not stated on the page",
+  "measure_kind": "not known",
+  "measure_quotes": [],
+  "years": [
+   2025,
+   2025
+  ],
+  "years_with_rows": [
+   2025
+  ],
+  "rows": 18,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-monthly-k-pop-songs",
+  "country": "PH",
+  "source": "Billboard Philippines monthly K-Pop Songs, top ten (2025)",
+  "pattern": "one page (Philippines Hot 100), section \"Monthly charts\", \"K-Pop Songs\"",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "not stated on the page",
+  "measure_kind": "not known",
+  "measure_quotes": [],
+  "years": [
+   2025,
+   2025
+  ],
+  "years_with_rows": [
+   2025
+  ],
+  "rows": 9,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ },
+ {
+  "id": "ph-monthly-pop-songs",
+  "country": "PH",
+  "source": "Billboard Philippines monthly Pop Songs, top ten (2025)",
+  "pattern": "one page (Philippines Hot 100), section \"Monthly charts\", \"Pop Songs\"",
+  "address": "https://en.wikipedia.org/wiki/Philippines_Hot_100",
+  "measure": "not stated on the page",
+  "measure_kind": "not known",
+  "measure_quotes": [],
+  "years": [
+   2025,
+   2025
+  ],
+  "years_with_rows": [
+   2025
+  ],
+  "rows": 10,
+  "reads_with_our_tool": "yes: wiki_charts_decade.py (this folder) reads the tables and dates the rows; read.py adds the chart, the weeks and the quote"
+ }
+]

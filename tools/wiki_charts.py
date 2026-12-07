@@ -1,6 +1,14 @@
 #!/usr/bin/env python3
 """Read chart tables from Wikipedia list pages (year-end charts, number-one lists) into plain rows.
 
+How a row gets its year (H40, 7 Dec):
+  1. a year written in the row's own date cell ("December 15, 2009", "16 January 2025");
+  2. else the last year row above it in the same table (a header row whose cells all read one year, as on the
+     pages that cover a decade: "2010" spanning the table);
+  3. else a year in the page title, but not a decade ("the 2000s" gives no year).
+Each row also carries `year_basis` saying which of the three it came from. A year row also ends a run, so a
+song at number one on both sides of it gives two rows.
+
   python3 tools/wiki_charts.py "Billboard Year-End Hot 100 singles of 1985" [more titles...] [--out file.json]
   python3 tools/wiki_charts.py --family "Billboard Year-End Hot 100 singles of " --out file.json
 
@@ -114,9 +122,28 @@ COL = {'pos': r'^(no\.?|№|#|rank|position|pos\.?|place)$', 'title': r'^(title|
        'date': r'^(date|issue date|week|week ending|reached number one|chart date|week of)$'}
 
 
+def year_row(cells):
+    """A header row inside a table that names one year across its width ("2010" | "2010" | ...): that year."""
+    vals = {re.sub(r'\[.*?\]', '', c).strip() for c in cells}
+    m = re.fullmatch(r'(1[89]\d\d|20\d\d)', vals.pop()) if len(vals) == 1 else None
+    return int(m.group(1)) if m else None
+
+
+def row_year(date, section_year, title_year):
+    """H40: the row's year, and where it came from: its date cell, else the table's year row, else the page title."""
+    m = re.search(r'\b(1[89]\d\d|20\d\d)\b', re.sub(r'\[.*?\]', '', date or ''))
+    if m:
+        return int(m.group(1)), 'date on the page'
+    if section_year:
+        return section_year, 'year row in the table'
+    if title_year:
+        return title_year, 'page title'
+    return None, None
+
+
 def rows_of(title):
     t = Tables(); t.feed(page_html(title))
-    ym = re.search(r'(1[89]\d\d|20\d\d)', title)
+    ym = re.search(r'(1[89]\d\d|20\d\d)(?!s)', title)      # H40: "the 2000s" names a decade, not a year
     year, out, dropped = (int(ym.group(1)) if ym else None), [], 0
     url = 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(title.replace(' ', '_'))
     for grid in t.tables:
@@ -131,8 +158,12 @@ def rows_of(title):
                     idx[k] = i
         if 'title' not in idx or 'artist' not in idx:
             continue
-        last = None
+        last, section_year = None, None
         for r, th in grid:
+            yr = year_row(r) if th else None
+            if yr:
+                section_year, last = yr, None
+                continue
             if th or len(r) <= max(idx.values()):
                 continue
             ti = re.sub(r'\[.*?\]', '', r[idx['title']]).strip().strip('"“”').strip()
@@ -143,7 +174,9 @@ def rows_of(title):
             if 'pos' in idx:
                 m = re.match(r'^\d{1,3}$', r[idx['pos']].strip())
                 pos = int(m.group(0)) if m else None
-            row = {'page': title, 'url': url, 'year': year, 'pos': pos, 'title': ti, 'artist': ar, 'date': r[idx['date']] if 'date' in idx else None}
+            date = r[idx['date']] if 'date' in idx else None
+            ry, basis = row_year(date, section_year, year)
+            row = {'page': title, 'url': url, 'year': ry, 'year_basis': basis, 'pos': pos, 'title': ti, 'artist': ar, 'date': date}
             if last and (last['title'], last['artist']) == (ti, ar) and pos is None:
                 continue                                    # a number one that stayed: one row per song
             out.append(row); last = row

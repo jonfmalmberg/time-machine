@@ -1,0 +1,805 @@
+[
+ {
+  "song": "s_86hs15spnf",
+  "top": "honkytonk",
+  "top_name": "Honky-tonk",
+  "next": [
+   "country",
+   "nashvillesound"
+  ],
+  "next_names": [
+   "Early country (hillbilly)",
+   "Nashville sound"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_wdqpxy2zsz",
+  "top": "tarab",
+  "top_name": "Egyptian tarab song",
+  "next": [
+   "arabclass",
+   "taarab"
+  ],
+  "next_names": [
+   "Arabic classical (maqam)",
+   "Taarab"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_zbedd4nvcq",
+  "top": "bolero",
+  "top_name": "Trova and bolero",
+  "next": [
+   "mexbolero",
+   "habanera"
+  ],
+  "next_names": [
+   "Mexican bolero and trío romántico",
+   "Habanera and danzón"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_cw3yntkxr4",
+  "top": "kroncong",
+  "top_name": "Kroncong",
+  "next": [
+   "brass",
+   "popindo"
+  ],
+  "next_names": [
+   "Brass bands and marches",
+   "Indonesian pop (pop Indonesia)"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the composer and the year; a patriotic march-like song of the revolution."
+ },
+ {
+  "song": "s_wab875xx9z",
+  "top": "tango",
+  "top_name": "Tango",
+  "next": [
+   "habanera",
+   "zamacueca"
+  ],
+  "next_names": [
+   "Habanera and danzón",
+   "Zamacueca, cueca and marinera"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_er6q1djbmz",
+  "top": "swing",
+  "top_name": "Swing",
+  "next": [
+   "jazz",
+   "tinpan"
+  ],
+  "next_names": [
+   "Early jazz",
+   "Tin Pan Alley"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_ydvwtms81x",
+  "top": "nhacvang",
+  "top_name": "Nhạc vàng (Saigon golden music)",
+  "next": [
+   "nhaco",
+   "bolero"
+  ],
+  "next_names": [
+   "Nhạc đỏ (red music)",
+   "Trova and bolero"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": true,
+  "why": "Pre-war Vietnamese romantic song (tien chien), the forerunner of nhac vang; no pre-war Vietnamese song genre is listed."
+ },
+ {
+  "song": "s_b8jm44hght",
+  "top": "chanson",
+  "top_name": "Chanson",
+  "next": [
+   "musette",
+   "varietefrancaise"
+  ],
+  "next_names": [
+   "Bal-musette (Paris accordion dance music)",
+   "Variété française"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_kc2wnmtgb7",
+  "top": "svvisa",
+  "top_name": "Swedish visa and schlager (svensk visa och schlager)",
+  "next": [
+   "tinpan",
+   "musichall"
+  ],
+  "next_names": [
+   "Tin Pan Alley",
+   "Music hall and operetta"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": true,
+  "why": "Norwegian popular visa duet of 1947; the list has no Norwegian visa genre, and the Swedish visa genre is the nearest."
+ },
+ {
+  "song": "s_2yvc3nt3f3",
+  "top": "tango",
+  "top_name": "Tango",
+  "next": [
+   "argfolk",
+   "chamame"
+  ],
+  "next_names": [
+   "Argentine folklore (zamba, chacarera)",
+   "Chamamé"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_0x1qee92hs",
+  "top": "calypso",
+  "top_name": "Calypso",
+  "next": [
+   "tinpan",
+   "swing"
+  ],
+  "next_names": [
+   "Tin Pan Alley",
+   "Swing"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_0jvq94eshv",
+  "top": "swing",
+  "top_name": "Swing",
+  "next": [
+   "tinpan",
+   "rnb"
+  ],
+  "next_names": [
+   "Tin Pan Alley",
+   "Rhythm and blues"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_69sq08afyh",
+  "top": "country",
+  "top_name": "Early country (hillbilly)",
+  "next": [
+   "honkytonk",
+   "australiancountrya"
+  ],
+  "next_names": [
+   "Honky-tonk",
+   "Australian country and bush ballad"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_nme4xc7trj",
+  "top": "sovmass",
+  "top_name": "Soviet mass song (massovaya pesnya)",
+  "next": [
+   "russfolk",
+   "brass"
+  ],
+  "next_names": [
+   "Russian folk song and folk choirs",
+   "Brass bands and marches"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_6d6ewnwpaa",
+  "top": "musichall",
+  "top_name": "Music hall and operetta",
+  "next": [
+   "tinpan",
+   "levenslied"
+  ],
+  "next_names": [
+   "Tin Pan Alley",
+   "Dutch levenslied (Nederlandstalig sing-along song)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_z6xkwydxez",
+  "top": "fado",
+  "top_name": "Fado",
+  "next": [
+   "iberianpop",
+   "copla"
+  ],
+  "next_names": [
+   "Iberian popular song and guitar (romance, copla, décima)",
+   "Copla (canción española)"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_5x786ykkvz",
+  "top": "son",
+  "top_name": "Cuban son",
+  "next": [
+   "bolero",
+   "guajira"
+  ],
+  "next_names": [
+   "Trova and bolero",
+   "Música guajira and punto cubano"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_tthnejzgqx",
+  "top": "kayokyoku",
+  "top_name": "Kayōkyoku",
+  "next": [
+   "enka",
+   "shokaandgunka"
+  ],
+  "next_names": [
+   "Enka",
+   "Shōka and gunka (school and military songs)"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_zvbzkvx0j7",
+  "top": "svvisa",
+  "top_name": "Swedish visa and schlager (svensk visa och schlager)",
+  "next": [
+   "waltz",
+   "folkrev"
+  ],
+  "next_names": [
+   "Waltz",
+   "Folk revival and singer-songwriter"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_eq9cq9hxgr",
+  "top": "sambacancao",
+  "top_name": "Samba-canção",
+  "next": [
+   "bolero",
+   "samba"
+  ],
+  "next_names": [
+   "Trova and bolero",
+   "Samba"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_6gts1tvh0t",
+  "top": "swing",
+  "top_name": "Swing",
+  "next": [
+   "jazz",
+   "tinpan"
+  ],
+  "next_names": [
+   "Early jazz",
+   "Tin Pan Alley"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_c1sp4c9bmj",
+  "top": "persian",
+  "top_name": "Persian classical (dastgah)",
+  "next": [
+   "arabclass",
+   "ottoman"
+  ],
+  "next_names": [
+   "Arabic classical (maqam)",
+   "Ottoman and Turkish classical"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_qrswhx6xkp",
+  "top": "mambo",
+  "top_name": "Mambo and cha-cha-chá",
+  "next": [
+   "afrocubanjazz",
+   "swing"
+  ],
+  "next_names": [
+   "Afro-Cuban jazz",
+   "Swing"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_ffpcbkqzzh",
+  "top": "tango",
+  "top_name": "Tango",
+  "next": [
+   "polishpop",
+   "schlager"
+  ],
+  "next_names": [
+   "Polish pop (estrada vocal music)",
+   "Schlager"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_8kmf1t0mp2",
+  "top": "tinpan",
+  "top_name": "Tin Pan Alley",
+  "next": [
+   "swing",
+   "musichall"
+  ],
+  "next_names": [
+   "Swing",
+   "Music hall and operetta"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_9frbw9rd86",
+  "top": "filmi",
+  "top_name": "Filmi (Bollywood song)",
+  "next": [
+   "ghazal",
+   "hindustani"
+  ],
+  "next_names": [
+   "Ghazal (Urdu)",
+   "Hindustani classical"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_1w4198r51p",
+  "top": "ottoman",
+  "top_name": "Ottoman and Turkish classical",
+  "next": [
+   "turkfolk",
+   "turkpop"
+  ],
+  "next_names": [
+   "Turkish folk song (türkü and âşık saz)",
+   "Turkish pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_xv9yqc5gry",
+  "top": "mariachi",
+  "top_name": "Mariachi and ranchera",
+  "next": [
+   "mexbolero",
+   "huapango"
+  ],
+  "next_names": [
+   "Mexican bolero and trío romántico",
+   "Huapango (son huasteco)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_zwg9nnpm9x",
+  "top": "canzone",
+  "top_name": "Italian canzone (musica leggera)",
+  "next": [
+   "swing",
+   "napoletana"
+  ],
+  "next_names": [
+   "Swing",
+   "Canzone napoletana"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_7s13c4gdjh",
+  "top": "iskelma",
+  "top_name": "Finnish iskelmä and Finnish tango",
+  "next": [
+   "humppa",
+   "schlager"
+  ],
+  "next_names": [
+   "Humppa",
+   "Schlager"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_mhmj677gqs",
+  "top": "entekhno",
+  "top_name": "Éntekhno (Greek art-popular song)",
+  "next": [
+   "laiko",
+   "rebetiko"
+  ],
+  "next_names": [
+   "Laïko",
+   "Rebetiko"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_exhebfdq83",
+  "top": "rnb",
+  "top_name": "Rhythm and blues",
+  "next": [
+   "swing",
+   "jazz"
+  ],
+  "next_names": [
+   "Swing",
+   "Early jazz"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_cw6wzxjz1d",
+  "top": "trot",
+  "top_name": "Trot",
+  "next": [
+   "changga",
+   "koreanminyo"
+  ],
+  "next_names": [
+   "Changga",
+   "Korean folk song (minyo)"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_dpjckyx17t",
+  "top": "shidaiqu",
+  "top_name": "Shidaiqu and Mandopop",
+  "next": [
+   "hokkienpop",
+   "cantopop"
+  ],
+  "next_names": [
+   "Taiwanese Hokkien pop (Taiyu ge)",
+   "Cantopop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_yfcv7zytsz",
+  "top": "schlager",
+  "top_name": "Schlager",
+  "next": [
+   "country",
+   "volkstumlichemusik"
+  ],
+  "next_names": [
+   "Early country (hillbilly)",
+   "Volkstümliche Musik"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_yh59gty6e4",
+  "top": "nashvillesound",
+  "top_name": "Nashville sound",
+  "next": [
+   "country",
+   "countrypop"
+  ],
+  "next_names": [
+   "Early country (hillbilly)",
+   "Country pop crossover"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_jjhjrtheyh",
+  "top": "doowop",
+  "top_name": "Doo-wop",
+  "next": [
+   "rnb",
+   "tinpan"
+  ],
+  "next_names": [
+   "Rhythm and blues",
+   "Tin Pan Alley"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_fm9mx3tcbt",
+  "top": "tarab",
+  "top_name": "Egyptian tarab song",
+  "next": [
+   "arabclass",
+   "ottoman"
+  ],
+  "next_names": [
+   "Arabic classical (maqam)",
+   "Ottoman and Turkish classical"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_mkqf27jfn6",
+  "top": "kroncong",
+  "top_name": "Kroncong",
+  "next": [
+   "popindo",
+   "zapinandjoget"
+  ],
+  "next_names": [
+   "Indonesian pop (pop Indonesia)",
+   "Zapin and joget"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_vy2w5terfq",
+  "top": "bengalisong",
+  "top_name": "Bengali modern song (adhunik gaan)",
+  "next": [
+   "filmi",
+   "rabindra"
+  ],
+  "next_names": [
+   "Filmi (Bollywood song)",
+   "Rabindra sangeet"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_47g2vspnar",
+  "top": "kayokyoku",
+  "top_name": "Kayōkyoku",
+  "next": [
+   "enka",
+   "tinpan"
+  ],
+  "next_names": [
+   "Enka",
+   "Tin Pan Alley"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_14fny89m14",
+  "top": "iskelma",
+  "top_name": "Finnish iskelmä and Finnish tango",
+  "next": [
+   "humppa",
+   "schlager"
+  ],
+  "next_names": [
+   "Humppa",
+   "Schlager"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_ag6b40wpvh",
+  "top": "sambacancao",
+  "top_name": "Samba-canção",
+  "next": [
+   "samba",
+   "bolero"
+  ],
+  "next_names": [
+   "Samba",
+   "Trova and bolero"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_dwbb2d3nhp",
+  "top": "rocknroll",
+  "top_name": "Rock and roll",
+  "next": [
+   "rnb",
+   "country"
+  ],
+  "next_names": [
+   "Rhythm and blues",
+   "Early country (hillbilly)"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_h94advf6s6",
+  "top": "mambo",
+  "top_name": "Mambo and cha-cha-chá",
+  "next": [
+   "afrocubanjazz",
+   "swing"
+  ],
+  "next_names": [
+   "Afro-Cuban jazz",
+   "Swing"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_rb7y7cpzn9",
+  "top": "country",
+  "top_name": "Early country (hillbilly)",
+  "next": [
+   "honkytonk",
+   "nashvillesound"
+  ],
+  "next_names": [
+   "Honky-tonk",
+   "Nashville sound"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_tdq2jv6pj5",
+  "top": "rocknroll",
+  "top_name": "Rock and roll",
+  "next": [
+   "britbeat",
+   "poprock"
+  ],
+  "next_names": [
+   "British beat",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_7s9dv2t5gg",
+  "top": "rocknroll",
+  "top_name": "Rock and roll",
+  "next": [
+   "levenslied",
+   "britbeat"
+  ],
+  "next_names": [
+   "Dutch levenslied (Nederlandstalig sing-along song)",
+   "British beat"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_x94dd0qqbj",
+  "top": "schlager",
+  "top_name": "Schlager",
+  "next": [
+   "tarantella",
+   "canzone"
+  ],
+  "next_names": [
+   "Tarantella",
+   "Italian canzone (musica leggera)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_fgj42v3eay",
+  "top": "son",
+  "top_name": "Cuban son",
+  "next": [
+   "rumba",
+   "conga"
+  ],
+  "next_names": [
+   "Cuban rumba",
+   "Conga (Cuban carnival comparsa music)"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ }
+]

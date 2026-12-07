@@ -121,7 +121,7 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 2.18 Load a country's lists on demand instead of carrying every list in the page.
 - 2.19 `doing` (owner, 2 Dec) A genre for every chart song, so a genre can show its hits and a year list can be filtered by genre. Pilot on 300 songs with Sonnet as the classifier and Opus settling what it leaves open (helper H43; the test behind the choice is `work/2026-12-03-model-eval/`).
 - 2.20 `doing` (owner, 2 Dec) First-pass listener check of the "Made there" lists with Sonnet as the judge: wrong-year and wrong-country songs found and corrected (helper H44). Not a registered listener test.
-- 2.21 `doing` Year lists by script for countries H29 found readable: Netherlands 1965 to 2026 and Norway 1959 to 2026 (but 1994) are in the data (H39, H47); Czech Republic, Slovakia, Hungary, Uruguay, the Philippines, Thailand (H40); India and Israel with a new reader (H41).
+- 2.21 `doing` Year lists by script for countries H29 found readable: Netherlands 1965 to 2026 and Norway 1959 to 2026 (but 1994) are in the data (H39, H47); Czech Republic, Hungary, Slovakia, Uruguay and Thailand (H40, 7 Dec; D66); Czech Republic, Slovakia, Hungary, Uruguay, the Philippines, Thailand (H40); India and Israel with a new reader (H41).
 
 **Done when:** the schema, regions and weights are approved, the data has moved, and both kinds of test run from the registry.
 

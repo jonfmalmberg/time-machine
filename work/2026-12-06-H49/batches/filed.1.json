@@ -1,0 +1,296 @@
+[
+ {
+  "song": "s_e5s72w9eh7",
+  "filed": "альтернативный рок, поп-рок",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "album",
+  "url": "https://ru.wikipedia.org/wiki/В_городе_N",
+  "quote": "Жанры альтернативный рок , поп-рок",
+  "infobox": true,
+  "note": "Filed on the infobox of the album В городе N (2004), which lists «Проститься» as track 13 and a single; альтернативный рок has no exact match (nearest is grunge, Grunge and alt rock), поп-рок maps to poprock."
+ },
+ {
+  "song": "s_fgj42v3eay",
+  "filed": "Bembe",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://frontera.library.ucla.edu/es/recordings/burundanga-1",
+  "quote": "Género Bembe",
+  "infobox": true,
+  "note": "The Strachwitz Frontera Collection catalogue record for the Seeco 78 (508-B) files it as Bembe; we have no bembé genre, nearest is rumba (Cuban rumba) or son."
+ },
+ {
+  "song": "s_sprv02c1j1",
+  "filed": "Eurodisco, Europop",
+  "filed_ids": [
+   "europop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Dancing_Queen",
+  "quote": "\"Dancing Queen\" is a Europop version of American disco music.",
+  "infobox": false,
+  "note": "Infobox genre is Eurodisco and Europop; Europop maps to europop, Eurodisco has no exact match (nearest disco)."
+ },
+ {
+  "song": "s_tthnejzgqx",
+  "filed": "歌謡曲",
+  "filed_ids": [
+   "kayokyoku"
+  ],
+  "level": "song",
+  "url": "https://ja.wikipedia.org/wiki/異国の丘",
+  "quote": "シベリア抑留の兵士の間で歌われていた日本の歌謡曲の楽曲であり",
+  "infobox": false,
+  "note": "The article's opening sentence calls it a Japanese kayōkyoku song (no genre row in its infobox)."
+ },
+ {
+  "song": "s_emzgd5she0",
+  "filed": "Dance-pop",
+  "filed_ids": [
+   "dancepop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/It%27s_Alright_(East_17_song)",
+  "quote": "Genre Dance-pop",
+  "infobox": true,
+  "note": "Infobox genre of the East 17 song is Dance-pop alone."
+ },
+ {
+  "song": "s_pn5v7td9vh",
+  "filed": "Dance-pop, bubblegum",
+  "filed_ids": [
+   "dancepop",
+   "bubblegumpop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Wake_Me_Up_Before_You_Go-Go",
+  "quote": "Genre Dance-pop bubblegum",
+  "infobox": true,
+  "note": "bubblegum links to Bubblegum music, mapped to bubblegumpop (Bubblegum pop, US late 1960s) by name; the lead may judge a 1984 song under that id a stretch."
+ },
+ {
+  "song": "s_mqn0sjgeee",
+  "filed": "Folk rock",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/If_I_Had_a_Hammer",
+  "quote": "Folk rock",
+  "infobox": true,
+  "note": "Taken from the Trini Lopez single's infobox on the song's page (other versions there are filed Folk, and Pop/chanson/surf rock); we have no folk rock genre, nearest is folkrev."
+ },
+ {
+  "song": "s_nft54qgw6q",
+  "filed": "アイドル歌謡曲",
+  "filed_ids": [
+   "kayokyoku"
+  ],
+  "level": "song",
+  "url": "https://ja.wikipedia.org/wiki/恋のダイヤル6700",
+  "quote": "アイドル歌謡曲",
+  "infobox": true,
+  "note": "Filed as idol kayōkyoku, mapped to kayokyoku as its parent; we have no idol-specific genre."
+ },
+ {
+  "song": "s_wab875xx9z",
+  "filed": "Tango",
+  "filed_ids": [
+   "tango"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Volver_(song)",
+  "quote": "Volver is a tango song created in 1934 by Carlos Gardel and Alfredo Le Pera.",
+  "infobox": false,
+  "note": "Infobox genre Tango and the opening sentence agree."
+ },
+ {
+  "song": "s_dwbb2d3nhp",
+  "filed": "Rock and roll",
+  "filed_ids": [
+   "rocknroll"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Jailhouse_Rock_(song)",
+  "quote": "\"Jailhouse Rock\" is a rock and roll song recorded by American singer Elvis Presley",
+  "infobox": false,
+  "note": "Infobox genre Rock and roll and the opening sentence agree."
+ },
+ {
+  "song": "s_qmhzyv09k1",
+  "filed": "Pop, soul, R&B, quiet storm, sophisti-pop",
+  "filed_ids": [
+   "soul"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Careless_Whisper",
+  "quote": "Genre Pop soul R&B quiet storm sophisti-pop",
+  "infobox": true,
+  "note": "Only soul maps (soul, Soul and Motown); Pop has no exact match (nearest poprock), R&B links Contemporary R&B (nearest hiphopsoul, not rnb which is 1940s-50s rhythm and blues), quiet storm and sophisti-pop have none."
+ },
+ {
+  "song": "s_8kmf1t0mp2",
+  "filed": "Traditional pop",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Swinging_on_a_Star",
+  "quote": "Genre Traditional pop",
+  "infobox": true,
+  "note": "We have no traditional pop genre; nearest is tinpan (Tin Pan Alley)."
+ },
+ {
+  "song": "s_487krbxzk4",
+  "filed": "Schlager",
+  "filed_ids": [
+   "schlager",
+   "svvisa"
+  ],
+  "level": "song",
+  "url": "https://sv.wikipedia.org/wiki/Bang_en_boomerang",
+  "quote": "Genre Schlager",
+  "infobox": true,
+  "note": "Infobox of the Svenne & Lotta single on Swedish Wikipedia; Schlager matches schlager by name and svvisa (Swedish visa and schlager) for a Swedish record."
+ },
+ {
+  "song": "s_17mdmg3vfn",
+  "filed": "rock (Finnish rock classic)",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://fi.wikipedia.org/wiki/Fiilaten_ja_höyläten",
+  "quote": "kaikkien aikojen suomalaisten rockklassikoiden listauksessa ”Fiilaten ja höyläten” ylsi kymmenennelle sijalle",
+  "infobox": false,
+  "note": "The article has no genre row; it names the song a Finnish rock classic (10th in Radio Suomi's 2010 all-time list); we have no generic rock genre, nearest is suomirock, whose movement began later in the 1970s."
+ },
+ {
+  "song": "s_5a0sv9mgv4",
+  "filed": "Hip-hop",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Flap_Your_Wings_(song)",
+  "quote": "Genre Hip-hop",
+  "infobox": true,
+  "note": "We have no generic hip hop genre; nearest is poprap (2000s pop-rap and club rap)."
+ },
+ {
+  "song": "s_yyk0f9mv7e",
+  "filed": "Latin pop, flamenco, dance",
+  "filed_ids": [
+   "latinpop",
+   "flamenco"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Bailando_(Enrique_Iglesias_song)",
+  "quote": "Genre Latin pop flamenco dance",
+  "infobox": true,
+  "note": "Latin pop and flamenco map; dance (dance music) has no exact match."
+ },
+ {
+  "song": "s_r814ct3t8q",
+  "filed": "粵語流行音樂",
+  "filed_ids": [
+   "cantopop"
+  ],
+  "level": "album",
+  "url": "https://zh.wikipedia.org/wiki/家變_(羅文專輯)",
+  "quote": "粵語流行音樂",
+  "infobox": true,
+  "note": "Filed on the infobox of Roman Tam's 1977 album 家變, whose title song this is; 粵語流行音樂 is Cantopop."
+ },
+ {
+  "song": "s_vshp0kqnbd",
+  "filed": "Egyptian pop music, Nubian classics, blues, jazz, reggae",
+  "filed_ids": [
+   "nubianmusic",
+   "reggae"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Mohamed_Mounir",
+  "quote": "Genres Egyptian pop music Nubian classics blues jazz reggae",
+  "infobox": true,
+  "note": "The Shababeek album page has an empty genre row, so this is the artist's infobox; Egyptian pop has no exact match (nearest arabpop), blues and jazz map only to our early forms so are left out."
+ },
+ {
+  "song": "s_yfcv7zytsz",
+  "filed": "Schlager",
+  "filed_ids": [
+   "schlager"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Freddy_Quinn",
+  "quote": "He is often associated with the Schlager scene.",
+  "infobox": false,
+  "note": "No page about the song or its single found on Wikipedia; this is the artist page."
+ },
+ {
+  "song": "s_2phejqhkvr",
+  "filed": "Persian pop, Folk",
+  "filed_ids": [
+   "iranpop"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Faramarz_Aslani",
+  "quote": "Genres Persian pop , Folk",
+  "infobox": true,
+  "note": "No song page found; the artist page names Age Ye Rooz as his best-known hit and files him under Persian pop (iranpop) and Folk (no exact match)."
+ },
+ {
+  "song": "s_7s9dv2t5gg",
+  "filed": "rock and roll",
+  "filed_ids": [
+   "rocknroll"
+  ],
+  "level": "song",
+  "url": "https://nl.wikipedia.org/wiki/Kom_van_dat_dak_af",
+  "quote": "Genre rock and roll",
+  "infobox": true,
+  "note": "Infobox genre on the Dutch article about the Peter en zijn Rockets single."
+ },
+ {
+  "song": "s_0bcj500067",
+  "filed": "ロック",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://ja.wikipedia.org/wiki/勝手にしやがれ_(沢田研二の曲)",
+  "quote": "ロック",
+  "infobox": true,
+  "note": "Filed as rock; we have no generic rock genre (nearest kayokyoku or groupsounds, neither a match)."
+ },
+ {
+  "song": "s_8eb1h59c7r",
+  "filed": "Ska, rocksteady",
+  "filed_ids": [
+   "ska",
+   "rocksteady"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Laurel_Aitken",
+  "quote": "Genres Ska , rocksteady",
+  "infobox": true,
+  "note": "No song page found (Discogs-type pages refused with a bot check); the artist page files him under ska and rocksteady, both later than this 1959 record, and calls his other singles of the period Jamaican rhythm and blues."
+ },
+ {
+  "song": "s_9frbw9rd86",
+  "filed": "Hindi Film Music",
+  "filed_ids": [
+   "filmi"
+  ],
+  "level": "song",
+  "url": "https://cinemasangeet.com/hindi-film-music/down-melody-lane/jab-dil-hi-toot-gaya.html",
+  "quote": "Hindi Film Music",
+  "infobox": false,
+  "note": "Cinema Sangeet's article on the song (from the film Shah Jehan, 1946, composer Naushad) is filed in its Hindi Film Music section; that is a site section, not a stated genre."
+ },
+ {
+  "song": "s_wv35p4whwf",
+  "filed": "Pop rock, Ska",
+  "filed_ids": [
+   "poprock",
+   "ska"
+  ],
+  "level": "album",
+  "url": "https://es.wikipedia.org/wiki/Los_rayos_(álbum_de_Vicentico)",
+  "quote": "Género(s) Pop rock Ska",
+  "infobox": true,
+  "note": "Filed on the album Los rayos (2004), opening track and named as one of its two most popular songs; the input year 2002 differs from the album's 2004."
+ }
+]

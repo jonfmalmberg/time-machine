@@ -1,0 +1,805 @@
+[
+ {
+  "song": "s_d93d5kj9vw",
+  "top": "chileancumbia",
+  "top_name": "Chilean cumbia",
+  "next": [
+   "cumbia",
+   "salsa"
+  ],
+  "next_names": [
+   "Cumbia",
+   "Salsa"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_cwnwbec28p",
+  "top": "highlife",
+  "top_name": "Highlife",
+  "next": [
+   "juju",
+   "palmwine"
+  ],
+  "next_names": [
+   "Jùjú",
+   "Palm-wine music"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_cctqb42mr0",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "synthpop",
+   "crnb"
+  ],
+  "next_names": [
+   "New wave and synth-pop",
+   "New jack swing"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_nqh6cg8pdx",
+  "top": "italodisco",
+  "top_name": "Italo disco",
+  "next": [
+   "synthpop",
+   "dancepop"
+  ],
+  "next_names": [
+   "New wave and synth-pop",
+   "Dance-pop"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_k9csvadkbs",
+  "top": "popindo",
+  "top_name": "Indonesian pop (pop Indonesia)",
+  "next": [
+   "folkrev",
+   "popkreatif"
+  ],
+  "next_names": [
+   "Folk revival and singer-songwriter",
+   "Pop kreatif"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_z3mtpwqf7c",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "synthpop",
+   "poprock"
+  ],
+  "next_names": [
+   "New wave and synth-pop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_ag9safrf07",
+  "top": "nhacvang",
+  "top_name": "Nhạc vàng (Saigon golden music)",
+  "next": [
+   "vpop",
+   "nhaco"
+  ],
+  "next_names": [
+   "V-pop",
+   "Nhạc đỏ (red music)"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the name and year; a Vietnamese song of the 1980s, possibly diaspora."
+ },
+ {
+  "song": "s_6a4xn7vrfq",
+  "top": "softrock",
+  "top_name": "Soft rock and AOR",
+  "next": [
+   "poprock",
+   "synthpop"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "New wave and synth-pop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_wdzbfqcr28",
+  "top": "schlager",
+  "top_name": "Schlager",
+  "next": [
+   "volkstumlichemusik",
+   "neuedeutschewelle"
+  ],
+  "next_names": [
+   "Volkstümliche Musik",
+   "Neue Deutsche Welle"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_2bk8696kkt",
+  "top": "balada",
+  "top_name": "Latin ballad (balada)",
+  "next": [
+   "latinpop",
+   "canzone"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Italian canzone (musica leggera)"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_qmhzyv09k1",
+  "top": "softrock",
+  "top_name": "Soft rock and AOR",
+  "next": [
+   "dancepop",
+   "poprock"
+  ],
+  "next_names": [
+   "Dance-pop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_98hymavr49",
+  "top": "balada",
+  "top_name": "Latin ballad (balada)",
+  "next": [
+   "latinpop",
+   "grupera"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Grupera"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_pn5v7td9vh",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "synthpop",
+   "poprock"
+  ],
+  "next_names": [
+   "New wave and synth-pop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_eysaxaqht5",
+  "top": "laiko",
+  "top_name": "Laïko",
+  "next": [
+   "entekhno",
+   "rebetiko"
+  ],
+  "next_names": [
+   "Éntekhno (Greek art-popular song)",
+   "Rebetiko"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_xvjtw0zkwk",
+  "top": "softrock",
+  "top_name": "Soft rock and AOR",
+  "next": [
+   "filmscore",
+   "folkrev"
+  ],
+  "next_names": [
+   "Film score",
+   "Folk revival and singer-songwriter"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_0n2cr4emy6",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "chicagoblues",
+   "softrock"
+  ],
+  "next_names": [
+   "Chicago blues",
+   "Soft rock and AOR"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_bee2vpk5xd",
+  "top": "hiphopsoul",
+  "top_name": "Hip hop soul and 90s R&B",
+  "next": [
+   "crnb",
+   "soul"
+  ],
+  "next_names": [
+   "New jack swing",
+   "Soul and Motown"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_xhr5mmv0rc",
+  "top": "bigbeat",
+  "top_name": "Big beat",
+  "next": [
+   "techno",
+   "rave"
+  ],
+  "next_names": [
+   "Techno",
+   "Breakbeat hardcore and rave"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_812yfatts5",
+  "top": "timba",
+  "top_name": "Timba",
+  "next": [
+   "son",
+   "salsa"
+  ],
+  "next_names": [
+   "Cuban son",
+   "Salsa"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_ead21grcbf",
+  "top": "rockesp",
+  "top_name": "Rock en español",
+  "next": [
+   "grunge",
+   "prog"
+  ],
+  "next_names": [
+   "Grunge and alt rock",
+   "Progressive rock"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_563t8vd051",
+  "top": "jpop",
+  "top_name": "J-pop",
+  "next": [
+   "citypop",
+   "dancepop"
+  ],
+  "next_names": [
+   "City pop",
+   "Dance-pop"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_qg1m83hs52",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "dancepop",
+   "crnb"
+  ],
+  "next_names": [
+   "Dance-pop",
+   "New jack swing"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_9bva3ccykv",
+  "top": "iramamalaysia",
+  "top_name": "Irama Malaysia (pop etnik)",
+  "next": [
+   "malaypop",
+   "zapinandjoget"
+  ],
+  "next_names": [
+   "Malay pop (pop yeh-yeh to Malaysian pop)",
+   "Zapin and joget"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_c6cejfx29n",
+  "top": "turkpop",
+  "top_name": "Turkish pop",
+  "next": [
+   "turkishrock",
+   "arabesk"
+  ],
+  "next_names": [
+   "Turkish rock (post-1990s)",
+   "Arabesk"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_7smmtyhbcb",
+  "top": "arabpop",
+  "top_name": "Modern Arabic pop (al-jeel)",
+  "next": [
+   "arabelec",
+   "shaabi"
+  ],
+  "next_names": [
+   "Arabic and Anatolian electronic",
+   "Egyptian shaabi"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_4cdrcj5zaa",
+  "top": "hiphopsoul",
+  "top_name": "Hip hop soul and 90s R&B",
+  "next": [
+   "afrobeats",
+   "crnb"
+  ],
+  "next_names": [
+   "Afrobeats",
+   "New jack swing"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the year; a Nigerian R&B-leaning pop song, no better genre in the list."
+ },
+ {
+  "song": "s_zmdry73stg",
+  "top": "shidaiqu",
+  "top_name": "Shidaiqu and Mandopop",
+  "next": [
+   "campusfolksong",
+   "poprock"
+  ],
+  "next_names": [
+   "Campus folk song (xiaoyuan minge)",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_zdpg9waxhm",
+  "top": "trance",
+  "top_name": "Trance",
+  "next": [
+   "deephouse",
+   "ambient"
+  ],
+  "next_names": [
+   "Deep house",
+   "Ambient"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_dsdj0pm1nh",
+  "top": "dancehall",
+  "top_name": "Dancehall",
+  "next": [
+   "reggae",
+   "hiphopsoul"
+  ],
+  "next_names": [
+   "Reggae and dub",
+   "Hip hop soul and 90s R&B"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_24zb1n9ayz",
+  "top": "mambo",
+  "top_name": "Mambo and cha-cha-chá",
+  "next": [
+   "swing",
+   "dancepop"
+  ],
+  "next_names": [
+   "Swing",
+   "Dance-pop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_bnp6cbktgf",
+  "top": "balada",
+  "top_name": "Latin ballad (balada)",
+  "next": [
+   "latinpop",
+   "bolero"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Trova and bolero"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_34xfnxzdqg",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "softrock",
+   "doowop"
+  ],
+  "next_names": [
+   "Soft rock and AOR",
+   "Doo-wop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_emzgd5she0",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "eurodance",
+   "hiphopsoul"
+  ],
+  "next_names": [
+   "Eurodance",
+   "Hip hop soul and 90s R&B"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_8kaztcyy9p",
+  "top": "teenpop",
+  "top_name": "Teen pop (Max Martin era)",
+  "next": [
+   "dancepop",
+   "crnb"
+  ],
+  "next_names": [
+   "Dance-pop",
+   "New jack swing"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_0d6dsamcef",
+  "top": "safropop",
+  "top_name": "South African Afro-pop",
+  "next": [
+   "afgospel",
+   "bubblegum"
+  ],
+  "next_names": [
+   "Southern African gospel",
+   "Bubblegum (township pop)"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_gaa5vdg6k4",
+  "top": "entekhno",
+  "top_name": "Éntekhno (Greek art-popular song)",
+  "next": [
+   "laiko",
+   "dancepop"
+  ],
+  "next_names": [
+   "Laïko",
+   "Dance-pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Greek pop song of 1992 judged from the name; the list has no plain Greek pop genre."
+ },
+ {
+  "song": "s_ss11bjgzbj",
+  "top": "latinpop",
+  "top_name": "Latin pop",
+  "next": [
+   "dancepop",
+   "grupera"
+  ],
+  "next_names": [
+   "Dance-pop",
+   "Grupera"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_hza7twmb34",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "softrock",
+   "soulpop"
+  ],
+  "next_names": [
+   "Soft rock and AOR",
+   "British retro soul-pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_abv5bz4ay6",
+  "top": "psych",
+  "top_name": "Psychedelic rock",
+  "next": [
+   "britbeat",
+   "garage"
+  ],
+  "next_names": [
+   "British beat",
+   "Garage rock and proto-punk"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_vmvj01hr2r",
+  "top": "softrock",
+  "top_name": "Soft rock and AOR",
+  "next": [
+   "poprock",
+   "dancepop"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Dance-pop"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_nrz7jqj95k",
+  "top": "hiphopsoul",
+  "top_name": "Hip hop soul and 90s R&B",
+  "next": [
+   "soul",
+   "poprock"
+  ],
+  "next_names": [
+   "Soul and Motown",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_h3jyyb7w5g",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "softrock",
+   "filmscore"
+  ],
+  "next_names": [
+   "Soft rock and AOR",
+   "Film score"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_63zd3zqzyv",
+  "top": "poprap",
+  "top_name": "2000s pop-rap and club rap",
+  "next": [
+   "boombap",
+   "hiphopsoul"
+  ],
+  "next_names": [
+   "Golden age and boom bap",
+   "Hip hop soul and 90s R&B"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_r96vjjhqqh",
+  "top": "filmi",
+  "top_name": "Filmi (Bollywood song)",
+  "next": [
+   "indianpop",
+   "ghazal"
+  ],
+  "next_names": [
+   "Indian pop (Indi-pop)",
+   "Ghazal (Urdu)"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_zp33gkr6tm",
+  "top": "dansband",
+  "top_name": "Dansband (Swedish dance-band music)",
+  "next": [
+   "schlager",
+   "europop"
+  ],
+  "next_names": [
+   "Schlager",
+   "Europop (ABBA-era Eurovision pop)"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_d25yjgkjgp",
+  "top": "rockesp",
+  "top_name": "Rock en español",
+  "next": [
+   "bolero",
+   "poprock"
+  ],
+  "next_names": [
+   "Trova and bolero",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_fpj2468zvg",
+  "top": "conscious",
+  "top_name": "Conscious and lyrical rap",
+  "next": [
+   "boombap",
+   "hiphopsoul"
+  ],
+  "next_names": [
+   "Golden age and boom bap",
+   "Hip hop soul and 90s R&B"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_6g85w78ajx",
+  "top": "teenpop",
+  "top_name": "Teen pop (Max Martin era)",
+  "next": [
+   "poprock",
+   "softrock"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Soft rock and AOR"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_q76w4pesmv",
+  "top": "varietefrancaise",
+  "top_name": "Variété française",
+  "next": [
+   "chanson",
+   "poprock"
+  ],
+  "next_names": [
+   "Chanson",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_c21vhcy68b",
+  "top": "grunge",
+  "top_name": "Grunge and alt rock",
+  "next": [
+   "poprock",
+   "softrock"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Soft rock and AOR"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ }
+]

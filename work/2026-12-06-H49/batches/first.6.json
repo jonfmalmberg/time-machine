@@ -1,0 +1,815 @@
+[
+ {
+  "song": "s_rsez5317th",
+  "top": "latintrap",
+  "top_name": "Latin trap",
+  "next": [
+   "reggaeton",
+   "latinpop"
+  ],
+  "next_names": [
+   "Reggaeton",
+   "Latin pop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_by5qgxnr4s",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "softrock",
+   "indiefolk"
+  ],
+  "next_names": [
+   "Soft rock and AOR",
+   "Indie folk"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_np0dxm60ge",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "folkrev",
+   "softrock"
+  ],
+  "next_names": [
+   "Folk revival and singer-songwriter",
+   "Soft rock and AOR"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_f2rdhyd1bq",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "latintrap",
+   "latinpop"
+  ],
+  "next_names": [
+   "Latin trap",
+   "Latin pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_grdcavqcme",
+  "top": "tropical",
+  "top_name": "Tropical house",
+  "next": [
+   "deephouse",
+   "edmpop"
+  ],
+  "next_names": [
+   "Deep house",
+   "EDM-pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_p3bczapdbh",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Latin trap"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_4bgrwmwbzc",
+  "top": "indiefolk",
+  "top_name": "Indie folk",
+  "next": [
+   "altpop",
+   "folkrev"
+  ],
+  "next_names": [
+   "Minimal alt-pop",
+   "Folk revival and singer-songwriter"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_49h2c768bt",
+  "top": "shidaiqu",
+  "top_name": "Shidaiqu and Mandopop",
+  "next": [
+   "poprock",
+   "balada"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Latin ballad (balada)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_2nfys4nywc",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Latin trap"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_za5401ggq6",
+  "top": "countrypop",
+  "top_name": "Country pop crossover",
+  "next": [
+   "edmpop",
+   "edm"
+  ],
+  "next_names": [
+   "EDM-pop",
+   "Big room and festival EDM"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_aerc0y26wc",
+  "top": "edmpop",
+  "top_name": "EDM-pop",
+  "next": [
+   "edm",
+   "electropop"
+  ],
+  "next_names": [
+   "Big room and festival EDM",
+   "Electropop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_r8tgbg0858",
+  "top": "vallenato",
+  "top_name": "Vallenato",
+  "next": [
+   "latinpop",
+   "cumbia"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Cumbia"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_yyk0f9mv7e",
+  "top": "latinpop",
+  "top_name": "Latin pop",
+  "next": [
+   "reggaeton",
+   "timba"
+  ],
+  "next_names": [
+   "Reggaeton",
+   "Timba"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_neb19gk6e4",
+  "top": "latinpop",
+  "top_name": "Latin pop",
+  "next": [
+   "dancepop",
+   "poprock"
+  ],
+  "next_names": [
+   "Dance-pop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_9b91h81r5v",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "electropop",
+   "teenpop"
+  ],
+  "next_names": [
+   "Electropop",
+   "Teen pop (Max Martin era)"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_dknxq5g2ke",
+  "top": "entekhno",
+  "top_name": "Éntekhno (Greek art-popular song)",
+  "next": [
+   "laiko",
+   "poprock"
+  ],
+  "next_names": [
+   "Laïko",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_g8hrh0s5sh",
+  "top": "softrock",
+  "top_name": "Soft rock and AOR",
+  "next": [
+   "countrypop",
+   "poprock"
+  ],
+  "next_names": [
+   "Country pop crossover",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_b6hvav59sh",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "exyuhiphop",
+   "turbofolk"
+  ],
+  "next_names": [
+   "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+   "Turbo-folk and chalga"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_gccye04sr3",
+  "top": "latinpop",
+  "top_name": "Latin pop",
+  "next": [
+   "salsa",
+   "reggaeton"
+  ],
+  "next_names": [
+   "Salsa",
+   "Reggaeton"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_vde9dnf6ej",
+  "top": "popcorn",
+  "top_name": "Popcorn (Romanian dance-pop)",
+  "next": [
+   "romanianhiphop",
+   "dancepop"
+  ],
+  "next_names": [
+   "Romanian hip hop",
+   "Dance-pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_ehsn3dd5ra",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "latintrap",
+   "latinpop"
+  ],
+  "next_names": [
+   "Latin trap",
+   "Latin pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_j0bqwm3n2y",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "funkcarioca",
+   "latinpop"
+  ],
+  "next_names": [
+   "Funk carioca (baile funk)",
+   "Latin pop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_a7bdpskcgf",
+  "top": "latinpop",
+  "top_name": "Latin pop",
+  "next": [
+   "balada",
+   "poprock"
+  ],
+  "next_names": [
+   "Latin ballad (balada)",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_88a0cz5pra",
+  "top": "romanianhiphop",
+  "top_name": "Romanian hip hop",
+  "next": [
+   "manele",
+   "latintrap"
+  ],
+  "next_names": [
+   "Manele",
+   "Latin trap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_9x0wde09fe",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Latin trap"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_jdgr06rhxk",
+  "top": "exyuhiphop",
+  "top_name": "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+  "next": [
+   "novokomp",
+   "dancepop"
+  ],
+  "next_names": [
+   "Newly composed folk (novokomponovana)",
+   "Dance-pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_nq8da5p8td",
+  "top": "balada",
+  "top_name": "Latin ballad (balada)",
+  "next": [
+   "latinpop",
+   "poprock"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_ykrj0dy3vj",
+  "top": "romanianhiphop",
+  "top_name": "Romanian hip hop",
+  "next": [
+   "popcorn",
+   "manele"
+  ],
+  "next_names": [
+   "Popcorn (Romanian dance-pop)",
+   "Manele"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_zfbz5mr9n3",
+  "top": "exyuhiphop",
+  "top_name": "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+  "next": [
+   "poprock",
+   "dancepop"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Dance-pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_tnqb1qea0a",
+  "top": "synthrevival",
+  "top_name": "Synth-pop revival",
+  "next": [
+   "electropop",
+   "poprock"
+  ],
+  "next_names": [
+   "Electropop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_5dajw81fty",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Latin trap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_bphze187x4",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "kpop",
+   "poprock"
+  ],
+  "next_names": [
+   "K-pop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_ps8xdedcwy",
+  "top": "turbofolk",
+  "top_name": "Turbo-folk and chalga",
+  "next": [
+   "exyuhiphop",
+   "dancepop"
+  ],
+  "next_names": [
+   "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+   "Dance-pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_wzd7g2gnnc",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "electropop",
+   "y2krnb"
+  ],
+  "next_names": [
+   "Electropop",
+   "Y2K R&B"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_zcc55y56ch",
+  "top": "manele",
+  "top_name": "Manele",
+  "next": [
+   "romfolk",
+   "popcorn"
+  ],
+  "next_names": [
+   "Romanian folk and lăutărească (doina, hora, sârbă)",
+   "Popcorn (Romanian dance-pop)"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_7apmvydm5x",
+  "top": "novokomp",
+  "top_name": "Newly composed folk (novokomponovana)",
+  "next": [
+   "turbofolk",
+   "sevdah"
+  ],
+  "next_names": [
+   "Turbo-folk and chalga",
+   "Sevdalinka and starogradska (Bosnian and Yugoslav urban song)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_fw1ck71kq6",
+  "top": "funkcarioca",
+  "top_name": "Funk carioca (baile funk)",
+  "next": [
+   "brazilianhiphop",
+   "brega"
+  ],
+  "next_names": [
+   "Brazilian hip hop (rap nacional) and Brazilian trap",
+   "Brega (Brazilian sentimental song)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_8p7yxb8a9r",
+  "top": "childrenspop",
+  "top_name": "Children's pop (songs recorded for children)",
+  "next": [
+   "norwegianhiphop",
+   "dancepop"
+  ],
+  "next_names": [
+   "Norwegian hip hop",
+   "Dance-pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_y22v92t0th",
+  "top": "tumbados",
+  "top_name": "Corridos tumbados",
+  "next": [
+   "corrido",
+   "banda"
+  ],
+  "next_names": [
+   "Corrido",
+   "Banda sinaloense"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_gj5r1r4wgg",
+  "top": "vpop",
+  "top_name": "V-pop",
+  "next": [
+   "vietnamesehiphop",
+   "edm"
+  ],
+  "next_names": [
+   "Vietnamese hip hop",
+   "Big room and festival EDM"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_sc0s7xs8wa",
+  "top": "latinpop",
+  "top_name": "Latin pop",
+  "next": [
+   "reggaeton",
+   "balada"
+  ],
+  "next_names": [
+   "Reggaeton",
+   "Latin ballad (balada)"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_jkyga9ytg4",
+  "top": "shidaiqu",
+  "top_name": "Shidaiqu and Mandopop",
+  "next": [
+   "cantopop",
+   "poprock"
+  ],
+  "next_names": [
+   "Cantopop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_654397n34p",
+  "top": "deutschrap",
+  "top_name": "Deutschrap (German hip hop)",
+  "next": [
+   "moderntrap",
+   "melodic"
+  ],
+  "next_names": [
+   "Modern trap (Atlanta sound)",
+   "Melodic rap (the 808s line)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_xvxz8q8d90",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "altpop",
+   "indiefolk"
+  ],
+  "next_names": [
+   "Minimal alt-pop",
+   "Indie folk"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_4bn8mk26xn",
+  "top": "popcorn",
+  "top_name": "Popcorn (Romanian dance-pop)",
+  "next": [
+   "dancepop",
+   "muzicausoara"
+  ],
+  "next_names": [
+   "Dance-pop",
+   "Muzică ușoară (Romanian easy music)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_vg9rhkf074",
+  "top": "iranpop",
+  "top_name": "Iranian pop",
+  "next": [
+   "iranianrock",
+   "poprock"
+  ],
+  "next_names": [
+   "Iranian rock",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_z5r3ct2qyq",
+  "top": "synthrevival",
+  "top_name": "Synth-pop revival",
+  "next": [
+   "electropop",
+   "poprock"
+  ],
+  "next_names": [
+   "Electropop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_rma04g3zt4",
+  "top": "dangdut",
+  "top_name": "Dangdut",
+  "next": [
+   "dangdutkoplo",
+   "popindo"
+  ],
+  "next_names": [
+   "Dangdut koplo",
+   "Indonesian pop (pop Indonesia)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_jzg2sk0hw8",
+  "top": "melodic",
+  "top_name": "Melodic rap (the 808s line)",
+  "next": [
+   "trapsoul",
+   "altpop"
+  ],
+  "next_names": [
+   "Trap soul",
+   "Minimal alt-pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+ },
+ {
+  "song": "s_ra3e9gj8t0",
+  "top": "punjabipop",
+  "top_name": "Punjabi pop and desi hip hop",
+  "next": [
+   "bhangra2",
+   "filmi"
+  ],
+  "next_names": [
+   "Bhangra (Punjab-side)",
+   "Filmi (Bollywood song)"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ }
+]

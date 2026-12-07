@@ -1,0 +1,815 @@
+[
+ {
+  "song": "s_a9xje5ptmr",
+  "top": "mexbolero",
+  "top_name": "Mexican bolero and trío romántico",
+  "next": [
+   "mariachi",
+   "mambo"
+  ],
+  "next_names": [
+   "Mariachi and ranchera",
+   "Mambo and cha-cha-chá"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the name and year."
+ },
+ {
+  "song": "s_j5qpw8cd9h",
+  "top": "varietefrancaise",
+  "top_name": "Variété française",
+  "next": [
+   "chanson",
+   "canzone"
+  ],
+  "next_names": [
+   "Chanson",
+   "Italian canzone (musica leggera)"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_n6hymnv7yp",
+  "top": "celticfolk",
+  "top_name": "Anglo-Celtic folk ballads",
+  "next": [
+   "irishshow",
+   "musichall"
+  ],
+  "next_names": [
+   "Irish showband",
+   "Music hall and operetta"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_2be511k55a",
+  "top": "ottoman",
+  "top_name": "Ottoman and Turkish classical",
+  "next": [
+   "turkpop",
+   "arabesk"
+  ],
+  "next_names": [
+   "Turkish pop",
+   "Arabesk"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_edjv6brcvz",
+  "top": "bolero",
+  "top_name": "Trova and bolero",
+  "next": [
+   "mexbolero",
+   "balada"
+  ],
+  "next_names": [
+   "Mexican bolero and trío romántico",
+   "Latin ballad (balada)"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_3gmtj3f0tv",
+  "top": "childrenspop",
+  "top_name": "Children's pop (songs recorded for children)",
+  "next": [
+   "sovmass",
+   "guoyue"
+  ],
+  "next_names": [
+   "Soviet mass song (massovaya pesnya)",
+   "Guoyue (modern Chinese national music)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_wbf2zz12fk",
+  "top": "chamame",
+  "top_name": "Chamamé",
+  "next": [
+   "argfolk",
+   "cuarteto"
+  ],
+  "next_names": [
+   "Argentine folklore (zamba, chacarera)",
+   "Cuarteto"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_xe2jhfkj6z",
+  "top": "schlager",
+  "top_name": "Schlager",
+  "next": [
+   "svvisa",
+   "musichall"
+  ],
+  "next_names": [
+   "Swedish visa and schlager (svensk visa och schlager)",
+   "Music hall and operetta"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Norwegian light song of the period, judged from the year."
+ },
+ {
+  "song": "s_tmztg8ebsb",
+  "top": "kundiman",
+  "top_name": "Kundiman",
+  "next": [
+   "harana",
+   "opm"
+  ],
+  "next_names": [
+   "Harana (serenade)",
+   "Manila sound and OPM"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": true,
+  "why": "A Visayan folk song sung in a light vocal style; the list has no Filipino folk song genre and kundiman is only the nearest."
+ },
+ {
+  "song": "s_8eb1h59c7r",
+  "top": "ska",
+  "top_name": "Ska",
+  "next": [
+   "rnb",
+   "mento"
+  ],
+  "next_names": [
+   "Rhythm and blues",
+   "Mento"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_a0scjx5wvn",
+  "top": "trot",
+  "top_name": "Trot",
+  "next": [
+   "koreanminyo",
+   "changga"
+  ],
+  "next_names": [
+   "Korean folk song (minyo)",
+   "Changga"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_g8h81em9t5",
+  "top": "iranpop",
+  "top_name": "Iranian pop",
+  "next": [
+   "persian",
+   "tarab"
+  ],
+  "next_names": [
+   "Persian classical (dastgah)",
+   "Egyptian tarab song"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_bq140njf8g",
+  "top": "canzone",
+  "top_name": "Italian canzone (musica leggera)",
+  "next": [
+   "napoletana",
+   "mambo"
+  ],
+  "next_names": [
+   "Canzone napoletana",
+   "Mambo and cha-cha-chá"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_679sq6x3ym",
+  "top": "entekhno",
+  "top_name": "Éntekhno (Greek art-popular song)",
+  "next": [
+   "laiko",
+   "canzone"
+  ],
+  "next_names": [
+   "Laïko",
+   "Italian canzone (musica leggera)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_1e8fp7csmn",
+  "top": "copla",
+  "top_name": "Copla (canción española)",
+  "next": [
+   "pasodoble",
+   "spanish1960slights"
+  ],
+  "next_names": [
+   "Pasodoble",
+   "Spanish 1960s light song and yé-yé (canción ligera)"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Spanish light song of 1958, judged from the names and year."
+ },
+ {
+  "song": "s_d2yvb2gs0t",
+  "top": "estrada",
+  "top_name": "Soviet estrada and VIA",
+  "next": [
+   "sovmass",
+   "russromance"
+  ],
+  "next_names": [
+   "Soviet mass song (massovaya pesnya)",
+   "Russian romance"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_bdnc0jx573",
+  "top": "tinpan",
+  "top_name": "Tin Pan Alley",
+  "next": [
+   "swing",
+   "bolero"
+  ],
+  "next_names": [
+   "Swing",
+   "Trova and bolero"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_kekkqgrr61",
+  "top": "schlager",
+  "top_name": "Schlager",
+  "next": [
+   "volkstumlichemusik",
+   "canzone"
+  ],
+  "next_names": [
+   "Volkstümliche Musik",
+   "Italian canzone (musica leggera)"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_wnzpkv5nsh",
+  "top": "folkrev",
+  "top_name": "Folk revival and singer-songwriter",
+  "next": [
+   "childrenspop",
+   "celticfolk"
+  ],
+  "next_names": [
+   "Children's pop (songs recorded for children)",
+   "Anglo-Celtic folk ballads"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_mqn0sjgeee",
+  "top": "folkrev",
+  "top_name": "Folk revival and singer-songwriter",
+  "next": [
+   "latinpop",
+   "rocknroll"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Rock and roll"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_why48488qk",
+  "top": "folkrev",
+  "top_name": "Folk revival and singer-songwriter",
+  "next": [
+   "countrypop",
+   "softrock"
+  ],
+  "next_names": [
+   "Country pop crossover",
+   "Soft rock and AOR"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_5794498knp",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "softrock",
+   "britbeat"
+  ],
+  "next_names": [
+   "Soft rock and AOR",
+   "British beat"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_m42h0kv0aq",
+  "top": "yeye",
+  "top_name": "Yé-yé",
+  "next": [
+   "shidaiqu",
+   "malaypop"
+  ],
+  "next_names": [
+   "Shidaiqu and Mandopop",
+   "Malay pop (pop yeh-yeh to Malaysian pop)"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "An English-language go-go style pop song from Hong Kong or Malaysia; judged from the year."
+ },
+ {
+  "song": "s_8h0zv9whaw",
+  "top": "varietefrancaise",
+  "top_name": "Variété française",
+  "next": [
+   "chanson",
+   "canzone"
+  ],
+  "next_names": [
+   "Chanson",
+   "Italian canzone (musica leggera)"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_tfr8cawkjy",
+  "top": "balada",
+  "top_name": "Latin ballad (balada)",
+  "next": [
+   "valscriollo",
+   "bolero"
+  ],
+  "next_names": [
+   "Música criolla (Peruvian waltz)",
+   "Trova and bolero"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Peruvian sentimental song of 1962, judged from the name and year."
+ },
+ {
+  "song": "s_cb08gf4y0b",
+  "top": "afrikaanspop",
+  "top_name": "Afrikaans pop",
+  "next": [
+   "schlager",
+   "countrypop"
+  ],
+  "next_names": [
+   "Schlager",
+   "Country pop crossover"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_j8yeew975d",
+  "top": "swing",
+  "top_name": "Swing",
+  "next": [
+   "filmscore",
+   "tinpan"
+  ],
+  "next_names": [
+   "Film score",
+   "Tin Pan Alley"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": true,
+  "why": "A brassy instrumental burlesque piece for orchestra; the list has no easy-listening orchestral genre and swing is the nearest."
+ },
+ {
+  "song": "s_9h110pwyfz",
+  "top": "highlife",
+  "top_name": "Highlife",
+  "next": [
+   "juju",
+   "afrobeat"
+  ],
+  "next_names": [
+   "Jùjú",
+   "Afrobeat"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_hatxcq3py1",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "garage",
+   "psych"
+  ],
+  "next_names": [
+   "Garage rock and proto-punk",
+   "Psychedelic rock"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_t0tjsnyjey",
+  "top": "balada",
+  "top_name": "Latin ballad (balada)",
+  "next": [
+   "iberianpop",
+   "spanish1960slights"
+  ],
+  "next_names": [
+   "Iberian popular song and guitar (romance, copla, décima)",
+   "Spanish 1960s light song and yé-yé (canción ligera)"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Portuguese light pop of 1968, judged from the name and year."
+ },
+ {
+  "song": "s_a8nzxm23fh",
+  "top": "bard",
+  "top_name": "Soviet bard song",
+  "next": [
+   "russianchanson",
+   "russfolk"
+  ],
+  "next_names": [
+   "Russian chanson (blatnaya pesnya)",
+   "Russian folk song and folk choirs"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_4vx4jnaex8",
+  "top": "celticfolk",
+  "top_name": "Anglo-Celtic folk ballads",
+  "next": [
+   "folkrev",
+   "irishshow"
+  ],
+  "next_names": [
+   "Folk revival and singer-songwriter",
+   "Irish showband"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_6jwzvq2gsa",
+  "top": "yeye",
+  "top_name": "Yé-yé",
+  "next": [
+   "varietefrancaise",
+   "britbeat"
+  ],
+  "next_names": [
+   "Variété française",
+   "British beat"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_kyjspwf6ct",
+  "top": "europop",
+  "top_name": "Europop (ABBA-era Eurovision pop)",
+  "next": [
+   "disco",
+   "dancepop"
+  ],
+  "next_names": [
+   "Disco",
+   "Dance-pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false,
+  "why": "The year given is wrong for this recording, which is from 1979; the sound is Europop."
+ },
+ {
+  "song": "s_c604rx4zcv",
+  "top": "trot",
+  "top_name": "Trot",
+  "next": [
+   "koreanminyo",
+   "changga"
+  ],
+  "next_names": [
+   "Korean folk song (minyo)",
+   "Changga"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_7r96rmmbdn",
+  "top": "folkrev",
+  "top_name": "Folk revival and singer-songwriter",
+  "next": [
+   "poprock",
+   "musichall"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Music hall and operetta"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_xv60vz0rtg",
+  "top": "cumbia",
+  "top_name": "Cumbia",
+  "next": [
+   "porro",
+   "tonada"
+  ],
+  "next_names": [
+   "Porro",
+   "Chilean tonada and música típica"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the group's name and the year."
+ },
+ {
+  "song": "s_wfvv4ke6r7",
+  "top": "levenslied",
+  "top_name": "Dutch levenslied (Nederlandstalig sing-along song)",
+  "next": [
+   "musichall",
+   "polka"
+  ],
+  "next_names": [
+   "Music hall and operetta",
+   "Polka"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_y7sajm05e2",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "britbeat",
+   "schlager"
+  ],
+  "next_names": [
+   "British beat",
+   "Schlager"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_h7wnefhe3z",
+  "top": "popindo",
+  "top_name": "Indonesian pop (pop Indonesia)",
+  "next": [
+   "indonesianrock",
+   "britbeat"
+  ],
+  "next_names": [
+   "Indonesian rock",
+   "British beat"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_13h6s9xcdm",
+  "top": "guoyue",
+  "top_name": "Guoyue (modern Chinese national music)",
+  "next": [
+   "sovmass",
+   "huaer"
+  ],
+  "next_names": [
+   "Soviet mass song (massovaya pesnya)",
+   "Hua'er"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": true,
+  "why": "A socialist-era art song built on Hezhe folk melody; the list has no Chinese state folk-song genre and guoyue is only the nearest."
+ },
+ {
+  "song": "s_m6weg85wb5",
+  "top": "turkpop",
+  "top_name": "Turkish pop",
+  "next": [
+   "arabesk",
+   "ottoman"
+  ],
+  "next_names": [
+   "Arabesk",
+   "Ottoman and Turkish classical"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year."
+ },
+ {
+  "song": "s_3qr1jd9r0q",
+  "top": "rocksteady",
+  "top_name": "Rocksteady",
+  "next": [
+   "soul",
+   "reggae"
+  ],
+  "next_names": [
+   "Soul and Motown",
+   "Reggae and dub"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_r0j3q2gjb4",
+  "top": "britbeat",
+  "top_name": "British beat",
+  "next": [
+   "garage",
+   "rockesp"
+  ],
+  "next_names": [
+   "Garage rock and proto-punk",
+   "Rock en español"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_s9y9mv8cq4",
+  "top": "dansband",
+  "top_name": "Dansband (Swedish dance-band music)",
+  "next": [
+   "svvisa",
+   "britbeat"
+  ],
+  "next_names": [
+   "Swedish visa and schlager (svensk visa och schlager)",
+   "British beat"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_hvxkch8t8k",
+  "top": "polishrock",
+  "top_name": "Polish rock",
+  "next": [
+   "psych",
+   "polishpop"
+  ],
+  "next_names": [
+   "Psychedelic rock",
+   "Polish pop (estrada vocal music)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_r7q5w4h19e",
+  "top": "softrock",
+  "top_name": "Soft rock and AOR",
+  "next": [
+   "poprock",
+   "tinpan"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Tin Pan Alley"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_08mcwvqxqq",
+  "top": "shaabi",
+  "top_name": "Egyptian shaabi",
+  "next": [
+   "tarab",
+   "saidimusic"
+  ],
+  "next_names": [
+   "Egyptian tarab song",
+   "Sa'idi music"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_af3md2av56",
+  "top": "cumbia",
+  "top_name": "Cumbia",
+  "next": [
+   "porro",
+   "vallenato"
+  ],
+  "next_names": [
+   "Porro",
+   "Vallenato"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_za6r8btr7n",
+  "top": "musichall",
+  "top_name": "Music hall and operetta",
+  "next": [
+   "childrenspop",
+   "svvisa"
+  ],
+  "next_names": [
+   "Children's pop (songs recorded for children)",
+   "Swedish visa and schlager (svensk visa och schlager)"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "A Danish comic novelty song; judged from the title and year."
+ }
+]

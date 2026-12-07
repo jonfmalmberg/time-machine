@@ -1,0 +1,202 @@
+[
+ {
+  "song": "s_nqh6cg8pdx",
+  "artist": "Via Verdi",
+  "title": "Diamond",
+  "year": 1986,
+  "country": "IT",
+  "role": "charted"
+ },
+ {
+  "song": "s_r8tgbg0858",
+  "artist": "Carlos Vives",
+  "title": "Volví a nacer",
+  "year": 2012,
+  "country": "CO",
+  "role": "home"
+ },
+ {
+  "song": "s_qrswhx6xkp",
+  "artist": "Dámaso Pérez Prado",
+  "title": "Mambo No. 5",
+  "year": 1949,
+  "country": "CO",
+  "role": "foreign"
+ },
+ {
+  "song": "s_y06e7f645h",
+  "artist": "Kurt Darren",
+  "title": "Meisie Meisie",
+  "year": 2001,
+  "country": "ZA",
+  "role": "home"
+ },
+ {
+  "song": "s_tj1hvjj8yg",
+  "artist": "Roxy Music",
+  "title": "Virginia Plain",
+  "year": 1972,
+  "country": "GB",
+  "role": "home"
+ },
+ {
+  "song": "s_rsez5317th",
+  "artist": "Lalo Ebratt featuring J Balvin and Trapical",
+  "title": "Mocca (Remix)",
+  "year": 2018,
+  "country": "PA",
+  "role": "foreign"
+ },
+ {
+  "song": "s_d27rgc4spp",
+  "artist": "許冠英",
+  "title": "懷念著你",
+  "year": 1977,
+  "country": "HK",
+  "role": "home"
+ },
+ {
+  "song": "s_abv5bz4ay6",
+  "artist": "The Rolling Stones",
+  "title": "Paint It Black",
+  "year": 1990,
+  "country": "NL",
+  "role": "foreign"
+ },
+ {
+  "song": "s_w6zqaswjds",
+  "artist": "Bituin Escalante",
+  "title": "Kung Ako Na Lang Sana",
+  "year": 2002,
+  "country": "PH",
+  "role": "home"
+ },
+ {
+  "song": "s_ra3e9gj8t0",
+  "artist": "Karan Aujla",
+  "title": "Tauba Tauba",
+  "year": 2024,
+  "country": "IN",
+  "role": "home"
+ },
+ {
+  "song": "s_za5401ggq6",
+  "artist": "Marshmello featuring Kane Brown",
+  "title": "One Thing Right",
+  "year": 2019,
+  "country": "AU",
+  "role": "charted"
+ },
+ {
+  "song": "s_t600mfgqtc",
+  "artist": "Grace Jones",
+  "title": "I've Seen That Face Before (Libertango)",
+  "year": 1981,
+  "country": "BE",
+  "role": "foreign"
+ },
+ {
+  "song": "s_wdzbfqcr28",
+  "artist": "Gottlieb Wendehals (a.k.a. Werner Böhm)",
+  "title": "Polonäse Blankenese",
+  "year": 1981,
+  "country": "DE",
+  "role": "charted"
+ },
+ {
+  "song": "s_s4ecsv8j7a",
+  "artist": "Eddie Santiago",
+  "title": "Tú me quemas",
+  "year": 1986,
+  "country": "CO",
+  "role": "foreign"
+ },
+ {
+  "song": "s_wbf2zz12fk",
+  "artist": "Antonio Tormo",
+  "title": "El rancho 'e la Cambicha",
+  "year": 1950,
+  "country": "AR",
+  "role": "home"
+ },
+ {
+  "song": "s_c5h2jc9j76",
+  "artist": "Pink",
+  "title": "Get the Party Started",
+  "year": 2002,
+  "country": "ES",
+  "role": "foreign"
+ },
+ {
+  "song": "s_r96vjjhqqh",
+  "artist": "Udit Narayan & Alka Yagnik",
+  "title": "Kuch Kuch Hota Hai",
+  "year": 1998,
+  "country": "IR",
+  "role": "foreign"
+ },
+ {
+  "song": "s_w3kbtbv65d",
+  "artist": "The Miracles",
+  "title": "Love Machine",
+  "year": 1976,
+  "country": "US",
+  "role": "home"
+ },
+ {
+  "song": "s_cdqkv0zpzr",
+  "artist": "Europe",
+  "title": "The Final Countdown",
+  "year": 1986,
+  "country": "TR",
+  "role": "foreign"
+ },
+ {
+  "song": "s_by5qgxnr4s",
+  "artist": "James Blunt",
+  "title": "Bonfire Heart",
+  "year": 2013,
+  "country": "SI",
+  "role": "foreign"
+ },
+ {
+  "song": "s_a8nzxm23fh",
+  "artist": "Владимир Высоцкий",
+  "title": "Песня о друге (Pesnya o druge)",
+  "year": 1967,
+  "country": "RU",
+  "role": "home"
+ },
+ {
+  "song": "s_2nfys4nywc",
+  "artist": "Wisin ft. Ozuna",
+  "title": "Quisiera alejarme",
+  "year": 2018,
+  "country": "VE",
+  "role": "foreign"
+ },
+ {
+  "song": "s_rv9w4f1bsy",
+  "artist": "Roberto Carlos",
+  "title": "Detalhes",
+  "year": 1971,
+  "country": "PT",
+  "role": "foreign"
+ },
+ {
+  "song": "s_2bk8696kkt",
+  "artist": "Ángela Carrasco",
+  "title": "Ahora o nunca",
+  "year": 1981,
+  "country": "AR",
+  "role": "foreign"
+ },
+ {
+  "song": "s_c1sp4c9bmj",
+  "artist": "قمرالملوک وزیری (Qamar-ol-Molouk Vaziri)",
+  "title": "مرغ سحر (Morgh-e Sahar)",
+  "year": 1927,
+  "country": "IR",
+  "role": "home"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "song": "s_4cdrcj5zaa",
+  "artist": "Seyi Sodimu",
+  "title": "Love Me Jeje",
+  "year": 1997,
+  "country": "NG",
+  "role": "home",
+  "first_opinion": {
+   "top": "hiphopsoul",
+   "top_name": "Hip hop soul and 90s R&B",
+   "next": [
+    "afrobeats",
+    "crnb"
+   ],
+   "next_names": [
+    "Afrobeats",
+    "New jack swing"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the year; a Nigerian R&B-leaning pop song, no better genre in the list."
+  }
+ },
+ {
+  "song": "s_gaa5vdg6k4",
+  "artist": "Πωλίνα",
+  "title": "Ανησυχώ (Anisycho)",
+  "year": 1992,
+  "country": "GR",
+  "role": "home",
+  "first_opinion": {
+   "top": "entekhno",
+   "top_name": "Éntekhno (Greek art-popular song)",
+   "next": [
+    "laiko",
+    "dancepop"
+   ],
+   "next_names": [
+    "Laïko",
+    "Dance-pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Greek pop song of 1992 judged from the name; the list has no plain Greek pop genre."
+  }
+ },
+ {
+  "song": "s_2brtzv8r9w",
+  "artist": "Fintelligens featuring Petter & Peewee",
+  "title": "Stockholm–Helsinki",
+  "year": 2000,
+  "country": "FI",
+  "role": "home",
+  "first_opinion": {
+   "top": "swedishhiphop",
+   "top_name": "Swedish hip hop",
+   "next": [
+    "danishhiphop",
+    "norwegianhiphop"
+   ],
+   "next_names": [
+    "Danish hip hop",
+    "Norwegian hip hop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": true,
+   "why": "Finnish-language rap, and the list has no Finnish hip hop; the nearest Nordic hip hop entry is not right."
+  }
+ },
+ {
+  "song": "s_xxz1fs40y8",
+  "artist": "Chris Franklin",
+  "title": "Bloke",
+  "year": 2000,
+  "country": "AU",
+  "role": "home",
+  "first_opinion": {
+   "top": "australiancountrya",
+   "top_name": "Australian country and bush ballad",
+   "next": [
+    "australianpubrock",
+    "poprock"
+   ],
+   "next_names": [
+    "Australian pub rock",
+    "Pop rock and mainstream pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the name and year only."
+  }
+ },
+ {
+  "song": "s_tr9nphqt69",
+  "artist": "满江",
+  "title": "奇迹",
+  "year": 2003,
+  "country": "CN",
+  "role": "charted",
+  "first_opinion": {
+   "top": "shidaiqu",
+   "top_name": "Shidaiqu and Mandopop",
+   "next": [
+    "chinarock",
+    "poprock"
+   ],
+   "next_names": [
+    "Chinese rock",
+    "Pop rock and mainstream pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Mainland Mandopop of the early 2000s, judged from the year."
+  }
+ },
+ {
+  "song": "s_sm3rkjw1ks",
+  "artist": "Paktofonika",
+  "title": "Jestem Bogiem",
+  "year": 2000,
+  "country": "PL",
+  "role": "home",
+  "first_opinion": {
+   "top": "boombap",
+   "top_name": "Golden age and boom bap",
+   "next": [
+    "conscious",
+    "exyuhiphop"
+   ],
+   "next_names": [
+    "Conscious and lyrical rap",
+    "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": true,
+   "why": "Polish-language hip hop, and the list has no Polish hip hop; the nearest US boom bap entry is not right."
+  }
+ },
+ {
+  "song": "s_bpr0y9gcq7",
+  "artist": "Brainpower",
+  "title": "Dansplaat",
+  "year": 2002,
+  "country": "NL",
+  "role": "charted",
+  "first_opinion": {
+   "top": "poprap",
+   "top_name": "2000s pop-rap and club rap",
+   "next": [
+    "boombap",
+    "eurodance"
+   ],
+   "next_names": [
+    "Golden age and boom bap",
+    "Eurodance"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": true,
+   "why": "Dutch-language dance-flavoured hip hop, and the list has no Dutch hip hop; the nearest pop-rap entry is not right."
+  }
+ },
+ {
+  "song": "s_a9wexjfd5n",
+  "artist": "Alex Ruiz",
+  "title": "Yo no me enamoro",
+  "year": 2018,
+  "country": "GT",
+  "role": "charted",
+  "first_opinion": {
+   "top": "latinpop",
+   "top_name": "Latin pop",
+   "next": [
+    "reggaeton",
+    "balada"
+   ],
+   "next_names": [
+    "Reggaeton",
+    "Latin ballad (balada)"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the name and year only."
+  }
+ },
+ {
+  "song": "s_904ts1andv",
+  "artist": "Greice Santo",
+  "title": "Voce Voce",
+  "year": 2019,
+  "country": "PA",
+  "role": "charted",
+  "first_opinion": {
+   "top": "latinpop",
+   "top_name": "Latin pop",
+   "next": [
+    "sertanejo",
+    "braziliangospel"
+   ],
+   "next_names": [
+    "Sertanejo",
+    "Brazilian gospel"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the name and year only."
+  }
+ },
+ {
+  "song": "s_ks476hawgp",
+  "artist": "Kent & Tony",
+  "title": "Tu Tienes un Noseque",
+  "year": 2014,
+  "country": "VE",
+  "role": "charted",
+  "first_opinion": {
+   "top": "bachata",
+   "top_name": "Bachata",
+   "next": [
+    "latinpop",
+    "reggaeton"
+   ],
+   "next_names": [
+    "Latin pop",
+    "Reggaeton"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the name and year only."
+  }
+ },
+ {
+  "song": "s_9et148bqs3",
+  "artist": "Joey Montana and Felipe Araujo",
+  "title": "Viral Pisadinha",
+  "year": 2019,
+  "country": "PA",
+  "role": "home",
+  "first_opinion": {
+   "top": "baiao",
+   "top_name": "Baião and forró",
+   "next": [
+    "sertanejo",
+    "latinpop"
+   ],
+   "next_names": [
+    "Sertanejo",
+    "Latin pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Piseiro-style forró, judged from the title and the sertanejo co-artist."
+  }
+ },
+ {
+  "song": "s_8dgwf7r14z",
+  "artist": "Virlan García",
+  "title": "¿En dónde está tu amor?",
+  "year": 2018,
+  "country": "GT",
+  "role": "charted",
+  "first_opinion": {
+   "top": "grupera",
+   "top_name": "Grupera",
+   "next": [
+    "banda",
+    "norteno"
+   ],
+   "next_names": [
+    "Banda sinaloense",
+    "Norteño"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Mexican regional pop, judged from the name and year only."
+  }
+ },
+ {
+  "song": "s_b6hvav59sh",
+  "artist": "Nucci",
+  "title": "Automatti",
+  "year": 2023,
+  "country": "HR",
+  "role": "foreign",
+  "first_opinion": {
+   "top": "dancepop",
+   "top_name": "Dance-pop",
+   "next": [
+    "exyuhiphop",
+    "turbofolk"
+   ],
+   "next_names": [
+    "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+    "Turbo-folk and chalga"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_vde9dnf6ej",
+  "artist": "Petre Ștefan",
+  "title": "Peter Parker",
+  "year": 2026,
+  "country": "RO",
+  "role": "charted",
+  "first_opinion": {
+   "top": "popcorn",
+   "top_name": "Popcorn (Romanian dance-pop)",
+   "next": [
+    "romanianhiphop",
+    "dancepop"
+   ],
+   "next_names": [
+    "Romanian hip hop",
+    "Dance-pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_ehsn3dd5ra",
+  "artist": "Gyzuz featuring Landa Freak",
+  "title": "Bonita",
+  "year": 2021,
+  "country": "BO",
+  "role": "charted",
+  "first_opinion": {
+   "top": "reggaeton",
+   "top_name": "Reggaeton",
+   "next": [
+    "latintrap",
+    "latinpop"
+   ],
+   "next_names": [
+    "Latin trap",
+    "Latin pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_88a0cz5pra",
+  "artist": "Bogdan DLP",
+  "title": "Hitana",
+  "year": 2023,
+  "country": "RO",
+  "role": "charted",
+  "first_opinion": {
+   "top": "romanianhiphop",
+   "top_name": "Romanian hip hop",
+   "next": [
+    "manele",
+    "latintrap"
+   ],
+   "next_names": [
+    "Manele",
+    "Latin trap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_9x0wde09fe",
+  "artist": "Ache",
+  "title": "Momento Perfecto",
+  "year": 2021,
+  "country": "BO",
+  "role": "charted",
+  "first_opinion": {
+   "top": "reggaeton",
+   "top_name": "Reggaeton",
+   "next": [
+    "latinpop",
+    "latintrap"
+   ],
+   "next_names": [
+    "Latin pop",
+    "Latin trap"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_jdgr06rhxk",
+  "artist": "Amna and Biba",
+  "title": "Naslovna",
+  "year": 2024,
+  "country": "HR",
+  "role": "charted",
+  "first_opinion": {
+   "top": "exyuhiphop",
+   "top_name": "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+   "next": [
+    "novokomp",
+    "dancepop"
+   ],
+   "next_names": [
+    "Newly composed folk (novokomponovana)",
+    "Dance-pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_ykrj0dy3vj",
+  "artist": "Nicole Cherry and Puya",
+  "title": "Paharul sus",
+  "year": 2024,
+  "country": "RO",
+  "role": "home",
+  "first_opinion": {
+   "top": "romanianhiphop",
+   "top_name": "Romanian hip hop",
+   "next": [
+    "popcorn",
+    "manele"
+   ],
+   "next_names": [
+    "Popcorn (Romanian dance-pop)",
+    "Manele"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_zfbz5mr9n3",
+  "artist": "Devito",
+  "title": "RocknRolla",
+  "year": 2026,
+  "country": "HR",
+  "role": "foreign",
+  "first_opinion": {
+   "top": "exyuhiphop",
+   "top_name": "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+   "next": [
+    "poprock",
+    "dancepop"
+   ],
+   "next_names": [
+    "Pop rock and mainstream pop",
+    "Dance-pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_ps8xdedcwy",
+  "artist": "Nikolija and Biba",
+  "title": "MDMA",
+  "year": 2025,
+  "country": "HR",
+  "role": "foreign",
+  "first_opinion": {
+   "top": "turbofolk",
+   "top_name": "Turbo-folk and chalga",
+   "next": [
+    "exyuhiphop",
+    "dancepop"
+   ],
+   "next_names": [
+    "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+    "Dance-pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_wzd7g2gnnc",
+  "artist": "Ariana Grande",
+  "title": "Hate That I Made You Love Me",
+  "year": 2026,
+  "country": "MY",
+  "role": "foreign",
+  "first_opinion": {
+   "top": "dancepop",
+   "top_name": "Dance-pop",
+   "next": [
+    "electropop",
+    "y2krnb"
+   ],
+   "next_names": [
+    "Electropop",
+    "Y2K R&B"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_8p7yxb8a9r",
+  "artist": "Kudos and Golfklubb",
+  "title": "Haien kommer (Sharkdog 2023)",
+  "year": 2023,
+  "country": "NO",
+  "role": "charted",
+  "first_opinion": {
+   "top": "childrenspop",
+   "top_name": "Children's pop (songs recorded for children)",
+   "next": [
+    "norwegianhiphop",
+    "dancepop"
+   ],
+   "next_names": [
+    "Norwegian hip hop",
+    "Dance-pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_z5r3ct2qyq",
+  "artist": "Taylor Swift",
+  "title": "Patient Zero",
+  "year": 2026,
+  "country": "SG",
+  "role": "foreign",
+  "first_opinion": {
+   "top": "synthrevival",
+   "top_name": "Synth-pop revival",
+   "next": [
+    "electropop",
+    "poprock"
+   ],
+   "next_names": [
+    "Electropop",
+    "Pop rock and mainstream pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ },
+ {
+  "song": "s_jzg2sk0hw8",
+  "artist": "Behm",
+  "title": "Frida",
+  "year": 2020,
+  "country": "FI",
+  "role": "home",
+  "first_opinion": {
+   "top": "melodic",
+   "top_name": "Melodic rap (the 808s line)",
+   "next": [
+    "trapsoul",
+    "altpop"
+   ],
+   "next_names": [
+    "Trap soul",
+    "Minimal alt-pop"
+   ],
+   "confidence": "low",
+   "known": "no",
+   "none_fits": false,
+   "why": "Judged from the names and year; no strong reading of the recording, so this is the nearest likely genre."
+  }
+ }
+]

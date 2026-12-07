@@ -1,0 +1,297 @@
+[
+ {
+  "song": "s_p3bczapdbh",
+  "filed": "Reggaeton, Latin pop, merengue, hip hop",
+  "filed_ids": [
+   "reggaeton",
+   "latinpop",
+   "merengue"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Nacho_(singer)",
+  "quote": "Reggaeton",
+  "infobox": true,
+  "note": "No song or album page found (en/es Wikipedia searched); filed from the infobox of Nacho, the first-named artist; hip hop has no exact match of ours (nearest hiphop, which is old-school only)."
+ },
+ {
+  "song": "s_dsdj0pm1nh",
+  "filed": "R&B, reggae fusion, dancehall",
+  "filed_ids": [
+   "dancehall"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Mr._Loverman",
+  "quote": "reggae fusion",
+  "infobox": true,
+  "note": "R&B links to Contemporary R&B, which ours (rnb, classic rhythm and blues) does not match exactly (nearest hiphopsoul); reggae fusion has no exact match (nearest reggae)."
+ },
+ {
+  "song": "s_d5ry1hqrfk",
+  "filed": "Nueva trova",
+  "filed_ids": [
+   "nuevatrova"
+  ],
+  "level": "album",
+  "url": "https://es.wikipedia.org/wiki/Al_final_de_este_viaje",
+  "quote": "Nueva trova",
+  "infobox": true,
+  "note": "The song's own es.wikipedia page has no genre, so filed from its album Al final de este viaje (estilo row)."
+ },
+ {
+  "song": "s_hd4fv86mtp",
+  "filed": "Hip Hop, Pop",
+  "filed_ids": [],
+  "level": "album",
+  "url": "https://da.wikipedia.org/wiki/Nik_%26_Jay_(album)",
+  "quote": "Hip Hop",
+  "infobox": true,
+  "note": "Hot is the second single from the album Nik & Jay; neither name matches ours exactly (nearest danishhiphop and poprock)."
+ },
+ {
+  "song": "s_6jwzvq2gsa",
+  "filed": "Chanson française, variété française, rock'n'roll, rock psychédélique",
+  "filed_ids": [
+   "chanson",
+   "varietefrancaise",
+   "rocknroll",
+   "psych"
+  ],
+  "level": "song",
+  "url": "https://fr.wikipedia.org/wiki/Et_moi,_et_moi,_et_moi_(chanson)",
+  "quote": "variété française",
+  "infobox": true,
+  "note": "French page used because it gives more than the English one, which files the song only as French rock (no exact match of ours)."
+ },
+ {
+  "song": "s_eysaxaqht5",
+  "filed": "Éntekhno, folk",
+  "filed_ids": [
+   "entekhno"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Yiannis_Parios",
+  "quote": "Éntekhno",
+  "infobox": true,
+  "note": "No song or album page found (el and en Wikipedia); filed from the artist infobox; folk is too general to match any one of ours."
+ },
+ {
+  "song": "s_3gmtj3f0tv",
+  "filed": "儿童歌曲 (children's song)",
+  "filed_ids": [
+   "childrenspop"
+  ],
+  "level": "song",
+  "url": "https://zh.wikipedia.org/wiki/让我们荡起双桨",
+  "quote": "中國大陸儿童歌曲，乔羽作词，刘炽作曲",
+  "infobox": false,
+  "note": "The lead sentence calls it a mainland Chinese children's song written for the 1955 film; ours childrenspop (songs recorded for children) is the matching genre."
+ },
+ {
+  "song": "s_wfvv4ke6r7",
+  "filed": "Nederpop, feestmuziek, bostella",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://nl.wikipedia.org/wiki/De_bostella",
+  "quote": "Nederpop",
+  "infobox": true,
+  "note": "None of the three names matches ours exactly; nearest is levenslied (Dutch sing-along song) for feestmuziek."
+ },
+ {
+  "song": "s_h3jyyb7w5g",
+  "filed": "Pop",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/My_Heart_Will_Go_On",
+  "quote": "Pop",
+  "infobox": true,
+  "note": "Plain pop has no exact match of ours (nearest poprock, pop rock and mainstream pop)."
+ },
+ {
+  "song": "s_812yfatts5",
+  "filed": "Son, Salsa",
+  "filed_ids": [
+   "son",
+   "salsa"
+  ],
+  "level": "artist",
+  "url": "https://es.wikipedia.org/wiki/Adalberto_Álvarez",
+  "quote": "Son",
+  "infobox": true,
+  "note": "No song or album page found; filed from the artist infobox on es.wikipedia."
+ },
+ {
+  "song": "s_cctqb42mr0",
+  "filed": "House",
+  "filed_ids": [
+   "house"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Showing_Out_(Get_Fresh_at_the_Weekend)",
+  "quote": "House",
+  "infobox": true,
+  "note": "Infobox genre is House, which matches ours exactly."
+ },
+ {
+  "song": "s_wdqpxy2zsz",
+  "filed": "Egyptian music, classical",
+  "filed_ids": [
+   "tarab"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Umm_Kulthum",
+  "quote": "Egyptian music",
+  "infobox": true,
+  "note": "The song's ar.wikipedia page names no genre (only that it is a qasida); the artist's 'classical' links to Tarab, so mapped to tarab; 'Egyptian music' has no single match."
+ },
+ {
+  "song": "s_8kaztcyy9p",
+  "filed": "Dance-pop, electronic pop",
+  "filed_ids": [
+   "dancepop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/I%27m_a_Man_Not_a_Boy_(North_%26_South_song)",
+  "quote": "electronic pop",
+  "infobox": true,
+  "note": "Electronic pop has no exact match of ours (nearest electropop)."
+ },
+ {
+  "song": "s_xvjtw0zkwk",
+  "filed": null,
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Suicide_Is_Painless",
+  "quote": "",
+  "infobox": false,
+  "note": "The song page's infobox for The Mash version has an empty genre row (only the Manic Street Preachers cover is filed, as alternative and soft rock); no The Mash or soundtrack album page found."
+ },
+ {
+  "song": "s_4vx4jnaex8",
+  "filed": "British folk revival",
+  "filed_ids": [
+   "folkrev"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Whiskey_on_a_Sunday_(song)",
+  "quote": "which became popular during the second British folk revival",
+  "infobox": false,
+  "note": "The page places the song in the second British folk revival rather than an infobox genre; nearest of ours is folkrev."
+ },
+ {
+  "song": "s_69sq08afyh",
+  "filed": "Country, western",
+  "filed_ids": [
+   "country"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Wilf_Carter_(musician)",
+  "quote": "Country",
+  "infobox": true,
+  "note": "The song page's genre row is empty, so filed from the artist infobox; 'Country' mapped to our early country (hillbilly) for a 1937 record, and western has no match of its own."
+ },
+ {
+  "song": "s_254mpmwj9a",
+  "filed": "Funk",
+  "filed_ids": [
+   "funk"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Super_Bad_(song)",
+  "quote": "Funk",
+  "infobox": true,
+  "note": "Infobox genre is Funk, which matches ours exactly."
+ },
+ {
+  "song": "s_pew7012tp2",
+  "filed": "Northern soul, dance-pop, breakbeat",
+  "filed_ids": [
+   "dancepop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Love_Me_Again_(John_Newman_song)",
+  "quote": "Northern soul",
+  "infobox": true,
+  "note": "Northern soul has no exact match (nearest soul); breakbeat has no exact match (nearest bigbeat)."
+ },
+ {
+  "song": "s_5p3p86z7yt",
+  "filed": "Pop, electropop",
+  "filed_ids": [
+   "electropop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Yurtta_Aşk_Cihanda_Aşk",
+  "quote": "electropop",
+  "infobox": true,
+  "note": "Plain pop has no exact match (nearest turkpop for this Turkish song)."
+ },
+ {
+  "song": "s_a87p8xqq2j",
+  "filed": "Pop, progressive pop, R&B",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Mirrors_(Justin_Timberlake_song)",
+  "quote": "progressive pop",
+  "infobox": true,
+  "note": "None matches exactly: pop (nearest poprock), progressive pop (no near match), R&B links to contemporary R&B (nearest hiphopsoul)."
+ },
+ {
+  "song": "s_x4kv9x6sp1",
+  "filed": "ロック, ハードロック, J-POP",
+  "filed_ids": [
+   "jpop"
+  ],
+  "level": "song",
+  "url": "https://ja.wikipedia.org/wiki/今夜月の見える丘に",
+  "quote": "ハードロック",
+  "infobox": true,
+  "note": "Rock and hard rock have no exact match of ours (nearest poprock and metal)."
+ },
+ {
+  "song": "s_5tfdqw4fyk",
+  "filed": "Rock",
+  "filed_ids": [],
+  "level": "album",
+  "url": "https://en.wikipedia.org/wiki/American_Boy_%26_Girl",
+  "quote": "Rock",
+  "infobox": true,
+  "note": "No song page; filed from the album American Boy & Girl, which includes Matador; plain rock has no exact match (nearest poprock)."
+ },
+ {
+  "song": "s_s9y9mv8cq4",
+  "filed": "Dansbandsmusik",
+  "filed_ids": [
+   "dansband"
+  ],
+  "level": "song",
+  "url": "https://sv.wikipedia.org/wiki/Kristina_från_Vilhelmina",
+  "quote": "Dansbandsmusik",
+  "infobox": true,
+  "note": "Infobox genre is dansband music, which matches ours."
+ },
+ {
+  "song": "s_y7sajm05e2",
+  "filed": "Europop, easy listening",
+  "filed_ids": [
+   "europop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Puppet_on_a_String_(Sandie_Shaw_song)",
+  "quote": "easy listening",
+  "infobox": true,
+  "note": "Filed for the Sandie Shaw original (the input lists several artists); easy listening has no match of ours."
+ },
+ {
+  "song": "s_zcc55y56ch",
+  "filed": "Dance-pop, manele, hip hop, trap, pop, rock",
+  "filed_ids": [
+   "dancepop",
+   "manele"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Tzancă_Uraganu",
+  "quote": "manele",
+  "infobox": true,
+  "note": "No song page found; filed from the artist infobox; hip hop, trap, pop and rock have no exact match (nearest romanianhiphop, moderntrap, poprock)."
+ }
+]
