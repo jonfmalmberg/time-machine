@@ -94,7 +94,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `genres.proposed.json`, `sources.json` with the check's results, and in the report for each candidate: propose or not, why, and three songs from `work/2026-12-04-H43/assignments.json` that would move to it.
 
 ## H49. Classifier pilot 2: the changed method, and an accuracy score (roadmap 2.19; decision D60)
-- **State:** open
+- **State:** handed back 2026-12-06
 - **Model:** Opus for the run. Sonnet sub-agents classify, 50 songs each; Opus sub-agents look up every low or none-fits song on the web.
 - **Why:** H43 showed that a second Sonnet opinion does not catch Sonnet's wrong low answers, and that agreement on high and medium answers is not proof they are right.
 - **Ask:** 300 new songs by H43's `select.py` rule with a new seed, spread across decades as well as countries. Sonnet first pass as in H43's `brief.md`, giving genre names with ids. Every low or none-fits song goes straight to an Opus lookup (no second Sonnet). Then, to score: for 100 of the high and medium answers chosen at random, find the song's genre as filed by a source (the song's or album's Wikipedia infobox, or a page about the song) and record it with a quote; mark each Sonnet answer right, near (a parent or child of the filed genre on our tree), or wrong.

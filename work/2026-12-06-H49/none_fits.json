@@ -1,0 +1,122 @@
+[
+ {
+  "song": "s_ydvwtms81x",
+  "artist": "Thái Thanh",
+  "title": "Đêm đông",
+  "year": 1939,
+  "country": "VN",
+  "nearest": "nhacvang",
+  "missing": "Vietnamese pre-war romantic song (nhạc tiền chiến)",
+  "note": "Nguyễn Văn Thương's 1939 song, which the page files under nhạc tiền chiến (pre-war song); Thái Thanh's recording belongs to the Saigon era, so nhạc vàng is the nearest listed genre, but the pre-war style itself is not in the list."
+ },
+ {
+  "song": "s_tmztg8ebsb",
+  "artist": "Sylvia La Torre",
+  "title": "Waray-Waray",
+  "year": 1954,
+  "country": "PH",
+  "nearest": "kundiman",
+  "missing": "Filipino folk song in popular arrangement (Visayan and Tagalog folk song)",
+  "note": "An Eastern Visayan folk melody made a hit in a light popular arrangement; the list has no Filipino folk song genre, and kundiman (the singer's own field) is only the nearest."
+ },
+ {
+  "song": "s_13h6s9xcdm",
+  "artist": "郭颂",
+  "title": "乌苏里船歌 (Wusuli chuange)",
+  "year": 1962,
+  "country": "CN",
+  "nearest": "guoyue",
+  "missing": "Chinese new folk song in national singing style (xin minge, minzu changfa)",
+  "note": "A 1962 song arranged from a Hezhe folk tune and sung by folk singer Guo Song, described as a new Hezhe folk song; the list has no genre for PRC new folk song, and guoyue is only the nearest."
+ },
+ {
+  "song": "s_5hvg63svnh",
+  "artist": "Santo & Johnny",
+  "title": "Il padrino",
+  "year": 1972,
+  "country": "IT",
+  "nearest": "hawaiian",
+  "missing": "Easy-listening instrumental (mood music)",
+  "note": "A steel-guitar instrumental version of the Godfather theme; the quote is about the duo's early steel-guitar playing, not this record. The steel guitar puts it nearest Hawaiian steel guitar, but the record is easy-listening, which the list lacks."
+ },
+ {
+  "song": "s_yq5f6neygq",
+  "artist": "李谷一",
+  "title": "边疆的泉水清又纯 (Bianjiang de quanshui qing you chun)",
+  "year": 1977,
+  "country": "CN",
+  "nearest": "shidaiqu",
+  "missing": "Mainland Chinese lyrical and revolutionary film song (1970s-80s PRC song)",
+  "note": "A song praising China's border troops, first sung by Li Guyi in the 1978 film Hei san jiao; the list has no genre for PRC film and patriotic song, and Mandopop is only the nearest."
+ },
+ {
+  "song": "s_krf0rhkpes",
+  "artist": "غلامعلی کویتی‌پور (Gholamali Kouitipour)",
+  "title": "ممد نبودی (Mamad Nabudi)",
+  "year": 1982,
+  "country": "IR",
+  "nearest": "nasheed",
+  "missing": "Shia noha and maddahi (mourning lament)",
+  "note": "A noha (Shia lament) for the liberation of Khorramshahr and Mohammad Jahanara, set to a traditional Bushehri mourning melody; the list has no noha genre, and Islamic devotional song is the nearest."
+ },
+ {
+  "song": "s_ag9safrf07",
+  "artist": "Ngọc Lan",
+  "title": "Dòng sông tuổi nhỏ",
+  "year": 1985,
+  "country": "VN",
+  "nearest": "nhacvang",
+  "missing": "Vietnamese diaspora pop and nhạc trẻ (Vietnamese covers of Western pop)",
+  "note": "A Vietnamese-language cover of the French song La Maritza by the US-based singer Ngọc Lan; the list has no genre for overseas Vietnamese pop, and nhạc vàng is only the nearest."
+ },
+ {
+  "song": "s_gaa5vdg6k4",
+  "artist": "Πωλίνα",
+  "title": "Ανησυχώ (Anisycho)",
+  "year": 1992,
+  "country": "GR",
+  "nearest": "dancepop",
+  "missing": "Greek pop (elafro pop of the 1980s and 1990s)",
+  "note": "The quote is about the artist: the Greek Wikipedia infobox gives her genre as pop. No page describes this 1992 song; mainstream Greek pop is not in the list and dance-pop is the nearest."
+ },
+ {
+  "song": "s_2brtzv8r9w",
+  "artist": "Fintelligens featuring Petter & Peewee",
+  "title": "Stockholm–Helsinki",
+  "year": 2000,
+  "country": "FI",
+  "nearest": "swedishhiphop",
+  "missing": "Finnish hip hop (suomiräp)",
+  "note": "A 2000 rap single by Finnish group Fintelligens with Swedish rappers Petter and Pee Wee as guests. The list has no Finnish hip hop; Swedish hip hop is the nearest, through the guests."
+ },
+ {
+  "song": "s_sm3rkjw1ks",
+  "artist": "Paktofonika",
+  "title": "Jestem Bogiem",
+  "year": 2000,
+  "country": "PL",
+  "nearest": "boombap",
+  "missing": "Polish hip hop",
+  "note": "The quote is about the group; the page calls \"Jestem Bogiem\" their most popular song. Its sound is boom bap, but the list has no Polish hip hop."
+ },
+ {
+  "song": "s_bpr0y9gcq7",
+  "artist": "Brainpower",
+  "title": "Dansplaat",
+  "year": 2002,
+  "country": "NL",
+  "nearest": "poprap",
+  "missing": "Dutch hip hop (Nederhop)",
+  "note": "A 2002 Dutch number one by rapper Brainpower; the infobox lists hip hop and funk. Party-minded chart rap is nearest to pop-rap, but the list has no Dutch hip hop."
+ },
+ {
+  "song": "s_8dgwf7r14z",
+  "artist": "Virlan García",
+  "title": "¿En dónde está tu amor?",
+  "year": 2018,
+  "country": "GT",
+  "nearest": "norteno",
+  "missing": "Sierreño (guitar-and-tuba regional Mexican)",
+  "note": "The quote is about the artist: he was a 2019 Lo Nuestro nominee for Sierreño Artist of the Year. Sierreño is not in the list; norteño is the nearest regional Mexican style."
+ }
+]

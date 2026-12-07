@@ -1,0 +1,313 @@
+[
+ {
+  "song": "s_nqh6cg8pdx",
+  "filed": "Italo disco",
+  "filed_ids": [
+   "italodisco"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Via_Verdi",
+  "quote": "Via Verdi are an Italian Italo disco musical group formed in 1983.",
+  "infobox": false,
+  "note": "No page about the song or its album was found; the band's English Wikipedia article files the group under Italo disco and names Diamond as its biggest hit."
+ },
+ {
+  "song": "s_r8tgbg0858",
+  "filed": "Tropipop",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Volv%C3%AD_a_Nacer",
+  "quote": "Genre Tropipop",
+  "infobox": true,
+  "note": "The song's infobox gives Tropipop only, which we do not have; the nearest of ours is latinpop."
+ },
+ {
+  "song": "s_qrswhx6xkp",
+  "filed": "Mambo, jive",
+  "filed_ids": [
+   "mambo"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Mambo_No._5",
+  "quote": "Genre Mambo jive",
+  "infobox": true,
+  "note": "The infobox for Pérez Prado's 1949 original gives Mambo and jive; Mambo maps to mambo and jive (the dance) has no match of ours."
+ },
+ {
+  "song": "s_y06e7f645h",
+  "filed": "Pop, dance-pop, pop rock",
+  "filed_ids": [
+   "poprock",
+   "dancepop"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Kurt_Darren",
+  "quote": "Genres Pop dance-pop pop rock",
+  "infobox": true,
+  "note": "No page about the song or an album holding it was found; Pop and pop rock map to poprock (our Pop rock and mainstream pop), dance-pop to dancepop, and the page does not say Afrikaans pop."
+ },
+ {
+  "song": "s_tj1hvjj8yg",
+  "filed": "Glam rock, art rock, avant-pop, progressive pop",
+  "filed_ids": [
+   "glamrock"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Virginia_Plain",
+  "quote": "Genre Glam rock art rock avant-pop progressive pop",
+  "infobox": true,
+  "note": "Glam rock maps to glamrock; art rock, avant-pop and progressive pop have no match of ours (nearest prog for the last)."
+ },
+ {
+  "song": "s_rsez5317th",
+  "filed": "Reggaeton",
+  "filed_ids": [
+   "reggaeton"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Lalo_Ebratt",
+  "quote": "better known by his stage name Lalo Ebratt, is a Colombian reggaeton singer.",
+  "infobox": false,
+  "note": "No Wikipedia page about Mocca or its remix exists, and the El Heraldo interview about the song names no genre, so this is the artist's article."
+ },
+ {
+  "song": "s_d27rgc4spp",
+  "filed": "粵語流行音樂 (Cantonese popular music)",
+  "filed_ids": [
+   "cantopop"
+  ],
+  "level": "artist",
+  "url": "https://zh.wikipedia.org/wiki/%E8%A8%B1%E5%86%A0%E8%8B%B1",
+  "quote": "粵語流行音樂",
+  "infobox": true,
+  "note": "No page about the song was found; Ricky Hui's Chinese Wikipedia article lists it among his songs and gives his music genre as Cantonese popular music, which is our cantopop."
+ },
+ {
+  "song": "s_abv5bz4ay6",
+  "filed": "Raga rock, psychedelia, psychedelic rock",
+  "filed_ids": [
+   "psych"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Paint_It_Black",
+  "quote": "Genre Raga rock psychedelia psychedelic rock",
+  "infobox": true,
+  "note": "Psychedelic rock maps to psych; raga rock and psychedelia (the broad style) have no exact match of ours, psych being nearest."
+ },
+ {
+  "song": "s_w6zqaswjds",
+  "filed": "Pop",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Bituin_Escalante",
+  "quote": "Genre Pop",
+  "infobox": true,
+  "note": "The English Wikipedia page titled Kung Ako na Lang Sana is about the 2003 film named after the song and gives no music genre, so this is the singer's article; Pop is matched to our Pop rock and mainstream pop, and the page does not say OPM."
+ },
+ {
+  "song": "s_ra3e9gj8t0",
+  "filed": "Feature film soundtrack",
+  "filed_ids": [
+   "filmi"
+  ],
+  "level": "album",
+  "url": "https://en.wikipedia.org/wiki/Bad_Newz",
+  "quote": "Genre Feature film soundtrack",
+  "infobox": true,
+  "note": "The song's own article has an empty genre row, so this is the Bad Newz soundtrack infobox; a Hindi feature film soundtrack is our filmi, though the page does not use the word filmi or Punjabi pop."
+ },
+ {
+  "song": "s_za5401ggq6",
+  "filed": "EDM, country pop, pop punk",
+  "filed_ids": [
+   "edm",
+   "countrypop"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/One_Thing_Right",
+  "quote": "Genre EDM country pop pop punk",
+  "infobox": true,
+  "note": "EDM (linked to electronic dance music in general) is mapped to our edm, which is the narrower big-room sense; country pop maps to countrypop; pop punk has no match, punk being nearest."
+ },
+ {
+  "song": "s_t600mfgqtc",
+  "filed": "Tango, reggae, chanson",
+  "filed_ids": [
+   "tango",
+   "reggae",
+   "chanson"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/I%27ve_Seen_That_Face_Before_(Libertango)",
+  "quote": "Genre Tango reggae chanson",
+  "infobox": true,
+  "note": "All three filed genres have a match of ours."
+ },
+ {
+  "song": "s_wdzbfqcr28",
+  "filed": "Schlager, Stimmungslied",
+  "filed_ids": [
+   "schlager"
+  ],
+  "level": "song",
+  "url": "https://de.wikipedia.org/wiki/Polon%C3%A4se_Blankenese",
+  "quote": "Genre Schlager Stimmungslied",
+  "infobox": true,
+  "note": "Schlager maps to schlager; Stimmungslied (party sing-along song) has no match of ours."
+ },
+ {
+  "song": "s_s4ecsv8j7a",
+  "filed": "Salsa",
+  "filed_ids": [
+   "salsa"
+  ],
+  "level": "album",
+  "url": "https://en.wikipedia.org/wiki/Atrevido_y_diferente",
+  "quote": "is the debut solo studio album recorded by Puerto Rican-American salsa singer-songwriter Eddie Santiago",
+  "infobox": false,
+  "note": "No song page exists; the album Atrevido y diferente, whose track list opens with Tú Me Quemas, has Salsa in its infobox and the page says it marked salsa's turn to salsa romántica."
+ },
+ {
+  "song": "s_wbf2zz12fk",
+  "filed": "Folklore argentino, rasguido doble",
+  "filed_ids": [
+   "argfolk"
+  ],
+  "level": "song",
+  "url": "https://es.wikipedia.org/wiki/El_rancho%27e_la_Cambicha",
+  "quote": "Género Folklore argentino rasguido doble",
+  "infobox": true,
+  "note": "Folklore argentino maps to argfolk; rasguido doble has no match of ours, chamame being nearest."
+ },
+ {
+  "song": "s_c5h2jc9j76",
+  "filed": "Dance-pop, pop rock, electro, boogie",
+  "filed_ids": [
+   "dancepop",
+   "poprock",
+   "electro"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Get_the_Party_Started",
+  "quote": "is a dance-pop, pop rock, electro and boogie song, composed by former 4 Non Blondes frontwoman Linda Perry.",
+  "infobox": false,
+  "note": "Dance-pop, pop rock and electro map to ours; boogie has no match."
+ },
+ {
+  "song": "s_r96vjjhqqh",
+  "filed": "Feature film soundtrack",
+  "filed_ids": [
+   "filmi"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai_(song)",
+  "quote": "Genre Feature film soundtrack",
+  "infobox": true,
+  "note": "A Hindi feature film soundtrack song is our filmi, though the page does not use the word filmi."
+ },
+ {
+  "song": "s_w3kbtbv65d",
+  "filed": "Disco",
+  "filed_ids": [
+   "disco"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Love_Machine_(The_Miracles_song)",
+  "quote": "Genre Disco",
+  "infobox": true,
+  "note": "The infobox gives Disco alone and the article says the lyrics are delivered over a disco beat."
+ },
+ {
+  "song": "s_cdqkv0zpzr",
+  "filed": "Hard rock, arena rock, glam metal, synth-rock",
+  "filed_ids": [
+   "glammetal"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/The_Final_Countdown_(song)",
+  "quote": "Genre Hard rock arena rock glam metal synth-rock",
+  "infobox": true,
+  "note": "Glam metal maps to glammetal; hard rock, arena rock and synth-rock have no match of ours (metal and softrock are nearest)."
+ },
+ {
+  "song": "s_by5qgxnr4s",
+  "filed": "Pop rock, folk rock",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Bonfire_Heart",
+  "quote": "Genre Pop rock folk rock",
+  "infobox": true,
+  "note": "Pop rock maps to poprock; folk rock has no match of ours, folkrev being nearest."
+ },
+ {
+  "song": "s_a8nzxm23fh",
+  "filed": "Авторская песня (bard song)",
+  "filed_ids": [
+   "bard"
+  ],
+  "level": "artist",
+  "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%81%D0%BE%D1%86%D0%BA%D0%B8%D0%B9,_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+  "quote": "Как поэт Высоцкий реализовал себя, прежде всего, в жанре авторской песни.",
+  "infobox": false,
+  "note": "The Russian title Песня о друге (Высоцкий) only redirects to his discography, so this is his article, which files him under авторская песня, our bard."
+ },
+ {
+  "song": "s_2nfys4nywc",
+  "filed": "Reguetón, Trap latino, Balada, Dance-Pop",
+  "filed_ids": [
+   "reggaeton",
+   "latintrap",
+   "balada",
+   "dancepop"
+  ],
+  "level": "album",
+  "url": "https://es.wikipedia.org/wiki/Victory_(%C3%A1lbum_de_Wisin)",
+  "quote": "Género(s) Reguetón, Trap latino, Balada, Dance-Pop",
+  "infobox": true,
+  "note": "No song page exists; the album Victory, which lists Quisiera alejarme as track 9, gives these four genres, each with a match of ours."
+ },
+ {
+  "song": "s_rv9w4f1bsy",
+  "filed": "MPB, Música romântica, rock, soul, funk, blues",
+  "filed_ids": [
+   "mpb",
+   "soul",
+   "funk",
+   "blues"
+  ],
+  "level": "album",
+  "url": "https://pt.wikipedia.org/wiki/Roberto_Carlos_(%C3%A1lbum_de_1971)",
+  "quote": "Gêneros MPB, Música romântica, rock, soul, funk, blues",
+  "infobox": true,
+  "note": "The song's own Portuguese article has an empty genre row, so this is the 1971 album it opens; música romântica and rock have no exact match (balada and poprock nearest), and blues is mapped to our blues."
+ },
+ {
+  "song": "s_2bk8696kkt",
+  "filed": "Pop latino, Balada romántica",
+  "filed_ids": [
+   "latinpop",
+   "balada"
+  ],
+  "level": "artist",
+  "url": "https://es.wikipedia.org/wiki/%C3%81ngela_Carrasco",
+  "quote": "Género Pop latino Balada romántica",
+  "infobox": true,
+  "note": "No page about the song or an album holding it was found; her Spanish article lists Ahora o nunca among her singles."
+ },
+ {
+  "song": "s_c1sp4c9bmj",
+  "filed": "موسیقی سنتی ایرانی (Persian traditional music)",
+  "filed_ids": [
+   "persian"
+  ],
+  "level": "song",
+  "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%B1%D8%BA_%D8%B3%D8%AD%D8%B1",
+  "quote": "موسیقی سنتی ایرانی",
+  "infobox": true,
+  "note": "The song's Persian article files it under Iranian traditional music, our persian, and says the music is in dastgah Mahur."
+ }
+]

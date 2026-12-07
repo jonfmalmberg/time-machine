@@ -1,0 +1,4914 @@
+[
+{
+"id": "agreek",
+"name": "Ancient Greek music",
+"region": "eur",
+"began": -500,
+"ended": 400,
+"from": "data"
+},
+{
+"id": "jewish",
+"name": "Jewish liturgical chant",
+"region": "mena",
+"began": -500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "byzantine",
+"name": "Byzantine chant",
+"region": "eur",
+"began": 400,
+"ended": null,
+"from": "data"
+},
+{
+"id": "ethiozema",
+"name": "Ethiopian zema chant",
+"region": "afr",
+"began": 550,
+"ended": null,
+"from": "data"
+},
+{
+"id": "gregorian",
+"name": "Gregorian chant",
+"region": "eur",
+"began": 800,
+"ended": 1200,
+"from": "data"
+},
+{
+"id": "medpoly",
+"name": "Medieval polyphony",
+"region": "eur",
+"began": 1170,
+"ended": 1400,
+"from": "data"
+},
+{
+"id": "renaiss",
+"name": "Renaissance polyphony",
+"region": "eur",
+"began": 1450,
+"ended": 1600,
+"from": "data"
+},
+{
+"id": "hymns",
+"name": "Protestant hymns and chorales",
+"region": "eur",
+"began": 1524,
+"ended": null,
+"from": "data"
+},
+{
+"id": "baroque",
+"name": "Baroque",
+"region": "eur",
+"began": 1600,
+"ended": 1750,
+"from": "data"
+},
+{
+"id": "opera",
+"name": "Opera",
+"region": "eur",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "classical",
+"name": "Classical period",
+"region": "eur",
+"began": 1750,
+"ended": 1820,
+"from": "data"
+},
+{
+"id": "romantic",
+"name": "Romantic",
+"region": "eur",
+"began": 1820,
+"ended": 1910,
+"from": "data"
+},
+{
+"id": "impression",
+"name": "Impressionism",
+"region": "eur",
+"began": 1890,
+"ended": 1925,
+"from": "data"
+},
+{
+"id": "modernism",
+"name": "Modernism",
+"region": "eur",
+"began": 1910,
+"ended": 1975,
+"from": "data"
+},
+{
+"id": "filmscore",
+"name": "Film score",
+"region": "nam",
+"began": 1930,
+"ended": null,
+"from": "data"
+},
+{
+"id": "minimal",
+"name": "Minimalism",
+"region": "nam",
+"began": 1964,
+"ended": null,
+"from": "data"
+},
+{
+"id": "mesop",
+"name": "Mesopotamian hymns",
+"region": "mena",
+"began": -1400,
+"ended": -300,
+"from": "data"
+},
+{
+"id": "persian",
+"name": "Persian classical (dastgah)",
+"region": "mena",
+"began": 600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "arabclass",
+"name": "Arabic classical (maqam)",
+"region": "mena",
+"began": 750,
+"ended": 1870,
+"from": "data"
+},
+{
+"id": "andalusi",
+"name": "Andalusi music",
+"region": "mena",
+"began": 850,
+"ended": null,
+"from": "data"
+},
+{
+"id": "ottoman",
+"name": "Ottoman and Turkish classical",
+"region": "mena",
+"began": 1450,
+"ended": 1925,
+"from": "data"
+},
+{
+"id": "mugham",
+"name": "Azerbaijani mugham",
+"region": "casia",
+"began": 1500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "uyghur",
+"name": "Uyghur Twelve Muqam",
+"region": "casia",
+"began": 1550,
+"ended": null,
+"from": "data"
+},
+{
+"id": "shashmaqam",
+"name": "Shashmaqam",
+"region": "casia",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "taarab",
+"name": "Taarab",
+"region": "afr",
+"began": 1900,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rebetiko",
+"name": "Rebetiko",
+"region": "eur",
+"began": 1920,
+"ended": 1955,
+"from": "data"
+},
+{
+"id": "rai",
+"name": "Raï",
+"region": "mena",
+"began": 1930,
+"ended": null,
+"from": "data"
+},
+{
+"id": "tarab",
+"name": "Egyptian tarab song",
+"region": "mena",
+"began": 1870,
+"ended": 1975,
+"from": "data"
+},
+{
+"id": "arabesk",
+"name": "Arabesk",
+"region": "mena",
+"began": 1968,
+"ended": 1995,
+"from": "data"
+},
+{
+"id": "shaabi",
+"name": "Egyptian shaabi",
+"region": "mena",
+"began": 1972,
+"ended": null,
+"from": "data"
+},
+{
+"id": "vedic",
+"name": "Vedic chant",
+"region": "sasia",
+"began": -1500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "nifolk",
+"name": "North Indian folk",
+"region": "sasia",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hindustani",
+"name": "Hindustani classical",
+"region": "sasia",
+"began": 1250,
+"ended": null,
+"from": "data"
+},
+{
+"id": "qawwali",
+"name": "Qawwali",
+"region": "sasia",
+"began": 1290,
+"ended": null,
+"from": "data"
+},
+{
+"id": "carnatic",
+"name": "Carnatic classical",
+"region": "sasia",
+"began": 1500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "baul",
+"name": "Baul",
+"region": "sasia",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "ghazal",
+"name": "Ghazal (Urdu)",
+"region": "sasia",
+"began": 1750,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rabindra",
+"name": "Rabindra sangeet",
+"region": "sasia",
+"began": 1890,
+"ended": 1941,
+"from": "data"
+},
+{
+"id": "filmi",
+"name": "Filmi (Bollywood song)",
+"region": "sasia",
+"began": 1931,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bhangra",
+"name": "British bhangra",
+"region": "sasia",
+"began": 1985,
+"ended": 2005,
+"from": "data"
+},
+{
+"id": "punjabipop",
+"name": "Punjabi pop and desi hip hop",
+"region": "sasia",
+"began": 2005,
+"ended": null,
+"from": "data"
+},
+{
+"id": "yayue",
+"name": "Chinese ritual and court music",
+"region": "easia",
+"began": -1000,
+"ended": 1911,
+"from": "data"
+},
+{
+"id": "guqin",
+"name": "Guqin music",
+"region": "easia",
+"began": -500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "gagaku",
+"name": "Gagaku",
+"region": "easia",
+"began": 700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kcourt",
+"name": "Korean court music",
+"region": "easia",
+"began": 1100,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kunqu",
+"name": "Kunqu and Chinese opera",
+"region": "easia",
+"began": 1550,
+"ended": null,
+"from": "data"
+},
+{
+"id": "minyo",
+"name": "Japanese min’yō and shamisen",
+"region": "easia",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "okinawan",
+"name": "Okinawan min’yō",
+"region": "easia",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "pansori",
+"name": "Pansori",
+"region": "easia",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "peking",
+"name": "Peking opera",
+"region": "easia",
+"began": 1790,
+"ended": null,
+"from": "data"
+},
+{
+"id": "tsugaru",
+"name": "Tsugaru shamisen",
+"region": "easia",
+"began": 1900,
+"ended": null,
+"from": "data"
+},
+{
+"id": "aboriginal",
+"name": "Aboriginal Australian song",
+"region": "seasia",
+"began": -1500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "joik",
+"name": "Sámi joik",
+"region": "eur",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "plains",
+"name": "Plains powwow song",
+"region": "nam",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "katajjaq",
+"name": "Inuit katajjaq",
+"region": "nam",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "polynesian",
+"name": "Polynesian chant and dance",
+"region": "seasia",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "throat",
+"name": "Tuvan and Mongolian throat singing",
+"region": "casia",
+"began": 1200,
+"ended": null,
+"from": "data"
+},
+{
+"id": "longsong",
+"name": "Mongolian long song",
+"region": "casia",
+"began": 1200,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kuy",
+"name": "Kazakh küy (dombra)",
+"region": "casia",
+"began": 1500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "balkanfolk",
+"name": "Balkan and Bulgarian folk",
+"region": "eur",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "troubadour",
+"name": "Troubadour and Iberian song",
+"region": "eur",
+"began": 1100,
+"ended": 1500,
+"from": "data"
+},
+{
+"id": "roma",
+"name": "Romani music",
+"region": "eur",
+"began": 1400,
+"ended": null,
+"from": "data"
+},
+{
+"id": "celticfolk",
+"name": "Anglo-Celtic folk ballads",
+"region": "eur",
+"began": 1500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "cefolk",
+"name": "Central European folk dance (Ländler)",
+"region": "eur",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "klezmer",
+"name": "Klezmer",
+"region": "eur",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "flamenco",
+"name": "Flamenco",
+"region": "eur",
+"began": 1780,
+"ended": null,
+"from": "data"
+},
+{
+"id": "waltz",
+"name": "Waltz",
+"region": "eur",
+"began": 1790,
+"ended": 1900,
+"from": "data"
+},
+{
+"id": "brass",
+"name": "Brass bands and marches",
+"region": "eur",
+"began": 1820,
+"ended": 1930,
+"from": "data"
+},
+{
+"id": "fado",
+"name": "Fado",
+"region": "eur",
+"began": 1820,
+"ended": null,
+"from": "data"
+},
+{
+"id": "polka",
+"name": "Polka",
+"region": "eur",
+"began": 1830,
+"ended": null,
+"from": "data"
+},
+{
+"id": "romabrass",
+"name": "Balkan Roma brass",
+"region": "eur",
+"began": 1850,
+"ended": null,
+"from": "data"
+},
+{
+"id": "country",
+"name": "Early country (hillbilly)",
+"region": "nam",
+"began": 1922,
+"ended": 1945,
+"from": "data"
+},
+{
+"id": "bluegrass",
+"name": "Bluegrass",
+"region": "nam",
+"began": 1945,
+"ended": null,
+"from": "data"
+},
+{
+"id": "folkrev",
+"name": "Folk revival and singer-songwriter",
+"region": "nam",
+"began": 1950,
+"ended": 1975,
+"from": "data"
+},
+{
+"id": "bard",
+"name": "Soviet bard song",
+"region": "eur",
+"began": 1960,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "turbofolk",
+"name": "Turbo-folk and chalga",
+"region": "eur",
+"began": 1990,
+"ended": null,
+"from": "data"
+},
+{
+"id": "russromance",
+"name": "Russian romance",
+"region": "eur",
+"began": 1820,
+"ended": 1930,
+"from": "data"
+},
+{
+"id": "napoletana",
+"name": "Canzone napoletana",
+"region": "eur",
+"began": 1835,
+"ended": 1970,
+"from": "data"
+},
+{
+"id": "musichall",
+"name": "Music hall and operetta",
+"region": "eur",
+"began": 1850,
+"ended": 1930,
+"from": "data"
+},
+{
+"id": "tinpan",
+"name": "Tin Pan Alley",
+"region": "nam",
+"began": 1890,
+"ended": 1955,
+"from": "data"
+},
+{
+"id": "chanson",
+"name": "Chanson",
+"region": "eur",
+"began": 1900,
+"ended": null,
+"from": "data"
+},
+{
+"id": "shidaiqu",
+"name": "Shidaiqu and Mandopop",
+"region": "easia",
+"began": 1927,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kayokyoku",
+"name": "Kayōkyoku",
+"region": "easia",
+"began": 1930,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "trot",
+"name": "Trot",
+"region": "easia",
+"began": 1930,
+"ended": null,
+"from": "data"
+},
+{
+"id": "enka",
+"name": "Enka",
+"region": "easia",
+"began": 1950,
+"ended": null,
+"from": "data"
+},
+{
+"id": "nhacvang",
+"name": "Nhạc vàng (Saigon golden music)",
+"region": "seasia",
+"began": 1955,
+"ended": null,
+"from": "data"
+},
+{
+"id": "exotica",
+"name": "Exotica",
+"region": "nam",
+"began": 1957,
+"ended": 1965,
+"from": "data"
+},
+{
+"id": "balada",
+"name": "Latin ballad (balada)",
+"region": "latam",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "iranpop",
+"name": "Iranian pop",
+"region": "mena",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "yeye",
+"name": "Yé-yé",
+"region": "eur",
+"began": 1962,
+"ended": 1968,
+"from": "data"
+},
+{
+"id": "citypop",
+"name": "City pop",
+"region": "easia",
+"began": 1975,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "cantopop",
+"name": "Cantopop",
+"region": "easia",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "opm",
+"name": "Manila sound and OPM",
+"region": "seasia",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "latinpop",
+"name": "Latin pop",
+"region": "latam",
+"began": 1984,
+"ended": null,
+"from": "data"
+},
+{
+"id": "jpop",
+"name": "J-pop",
+"region": "easia",
+"began": 1990,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kpop",
+"name": "K-pop",
+"region": "easia",
+"began": 1992,
+"ended": null,
+"from": "data"
+},
+{
+"id": "shibuyakei",
+"name": "Shibuya-kei",
+"region": "easia",
+"began": 1993,
+"ended": 2000,
+"from": "data"
+},
+{
+"id": "vpop",
+"name": "V-pop",
+"region": "seasia",
+"began": 1995,
+"ended": null,
+"from": "data"
+},
+{
+"id": "ragtime",
+"name": "Ragtime",
+"region": "nam",
+"began": 1893,
+"ended": 1918,
+"from": "data"
+},
+{
+"id": "jazz",
+"name": "Early jazz",
+"region": "nam",
+"began": 1915,
+"ended": 1932,
+"from": "data"
+},
+{
+"id": "swing",
+"name": "Swing",
+"region": "nam",
+"began": 1930,
+"ended": 1946,
+"from": "data"
+},
+{
+"id": "gypsyjazz",
+"name": "Gypsy jazz (jazz manouche)",
+"region": "eur",
+"began": 1934,
+"ended": null,
+"from": "data"
+},
+{
+"id": "afrocubanjazz",
+"name": "Afro-Cuban jazz",
+"region": "nam",
+"began": 1943,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bebop",
+"name": "Bebop",
+"region": "nam",
+"began": 1944,
+"ended": 1955,
+"from": "data"
+},
+{
+"id": "modjazz",
+"name": "Cool, hard bop and modal jazz",
+"region": "nam",
+"began": 1955,
+"ended": 1967,
+"from": "data"
+},
+{
+"id": "freejazz",
+"name": "Free jazz",
+"region": "nam",
+"began": 1959,
+"ended": 1975,
+"from": "data"
+},
+{
+"id": "ethiojazz",
+"name": "Ethio-jazz",
+"region": "afr",
+"began": 1969,
+"ended": null,
+"from": "data"
+},
+{
+"id": "jfree",
+"name": "Japanese free jazz",
+"region": "easia",
+"began": 1969,
+"ended": 1985,
+"from": "data"
+},
+{
+"id": "fusion",
+"name": "Jazz fusion",
+"region": "nam",
+"began": 1969,
+"ended": 1985,
+"from": "data"
+},
+{
+"id": "nordicjazz",
+"name": "Nordic jazz (ECM)",
+"region": "eur",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "capejazz",
+"name": "Cape jazz",
+"region": "afr",
+"began": 1974,
+"ended": null,
+"from": "data"
+},
+{
+"id": "jfusion",
+"name": "Japanese jazz fusion",
+"region": "easia",
+"began": 1978,
+"ended": 1992,
+"from": "data"
+},
+{
+"id": "spirituals",
+"name": "Spirituals and work songs",
+"region": "nam",
+"began": 1800,
+"ended": 1930,
+"from": "data"
+},
+{
+"id": "blues",
+"name": "Early blues (Delta, country, classic)",
+"region": "nam",
+"began": 1900,
+"ended": 1950,
+"from": "data"
+},
+{
+"id": "gospel",
+"name": "Gospel",
+"region": "nam",
+"began": 1930,
+"ended": 1970,
+"from": "data"
+},
+{
+"id": "rnb",
+"name": "Rhythm and blues",
+"region": "nam",
+"began": 1945,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "soul",
+"name": "Soul and Motown",
+"region": "nam",
+"began": 1959,
+"ended": 1975,
+"from": "data"
+},
+{
+"id": "funk",
+"name": "Funk",
+"region": "nam",
+"began": 1965,
+"ended": 1980,
+"from": "data"
+},
+{
+"id": "hiphop",
+"name": "Old-school hip hop",
+"region": "nam",
+"began": 1973,
+"ended": 1985,
+"from": "data"
+},
+{
+"id": "crnb",
+"name": "New jack swing",
+"region": "nam",
+"began": 1987,
+"ended": 1993,
+"from": "data"
+},
+{
+"id": "bongoflava",
+"name": "Bongo Flava",
+"region": "afr",
+"began": 1995,
+"ended": null,
+"from": "data"
+},
+{
+"id": "grime",
+"name": "Grime",
+"region": "eur",
+"began": 2002,
+"ended": null,
+"from": "data"
+},
+{
+"id": "trap",
+"name": "Early trap",
+"region": "nam",
+"began": 2003,
+"ended": 2010,
+"from": "data"
+},
+{
+"id": "drill",
+"name": "Chicago drill",
+"region": "nam",
+"began": 2011,
+"ended": 2014,
+"from": "data"
+},
+{
+"id": "latintrap",
+"name": "Latin trap",
+"region": "carib",
+"began": 2015,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rocknroll",
+"name": "Rock and roll",
+"region": "nam",
+"began": 1954,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "britbeat",
+"name": "British beat",
+"region": "eur",
+"began": 1962,
+"ended": 1967,
+"from": "data"
+},
+{
+"id": "khmerrock",
+"name": "Cambodian rock",
+"region": "seasia",
+"began": 1963,
+"ended": 1975,
+"from": "data"
+},
+{
+"id": "psych",
+"name": "Psychedelic rock",
+"region": "nam",
+"began": 1966,
+"ended": 1970,
+"from": "data"
+},
+{
+"id": "rockesp",
+"name": "Rock en español",
+"region": "latam",
+"began": 1967,
+"ended": null,
+"from": "data"
+},
+{
+"id": "anatolianpsych",
+"name": "Anatolian psych rock",
+"region": "mena",
+"began": 1968,
+"ended": 1980,
+"from": "data"
+},
+{
+"id": "krautrock",
+"name": "Krautrock",
+"region": "eur",
+"began": 1968,
+"ended": 1978,
+"from": "data"
+},
+{
+"id": "prog",
+"name": "Progressive rock",
+"region": "eur",
+"began": 1969,
+"ended": 1978,
+"from": "data"
+},
+{
+"id": "softrock",
+"name": "Soft rock and AOR",
+"region": "nam",
+"began": 1970,
+"ended": 1985,
+"from": "data"
+},
+{
+"id": "metal",
+"name": "Heavy metal",
+"region": "eur",
+"began": 1970,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "punk",
+"name": "Punk",
+"region": "nam",
+"began": 1974,
+"ended": 1980,
+"from": "data"
+},
+{
+"id": "postpunk",
+"name": "Post-punk and indie",
+"region": "eur",
+"began": 1979,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "chinarock",
+"name": "Chinese rock",
+"region": "easia",
+"began": 1986,
+"ended": null,
+"from": "data"
+},
+{
+"id": "grunge",
+"name": "Grunge and alt rock",
+"region": "nam",
+"began": 1988,
+"ended": 1997,
+"from": "data"
+},
+{
+"id": "britpop",
+"name": "Britpop",
+"region": "eur",
+"began": 1993,
+"ended": 1998,
+"from": "data"
+},
+{
+"id": "ruspostpunk",
+"name": "Post-punk revival (Russia and Belarus)",
+"region": "eur",
+"began": 2015,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hunnu",
+"name": "Mongolian folk metal",
+"region": "casia",
+"began": 2010,
+"ended": null,
+"from": "data"
+},
+{
+"id": "concrete",
+"name": "Musique concrète",
+"region": "eur",
+"began": 1948,
+"ended": 1970,
+"from": "data"
+},
+{
+"id": "elektron",
+"name": "Elektronische Musik",
+"region": "eur",
+"began": 1951,
+"ended": 1970,
+"from": "data"
+},
+{
+"id": "disco",
+"name": "Disco",
+"region": "nam",
+"began": 1974,
+"ended": 1981,
+"from": "data"
+},
+{
+"id": "ambient",
+"name": "Ambient",
+"region": "eur",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "synthpop",
+"name": "New wave and synth-pop",
+"region": "eur",
+"began": 1978,
+"ended": 1986,
+"from": "data"
+},
+{
+"id": "italodisco",
+"name": "Italo disco",
+"region": "eur",
+"began": 1978,
+"ended": 1988,
+"from": "data"
+},
+{
+"id": "japanoise",
+"name": "Japanoise",
+"region": "easia",
+"began": 1980,
+"ended": null,
+"from": "data"
+},
+{
+"id": "electro",
+"name": "Electro",
+"region": "nam",
+"began": 1982,
+"ended": 1988,
+"from": "data"
+},
+{
+"id": "kankyo",
+"name": "Kankyō ongaku (ambient)",
+"region": "easia",
+"began": 1982,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "house",
+"name": "House",
+"region": "nam",
+"began": 1984,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "techno",
+"name": "Techno",
+"region": "nam",
+"began": 1985,
+"ended": null,
+"from": "data"
+},
+{
+"id": "miamibass",
+"name": "Miami bass",
+"region": "nam",
+"began": 1985,
+"ended": 1995,
+"from": "data"
+},
+{
+"id": "funkcarioca",
+"name": "Funk carioca (baile funk)",
+"region": "latam",
+"began": 1989,
+"ended": null,
+"from": "data"
+},
+{
+"id": "trance",
+"name": "Trance",
+"region": "eur",
+"began": 1990,
+"ended": 2005,
+"from": "data"
+},
+{
+"id": "jungle",
+"name": "Jungle and drum and bass",
+"region": "eur",
+"began": 1992,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kwaito",
+"name": "Kwaito",
+"region": "afr",
+"began": 1992,
+"ended": 2008,
+"from": "data"
+},
+{
+"id": "ukgarage",
+"name": "UK garage",
+"region": "eur",
+"began": 1994,
+"ended": 2002,
+"from": "data"
+},
+{
+"id": "asianunder",
+"name": "Asian Underground",
+"region": "sasia",
+"began": 1995,
+"ended": 2005,
+"from": "data"
+},
+{
+"id": "frenchhouse",
+"name": "French house",
+"region": "eur",
+"began": 1996,
+"ended": 2002,
+"from": "data"
+},
+{
+"id": "kuduro",
+"name": "Kuduro",
+"region": "afr",
+"began": 1996,
+"ended": null,
+"from": "data"
+},
+{
+"id": "dubstep",
+"name": "UK dubstep",
+"region": "eur",
+"began": 2003,
+"ended": 2009,
+"from": "data"
+},
+{
+"id": "mahraganat",
+"name": "Mahraganat",
+"region": "mena",
+"began": 2007,
+"ended": null,
+"from": "data"
+},
+{
+"id": "edm",
+"name": "Big room and festival EDM",
+"region": "eur",
+"began": 2010,
+"ended": 2016,
+"from": "data"
+},
+{
+"id": "arabelec",
+"name": "Arabic and Anatolian electronic",
+"region": "eur",
+"began": 2010,
+"ended": null,
+"from": "data"
+},
+{
+"id": "amapiano",
+"name": "Amapiano",
+"region": "afr",
+"began": 2012,
+"ended": null,
+"from": "data"
+},
+{
+"id": "gqom",
+"name": "Gqom",
+"region": "afr",
+"began": 2012,
+"ended": null,
+"from": "data"
+},
+{
+"id": "calypso",
+"name": "Calypso",
+"region": "carib",
+"began": 1900,
+"ended": 1980,
+"from": "data"
+},
+{
+"id": "mento",
+"name": "Mento",
+"region": "carib",
+"began": 1920,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "ska",
+"name": "Ska",
+"region": "carib",
+"began": 1959,
+"ended": 1966,
+"from": "data"
+},
+{
+"id": "rocksteady",
+"name": "Rocksteady",
+"region": "carib",
+"began": 1966,
+"ended": 1968,
+"from": "data"
+},
+{
+"id": "reggae",
+"name": "Reggae and dub",
+"region": "carib",
+"began": 1968,
+"ended": 1985,
+"from": "data"
+},
+{
+"id": "chutney",
+"name": "Chutney",
+"region": "carib",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "soca",
+"name": "Soca",
+"region": "carib",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "pacreggae",
+"name": "Pacific reggae",
+"region": "seasia",
+"began": 1979,
+"ended": null,
+"from": "data"
+},
+{
+"id": "dancehall",
+"name": "Dancehall",
+"region": "carib",
+"began": 1980,
+"ended": null,
+"from": "data"
+},
+{
+"id": "reggaeton",
+"name": "Reggaeton",
+"region": "carib",
+"began": 1995,
+"ended": null,
+"from": "data"
+},
+{
+"id": "dembow",
+"name": "Dominican dembow",
+"region": "carib",
+"began": 2005,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bomba",
+"name": "Bomba",
+"region": "carib",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "habanera",
+"name": "Habanera and danzón",
+"region": "carib",
+"began": 1840,
+"ended": 1940,
+"from": "data"
+},
+{
+"id": "merengue",
+"name": "Merengue",
+"region": "carib",
+"began": 1850,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rumba",
+"name": "Cuban rumba",
+"region": "carib",
+"began": 1880,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bolero",
+"name": "Trova and bolero",
+"region": "carib",
+"began": 1885,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "son",
+"name": "Cuban son",
+"region": "carib",
+"began": 1900,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "plena",
+"name": "Plena",
+"region": "carib",
+"began": 1900,
+"ended": null,
+"from": "data"
+},
+{
+"id": "mambo",
+"name": "Mambo and cha-cha-chá",
+"region": "carib",
+"began": 1938,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "kompa",
+"name": "Kompa",
+"region": "carib",
+"began": 1955,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bachata",
+"name": "Bachata",
+"region": "carib",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "salsa",
+"name": "Salsa",
+"region": "carib",
+"began": 1965,
+"ended": null,
+"from": "data"
+},
+{
+"id": "boogaloo",
+"name": "Boogaloo",
+"region": "carib",
+"began": 1966,
+"ended": 1969,
+"from": "data"
+},
+{
+"id": "nuevatrova",
+"name": "Nueva trova",
+"region": "carib",
+"began": 1967,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "zouk",
+"name": "Zouk",
+"region": "carib",
+"began": 1980,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kizomba",
+"name": "Kizomba",
+"region": "afr",
+"began": 1984,
+"ended": null,
+"from": "data"
+},
+{
+"id": "timba",
+"name": "Timba",
+"region": "carib",
+"began": 1990,
+"ended": null,
+"from": "data"
+},
+{
+"id": "lundu",
+"name": "Lundu",
+"region": "latam",
+"began": 1780,
+"ended": 1900,
+"from": "data"
+},
+{
+"id": "choro",
+"name": "Choro",
+"region": "latam",
+"began": 1870,
+"ended": null,
+"from": "data"
+},
+{
+"id": "frevo",
+"name": "Frevo",
+"region": "latam",
+"began": 1907,
+"ended": null,
+"from": "data"
+},
+{
+"id": "samba",
+"name": "Samba",
+"region": "latam",
+"began": 1917,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sertanejo",
+"name": "Sertanejo",
+"region": "latam",
+"began": 1929,
+"ended": null,
+"from": "data"
+},
+{
+"id": "baiao",
+"name": "Baião and forró",
+"region": "latam",
+"began": 1946,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bossa",
+"name": "Bossa nova",
+"region": "latam",
+"began": 1958,
+"ended": 1970,
+"from": "data"
+},
+{
+"id": "mpb",
+"name": "MPB and Tropicália",
+"region": "latam",
+"began": 1966,
+"ended": null,
+"from": "data"
+},
+{
+"id": "pagode",
+"name": "Pagode",
+"region": "latam",
+"began": 1978,
+"ended": null,
+"from": "data"
+},
+{
+"id": "axe",
+"name": "Axé and samba-reggae",
+"region": "latam",
+"began": 1985,
+"ended": null,
+"from": "data"
+},
+{
+"id": "andean",
+"name": "Andean music (huayno, panpipes)",
+"region": "latam",
+"began": 500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "zamacueca",
+"name": "Zamacueca, cueca and marinera",
+"region": "latam",
+"began": 1800,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sonjarocho",
+"name": "Son jarocho",
+"region": "latam",
+"began": 1750,
+"ended": null,
+"from": "data"
+},
+{
+"id": "joropo",
+"name": "Joropo",
+"region": "latam",
+"began": 1750,
+"ended": null,
+"from": "data"
+},
+{
+"id": "candombe",
+"name": "Candombe",
+"region": "latam",
+"began": 1800,
+"ended": null,
+"from": "data"
+},
+{
+"id": "argfolk",
+"name": "Argentine folklore (zamba, chacarera)",
+"region": "latam",
+"began": 1850,
+"ended": null,
+"from": "data"
+},
+{
+"id": "corrido",
+"name": "Corrido",
+"region": "latam",
+"began": 1880,
+"ended": null,
+"from": "data"
+},
+{
+"id": "banda",
+"name": "Banda sinaloense",
+"region": "latam",
+"began": 1890,
+"ended": null,
+"from": "data"
+},
+{
+"id": "tango",
+"name": "Tango",
+"region": "latam",
+"began": 1890,
+"ended": 1955,
+"from": "data"
+},
+{
+"id": "mariachi",
+"name": "Mariachi and ranchera",
+"region": "latam",
+"began": 1900,
+"ended": null,
+"from": "data"
+},
+{
+"id": "valscriollo",
+"name": "Música criolla (Peruvian waltz)",
+"region": "latam",
+"began": 1900,
+"ended": 1980,
+"from": "data"
+},
+{
+"id": "vallenato",
+"name": "Vallenato",
+"region": "latam",
+"began": 1910,
+"ended": null,
+"from": "data"
+},
+{
+"id": "chamame",
+"name": "Chamamé",
+"region": "latam",
+"began": 1930,
+"ended": null,
+"from": "data"
+},
+{
+"id": "norteno",
+"name": "Norteño",
+"region": "latam",
+"began": 1930,
+"ended": null,
+"from": "data"
+},
+{
+"id": "cumbia",
+"name": "Cumbia",
+"region": "latam",
+"began": 1850,
+"ended": null,
+"from": "data"
+},
+{
+"id": "nuevotango",
+"name": "Nuevo tango",
+"region": "latam",
+"began": 1955,
+"ended": 1992,
+"from": "data"
+},
+{
+"id": "nuevacancion",
+"name": "Nueva canción",
+"region": "latam",
+"began": 1965,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "chicha",
+"name": "Chicha (Peruvian cumbia)",
+"region": "latam",
+"began": 1968,
+"ended": 1995,
+"from": "data"
+},
+{
+"id": "tejano",
+"name": "Tejano",
+"region": "nam",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "champeta",
+"name": "Champeta",
+"region": "latam",
+"began": 1980,
+"ended": null,
+"from": "data"
+},
+{
+"id": "villera",
+"name": "Cumbia villera",
+"region": "latam",
+"began": 2000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "tumbados",
+"name": "Corridos tumbados",
+"region": "latam",
+"began": 2018,
+"ended": null,
+"from": "data"
+},
+{
+"id": "wadrum",
+"name": "West African drum and dance",
+"region": "afr",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "centralafr",
+"name": "Central African polyphony",
+"region": "afr",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "mbira",
+"name": "Shona mbira music",
+"region": "afr",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "griot",
+"name": "Griot tradition",
+"region": "afr",
+"began": 1235,
+"ended": null,
+"from": "data"
+},
+{
+"id": "gnawa",
+"name": "Gnawa",
+"region": "mena",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "palmwine",
+"name": "Palm-wine music",
+"region": "afr",
+"began": 1900,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "highlife",
+"name": "Highlife",
+"region": "afr",
+"began": 1920,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "juju",
+"name": "Jùjú",
+"region": "afr",
+"began": 1932,
+"ended": null,
+"from": "data"
+},
+{
+"id": "mbube",
+"name": "Mbube and isicathamiya",
+"region": "afr",
+"began": 1939,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rumbacongo",
+"name": "Congolese rumba and soukous",
+"region": "afr",
+"began": 1950,
+"ended": null,
+"from": "data"
+},
+{
+"id": "semba",
+"name": "Semba",
+"region": "afr",
+"began": 1950,
+"ended": null,
+"from": "data"
+},
+{
+"id": "mbaqanga",
+"name": "Mbaqanga",
+"region": "afr",
+"began": 1960,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "afrobeat",
+"name": "Afrobeat",
+"region": "afr",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "benga",
+"name": "Benga",
+"region": "afr",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "mbalax",
+"name": "Mbalax",
+"region": "afr",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "chimurenga",
+"name": "Chimurenga",
+"region": "afr",
+"began": 1977,
+"ended": null,
+"from": "data"
+},
+{
+"id": "desertblues",
+"name": "Desert blues",
+"region": "afr",
+"began": 1980,
+"ended": null,
+"from": "data"
+},
+{
+"id": "coupe",
+"name": "Coupé-décalé",
+"region": "afr",
+"began": 2002,
+"ended": null,
+"from": "data"
+},
+{
+"id": "afrobeats",
+"name": "Afrobeats",
+"region": "afr",
+"began": 2008,
+"ended": null,
+"from": "data"
+},
+{
+"id": "gamelan",
+"name": "Gamelan",
+"region": "seasia",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "morlam",
+"name": "Mor lam",
+"region": "seasia",
+"began": 1500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kundiman",
+"name": "Kundiman",
+"region": "seasia",
+"began": 1880,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "kroncong",
+"name": "Kroncong",
+"region": "seasia",
+"began": 1880,
+"ended": 1970,
+"from": "data"
+},
+{
+"id": "hawaiian",
+"name": "Hawaiian slack-key and steel guitar",
+"region": "seasia",
+"began": 1890,
+"ended": null,
+"from": "data"
+},
+{
+"id": "lukthung",
+"name": "Luk thung",
+"region": "seasia",
+"began": 1945,
+"ended": null,
+"from": "data"
+},
+{
+"id": "dangdut",
+"name": "Dangdut",
+"region": "seasia",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "jaipongan",
+"name": "Jaipongan",
+"region": "seasia",
+"began": 1974,
+"ended": 1995,
+"from": "data"
+},
+{
+"id": "boombap",
+"name": "Golden age and boom bap",
+"region": "nam",
+"began": 1986,
+"ended": 1997,
+"from": "data"
+},
+{
+"id": "gangsta",
+"name": "West Coast gangsta rap",
+"region": "nam",
+"began": 1986,
+"ended": 1992,
+"from": "data"
+},
+{
+"id": "gfunk",
+"name": "G-funk",
+"region": "nam",
+"began": 1992,
+"ended": 1997,
+"from": "data"
+},
+{
+"id": "southern",
+"name": "Southern hip hop (Dirty South)",
+"region": "nam",
+"began": 1990,
+"ended": 2007,
+"from": "data"
+},
+{
+"id": "memphis",
+"name": "Memphis rap",
+"region": "nam",
+"began": 1991,
+"ended": 2000,
+"from": "data"
+},
+{
+"id": "screw",
+"name": "Chopped and screwed",
+"region": "nam",
+"began": 1993,
+"ended": 2006,
+"from": "data"
+},
+{
+"id": "conscious",
+"name": "Conscious and lyrical rap",
+"region": "nam",
+"began": 1998,
+"ended": null,
+"from": "data"
+},
+{
+"id": "crunk",
+"name": "Crunk",
+"region": "nam",
+"began": 2000,
+"ended": 2006,
+"from": "data"
+},
+{
+"id": "poprap",
+"name": "2000s pop-rap and club rap",
+"region": "nam",
+"began": 2000,
+"ended": 2010,
+"from": "data"
+},
+{
+"id": "chipmunk",
+"name": "Chipmunk soul",
+"region": "nam",
+"began": 2001,
+"ended": 2005,
+"from": "data"
+},
+{
+"id": "melodic",
+"name": "Melodic rap (the 808s line)",
+"region": "nam",
+"began": 2008,
+"ended": 2014,
+"from": "data"
+},
+{
+"id": "cloudrap",
+"name": "Cloud rap",
+"region": "nam",
+"began": 2009,
+"ended": 2014,
+"from": "data"
+},
+{
+"id": "moderntrap",
+"name": "Modern trap (Atlanta sound)",
+"region": "nam",
+"began": 2010,
+"ended": null,
+"from": "data"
+},
+{
+"id": "soundcloud",
+"name": "SoundCloud rap",
+"region": "nam",
+"began": 2015,
+"ended": 2018,
+"from": "data"
+},
+{
+"id": "emorap",
+"name": "Emo rap",
+"region": "nam",
+"began": 2016,
+"ended": 2020,
+"from": "data"
+},
+{
+"id": "ukdrill",
+"name": "UK and Brooklyn drill",
+"region": "eur",
+"began": 2016,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rage",
+"name": "Rage",
+"region": "nam",
+"began": 2020,
+"ended": null,
+"from": "data"
+},
+{
+"id": "phonk",
+"name": "Drift phonk",
+"region": "eur",
+"began": 2020,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hiphopsoul",
+"name": "Hip hop soul and 90s R&B",
+"region": "nam",
+"began": 1992,
+"ended": 1999,
+"from": "data"
+},
+{
+"id": "neosoul",
+"name": "Neo-soul",
+"region": "nam",
+"began": 1995,
+"ended": 2005,
+"from": "data"
+},
+{
+"id": "y2krnb",
+"name": "Y2K R&B",
+"region": "nam",
+"began": 1998,
+"ended": 2006,
+"from": "data"
+},
+{
+"id": "altrnb",
+"name": "Alternative R&B",
+"region": "nam",
+"began": 2011,
+"ended": 2017,
+"from": "data"
+},
+{
+"id": "trapsoul",
+"name": "Trap soul",
+"region": "nam",
+"began": 2015,
+"ended": null,
+"from": "data"
+},
+{
+"id": "dancepop",
+"name": "Dance-pop",
+"region": "nam",
+"began": 1983,
+"ended": null,
+"from": "data"
+},
+{
+"id": "teenpop",
+"name": "Teen pop (Max Martin era)",
+"region": "eur",
+"began": 1997,
+"ended": 2003,
+"from": "data"
+},
+{
+"id": "soulpop",
+"name": "British retro soul-pop",
+"region": "eur",
+"began": 2006,
+"ended": 2016,
+"from": "data"
+},
+{
+"id": "electropop",
+"name": "Electropop",
+"region": "nam",
+"began": 2008,
+"ended": 2012,
+"from": "data"
+},
+{
+"id": "edmpop",
+"name": "EDM-pop",
+"region": "eur",
+"began": 2011,
+"ended": 2015,
+"from": "data"
+},
+{
+"id": "altpop",
+"name": "Minimal alt-pop",
+"region": "seasia",
+"began": 2013,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hyperpop",
+"name": "Hyperpop",
+"region": "eur",
+"began": 2013,
+"ended": null,
+"from": "data"
+},
+{
+"id": "synthrevival",
+"name": "Synth-pop revival",
+"region": "nam",
+"began": 2014,
+"ended": null,
+"from": "data"
+},
+{
+"id": "countrypop",
+"name": "Country pop crossover",
+"region": "nam",
+"began": 1995,
+"ended": 2012,
+"from": "data"
+},
+{
+"id": "indiefolk",
+"name": "Indie folk",
+"region": "nam",
+"began": 2005,
+"ended": null,
+"from": "data"
+},
+{
+"id": "deephouse",
+"name": "Deep house",
+"region": "nam",
+"began": 1985,
+"ended": 1995,
+"from": "data"
+},
+{
+"id": "bigbeat",
+"name": "Big beat",
+"region": "eur",
+"began": 1995,
+"ended": 2000,
+"from": "data"
+},
+{
+"id": "bloghouse",
+"name": "Blog house and French electro",
+"region": "eur",
+"began": 2006,
+"ended": 2010,
+"from": "data"
+},
+{
+"id": "brostep",
+"name": "Brostep",
+"region": "nam",
+"began": 2010,
+"ended": 2014,
+"from": "data"
+},
+{
+"id": "ukhouse",
+"name": "UK house revival",
+"region": "eur",
+"began": 2012,
+"ended": 2016,
+"from": "data"
+},
+{
+"id": "edmtrap",
+"name": "EDM trap",
+"region": "nam",
+"began": 2012,
+"ended": 2016,
+"from": "data"
+},
+{
+"id": "futurebass",
+"name": "Future bass",
+"region": "seasia",
+"began": 2012,
+"ended": 2018,
+"from": "data"
+},
+{
+"id": "tropical",
+"name": "Tropical house",
+"region": "eur",
+"began": 2014,
+"ended": 2017,
+"from": "data"
+},
+{
+"id": "triphop",
+"name": "Trip hop",
+"region": "eur",
+"began": 1991,
+"ended": 1999,
+"from": "data"
+},
+{
+"id": "idm",
+"name": "IDM",
+"region": "eur",
+"began": 1992,
+"ended": null,
+"from": "data"
+},
+{
+"id": "synthwave",
+"name": "Synthwave",
+"region": "eur",
+"began": 2006,
+"ended": null,
+"from": "data"
+},
+{
+"id": "chillwave",
+"name": "Chillwave",
+"region": "nam",
+"began": 2009,
+"ended": 2012,
+"from": "data"
+},
+{
+"id": "vaporwave",
+"name": "Vaporwave",
+"region": "nam",
+"began": 2010,
+"ended": 2015,
+"from": "data"
+},
+{
+"id": "lofihiphop",
+"name": "Lo-fi hip hop",
+"region": "easia",
+"began": 2013,
+"ended": null,
+"from": "data"
+},
+{
+"id": "honkytonk",
+"name": "Honky-tonk",
+"region": "nam",
+"began": 1940,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "nashvillesound",
+"name": "Nashville sound",
+"region": "nam",
+"began": 1957,
+"ended": 1972,
+"from": "data"
+},
+{
+"id": "outlaw",
+"name": "Outlaw country",
+"region": "nam",
+"began": 1972,
+"ended": 1985,
+"from": "data"
+},
+{
+"id": "brocountry",
+"name": "Bro-country",
+"region": "nam",
+"began": 2011,
+"ended": 2017,
+"from": "data"
+},
+{
+"id": "chicagoblues",
+"name": "Chicago blues",
+"region": "nam",
+"began": 1947,
+"ended": 1965,
+"from": "data"
+},
+{
+"id": "iberianpop",
+"name": "Iberian popular song and guitar (romance, copla, décima)",
+"region": "eur",
+"began": 1500,
+"ended": 1800,
+"from": "data"
+},
+{
+"id": "garage",
+"name": "Garage rock and proto-punk",
+"region": "nam",
+"began": 1964,
+"ended": 1972,
+"from": "data"
+},
+{
+"id": "thrash",
+"name": "Thrash and extreme metal",
+"region": "nam",
+"began": 1983,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rave",
+"name": "Breakbeat hardcore and rave",
+"region": "eur",
+"began": 1990,
+"ended": 1993,
+"from": "data"
+},
+{
+"id": "postminimal",
+"name": "Post-minimal and neo-classical",
+"region": "eur",
+"began": 1976,
+"ended": null,
+"from": "data"
+},
+{
+"id": "songo",
+"name": "Songo",
+"region": "carib",
+"began": 1970,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "twotone",
+"name": "2 Tone ska revival",
+"region": "eur",
+"began": 1979,
+"ended": 1984,
+"from": "data"
+},
+{
+"id": "reggaeesp",
+"name": "Reggae en español",
+"region": "latam",
+"began": 1985,
+"ended": 1995,
+"from": "data"
+},
+{
+"id": "mexcumbia",
+"name": "Mexican cumbia and sonidera",
+"region": "latam",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "laiko",
+"name": "Laïko",
+"region": "eur",
+"began": 1955,
+"ended": null,
+"from": "data"
+},
+{
+"id": "turkpop",
+"name": "Turkish pop",
+"region": "mena",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "arabpop",
+"name": "Modern Arabic pop (al-jeel)",
+"region": "mena",
+"began": 1985,
+"ended": null,
+"from": "data"
+},
+{
+"id": "marabi",
+"name": "Marabi and kwela",
+"region": "afr",
+"began": 1925,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "mandepop",
+"name": "Mande dance-band pop",
+"region": "afr",
+"began": 1961,
+"ended": null,
+"from": "data"
+},
+{
+"id": "novokomp",
+"name": "Newly composed folk (novokomponovana)",
+"region": "eur",
+"began": 1965,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "japart",
+"name": "Japanese art music (koto, shamisen, shakuhachi)",
+"region": "easia",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "mesoamerican",
+"name": "Mesoamerican ritual music (conch, flutes, teponaztli)",
+"region": "latam",
+"began": -1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kalevalarunosong",
+"name": "Kalevala runosong (runolaulu)",
+"region": "eur",
+"began": 500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "tilawa",
+"name": "Qur'anic recitation (tilawa) and the call to prayer",
+"region": "mena",
+"began": 610,
+"ended": null,
+"from": "data"
+},
+{
+"id": "georgianpolyphonic",
+"name": "Georgian polyphonic singing",
+"region": "casia",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "ngoma",
+"name": "Ngoma (East African drum and dance)",
+"region": "afr",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "amazighahwashandah",
+"name": "Amazigh ahwash and ahidus",
+"region": "mena",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "cheo",
+"name": "Chèo",
+"region": "seasia",
+"began": 1000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "catru",
+"name": "Ca trù",
+"region": "seasia",
+"began": 1100,
+"ended": null,
+"from": "data"
+},
+{
+"id": "quanho",
+"name": "Quan họ",
+"region": "seasia",
+"began": 1200,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bihusongs",
+"name": "Bihu songs (Bihu geet)",
+"region": "sasia",
+"began": 1300,
+"ended": null,
+"from": "data"
+},
+{
+"id": "thaiclass",
+"name": "Thai classical (piphat and mahori)",
+"region": "seasia",
+"began": 1350,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hausa",
+"name": "Hausa court and praise music (kakaki, goge, maroka)",
+"region": "afr",
+"began": 1400,
+"ended": null,
+"from": "data"
+},
+{
+"id": "pungmul",
+"name": "Pungmul (nongak)",
+"region": "easia",
+"began": 1400,
+"ended": null,
+"from": "data"
+},
+{
+"id": "huaer",
+"name": "Hua'er",
+"region": "easia",
+"began": 1400,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kulintang",
+"name": "Kulintang",
+"region": "seasia",
+"began": 1400,
+"ended": null,
+"from": "data"
+},
+{
+"id": "malhun",
+"name": "Malhun",
+"region": "mena",
+"began": 1450,
+"ended": null,
+"from": "data"
+},
+{
+"id": "turkfolk",
+"name": "Turkish folk song (türkü and âşık saz)",
+"region": "mena",
+"began": 1500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "garbaanddandiyaraa",
+"name": "Garba and dandiya raas",
+"region": "sasia",
+"began": 1500,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kirtan",
+"name": "Sikh gurbani kirtan",
+"region": "sasia",
+"began": 1520,
+"ended": null,
+"from": "data"
+},
+{
+"id": "akyn",
+"name": "Kazakh and Kyrgyz akyn song (aitys, zhyr, än)",
+"region": "casia",
+"began": 1520,
+"ended": null,
+"from": "data"
+},
+{
+"id": "mahagita",
+"name": "Mahagita (Burmese classical song)",
+"region": "seasia",
+"began": 1550,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sufikafi",
+"name": "Sufi kafi (Punjabi, Saraiki and Sindhi)",
+"region": "sasia",
+"began": 1580,
+"ended": null,
+"from": "data"
+},
+{
+"id": "gulffolk",
+"name": "Arabian Peninsula folk (ardah, samri, fijiri)",
+"region": "mena",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kobzardumy",
+"name": "Kobzar dumy (Ukrainian epic song)",
+"region": "eur",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "tarantella",
+"name": "Tarantella",
+"region": "eur",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "iraqimaqam",
+"name": "Iraqi maqam",
+"region": "mena",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "pashtofolksong",
+"name": "Pashto folk song (charbeta, tappa)",
+"region": "sasia",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bhawaiyaandbhatial",
+"name": "Bhawaiya and bhatiali",
+"region": "sasia",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hsaingwaing",
+"name": "Hsaing waing",
+"region": "seasia",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "zapinandjoget",
+"name": "Zapin and joget",
+"region": "seasia",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "zarzuela",
+"name": "Zarzuela",
+"region": "eur",
+"began": 1657,
+"ended": null,
+"from": "data"
+},
+{
+"id": "dabke",
+"name": "Levantine dabke",
+"region": "mena",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "celticdance",
+"name": "Irish and Scottish dance music (reels, jigs, céilí, Cape Breton)",
+"region": "eur",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "maracatu",
+"name": "Maracatu",
+"region": "latam",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "currulao",
+"name": "Currulao (Pacific marimba music)",
+"region": "latam",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "jota",
+"name": "Jota",
+"region": "eur",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hardangerfiddleand",
+"name": "Hardanger fiddle and bygdedans (slåtter)",
+"region": "eur",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "saidimusic",
+"name": "Sa'idi music",
+"region": "mena",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "lavani",
+"name": "Lavani",
+"region": "sasia",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "uzbeksong",
+"name": "Uzbek folk and classical song (katta ashula, lapar, dutar song)",
+"region": "casia",
+"began": 1750,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sega",
+"name": "Sega",
+"region": "afr",
+"began": 1750,
+"ended": null,
+"from": "data"
+},
+{
+"id": "maloya",
+"name": "Maloya",
+"region": "afr",
+"began": 1750,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rara",
+"name": "Rara",
+"region": "carib",
+"began": 1750,
+"ended": null,
+"from": "data"
+},
+{
+"id": "huapango",
+"name": "Huapango (son huasteco)",
+"region": "latam",
+"began": 1750,
+"ended": null,
+"from": "data"
+},
+{
+"id": "verbunkos",
+"name": "Verbunkos",
+"region": "eur",
+"began": 1760,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sevdah",
+"name": "Sevdalinka and starogradska (Bosnian and Yugoslav urban song)",
+"region": "eur",
+"began": 1800,
+"ended": null,
+"from": "data"
+},
+{
+"id": "morna",
+"name": "Morna",
+"region": "afr",
+"began": 1800,
+"ended": null,
+"from": "data"
+},
+{
+"id": "morenadaanddiablad",
+"name": "Morenada and diablada",
+"region": "latam",
+"began": 1800,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sevillanas",
+"name": "Sevillanas",
+"region": "eur",
+"began": 1800,
+"ended": null,
+"from": "data"
+},
+{
+"id": "dohori",
+"name": "Dohori",
+"region": "sasia",
+"began": 1800,
+"ended": null,
+"from": "data"
+},
+{
+"id": "tamangselo",
+"name": "Tamang selo",
+"region": "sasia",
+"began": 1800,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bambuco",
+"name": "Bambuco",
+"region": "latam",
+"began": 1820,
+"ended": null,
+"from": "data"
+},
+{
+"id": "pasillo",
+"name": "Pasillo",
+"region": "latam",
+"began": 1830,
+"ended": null,
+"from": "data"
+},
+{
+"id": "magyarnota",
+"name": "Magyar nóta (Hungarian popular song)",
+"region": "eur",
+"began": 1850,
+"ended": null,
+"from": "data"
+},
+{
+"id": "meringue",
+"name": "Haitian méringue (mereng)",
+"region": "carib",
+"began": 1850,
+"ended": null,
+"from": "data"
+},
+{
+"id": "gaitazuliana",
+"name": "Gaita zuliana",
+"region": "latam",
+"began": 1850,
+"ended": null,
+"from": "data"
+},
+{
+"id": "pasodoble",
+"name": "Pasodoble",
+"region": "eur",
+"began": 1850,
+"ended": null,
+"from": "data"
+},
+{
+"id": "harana",
+"name": "Harana (serenade)",
+"region": "seasia",
+"began": 1850,
+"ended": null,
+"from": "data"
+},
+{
+"id": "jiangnansizhu",
+"name": "Jiangnan sizhu (silk and bamboo)",
+"region": "easia",
+"began": 1860,
+"ended": null,
+"from": "data"
+},
+{
+"id": "musette",
+"name": "Bal-musette (Paris accordion dance music)",
+"region": "eur",
+"began": 1880,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "gambangkromong",
+"name": "Gambang kromong",
+"region": "seasia",
+"began": 1880,
+"ended": null,
+"from": "data"
+},
+{
+"id": "shokaandgunka",
+"name": "Shōka and gunka (school and military songs)",
+"region": "easia",
+"began": 1881,
+"ended": null,
+"from": "data"
+},
+{
+"id": "nurthi",
+"name": "Nurthi",
+"region": "sasia",
+"began": 1886,
+"ended": null,
+"from": "data"
+},
+{
+"id": "biguine",
+"name": "Biguine",
+"region": "carib",
+"began": 1890,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "meykhana",
+"name": "Meykhana",
+"region": "casia",
+"began": 1900,
+"ended": null,
+"from": "data"
+},
+{
+"id": "romfolk",
+"name": "Romanian folk and lăutărească (doina, hora, sârbă)",
+"region": "eur",
+"began": 1900,
+"ended": null,
+"from": "data"
+},
+{
+"id": "funana",
+"name": "Funaná",
+"region": "afr",
+"began": 1900,
+"ended": null,
+"from": "data"
+},
+{
+"id": "porro",
+"name": "Porro",
+"region": "latam",
+"began": 1900,
+"ended": null,
+"from": "data"
+},
+{
+"id": "changga",
+"name": "Changga",
+"region": "easia",
+"began": 1900,
+"ended": null,
+"from": "data"
+},
+{
+"id": "russfolk",
+"name": "Russian folk song and folk choirs",
+"region": "eur",
+"began": 1910,
+"ended": null,
+"from": "data"
+},
+{
+"id": "cailuong",
+"name": "Cải lương (Vietnamese reformed opera)",
+"region": "seasia",
+"began": 1918,
+"ended": null,
+"from": "data"
+},
+{
+"id": "schlager",
+"name": "Schlager",
+"region": "eur",
+"began": 1920,
+"ended": null,
+"from": "data"
+},
+{
+"id": "russianchanson",
+"name": "Russian chanson (blatnaya pesnya)",
+"region": "eur",
+"began": 1920,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hebrewsong",
+"name": "Hebrew folk song (Shirei Eretz Yisrael) and army troupe song",
+"region": "mena",
+"began": 1920,
+"ended": 1975,
+"from": "data"
+},
+{
+"id": "sudanesehaqiba",
+"name": "Sudanese haqiba (hageeba)",
+"region": "afr",
+"began": 1920,
+"ended": null,
+"from": "data"
+},
+{
+"id": "twoubadou",
+"name": "Twoubadou",
+"region": "carib",
+"began": 1920,
+"ended": null,
+"from": "data"
+},
+{
+"id": "weimarcabaret",
+"name": "Weimar cabaret (Kabarett)",
+"region": "eur",
+"began": 1920,
+"ended": null,
+"from": "data"
+},
+{
+"id": "guoyue",
+"name": "Guoyue (modern Chinese national music)",
+"region": "easia",
+"began": 1920,
+"ended": null,
+"from": "data"
+},
+{
+"id": "guangdongmusic",
+"name": "Guangdong music (Cantonese instrumental)",
+"region": "easia",
+"began": 1920,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sovmass",
+"name": "Soviet mass song (massovaya pesnya)",
+"region": "eur",
+"began": 1925,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "svvisa",
+"name": "Swedish visa and schlager (svensk visa och schlager)",
+"region": "eur",
+"began": 1925,
+"ended": 1965,
+"from": "data"
+},
+{
+"id": "iraqipastasong",
+"name": "Iraqi pasta song (pesteh)",
+"region": "mena",
+"began": 1925,
+"ended": null,
+"from": "data"
+},
+{
+"id": "nazrulgeeti",
+"name": "Nazrul Geeti",
+"region": "sasia",
+"began": 1926,
+"ended": null,
+"from": "data"
+},
+{
+"id": "tonada",
+"name": "Chilean tonada and música típica",
+"region": "latam",
+"began": 1927,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sambacancao",
+"name": "Samba-canção",
+"region": "latam",
+"began": 1928,
+"ended": 1960,
+"from": "data"
+},
+{
+"id": "mexbolero",
+"name": "Mexican bolero and trío romántico",
+"region": "latam",
+"began": 1928,
+"ended": 1970,
+"from": "data"
+},
+{
+"id": "zydeco",
+"name": "Zydeco",
+"region": "nam",
+"began": 1929,
+"ended": null,
+"from": "data"
+},
+{
+"id": "algchaabi",
+"name": "Algerian chaâbi",
+"region": "mena",
+"began": 1930,
+"ended": null,
+"from": "data"
+},
+{
+"id": "canzone",
+"name": "Italian canzone (musica leggera)",
+"region": "eur",
+"began": 1930,
+"ended": null,
+"from": "data"
+},
+{
+"id": "iskelma",
+"name": "Finnish iskelmä and Finnish tango",
+"region": "eur",
+"began": 1930,
+"ended": null,
+"from": "data"
+},
+{
+"id": "maskandi",
+"name": "Maskandi",
+"region": "afr",
+"began": 1930,
+"ended": null,
+"from": "data"
+},
+{
+"id": "afrikaanspop",
+"name": "Afrikaans pop",
+"region": "afr",
+"began": 1930,
+"ended": null,
+"from": "data"
+},
+{
+"id": "coladeira",
+"name": "Coladeira",
+"region": "afr",
+"began": 1930,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hokkienpop",
+"name": "Taiwanese Hokkien pop (Taiyu ge)",
+"region": "easia",
+"began": 1932,
+"ended": null,
+"from": "data"
+},
+{
+"id": "lukkrung",
+"name": "Luk krung (Thai city song)",
+"region": "seasia",
+"began": 1932,
+"ended": 1975,
+"from": "data"
+},
+{
+"id": "tamilfilm",
+"name": "Tamil film music (Kollywood)",
+"region": "sasia",
+"began": 1935,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bengalisong",
+"name": "Bengali modern song (adhunik gaan)",
+"region": "sasia",
+"began": 1935,
+"ended": null,
+"from": "data"
+},
+{
+"id": "marrabenta",
+"name": "Marrabenta",
+"region": "afr",
+"began": 1935,
+"ended": null,
+"from": "data"
+},
+{
+"id": "australiancountrya",
+"name": "Australian country and bush ballad",
+"region": "seasia",
+"began": 1936,
+"ended": null,
+"from": "data"
+},
+{
+"id": "apala",
+"name": "Apala",
+"region": "afr",
+"began": 1938,
+"ended": null,
+"from": "data"
+},
+{
+"id": "saralagee",
+"name": "Sarala gee (Sinhala light song)",
+"region": "sasia",
+"began": 1939,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kabyle",
+"name": "Kabyle song",
+"region": "mena",
+"began": 1940,
+"ended": null,
+"from": "data"
+},
+{
+"id": "morchaabi",
+"name": "Moroccan chaabi and aita",
+"region": "mena",
+"began": 1940,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sudanesepopularson",
+"name": "Sudanese popular song (golden age)",
+"region": "afr",
+"began": 1940,
+"ended": 1989,
+"from": "data"
+},
+{
+"id": "gaana",
+"name": "Gaana",
+"region": "sasia",
+"began": 1940,
+"ended": null,
+"from": "data"
+},
+{
+"id": "dikirbarat",
+"name": "Dikir barat",
+"region": "seasia",
+"began": 1940,
+"ended": null,
+"from": "data"
+},
+{
+"id": "cuarteto",
+"name": "Cuarteto",
+"region": "latam",
+"began": 1943,
+"ended": null,
+"from": "data"
+},
+{
+"id": "muzicausoara",
+"name": "Muzică ușoară (Romanian easy music)",
+"region": "eur",
+"began": 1945,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "nhaco",
+"name": "Nhạc đỏ (red music)",
+"region": "seasia",
+"began": 1945,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sinhalafilmsong",
+"name": "Sinhala film song",
+"region": "sasia",
+"began": 1947,
+"ended": null,
+"from": "data"
+},
+{
+"id": "doowop",
+"name": "Doo-wop",
+"region": "nam",
+"began": 1948,
+"ended": 1963,
+"from": "data"
+},
+{
+"id": "musicagaucha",
+"name": "Música gaúcha (Brazilian gaucho music)",
+"region": "latam",
+"began": 1948,
+"ended": null,
+"from": "data"
+},
+{
+"id": "baila",
+"name": "Baila",
+"region": "sasia",
+"began": 1950,
+"ended": null,
+"from": "data"
+},
+{
+"id": "afghanpopularsong",
+"name": "Afghan popular song (radio era)",
+"region": "sasia",
+"began": 1950,
+"ended": 1979,
+"from": "data"
+},
+{
+"id": "kurdish",
+"name": "Kurdish song (dengbêj to Kurdish pop)",
+"region": "mena",
+"began": 1950,
+"ended": null,
+"from": "data"
+},
+{
+"id": "levenslied",
+"name": "Dutch levenslied (Nederlandstalig sing-along song)",
+"region": "eur",
+"began": 1950,
+"ended": null,
+"from": "data"
+},
+{
+"id": "yugopop",
+"name": "Yugoslav zabavna muzika (festival pop)",
+"region": "eur",
+"began": 1950,
+"ended": 1991,
+"from": "data"
+},
+{
+"id": "kadongokamu",
+"name": "Kadongo kamu",
+"region": "afr",
+"began": 1950,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bikutsi",
+"name": "Bikutsi",
+"region": "afr",
+"began": 1950,
+"ended": null,
+"from": "data"
+},
+{
+"id": "nubianmusic",
+"name": "Nubian music",
+"region": "mena",
+"began": 1950,
+"ended": null,
+"from": "data"
+},
+{
+"id": "nepalisong",
+"name": "Nepali modern song (adhunik geet)",
+"region": "sasia",
+"began": 1951,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kumidaiko",
+"name": "Kumi-daiko (ensemble taiko)",
+"region": "easia",
+"began": 1951,
+"ended": null,
+"from": "data"
+},
+{
+"id": "lebsong",
+"name": "Lebanese song (Rahbani and Fairuz)",
+"region": "mena",
+"began": 1952,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rumbaflam",
+"name": "Rumba flamenca and rumba catalana",
+"region": "eur",
+"began": 1955,
+"ended": null,
+"from": "data"
+},
+{
+"id": "irishshow",
+"name": "Irish showband",
+"region": "eur",
+"began": 1955,
+"ended": 1980,
+"from": "data"
+},
+{
+"id": "ethiopop",
+"name": "Ethiopian popular song (zemenawi muzika)",
+"region": "afr",
+"began": 1955,
+"ended": null,
+"from": "data"
+},
+{
+"id": "estrada",
+"name": "Soviet estrada and VIA",
+"region": "eur",
+"began": 1955,
+"ended": 1991,
+"from": "data"
+},
+{
+"id": "argentinecumbia",
+"name": "Argentine cumbia",
+"region": "latam",
+"began": 1955,
+"ended": null,
+"from": "data"
+},
+{
+"id": "waka",
+"name": "Waka",
+"region": "afr",
+"began": 1955,
+"ended": null,
+"from": "data"
+},
+{
+"id": "afroperuvianmusic",
+"name": "Afro-Peruvian music (festejo, landó)",
+"region": "latam",
+"began": 1956,
+"ended": null,
+"from": "data"
+},
+{
+"id": "makossa",
+"name": "Makossa",
+"region": "afr",
+"began": 1958,
+"ended": null,
+"from": "data"
+},
+{
+"id": "nuevaola",
+"name": "Nueva ola",
+"region": "latam",
+"began": 1958,
+"ended": 1970,
+"from": "data"
+},
+{
+"id": "humppa",
+"name": "Humppa",
+"region": "eur",
+"began": 1958,
+"ended": null,
+"from": "data"
+},
+{
+"id": "polishrock",
+"name": "Polish rock",
+"region": "eur",
+"began": 1959,
+"ended": null,
+"from": "data"
+},
+{
+"id": "spanish1960slights",
+"name": "Spanish 1960s light song and yé-yé (canción ligera)",
+"region": "eur",
+"began": 1959,
+"ended": null,
+"from": "data"
+},
+{
+"id": "entekhno",
+"name": "Éntekhno (Greek art-popular song)",
+"region": "eur",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "dansi",
+"name": "Muziki wa dansi (Tanzanian dance-band music)",
+"region": "afr",
+"began": 1960,
+"ended": 1995,
+"from": "data"
+},
+{
+"id": "volkstumlichemusik",
+"name": "Volkstümliche Musik",
+"region": "eur",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "cantautori",
+"name": "Cantautori (Italian singer-songwriters)",
+"region": "eur",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "mizrahimusic",
+"name": "Mizrahi music (muzika mizrahit)",
+"region": "mena",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "mezwed",
+"name": "Mezwed (Tunisian mezoued)",
+"region": "mena",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "string",
+"name": "String (Thai pop)",
+"region": "seasia",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "surfmusic",
+"name": "Surf music",
+"region": "nam",
+"began": 1960,
+"ended": 1965,
+"from": "data"
+},
+{
+"id": "afgospel",
+"name": "Southern African gospel",
+"region": "afr",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bhangra2",
+"name": "Bhangra (Punjab-side)",
+"region": "sasia",
+"began": 1960,
+"ended": null,
+"from": "data"
+},
+{
+"id": "polishpop",
+"name": "Polish pop (estrada vocal music)",
+"region": "eur",
+"began": 1961,
+"ended": null,
+"from": "data"
+},
+{
+"id": "dalmatianpop",
+"name": "Dalmatian pop",
+"region": "eur",
+"began": 1961,
+"ended": null,
+"from": "data"
+},
+{
+"id": "chileancumbia",
+"name": "Chilean cumbia",
+"region": "latam",
+"began": 1962,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hunbeat",
+"name": "Hungarian beat and rock",
+"region": "eur",
+"began": 1962,
+"ended": null,
+"from": "data"
+},
+{
+"id": "romanianrock",
+"name": "Romanian rock",
+"region": "eur",
+"began": 1962,
+"ended": null,
+"from": "data"
+},
+{
+"id": "koreanrock",
+"name": "Korean rock",
+"region": "easia",
+"began": 1962,
+"ended": null,
+"from": "data"
+},
+{
+"id": "malaypop",
+"name": "Malay pop (pop yeh-yeh to Malaysian pop)",
+"region": "seasia",
+"began": 1963,
+"ended": null,
+"from": "data"
+},
+{
+"id": "anison",
+"name": "Anime song (anison)",
+"region": "easia",
+"began": 1963,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sambarock",
+"name": "Samba rock",
+"region": "latam",
+"began": 1963,
+"ended": null,
+"from": "data"
+},
+{
+"id": "liedermacher",
+"name": "Liedermacher (German singer-songwriters)",
+"region": "eur",
+"began": 1964,
+"ended": null,
+"from": "data"
+},
+{
+"id": "russianrock",
+"name": "Russian rock",
+"region": "eur",
+"began": 1965,
+"ended": null,
+"from": "data"
+},
+{
+"id": "groupsounds",
+"name": "Group sounds (GS)",
+"region": "easia",
+"began": 1965,
+"ended": 1970,
+"from": "data"
+},
+{
+"id": "dansband",
+"name": "Dansband (Swedish dance-band music)",
+"region": "eur",
+"began": 1965,
+"ended": null,
+"from": "data"
+},
+{
+"id": "khaleeji",
+"name": "Khaleeji (Gulf Arabic song and pop)",
+"region": "mena",
+"began": 1965,
+"ended": null,
+"from": "data"
+},
+{
+"id": "jovemguarda",
+"name": "Jovem Guarda",
+"region": "latam",
+"began": 1965,
+"ended": 1969,
+"from": "data"
+},
+{
+"id": "iranianrock",
+"name": "Iranian rock",
+"region": "mena",
+"began": 1965,
+"ended": null,
+"from": "data"
+},
+{
+"id": "popsundaandpopdaer",
+"name": "Pop Sunda and regional pop (pop daerah)",
+"region": "seasia",
+"began": 1965,
+"ended": null,
+"from": "data"
+},
+{
+"id": "pakistanipop",
+"name": "Pakistani pop",
+"region": "sasia",
+"began": 1966,
+"ended": null,
+"from": "data"
+},
+{
+"id": "fuji",
+"name": "Fuji",
+"region": "afr",
+"began": 1966,
+"ended": null,
+"from": "data"
+},
+{
+"id": "danishrock",
+"name": "Danish rock (dansk rock)",
+"region": "eur",
+"began": 1967,
+"ended": null,
+"from": "data"
+},
+{
+"id": "ukrainianpop",
+"name": "Ukrainian pop",
+"region": "eur",
+"began": 1968,
+"ended": null,
+"from": "data"
+},
+{
+"id": "varietefrancaise",
+"name": "Variété française",
+"region": "eur",
+"began": 1968,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rabiz",
+"name": "Rabiz",
+"region": "casia",
+"began": 1968,
+"ended": null,
+"from": "data"
+},
+{
+"id": "brega",
+"name": "Brega (Brazilian sentimental song)",
+"region": "latam",
+"began": 1968,
+"ended": null,
+"from": "data"
+},
+{
+"id": "braziliangospel",
+"name": "Brazilian gospel",
+"region": "latam",
+"began": 1968,
+"ended": null,
+"from": "data"
+},
+{
+"id": "tongguitarandnorae",
+"name": "T'ong guitar folk and the song movement (norae undong)",
+"region": "easia",
+"began": 1968,
+"ended": null,
+"from": "data"
+},
+{
+"id": "israelirock",
+"name": "Israeli rock",
+"region": "mena",
+"began": 1969,
+"ended": null,
+"from": "data"
+},
+{
+"id": "contemporarychrist",
+"name": "Contemporary Christian music (CCM)",
+"region": "nam",
+"began": 1969,
+"ended": null,
+"from": "data"
+},
+{
+"id": "popindo",
+"name": "Indonesian pop (pop Indonesia)",
+"region": "seasia",
+"began": 1969,
+"ended": null,
+"from": "data"
+},
+{
+"id": "yugoslavrock",
+"name": "Yugoslav rock (YU rock)",
+"region": "eur",
+"began": 1970,
+"ended": 1991,
+"from": "data"
+},
+{
+"id": "pinoyrock",
+"name": "Pinoy rock",
+"region": "seasia",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "burmesestereoandco",
+"name": "Burmese stereo and copy thachin",
+"region": "seasia",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "australianpubrock",
+"name": "Australian pub rock",
+"region": "seasia",
+"began": 1970,
+"ended": 1992,
+"from": "data"
+},
+{
+"id": "grupera",
+"name": "Grupera",
+"region": "latam",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "colombiansalsa",
+"name": "Colombian salsa",
+"region": "latam",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "ostrock",
+"name": "Ostrock (East German rock)",
+"region": "eur",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bretonmusic",
+"name": "Breton music (bagad, fest-noz, Celtic folk rock)",
+"region": "eur",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "indonesianrock",
+"name": "Indonesian rock",
+"region": "seasia",
+"began": 1970,
+"ended": null,
+"from": "data"
+},
+{
+"id": "glamrock",
+"name": "Glam rock",
+"region": "eur",
+"began": 1971,
+"ended": 1975,
+"from": "data"
+},
+{
+"id": "ghiwane",
+"name": "Ghiwane movement (Nass El Ghiwane, Jil Jilala)",
+"region": "mena",
+"began": 1971,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "kenyanswahiliandco",
+"name": "Kenyan Swahili rumba (Wanyika sound)",
+"region": "afr",
+"began": 1971,
+"ended": null,
+"from": "data"
+},
+{
+"id": "newmusic",
+"name": "New music (nyū myūjikku)",
+"region": "easia",
+"began": 1972,
+"ended": 1988,
+"from": "data"
+},
+{
+"id": "banglarock",
+"name": "Bangla rock (band music)",
+"region": "sasia",
+"began": 1972,
+"ended": null,
+"from": "data"
+},
+{
+"id": "europop",
+"name": "Europop (ABBA-era Eurovision pop)",
+"region": "eur",
+"began": 1972,
+"ended": 1989,
+"from": "data"
+},
+{
+"id": "zamrock",
+"name": "Zamrock",
+"region": "afr",
+"began": 1972,
+"ended": null,
+"from": "data"
+},
+{
+"id": "venezuelansalsa",
+"name": "Venezuelan salsa",
+"region": "latam",
+"began": 1972,
+"ended": null,
+"from": "data"
+},
+{
+"id": "tanchaz",
+"name": "Táncház (Hungarian dance-house revival)",
+"region": "eur",
+"began": 1972,
+"ended": null,
+"from": "data"
+},
+{
+"id": "suomirock",
+"name": "Suomirock (Finnish-language rock)",
+"region": "eur",
+"began": 1973,
+"ended": null,
+"from": "data"
+},
+{
+"id": "phlengphueachiwit",
+"name": "Songs for life (phleng phuea chiwit)",
+"region": "seasia",
+"began": 1973,
+"ended": null,
+"from": "data"
+},
+{
+"id": "cadencelypso",
+"name": "Cadence-lypso",
+"region": "carib",
+"began": 1973,
+"ended": null,
+"from": "data"
+},
+{
+"id": "romanianfolk",
+"name": "Romanian folk song movement (muzică folk, Cenaclul Flacăra)",
+"region": "eur",
+"began": 1973,
+"ended": null,
+"from": "data"
+},
+{
+"id": "campusfolksong",
+"name": "Campus folk song (xiaoyuan minge)",
+"region": "easia",
+"began": 1975,
+"ended": 1990,
+"from": "data"
+},
+{
+"id": "kidandali",
+"name": "Kidandali (Ugandan band music)",
+"region": "afr",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "ziglibithy",
+"name": "Ziglibithy",
+"region": "afr",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kalindula",
+"name": "Kalindula",
+"region": "afr",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "loversrock",
+"name": "Lovers rock",
+"region": "eur",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "staifi",
+"name": "Staifi",
+"region": "mena",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "qasidahmodern",
+"name": "Qasidah modern",
+"region": "seasia",
+"began": 1975,
+"ended": null,
+"from": "data"
+},
+{
+"id": "popkreatif",
+"name": "Pop kreatif",
+"region": "seasia",
+"began": 1977,
+"ended": null,
+"from": "data"
+},
+{
+"id": "neuedeutschewelle",
+"name": "Neue Deutsche Welle",
+"region": "eur",
+"began": 1978,
+"ended": 1985,
+"from": "data"
+},
+{
+"id": "nigerianreggae",
+"name": "Nigerian reggae",
+"region": "afr",
+"began": 1978,
+"ended": null,
+"from": "data"
+},
+{
+"id": "mizikrasin",
+"name": "Mizik rasin (Haitian roots music)",
+"region": "carib",
+"began": 1978,
+"ended": null,
+"from": "data"
+},
+{
+"id": "puntaandpuntarock",
+"name": "Punta and punta rock",
+"region": "latam",
+"began": 1978,
+"ended": null,
+"from": "data"
+},
+{
+"id": "yugoslavnewwave",
+"name": "Yugoslav new wave (novi val)",
+"region": "eur",
+"began": 1978,
+"ended": null,
+"from": "data"
+},
+{
+"id": "lamovidamadrilena",
+"name": "La Movida Madrileña",
+"region": "eur",
+"began": 1980,
+"ended": 1988,
+"from": "data"
+},
+{
+"id": "pimba",
+"name": "Pimba",
+"region": "eur",
+"began": 1980,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sungura",
+"name": "Sungura",
+"region": "afr",
+"began": 1980,
+"ended": null,
+"from": "data"
+},
+{
+"id": "pinoyhiphop",
+"name": "Pinoy hip hop",
+"region": "seasia",
+"began": 1980,
+"ended": null,
+"from": "data"
+},
+{
+"id": "malaysianrock",
+"name": "Malaysian rock (rock kapak)",
+"region": "seasia",
+"began": 1980,
+"ended": null,
+"from": "data"
+},
+{
+"id": "indianpop",
+"name": "Indian pop (Indi-pop)",
+"region": "sasia",
+"began": 1981,
+"ended": 2005,
+"from": "data"
+},
+{
+"id": "glammetal",
+"name": "Glam metal (hair metal)",
+"region": "nam",
+"began": 1981,
+"ended": 1992,
+"from": "data"
+},
+{
+"id": "brock",
+"name": "BRock (Brazilian 1980s rock)",
+"region": "latam",
+"began": 1981,
+"ended": 1995,
+"from": "data"
+},
+{
+"id": "visualkei",
+"name": "Visual kei",
+"region": "easia",
+"began": 1982,
+"ended": null,
+"from": "data"
+},
+{
+"id": "bubblegum",
+"name": "Bubblegum (township pop)",
+"region": "afr",
+"began": 1983,
+"ended": 1993,
+"from": "data"
+},
+{
+"id": "burgerhighlife",
+"name": "Burger-highlife",
+"region": "afr",
+"began": 1983,
+"ended": null,
+"from": "data"
+},
+{
+"id": "frenchhiphop",
+"name": "French hip hop",
+"region": "eur",
+"began": 1984,
+"ended": null,
+"from": "data"
+},
+{
+"id": "shangaanelectrotso",
+"name": "Tsonga disco and Shangaan electro",
+"region": "afr",
+"began": 1984,
+"ended": null,
+"from": "data"
+},
+{
+"id": "finnishmetal",
+"name": "Finnish metal",
+"region": "eur",
+"began": 1984,
+"ended": null,
+"from": "data"
+},
+{
+"id": "koreanballad",
+"name": "Korean ballad",
+"region": "easia",
+"began": 1985,
+"ended": null,
+"from": "data"
+},
+{
+"id": "technocumbia",
+"name": "Technocumbia (tecnocumbia)",
+"region": "latam",
+"began": 1985,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kantrum",
+"name": "Kantrum",
+"region": "seasia",
+"began": 1985,
+"ended": null,
+"from": "data"
+},
+{
+"id": "manele",
+"name": "Manele",
+"region": "eur",
+"began": 1986,
+"ended": null,
+"from": "data"
+},
+{
+"id": "northwestwind",
+"name": "Northwest Wind (xibeifeng)",
+"region": "easia",
+"began": 1986,
+"ended": null,
+"from": "data"
+},
+{
+"id": "popsa",
+"name": "Russian pop (popsa)",
+"region": "eur",
+"began": 1988,
+"ended": null,
+"from": "data"
+},
+{
+"id": "japanesehiphop",
+"name": "Japanese hip hop",
+"region": "easia",
+"began": 1988,
+"ended": null,
+"from": "data"
+},
+{
+"id": "eurodance",
+"name": "Eurodance",
+"region": "eur",
+"began": 1989,
+"ended": 2000,
+"from": "data"
+},
+{
+"id": "discopolo",
+"name": "Disco polo",
+"region": "eur",
+"began": 1989,
+"ended": null,
+"from": "data"
+},
+{
+"id": "russianhiphop",
+"name": "Russian hip hop",
+"region": "eur",
+"began": 1990,
+"ended": null,
+"from": "data"
+},
+{
+"id": "uzbekpop",
+"name": "Uzbek pop (estrada)",
+"region": "casia",
+"began": 1990,
+"ended": null,
+"from": "data"
+},
+{
+"id": "zouglou",
+"name": "Zouglou",
+"region": "afr",
+"began": 1990,
+"ended": null,
+"from": "data"
+},
+{
+"id": "zoblazo",
+"name": "Zoblazo",
+"region": "afr",
+"began": 1990,
+"ended": null,
+"from": "data"
+},
+{
+"id": "italianhiphop",
+"name": "Italian hip hop",
+"region": "eur",
+"began": 1990,
+"ended": null,
+"from": "data"
+},
+{
+"id": "sufirock",
+"name": "Sufi rock",
+"region": "sasia",
+"began": 1990,
+"ended": null,
+"from": "data"
+},
+{
+"id": "eurobeatandparapar",
+"name": "Eurobeat and para para",
+"region": "easia",
+"began": 1990,
+"ended": null,
+"from": "data"
+},
+{
+"id": "iramamalaysia",
+"name": "Irama Malaysia (pop etnik)",
+"region": "seasia",
+"began": 1990,
+"ended": null,
+"from": "data"
+},
+{
+"id": "deutschrap",
+"name": "Deutschrap (German hip hop)",
+"region": "eur",
+"began": 1991,
+"ended": null,
+"from": "data"
+},
+{
+"id": "manguebeat",
+"name": "Manguebeat",
+"region": "latam",
+"began": 1991,
+"ended": null,
+"from": "data"
+},
+{
+"id": "norwegianblackmeta",
+"name": "Norwegian black metal",
+"region": "eur",
+"began": 1991,
+"ended": null,
+"from": "data"
+},
+{
+"id": "campursari",
+"name": "Campursari",
+"region": "seasia",
+"began": 1993,
+"ended": null,
+"from": "data"
+},
+{
+"id": "israelipsytrance",
+"name": "Israeli psytrance",
+"region": "mena",
+"began": 1993,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hiplife",
+"name": "Hiplife",
+"region": "afr",
+"began": 1994,
+"ended": null,
+"from": "data"
+},
+{
+"id": "afrohouse",
+"name": "Afro house",
+"region": "afr",
+"began": 1994,
+"ended": null,
+"from": "data"
+},
+{
+"id": "duranguense",
+"name": "Duranguense",
+"region": "nam",
+"began": 1994,
+"ended": null,
+"from": "data"
+},
+{
+"id": "neuedeutscheharte",
+"name": "Neue Deutsche Härte",
+"region": "eur",
+"began": 1994,
+"ended": null,
+"from": "data"
+},
+{
+"id": "koreanhiphop",
+"name": "Korean hip hop",
+"region": "easia",
+"began": 1995,
+"ended": null,
+"from": "data"
+},
+{
+"id": "ndombolo",
+"name": "Ndombolo",
+"region": "afr",
+"began": 1995,
+"ended": null,
+"from": "data"
+},
+{
+"id": "turkishhiphop",
+"name": "Turkish hip hop",
+"region": "eur",
+"began": 1995,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kazakhhiphop",
+"name": "Kazakh hip hop",
+"region": "casia",
+"began": 1995,
+"ended": null,
+"from": "data"
+},
+{
+"id": "italodance",
+"name": "Italo dance",
+"region": "eur",
+"began": 1996,
+"ended": null,
+"from": "data"
+},
+{
+"id": "moroccanhiphop",
+"name": "Moroccan hip hop",
+"region": "mena",
+"began": 1996,
+"ended": null,
+"from": "data"
+},
+{
+"id": "vietnamesehiphop",
+"name": "Vietnamese hip hop",
+"region": "seasia",
+"began": 1996,
+"ended": null,
+"from": "data"
+},
+{
+"id": "turkishrock",
+"name": "Turkish rock (post-1990s)",
+"region": "mena",
+"began": 1998,
+"ended": null,
+"from": "data"
+},
+{
+"id": "hardstyle",
+"name": "Hardstyle",
+"region": "eur",
+"began": 1999,
+"ended": null,
+"from": "data"
+},
+{
+"id": "kapuka",
+"name": "Kapuka",
+"region": "afr",
+"began": 1999,
+"ended": null,
+"from": "data"
+},
+{
+"id": "toimusic",
+"name": "Toi music (Kazakh wedding pop)",
+"region": "casia",
+"began": 2000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "dangdutkoplo",
+"name": "Dangdut koplo",
+"region": "seasia",
+"began": 2000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "genge",
+"name": "Genge",
+"region": "afr",
+"began": 2000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "iranianhiphop",
+"name": "Iranian hip hop",
+"region": "mena",
+"began": 2000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "chinesehiphop",
+"name": "Chinese hip hop",
+"region": "easia",
+"began": 2000,
+"ended": null,
+"from": "data"
+},
+{
+"id": "tecnobrega",
+"name": "Tecnobrega",
+"region": "latam",
+"began": 2001,
+"ended": null,
+"from": "data"
+},
+{
+"id": "singeli",
+"name": "Singeli",
+"region": "afr",
+"began": 2005,
+"ended": null,
+"from": "data"
+},
+{
+"id": "popmelayu",
+"name": "Pop Melayu (Indonesia)",
+"region": "seasia",
+"began": 2005,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rkt",
+"name": "RKT (cachengue)",
+"region": "latam",
+"began": 2006,
+"ended": null,
+"from": "data"
+},
+{
+"id": "popcorn",
+"name": "Popcorn (Romanian dance-pop)",
+"region": "eur",
+"began": 2008,
+"ended": null,
+"from": "data"
+},
+{
+"id": "budots",
+"name": "Budots",
+"region": "seasia",
+"began": 2009,
+"ended": null,
+"from": "data"
+},
+{
+"id": "ppop",
+"name": "P-pop",
+"region": "seasia",
+"began": 2018,
+"ended": null,
+"from": "data"
+},
+{
+"id": "rways",
+"name": "Rways (Tashelhit singer-poets)",
+"region": "mena",
+"began": 1750,
+"ended": null,
+"from": "data"
+},
+{
+"id": "koreanminyo",
+"name": "Korean folk song (minyo)",
+"region": "easia",
+"began": 1756,
+"ended": null,
+"from": "data"
+},
+{
+"id": "copla",
+"name": "Copla (canción española)",
+"region": "eur",
+"began": 1917,
+"ended": null,
+"from": "data"
+},
+{
+"id": "doyo",
+"name": "Dōyō (Japanese children's songs)",
+"region": "easia",
+"began": 1918,
+"ended": null,
+"from": "data"
+},
+{
+"id": "guajira",
+"name": "Música guajira and punto cubano",
+"region": "carib",
+"began": 1700,
+"ended": null,
+"from": "data"
+},
+{
+"id": "nanguan",
+"name": "Nanguan / nanyin (Hokkien chamber music)",
+"region": "easia",
+"began": 1600,
+"ended": null,
+"from": "data"
+},
+{
+"id": "amazighbands",
+"name": "Amazigh band music (tazenzart and tagroupit)",
+"region": "mena",
+"began": 1972,
+"ended": null,
+"from": "data"
+},
+{
+"id": "batuku",
+"name": "Batuku (Cape Verdean batuque)",
+"region": "afr",
+"began": 1772,
+"ended": null,
+"from": "data"
+},
+{
+"id": "poprock",
+"name": "Pop rock and mainstream pop",
+"region": "nam",
+"began": 1958,
+"ended": null,
+"from": "H48"
+},
+{
+"id": "greekhiphop",
+"name": "Greek hip hop",
+"region": "eur",
+"began": 1987,
+"ended": null,
+"from": "H48"
+},
+{
+"id": "exyuhiphop",
+"name": "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+"region": "eur",
+"began": 1990,
+"ended": null,
+"from": "H48"
+},
+{
+"id": "romanianhiphop",
+"name": "Romanian hip hop",
+"region": "eur",
+"began": 1991,
+"ended": null,
+"from": "H48"
+},
+{
+"id": "swedishhiphop",
+"name": "Swedish hip hop",
+"region": "eur",
+"began": 1984,
+"ended": null,
+"from": "H48"
+},
+{
+"id": "norwegianhiphop",
+"name": "Norwegian hip hop",
+"region": "eur",
+"began": 1984,
+"ended": null,
+"from": "H48"
+},
+{
+"id": "danishhiphop",
+"name": "Danish hip hop",
+"region": "eur",
+"began": 1988,
+"ended": null,
+"from": "H48"
+},
+{
+"id": "brazilianhiphop",
+"name": "Brazilian hip hop (rap nacional) and Brazilian trap",
+"region": "latam",
+"began": 1988,
+"ended": null,
+"from": "H48"
+},
+{
+"id": "childrenspop",
+"name": "Children's pop (songs recorded for children)",
+"region": "nam",
+"began": 1930,
+"ended": null,
+"from": "H48"
+},
+{
+"id": "nasheed",
+"name": "Nasheed (Islamic devotional song)",
+"region": "seasia",
+"began": 1996,
+"ended": null,
+"from": "H48"
+},
+{
+"id": "conga",
+"name": "Conga (Cuban carnival comparsa music)",
+"region": "carib",
+"began": 1847,
+"ended": null,
+"from": "H48"
+},
+{
+"id": "bubblegumpop",
+"name": "Bubblegum pop (US, late 1960s)",
+"region": "nam",
+"began": 1967,
+"ended": 1972,
+"from": "H48"
+},
+{
+"id": "safropop",
+"name": "South African Afro-pop",
+"region": "afr",
+"began": 1998,
+"ended": null,
+"from": "H48"
+}
+]

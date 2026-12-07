@@ -1,0 +1,812 @@
+[
+ {
+  "song": "s_x0mnvjmfwc",
+  "top": "eurodance",
+  "top_name": "Eurodance",
+  "next": [
+   "dancepop",
+   "trance"
+  ],
+  "next_names": [
+   "Dance-pop",
+   "Trance"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_5a0sv9mgv4",
+  "top": "poprap",
+  "top_name": "2000s pop-rap and club rap",
+  "next": [
+   "southern",
+   "y2krnb"
+  ],
+  "next_names": [
+   "Southern hip hop (Dirty South)",
+   "Y2K R&B"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_8t587cqd71",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "soulpop",
+   "softrock"
+  ],
+  "next_names": [
+   "British retro soul-pop",
+   "Soft rock and AOR"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_1ezbrmtwdt",
+  "top": "koreanballad",
+  "top_name": "Korean ballad",
+  "next": [
+   "kpop",
+   "poprock"
+  ],
+  "next_names": [
+   "K-pop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_e5s72w9eh7",
+  "top": "russianrock",
+  "top_name": "Russian rock",
+  "next": [
+   "popsa",
+   "poprock"
+  ],
+  "next_names": [
+   "Russian pop (popsa)",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_s5kscnrqna",
+  "top": "brazilianhiphop",
+  "top_name": "Brazilian hip hop (rap nacional) and Brazilian trap",
+  "next": [
+   "sambarock",
+   "samba"
+  ],
+  "next_names": [
+   "Samba rock",
+   "Samba"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_021w7ce6sq",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "electropop",
+   "y2krnb"
+  ],
+  "next_names": [
+   "Electropop",
+   "Y2K R&B"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_2brtzv8r9w",
+  "top": "swedishhiphop",
+  "top_name": "Swedish hip hop",
+  "next": [
+   "danishhiphop",
+   "norwegianhiphop"
+  ],
+  "next_names": [
+   "Danish hip hop",
+   "Norwegian hip hop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": true,
+  "why": "Finnish-language rap, and the list has no Finnish hip hop; the nearest Nordic hip hop entry is not right."
+ },
+ {
+  "song": "s_p62g7vefea",
+  "top": "filmi",
+  "top_name": "Filmi (Bollywood song)",
+  "next": [
+   "nifolk",
+   "punjabipop"
+  ],
+  "next_names": [
+   "North Indian folk",
+   "Punjabi pop and desi hip hop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_31s4zh9qg7",
+  "top": "cantopop",
+  "top_name": "Cantopop",
+  "next": [
+   "poprock",
+   "shidaiqu"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Shidaiqu and Mandopop"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_xxz1fs40y8",
+  "top": "australiancountrya",
+  "top_name": "Australian country and bush ballad",
+  "next": [
+   "australianpubrock",
+   "poprock"
+  ],
+  "next_names": [
+   "Australian pub rock",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the name and year only."
+ },
+ {
+  "song": "s_hsk5qfc9w0",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "triphop",
+   "softrock"
+  ],
+  "next_names": [
+   "Trip hop",
+   "Soft rock and AOR"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_w9xz19wx49",
+  "top": "koreanballad",
+  "top_name": "Korean ballad",
+  "next": [
+   "kpop",
+   "poprock"
+  ],
+  "next_names": [
+   "K-pop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_tr9nphqt69",
+  "top": "shidaiqu",
+  "top_name": "Shidaiqu and Mandopop",
+  "next": [
+   "chinarock",
+   "poprock"
+  ],
+  "next_names": [
+   "Chinese rock",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Mainland Mandopop of the early 2000s, judged from the year."
+ },
+ {
+  "song": "s_0w9pnsxt4x",
+  "top": "shaabi",
+  "top_name": "Egyptian shaabi",
+  "next": [
+   "arabpop",
+   "mahraganat"
+  ],
+  "next_names": [
+   "Modern Arabic pop (al-jeel)",
+   "Mahraganat"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_hd4fv86mtp",
+  "top": "danishhiphop",
+  "top_name": "Danish hip hop",
+  "next": [
+   "poprap",
+   "dancepop"
+  ],
+  "next_names": [
+   "2000s pop-rap and club rap",
+   "Dance-pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_7yrdfjzjm2",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "dembow",
+   "dancehall"
+  ],
+  "next_names": [
+   "Dominican dembow",
+   "Dancehall"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_wv35p4whwf",
+  "top": "latinpop",
+  "top_name": "Latin pop",
+  "next": [
+   "balada",
+   "rockesp"
+  ],
+  "next_names": [
+   "Latin ballad (balada)",
+   "Rock en español"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_pgqw86gbfb",
+  "top": "grunge",
+  "top_name": "Grunge and alt rock",
+  "next": [
+   "poprock",
+   "softrock"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Soft rock and AOR"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_fy8emnbwss",
+  "top": "afrobeats",
+  "top_name": "Afrobeats",
+  "next": [
+   "y2krnb",
+   "hiplife"
+  ],
+  "next_names": [
+   "Y2K R&B",
+   "Hiplife"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_c5h2jc9j76",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "electropop",
+   "poprock"
+  ],
+  "next_names": [
+   "Electropop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_x4kv9x6sp1",
+  "top": "jpop",
+  "top_name": "J-pop",
+  "next": [
+   "poprock",
+   "softrock"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Soft rock and AOR"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_70820vxxen",
+  "top": "russianrock",
+  "top_name": "Russian rock",
+  "next": [
+   "ruspostpunk",
+   "poprock"
+  ],
+  "next_names": [
+   "Post-punk revival (Russia and Belarus)",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_sm3rkjw1ks",
+  "top": "boombap",
+  "top_name": "Golden age and boom bap",
+  "next": [
+   "conscious",
+   "exyuhiphop"
+  ],
+  "next_names": [
+   "Conscious and lyrical rap",
+   "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": true,
+  "why": "Polish-language hip hop, and the list has no Polish hip hop; the nearest US boom bap entry is not right."
+ },
+ {
+  "song": "s_hv4ggvzfdt",
+  "top": "southern",
+  "top_name": "Southern hip hop (Dirty South)",
+  "next": [
+   "poprap",
+   "crunk"
+  ],
+  "next_names": [
+   "2000s pop-rap and club rap",
+   "Crunk"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_bpr0y9gcq7",
+  "top": "poprap",
+  "top_name": "2000s pop-rap and club rap",
+  "next": [
+   "boombap",
+   "eurodance"
+  ],
+  "next_names": [
+   "Golden age and boom bap",
+   "Eurodance"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": true,
+  "why": "Dutch-language dance-flavoured hip hop, and the list has no Dutch hip hop; the nearest pop-rap entry is not right."
+ },
+ {
+  "song": "s_5p3p86z7yt",
+  "top": "turkpop",
+  "top_name": "Turkish pop",
+  "next": [
+   "arabelec",
+   "turkfolk"
+  ],
+  "next_names": [
+   "Arabic and Anatolian electronic",
+   "Turkish folk song (türkü and âşık saz)"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_gvv6759013",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "svvisa",
+   "softrock"
+  ],
+  "next_names": [
+   "Swedish visa and schlager (svensk visa och schlager)",
+   "Soft rock and AOR"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_w6zqaswjds",
+  "top": "opm",
+  "top_name": "Manila sound and OPM",
+  "next": [
+   "kundiman",
+   "balada"
+  ],
+  "next_names": [
+   "Kundiman",
+   "Latin ballad (balada)"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_7d5wyzcjc0",
+  "top": "dancehall",
+  "top_name": "Dancehall",
+  "next": [
+   "reggaeton",
+   "poprap"
+  ],
+  "next_names": [
+   "Reggaeton",
+   "2000s pop-rap and club rap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_y06e7f645h",
+  "top": "afrikaanspop",
+  "top_name": "Afrikaans pop",
+  "next": [
+   "schlager",
+   "polka"
+  ],
+  "next_names": [
+   "Schlager",
+   "Polka"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_y2b73cc8c9",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "softrock",
+   "indiefolk"
+  ],
+  "next_names": [
+   "Soft rock and AOR",
+   "Indie folk"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_98fgj93fmf",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "softrock",
+   "dancepop"
+  ],
+  "next_names": [
+   "Soft rock and AOR",
+   "Dance-pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_a9wexjfd5n",
+  "top": "latinpop",
+  "top_name": "Latin pop",
+  "next": [
+   "reggaeton",
+   "balada"
+  ],
+  "next_names": [
+   "Reggaeton",
+   "Latin ballad (balada)"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the name and year only."
+ },
+ {
+  "song": "s_904ts1andv",
+  "top": "latinpop",
+  "top_name": "Latin pop",
+  "next": [
+   "sertanejo",
+   "braziliangospel"
+  ],
+  "next_names": [
+   "Sertanejo",
+   "Brazilian gospel"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the name and year only."
+ },
+ {
+  "song": "s_pew7012tp2",
+  "top": "soulpop",
+  "top_name": "British retro soul-pop",
+  "next": [
+   "edmpop",
+   "ukhouse"
+  ],
+  "next_names": [
+   "EDM-pop",
+   "UK house revival"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_vq9ayngs4k",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "dancepop",
+   "poprap"
+  ],
+  "next_names": [
+   "Dance-pop",
+   "2000s pop-rap and club rap"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_ks476hawgp",
+  "top": "bachata",
+  "top_name": "Bachata",
+  "next": [
+   "latinpop",
+   "reggaeton"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Reggaeton"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the name and year only."
+ },
+ {
+  "song": "s_2pcx1jbp6p",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Latin trap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_zrqvzrw1bd",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "dancehall",
+   "latinpop"
+  ],
+  "next_names": [
+   "Dancehall",
+   "Latin pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_a87p8xqq2j",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "altrnb",
+   "electropop"
+  ],
+  "next_names": [
+   "Alternative R&B",
+   "Electropop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_vfdcnjvp52",
+  "top": "edmpop",
+  "top_name": "EDM-pop",
+  "next": [
+   "futurebass",
+   "electropop"
+  ],
+  "next_names": [
+   "Future bass",
+   "Electropop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_21aq6kfbzr",
+  "top": "bachata",
+  "top_name": "Bachata",
+  "next": [
+   "latinpop",
+   "balada"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Latin ballad (balada)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_b4nb3zye1z",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "next_names": [
+   "Latin pop",
+   "Latin trap"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_9et148bqs3",
+  "top": "baiao",
+  "top_name": "Baião and forró",
+  "next": [
+   "sertanejo",
+   "latinpop"
+  ],
+  "next_names": [
+   "Sertanejo",
+   "Latin pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Piseiro-style forró, judged from the title and the sertanejo co-artist."
+ },
+ {
+  "song": "s_n7b8ymdkw8",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "indiefolk",
+   "altpop"
+  ],
+  "next_names": [
+   "Indie folk",
+   "Minimal alt-pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_4gkabw4a65",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "kpop",
+   "electropop"
+  ],
+  "next_names": [
+   "K-pop",
+   "Electropop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_xcn3pm49dy",
+  "top": "merengue",
+  "top_name": "Merengue",
+  "next": [
+   "salsa",
+   "latinpop"
+  ],
+  "next_names": [
+   "Salsa",
+   "Latin pop"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_8dgwf7r14z",
+  "top": "grupera",
+  "top_name": "Grupera",
+  "next": [
+   "banda",
+   "norteno"
+  ],
+  "next_names": [
+   "Banda sinaloense",
+   "Norteño"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Mexican regional pop, judged from the name and year only."
+ },
+ {
+  "song": "s_ynz3rzjx4q",
+  "top": "tropical",
+  "top_name": "Tropical house",
+  "next": [
+   "edmpop",
+   "dancehall"
+  ],
+  "next_names": [
+   "EDM-pop",
+   "Dancehall"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ }
+]

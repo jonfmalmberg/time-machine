@@ -1,0 +1,382 @@
+[
+ {
+  "song": "s_4cdrcj5zaa",
+  "top": "hiphopsoul",
+  "top_name": "Hip hop soul and 90s R&B",
+  "next": [
+   "afrobeats",
+   "hiplife"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://en.wikipedia.org/wiki/Love_Me_Jeje",
+  "quote": "is a Nigerian hip hop song by U.S-based Nigerian recording artist Seyi Sodimu",
+  "about": "record",
+  "note": "A 1997 Nigerian hip hop single whose page also credits Afro-soul vocals from Shaffy Bello; rap over a soulful sung hook is closest to 90s hip hop soul. The list has no Nigerian hip hop of that era."
+ },
+ {
+  "song": "s_gaa5vdg6k4",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "laiko",
+   "europop"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "Greek pop (elafro pop of the 1980s and 1990s)",
+  "url": "https://el.wikipedia.org/wiki/Πωλίνα_(τραγουδίστρια)",
+  "quote": "Όργανα φωνή Είδος τέχνης ποπ μουσική",
+  "about": "artist",
+  "note": "The quote is about the artist: the Greek Wikipedia infobox gives her genre as pop. No page describes this 1992 song; mainstream Greek pop is not in the list and dance-pop is the nearest."
+ },
+ {
+  "song": "s_2brtzv8r9w",
+  "top": "swedishhiphop",
+  "top_name": "Swedish hip hop",
+  "next": [
+   "boombap",
+   "norwegianhiphop"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "Finnish hip hop (suomiräp)",
+  "url": "https://fi.wikipedia.org/wiki/Stockholm–Helsinki",
+  "quote": "Stockholm–Helsinki on rap-yhtye Fintelligensin kolmas single yhtyeen ensimmäiseltä Renesanssi-albumilta",
+  "about": "record",
+  "note": "A 2000 rap single by Finnish group Fintelligens with Swedish rappers Petter and Pee Wee as guests. The list has no Finnish hip hop; Swedish hip hop is the nearest, through the guests."
+ },
+ {
+  "song": "s_xxz1fs40y8",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "australianpubrock",
+   "australiancountrya"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://en.wikipedia.org/wiki/Bloke_(song)",
+  "quote": "is a song performed by Australian comedian Chris Franklin, released as a parody of Meredith Brooks's song \"Bitch\"",
+  "about": "record",
+  "note": "A 2000 comedy parody of Meredith Brooks's \"Bitch\" with new lyrics about the Australian male. As a parody of a pop rock hit it sits in pop rock, not country."
+ },
+ {
+  "song": "s_tr9nphqt69",
+  "top": "shidaiqu",
+  "top_name": "Shidaiqu and Mandopop",
+  "next": [
+   "chinarock",
+   "poprock"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": null,
+  "quote": null,
+  "about": "none",
+  "note": "No readable page about this song or singer was found (Chinese Wikipedia had no page and its search was rate-limited). Kept as mainland Mandopop from what is known of the singer."
+ },
+ {
+  "song": "s_sm3rkjw1ks",
+  "top": "boombap",
+  "top_name": "Golden age and boom bap",
+  "next": [
+   "conscious",
+   "exyuhiphop"
+  ],
+  "confidence": "medium",
+  "none_fits": true,
+  "missing": "Polish hip hop",
+  "url": "https://en.wikipedia.org/wiki/Paktofonika",
+  "quote": "is a Polish hip hop group from Katowice and Mikołów, which debuted with the album Kinematografia in 2000",
+  "about": "artist",
+  "note": "The quote is about the group; the page calls \"Jestem Bogiem\" their most popular song. Its sound is boom bap, but the list has no Polish hip hop."
+ },
+ {
+  "song": "s_bpr0y9gcq7",
+  "top": "poprap",
+  "top_name": "2000s pop-rap and club rap",
+  "next": [
+   "funk",
+   "boombap"
+  ],
+  "confidence": "medium",
+  "none_fits": true,
+  "missing": "Dutch hip hop (Nederhop)",
+  "url": "https://nl.wikipedia.org/wiki/Dansplaat",
+  "quote": "Dansplaat is een nummer van de Nederlandse rapper Brainpower uit 2002",
+  "about": "record",
+  "note": "A 2002 Dutch number one by rapper Brainpower; the infobox lists hip hop and funk. Party-minded chart rap is nearest to pop-rap, but the list has no Dutch hip hop."
+ },
+ {
+  "song": "s_a9wexjfd5n",
+  "top": "latinpop",
+  "top_name": "Latin pop",
+  "next": [
+   "bachata",
+   "reggaeton"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": null,
+  "quote": null,
+  "about": "none",
+  "note": "No page about this singer or song was found. Left as Latin pop from the title and year alone."
+ },
+ {
+  "song": "s_904ts1andv",
+  "top": "latinpop",
+  "top_name": "Latin pop",
+  "next": [
+   "sertanejo",
+   "reggaeton"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": null,
+  "quote": null,
+  "about": "none",
+  "note": "No page about this singer or song was found; the Portuguese-looking title is the only clue. Left as Latin pop at low confidence."
+ },
+ {
+  "song": "s_ks476hawgp",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "latinpop",
+   "bachata"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://www.diariolasamericas.com/el-duo-kent-y-tony-propone-un-sonido-regueton-diferente-n2814278",
+  "quote": "Kent y Tony, el dúo venezolano de reguetón que busca dejar su propia marca",
+  "about": "artist",
+  "note": "The quote is about the duo: a 2014 Diario Las Américas piece calls them a Venezuelan reggaeton duo. Reggaeton replaces the first answer's bachata."
+ },
+ {
+  "song": "s_9et148bqs3",
+  "top": "baiao",
+  "top_name": "Baião and forró",
+  "next": [
+   "latinpop",
+   "sertanejo"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": null,
+  "quote": null,
+  "about": "none",
+  "note": "No page describes the sound; Felipe Araújo's discography page only lists the collaboration. Pisadinha (piseiro) is an electronic offshoot of forró, so Baião and forró fits."
+ },
+ {
+  "song": "s_8dgwf7r14z",
+  "top": "norteno",
+  "top_name": "Norteño",
+  "next": [
+   "tumbados",
+   "corrido"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "Sierreño (guitar-and-tuba regional Mexican)",
+  "url": "https://en.wikipedia.org/wiki/Premio_Lo_Nuestro_2019",
+  "quote": "Sierreño Artist of the Year T3R Elemento Crecer German Lenin Ramirez Ulices Chaidez y Sus Plebes Virlan Garcia",
+  "about": "artist",
+  "note": "The quote is about the artist: he was a 2019 Lo Nuestro nominee for Sierreño Artist of the Year. Sierreño is not in the list; norteño is the nearest regional Mexican style."
+ },
+ {
+  "song": "s_b6hvav59sh",
+  "top": "exyuhiphop",
+  "top_name": "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+  "next": [
+   "dancepop",
+   "turbofolk"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://sr.wikipedia.org/wiki/Nucci",
+  "quote": "Музички рад Активни период 2019—данас Жанр треп",
+  "about": "artist",
+  "note": "The quote is about the artist: Serbian Wikipedia gives Nucci's genre as trap. Nothing was found on this 2023 song itself."
+ },
+ {
+  "song": "s_vde9dnf6ej",
+  "top": "popcorn",
+  "top_name": "Popcorn (Romanian dance-pop)",
+  "next": [
+   "romanianhiphop",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": null,
+  "quote": null,
+  "about": "none",
+  "note": "The Romanian number-one list confirms the song topped the chart in 2026 and had a separate \"Balkanic version\", but no page describes its sound. Left at low confidence."
+ },
+ {
+  "song": "s_ehsn3dd5ra",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "latintrap",
+   "latinpop"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": null,
+  "quote": null,
+  "about": "none",
+  "note": "Only a Bolivian number-one list names the song (February 2021); nothing describes its sound. Left as reggaeton at low confidence."
+ },
+ {
+  "song": "s_88a0cz5pra",
+  "top": "manele",
+  "top_name": "Manele",
+  "next": [
+   "romanianhiphop",
+   "popcorn"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://viberate.com/artist/bogdan-dlp",
+  "quote": "Bogdan DLP Romania European Romani Folk Other European Music",
+  "about": "artist",
+  "note": "The quote is about the artist: Viberate files Bogdan DLP under Romani folk, and his songs sit in manele playlists there. Manele fits better than the first answer's Romanian hip hop."
+ },
+ {
+  "song": "s_9x0wde09fe",
+  "top": "reggaeton",
+  "top_name": "Reggaeton",
+  "next": [
+   "latinpop",
+   "latintrap"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": null,
+  "quote": null,
+  "about": "none",
+  "note": "Only a Bolivian number-one list names the song (February 2021); nothing describes its sound. Left as reggaeton at low confidence."
+ },
+ {
+  "song": "s_jdgr06rhxk",
+  "top": "exyuhiphop",
+  "top_name": "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+  "next": [
+   "dancepop",
+   "turbofolk"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": null,
+  "quote": null,
+  "about": "none",
+  "note": "No page about this song was found. Biba is a rapper, so the former-Yugoslav hip hop entry stays, at low confidence."
+ },
+ {
+  "song": "s_ykrj0dy3vj",
+  "top": "popcorn",
+  "top_name": "Popcorn (Romanian dance-pop)",
+  "next": [
+   "romanianhiphop",
+   "manele"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": "https://ro.wikipedia.org/wiki/Puya",
+  "quote": "este un rapper român din România, interpret de muzică hip-hop",
+  "about": "artist",
+  "note": "The quote is about Puya only. Nicole Cherry's Romanian page gives her genres as reggae and pop, and nothing describes this 2024 song, so the genre is uncertain."
+ },
+ {
+  "song": "s_zfbz5mr9n3",
+  "top": "exyuhiphop",
+  "top_name": "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+  "next": [
+   "moderntrap",
+   "poprock"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://sr.wikipedia.org/wiki/Девито",
+  "quote": "Давид Љубеновић (Крагујевац, 9. мај 1995), познатији као Девито, српски је репер",
+  "about": "artist",
+  "note": "The quote is about the artist: Devito is a Serbian rapper whose page lists hip hop and trap. Nothing was found on this 2026 song."
+ },
+ {
+  "song": "s_ps8xdedcwy",
+  "top": "exyuhiphop",
+  "top_name": "Hip hop of the former Yugoslavia (Serbian, Croatian, Bosnian)",
+  "next": [
+   "turbofolk",
+   "dancepop"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": "https://en.wikipedia.org/wiki/Nikolija",
+  "quote": "she collaborated with rapper Biba on the single \"MDMA\", which peaked at number one in Croatia",
+  "about": "record",
+  "note": "A 2025 single by Nikolija, whose page lists pop-rap, dance-pop and pop-folk, with the rapper Biba. The page does not describe the sound, so former-Yugoslav hip hop is a judgement."
+ },
+ {
+  "song": "s_wzd7g2gnnc",
+  "top": "altpop",
+  "top_name": "Minimal alt-pop",
+  "next": [
+   "altrnb",
+   "trapsoul"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://en.wikipedia.org/wiki/Hate_That_I_Made_You_Love_Me",
+  "quote": "is a pop and R&B ballad with trap elements, featuring a minimalist and midtempo production with synthesizers",
+  "about": "record",
+  "note": "A 2026 Ariana Grande ballad described as pop and R&B with trap elements and minimal, midtempo synth production, which matches minimal alt-pop."
+ },
+ {
+  "song": "s_8p7yxb8a9r",
+  "top": "edm",
+  "top_name": "Big room and festival EDM",
+  "next": [
+   "edmpop",
+   "childrenspop"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": "https://no.wikipedia.org/wiki/Golf_(band)",
+  "quote": "i klassen festmusikk for samlet produksjon fra 2023 og klassen årets låt for «Haien kommer (sharkdog)»",
+  "about": "artist",
+  "note": "The quote is about Golf's 2023 nominations: they were up in the party-music class, and \"Haien kommer\" for song of the year. Norwegian festmusikk is club EDM, so the children's pop answer is dropped."
+ },
+ {
+  "song": "s_z5r3ct2qyq",
+  "top": "synthrevival",
+  "top_name": "Synth-pop revival",
+  "next": [
+   "electropop",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://en.wikipedia.org/wiki/Patient_Zero_(song)",
+  "quote": "and muted synth-pop and disco beats",
+  "about": "record",
+  "note": "A 2026 Taylor Swift single; its page describes muted synth-pop and disco beats, synth drums and warm keyboards. That fits the synth-pop revival."
+ },
+ {
+  "song": "s_jzg2sk0hw8",
+  "top": "iskelma",
+  "top_name": "Finnish iskelmä and Finnish tango",
+  "next": [
+   "poprock",
+   "altpop"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://fi.wikipedia.org/wiki/Behm_(laulaja)",
+  "quote": "Iskelmä Gaala 2021: Vuoden tulokas, vuoden iskelmä",
+  "about": "artist",
+  "note": "The quote is about the artist: Behm, a pop singer, won Iskelmä Gaala awards in 2021 for the debut album that \"Frida\" came from. Finnish iskelmä is preferred over melodic rap."
+ }
+]

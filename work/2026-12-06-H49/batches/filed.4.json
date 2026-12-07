@@ -1,0 +1,303 @@
+[
+ {
+  "song": "s_dpjckyx17t",
+  "filed": "Mandopop, shidaiqu",
+  "filed_ids": [
+   "shidaiqu"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Rose,_Rose,_I_Love_You",
+  "quote": "Mandopop, shidaiqu",
+  "infobox": true,
+  "note": "Both filed names fall under our single genre shidaiqu (Shidaiqu and Mandopop); the infobox is for Yao Lee's 1940 original."
+ },
+ {
+  "song": "s_pwtr98f170",
+  "filed": "Reggae",
+  "filed_ids": [
+   "reggae"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Red_Red_Wine",
+  "quote": "Reggae",
+  "infobox": true,
+  "note": "The article has two infoboxes; Reggae is the genre in the UB40 version's infobox (the Neil Diamond original is filed soft rock and folk rock)."
+ },
+ {
+  "song": "s_7smmtyhbcb",
+  "filed": "Arabic pop, dance-pop",
+  "filed_ids": [
+   "arabpop",
+   "dancepop"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Amr_Diab",
+  "quote": "Arabic pop, dance-pop",
+  "infobox": true,
+  "note": "The Arabic album page for Ragein (ar.wikipedia.org/wiki/راجعين_(ألبوم)) leaves its genre row empty and no song page exists, so this is the artist's infobox."
+ },
+ {
+  "song": "s_nq8da5p8td",
+  "filed": "balada",
+  "filed_ids": [
+   "balada"
+  ],
+  "level": "song",
+  "url": "https://observador.cr/ednita-nazario-lanza-un-nuevo-tema-no-pienso-volver/",
+  "quote": "Esta poderosa balada viene acompañada de un video musical",
+  "infobox": false,
+  "note": "A Costa Rican news page on the 2020 single calls it a balada; mapped to our Latin ballad (balada)."
+ },
+ {
+  "song": "s_7d5wyzcjc0",
+  "filed": "Dancehall",
+  "filed_ids": [
+   "dancehall"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Temperature_(Sean_Paul_song)",
+  "quote": "Dancehall",
+  "infobox": true,
+  "note": "Infobox genre of the song article."
+ },
+ {
+  "song": "s_49h2c768bt",
+  "filed": "Mandopop, pop, rock, R&B",
+  "filed_ids": [
+   "shidaiqu",
+   "poprock",
+   "rnb"
+  ],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/A-Lin",
+  "quote": "Mandopop, pop, rock, R&B",
+  "infobox": true,
+  "note": "No song or album page files the genre (the zh film page names it the theme song only); rock has no exact match of ours, pop is mapped to poprock (Pop rock and mainstream pop) and R&B to rnb."
+ },
+ {
+  "song": "s_w9xz19wx49",
+  "filed": "발라드, 댄스 팝",
+  "filed_ids": [
+   "koreanballad",
+   "dancepop"
+  ],
+  "level": "album",
+  "url": "https://ko.wikipedia.org/wiki/My_Stay_In_Sendai",
+  "quote": "발라드, 댄스 팝",
+  "infobox": true,
+  "note": "Album infobox of the 4th album, whose title song is 라라라; 발라드 (ballad, linked to the general pop-ballad article) has no exact match and is mapped to the nearest, koreanballad."
+ },
+ {
+  "song": "s_dknxq5g2ke",
+  "filed": "λαϊκό τραγούδι",
+  "filed_ids": [
+   "laiko"
+  ],
+  "level": "artist",
+  "url": "https://el.wikipedia.org/wiki/Παντελής_Παντελίδης",
+  "quote": "ήταν Έλληνας τραγουδιστής, συνθέτης και στιχουργός του λαϊκού τραγουδιού",
+  "infobox": false,
+  "note": "No song or album page found; the Greek artist article calls him a singer-songwriter of laiko song."
+ },
+ {
+  "song": "s_g4tz4ksaay",
+  "filed": "Disco, dance",
+  "filed_ids": [
+   "disco"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Ring_My_Bell",
+  "quote": "Disco, dance",
+  "infobox": true,
+  "note": "Infobox of Anita Ward's original lists Disco and dance (bulleted); dance (dance music) has no exact match of ours."
+ },
+ {
+  "song": "s_q2z8qey54w",
+  "filed": "Reggae",
+  "filed_ids": [
+   "reggae"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Is_This_Love_(Bob_Marley_and_the_Wailers_song)",
+  "quote": "Reggae",
+  "infobox": true,
+  "note": "First infobox (Bob Marley and the Wailers original); a later cover infobox says tropical house."
+ },
+ {
+  "song": "s_rma04g3zt4",
+  "filed": "Dangdut",
+  "filed_ids": [
+   "dangdut"
+  ],
+  "level": "song",
+  "url": "https://id.wikipedia.org/wiki/Bawa_Aku_ke_Penghulu",
+  "quote": "Dangdut",
+  "infobox": true,
+  "note": "Infobox genre of the Indonesian song article."
+ },
+ {
+  "song": "s_r7q5w4h19e",
+  "filed": "Pop",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Young_Girl_(song)",
+  "quote": "Pop",
+  "infobox": true,
+  "note": "Filed as Pop (pop music); no exact match, mapped to poprock (Pop rock and mainstream pop) as the nearest."
+ },
+ {
+  "song": "s_0d6dsamcef",
+  "filed": "pop (best pop album award)",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "album",
+  "url": "https://sahistory.org.za/people/vicky-sampson",
+  "quote": "won 4 SAMAs in 1996, namely: best pop album, best video",
+  "infobox": false,
+  "note": "No Wikipedia page exists for the song or singer; SA History Online says its album Zai won the SAMA for best pop album, mapped to the nearest, poprock (no exact match)."
+ },
+ {
+  "song": "s_c6cejfx29n",
+  "filed": "Pop, Pop Rock",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "artist",
+  "url": "https://tr.wikipedia.org/wiki/Mirkelam",
+  "quote": "Pop, Pop Rock",
+  "infobox": true,
+  "note": "The Turkish album page Mirkelam (albüm) has no infobox (only the category Pop albümleri), so this is the artist infobox (Tarz); Pop and Pop Rock both map to poprock, turkpop being the regional alternative."
+ },
+ {
+  "song": "s_qg1m83hs52",
+  "filed": "Pop rock, new jack swing",
+  "filed_ids": [
+   "poprock",
+   "crnb"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Black_or_White",
+  "quote": "Pop rock, new jack swing",
+  "infobox": true,
+  "note": "Infobox genres (bulleted list) of the song article."
+ },
+ {
+  "song": "s_n6hymnv7yp",
+  "filed": "Irish",
+  "filed_ids": [],
+  "level": "artist",
+  "url": "https://en.wikipedia.org/wiki/Bridie_Gallagher",
+  "quote": "Irish",
+  "infobox": true,
+  "note": "No song page; the artist infobox gives only Irish, which has no exact match (nearest of ours: celticfolk)."
+ },
+ {
+  "song": "s_vfdcnjvp52",
+  "filed": "Dance-pop, EDM trap",
+  "filed_ids": [
+   "dancepop",
+   "edmtrap"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Happier_(Marshmello_and_Bastille_song)",
+  "quote": "Dance-pop, EDM trap",
+  "infobox": true,
+  "note": "Infobox genres (bulleted list) of the song article."
+ },
+ {
+  "song": "s_vmvj01hr2r",
+  "filed": "Pop rock",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "album",
+  "url": "https://en.wikipedia.org/wiki/Made_in_England_(Elton_John_album)",
+  "quote": "Pop rock",
+  "infobox": true,
+  "note": "The song article's genre row is empty, so this is the infobox of the album Made in England."
+ },
+ {
+  "song": "s_7s13c4gdjh",
+  "filed": "tango",
+  "filed_ids": [
+   "tango"
+  ],
+  "level": "song",
+  "url": "https://fi.wikipedia.org/wiki/Liljankukka_(kappale)",
+  "quote": "Liljankukka on Toivo Kärjen säveltämä ja Kerttu Mustosen sanoittama tangolaulu vuodelta 1945.",
+  "infobox": false,
+  "note": "Filed as a tango song, linked to the general tango article; it is a Finnish tango, which our list also covers under iskelma (Finnish iskelmä and Finnish tango)."
+ },
+ {
+  "song": "s_z3mtpwqf7c",
+  "filed": "Dance-rock",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Like_a_Virgin_(song)",
+  "quote": "Dance-rock",
+  "infobox": true,
+  "note": "Dance-rock has no exact match of ours; nearest are dancepop and synthpop."
+ },
+ {
+  "song": "s_r0j3q2gjb4",
+  "filed": "Beat, psychedelic rock",
+  "filed_ids": [
+   "britbeat",
+   "psych"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Black_Is_Black",
+  "quote": "Beat, psychedelic rock",
+  "infobox": true,
+  "note": "Los Bravos infobox (the article also has Johnny Hallyday and La Belle Epoque versions); Beat (beat music) is mapped to britbeat, our only beat genre, though Los Bravos were Spanish."
+ },
+ {
+  "song": "s_98fgj93fmf",
+  "filed": "Pop rock",
+  "filed_ids": [
+   "poprock"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/1973_(song)",
+  "quote": "Pop rock",
+  "infobox": true,
+  "note": "Infobox genre of the song article."
+ },
+ {
+  "song": "s_1w4198r51p",
+  "filed": "tango",
+  "filed_ids": [
+   "tango"
+  ],
+  "level": "song",
+  "url": "https://www.biyografiler.com/kimdir/celal-ince",
+  "quote": "“Mehtaba Sitem” adlı tangoyu seslendirmişti",
+  "infobox": false,
+  "note": "No Wikipedia page for singer or song; a Turkish biography page calls the song a tango (a Turkish tango; we have no Turkish tango genre)."
+ },
+ {
+  "song": "s_tdq2jv6pj5",
+  "filed": "Country",
+  "filed_ids": [
+   "country"
+  ],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Living_Doll_(song)",
+  "quote": "Country",
+  "infobox": true,
+  "note": "First infobox (Cliff Richard 1959); Country is mapped to our country (Early country), which is the nearest; a later infobox for the 1986 remake says pop, novelty."
+ },
+ {
+  "song": "s_hsk5qfc9w0",
+  "filed": "Soft pop",
+  "filed_ids": [],
+  "level": "song",
+  "url": "https://en.wikipedia.org/wiki/Thank_You_(Dido_song)",
+  "quote": "Soft pop",
+  "infobox": true,
+  "note": "Soft pop has no exact match of ours; nearest are softrock and poprock."
+ }
+]

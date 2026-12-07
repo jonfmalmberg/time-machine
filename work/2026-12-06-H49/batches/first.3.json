@@ -1,0 +1,811 @@
+[
+ {
+  "song": "s_6dbdkz9cb7",
+  "top": "cantopop",
+  "top_name": "Cantopop",
+  "next": [
+   "poprock",
+   "citypop"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "City pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_r814ct3t8q",
+  "top": "cantopop",
+  "top_name": "Cantopop",
+  "next": [
+   "poprock",
+   "kayokyoku"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Kayōkyoku"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_qbk3qhec6v",
+  "top": "filmi",
+  "top_name": "Filmi (Bollywood song)",
+  "next": [
+   "hindustani",
+   "ghazal"
+  ],
+  "next_names": [
+   "Hindustani classical",
+   "Ghazal (Urdu)"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_w3kbtbv65d",
+  "top": "disco",
+  "top_name": "Disco",
+  "next": [
+   "soul",
+   "funk"
+  ],
+  "next_names": [
+   "Soul and Motown",
+   "Funk"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_0bcj500067",
+  "top": "kayokyoku",
+  "top_name": "Kayōkyoku",
+  "next": [
+   "citypop",
+   "poprock"
+  ],
+  "next_names": [
+   "City pop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_d27rgc4spp",
+  "top": "cantopop",
+  "top_name": "Cantopop",
+  "next": [
+   "poprock",
+   "folkrev"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Folk revival and singer-songwriter"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_2phejqhkvr",
+  "top": "iranpop",
+  "top_name": "Iranian pop",
+  "next": [
+   "folkrev",
+   "persian"
+  ],
+  "next_names": [
+   "Folk revival and singer-songwriter",
+   "Persian classical (dastgah)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_rry02y25fq",
+  "top": "entekhno",
+  "top_name": "Éntekhno (Greek art-popular song)",
+  "next": [
+   "laiko",
+   "balkanfolk"
+  ],
+  "next_names": [
+   "Laïko",
+   "Balkan and Bulgarian folk"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": true,
+  "why": "Cretan song with lyra and lute that the list has no genre for; nearest is Greek art-popular song."
+ },
+ {
+  "song": "s_cs03e52n7m",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "garage",
+   "psych"
+  ],
+  "next_names": [
+   "Garage rock and proto-punk",
+   "Psychedelic rock"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_g4tz4ksaay",
+  "top": "disco",
+  "top_name": "Disco",
+  "next": [
+   "dancepop",
+   "soul"
+  ],
+  "next_names": [
+   "Dance-pop",
+   "Soul and Motown"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_ambwvezwwq",
+  "top": "canzone",
+  "top_name": "Italian canzone (musica leggera)",
+  "next": [
+   "balada",
+   "latinpop"
+  ],
+  "next_names": [
+   "Latin ballad (balada)",
+   "Latin pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_rv9w4f1bsy",
+  "top": "balada",
+  "top_name": "Latin ballad (balada)",
+  "next": [
+   "jovemguarda",
+   "brega"
+  ],
+  "next_names": [
+   "Jovem Guarda",
+   "Brega (Brazilian sentimental song)"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_mye77a63j7",
+  "top": "glamrock",
+  "top_name": "Glam rock",
+  "next": [
+   "poprock",
+   "psych"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Psychedelic rock"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_tj1hvjj8yg",
+  "top": "glamrock",
+  "top_name": "Glam rock",
+  "next": [
+   "prog",
+   "poprock"
+  ],
+  "next_names": [
+   "Progressive rock",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_17mdmg3vfn",
+  "top": "iskelma",
+  "top_name": "Finnish iskelmä and Finnish tango",
+  "next": [
+   "suomirock",
+   "rocknroll"
+  ],
+  "next_names": [
+   "Suomirock (Finnish-language rock)",
+   "Rock and roll"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_2jkdxw0ws1",
+  "top": "softrock",
+  "top_name": "Soft rock and AOR",
+  "next": [
+   "poprock",
+   "folkrev"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Folk revival and singer-songwriter"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_wsrd9dka65",
+  "top": "opm",
+  "top_name": "Manila sound and OPM",
+  "next": [
+   "balada",
+   "softrock"
+  ],
+  "next_names": [
+   "Latin ballad (balada)",
+   "Soft rock and AOR"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_5hvg63svnh",
+  "top": "hawaiian",
+  "top_name": "Hawaiian slack-key and steel guitar",
+  "next": [
+   "exotica",
+   "filmscore"
+  ],
+  "next_names": [
+   "Exotica",
+   "Film score"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Steel-guitar instrumental of the Godfather theme; sound is judged from the duo's known style."
+ },
+ {
+  "song": "s_dpmffjvkcj",
+  "top": "softrock",
+  "top_name": "Soft rock and AOR",
+  "next": [
+   "poprock",
+   "prog"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Progressive rock"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_fcfyr22dyb",
+  "top": "nhacvang",
+  "top_name": "Nhạc vàng (Saigon golden music)",
+  "next": [
+   "bolero",
+   "vpop"
+  ],
+  "next_names": [
+   "Trova and bolero",
+   "V-pop"
+  ],
+  "confidence": "high",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_254mpmwj9a",
+  "top": "funk",
+  "top_name": "Funk",
+  "next": [
+   "soul",
+   "rnb"
+  ],
+  "next_names": [
+   "Soul and Motown",
+   "Rhythm and blues"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_3r58dja7jc",
+  "top": "balada",
+  "top_name": "Latin ballad (balada)",
+  "next": [
+   "spanish1960slights",
+   "iberianpop"
+  ],
+  "next_names": [
+   "Spanish 1960s light song and yé-yé (canción ligera)",
+   "Iberian popular song and guitar (romance, copla, décima)"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_dj05dzb3sx",
+  "top": "trot",
+  "top_name": "Trot",
+  "next": [
+   "koreanballad",
+   "poprock"
+  ],
+  "next_names": [
+   "Korean ballad",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_sprv02c1j1",
+  "top": "europop",
+  "top_name": "Europop (ABBA-era Eurovision pop)",
+  "next": [
+   "disco",
+   "dancepop"
+  ],
+  "next_names": [
+   "Disco",
+   "Dance-pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_w7zyg03ncg",
+  "top": "schlager",
+  "top_name": "Schlager",
+  "next": [
+   "polka",
+   "svvisa"
+  ],
+  "next_names": [
+   "Polka",
+   "Swedish visa and schlager (svensk visa och schlager)"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the title and year only."
+ },
+ {
+  "song": "s_q2z8qey54w",
+  "top": "reggae",
+  "top_name": "Reggae and dub",
+  "next": [
+   "loversrock",
+   "rocksteady"
+  ],
+  "next_names": [
+   "Lovers rock",
+   "Rocksteady"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_d5ry1hqrfk",
+  "top": "nuevatrova",
+  "top_name": "Nueva trova",
+  "next": [
+   "folkrev",
+   "bolero"
+  ],
+  "next_names": [
+   "Folk revival and singer-songwriter",
+   "Trova and bolero"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_487krbxzk4",
+  "top": "svvisa",
+  "top_name": "Swedish visa and schlager (svensk visa och schlager)",
+  "next": [
+   "europop",
+   "dansband"
+  ],
+  "next_names": [
+   "Europop (ABBA-era Eurovision pop)",
+   "Dansband (Swedish dance-band music)"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_72gnj25zqm",
+  "top": "softrock",
+  "top_name": "Soft rock and AOR",
+  "next": [
+   "poprock",
+   "dancepop"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Dance-pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_nft54qgw6q",
+  "top": "kayokyoku",
+  "top_name": "Kayōkyoku",
+  "next": [
+   "groupsounds",
+   "jpop"
+  ],
+  "next_names": [
+   "Group sounds (GS)",
+   "J-pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_wwzrxxwfrf",
+  "top": "cantopop",
+  "top_name": "Cantopop",
+  "next": [
+   "shidaiqu",
+   "poprock"
+  ],
+  "next_names": [
+   "Shidaiqu and Mandopop",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the artist and year only."
+ },
+ {
+  "song": "s_kf68fj0g02",
+  "top": "polishpop",
+  "top_name": "Polish pop (estrada vocal music)",
+  "next": [
+   "musichall",
+   "chanson"
+  ],
+  "next_names": [
+   "Music hall and operetta",
+   "Chanson"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_yq5f6neygq",
+  "top": "shidaiqu",
+  "top_name": "Shidaiqu and Mandopop",
+  "next": [
+   "guoyue",
+   "filmscore"
+  ],
+  "next_names": [
+   "Guoyue (modern Chinese national music)",
+   "Film score"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": true,
+  "why": "Mainland Chinese 1970s song style that the list does not name well."
+ },
+ {
+  "song": "s_tw8nm3wn2x",
+  "top": "zouk",
+  "top_name": "Zouk",
+  "next": [
+   "eurodance",
+   "dancepop"
+  ],
+  "next_names": [
+   "Eurodance",
+   "Dance-pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_16802f1951",
+  "top": "europop",
+  "top_name": "Europop (ABBA-era Eurovision pop)",
+  "next": [
+   "softrock",
+   "dancepop"
+  ],
+  "next_names": [
+   "Soft rock and AOR",
+   "Dance-pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_2qzfvp2nc4",
+  "top": "swing",
+  "top_name": "Swing",
+  "next": [
+   "rocknroll",
+   "dancepop"
+  ],
+  "next_names": [
+   "Rock and roll",
+   "Dance-pop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": true,
+  "why": "Megamix medley of swing and rock and roll records over a dance beat; no genre in the list covers the medley form."
+ },
+ {
+  "song": "s_5tfdqw4fyk",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "garage",
+   "rocknroll"
+  ],
+  "next_names": [
+   "Garage rock and proto-punk",
+   "Rock and roll"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_btwzxvzeft",
+  "top": "dancepop",
+  "top_name": "Dance-pop",
+  "next": [
+   "crnb",
+   "eurodance"
+  ],
+  "next_names": [
+   "New jack swing",
+   "Eurodance"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_t600mfgqtc",
+  "top": "synthpop",
+  "top_name": "New wave and synth-pop",
+  "next": [
+   "disco",
+   "nuevotango"
+  ],
+  "next_names": [
+   "Disco",
+   "Nuevo tango"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_vshp0kqnbd",
+  "top": "arabpop",
+  "top_name": "Modern Arabic pop (al-jeel)",
+  "next": [
+   "tarab",
+   "nubianmusic"
+  ],
+  "next_names": [
+   "Egyptian tarab song",
+   "Nubian music"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_krf0rhkpes",
+  "top": "iranpop",
+  "top_name": "Iranian pop",
+  "next": [
+   "iranianrock",
+   "persian"
+  ],
+  "next_names": [
+   "Iranian rock",
+   "Persian classical (dastgah)"
+  ],
+  "confidence": "low",
+  "known": "no",
+  "none_fits": false,
+  "why": "Judged from the names and year only."
+ },
+ {
+  "song": "s_pwtr98f170",
+  "top": "reggae",
+  "top_name": "Reggae and dub",
+  "next": [
+   "loversrock",
+   "poprock"
+  ],
+  "next_names": [
+   "Lovers rock",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_4t8ks3yvnt",
+  "top": "varietefrancaise",
+  "top_name": "Variété française",
+  "next": [
+   "chanson",
+   "poprock"
+  ],
+  "next_names": [
+   "Chanson",
+   "Pop rock and mainstream pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_j1dy7580m3",
+  "top": "synthpop",
+  "top_name": "New wave and synth-pop",
+  "next": [
+   "disco",
+   "dancepop"
+  ],
+  "next_names": [
+   "Disco",
+   "Dance-pop"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_s4ecsv8j7a",
+  "top": "salsa",
+  "top_name": "Salsa",
+  "next": [
+   "balada",
+   "latinpop"
+  ],
+  "next_names": [
+   "Latin ballad (balada)",
+   "Latin pop"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ },
+ {
+  "song": "s_as3yn3zq5d",
+  "top": "disco",
+  "top_name": "Disco",
+  "next": [
+   "dancepop",
+   "rocknroll"
+  ],
+  "next_names": [
+   "Dance-pop",
+   "Rock and roll"
+  ],
+  "confidence": "medium",
+  "known": "yes",
+  "none_fits": true,
+  "why": "Hit-record medley of pop songs mixed over a disco beat; the list has no genre for medleys."
+ },
+ {
+  "song": "s_2wkc6z95rd",
+  "top": "metal",
+  "top_name": "Heavy metal",
+  "next": [
+   "poprock",
+   "glammetal"
+  ],
+  "next_names": [
+   "Pop rock and mainstream pop",
+   "Glam metal (hair metal)"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_t52n0mm96k",
+  "top": "poprock",
+  "top_name": "Pop rock and mainstream pop",
+  "next": [
+   "reggae",
+   "dancepop"
+  ],
+  "next_names": [
+   "Reggae and dub",
+   "Dance-pop"
+  ],
+  "confidence": "low",
+  "known": "yes",
+  "none_fits": true,
+  "why": "A cappella pop song with a light reggae lilt; no genre fits cleanly."
+ },
+ {
+  "song": "s_cdqkv0zpzr",
+  "top": "glammetal",
+  "top_name": "Glam metal (hair metal)",
+  "next": [
+   "metal",
+   "synthpop"
+  ],
+  "next_names": [
+   "Heavy metal",
+   "New wave and synth-pop"
+  ],
+  "confidence": "high",
+  "known": "yes",
+  "none_fits": false
+ },
+ {
+  "song": "s_gqnqf7kca7",
+  "top": "childrenspop",
+  "top_name": "Children's pop (songs recorded for children)",
+  "next": [
+   "sovmass",
+   "estrada"
+  ],
+  "next_names": [
+   "Soviet mass song (massovaya pesnya)",
+   "Soviet estrada and VIA"
+  ],
+  "confidence": "medium",
+  "known": "no",
+  "none_fits": false
+ }
+]

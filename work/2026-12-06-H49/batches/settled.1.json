@@ -1,0 +1,384 @@
+[
+ {
+  "song": "s_cw3yntkxr4",
+  "top": "kroncong",
+  "top_name": "Kroncong",
+  "next": [
+   "brass",
+   "musichall"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": null,
+  "quote": null,
+  "about": "none",
+  "note": "A 1949 song of welcome for returning fighters by Ismail Marzuki, who wrote in kroncong among other styles; no page found describes this recording's sound, so this is judged from the composer and era. A march-like reading (brass) is equally possible."
+ },
+ {
+  "song": "s_ydvwtms81x",
+  "top": "nhacvang",
+  "top_name": "Nhạc vàng (Saigon golden music)",
+  "next": [
+   "bolero",
+   "nhaco"
+  ],
+  "confidence": "medium",
+  "none_fits": true,
+  "missing": "Vietnamese pre-war romantic song (nhạc tiền chiến)",
+  "url": "https://vi.wikipedia.org/wiki/Đêm_đông",
+  "quote": "là sáng tác nổi tiếng nhất của nhạc sĩ Nguyễn Văn Thương trong thời kỳ trước Cách mạng tháng Tám",
+  "about": "record",
+  "note": "Nguyễn Văn Thương's 1939 song, which the page files under nhạc tiền chiến (pre-war song); Thái Thanh's recording belongs to the Saigon era, so nhạc vàng is the nearest listed genre, but the pre-war style itself is not in the list."
+ },
+ {
+  "song": "s_kc2wnmtgb7",
+  "top": "musichall",
+  "top_name": "Music hall and operetta",
+  "next": [
+   "svvisa",
+   "schlager"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://da.wikipedia.org/wiki/Grønlandsvisen",
+  "quote": "er en foxtrot med originalmusik af den italienske komponist Gaetano Lama",
+  "about": "record",
+  "note": "A shortened Norwegian version of the Danish revue song Grønlandsvisen, which the page calls a foxtrot; a comic revue number sung by a duo, so music hall and revue is the nearest home, with Scandinavian visa and schlager next."
+ },
+ {
+  "song": "s_a9xje5ptmr",
+  "top": "mexbolero",
+  "top_name": "Mexican bolero and trío romántico",
+  "next": [
+   "bolero",
+   "mambo"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://es.wikipedia.org/wiki/María_Victoria",
+  "quote": "Los géneros que interpretaba eran bolero y pop",
+  "about": "artist",
+  "note": "One of María Victoria's first four singles (1950), recorded with Luis Arcaraz's orchestra; the quote is about the artist, who sang bolero and pop, so Mexican bolero is the fit."
+ },
+ {
+  "song": "s_xe2jhfkj6z",
+  "top": "svvisa",
+  "top_name": "Swedish visa and schlager (svensk visa och schlager)",
+  "next": [
+   "schlager",
+   "musichall"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://no.wikipedia.org/wiki/Blåveispiken",
+  "quote": "er en norsk vise med tekst av Arne Paasche Aasen",
+  "about": "record",
+  "note": "A Norwegian vise (a poem by Arne Paasche Aasen set by Foss and Bøe), recorded in 1950; the list has no Norwegian visa genre, but the Scandinavian visa tradition it belongs to is the same sound as the Swedish visa genre."
+ },
+ {
+  "song": "s_tmztg8ebsb",
+  "top": "kundiman",
+  "top_name": "Kundiman",
+  "next": [
+   "harana",
+   "opm"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "Filipino folk song in popular arrangement (Visayan and Tagalog folk song)",
+  "url": "https://en.wikipedia.org/wiki/Waray-Waray_(song)",
+  "quote": "is a 1953 Filipino folk-pop song associated with the ethnolinguistic identity of the",
+  "about": "record",
+  "note": "An Eastern Visayan folk melody made a hit in a light popular arrangement; the list has no Filipino folk song genre, and kundiman (the singer's own field) is only the nearest."
+ },
+ {
+  "song": "s_1e8fp7csmn",
+  "top": "copla",
+  "top_name": "Copla (canción española)",
+  "next": [
+   "pasodoble",
+   "spanish1960slights"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://es.wikipedia.org/wiki/Carmen_Morell",
+  "quote": "fue una cantante de copla y actriz española",
+  "about": "artist",
+  "note": "A 1958 duet of Pepe Blanco and Carmen Morell (also the title of their film that year); the quote is about Morell, a copla singer, and both pages file the pair under copla."
+ },
+ {
+  "song": "s_m42h0kv0aq",
+  "top": "malaypop",
+  "top_name": "Malay pop (pop yeh-yeh to Malaysian pop)",
+  "next": [
+   "shidaiqu",
+   "yeye"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": "https://en.wikipedia.org/wiki/Rita_Chao",
+  "quote": "together with Teng they were a popular duo known as the A-Go-Go Queens",
+  "about": "artist",
+  "note": "Rita Chao's first record (1966), a hit in Singapore; the quote is about the artist's later a-go-go duo, and the 1960s Singapore-Malaysia a-go-go band pop is what the pop yeh-yeh genre covers. The language of the record was not read."
+ },
+ {
+  "song": "s_tfr8cawkjy",
+  "top": "bolero",
+  "top_name": "Trova and bolero",
+  "next": [
+   "mexbolero",
+   "balada"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://es.wikipedia.org/wiki/Eduardo_Farrell",
+  "quote": "Eduardo Farrell fue un reconocido cantante de boleros que brilló notablemente durante la década de 1950",
+  "about": "artist",
+  "note": "Eduardo Farrell was an Argentine bolero singer who had success in Peru among other countries; the quote is about the artist, not this record."
+ },
+ {
+  "song": "s_j8yeew975d",
+  "top": "swing",
+  "top_name": "Swing",
+  "next": [
+   "filmscore",
+   "tinpan"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://en.wikipedia.org/wiki/The_Stripper",
+  "quote": "It evinces a jazz influence with especially prominent trombone slides",
+  "about": "record",
+  "note": "David Rose's big-band instrumental (recorded 1958, a hit in 1962) with brassy trombone slides; its jazz big-band sound sits under swing."
+ },
+ {
+  "song": "s_t0tjsnyjey",
+  "top": "chanson",
+  "top_name": "Chanson",
+  "next": [
+   "balada",
+   "canzone"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://pt.wikipedia.org/wiki/Verão_(canção)",
+  "quote": "A canção é de estilo \"chanson\", popular naquela época",
+  "about": "record",
+  "note": "Portugal's 1968 Eurovision entry, which the page describes as a song in chanson style."
+ },
+ {
+  "song": "s_xv60vz0rtg",
+  "top": "chileancumbia",
+  "top_name": "Chilean cumbia",
+  "next": [
+   "cumbia",
+   "argentinecumbia"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "url": "https://es.wikipedia.org/wiki/Sonora_Palacios",
+  "quote": "La primera, titulada «El caminante», de autoría del grupo de cumbia argentino Los 5 del Ritmo",
+  "about": "record",
+  "note": "One of Sonora Palacios's first singles, a cumbia by the Argentine group Los 5 del Ritmo, played by the band that set the pattern of Chilean cumbia."
+ },
+ {
+  "song": "s_13h6s9xcdm",
+  "top": "guoyue",
+  "top_name": "Guoyue (modern Chinese national music)",
+  "next": [
+   "huaer",
+   "sovmass"
+  ],
+  "confidence": "medium",
+  "none_fits": true,
+  "missing": "Chinese new folk song in national singing style (xin minge, minzu changfa)",
+  "url": "https://zh.wikipedia.org/wiki/乌苏里船歌",
+  "quote": "地方色彩，被认为是地道的赫哲族新民歌",
+  "about": "record",
+  "note": "A 1962 song arranged from a Hezhe folk tune and sung by folk singer Guo Song, described as a new Hezhe folk song; the list has no genre for PRC new folk song, and guoyue is only the nearest."
+ },
+ {
+  "song": "s_m6weg85wb5",
+  "top": "chanson",
+  "top_name": "Chanson",
+  "next": [
+   "turkpop",
+   "cantautori"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://en.wikipedia.org/wiki/Timur_Selçuk",
+  "quote": "With his chansons, he repeatedly stormed the hit lists",
+  "about": "artist",
+  "note": "An early song by Timur Selçuk, a Paris-trained composer known for Turkish-language chansons; the quote is about the artist, not this record."
+ },
+ {
+  "song": "s_za6r8btr7n",
+  "top": "childrenspop",
+  "top_name": "Children's pop (songs recorded for children)",
+  "next": [
+   "musichall",
+   "schlager"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "url": "https://da.wikipedia.org/wiki/Søren_Banjomus",
+  "quote": "er en populær jule-børnesang fra 1969 med tekst af",
+  "about": "record",
+  "note": "A 1969 Danish Christmas children's song, Otto Brandenburg's Danish text on an old American tune; children's pop fits."
+ },
+ {
+  "song": "s_rry02y25fq",
+  "top": "entekhno",
+  "top_name": "Éntekhno (Greek art-popular song)",
+  "next": [
+   "balkanfolk",
+   "laiko"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://el.wikipedia.org/wiki/Πότε_θα_Κάνει_Ξαστεριά",
+  "quote": "Καθοριστική για την πανελλήνια διάδοση του τραγουδιού υπήρξε η διασκευή του Γιάννη Μαρκόπουλου",
+  "about": "record",
+  "note": "An old Cretan rizitiko song, recorded in 1971 by Xylouris in Giannis Markopoulos's orchestrated Rizitika cycle; that arrangement is Greek art-popular song (éntekhno), with Cretan folk roots."
+ },
+ {
+  "song": "s_5hvg63svnh",
+  "top": "hawaiian",
+  "top_name": "Hawaiian slack-key and steel guitar",
+  "next": [
+   "exotica",
+   "filmscore"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "Easy-listening instrumental (mood music)",
+  "url": "https://en.wikipedia.org/wiki/Santo_&_Johnny",
+  "quote": "performing both original compositions and some Hawaiian standards",
+  "about": "artist",
+  "note": "A steel-guitar instrumental version of the Godfather theme; the quote is about the duo's early steel-guitar playing, not this record. The steel guitar puts it nearest Hawaiian steel guitar, but the record is easy-listening, which the list lacks."
+ },
+ {
+  "song": "s_w7zyg03ncg",
+  "top": "schlager",
+  "top_name": "Schlager",
+  "next": [
+   "svvisa",
+   "dansband"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://da.wikipedia.org/wiki/Blue_Boys",
+  "quote": "blev de meget populære på deres vokalharmonier i amerikanske og danske schlagere",
+  "about": "artist",
+  "note": "The Blue Boys' 1972 comeback hit, number 1 on Dansktoppen; the quote is about the group, a vocal-harmony schlager act, not this record."
+ },
+ {
+  "song": "s_wwzrxxwfrf",
+  "top": "cantopop",
+  "top_name": "Cantopop",
+  "next": [
+   "shidaiqu",
+   "poprock"
+  ],
+  "confidence": "low",
+  "none_fits": false,
+  "url": null,
+  "quote": null,
+  "about": "none",
+  "note": "The title track of Tsui Siu Ming's 1977 album on House Records (listed on his Chinese Wikipedia page); no page found says anything about its sound, so this is judged from the artist, place and year."
+ },
+ {
+  "song": "s_yq5f6neygq",
+  "top": "shidaiqu",
+  "top_name": "Shidaiqu and Mandopop",
+  "next": [
+   "sovmass",
+   "filmscore"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "Mainland Chinese lyrical and revolutionary film song (1970s-80s PRC song)",
+  "url": "https://zh.wikipedia.org/wiki/边疆泉水清又纯",
+  "quote": "首版是作为1978年反映特务破坏国家治安的故事片",
+  "about": "record",
+  "note": "A song praising China's border troops, first sung by Li Guyi in the 1978 film Hei san jiao; the list has no genre for PRC film and patriotic song, and Mandopop is only the nearest."
+ },
+ {
+  "song": "s_2qzfvp2nc4",
+  "top": "rocknroll",
+  "top_name": "Rock and roll",
+  "next": [
+   "swing",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://en.wikipedia.org/wiki/Swing_the_Mood",
+  "quote": "a cut and paste record which fused a number of early rock and roll records with liberal use of Glenn Miller",
+  "about": "record",
+  "note": "A 1989 cut-and-paste medley of early rock and roll records over Glenn Miller's In the Mood; the material is rock and roll and swing, and the medley form is not itself a sound."
+ },
+ {
+  "song": "s_krf0rhkpes",
+  "top": "nasheed",
+  "top_name": "Nasheed (Islamic devotional song)",
+  "next": [
+   "persian",
+   "iranpop"
+  ],
+  "confidence": "medium",
+  "none_fits": true,
+  "missing": "Shia noha and maddahi (mourning lament)",
+  "url": "https://fa.wikipedia.org/wiki/ممد_نبودی_ببینی",
+  "quote": "ریشهٔ نوحهٔ «ممد نبودی ببینی» به یک ملودی بوشهری متعلق به موسیقی‌های عزاداری سنتی بوشهری برمی‌گردد",
+  "about": "record",
+  "note": "A noha (Shia lament) for the liberation of Khorramshahr and Mohammad Jahanara, set to a traditional Bushehri mourning melody; the list has no noha genre, and Islamic devotional song is the nearest."
+ },
+ {
+  "song": "s_as3yn3zq5d",
+  "top": "disco",
+  "top_name": "Disco",
+  "next": [
+   "dancepop",
+   "rocknroll"
+  ],
+  "confidence": "high",
+  "none_fits": false,
+  "url": "https://en.wikipedia.org/wiki/Stars_on_45_(song)",
+  "quote": "where numerous bootleg disco singles were floating around",
+  "about": "record",
+  "note": "A 1981 medley of Beatles and other hits over a steady disco beat, modelled on Dutch bootleg disco medleys; disco is the sound."
+ },
+ {
+  "song": "s_t52n0mm96k",
+  "top": "reggae",
+  "top_name": "Reggae and dub",
+  "next": [
+   "poprock",
+   "dancepop"
+  ],
+  "confidence": "medium",
+  "none_fits": false,
+  "url": "https://en.wikipedia.org/wiki/Don't_Worry,_Be_Happy",
+  "quote": "are entirely overdubbed voice parts and other sounds made by McFerrin, using no instruments at all",
+  "about": "record",
+  "note": "A 1988 a cappella song built from overdubbed voices with a reggae lilt; the page files it as reggae and pop, and reggae is the rhythm it carries."
+ },
+ {
+  "song": "s_ag9safrf07",
+  "top": "nhacvang",
+  "top_name": "Nhạc vàng (Saigon golden music)",
+  "next": [
+   "vpop",
+   "yeye"
+  ],
+  "confidence": "low",
+  "none_fits": true,
+  "missing": "Vietnamese diaspora pop and nhạc trẻ (Vietnamese covers of Western pop)",
+  "url": "https://vi.wikipedia.org/wiki/Ngọc_Lan_(ca_sĩ)",
+  "quote": "Dòng sông tuổi nhỏ (La Maritza)... Cô cũng trình bày nhiều ca khúc tiếng Pháp như Viens m'embrasser",
+  "about": "record",
+  "note": "A Vietnamese-language cover of the French song La Maritza by the US-based singer Ngọc Lan; the list has no genre for overseas Vietnamese pop, and nhạc vàng is only the nearest."
+ }
+]
