@@ -122,7 +122,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `sources.json` in H29's shape, `chart.rows.json` in H38's shape for the two sources collected, the two check results, `unverified.json`. In the report: per place, years now covered and songs per year, and what is still missing.
 
 ## H41. India and Israel: a reader for two year lists (roadmap 2.21; H29 items 12 and 13)
-- **State:** open
+- **State:** handed back 2026-12-08
 - **Model:** Opus for the run; Sonnet sub-agents may pull rows once your reader works on one page.
 - **Why:** India has no year list before 2021 except Binaca Geetmala (1953 to 1993 as annual lists; check the last year yourself, the two Wikipedia articles disagree). Israel's annual Hebrew song chart runs from 1969.
 - **Ask:** Write a small reader in your folder for each: Binaca Geetmala annual lists (the year is a column and the artist column is "Singer(s)"; record the film as well, since a Hindi film song is known by its film), and the Israeli Annual Hebrew Song Chart (the English page for the song of the year, then the Hebrew decade pages for the full parades if a script can read them). Record what each measures with the sentence that says so.
