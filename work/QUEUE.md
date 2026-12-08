@@ -115,7 +115,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** as H39, plus `wiki_charts_decade.py` and a diff of it against the tool.
 
 ## H45. Taiwan and mainland China: more sources (roadmap 4.9)
-- **State:** open
+- **State:** handed back 2026-12-07
 - **Model:** Opus. Sonnet sub-agents only to pull rows from a source you have already read one page of.
 - **Why:** H38 found Hong Kong well covered but Taiwan and the mainland thin: for Taiwan a jury award and one song a year; for the mainland ten songs a year from one Shanghai station since 1994. The owner named Tencent's music charts and CCTV-15 as places to look and wants China covered.
 - **Ask:** A survey first, then rows from the best two sources. Look for year-by-year lists a script can read for Taiwan and for mainland China, in this order: Chinese Wikipedia pages H38 did not read (Hit FM 年度百首單曲 by year, KKBOX 年度榜 or 風雲榜, 中華音樂人交流協會 十大單曲, G-Music 風雲榜 year-end, 全球華語歌曲排行榜 by year, 音乐风云榜, CCTV-15 全球中文音乐榜上榜, 中国歌曲排行榜 other years, 春节联欢晚会 song lists as a measure of what the whole country heard); then the chart bodies' own sites and archived copies of them (web.archive.org addresses are allowed and are checked like any page). For each source: address pattern, years, what it measures with the sentence that says so, one example row. Then collect rows from the best source for each of Taiwan and the mainland. Do not get around a site's bot check; a site that refuses scripts is recorded as such. Before 1990 (Taiwan) and before 1994 (mainland): say plainly what exists (campus folk song lists, Teresa Teng era sales lists, film song lists) even if nothing is readable.

@@ -1,0 +1,162 @@
+{
+ "measure": [
+  {
+   "url": "https://www.hitoradio.com/newweb/chart_2.php?ch_year=2025&pageNum_rsList=0",
+   "quote": "由聽眾上網票選出該年度最Hito的前一百首歌曲",
+   "title": "TW-hitfm",
+   "kind": "measure"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E6%80%BB%E5%8F%B0%E6%98%A5%E8%8A%82%E8%81%94%E6%AC%A2%E6%99%9A%E4%BC%9A",
+   "quote": "央视春晚至创办以来一直是中国年度关注度最高、收看人数最多的晚会节目。",
+   "title": "CN-cctvgala",
+   "kind": "measure"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E8%85%BE%E8%AE%AF%E9%9F%B3%E4%B9%90%E6%A6%9C",
+   "quote": "腾讯音乐娱乐集团在旗下QQ音乐、酷狗音乐、酷我音乐、全民K歌四个音乐平台，搜集用户的播放、收藏、下载、分享、K歌、点赞、付费等音乐行为整合出来的一份榜单。",
+   "title": "CN-tencent-youni",
+   "kind": "measure"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E8%85%BE%E8%AE%AF%E9%9F%B3%E4%B9%90%E6%A6%9C",
+   "quote": "由百名华语乐坛专业人士组建浪潮联合委员会，对当月发布的华语音乐作品进行专业视角的筛选、提名、评审，每月选出20首优质单曲。",
+   "title": "CN-tencent-langchao",
+   "kind": "measure"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E5%85%AC%E5%91%8A%E7%89%8C%E5%BB%A3%E6%92%AD%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C",
+   "quote": "排名依據來自華語及粵語地區主流電台的播放數據，並綜合考量流媒體的點播量及數位銷量的表現。",
+   "title": "CN-billboardradiochina",
+   "kind": "measure"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E5%85%A8%E7%90%83%E5%8D%8E%E8%AF%AD%E6%A6%9C%E4%B8%AD%E6%A6%9C",
+   "quote": "由Channel V於1994年設立的華語流行音樂年度獎項。",
+   "title": "CN-bangzhongbang",
+   "kind": "measure"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E5%85%A8%E7%90%83%E4%B8%AD%E6%96%87%E9%9F%B3%E4%B9%90%E6%A6%9C%E4%B8%8A%E6%A6%9C",
+   "quote": "根据节目官方微博的打榜机制说明，投票机制分为非直播时段与直播时段两种，详见下面表格。",
+   "title": "CN-cctv15",
+   "kind": "measure"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E9%9F%B3%E4%B9%90%E9%A3%8E%E4%BA%91%E6%A6%9C",
+   "quote": "主要奖项由专业评审团投票表决选出",
+   "title": "CN-fengyunbang",
+   "kind": "measure"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C",
+   "quote": "自1993年5月9日诞生第一份榜单以来，每周评选40首榜上歌曲并发布推荐新歌",
+   "title": "CN-zhonggebang-other",
+   "kind": "measure"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E9%9F%B3%E6%A8%82%E4%BA%BA%E4%BA%A4%E6%B5%81%E5%8D%94%E6%9C%83",
+   "quote": "最後會從每一季的推薦作品中，進入半年度複選，再擇優選出年度的十大專輯及十大單曲。",
+   "title": "TW-cmea",
+   "kind": "measure"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%9B%B2%E9%BE%8D%E8%99%8E%E6%A6%9C",
+   "quote": "以「讀者投票」與「唱片銷量市調」兩項成績，按比例計算總分來產生全年度總排行榜單。",
+   "title": "TW-jinqulonghubang",
+   "kind": "measure"
+  },
+  {
+   "url": "https://kma.kkbox.com/charts/yearly?terr=tw&lang=tc&cate=297",
+   "quote": "依據 KKBOX 全體會員在特定期間完整聆聽歌曲的有效點播總次數排序而成",
+   "title": "TW-kkbox-yearly",
+   "kind": "measure"
+  },
+  {
+   "url": "https://www.g-music.com.tw/pages/gmusic-chart",
+   "quote": "以純『唱片銷售量』作為榜單依據之音樂排行榜",
+   "title": "TW-gmusic",
+   "kind": "measure"
+  }
+ ],
+ "example": [
+  {
+   "url": "https://www.hitoradio.com/newweb/chart_2.php?ch_year=1998&pageNum_rsList=0",
+   "quote": "1 對面的女孩看過來 愛像太平洋 任賢齊",
+   "title": "TW-hitfm",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/1983%E5%B9%B4%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%A4%AE%E7%94%B5%E8%A7%86%E5%8F%B0%E6%98%A5%E8%8A%82%E8%81%94%E6%AC%A2%E6%99%9A%E4%BC%9A",
+   "quote": "2 歌曲 《拜年歌》 李谷一",
+   "title": "CN-cctvgala",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E8%85%BE%E8%AE%AF%E9%9F%B3%E4%B9%90%E7%94%B1%E4%BD%A0%E6%A6%9C%E5%86%A0%E5%86%9B%E5%8D%95%E6%9B%B2%E5%88%97%E8%A1%A8",
+   "quote": "1 知否知否 胡夏/郁可唯",
+   "title": "CN-tencent-youni",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E8%85%BE%E8%AE%AF%E9%9F%B3%E4%B9%90%E6%A6%9C",
+   "quote": "2020年 11月 是但求其爱 陈奕迅",
+   "title": "CN-tencent-langchao",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E5%85%AC%E5%91%8A%E7%89%8C%E5%BB%A3%E6%92%AD%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C",
+   "quote": "1 满座 李荣浩 矛盾一生 王灏儿",
+   "title": "CN-billboardradiochina",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E5%85%A8%E7%90%83%E5%8D%8E%E8%AF%AD%E6%A6%9C%E4%B8%AD%E6%A6%9C",
+   "quote": "王菲 我願意／天空",
+   "title": "CN-bangzhongbang",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E5%85%A8%E7%90%83%E4%B8%AD%E6%96%87%E9%9F%B3%E4%B9%90%E6%A6%9C%E4%B8%8A%E6%A6%9C",
+   "quote": "140322 1 （开播盛典） 任鲁豫 张宇 柳岩 (光线传媒) 廖盈婷 (TVBS) 自得其乐 周笔畅",
+   "title": "CN-cctv15",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%89%E5%B1%8A%E9%9F%B3%E4%B9%90%E9%A3%8E%E4%BA%91%E6%A6%9C%E9%A2%81%E5%A5%96%E7%9B%9B%E5%85%B8",
+   "quote": "年度最佳男歌手 孙楠 内地： 许巍《时光漫步》 老狼《晴朗》 孙楠《缘分的天空》 杨坤《无所谓》 满江《奇迹》 孙海英、吕丽萍",
+   "title": "CN-fengyunbang",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/Music_Radio%E4%B8%AD%E5%9C%8BTop%E6%8E%92%E8%A1%8C%E6%A6%9C",
+   "quote": "2002 孙楠 郭富城（港） 周杰伦（台） 那英 陈慧琳（港） 萧亚轩（台） 零点乐队 - 羽泉 F4",
+   "title": "CN-musicradiotop",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E9%9F%B3%E6%A8%82%E4%BA%BA%E4%BA%A4%E6%B5%81%E5%8D%94%E6%9C%83",
+   "quote": "良心 亂彈 陳泰翔 陳泰翔",
+   "title": "TW-cmea",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%9B%B2%E9%BE%8D%E8%99%8E%E6%A6%9C",
+   "quote": "1 《我可以抱你嗎？愛人》 張惠妹",
+   "title": "TW-jinqulonghubang",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/KKBOX%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+   "quote": "2006 周杰倫、蔡依林、李聖傑、五月天、楊丞琳、王心凌、S.H.E、王力宏、梁靜茹、林俊杰",
+   "title": "TW-kkbox-awards",
+   "kind": "example row"
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E9%87%91%E9%9F%B5%E5%A5%96",
+   "quote": "1977/12 《金韻獎 紀念專輯》 新格唱片 曲目 再別康橋 – 范廣慧 如果 – 邰肇玫、施碧梧 小雨中的回憶 – 劉宗立、曾佩媛、陳淑惠 正月調 – 簡上仁 滿庭芳草綠 誰來海邊 – 陳明韶 尋 – 詹薩耶璃 小茉莉 – 包美聖 情深",
+   "title": "TW-jinyun",
+   "kind": "example row"
+  }
+ ]
+}
