@@ -2,6 +2,12 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-08 (check-in at 06:31: helper work)
+
+- Helper runs since the last check: H45 (Taiwan and mainland China) and H41 (India and Israel). Both reports read in full. Evidence reruns: H45 90 of 90, H41 60 of 60.
+- Both accepted and ingested together (D67, D68): Taiwan 1998 to 2025, mainland China 1983 to 1993 (gala), India 1953 to 1983, Israel 1969 to 2026. `tools/ingest_charts.py` learned `performed` lists and lists from other sites. 8 duplicates merged; the data check now allows Hebrew acronyms.
+- The 13 H48 genres still wait on local branch `lead/h48-genres` for the owner. `review_marks` on dev: none.
+
 ## 2026-12-07 (check-in at 06:31: helper work)
 
 - Helper runs since the last check: H49 (classifier pilot 2) and H40 (six countries' year lists). Both reports read in full. Evidence reruns: H49 40 of 40, H40 60 of 60.

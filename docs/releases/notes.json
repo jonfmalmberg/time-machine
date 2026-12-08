@@ -1,6 +1,26 @@
 {
  "rounds": [
   {
+   "id": "2026-12-08",
+   "date": "2026-12-08",
+   "title": "Taiwan, mainland China before 1994, India, Israel",
+   "note": "From helper runs H45 and H41, checked and ingested by the lead (DECISIONS D67, D68).",
+   "items": [
+    {
+     "id": "r01",
+     "asked": "Chinese-language coverage first on the data track (28 Nov): Taiwan had no year list, the mainland nothing before 1994.",
+     "did": "Taiwan has a year list of a hundred songs for every year from 1998 to 2025: Hit FM's year-end hundred, a vote of the station's listeners (the only general list for Taiwan in those years). Mainland China now reaches back to 1983: for 1983 to 1993 the list is the songs sung on the CCTV Spring Festival Gala, the year's most watched broadcast; the artist is who sang it that night. I reran the evidence check on 90 rows: 90 found.",
+     "test": "Taiwan 2005: 周杰倫 夜曲, 蔡依林 天空. China 1988. Not verified: whether a gala year feels like that year to someone from the mainland. Taiwan before 1998 still has nothing."
+    },
+    {
+     "id": "r02",
+     "asked": "(Roadmap 2.21: India and Israel needed their own readers.)",
+     "did": "India has the Binaca Geetmala year-end countdown for 1953 to 1983 (12 to 41 songs a year): 1972 opens with Dum Maro Dum. Israel has the annual Hebrew song parade for every year from 1969 to 2026, the public radio's where the page gives it; titles and singers are in Hebrew as the pages write them. I reran the evidence check on 60 rows: 60 found.",
+     "test": "India 1972, Israel 1985. Not verified: whether these feel right to someone from either country; India after 1983 has nothing."
+    }
+   ]
+  },
+  {
    "id": "2026-12-07",
    "date": "2026-12-07",
    "title": "Czech Republic, Hungary, Slovakia, Uruguay, Thailand",

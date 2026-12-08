@@ -287,7 +287,8 @@ for k, s in songs.items():
 # The evidence check ignores punctuation, so it cannot see this (work log, 24 Nov: three chart ingests).
 def shape(v):
     out = []
-    if (v.count('"') + v.count('\u201c') + v.count('\u201d') + v.count('\u201e')) % 2: out.append('an unbalanced quote mark')
+    w = re.sub(r'(?<=[\u05d0-\u05ea])"(?=[\u05d0-\u05ea])', '', v)   # a Hebrew acronym (נח"ל, ד"ר) writes its gershayim as a straight quote mark
+    if (w.count('"') + w.count('\u201c') + w.count('\u201d') + w.count('\u201e')) % 2: out.append('an unbalanced quote mark')
     if re.search(r'[\u2666\u2021\u2020\u00a7\u00b6]\s*$', v): out.append('a footnote mark at the end')
     if re.search(r'\[\d+\]|\[citation', v): out.append('a reference mark')
     if v != v.strip() or '  ' in v: out.append('stray spacing')

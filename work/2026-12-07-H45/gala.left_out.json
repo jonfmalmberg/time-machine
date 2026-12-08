@@ -1,0 +1,574 @@
+[
+ {
+  "source": "gala",
+  "year": 1983,
+  "type": "京剧对唱",
+  "programme": "《牛皋招亲》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1984,
+  "type": "粤曲",
+  "programme": "《故乡行》 《南海渔歌》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1985,
+  "type": "粤曲",
+  "programme": "《花市》 《花城之春》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1985,
+  "type": "结束曲/片尾曲",
+  "programme": "《难忘今宵》",
+  "performers": "",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 1986,
+  "type": "京剧清唱",
+  "programme": "《红灯记》选段 《穷人的孩子早当家》、《都有一颗红亮的心》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1987,
+  "type": "戏曲小品",
+  "programme": "《孙二娘开店》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1987,
+  "type": "双簧京剧清唱",
+  "programme": "《汉宫惊魂》选段——《金钟响》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1988,
+  "type": "歌剧小品",
+  "programme": "《狗娃与黑妞》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1989,
+  "type": "黄梅曲、越剧对唱",
+  "programme": "《十八相送》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1990,
+  "type": "京剧清唱",
+  "programme": "《定军山》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1991,
+  "type": "少儿戏曲联唱",
+  "programme": "①豫剧《花木兰》选段 ②黄梅戏《打猪草》选段 ③京剧《铡美案》 ④锡剧《双推磨》 ⑤越剧《红楼梦》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1991,
+  "type": "戏曲时装表演及演唱",
+  "programme": "《梨园彩虹》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1991,
+  "type": "戏曲哑剧小品",
+  "programme": "《洞房花烛夜》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1991,
+  "type": "京剧联唱",
+  "programme": "《甘露寺》选段",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1992,
+  "type": "戏曲欣赏",
+  "programme": "《梨园精萃》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1992,
+  "type": "藏族歌舞",
+  "programme": "《向着太阳》",
+  "performers": "演唱者：达珍 领舞：达娃央宗、桑吉加",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 1992,
+  "type": "戏曲歌舞",
+  "programme": "《庙会风光》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1993,
+  "type": "戏曲表演",
+  "programme": "《春童献瑞》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1993,
+  "type": "戏曲小品",
+  "programme": "《群丑争春》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1993,
+  "type": "戏曲",
+  "programme": "《武旦绝技》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1994,
+  "type": "戏曲集锦",
+  "programme": "《群英荟萃》 ①《观灯》 ②《花木兰》 ③《梁祝》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1995,
+  "type": "京剧汇唱",
+  "programme": "《包龙图》迟彦春、李养元 《铡美案》选段 演唱者：李欣 康万生 杨燕毅 《赤桑镇》选段 演唱者：马名骏 《普天乐》选段 演唱者：宋昌林 邓伟 孟广禄 《打龙袍》选段 演唱者：尚长荣",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1995,
+  "type": "小歌剧",
+  "programme": "《克里木参军》选段",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1996,
+  "type": "戏歌",
+  "programme": "《中国戏曲真神奇》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1996,
+  "type": "地方戏曲集锦",
+  "programme": "豫剧《抬花轿》 越剧《碧玉簪》 秦腔《梵王宫》 黄梅戏《天仙配》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1997,
+  "type": "地方戏曲",
+  "programme": "《戏苑飘香》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1998,
+  "type": "戏曲联唱《兰菊竞秀》",
+  "programme": "豫剧《花木兰》 黄梅戏《打猪草》 河北梆子《梁红玉》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 1998,
+  "type": "戏曲联唱",
+  "programme": "《梨园风采》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2000,
+  "type": "戏曲",
+  "programme": "《地久天长百年好》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2001,
+  "type": "戏曲",
+  "programme": "《中华大戏真神奇》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2002,
+  "type": "戏曲",
+  "programme": "《联欢竞唱“马字令”》（北京、深圳）",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2002,
+  "type": "戏曲联唱",
+  "programme": "《马到成功》（深圳）",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2003,
+  "type": "戏曲",
+  "programme": "《梨园闹新春》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2003,
+  "type": "歌曲",
+  "programme": "《大红绸子飘起来》",
+  "performers": "王菲悦、叶凡（杂技：惠陶英、王勇）",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 2004,
+  "type": "戏曲",
+  "programme": "《万紫千红梨园早》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2004,
+  "type": "戏曲",
+  "programme": "《金猴闹春》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2005,
+  "type": "戏曲",
+  "programme": "《守岁大观园》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2006,
+  "type": "开场歌舞",
+  "programme": "《礼赞春天》",
+  "performers": "",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 2006,
+  "type": "戏曲联唱",
+  "programme": "《新五女拜寿》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2007,
+  "type": "戏曲",
+  "programme": "《天上人间共和谐》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2008,
+  "type": "戏曲联唱《姹紫嫣红》",
+  "programme": "京剧《杨门女将》 豫剧《大登殿》 越剧《红楼梦》 京剧《坐宫》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2009,
+  "type": "戏曲",
+  "programme": "《锦绣梨园》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2010,
+  "type": "戏曲",
+  "programme": "《红楼赞花》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2011,
+  "type": "儿童歌舞剧",
+  "programme": "《爱我就抱抱我》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2011,
+  "type": "戏曲",
+  "programme": "《薪火相传梨园美》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2012,
+  "type": "戲曲",
+  "programme": "《戲迷一家親》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2012,
+  "type": "聯曲",
+  "programme": "《致敬30年》",
+  "performers": "",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 2014,
+  "type": "歌舞",
+  "programme": "《欢歌》",
+  "performers": "《直通春晚》，选送单位：宁夏回族自治区广播电视局、青海省广播电视局、新疆维吾尔自治区广播电影电视局",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 2015,
+  "url": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%A4%AE%E7%94%B5%E8%A7%86%E5%8F%B0%E6%98%A5%E8%8A%82%E8%81%94%E6%AC%A2%E6%99%9A%E4%BC%9A",
+  "why": "no programme table on the page"
+ },
+ {
+  "source": "gala",
+  "year": 2016,
+  "type": "戏曲",
+  "programme": "《戏游花果山》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2017,
+  "type": "戏曲",
+  "programme": "《薪火相传》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2017,
+  "type": "歌曲与杂技",
+  "programme": "《梦想之城》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2018,
+  "type": "魔术与歌曲",
+  "programme": "《告白气球》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2018,
+  "type": "钢琴协奏曲",
+  "programme": "《黄河颂》选段",
+  "performers": "指挥：李心草 钢琴演奏：李云迪、陈萨",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 2018,
+  "type": "戏曲",
+  "programme": "《盛世梨园美》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2018,
+  "type": "歌曲",
+  "programme": "《我爱你中国》",
+  "performers": "张英席、金婷婷、“我唱中国”国际歌唱家团队：田浩江（美国）、朱丽叶（美国）、雅娜（俄罗斯）、茱莉亚（美国）、塔拉（美国）、苏菲（法国）、朱塞佩（意大利）、安德利亚（意大利）、瓦迪斯（拉脱维亚）",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 2019,
+  "type": "歌舞",
+  "programme": "《红太阳照边疆》（长春分会场）",
+  "performers": "朝鲜族跳板表演：池春兰、廉春美、展新、崔红兰 朝鲜族象帽舞表演：丁宇、全权日、卢家宝、王晨",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 2019,
+  "type": "戏曲",
+  "programme": "《锦绣梨园》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2020,
+  "type": "戏曲",
+  "programme": "戏曲《璀璨梨园》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "歌舞",
+  "programme": "《节日》",
+  "performers": "《节日》",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "歌舞",
+  "programme": "（4）《俄罗斯民俗舞》",
+  "performers": "领舞：张翰",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "歌舞",
+  "programme": "（5）《中国红绸舞》",
+  "performers": "领舞：殷硕、曾明",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "戏曲",
+  "programme": "《盛世百花园》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "戏曲",
+  "programme": "（2）《群丑贺春》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "戏曲",
+  "programme": "（3）京剧《对花枪》（选段）",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "戏曲",
+  "programme": "（4）京剧《杨门女将》（选段）",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "戏曲",
+  "programme": "（5）京剧《定军山》（选段）",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "戏曲",
+  "programme": "（6）越剧《红楼梦》（选段）",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "戏曲",
+  "programme": "（7）黄梅戏《女驸马》（选段）",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "戏曲",
+  "programme": "（8）豫剧《大登殿》（选段）",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "戏曲",
+  "programme": "（9）粤剧《白蛇传·情》（选段）",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "戏曲",
+  "programme": "（10）《武戏集萃》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "戏曲",
+  "programme": "（11）京剧现代戏《智取威虎山》（选段）",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2021,
+  "type": "民族歌舞",
+  "programme": "《万众一心》",
+  "performers": "领舞：王倩、冯敬雅、赛博渊、热希丹·阿山江、李晨赛、杨德奇、袁志平、彭钰",
+  "why": "no singer named"
+ },
+ {
+  "source": "gala",
+  "year": 2022,
+  "type": "戏曲",
+  "programme": "戏曲《生生不息梨园情》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2023,
+  "type": "戏曲",
+  "programme": "《华彩梨园》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2024,
+  "type": "戲曲",
+  "programme": "《百花爭豔》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2025,
+  "type": "喜剧歌曲",
+  "programme": "《妥妥的》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2025,
+  "type": "戏曲",
+  "programme": "《声动梨园》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ },
+ {
+  "source": "gala",
+  "year": 2026,
+  "type": "戏曲",
+  "programme": "《春晖满梨园》",
+  "why": "type names singing but also theatre, opera, comedy or instruments"
+ }
+]

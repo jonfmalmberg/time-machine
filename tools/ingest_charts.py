@@ -137,14 +137,14 @@ def main():
     for sid, rs in by_scope.items():
         cc, year = sid.split(':')[1], int(sid.split(':')[2])
         kinds = {r['kind'] for r in rs}
-        if 'combined' in kinds:                             # already one list made from several charts: keep its order
+        if kinds & {'combined', 'performed'}:               # already one list in its own order (several charts; a broadcast's running order)
             rs = sorted(rs, key=lambda r: r['pos'])
         elif 'year-end' in kinds:                             # a year-end chart outranks a list of number ones for the same year
             rs = sorted((r for r in rs if r['kind'] == 'year-end'), key=lambda r: r['pos'])
         elif len(kinds) > 1:                                # top-ten entries and number ones for one year: the wider list stands
             rs = [r for r in rs if r['kind'] == 'top ten']
             kinds = {'top ten'}
-        by_weeks = not kinds & {'year-end', 'combined'} and all('weeks' in r for r in rs)
+        by_weeks = not kinds & {'year-end', 'combined', 'performed'} and all('weeks' in r for r in rs)
         if by_weeks:                                        # weeks at number one are known for the whole year: the longest reign first
             rs = sorted(rs, key=lambda r: -r['weeks'])     # (a stable sort: equal reigns stay in date order)
         dec = str(year // 10 * 10)
@@ -160,7 +160,7 @@ def main():
                 s = mint('s_'); new_songs.append({'id': s, 'title': r['title'], 'credits': [{'artist': artist_by_name[r['artist']], 'role': 'main'}]})
                 song_by_pair[key] = s
             if r['url'] not in ev_by_url:
-                e = {'id': mint('e_'), 'title': 'Wikipedia: ' + r['page'], 'url': r['url'], 'read': cdate}
+                e = {'id': mint('e_'), 'title': r.get('site', 'Wikipedia') + ': ' + r['page'], 'url': r['url'], 'read': cdate}
                 new_ev.append(e); ev_by_url[r['url']] = e['id']
             role, origin = 'charted', None
             o = lead.get(r['artist'])
@@ -183,6 +183,7 @@ def main():
                     if ev_by_url[c['url']] not in l['evidence']: l['evidence'].append(ev_by_url[c['url']])
                     l['charts'].append(dict({'chart': c['chart'], 'evidence': ev_by_url[c['url']], 'quote': c['quote']}, **({'weeks': c['weeks']} if c.get('weeks') else {})))
                 if r.get('weeks'): l['weeks'] = r['weeks']
+            elif r['kind'] == 'performed': l['chart'] = 'broadcast performances'
             elif r['kind'] == 'year-end': l['chart_pos'] = r['pos']; l['chart'] = 'year-end chart'
             elif r['kind'] == 'top ten':
                 l['chart'] = 'weekly top ten'
@@ -196,6 +197,7 @@ def main():
             links[(cc, dec)].append(l)
         note = ('Songs that led the weekly charts or were named in the year-end chart awards, those on the most charts first' if 'combined' in kinds else 'Year-end chart positions' if 'year-end' in kinds else 'Songs that entered the weekly top ten, in the order they entered' if 'top ten' in kinds else 'Weekly number ones in the order they first led the chart') + \
                ', read from Wikipedia\'s list page and checked against it.'
+        if rs and all(r.get('note') for r in rs): note = rs[0]['note']   # a list that is not a Wikipedia chart page says what it is itself
         if by_weeks: note = note.replace('Weekly number ones in the order they first led the chart', 'Weekly number ones, longest at number one first (weeks worked out from the dates on the page)')
         scopes[(cc, dec)].append(dict({'id': sid, 'status': 'year list', 'basis': 'chart', 'note': note}, **({'order': 'weeks'} if by_weeks else {})))
 

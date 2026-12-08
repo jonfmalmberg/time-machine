@@ -6,7 +6,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 
 ---
 
-**Order (lead, 7 Dec; two runs a day from 3 Dec, owner's instruction):** H45, H51, H41, H44, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). Song data first, then genre data. Nineteen assignments, a little over a week at two a day.
+**Order (lead, 8 Dec; two runs a day from 3 Dec, owner's instruction):** H51, H44, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). Song data first, then genre data. Nineteen assignments, a little over a week at two a day.
 
 **Models (owner, 2 Dec; test in `work/2026-12-03-model-eval/`):** the run is Opus. Sonnet sub-agents do the large repetitive parts: pulling rows from a page already chosen, assigning songs to genres, first-pass judging. Opus chooses sources, settles anything a Sonnet sub-agent marks low confidence or two sub-agents disagree on, and writes the report. Details in `README.md`, Models.
 
@@ -115,14 +115,14 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** as H39, plus `wiki_charts_decade.py` and a diff of it against the tool.
 
 ## H45. Taiwan and mainland China: more sources (roadmap 4.9)
-- **State:** open
+- **State:** accepted 2026-12-08 (branch `helper/2026-12-07-h45`). The lead reran the evidence check on 60 Hit FM rows and 30 gala rows: 90 found. Ingested through `work/2026-12-08-H41-H45-ingest/` (D67): Taiwan 1998 to 2025, mainland China 1983 to 1993 from the gala.
 - **Model:** Opus. Sonnet sub-agents only to pull rows from a source you have already read one page of.
 - **Why:** H38 found Hong Kong well covered but Taiwan and the mainland thin: for Taiwan a jury award and one song a year; for the mainland ten songs a year from one Shanghai station since 1994. The owner named Tencent's music charts and CCTV-15 as places to look and wants China covered.
 - **Ask:** A survey first, then rows from the best two sources. Look for year-by-year lists a script can read for Taiwan and for mainland China, in this order: Chinese Wikipedia pages H38 did not read (Hit FM 年度百首單曲 by year, KKBOX 年度榜 or 風雲榜, 中華音樂人交流協會 十大單曲, G-Music 風雲榜 year-end, 全球華語歌曲排行榜 by year, 音乐风云榜, CCTV-15 全球中文音乐榜上榜, 中国歌曲排行榜 other years, 春节联欢晚会 song lists as a measure of what the whole country heard); then the chart bodies' own sites and archived copies of them (web.archive.org addresses are allowed and are checked like any page). For each source: address pattern, years, what it measures with the sentence that says so, one example row. Then collect rows from the best source for each of Taiwan and the mainland. Do not get around a site's bot check; a site that refuses scripts is recorded as such. Before 1990 (Taiwan) and before 1994 (mainland): say plainly what exists (campus folk song lists, Teresa Teng era sales lists, film song lists) even if nothing is readable.
 - **Hand back:** `sources.json` in H29's shape, `chart.rows.json` in H38's shape for the two sources collected, the two check results, `unverified.json`. In the report: per place, years now covered and songs per year, and what is still missing.
 
 ## H41. India and Israel: a reader for two year lists (roadmap 2.21; H29 items 12 and 13)
-- **State:** open
+- **State:** accepted 2026-12-08 (branch `helper/2026-12-08-h41`). The lead reran the evidence check on 60 rows: 60 found. Ingested through `work/2026-12-08-H41-H45-ingest/` (D68): India 1953 to 1983, Israel 1969 to 2026.
 - **Model:** Opus for the run; Sonnet sub-agents may pull rows once your reader works on one page.
 - **Why:** India has no year list before 2021 except Binaca Geetmala (1953 to 1993 as annual lists; check the last year yourself, the two Wikipedia articles disagree). Israel's annual Hebrew song chart runs from 1969.
 - **Ask:** Write a small reader in your folder for each: Binaca Geetmala annual lists (the year is a column and the artist column is "Singer(s)"; record the film as well, since a Hindi film song is known by its film), and the Israeli Annual Hebrew Song Chart (the English page for the song of the year, then the Hebrew decade pages for the full parades if a script can read them). Record what each measures with the sentence that says so.
