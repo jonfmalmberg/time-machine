@@ -1,0 +1,132 @@
+{
+ "poprock": {
+  "judgements": {
+   "significance": 4,
+   "ease": 4,
+   "fame": 4,
+   "intrigue": 2
+  },
+  "tier": 2,
+  "began_basis": "estimate"
+ },
+ "greekhiphop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "exyuhiphop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 3
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ },
+ "romanianhiphop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ },
+ "swedishhiphop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "norwegianhiphop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 1,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "danishhiphop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 1,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "brazilianhiphop": {
+  "judgements": {
+   "significance": 3,
+   "ease": 3,
+   "fame": 3,
+   "intrigue": 3
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "childrenspop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 4,
+   "fame": 3,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ },
+ "nasheed": {
+  "judgements": {
+   "significance": 3,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 3
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ },
+ "conga": {
+  "judgements": {
+   "significance": 3,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 3
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "bubblegumpop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 4,
+   "fame": 3,
+   "intrigue": 3
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "safropop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 3
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ }
+}

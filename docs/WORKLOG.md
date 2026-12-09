@@ -7,6 +7,7 @@ One entry per working session, newest first: what was done, what was decided and
 - Helper runs since the last check: H51 (more missing genres) and H44 (Made there listener screening). Both reports read in full. Evidence reruns: H51 104 of 104; H44's 11 year quotes read one by one, 6 more rejected because the quote does not state the year.
 - H44 (D70): the Made there fill now takes only genres born in the place; 11 release years fixed; 2 duplicates merged. H53 queued (East Wind's year).
 - H51 accepted (D69); its records wait with H48's for the owner. H52 queued (the last gaps, noha's date).
+- H48's and H51's records (24) built together on local branch `lead/genres-h48-h51` on today's `dev` (the 6 Dec branch could not be rebased over the later ingests, so it was redone); all five suites pass; new pictures to the owner. Not pushed.
 - `review_marks` on dev: none. The owner has not answered on the tree pictures.
 
 ## 2026-12-08 (check-in at 06:31: helper work)

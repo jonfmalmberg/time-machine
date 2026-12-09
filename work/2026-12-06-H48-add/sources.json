@@ -1,0 +1,660 @@
+{
+ "poprock": [
+  {
+   "kind": "def",
+   "field": "definition.sound, name",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Pop_rock",
+   "quote": "Pop rock (also typeset as pop/rock) is rock music with greater emphasis on professional songwriting and recording craft, and less emphasis on attitude than standard rock music.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "began, parentage",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Pop_rock",
+   "quote": "Originating in the late 1950s as an alternative to normal rock and roll, early pop rock was influenced by the beat, arrangements, and original style of rock and roll (and sometimes doo-wop).",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "parentage (child softrock)",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Pop_rock",
+   "quote": "Derivative forms Indie pop Britpop soft rock",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "definition.sound",
+   "artist": null,
+   "title": null,
+   "url": "https://de.wikipedia.org/wiki/Pop-Rock",
+   "quote": "Instrumente sind hauptsächlich elektrische Gitarren, E-Bass und Schlagzeuge, elektronische Instrumente werden meist begleitend eingesetzt.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "definition.sound",
+   "artist": null,
+   "title": null,
+   "url": "https://de.wikipedia.org/wiki/Pop-Rock",
+   "quote": "Eine Eigenschaft von Pop-Rock-Stücken ist der Wechsel eher balladenhafter Strophen mit rockigeren Refrains.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "line against softrock",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Soft_rock",
+   "quote": "smoothed over the edges of singer-songwriter and pop rock, relying on simple, melodic songs with big, lush productions",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "line against softrock: softrock after 1985",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Soft_rock",
+   "quote": "Mr. Big's 1992 single \"To Be with You\" was a number one hit in at least twelve countries.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "song",
+   "field": "song moves",
+   "artist": "Harry Styles",
+   "title": "Watermelon Sugar",
+   "url": "https://en.wikipedia.org/wiki/Watermelon_Sugar",
+   "quote": "Genre Pop rock funk-pop",
+   "read": "2026-12-05",
+   "song": "s_pg8fp61yna"
+  },
+  {
+   "kind": "song",
+   "field": "song stays in softrock",
+   "artist": "Bryan Adams",
+   "title": "(Everything I Do) I Do It for You",
+   "url": "https://en.wikipedia.org/wiki/(Everything_I_Do)_I_Do_It_for_You",
+   "quote": "Genre Soft rock",
+   "read": "2026-12-05",
+   "song": "s_hnqgg95y1w"
+  },
+  {
+   "kind": "song",
+   "field": "song stays in softrock",
+   "artist": "Neil Diamond",
+   "title": "Cracklin' Rosie",
+   "url": "https://en.wikipedia.org/wiki/Cracklin%27_Rosie",
+   "quote": "Genre Soft rock, pop",
+   "read": "2026-12-05",
+   "song": "s_rrcxqd39wq"
+  },
+  {
+   "kind": "song",
+   "field": "song: pop ballad",
+   "artist": "Clay Aiken",
+   "title": "Solitaire",
+   "url": "https://en.wikipedia.org/wiki/Solitaire_(Neil_Sedaka_song)",
+   "quote": "\"Solitaire\" is a ballad composed by Neil Sedaka with lyrics by Phil Cody",
+   "read": "2026-12-05",
+   "song": "s_qb2y1pa5z7"
+  },
+  {
+   "kind": "def",
+   "field": "subgenres",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Pop_rock",
+   "quote": "Subgenres Power pop jangle pop",
+   "read": "2026-12-05"
+  }
+ ],
+ "greekhiphop": [
+  {
+   "kind": "def",
+   "field": "name, definition",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Greek_hip_hop",
+   "quote": "is a music genre, also known as the music of the streets derived from the American hip hop culture",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "began",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Greek_hip_hop",
+   "quote": "The earliest indications of the localized genre date back to 1987 the Maxi-single Deejays's with the group FF.C, though native language albums did not appear until the mid-1990s.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "began, first album",
+   "artist": null,
+   "title": null,
+   "url": "https://el.wikipedia.org/wiki/Ελληνικό_χιπ_χοπ",
+   "quote": "Ο πρώτος Ελληνικός δίσκος της μουσικής χιπχόπ ήταν το Εν+Τάξει των O.P.A. που κυκλοφόρησε το 1990.",
+   "read": "2026-12-05"
+  }
+ ],
+ "exyuhiphop": [
+  {
+   "kind": "def",
+   "field": "began, regional scene",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Serbian_hip_hop",
+   "quote": "all together starting the first hip-hop scene in Serbia and the former Yugoslavia",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "trap era",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Serbian_hip_hop",
+   "quote": "In 2014, there was a new invasion of trap music.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "regional reach",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Serbian_hip_hop",
+   "quote": "While this sound was nothing new in Serbia, being popularized by Jala Brat and Buba Corelli",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "name, definition",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Croatian_hip_hop",
+   "quote": "Croatian hip hop is a genre of music, and a culture that covers a variety of styles of hip hop music made in Croatia.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "began",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Croatian_hip_hop",
+   "quote": "In 1992 Ugly Leaders released the first Croatian hip hop album",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "regional reach",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Croatian_hip_hop",
+   "quote": "became a household name not only in Croatia but also in Serbia and Bosnia and Herzegovina",
+   "read": "2026-12-05"
+  }
+ ],
+ "romanianhiphop": [
+  {
+   "kind": "def",
+   "field": "began",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Romanian_hip_hop",
+   "quote": "Romanian hip hop was developed in the early 1990s, when American rappers hit the European charts.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "origin",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Romanian_hip_hop",
+   "quote": "Most notable Romanian hip hop artists come from Bucharest, Romania's capital and largest city and most notable trap from Craiova and Bucharest.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "trap era",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Romanian_hip_hop",
+   "quote": "In 2015, trap music was popularized in Romania by the group Șatra B.E.N.Z.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "song",
+   "field": "trap era; song moves (Ian)",
+   "artist": "Bogdan DLP and Ian",
+   "title": "Roma",
+   "url": "https://en.wikipedia.org/wiki/Romanian_hip_hop",
+   "quote": "rappers such as Ian, Azteca, Amuly, Oscar and a stylistically changed Nane gained massive popularity, making trap the main musical current of the new generation",
+   "read": "2026-12-05",
+   "song": "s_mqzmw3w670"
+  }
+ ],
+ "swedishhiphop": [
+  {
+   "kind": "def",
+   "field": "began, origin",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Swedish_hip_hop",
+   "quote": "Swedish hip-hop originated in the cities of Stockholm and Malmö in the first half of the 1980s.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "first record in Swedish",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Swedish_hip_hop",
+   "quote": "In 1984, Jan Fex, from Lund, released an album, \"Utanför mitt liv\", on Mercury Records with the first contemporary R&B, rap and EDM songs in Swedish",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "name, definition",
+   "artist": null,
+   "title": null,
+   "url": "https://sv.wikipedia.org/wiki/Svensk_hiphop",
+   "quote": "Svensk hiphop är en musikgenre som kännetecknas av hiphop med en koppling till Sverige, genom språket eller artisten själv.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "subgenres",
+   "artist": null,
+   "title": null,
+   "url": "https://sv.wikipedia.org/wiki/Svensk_hiphop",
+   "quote": "Genren omfattar flera undergenrer, som svensk gangsterrap.",
+   "read": "2026-12-05"
+  }
+ ],
+ "norwegianhiphop": [
+  {
+   "kind": "def",
+   "field": "began",
+   "artist": null,
+   "title": null,
+   "url": "https://snl.no/norsk_hiphop",
+   "quote": "kan 10. juli 1984 betraktes som den mytologiske startdatoen for norsk hiphop",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "song",
+   "field": "artists; song moves (Undergrunn)",
+   "artist": "Undergrunn",
+   "title": "Tenke sjæl",
+   "url": "https://snl.no/norsk_hiphop",
+   "quote": "Viktige aktører i norsk hiphop er blant andre Karpe, Lars Vaular, Tommy Tee, Undergrunn",
+   "read": "2026-12-05",
+   "song": "s_heywyr2wg5"
+  },
+  {
+   "kind": "def",
+   "field": "began, language",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Music_of_Norway",
+   "quote": "Hip-hop came to Norway in the summer of 1984 with the movie Beat Street that was shown in Norwegian cinemas.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "language",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Music_of_Norway",
+   "quote": "In the early 21st century, many artists started to use Norwegian instead of English, and at the same time rapping in different Norwegian dialects started to become more commonplace.",
+   "read": "2026-12-05"
+  }
+ ],
+ "danishhiphop": [
+  {
+   "kind": "def",
+   "field": "name, definition",
+   "artist": null,
+   "title": null,
+   "url": "https://lex.dk/dansk_rap",
+   "quote": "Dansk rapmusik er optrædender eller indspilninger, som indeholder rap (improviseret eller forberedt) over et beat, af danske artister og oftest på dansk.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "began",
+   "artist": null,
+   "title": null,
+   "url": "https://lex.dk/dansk_rap",
+   "quote": "udgivelsen af de første danske rapalbum med grupperne MC Einar (Den Nye Stil, 1988) og Rockers By Choice (Opråb! Til Det Danske Folk, 1989)",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "language",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/European_hip-hop",
+   "quote": "Unlike in many other countries, hip-hop in Danish has been as successful, if not more so, than English-language acts locally.",
+   "read": "2026-12-05"
+  }
+ ],
+ "brazilianhiphop": [
+  {
+   "kind": "def",
+   "field": "began, origin",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Brazilian_hip-hop",
+   "quote": "The first Brazilian hip hop album Hip Hop, Cultura De Rua (\"Hip Hop, Street Culture\") was released in September 1988 on the Paralelo label",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "origin",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Brazilian_hip-hop",
+   "quote": "Emerging in the late 1980s in São Paulo, particularly around São Bento railway station",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "subgenre trap",
+   "artist": null,
+   "title": null,
+   "url": "https://pt.wikipedia.org/wiki/Rap_no_Brasil",
+   "quote": "O trap foi um dos estilos que teve maior crescimento nos últimos anos dentro do cenário brasileiro do rap",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "subgenre trap, sound",
+   "artist": null,
+   "title": null,
+   "url": "https://pt.wikipedia.org/wiki/Rap_no_Brasil",
+   "quote": "Beats e samples agressivos além do uso frequente de autotune",
+   "read": "2026-12-05"
+  }
+ ],
+ "childrenspop": [
+  {
+   "kind": "def",
+   "field": "name, definition",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Children%27s_music",
+   "quote": "Children's music or kids' music is music composed and performed for children.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "parentage",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Children%27s_music",
+   "quote": "led to the creation of a number of songs aimed at children",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "began",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Children%27s_music",
+   "quote": "The first popular Disney song was 'Minnie's Yoo Hoo' (1930)",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "recorded industry",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Children%27s_music",
+   "quote": "Throughout the 1930s, 1940s, and 1950s record companies continued to produce albums for children.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "definition.sound",
+   "artist": null,
+   "title": null,
+   "url": "https://es.wikipedia.org/wiki/Música_infantil",
+   "quote": "Su letra tiende a ser simple y repetitiva, facilitando su comprensión y memorización.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "specialist artists",
+   "artist": null,
+   "title": null,
+   "url": "https://es.wikipedia.org/wiki/Música_infantil",
+   "quote": "han surgido numerosos artistas especializados en producir música y espectáculos audiovisuales dirigidos específicamente al público infantil",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "song",
+   "field": "song moves",
+   "artist": "Parchís",
+   "title": "El baile de los pajaritos",
+   "url": "https://es.wikipedia.org/wiki/Parchís_(grupo_musical)",
+   "quote": "Parchís fue un grupo musical infantil español",
+   "read": "2026-12-05",
+   "song": "s_dq2g968zfg"
+  }
+ ],
+ "nasheed": [
+  {
+   "kind": "def",
+   "field": "name, definition",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Nasheed",
+   "quote": "is a work of Islamic vocal music, popular throughout the Muslim world and partially coincident with hymns, that is either sung a cappella or with instruments",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "modern form",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Nasheed",
+   "quote": "A new generation of nasheed artists use a wide variety of musical instruments in their art. Many new nasheed artists are non-Arabs and sing in different languages.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "began (modern, mass market)",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Raihan",
+   "quote": "is a Malaysian nasheed group, originally composed of five members, that became popular in Malaysia with the release of their debut album Puji-Pujian in October 1996",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "song",
+   "field": "song moves",
+   "artist": "Sami Yusuf",
+   "title": "Al-Muallim",
+   "url": "https://en.wikipedia.org/wiki/Sami_Yusuf",
+   "quote": "Its feature song, Al-Mu'allim, became a hit in the Middle East, North Africa, and South-East Asia",
+   "read": "2026-12-05",
+   "song": "s_wd8vtgefhc"
+  }
+ ],
+ "conga": [
+  {
+   "kind": "def",
+   "field": "name, definition",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Conga_(music)",
+   "quote": "The term conga refers to the music groups within Cuban comparsas and the music they play.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "began",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Conga_(music)",
+   "quote": "\"Tumba\" is mentioned in connection with mamarrachos (summer festivals in Santiago de Cuba) as early as 1847",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "into popular music; children",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Conga_(music)",
+   "quote": "The music of the congas has become a genre itself, being introduced into Cuban popular music in the early 20th century",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "children",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Conga_(music)",
+   "quote": "also having an influence on modern genres such as salsa and songo",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "definition.sound",
+   "artist": null,
+   "title": null,
+   "url": "https://de.wikipedia.org/wiki/Conga_(Karnevalsrhythmus)",
+   "quote": "Dazu wird vor allem in Santiago de Cuba auch die Corneta China, ein Holzblasinstrument, gespielt.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "name",
+   "artist": null,
+   "title": null,
+   "url": "https://de.wikipedia.org/wiki/Conga_(Karnevalsrhythmus)",
+   "quote": "Conga ist ein kubanischer Karnevalsrhythmus.",
+   "read": "2026-12-05"
+  }
+ ],
+ "bubblegumpop": [
+  {
+   "kind": "def",
+   "field": "name, definition, parentage",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Bubblegum_music",
+   "quote": "originating in the United States in the late 1960s, that evolved from garage rock, novelty songs, and the Brill Building sound",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "began",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Bubblegum_music",
+   "quote": "Bubblegum is generally traced to the success of the 1968 songs \"Simon Says\" by the 1910 Fruitgum Company and \"Yummy Yummy Yummy\" by the Ohio Express.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "ended",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Bubblegum_music",
+   "quote": "Bubblegum failed to maintain its chart presence after the early 1970s due in part to changing trends in the industry.",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "began",
+   "artist": null,
+   "title": null,
+   "url": "https://de.wikipedia.org/wiki/Bubblegum",
+   "quote": "Im Dezember 1967 begannen die Musikproduzenten Jerry Kasenetz und Jeff Katz, simple musikalisch-textliche Grundstrukturen zu entwickeln",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "definition.sound",
+   "artist": null,
+   "title": null,
+   "url": "https://de.wikipedia.org/wiki/Bubblegum",
+   "quote": "insbesondere durch eingängige Melodien, simple Liedtexte, lebhafte Rhythmen und besonders häufige Wiederholung des Refrains geprägt ist",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "song",
+   "field": "song moves",
+   "artist": "Lou Christie",
+   "title": "I'm Gonna Make You Mine",
+   "url": "https://en.wikipedia.org/wiki/I%27m_Gonna_Make_You_Mine_(Lou_Christie_song)",
+   "quote": "Genre Bubblegum pop",
+   "read": "2026-12-05",
+   "song": "s_sawbxhx9tf"
+  },
+  {
+   "kind": "song",
+   "field": "song moves",
+   "artist": "The Mixtures",
+   "title": "The Pushbike Song",
+   "url": "https://en.wikipedia.org/wiki/The_Pushbike_Song",
+   "quote": "Genre Bubblegum pop",
+   "read": "2026-12-05",
+   "song": "s_3b20ypnfh3"
+  }
+ ],
+ "safropop": [
+  {
+   "kind": "def",
+   "field": "began, name, parentage",
+   "artist": null,
+   "title": null,
+   "url": "https://www.musicinafrica.net/node/12958",
+   "quote": "Brenda Fassie’s 1998 Memeza unleashed a new form of dance music that came to be known as Afro-pop",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "line against kwaito and house",
+   "artist": null,
+   "title": null,
+   "url": "https://www.musicinafrica.net/node/12958",
+   "quote": "solidified the Afro-pop sound as something distinct from kwaito and house",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "definition.sound",
+   "artist": null,
+   "title": null,
+   "url": "https://www.musicinafrica.net/node/12958",
+   "quote": "Fusing soul and jazz with local influences",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "def",
+   "field": "genre in use today",
+   "artist": null,
+   "title": null,
+   "url": "https://musicinafrica.net/magazine/south-african-music-awards-2026-all-the-winners/",
+   "quote": "Best Afro Pop Album",
+   "read": "2026-12-05"
+  },
+  {
+   "kind": "song",
+   "field": "song: artist is filed Afro pop",
+   "artist": "Jabu Khanyile & Bayete",
+   "title": "Mmalo-We",
+   "url": "https://en.wikipedia.org/wiki/Jabu_Khanyile",
+   "quote": "Genres Afro pop afro-soul",
+   "read": "2026-12-05",
+   "song": "s_wm1y84t1qd"
+  }
+ ]
+}

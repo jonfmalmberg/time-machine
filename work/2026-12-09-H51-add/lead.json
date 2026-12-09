@@ -1,0 +1,112 @@
+{
+ "finnishhiphop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 1,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "polishhiphop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "dutchhiphop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "modernlaiko": {
+  "judgements": {
+   "significance": 3,
+   "ease": 4,
+   "fame": 3,
+   "intrigue": 3
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ },
+ "xinminge": {
+  "judgements": {
+   "significance": 3,
+   "ease": 3,
+   "fame": 3,
+   "intrigue": 3
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ },
+ "tienchien": {
+  "judgements": {
+   "significance": 3,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 4
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ },
+ "nhactre": {
+  "judgements": {
+   "significance": 3,
+   "ease": 3,
+   "fame": 2,
+   "intrigue": 3
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ },
+ "sierreno": {
+  "judgements": {
+   "significance": 2,
+   "ease": 3,
+   "fame": 3,
+   "intrigue": 3
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ },
+ "easylistening": {
+  "judgements": {
+   "significance": 3,
+   "ease": 4,
+   "fame": 3,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ },
+ "tropipop": {
+  "judgements": {
+   "significance": 2,
+   "ease": 4,
+   "fame": 3,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "attested"
+ },
+ "dancerock": {
+  "judgements": {
+   "significance": 3,
+   "ease": 4,
+   "fame": 3,
+   "intrigue": 2
+  },
+  "tier": 3,
+  "began_basis": "estimate"
+ }
+}

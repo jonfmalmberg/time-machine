@@ -1,0 +1,93 @@
+{
+ "poprock": {
+  "window": "late 1950s onward",
+  "sound": "Tuneful, professionally written songs played by a rock band of electric guitars, bass and drums, often with ballad-like verses that lift into a louder chorus, made for the radio rather than the club or the adult easy-listening station.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "greekhiphop": {
+  "window": "1987 onward; Greek-language albums from the early 1990s",
+  "sound": "Rap in Greek over beats taken from American hip hop, from 1990s boom-bap groups to the trap of today, sometimes crossed with éntekhno.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "exyuhiphop": {
+  "window": "early 1990s onward; trap from 2014",
+  "sound": "Rap in Serbian, Croatian and Bosnian over boom-bap and, since the mid-2010s, trap and dancehall-tinged beats, sold to one audience across the former Yugoslav countries.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "romanianhiphop": {
+  "window": "early 1990s onward; trap the main current since 2015",
+  "sound": "Rap in Romanian from Bucharest and Craiova, first over boom-bap beats, since 2015 mostly trap, sometimes crossed with manele.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "swedishhiphop": {
+  "window": "1984 onward",
+  "sound": "Rap tied to Sweden by language or artist, first mostly in English, later in Swedish and suburban slang, including Swedish gangster rap.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "norwegianhiphop": {
+  "window": "1984 onward; in Norwegian and its dialects from the early 2000s",
+  "sound": "Rap that began in English and turned in the 2000s to Norwegian and its dialects, from Tommy Tee's productions to Karpe and Undergrunn.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "danishhiphop": {
+  "window": "1988 onward",
+  "sound": "Rap by Danish artists over a beat, mostly in Danish, which at home has sold as well as or better than Danish rap in English.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "brazilianhiphop": {
+  "window": "1988 onward; trap one of its fastest-growing styles in recent years",
+  "sound": "Portuguese-language rap from São Paulo outward, from the Racionais MC's era to today's trap with aggressive beats and heavy Auto-Tune.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "childrenspop": {
+  "window": "1930 onward",
+  "sound": "Simple, repetitive songs with catchy melodies written by adults for children, sung by child groups, TV and film characters or specialist children's entertainers.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "nasheed": {
+  "window": "modern recorded form from the 1990s",
+  "sound": "Islamic vocal music, sung a cappella or, in the new generation, with a full range of instruments, in Arabic and many other languages.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "conga": {
+  "window": "1847 onward; in Cuban popular music from the early 20th century",
+  "sound": "Neighbourhood carnival bands marching through the street: drums, bells and struck metal under the reedy corneta china in Santiago, or trumpets and trombones in Havana, with the crowd dancing behind.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "bubblegumpop": {
+  "window": "1967 to the early 1970s; peak 1968-1972",
+  "sound": "Catchy, upbeat studio pop made for children and young teens by producers and session players: simple lyrics, lively rhythm and a chorus repeated again and again.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ },
+ "safropop": {
+  "window": "1998 onward",
+  "sound": "South African dance-pop that grew beside kwaito and house but is sung and melodic, fusing soul and jazz with local styles, as in Brenda Fassie, Mafikizolo and Freshlyground.",
+  "markers": [],
+  "fits": [],
+  "near": []
+ }
+}
