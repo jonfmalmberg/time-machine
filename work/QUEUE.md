@@ -6,7 +6,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 
 ---
 
-**Order (lead, 8 Dec; two runs a day from 3 Dec, owner's instruction):** H51, H44, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). Song data first, then genre data. Nineteen assignments, a little over a week at two a day.
+**Order (lead, 9 Dec; two runs a day from 3 Dec, owner's instruction):** H53, H52, H33, H34, H30, H35, H31, H36, H32, H37 (the order of this file). Song data first, then genre data. Nineteen assignments, a little over a week at two a day.
 
 **Models (owner, 2 Dec; test in `work/2026-12-03-model-eval/`):** the run is Opus. Sonnet sub-agents do the large repetitive parts: pulling rows from a page already chosen, assigning songs to genres, first-pass judging. Opus chooses sources, settles anything a Sonnet sub-agent marks low confidence or two sub-agents disagree on, and writes the report. Details in `README.md`, Models.
 
@@ -129,18 +129,32 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** as H39, with `film` as an extra field for India, and the two readers.
 
 ## H51. Genres still missing after the second classifier pilot: proposals with evidence (roadmap 2.19; decision D65)
-- **State:** open
+- **State:** accepted 2026-12-09 (branch `helper/2026-12-08-h51`). The lead reran the evidence check on all 104 quotes: 104 found. Answers in D69. Its records join H48's on the lead's genre branch; the owner sees the tree before either is pushed. H52 follows.
 - **Model:** Opus; no sub-agents needed.
 - **Why:** H49's songs with no fitting genre, and its scoring, named gaps. The full classifier run waits for them, as it waited for H48.
 - **Ask:** As H48 (read its `brief.md` and `REPORT.md`, and its 13 records on branch `helper/2026-12-05-h48`, which are not on `dev` yet: treat them as present). Candidates: (1) Finnish, Polish and Dutch hip hop; (2) a general hip hop record for the years after old school, for songs that are filed plain "hip hop" and are neither pop-rap, Southern nor gangsta rap; (3) Greek pop of the 1980s and 1990s; (4) PRC new folk song and PRC film song; (5) Shia noha; (6) Vietnamese pre-war song and Vietnamese diaspora pop; (7) sierreño; (8) easy-listening instrumental; (9) tropipop; (10) dance-rock. Folk rock is H33's; do not repeat it. For each, say first whether the literature treats it as a genre of its own, and propose only those it does.
 - **Hand back:** as H48: `genres.proposed.json`, `parentage.proposed.json`, `sources.json` with the check's results, and in the report for each candidate: propose or not, why, and the songs from `work/2026-12-06-H49/none_fits.json` or `assignments.json` that would move to it.
 
 ## H44. First-pass listener check of "Made there" lists (roadmap 2.20; the judge the owner asked for, 2 Dec)
-- **State:** open
+- **State:** accepted as a screening 2026-12-09 (branch `helper/2026-12-09-h44`); nothing from it is a listener test result. 11 release years applied where the quote states the year; the fill fix and answers in D70. H53 follows.
 - **Model:** Opus for the run. Sonnet sub-agents do the judging, eight lists each. This is a screening, not the registered listener test: no score from it is recorded as a test result.
 - **Why:** "Made there" became the default on 3 Dec, so its lists are now what a visitor sees first. In the test of 3 Dec Sonnet caught 17 of 17 planted wrong songs with the listener brief, and wrongly flagged 5 of 87 real ones.
 - **Ask:** Build the home-grown seed list for 48 country-years the way the page does (`tools/legacy_data.py` gives the year lists; a song's fourth field `home` marks it as made there; take the first 16): the six most populous countries we have year lists for, eight years each spread over their range, chosen by a rule you write down. Give each Sonnet sub-agent eight cases and `tests/listener/briefs/place-time.v1.md` unchanged, no web. For every song a sub-agent flags (not known, foreign, wrong year), look it up yourself on the web and record whether the flag is right, with the page and a quoted string. Do not rescore the lists yourself.
 - **Hand back:** `cases.json`, the sub-agents' result files, `flags.json` (song id, list, what was flagged, right or wrong, url, quote), its `evidence-check.json`. In the report: how many flags were right, the lists scored 7 or lower, the songs that are in the wrong year or wrong country in our data (these are corrections for the lead), and the songs the listeners most often said were missing.
+
+## H52. The last genre gaps before the classifier runs (roadmap 2.19; decisions D65, D69)
+- **State:** open
+- **Model:** Opus; no sub-agents needed.
+- **Why:** H49 showed six more songs with no fitting genre, and H51's noha has no dated start.
+- **Ask:** As H51 (read its `REPORT.md`; its records and H48's are on branches `helper/2026-12-08-h51` and `helper/2026-12-05-h48`, not on `dev`: treat them as present). Candidates: (1) Filipino folk-pop (Sylvia La Torre, "Waray-Waray"); (2) a general rock record for rock after rock and roll that no narrower record fits (Julie, Garland Jeffreys), or say why the tree's existing rock records already hold it; (3) soft pop (Dido); (4) Dutch feestmuziek (De Bostella); (5) bembé (Celia Cruz); (6) the Irish ballad (Bridie Gallagher). For each, say first whether the literature treats it as a genre of its own and propose only those it does. (7) Noha: find a source that dates the form (the earliest dated noha, or a period a source gives), so its start rests on more than the event it mourns.
+- **Hand back:** as H51.
+
+## H53. East Wind's year: ceremony or song year (roadmap 4.9; decisions D59, D70)
+- **State:** open
+- **Model:** Opus; no sub-agents needed.
+- **Why:** H44's researcher inferred, without a quote, that each East Wind (东方风云榜) ceremony up to 2019 honoured the previous year's songs (涛声依旧 and 轻轻地告诉你, 1993 songs, honoured in February 1994). Our mainland year lists take East Wind's rows at the ceremony year, so if that is right every one is a year late.
+- **Ask:** For each East Wind ceremony in `work/2026-11-28-H38/chart.rows.json` (source `dongfang`), find on a page a script can read: the date of the ceremony, and a sentence that says which year's songs it honoured (on the ceremony's own page, the chart's article, or a news report of the night). Quotes copied from raw page text, checked with `tools/check_evidence.py`.
+- **Hand back:** `ceremonies.json` (`ceremony` as our rows give it, `held` date, `honours` year, `url`, `quote`, `check`), and in the report: the rule that holds, and every ceremony where it does not.
 
 ## H33. New genres, tier A batch 1 (roadmap 3.6)
 - **State:** open

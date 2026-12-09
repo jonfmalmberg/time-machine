@@ -1,0 +1,6941 @@
+[
+ {
+  "case": "h1",
+  "list": "China 1988",
+  "iso": "CN",
+  "year": 1988,
+  "n": 6,
+  "song": "s_9x0tenva4d",
+  "artist": "张明敏",
+  "title": "我的中国心 (Wo de Zhongguo xin)",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "张明敏 - 我的中国心",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "CN 1980s decade list",
+    "released": 1984,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h1",
+  "list": "China 1988",
+  "iso": "CN",
+  "year": 1988,
+  "n": 7,
+  "song": "s_vf3nhra59j",
+  "artist": "李谷一",
+  "title": "难忘今宵 (Nanwang jinxiao)",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "李谷一 - 难忘今宵",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "CN 1980s decade list",
+    "released": 1984,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h1",
+  "list": "China 1988",
+  "iso": "CN",
+  "year": 1988,
+  "n": 8,
+  "song": "s_d336m9r72r",
+  "artist": "Lo Ta-yu",
+  "title": "Tong Nian",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Lo Ta-yu - Tong Nian",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h1",
+  "list": "China 1988",
+  "iso": "CN",
+  "year": 1988,
+  "n": 9,
+  "song": "s_6rrbehmxad",
+  "artist": "Teresa Teng",
+  "title": "Tian Mi Mi",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Teresa Teng - Tian Mi Mi",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h1",
+  "list": "China 1988",
+  "iso": "CN",
+  "year": 1988,
+  "n": 10,
+  "song": "s_hj48trz2w5",
+  "artist": "Teresa Teng",
+  "title": "The Moon Represents My Heart",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Teresa Teng - The Moon Represents My Heart",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h1",
+  "list": "China 1988",
+  "iso": "CN",
+  "year": 1988,
+  "n": 11,
+  "song": "s_kj4zyx6jb7",
+  "artist": "Li Xianglan",
+  "title": "Ye Lai Xiang",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Li Xianglan - Ye Lai Xiang",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h1",
+  "list": "China 1988",
+  "iso": "CN",
+  "year": 1988,
+  "n": 12,
+  "song": "s_7bbw6j6hnm",
+  "artist": "Yao Lee",
+  "title": "Rose, Rose I Love You",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Yao Lee - Rose, Rose I Love You",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h1",
+  "list": "China 1988",
+  "iso": "CN",
+  "year": 1988,
+  "n": 13,
+  "song": "s_wpj89rk1y2",
+  "artist": "Zhou Xuan",
+  "title": "Tian Ya Ge Nü (The Wandering Songstress)",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Zhou Xuan - Tian Ya Ge Nü",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h1",
+  "list": "China 1988",
+  "iso": "CN",
+  "year": 1988,
+  "n": 14,
+  "song": "s_jn79re1qv3",
+  "artist": "Zhou Xuan",
+  "title": "Si Ji Ge (Four Seasons)",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Zhou Xuan - Si Ji Ge",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h1",
+  "list": "China 1988",
+  "iso": "CN",
+  "year": 1988,
+  "n": 15,
+  "song": "s_2gs916jdes",
+  "artist": "蔡小月 & 南聲社",
+  "title": "風落梧桐",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "蔡小月 & 南聲社 - 風落梧桐",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h1",
+  "list": "China 1988",
+  "iso": "CN",
+  "year": 1988,
+  "n": 16,
+  "song": "s_je1c0g2m3f",
+  "artist": "蔡小月 & 南聲社",
+  "title": "共君斷約",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "蔡小月 & 南聲社 - 共君斷約",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h2",
+  "list": "China 1996",
+  "iso": "CN",
+  "year": 1996,
+  "n": 4,
+  "song": "s_rwkxpepad9",
+  "artist": "罗中旭",
+  "title": "起风的黄昏",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "罗中旭 - 起风的黄昏",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 1996",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h2",
+  "list": "China 1996",
+  "iso": "CN",
+  "year": 1996,
+  "n": 9,
+  "song": "s_37s06qdbhx",
+  "artist": "尹相杰/于文华",
+  "title": "纤夫的爱",
+  "seed_from": "fill",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "listener": {
+   "song": "尹相杰/于文华 - 纤夫的爱",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": true,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "CN 1995",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h2",
+  "list": "China 1996",
+  "iso": "CN",
+  "year": 1996,
+  "n": 12,
+  "song": "s_17x95k0e6e",
+  "artist": "罗中旭",
+  "title": "失眠的夜",
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "罗中旭 - 失眠的夜",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 1995",
+    "released": null,
+    "role": "home",
+    "rank": 8,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h2",
+  "list": "China 1996",
+  "iso": "CN",
+  "year": 1996,
+  "n": 14,
+  "song": "s_c4fp9dy6a7",
+  "artist": "毛宁",
+  "title": "涛声依旧",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "毛宁 - 涛声依旧",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "CN 1993",
+    "released": null,
+    "role": "home",
+    "rank": 13,
+    "source": "https://zh.wikipedia.org/wiki/1993%E5%B9%B4%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%A4%AE%E7%94%B5%E8%A7%86%E5%8F%B0%E6%98%A5%E8%8A%82%E8%81%94%E6%AC%A2%E6%99%9A%E4%BC%9A",
+    "quote": ""
+   },
+   {
+    "list": "CN 1994",
+    "released": null,
+    "role": "home",
+    "rank": 3,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h2",
+  "list": "China 1996",
+  "iso": "CN",
+  "year": 1996,
+  "n": 15,
+  "song": "s_4bxqpsab8v",
+  "artist": "刘欢",
+  "title": "千万次地问",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "刘欢 - 千万次地问",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "CN 1994",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h2",
+  "list": "China 1996",
+  "iso": "CN",
+  "year": 1996,
+  "n": 16,
+  "song": "s_5dv59trd9q",
+  "artist": "杨钰莹",
+  "title": "轻轻地告诉你",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "杨钰莹 - 轻轻地告诉你",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "CN 1994",
+    "released": null,
+    "role": "home",
+    "rank": 6,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h3",
+  "list": "China 2001",
+  "iso": "CN",
+  "year": 2001,
+  "n": 5,
+  "song": "s_m3xyd4zys0",
+  "artist": "韩红",
+  "title": "天亮了",
+  "seed_from": "year list",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "listener": {
+   "song": "韩红 - 天亮了",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": true,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "CN 2001",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h3",
+  "list": "China 2001",
+  "iso": "CN",
+  "year": 2001,
+  "n": 7,
+  "song": "s_0z5ctv0v5a",
+  "artist": "罗中旭",
+  "title": "让你心动",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "罗中旭 - 让你心动",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2001",
+    "released": null,
+    "role": "home",
+    "rank": 7,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h3",
+  "list": "China 2001",
+  "iso": "CN",
+  "year": 2001,
+  "n": 8,
+  "song": "s_xm9pw0ydmv",
+  "artist": "王子鸣",
+  "title": "住在秋天",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "王子鸣 - 住在秋天",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2001",
+    "released": null,
+    "role": "home",
+    "rank": 8,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h3",
+  "list": "China 2001",
+  "iso": "CN",
+  "year": 2001,
+  "n": 10,
+  "song": "s_mhnwnqs23v",
+  "artist": "罗中旭",
+  "title": "为爱存在",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "罗中旭 - 为爱存在",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2000",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h3",
+  "list": "China 2001",
+  "iso": "CN",
+  "year": 2001,
+  "n": 15,
+  "song": "s_msd9658ze3",
+  "artist": "陈琳",
+  "title": "走开",
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "陈琳 - 走开",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2000",
+    "released": null,
+    "role": "home",
+    "rank": 7,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h4",
+  "list": "China 2006",
+  "iso": "CN",
+  "year": 2006,
+  "n": 5,
+  "song": "s_xxdttz4jpn",
+  "artist": "何炅",
+  "title": "看穿",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "何炅 - 看穿",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2006",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h4",
+  "list": "China 2006",
+  "iso": "CN",
+  "year": 2006,
+  "n": 6,
+  "song": "s_g5k4a01we5",
+  "artist": "周迅",
+  "title": "大齐",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "周迅 - 大齐",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2006",
+    "released": null,
+    "role": "home",
+    "rank": 6,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h4",
+  "list": "China 2006",
+  "iso": "CN",
+  "year": 2006,
+  "n": 9,
+  "song": "s_3mcash24am",
+  "artist": "陈琳",
+  "title": "13131",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "陈琳 - 13131",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2006",
+    "released": null,
+    "role": "home",
+    "rank": 9,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h4",
+  "list": "China 2006",
+  "iso": "CN",
+  "year": 2006,
+  "n": 11,
+  "song": "s_eddc7abhc0",
+  "artist": "赵薇",
+  "title": "渐渐",
+  "seed_from": "year list",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "listener": {
+   "song": "赵薇 - 渐渐",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": true,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "CN 2005",
+    "released": null,
+    "role": "home",
+    "rank": 2,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h4",
+  "list": "China 2006",
+  "iso": "CN",
+  "year": 2006,
+  "n": 16,
+  "song": "s_rs2pjg5ft2",
+  "artist": "陈坤",
+  "title": "烟花火",
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "陈坤 - 烟花火",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2005",
+    "released": null,
+    "role": "home",
+    "rank": 7,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h5",
+  "list": "China 2011",
+  "iso": "CN",
+  "year": 2011,
+  "n": 2,
+  "song": "s_t08gqg9mtz",
+  "artist": "宋祖英",
+  "title": "黄浦江深",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "宋祖英 - 黄浦江深",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2011",
+    "released": null,
+    "role": "home",
+    "rank": 2,
+    "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h5",
+  "list": "China 2011",
+  "iso": "CN",
+  "year": 2011,
+  "n": 9,
+  "song": "s_38fw08jegd",
+  "artist": "韩红",
+  "title": "深处",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "韩红 - 深处",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2011",
+    "released": null,
+    "role": "home",
+    "rank": 12,
+    "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h5",
+  "list": "China 2011",
+  "iso": "CN",
+  "year": 2011,
+  "n": 11,
+  "song": "s_3fsncz7aab",
+  "artist": "谭晶",
+  "title": "千里走单骑",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "谭晶 - 千里走单骑",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "CN 2011",
+    "released": null,
+    "role": "home",
+    "rank": 15,
+    "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h5",
+  "list": "China 2011",
+  "iso": "CN",
+  "year": 2011,
+  "n": 12,
+  "song": "s_dnyt3a7zhj",
+  "artist": "罗中旭",
+  "title": "见与不见",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "罗中旭 - 见与不见",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2011",
+    "released": null,
+    "role": "home",
+    "rank": 19,
+    "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h5",
+  "list": "China 2011",
+  "iso": "CN",
+  "year": 2011,
+  "n": 16,
+  "song": "s_5sbdm8055x",
+  "artist": "孙楠",
+  "title": "承诺",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "孙楠 - 承诺",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2011",
+    "released": null,
+    "role": "home",
+    "rank": 26,
+    "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h6",
+  "list": "China 2016",
+  "iso": "CN",
+  "year": 2016,
+  "n": 14,
+  "song": "s_cn5p91x039",
+  "artist": "张杰",
+  "title": "他不懂",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "张杰 - 他不懂",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "CN 2014",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h6",
+  "list": "China 2016",
+  "iso": "CN",
+  "year": 2016,
+  "n": 16,
+  "song": "s_38p183myp9",
+  "artist": "吉杰",
+  "title": "摇摆吧，70后",
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "吉杰 - 摇摆吧，70后",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2014",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h7",
+  "list": "China 2021",
+  "iso": "CN",
+  "year": 2021,
+  "n": 6,
+  "song": "s_kehg8nam5k",
+  "artist": "KnowKnow/Higher Brothers",
+  "title": "R&B All Night",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "KnowKnow/Higher Brothers - R&B All Night",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2021",
+    "released": null,
+    "role": "home",
+    "rank": 6,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h7",
+  "list": "China 2021",
+  "iso": "CN",
+  "year": 2021,
+  "n": 10,
+  "song": "s_wvpfr26n2z",
+  "artist": "周笔畅",
+  "title": "大象之歌",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "周笔畅 - 大象之歌",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2020",
+    "released": null,
+    "role": "home",
+    "rank": 3,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h7",
+  "list": "China 2021",
+  "iso": "CN",
+  "year": 2021,
+  "n": 15,
+  "song": "s_b8yfgtdxa6",
+  "artist": "周笔畅",
+  "title": "最美的期待",
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "周笔畅 - 最美的期待",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2019",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h8",
+  "list": "China 2026",
+  "iso": "CN",
+  "year": 2026,
+  "n": 8,
+  "song": "s_mf21nqhtmh",
+  "artist": "丁世光",
+  "title": "瘦子",
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "丁世光 - 瘦子",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "CN 2025",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h8",
+  "list": "China 2026",
+  "iso": "CN",
+  "year": 2026,
+  "n": 12,
+  "song": "s_d58s3gh2jx",
+  "artist": "赵雷",
+  "title": "我记得",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "赵雷 - 我记得",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "CN 2024",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h8",
+  "list": "China 2026",
+  "iso": "CN",
+  "year": 2026,
+  "n": 13,
+  "song": "s_bmbx58wtm4",
+  "artist": "窦靖童",
+  "title": "Monday",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "窦靖童 - Monday",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "CN 2024",
+    "released": null,
+    "role": "home",
+    "rank": 2,
+    "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h9",
+  "list": "United States 1940",
+  "iso": "US",
+  "year": 1940,
+  "n": 14,
+  "song": "s_trf731qfrz",
+  "artist": "Max Steiner",
+  "title": "Tara's Theme",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Tara's Theme",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h9",
+  "list": "United States 1940",
+  "iso": "US",
+  "year": 1940,
+  "n": 16,
+  "song": "s_y8vy8v8cq4",
+  "artist": "Fred Astaire",
+  "title": "Cheek to Cheek",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Cheek to Cheek",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h15",
+  "list": "United States 2014",
+  "iso": "US",
+  "year": 2014,
+  "n": 2,
+  "song": "s_6yxcnbqqc8",
+  "artist": "Macklemore & Ryan Lewis feat. Wanz",
+  "title": "Thrift Shop",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Thrift Shop",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2013",
+    "released": 2012,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2013",
+    "quote": ""
+   },
+   {
+    "list": "US 2010s decade list",
+    "released": 2012,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h15",
+  "list": "United States 2014",
+  "iso": "US",
+  "year": 2014,
+  "n": 4,
+  "song": "s_evsy8c29c8",
+  "artist": "Robin Thicke feat. T.I. & Pharrell",
+  "title": "Blurred Lines",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Blurred Lines",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2013",
+    "released": 2013,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2013",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h15",
+  "list": "United States 2014",
+  "iso": "US",
+  "year": 2014,
+  "n": 6,
+  "song": "s_yzcewt6jkd",
+  "artist": "Imagine Dragons",
+  "title": "Radioactive",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Radioactive",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2013",
+    "released": 2012,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2013",
+    "quote": ""
+   },
+   {
+    "list": "US 2010s decade list",
+    "released": 2012,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h15",
+  "list": "United States 2014",
+  "iso": "US",
+  "year": 2014,
+  "n": 16,
+  "song": "s_c47jsc63e6",
+  "artist": "Baauer",
+  "title": "Harlem Shake",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Harlem Shake",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2013",
+    "released": 2012,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2013",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h16",
+  "list": "United States 2026",
+  "iso": "US",
+  "year": 2026,
+  "n": 6,
+  "song": "s_26f6dcsgqf",
+  "artist": "Mariah Carey",
+  "title": "All I Want for Christmas Is You",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "All I Want for Christmas Is You",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2020",
+    "released": 1994,
+    "role": "home",
+    "rank": 67,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2020",
+    "quote": ""
+   },
+   {
+    "list": "US 2021",
+    "released": 1994,
+    "role": "home",
+    "rank": 79,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2021",
+    "quote": ""
+   },
+   {
+    "list": "US 2022",
+    "released": 1994,
+    "role": "home",
+    "rank": 65,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2022",
+    "quote": ""
+   },
+   {
+    "list": "US 2023",
+    "released": 1994,
+    "role": "home",
+    "rank": 55,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2023",
+    "quote": ""
+   },
+   {
+    "list": "US 2024",
+    "released": 1994,
+    "role": "home",
+    "rank": 54,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": 1994,
+    "role": "home",
+    "rank": 59,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   },
+   {
+    "list": "US 2026",
+    "released": 1994,
+    "role": "home",
+    "rank": 7,
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_2026",
+    "quote": ""
+   },
+   {
+    "list": "US 1990s decade list",
+    "released": 1994,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h16",
+  "list": "United States 2026",
+  "iso": "US",
+  "year": 2026,
+  "n": 10,
+  "song": "s_50m1cbdhsg",
+  "artist": "Lady Gaga and Bruno Mars",
+  "title": "Die with a Smile",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Die with a Smile",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": null,
+    "role": "home",
+    "rank": 62,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h16",
+  "list": "United States 2026",
+  "iso": "US",
+  "year": 2026,
+  "n": 11,
+  "song": "s_5j2drxjyws",
+  "artist": "Kendrick Lamar and SZA",
+  "title": "Luther",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Luther",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2025",
+    "released": null,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h16",
+  "list": "United States 2026",
+  "iso": "US",
+  "year": 2026,
+  "n": 12,
+  "song": "s_9wqgtyq5kv",
+  "artist": "Shaboozey",
+  "title": "A Bar Song (Tipsy)",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "A Bar Song (Tipsy)",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": 2024,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": 2024,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   },
+   {
+    "list": "US 2020s decade list",
+    "released": 2024,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h16",
+  "list": "United States 2026",
+  "iso": "US",
+  "year": 2026,
+  "n": 13,
+  "song": "s_hpm2wwkdwx",
+  "artist": "Teddy Swims",
+  "title": "Lose Control",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Lose Control",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h16",
+  "list": "United States 2026",
+  "iso": "US",
+  "year": 2026,
+  "n": 14,
+  "song": "s_cjkcymg6ce",
+  "artist": "Billie Eilish",
+  "title": "Birds of a Feather",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Birds of a Feather",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": null,
+    "role": "home",
+    "rank": 15,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h16",
+  "list": "United States 2026",
+  "iso": "US",
+  "year": 2026,
+  "n": 15,
+  "song": "s_9cbfgd82mn",
+  "artist": "Benson Boone",
+  "title": "Beautiful Things",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Beautiful Things",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": 2024,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": 2024,
+    "role": "home",
+    "rank": 6,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   },
+   {
+    "list": "US 2020s decade list",
+    "released": 2024,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h16",
+  "list": "United States 2026",
+  "iso": "US",
+  "year": 2026,
+  "n": 16,
+  "song": "s_hfmsrpsgb0",
+  "artist": "Post Malone featuring Morgan Wallen",
+  "title": "I Had Some Help",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "I Had Some Help",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": null,
+    "role": "home",
+    "rank": 8,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "iso": "ID",
+  "year": 2016,
+  "n": 5,
+  "song": "s_vn62a6ge6b",
+  "artist": "HIVI!",
+  "title": "Pelangi",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "HIVI! - Pelangi",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2016",
+    "released": 2016,
+    "role": "home",
+    "rank": 7,
+    "source": "https://www.popbela.com/career/inspiration/video-musik-terpopuler-di-youtube-2016-n3v01-00-fzpls-b6p17q",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "iso": "ID",
+  "year": 2016,
+  "n": 6,
+  "song": "s_t4e1gjacj5",
+  "artist": "Repvblik",
+  "title": "Aku Tetap Cinta",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Repvblik - Aku Tetap Cinta",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2016",
+    "released": 2016,
+    "role": "home",
+    "rank": 10,
+    "source": "https://www.popbela.com/career/inspiration/video-musik-terpopuler-di-youtube-2016-n3v01-00-fzpls-b6p17q",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "iso": "ID",
+  "year": 2016,
+  "n": 13,
+  "song": "s_wp7r05wcr5",
+  "artist": "Tulus",
+  "title": "Sepatu",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Tulus - Sepatu",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2010s decade list",
+    "released": 2013,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "iso": "ID",
+  "year": 2016,
+  "n": 14,
+  "song": "s_36v1vgjp9z",
+  "artist": "NOAH",
+  "title": "Separuh Aku",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "NOAH - Separuh Aku",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2010s decade list",
+    "released": 2012,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "iso": "ID",
+  "year": 2016,
+  "n": 15,
+  "song": "s_5ca3ctk7jq",
+  "artist": "Raisa",
+  "title": "Serba Salah",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Raisa - Serba Salah",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2010s decade list",
+    "released": 2012,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "iso": "ID",
+  "year": 2016,
+  "n": 16,
+  "song": "s_bfedm6vt7e",
+  "artist": "Geisha",
+  "title": "Lumpuhkan Ingatanku",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Geisha - Lumpuhkan Ingatanku",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2010s decade list",
+    "released": 2010,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h18",
+  "list": "Indonesia 2017",
+  "iso": "ID",
+  "year": 2017,
+  "n": 16,
+  "song": "s_vn62a6ge6b",
+  "artist": "HIVI!",
+  "title": "Pelangi",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "HIVI! - Pelangi",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2016",
+    "released": 2016,
+    "role": "home",
+    "rank": 7,
+    "source": "https://www.popbela.com/career/inspiration/video-musik-terpopuler-di-youtube-2016-n3v01-00-fzpls-b6p17q",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h19",
+  "list": "Indonesia 2019",
+  "iso": "ID",
+  "year": 2019,
+  "n": 9,
+  "song": "s_ygtc3h2wap",
+  "artist": "Seventeen",
+  "title": "Kemarin",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Seventeen - Kemarin",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2019",
+    "released": 2019,
+    "role": "home",
+    "rank": 9,
+    "source": "https://trends.withgoogle.com/year-in-search/2019/id/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h19",
+  "list": "Indonesia 2019",
+  "iso": "ID",
+  "year": 2019,
+  "n": 16,
+  "song": "s_2eh9qyz8sy",
+  "artist": "Armada",
+  "title": "Asal Kau Bahagia",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Armada - Asal Kau Bahagia",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2017",
+    "released": 2017,
+    "role": "home",
+    "rank": 1,
+    "source": "https://inet.detik.com/cyberlife/d-3758691/demian-aditya-sampai-via-vallen-merajai-youtube-di-2017",
+    "quote": ""
+   },
+   {
+    "list": "ID 2010s decade list",
+    "released": 2017,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h20",
+  "list": "Indonesia 2020",
+  "iso": "ID",
+  "year": 2020,
+  "n": 15,
+  "song": "s_ygtc3h2wap",
+  "artist": "Seventeen",
+  "title": "Kemarin",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Seventeen - Kemarin",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2019",
+    "released": 2019,
+    "role": "home",
+    "rank": 9,
+    "source": "https://trends.withgoogle.com/year-in-search/2019/id/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h22",
+  "list": "Indonesia 2023",
+  "iso": "ID",
+  "year": 2023,
+  "n": 14,
+  "song": "s_g517563kqr",
+  "artist": "Jaz",
+  "title": "Bersamamu",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Jaz - Bersamamu",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2023",
+    "released": 2023,
+    "role": "home",
+    "rank": 18,
+    "source": "https://www.medcom.id/hiburan/musik/gNQ4n9oK-kaleidoskop-lagu-viral-2023",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h22",
+  "list": "Indonesia 2023",
+  "iso": "ID",
+  "year": 2023,
+  "n": 16,
+  "song": "s_jvrph635d6",
+  "artist": "Farel Prayoga",
+  "title": "Ojo Dibandingke",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Farel Prayoga - Ojo Dibandingke",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2022",
+    "released": 2022,
+    "role": "home",
+    "rank": 6,
+    "source": "https://trends.withgoogle.com/year-in-search/2022/id/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "iso": "ID",
+  "year": 2025,
+  "n": 1,
+  "song": "s_ewaqvhcb5k",
+  "artist": "Fourtwnty, Charita Utami",
+  "title": "Mangu",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Fourtwnty, Charita Utami - Mangu",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2025,
+    "role": "home",
+    "rank": 1,
+    "source": "https://www.inews.id/lifestyle/music/spotify-umumkan-deretan-artis-dan-podcast-indonesia-teratas-tahun-ini-ada-favoritmu",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "iso": "ID",
+  "year": 2025,
+  "n": 5,
+  "song": "s_qrn5eq2g12",
+  "artist": "Nadhif Basalamah",
+  "title": "penjaga hati",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Nadhif Basalamah - penjaga hati",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2023",
+    "released": 2023,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2023_(Indonesia)",
+    "quote": ""
+   },
+   {
+    "list": "ID 2024",
+    "released": 2023,
+    "role": "home",
+    "rank": 3,
+    "source": "https://www.detik.com/pop/music/d-7691186/20-daftar-lagu-paling-banyak-diputar-selama-2024",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "iso": "ID",
+  "year": 2025,
+  "n": 6,
+  "song": "s_v2ekw6yd3s",
+  "artist": "NIKI",
+  "title": "You'll Be in My Heart",
+  "seed_from": "year list",
+  "flagged": [
+   "foreign"
+  ],
+  "listener": {
+   "song": "NIKI - You'll Be in My Heart",
+   "knew": "maybe",
+   "origin": "foreign",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2022,
+    "role": "home",
+    "rank": 4,
+    "source": "https://www.popbela.com/career/inspiration/daftar-lengkap-spotify-wrapped-live-indonesia-2025-mana-favoritmu-00-9z5cw-6k9qpk",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "iso": "ID",
+  "year": 2025,
+  "n": 7,
+  "song": "s_yje0ep5mpk",
+  "artist": "NDX A.K.A.",
+  "title": "Tresno Tekan Mati New Version - Remastered 2023",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "NDX A.K.A. - Tresno Tekan Mati New Version - Remastered 2023",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2025,
+    "role": "home",
+    "rank": 12,
+    "source": "https://www.popbela.com/career/inspiration/daftar-lengkap-spotify-wrapped-live-indonesia-2025-mana-favoritmu-00-9z5cw-6k9qpk",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "iso": "ID",
+  "year": 2025,
+  "n": 8,
+  "song": "s_f1j0e9wq79",
+  "artist": ".Feast",
+  "title": "Nina",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": ".Feast - Nina",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2025,
+    "role": "home",
+    "rank": 5,
+    "source": "https://www.inews.id/lifestyle/music/spotify-umumkan-deretan-artis-dan-podcast-indonesia-teratas-tahun-ini-ada-favoritmu",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "iso": "ID",
+  "year": 2025,
+  "n": 11,
+  "song": "s_5vx46m5wsm",
+  "artist": "Barasuara",
+  "title": "Terbuang Dalam Waktu",
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Barasuara - Terbuang Dalam Waktu",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2025,
+    "role": "home",
+    "rank": 11,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2025_(Indonesia)",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "iso": "ID",
+  "year": 2025,
+  "n": 14,
+  "song": "s_3evz518yj1",
+  "artist": "Pamungkas",
+  "title": "Monolog",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Pamungkas - Monolog",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2025,
+    "role": "home",
+    "rank": 16,
+    "source": "https://www.inews.id/lifestyle/music/spotify-umumkan-deretan-artis-dan-podcast-indonesia-teratas-tahun-ini-ada-favoritmu",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 4,
+  "song": "s_ewaqvhcb5k",
+  "artist": "Fourtwnty, Charita Utami",
+  "title": "Mangu",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Fourtwnty, Charita Utami - Mangu",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2025,
+    "role": "home",
+    "rank": 1,
+    "source": "https://www.inews.id/lifestyle/music/spotify-umumkan-deretan-artis-dan-podcast-indonesia-teratas-tahun-ini-ada-favoritmu",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 5,
+  "song": "s_wvr71pxr7f",
+  "artist": "Silet Open Up, Jacson Zeran, Juan Reza, Diva Aurel",
+  "title": "Tabola Bale",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Silet Open Up, Jacson Zeran, Juan Reza, Diva Aurel - Tabola Bale",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2025,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2025_(Indonesia)",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 6,
+  "song": "s_zm9znnm2dp",
+  "artist": "Tenxi, Jemsii, Naykilla",
+  "title": "Garam & Madu (Sakit Dadaku)",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Tenxi, Jemsii, Naykilla - Garam & Madu (Sakit Dadaku)",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2025,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2025_(Indonesia)",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 7,
+  "song": "s_v2ekw6yd3s",
+  "artist": "NIKI",
+  "title": "You'll Be in My Heart",
+  "seed_from": "fill",
+  "flagged": [
+   "foreign",
+   "throwback"
+  ],
+  "listener": {
+   "song": "NIKI - You'll Be in My Heart",
+   "knew": "maybe",
+   "origin": "foreign",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2022,
+    "role": "home",
+    "rank": 4,
+    "source": "https://www.popbela.com/career/inspiration/daftar-lengkap-spotify-wrapped-live-indonesia-2025-mana-favoritmu-00-9z5cw-6k9qpk",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 8,
+  "song": "s_f1j0e9wq79",
+  "artist": ".Feast",
+  "title": "Nina",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": ".Feast - Nina",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2025,
+    "role": "home",
+    "rank": 5,
+    "source": "https://www.inews.id/lifestyle/music/spotify-umumkan-deretan-artis-dan-podcast-indonesia-teratas-tahun-ini-ada-favoritmu",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 9,
+  "song": "s_1r6h1fqqz3",
+  "artist": "For Revenge",
+  "title": "Serana",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "For Revenge - Serana",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2025",
+    "released": 2020,
+    "role": "home",
+    "rank": 8,
+    "source": "https://www.inews.id/lifestyle/music/spotify-umumkan-deretan-artis-dan-podcast-indonesia-teratas-tahun-ini-ada-favoritmu",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 10,
+  "song": "s_ps0cqm39zc",
+  "artist": "Bernadya",
+  "title": "Satu Bulan",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Bernadya - Satu Bulan",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2024",
+    "released": 2023,
+    "role": "home",
+    "rank": 1,
+    "source": "https://www.cnnindonesia.com/hiburan/20241206100738-227-1174377/daftar-lengkap-pemenang-spotify-wrapped-live-indonesia-2024",
+    "quote": ""
+   },
+   {
+    "list": "ID 2020s decade list",
+    "released": 2023,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 11,
+  "song": "s_qrn5eq2g12",
+  "artist": "Nadhif Basalamah",
+  "title": "penjaga hati",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Nadhif Basalamah - penjaga hati",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2023",
+    "released": 2023,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2023_(Indonesia)",
+    "quote": ""
+   },
+   {
+    "list": "ID 2024",
+    "released": 2023,
+    "role": "home",
+    "rank": 3,
+    "source": "https://www.detik.com/pop/music/d-7691186/20-daftar-lagu-paling-banyak-diputar-selama-2024",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 12,
+  "song": "s_88d8062me7",
+  "artist": "Adrian Khalif, Juicy Luicy",
+  "title": "Sialan",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Adrian Khalif, Juicy Luicy - Sialan",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2024",
+    "released": 2024,
+    "role": "home",
+    "rank": 4,
+    "source": "https://www.detik.com/pop/music/d-7691186/20-daftar-lagu-paling-banyak-diputar-selama-2024",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 13,
+  "song": "s_9br5cbvsme",
+  "artist": "Sal Priadi",
+  "title": "Gala bunga matahari",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Sal Priadi - Gala bunga matahari",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2024",
+    "released": 2024,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2024_(Indonesia)",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 15,
+  "song": "s_kdjyk2yg11",
+  "artist": "Mahalini",
+  "title": "Mati-Matian",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Mahalini - Mati-Matian",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2024",
+    "released": 2024,
+    "role": "home",
+    "rank": 9,
+    "source": "https://trends.withgoogle.com/year-in-search/2024/id/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "iso": "ID",
+  "year": 2026,
+  "n": 16,
+  "song": "s_xm2x8ycsm1",
+  "artist": "Anggi Marito",
+  "title": "Tak Segampang Itu",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Anggi Marito - Tak Segampang Itu",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "ID 2023",
+    "released": 2022,
+    "role": "home",
+    "rank": 1,
+    "source": "https://momsmoney.kontan.co.id/news/ini-daftar-lengkap-pemenang-spotify-wrapped-live-indonesia-2023",
+    "quote": ""
+   },
+   {
+    "list": "ID 2020s decade list",
+    "released": 2022,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "iso": "NG",
+  "year": 1970,
+  "n": 2,
+  "song": "s_gycebf72jv",
+  "artist": "Victor Olaiya",
+  "title": "Okere",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Victor Olaiya - Okere",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1970",
+    "released": 1970,
+    "role": "home",
+    "rank": 2,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "iso": "NG",
+  "year": 1970,
+  "n": 3,
+  "song": "s_ct9mqq0srt",
+  "artist": "Ayinla Omowura",
+  "title": "Aja To F'oju D'ejo",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "Ayinla Omowura - Aja To F'oju D'ejo",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "NG 1970",
+    "released": 1970,
+    "role": "home",
+    "rank": 6,
+    "source": "https://emporiummagazine.blogspot.com/2017/02/ayinla-omowura-lives-on.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "iso": "NG",
+  "year": 1970,
+  "n": 5,
+  "song": "s_c2nx58hx0p",
+  "artist": "Cardinal Rex Lawson",
+  "title": "Sawale",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Cardinal Rex Lawson - Sawale",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1960s decade list",
+    "released": 1969,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "iso": "NG",
+  "year": 1970,
+  "n": 7,
+  "song": "s_99xeh5avrs",
+  "artist": "Sir Victor Uwaifo",
+  "title": "Joromi",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Sir Victor Uwaifo - Joromi",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1960s decade list",
+    "released": 1965,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "iso": "NG",
+  "year": 1970,
+  "n": 8,
+  "song": "s_wgz5sj4g2w",
+  "artist": "Sir Victor Uwaifo",
+  "title": "Guitar Boy",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Sir Victor Uwaifo - Guitar Boy",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1960s decade list",
+    "released": 1965,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "iso": "NG",
+  "year": 1970,
+  "n": 9,
+  "song": "s_cxh501f068",
+  "artist": "Babatunde Olatunji",
+  "title": "Jin-Go-Lo-Ba",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Babatunde Olatunji - Jin-Go-Lo-Ba",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "iso": "NG",
+  "year": 1970,
+  "n": 10,
+  "song": "s_21nfvrrgfw",
+  "artist": "Babatunde Olatunji",
+  "title": "Akiwowo",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Babatunde Olatunji - Akiwowo",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "iso": "NG",
+  "year": 1970,
+  "n": 11,
+  "song": "s_b849d2xd0t",
+  "artist": "Babatunde Olatunji",
+  "title": "Oya",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Babatunde Olatunji - Oya",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "iso": "NG",
+  "year": 1970,
+  "n": 12,
+  "song": "s_9zh4v2hv35",
+  "artist": "Babatunde Olatunji",
+  "title": "Shango",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Babatunde Olatunji - Shango",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "iso": "NG",
+  "year": 1970,
+  "n": 13,
+  "song": "s_4xeg2r5ayf",
+  "artist": "Babatunde Olatunji",
+  "title": "Kiyakiya",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Babatunde Olatunji - Kiyakiya",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "iso": "NG",
+  "year": 1972,
+  "n": 8,
+  "song": "s_cyextvherq",
+  "artist": "Sonny Okosun",
+  "title": "Help",
+  "seed_from": "year list",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "listener": {
+   "song": "Sonny Okosun - Help",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": true,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "NG 1972",
+    "released": 1972,
+    "role": "home",
+    "rank": 5,
+    "source": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "iso": "NG",
+  "year": 1972,
+  "n": 10,
+  "song": "s_gyzadg5gyv",
+  "artist": "The Hygrades",
+  "title": "In the Jungle",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "The Hygrades - In the Jungle",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "NG 1972",
+    "released": 1972,
+    "role": "home",
+    "rank": 7,
+    "source": "https://daily.redbullmusicacademy.com/2016/12/nigerian-rock-classics",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "iso": "NG",
+  "year": 1972,
+  "n": 12,
+  "song": "s_n3d83kttsa",
+  "artist": "The Wings",
+  "title": "You'll Want Me Back",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "The Wings - You'll Want Me Back",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "NG 1972",
+    "released": 1972,
+    "role": "home",
+    "rank": 9,
+    "source": "https://www.freeformportland.org/?p=6282",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "iso": "NG",
+  "year": 1972,
+  "n": 15,
+  "song": "s_1tn2efwzw0",
+  "artist": "Eddie Okwedi",
+  "title": "Happy Survival",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Eddie Okwedi - Happy Survival",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1970",
+    "released": 1970,
+    "role": "home",
+    "rank": 1,
+    "source": "https://lagostimesng247.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "iso": "NG",
+  "year": 1972,
+  "n": 16,
+  "song": "s_gycebf72jv",
+  "artist": "Victor Olaiya",
+  "title": "Okere",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Victor Olaiya - Okere",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1970",
+    "released": 1970,
+    "role": "home",
+    "rank": 2,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "iso": "NG",
+  "year": 1973,
+  "n": 2,
+  "song": "s_cnq9pp3snx",
+  "artist": "Wrinkar Experience",
+  "title": "Fuel for Love",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Wrinkar Experience - Fuel for Love",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1972",
+    "released": 1972,
+    "role": "home",
+    "rank": 1,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "iso": "NG",
+  "year": 1973,
+  "n": 4,
+  "song": "s_wfbd57cds0",
+  "artist": "Ebenezer Obey",
+  "title": "Board Members",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Ebenezer Obey - Board Members",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1972",
+    "released": 1972,
+    "role": "home",
+    "rank": 2,
+    "source": "https://lagostimesng247.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "iso": "NG",
+  "year": 1973,
+  "n": 6,
+  "song": "s_7a20k4j8hf",
+  "artist": "The Strangers",
+  "title": "Love Rock",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "The Strangers - Love Rock",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1972",
+    "released": 1972,
+    "role": "home",
+    "rank": 3,
+    "source": "https://www.thenationalnews.com/arts/the-golden-days-of-nigerian-rock-1.204567",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "iso": "NG",
+  "year": 1973,
+  "n": 10,
+  "song": "s_nr62cazve5",
+  "artist": "MonoMono",
+  "title": "Give the Beggar a Chance",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "MonoMono - Give the Beggar a Chance",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 5,
+    "source": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "iso": "NG",
+  "year": 1973,
+  "n": 11,
+  "song": "s_5efezvhfmg",
+  "artist": "Wrinkar Experience",
+  "title": "Ballad of a Sad Young Woman",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "Wrinkar Experience - Ballad of a Sad Young Woman",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 7,
+    "source": "https://daily.redbullmusicacademy.com/2016/12/nigerian-rock-classics",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "iso": "NG",
+  "year": 1973,
+  "n": 12,
+  "song": "s_saygrmmeg8",
+  "artist": "The Wings",
+  "title": "Someone Else Will",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "The Wings - Someone Else Will",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 8,
+    "source": "https://www.freeformportland.org/?p=6282",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "iso": "NG",
+  "year": 1973,
+  "n": 13,
+  "song": "s_rhwq9ze55j",
+  "artist": "Fela Kuti",
+  "title": "Lady",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Fela Kuti - Lady",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1972",
+    "released": 1972,
+    "role": "home",
+    "rank": 4,
+    "source": "https://www.afrocritik.com/?p=12933",
+    "quote": ""
+   },
+   {
+    "list": "NG 1970s decade list",
+    "released": 1972,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "iso": "NG",
+  "year": 1973,
+  "n": 14,
+  "song": "s_cyextvherq",
+  "artist": "Sonny Okosun",
+  "title": "Help",
+  "seed_from": "fill",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "listener": {
+   "song": "Sonny Okosun - Help",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": true,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "NG 1972",
+    "released": 1972,
+    "role": "home",
+    "rank": 5,
+    "source": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "iso": "NG",
+  "year": 1973,
+  "n": 15,
+  "song": "s_97zhsapc85",
+  "artist": "Fela Kuti",
+  "title": "Shakara (Oloje)",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Fela Kuti - Shakara (Oloje)",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1972",
+    "released": 1972,
+    "role": "home",
+    "rank": 6,
+    "source": "https://sbwithto.blogspot.com/2021/08/the-rise-of-nigerian-recording-industry.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "iso": "NG",
+  "year": 1973,
+  "n": 16,
+  "song": "s_34p1qc9wdh",
+  "artist": "Haruna Ishola",
+  "title": "Oroki Social Club",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Haruna Ishola - Oroki Social Club",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1971",
+    "released": 1971,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Haruna_Ishola",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "iso": "NG",
+  "year": 1975,
+  "n": 6,
+  "song": "s_yjgxvxfm8d",
+  "artist": "King Sunny Adé",
+  "title": "Synchro System",
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "listener": {
+   "song": "King Sunny Adé - Synchro System",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": true,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "NG 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/Synchro_System",
+    "quote": ""
+   },
+   {
+    "list": "NG 1980s decade list",
+    "released": 1983,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "iso": "NG",
+  "year": 1975,
+  "n": 10,
+  "song": "s_6t30jh51k0",
+  "artist": "The Wings",
+  "title": "Single Boy",
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "The Wings - Single Boy",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "NG 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 6,
+    "source": "https://www.freeformportland.org/?p=6282",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "iso": "NG",
+  "year": 1975,
+  "n": 11,
+  "song": "s_pzmj8tpebe",
+  "artist": "Ebenezer Obey",
+  "title": "The Horse, the Man and His Son",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Ebenezer Obey - The Horse, the Man and His Son",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 1,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "iso": "NG",
+  "year": 1975,
+  "n": 12,
+  "song": "s_he0wz224mg",
+  "artist": "Ofege",
+  "title": "Try and Love",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Ofege - Try and Love",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 2,
+    "source": "https://atqnews.com/nigerian-popular-music-of-yesteryears/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "iso": "NG",
+  "year": 1975,
+  "n": 13,
+  "song": "s_tppdwgw1t5",
+  "artist": "The Funkees",
+  "title": "Akula Owu Onyeara",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "The Funkees - Akula Owu Onyeara",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 3,
+    "source": "https://thenativemag.com/the-shuffle-the-funkees-akula-owu-onyeara/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "iso": "NG",
+  "year": 1975,
+  "n": 14,
+  "song": "s_b09svst09s",
+  "artist": "Ofege",
+  "title": "Nobody Fails",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Ofege - Nobody Fails",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 4,
+    "source": "https://atqnews.com/nigerian-popular-music-of-yesteryears/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "iso": "NG",
+  "year": 1975,
+  "n": 15,
+  "song": "s_nr62cazve5",
+  "artist": "MonoMono",
+  "title": "Give the Beggar a Chance",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "MonoMono - Give the Beggar a Chance",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 5,
+    "source": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "iso": "NG",
+  "year": 1975,
+  "n": 16,
+  "song": "s_8gym758jae",
+  "artist": "Fela Kuti",
+  "title": "Gentleman",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Fela Kuti - Gentleman",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 6,
+    "source": "https://sbwithto.blogspot.com/2021/08/the-rise-of-nigerian-recording-industry.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "iso": "NG",
+  "year": 1976,
+  "n": 2,
+  "song": "s_gbsf7g1s7r",
+  "artist": "Fela Kuti",
+  "title": "Water No Get Enemy",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Fela Kuti - Water No Get Enemy",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1975",
+    "released": 1975,
+    "role": "home",
+    "rank": 1,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   },
+   {
+    "list": "NG 1970s decade list",
+    "released": 1975,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "iso": "NG",
+  "year": 1976,
+  "n": 4,
+  "song": "s_qgr0ans9zk",
+  "artist": "Sikiru Ayinde Barrister",
+  "title": "Ori Mi Ewo Ni Nse",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Sikiru Ayinde Barrister - Ori Mi Ewo Ni Nse",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1975",
+    "released": 1975,
+    "role": "home",
+    "rank": 2,
+    "source": "https://lifestyle.thecable.ng/?p=126663",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "iso": "NG",
+  "year": 1976,
+  "n": 6,
+  "song": "s_6vf42krz4a",
+  "artist": "Ebenezer Obey",
+  "title": "Ota Mi Dehin Lehin Mi",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Ebenezer Obey - Ota Mi Dehin Lehin Mi",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1975",
+    "released": 1975,
+    "role": "home",
+    "rank": 3,
+    "source": "https://guardian.ng/?p=2564223",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "iso": "NG",
+  "year": 1976,
+  "n": 7,
+  "song": "s_yv55b0b1sp",
+  "artist": "Ayinla Omowura",
+  "title": "Owo Udoji",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Ayinla Omowura - Owo Udoji",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 7,
+    "source": "https://en.wikipedia.org/wiki/Ayinla_Omowura",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "iso": "NG",
+  "year": 1976,
+  "n": 9,
+  "song": "s_zgdhrnxm0h",
+  "artist": "Original Wings",
+  "title": "Tribute to Spud Nathan",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "Original Wings - Tribute to Spud Nathan",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 5,
+    "source": "https://www.freeformportland.org/?p=6282",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "iso": "NG",
+  "year": 1976,
+  "n": 12,
+  "song": "s_gzr7wdprtr",
+  "artist": "King Sunny Adé",
+  "title": "Esubiri Ebo Mi",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "King Sunny Adé - Esubiri Ebo Mi",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 1,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "iso": "NG",
+  "year": 1976,
+  "n": 13,
+  "song": "s_wy1nwpe4b0",
+  "artist": "Oriental Brothers International Band",
+  "title": "Iheoma Adighi Onye Oso",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Oriental Brothers International Band - Iheoma Adighi Onye Oso",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 2,
+    "source": "https://www.afrocritik.com/?p=12933",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "iso": "NG",
+  "year": 1976,
+  "n": 14,
+  "song": "s_yjgxvxfm8d",
+  "artist": "King Sunny Adé",
+  "title": "Synchro System",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "listener": {
+   "song": "King Sunny Adé - Synchro System",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": true,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "NG 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/Synchro_System",
+    "quote": ""
+   },
+   {
+    "list": "NG 1980s decade list",
+    "released": 1983,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "iso": "NG",
+  "year": 1976,
+  "n": 15,
+  "song": "s_fdx8pzdx6g",
+  "artist": "King Sunny Adé",
+  "title": "E Kilo F'omo Ode",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "King Sunny Adé - E Kilo F'omo Ode",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 4,
+    "source": "https://damiajayi.substack.com/p/52-sunny-ades-work-of-art",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "iso": "NG",
+  "year": 1976,
+  "n": 16,
+  "song": "s_0ftz2hf6p5",
+  "artist": "Ayinla Omowura",
+  "title": "Challenge Cup '74",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Ayinla Omowura - Challenge Cup '74",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/Ayinla_Omowura",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "iso": "NG",
+  "year": 1978,
+  "n": 2,
+  "song": "s_y505trqm0g",
+  "artist": "Prince Nico Mbarga & Rocafil Jazz",
+  "title": "Sweet Mother",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Prince Nico Mbarga & Rocafil Jazz - Sweet Mother",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 6,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   },
+   {
+    "list": "NG 1977",
+    "released": 1976,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Sweet_Mother",
+    "quote": ""
+   },
+   {
+    "list": "NG 1970s decade list",
+    "released": 1976,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "iso": "NG",
+  "year": 1978,
+  "n": 8,
+  "song": "s_2jsf6yypy6",
+  "artist": "Harry Mosco",
+  "title": "Country Boy (Mr. Funkees)",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "Harry Mosco - Country Boy (Mr. Funkees)",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "NG 1978",
+    "released": 1978,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/Harry_Mosco",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "iso": "NG",
+  "year": 1978,
+  "n": 13,
+  "song": "s_ryep87n3gs",
+  "artist": "Nelly Uchendu",
+  "title": "Love Nwantinti",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Nelly Uchendu - Love Nwantinti",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Nelly_Uchendu",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "iso": "NG",
+  "year": 1978,
+  "n": 14,
+  "song": "s_65jww2z40c",
+  "artist": "Salawa Abeni",
+  "title": "Late General Murtala Ramat Mohammed",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Salawa Abeni - Late General Murtala Ramat Mohammed",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/Salawa_Abeni",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "iso": "NG",
+  "year": 1978,
+  "n": 15,
+  "song": "s_6kqt1gzp4g",
+  "artist": "Fela Kuti",
+  "title": "Zombie",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Fela Kuti - Zombie",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/Zombie_(album)",
+    "quote": ""
+   },
+   {
+    "list": "NG 1970s decade list",
+    "released": 1976,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "iso": "NG",
+  "year": 1978,
+  "n": 16,
+  "song": "s_ca5rejk1pn",
+  "artist": "Celestine Ukwu",
+  "title": "Money Palava",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Celestine Ukwu - Money Palava",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 4,
+    "source": "https://www.thetidenewsonline.com/2016/01/15/reminiscence-of-nigerian-highlife-kings-the-crave-for-their-songs/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "iso": "NG",
+  "year": 1979,
+  "n": 2,
+  "song": "s_4dh9xywsdy",
+  "artist": "Bongos Ikwue & The Groovies",
+  "title": "Still Searching",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Bongos Ikwue & The Groovies - Still Searching",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1978",
+    "released": 1978,
+    "role": "home",
+    "rank": 1,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "iso": "NG",
+  "year": 1979,
+  "n": 4,
+  "song": "s_y1czevtdwn",
+  "artist": "Oriental Brothers International Band",
+  "title": "Nwanne Awu Enyi",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Oriental Brothers International Band - Nwanne Awu Enyi",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1978",
+    "released": 1978,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/Oriental_Brothers_International_Band",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "iso": "NG",
+  "year": 1979,
+  "n": 6,
+  "song": "s_730zawrgjg",
+  "artist": "Sweet Breeze",
+  "title": "She's My Choice",
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Sweet Breeze - She's My Choice",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1978",
+    "released": 1978,
+    "role": "home",
+    "rank": 3,
+    "source": "https://www.forcedexposure.com/Artists/SWEET.BREEZE.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "iso": "NG",
+  "year": 1979,
+  "n": 9,
+  "song": "s_6d6ft6sspd",
+  "artist": "Lijadu Sisters",
+  "title": "Come On Home",
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Lijadu Sisters - Come On Home",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1979",
+    "released": 1979,
+    "role": "home",
+    "rank": 5,
+    "source": "https://pan-african-music.com/en/5-nigerian-classic-albums-of-the-70s/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "iso": "NG",
+  "year": 1979,
+  "n": 10,
+  "song": "s_2jsf6yypy6",
+  "artist": "Harry Mosco",
+  "title": "Country Boy (Mr. Funkees)",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Harry Mosco - Country Boy (Mr. Funkees)",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1978",
+    "released": 1978,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/Harry_Mosco",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "iso": "NG",
+  "year": 1979,
+  "n": 12,
+  "song": "s_2n8fdmg9b3",
+  "artist": "Ebenezer Obey",
+  "title": "Igba Owuro Lawa",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Ebenezer Obey - Igba Owuro Lawa",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1978",
+    "released": 1978,
+    "role": "home",
+    "rank": 6,
+    "source": "https://www.qed.ng/10-classic-songs-that-define-ebenezer-obey-at-84",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "iso": "NG",
+  "year": 1979,
+  "n": 13,
+  "song": "s_y505trqm0g",
+  "artist": "Prince Nico Mbarga & Rocafil Jazz",
+  "title": "Sweet Mother",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Prince Nico Mbarga & Rocafil Jazz - Sweet Mother",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 6,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   },
+   {
+    "list": "NG 1977",
+    "released": 1976,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Sweet_Mother",
+    "quote": ""
+   },
+   {
+    "list": "NG 1970s decade list",
+    "released": 1976,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "iso": "NG",
+  "year": 1979,
+  "n": 14,
+  "song": "s_j111966c2e",
+  "artist": "Sonny Okosun",
+  "title": "Fire in Soweto",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Sonny Okosun - Fire in Soweto",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1977",
+    "released": 1977,
+    "role": "home",
+    "rank": 2,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "iso": "NG",
+  "year": 1979,
+  "n": 15,
+  "song": "s_ybtspqyakk",
+  "artist": "Christy Essien",
+  "title": "Freedom",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Christy Essien - Freedom",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1977",
+    "released": 1977,
+    "role": "home",
+    "rank": 3,
+    "source": "https://lagostimesng247.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "iso": "NG",
+  "year": 1979,
+  "n": 16,
+  "song": "s_1swajby90x",
+  "artist": "Sonny Okosun",
+  "title": "Papa's Land",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Sonny Okosun - Papa's Land",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 1977",
+    "released": 1977,
+    "role": "home",
+    "rank": 4,
+    "source": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h32",
+  "list": "Nigeria 2026",
+  "iso": "NG",
+  "year": 2026,
+  "n": 7,
+  "song": "s_zdepzfmwz0",
+  "artist": "Shoday and Fola",
+  "title": "Paparazzi",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "Shoday and Fola - Paparazzi",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "NG 2026",
+    "released": null,
+    "role": "home",
+    "rank": 7,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_2026_%28Nigeria%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h32",
+  "list": "Nigeria 2026",
+  "iso": "NG",
+  "year": 2026,
+  "n": 11,
+  "song": "s_jv67tfz7fk",
+  "artist": "Asake",
+  "title": "Lonely at the Top",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Asake - Lonely at the Top",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "NG 2023",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_2023_%28Nigeria%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h33",
+  "list": "Brazil 1963",
+  "iso": "BR",
+  "year": 1963,
+  "n": 6,
+  "song": "s_hjjwf7hj9z",
+  "artist": "Celly Campello",
+  "title": "Banho de Lua",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Celly Campello - Banho de Lua",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 1960s decade list",
+    "released": 1960,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h33",
+  "list": "Brazil 1963",
+  "iso": "BR",
+  "year": 1963,
+  "n": 7,
+  "song": "s_t64qgfx9vy",
+  "artist": "Celly Campello",
+  "title": "Estúpido Cupido",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Celly Campello - Estúpido Cupido",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 1950s decade list",
+    "released": 1959,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h33",
+  "list": "Brazil 1963",
+  "iso": "BR",
+  "year": 1963,
+  "n": 8,
+  "song": "s_ybeztg8aw5",
+  "artist": "Dolores Duran",
+  "title": "A Noite do Meu Bem",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Dolores Duran - A Noite do Meu Bem",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 1950s decade list",
+    "released": 1959,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h33",
+  "list": "Brazil 1963",
+  "iso": "BR",
+  "year": 1963,
+  "n": 9,
+  "song": "s_5r1831xg4f",
+  "artist": "João Gilberto",
+  "title": "Samba de uma Nota Só",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "João Gilberto - Samba de uma Nota Só",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h33",
+  "list": "Brazil 1963",
+  "iso": "BR",
+  "year": 1963,
+  "n": 10,
+  "song": "s_wm9975fgk7",
+  "artist": "João Gilberto",
+  "title": "O Pato",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "João Gilberto - O Pato",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h33",
+  "list": "Brazil 1963",
+  "iso": "BR",
+  "year": 1963,
+  "n": 11,
+  "song": "s_0eqpvqj6me",
+  "artist": "João Gilberto",
+  "title": "Desafinado",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "João Gilberto - Desafinado",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h33",
+  "list": "Brazil 1963",
+  "iso": "BR",
+  "year": 1963,
+  "n": 12,
+  "song": "s_4yvht6vdsj",
+  "artist": "Luiz Bonfá",
+  "title": "Manhã de Carnaval",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Luiz Bonfá - Manhã de Carnaval",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h33",
+  "list": "Brazil 1963",
+  "iso": "BR",
+  "year": 1963,
+  "n": 13,
+  "song": "s_vptj2y4yek",
+  "artist": "João Gilberto",
+  "title": "Chega de Saudade",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "João Gilberto - Chega de Saudade",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 1950s decade list",
+    "released": 1958,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h33",
+  "list": "Brazil 1963",
+  "iso": "BR",
+  "year": 1963,
+  "n": 14,
+  "song": "s_bsp4ds80y3",
+  "artist": "Elza Soares",
+  "title": "Se Acaso Você Chegasse",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Elza Soares - Se Acaso Você Chegasse",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h33",
+  "list": "Brazil 1963",
+  "iso": "BR",
+  "year": 1963,
+  "n": 15,
+  "song": "s_vw1fjt94gr",
+  "artist": "Ataulfo Alves",
+  "title": "Ai, Que Saudades da Amélia",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Ataulfo Alves - Ai, Que Saudades da Amélia",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 1940s decade list",
+    "released": 1942,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h33",
+  "list": "Brazil 1963",
+  "iso": "BR",
+  "year": 1963,
+  "n": 16,
+  "song": "s_wra8wnagm0",
+  "artist": "Francisco Alves",
+  "title": "Aquarela do Brasil",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Francisco Alves - Aquarela do Brasil",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 1940s decade list",
+    "released": 1939,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h34",
+  "list": "Brazil 1966",
+  "iso": "BR",
+  "year": 1966,
+  "n": 15,
+  "song": "s_2tpf9rrn9k",
+  "artist": "Agnaldo Rayol",
+  "title": "Acorrentados",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Agnaldo Rayol - Acorrentados",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 1963",
+    "released": null,
+    "role": "home",
+    "rank": 9,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1963_%28Brazil%29",
+    "quote": ""
+   },
+   {
+    "list": "BR 1964",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_%28Brazil%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h34",
+  "list": "Brazil 1966",
+  "iso": "BR",
+  "year": 1966,
+  "n": 16,
+  "song": "s_r9f7h84kya",
+  "artist": "Giane",
+  "title": "Dominique",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Giane - Dominique",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 1964",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_%28Brazil%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h35",
+  "list": "Brazil 1971",
+  "iso": "BR",
+  "year": 1971,
+  "n": 10,
+  "song": "s_ne3whcyepz",
+  "artist": "Clara Nunes",
+  "title": "Ê Baiana",
+  "seed_from": "year list",
+  "flagged": [
+   "later"
+  ],
+  "listener": {
+   "song": "Clara Nunes - Ê Baiana",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "BR 1971",
+    "released": 1971,
+    "role": "home",
+    "rank": 8,
+    "source": "https://maistocadas.mus.br/1971/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h35",
+  "list": "Brazil 1971",
+  "iso": "BR",
+  "year": 1971,
+  "n": 11,
+  "song": "s_s64wjqem8p",
+  "artist": "João Só",
+  "title": "Menina da Ladeira",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "João Só - Menina da Ladeira",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "BR 1971",
+    "released": 1971,
+    "role": "home",
+    "rank": 12,
+    "source": "https://maistocadas.mus.br/1971/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h36",
+  "list": "Brazil 1974",
+  "iso": "BR",
+  "year": 1974,
+  "n": 10,
+  "song": "s_6ae5wq430q",
+  "artist": "Hyldon",
+  "title": "Na Rua, na Chuva, na Fazenda (Casinha de Sapê)",
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "listener": {
+   "song": "Hyldon - Na Rua, na Chuva, na Fazenda (Casinha de Sapê)",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": true,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "BR 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 8,
+    "source": "https://maistocadas.mus.br/1974/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h36",
+  "list": "Brazil 1974",
+  "iso": "BR",
+  "year": 1974,
+  "n": 13,
+  "song": "s_7zvfag1mq7",
+  "artist": "Jair Rodrigues",
+  "title": "O Mundo Melhor de Pixinguinha",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "Jair Rodrigues - O Mundo Melhor de Pixinguinha",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "BR 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 14,
+    "source": "https://maistocadas.mus.br/1974/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h37",
+  "list": "Brazil 1977",
+  "iso": "BR",
+  "year": 1977,
+  "n": 2,
+  "song": "s_h50n9ckes2",
+  "artist": "Luiz Melodia",
+  "title": "Juventude Transviada",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "Luiz Melodia - Juventude Transviada",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "BR 1976",
+    "released": 1975,
+    "role": "home",
+    "rank": 1,
+    "source": "https://maistocadas.mus.br/1976/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h37",
+  "list": "Brazil 1977",
+  "iso": "BR",
+  "year": 1977,
+  "n": 8,
+  "song": "s_gac3efsyp4",
+  "artist": "Cassiano",
+  "title": "Coleção",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "Cassiano - Coleção",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "BR 1977",
+    "released": 1976,
+    "role": "home",
+    "rank": 16,
+    "source": "https://maistocadas.mus.br/1977/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h37",
+  "list": "Brazil 1977",
+  "iso": "BR",
+  "year": 1977,
+  "n": 13,
+  "song": "s_dzpn7vbk6b",
+  "artist": "Márcio Lott",
+  "title": "Marcas do Que Se Foi",
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "Márcio Lott - Marcas do Que Se Foi",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "BR 1977",
+    "released": 1976,
+    "role": "home",
+    "rank": 15,
+    "source": "https://maistocadas.mus.br/1977/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h37",
+  "list": "Brazil 1977",
+  "iso": "BR",
+  "year": 1977,
+  "n": 15,
+  "song": "s_sn8a9s5ych",
+  "artist": "Chico Buarque & Milton Nascimento",
+  "title": "O Que Será (À Flor da Terra)",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Chico Buarque & Milton Nascimento - O Que Será (À Flor da Terra)",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 4,
+    "source": "https://maistocadas.mus.br/1976/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h37",
+  "list": "Brazil 1977",
+  "iso": "BR",
+  "year": 1977,
+  "n": 16,
+  "song": "s_pj7jfxzkax",
+  "artist": "Chico Buarque",
+  "title": "Meu Caro Amigo",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Chico Buarque - Meu Caro Amigo",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 5,
+    "source": "https://maistocadas.mus.br/1976/",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h38",
+  "list": "Brazil 2011",
+  "iso": "BR",
+  "year": 2011,
+  "n": 10,
+  "song": "s_s5bjtrps60",
+  "artist": "Seu Jorge",
+  "title": "Burguesinha",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Seu Jorge - Burguesinha",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2000s decade list",
+    "released": 2007,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h38",
+  "list": "Brazil 2011",
+  "iso": "BR",
+  "year": 2011,
+  "n": 11,
+  "song": "s_m8hez7sfn7",
+  "artist": "MC Créu",
+  "title": "Dança do Créu",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "MC Créu - Dança do Créu",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h38",
+  "list": "Brazil 2011",
+  "iso": "BR",
+  "year": 2011,
+  "n": 12,
+  "song": "s_50s722wnvt",
+  "artist": "MC Marcinho",
+  "title": "Glamurosa",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "MC Marcinho - Glamurosa",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h38",
+  "list": "Brazil 2011",
+  "iso": "BR",
+  "year": 2011,
+  "n": 13,
+  "song": "s_c6d08vqt69",
+  "artist": "Bonde do Tigrão",
+  "title": "Cerol na Mão",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Bonde do Tigrão - Cerol na Mão",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2000s decade list",
+    "released": 2001,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h38",
+  "list": "Brazil 2011",
+  "iso": "BR",
+  "year": 2011,
+  "n": 14,
+  "song": "s_h9s7r5wepg",
+  "artist": "Claudinho & Buchecha",
+  "title": "Conquista",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "Claudinho & Buchecha - Conquista",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h38",
+  "list": "Brazil 2011",
+  "iso": "BR",
+  "year": 2011,
+  "n": 15,
+  "song": "s_yq88jg3n8r",
+  "artist": "Cidinho & Doca",
+  "title": "Rap da Felicidade",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Cidinho & Doca - Rap da Felicidade",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h38",
+  "list": "Brazil 2011",
+  "iso": "BR",
+  "year": 2011,
+  "n": 16,
+  "song": "s_x7422xft56",
+  "artist": "MC Bob Rum",
+  "title": "Rap do Silva",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "listener": {
+   "song": "MC Bob Rum - Rap do Silva",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h39",
+  "list": "Brazil 2014",
+  "iso": "BR",
+  "year": 2014,
+  "n": 3,
+  "song": "s_aew4rwbdtk",
+  "artist": "Roberto Carlos",
+  "title": "Esse Cara Sou Eu",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Roberto Carlos - Esse Cara Sou Eu",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2012",
+    "released": null,
+    "role": "home",
+    "rank": 7,
+    "source": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2012_%28Brazil%29",
+    "quote": ""
+   },
+   {
+    "list": "BR 2013",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2013_%28Brazil%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h39",
+  "list": "Brazil 2014",
+  "iso": "BR",
+  "year": 2014,
+  "n": 5,
+  "song": "s_dpsdmt9eb0",
+  "artist": "Ludmilla",
+  "title": "Hoje",
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "listener": {
+   "song": "Ludmilla - Hoje",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": true,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "BR 2010s decade list",
+    "released": 2014,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h39",
+  "list": "Brazil 2014",
+  "iso": "BR",
+  "year": 2014,
+  "n": 7,
+  "song": "s_095g61xfng",
+  "artist": "Gusttavo Lima",
+  "title": "Balada",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Gusttavo Lima - Balada",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2010s decade list",
+    "released": 2011,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h39",
+  "list": "Brazil 2014",
+  "iso": "BR",
+  "year": 2014,
+  "n": 8,
+  "song": "s_pgwzqwtwp2",
+  "artist": "Michel Teló",
+  "title": "Ai Se Eu Te Pego",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Michel Teló - Ai Se Eu Te Pego",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2011",
+    "released": 2011,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2011_%28Brazil%29",
+    "quote": ""
+   },
+   {
+    "list": "BR 2010s decade list",
+    "released": 2011,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h39",
+  "list": "Brazil 2014",
+  "iso": "BR",
+  "year": 2014,
+  "n": 13,
+  "song": "s_rhb1fnbz9z",
+  "artist": "Luan Santana",
+  "title": "Amar Não é Pecado",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Luan Santana - Amar Não é Pecado",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2011",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2011_%28Brazil%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h39",
+  "list": "Brazil 2014",
+  "iso": "BR",
+  "year": 2014,
+  "n": 14,
+  "song": "s_bf07781x6x",
+  "artist": "Luan Santana",
+  "title": "Um Beijo",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Luan Santana - Um Beijo",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2011",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2011_%28Brazil%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h39",
+  "list": "Brazil 2014",
+  "iso": "BR",
+  "year": 2014,
+  "n": 15,
+  "song": "s_qfc1jkn3z3",
+  "artist": "Luan Santana",
+  "title": "Adrenalina",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Luan Santana - Adrenalina",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2011",
+    "released": null,
+    "role": "home",
+    "rank": 6,
+    "source": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2011_%28Brazil%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h39",
+  "list": "Brazil 2014",
+  "iso": "BR",
+  "year": 2014,
+  "n": 16,
+  "song": "s_ndzppqxyw8",
+  "artist": "Luan Santana",
+  "title": "As Lembranças Vão Na Mala",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Luan Santana - As Lembranças Vão Na Mala",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2011",
+    "released": null,
+    "role": "home",
+    "rank": 7,
+    "source": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2011_%28Brazil%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h40",
+  "list": "Brazil 2024",
+  "iso": "BR",
+  "year": 2024,
+  "n": 3,
+  "song": "s_wrg1k6eg99",
+  "artist": "Zé Neto & Cristiano",
+  "title": "Barulho do Foguete",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Zé Neto & Cristiano - Barulho do Foguete",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2020s decade list",
+    "released": 2024,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h40",
+  "list": "Brazil 2024",
+  "iso": "BR",
+  "year": 2024,
+  "n": 4,
+  "song": "s_7g45h9ar2f",
+  "artist": "Marília Mendonça",
+  "title": "Leão",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Marília Mendonça - Leão",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2020s decade list",
+    "released": 2023,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h40",
+  "list": "Brazil 2024",
+  "iso": "BR",
+  "year": 2024,
+  "n": 8,
+  "song": "s_edz0k88mvz",
+  "artist": "Xamã",
+  "title": "Malvadão 3",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Xamã - Malvadão 3",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2020s decade list",
+    "released": 2022,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h40",
+  "list": "Brazil 2024",
+  "iso": "BR",
+  "year": 2024,
+  "n": 12,
+  "song": "s_gqg7gp0gzg",
+  "artist": "Pedro Sampaio",
+  "title": "No Chão Novinha",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Pedro Sampaio - No Chão Novinha",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h40",
+  "list": "Brazil 2024",
+  "iso": "BR",
+  "year": 2024,
+  "n": 13,
+  "song": "s_2r8z8n397q",
+  "artist": "Kevin O Chris",
+  "title": "Ela É do Tipo",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Kevin O Chris - Ela É do Tipo",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h40",
+  "list": "Brazil 2024",
+  "iso": "BR",
+  "year": 2024,
+  "n": 14,
+  "song": "s_h44ep2hhtj",
+  "artist": "MC Fioti",
+  "title": "Bum Bum Tam Tam",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "MC Fioti - Bum Bum Tam Tam",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h40",
+  "list": "Brazil 2024",
+  "iso": "BR",
+  "year": 2024,
+  "n": 15,
+  "song": "s_0tarjb4z9f",
+  "artist": "Anitta",
+  "title": "Vai Malandra",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Anitta - Vai Malandra",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2010s decade list",
+    "released": 2017,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h40",
+  "list": "Brazil 2024",
+  "iso": "BR",
+  "year": 2024,
+  "n": 16,
+  "song": "s_eyfdq7wfyt",
+  "artist": "MC Kevinho",
+  "title": "Olha a Explosão",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "MC Kevinho - Olha a Explosão",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "BR 2010s decade list",
+    "released": 2016,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h41",
+  "list": "Mexico 1961",
+  "iso": "MX",
+  "year": 1961,
+  "n": 12,
+  "song": "s_41s55n28zy",
+  "artist": "José Alfredo Jiménez",
+  "title": "Ella",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "José Alfredo Jiménez - Ella",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h41",
+  "list": "Mexico 1961",
+  "iso": "MX",
+  "year": 1961,
+  "n": 13,
+  "song": "s_mwv4mbd2my",
+  "artist": "Lola Beltrán",
+  "title": "Cucurrucucú Paloma",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Lola Beltrán - Cucurrucucú Paloma",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h41",
+  "list": "Mexico 1961",
+  "iso": "MX",
+  "year": 1961,
+  "n": 14,
+  "song": "s_gfd5kaswyg",
+  "artist": "Pedro Infante",
+  "title": "Cien Años",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Pedro Infante - Cien Años",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h41",
+  "list": "Mexico 1961",
+  "iso": "MX",
+  "year": 1961,
+  "n": 15,
+  "song": "s_h5ksyb6bv0",
+  "artist": "Mariachi Vargas de Tecalitlán",
+  "title": "El Son de la Negra",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Mariachi Vargas de Tecalitlán - El Son de la Negra",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h41",
+  "list": "Mexico 1961",
+  "iso": "MX",
+  "year": 1961,
+  "n": 16,
+  "song": "s_7rd56h4a4r",
+  "artist": "Jorge Negrete",
+  "title": "México Lindo y Querido",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Jorge Negrete - México Lindo y Querido",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h42",
+  "list": "Mexico 1964",
+  "iso": "MX",
+  "year": 1964,
+  "n": 8,
+  "song": "s_wtegbt1ztb",
+  "artist": "Los Teen Tops",
+  "title": "Popotitos",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Los Teen Tops - Popotitos",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1961",
+    "released": 1961,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1961_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1962",
+    "released": 1961,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1960s decade list",
+    "released": 1961,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h42",
+  "list": "Mexico 1964",
+  "iso": "MX",
+  "year": 1964,
+  "n": 9,
+  "song": "s_ykaatax5fa",
+  "artist": "Miguel Aceves Mejía & Marco Antonio Muñiz / / José Alfredo Jiménez",
+  "title": "Muchacha bonita",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Miguel Aceves Mejía & Marco Antonio Muñiz / José Alfredo Jiménez - Muchacha bonita",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1962",
+    "released": null,
+    "role": "home",
+    "rank": 6,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h42",
+  "list": "Mexico 1964",
+  "iso": "MX",
+  "year": 1964,
+  "n": 10,
+  "song": "s_ezzzr5zm66",
+  "artist": "Javier Solís",
+  "title": "Que se mueran de envidia",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Javier Solís - Que se mueran de envidia",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1962",
+    "released": null,
+    "role": "home",
+    "rank": 8,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h42",
+  "list": "Mexico 1964",
+  "iso": "MX",
+  "year": 1964,
+  "n": 11,
+  "song": "s_wag76q325b",
+  "artist": "Los Teen Tops",
+  "title": "Presumida",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Los Teen Tops - Presumida",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1961",
+    "released": null,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1961_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h42",
+  "list": "Mexico 1964",
+  "iso": "MX",
+  "year": 1964,
+  "n": 12,
+  "song": "s_9nhp3g5hdn",
+  "artist": "Marco Antonio Muñiz",
+  "title": "Escándalo",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Marco Antonio Muñiz - Escándalo",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1961",
+    "released": 1961,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1961_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1960s decade list",
+    "released": 1961,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h42",
+  "list": "Mexico 1964",
+  "iso": "MX",
+  "year": 1964,
+  "n": 13,
+  "song": "s_thdn94j2h3",
+  "artist": "César Costa",
+  "title": "Mi pueblo",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "César Costa - Mi pueblo",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1961",
+    "released": null,
+    "role": "home",
+    "rank": 6,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1961_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h42",
+  "list": "Mexico 1964",
+  "iso": "MX",
+  "year": 1964,
+  "n": 14,
+  "song": "s_hxeqtmarj6",
+  "artist": "Javier Solís",
+  "title": "Sombras",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Javier Solís - Sombras",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1965",
+    "released": 1965,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1965_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1960s decade list",
+    "released": 1965,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h42",
+  "list": "Mexico 1964",
+  "iso": "MX",
+  "year": 1964,
+  "n": 15,
+  "song": "s_41s55n28zy",
+  "artist": "José Alfredo Jiménez",
+  "title": "Ella",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "José Alfredo Jiménez - Ella",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h42",
+  "list": "Mexico 1964",
+  "iso": "MX",
+  "year": 1964,
+  "n": 16,
+  "song": "s_mwv4mbd2my",
+  "artist": "Lola Beltrán",
+  "title": "Cucurrucucú Paloma",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Lola Beltrán - Cucurrucucú Paloma",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h43",
+  "list": "Mexico 1966",
+  "iso": "MX",
+  "year": 1966,
+  "n": 6,
+  "song": "s_hxeqtmarj6",
+  "artist": "Javier Solís",
+  "title": "Sombras",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Javier Solís - Sombras",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1965",
+    "released": 1965,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1965_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1960s decade list",
+    "released": 1965,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h43",
+  "list": "Mexico 1966",
+  "iso": "MX",
+  "year": 1966,
+  "n": 10,
+  "song": "s_8jky7z64gr",
+  "artist": "Los Hermanos Carrión",
+  "title": "Las cerezas",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Los Hermanos Carrión - Las cerezas",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1964",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h43",
+  "list": "Mexico 1966",
+  "iso": "MX",
+  "year": 1966,
+  "n": 11,
+  "song": "s_8ehbqbyqdk",
+  "artist": "Javier Solís",
+  "title": "Entrega total",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Javier Solís - Entrega total",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1963",
+    "released": null,
+    "role": "home",
+    "rank": 10,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1963_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1964",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h43",
+  "list": "Mexico 1966",
+  "iso": "MX",
+  "year": 1966,
+  "n": 12,
+  "song": "s_xhe1npkx8p",
+  "artist": "Los Hermanos Carrión",
+  "title": "Magia blanca",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Los Hermanos Carrión - Magia blanca",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1963",
+    "released": 1963,
+    "role": "home",
+    "rank": 7,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1963_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1964",
+    "released": 1963,
+    "role": "home",
+    "rank": 6,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1960s decade list",
+    "released": 1963,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h43",
+  "list": "Mexico 1966",
+  "iso": "MX",
+  "year": 1966,
+  "n": 13,
+  "song": "s_grr9wc7kxr",
+  "artist": "José Alfredo Jiménez with Mariachi Vargas de Tecalitlán",
+  "title": "Llegó borracho el borracho",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "José Alfredo Jiménez with Mariachi Vargas de Tecalitlán - Llegó borracho el borracho",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1963",
+    "released": null,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1963_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h43",
+  "list": "Mexico 1966",
+  "iso": "MX",
+  "year": 1966,
+  "n": 14,
+  "song": "s_nryakp6s2g",
+  "artist": "Sonia López",
+  "title": "Enemigos",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Sonia López - Enemigos",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1963",
+    "released": 1963,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1963_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1960s decade list",
+    "released": 1963,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h43",
+  "list": "Mexico 1966",
+  "iso": "MX",
+  "year": 1966,
+  "n": 15,
+  "song": "s_8yv9hrpgf1",
+  "artist": "Javier Solís",
+  "title": "El loco",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Javier Solís - El loco",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1962",
+    "released": 1962,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1960s decade list",
+    "released": 1962,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h43",
+  "list": "Mexico 1966",
+  "iso": "MX",
+  "year": 1966,
+  "n": 16,
+  "song": "s_wtegbt1ztb",
+  "artist": "Los Teen Tops",
+  "title": "Popotitos",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Los Teen Tops - Popotitos",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1961",
+    "released": 1961,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1961_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1962",
+    "released": 1961,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1960s decade list",
+    "released": 1961,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h44",
+  "list": "Mexico 1972",
+  "iso": "MX",
+  "year": 1972,
+  "n": 7,
+  "song": "s_def1yamcfs",
+  "artist": "La Revolución de Emiliano Zapata",
+  "title": "Nasty Sex",
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "La Revolución de Emiliano Zapata - Nasty Sex",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "MX 1971",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1971_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h44",
+  "list": "Mexico 1972",
+  "iso": "MX",
+  "year": 1972,
+  "n": 8,
+  "song": "s_wy8ycfnz3t",
+  "artist": "Lupita D'Alessio / Nada",
+  "title": "Mi corazón es un gitano",
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "listener": {
+   "song": "Lupita D'Alessio / Nada - Mi corazón es un gitano",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": true,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "MX 1971",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1971_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h44",
+  "list": "Mexico 1972",
+  "iso": "MX",
+  "year": 1972,
+  "n": 15,
+  "song": "s_hxeqtmarj6",
+  "artist": "Javier Solís",
+  "title": "Sombras",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Javier Solís - Sombras",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1965",
+    "released": 1965,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1965_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1960s decade list",
+    "released": 1965,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h44",
+  "list": "Mexico 1972",
+  "iso": "MX",
+  "year": 1972,
+  "n": 16,
+  "song": "s_41s55n28zy",
+  "artist": "José Alfredo Jiménez",
+  "title": "Ella",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "José Alfredo Jiménez - Ella",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": []
+ },
+ {
+  "case": "h45",
+  "list": "Mexico 1975",
+  "iso": "MX",
+  "year": 1975,
+  "n": 5,
+  "song": "s_hqbjzj7yrv",
+  "artist": "Juan Gabriel",
+  "title": "No tengo dinero",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Juan Gabriel - No tengo dinero",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1972",
+    "released": 1971,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1972_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1970s decade list",
+    "released": 1971,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h45",
+  "list": "Mexico 1975",
+  "iso": "MX",
+  "year": 1975,
+  "n": 6,
+  "song": "s_6t96xsgqnm",
+  "artist": "José Alfredo Jiménez",
+  "title": "El Rey",
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "José Alfredo Jiménez - El Rey",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1970s decade list",
+    "released": 1971,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h46",
+  "list": "Mexico 1978",
+  "iso": "MX",
+  "year": 1978,
+  "n": 11,
+  "song": "s_yzrsajp6xr",
+  "artist": "La Revolución de Emiliano Zapata",
+  "title": "¡Cómo te extraño!",
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "listener": {
+   "song": "La Revolución de Emiliano Zapata - ¡Cómo te extraño!",
+   "knew": "no",
+   "origin": "local",
+   "anachronism": false,
+   "when": "then"
+  },
+  "our_data": [
+   {
+    "list": "MX 1976",
+    "released": null,
+    "role": "home",
+    "rank": 12,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1976_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h46",
+  "list": "Mexico 1978",
+  "iso": "MX",
+  "year": 1978,
+  "n": 14,
+  "song": "s_rfktq4yyjq",
+  "artist": "Juan Gabriel",
+  "title": "Se me olvidó otra vez",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Juan Gabriel - Se me olvidó otra vez",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1975",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1975_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h46",
+  "list": "Mexico 1978",
+  "iso": "MX",
+  "year": 1978,
+  "n": 15,
+  "song": "s_jmzy0eft0n",
+  "artist": "Rigo Tovar & el Conjunto Costa Azul",
+  "title": "Te tendré que olvidar",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Rigo Tovar & el Conjunto Costa Azul - Te tendré que olvidar",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1975",
+    "released": null,
+    "role": "home",
+    "rank": 13,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1975_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h46",
+  "list": "Mexico 1978",
+  "iso": "MX",
+  "year": 1978,
+  "n": 16,
+  "song": "s_gchxvwgw57",
+  "artist": "Angélica María",
+  "title": "Me gusta estar contigo",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Angélica María - Me gusta estar contigo",
+   "knew": "maybe",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 1974",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1974_%28Mexico%29",
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "case": "h47",
+  "list": "Mexico 2009",
+  "iso": "MX",
+  "year": 2009,
+  "n": 14,
+  "song": "s_ybwymcy69c",
+  "artist": "Maná",
+  "title": "Labios compartidos",
+  "seed_from": "fill",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "listener": {
+   "song": "Maná - Labios compartidos",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": true,
+   "when": "later"
+  },
+  "our_data": [
+   {
+    "list": "MX 2000s decade list",
+    "released": 2006,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h47",
+  "list": "Mexico 2009",
+  "iso": "MX",
+  "year": 2009,
+  "n": 15,
+  "song": "s_23zv3qzvn3",
+  "artist": "Camila",
+  "title": "Todo cambió",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Camila - Todo cambió",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 2000s decade list",
+    "released": 2006,
+    "role": "home"
+   }
+  ]
+ },
+ {
+  "case": "h47",
+  "list": "Mexico 2009",
+  "iso": "MX",
+  "year": 2009,
+  "n": 16,
+  "song": "s_n8vbwjyvvq",
+  "artist": "Julieta Venegas",
+  "title": "Me voy",
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "listener": {
+   "song": "Julieta Venegas - Me voy",
+   "knew": "yes",
+   "origin": "local",
+   "anachronism": false,
+   "when": "throwback"
+  },
+  "our_data": [
+   {
+    "list": "MX 2000s decade list",
+    "released": 2006,
+    "role": "home"
+   }
+  ]
+ }
+]

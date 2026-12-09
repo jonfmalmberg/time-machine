@@ -1,0 +1,796 @@
+[
+ {
+  "artist": "The Funkees",
+  "title": "Akula Owu Onyeara",
+  "song": "s_tppdwgw1t5",
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 3,
+    "source": "https://thenativemag.com/the-shuffle-the-funkees-akula-owu-onyeara/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h28",
+    "list": "Nigeria 1975",
+    "year": 1975,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Ofege",
+  "title": "Nobody Fails",
+  "song": "s_b09svst09s",
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 4,
+    "source": "https://atqnews.com/nigerian-popular-music-of-yesteryears/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h28",
+    "list": "Nigeria 1975",
+    "year": 1975,
+    "flagged": [
+     "not known",
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Fela Kuti",
+  "title": "Gentleman",
+  "song": "s_8gym758jae",
+  "our_data": [
+   {
+    "list": "NG 1973",
+    "released": 1973,
+    "role": "home",
+    "rank": 6,
+    "source": "https://sbwithto.blogspot.com/2021/08/the-rise-of-nigerian-recording-industry.html",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h28",
+    "list": "Nigeria 1975",
+    "year": 1975,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Fela Kuti",
+  "title": "Water No Get Enemy",
+  "song": "s_gbsf7g1s7r",
+  "our_data": [
+   {
+    "list": "NG 1975",
+    "released": 1975,
+    "role": "home",
+    "rank": 1,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   },
+   {
+    "list": "NG 1970s decade list",
+    "released": 1975,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h29",
+    "list": "Nigeria 1976",
+    "year": 1976,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Sikiru Ayinde Barrister",
+  "title": "Ori Mi Ewo Ni Nse",
+  "song": "s_qgr0ans9zk",
+  "our_data": [
+   {
+    "list": "NG 1975",
+    "released": 1975,
+    "role": "home",
+    "rank": 2,
+    "source": "https://lifestyle.thecable.ng/?p=126663",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h29",
+    "list": "Nigeria 1976",
+    "year": 1976,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Ebenezer Obey",
+  "title": "Ota Mi Dehin Lehin Mi",
+  "song": "s_6vf42krz4a",
+  "our_data": [
+   {
+    "list": "NG 1975",
+    "released": 1975,
+    "role": "home",
+    "rank": 3,
+    "source": "https://guardian.ng/?p=2564223",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h29",
+    "list": "Nigeria 1976",
+    "year": 1976,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Ayinla Omowura",
+  "title": "Owo Udoji",
+  "song": "s_yv55b0b1sp",
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 7,
+    "source": "https://en.wikipedia.org/wiki/Ayinla_Omowura",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h29",
+    "list": "Nigeria 1976",
+    "year": 1976,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Original Wings",
+  "title": "Tribute to Spud Nathan",
+  "song": "s_zgdhrnxm0h",
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 5,
+    "source": "https://www.freeformportland.org/?p=6282",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h29",
+    "list": "Nigeria 1976",
+    "year": 1976,
+    "flagged": [
+     "not known"
+    ],
+    "listener_when": "then",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "King Sunny Adé",
+  "title": "Esubiri Ebo Mi",
+  "song": "s_gzr7wdprtr",
+  "our_data": [
+   {
+    "list": "NG 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 1,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h29",
+    "list": "Nigeria 1976",
+    "year": 1976,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Oriental Brothers International Band",
+  "title": "Iheoma Adighi Onye Oso",
+  "song": "s_wy1nwpe4b0",
+  "our_data": [
+   {
+    "list": "NG 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 2,
+    "source": "https://www.afrocritik.com/?p=12933",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h29",
+    "list": "Nigeria 1976",
+    "year": 1976,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "King Sunny Adé",
+  "title": "E Kilo F'omo Ode",
+  "song": "s_fdx8pzdx6g",
+  "our_data": [
+   {
+    "list": "NG 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 4,
+    "source": "https://damiajayi.substack.com/p/52-sunny-ades-work-of-art",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h29",
+    "list": "Nigeria 1976",
+    "year": 1976,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Ayinla Omowura",
+  "title": "Challenge Cup '74",
+  "song": "s_0ftz2hf6p5",
+  "our_data": [
+   {
+    "list": "NG 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/Ayinla_Omowura",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h29",
+    "list": "Nigeria 1976",
+    "year": 1976,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Prince Nico Mbarga & Rocafil Jazz",
+  "title": "Sweet Mother",
+  "song": "s_y505trqm0g",
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 6,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   },
+   {
+    "list": "NG 1977",
+    "released": 1976,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Sweet_Mother",
+    "quote": ""
+   },
+   {
+    "list": "NG 1970s decade list",
+    "released": 1976,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h30",
+    "list": "Nigeria 1978",
+    "year": 1978,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Harry Mosco",
+  "title": "Country Boy (Mr. Funkees)",
+  "song": "s_2jsf6yypy6",
+  "our_data": [
+   {
+    "list": "NG 1978",
+    "released": 1978,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/Harry_Mosco",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h30",
+    "list": "Nigeria 1978",
+    "year": 1978,
+    "flagged": [
+     "not known"
+    ],
+    "listener_when": "then",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   },
+   {
+    "case": "h31",
+    "list": "Nigeria 1979",
+    "year": 1979,
+    "flagged": [
+     "not known",
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Nelly Uchendu",
+  "title": "Love Nwantinti",
+  "song": "s_ryep87n3gs",
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Nelly_Uchendu",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h30",
+    "list": "Nigeria 1978",
+    "year": 1978,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Salawa Abeni",
+  "title": "Late General Murtala Ramat Mohammed",
+  "song": "s_65jww2z40c",
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/Salawa_Abeni",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h30",
+    "list": "Nigeria 1978",
+    "year": 1978,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Fela Kuti",
+  "title": "Zombie",
+  "song": "s_6kqt1gzp4g",
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/Zombie_(album)",
+    "quote": ""
+   },
+   {
+    "list": "NG 1970s decade list",
+    "released": 1976,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h30",
+    "list": "Nigeria 1978",
+    "year": 1978,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Celestine Ukwu",
+  "title": "Money Palava",
+  "song": "s_ca5rejk1pn",
+  "our_data": [
+   {
+    "list": "NG 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 4,
+    "source": "https://www.thetidenewsonline.com/2016/01/15/reminiscence-of-nigerian-highlife-kings-the-crave-for-their-songs/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h30",
+    "list": "Nigeria 1978",
+    "year": 1978,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Bongos Ikwue & The Groovies",
+  "title": "Still Searching",
+  "song": "s_4dh9xywsdy",
+  "our_data": [
+   {
+    "list": "NG 1978",
+    "released": 1978,
+    "role": "home",
+    "rank": 1,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h31",
+    "list": "Nigeria 1979",
+    "year": 1979,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Oriental Brothers International Band",
+  "title": "Nwanne Awu Enyi",
+  "song": "s_y1czevtdwn",
+  "our_data": [
+   {
+    "list": "NG 1978",
+    "released": 1978,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/Oriental_Brothers_International_Band",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h31",
+    "list": "Nigeria 1979",
+    "year": 1979,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Sweet Breeze",
+  "title": "She's My Choice",
+  "song": "s_730zawrgjg",
+  "our_data": [
+   {
+    "list": "NG 1978",
+    "released": 1978,
+    "role": "home",
+    "rank": 3,
+    "source": "https://www.forcedexposure.com/Artists/SWEET.BREEZE.html",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h31",
+    "list": "Nigeria 1979",
+    "year": 1979,
+    "flagged": [
+     "not known",
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Lijadu Sisters",
+  "title": "Come On Home",
+  "song": "s_6d6ft6sspd",
+  "our_data": [
+   {
+    "list": "NG 1979",
+    "released": 1979,
+    "role": "home",
+    "rank": 5,
+    "source": "https://pan-african-music.com/en/5-nigerian-classic-albums-of-the-70s/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h31",
+    "list": "Nigeria 1979",
+    "year": 1979,
+    "flagged": [
+     "not known",
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Ebenezer Obey",
+  "title": "Igba Owuro Lawa",
+  "song": "s_2n8fdmg9b3",
+  "our_data": [
+   {
+    "list": "NG 1978",
+    "released": 1978,
+    "role": "home",
+    "rank": 6,
+    "source": "https://www.qed.ng/10-classic-songs-that-define-ebenezer-obey-at-84",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h31",
+    "list": "Nigeria 1979",
+    "year": 1979,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Sonny Okosun",
+  "title": "Fire in Soweto",
+  "song": "s_j111966c2e",
+  "our_data": [
+   {
+    "list": "NG 1977",
+    "released": 1977,
+    "role": "home",
+    "rank": 2,
+    "source": "https://www.turntablecharts.com/news/17",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h31",
+    "list": "Nigeria 1979",
+    "year": 1979,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Christy Essien",
+  "title": "Freedom",
+  "song": "s_ybtspqyakk",
+  "our_data": [
+   {
+    "list": "NG 1977",
+    "released": 1977,
+    "role": "home",
+    "rank": 3,
+    "source": "https://lagostimesng247.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h31",
+    "list": "Nigeria 1979",
+    "year": 1979,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Sonny Okosun",
+  "title": "Papa's Land",
+  "song": "s_1swajby90x",
+  "our_data": [
+   {
+    "list": "NG 1977",
+    "released": 1977,
+    "role": "home",
+    "rank": 4,
+    "source": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h31",
+    "list": "Nigeria 1979",
+    "year": 1979,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Shoday and Fola",
+  "title": "Paparazzi",
+  "song": "s_zdepzfmwz0",
+  "our_data": [
+   {
+    "list": "NG 2026",
+    "released": null,
+    "role": "home",
+    "rank": 7,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_2026_%28Nigeria%29",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h32",
+    "list": "Nigeria 2026",
+    "year": 2026,
+    "flagged": [
+     "not known"
+    ],
+    "listener_when": "then",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ }
+]

@@ -1,0 +1,146 @@
+"""Writes sources.json: every claim behind genres.proposed.json, quotes copied from the raw page text read on 2026-12-08.
+Claims marked 'from H49' reuse a song-level quote that H49 recorded; they are rechecked here like the rest."""
+import json
+R = '2026-12-08'
+W = 'https://en.wikipedia.org/wiki/'
+def c(field, url, quote, artist=None, title=None, kind='def', song=None, note=None):
+    d = {'kind': kind, 'field': field, 'artist': artist, 'title': title, 'url': url, 'quote': quote, 'read': R}
+    if song: d['song'] = song
+    if note: d['note'] = note
+    return d
+S = {
+ 'finnishhiphop': [
+  c('name, definition', W+'Finnish_hip_hop', 'is a variant of hip-hop from Finland'),
+  c('began', W+'Finnish_hip_hop', 'The first recorded Finnish rap song was "I\'m Young, Beautiful and Natural" in English, which was made by an artist called General Njassa in 1983.'),
+  c('Finnish-language breakthrough', W+'Finnish_hip_hop', 'Rap music in Finnish made its first breakthrough in 1990 when groups Raptori and Pääkköset and artist Nikke T got their records to Finnish charts.'),
+  c('name, language', 'https://fi.wikipedia.org/wiki/Suomirap', 'on Suomessa tuotettua rap -musiikkia, joka yleisesti ottaen esitetään suomeksi'),
+  c('origin', 'https://fi.wikipedia.org/wiki/Suomirap', 'Graffitien tekijät löysivät Helsingin Lepakon , jossa 1980-luvun puolivälistä lähtien järjestettiin breakdance- ja hiphopjuhlia.'),
+  c('song moves (Fintelligens)', 'https://fi.wikipedia.org/wiki/Suomirap', 'Fintelligens -yhtye toi ensimmäisenä mainstream-yhtyeenä suomenkielisen räpin pinnalle 1990-luvun lopussa', 'Fintelligens featuring Petter & Peewee', 'Stockholm–Helsinki', 'song', 's_2brtzv8r9w'),
+  c('song moves (from H49)', 'https://fi.wikipedia.org/wiki/Stockholm–Helsinki', 'Stockholm–Helsinki on rap-yhtye Fintelligensin kolmas single yhtyeen ensimmäiseltä Renesanssi-albumilta', 'Fintelligens featuring Petter & Peewee', 'Stockholm–Helsinki', 'song', 's_2brtzv8r9w'),
+ ],
+ 'polishhiphop': [
+  c('began', W+'Polish_hip_hop', 'The Polish hip-hop scene started in the early 1990s, due to the popularity of American rap.'),
+  c('origin', W+'Polish_hip_hop', 'Warsaw soon emerged as a center for hip-hop'),
+  c('subgenres', W+'Polish_hip_hop', 'a subgenre of rap music, created in the nineties by the Polish music band Kaliber 44'),
+  c('began', W+'European_hip-hop', 'The Polish hip-hop scene began in 1990'),
+  c('scene', W+'European_hip-hop', 'Nowadays there are many subgenres of hip-hop present on the Polish scene and it is almost everywhere in the country.'),
+  c('song moves (from H49)', W+'Paktofonika', 'is a Polish hip hop group from Katowice and Mikołów, which debuted with the album Kinematografia in 2000', 'Paktofonika', 'Jestem Bogiem', 'song', 's_sm3rkjw1ks'),
+ ],
+ 'dutchhiphop': [
+  c('name, definition', W+'Dutch_hip_hop', 'is hip-hop created by Dutch speaking musicians in the Netherlands and Flanders'),
+  c('began', W+'Dutch_hip_hop', 'in 1986 Dutch rap duo MC Miker G & DJ Sven had a top 10 hit in at least ten countries across Europe with their Holiday Rap'),
+  c('Dutch language, origin', W+'Dutch_hip_hop', 'in the late 1980s Nederhop ("Netherhop") emerged, as artists began to rap in Dutch'),
+  c('mainstream', W+'Dutch_hip_hop', 'Dutch language hip-hop has grown into a staple of mainstream pop music in the Netherlands and Flanders in the 21st century'),
+  c('name, definition', 'https://nl.wikipedia.org/wiki/Nederhop', 'Nederhop is het overkoepelende begrip voor een muziekstijl uit Nederland en Vlaanderen , die gebaseerd is op de Amerikaanse hiphopmuziek .'),
+  c('origin', 'https://nl.wikipedia.org/wiki/Nederhop', 'De Amsterdamse groep Osdorp Posse stond eind jaren 80 werkelijk aan de basis van de Nederlandstalige rap.'),
+  c('song moves (from H49)', 'https://nl.wikipedia.org/wiki/Dansplaat', 'Dansplaat is een nummer van de Nederlandse rapper Brainpower uit 2002', 'Brainpower', 'Dansplaat', 'song', 's_bpr0y9gcq7'),
+ ],
+ 'hiphopmain': [
+  c('name', W+'Hip_hop_music', 'is a genre of popular music that emerged in the early 1970s alongside an associated subculture in New York City'),
+  c('began (new school)', W+'Hip_hop_music', 'The second wave of hip-hop began around 1983–4 and became known as new school .'),
+  c('old school ends 1983', W+'Hip_hop_music', 'The period from 1973 to 1983 is referred to as " old-school hip-hop ".'),
+  c('eras', W+'Hip_hop_music', 'The period between the mid-1980s and mid-1990s became known as hip-hop\'s " golden age ", as the genre earned widespread critical acclaim and generated massive sales.'),
+  c('eras', W+'Hip_hop_music', 'In the late 1990s to mid-2000s, the popularity of hip-hop further expanded with the club-oriented " bling era ".'),
+  c('eras', W+'Hip_hop_music', 'The late 2000s and early 2010s saw the rise of the " blog era " and Internet rap'),
+  c('sound', W+'Hip_hop_music', 'Drum machine minimalism was typical for the new school, in contrast to old school\'s funk and disco breaks.'),
+  c('song moves (from H49)', W+'Flap_Your_Wings_(song)', 'Genre Hip-hop', 'Nelly featuring Jaheim', 'Flap Your Wings', 'song', 's_5a0sv9mgv4'),
+ ],
+ 'modernlaiko': [
+  c('began', W+'La%C3%AFko', 'Contemporary laïká emerged as a style in the early 1980s.'),
+  c('definition, parentage', W+'La%C3%AFko', 'Modern laïko is mainstream Greek laïko music mixed in with modern Western influences, from such international mainstream genres as pop and dance music .'),
+  c('name', W+'La%C3%AFko', 'also called modern laïko or sometimes laïko-pop'),
+  c('artists', W+'La%C3%AFko', 'Renowned songwriters or lyricists of contemporary laïka after 1990 include Alekos Chrysovergis, Nikos Karvelas , Phoebus'),
+  c('mainstream', W+'Music_of_Greece', 'is currently Greece\'s mainstream music along with some pop recordings'),
+  c('song moves (Polina)', W+'Music_of_Greece', 'Polina (disco, contemporary laïkó)', 'Πωλίνα', 'Ανησυχώ', 'song', 's_gaa5vdg6k4'),
+  c('song may move (Pantelidis, filed laiko)', W+'Pantelis_Pantelidis', 'Genre Laiko', 'Παντελής Παντελίδης', 'Άλλη μια ευκαιρία', 'song', 's_dknxq5g2ke'),
+ ],
+ 'xinminge': [
+  c('definition, began', 'https://zh.wikipedia.org/wiki/中国新民歌', '1940年代延安的一些文工团和艺术家开始在其创作的音乐作品中使用民族唱法'),
+  c('after 1949', 'https://zh.wikipedia.org/wiki/中国新民歌', '1949年后中国的音乐教育界开始构建“专业民族唱法”'),
+  c('name, later form', 'https://zh.wikipedia.org/wiki/中国新民歌', '开始出现了 新民歌 或 晚会民歌 的新类型'),
+  c('not folk song (critics)', 'https://zh.wikipedia.org/wiki/中国新民歌', '那都不是‘民歌’，而是民歌风格的创作歌曲'),
+  c('began (1942)', W+'Music_of_China', "After the 1942 Yan'an Forum on Literature and Art, a large-scale campaign was launched in Chinese Communist Party -controlled areas to adapt folk music to create revolutionary songs"),
+  c('song moves (from H49)', 'https://zh.wikipedia.org/wiki/乌苏里船歌', '地方色彩，被认为是地道的赫哲族新民歌', '郭颂', '乌苏里船歌', 'song', 's_13h6s9xcdm'),
+  c('song: national singing style', 'https://zh.wikipedia.org/wiki/乌苏里船歌', '1962年在北京的一场民族唱法歌唱家', '郭颂', '乌苏里船歌', 'song', 's_13h6s9xcdm'),
+  c('artist', 'https://zh.wikipedia.org/wiki/郭颂', '郭颂对中国歌唱艺术的最大贡献是将东北民歌介绍给全中国人民'),
+ ],
+ 'prcfilmsong': [
+  c('not proposed: the literature files these songs as political music', W+'Political_music_in_China', 'Political music in China (政治歌曲) consists of Patriotic Music (爱国歌曲) and Revolutionary Music (革命歌曲).'),
+  c('not proposed', W+'Political_music_in_China', 'until the 1980s was the main form of music broadcast on radio and television in the People\'s Republic of China'),
+  c('song (from H49): film song', 'https://zh.wikipedia.org/wiki/边疆泉水清又纯', '首版是作为1978年反映特务破坏国家治安的故事片', '李谷一', '边疆泉水清又纯', 'song', 's_yq5f6neygq'),
+  c('song: listed among patriotic songs', 'https://zh.wikipedia.org/wiki/边疆泉水清又纯', '中国，中国，鲜红的太阳永不落 · 边疆泉水清又纯 · 我爱你，中国', '李谷一', '边疆泉水清又纯', 'song', 's_yq5f6neygq'),
+  c('artist: first post-Cultural Revolution pop singer', 'https://zh.wikipedia.org/wiki/李谷一', '被公認為中國文革後第一位流行歌手'),
+ ],
+ 'noha': [
+  c('name, definition', W+'Noha', 'is an elegy about the martyrdom of Husayn ibn Ali and his family and companions in the Battle of Karbala'),
+  c('a genre of its own', W+'Noha', 'Noha is a specific genre that commemorates the martyrdom of Husayn ibn Ali'),
+  c('performers', W+'Noha', 'Poets who recite nowheh are called nohakhawan.'),
+  c('definition (sung)', 'https://fa.wikipedia.org/wiki/نوحه', 'نوحه قطعه‌ای ادبی است که به صورت آهنگین اجرا می‌شود و مضمونی غم انگیز و بعضاً حماسی دارد.'),
+  c('maddahi', 'https://fa.wikipedia.org/wiki/نوحه', 'نوحه توسط مداحان و در مراسم مذهبی اهل بیت اجرا می‌شود'),
+  c('maddahi', W+'Maddahi', 'Maddahi is a ceremonial singing or eulogy recitation especially for Shia Muslims.'),
+  c('began', W+'Mourning_of_Muharram', 'the bereaved women held the earliest mourning gathering'),
+  c('began', W+'Mourning_of_Muharram', 'which also featured Karbala elegies'),
+  c('song moves (from H49)', 'https://fa.wikipedia.org/wiki/ممد_نبودی_ببینی', 'ریشهٔ نوحهٔ «ممد نبودی ببینی» به یک ملودی بوشهری متعلق به موسیقی‌های عزاداری سنتی بوشهری برمی‌گردد', 'غلامعلی کویتی‌پور', 'ممد نبودی', 'song', 's_krf0rhkpes'),
+ ],
+ 'tienchien': [
+  c('name, began', 'https://vi.wikipedia.org/wiki/Nhạc_tiền_chiến', 'là dòng nhạc đầu tiên của tân nhạc Việt Nam mang âm hưởng trữ tình lãng mạn xuất hiện vào cuối thập niên 1930'),
+  c('sound', 'https://vi.wikipedia.org/wiki/Nhạc_tiền_chiến', 'Các ca khúc tiền chiến thường có giai điệu trữ tình và lời ca giàu chất văn học'),
+  c('ended', 'https://vi.wikipedia.org/wiki/Nhạc_tiền_chiến', 'trước khi nổ ra chiến tranh Việt - Pháp 1945 - 1954'),
+  c('rhythms, parentage', 'https://vi.wikipedia.org/wiki/Nhạc_tiền_chiến', 'Các bài tiền chiến thường theo điệu Valse , Tango , Slow Waltz, Boston , Blues , March'),
+  c('children', 'https://vi.wikipedia.org/wiki/Nhạc_tiền_chiến', 'Dòng nhạc trữ tình ở miền nam sau này cũng ảnh hưởng của dòng tiền chiến'),
+  c('children', 'https://vi.wikipedia.org/wiki/Nhạc_tiền_chiến', 'nhạc đỏ nhiều bài cũng ảnh hưởng của nhạc tiền chiến về giai điệu'),
+  c('French influence', 'https://vi.wikipedia.org/wiki/Nhạc_tiền_chiến', 'Những thay đổi đó cũng do sự tiếp xúc với văn hóa lãng mạn Pháp'),
+  c('song moves', 'https://vi.wikipedia.org/wiki/Đêm_đông', 'Thể loại Nhạc tiền chiến', 'Thái Thanh', 'Đêm đông', 'song', 's_ydvwtms81x'),
+ ],
+ 'nhactre': [
+  c('name, began, origin', 'https://vi.wikipedia.org/wiki/Nhạc_trẻ', 'là hiện tượng âm nhạc xuất hiện ở miền Nam vào đầu thập niên 1960'),
+  c('sound', 'https://vi.wikipedia.org/wiki/Nhạc_trẻ', 'Các bài hát nhạc trẻ có giai điệu trẻ trung, giao thoa với âm nhạc đương đại thế giới, thường chơi với nhạc cụ điện tử.'),
+  c('parentage', 'https://vi.wikipedia.org/wiki/Nhạc_trẻ', 'như twist hay rock\'n roll'),
+  c('diaspora: a market of many lines, not one genre', 'https://vi.wikipedia.org/wiki/Nhạc_hải_ngoại', 'là một khái niệm thường được dùng để chỉ nền âm nhạc do các nghệ sĩ gốc Việt sáng tác, trình bày tại hải ngoại'),
+  c('diaspora holds nhạc trẻ', 'https://vi.wikipedia.org/wiki/Nhạc_hải_ngoại', 'nhạc tiền chiến , nhạc vàng , tình khúc 1954-1975 , nhạc trẻ'),
+  c('song moves (Ngọc Lan)', 'https://vi.wikipedia.org/wiki/Nhạc_hải_ngoại', 'Một tầng lớp ca sĩ mới xuất hiện như Ngọc Lan', 'Ngọc Lan', 'Dòng sông tuổi nhỏ', 'song', 's_ag9safrf07'),
+  c('song moves (Ngọc Lan): foreign songs with Vietnamese lyrics', 'https://vi.wikipedia.org/wiki/Nhạc_hải_ngoại', 'tiếp tục soạn lời Việt cho nhiều ca khúc tiếng Anh, Pháp, Hoa và được trình bày bởi các ca sĩ trẻ như Lưu Bích, Ngọc Lan', 'Ngọc Lan', 'Dòng sông tuổi nhỏ', 'song', 's_ag9safrf07'),
+  c('song (from H49)', 'https://vi.wikipedia.org/wiki/Ngọc_Lan_(ca_sĩ)', "Dòng sông tuổi nhỏ (La Maritza)... Cô cũng trình bày nhiều ca khúc tiếng Pháp như Viens m'embrasser", 'Ngọc Lan', 'Dòng sông tuổi nhỏ', 'song', 's_ag9safrf07'),
+ ],
+ 'sierreno': [
+  c('name, parentage', W+'Sierre%C3%B1o', 'is a subgenre of regional Mexican music . It is derived from Norteño music and is based on melodic lines along with the composition of mainly guitar and sometimes accordion .'),
+  c('sound', W+'Sierre%C3%B1o', 'The instruments most widely used in sierreño music include the twelve-string guitar , acoustic guitar , and electric bass .'),
+  c('origin', W+'Sierre%C3%B1o', 'Sierreño is believed to have originated from the highlands of northwestern states of Mexico'),
+  c('began', W+'Sierre%C3%B1o', 'Cultural origins Late 20th Century, Northwestern Mexico'),
+  c('subgenres, child tumbados', W+'Sierre%C3%B1o', 'Sad sierreño, Pop-rock sierreño, Tumbado/Urban sierreño'),
+  c('song moves (Virlán García)', W+'Sierre%C3%B1o', 'Jovanny Cadena y su Estilo Privado, Virlán García, Marca MP', 'Virlan García', '¿En dónde está tu amor?', 'song', 's_8dgwf7r14z'),
+  c('a genre of its own', 'https://www.yucatan.com.mx/mexico/2026/09/28/banda-norteno-y-sierreno-un-viaje-profundo-por-las-raices-y-diferencias-de-la-musica-regional-mexicana.html', 'El estilo sierreño representa la evolución más fresca y juvenil dentro del universo de la música regional mexicana'),
+  c('sound', 'https://www.yucatan.com.mx/mexico/2026/09/28/banda-norteno-y-sierreno-un-viaje-profundo-por-las-raices-y-diferencias-de-la-musica-regional-mexicana.html', 'La instrumentación básica del sierreño prescinde por completo del acordeón, de los metales y de la batería convencional'),
+  c('song moves (from H49)', W+'Premio_Lo_Nuestro_2019', 'Sierreño Artist of the Year T3R Elemento Crecer German Lenin Ramirez Ulices Chaidez y Sus Plebes Virlan Garcia', 'Virlan García', '¿En dónde está tu amor?', 'song', 's_8dgwf7r14z'),
+ ],
+ 'easylistening': [
+  c('name, definition', W+'Easy_listening', 'is a popular music genre'),
+  c('years', W+'Easy_listening', 'most popular during the 1950s to the 1970s'),
+  c('instrumental', W+'Easy_listening', 'encompasses instrumental recordings of standards , hit songs , non- rock vocals and instrumental covers of selected popular rock songs'),
+  c('began, parentage', W+'Easy_listening', 'It mostly concentrates on music that pre-dates the rock and roll era, characteristically on music from the 1940s and 1950s.'),
+  c('sound', W+'Easy_listening', 'In the 1950s the use of strings quickly became a main feature of the developing easy listening genre.'),
+  c('instrumental side (beautiful music)', W+'Beautiful_music', 'is a mostly instrumental music format that was prominent in North American radio from the late 1950s through the 1980s'),
+  c('mood music', W+'Beautiful_music', 'Easy listening , elevator music , light music , mood music, and Muzak are other terms that overlap with this format'),
+  c('song moves', W+'Puppet_on_a_String_(Sandie_Shaw_song)', 'Genre Europop easy listening', 'Sandie Shaw', 'Puppet on a String', 'song', 's_y7sajm05e2'),
+ ],
+ 'tropipop': [
+  c('name, began, definition', W+'Tropipop', 'is a music genre that developed in Colombia in the late 1990s and early 2000s'),
+  c('parentage', W+'Tropipop', 'It is a blend of traditional musical forms of the Caribbean Region of Colombia , mainly vallenato , with foreign Latin genres such as salsa and merengue , and pop and pop rock .'),
+  c('began (roots)', W+'Tropipop', 'The stylistic origins of tropipop can be traced back to 1993 when Carlos Vives released the album Clásicos de la Provincia .'),
+  c('origin', W+'Tropipop', 'young musicians from Bogotá and other big Colombian cities'),
+  c('parentage (latinpop)', 'https://es.wikipedia.org/wiki/Tropipop', 'Tropipop es un género musical típico de Colombia , subgénero del pop latino .'),
+  c('song moves (from H49)', W+'Volv%C3%AD_a_Nacer', 'Genre Tropipop', 'Carlos Vives', 'Volví a nacer', 'song', 's_r8tgbg0858'),
+ ],
+ 'dancerock': [
+  c('name, definition', W+'Dance-rock', 'Dance-rock is a dance -infused genre of rock music .'),
+  c('parentage', W+'Dance-rock', 'It is a post-disco genre connected with pop rock and new wave with fewer rhythm and blues influences.'),
+  c('began', W+'Dance-rock', 'It originated in the early 1980s, following the decline in popularity of both punk and disco.'),
+  c('artists', W+'Dance-rock', 'The first wave of artists arrived with New Order , Prince , the Human League , Blondie'),
+  c('definition, years', 'https://fr.wikipedia.org/wiki/Dance-rock', 'est un genre musical qui incorpore des éléments de rock et de dance'),
+  c('years', 'https://fr.wikipedia.org/wiki/Dance-rock', 'comme un genre des années 1980 et 1990'),
+  c('sound', 'https://fr.wikipedia.org/wiki/Dance-rock', 'Les artistes de dance-rock utilisent des synthétiseurs et des boîtes à rythmes ou la formule guitare-basse-batterie'),
+  c('song moves (from H49)', W+'Like_a_Virgin_(song)', 'Genre Dance-rock', 'Madonna', 'Like a Virgin', 'song', 's_z3mtpwqf7c'),
+ ],
+}
+json.dump(S, open('sources.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(sum(len(v) for v in S.values()), 'claims')

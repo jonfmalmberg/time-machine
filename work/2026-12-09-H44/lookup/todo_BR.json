@@ -1,0 +1,840 @@
+[
+ {
+  "artist": "Celly Campello",
+  "title": "Banho de Lua",
+  "song": "s_hjjwf7hj9z",
+  "our_data": [
+   {
+    "list": "BR 1960s decade list",
+    "released": 1960,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h33",
+    "list": "Brazil 1963",
+    "year": 1963,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Celly Campello",
+  "title": "Estúpido Cupido",
+  "song": "s_t64qgfx9vy",
+  "our_data": [
+   {
+    "list": "BR 1950s decade list",
+    "released": 1959,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h33",
+    "list": "Brazil 1963",
+    "year": 1963,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Dolores Duran",
+  "title": "A Noite do Meu Bem",
+  "song": "s_ybeztg8aw5",
+  "our_data": [
+   {
+    "list": "BR 1950s decade list",
+    "released": 1959,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h33",
+    "list": "Brazil 1963",
+    "year": 1963,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "João Gilberto",
+  "title": "Samba de uma Nota Só",
+  "song": "s_5r1831xg4f",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h33",
+    "list": "Brazil 1963",
+    "year": 1963,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "João Gilberto",
+  "title": "O Pato",
+  "song": "s_wm9975fgk7",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h33",
+    "list": "Brazil 1963",
+    "year": 1963,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "João Gilberto",
+  "title": "Desafinado",
+  "song": "s_0eqpvqj6me",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h33",
+    "list": "Brazil 1963",
+    "year": 1963,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Luiz Bonfá",
+  "title": "Manhã de Carnaval",
+  "song": "s_4yvht6vdsj",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h33",
+    "list": "Brazil 1963",
+    "year": 1963,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Elza Soares",
+  "title": "Se Acaso Você Chegasse",
+  "song": "s_bsp4ds80y3",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h33",
+    "list": "Brazil 1963",
+    "year": 1963,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Agnaldo Rayol",
+  "title": "Acorrentados",
+  "song": "s_2tpf9rrn9k",
+  "our_data": [
+   {
+    "list": "BR 1963",
+    "released": null,
+    "role": "home",
+    "rank": 9,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1963_%28Brazil%29",
+    "quote": ""
+   },
+   {
+    "list": "BR 1964",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_%28Brazil%29",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h34",
+    "list": "Brazil 1966",
+    "year": 1966,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Giane",
+  "title": "Dominique",
+  "song": "s_r9f7h84kya",
+  "our_data": [
+   {
+    "list": "BR 1964",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_%28Brazil%29",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h34",
+    "list": "Brazil 1966",
+    "year": 1966,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Clara Nunes",
+  "title": "Ê Baiana",
+  "song": "s_ne3whcyepz",
+  "our_data": [
+   {
+    "list": "BR 1971",
+    "released": 1971,
+    "role": "home",
+    "rank": 8,
+    "source": "https://maistocadas.mus.br/1971/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h35",
+    "list": "Brazil 1971",
+    "year": 1971,
+    "flagged": [
+     "later"
+    ],
+    "listener_when": "later",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "João Só",
+  "title": "Menina da Ladeira",
+  "song": "s_s64wjqem8p",
+  "our_data": [
+   {
+    "list": "BR 1971",
+    "released": 1971,
+    "role": "home",
+    "rank": 12,
+    "source": "https://maistocadas.mus.br/1971/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h35",
+    "list": "Brazil 1971",
+    "year": 1971,
+    "flagged": [
+     "not known"
+    ],
+    "listener_when": "then",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Hyldon",
+  "title": "Na Rua, na Chuva, na Fazenda (Casinha de Sapê)",
+  "song": "s_6ae5wq430q",
+  "our_data": [
+   {
+    "list": "BR 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 8,
+    "source": "https://maistocadas.mus.br/1974/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h36",
+    "list": "Brazil 1974",
+    "year": 1974,
+    "flagged": [
+     "not known",
+     "released after the year",
+     "later"
+    ],
+    "listener_when": "later",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Jair Rodrigues",
+  "title": "O Mundo Melhor de Pixinguinha",
+  "song": "s_7zvfag1mq7",
+  "our_data": [
+   {
+    "list": "BR 1974",
+    "released": 1974,
+    "role": "home",
+    "rank": 14,
+    "source": "https://maistocadas.mus.br/1974/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h36",
+    "list": "Brazil 1974",
+    "year": 1974,
+    "flagged": [
+     "not known"
+    ],
+    "listener_when": "then",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Luiz Melodia",
+  "title": "Juventude Transviada",
+  "song": "s_h50n9ckes2",
+  "our_data": [
+   {
+    "list": "BR 1976",
+    "released": 1975,
+    "role": "home",
+    "rank": 1,
+    "source": "https://maistocadas.mus.br/1976/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h37",
+    "list": "Brazil 1977",
+    "year": 1977,
+    "flagged": [
+     "not known"
+    ],
+    "listener_when": "then",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Cassiano",
+  "title": "Coleção",
+  "song": "s_gac3efsyp4",
+  "our_data": [
+   {
+    "list": "BR 1977",
+    "released": 1976,
+    "role": "home",
+    "rank": 16,
+    "source": "https://maistocadas.mus.br/1977/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h37",
+    "list": "Brazil 1977",
+    "year": 1977,
+    "flagged": [
+     "not known"
+    ],
+    "listener_when": "then",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Márcio Lott",
+  "title": "Marcas do Que Se Foi",
+  "song": "s_dzpn7vbk6b",
+  "our_data": [
+   {
+    "list": "BR 1977",
+    "released": 1976,
+    "role": "home",
+    "rank": 15,
+    "source": "https://maistocadas.mus.br/1977/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h37",
+    "list": "Brazil 1977",
+    "year": 1977,
+    "flagged": [
+     "not known"
+    ],
+    "listener_when": "then",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Chico Buarque & Milton Nascimento",
+  "title": "O Que Será (À Flor da Terra)",
+  "song": "s_sn8a9s5ych",
+  "our_data": [
+   {
+    "list": "BR 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 4,
+    "source": "https://maistocadas.mus.br/1976/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h37",
+    "list": "Brazil 1977",
+    "year": 1977,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Chico Buarque",
+  "title": "Meu Caro Amigo",
+  "song": "s_pj7jfxzkax",
+  "our_data": [
+   {
+    "list": "BR 1976",
+    "released": 1976,
+    "role": "home",
+    "rank": 5,
+    "source": "https://maistocadas.mus.br/1976/",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h37",
+    "list": "Brazil 1977",
+    "year": 1977,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "MC Créu",
+  "title": "Dança do Créu",
+  "song": "s_m8hez7sfn7",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h38",
+    "list": "Brazil 2011",
+    "year": 2011,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "MC Marcinho",
+  "title": "Glamurosa",
+  "song": "s_50s722wnvt",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h38",
+    "list": "Brazil 2011",
+    "year": 2011,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Claudinho & Buchecha",
+  "title": "Conquista",
+  "song": "s_h9s7r5wepg",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h38",
+    "list": "Brazil 2011",
+    "year": 2011,
+    "flagged": [
+     "not known",
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Cidinho & Doca",
+  "title": "Rap da Felicidade",
+  "song": "s_yq88jg3n8r",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h38",
+    "list": "Brazil 2011",
+    "year": 2011,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "MC Bob Rum",
+  "title": "Rap do Silva",
+  "song": "s_x7422xft56",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h38",
+    "list": "Brazil 2011",
+    "year": 2011,
+    "flagged": [
+     "not known",
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Roberto Carlos",
+  "title": "Esse Cara Sou Eu",
+  "song": "s_aew4rwbdtk",
+  "our_data": [
+   {
+    "list": "BR 2012",
+    "released": null,
+    "role": "home",
+    "rank": 7,
+    "source": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2012_%28Brazil%29",
+    "quote": ""
+   },
+   {
+    "list": "BR 2013",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2013_%28Brazil%29",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h39",
+    "list": "Brazil 2014",
+    "year": 2014,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Ludmilla",
+  "title": "Hoje",
+  "song": "s_dpsdmt9eb0",
+  "our_data": [
+   {
+    "list": "BR 2010s decade list",
+    "released": 2014,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h39",
+    "list": "Brazil 2014",
+    "year": 2014,
+    "flagged": [
+     "not known",
+     "released after the year",
+     "later"
+    ],
+    "listener_when": "later",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Gusttavo Lima",
+  "title": "Balada",
+  "song": "s_095g61xfng",
+  "our_data": [
+   {
+    "list": "BR 2010s decade list",
+    "released": 2011,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h39",
+    "list": "Brazil 2014",
+    "year": 2014,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Michel Teló",
+  "title": "Ai Se Eu Te Pego",
+  "song": "s_pgwzqwtwp2",
+  "our_data": [
+   {
+    "list": "BR 2011",
+    "released": 2011,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2011_%28Brazil%29",
+    "quote": ""
+   },
+   {
+    "list": "BR 2010s decade list",
+    "released": 2011,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h39",
+    "list": "Brazil 2014",
+    "year": 2014,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Zé Neto & Cristiano",
+  "title": "Barulho do Foguete",
+  "song": "s_wrg1k6eg99",
+  "our_data": [
+   {
+    "list": "BR 2020s decade list",
+    "released": 2024,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h40",
+    "list": "Brazil 2024",
+    "year": 2024,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Marília Mendonça",
+  "title": "Leão",
+  "song": "s_7g45h9ar2f",
+  "our_data": [
+   {
+    "list": "BR 2020s decade list",
+    "released": 2023,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h40",
+    "list": "Brazil 2024",
+    "year": 2024,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Xamã",
+  "title": "Malvadão 3",
+  "song": "s_edz0k88mvz",
+  "our_data": [
+   {
+    "list": "BR 2020s decade list",
+    "released": 2022,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h40",
+    "list": "Brazil 2024",
+    "year": 2024,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Pedro Sampaio",
+  "title": "No Chão Novinha",
+  "song": "s_gqg7gp0gzg",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h40",
+    "list": "Brazil 2024",
+    "year": 2024,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Kevin O Chris",
+  "title": "Ela É do Tipo",
+  "song": "s_2r8z8n397q",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h40",
+    "list": "Brazil 2024",
+    "year": 2024,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "MC Fioti",
+  "title": "Bum Bum Tam Tam",
+  "song": "s_h44ep2hhtj",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h40",
+    "list": "Brazil 2024",
+    "year": 2024,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ }
+]

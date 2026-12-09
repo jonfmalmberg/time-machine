@@ -1,0 +1,618 @@
+[
+ {
+  "song": "s_9x0tenva4d",
+  "artist": "张明敏",
+  "title": "我的中国心 (Wo de Zhongguo xin)",
+  "case": "h1",
+  "list": "China 1988",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "First issued in 1983 by 張明敏 (Hong Kong). Sung on the 1984 CCTV Spring Festival Gala, which made it famous on the mainland. 1983 is five years before 1988.",
+  "data_problem": "Our release year is 1984, but the source gives 1983 as the first release; 1984 is the year of the Spring Festival Gala performance. The singer is from Hong Kong, not the mainland; the lead should decide whether he counts as home for CN.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E7%9A%84%E4%B8%AD%E5%9C%8B%E5%BF%83?action=raw",
+  "quote": "《'''我的中国心'''》，[[張明敏]]發表於1983年的國語主旋律歌曲"
+ },
+ {
+  "song": "s_vf3nhra59j",
+  "artist": "李谷一",
+  "title": "难忘今宵 (Nanwang jinxiao)",
+  "case": "h1",
+  "list": "China 1988",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Written for the 1984 CCTV Spring Festival Gala, where 李谷一 first sang it. 1984 is four years before 1988.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E9%9A%BE%E5%BF%98%E4%BB%8A%E5%AE%B5?action=raw",
+  "quote": "当年的春晚上，[[李谷一]]首次演唱了《难忘今宵》"
+ },
+ {
+  "song": "s_d336m9r72r",
+  "artist": "Lo Ta-yu",
+  "title": "Tong Nian",
+  "case": "h1",
+  "list": "China 1988",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "童年 is a track on 羅大佑's first album 之乎者也, released 21 April 1982 by Rock Records in Taiwan. The same page says he first presented the song in 1979. 1982 is six years before 1988.",
+  "data_problem": "Lo Ta-yu (羅大佑) is a Taiwanese singer, not from mainland China. The song is not in our data; the lead should check whether the seed list counts Taiwan as home for CN.",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B9%8B%E4%B9%8E%E8%80%85%E4%B9%9F?action=raw",
+  "quote": "《'''之乎者也'''》，是[[羅大佑]]在1982年所發行的首張創作專輯"
+ },
+ {
+  "song": "s_6rrbehmxad",
+  "artist": "Teresa Teng",
+  "title": "Tian Mi Mi",
+  "case": "h1",
+  "list": "China 1988",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Teresa Teng's song was first issued on 20 September 1979, nine years before 1988.",
+  "data_problem": "Teresa Teng was Taiwanese (the source calls her a \"Taiwanese singer\"), not from mainland China.",
+  "url": "https://en.wikipedia.org/wiki/Tian_mi_mi?action=raw",
+  "quote": "It was first made available on 20 September 1979"
+ },
+ {
+  "song": "s_hj48trz2w5",
+  "artist": "Teresa Teng",
+  "title": "The Moon Represents My Heart",
+  "case": "h1",
+  "list": "China 1988",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "The song was first recorded by Chen Fen-lan in 1973. Teresa Teng made it famous in 1977, eleven years before 1988.",
+  "data_problem": "Teresa Teng was Taiwanese, not from mainland China. She was not the first singer of the song: Chen Fen-lan was, in 1973.",
+  "url": "https://en.wikipedia.org/wiki/The_Moon_Represents_My_Heart?action=raw",
+  "quote": "The song was eventually made famous throughout the [[Sinophone]] world by musician [[Teresa Teng]] in 1977."
+ },
+ {
+  "song": "s_kj4zyx6jb7",
+  "artist": "Li Xianglan",
+  "title": "Ye Lai Xiang",
+  "case": "h1",
+  "list": "China 1988",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "First issued in 1944, sung by 李香蘭 (Yamaguchi Yoshiko), 44 years before 1988.",
+  "data_problem": "The source says the singer was a Japanese national (日本籍), born in China to Japanese parents. She would count as foreign for CN, although the flag here was only throwback.",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A4%9C%E6%9D%A5%E9%A6%99_(%E6%AD%8C%E6%9B%B2)?action=raw",
+  "quote": "1944年首次發表，原主唱者系日本籍中日双语歌影明星[[李香蘭]]（山口淑子）"
+ },
+ {
+  "song": "s_7bbw6j6hnm",
+  "artist": "Yao Lee",
+  "title": "Rose, Rose I Love You",
+  "case": "h1",
+  "list": "China 1988",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "A 1940 Shanghai popular song, first recorded by Yao Lee in 1940, 48 years before 1988.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Rose,_Rose,_I_Love_You?action=raw",
+  "quote": "is a 1940 [[Shidaiqu|Mandarin popular song]] composed by [[Chen Gexin]] and first recorded by [[Yao Lee]]"
+ },
+ {
+  "song": "s_wpj89rk1y2",
+  "artist": "Zhou Xuan",
+  "title": "Tian Ya Ge Nü (The Wandering Songstress)",
+  "case": "h1",
+  "list": "China 1988",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "right",
+  "verdicts": {
+   "not known": "wrong",
+   "throwback": "right"
+  },
+  "finding": "A theme song of the 1937 film 马路天使 (Street Angel), first sung by 周璇. Throwback: right, because 1937 is 51 years before 1988. Not known: wrong under the brief's rule, because the song was the theme of a film. The source shows a film theme song but does not show how widely the film was seen on the mainland by 1988.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B6%AF%E6%AD%8C%E5%A5%B3?action=raw",
+  "quote": "'''天涯歌女'''是1937年[[中華民國大陸時期電影|中国电影]]《[[马路天使]]》的主题歌之一"
+ },
+ {
+  "song": "s_jn79re1qv3",
+  "artist": "Zhou Xuan",
+  "title": "Si Ji Ge (Four Seasons)",
+  "case": "h1",
+  "list": "China 1988",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "right",
+  "verdicts": {
+   "not known": "wrong",
+   "throwback": "right"
+  },
+  "finding": "A theme song of the 1937 film 马路天使, first sung by 周璇 in 1937; the source says it made her famous. Throwback: right, because 1937 is 51 years before 1988. Not known: wrong under the brief's rule, because the song was a film theme song.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%AD%A3%E6%AD%8C_(%E9%A9%AC%E8%B7%AF%E5%A4%A9%E4%BD%BF)?action=raw",
+  "quote": "'''四季歌'''，是[[中華民國大陸時期電影|中国电影]]《[[马路天使]]》的主题歌之一，由[[贺绿汀]]作曲，[[田汉]]作词，[[周璇]]首次演唱于1937年。"
+ },
+ {
+  "song": "s_2gs916jdes",
+  "artist": "蔡小月 & 南聲社",
+  "title": "風落梧桐",
+  "case": "h1",
+  "list": "China 1988",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "風落梧桐 (Le Vent Dans Les Platanes) is track 1 or 2 of 南管散曲 vol. 1, a nanguan recording by 蔡小月 of the 南聲社 of Tainan. It was issued in 1983 by Ocora Radio France, a French label, five years before 1988, so throwback is right. Not known is judged right because the source shows only a French art-music label release of a Taiwanese traditional recording, with no mainland release by 1988. The source does not state directly that the record was unknown on the mainland.",
+  "data_problem": "蔡小月 and 南聲社 are Taiwanese (Tainan), not from mainland China. The quote spans three lines of a table row and contains newlines.",
+  "url": "https://zh.wikipedia.org/wiki/%E8%94%A1%E5%B0%8F%E6%9C%88?action=raw",
+  "quote": "| 《南管散曲·第一卷》\n| 1983年\n| {{link-fr|Ocora|Ocora Radio France}}"
+ },
+ {
+  "song": "s_je1c0g2m3f",
+  "artist": "蔡小月 & 南聲社",
+  "title": "共君斷約",
+  "case": "h1",
+  "list": "China 1988",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "共君斷約 (Le Rendez-Vous) is track 1 or 2 of 南管散曲 vol. 1, a nanguan recording by 蔡小月 of the 南聲社 of Tainan. It was issued in 1983 by Ocora Radio France, a French label, five years before 1988, so throwback is right. Not known is judged right because the source shows only a French art-music label release of a Taiwanese traditional recording, with no mainland release by 1988. The source does not state directly that the record was unknown on the mainland.",
+  "data_problem": "蔡小月 and 南聲社 are Taiwanese (Tainan), not from mainland China. The quote spans three lines of a table row and contains newlines.",
+  "url": "https://zh.wikipedia.org/wiki/%E8%94%A1%E5%B0%8F%E6%9C%88?action=raw",
+  "quote": "| 《南管散曲·第一卷》\n| 1983年\n| {{link-fr|Ocora|Ocora Radio France}}"
+ },
+ {
+  "song": "s_rwkxpepad9",
+  "artist": "罗中旭",
+  "title": "起风的黄昏",
+  "case": "h2",
+  "list": "China 1996",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第03届 ceremony, held 15 March 1996. It was an award-winning top-ten song by early 1996.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact. Our released year is empty.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "罗中旭《起风的黄昏》"
+ },
+ {
+  "song": "s_37s06qdbhx",
+  "artist": "尹相杰/于文华",
+  "title": "纤夫的爱",
+  "case": "h2",
+  "list": "China 1996",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第02届 ceremony, held 26 February 1995. It was already a hit before 1996, so it was neither released after 1996 nor a later hit.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "尹相杰/于文华《纤夫的爱》"
+ },
+ {
+  "song": "s_17x95k0e6e",
+  "artist": "罗中旭",
+  "title": "失眠的夜",
+  "case": "h2",
+  "list": "China 1996",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第02届 ceremony, held 26 February 1995. It was a top-ten song before 1996. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "周艳泓《又见茉莉花》\n\n罗中旭《失眠的夜》"
+ },
+ {
+  "song": "s_c4fp9dy6a7",
+  "artist": "毛宁",
+  "title": "涛声依旧",
+  "case": "h2",
+  "list": "China 1996",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "毛宁 became famous with this song at the 1993 CCTV Spring Festival Gala. It also won at the East Wind awards in February 1994. 1993 is three years before 1996.",
+  "data_problem": "Our data lists it under CN 1994 (East Wind, from the February 1994 ceremony), but the song is a 1993 hit. Our CN 1993 row (the Spring Festival Gala) is the correct year.",
+  "url": "https://zh.wikipedia.org/wiki/1993%E5%B9%B4%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%A4%AE%E7%94%B5%E8%A7%86%E5%8F%B0%E6%98%A5%E8%8A%82%E8%81%94%E6%AC%A2%E6%99%9A%E4%BC%9A?action=raw",
+  "quote": "本届春晚中，[[毛宁 (歌手)|毛宁]]凭借一首《[[涛声依旧]]》而走红"
+ },
+ {
+  "song": "s_4bxqpsab8v",
+  "artist": "刘欢",
+  "title": "千万次地问",
+  "case": "h2",
+  "list": "China 1996",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第01届 ceremony, held 20 February 1994. The ceremony honoured songs of the year before, so this was a 1993 song: three years before 1996. Note, however, that the award itself fell in early 1994. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact. Our list year is 1994.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "毛宁《涛声依旧》\n\n刘欢《千万次地问》"
+ },
+ {
+  "song": "s_5dv59trd9q",
+  "artist": "杨钰莹",
+  "title": "轻轻地告诉你",
+  "case": "h2",
+  "list": "China 1996",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "The song is from 杨钰莹's 1993 album 月亮船. It also won at the East Wind awards in February 1994. 1993 is three years before 1996.",
+  "data_problem": "Our data has it under CN 1994 (the East Wind ceremony year), but the album was released in 1993.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E9%92%B0%E8%8E%B9?action=raw",
+  "quote": "1993年，她发行的专辑《[[月亮船]]》，在当年南方音像订货会上高居第一，轻松地再度突破百万销量大关；而该专辑中的曲目《轻轻地告诉你》"
+ },
+ {
+  "song": "s_m3xyd4zys0",
+  "artist": "韩红",
+  "title": "天亮了",
+  "case": "h3",
+  "list": "China 2001",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第08届 ceremony, held 9 May 2001. It was a hit by May 2001, so it was neither released after 2001 nor a later hit. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "孙楠《为爱说抱歉》\n\n韩红《天亮了》"
+ },
+ {
+  "song": "s_0z5ctv0v5a",
+  "artist": "罗中旭",
+  "title": "让你心动",
+  "case": "h3",
+  "list": "China 2001",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第08届 ceremony, held 9 May 2001.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "金海心《那么骄傲》\n\n罗中旭《让你心动》"
+ },
+ {
+  "song": "s_xm9pw0ydmv",
+  "artist": "王子鸣",
+  "title": "住在秋天",
+  "case": "h3",
+  "list": "China 2001",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第08届 ceremony, held 9 May 2001.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "罗中旭《让你心动》\n\n王子鸣《住在秋天》"
+ },
+ {
+  "song": "s_mhnwnqs23v",
+  "artist": "罗中旭",
+  "title": "为爱存在",
+  "case": "h3",
+  "list": "China 2001",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第07届 ceremony, held 15 April 2000. It was the first song listed in that year's top ten. The quote includes the 十大金曲 row heading just before it, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "|十大金曲\n|罗中旭《为爱存在》"
+ },
+ {
+  "song": "s_msd9658ze3",
+  "artist": "陈琳",
+  "title": "走开",
+  "case": "h3",
+  "list": "China 2001",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第07届 ceremony, held 15 April 2000.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "梦幻想《节拍》\n\n陈琳《走开》"
+ },
+ {
+  "song": "s_xxdttz4jpn",
+  "artist": "何炅",
+  "title": "看穿",
+  "case": "h4",
+  "list": "China 2006",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第13届 ceremony, held 25 March 2006.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "许巍《旅行》\n\n何炅《看穿》"
+ },
+ {
+  "song": "s_g5k4a01we5",
+  "artist": "周迅",
+  "title": "大齐",
+  "case": "h4",
+  "list": "China 2006",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第13届 ceremony, held 25 March 2006.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "何炅《看穿》\n\n周迅《大齐》"
+ },
+ {
+  "song": "s_3mcash24am",
+  "artist": "陈琳",
+  "title": "13131",
+  "case": "h4",
+  "list": "China 2006",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第13届 ceremony, held 25 March 2006.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "杨坤《我比从前更寂寞》\n\n陈琳《13131》"
+ },
+ {
+  "song": "s_eddc7abhc0",
+  "artist": "赵薇",
+  "title": "渐渐",
+  "case": "h4",
+  "list": "China 2006",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第12届 ceremony, held 19 March 2005. It also won best recording (最佳录音带) that year. It was a hit by 2005, so it was neither released after 2006 nor a later hit. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "|水木年华《Dancing in the Rain》\n\n赵薇《渐渐》"
+ },
+ {
+  "song": "s_rs2pjg5ft2",
+  "artist": "陈坤",
+  "title": "烟花火",
+  "case": "h4",
+  "list": "China 2006",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第12届 ceremony, held 19 March 2005.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "孙悦《倾城之恋》\n\n陈坤《烟花火》"
+ },
+ {
+  "song": "s_t08gqg9mtz",
+  "artist": "宋祖英",
+  "title": "黄浦江深",
+  "case": "h5",
+  "list": "China 2011",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart (中国歌曲排行榜, Beijing Music Radio) for the week ending 2011.12.11, in the section 2011年榜首歌曲. It stayed number one on 2011.12.18 and 2011.12.25.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 49 || 2011.12.11 ||  “黄浦江深” || [[宋祖英]]"
+ },
+ {
+  "song": "s_38fw08jegd",
+  "artist": "韩红",
+  "title": "深处",
+  "case": "h5",
+  "list": "China 2011",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart (中国歌曲排行榜, Beijing Music Radio) for the week ending 2011.02.13, in the section 2011年榜首歌曲.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 07 || 2011.02.13 ||  “深处” ||  [[韩红]]"
+ },
+ {
+  "song": "s_3fsncz7aab",
+  "artist": "谭晶",
+  "title": "千里走单骑",
+  "case": "h5",
+  "list": "China 2011",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart (中国歌曲排行榜, Beijing Music Radio) for the week ending 2011.03.20, in the section 2011年榜首歌曲. It was a hit in 2011, the list year. No earlier release date was found.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 12 || 2011.03.20 ||  “千里走单骑” ||  [[谭晶]]"
+ },
+ {
+  "song": "s_dnyt3a7zhj",
+  "artist": "罗中旭",
+  "title": "见与不见",
+  "case": "h5",
+  "list": "China 2011",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart (中国歌曲排行榜, Beijing Music Radio) for the week ending 2011.05.15, in the section 2011年榜首歌曲.",
+  "data_problem": "The chart page has a stray tab character after the title 见与不见 inside the quote marks. The quote keeps it exactly.",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 20 || 2011.05.15 ||  “见与不见\t” ||  [[罗中旭]]"
+ },
+ {
+  "song": "s_5sbdm8055x",
+  "artist": "孙楠",
+  "title": "承诺",
+  "case": "h5",
+  "list": "China 2011",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart (中国歌曲排行榜, Beijing Music Radio) for the week ending 2011.08.28, in the section 2011年榜首歌曲.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 34 || 2011.08.28 ||  “承诺” ||  [[孙楠]]"
+ },
+ {
+  "song": "s_cn5p91x039",
+  "artist": "张杰",
+  "title": "他不懂",
+  "case": "h6",
+  "list": "China 2016",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart for the week ending 2014.02.22 (section 2014年榜首歌曲). The album 爱，不解释 came out on 2013-12-20, according to the 张杰 Wikipedia page (zh), so it was released three years before 2016 but was a chart-topping hit in 2014, two years before. The brief's wrong clause (a hit in the year or the two before) applies, so the verdict is wrong; the lead may weigh the December 2013 release differently.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 07 || 2014.02.22 ||  他不懂 ||  [[张杰 (中国大陆歌手)|张杰]]"
+ },
+ {
+  "song": "s_38p183myp9",
+  "artist": "吉杰",
+  "title": "摇摆吧，70后",
+  "case": "h6",
+  "list": "China 2016",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart for the week ending 2014.01.04 (section 2014年榜首歌曲), two years before 2016.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 01 || 2014.01.04 ||  摇摆吧，70后  ||  [[吉杰]]"
+ },
+ {
+  "song": "s_kehg8nam5k",
+  "artist": "KnowKnow/Higher Brothers",
+  "title": "R&B All Night",
+  "case": "h7",
+  "list": "China 2021",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the East Wind chart 十大金曲 for 第28届 (ceremony held 17 November 2021), as a weekly chart entry in issue 1389, so it was a chart hit in 2021. Higher Brothers are from Chengdu.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "《R&B All Night》KnowKnow/Higher Brothers  （1389期上榜）"
+ },
+ {
+  "song": "s_wvpfr26n2z",
+  "artist": "周笔畅",
+  "title": "大象之歌",
+  "case": "h7",
+  "list": "China 2021",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the East Wind chart 十大金曲 for 第27届 (ceremony held 19 July 2020), as an entry in issue 1334. It was a hit before 2021.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "《大象之歌》周笔畅（1334期上榜）"
+ },
+ {
+  "song": "s_b8yfgtdxa6",
+  "artist": "周笔畅",
+  "title": "最美的期待",
+  "case": "h7",
+  "list": "China 2021",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第26届 ceremony, held 25 March 2019. It was a hit before 2021. It also appears in the page's list for the 30th anniversary in 2023.",
+  "data_problem": "Our list year is 2019, the ceremony year; the song is probably a 2018 hit (see the East Wind year point).",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "| colspan=\"1\" rowspan=\"1\" |周笔畅《最美的期待》"
+ },
+ {
+  "song": "s_mf21nqhtmh",
+  "artist": "丁世光",
+  "title": "瘦子",
+  "case": "h8",
+  "list": "China 2026",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the East Wind chart 十大金曲 for 第32届 (ceremony held 25 August 2025), as an entry in issue 1583. It was a chart hit before 2026.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "《瘦子》丁世光（1583期上榜）"
+ },
+ {
+  "song": "s_d58s3gh2jx",
+  "artist": "赵雷",
+  "title": "我记得",
+  "case": "h8",
+  "list": "China 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the East Wind chart 十大金曲 for 第31届 (ceremony held 26 August 2024), as an entry in issue 1525, and it won best lyrics that year: a hit in 2024, two years before 2026. Release: the album 署前街少年 came out on 2022-08-29 (zh Wikipedia, 赵雷), four years before 2026, and the song was second in NetEase Cloud Music's 2022 singles of the year. Because it was still a hit within two years of 2026, the brief's wrong clause applies; the lead may judge it a throwback on its 2022 release.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "《我记得》赵雷 （1525期上榜）"
+ },
+ {
+  "song": "s_bmbx58wtm4",
+  "artist": "窦靖童",
+  "title": "Monday",
+  "case": "h8",
+  "list": "China 2026",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the East Wind chart 十大金曲 for 第31届 (ceremony held 26 August 2024), as an entry in issue 1533. It also charted on RTHK's 中文歌曲龍虎榜 in October 2024 (zh Wikipedia, 窦靖童). Not known: wrong. Throwback: wrong, because it was a hit in 2024, two years before 2026; it was released on the EP 春游 (2023-04-24), three years before.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "《Monday》窦靖童（1533期上榜）"
+ }
+]

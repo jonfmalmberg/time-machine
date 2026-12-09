@@ -1,6 +1,20 @@
 {
  "rounds": [
   {
+   "id": "2026-12-09",
+   "date": "2026-12-09",
+   "title": "Made there lists: no songs from elsewhere; release years",
+   "note": "From helper run H44, a first screening of Made there lists by model listeners (DECISIONS D70).",
+   "items": [
+    {
+     "id": "s01",
+     "asked": "(Roadmap: listener tests of the lists, made there first.)",
+     "did": "A screening of 48 Made there lists in six countries found that short lists were filled with songs from genres born elsewhere: China 1988 had Teresa Teng and Lo Ta-yu. Only genres born in the place now fill a Made there list. Eleven release years were corrected or added where a checked source states the year (for example 我的中国心 1983, Banho de Lua 1959, Die with a Smile 2024).",
+     "test": "China 1988, Made there: no Taiwan or Hong Kong singers. Model listeners rated China lowest (4.6 of 10) and the United States highest (7.1); their verdicts were mostly wrong on the details, so these scores are a pointer, not a result. They agree that China's lists lack Hong Kong and Taiwan pop and internet hits, and that every country lacks regional and street scenes."
+    }
+   ]
+  },
+  {
    "id": "2026-12-08",
    "date": "2026-12-08",
    "title": "Taiwan, mainland China before 1994, India, Israel",

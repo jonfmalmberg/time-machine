@@ -15,7 +15,7 @@
 {"song":"s_t9ys2jgdq2","scope":"c:PT:2020s","role":"foreign","scene":"dance","confidence":"h"},
 {"song":"s_ny8ev71hy9","scope":"c:PT:2020s","role":"foreign","scene":"dance","confidence":"h"},
 {"song":"s_h28dhvcqs1","scope":"c:PT:2020s","role":"foreign","scene":"pop","confidence":"h"},
-{"song":"s_3pke5x9qzw","scope":"c:PT:2020s","role":"foreign","scene":"pop","confidence":"h"},
+{"song":"s_50m1cbdhsg","scope":"c:PT:2020s","role":"foreign","scene":"pop","confidence":"h"},
 {"song":"s_jhajfjhrx0","scope":"c:PT:2020","role":"charted","rank":1,"evidence":["e_eghv8c2p7d"],"scene":"","quote":"São Paulo","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":8,"led_from":"44"},
 {"song":"s_h4vm6b1wyh","scope":"c:PT:2020","role":"foreign","rank":2,"evidence":["e_eghv8c2p7d"],"scene":"","quote":"Blinding Lights","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":7,"led_from":"9","origin":{"artist":"The Weeknd","country":["CA"],"evidence":"e_am0vj40fsc"}},
 {"song":"s_zfj9rrb88q","scope":"c:PT:2020","role":"charted","rank":3,"evidence":["e_eghv8c2p7d"],"scene":"","quote":"Rockstar","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":7,"led_from":"27"},

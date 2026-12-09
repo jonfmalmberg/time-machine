@@ -1514,7 +1514,8 @@ function stPrompt0(){
   const go=place?`takes me to ${place}`:'takes me around the world', cands=stCands(), mode=PMODE;
   // genre fallback where no era list exists: home sounds first; in "heard there" foreign sounds fill at most a quarter, in "made there" none
   const collect=old=>{ const picks=[]; let used=0, nForeign=0;
-    const order=[...cands.filter(c=>c.loc),...(mode==='home'&&STP?[]:cands.filter(c=>!c.loc))];
+    /* made there: a genre's hand-picked songs are by artists of its home country, so only genres born in the place may fill (H44, D70) */
+    const order=mode==='home'&&STP?cands.filter(c=>c.loc&&homeOK(c.id)):[...cands.filter(c=>c.loc),...cands.filter(c=>!c.loc)];
     for(const c of order){ if(picks.length>=LMAX||used>=16) break;
       if(STP&&STY>=1900&&c.id==='tilawa') continue;            // recitation is not a song on a what-was-on-the-radio list
       if(!c.loc&&STP&&nForeign>=LFOR) continue;

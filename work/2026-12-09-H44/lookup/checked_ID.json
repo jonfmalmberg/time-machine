@@ -1,0 +1,357 @@
+[
+ {
+  "song": "s_vn62a6ge6b",
+  "artist": "HIVI!",
+  "title": "Pelangi",
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia lists \"Pelangi\" as a 2016 single, the first song with singer Neida. Released in the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/HIVI!?action=raw",
+  "quote": "* Pelangi (2016) - Single (sekaligus lagu pertama bersama Neida)"
+ },
+ {
+  "song": "s_vn62a6ge6b",
+  "artist": "HIVI!",
+  "title": "Pelangi",
+  "case": "h18",
+  "list": "Indonesia 2017",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia lists \"Pelangi\" as a 2016 single, the first song with singer Neida. Released one year before the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/HIVI!?action=raw",
+  "quote": "* Pelangi (2016) - Single (sekaligus lagu pertama bersama Neida)"
+ },
+ {
+  "song": "s_t4e1gjacj5",
+  "artist": "Repvblik",
+  "title": "Aku Tetap Cinta",
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia lists \"Aku Tetap Cinta\" as a 2016 single (and the title track of the 2016 album). Released in the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/Repvblik?action=raw",
+  "quote": "* \"Aku Tetap Cinta\" (2016)"
+ },
+ {
+  "song": "s_ygtc3h2wap",
+  "artist": "Seventeen",
+  "title": "Kemarin",
+  "case": "h19",
+  "list": "Indonesia 2019",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The song was first released on Seventeen's album Pantang Mundur on 31 March 2016 (English Wikipedia, Seventeen (Indonesian band)), but Google's Year in Search 2019 for Indonesia ranks \"Kemarin - Seventeen\" first among songs searched in 2019 (the year after the band was struck by the December 2018 Sunda Strait tsunami). It was a hit in the list year itself, so by the brief's rule it is not a throwback, although the recording is three years older.",
+  "data_problem": "Our data gives the release year as 2019; the song was first released in 2016 on the album Pantang Mundur (English Wikipedia: \"Seventeen released their sixth album ''Pantang Mundur''\" on 31 March 2016, with \"Kemarin\" among its singles). 2019 is the year of its revival.",
+  "url": "https://trends.withgoogle.com/year-in-search/2019/id/",
+  "quote": "1. Kemarin - Seventeen"
+ },
+ {
+  "song": "s_ygtc3h2wap",
+  "artist": "Seventeen",
+  "title": "Kemarin",
+  "case": "h20",
+  "list": "Indonesia 2020",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The song was first released on Seventeen's album Pantang Mundur on 31 March 2016 (English Wikipedia, Seventeen (Indonesian band)), but Google's Year in Search 2019 for Indonesia ranks \"Kemarin - Seventeen\" first among songs searched in 2019 (the year after the band was struck by the December 2018 Sunda Strait tsunami). It was a hit one year before the list year, so by the brief's rule it is not a throwback, although the recording was released four years before.",
+  "data_problem": "Our data gives the release year as 2019; the song was first released in 2016 on the album Pantang Mundur (English Wikipedia: \"Seventeen released their sixth album ''Pantang Mundur''\" on 31 March 2016, with \"Kemarin\" among its singles). 2019 is the year of its revival.",
+  "url": "https://trends.withgoogle.com/year-in-search/2019/id/",
+  "quote": "1. Kemarin - Seventeen"
+ },
+ {
+  "song": "s_2eh9qyz8sy",
+  "artist": "Armada",
+  "title": "Asal Kau Bahagia",
+  "case": "h19",
+  "list": "Indonesia 2019",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia lists \"Asal Kau Bahagia\" as a 2017 single from the 2017 album Maju Terus Pantang Mundur. Two years before the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/Armada_(grup_musik)?action=raw",
+  "quote": "* \"Asal Kau Bahagia\" (2017)"
+ },
+ {
+  "song": "s_g517563kqr",
+  "artist": "Jaz",
+  "title": "Bersamamu",
+  "case": "h22",
+  "list": "Indonesia 2023",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia's discography table gives \"Bersamamu\" the year 2023 (non-album single, peak 2 on the chart column). Released in the list year, so not a throwback. The quote spans one line break in the table.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/Jaz_(penyanyi)?action=raw",
+  "quote": "!scope=\"row\"|\"Bersamamu\"\n| rowspan=\"2\" |2023"
+ },
+ {
+  "song": "s_jvrph635d6",
+  "artist": "Farel Prayoga",
+  "title": "Ojo Dibandingke",
+  "case": "h22",
+  "list": "Indonesia 2023",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Farel Prayoga became famous singing Abah Lala's \"Ojo Dibandingke\" at the 77th Independence Day celebration at the Istana Negara (17 August 2022); his discography lists the song under 2022. A hit one year before the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/Farel_Prayoga?action=raw",
+  "quote": "menjadi populer setelah menyanyikan lagu \"Ojo Dibandingke\" karya [[Abah Lala]] dalam perayaan [[Hari Kemerdekaan Republik Indonesia]] ke-77"
+ },
+ {
+  "song": "s_ewaqvhcb5k",
+  "artist": "Fourtwnty, Charita Utami",
+  "title": "Mangu",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "\"Mangu\" by Fourtwnty featuring Charita Utami was number one on Billboard Indonesia Songs for 11 weeks from 17 May 2025 (and 13 weeks on the ASIRI chart from 1 May 2025). Indonesian Wikipedia's Fourtwnty page dates the song 2022 (\"''Mangu'' feat. [[Charita Utami]] (2022)\"). Released three years before but a number-one hit in the list year itself, so by the brief's rule (a hit in that year) not a throwback.",
+  "data_problem": "Our data gives the release year as 2025; Indonesian Wikipedia (Fourtwnty) dates the song 2022. It became a hit in 2025.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2025_(Indonesia)?action=raw",
+  "quote": "| rowspan=\"11\" | [[Fourtwnty]] featuring Charita Utami"
+ },
+ {
+  "song": "s_ewaqvhcb5k",
+  "artist": "Fourtwnty, Charita Utami",
+  "title": "Mangu",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "\"Mangu\" by Fourtwnty featuring Charita Utami was number one on Billboard Indonesia Songs for 11 weeks from 17 May 2025 (and 13 weeks on the ASIRI chart from 1 May 2025). Indonesian Wikipedia's Fourtwnty page dates the song 2022 (\"''Mangu'' feat. [[Charita Utami]] (2022)\"). A hit one year before the list year, so not a throwback.",
+  "data_problem": "Our data gives the release year as 2025; Indonesian Wikipedia (Fourtwnty) dates the song 2022. It became a hit in 2025.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2025_(Indonesia)?action=raw",
+  "quote": "| rowspan=\"11\" | [[Fourtwnty]] featuring Charita Utami"
+ },
+ {
+  "song": "s_qrn5eq2g12",
+  "artist": "Nadhif Basalamah",
+  "title": "penjaga hati",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released as a single in June 2023; number one on the Indonesian charts in 2023 and again in 2024 (English Wikipedia number-one lists). Released two years before the list year and a hit one year before, so not a throwback.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Nadhif_Basalamah?action=raw",
+  "quote": "In June 2023, he released his first single in Indonesian, \"Penjaga Hati\"."
+ },
+ {
+  "song": "s_v2ekw6yd3s",
+  "artist": "NIKI",
+  "title": "You'll Be in My Heart",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "flagged": [
+   "foreign"
+  ],
+  "verdict": "wrong",
+  "finding": "Niki (Nicole Zefanya) was born and raised in Jakarta and is an Indonesian singer-songwriter now based in the United States. Her cover was number one on Billboard Indonesia Songs in April 2025.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Niki_(singer)?action=raw",
+  "quote": "'''Nicole Zefanya''' (born January 24, 1999), known professionally as '''Niki''' (stylized in all caps), is an Indonesian singer-songwriter."
+ },
+ {
+  "song": "s_v2ekw6yd3s",
+  "artist": "NIKI",
+  "title": "You'll Be in My Heart",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "flagged": [
+   "foreign",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "foreign": "wrong",
+   "throwback": "wrong"
+  },
+  "finding": "Niki is Indonesian (born in Jakarta). She recorded the cover for Spotify Singles in 2022; it went to number one on Billboard's Indonesia chart in April 2025. Hit one year before the list year, so not a throwback; the artist is from Indonesia, so not foreign.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/You%27ll_Be_in_My_Heart?action=raw",
+  "quote": "Indonesian singer [[Niki (singer)|Niki]] covered the song for Spotify Singles in 2022, and her version later topped ''Billboard''{{'}}s Indonesian singles chart in April 2025"
+ },
+ {
+  "song": "s_yje0ep5mpk",
+  "artist": "NDX A.K.A.",
+  "title": "Tresno Tekan Mati New Version - Remastered 2023",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "MusicBrainz gives the recording \"Tresno Tekan Mati New Version - Remastered 2023\" a first release date of 19 December 2023 (a single). That is under two years before the list year, so for the recording we hold the flag is wrong. The title says this is a new version of an older song; the original's release date was not found, and the listener may have been thinking of it.",
+  "data_problem": "Our data gives the release year as 2025; MusicBrainz gives 2023-12-19 for this recording. The title stored is a streaming-service track name (\"New Version - Remastered 2023\"), not the song's name; the song is \"Tresno Tekan Mati\".",
+  "url": "https://musicbrainz.org/ws/2/recording/b054ab7b-fb7a-4a48-96a8-90244eb18826?fmt=json",
+  "quote": "\"first-release-date\":\"2023-12-19\""
+ },
+ {
+  "song": "s_f1j0e9wq79",
+  "artist": ".Feast",
+  "title": "Nina",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia: \"Nina\" is a single by .Feast released in July 2024, the third single from the album Membangun & Menghancurkan. One year before the list year, so not a throwback.",
+  "data_problem": "Our data gives the release year as 2025; the song was released in July 2024.",
+  "url": "https://id.wikipedia.org/wiki/Nina_(lagu)?action=raw",
+  "quote": "yang dirilis pada Juli 2024"
+ },
+ {
+  "song": "s_f1j0e9wq79",
+  "artist": ".Feast",
+  "title": "Nina",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia: \"Nina\" is a single by .Feast released in July 2024, the third single from the album Membangun & Menghancurkan. Two years before the list year, so not a throwback.",
+  "data_problem": "Our data gives the release year as 2025; the song was released in July 2024.",
+  "url": "https://id.wikipedia.org/wiki/Nina_(lagu)?action=raw",
+  "quote": "yang dirilis pada Juli 2024"
+ },
+ {
+  "song": "s_5vx46m5wsm",
+  "artist": "Barasuara",
+  "title": "Terbuang Dalam Waktu",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "not known": "wrong",
+   "throwback": "wrong"
+  },
+  "finding": "Released on 8 August 2023 (English Wikipedia, Barasuara), two years before the list year, so not a throwback. It was number one on Billboard Indonesia Songs for three weeks from 2 August 2025 (English Wikipedia, List of number-one singles of 2025 (Indonesia)), so it was widely known in the list year.",
+  "data_problem": "Our data gives the release year as 2025; the song was released on 8 August 2023 and became a number one in 2025.",
+  "url": "https://en.wikipedia.org/wiki/Barasuara?action=raw",
+  "quote": "On August 8, 2023, they released \"Terbuang Dalam Waktu\", described by them as their \"most pop and sweetest track\"."
+ },
+ {
+  "song": "s_3evz518yj1",
+  "artist": "Pamungkas",
+  "title": "Monolog",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "\"Monolog\" is track 16 of Pamungkas's album Walk the Talk, released 18 July 2018 (Indonesian Wikipedia). The same page says that in 2025 \"Monolog\" reached number one on Spotify's Top 50 Indonesia chart; that sentence is marked citation needed on the page. Our own source (Spotify's 2025 list via iNews) also has it among 2025's most-played. A 2018 recording that was a hit again in the list year: by the brief's rule (a hit in that year) not a throwback, but the recording is seven years old, so the listener's sense that it is an older song is not unreasonable.",
+  "data_problem": "Our data gives the release year as 2025; the song was released in 2018 on the album Walk the Talk (18 July 2018). 2025 is its revival year.",
+  "url": "https://id.wikipedia.org/wiki/Walk_the_Talk?action=raw",
+  "quote": "Pada tahun 2025, lagu \"Monolog\" masuk di peringkat pertama Top 50 Chart Indonesia di platform musik [[Spotify]]."
+ },
+ {
+  "song": "s_wvr71pxr7f",
+  "artist": "Silet Open Up, Jacson Zeran, Juan Reza, Diva Aurel",
+  "title": "Tabola Bale",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "\"Tabola Bale\" was number one on Billboard Indonesia Songs for eight weeks from 23 August 2025 (and 19 weeks on the ASIRI chart). A hit one year before the list year, so not a throwback.",
+  "data_problem": "Our artist credit spells \"Jacson Zeran\"; English Wikipedia's 2025 number-one list spells him \"Jacson Seran\". Worth checking which is right before it is shown.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2025_(Indonesia)?action=raw",
+  "quote": "| rowspan=\"8\" | Silet Open Up, Jacson Seran, Juan Reza, & Diva Aurel"
+ },
+ {
+  "song": "s_zm9znnm2dp",
+  "artist": "Tenxi, Jemsii, Naykilla",
+  "title": "Garam & Madu (Sakit Dadaku)",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released on 20 December 2024 (English Wikipedia); number one on the Indonesian charts from January 2025. Released two years before the list year and a hit one year before, so not a throwback.",
+  "data_problem": "Our data gives the release year as 2025; the song was released on 20 December 2024. Its hit year is 2025.",
+  "url": "https://en.wikipedia.org/wiki/Garam_%26_Madu_(Sakit_Dadaku)?action=raw",
+  "quote": "It was released on 20 December 2024, on AntiNRML, The Orchard, HP Music and [[Musica Studios|HP Record]]"
+ },
+ {
+  "song": "s_88d8062me7",
+  "artist": "Adrian Khalif, Juicy Luicy",
+  "title": "Sialan",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "\"Sialan\" by Adrian Khalif and Juicy Luicy was number one on the ASIRI chart for seven weeks from 5 July 2024 (English Wikipedia, List of number-one singles of 2024 (Indonesia)). A hit two years before the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2024_(Indonesia)?action=raw",
+  "quote": "| rowspan=\"7\" | [[:id:Adrian Khalif|Adrian Khalif]] & [[:id:Juicy Luicy|Juicy Luicy]]"
+ },
+ {
+  "song": "s_9br5cbvsme",
+  "artist": "Sal Priadi",
+  "title": "Gala bunga matahari",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released as a single on 24 June 2024; topped Spotify's weekly Indonesia Top 50 and peaked at number three on Billboard Indonesia Songs (English Wikipedia). Two years before the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Sal_Priadi?action=raw",
+  "quote": "\"Gala bunga matahari\", a track dedicated to commemorating those who have died, was released a single on 24 June 2024."
+ },
+ {
+  "song": "s_kdjyk2yg11",
+  "artist": "Mahalini",
+  "title": "Mati-Matian",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "English Wikipedia's Mahalini Raharja singles table gives \"Mati-Matian\" the year 2024 (peak 2 on its first chart column, Billboard Indonesia Songs per the cited reference). Two years before the list year, so not a throwback. The quote spans one line break in the table.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Mahalini_Raharja?action=raw",
+  "quote": "! scope=\"row\"| \"Mati-Matian\"\n| rowspan=\"3\"| 2024"
+ }
+]
