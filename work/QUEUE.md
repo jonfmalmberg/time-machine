@@ -129,7 +129,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** as H39, with `film` as an extra field for India, and the two readers.
 
 ## H51. Genres still missing after the second classifier pilot: proposals with evidence (roadmap 2.19; decision D65)
-- **State:** open
+- **State:** handed back 2026-12-08
 - **Model:** Opus; no sub-agents needed.
 - **Why:** H49's songs with no fitting genre, and its scoring, named gaps. The full classifier run waits for them, as it waited for H48.
 - **Ask:** As H48 (read its `brief.md` and `REPORT.md`, and its 13 records on branch `helper/2026-12-05-h48`, which are not on `dev` yet: treat them as present). Candidates: (1) Finnish, Polish and Dutch hip hop; (2) a general hip hop record for the years after old school, for songs that are filed plain "hip hop" and are neither pop-rap, Southern nor gangsta rap; (3) Greek pop of the 1980s and 1990s; (4) PRC new folk song and PRC film song; (5) Shia noha; (6) Vietnamese pre-war song and Vietnamese diaspora pop; (7) sierreño; (8) easy-listening instrumental; (9) tropipop; (10) dance-rock. Folk rock is H33's; do not repeat it. For each, say first whether the literature treats it as a genre of its own, and propose only those it does.

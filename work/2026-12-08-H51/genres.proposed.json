@@ -1,0 +1,602 @@
+[
+ {
+  "id": "finnishhiphop",
+  "name": "Finnish hip hop (suomirap)",
+  "region": "eur",
+  "family": "hiphop",
+  "tradition": "hiphopt",
+  "began": 1983,
+  "began_basis": "attested (General Njassa, 'I'm Young, Beautiful and Natural', 1983, in English); first Finnish-language hits 1990",
+  "ended": null,
+  "origin": {
+   "text": "Helsinki (the Lepakko hip hop parties from the mid-1980s)",
+   "lat": 60.17,
+   "lon": 24.94,
+   "country": "FI"
+  },
+  "definition": {
+   "window": "1983 onward; in Finnish from 1990; mainstream from the late 1990s",
+   "sound": "Rap from Finland, mostly in Finnish and Helsinki slang, from the humorous dance-pop rap of Raptori and Nikke T in 1990 to the mainstream of Fintelligens, Cheek and JVG."
+  },
+  "subgenres": [],
+  "aliases": [
+   "Suomirap",
+   "Suomiräp",
+   "Suomalainen rap"
+  ],
+  "evidence": {
+   "name": [
+    "finnishhiphop:0",
+    "finnishhiphop:3"
+   ],
+   "began": [
+    "finnishhiphop:1",
+    "finnishhiphop:2"
+   ],
+   "origin": [
+    "finnishhiphop:4"
+   ],
+   "mainstream": [
+    "finnishhiphop:5"
+   ]
+  }
+ },
+ {
+  "id": "polishhiphop",
+  "name": "Polish hip hop",
+  "region": "eur",
+  "family": "hiphop",
+  "tradition": "hiphopt",
+  "began": 1990,
+  "began_basis": "attested ('began in 1990', European hip-hop); 'early 1990s' in Polish hip-hop",
+  "ended": null,
+  "origin": {
+   "text": "Warsaw",
+   "lat": 52.23,
+   "lon": 21.01,
+   "country": "PL"
+  },
+  "definition": {
+   "window": "1990 onward",
+   "sound": "Rap in Polish, from the boom-bap of Liroy, Kaliber 44 and Paktofonika in the 1990s to the many styles of today's scene."
+  },
+  "subgenres": [
+   "Hardcore psychorap"
+  ],
+  "aliases": [
+   "Polski hip-hop",
+   "Polski rap"
+  ],
+  "evidence": {
+   "began": [
+    "polishhiphop:0",
+    "polishhiphop:3"
+   ],
+   "origin": [
+    "polishhiphop:1"
+   ],
+   "subgenres": [
+    "polishhiphop:2"
+   ],
+   "scene": [
+    "polishhiphop:4"
+   ]
+  }
+ },
+ {
+  "id": "dutchhiphop",
+  "name": "Dutch hip hop (Nederhop)",
+  "region": "eur",
+  "family": "hiphop",
+  "tradition": "hiphopt",
+  "began": 1986,
+  "began_basis": "attested (MC Miker G & DJ Sven, 'Holiday Rap', 1986, in English); Dutch-language rap from the late 1980s (Osdorp Posse)",
+  "ended": null,
+  "origin": {
+   "text": "Amsterdam (Osdorp Posse)",
+   "lat": 52.37,
+   "lon": 4.9,
+   "country": "NL"
+  },
+  "definition": {
+   "window": "1986 onward; in Dutch from the late 1980s; a staple of Dutch pop since about 2000",
+   "sound": "Hip hop by Dutch-speaking rappers from the Netherlands and Flanders, from Osdorp Posse's street rap to the pop, R&B and dance-tinged chart rap of Def Rhymz and Brainpower."
+  },
+  "subgenres": [
+   "Straatrap",
+   "Nederlandse pop-rap"
+  ],
+  "aliases": [
+   "Nederhop",
+   "Nederlandse hiphop"
+  ],
+  "evidence": {
+   "name": [
+    "dutchhiphop:0",
+    "dutchhiphop:4"
+   ],
+   "began": [
+    "dutchhiphop:1",
+    "dutchhiphop:2"
+   ],
+   "origin": [
+    "dutchhiphop:5"
+   ],
+   "mainstream": [
+    "dutchhiphop:3"
+   ]
+  }
+ },
+ {
+  "id": "hiphopmain",
+  "name": "Hip hop (new school onward)",
+  "region": "nam",
+  "family": "hiphop",
+  "tradition": "hiphopt",
+  "began": 1983,
+  "began_basis": "attested ('The second wave of hip-hop began around 1983–4 and became known as new school'; old school is dated 1973 to 1983)",
+  "ended": null,
+  "origin": {
+   "text": "New York City",
+   "lat": 40.71,
+   "lon": -74.0,
+   "country": "US"
+  },
+  "definition": {
+   "window": "1983 onward: new school, golden age, the bling era, the blog era",
+   "sound": "Rapping over drum-machine beats and samples, from Run-DMC's minimal new school to the club-oriented mainstream hits of the 2000s."
+  },
+  "line": "A song goes here when its sources file it as plain hip hop and no narrower record fits its time, place and sound: boombap for golden-age boom bap (1986-1997), gangsta, gfunk, southern, crunk or memphis for those scenes, poprap for 2000s club and pop crossover rap, conscious, trap and moderntrap for theirs, and a national hip hop record for any song outside the United States. Old-school hip hop (before 1983) stays in hiphop.",
+  "subgenres": [
+   "New school hip hop",
+   "Bling era",
+   "Blog era"
+  ],
+  "aliases": [
+   "Hip-hop",
+   "Rap music",
+   "Rap"
+  ],
+  "note": "The literature treats hip hop as one genre with named eras, not as a genre beside its old-school era. This record is the genre itself after its first era, so that songs filed plain 'hip hop' have a home; the eras are named in subgenres rather than made into records.",
+  "evidence": {
+   "name": [
+    "hiphopmain:0"
+   ],
+   "began": [
+    "hiphopmain:1",
+    "hiphopmain:2"
+   ],
+   "eras": [
+    "hiphopmain:3",
+    "hiphopmain:4",
+    "hiphopmain:5"
+   ],
+   "sound": [
+    "hiphopmain:6"
+   ]
+  }
+ },
+ {
+  "id": "modernlaiko",
+  "name": "Contemporary laïko and laïko-pop",
+  "region": "eur",
+  "family": "maqam",
+  "tradition": "greekpop",
+  "began": 1981,
+  "began_basis": "estimate ('emerged as a style in the early 1980s')",
+  "ended": null,
+  "origin": {
+   "text": "Athens (judgement: the source names no city)",
+   "lat": 37.98,
+   "lon": 23.73,
+   "country": "GR"
+  },
+  "definition": {
+   "window": "early 1980s onward",
+   "sound": "Greece's mainstream pop: laïko singing and dance rhythms mixed with Western pop, disco and dance production, as in Anna Vissi, Polina and the nightclub pista."
+  },
+  "subgenres": [
+   "Laïko-pop",
+   "Hellinadika"
+  ],
+  "aliases": [
+   "Modern laïko",
+   "Sýnchrono laïkó",
+   "Greek pop"
+  ],
+  "note": "Answer to candidate 3 (Greek pop of the 1980s and 1990s). laiko already lists 'Modern laiko' as a subgenre; if this record is accepted, that subgenre name moves here.",
+  "evidence": {
+   "began": [
+    "modernlaiko:0"
+   ],
+   "definition": [
+    "modernlaiko:1",
+    "modernlaiko:4"
+   ],
+   "name": [
+    "modernlaiko:2"
+   ],
+   "artists": [
+    "modernlaiko:3",
+    "modernlaiko:5"
+   ]
+  }
+ },
+ {
+  "id": "xinminge",
+  "name": "Chinese new folk song in national singing style (minzu changfa)",
+  "region": "easia",
+  "family": "eastasia",
+  "tradition": "n_chinesefolksong",
+  "began": 1942,
+  "began_basis": "estimate: the source says the 1940s in Yan'an; 1942 is the Yan'an Forum, after which folk music was adapted into new songs",
+  "ended": null,
+  "origin": {
+   "text": "Yan'an",
+   "lat": 36.59,
+   "lon": 109.49,
+   "country": "CN"
+  },
+  "definition": {
+   "window": "1940s onward; trained 'professional national singing' after 1949; the 1990s gala 'new folk song'",
+   "sound": "Newly composed songs on regional folk tunes, sung in the trained national singing style (minzu changfa), from Guo Song's Northeastern songs to the television-gala singers of the 1990s."
+  },
+  "line": "A song goes here when it is a composed song on a folk tune sung in the national singing style. Songs whose point is the Party, the army or the revolution (marches, mass songs, quotation songs, model opera) go to the revolutionary song record H35 is writing; mainland pop after 1979 goes to shidaiqu; unaltered traditional folk songs go to their regional folk record (huaer and others).",
+  "subgenres": [
+   "Wanhui minge (gala folk song)"
+  ],
+  "aliases": [
+   "Xin minge",
+   "新民歌",
+   "民族唱法"
+  ],
+  "evidence": {
+   "definition": [
+    "xinminge:0",
+    "xinminge:1",
+    "xinminge:2"
+   ],
+   "began": [
+    "xinminge:0",
+    "xinminge:4"
+   ],
+   "critics": [
+    "xinminge:3"
+   ],
+   "example": [
+    "xinminge:5",
+    "xinminge:6",
+    "xinminge:7"
+   ]
+  }
+ },
+ {
+  "id": "noha",
+  "name": "Noha and maddahi (Shia mourning song)",
+  "region": "mena",
+  "family": "chant",
+  "tradition": "n_islamicrecitationanddevo",
+  "began": 680,
+  "began_basis": "estimate: the Battle of Karbala; the source says the first mourning gathering followed it and that the gatherings of the next decades featured Karbala elegies (nawha). No source dates the form itself",
+  "ended": null,
+  "origin": {
+   "text": "Karbala (judgement: the place of the event it mourns)",
+   "lat": 32.62,
+   "lon": 44.02,
+   "country": "IQ"
+  },
+  "definition": {
+   "window": "from the years after 680; recorded and broadcast in Iran, Iraq, South Asia and Azerbaijan in modern times",
+   "sound": "Sung elegies for Husayn and the martyrs of Karbala, led by a reciter (maddah or nohakhawan) over the rhythmic chest-beating of mourners, sorrowful and sometimes martial."
+  },
+  "subgenres": [
+   "Maddahi",
+   "Marsiya",
+   "Soaz",
+   "Latmiya"
+  ],
+  "aliases": [
+   "Nowheh",
+   "Nauha",
+   "Nawha",
+   "نوحه"
+  ],
+  "evidence": {
+   "name": [
+    "noha:0",
+    "noha:3"
+   ],
+   "genre": [
+    "noha:1"
+   ],
+   "performers": [
+    "noha:2",
+    "noha:4",
+    "noha:5"
+   ],
+   "began": [
+    "noha:6",
+    "noha:7"
+   ]
+  }
+ },
+ {
+  "id": "tienchien",
+  "name": "Nhạc tiền chiến (Vietnamese pre-war song)",
+  "region": "seasia",
+  "family": "pop",
+  "tradition": "vietpop",
+  "began": 1938,
+  "began_basis": "estimate ('late 1930s'); Đêm đông, a defining song, is from 1939",
+  "ended": 1954,
+  "ended_basis": "estimate: the term covers songs before the war of 1945 to 1954, later stretched to some written during it",
+  "origin": {
+   "text": "Hanoi (judgement: Đêm đông was written there; the genre source names no city)",
+   "lat": 21.03,
+   "lon": 105.85,
+   "country": "VN"
+  },
+  "definition": {
+   "window": "late 1930s to 1954",
+   "sound": "The first Vietnamese songs written in Western notation: romantic, literary lyrics on lyrical melodies in waltz, tango, slow waltz and boston time, often sung in a chamber or semi-classical manner."
+  },
+  "subgenres": [],
+  "aliases": [
+   "Tiền chiến",
+   "Pre-war music"
+  ],
+  "note": "H37 has 'Nhạc tiền chiến' in its batch to research in full; this record is the minimum the classifier needs, and H37 should replace it, as H34 replaces nasheed.",
+  "evidence": {
+   "name": [
+    "tienchien:0"
+   ],
+   "sound": [
+    "tienchien:1",
+    "tienchien:3"
+   ],
+   "ended": [
+    "tienchien:2"
+   ],
+   "influence": [
+    "tienchien:6"
+   ],
+   "children": [
+    "tienchien:4",
+    "tienchien:5"
+   ]
+  }
+ },
+ {
+  "id": "nhactre",
+  "name": "Nhạc trẻ (Vietnamese youth pop, at home and overseas)",
+  "region": "seasia",
+  "family": "pop",
+  "tradition": "vietpop",
+  "began": 1963,
+  "began_basis": "estimate ('early 1960s')",
+  "ended": null,
+  "origin": {
+   "text": "Saigon (judgement: the source says the South)",
+   "lat": 10.78,
+   "lon": 106.7,
+   "country": "VN"
+  },
+  "definition": {
+   "window": "early 1960s onward in the South; overseas after 1975",
+   "sound": "Youthful Vietnamese pop on electric instruments, influenced by European, American and Japanese music: twist, cha-cha-cha and disco at first, later pop ballads and dance, often foreign hits with new Vietnamese lyrics."
+  },
+  "line": "A song goes here when it is Vietnamese pop in a Western youth style before V-pop, or overseas Vietnamese pop of that kind after 1975. Bolero-based sentimental song stays in nhacvang; songs from Vietnam from 1995 go to vpop.",
+  "subgenres": [
+   "Nhạc ngoại lời Việt (foreign songs with Vietnamese lyrics)"
+  ],
+  "aliases": [
+   "Nhạc xanh",
+   "Vietnamese diaspora pop",
+   "Nhạc hải ngoại (in part)"
+  ],
+  "note": "Answer to candidate 6b. Diaspora pop (nhạc hải ngoại) is described as the music made by Vietnamese artists abroad across many lines (pre-war song, nhạc vàng, nhạc trẻ and others), not as one genre. The diaspora songs that need a home are nhạc trẻ, which the literature does treat as a style of its own.",
+  "evidence": {
+   "name": [
+    "nhactre:0"
+   ],
+   "sound": [
+    "nhactre:1",
+    "nhactre:2"
+   ],
+   "diaspora": [
+    "nhactre:3",
+    "nhactre:4"
+   ],
+   "artists": [
+    "nhactre:5",
+    "nhactre:6"
+   ]
+  }
+ },
+ {
+  "id": "sierreno",
+  "name": "Sierreño",
+  "region": "latam",
+  "family": "mainland",
+  "tradition": "mexican",
+  "began": 1990,
+  "began_basis": "estimate ('Late 20th Century' in the infobox); the sources date no first record",
+  "ended": null,
+  "origin": {
+   "text": "Highlands of Sinaloa, Sonora, Chihuahua and Durango (point at Culiacán is a judgement)",
+   "lat": 24.8,
+   "lon": -107.39,
+   "country": "MX"
+  },
+  "definition": {
+   "window": "late 20th century onward; popular with Generation Z since the mid-2010s",
+   "sound": "A small guitar band from the northwestern sierra: twelve-string and acoustic guitars over electric bass or tololoche, without the accordion, brass and drums of norteño and banda, playing corridos, rancheras and ballads."
+  },
+  "subgenres": [
+   "Sad sierreño",
+   "Sierreño sinaloense",
+   "Sierreño guerrerense",
+   "Urban sierreño"
+  ],
+  "aliases": [
+   "Sierreña",
+   "Estilo sierreño"
+  ],
+  "evidence": {
+   "name": [
+    "sierreno:0",
+    "sierreno:6"
+   ],
+   "sound": [
+    "sierreno:1",
+    "sierreno:7"
+   ],
+   "origin": [
+    "sierreno:2"
+   ],
+   "began": [
+    "sierreno:3"
+   ],
+   "subgenres": [
+    "sierreno:4"
+   ]
+  }
+ },
+ {
+  "id": "easylistening",
+  "name": "Easy listening and mood music",
+  "region": "nam",
+  "family": "pop",
+  "tradition": "popsong",
+  "began": 1946,
+  "began_basis": "estimate ('the 1940s'; the source dates the developing genre's strings to the 1950s)",
+  "ended": null,
+  "origin": {
+   "text": "United States (the source names no city; New York is a judgement)",
+   "lat": 40.76,
+   "lon": -73.98,
+   "country": "US"
+  },
+  "definition": {
+   "window": "late 1940s onward; most popular in the 1950s to the 1970s",
+   "sound": "Soft, lush arrangements of standards and hits, much of it instrumental and carried by strings, made for pleasant listening rather than dancing."
+  },
+  "subgenres": [
+   "Beautiful music",
+   "Mood music",
+   "Space age pop"
+  ],
+  "aliases": [
+   "Middle of the road",
+   "Easy-listening instrumental"
+  ],
+  "note": "H34 has 'Easy listening and lounge' in its batch to research in full; this record is the minimum the classifier needs, and H34 should replace it. Answer to candidate 8: instrumental easy listening is not a genre apart in the sources; it is the larger part of easy listening.",
+  "evidence": {
+   "name": [
+    "easylistening:0"
+   ],
+   "years": [
+    "easylistening:1",
+    "easylistening:3"
+   ],
+   "instrumental": [
+    "easylistening:2",
+    "easylistening:5",
+    "easylistening:6"
+   ],
+   "sound": [
+    "easylistening:4"
+   ]
+  }
+ },
+ {
+  "id": "tropipop",
+  "name": "Tropipop",
+  "region": "latam",
+  "family": "pop",
+  "tradition": "latinballad",
+  "began": 1993,
+  "began_basis": "attested as roots (Carlos Vives, Clásicos de la Provincia, 1993); the genre itself 'late 1990s and early 2000s'",
+  "ended": null,
+  "origin": {
+   "text": "Bogotá",
+   "lat": 4.71,
+   "lon": -74.07,
+   "country": "CO"
+  },
+  "definition": {
+   "window": "1993 (roots) and the late 1990s onward",
+   "sound": "Colombian pop that sets vallenato accordion and Caribbean rhythms in pop and pop-rock songs with electric guitars, as Carlos Vives, Fonseca and Fanny Lu do."
+  },
+  "subgenres": [],
+  "aliases": [
+   "Colombian pop",
+   "Trop-pop"
+  ],
+  "evidence": {
+   "name": [
+    "tropipop:0",
+    "tropipop:4"
+   ],
+   "sound": [
+    "tropipop:1"
+   ],
+   "began": [
+    "tropipop:2"
+   ],
+   "origin": [
+    "tropipop:3"
+   ]
+  }
+ },
+ {
+  "id": "dancerock",
+  "name": "Dance-rock",
+  "region": "nam",
+  "family": "rock",
+  "tradition": "rockt",
+  "began": 1981,
+  "began_basis": "estimate ('early 1980s')",
+  "ended": 1999,
+  "ended_basis": "estimate ('a genre of the 1980s and 1990s', fr Wikipedia after AllMusic)",
+  "origin": {
+   "text": "New York and the United Kingdom (judgement: the sources name the first artists, not a city)",
+   "lat": 40.73,
+   "lon": -73.99,
+   "country": "US"
+  },
+  "definition": {
+   "window": "early 1980s to the 1990s",
+   "sound": "Rock and pop songs made for the dance floor after disco: guitar, bass and drums or synthesizers and drum machines under simple, repeated hooks, as in Madonna's 'Like a Virgin', the Human League and New Order."
+  },
+  "line": "A song goes here when its sources file it as dance-rock or dance-oriented rock. A programmed, club-made pop song goes to dancepop; a synthesizer-led new wave song with no rock band goes to synthpop.",
+  "subgenres": [
+   "Dance-oriented rock (DOR)"
+  ],
+  "aliases": [
+   "Dance rock",
+   "DOR"
+  ],
+  "evidence": {
+   "name": [
+    "dancerock:0",
+    "dancerock:4"
+   ],
+   "parentage": [
+    "dancerock:1"
+   ],
+   "began": [
+    "dancerock:2"
+   ],
+   "ended": [
+    "dancerock:5"
+   ],
+   "sound": [
+    "dancerock:6"
+   ],
+   "artists": [
+    "dancerock:3"
+   ]
+  }
+ }
+]
