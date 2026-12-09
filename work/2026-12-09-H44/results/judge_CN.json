@@ -1,0 +1,1072 @@
+{
+ "h1": {
+  "persona": {
+   "name": "Li Weidong",
+   "born": 1973,
+   "town": "Luoyang, Henan",
+   "background": "Son of a tractor-factory worker. Heard Henan People's Radio and Central People's Radio, a neighbour's two-speaker cassette player with copied Teresa Teng and Qi Qin tapes, the Spring Festival Gala on a 14-inch black-and-white TV, and school-assembly choir songs."
+  },
+  "seeds": [
+   {
+    "song": "毛阿敏 - 思念",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "齐秦 - 外面的世界",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "刘欢 - 少年壮志不言愁",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "费翔 - 冬天里的一把火",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "蒋大为 - 敢问路在何方",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张明敏 - 我的中国心",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "李谷一 - 难忘今宵",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Lo Ta-yu - Tong Nian",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Teresa Teng - Tian Mi Mi",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Teresa Teng - The Moon Represents My Heart",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Li Xianglan - Ye Lai Xiang",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Yao Lee - Rose, Rose I Love You",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Zhou Xuan - Tian Ya Ge Nü",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Zhou Xuan - Si Ji Ge",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "蔡小月 & 南聲社 - 風落梧桐",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "蔡小月 & 南聲社 - 共君斷約",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   }
+  ],
+  "score": 7,
+  "wouldSay": "Hey, that is the Gala! Fei Xiang in the red coat, Liu Huan from the police drama. This is our year. (Then by song nine I would ask why it has gone to my grandmother's old records.)",
+  "missing": [
+   "苏芮 - 一样的月光 (1986)",
+   "崔健 - 一无所有 (1986)",
+   "程琳 - 信天游 (1984)",
+   "李玲玉 - 粉红色的回忆 (1984)",
+   "郑绪岚 - 太阳岛上 (1980)",
+   "彭丽媛 - 在希望的田野上 (1983)"
+  ],
+  "fake": "The first seven are right, but the last third is 1930s-40s Shanghai and 1950s Taiwanese Hokkien songs that a 1988 mainland teenager would not have heard on any radio or tape.",
+  "missingScene": "The northwest-wind (xibei feng) craze and early rock (Cui Jian), Hong Kong Cantopop and Taiwan campus songs on pirated cassettes, TV-drama theme songs, folk and regional opera in rural areas, school and military choir songs, disco at work-unit dances. Some places mix Taiwan with home-grown; Taiwanese Hokkien records were not available to me at all."
+ },
+ "h2": {
+  "persona": {
+   "name": "Zhang Li",
+   "born": 1981,
+   "town": "Wuhan, Hubei",
+   "background": "Parents worked at a steel plant. Walkman with cassettes bought at a street stall, Hubei and Hunan TV, the 1996 Spring Festival Gala, karaoke in the dance hall near the work unit, and Hong Kong and Taiwan pop on tape."
+  },
+  "seeds": [
+   {
+    "song": "高枫 - 大中国",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "孙悦 - 祝你平安",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "王子鸣 - 伤心雨",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "罗中旭 - 起风的黄昏",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "田震 - 执着",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "林依轮 - 蕾",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "老狼 - 同桌的你",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "那英 - 雾里看花",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "尹相杰/于文华 - 纤夫的爱",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "郑钧 - 回到拉萨",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "周艳泓 - 又见茉莉花",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "罗中旭 - 失眠的夜",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "陈琳 - 你的柔情我永远不懂",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "毛宁 - 涛声依旧",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "刘欢 - 千万次地问",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "杨钰莹 - 轻轻地告诉你",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   }
+  ],
+  "score": 7,
+  "wouldSay": "Sun Yue, Na Ying, Tian Zhen, that is the Gala and the radio. Yes! (I think Xianfu de ai is 1997, though, so I am not certain it was out yet.)",
+  "missing": [
+   "王菲 - 容易受伤的女人 (1992)",
+   "张学友 - 吻别 (1993)",
+   "刘德华 - 忘情水 (1994)",
+   "黑豹 - 无地自容 (1991)",
+   "唐朝 - 梦回唐朝 (1992)",
+   "毛宁/杨钰莹 - 心雨 (1994)"
+  ],
+  "fake": "It plays only the Gala and mainland-label hits and has no Hong Kong or Taiwan pop, which is what most of us actually had on tape, and the Luo Zhongxu and Wang Ziming filler is names I do not know.",
+  "missingScene": "Hong Kong and Taiwan pop (the four Heavenly Kings, Faye Wong), karaoke, rock (Black Panther, Tang Dynasty), campus folk, TV drama themes, Taiwanese boy bands. Unsure: Xianfu de ai may be a 1997 Gala song (and so an anachronism); the Luo Zhongxu items I cannot place."
+ },
+ "h3": {
+  "persona": {
+   "name": "Chen Chen",
+   "born": 1986,
+   "town": "Zhengzhou, Henan",
+   "background": "Middle-school student. Pirated CDs and MP3 players, Henan radio pop charts, Hunan TV and the Taiwanese drama Meteor Garden (2001), internet cafes, a Jay Chou poster, and ringtone downloads."
+  },
+  "seeds": [
+   {
+    "song": "那英 - 心酸的浪漫",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "林依轮 - 嗳哟",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "田震 - 爱不后悔",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "孙楠 - 为爱说抱歉",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "韩红 - 天亮了",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "金海心 - 那么骄傲",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "罗中旭 - 让你心动",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "王子鸣 - 住在秋天",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "羽泉 - 把爱留给爱你的人",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "罗中旭 - 为爱存在",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "孙楠 - 你快回来",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "零点乐队 - 爱太难",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "羽泉 - 最美",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "那英 - 等待",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "陈琳 - 走开",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "朱桦 - 听吧",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 3,
+  "wouldSay": "Na Ying, Yuquan, OK, that is the radio my mum plays. But where is Jay? Where is Meteor Garden? That is not what we listened to.",
+  "missing": [
+   "F4 - 流星雨 (2001)",
+   "周杰伦 - 双截棍 (2001)",
+   "周杰伦 - 星晴 (2000)",
+   "莫文蔚 - 盛夏的果实 (2000)",
+   "孙燕姿 - 天黑黑 (2000)",
+   "郑钧 - 灰姑娘 (1998)"
+  ],
+  "fake": "It is a list of 30-something mainland adult-pop names that my parents liked; none of the Taiwan idol and Jay Chou wave that defined 2001 youth music is in it.",
+  "missingScene": "Taiwan and Hong Kong pop and idol-drama songs, Jay Chou and R&B, ringtones, early internet songs, rock (Zero Point is here, not Wang Feng), karaoke. Unsure: I know many of these titles only as album tracks, not as hits; Han Hong Tian liang le I believe is 2005 (anachronism), and the Luo Zhongxu and Wang Ziming items I cannot place."
+ },
+ "h4": {
+  "persona": {
+   "name": "Liu Yang",
+   "born": 1990,
+   "town": "Chengdu, Sichuan",
+   "background": "Senior-high student. Mobile-phone ringtones, QQ Music and a cheap MP3 player, the Super Girl contest on Hunan TV (2005), Jay Chou albums, internet songs shared on forums, and karaoke with classmates."
+  },
+  "seeds": [
+   {
+    "song": "周笔畅 - 笔记",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "赵薇 - 我和上官燕",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张杰 - 北斗星的爱",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "许巍 - 旅行",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "何炅 - 看穿",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "周迅 - 大齐",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "李泉 - 下雨天",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "杨坤 - 我比从前更寂寞",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "陈琳 - 13131",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "黄征 - 野菊花",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "赵薇 - 渐渐",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "沙宝亮 - 蒙娜丽莎",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "唐磊 - 丁香花",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "汪峰 - 飞得更高",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "孙悦 - 倾城之恋",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "陈坤 - 烟花火",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 4,
+  "wouldSay": "Ha, Zhou Bichang, Super Girl, Dingxianghua, yes, that one was everywhere. But where are the ringtone songs and Jay?",
+  "missing": [
+   "杨臣刚 - 老鼠爱大米 (2004)",
+   "庞龙 - 两只蝴蝶 (2005)",
+   "刀郎 - 西海情歌 (2005)",
+   "香香 - 猪之歌 (2005)",
+   "李宇春 - 下一站天后 (2005)",
+   "周杰伦 - 夜曲 (2005)"
+  ],
+  "fake": "It gives a few real hits among actors who recorded a track (Zhao Wei, Zhou Xun, He Jiong, Chen Kun), but the ringtone and internet songs that were 2006 are absent.",
+  "missingScene": "Ringtone (caiLing) and internet songs, Super Girl and Super Boy winners, Jay Chou, Dao Lang and Northwest-style songs, square-dance and shop-speaker music in small towns, Taiwanese and Korean pop. Unsure: Zhao Wei Jianjian may be 2007 and Zhao Wei Wo he Shangguan Yan may be a film tie-in; I cannot place several of the others."
+ },
+ "h5": {
+  "persona": {
+   "name": "Zhao Yuxuan",
+   "born": 1995,
+   "town": "Hangzhou, Zhejiang",
+   "background": "Junior-high student. QQ Music and Kugou on a computer, NetEase Cloud Music (launched 2013 so not yet), Hunan TV, video sites, square-dance music from the park outside her window, and Jay Chou on a phone."
+  },
+  "seeds": [
+   {
+    "song": "张靓颖 - 爱就爱",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "宋祖英 - 黄浦江深",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "陈楚生 - 梦中的蔷薇",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "李宇春 - 会跳舞的文艺青年",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "李宇春 - 对不起,只是忽然",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张靓颖 - 改变",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "屠洪纲/那英 - 自己人",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "尚雯婕 - S.O.S",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "韩红 - 深处",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "丁当 - 一半",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "谭晶 - 千里走单骑",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "罗中旭 - 见与不见",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "蘇醒 - 怕爱",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "郁可唯 - 伤不起",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "曾轶可 - Forever 21",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "孙楠 - 承诺",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 3,
+  "wouldSay": "These names are all talent-show singers, but not the songs we sang. Where is Phoenix Legend? Where is Hu Xia? It feels like a list a record label made.",
+  "missing": [
+   "凤凰传奇 - 最炫民族风 (2009)",
+   "胡夏 - 那些年 (2011)",
+   "筷子兄弟 - 老男孩 (2010)",
+   "庆哥 - 爱情买卖 (2010)",
+   "龚琳娜 - 忐忑 (2010)",
+   "汪苏泷 - 小星星 (2011)"
+  ],
+  "fake": "It reads like a roll-call of Super Girl and talent-show alumni, not songs that 2011 teenagers actually shared and sang.",
+  "missingScene": "Viral shenqu (divine songs) and square-dance songs, film tie-ins (Those Years), Phoenix Legend, Rap and early hip-hop, Taiwanese and Korean pop, TV drama songs. Unsure: I cannot place most of the 2011 tracks in this list as hits."
+ },
+ "h6": {
+  "persona": {
+   "name": "Zhou Zihao",
+   "born": 2000,
+   "town": "Hefei, Anhui",
+   "background": "High-school student. NetEase Cloud Music and QQ Music on a phone, TV shows Sing! China and I Am a Singer, the newly launched short-video apps, TFBOYS fan groups at school, and KTV."
+  },
+  "seeds": [
+   {
+    "song": "那英 - 默",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张碧晨 - 年轮",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "马頔 - 南山南",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "薛之谦 - 一半",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张杰 - My Sunshine",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "刘惜君 - 莫忘空城",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "李荣浩 - 不将就",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "大张伟 - 倍儿爽",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "霍尊 - 卷珠帘",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张靓颖 - 陪你走到底",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "筷子兄弟 - 小苹果",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "朴树 - 平凡之路",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "丁当 - 我没那么爱你",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张杰 - 他不懂",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "李宇春 - 1987我不知会遇见你",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "吉杰 - 摇摆吧，70后",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 6,
+  "wouldSay": "Nanshan nan, Pingfan zhi lu, Juan zhu lian, yes, that was the year. But where are TFBOYS?",
+  "missing": [
+   "薛之谦 - 演员 (2015)",
+   "TFBOYS - 青春修炼手册 (2015)",
+   "周深 - 大鱼 (2016)",
+   "田馥甄 - 小幸运 (2015)",
+   "凤凰传奇 - 全是爱 (2015)",
+   "林俊杰 - 学不会 (2015)"
+  ],
+  "fake": "It is mostly right, but it is only talent-show and film songs: no idol groups (TFBOYS) and no short-video and fandom songs, which was how my class heard music.",
+  "missingScene": "Idol groups and fandom, short video and live-stream songs, rap and hip-hop, folk (minyao), Taiwanese pop, ACG. Unsure: several of the 2016 titles (Xue Zhiqian Yi ban, Zhang Jie My Sunshine) I cannot date exactly."
+ },
+ "h7": {
+  "persona": {
+   "name": "Lin Xiaoman",
+   "born": 2008,
+   "town": "Shenzhen, Guangdong",
+   "background": "Middle-school student. Douyin and Bilibili, NetEase Cloud Music playlists, idol fandoms and chart voting, ACG and guofeng (national style) songs, and school-trip bus karaoke."
+  },
+  "seeds": [
+   {
+    "song": "刘柏辛 - Manta",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "梦然 - 少年",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张艺兴 - 玉",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "蔡徐坤 - 情人",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "李宇春 - 无价之姐",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "KnowKnow/Higher Brothers - R&B All Night",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "薛之谦 - 天外来物",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "周深 - 和光同尘",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "周深 - 随风",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "周笔畅 - 大象之歌",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "王源 - 滚烫的青春",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "李宇春 - 哇",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "袁娅维 - 不亏不欠",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "肖战 - 余年",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "周笔畅 - 最美的期待",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张艺兴 - 梦不落雨林",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 3,
+  "wouldSay": "Shaonian, Tianwai laiwu, OK, I know those two. The others I do not know and they are fandom songs, not the songs that spread.",
+  "missing": [
+   "陈奕迅 - 孤勇者 (2021)",
+   "黄霄雲 - 星辰大海 (2020)",
+   "大籽 - 白月光与朱砂痣 (2021)",
+   "周杰伦 - Mojito (2020)",
+   "毛不易 - 消愁 (2017)",
+   "艾辰 - 错位时空 (2021)"
+  ],
+  "fake": "It is a list of idol and talent-show solo tracks that fans voted up, not the short-video songs that actually spread across all of China.",
+  "missingScene": "Douyin and Kuaishou viral songs, Bilibili and ACG, guofeng, rap (Higher Brothers is here but not mainstream rap), game and anime tie-ins, rural and county-town DJ songs. Unsure: I cannot date many tracks in this list."
+ },
+ "h8": {
+  "persona": {
+   "name": "Wang Xinyi",
+   "born": 2012,
+   "town": "Hangzhou, Zhejiang",
+   "background": "Primary and middle school. Douyin, Bilibili and NetEase Cloud Music, singing contests on TV (Singer), the Ne Zha 2 film, a school music class and parents' car playlists."
+  },
+  "seeds": [
+   {
+    "song": "唐汉霄 - 就是哪吒",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "汪苏泷 - 像晴天像雨天",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "单依纯 - 珠玉",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "周深 - 嗨！人间",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张靓颖 - 野心家",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "周深 - 小美满",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "单依纯、海来阿木 - 不如见一面",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "丁世光 - 瘦子",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "汪苏泷 - 十万伏特",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张杰 - 穿堂风",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "张碧晨 - SOSO HAHA",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "赵雷 - 我记得",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "窦靖童 - Monday",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "张碧晨 - 笼",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "单依纯 - 想你时风起",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "周深 - 时间之海",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 4,
+  "wouldSay": "Jiushi Nezha, yes, that was in the cinema. The rest I think are singing-show people, but I am not sure if these are the songs that were on my phone.",
+  "missing": [
+   "刀郎 - 罗刹海市 (2023)",
+   "刀郎 - 花妖 (2023)",
+   "陈奕迅 - 孤勇者 (2021)",
+   "毛不易 - 无名的人 (2022)"
+  ],
+  "fake": "It reads like a singing-show and film-tie-in list; I cannot tell whether any of it was what 2026 kids actually played on short video.",
+  "missingScene": "Short-video sounds and AI-made songs, guofeng, rap, county-town DJ songs, game and anime tie-ins, Dao Lang. Low confidence: my knowledge of 2025-2026 Chinese hits is thin and I cannot date most tracks here; I could not check for anachronisms."
+ }
+}

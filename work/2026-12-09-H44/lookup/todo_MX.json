@@ -1,0 +1,464 @@
+[
+ {
+  "artist": "José Alfredo Jiménez",
+  "title": "Ella",
+  "song": "s_41s55n28zy",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h41",
+    "list": "Mexico 1961",
+    "year": 1961,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   },
+   {
+    "case": "h42",
+    "list": "Mexico 1964",
+    "year": 1964,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   },
+   {
+    "case": "h44",
+    "list": "Mexico 1972",
+    "year": 1972,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Lola Beltrán",
+  "title": "Cucurrucucú Paloma",
+  "song": "s_mwv4mbd2my",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h41",
+    "list": "Mexico 1961",
+    "year": 1961,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   },
+   {
+    "case": "h42",
+    "list": "Mexico 1964",
+    "year": 1964,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Pedro Infante",
+  "title": "Cien Años",
+  "song": "s_gfd5kaswyg",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h41",
+    "list": "Mexico 1961",
+    "year": 1961,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Mariachi Vargas de Tecalitlán",
+  "title": "El Son de la Negra",
+  "song": "s_h5ksyb6bv0",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h41",
+    "list": "Mexico 1961",
+    "year": 1961,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Jorge Negrete",
+  "title": "México Lindo y Querido",
+  "song": "s_7rd56h4a4r",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h41",
+    "list": "Mexico 1961",
+    "year": 1961,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Miguel Aceves Mejía & Marco Antonio Muñiz / / José Alfredo Jiménez",
+  "title": "Muchacha bonita",
+  "song": "s_ykaatax5fa",
+  "our_data": [
+   {
+    "list": "MX 1962",
+    "released": null,
+    "role": "home",
+    "rank": 6,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_%28Mexico%29",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h42",
+    "list": "Mexico 1964",
+    "year": 1964,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Javier Solís",
+  "title": "Que se mueran de envidia",
+  "song": "s_ezzzr5zm66",
+  "our_data": [
+   {
+    "list": "MX 1962",
+    "released": null,
+    "role": "home",
+    "rank": 8,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_%28Mexico%29",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h42",
+    "list": "Mexico 1964",
+    "year": 1964,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Javier Solís",
+  "title": "Sombras",
+  "song": "s_hxeqtmarj6",
+  "our_data": [
+   {
+    "list": "MX 1965",
+    "released": 1965,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1965_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1960s decade list",
+    "released": 1965,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h42",
+    "list": "Mexico 1964",
+    "year": 1964,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   },
+   {
+    "case": "h43",
+    "list": "Mexico 1966",
+    "year": 1966,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Los Hermanos Carrión",
+  "title": "Las cerezas",
+  "song": "s_8jky7z64gr",
+  "our_data": [
+   {
+    "list": "MX 1964",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_%28Mexico%29",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h43",
+    "list": "Mexico 1966",
+    "year": 1966,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Javier Solís",
+  "title": "Entrega total",
+  "song": "s_8ehbqbyqdk",
+  "our_data": [
+   {
+    "list": "MX 1963",
+    "released": null,
+    "role": "home",
+    "rank": 10,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1963_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1964",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_%28Mexico%29",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h43",
+    "list": "Mexico 1966",
+    "year": 1966,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "La Revolución de Emiliano Zapata",
+  "title": "Nasty Sex",
+  "song": "s_def1yamcfs",
+  "our_data": [
+   {
+    "list": "MX 1971",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1971_%28Mexico%29",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h44",
+    "list": "Mexico 1972",
+    "year": 1972,
+    "flagged": [
+     "not known"
+    ],
+    "listener_when": "then",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Lupita D'Alessio / Nada",
+  "title": "Mi corazón es un gitano",
+  "song": "s_wy8ycfnz3t",
+  "our_data": [
+   {
+    "list": "MX 1971",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1971_%28Mexico%29",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h44",
+    "list": "Mexico 1972",
+    "year": 1972,
+    "flagged": [
+     "not known",
+     "released after the year",
+     "later"
+    ],
+    "listener_when": "later",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Juan Gabriel",
+  "title": "No tengo dinero",
+  "song": "s_hqbjzj7yrv",
+  "our_data": [
+   {
+    "list": "MX 1972",
+    "released": 1971,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1972_%28Mexico%29",
+    "quote": ""
+   },
+   {
+    "list": "MX 1970s decade list",
+    "released": 1971,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h45",
+    "list": "Mexico 1975",
+    "year": 1975,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "José Alfredo Jiménez",
+  "title": "El Rey",
+  "song": "s_6t96xsgqnm",
+  "our_data": [
+   {
+    "list": "MX 1970s decade list",
+    "released": 1971,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h45",
+    "list": "Mexico 1975",
+    "year": 1975,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "La Revolución de Emiliano Zapata",
+  "title": "¡Cómo te extraño!",
+  "song": "s_yzrsajp6xr",
+  "our_data": [
+   {
+    "list": "MX 1976",
+    "released": null,
+    "role": "home",
+    "rank": 12,
+    "source": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1976_%28Mexico%29",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h46",
+    "list": "Mexico 1978",
+    "year": 1978,
+    "flagged": [
+     "not known"
+    ],
+    "listener_when": "then",
+    "listener_knew": "no",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Maná",
+  "title": "Labios compartidos",
+  "song": "s_ybwymcy69c",
+  "our_data": [
+   {
+    "list": "MX 2000s decade list",
+    "released": 2006,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h47",
+    "list": "Mexico 2009",
+    "year": 2009,
+    "flagged": [
+     "released after the year",
+     "later"
+    ],
+    "listener_when": "later",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ }
+]

@@ -1,0 +1,497 @@
+[
+ {
+  "artist": "Max Steiner",
+  "title": "Tara's Theme",
+  "song": "s_trf731qfrz",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h9",
+    "list": "United States 1940",
+    "year": 1940,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Fred Astaire",
+  "title": "Cheek to Cheek",
+  "song": "s_y8vy8v8cq4",
+  "our_data": [],
+  "flags": [
+   {
+    "case": "h9",
+    "list": "United States 1940",
+    "year": 1940,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "maybe",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Macklemore & Ryan Lewis feat. Wanz",
+  "title": "Thrift Shop",
+  "song": "s_6yxcnbqqc8",
+  "our_data": [
+   {
+    "list": "US 2013",
+    "released": 2012,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2013",
+    "quote": ""
+   },
+   {
+    "list": "US 2010s decade list",
+    "released": 2012,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h15",
+    "list": "United States 2014",
+    "year": 2014,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Robin Thicke feat. T.I. & Pharrell",
+  "title": "Blurred Lines",
+  "song": "s_evsy8c29c8",
+  "our_data": [
+   {
+    "list": "US 2013",
+    "released": 2013,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2013",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h15",
+    "list": "United States 2014",
+    "year": 2014,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Imagine Dragons",
+  "title": "Radioactive",
+  "song": "s_yzcewt6jkd",
+  "our_data": [
+   {
+    "list": "US 2013",
+    "released": 2012,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2013",
+    "quote": ""
+   },
+   {
+    "list": "US 2010s decade list",
+    "released": 2012,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h15",
+    "list": "United States 2014",
+    "year": 2014,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Baauer",
+  "title": "Harlem Shake",
+  "song": "s_c47jsc63e6",
+  "our_data": [
+   {
+    "list": "US 2013",
+    "released": 2012,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2013",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h15",
+    "list": "United States 2014",
+    "year": 2014,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Mariah Carey",
+  "title": "All I Want for Christmas Is You",
+  "song": "s_26f6dcsgqf",
+  "our_data": [
+   {
+    "list": "US 2020",
+    "released": 1994,
+    "role": "home",
+    "rank": 67,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2020",
+    "quote": ""
+   },
+   {
+    "list": "US 2021",
+    "released": 1994,
+    "role": "home",
+    "rank": 79,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2021",
+    "quote": ""
+   },
+   {
+    "list": "US 2022",
+    "released": 1994,
+    "role": "home",
+    "rank": 65,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2022",
+    "quote": ""
+   },
+   {
+    "list": "US 2023",
+    "released": 1994,
+    "role": "home",
+    "rank": 55,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2023",
+    "quote": ""
+   },
+   {
+    "list": "US 2024",
+    "released": 1994,
+    "role": "home",
+    "rank": 54,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": 1994,
+    "role": "home",
+    "rank": 59,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   },
+   {
+    "list": "US 2026",
+    "released": 1994,
+    "role": "home",
+    "rank": 7,
+    "source": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_2026",
+    "quote": ""
+   },
+   {
+    "list": "US 1990s decade list",
+    "released": 1994,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h16",
+    "list": "United States 2026",
+    "year": 2026,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Lady Gaga and Bruno Mars",
+  "title": "Die with a Smile",
+  "song": "s_50m1cbdhsg",
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": null,
+    "role": "home",
+    "rank": 62,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h16",
+    "list": "United States 2026",
+    "year": 2026,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Kendrick Lamar and SZA",
+  "title": "Luther",
+  "song": "s_5j2drxjyws",
+  "our_data": [
+   {
+    "list": "US 2025",
+    "released": null,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h16",
+    "list": "United States 2026",
+    "year": 2026,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Shaboozey",
+  "title": "A Bar Song (Tipsy)",
+  "song": "s_9wqgtyq5kv",
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": 2024,
+    "role": "home",
+    "rank": 2,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": 2024,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   },
+   {
+    "list": "US 2020s decade list",
+    "released": 2024,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h16",
+    "list": "United States 2026",
+    "year": 2026,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Teddy Swims",
+  "title": "Lose Control",
+  "song": "s_hpm2wwkdwx",
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": null,
+    "role": "home",
+    "rank": 1,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h16",
+    "list": "United States 2026",
+    "year": 2026,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Billie Eilish",
+  "title": "Birds of a Feather",
+  "song": "s_cjkcymg6ce",
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": null,
+    "role": "home",
+    "rank": 15,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": null,
+    "role": "home",
+    "rank": 5,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h16",
+    "list": "United States 2026",
+    "year": 2026,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Benson Boone",
+  "title": "Beautiful Things",
+  "song": "s_9cbfgd82mn",
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": 2024,
+    "role": "home",
+    "rank": 3,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": 2024,
+    "role": "home",
+    "rank": 6,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   },
+   {
+    "list": "US 2020s decade list",
+    "released": 2024,
+    "role": "home"
+   }
+  ],
+  "flags": [
+   {
+    "case": "h16",
+    "list": "United States 2026",
+    "year": 2026,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ },
+ {
+  "artist": "Post Malone featuring Morgan Wallen",
+  "title": "I Had Some Help",
+  "song": "s_hfmsrpsgb0",
+  "our_data": [
+   {
+    "list": "US 2024",
+    "released": null,
+    "role": "home",
+    "rank": 4,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2024",
+    "quote": ""
+   },
+   {
+    "list": "US 2025",
+    "released": null,
+    "role": "home",
+    "rank": 8,
+    "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025",
+    "quote": ""
+   }
+  ],
+  "flags": [
+   {
+    "case": "h16",
+    "list": "United States 2026",
+    "year": 2026,
+    "flagged": [
+     "throwback"
+    ],
+    "listener_when": "throwback",
+    "listener_knew": "yes",
+    "listener_origin": "local"
+   }
+  ]
+ }
+]

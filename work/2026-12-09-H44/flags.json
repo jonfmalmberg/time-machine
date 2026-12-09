@@ -1,0 +1,4393 @@
+[
+ {
+  "song": "s_9x0tenva4d",
+  "artist": "张明敏",
+  "title": "我的中国心 (Wo de Zhongguo xin)",
+  "case": "h1",
+  "list": "China 1988",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "First issued in 1983 by 張明敏 (Hong Kong). Sung on the 1984 CCTV Spring Festival Gala, which made it famous on the mainland. 1983 is five years before 1988.",
+  "data_problem": "Our release year is 1984, but the source gives 1983 as the first release; 1984 is the year of the Spring Festival Gala performance. The singer is from Hong Kong, not the mainland; the lead should decide whether he counts as home for CN.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E7%9A%84%E4%B8%AD%E5%9C%8B%E5%BF%83?action=raw",
+  "quote": "《'''我的中国心'''》，[[張明敏]]發表於1983年的國語主旋律歌曲",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_vf3nhra59j",
+  "artist": "李谷一",
+  "title": "难忘今宵 (Nanwang jinxiao)",
+  "case": "h1",
+  "list": "China 1988",
+  "seed": 7,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Written for the 1984 CCTV Spring Festival Gala, where 李谷一 first sang it. 1984 is four years before 1988.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E9%9A%BE%E5%BF%98%E4%BB%8A%E5%AE%B5?action=raw",
+  "quote": "当年的春晚上，[[李谷一]]首次演唱了《难忘今宵》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_d336m9r72r",
+  "artist": "Lo Ta-yu",
+  "title": "Tong Nian",
+  "case": "h1",
+  "list": "China 1988",
+  "seed": 8,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "童年 is a track on 羅大佑's first album 之乎者也, released 21 April 1982 by Rock Records in Taiwan. The same page says he first presented the song in 1979. 1982 is six years before 1988.",
+  "data_problem": "Lo Ta-yu (羅大佑) is a Taiwanese singer, not from mainland China. The song is not in our data; the lead should check whether the seed list counts Taiwan as home for CN.",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B9%8B%E4%B9%8E%E8%80%85%E4%B9%9F?action=raw",
+  "quote": "《'''之乎者也'''》，是[[羅大佑]]在1982年所發行的首張創作專輯",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_6rrbehmxad",
+  "artist": "Teresa Teng",
+  "title": "Tian Mi Mi",
+  "case": "h1",
+  "list": "China 1988",
+  "seed": 9,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Teresa Teng's song was first issued on 20 September 1979, nine years before 1988.",
+  "data_problem": "Teresa Teng was Taiwanese (the source calls her a \"Taiwanese singer\"), not from mainland China.",
+  "url": "https://en.wikipedia.org/wiki/Tian_mi_mi?action=raw",
+  "quote": "It was first made available on 20 September 1979",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_hj48trz2w5",
+  "artist": "Teresa Teng",
+  "title": "The Moon Represents My Heart",
+  "case": "h1",
+  "list": "China 1988",
+  "seed": 10,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "The song was first recorded by Chen Fen-lan in 1973. Teresa Teng made it famous in 1977, eleven years before 1988.",
+  "data_problem": "Teresa Teng was Taiwanese, not from mainland China. She was not the first singer of the song: Chen Fen-lan was, in 1973.",
+  "url": "https://en.wikipedia.org/wiki/The_Moon_Represents_My_Heart?action=raw",
+  "quote": "The song was eventually made famous throughout the [[Sinophone]] world by musician [[Teresa Teng]] in 1977.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_kj4zyx6jb7",
+  "artist": "Li Xianglan",
+  "title": "Ye Lai Xiang",
+  "case": "h1",
+  "list": "China 1988",
+  "seed": 11,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "First issued in 1944, sung by 李香蘭 (Yamaguchi Yoshiko), 44 years before 1988.",
+  "data_problem": "The source says the singer was a Japanese national (日本籍), born in China to Japanese parents. She would count as foreign for CN, although the flag here was only throwback.",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A4%9C%E6%9D%A5%E9%A6%99_(%E6%AD%8C%E6%9B%B2)?action=raw",
+  "quote": "1944年首次發表，原主唱者系日本籍中日双语歌影明星[[李香蘭]]（山口淑子）",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_7bbw6j6hnm",
+  "artist": "Yao Lee",
+  "title": "Rose, Rose I Love You",
+  "case": "h1",
+  "list": "China 1988",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "A 1940 Shanghai popular song, first recorded by Yao Lee in 1940, 48 years before 1988.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Rose,_Rose,_I_Love_You?action=raw",
+  "quote": "is a 1940 [[Shidaiqu|Mandarin popular song]] composed by [[Chen Gexin]] and first recorded by [[Yao Lee]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_wpj89rk1y2",
+  "artist": "Zhou Xuan",
+  "title": "Tian Ya Ge Nü (The Wandering Songstress)",
+  "case": "h1",
+  "list": "China 1988",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "right",
+  "verdicts": {
+   "not known": "wrong",
+   "throwback": "right"
+  },
+  "finding": "A theme song of the 1937 film 马路天使 (Street Angel), first sung by 周璇. Throwback: right, because 1937 is 51 years before 1988. Not known: wrong under the brief's rule, because the song was the theme of a film. The source shows a film theme song but does not show how widely the film was seen on the mainland by 1988.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B6%AF%E6%AD%8C%E5%A5%B3?action=raw",
+  "quote": "'''天涯歌女'''是1937年[[中華民國大陸時期電影|中国电影]]《[[马路天使]]》的主题歌之一",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_jn79re1qv3",
+  "artist": "Zhou Xuan",
+  "title": "Si Ji Ge (Four Seasons)",
+  "case": "h1",
+  "list": "China 1988",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "right",
+  "verdicts": {
+   "not known": "wrong",
+   "throwback": "right"
+  },
+  "finding": "A theme song of the 1937 film 马路天使, first sung by 周璇 in 1937; the source says it made her famous. Throwback: right, because 1937 is 51 years before 1988. Not known: wrong under the brief's rule, because the song was a film theme song.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%AD%A3%E6%AD%8C_(%E9%A9%AC%E8%B7%AF%E5%A4%A9%E4%BD%BF)?action=raw",
+  "quote": "'''四季歌'''，是[[中華民國大陸時期電影|中国电影]]《[[马路天使]]》的主题歌之一，由[[贺绿汀]]作曲，[[田汉]]作词，[[周璇]]首次演唱于1937年。",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_2gs916jdes",
+  "artist": "蔡小月 & 南聲社",
+  "title": "風落梧桐",
+  "case": "h1",
+  "list": "China 1988",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "風落梧桐 (Le Vent Dans Les Platanes) is track 1 or 2 of 南管散曲 vol. 1, a nanguan recording by 蔡小月 of the 南聲社 of Tainan. It was issued in 1983 by Ocora Radio France, a French label, five years before 1988, so throwback is right. Not known is judged right because the source shows only a French art-music label release of a Taiwanese traditional recording, with no mainland release by 1988. The source does not state directly that the record was unknown on the mainland.",
+  "data_problem": "蔡小月 and 南聲社 are Taiwanese (Tainan), not from mainland China. The quote spans three lines of a table row and contains newlines.",
+  "url": "https://zh.wikipedia.org/wiki/%E8%94%A1%E5%B0%8F%E6%9C%88?action=raw",
+  "quote": "| 《南管散曲·第一卷》\n| 1983年\n| {{link-fr|Ocora|Ocora Radio France}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_je1c0g2m3f",
+  "artist": "蔡小月 & 南聲社",
+  "title": "共君斷約",
+  "case": "h1",
+  "list": "China 1988",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "共君斷約 (Le Rendez-Vous) is track 1 or 2 of 南管散曲 vol. 1, a nanguan recording by 蔡小月 of the 南聲社 of Tainan. It was issued in 1983 by Ocora Radio France, a French label, five years before 1988, so throwback is right. Not known is judged right because the source shows only a French art-music label release of a Taiwanese traditional recording, with no mainland release by 1988. The source does not state directly that the record was unknown on the mainland.",
+  "data_problem": "蔡小月 and 南聲社 are Taiwanese (Tainan), not from mainland China. The quote spans three lines of a table row and contains newlines.",
+  "url": "https://zh.wikipedia.org/wiki/%E8%94%A1%E5%B0%8F%E6%9C%88?action=raw",
+  "quote": "| 《南管散曲·第一卷》\n| 1983年\n| {{link-fr|Ocora|Ocora Radio France}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_rwkxpepad9",
+  "artist": "罗中旭",
+  "title": "起风的黄昏",
+  "case": "h2",
+  "list": "China 1996",
+  "seed": 4,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第03届 ceremony, held 15 March 1996. It was an award-winning top-ten song by early 1996.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact. Our released year is empty.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "罗中旭《起风的黄昏》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_37s06qdbhx",
+  "artist": "尹相杰/于文华",
+  "title": "纤夫的爱",
+  "case": "h2",
+  "list": "China 1996",
+  "seed": 9,
+  "seed_from": "fill",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第02届 ceremony, held 26 February 1995. It was already a hit before 1996, so it was neither released after 1996 nor a later hit.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "尹相杰/于文华《纤夫的爱》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_17x95k0e6e",
+  "artist": "罗中旭",
+  "title": "失眠的夜",
+  "case": "h2",
+  "list": "China 1996",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第02届 ceremony, held 26 February 1995. It was a top-ten song before 1996. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "周艳泓《又见茉莉花》\n\n罗中旭《失眠的夜》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_c4fp9dy6a7",
+  "artist": "毛宁",
+  "title": "涛声依旧",
+  "case": "h2",
+  "list": "China 1996",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "毛宁 became famous with this song at the 1993 CCTV Spring Festival Gala. It also won at the East Wind awards in February 1994. 1993 is three years before 1996.",
+  "data_problem": "Our data lists it under CN 1994 (East Wind, from the February 1994 ceremony), but the song is a 1993 hit. Our CN 1993 row (the Spring Festival Gala) is the correct year.",
+  "url": "https://zh.wikipedia.org/wiki/1993%E5%B9%B4%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%A4%AE%E7%94%B5%E8%A7%86%E5%8F%B0%E6%98%A5%E8%8A%82%E8%81%94%E6%AC%A2%E6%99%9A%E4%BC%9A?action=raw",
+  "quote": "本届春晚中，[[毛宁 (歌手)|毛宁]]凭借一首《[[涛声依旧]]》而走红",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_4bxqpsab8v",
+  "artist": "刘欢",
+  "title": "千万次地问",
+  "case": "h2",
+  "list": "China 1996",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第01届 ceremony, held 20 February 1994. The ceremony honoured songs of the year before, so this was a 1993 song: three years before 1996. Note, however, that the award itself fell in early 1994. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact. Our list year is 1994.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "毛宁《涛声依旧》\n\n刘欢《千万次地问》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_5dv59trd9q",
+  "artist": "杨钰莹",
+  "title": "轻轻地告诉你",
+  "case": "h2",
+  "list": "China 1996",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "The song is from 杨钰莹's 1993 album 月亮船. It also won at the East Wind awards in February 1994. 1993 is three years before 1996.",
+  "data_problem": "Our data has it under CN 1994 (the East Wind ceremony year), but the album was released in 1993.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E9%92%B0%E8%8E%B9?action=raw",
+  "quote": "1993年，她发行的专辑《[[月亮船]]》，在当年南方音像订货会上高居第一，轻松地再度突破百万销量大关；而该专辑中的曲目《轻轻地告诉你》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_m3xyd4zys0",
+  "artist": "韩红",
+  "title": "天亮了",
+  "case": "h3",
+  "list": "China 2001",
+  "seed": 5,
+  "seed_from": "year list",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第08届 ceremony, held 9 May 2001. It was a hit by May 2001, so it was neither released after 2001 nor a later hit. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "孙楠《为爱说抱歉》\n\n韩红《天亮了》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_0z5ctv0v5a",
+  "artist": "罗中旭",
+  "title": "让你心动",
+  "case": "h3",
+  "list": "China 2001",
+  "seed": 7,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第08届 ceremony, held 9 May 2001.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "金海心《那么骄傲》\n\n罗中旭《让你心动》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_xm9pw0ydmv",
+  "artist": "王子鸣",
+  "title": "住在秋天",
+  "case": "h3",
+  "list": "China 2001",
+  "seed": 8,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第08届 ceremony, held 9 May 2001.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "罗中旭《让你心动》\n\n王子鸣《住在秋天》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_mhnwnqs23v",
+  "artist": "罗中旭",
+  "title": "为爱存在",
+  "case": "h3",
+  "list": "China 2001",
+  "seed": 10,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第07届 ceremony, held 15 April 2000. It was the first song listed in that year's top ten. The quote includes the 十大金曲 row heading just before it, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "|十大金曲\n|罗中旭《为爱存在》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_msd9658ze3",
+  "artist": "陈琳",
+  "title": "走开",
+  "case": "h3",
+  "list": "China 2001",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第07届 ceremony, held 15 April 2000.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "梦幻想《节拍》\n\n陈琳《走开》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_xxdttz4jpn",
+  "artist": "何炅",
+  "title": "看穿",
+  "case": "h4",
+  "list": "China 2006",
+  "seed": 5,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第13届 ceremony, held 25 March 2006.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "许巍《旅行》\n\n何炅《看穿》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_g5k4a01we5",
+  "artist": "周迅",
+  "title": "大齐",
+  "case": "h4",
+  "list": "China 2006",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第13届 ceremony, held 25 March 2006.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "何炅《看穿》\n\n周迅《大齐》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_3mcash24am",
+  "artist": "陈琳",
+  "title": "13131",
+  "case": "h4",
+  "list": "China 2006",
+  "seed": 9,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第13届 ceremony, held 25 March 2006.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "杨坤《我比从前更寂寞》\n\n陈琳《13131》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_eddc7abhc0",
+  "artist": "赵薇",
+  "title": "渐渐",
+  "case": "h4",
+  "list": "China 2006",
+  "seed": 11,
+  "seed_from": "year list",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第12届 ceremony, held 19 March 2005. It also won best recording (最佳录音带) that year. It was a hit by 2005, so it was neither released after 2006 nor a later hit. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "|水木年华《Dancing in the Rain》\n\n赵薇《渐渐》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_rs2pjg5ft2",
+  "artist": "陈坤",
+  "title": "烟花火",
+  "case": "h4",
+  "list": "China 2006",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第12届 ceremony, held 19 March 2005.. The quote includes the song listed just before it in the same top ten, because the song line alone is under 10 characters.",
+  "data_problem": "Our year for this East Wind row is the ceremony year. Up to 2019 the ceremonies were held in February to May, and those top tens appear to cover the year before; for example, the 1994 ceremony honoured 涛声依旧 and 轻轻地告诉你, both 1993 songs. The song's hit year is therefore probably one year earlier than our list year. This is an inference, not a quoted fact.",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "孙悦《倾城之恋》\n\n陈坤《烟花火》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_t08gqg9mtz",
+  "artist": "宋祖英",
+  "title": "黄浦江深",
+  "case": "h5",
+  "list": "China 2011",
+  "seed": 2,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart (中国歌曲排行榜, Beijing Music Radio) for the week ending 2011.12.11, in the section 2011年榜首歌曲. It stayed number one on 2011.12.18 and 2011.12.25.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 49 || 2011.12.11 ||  “黄浦江深” || [[宋祖英]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_38fw08jegd",
+  "artist": "韩红",
+  "title": "深处",
+  "case": "h5",
+  "list": "China 2011",
+  "seed": 9,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart (中国歌曲排行榜, Beijing Music Radio) for the week ending 2011.02.13, in the section 2011年榜首歌曲.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 07 || 2011.02.13 ||  “深处” ||  [[韩红]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_3fsncz7aab",
+  "artist": "谭晶",
+  "title": "千里走单骑",
+  "case": "h5",
+  "list": "China 2011",
+  "seed": 11,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart (中国歌曲排行榜, Beijing Music Radio) for the week ending 2011.03.20, in the section 2011年榜首歌曲. It was a hit in 2011, the list year. No earlier release date was found.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 12 || 2011.03.20 ||  “千里走单骑” ||  [[谭晶]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_dnyt3a7zhj",
+  "artist": "罗中旭",
+  "title": "见与不见",
+  "case": "h5",
+  "list": "China 2011",
+  "seed": 12,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart (中国歌曲排行榜, Beijing Music Radio) for the week ending 2011.05.15, in the section 2011年榜首歌曲.",
+  "data_problem": "The chart page has a stray tab character after the title 见与不见 inside the quote marks. The quote keeps it exactly.",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 20 || 2011.05.15 ||  “见与不见\t” ||  [[罗中旭]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_5sbdm8055x",
+  "artist": "孙楠",
+  "title": "承诺",
+  "case": "h5",
+  "list": "China 2011",
+  "seed": 16,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart (中国歌曲排行榜, Beijing Music Radio) for the week ending 2011.08.28, in the section 2011年榜首歌曲.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 34 || 2011.08.28 ||  “承诺” ||  [[孙楠]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_cn5p91x039",
+  "artist": "张杰",
+  "title": "他不懂",
+  "case": "h6",
+  "list": "China 2016",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart for the week ending 2014.02.22 (section 2014年榜首歌曲). The album 爱，不解释 came out on 2013-12-20, according to the 张杰 Wikipedia page (zh), so it was released three years before 2016 but was a chart-topping hit in 2014, two years before. The brief's wrong clause (a hit in the year or the two before) applies, so the verdict is wrong; the lead may weigh the December 2013 release differently.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 07 || 2014.02.22 ||  他不懂 ||  [[张杰 (中国大陆歌手)|张杰]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_38p183myp9",
+  "artist": "吉杰",
+  "title": "摇摆吧，70后",
+  "case": "h6",
+  "list": "China 2016",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one on the China POP Chart for the week ending 2014.01.04 (section 2014年榜首歌曲), two years before 2016.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E6%AD%8C%E6%9B%B2%E6%8E%92%E8%A1%8C%E6%A6%9C?action=raw",
+  "quote": "| 01 || 2014.01.04 ||  摇摆吧，70后  ||  [[吉杰]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_kehg8nam5k",
+  "artist": "KnowKnow/Higher Brothers",
+  "title": "R&B All Night",
+  "case": "h7",
+  "list": "China 2021",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the East Wind chart 十大金曲 for 第28届 (ceremony held 17 November 2021), as a weekly chart entry in issue 1389, so it was a chart hit in 2021. Higher Brothers are from Chengdu.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "《R&B All Night》KnowKnow/Higher Brothers  （1389期上榜）",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_wvpfr26n2z",
+  "artist": "周笔畅",
+  "title": "大象之歌",
+  "case": "h7",
+  "list": "China 2021",
+  "seed": 10,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the East Wind chart 十大金曲 for 第27届 (ceremony held 19 July 2020), as an entry in issue 1334. It was a hit before 2021.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "《大象之歌》周笔畅（1334期上榜）",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_b8yfgtdxa6",
+  "artist": "周笔畅",
+  "title": "最美的期待",
+  "case": "h7",
+  "list": "China 2021",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the 十大金曲 (top ten songs of the year) of the East Wind chart (东方风云榜) awards: section 第26届 ceremony, held 25 March 2019. It was a hit before 2021. It also appears in the page's list for the 30th anniversary in 2023.",
+  "data_problem": "Our list year is 2019, the ceremony year; the song is probably a 2018 hit (see the East Wind year point).",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "| colspan=\"1\" rowspan=\"1\" |周笔畅《最美的期待》",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_mf21nqhtmh",
+  "artist": "丁世光",
+  "title": "瘦子",
+  "case": "h8",
+  "list": "China 2026",
+  "seed": 8,
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the East Wind chart 十大金曲 for 第32届 (ceremony held 25 August 2025), as an entry in issue 1583. It was a chart hit before 2026.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "《瘦子》丁世光（1583期上榜）",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_d58s3gh2jx",
+  "artist": "赵雷",
+  "title": "我记得",
+  "case": "h8",
+  "list": "China 2026",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the East Wind chart 十大金曲 for 第31届 (ceremony held 26 August 2024), as an entry in issue 1525, and it won best lyrics that year: a hit in 2024, two years before 2026. Release: the album 署前街少年 came out on 2022-08-29 (zh Wikipedia, 赵雷), four years before 2026, and the song was second in NetEase Cloud Music's 2022 singles of the year. Because it was still a hit within two years of 2026, the brief's wrong clause applies; the lead may judge it a throwback on its 2022 release.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "《我记得》赵雷 （1525期上榜）",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_bmbx58wtm4",
+  "artist": "窦靖童",
+  "title": "Monday",
+  "case": "h8",
+  "list": "China 2026",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Listed in the East Wind chart 十大金曲 for 第31届 (ceremony held 26 August 2024), as an entry in issue 1533. It also charted on RTHK's 中文歌曲龍虎榜 in October 2024 (zh Wikipedia, 窦靖童). Not known: wrong. Throwback: wrong, because it was a hit in 2024, two years before 2026; it was released on the EP 春游 (2023-04-24), three years before.",
+  "data_problem": "",
+  "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E9%A2%A8%E9%9B%B2%E6%A6%9C?action=raw",
+  "quote": "《Monday》窦靖童（1533期上榜）",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_trf731qfrz",
+  "artist": "Max Steiner",
+  "title": "Tara's Theme",
+  "case": "h9",
+  "list": "United States 1940",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Tara's Theme is the main theme of Max Steiner's score for Gone with the Wind, which premiered and was released on 15 December 1939, weeks before the 1940 list year; not a throwback.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)?action=raw",
+  "quote": "received generally positive reviews upon its release on December 15, 1939",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_y8vy8v8cq4",
+  "artist": "Fred Astaire",
+  "title": "Cheek to Cheek",
+  "case": "h9",
+  "list": "United States 1940",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Released August 1935 (from the film Top Hat), five years before 1940.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Cheek_to_Cheek?action=raw",
+  "quote": "| released      = August 1935",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_6yxcnbqqc8",
+  "artist": "Macklemore & Ryan Lewis feat. Wanz",
+  "title": "Thrift Shop",
+  "case": "h15",
+  "list": "United States 2014",
+  "seed": 2,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 27 August 2012 and number one on the 2013 Billboard year-end list (our data); within two years of 2014.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Thrift_Shop?action=raw",
+  "quote": "| released      = {{Start date|2012|08|27}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_evsy8c29c8",
+  "artist": "Robin Thicke feat. T.I. & Pharrell",
+  "title": "Blurred Lines",
+  "case": "h15",
+  "list": "United States 2014",
+  "seed": 4,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 26 March 2013, the year before 2014.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Blurred_Lines?action=raw",
+  "quote": "| released      = March 26, 2013",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_yzcewt6jkd",
+  "artist": "Imagine Dragons",
+  "title": "Radioactive",
+  "case": "h15",
+  "list": "United States 2014",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 29 October 2012 and a 2013 hit; within two years of 2014.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Radioactive_(Imagine_Dragons_song)?action=raw",
+  "quote": "| released      = October 29, 2012",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_c47jsc63e6",
+  "artist": "Baauer",
+  "title": "Harlem Shake",
+  "case": "h15",
+  "list": "United States 2014",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 22 May 2012, a hit in 2013; within two years of 2014.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Harlem_Shake_(song)?action=raw",
+  "quote": "| released      = {{Start date|2012|05|22}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_26f6dcsgqf",
+  "artist": "Mariah Carey",
+  "title": "All I Want for Christmas Is You",
+  "case": "h16",
+  "list": "United States 2026",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 1994, but it topped the Billboard Hot 100 again in December 2025 (and in 2026 per our data), so it was a hit within two years of 2026. Under the brief's rule this is wrong; the listener's sense that it is an old song is true of its release.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/All_I_Want_for_Christmas_Is_You?action=raw",
+  "quote": "It broke the tie on the chart dated December 20, 2025, when it topped the Hot 100 for a 20th total week",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_50m1cbdhsg",
+  "artist": "Lady Gaga and Bruno Mars",
+  "title": "Die with a Smile",
+  "case": "h16",
+  "list": "United States 2026",
+  "seed": 10,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 16 August 2024, two years before 2026.",
+  "data_problem": "Our data holds no release year for this song; the source gives 2024.",
+  "url": "https://en.wikipedia.org/wiki/Die_with_a_Smile?action=raw",
+  "quote": "| released      = {{start date|2024|8|16}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_5j2drxjyws",
+  "artist": "Kendrick Lamar and SZA",
+  "title": "Luther",
+  "case": "h16",
+  "list": "United States 2026",
+  "seed": 11,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 29 November 2024, two years before 2026; on the 2025 year-end list (our data).",
+  "data_problem": "Our data holds no release year for this song; the source gives 2024.",
+  "url": "https://en.wikipedia.org/wiki/Luther_(song)?action=raw",
+  "quote": "| released      = {{start date|2024|11|29}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_9wqgtyq5kv",
+  "artist": "Shaboozey",
+  "title": "A Bar Song (Tipsy)",
+  "case": "h16",
+  "list": "United States 2026",
+  "seed": 12,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 12 April 2024, two years before 2026.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/A_Bar_Song_(Tipsy)?action=raw",
+  "quote": "| released      = {{Start date|2024|4|12}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_hpm2wwkdwx",
+  "artist": "Teddy Swims",
+  "title": "Lose Control",
+  "case": "h16",
+  "list": "United States 2026",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 23 June 2023 (three years before 2026), but its peak was 2024: number one on the Billboard Year-End Hot 100 of 2024, two years before 2026.",
+  "data_problem": "Our data holds no release year for this song; the source gives 2023.",
+  "url": "https://en.wikipedia.org/wiki/Lose_Control_(Teddy_Swims_song)?action=raw",
+  "quote": "The song was ranked number one on the [[Billboard Year-End Hot 100 singles of 2024|''Billboard'' Year-End Hot 100 singles of 2024]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_cjkcymg6ce",
+  "artist": "Billie Eilish",
+  "title": "Birds of a Feather",
+  "case": "h16",
+  "list": "United States 2026",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 18 June 2024, two years before 2026.",
+  "data_problem": "Our data holds no release year for this song; the source gives 2024.",
+  "url": "https://en.wikipedia.org/wiki/Birds_of_a_Feather_(Billie_Eilish_song)?action=raw",
+  "quote": "| released      = June 18, 2024",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_9cbfgd82mn",
+  "artist": "Benson Boone",
+  "title": "Beautiful Things",
+  "case": "h16",
+  "list": "United States 2026",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 19 January 2024, two years before 2026.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Beautiful_Things_(Benson_Boone_song)?action=raw",
+  "quote": "| released      = {{start date|2024|1|19}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_hfmsrpsgb0",
+  "artist": "Post Malone featuring Morgan Wallen",
+  "title": "I Had Some Help",
+  "case": "h16",
+  "list": "United States 2026",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 10 May 2024, two years before 2026.",
+  "data_problem": "Our data holds no release year for this song; the source gives 2024.",
+  "url": "https://en.wikipedia.org/wiki/I_Had_Some_Help?action=raw",
+  "quote": "| released      = {{Start date|2024|05|10}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_vn62a6ge6b",
+  "artist": "HIVI!",
+  "title": "Pelangi",
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "seed": 5,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia lists \"Pelangi\" as a 2016 single, the first song with singer Neida. Released in the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/HIVI!?action=raw",
+  "quote": "* Pelangi (2016) - Single (sekaligus lagu pertama bersama Neida)",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_t4e1gjacj5",
+  "artist": "Repvblik",
+  "title": "Aku Tetap Cinta",
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia lists \"Aku Tetap Cinta\" as a 2016 single (and the title track of the 2016 album). Released in the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/Repvblik?action=raw",
+  "quote": "* \"Aku Tetap Cinta\" (2016)",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_wp7r05wcr5",
+  "artist": "Tulus",
+  "title": "Sepatu",
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our ID 2010s decade list (released 2013), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_36v1vgjp9z",
+  "artist": "NOAH",
+  "title": "Separuh Aku",
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our ID 2010s decade list (released 2012), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_5ca3ctk7jq",
+  "artist": "Raisa",
+  "title": "Serba Salah",
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our ID 2010s decade list (released 2012), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_bfedm6vt7e",
+  "artist": "Geisha",
+  "title": "Lumpuhkan Ingatanku",
+  "case": "h17",
+  "list": "Indonesia 2016",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our ID 2010s decade list (released 2010), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_vn62a6ge6b",
+  "artist": "HIVI!",
+  "title": "Pelangi",
+  "case": "h18",
+  "list": "Indonesia 2017",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia lists \"Pelangi\" as a 2016 single, the first song with singer Neida. Released one year before the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/HIVI!?action=raw",
+  "quote": "* Pelangi (2016) - Single (sekaligus lagu pertama bersama Neida)",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_ygtc3h2wap",
+  "artist": "Seventeen",
+  "title": "Kemarin",
+  "case": "h19",
+  "list": "Indonesia 2019",
+  "seed": 9,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The song was first released on Seventeen's album Pantang Mundur on 31 March 2016 (English Wikipedia, Seventeen (Indonesian band)), but Google's Year in Search 2019 for Indonesia ranks \"Kemarin - Seventeen\" first among songs searched in 2019 (the year after the band was struck by the December 2018 Sunda Strait tsunami). It was a hit in the list year itself, so by the brief's rule it is not a throwback, although the recording is three years older.",
+  "data_problem": "Our data gives the release year as 2019; the song was first released in 2016 on the album Pantang Mundur (English Wikipedia: \"Seventeen released their sixth album ''Pantang Mundur''\" on 31 March 2016, with \"Kemarin\" among its singles). 2019 is the year of its revival.",
+  "url": "https://trends.withgoogle.com/year-in-search/2019/id/",
+  "quote": "1. Kemarin - Seventeen",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_2eh9qyz8sy",
+  "artist": "Armada",
+  "title": "Asal Kau Bahagia",
+  "case": "h19",
+  "list": "Indonesia 2019",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia lists \"Asal Kau Bahagia\" as a 2017 single from the 2017 album Maju Terus Pantang Mundur. Two years before the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/Armada_(grup_musik)?action=raw",
+  "quote": "* \"Asal Kau Bahagia\" (2017)",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_ygtc3h2wap",
+  "artist": "Seventeen",
+  "title": "Kemarin",
+  "case": "h20",
+  "list": "Indonesia 2020",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The song was first released on Seventeen's album Pantang Mundur on 31 March 2016 (English Wikipedia, Seventeen (Indonesian band)), but Google's Year in Search 2019 for Indonesia ranks \"Kemarin - Seventeen\" first among songs searched in 2019 (the year after the band was struck by the December 2018 Sunda Strait tsunami). It was a hit one year before the list year, so by the brief's rule it is not a throwback, although the recording was released four years before.",
+  "data_problem": "Our data gives the release year as 2019; the song was first released in 2016 on the album Pantang Mundur (English Wikipedia: \"Seventeen released their sixth album ''Pantang Mundur''\" on 31 March 2016, with \"Kemarin\" among its singles). 2019 is the year of its revival.",
+  "url": "https://trends.withgoogle.com/year-in-search/2019/id/",
+  "quote": "1. Kemarin - Seventeen",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_g517563kqr",
+  "artist": "Jaz",
+  "title": "Bersamamu",
+  "case": "h22",
+  "list": "Indonesia 2023",
+  "seed": 14,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia's discography table gives \"Bersamamu\" the year 2023 (non-album single, peak 2 on the chart column). Released in the list year, so not a throwback. The quote spans one line break in the table.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/Jaz_(penyanyi)?action=raw",
+  "quote": "!scope=\"row\"|\"Bersamamu\"\n| rowspan=\"2\" |2023",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_jvrph635d6",
+  "artist": "Farel Prayoga",
+  "title": "Ojo Dibandingke",
+  "case": "h22",
+  "list": "Indonesia 2023",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Farel Prayoga became famous singing Abah Lala's \"Ojo Dibandingke\" at the 77th Independence Day celebration at the Istana Negara (17 August 2022); his discography lists the song under 2022. A hit one year before the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://id.wikipedia.org/wiki/Farel_Prayoga?action=raw",
+  "quote": "menjadi populer setelah menyanyikan lagu \"Ojo Dibandingke\" karya [[Abah Lala]] dalam perayaan [[Hari Kemerdekaan Republik Indonesia]] ke-77",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_ewaqvhcb5k",
+  "artist": "Fourtwnty, Charita Utami",
+  "title": "Mangu",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "seed": 1,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "\"Mangu\" by Fourtwnty featuring Charita Utami was number one on Billboard Indonesia Songs for 11 weeks from 17 May 2025 (and 13 weeks on the ASIRI chart from 1 May 2025). Indonesian Wikipedia's Fourtwnty page dates the song 2022 (\"''Mangu'' feat. [[Charita Utami]] (2022)\"). Released three years before but a number-one hit in the list year itself, so by the brief's rule (a hit in that year) not a throwback.",
+  "data_problem": "Our data gives the release year as 2025; Indonesian Wikipedia (Fourtwnty) dates the song 2022. It became a hit in 2025.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2025_(Indonesia)?action=raw",
+  "quote": "| rowspan=\"11\" | [[Fourtwnty]] featuring Charita Utami",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_qrn5eq2g12",
+  "artist": "Nadhif Basalamah",
+  "title": "penjaga hati",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "seed": 5,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released as a single in June 2023; number one on the Indonesian charts in 2023 and again in 2024 (English Wikipedia number-one lists). Released two years before the list year and a hit one year before, so not a throwback.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Nadhif_Basalamah?action=raw",
+  "quote": "In June 2023, he released his first single in Indonesian, \"Penjaga Hati\".",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_v2ekw6yd3s",
+  "artist": "NIKI",
+  "title": "You'll Be in My Heart",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "foreign"
+  ],
+  "verdict": "wrong",
+  "finding": "Niki (Nicole Zefanya) was born and raised in Jakarta and is an Indonesian singer-songwriter now based in the United States. Her cover was number one on Billboard Indonesia Songs in April 2025.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Niki_(singer)?action=raw",
+  "quote": "'''Nicole Zefanya''' (born January 24, 1999), known professionally as '''Niki''' (stylized in all caps), is an Indonesian singer-songwriter.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_yje0ep5mpk",
+  "artist": "NDX A.K.A.",
+  "title": "Tresno Tekan Mati New Version - Remastered 2023",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "seed": 7,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "MusicBrainz gives the recording \"Tresno Tekan Mati New Version - Remastered 2023\" a first release date of 19 December 2023 (a single). That is under two years before the list year, so for the recording we hold the flag is wrong. The title says this is a new version of an older song; the original's release date was not found, and the listener may have been thinking of it.",
+  "data_problem": "Our data gives the release year as 2025; MusicBrainz gives 2023-12-19 for this recording. The title stored is a streaming-service track name (\"New Version - Remastered 2023\"), not the song's name; the song is \"Tresno Tekan Mati\".",
+  "url": "https://musicbrainz.org/ws/2/recording/b054ab7b-fb7a-4a48-96a8-90244eb18826?fmt=json",
+  "quote": "\"first-release-date\":\"2023-12-19\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_f1j0e9wq79",
+  "artist": ".Feast",
+  "title": "Nina",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "seed": 8,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia: \"Nina\" is a single by .Feast released in July 2024, the third single from the album Membangun & Menghancurkan. One year before the list year, so not a throwback.",
+  "data_problem": "Our data gives the release year as 2025; the song was released in July 2024.",
+  "url": "https://id.wikipedia.org/wiki/Nina_(lagu)?action=raw",
+  "quote": "yang dirilis pada Juli 2024",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_5vx46m5wsm",
+  "artist": "Barasuara",
+  "title": "Terbuang Dalam Waktu",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "seed": 11,
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "not known": "wrong",
+   "throwback": "wrong"
+  },
+  "finding": "Released on 8 August 2023 (English Wikipedia, Barasuara), two years before the list year, so not a throwback. It was number one on Billboard Indonesia Songs for three weeks from 2 August 2025 (English Wikipedia, List of number-one singles of 2025 (Indonesia)), so it was widely known in the list year.",
+  "data_problem": "Our data gives the release year as 2025; the song was released on 8 August 2023 and became a number one in 2025.",
+  "url": "https://en.wikipedia.org/wiki/Barasuara?action=raw",
+  "quote": "On August 8, 2023, they released \"Terbuang Dalam Waktu\", described by them as their \"most pop and sweetest track\".",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_3evz518yj1",
+  "artist": "Pamungkas",
+  "title": "Monolog",
+  "case": "h23",
+  "list": "Indonesia 2025",
+  "seed": 14,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "\"Monolog\" is track 16 of Pamungkas's album Walk the Talk, released 18 July 2018 (Indonesian Wikipedia). The same page says that in 2025 \"Monolog\" reached number one on Spotify's Top 50 Indonesia chart; that sentence is marked citation needed on the page. Our own source (Spotify's 2025 list via iNews) also has it among 2025's most-played. A 2018 recording that was a hit again in the list year: by the brief's rule (a hit in that year) not a throwback, but the recording is seven years old, so the listener's sense that it is an older song is not unreasonable.",
+  "data_problem": "Our data gives the release year as 2025; the song was released in 2018 on the album Walk the Talk (18 July 2018). 2025 is its revival year.",
+  "url": "https://id.wikipedia.org/wiki/Walk_the_Talk?action=raw",
+  "quote": "Pada tahun 2025, lagu \"Monolog\" masuk di peringkat pertama Top 50 Chart Indonesia di platform musik [[Spotify]].",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_ewaqvhcb5k",
+  "artist": "Fourtwnty, Charita Utami",
+  "title": "Mangu",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 4,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "\"Mangu\" by Fourtwnty featuring Charita Utami was number one on Billboard Indonesia Songs for 11 weeks from 17 May 2025 (and 13 weeks on the ASIRI chart from 1 May 2025). Indonesian Wikipedia's Fourtwnty page dates the song 2022 (\"''Mangu'' feat. [[Charita Utami]] (2022)\"). A hit one year before the list year, so not a throwback.",
+  "data_problem": "Our data gives the release year as 2025; Indonesian Wikipedia (Fourtwnty) dates the song 2022. It became a hit in 2025.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2025_(Indonesia)?action=raw",
+  "quote": "| rowspan=\"11\" | [[Fourtwnty]] featuring Charita Utami",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_wvr71pxr7f",
+  "artist": "Silet Open Up, Jacson Zeran, Juan Reza, Diva Aurel",
+  "title": "Tabola Bale",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 5,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "\"Tabola Bale\" was number one on Billboard Indonesia Songs for eight weeks from 23 August 2025 (and 19 weeks on the ASIRI chart). A hit one year before the list year, so not a throwback.",
+  "data_problem": "Our artist credit spells \"Jacson Zeran\"; English Wikipedia's 2025 number-one list spells him \"Jacson Seran\". Worth checking which is right before it is shown.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2025_(Indonesia)?action=raw",
+  "quote": "| rowspan=\"8\" | Silet Open Up, Jacson Seran, Juan Reza, & Diva Aurel",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_zm9znnm2dp",
+  "artist": "Tenxi, Jemsii, Naykilla",
+  "title": "Garam & Madu (Sakit Dadaku)",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released on 20 December 2024 (English Wikipedia); number one on the Indonesian charts from January 2025. Released two years before the list year and a hit one year before, so not a throwback.",
+  "data_problem": "Our data gives the release year as 2025; the song was released on 20 December 2024. Its hit year is 2025.",
+  "url": "https://en.wikipedia.org/wiki/Garam_%26_Madu_(Sakit_Dadaku)?action=raw",
+  "quote": "It was released on 20 December 2024, on AntiNRML, The Orchard, HP Music and [[Musica Studios|HP Record]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_v2ekw6yd3s",
+  "artist": "NIKI",
+  "title": "You'll Be in My Heart",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 7,
+  "seed_from": "fill",
+  "flagged": [
+   "foreign",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "foreign": "wrong",
+   "throwback": "wrong"
+  },
+  "finding": "Niki is Indonesian (born in Jakarta). She recorded the cover for Spotify Singles in 2022; it went to number one on Billboard's Indonesia chart in April 2025. Hit one year before the list year, so not a throwback; the artist is from Indonesia, so not foreign.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/You%27ll_Be_in_My_Heart?action=raw",
+  "quote": "Indonesian singer [[Niki (singer)|Niki]] covered the song for Spotify Singles in 2022, and her version later topped ''Billboard''{{'}}s Indonesian singles chart in April 2025",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_f1j0e9wq79",
+  "artist": ".Feast",
+  "title": "Nina",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 8,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Indonesian Wikipedia: \"Nina\" is a single by .Feast released in July 2024, the third single from the album Membangun & Menghancurkan. Two years before the list year, so not a throwback.",
+  "data_problem": "Our data gives the release year as 2025; the song was released in July 2024.",
+  "url": "https://id.wikipedia.org/wiki/Nina_(lagu)?action=raw",
+  "quote": "yang dirilis pada Juli 2024",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_1r6h1fqqz3",
+  "artist": "For Revenge",
+  "title": "Serana",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 9,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our ID 2025 list (released 2020), three or more years before",
+  "data_problem": "",
+  "url": "https://www.inews.id/lifestyle/music/spotify-umumkan-deretan-artis-dan-podcast-indonesia-teratas-tahun-ini-ada-favoritmu",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_ps0cqm39zc",
+  "artist": "Bernadya",
+  "title": "Satu Bulan",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 10,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our ID 2024 list (released 2023), three or more years before",
+  "data_problem": "",
+  "url": "https://www.cnnindonesia.com/hiburan/20241206100738-227-1174377/daftar-lengkap-pemenang-spotify-wrapped-live-indonesia-2024",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_qrn5eq2g12",
+  "artist": "Nadhif Basalamah",
+  "title": "penjaga hati",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 11,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our ID 2023 list (released 2023), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2023_(Indonesia)",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_88d8062me7",
+  "artist": "Adrian Khalif, Juicy Luicy",
+  "title": "Sialan",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "\"Sialan\" by Adrian Khalif and Juicy Luicy was number one on the ASIRI chart for seven weeks from 5 July 2024 (English Wikipedia, List of number-one singles of 2024 (Indonesia)). A hit two years before the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2024_(Indonesia)?action=raw",
+  "quote": "| rowspan=\"7\" | [[:id:Adrian Khalif|Adrian Khalif]] & [[:id:Juicy Luicy|Juicy Luicy]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_9br5cbvsme",
+  "artist": "Sal Priadi",
+  "title": "Gala bunga matahari",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released as a single on 24 June 2024; topped Spotify's weekly Indonesia Top 50 and peaked at number three on Billboard Indonesia Songs (English Wikipedia). Two years before the list year, so not a throwback.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Sal_Priadi?action=raw",
+  "quote": "\"Gala bunga matahari\", a track dedicated to commemorating those who have died, was released a single on 24 June 2024.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_kdjyk2yg11",
+  "artist": "Mahalini",
+  "title": "Mati-Matian",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "English Wikipedia's Mahalini Raharja singles table gives \"Mati-Matian\" the year 2024 (peak 2 on its first chart column, Billboard Indonesia Songs per the cited reference). Two years before the list year, so not a throwback. The quote spans one line break in the table.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Mahalini_Raharja?action=raw",
+  "quote": "! scope=\"row\"| \"Mati-Matian\"\n| rowspan=\"3\"| 2024",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_xm2x8ycsm1",
+  "artist": "Anggi Marito",
+  "title": "Tak Segampang Itu",
+  "case": "h24",
+  "list": "Indonesia 2026",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our ID 2023 list (released 2022), three or more years before",
+  "data_problem": "",
+  "url": "https://momsmoney.kontan.co.id/news/ini-daftar-lengkap-pemenang-spotify-wrapped-live-indonesia-2023",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_gycebf72jv",
+  "artist": "Victor Olaiya",
+  "title": "Okere",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "seed": 2,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "TurnTable Charts lists \"Okere/I Feel Alright\" as its song of 1970 (by year of release), so it was current in 1970, not a throwback.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1970: “Okere/I Feel Alright,” Victor Olaiya",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_ct9mqq0srt",
+  "artist": "Ayinla Omowura",
+  "title": "Aja To F'oju D'ejo",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "seed": 3,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Emporium Magazine: Ayinla Omowura joined EMI Nigeria in 1970 and recorded the single in June 1970; its \"tremendous success\" was followed by three EPs. A hit in 1970.",
+  "data_problem": "",
+  "url": "https://emporiummagazine.blogspot.com/2017/02/ayinla-omowura-lives-on.html",
+  "quote": "The tremendous success attained by the single was quickly folowed by three other extended play records.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_c2nx58hx0p",
+  "artist": "Cardinal Rex Lawson",
+  "title": "Sawale",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "seed": 5,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "undecided",
+  "finding": "English Wikipedia (Rex Lawson) says \"Sawale\" was a hit all over Africa but gives no release year; Lawson died in January 1971. No source found for the release year, so whether it was a throwback in 1970 is open.",
+  "data_problem": "Our release year 1969 has no source found in this check.",
+  "url": "",
+  "quote": "",
+  "decided_by": "web",
+  "check": null
+ },
+ {
+  "song": "s_99xeh5avrs",
+  "artist": "Sir Victor Uwaifo",
+  "title": "Joromi",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "seed": 7,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "English Wikipedia (Victor Uwaifo): \"Joromi\" was released in 1965, five years before 1970.",
+  "data_problem": "TurnTable Charts (https://www.turntablecharts.com/news/17), which says it goes by year of release, lists \"Joromi\" under 1979, against Wikipedia's 1965; our 1965 agrees with Wikipedia, but a reader of TurnTable would see a conflict.",
+  "url": "https://en.wikipedia.org/wiki/Victor_Uwaifo?action=raw",
+  "quote": "He was the first Nigerian to win a gold disc in Africa, (Joromi) released in 1965",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_wgz5sj4g2w",
+  "artist": "Sir Victor Uwaifo",
+  "title": "Guitar Boy",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "seed": 8,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "TurnTable Charts lists \"Guitar Boy\" as its song of 1966 (by year of release), four years before 1970.",
+  "data_problem": "Our release year is 1965; TurnTable Charts gives 1966.",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1966: “Guitar Boy,” Sir Victor Uwaifo",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_cxh501f068",
+  "artist": "Babatunde Olatunji",
+  "title": "Jin-Go-Lo-Ba",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "seed": 9,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "undecided"
+  },
+  "finding": "English Wikipedia (Drums of Passion): the album was recorded in New York City in 1959 and released by Columbia on 15 February 1960, ten years before 1970, so the throwback flag is right. Olatunji was Nigerian-born. No source found on whether it was released or known in Nigeria; Wikipedia speaks only of its success \"in the West\", so the not-known flag is undecided.",
+  "data_problem": "No entry for this song in our lists (our_data is empty); it was offered by the listener test only.",
+  "url": "https://en.wikipedia.org/wiki/Drums_of_Passion?action=raw",
+  "quote": "| released   = {{start date|1960|02|15}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_21nfvrrgfw",
+  "artist": "Babatunde Olatunji",
+  "title": "Akiwowo",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "seed": 10,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "undecided"
+  },
+  "finding": "English Wikipedia (Drums of Passion): the album was recorded in New York City in 1959 and released by Columbia on 15 February 1960, ten years before 1970, so the throwback flag is right. Olatunji was Nigerian-born. No source found on whether it was released or known in Nigeria; Wikipedia speaks only of its success \"in the West\", so the not-known flag is undecided.",
+  "data_problem": "No entry for this song in our lists (our_data is empty); it was offered by the listener test only.",
+  "url": "https://en.wikipedia.org/wiki/Drums_of_Passion?action=raw",
+  "quote": "| released   = {{start date|1960|02|15}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_b849d2xd0t",
+  "artist": "Babatunde Olatunji",
+  "title": "Oya",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "seed": 11,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "undecided"
+  },
+  "finding": "English Wikipedia (Drums of Passion): the album was recorded in New York City in 1959 and released by Columbia on 15 February 1960, ten years before 1970, so the throwback flag is right. Olatunji was Nigerian-born. No source found on whether it was released or known in Nigeria; Wikipedia speaks only of its success \"in the West\", so the not-known flag is undecided.",
+  "data_problem": "No entry for this song in our lists (our_data is empty); it was offered by the listener test only.",
+  "url": "https://en.wikipedia.org/wiki/Drums_of_Passion?action=raw",
+  "quote": "| released   = {{start date|1960|02|15}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_9zh4v2hv35",
+  "artist": "Babatunde Olatunji",
+  "title": "Shango",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "undecided"
+  },
+  "finding": "English Wikipedia (Drums of Passion): the album was recorded in New York City in 1959 and released by Columbia on 15 February 1960, ten years before 1970, so the throwback flag is right. Olatunji was Nigerian-born. No source found on whether it was released or known in Nigeria; Wikipedia speaks only of its success \"in the West\", so the not-known flag is undecided.",
+  "data_problem": "No entry for this song in our lists (our_data is empty); it was offered by the listener test only.",
+  "url": "https://en.wikipedia.org/wiki/Drums_of_Passion?action=raw",
+  "quote": "| released   = {{start date|1960|02|15}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_4xeg2r5ayf",
+  "artist": "Babatunde Olatunji",
+  "title": "Kiyakiya",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "undecided"
+  },
+  "finding": "English Wikipedia (Drums of Passion): the album was recorded in New York City in 1959 and released by Columbia on 15 February 1960, ten years before 1970, so the throwback flag is right. Olatunji was Nigerian-born. No source found on whether it was released or known in Nigeria; Wikipedia speaks only of its success \"in the West\", so the not-known flag is undecided.",
+  "data_problem": "No entry for this song in our lists (our_data is empty); it was offered by the listener test only.",
+  "url": "https://en.wikipedia.org/wiki/Drums_of_Passion?action=raw",
+  "quote": "| released   = {{start date|1960|02|15}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_cyextvherq",
+  "artist": "Sonny Okosun",
+  "title": "Help",
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "seed": 8,
+  "seed_from": "year list",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "Tony Okoroji's column (sbwithto blog): Okosun \"used the period around 1972\" to announce himself at EMI Nigeria, and his 7-inch single \"Help\" (b/w \"Don't Cry\") was a major hit. The source puts it around 1972, not later; no exact release date was found.",
+  "data_problem": "",
+  "url": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+  "quote": "\"Help\" which had as its flip side another great song, \"Don't Cry\" recorded at the EMI Wharf Road Studio in Apapa, was a major hit.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_gyzadg5gyv",
+  "artist": "The Hygrades",
+  "title": "In the Jungle",
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "seed": 10,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Red Bull Music Academy (Uchenna Ikonne): \"The Hygrades - In the Jungle (1972)\"; Ikonne says this was one of their first hits.",
+  "data_problem": "",
+  "url": "https://daily.redbullmusicacademy.com/2016/12/nigerian-rock-classics",
+  "quote": "This was one of their first hits.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_n3d83kttsa",
+  "artist": "The Wings",
+  "title": "You'll Want Me Back",
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "seed": 12,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Afrobeat-music blog (Nnamdi Nwuda, on Spud Nathan): the Wings' album \"You'll really really want me back some day\" gave \"smash hits of the same title\" and put the band on the road to stardom; EMI made so much money from it that it signed them to a multi-year contract. No release year is given there.",
+  "data_problem": "Our recorded source https://www.freeformportland.org/?p=6282 now returns \"Page not found\" (404), so the song currently has no checkable source.",
+  "url": "https://afrobeat-music.blogspot.com/2013/03/the-wings-tribute-to-spud-nathan.html",
+  "quote": "came their smash hits of the same title and \"Tell me why you are so cruel.\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_1tn2efwzw0",
+  "artist": "Eddie Okwedi",
+  "title": "Happy Survival",
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Tony Okoroji's column: \"Happy Survival\" was the soundtrack of the end of the Nigeria/Biafra war (January 1970), played all day on ECBS Enugu. Released 1970, two years before 1972: inside the window, so not a throwback.",
+  "data_problem": "",
+  "url": "https://lagostimesng247.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+  "quote": "soundtrack of the end of the Nigeria/Biafra war may be found in one song, “Happy Survival” by a previously little-known artiste",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_gycebf72jv",
+  "artist": "Victor Olaiya",
+  "title": "Okere",
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "TurnTable Charts dates \"Okere/I Feel Alright\" to 1970, two years before 1972, which is inside the two-year window, so not a throwback.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1970: “Okere/I Feel Alright,” Victor Olaiya",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_cnq9pp3snx",
+  "artist": "Wrinkar Experience",
+  "title": "Fuel for Love",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "seed": 2,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "TurnTable Charts lists \"Fuel For Love\" as its song of 1972, one year before 1973.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1972: “Fuel For Love,” Wrinkars Experience",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_wfbd57cds0",
+  "artist": "Ebenezer Obey",
+  "title": "Board Members",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "seed": 4,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "English Wikipedia (Ebenezer Obey) discography lists \"Board Members\" under 1972, one year before 1973; Tony Okoroji calls it Obey's massive hit.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ebenezer_Obey?action=raw",
+  "quote": "*1972 Late Oba Gbadelo II*Board Members*Vol.4: Aiye Wa A Toro",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_7a20k4j8hf",
+  "artist": "The Strangers",
+  "title": "Love Rock",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The National (on Uchenna Ikonne's book): \"Love Rock\" was a 1972 single by Strangers of Owerri and became the fastest-selling Nigerian single of all time. One year before 1973.",
+  "data_problem": "",
+  "url": "https://www.thenationalnews.com/arts/the-golden-days-of-nigerian-rock-1.204567",
+  "quote": "Love Rock – a soulful 1972 single by the Owerri, Imo state, formed band Strangers – became the fastest-selling Nigerian single of all time",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_nr62cazve5",
+  "artist": "MonoMono",
+  "title": "Give the Beggar a Chance",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "seed": 10,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Tony Okoroji's column: Monomono \"had a massive hit on EMI titled, 'Give the Beggar a Chance'\".",
+  "data_problem": "",
+  "url": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+  "quote": "whose band \"Monomono\" had a massive hit on EMI titled, \"Give the Beggar a Chance\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_5efezvhfmg",
+  "artist": "Wrinkar Experience",
+  "title": "Ballad of a Sad Young Woman",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "seed": 11,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "undecided",
+  "finding": "Red Bull Music Academy (Uchenna Ikonne) dates it 1973 and says Wrinkar Experience were among the first Nigerian rock groups with a major hit, but adds that most of their popular hits were pop-rock and this song \"is probably a darker entry in their repertoire\". That hints it was not one of their hits but does not show it was obscure.",
+  "data_problem": "",
+  "url": "https://daily.redbullmusicacademy.com/2016/12/nigerian-rock-classics",
+  "quote": "Most of their popular hits were more in the pop-rock mold, but this is probably a darker entry in their repertoire.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_saygrmmeg8",
+  "artist": "The Wings",
+  "title": "Someone Else Will",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "seed": 12,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "undecided",
+  "finding": "No source found for \"Someone Else Will\" by the Wings: the Spud Nathan tribute blog does not mention it.",
+  "data_problem": "Our recorded source https://www.freeformportland.org/?p=6282 now returns \"Page not found\" (404), so the song currently has no checkable source.",
+  "url": "",
+  "quote": "",
+  "decided_by": "web",
+  "check": null
+ },
+ {
+  "song": "s_rhwq9ze55j",
+  "artist": "Fela Kuti",
+  "title": "Lady",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Afrocritik: in 1972 Fela released the two-track Shakara album, with \"Shakara\" and \"Lady\"; one year before 1973.",
+  "data_problem": "",
+  "url": "https://www.afrocritik.com/?p=12933",
+  "quote": "In 1972, Fela released the Shakara album. The two-track album had the songs “Shakara” and “ Lady ”.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_cyextvherq",
+  "artist": "Sonny Okosun",
+  "title": "Help",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "Tony Okoroji's column (sbwithto blog): Okosun \"used the period around 1972\" to announce himself at EMI Nigeria, and his 7-inch single \"Help\" (b/w \"Don't Cry\") was a major hit. The source puts it around 1972, not later; no exact release date was found. For a 1973 list it is certainly not released after the year.",
+  "data_problem": "",
+  "url": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+  "quote": "\"Help\" which had as its flip side another great song, \"Don't Cry\" recorded at the EMI Wharf Road Studio in Apapa, was a major hit.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_97zhsapc85",
+  "artist": "Fela Kuti",
+  "title": "Shakara (Oloje)",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Afrocritik: in 1972 Fela released the two-track Shakara album, with \"Shakara\" and \"Lady\"; one year before 1973.",
+  "data_problem": "",
+  "url": "https://www.afrocritik.com/?p=12933",
+  "quote": "In 1972, Fela released the Shakara album. The two-track album had the songs “Shakara” and “ Lady ”.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_34p1qc9wdh",
+  "artist": "Haruna Ishola",
+  "title": "Oroki Social Club",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "English Wikipedia (Haruna Ishola): Oroki Social Club was released in 1971 and sold over five million copies; two years before 1973, inside the window.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Haruna_Ishola?action=raw",
+  "quote": "In 1971, he released his largest selling album to date, ''Oroki Social Club'' on Decca Records",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_yjgxvxfm8d",
+  "artist": "King Sunny Adé",
+  "title": "Synchro System",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "English Wikipedia (Synchro System): the 1983 Island album's title track is a re-recording of Adé's 1974 Nigerian hit of the same name. So the song was released and a hit in Nigeria in 1974, before this list's year: not released after, not a later hit, and known.",
+  "data_problem": "One song record covers two recordings: the 1974 Nigerian hit and the 1983 Island re-recording (our NG 1980s decade list holds it as 1983). The two should probably be separate songs, or the 1980s entry should name the re-recording.",
+  "url": "https://en.wikipedia.org/wiki/Synchro_System?action=raw",
+  "quote": "The title track is a re-recording of Adé's 1974 Nigerian hit of the same name.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_6t30jh51k0",
+  "artist": "The Wings",
+  "title": "Single Boy",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "seed": 10,
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Afrobeat-music blog (Nnamdi Nwuda): in late 1973 the Wings released an album, their last with Spud Nathan, that \"became a beer parlor debate item\"; its title song was \"I am a single boy\". Widely known by 1975.",
+  "data_problem": "Our recorded source https://www.freeformportland.org/?p=6282 now returns \"Page not found\" (404), so the song currently has no checkable source. Our release year is 1974; the blog says late 1973.",
+  "url": "https://afrobeat-music.blogspot.com/2013/03/the-wings-tribute-to-spud-nathan.html",
+  "quote": "That album became a beer parlor debate item. Even today, from the title song of that album, \"I am a single boy,\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_pzmj8tpebe",
+  "artist": "Ebenezer Obey",
+  "title": "The Horse, the Man and His Son",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "seed": 11,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "TurnTable Charts lists \"The Horse, The Man & His Son\" as its song of 1973 (Wikipedia's Obey discography agrees); two years before 1975, inside the window.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1973: “The Horse, The Man & His Son,” Chief Commander Ebenezer Obey",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_he0wz224mg",
+  "artist": "Ofege",
+  "title": "Try and Love",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The National (on Uchenna Ikonne's book): Ofege's debut LP Try And Love was the biggest-selling album of the era, so the not-known flag is wrong. ATQ News says Ofege stormed onto the scene in 1973 with the album and names \"Try and Love\" among its hits; 1973 is two years before 1975, inside the window, so the throwback flag is also wrong.",
+  "data_problem": "",
+  "url": "https://www.thenationalnews.com/arts/the-golden-days-of-nigerian-rock-1.204567",
+  "quote": "whose debut LP Try And Love was the biggest-selling album of the era",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_tppdwgw1t5",
+  "artist": "The Funkees",
+  "title": "Akula Owu Onyeara",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "First released in 1973, two years before the 1975 list, so not a throwback.",
+  "data_problem": "",
+  "url": "https://thenativemag.com/the-shuffle-the-funkees-akula-owu-onyeara/",
+  "quote": "On “Akula Owu Onyeara” first released in 1973",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_b09svst09s",
+  "artist": "Ofege",
+  "title": "Nobody Fails",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Ofege's debut album with \"Nobody Fails\" as its main song came out in 1973 (two years before 1975) and sold 250,000 copies, so neither a throwback nor unknown.",
+  "data_problem": "",
+  "url": "https://atqnews.com/nigerian-popular-music-of-yesteryears/",
+  "quote": "stormed onto the Nigerian music scene in 1973 with an earth-shattering album. Its main song was an introductory tune with the title: “Nobody Fails.”",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_nr62cazve5",
+  "artist": "MonoMono",
+  "title": "Give the Beggar a Chance",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "wrong"
+  },
+  "finding": "Austin Chronicle (2012 reissue review) calls Give the Beggar a Chance MonoMono's \"1972 debut\", three years before 1975, so the throwback flag is right; Tony Okoroji's column (sbwithto blog) says it was \"a massive hit on EMI\", so the not-known flag is wrong.",
+  "data_problem": "Our release year is 1973; the Austin Chronicle gives 1972 for the album. If 1973 is right the throwback flag for 1975 would be wrong, so the year needs settling.",
+  "url": "https://www.austinchronicle.com/music/2012-02-10/monomono-give-the-beggar-a-chance-the-dawn-of-awakening-wake-up-mind/",
+  "quote": "1972 debut Give the Beggar a Chance opens out onto the title track",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_8gym758jae",
+  "artist": "Fela Kuti",
+  "title": "Gentleman",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Gentleman was released in 1973 by EMI, two years before 1975.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Gentleman_(Fela_Kuti_album)",
+  "quote": "Gentleman'' was originally released in 1973 by [[EMI]].",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_gbsf7g1s7r",
+  "artist": "Fela Kuti",
+  "title": "Water No Get Enemy",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "seed": 2,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Turntable Charts names it the song of 1975, one year before the 1976 list.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1975: “Water No Get Enemy,” Fela Kuti",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_qgr0ans9zk",
+  "artist": "Sikiru Ayinde Barrister",
+  "title": "Ori Mi Ewo Ni Nse",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "seed": 4,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia discography dates Vol.6 Ori Mi Ewo Ninse / Majority Boy to 1975, one year before 1976.",
+  "data_problem": "Our data spells the title \"Ori Mi Ewo Ni Nse\"; Wikipedia spells it \"Ori Mi Ewo Ninse\". Our source address (thecable.ng) shows a Cloudflare check to scripts.",
+  "url": "https://en.wikipedia.org/wiki/Ayinde_Barrister",
+  "quote": "* ''Vol.6: Ori Mi Ewo Ninse / Majority Boy'' (1975)",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_6vf42krz4a",
+  "artist": "Ebenezer Obey",
+  "title": "Ota Mi Dehin Lehin Mi",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia discography lists Ota Mi Dehin Lehin Mi under 1975, one year before 1976.",
+  "data_problem": "Our source address (guardian.ng) shows a bot check to scripts.",
+  "url": "https://en.wikipedia.org/wiki/Ebenezer_Obey",
+  "quote": "*1975 Mukulu Muke Maa Jo*Ota Mi Dehin Lehin Mi",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_yv55b0b1sp",
+  "artist": "Ayinla Omowura",
+  "title": "Owo Udoji",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "seed": 7,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Owo Udoji is a 1976 album, the same year as the list, so it cannot be a throwback.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ayinla_Omowura",
+  "quote": "1976 – ''Owo Udoji''",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_zgdhrnxm0h",
+  "artist": "Original Wings",
+  "title": "Tribute to Spud Nathan",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "seed": 9,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "undecided",
+  "finding": "Nothing found dating \"Tribute to Spud Nathan\" or showing how widely it was heard. A memoir of the Wings (afrobeat-music.blogspot.com) describes the band as EMI's commercial mainstay in the 1970s and Spud Nathan's death, but does not mention this record.",
+  "data_problem": "Our source (freeformportland.org/?p=6282) now returns \"Page not found\"; the 1976 year is unconfirmed.",
+  "url": "",
+  "quote": "",
+  "decided_by": "web",
+  "check": null
+ },
+ {
+  "song": "s_gzr7wdprtr",
+  "artist": "King Sunny Adé",
+  "title": "Esubiri Ebo Mi",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Turntable Charts names it the song of 1974, two years before 1976.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1974: “Esubiri Ebo Mi,” King Sunny Ade",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_wy1nwpe4b0",
+  "artist": "Oriental Brothers International Band",
+  "title": "Iheoma Adighi Onye Oso",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The single came from the band's 1974 debut album, two years before 1976.",
+  "data_problem": "The source spells the title \"Iheoma Agighi Onye Oso\"; ours is \"Iheoma Adighi Onye Oso\" (likely a typo in the source, worth checking).",
+  "url": "https://www.afrocritik.com/?p=12933",
+  "quote": "In 1974, the five-man group released an album, Oriental Brothers International",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_yjgxvxfm8d",
+  "artist": "King Sunny Adé",
+  "title": "Synchro System",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "English Wikipedia (Synchro System): the 1983 Island album's title track is a re-recording of Adé's 1974 Nigerian hit of the same name. So the song was released and a hit in Nigeria in 1974, before this list's year: not released after, not a later hit, and known.",
+  "data_problem": "One song record covers two recordings: the 1974 Nigerian hit and the 1983 Island re-recording (our NG 1980s decade list holds it as 1983). The two should probably be separate songs, or the 1980s entry should name the re-recording.",
+  "url": "https://en.wikipedia.org/wiki/Synchro_System?action=raw",
+  "quote": "The title track is a re-recording of Adé's 1974 Nigerian hit of the same name.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_fdx8pzdx6g",
+  "artist": "King Sunny Adé",
+  "title": "E Kilo F'omo Ode",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Recorded at Decca Lagos on 1 August 1974; the article celebrates its 50th anniversary in 2024. Release is therefore 1974 or 1975, within two years of 1976.",
+  "data_problem": "The source gives the recording date (1 August 1974), not the release date; our year 1974 assumes release in the same year.",
+  "url": "https://damiajayi.substack.com/p/52-sunny-ades-work-of-art",
+  "quote": "On August 1st, 1974, a pivotal evening recording session unfolded at Decca Studios in Lagos Mainland.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_0ftz2hf6p5",
+  "artist": "Ayinla Omowura",
+  "title": "Challenge Cup '74",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia dates Challenge Cup '74 to 1974, two years before 1976.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ayinla_Omowura",
+  "quote": "1974 – ''Challenge Cup ’74''",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_y505trqm0g",
+  "artist": "Prince Nico Mbarga & Rocafil Jazz",
+  "title": "Sweet Mother",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "seed": 2,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released in December 1976, about a year before the 1978 list.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Sweet_Mother",
+  "quote": "before it was eventually released in December 1976",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_2jsf6yypy6",
+  "artist": "Harry Mosco",
+  "title": "Country Boy (Mr. Funkees)",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "seed": 8,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia says Country Boy (1978) achieved significant commercial success, so it was known in 1978.",
+  "data_problem": "Wikipedia names the album \"Country Boy\"; our title \"Country Boy (Mr. Funkees)\" is not confirmed by this source. The Harry Mosco article carries weak references (one is a link tagged with chatgpt.com).",
+  "url": "https://en.wikipedia.org/wiki/Harry_Mosco",
+  "quote": "His follow-up albums, ''Country Boy'' (1978) and ''Sugar Cane Baby'' (1982), achieved significant commercial and critical success.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_ryep87n3gs",
+  "artist": "Nelly Uchendu",
+  "title": "Love Nwantinti",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The song was released in 1976 (two years before 1978) and made her famous.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Nelly_Uchendu",
+  "quote": "rose to prominence upon the release of her 1976 song \"Love Nwantinti\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_65jww2z40c",
+  "artist": "Salawa Abeni",
+  "title": "Late General Murtala Ramat Mohammed",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Debut album released in 1976 (two years before 1978); it sold over a million copies.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Salawa_Abeni",
+  "quote": "she released her debut album titled, ''Late General Murtala Ramat Mohammed'', in 1976, on Leader Records",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_6kqt1gzp4g",
+  "artist": "Fela Kuti",
+  "title": "Zombie",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released in Nigeria in 1976, two years before 1978 (UK release 1977).",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Zombie_(album)",
+  "quote": "It was released in Nigeria by Coconut Records in 1976",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_ca5rejk1pn",
+  "artist": "Celestine Ukwu",
+  "title": "Money Palava",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "undecided",
+  "finding": "Money Palava is named as one of Ukwu's hits, but no source found gives its release year. Ukwu died in May 1977, so it was out by then; whether that was 1975 or earlier (throwback) or 1976 (not) is unknown.",
+  "data_problem": "Our release year 1976 is unconfirmed; the Celestine Ukwu Wikipedia discography does not list Money Palava, and our source (thetidenewsonline.com) does not mention the song.",
+  "url": "",
+  "quote": "",
+  "decided_by": "web",
+  "check": null
+ },
+ {
+  "song": "s_4dh9xywsdy",
+  "artist": "Bongos Ikwue & The Groovies",
+  "title": "Still Searching",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "seed": 2,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Turntable Charts names it the song of 1978, one year before 1979.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1978: “Still Searching,” Bongos Ikwue & The Groovies",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_y1czevtdwn",
+  "artist": "Oriental Brothers International Band",
+  "title": "Nwanne Awu Enyi",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "seed": 4,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Nwanne Awu Enyi is a 1978 album (one year before 1979) that went gold.",
+  "data_problem": "Our source address (Wikipedia \"Oriental_Brothers_International_Band\") is a redirect to Dr Sir Warrior; the album is listed in his discography as \"Nwanne Abu Enyi\" (1978). Wikipedia marks the gold/sales claim \"better source needed\".",
+  "url": "https://en.wikipedia.org/wiki/Dr_Sir_Warrior",
+  "quote": "His 1978 studio album, ''Nwanne Awu Enyi'' went gold",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_730zawrgjg",
+  "artist": "Sweet Breeze",
+  "title": "She's My Choice",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The album Advice, featuring \"She's My Choice\", was recorded in 1978 (one year before 1979) and was one of the most popular albums of its day.",
+  "data_problem": "Our source (forcedexposure.com) returns 403 to scripts. The source gives the recording year, not the release year.",
+  "url": "https://bentcrayonrecords.com/product/6246",
+  "quote": "Their best-known album was this lost classic: Advice, which had been recorded in 1978 and was one of the most popular albums of its day.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_6d6ft6sspd",
+  "artist": "Lijadu Sisters",
+  "title": "Come On Home",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "seed": 9,
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "throwback": "wrong",
+   "not known": "undecided"
+  },
+  "finding": "Come On Home is on Horizon Unlimited (MusicBrainz track listing), released 1979 by Afrodisia, the same year as the list, so not a throwback. The source says the album led the pop charts of the late 1970s, but that is about the album, not this song, so \"not known\" stays undecided.",
+  "data_problem": "Wikipedia notes that a second source (Billboard) dates Horizon Unlimited to 1983; the 1979 year is the more widely given one.",
+  "url": "https://pan-african-music.com/en/5-nigerian-classic-albums-of-the-70s/",
+  "quote": "Horizon Unlimited , their most memorable and last album, released in 1979 by Afrodisia",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_2jsf6yypy6",
+  "artist": "Harry Mosco",
+  "title": "Country Boy (Mr. Funkees)",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "seed": 10,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The Country Boy album came out in 1978 (one year before 1979) and was a commercial success, so it was neither a throwback nor unknown.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Harry_Mosco",
+  "quote": "His follow-up albums, ''Country Boy'' (1978) and ''Sugar Cane Baby'' (1982), achieved significant commercial and critical success.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_2n8fdmg9b3",
+  "artist": "Ebenezer Obey",
+  "title": "Igba Owuro Lawa",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia discography lists Igba Owuro Lawa under 1978, one year before 1979.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ebenezer_Obey",
+  "quote": "*1978 Igba Owuro Lawa",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_y505trqm0g",
+  "artist": "Prince Nico Mbarga & Rocafil Jazz",
+  "title": "Sweet Mother",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our NG 1976 list (released 1976), three or more years before",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_j111966c2e",
+  "artist": "Sonny Okosun",
+  "title": "Fire in Soweto",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia calls it his 1977 song and a major hit; the album of the same name is listed as 1978. Either way it is within two years of 1979.",
+  "data_problem": "Wikipedia gives two years: the song as 1977 in the text, the album Fire in Soweto as OTI, 1978 in the discography.",
+  "url": "https://en.wikipedia.org/wiki/Sonny_Okosun",
+  "quote": "His 1977 song \"Fire in Soweto\" became a major international hit",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_ybtspqyakk",
+  "artist": "Christy Essien",
+  "title": "Freedom",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Freedom was her debut album, listed as 1977, two years before 1979.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Christy_Essien-Igbokwe",
+  "quote": "* ''Freedom'' (1977)",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_1swajby90x",
+  "artist": "Sonny Okosun",
+  "title": "Papa's Land",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Papa's Land is listed as a 1977 NCC album, two years before 1979.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Sonny_Okosun",
+  "quote": "* ''Papa's Land'' (NCC, 1977)",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_zdepzfmwz0",
+  "artist": "Shoday and Fola",
+  "title": "Paparazzi",
+  "case": "h32",
+  "list": "Nigeria 2026",
+  "seed": 7,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Paparazzi reached number one on the Official Nigeria Top 100 in January 2026.",
+  "data_problem": "Our data holds no release year for this song.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_2026_(Nigeria)",
+  "quote": "Shoday & FOLA’s “Paparazzi” Lifts to No. 1 on the Official Nigeria Top 100",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_jv67tfz7fk",
+  "artist": "Asake",
+  "title": "Lonely at the Top",
+  "case": "h32",
+  "list": "Nigeria 2026",
+  "seed": 11,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our NG 2023 list (released None), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_2023_%28Nigeria%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_hjjwf7hj9z",
+  "artist": "Celly Campello",
+  "title": "Banho de Lua",
+  "case": "h33",
+  "list": "Brazil 1963",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Celly Campello's discography lists the 78 rpm 'Banho de lua' as issued in July 1959, four years before 1963.",
+  "data_problem": "Our data holds release year 1960; the source gives the 78 rpm as July 1959.",
+  "url": "https://pt.wikipedia.org/wiki/Celly_Campello?action=raw",
+  "quote": "* 78 RPM n.º 14.490 de 07/1959 - Banho de lua",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_t64qgfx9vy",
+  "artist": "Celly Campello",
+  "title": "Estúpido Cupido",
+  "case": "h33",
+  "list": "Brazil 1963",
+  "seed": 7,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Celly Campello's discography lists the 78 rpm 'The Secret / Estúpido Cupido' as issued in March 1959, four years before 1963.",
+  "data_problem": "",
+  "url": "https://pt.wikipedia.org/wiki/Celly_Campello?action=raw",
+  "quote": "* 78 RPM n.º 14.434 de 03/[[1959]] - The Secret / Estúpido Cupido",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_ybeztg8aw5",
+  "artist": "Dolores Duran",
+  "title": "A Noite do Meu Bem",
+  "case": "h33",
+  "list": "Brazil 1963",
+  "seed": 8,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "The song is dated 1959 (released 1959, recorded about a month before Dolores Duran's death); four years before 1963.",
+  "data_problem": "",
+  "url": "https://pt.wikipedia.org/wiki/A_Noite_do_Meu_Bem?action=raw",
+  "quote": "| lançada            = 1959",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_5r1831xg4f",
+  "artist": "João Gilberto",
+  "title": "Samba de uma Nota Só",
+  "case": "h33",
+  "list": "Brazil 1963",
+  "seed": 9,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "First recorded by João Gilberto in 1960 for the album O Amor, o Sorriso e a Flor; three years before 1963. (The Wikipedia sentence carries a citation-needed tag.)",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/One_Note_Samba?action=raw",
+  "quote": "It was first recorded by [[João Gilberto]] in 1960 for his album ''[[O Amor, o Sorriso e a Flor]]''.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_wm9975fgk7",
+  "artist": "João Gilberto",
+  "title": "O Pato",
+  "case": "h33",
+  "list": "Brazil 1963",
+  "seed": 10,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "João Gilberto's 'O Pato' was released in 1960 (78 rpm, album O Amor, o Sorriso e a Flor); three years before 1963.",
+  "data_problem": "",
+  "url": "https://pt.wikipedia.org/wiki/O_Pato?action=raw",
+  "quote": "| lançado = 1960",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_0eqpvqj6me",
+  "artist": "João Gilberto",
+  "title": "Desafinado",
+  "case": "h33",
+  "list": "Brazil 1963",
+  "seed": 11,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "'Desafinado' is a 1959 song; it was on João Gilberto's 1959 album Chega de Saudade; four years before 1963.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Desafinado?action=raw",
+  "quote": "is a 1959 [[bossa nova]] song and [[jazz standard]] composed by [[Antônio Carlos Jobim]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_4yvht6vdsj",
+  "artist": "Luiz Bonfá",
+  "title": "Manhã de Carnaval",
+  "case": "h33",
+  "list": "Brazil 1963",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "'Manhã de Carnaval' was the main theme of the 1959 film Orfeu Negro; Bonfá's own recording also dates from 1959. Four years before 1963.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Manh%C3%A3_de_Carnaval?action=raw",
+  "quote": "\"Manhã de Carnaval\" appeared as a principal theme in the 1959 Portuguese-language film ''[[Black Orpheus|Orfeu Negro]]''",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_vptj2y4yek",
+  "artist": "João Gilberto",
+  "title": "Chega de Saudade",
+  "case": "h33",
+  "list": "Brazil 1963",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our BR 1950s decade list (released 1958), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_bsp4ds80y3",
+  "artist": "Elza Soares",
+  "title": "Se Acaso Você Chegasse",
+  "case": "h33",
+  "list": "Brazil 1963",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Elza Soares's first single; listed among her hits with the year 1960, three years before 1963.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Elza_Soares?action=raw",
+  "quote": "Soares scored a number of hits in Brazil throughout her career, including \"Se Acaso Você Chegasse\" (1960)",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_vw1fjt94gr",
+  "artist": "Ataulfo Alves",
+  "title": "Ai, Que Saudades da Amélia",
+  "case": "h33",
+  "list": "Brazil 1963",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our BR 1940s decade list (released 1942), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_wra8wnagm0",
+  "artist": "Francisco Alves",
+  "title": "Aquarela do Brasil",
+  "case": "h33",
+  "list": "Brazil 1963",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our BR 1940s decade list (released 1939), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_2tpf9rrn9k",
+  "artist": "Agnaldo Rayol",
+  "title": "Acorrentados",
+  "case": "h34",
+  "list": "Brazil 1966",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "'Acorrentados' was number one in Brazil from 21 December 1963 and again on the 1964 list (from 4 January 1964), so it was a hit in 1964, two years before 1966.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_(Brazil)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"2\"|\"Acorrentados\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_r9f7h84kya",
+  "artist": "Giane",
+  "title": "Dominique",
+  "case": "h34",
+  "list": "Brazil 1966",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Giane's 'Dominique' was number one in Brazil from 29 February 1964, two years before 1966.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_(Brazil)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"7\"|\"Dominique\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_ne3whcyepz",
+  "artist": "Clara Nunes",
+  "title": "Ê Baiana",
+  "case": "h35",
+  "list": "Brazil 1971",
+  "seed": 10,
+  "seed_from": "year list",
+  "flagged": [
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "The song is on the 1971 most-played list (maistocadas.mus.br 'Lista das mais tocadas 1971'), so it was a hit in 1971, not only later.",
+  "data_problem": "",
+  "url": "https://maistocadas.mus.br/1971/",
+  "quote": "Ê Baiana –  Clara Nunes",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_s64wjqem8p",
+  "artist": "João Só",
+  "title": "Menina da Ladeira",
+  "case": "h35",
+  "list": "Brazil 1971",
+  "seed": 11,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "The song is on the 1971 most-played list (maistocadas.mus.br, 1971), so it was widely played that year.",
+  "data_problem": "",
+  "url": "https://maistocadas.mus.br/1971/",
+  "quote": "Menina da ladeira João Só",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_6ae5wq430q",
+  "artist": "Hyldon",
+  "title": "Na Rua, na Chuva, na Fazenda (Casinha de Sapê)",
+  "case": "h36",
+  "list": "Brazil 1974",
+  "seed": 10,
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "The song is on the 1974 most-played list (maistocadas.mus.br 'Lista das mais tocadas 1974'): it was out and a hit in 1974, so none of the three flags holds.",
+  "data_problem": "",
+  "url": "https://maistocadas.mus.br/1974/",
+  "quote": "Na Rua Na Chuva Na Fazenda –  Hyldon",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_7zvfag1mq7",
+  "artist": "Jair Rodrigues",
+  "title": "O Mundo Melhor de Pixinguinha",
+  "case": "h36",
+  "list": "Brazil 1974",
+  "seed": 13,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "The song is on the 1974 most-played list (maistocadas.mus.br, 1974).",
+  "data_problem": "",
+  "url": "https://maistocadas.mus.br/1974/",
+  "quote": "O mundo melhor de Pixinguinha –  Jair Rodrigues",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_h50n9ckes2",
+  "artist": "Luiz Melodia",
+  "title": "Juventude Transviada",
+  "case": "h37",
+  "list": "Brazil 1977",
+  "seed": 2,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "The song is first on the 1976 most-played list (maistocadas.mus.br 'Lista das mais tocadas 1976'), a year before 1977, so a listener in 1977 would have known it.",
+  "data_problem": "",
+  "url": "https://maistocadas.mus.br/1976/",
+  "quote": "Juventude Transviada –  Luiz Melodia",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_gac3efsyp4",
+  "artist": "Cassiano",
+  "title": "Coleção",
+  "case": "h37",
+  "list": "Brazil 1977",
+  "seed": 8,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "The song is on the 1977 most-played list (maistocadas.mus.br, 1977).",
+  "data_problem": "",
+  "url": "https://maistocadas.mus.br/1977/",
+  "quote": "Coleção –  Cassiano",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_dzpn7vbk6b",
+  "artist": "Márcio Lott",
+  "title": "Marcas do Que Se Foi",
+  "case": "h37",
+  "list": "Brazil 1977",
+  "seed": 13,
+  "seed_from": "year list",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "The song is on the 1977 most-played list (maistocadas.mus.br, 1977).",
+  "data_problem": "",
+  "url": "https://maistocadas.mus.br/1977/",
+  "quote": "Marcas do que se foi –  Márcio Lott",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_sn8a9s5ych",
+  "artist": "Chico Buarque & Milton Nascimento",
+  "title": "O Que Será (À Flor da Terra)",
+  "case": "h37",
+  "list": "Brazil 1977",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The song is on the 1976 most-played list, one year before 1977, so it is not a throwback.",
+  "data_problem": "",
+  "url": "https://maistocadas.mus.br/1976/",
+  "quote": "À Flor da Terra (O que Será?) –  Chico Buarque",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_pj7jfxzkax",
+  "artist": "Chico Buarque",
+  "title": "Meu Caro Amigo",
+  "case": "h37",
+  "list": "Brazil 1977",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The song is on the 1976 most-played list, one year before 1977, so it is not a throwback.",
+  "data_problem": "",
+  "url": "https://maistocadas.mus.br/1976/",
+  "quote": "Meu Caro Amigo Chico Buarque de Hollanda",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_s5bjtrps60",
+  "artist": "Seu Jorge",
+  "title": "Burguesinha",
+  "case": "h38",
+  "list": "Brazil 2011",
+  "seed": 10,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our BR 2000s decade list (released 2007), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_m8hez7sfn7",
+  "artist": "MC Créu",
+  "title": "Dança do Créu",
+  "case": "h38",
+  "list": "Brazil 2011",
+  "seed": 11,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "'Dança do Créu' was released in (early) 2008, three years before 2011.",
+  "data_problem": "",
+  "url": "https://pt.wikipedia.org/wiki/Dan%C3%A7a_do_Cr%C3%A9u?action=raw",
+  "quote": "é uma [[canção]] de [[funk carioca]] do [[produtor musical]] [[MC Créu]], lançada em 2008.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_50s722wnvt",
+  "artist": "MC Marcinho",
+  "title": "Glamurosa",
+  "case": "h38",
+  "list": "Brazil 2011",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "'Glamurosa' was on MC Marcinho's 2002 album Falando com as Estrelas, nine years before 2011. The page says it became a hit later but gives no year, so a hit in 2009-2011 is not ruled out; on release date alone the flag holds.",
+  "data_problem": "",
+  "url": "https://pt.wikipedia.org/wiki/MC_Marcinho?action=raw",
+  "quote": "Em 2002 lançou o álbum ''Falando com as Estrelas'' produzido pelo DJ Grandmaster Raphael com as canções \"Funk das antigas\", \"Zona Oeste\", e \"Glamurosa\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_c6d08vqt69",
+  "artist": "Bonde do Tigrão",
+  "title": "Cerol na Mão",
+  "case": "h38",
+  "list": "Brazil 2011",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our BR 2000s decade list (released 2001), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_h9s7r5wepg",
+  "artist": "Claudinho & Buchecha",
+  "title": "Conquista",
+  "case": "h38",
+  "list": "Brazil 2011",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "not known": "wrong",
+   "throwback": "right"
+  },
+  "finding": "Claudinho & Buchecha won national fame in 1996 with 'Conquista': a national hit (so 'not known' is wrong) fifteen years before 2011 (so 'throwback' is right).",
+  "data_problem": "",
+  "url": "https://pt.wikipedia.org/wiki/Claudinho_%26_Buchecha?action=raw",
+  "quote": "ganhou fama nacional em 1996 com a música \"''Conquista''\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_yq88jg3n8r",
+  "artist": "Cidinho & Doca",
+  "title": "Rap da Felicidade",
+  "case": "h38",
+  "list": "Brazil 2011",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "'Rap da Felicidade' by Cidinho & Doca was released in 1994, seventeen years before 2011.",
+  "data_problem": "",
+  "url": "https://pt.wikipedia.org/wiki/Rap_da_Felicidade?action=raw",
+  "quote": "interpretada pela dupla [[Cidinho & Doca]], lançada em [[1994]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_x7422xft56",
+  "artist": "MC Bob Rum",
+  "title": "Rap do Silva",
+  "case": "h38",
+  "list": "Brazil 2011",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "not known": "wrong",
+   "throwback": "right"
+  },
+  "finding": "MC Bob Rum released 'Rap do Silva' in 1995 (sixteen years before 2011, so 'throwback' is right); the same sentence goes on to say the song brought him national recognition, so 'not known' is wrong.",
+  "data_problem": "",
+  "url": "https://pt.wikipedia.org/wiki/MC_Bob_Rum?action=raw",
+  "quote": "Em 1995, o produtor Rômulo, da [[Furacão 2000]], assinou contrato com Moysés que, já utilizando o nome artístico \"Bob Rum\", deu início à sua carreira em sequência ao contrato, ao lançar \"Rap do Silva\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_aew4rwbdtk",
+  "artist": "Roberto Carlos",
+  "title": "Esse Cara Sou Eu",
+  "case": "h39",
+  "list": "Brazil 2014",
+  "seed": 3,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "'Esse Cara Sou Eu' was number one on the Brazil Hot 100 in 2013 (the 2013 list), one year before 2014.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2013_(Brazil)?action=raw",
+  "quote": "|style=\"text-align: center;\" rowspan=\"1\"|\"Esse Cara Sou Eu\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_dpsdmt9eb0",
+  "artist": "Ludmilla",
+  "title": "Hoje",
+  "case": "h39",
+  "list": "Brazil 2014",
+  "seed": 5,
+  "seed_from": "year list",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "'Hoje' was released on 20 June 2014 and Ludmilla performed it on Rede Globo's national programme Encontro com Fátima Bernardes on 25 September 2014; it was out, and widely heard, in 2014.",
+  "data_problem": "",
+  "url": "https://pt.wikipedia.org/wiki/Hoje_(can%C3%A7%C3%A3o_de_Ludmilla)?action=raw",
+  "quote": "a cantora apresentou \"Hoje\" no programa televisivo ''[[Encontro com Fátima Bernardes]]'' da [[Rede Globo]]",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_095g61xfng",
+  "artist": "Gusttavo Lima",
+  "title": "Balada",
+  "case": "h39",
+  "list": "Brazil 2014",
+  "seed": 7,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "'Balada' was released on 21 January 2011 but was still on the Brazil Billboard Hot 100 year-end chart for 2012 (position 37), two years before 2014, so by the brief's rule it is not a throwback. The quoted rows sit under the 'Chart (2012)' year-end heading.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Balada_(song)?action=raw",
+  "quote": "|Brazil (''[[Billboard Brasil|Billboard]]'' [[Brasil Hot 100 Airplay|Hot 100]])\n| style=\"text-align:center;\"|37",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_pgwzqwtwp2",
+  "artist": "Michel Teló",
+  "title": "Ai Se Eu Te Pego",
+  "case": "h39",
+  "list": "Brazil 2014",
+  "seed": 8,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "'Ai Se Eu Te Pego' was number one on the Brazil Hot 100 on 1 January 2012 (the 2012 list), two years before 2014, so it is not a throwback by the brief's rule.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2012_(Brazil)?action=raw",
+  "quote": "|style=\"text-align: center;\"|\"[[Ai se eu te pego!|Ai Se Eu te Pego]]\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_rhb1fnbz9z",
+  "artist": "Luan Santana",
+  "title": "Amar Não é Pecado",
+  "case": "h39",
+  "list": "Brazil 2014",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our BR 2011 list (released None), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2011_%28Brazil%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_bf07781x6x",
+  "artist": "Luan Santana",
+  "title": "Um Beijo",
+  "case": "h39",
+  "list": "Brazil 2014",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our BR 2011 list (released None), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2011_%28Brazil%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_qfc1jkn3z3",
+  "artist": "Luan Santana",
+  "title": "Adrenalina",
+  "case": "h39",
+  "list": "Brazil 2014",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our BR 2011 list (released None), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2011_%28Brazil%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_ndzppqxyw8",
+  "artist": "Luan Santana",
+  "title": "As Lembranças Vão Na Mala",
+  "case": "h39",
+  "list": "Brazil 2014",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our BR 2011 list (released None), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_Hot_100_number-one_singles_of_2011_%28Brazil%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_wrg1k6eg99",
+  "artist": "Zé Neto & Cristiano",
+  "title": "Barulho do Foguete",
+  "case": "h40",
+  "list": "Brazil 2024",
+  "seed": 3,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Billboard Brasil (article dated 3 October 2023) reports 'Barulho do Foguete' entering the top 10 of the Brasil Hot 100; it was a hit in 2023, one year before 2024.",
+  "data_problem": "Our data holds release year 2024; the song was already in the Brasil Hot 100 top 10 in October 2023.",
+  "url": "https://billboard.com.br/ze-neto-e-cristiano-entram-para-o-top-10-da-billboard-brasil-hot-100/",
+  "quote": "decolou oito posições desde a semana passada, e agora está entre as nove mais tocadas do país",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_7g45h9ar2f",
+  "artist": "Marília Mendonça",
+  "title": "Leão",
+  "case": "h40",
+  "list": "Brazil 2024",
+  "seed": 4,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Marília Mendonça's version of 'Leão' was released on 9 December 2022 and was a commercial success certified six-times diamond in 2023, one year before 2024.",
+  "data_problem": "Our data holds release year 2023; Mendonça's version was released on 9 December 2022 (the original by Xamã with Mendonça on 14 December 2020).",
+  "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o_(can%C3%A7%C3%A3o)?action=raw",
+  "quote": "A regravação de Mendonça também foi um sucesso comercial e recebeu disco de diamante sêxtuplo pela [[Pro-Música Brasil]] em 2023.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_edz0k88mvz",
+  "artist": "Xamã",
+  "title": "Malvadão 3",
+  "case": "h40",
+  "list": "Brazil 2024",
+  "seed": 8,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "'Malvadão 3' reached number one in Brazil on Spotify on 31 December 2021 and was nominated for Música do Ano at the 2022 Multishow awards (same page), so it was a hit into 2022, two years before 2024.",
+  "data_problem": "Our data holds release year 2022; the song was already number one in Brazil on Spotify on 31 December 2021.",
+  "url": "https://pt.wikipedia.org/wiki/Xam%C3%A3_(rapper)?action=raw",
+  "quote": "atingiu o top 1 no Brasil e o top 48 no mundo no [[Spotify]] em 31 de dezembro de 2021",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_gqg7gp0gzg",
+  "artist": "Pedro Sampaio",
+  "title": "No Chão Novinha",
+  "case": "h40",
+  "list": "Brazil 2024",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 9 December 2021, first performed by Anitta and Pedro Sampaio on TV Globo's Domingão com Huck on 16 January 2022 and charted in 2022: a hit in 2022, two years before 2024.",
+  "data_problem": "The song is credited to Anitta and Pedro Sampaio; our playlist names Pedro Sampaio alone.",
+  "url": "https://pt.wikipedia.org/wiki/No_Ch%C3%A3o_Novinha?action=raw",
+  "quote": "Anitta e Pedro Sampaio se reuniram para cantar a música pela primeira vez em 16 de janeiro de 2022 no ''[[Domingão com Huck]]''",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_2r8z8n397q",
+  "artist": "Kevin O Chris",
+  "title": "Ela É do Tipo",
+  "case": "h40",
+  "list": "Brazil 2024",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "'Ela é do Tipo' was number one in Brazil and reached the Spotify global top 10 in April 2019, five years before 2024.",
+  "data_problem": "",
+  "url": "https://pt.wikipedia.org/wiki/Kevin_o_Chris?action=raw",
+  "quote": "Em abril de 2019, Kevin o Chris recebeu reconhecimento internacional quando a canção \"Ela é do Tipo\" alcançou o Top 10 Global do Spotify",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_h44ep2hhtj",
+  "artist": "MC Fioti",
+  "title": "Bum Bum Tam Tam",
+  "case": "h40",
+  "list": "Brazil 2024",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "'Bum Bum Tam Tam' was released on 8 March 2017, seven years before 2024.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Bum_Bum_Tam_Tam?action=raw",
+  "quote": "| released   = {{Start date|2017|3|8|df=yes}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_0tarjb4z9f",
+  "artist": "Anitta",
+  "title": "Vai Malandra",
+  "case": "h40",
+  "list": "Brazil 2024",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our BR 2010s decade list (released 2017), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_eyfdq7wfyt",
+  "artist": "MC Kevinho",
+  "title": "Olha a Explosão",
+  "case": "h40",
+  "list": "Brazil 2024",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our BR 2010s decade list (released 2016), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_41s55n28zy",
+  "artist": "José Alfredo Jiménez",
+  "title": "Ella",
+  "case": "h41",
+  "list": "Mexico 1961",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia (Ella (song)): composed by José Alfredo Jiménez in the 1940s; he sang it at the XEW audition around 1948. Well over three years before 1961.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ella_(song)?action=raw",
+  "quote": "composed by [[José Alfredo Jiménez]] in the 40s",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_mwv4mbd2my",
+  "artist": "Lola Beltrán",
+  "title": "Cucurrucucú Paloma",
+  "case": "h41",
+  "list": "Mexico 1961",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia: song written by Tomás Méndez in 1954, first heard in the 1955 film Escuela de vagabundos (sung by Pedro Infante). The page does not date Lola Beltrán's own recording; her film \"Cucurrucu paloma\" is dated 1964 on Spanish Wikipedia (Lola Beltrán page) and 1965 on English Wikipedia. As a song it is six or more years old in 1961.",
+  "data_problem": "Our data holds no release year for Lola Beltrán's recording. As a song it dates from 1954; her own best-known recording may date from her 1964/65 film of the same name, which would make it current, not old, in a 1964 list and not yet released in 1961. Not settled from sources.",
+  "url": "https://en.wikipedia.org/wiki/Cucurrucucú_paloma?action=raw",
+  "quote": "is a Mexican [[huapango]]-style song written by [[Tomás Méndez]] in 1954.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_gfd5kaswyg",
+  "artist": "Pedro Infante",
+  "title": "Cien Años",
+  "case": "h41",
+  "list": "Mexico 1961",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Pedro Infante died on 15 April 1957 (Wikipedia), so any recording by him predates 1961 by at least four years. The page used does not give the song's own year.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Pedro_Infante?action=raw",
+  "quote": "death_date         = {{death date and age|df=y|1957|4|15|1917|11|18}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_h5ksyb6bv0",
+  "artist": "Mariachi Vargas de Tecalitlán",
+  "title": "El Son de la Negra",
+  "case": "h41",
+  "list": "Mexico 1961",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia (El Son de la Negra) infobox gives released 1940; it is a traditional son long associated with Mariachi Vargas. Over twenty years before 1961.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/El_Son_de_la_Negra?action=raw",
+  "quote": "| released = 1940",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_7rd56h4a4r",
+  "artist": "Jorge Negrete",
+  "title": "México Lindo y Querido",
+  "case": "h41",
+  "list": "Mexico 1961",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Jorge Negrete died on 5 December 1953 (Wikipedia); the song \"México lindo y querido\" (Chucho Monge) was made famous by him, so his recording predates 1961 by at least eight years.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Jorge_Negrete?action=raw",
+  "quote": "death_date         = {{death date and age|df=y|1953|12|05|1911|11|30}}",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_wtegbt1ztb",
+  "artist": "Los Teen Tops",
+  "title": "Popotitos",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "seed": 8,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1961 list (released 1961), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1961_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_ykaatax5fa",
+  "artist": "Miguel Aceves Mejía & Marco Antonio Muñiz / / José Alfredo Jiménez",
+  "title": "Muchacha bonita",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "seed": 9,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico on the Billboard \"Hits of the World\" chart from 24 November to 8 December 1962 and again 22 December 1962. That is two years before 1964, inside the window, so not a throwback by the brief's rule.",
+  "data_problem": "Artist name in our data has a stray double slash: \"Miguel Aceves Mejía & Marco Antonio Muñiz / / José Alfredo Jiménez\" (a leftover of the \"<br /> /\" in the Wikipedia table). The chart row credits two versions: Aceves Mejía & Muñiz, and José Alfredo Jiménez.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"3\"|\"Muchacha bonita\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_ezzzr5zm66",
+  "artist": "Javier Solís",
+  "title": "Que se mueran de envidia",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "seed": 10,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico (Billboard \"Hits of the World\") on 20 October and 10-17 November 1962: two years before 1964, so not a throwback by the brief's rule.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"2\"|\"Que se mueran de envidia\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_wag76q325b",
+  "artist": "Los Teen Tops",
+  "title": "Presumida",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "seed": 11,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1961 list (released None), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1961_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_9nhp3g5hdn",
+  "artist": "Marco Antonio Muñiz",
+  "title": "Escándalo",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1961 list (released 1961), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1961_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_thdn94j2h3",
+  "artist": "César Costa",
+  "title": "Mi pueblo",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1961 list (released None), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1961_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_hxeqtmarj6",
+  "artist": "Javier Solís",
+  "title": "Sombras",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Javier Solís's \"Sombras\" was number one in Mexico for twelve weeks in 1965 (List of number-one hits of 1965 (Mexico)). In a 1964 list it was a hit after the year, not before; not a throwback.",
+  "data_problem": "The composition is an Ecuadorian pasillo by Carlos Brito on a poem by Rosario Sansores, first recorded in 1935 (Spanish Wikipedia, Sombras (canción)); the performer Javier Solís is Mexican, so \"home\" stands for the recording, but the song is not a Mexican composition. Our data holds release 1965; the song appears in a Mexico 1964 listener list, where by our own year it would be released after the year, not a throwback.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1965_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"12\"|\"Sombras\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_41s55n28zy",
+  "artist": "José Alfredo Jiménez",
+  "title": "Ella",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia (Ella (song)): composed by José Alfredo Jiménez in the 1940s; he sang it at the XEW audition around 1948. Well over three years before 1964.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ella_(song)?action=raw",
+  "quote": "composed by [[José Alfredo Jiménez]] in the 40s",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_mwv4mbd2my",
+  "artist": "Lola Beltrán",
+  "title": "Cucurrucucú Paloma",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia: song written by Tomás Méndez in 1954, first heard in the 1955 film Escuela de vagabundos (sung by Pedro Infante). The page does not date Lola Beltrán's own recording; her film \"Cucurrucu paloma\" is dated 1964 on Spanish Wikipedia (Lola Beltrán page) and 1965 on English Wikipedia. As a song it is ten years old in 1964; but see data_problem about her recording.",
+  "data_problem": "Our data holds no release year for Lola Beltrán's recording. As a song it dates from 1954; her own best-known recording may date from her 1964/65 film of the same name, which would make it current, not old, in a 1964 list and not yet released in 1961. Not settled from sources.",
+  "url": "https://en.wikipedia.org/wiki/Cucurrucucú_paloma?action=raw",
+  "quote": "is a Mexican [[huapango]]-style song written by [[Tomás Méndez]] in 1954.",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_hxeqtmarj6",
+  "artist": "Javier Solís",
+  "title": "Sombras",
+  "case": "h43",
+  "list": "Mexico 1966",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Javier Solís's \"Sombras\" was number one in Mexico for twelve weeks in 1965 (List of number-one hits of 1965 (Mexico)). One year before 1966, inside the window; not a throwback.",
+  "data_problem": "The composition is an Ecuadorian pasillo by Carlos Brito on a poem by Rosario Sansores, first recorded in 1935 (Spanish Wikipedia, Sombras (canción)); the performer Javier Solís is Mexican, so \"home\" stands for the recording, but the song is not a Mexican composition. Our data holds release 1965; the song appears in a Mexico 1964 listener list, where by our own year it would be released after the year, not a throwback.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1965_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"12\"|\"Sombras\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_8jky7z64gr",
+  "artist": "Los Hermanos Carrión",
+  "title": "Las cerezas",
+  "case": "h43",
+  "list": "Mexico 1966",
+  "seed": 10,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico from 25 April 1964 (four weeks, Billboard \"Hits of the World\"): two years before 1966, so not a throwback by the brief's rule.",
+  "data_problem": "Composition is Italian: the 1964 page lists it under Italy as \"Las cerezas\" (\"Le ciliege\"). Los Hermanos Carrión are Mexican, so \"home\" holds for the recording only.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"4\"|\"Las cerezas\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_8ehbqbyqdk",
+  "artist": "Javier Solís",
+  "title": "Entrega total",
+  "case": "h43",
+  "list": "Mexico 1966",
+  "seed": 11,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico in November 1963 and again from 28 March to 11 April and on 6 June 1964 (Billboard \"Hits of the World\"). Still a number one in 1964, two years before 1966, which the brief counts as not a throwback; borderline, since it was first a hit in late 1963, three years before.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"3\"|\"Entrega total\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_xhe1npkx8p",
+  "artist": "Los Hermanos Carrión",
+  "title": "Magia blanca",
+  "case": "h43",
+  "list": "Mexico 1966",
+  "seed": 12,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1963 list (released 1963), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1963_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_grr9wc7kxr",
+  "artist": "José Alfredo Jiménez with Mariachi Vargas de Tecalitlán",
+  "title": "Llegó borracho el borracho",
+  "case": "h43",
+  "list": "Mexico 1966",
+  "seed": 13,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1963 list (released None), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1963_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_nryakp6s2g",
+  "artist": "Sonia López",
+  "title": "Enemigos",
+  "case": "h43",
+  "list": "Mexico 1966",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1963 list (released 1963), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1963_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_8yv9hrpgf1",
+  "artist": "Javier Solís",
+  "title": "El loco",
+  "case": "h43",
+  "list": "Mexico 1966",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1962 list (released 1962), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_wtegbt1ztb",
+  "artist": "Los Teen Tops",
+  "title": "Popotitos",
+  "case": "h43",
+  "list": "Mexico 1966",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1961 list (released 1961), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1961_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_def1yamcfs",
+  "artist": "La Revolución de Emiliano Zapata",
+  "title": "Nasty Sex",
+  "case": "h44",
+  "list": "Mexico 1972",
+  "seed": 7,
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico for three weeks from 10 April 1971 (Billboard \"Hits of the World\", Polydor); the 1971 page lists it as a Mexican composition. A number one the year before 1972 was not unknown there.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1971_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"3\"|\"Nasty Sex\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_wy8ycfnz3t",
+  "artist": "Lupita D'Alessio / Nada",
+  "title": "Mi corazón es un gitano",
+  "case": "h44",
+  "list": "Mexico 1972",
+  "seed": 8,
+  "seed_from": "fill",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "not known": "wrong",
+   "released after the year": "wrong",
+   "later": "wrong"
+  },
+  "finding": "Number one in Mexico for eight weeks from 22 May 1971 (Billboard \"Hits of the World\"), credited to Lupita D'Alessio / Nada on Orfeón / RCA. It was released and a hit before 1972, so not later, not released after, and not unknown.",
+  "data_problem": "The song is an Italian composition (\"Il cuore è uno zingaro\", listed under Italy on the 1971 page) and the chart credits two versions: Lupita D'Alessio (Mexican, Spanish cover) and Nada (Italian original). Our artist field joins both; marking it \"home\" fits only the D'Alessio version.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1971_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"8\"|\"[[Il cuore è uno zingaro|Mi corazón es un gitano]]\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_hxeqtmarj6",
+  "artist": "Javier Solís",
+  "title": "Sombras",
+  "case": "h44",
+  "list": "Mexico 1972",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1965 list (released 1965), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1965_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_41s55n28zy",
+  "artist": "José Alfredo Jiménez",
+  "title": "Ella",
+  "case": "h44",
+  "list": "Mexico 1972",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia (Ella (song)): composed by José Alfredo Jiménez in the 1940s; he sang it at the XEW audition around 1948. Well over three years before 1972.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ella_(song)?action=raw",
+  "quote": "composed by [[José Alfredo Jiménez]] in the 40s",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_hqbjzj7yrv",
+  "artist": "Juan Gabriel",
+  "title": "No tengo dinero",
+  "case": "h45",
+  "list": "Mexico 1975",
+  "seed": 5,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Juan Gabriel's first number one in Mexico, for three weeks from 5 February 1972 (Billboard \"Hits of the World\"); released 1971. Three or more years before 1975.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1972_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"3\"|\"[[No Tengo Dinero (Juan Gabriel song)|No tengo dinero]]\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_6t96xsgqnm",
+  "artist": "José Alfredo Jiménez",
+  "title": "El Rey",
+  "case": "h45",
+  "list": "Mexico 1975",
+  "seed": 6,
+  "seed_from": "year list",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia (El Rey (song)): released 1971, but a Record World chart credited it as reaching number one in Mexico in 1974, a year after Jiménez's death. A hit one year before 1975 is not a throwback by the brief's rule.",
+  "data_problem": "Our data holds the song only on the 1970s decade list with release 1971; it has no chart row for its 1974 number one in Mexico (Record World, 2 November 1974 issue, cited on the Wikipedia page).",
+  "url": "https://en.wikipedia.org/wiki/El_Rey_(song)?action=raw",
+  "quote": "A chart published by [[Record World]] credited \"El Rey\" as reaching number one in Mexico in 1974,",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_yzrsajp6xr",
+  "artist": "La Revolución de Emiliano Zapata",
+  "title": "¡Cómo te extraño!",
+  "case": "h46",
+  "list": "Mexico 1978",
+  "seed": 11,
+  "seed_from": "fill",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico on the Record World chart dated 8 May 1976 (List of number-one hits of 1976 (Mexico), Record World section). A number one two years before 1978 was not unknown there.",
+  "data_problem": "The 1976 number one is on the Record World chart, not the Billboard chart on the same page; check our source row records that.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1976_(Mexico)?action=raw",
+  "quote": "|align=\"center\"|\"¡Cómo te extraño!\"",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_rfktq4yyjq",
+  "artist": "Juan Gabriel",
+  "title": "Se me olvidó otra vez",
+  "case": "h46",
+  "list": "Mexico 1978",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1975 list (released None), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1975_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_jmzy0eft0n",
+  "artist": "Rigo Tovar & el Conjunto Costa Azul",
+  "title": "Te tendré que olvidar",
+  "case": "h46",
+  "list": "Mexico 1978",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1975 list (released None), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1975_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_gchxvwgw57",
+  "artist": "Angélica María",
+  "title": "Me gusta estar contigo",
+  "case": "h46",
+  "list": "Mexico 1978",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 1974 list (released None), three or more years before",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1974_%28Mexico%29",
+  "quote": "",
+  "decided_by": "our data",
+  "check": null
+ },
+ {
+  "song": "s_ybwymcy69c",
+  "artist": "Maná",
+  "title": "Labios compartidos",
+  "case": "h47",
+  "list": "Mexico 2009",
+  "seed": 14,
+  "seed_from": "fill",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "released after the year": "wrong",
+   "later": "wrong"
+  },
+  "finding": "Wikipedia (Labios Compartidos): released 10 July 2006 as the first single from Amar es Combatir, and a 2006 hit (nine weeks at number one on Billboard Hot Latin Tracks). Released and a hit before 2009, so neither released after the year nor later. (As a 2006 hit it would rather be a throwback in 2009, which was not flagged.)",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Labios_Compartidos?action=raw",
+  "quote": "| released      = July 10, 2006",
+  "decided_by": "web",
+  "check": "found"
+ },
+ {
+  "song": "s_23zv3qzvn3",
+  "artist": "Camila",
+  "title": "Todo cambió",
+  "case": "h47",
+  "list": "Mexico 2009",
+  "seed": 15,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 2000s decade list (released 2006), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ },
+ {
+  "song": "s_n8vbwjyvvq",
+  "artist": "Julieta Venegas",
+  "title": "Me voy",
+  "case": "h47",
+  "list": "Mexico 2009",
+  "seed": 16,
+  "seed_from": "fill",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "the page took it from our MX 2000s decade list (released 2006), three or more years before; no web source was looked up",
+  "data_problem": "",
+  "url": "",
+  "quote": "",
+  "decided_by": "our data, no source quote",
+  "check": null
+ }
+]

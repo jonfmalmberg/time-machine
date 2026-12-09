@@ -1,0 +1,430 @@
+[
+ {
+  "song": "s_tppdwgw1t5",
+  "artist": "The Funkees",
+  "title": "Akula Owu Onyeara",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "First released in 1973, two years before the 1975 list, so not a throwback.",
+  "data_problem": "",
+  "url": "https://thenativemag.com/the-shuffle-the-funkees-akula-owu-onyeara/",
+  "quote": "On “Akula Owu Onyeara” first released in 1973"
+ },
+ {
+  "song": "s_b09svst09s",
+  "artist": "Ofege",
+  "title": "Nobody Fails",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Ofege's debut album with \"Nobody Fails\" as its main song came out in 1973 (two years before 1975) and sold 250,000 copies, so neither a throwback nor unknown.",
+  "data_problem": "",
+  "url": "https://atqnews.com/nigerian-popular-music-of-yesteryears/",
+  "quote": "stormed onto the Nigerian music scene in 1973 with an earth-shattering album. Its main song was an introductory tune with the title: “Nobody Fails.”"
+ },
+ {
+  "song": "s_8gym758jae",
+  "artist": "Fela Kuti",
+  "title": "Gentleman",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Gentleman was released in 1973 by EMI, two years before 1975.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Gentleman_(Fela_Kuti_album)",
+  "quote": "Gentleman'' was originally released in 1973 by [[EMI]]."
+ },
+ {
+  "song": "s_gbsf7g1s7r",
+  "artist": "Fela Kuti",
+  "title": "Water No Get Enemy",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Turntable Charts names it the song of 1975, one year before the 1976 list.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1975: “Water No Get Enemy,” Fela Kuti"
+ },
+ {
+  "song": "s_qgr0ans9zk",
+  "artist": "Sikiru Ayinde Barrister",
+  "title": "Ori Mi Ewo Ni Nse",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia discography dates Vol.6 Ori Mi Ewo Ninse / Majority Boy to 1975, one year before 1976.",
+  "data_problem": "Our data spells the title \"Ori Mi Ewo Ni Nse\"; Wikipedia spells it \"Ori Mi Ewo Ninse\". Our source address (thecable.ng) shows a Cloudflare check to scripts.",
+  "url": "https://en.wikipedia.org/wiki/Ayinde_Barrister",
+  "quote": "* ''Vol.6: Ori Mi Ewo Ninse / Majority Boy'' (1975)"
+ },
+ {
+  "song": "s_6vf42krz4a",
+  "artist": "Ebenezer Obey",
+  "title": "Ota Mi Dehin Lehin Mi",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia discography lists Ota Mi Dehin Lehin Mi under 1975, one year before 1976.",
+  "data_problem": "Our source address (guardian.ng) shows a bot check to scripts.",
+  "url": "https://en.wikipedia.org/wiki/Ebenezer_Obey",
+  "quote": "*1975 Mukulu Muke Maa Jo*Ota Mi Dehin Lehin Mi"
+ },
+ {
+  "song": "s_yv55b0b1sp",
+  "artist": "Ayinla Omowura",
+  "title": "Owo Udoji",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Owo Udoji is a 1976 album, the same year as the list, so it cannot be a throwback.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ayinla_Omowura",
+  "quote": "1976 – ''Owo Udoji''"
+ },
+ {
+  "song": "s_zgdhrnxm0h",
+  "artist": "Original Wings",
+  "title": "Tribute to Spud Nathan",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "undecided",
+  "finding": "Nothing found dating \"Tribute to Spud Nathan\" or showing how widely it was heard. A memoir of the Wings (afrobeat-music.blogspot.com) describes the band as EMI's commercial mainstay in the 1970s and Spud Nathan's death, but does not mention this record.",
+  "data_problem": "Our source (freeformportland.org/?p=6282) now returns \"Page not found\"; the 1976 year is unconfirmed.",
+  "url": "",
+  "quote": ""
+ },
+ {
+  "song": "s_gzr7wdprtr",
+  "artist": "King Sunny Adé",
+  "title": "Esubiri Ebo Mi",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Turntable Charts names it the song of 1974, two years before 1976.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1974: “Esubiri Ebo Mi,” King Sunny Ade"
+ },
+ {
+  "song": "s_wy1nwpe4b0",
+  "artist": "Oriental Brothers International Band",
+  "title": "Iheoma Adighi Onye Oso",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The single came from the band's 1974 debut album, two years before 1976.",
+  "data_problem": "The source spells the title \"Iheoma Agighi Onye Oso\"; ours is \"Iheoma Adighi Onye Oso\" (likely a typo in the source, worth checking).",
+  "url": "https://www.afrocritik.com/?p=12933",
+  "quote": "In 1974, the five-man group released an album, Oriental Brothers International"
+ },
+ {
+  "song": "s_fdx8pzdx6g",
+  "artist": "King Sunny Adé",
+  "title": "E Kilo F'omo Ode",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Recorded at Decca Lagos on 1 August 1974; the article celebrates its 50th anniversary in 2024. Release is therefore 1974 or 1975, within two years of 1976.",
+  "data_problem": "The source gives the recording date (1 August 1974), not the release date; our year 1974 assumes release in the same year.",
+  "url": "https://damiajayi.substack.com/p/52-sunny-ades-work-of-art",
+  "quote": "On August 1st, 1974, a pivotal evening recording session unfolded at Decca Studios in Lagos Mainland."
+ },
+ {
+  "song": "s_0ftz2hf6p5",
+  "artist": "Ayinla Omowura",
+  "title": "Challenge Cup '74",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia dates Challenge Cup '74 to 1974, two years before 1976.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ayinla_Omowura",
+  "quote": "1974 – ''Challenge Cup ’74''"
+ },
+ {
+  "song": "s_y505trqm0g",
+  "artist": "Prince Nico Mbarga & Rocafil Jazz",
+  "title": "Sweet Mother",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released in December 1976, about a year before the 1978 list.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Sweet_Mother",
+  "quote": "before it was eventually released in December 1976"
+ },
+ {
+  "song": "s_2jsf6yypy6",
+  "artist": "Harry Mosco",
+  "title": "Country Boy (Mr. Funkees)",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia says Country Boy (1978) achieved significant commercial success, so it was known in 1978.",
+  "data_problem": "Wikipedia names the album \"Country Boy\"; our title \"Country Boy (Mr. Funkees)\" is not confirmed by this source. The Harry Mosco article carries weak references (one is a link tagged with chatgpt.com).",
+  "url": "https://en.wikipedia.org/wiki/Harry_Mosco",
+  "quote": "His follow-up albums, ''Country Boy'' (1978) and ''Sugar Cane Baby'' (1982), achieved significant commercial and critical success."
+ },
+ {
+  "song": "s_2jsf6yypy6",
+  "artist": "Harry Mosco",
+  "title": "Country Boy (Mr. Funkees)",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The Country Boy album came out in 1978 (one year before 1979) and was a commercial success, so it was neither a throwback nor unknown.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Harry_Mosco",
+  "quote": "His follow-up albums, ''Country Boy'' (1978) and ''Sugar Cane Baby'' (1982), achieved significant commercial and critical success."
+ },
+ {
+  "song": "s_ryep87n3gs",
+  "artist": "Nelly Uchendu",
+  "title": "Love Nwantinti",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The song was released in 1976 (two years before 1978) and made her famous.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Nelly_Uchendu",
+  "quote": "rose to prominence upon the release of her 1976 song \"Love Nwantinti\""
+ },
+ {
+  "song": "s_65jww2z40c",
+  "artist": "Salawa Abeni",
+  "title": "Late General Murtala Ramat Mohammed",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Debut album released in 1976 (two years before 1978); it sold over a million copies.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Salawa_Abeni",
+  "quote": "she released her debut album titled, ''Late General Murtala Ramat Mohammed'', in 1976, on Leader Records"
+ },
+ {
+  "song": "s_6kqt1gzp4g",
+  "artist": "Fela Kuti",
+  "title": "Zombie",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released in Nigeria in 1976, two years before 1978 (UK release 1977).",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Zombie_(album)",
+  "quote": "It was released in Nigeria by Coconut Records in 1976"
+ },
+ {
+  "song": "s_ca5rejk1pn",
+  "artist": "Celestine Ukwu",
+  "title": "Money Palava",
+  "case": "h30",
+  "list": "Nigeria 1978",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "undecided",
+  "finding": "Money Palava is named as one of Ukwu's hits, but no source found gives its release year. Ukwu died in May 1977, so it was out by then; whether that was 1975 or earlier (throwback) or 1976 (not) is unknown.",
+  "data_problem": "Our release year 1976 is unconfirmed; the Celestine Ukwu Wikipedia discography does not list Money Palava, and our source (thetidenewsonline.com) does not mention the song.",
+  "url": "",
+  "quote": ""
+ },
+ {
+  "song": "s_4dh9xywsdy",
+  "artist": "Bongos Ikwue & The Groovies",
+  "title": "Still Searching",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Turntable Charts names it the song of 1978, one year before 1979.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1978: “Still Searching,” Bongos Ikwue & The Groovies"
+ },
+ {
+  "song": "s_y1czevtdwn",
+  "artist": "Oriental Brothers International Band",
+  "title": "Nwanne Awu Enyi",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Nwanne Awu Enyi is a 1978 album (one year before 1979) that went gold.",
+  "data_problem": "Our source address (Wikipedia \"Oriental_Brothers_International_Band\") is a redirect to Dr Sir Warrior; the album is listed in his discography as \"Nwanne Abu Enyi\" (1978). Wikipedia marks the gold/sales claim \"better source needed\".",
+  "url": "https://en.wikipedia.org/wiki/Dr_Sir_Warrior",
+  "quote": "His 1978 studio album, ''Nwanne Awu Enyi'' went gold"
+ },
+ {
+  "song": "s_730zawrgjg",
+  "artist": "Sweet Breeze",
+  "title": "She's My Choice",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The album Advice, featuring \"She's My Choice\", was recorded in 1978 (one year before 1979) and was one of the most popular albums of its day.",
+  "data_problem": "Our source (forcedexposure.com) returns 403 to scripts. The source gives the recording year, not the release year.",
+  "url": "https://bentcrayonrecords.com/product/6246",
+  "quote": "Their best-known album was this lost classic: Advice, which had been recorded in 1978 and was one of the most popular albums of its day."
+ },
+ {
+  "song": "s_6d6ft6sspd",
+  "artist": "Lijadu Sisters",
+  "title": "Come On Home",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "throwback": "wrong",
+   "not known": "undecided"
+  },
+  "finding": "Come On Home is on Horizon Unlimited (MusicBrainz track listing), released 1979 by Afrodisia, the same year as the list, so not a throwback. The source says the album led the pop charts of the late 1970s, but that is about the album, not this song, so \"not known\" stays undecided.",
+  "data_problem": "Wikipedia notes that a second source (Billboard) dates Horizon Unlimited to 1983; the 1979 year is the more widely given one.",
+  "url": "https://pan-african-music.com/en/5-nigerian-classic-albums-of-the-70s/",
+  "quote": "Horizon Unlimited , their most memorable and last album, released in 1979 by Afrodisia"
+ },
+ {
+  "song": "s_2n8fdmg9b3",
+  "artist": "Ebenezer Obey",
+  "title": "Igba Owuro Lawa",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia discography lists Igba Owuro Lawa under 1978, one year before 1979.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ebenezer_Obey",
+  "quote": "*1978 Igba Owuro Lawa"
+ },
+ {
+  "song": "s_j111966c2e",
+  "artist": "Sonny Okosun",
+  "title": "Fire in Soweto",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia calls it his 1977 song and a major hit; the album of the same name is listed as 1978. Either way it is within two years of 1979.",
+  "data_problem": "Wikipedia gives two years: the song as 1977 in the text, the album Fire in Soweto as OTI, 1978 in the discography.",
+  "url": "https://en.wikipedia.org/wiki/Sonny_Okosun",
+  "quote": "His 1977 song \"Fire in Soweto\" became a major international hit"
+ },
+ {
+  "song": "s_ybtspqyakk",
+  "artist": "Christy Essien",
+  "title": "Freedom",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Freedom was her debut album, listed as 1977, two years before 1979.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Christy_Essien-Igbokwe",
+  "quote": "* ''Freedom'' (1977)"
+ },
+ {
+  "song": "s_1swajby90x",
+  "artist": "Sonny Okosun",
+  "title": "Papa's Land",
+  "case": "h31",
+  "list": "Nigeria 1979",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Papa's Land is listed as a 1977 NCC album, two years before 1979.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Sonny_Okosun",
+  "quote": "* ''Papa's Land'' (NCC, 1977)"
+ },
+ {
+  "song": "s_zdepzfmwz0",
+  "artist": "Shoday and Fola",
+  "title": "Paparazzi",
+  "case": "h32",
+  "list": "Nigeria 2026",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Paparazzi reached number one on the Official Nigeria Top 100 in January 2026.",
+  "data_problem": "Our data holds no release year for this song.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_songs_of_2026_(Nigeria)",
+  "quote": "Shoday & FOLA’s “Paparazzi” Lifts to No. 1 on the Official Nigeria Top 100"
+ }
+]

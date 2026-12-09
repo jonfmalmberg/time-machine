@@ -1,0 +1,314 @@
+[
+ {
+  "song": "s_41s55n28zy",
+  "artist": "José Alfredo Jiménez",
+  "title": "Ella",
+  "case": "h41",
+  "list": "Mexico 1961",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia (Ella (song)): composed by José Alfredo Jiménez in the 1940s; he sang it at the XEW audition around 1948. Well over three years before 1961.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ella_(song)?action=raw",
+  "quote": "composed by [[José Alfredo Jiménez]] in the 40s"
+ },
+ {
+  "song": "s_41s55n28zy",
+  "artist": "José Alfredo Jiménez",
+  "title": "Ella",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia (Ella (song)): composed by José Alfredo Jiménez in the 1940s; he sang it at the XEW audition around 1948. Well over three years before 1964.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ella_(song)?action=raw",
+  "quote": "composed by [[José Alfredo Jiménez]] in the 40s"
+ },
+ {
+  "song": "s_41s55n28zy",
+  "artist": "José Alfredo Jiménez",
+  "title": "Ella",
+  "case": "h44",
+  "list": "Mexico 1972",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia (Ella (song)): composed by José Alfredo Jiménez in the 1940s; he sang it at the XEW audition around 1948. Well over three years before 1972.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ella_(song)?action=raw",
+  "quote": "composed by [[José Alfredo Jiménez]] in the 40s"
+ },
+ {
+  "song": "s_mwv4mbd2my",
+  "artist": "Lola Beltrán",
+  "title": "Cucurrucucú Paloma",
+  "case": "h41",
+  "list": "Mexico 1961",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia: song written by Tomás Méndez in 1954, first heard in the 1955 film Escuela de vagabundos (sung by Pedro Infante). The page does not date Lola Beltrán's own recording; her film \"Cucurrucu paloma\" is dated 1964 on Spanish Wikipedia (Lola Beltrán page) and 1965 on English Wikipedia. As a song it is six or more years old in 1961.",
+  "data_problem": "Our data holds no release year for Lola Beltrán's recording. As a song it dates from 1954; her own best-known recording may date from her 1964/65 film of the same name, which would make it current, not old, in a 1964 list and not yet released in 1961. Not settled from sources.",
+  "url": "https://en.wikipedia.org/wiki/Cucurrucucú_paloma?action=raw",
+  "quote": "is a Mexican [[huapango]]-style song written by [[Tomás Méndez]] in 1954."
+ },
+ {
+  "song": "s_mwv4mbd2my",
+  "artist": "Lola Beltrán",
+  "title": "Cucurrucucú Paloma",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia: song written by Tomás Méndez in 1954, first heard in the 1955 film Escuela de vagabundos (sung by Pedro Infante). The page does not date Lola Beltrán's own recording; her film \"Cucurrucu paloma\" is dated 1964 on Spanish Wikipedia (Lola Beltrán page) and 1965 on English Wikipedia. As a song it is ten years old in 1964; but see data_problem about her recording.",
+  "data_problem": "Our data holds no release year for Lola Beltrán's recording. As a song it dates from 1954; her own best-known recording may date from her 1964/65 film of the same name, which would make it current, not old, in a 1964 list and not yet released in 1961. Not settled from sources.",
+  "url": "https://en.wikipedia.org/wiki/Cucurrucucú_paloma?action=raw",
+  "quote": "is a Mexican [[huapango]]-style song written by [[Tomás Méndez]] in 1954."
+ },
+ {
+  "song": "s_gfd5kaswyg",
+  "artist": "Pedro Infante",
+  "title": "Cien Años",
+  "case": "h41",
+  "list": "Mexico 1961",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Pedro Infante died on 15 April 1957 (Wikipedia), so any recording by him predates 1961 by at least four years. The page used does not give the song's own year.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Pedro_Infante?action=raw",
+  "quote": "death_date         = {{death date and age|df=y|1957|4|15|1917|11|18}}"
+ },
+ {
+  "song": "s_h5ksyb6bv0",
+  "artist": "Mariachi Vargas de Tecalitlán",
+  "title": "El Son de la Negra",
+  "case": "h41",
+  "list": "Mexico 1961",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Wikipedia (El Son de la Negra) infobox gives released 1940; it is a traditional son long associated with Mariachi Vargas. Over twenty years before 1961.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/El_Son_de_la_Negra?action=raw",
+  "quote": "| released = 1940"
+ },
+ {
+  "song": "s_7rd56h4a4r",
+  "artist": "Jorge Negrete",
+  "title": "México Lindo y Querido",
+  "case": "h41",
+  "list": "Mexico 1961",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Jorge Negrete died on 5 December 1953 (Wikipedia); the song \"México lindo y querido\" (Chucho Monge) was made famous by him, so his recording predates 1961 by at least eight years.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Jorge_Negrete?action=raw",
+  "quote": "death_date         = {{death date and age|df=y|1953|12|05|1911|11|30}}"
+ },
+ {
+  "song": "s_ykaatax5fa",
+  "artist": "Miguel Aceves Mejía & Marco Antonio Muñiz / / José Alfredo Jiménez",
+  "title": "Muchacha bonita",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico on the Billboard \"Hits of the World\" chart from 24 November to 8 December 1962 and again 22 December 1962. That is two years before 1964, inside the window, so not a throwback by the brief's rule.",
+  "data_problem": "Artist name in our data has a stray double slash: \"Miguel Aceves Mejía & Marco Antonio Muñiz / / José Alfredo Jiménez\" (a leftover of the \"<br /> /\" in the Wikipedia table). The chart row credits two versions: Aceves Mejía & Muñiz, and José Alfredo Jiménez.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"3\"|\"Muchacha bonita\""
+ },
+ {
+  "song": "s_ezzzr5zm66",
+  "artist": "Javier Solís",
+  "title": "Que se mueran de envidia",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico (Billboard \"Hits of the World\") on 20 October and 10-17 November 1962: two years before 1964, so not a throwback by the brief's rule.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1962_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"2\"|\"Que se mueran de envidia\""
+ },
+ {
+  "song": "s_hxeqtmarj6",
+  "artist": "Javier Solís",
+  "title": "Sombras",
+  "case": "h42",
+  "list": "Mexico 1964",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Javier Solís's \"Sombras\" was number one in Mexico for twelve weeks in 1965 (List of number-one hits of 1965 (Mexico)). In a 1964 list it was a hit after the year, not before; not a throwback.",
+  "data_problem": "The composition is an Ecuadorian pasillo by Carlos Brito on a poem by Rosario Sansores, first recorded in 1935 (Spanish Wikipedia, Sombras (canción)); the performer Javier Solís is Mexican, so \"home\" stands for the recording, but the song is not a Mexican composition. Our data holds release 1965; the song appears in a Mexico 1964 listener list, where by our own year it would be released after the year, not a throwback.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1965_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"12\"|\"Sombras\""
+ },
+ {
+  "song": "s_hxeqtmarj6",
+  "artist": "Javier Solís",
+  "title": "Sombras",
+  "case": "h43",
+  "list": "Mexico 1966",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Javier Solís's \"Sombras\" was number one in Mexico for twelve weeks in 1965 (List of number-one hits of 1965 (Mexico)). One year before 1966, inside the window; not a throwback.",
+  "data_problem": "The composition is an Ecuadorian pasillo by Carlos Brito on a poem by Rosario Sansores, first recorded in 1935 (Spanish Wikipedia, Sombras (canción)); the performer Javier Solís is Mexican, so \"home\" stands for the recording, but the song is not a Mexican composition. Our data holds release 1965; the song appears in a Mexico 1964 listener list, where by our own year it would be released after the year, not a throwback.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1965_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"12\"|\"Sombras\""
+ },
+ {
+  "song": "s_8jky7z64gr",
+  "artist": "Los Hermanos Carrión",
+  "title": "Las cerezas",
+  "case": "h43",
+  "list": "Mexico 1966",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico from 25 April 1964 (four weeks, Billboard \"Hits of the World\"): two years before 1966, so not a throwback by the brief's rule.",
+  "data_problem": "Composition is Italian: the 1964 page lists it under Italy as \"Las cerezas\" (\"Le ciliege\"). Los Hermanos Carrión are Mexican, so \"home\" holds for the recording only.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"4\"|\"Las cerezas\""
+ },
+ {
+  "song": "s_8ehbqbyqdk",
+  "artist": "Javier Solís",
+  "title": "Entrega total",
+  "case": "h43",
+  "list": "Mexico 1966",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico in November 1963 and again from 28 March to 11 April and on 6 June 1964 (Billboard \"Hits of the World\"). Still a number one in 1964, two years before 1966, which the brief counts as not a throwback; borderline, since it was first a hit in late 1963, three years before.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1964_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"3\"|\"Entrega total\""
+ },
+ {
+  "song": "s_def1yamcfs",
+  "artist": "La Revolución de Emiliano Zapata",
+  "title": "Nasty Sex",
+  "case": "h44",
+  "list": "Mexico 1972",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico for three weeks from 10 April 1971 (Billboard \"Hits of the World\", Polydor); the 1971 page lists it as a Mexican composition. A number one the year before 1972 was not unknown there.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1971_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"3\"|\"Nasty Sex\""
+ },
+ {
+  "song": "s_wy8ycfnz3t",
+  "artist": "Lupita D'Alessio / Nada",
+  "title": "Mi corazón es un gitano",
+  "case": "h44",
+  "list": "Mexico 1972",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "not known": "wrong",
+   "released after the year": "wrong",
+   "later": "wrong"
+  },
+  "finding": "Number one in Mexico for eight weeks from 22 May 1971 (Billboard \"Hits of the World\"), credited to Lupita D'Alessio / Nada on Orfeón / RCA. It was released and a hit before 1972, so not later, not released after, and not unknown.",
+  "data_problem": "The song is an Italian composition (\"Il cuore è uno zingaro\", listed under Italy on the 1971 page) and the chart credits two versions: Lupita D'Alessio (Mexican, Spanish cover) and Nada (Italian original). Our artist field joins both; marking it \"home\" fits only the D'Alessio version.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1971_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"8\"|\"[[Il cuore è uno zingaro|Mi corazón es un gitano]]\""
+ },
+ {
+  "song": "s_hqbjzj7yrv",
+  "artist": "Juan Gabriel",
+  "title": "No tengo dinero",
+  "case": "h45",
+  "list": "Mexico 1975",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Juan Gabriel's first number one in Mexico, for three weeks from 5 February 1972 (Billboard \"Hits of the World\"); released 1971. Three or more years before 1975.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1972_(Mexico)?action=raw",
+  "quote": "|align=\"center\" rowspan=\"3\"|\"[[No Tengo Dinero (Juan Gabriel song)|No tengo dinero]]\""
+ },
+ {
+  "song": "s_6t96xsgqnm",
+  "artist": "José Alfredo Jiménez",
+  "title": "El Rey",
+  "case": "h45",
+  "list": "Mexico 1975",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Wikipedia (El Rey (song)): released 1971, but a Record World chart credited it as reaching number one in Mexico in 1974, a year after Jiménez's death. A hit one year before 1975 is not a throwback by the brief's rule.",
+  "data_problem": "Our data holds the song only on the 1970s decade list with release 1971; it has no chart row for its 1974 number one in Mexico (Record World, 2 November 1974 issue, cited on the Wikipedia page).",
+  "url": "https://en.wikipedia.org/wiki/El_Rey_(song)?action=raw",
+  "quote": "A chart published by [[Record World]] credited \"El Rey\" as reaching number one in Mexico in 1974,"
+ },
+ {
+  "song": "s_yzrsajp6xr",
+  "artist": "La Revolución de Emiliano Zapata",
+  "title": "¡Cómo te extraño!",
+  "case": "h46",
+  "list": "Mexico 1978",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Number one in Mexico on the Record World chart dated 8 May 1976 (List of number-one hits of 1976 (Mexico), Record World section). A number one two years before 1978 was not unknown there.",
+  "data_problem": "The 1976 number one is on the Record World chart, not the Billboard chart on the same page; check our source row records that.",
+  "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_of_1976_(Mexico)?action=raw",
+  "quote": "|align=\"center\"|\"¡Cómo te extraño!\""
+ },
+ {
+  "song": "s_ybwymcy69c",
+  "artist": "Maná",
+  "title": "Labios compartidos",
+  "case": "h47",
+  "list": "Mexico 2009",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "verdicts": {
+   "released after the year": "wrong",
+   "later": "wrong"
+  },
+  "finding": "Wikipedia (Labios Compartidos): released 10 July 2006 as the first single from Amar es Combatir, and a 2006 hit (nine weeks at number one on Billboard Hot Latin Tracks). Released and a hit before 2009, so neither released after the year nor later. (As a 2006 hit it would rather be a throwback in 2009, which was not flagged.)",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Labios_Compartidos?action=raw",
+  "quote": "| released      = July 10, 2006"
+ }
+]

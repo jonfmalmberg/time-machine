@@ -1,0 +1,5981 @@
+[
+ {
+  "id": "h1",
+  "place": "China",
+  "iso": "CN",
+  "year": 1988,
+  "when": "1988",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, China 1988):\n1. 毛阿敏 - 思念\n2. 齐秦 - 外面的世界 (Waimian de shijie)\n3. 刘欢 - 少年壮志不言愁 (Shaonian zhuangzhi bu yan chou)\n4. 费翔 - 冬天里的一把火 (Dongtian li de yi ba huo)\n5. 蒋大为 - 敢问路在何方 (Gan wen lu zai he fang)\n6. 张明敏 - 我的中国心 (Wo de Zhongguo xin)\n7. 李谷一 - 难忘今宵 (Nanwang jinxiao)\n8. Lo Ta-yu - Tong Nian\n9. Teresa Teng - Tian Mi Mi\n10. Teresa Teng - The Moon Represents My Heart\n11. Li Xianglan - Ye Lai Xiang\n12. Yao Lee - Rose, Rose I Love You\n13. Zhou Xuan - Tian Ya Ge Nü (The Wandering Songstress)\n14. Zhou Xuan - Si Ji Ge (Four Seasons)\n15. 蔡小月 & 南聲社 - 風落梧桐\n16. 蔡小月 & 南聲社 - 共君斷約",
+  "own": 7,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "毛阿敏",
+    "title": "思念",
+    "song": "s_m5sfj3hpm4",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "齐秦",
+    "title": "外面的世界 (Waimian de shijie)",
+    "song": "s_qcpzryx5m4",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "刘欢",
+    "title": "少年壮志不言愁 (Shaonian zhuangzhi bu yan chou)",
+    "song": "s_6744pvge32",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "费翔",
+    "title": "冬天里的一把火 (Dongtian li de yi ba huo)",
+    "song": "s_a0arvsbw0f",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "蒋大为",
+    "title": "敢问路在何方 (Gan wen lu zai he fang)",
+    "song": "s_g5p6dfm950",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "张明敏",
+    "title": "我的中国心 (Wo de Zhongguo xin)",
+    "song": "s_9x0tenva4d",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "李谷一",
+    "title": "难忘今宵 (Nanwang jinxiao)",
+    "song": "s_vf3nhra59j",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Lo Ta-yu",
+    "title": "Tong Nian",
+    "song": "s_d336m9r72r",
+    "from": "fill"
+   },
+   {
+    "n": 9,
+    "artist": "Teresa Teng",
+    "title": "Tian Mi Mi",
+    "song": "s_6rrbehmxad",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "Teresa Teng",
+    "title": "The Moon Represents My Heart",
+    "song": "s_hj48trz2w5",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Li Xianglan",
+    "title": "Ye Lai Xiang",
+    "song": "s_kj4zyx6jb7",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Yao Lee",
+    "title": "Rose, Rose I Love You",
+    "song": "s_7bbw6j6hnm",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Zhou Xuan",
+    "title": "Tian Ya Ge Nü (The Wandering Songstress)",
+    "song": "s_wpj89rk1y2",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Zhou Xuan",
+    "title": "Si Ji Ge (Four Seasons)",
+    "song": "s_jn79re1qv3",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "蔡小月 & 南聲社",
+    "title": "風落梧桐",
+    "song": "s_2gs916jdes",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "蔡小月 & 南聲社",
+    "title": "共君斷約",
+    "song": "s_je1c0g2m3f",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h2",
+  "place": "China",
+  "iso": "CN",
+  "year": 1996,
+  "when": "1996",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, China 1996):\n1. 高枫 - 大中国\n2. 孙悦 - 祝你平安\n3. 王子鸣 - 伤心雨\n4. 罗中旭 - 起风的黄昏\n5. 田震 - 执着\n6. 林依轮 - 蕾\n7. 老狼 - 同桌的你\n8. 那英 - 雾里看花\n9. 尹相杰/于文华 - 纤夫的爱\n10. 郑钧 - 回到拉萨\n11. 周艳泓 - 又见茉莉花\n12. 罗中旭 - 失眠的夜\n13. 陈琳 - 你的柔情我永远不懂\n14. 毛宁 - 涛声依旧\n15. 刘欢 - 千万次地问\n16. 杨钰莹 - 轻轻地告诉你",
+  "own": 8,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "高枫",
+    "title": "大中国",
+    "song": "s_rqf4kgzn63",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "孙悦",
+    "title": "祝你平安",
+    "song": "s_ba54dtj7ey",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "王子鸣",
+    "title": "伤心雨",
+    "song": "s_dqty3ym26s",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "罗中旭",
+    "title": "起风的黄昏",
+    "song": "s_rwkxpepad9",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "田震",
+    "title": "执着",
+    "song": "s_ynkavddtey",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "林依轮",
+    "title": "蕾",
+    "song": "s_p7r4cvx4wv",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "老狼",
+    "title": "同桌的你",
+    "song": "s_c6amm5rej3",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "那英",
+    "title": "雾里看花",
+    "song": "s_11w75fcr53",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "尹相杰/于文华",
+    "title": "纤夫的爱",
+    "song": "s_37s06qdbhx",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "郑钧",
+    "title": "回到拉萨",
+    "song": "s_4f7xjfy45c",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "周艳泓",
+    "title": "又见茉莉花",
+    "song": "s_e4x45zb54f",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "罗中旭",
+    "title": "失眠的夜",
+    "song": "s_17x95k0e6e",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "陈琳",
+    "title": "你的柔情我永远不懂",
+    "song": "s_eevp5vc7c7",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "毛宁",
+    "title": "涛声依旧",
+    "song": "s_c4fp9dy6a7",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "刘欢",
+    "title": "千万次地问",
+    "song": "s_4bxqpsab8v",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "杨钰莹",
+    "title": "轻轻地告诉你",
+    "song": "s_5dv59trd9q",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h3",
+  "place": "China",
+  "iso": "CN",
+  "year": 2001,
+  "when": "2001",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, China 2001):\n1. 那英 - 心酸的浪漫\n2. 林依轮 - 嗳哟\n3. 田震 - 爱不后悔\n4. 孙楠 - 为爱说抱歉\n5. 韩红 - 天亮了\n6. 金海心 - 那么骄傲\n7. 罗中旭 - 让你心动\n8. 王子鸣 - 住在秋天\n9. 羽泉 - 把爱留给爱你的人\n10. 罗中旭 - 为爱存在\n11. 孙楠 - 你快回来\n12. 零点乐队 - 爱太难\n13. 羽泉 - 最美\n14. 那英 - 等待\n15. 陈琳 - 走开\n16. 朱桦 - 听吧",
+  "own": 12,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "那英",
+    "title": "心酸的浪漫",
+    "song": "s_6bj5h1bbkr",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "林依轮",
+    "title": "嗳哟",
+    "song": "s_ax8yezk8w4",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "田震",
+    "title": "爱不后悔",
+    "song": "s_m2sck9rf0a",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "孙楠",
+    "title": "为爱说抱歉",
+    "song": "s_jmwj3ssb40",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "韩红",
+    "title": "天亮了",
+    "song": "s_m3xyd4zys0",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "金海心",
+    "title": "那么骄傲",
+    "song": "s_9bsb00s7w6",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "罗中旭",
+    "title": "让你心动",
+    "song": "s_0z5ctv0v5a",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "王子鸣",
+    "title": "住在秋天",
+    "song": "s_xm9pw0ydmv",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "羽泉",
+    "title": "把爱留给爱你的人",
+    "song": "s_15sgvz2xg9",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "罗中旭",
+    "title": "为爱存在",
+    "song": "s_mhnwnqs23v",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "孙楠",
+    "title": "你快回来",
+    "song": "s_nddvrmv4gr",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "零点乐队",
+    "title": "爱太难",
+    "song": "s_31mc8nsdj7",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "羽泉",
+    "title": "最美",
+    "song": "s_rbjyy6x6rg",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "那英",
+    "title": "等待",
+    "song": "s_bsw0274vcb",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "陈琳",
+    "title": "走开",
+    "song": "s_msd9658ze3",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "朱桦",
+    "title": "听吧",
+    "song": "s_xvrjd38txr",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h4",
+  "place": "China",
+  "iso": "CN",
+  "year": 2006,
+  "when": "2006",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, China 2006):\n1. 周笔畅 - 笔记\n2. 赵薇 - 我和上官燕\n3. 张杰 - 北斗星的爱\n4. 许巍 - 旅行\n5. 何炅 - 看穿\n6. 周迅 - 大齐\n7. 李泉 - 下雨天\n8. 杨坤 - 我比从前更寂寞\n9. 陈琳 - 13131\n10. 黄征 - 野菊花\n11. 赵薇 - 渐渐\n12. 沙宝亮 - 蒙娜丽莎\n13. 唐磊 - 丁香花\n14. 汪峰 - 飞得更高\n15. 孙悦 - 倾城之恋\n16. 陈坤 - 烟花火",
+  "own": 12,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "周笔畅",
+    "title": "笔记",
+    "song": "s_fq58w1wmnx",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "赵薇",
+    "title": "我和上官燕",
+    "song": "s_at58ew0g7h",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "张杰",
+    "title": "北斗星的爱",
+    "song": "s_mctqv21w57",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "许巍",
+    "title": "旅行",
+    "song": "s_0vx9f52fq7",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "何炅",
+    "title": "看穿",
+    "song": "s_xxdttz4jpn",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "周迅",
+    "title": "大齐",
+    "song": "s_g5k4a01we5",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "李泉",
+    "title": "下雨天",
+    "song": "s_mbkm5s18f5",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "杨坤",
+    "title": "我比从前更寂寞",
+    "song": "s_nfavvsmkwb",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "陈琳",
+    "title": "13131",
+    "song": "s_3mcash24am",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "黄征",
+    "title": "野菊花",
+    "song": "s_cc4aegnb65",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "赵薇",
+    "title": "渐渐",
+    "song": "s_eddc7abhc0",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "沙宝亮",
+    "title": "蒙娜丽莎",
+    "song": "s_py8kp9smr9",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "唐磊",
+    "title": "丁香花",
+    "song": "s_fgn8swdz0v",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "汪峰",
+    "title": "飞得更高",
+    "song": "s_9eyqbpjjxx",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "孙悦",
+    "title": "倾城之恋",
+    "song": "s_rsm39pvftv",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "陈坤",
+    "title": "烟花火",
+    "song": "s_rs2pjg5ft2",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h5",
+  "place": "China",
+  "iso": "CN",
+  "year": 2011,
+  "when": "2011",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, China 2011):\n1. 张靓颖 - 爱就爱\n2. 宋祖英 - 黄浦江深\n3. 陈楚生 - 梦中的蔷薇\n4. 李宇春 - 会跳舞的文艺青年\n5. 李宇春 - 对不起,只是忽然\n6. 张靓颖 - 改变\n7. 屠洪纲/那英 - 自己人\n8. 尚雯婕 - S.O.S\n9. 韩红 - 深处\n10. 丁当 - 一半\n11. 谭晶 - 千里走单骑\n12. 罗中旭 - 见与不见\n13. 蘇醒 - 怕爱\n14. 郁可唯 - 伤不起\n15. 曾轶可 - Forever 21\n16. 孙楠 - 承诺",
+  "own": 40,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "张靓颖",
+    "title": "爱就爱",
+    "song": "s_w1qfdqtwp0",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "宋祖英",
+    "title": "黄浦江深",
+    "song": "s_t08gqg9mtz",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "陈楚生",
+    "title": "梦中的蔷薇",
+    "song": "s_rkg34xtrpy",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "李宇春",
+    "title": "会跳舞的文艺青年",
+    "song": "s_hd4jy6rpss",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "李宇春",
+    "title": "对不起,只是忽然",
+    "song": "s_9e6dq81q58",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "张靓颖",
+    "title": "改变",
+    "song": "s_jekthfhrj6",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "屠洪纲/那英",
+    "title": "自己人",
+    "song": "s_vzm9kvj10x",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "尚雯婕",
+    "title": "S.O.S",
+    "song": "s_34ab1nq3c1",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "韩红",
+    "title": "深处",
+    "song": "s_38fw08jegd",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "丁当",
+    "title": "一半",
+    "song": "s_2pwgpde7tx",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "谭晶",
+    "title": "千里走单骑",
+    "song": "s_3fsncz7aab",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "罗中旭",
+    "title": "见与不见",
+    "song": "s_dnyt3a7zhj",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "蘇醒",
+    "title": "怕爱",
+    "song": "s_9sq2dh20cm",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "郁可唯",
+    "title": "伤不起",
+    "song": "s_82y56rnd4h",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "曾轶可",
+    "title": "Forever 21",
+    "song": "s_yd8n52h1me",
+    "from": "year list"
+   },
+   {
+    "n": 16,
+    "artist": "孙楠",
+    "title": "承诺",
+    "song": "s_5sbdm8055x",
+    "from": "year list"
+   }
+  ]
+ },
+ {
+  "id": "h6",
+  "place": "China",
+  "iso": "CN",
+  "year": 2016,
+  "when": "2016",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, China 2016):\n1. 那英 - 默\n2. 张碧晨 - 年轮\n3. 马頔 - 南山南\n4. 薛之谦 - 一半\n5. 张杰 - My Sunshine\n6. 刘惜君 - 莫忘空城\n7. 李荣浩 - 不将就\n8. 大张伟 - 倍儿爽\n9. 霍尊 - 卷珠帘\n10. 张靓颖 - 陪你走到底\n11. 筷子兄弟 - 小苹果\n12. 朴树 - 平凡之路\n13. 丁当 - 我没那么爱你\n14. 张杰 - 他不懂\n15. 李宇春 - 1987我不知会遇见你\n16. 吉杰 - 摇摆吧，70后",
+  "own": 10,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "那英",
+    "title": "默",
+    "song": "s_19yx0t69ef",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "张碧晨",
+    "title": "年轮",
+    "song": "s_j7ztkafnyh",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "马頔",
+    "title": "南山南",
+    "song": "s_astrj8bmcw",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "薛之谦",
+    "title": "一半",
+    "song": "s_j3gk6kxyd6",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "张杰",
+    "title": "My Sunshine",
+    "song": "s_nwhypznrqv",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "刘惜君",
+    "title": "莫忘空城",
+    "song": "s_3yda3v3snw",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "李荣浩",
+    "title": "不将就",
+    "song": "s_ga0dyv9t41",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "大张伟",
+    "title": "倍儿爽",
+    "song": "s_phmrtp23j2",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "霍尊",
+    "title": "卷珠帘",
+    "song": "s_nkh3akjhb0",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "张靓颖",
+    "title": "陪你走到底",
+    "song": "s_h43y31cd8x",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "筷子兄弟",
+    "title": "小苹果",
+    "song": "s_bfcys52hfj",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "朴树",
+    "title": "平凡之路",
+    "song": "s_whqaz4qm1g",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "丁当",
+    "title": "我没那么爱你",
+    "song": "s_e07m1ycemj",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "张杰",
+    "title": "他不懂",
+    "song": "s_cn5p91x039",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "李宇春",
+    "title": "1987我不知会遇见你",
+    "song": "s_yf3a2vyx40",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "吉杰",
+    "title": "摇摆吧，70后",
+    "song": "s_38p183myp9",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h7",
+  "place": "China",
+  "iso": "CN",
+  "year": 2021,
+  "when": "2021",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, China 2021):\n1. 刘柏辛 - Manta\n2. 梦然 - 少年\n3. 张艺兴 - 玉\n4. 蔡徐坤 - 情人\n5. 李宇春 - 无价之姐\n6. KnowKnow/Higher Brothers - R&B All Night\n7. 薛之谦 - 天外来物\n8. 周深 - 和光同尘\n9. 周深 - 随风\n10. 周笔畅 - 大象之歌\n11. 王源 - 滚烫的青春\n12. 李宇春 - 哇\n13. 袁娅维 - 不亏不欠\n14. 肖战 - 余年\n15. 周笔畅 - 最美的期待\n16. 张艺兴 - 梦不落雨林",
+  "own": 10,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "刘柏辛",
+    "title": "Manta",
+    "song": "s_t9ng8p1334",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "梦然",
+    "title": "少年",
+    "song": "s_7ww9sqh5st",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "张艺兴",
+    "title": "玉",
+    "song": "s_brbvtha44v",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "蔡徐坤",
+    "title": "情人",
+    "song": "s_gbbd828m6z",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "李宇春",
+    "title": "无价之姐",
+    "song": "s_bw3bg7bapz",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "KnowKnow/Higher Brothers",
+    "title": "R&B All Night",
+    "song": "s_kehg8nam5k",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "薛之谦",
+    "title": "天外来物",
+    "song": "s_we5av3ezq5",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "周深",
+    "title": "和光同尘",
+    "song": "s_rqf1vqz77j",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "周深",
+    "title": "随风",
+    "song": "s_4ytz3b8a2v",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "周笔畅",
+    "title": "大象之歌",
+    "song": "s_wvpfr26n2z",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "王源",
+    "title": "滚烫的青春",
+    "song": "s_z1mbdkfqax",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "李宇春",
+    "title": "哇",
+    "song": "s_yf5hcwhyeq",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "袁娅维",
+    "title": "不亏不欠",
+    "song": "s_wpnj2s1zn8",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "肖战",
+    "title": "余年",
+    "song": "s_xz3pqgvegh",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "周笔畅",
+    "title": "最美的期待",
+    "song": "s_b8yfgtdxa6",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "张艺兴",
+    "title": "梦不落雨林",
+    "song": "s_axd5c6zgcy",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h8",
+  "place": "China",
+  "iso": "CN",
+  "year": 2026,
+  "when": "2026",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, China 2026):\n1. 唐汉霄 - 就是哪吒\n2. 汪苏泷 - 像晴天像雨天\n3. 单依纯 - 珠玉\n4. 周深 - 嗨！人间\n5. 张靓颖 - 野心家\n6. 周深 - 小美满\n7. 单依纯、海来阿木 - 不如见一面\n8. 丁世光 - 瘦子\n9. 汪苏泷 - 十万伏特\n10. 张杰 - 穿堂风\n11. 张碧晨 - SOSO HAHA\n12. 赵雷 - 我记得\n13. 窦靖童 - Monday\n14. 张碧晨 - 笼\n15. 单依纯 - 想你时风起\n16. 周深 - 时间之海",
+  "own": 6,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "唐汉霄",
+    "title": "就是哪吒",
+    "song": "s_3t71dpd7qh",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "汪苏泷",
+    "title": "像晴天像雨天",
+    "song": "s_9dh117ybqj",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "单依纯",
+    "title": "珠玉",
+    "song": "s_407msx44ga",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "周深",
+    "title": "嗨！人间",
+    "song": "s_xg5b97jqs7",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "张靓颖",
+    "title": "野心家",
+    "song": "s_vx7a3scmws",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "周深",
+    "title": "小美满",
+    "song": "s_456nvherys",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "单依纯、海来阿木",
+    "title": "不如见一面",
+    "song": "s_g1dzpe95xx",
+    "from": "fill"
+   },
+   {
+    "n": 8,
+    "artist": "丁世光",
+    "title": "瘦子",
+    "song": "s_mf21nqhtmh",
+    "from": "fill"
+   },
+   {
+    "n": 9,
+    "artist": "汪苏泷",
+    "title": "十万伏特",
+    "song": "s_gp4xbtp4h7",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "张杰",
+    "title": "穿堂风",
+    "song": "s_edgvfdrfp7",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "张碧晨",
+    "title": "SOSO HAHA",
+    "song": "s_8p6eh30t0j",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "赵雷",
+    "title": "我记得",
+    "song": "s_d58s3gh2jx",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "窦靖童",
+    "title": "Monday",
+    "song": "s_bmbx58wtm4",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "张碧晨",
+    "title": "笼",
+    "song": "s_bkkdf6paw1",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "单依纯",
+    "title": "想你时风起",
+    "song": "s_3y5r79fys6",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "周深",
+    "title": "时间之海",
+    "song": "s_1b5w8tm0qt",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h9",
+  "place": "United States",
+  "iso": "US",
+  "year": 1940,
+  "when": "1940",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, United States 1940):\n1. Tommy Dorsey and His Orchestra with Frank Sinatra and the Pied Pipers - I'll Never Smile Again\n2. Bing Crosby - Only Forever\n3. Glenn Miller and His Orchestra - Tuxedo Junction\n4. Glenn Miller and His Orchestra - The Woodpecker Song\n5. Glenn Miller and His Orchestra - When You Wish Upon a Star\n6. Glenn Miller and His Orchestra - Careless\n7. Bob Atcher and Bonnie Blue Eyes - You Are My Sunshine\n8. The Ink Spots - Maybe\n9. Will Bradley and His Orchestra - Beat Me Daddy, Eight to the Bar\n10. Jimmy Dorsey and His Orchestra - The Breeze and I\n11. The Ink Spots - We Three (My Echo, My Shadow and Me)\n12. Bob Wills and His Texas Playboys - New San Antonio Rose\n13. Glenn Miller - In the Mood\n14. Max Steiner - Tara's Theme\n15. Judy Garland - Over the Rainbow\n16. Fred Astaire - Cheek to Cheek",
+  "own": 12,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Tommy Dorsey and His Orchestra with Frank Sinatra and the Pied Pipers",
+    "title": "I'll Never Smile Again",
+    "song": "s_365eep8c7g",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Bing Crosby",
+    "title": "Only Forever",
+    "song": "s_xg2c7pzvym",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Glenn Miller and His Orchestra",
+    "title": "Tuxedo Junction",
+    "song": "s_cbwrxeed9r",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Glenn Miller and His Orchestra",
+    "title": "The Woodpecker Song",
+    "song": "s_e6yq8x4gkh",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Glenn Miller and His Orchestra",
+    "title": "When You Wish Upon a Star",
+    "song": "s_q5zrmrvq83",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Glenn Miller and His Orchestra",
+    "title": "Careless",
+    "song": "s_1j18twh070",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Bob Atcher and Bonnie Blue Eyes",
+    "title": "You Are My Sunshine",
+    "song": "s_ktn5btex2a",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "The Ink Spots",
+    "title": "Maybe",
+    "song": "s_phngzp0wbv",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Will Bradley and His Orchestra",
+    "title": "Beat Me Daddy, Eight to the Bar",
+    "song": "s_n3feq67xye",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Jimmy Dorsey and His Orchestra",
+    "title": "The Breeze and I",
+    "song": "s_b8vt1g0nte",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "The Ink Spots",
+    "title": "We Three (My Echo, My Shadow and Me)",
+    "song": "s_a2bty5h38n",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Bob Wills and His Texas Playboys",
+    "title": "New San Antonio Rose",
+    "song": "s_vb3w8s7m3x",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Glenn Miller",
+    "title": "In the Mood",
+    "song": "s_6gts1tvh0t",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Max Steiner",
+    "title": "Tara's Theme",
+    "song": "s_trf731qfrz",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Judy Garland",
+    "title": "Over the Rainbow",
+    "song": "s_kv5d80mgg6",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Fred Astaire",
+    "title": "Cheek to Cheek",
+    "song": "s_y8vy8v8cq4",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h10",
+  "place": "United States",
+  "iso": "US",
+  "year": 1952,
+  "when": "1952",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, United States 1952):\n1. Leroy Anderson - Blue Tango\n2. Kay Starr - Wheel of Fortune\n3. Johnnie Ray & The Four Lads - Cry\n4. Jo Stafford with Paul Weston - You Belong to Me\n5. Rosemary Clooney with Percy Faith - Half as Much\n6. Eddie Fisher with Hugo Winterhalter - Wish You Were Here\n7. Patti Page - I Went to Your Wedding\n8. Al Martino - Here in My Heart\n9. Percy Faith with Stan Freeman - Delicado\n10. Georgia Gibbs with Glenn Osser - Kiss of Fire\n11. Eddie Fisher with Hugo Winterhalter - Anytime\n12. The Four Aces featuring Al Alberts - Tell Me Why\n13. Ella Mae Morse with Nelson Riddle - The Blacksmith Blues\n14. Jo Stafford with Paul Weston and The Norman Luboff Choir - Jambalaya (On the Bayou)\n15. Rosemary Clooney - Botch-a-Me (Ba-Ba-Baciami Piccina)\n16. Doris Day with Paul Weston - A Guy Is a Guy",
+  "own": 28,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Leroy Anderson",
+    "title": "Blue Tango",
+    "song": "s_afnath186a",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Kay Starr",
+    "title": "Wheel of Fortune",
+    "song": "s_nz27ev502d",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Johnnie Ray & The Four Lads",
+    "title": "Cry",
+    "song": "s_krzsw4mc6g",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Jo Stafford with Paul Weston",
+    "title": "You Belong to Me",
+    "song": "s_7vz0wj9e6x",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Rosemary Clooney with Percy Faith",
+    "title": "Half as Much",
+    "song": "s_6bvcj05nk9",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Eddie Fisher with Hugo Winterhalter",
+    "title": "Wish You Were Here",
+    "song": "s_pwzry96qs7",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Patti Page",
+    "title": "I Went to Your Wedding",
+    "song": "s_egwfjy89q4",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Al Martino",
+    "title": "Here in My Heart",
+    "song": "s_1zcpwxs1t4",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Percy Faith with Stan Freeman",
+    "title": "Delicado",
+    "song": "s_5kx4vhxad6",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Georgia Gibbs with Glenn Osser",
+    "title": "Kiss of Fire",
+    "song": "s_cyr61fj5f9",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Eddie Fisher with Hugo Winterhalter",
+    "title": "Anytime",
+    "song": "s_nchhr37530",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "The Four Aces featuring Al Alberts",
+    "title": "Tell Me Why",
+    "song": "s_mqhav4rgmy",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Ella Mae Morse with Nelson Riddle",
+    "title": "The Blacksmith Blues",
+    "song": "s_g94v2qngkp",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Jo Stafford with Paul Weston and The Norman Luboff Choir",
+    "title": "Jambalaya (On the Bayou)",
+    "song": "s_bw57zezfex",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Rosemary Clooney",
+    "title": "Botch-a-Me (Ba-Ba-Baciami Piccina)",
+    "song": "s_b2phmg6p66",
+    "from": "year list"
+   },
+   {
+    "n": 16,
+    "artist": "Doris Day with Paul Weston",
+    "title": "A Guy Is a Guy",
+    "song": "s_mvjvj1vg71",
+    "from": "year list"
+   }
+  ]
+ },
+ {
+  "id": "h11",
+  "place": "United States",
+  "iso": "US",
+  "year": 1965,
+  "when": "1965",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, United States 1965):\n1. Sam the Sham and the Pharaohs - Wooly Bully\n2. Four Tops - I Can't Help Myself (Sugar Pie Honey Bunch)\n3. We Five - You Were on My Mind\n4. The Righteous Brothers - You've Lost That Lovin' Feelin'\n5. Elvis Presley - Crying in the Chapel\n6. The Temptations - My Girl\n7. The Beach Boys - Help Me, Rhonda\n8. Roger Miller - King of the Road\n9. Jewel Akens - The Birds and the Bees\n10. Mel Carter - Hold Me, Thrill Me, Kiss Me\n11. Junior Walker & the All Stars - Shotgun\n12. Sonny & Cher - I Got You Babe\n13. Ramsey Lewis Trio - The 'In' Crowd\n14. The Supremes - Stop! In the Name of Love\n15. The Righteous Brothers - Unchained Melody\n16. Jay and the Americans - Cara Mia",
+  "own": 40,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Sam the Sham and the Pharaohs",
+    "title": "Wooly Bully",
+    "song": "s_gbv23p10sw",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Four Tops",
+    "title": "I Can't Help Myself (Sugar Pie Honey Bunch)",
+    "song": "s_n9p7k386y5",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "We Five",
+    "title": "You Were on My Mind",
+    "song": "s_y79bvcmec5",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "The Righteous Brothers",
+    "title": "You've Lost That Lovin' Feelin'",
+    "song": "s_6sxx9qth73",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Elvis Presley",
+    "title": "Crying in the Chapel",
+    "song": "s_1sa4z6pcp9",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "The Temptations",
+    "title": "My Girl",
+    "song": "s_mkh0q0kea5",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "The Beach Boys",
+    "title": "Help Me, Rhonda",
+    "song": "s_7nq4c1axmj",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Roger Miller",
+    "title": "King of the Road",
+    "song": "s_mdpfjx3839",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Jewel Akens",
+    "title": "The Birds and the Bees",
+    "song": "s_k7kmj0qtrj",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Mel Carter",
+    "title": "Hold Me, Thrill Me, Kiss Me",
+    "song": "s_ez8xszh4ry",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Junior Walker & the All Stars",
+    "title": "Shotgun",
+    "song": "s_gmn7r1kdp9",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Sonny & Cher",
+    "title": "I Got You Babe",
+    "song": "s_9j51zgsy5h",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Ramsey Lewis Trio",
+    "title": "The 'In' Crowd",
+    "song": "s_bbpbef7qzk",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "The Supremes",
+    "title": "Stop! In the Name of Love",
+    "song": "s_6tgyqgc54h",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "The Righteous Brothers",
+    "title": "Unchained Melody",
+    "song": "s_r5cn8rhmne",
+    "from": "year list"
+   },
+   {
+    "n": 16,
+    "artist": "Jay and the Americans",
+    "title": "Cara Mia",
+    "song": "s_vzyn8y8fzw",
+    "from": "year list"
+   }
+  ]
+ },
+ {
+  "id": "h12",
+  "place": "United States",
+  "iso": "US",
+  "year": 1977,
+  "when": "1977",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, United States 1977):\n1. The Emotions - Best of My Love\n2. Barbra Streisand - Evergreen (Love Theme from A Star Is Born)\n3. Hot - Angel in Your Arms\n4. Kenny Nolan - I Like Dreamin'\n5. Thelma Houston - Don't Leave Me This Way\n6. Rita Coolidge - (Your Love Has Lifted Me) Higher and Higher\n7. Alan O'Day - Undercover Angel\n8. Mary MacGregor - Torn Between Two Lovers\n9. KC and the Sunshine Band - I'm Your Boogie Man\n10. Jimmy Buffett - Margaritaville\n11. Pablo Cruise - Whatcha Gonna Do?\n12. Peter McCann - Do You Wanna Make Love\n13. Stevie Wonder - Sir Duke\n14. Eagles - Hotel California\n15. Marvin Gaye - Got to Give It Up\n16. Bill Conti - Gonna Fly Now",
+  "own": 40,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "The Emotions",
+    "title": "Best of My Love",
+    "song": "s_a5accgmyk4",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Barbra Streisand",
+    "title": "Evergreen (Love Theme from A Star Is Born)",
+    "song": "s_pprqgfqna3",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Hot",
+    "title": "Angel in Your Arms",
+    "song": "s_2sqq9sr0q3",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Kenny Nolan",
+    "title": "I Like Dreamin'",
+    "song": "s_2xf5d8tt84",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Thelma Houston",
+    "title": "Don't Leave Me This Way",
+    "song": "s_8xp3ya6m54",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Rita Coolidge",
+    "title": "(Your Love Has Lifted Me) Higher and Higher",
+    "song": "s_42b7ny49bp",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Alan O'Day",
+    "title": "Undercover Angel",
+    "song": "s_4yycr7np4n",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Mary MacGregor",
+    "title": "Torn Between Two Lovers",
+    "song": "s_cpw8bgbxsq",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "KC and the Sunshine Band",
+    "title": "I'm Your Boogie Man",
+    "song": "s_d92beee05b",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Jimmy Buffett",
+    "title": "Margaritaville",
+    "song": "s_mhacqdgeb7",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Pablo Cruise",
+    "title": "Whatcha Gonna Do?",
+    "song": "s_k64q43mqke",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Peter McCann",
+    "title": "Do You Wanna Make Love",
+    "song": "s_9hxba1cp5v",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Stevie Wonder",
+    "title": "Sir Duke",
+    "song": "s_h99c2k2w1y",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Eagles",
+    "title": "Hotel California",
+    "song": "s_sjrdb8rtsy",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Marvin Gaye",
+    "title": "Got to Give It Up",
+    "song": "s_bj7hb2vgrf",
+    "from": "year list"
+   },
+   {
+    "n": 16,
+    "artist": "Bill Conti",
+    "title": "Gonna Fly Now",
+    "song": "s_y20efg4qee",
+    "from": "year list"
+   }
+  ]
+ },
+ {
+  "id": "h13",
+  "place": "United States",
+  "iso": "US",
+  "year": 1989,
+  "when": "1989",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, United States 1989):\n1. Chicago - Look Away\n2. Bobby Brown - My Prerogative\n3. Poison - Every Rose Has Its Thorn\n4. Paula Abdul - Straight Up\n5. Janet Jackson - Miss You Much\n6. Paula Abdul - Cold Hearted\n7. Bette Midler - Wind Beneath My Wings\n8. Will to Power - Baby, I Love Your Way/Freebird Medley\n9. Anita Baker - Giving You the Best That I Got\n10. Richard Marx - Right Here Waiting\n11. Boy Meets Girl - Waiting for a Star to Fall\n12. Debbie Gibson - Lost in Your Eyes\n13. Gloria Estefan - Don't Wanna Lose You\n14. Warrant - Heaven\n15. Bobby Brown - On Our Own\n16. Bon Jovi - I'll Be There for You",
+  "own": 40,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Chicago",
+    "title": "Look Away",
+    "song": "s_4rn2yxzgdh",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Bobby Brown",
+    "title": "My Prerogative",
+    "song": "s_5cd4mac8et",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Poison",
+    "title": "Every Rose Has Its Thorn",
+    "song": "s_345he7xrvc",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Paula Abdul",
+    "title": "Straight Up",
+    "song": "s_0yt7mmmzj6",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Janet Jackson",
+    "title": "Miss You Much",
+    "song": "s_806ydpns3d",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Paula Abdul",
+    "title": "Cold Hearted",
+    "song": "s_ztvyejtce7",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Bette Midler",
+    "title": "Wind Beneath My Wings",
+    "song": "s_wfdr4b0q0g",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Will to Power",
+    "title": "Baby, I Love Your Way/Freebird Medley",
+    "song": "s_e2t0pabhq0",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Anita Baker",
+    "title": "Giving You the Best That I Got",
+    "song": "s_by3dfbsyh2",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Richard Marx",
+    "title": "Right Here Waiting",
+    "song": "s_3b9svzfmha",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Boy Meets Girl",
+    "title": "Waiting for a Star to Fall",
+    "song": "s_tzf8bd7f8h",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Debbie Gibson",
+    "title": "Lost in Your Eyes",
+    "song": "s_8yjtb6wk0q",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Gloria Estefan",
+    "title": "Don't Wanna Lose You",
+    "song": "s_8j4r82yw47",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Warrant",
+    "title": "Heaven",
+    "song": "s_sgvqgyjsy2",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Bobby Brown",
+    "title": "On Our Own",
+    "song": "s_gvdy88eayr",
+    "from": "year list"
+   },
+   {
+    "n": 16,
+    "artist": "Bon Jovi",
+    "title": "I'll Be There for You",
+    "song": "s_x1qr7ymafh",
+    "from": "year list"
+   }
+  ]
+ },
+ {
+  "id": "h14",
+  "place": "United States",
+  "iso": "US",
+  "year": 2001,
+  "when": "2001",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, United States 2001):\n1. Lifehouse - Hanging by a Moment\n2. Alicia Keys - Fallin'\n3. Train - Drops of Jupiter (Tell Me)\n4. Jennifer Lopez featuring Ja Rule - I'm Real (Murder Remix)\n5. Matchbox Twenty - If You're Gone\n6. Eve featuring Gwen Stefani - Let Me Blow Ya Mind\n7. Lenny Kravitz - Again\n8. Destiny's Child - Independent Women Part I\n9. Blu Cantrell - Hit 'Em Up Style (Oops!)\n10. Shaggy featuring Rikrok - It Wasn't Me\n11. Joe featuring Mystikal - Stutter\n12. Staind - It's Been Awhile\n13. Usher - U Remind Me\n14. Jagged Edge with Nelly - Where the Party At\n15. Shaggy featuring Rayvon - Angel\n16. Nelly featuring City Spud - Ride wit Me",
+  "own": 40,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Lifehouse",
+    "title": "Hanging by a Moment",
+    "song": "s_c21vhcy68b",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Alicia Keys",
+    "title": "Fallin'",
+    "song": "s_cnvgtw2106",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Train",
+    "title": "Drops of Jupiter (Tell Me)",
+    "song": "s_mtc1m5hczr",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Jennifer Lopez featuring Ja Rule",
+    "title": "I'm Real (Murder Remix)",
+    "song": "s_cpxkx5gxfv",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Matchbox Twenty",
+    "title": "If You're Gone",
+    "song": "s_r2g0mrsz0x",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Eve featuring Gwen Stefani",
+    "title": "Let Me Blow Ya Mind",
+    "song": "s_str68ay0cz",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Lenny Kravitz",
+    "title": "Again",
+    "song": "s_wtrtnb66kz",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Destiny's Child",
+    "title": "Independent Women Part I",
+    "song": "s_z9rvtrqawk",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Blu Cantrell",
+    "title": "Hit 'Em Up Style (Oops!)",
+    "song": "s_x1tr8f1ge2",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Shaggy featuring Rikrok",
+    "title": "It Wasn't Me",
+    "song": "s_pnzqknf9yz",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Joe featuring Mystikal",
+    "title": "Stutter",
+    "song": "s_q0b8g50n40",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Staind",
+    "title": "It's Been Awhile",
+    "song": "s_wjk9cp1c88",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Usher",
+    "title": "U Remind Me",
+    "song": "s_m1bq4xgz7v",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Jagged Edge with Nelly",
+    "title": "Where the Party At",
+    "song": "s_t4p9nztc1v",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Shaggy featuring Rayvon",
+    "title": "Angel",
+    "song": "s_e5ayh57hfk",
+    "from": "year list"
+   },
+   {
+    "n": 16,
+    "artist": "Nelly featuring City Spud",
+    "title": "Ride wit Me",
+    "song": "s_v0js4tx1wf",
+    "from": "year list"
+   }
+  ]
+ },
+ {
+  "id": "h15",
+  "place": "United States",
+  "iso": "US",
+  "year": 2014,
+  "when": "2014",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, United States 2014):\n1. Pharrell Williams - Happy\n2. Macklemore & Ryan Lewis feat. Wanz - Thrift Shop\n3. Katy Perry feat. Juicy J - Dark Horse\n4. Robin Thicke feat. T.I. & Pharrell - Blurred Lines\n5. John Legend - All of Me\n6. Imagine Dragons - Radioactive\n7. Carrie Underwood - Something in the Water\n8. Romeo Santos - Propuesta Indecente\n9. Florida Georgia Line feat. Luke Bryan - This Is How We Roll\n10. OneRepublic - Counting Stars\n11. Jason Derulo feat. 2 Chainz - Talk Dirty\n12. Meghan Trainor - All About That Bass\n13. Ariana Grande feat. Iggy Azalea - Problem\n14. Pitbull feat. Kesha - Timber\n15. Taylor Swift - Shake It Off\n16. Baauer - Harlem Shake",
+  "own": 15,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Pharrell Williams",
+    "title": "Happy",
+    "song": "s_799zvy3a4v",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Macklemore & Ryan Lewis feat. Wanz",
+    "title": "Thrift Shop",
+    "song": "s_6yxcnbqqc8",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Katy Perry feat. Juicy J",
+    "title": "Dark Horse",
+    "song": "s_j73rptm01p",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Robin Thicke feat. T.I. & Pharrell",
+    "title": "Blurred Lines",
+    "song": "s_evsy8c29c8",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "John Legend",
+    "title": "All of Me",
+    "song": "s_sj52b3nnf4",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Imagine Dragons",
+    "title": "Radioactive",
+    "song": "s_yzcewt6jkd",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Carrie Underwood",
+    "title": "Something in the Water",
+    "song": "s_vnn2rhg3mr",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Romeo Santos",
+    "title": "Propuesta Indecente",
+    "song": "s_zh0gp9g98p",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Florida Georgia Line feat. Luke Bryan",
+    "title": "This Is How We Roll",
+    "song": "s_a5bp2aq0mk",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "OneRepublic",
+    "title": "Counting Stars",
+    "song": "s_n7b8ymdkw8",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Jason Derulo feat. 2 Chainz",
+    "title": "Talk Dirty",
+    "song": "s_6ny44707ez",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Meghan Trainor",
+    "title": "All About That Bass",
+    "song": "s_5x1yfw12bh",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Ariana Grande feat. Iggy Azalea",
+    "title": "Problem",
+    "song": "s_nza4xja9fr",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Pitbull feat. Kesha",
+    "title": "Timber",
+    "song": "s_qcdq1xfg40",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Taylor Swift",
+    "title": "Shake It Off",
+    "song": "s_1ne07436jy",
+    "from": "year list"
+   },
+   {
+    "n": 16,
+    "artist": "Baauer",
+    "title": "Harlem Shake",
+    "song": "s_c47jsc63e6",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h16",
+  "place": "United States",
+  "iso": "US",
+  "year": 2026,
+  "when": "2026",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, United States 2026):\n1. Ella Langley - Choosin' Texas\n2. Bruno Mars - I Just Might\n3. Taylor Swift - Patient Zero\n4. Taylor Swift - The Fate of Ophelia\n5. Taylor Swift - I Knew It, I Knew You\n6. Mariah Carey - All I Want for Christmas Is You\n7. Taylor Swift - Opalite\n8. Olivia Rodrigo - Drop Dead\n9. Ariana Grande - Hate That I Made You Love Me\n10. Lady Gaga and Bruno Mars - Die with a Smile\n11. Kendrick Lamar and SZA - Luther\n12. Shaboozey - A Bar Song (Tipsy)\n13. Teddy Swims - Lose Control\n14. Billie Eilish - Birds of a Feather\n15. Benson Boone - Beautiful Things\n16. Post Malone featuring Morgan Wallen - I Had Some Help",
+  "own": 12,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Ella Langley",
+    "title": "Choosin' Texas",
+    "song": "s_9vahqbrgnh",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Bruno Mars",
+    "title": "I Just Might",
+    "song": "s_0e337fdk0m",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Taylor Swift",
+    "title": "Patient Zero",
+    "song": "s_z5r3ct2qyq",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Taylor Swift",
+    "title": "The Fate of Ophelia",
+    "song": "s_tnqb1qea0a",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Taylor Swift",
+    "title": "I Knew It, I Knew You",
+    "song": "s_1y6mvkx2zd",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Mariah Carey",
+    "title": "All I Want for Christmas Is You",
+    "song": "s_26f6dcsgqf",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Taylor Swift",
+    "title": "Opalite",
+    "song": "s_gah9f8hcmv",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Olivia Rodrigo",
+    "title": "Drop Dead",
+    "song": "s_cgn2k0k6xv",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Ariana Grande",
+    "title": "Hate That I Made You Love Me",
+    "song": "s_wzd7g2gnnc",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Lady Gaga and Bruno Mars",
+    "title": "Die with a Smile",
+    "song": "s_50m1cbdhsg",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Kendrick Lamar and SZA",
+    "title": "Luther",
+    "song": "s_5j2drxjyws",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Shaboozey",
+    "title": "A Bar Song (Tipsy)",
+    "song": "s_9wqgtyq5kv",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Teddy Swims",
+    "title": "Lose Control",
+    "song": "s_hpm2wwkdwx",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Billie Eilish",
+    "title": "Birds of a Feather",
+    "song": "s_cjkcymg6ce",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Benson Boone",
+    "title": "Beautiful Things",
+    "song": "s_9cbfgd82mn",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Post Malone featuring Morgan Wallen",
+    "title": "I Had Some Help",
+    "song": "s_hfmsrpsgb0",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h17",
+  "place": "Indonesia",
+  "iso": "ID",
+  "year": 2016,
+  "when": "2016",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Indonesia 2016):\n1. Anji - Dia\n2. Tulus - Pamit\n3. Ayu Ting Ting - Kekasihku\n4. Rizky Febian - Kesempurnaan Cinta\n5. HIVI! - Pelangi\n6. Repvblik - Aku Tetap Cinta\n7. Afgan, Raisa - Percayalah\n8. Rossa - Jangan Hilangkan Dia\n9. Melly Goeslaw, Marthino Lio - Ratusan Purnama\n10. Isyana Sarasvati - Mimpi\n11. Agnez Mo - Sebuah Rasa\n12. Raisa - Kali Kedua\n13. Tulus - Sepatu\n14. NOAH - Separuh Aku\n15. Raisa - Serba Salah\n16. Geisha - Lumpuhkan Ingatanku",
+  "own": 12,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Anji",
+    "title": "Dia",
+    "song": "s_wk1fdf9m42",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Tulus",
+    "title": "Pamit",
+    "song": "s_g66pj1kp2h",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Ayu Ting Ting",
+    "title": "Kekasihku",
+    "song": "s_pnz5mqdwre",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Rizky Febian",
+    "title": "Kesempurnaan Cinta",
+    "song": "s_783j399jde",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "HIVI!",
+    "title": "Pelangi",
+    "song": "s_vn62a6ge6b",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Repvblik",
+    "title": "Aku Tetap Cinta",
+    "song": "s_t4e1gjacj5",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Afgan, Raisa",
+    "title": "Percayalah",
+    "song": "s_ncnrg0fctw",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Rossa",
+    "title": "Jangan Hilangkan Dia",
+    "song": "s_abnr04wrqd",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Melly Goeslaw, Marthino Lio",
+    "title": "Ratusan Purnama",
+    "song": "s_6cytsa9dm0",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Isyana Sarasvati",
+    "title": "Mimpi",
+    "song": "s_zjw6be3twv",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Agnez Mo",
+    "title": "Sebuah Rasa",
+    "song": "s_3yzbg1jjmb",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Raisa",
+    "title": "Kali Kedua",
+    "song": "s_s8g5bgg5r7",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Tulus",
+    "title": "Sepatu",
+    "song": "s_wp7r05wcr5",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "NOAH",
+    "title": "Separuh Aku",
+    "song": "s_36v1vgjp9z",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Raisa",
+    "title": "Serba Salah",
+    "song": "s_5ca3ctk7jq",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Geisha",
+    "title": "Lumpuhkan Ingatanku",
+    "song": "s_bfedm6vt7e",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h18",
+  "place": "Indonesia",
+  "iso": "ID",
+  "year": 2017,
+  "when": "2017",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Indonesia 2017):\n1. Armada - Asal Kau Bahagia\n2. Anji - Dia\n3. Via Vallen - Sayang\n4. Tulus - Pamit\n5. Nella Kharisma - Jaran Goyang\n6. Payung Teduh - Akad\n7. Virgoun - Bukti\n8. Virgoun - Surat Cinta Untuk Starla\n9. Ayu Ting Ting - Kamu Kamu Kamu\n10. Lesti - Egois\n11. Judika - Jadi Aku Sebentar Saja\n12. Raisa, Isyana Sarasvati - Anganku Anganmu\n13. Fildan - Terima Kasihku\n14. Agnez Mo - Long As I Get Paid\n15. Rizky Febian - Kesempurnaan Cinta\n16. HIVI! - Pelangi",
+  "own": 14,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Armada",
+    "title": "Asal Kau Bahagia",
+    "song": "s_2eh9qyz8sy",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Anji",
+    "title": "Dia",
+    "song": "s_wk1fdf9m42",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Via Vallen",
+    "title": "Sayang",
+    "song": "s_sctb024fs4",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Tulus",
+    "title": "Pamit",
+    "song": "s_g66pj1kp2h",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Nella Kharisma",
+    "title": "Jaran Goyang",
+    "song": "s_sjavec7mx5",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Payung Teduh",
+    "title": "Akad",
+    "song": "s_thw5drvt0c",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Virgoun",
+    "title": "Bukti",
+    "song": "s_e5gfk5c6aw",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Virgoun",
+    "title": "Surat Cinta Untuk Starla",
+    "song": "s_7gtr4kss4p",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Ayu Ting Ting",
+    "title": "Kamu Kamu Kamu",
+    "song": "s_qb7aphdzmn",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Lesti",
+    "title": "Egois",
+    "song": "s_2d79hacmgf",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Judika",
+    "title": "Jadi Aku Sebentar Saja",
+    "song": "s_cmrn2m6kb7",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Raisa, Isyana Sarasvati",
+    "title": "Anganku Anganmu",
+    "song": "s_j17jf424m3",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Fildan",
+    "title": "Terima Kasihku",
+    "song": "s_k3adgd8njq",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Agnez Mo",
+    "title": "Long As I Get Paid",
+    "song": "s_sjedh0qtfg",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Rizky Febian",
+    "title": "Kesempurnaan Cinta",
+    "song": "s_783j399jde",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "HIVI!",
+    "title": "Pelangi",
+    "song": "s_vn62a6ge6b",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h19",
+  "place": "Indonesia",
+  "iso": "ID",
+  "year": 2019,
+  "when": "2019",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Indonesia 2019):\n1. Siti Badriah - Lagi Syantik\n2. Via Vallen - Meraih Bintang\n3. Andmesh - Cinta Luar Biasa\n4. NEAR, Dian Sorowea - Karna Su Sayang\n5. Stephanie Poetri - I Love You 3000\n6. Fiersa Besari, Thantri - Waktu Yang Salah\n7. Denny Caknan - Kartonyono Medot Janji\n8. Judika - Cinta Karena Cinta\n9. Seventeen - Kemarin\n10. Gen Halilintar - Ziggy Zagga\n11. Andmesh - Hanya Rindu\n12. Fiersa Besari - Celengan Rindu\n13. Sabyan - Deen Assalam\n14. Virgoun - Bukti\n15. Anji - Menunggu Kamu\n16. Armada - Asal Kau Bahagia",
+  "own": 12,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Siti Badriah",
+    "title": "Lagi Syantik",
+    "song": "s_w78gg7e4jw",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Via Vallen",
+    "title": "Meraih Bintang",
+    "song": "s_egvhech1t7",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Andmesh",
+    "title": "Cinta Luar Biasa",
+    "song": "s_7we86tn44g",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "NEAR, Dian Sorowea",
+    "title": "Karna Su Sayang",
+    "song": "s_8b2vat8j6t",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Stephanie Poetri",
+    "title": "I Love You 3000",
+    "song": "s_116bnb33t3",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Fiersa Besari, Thantri",
+    "title": "Waktu Yang Salah",
+    "song": "s_5y13qd90k4",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Denny Caknan",
+    "title": "Kartonyono Medot Janji",
+    "song": "s_011maf3vqx",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Judika",
+    "title": "Cinta Karena Cinta",
+    "song": "s_bhjckr5e56",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Seventeen",
+    "title": "Kemarin",
+    "song": "s_ygtc3h2wap",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Gen Halilintar",
+    "title": "Ziggy Zagga",
+    "song": "s_zcxhhzqj32",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Andmesh",
+    "title": "Hanya Rindu",
+    "song": "s_1rg7jxtxar",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Fiersa Besari",
+    "title": "Celengan Rindu",
+    "song": "s_8t52dc6jry",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Sabyan",
+    "title": "Deen Assalam",
+    "song": "s_rbxgrbqkss",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Virgoun",
+    "title": "Bukti",
+    "song": "s_e5gfk5c6aw",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Anji",
+    "title": "Menunggu Kamu",
+    "song": "s_n3zxrew844",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Armada",
+    "title": "Asal Kau Bahagia",
+    "song": "s_2eh9qyz8sy",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h20",
+  "place": "Indonesia",
+  "iso": "ID",
+  "year": 2020,
+  "when": "2020",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Indonesia 2020):\n1. Mahen - Pura Pura Lupa\n2. Hindia - Secukupnya\n3. Andmesh - Cinta Luar Biasa\n4. Pamungkas - One Only\n5. Weird Genius, Sara Fajira - Lathi\n6. Mawar de Jongh - Lebih Dari Egoku\n7. Fiersa Besari, Thantri - Waktu Yang Salah\n8. Denny Caknan - Los Dol\n9. Rizky Febian - Cuek\n10. Bunga Citra Lestari, Ariel NOAH - Menghapus Jejakmu\n11. Tiara Andini - Maafkan Aku\n12. Stephanie Poetri - I Love You 3000\n13. Judika - Cinta Karena Cinta\n14. Denny Caknan - Kartonyono Medot Janji\n15. Seventeen - Kemarin\n16. Siti Badriah - Lagi Syantik",
+  "own": 11,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Mahen",
+    "title": "Pura Pura Lupa",
+    "song": "s_vsw8e7qznt",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Hindia",
+    "title": "Secukupnya",
+    "song": "s_3ft83s1807",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Andmesh",
+    "title": "Cinta Luar Biasa",
+    "song": "s_7we86tn44g",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Pamungkas",
+    "title": "One Only",
+    "song": "s_8tmwxxme4d",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Weird Genius, Sara Fajira",
+    "title": "Lathi",
+    "song": "s_131yjs8veq",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Mawar de Jongh",
+    "title": "Lebih Dari Egoku",
+    "song": "s_eprr1a1tqk",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Fiersa Besari, Thantri",
+    "title": "Waktu Yang Salah",
+    "song": "s_5y13qd90k4",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Denny Caknan",
+    "title": "Los Dol",
+    "song": "s_cs4nypdy1t",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Rizky Febian",
+    "title": "Cuek",
+    "song": "s_8kbwzxe6vd",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Bunga Citra Lestari, Ariel NOAH",
+    "title": "Menghapus Jejakmu",
+    "song": "s_0f985egz8x",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Tiara Andini",
+    "title": "Maafkan Aku",
+    "song": "s_5ynb058ve6",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Stephanie Poetri",
+    "title": "I Love You 3000",
+    "song": "s_116bnb33t3",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Judika",
+    "title": "Cinta Karena Cinta",
+    "song": "s_bhjckr5e56",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Denny Caknan",
+    "title": "Kartonyono Medot Janji",
+    "song": "s_011maf3vqx",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Seventeen",
+    "title": "Kemarin",
+    "song": "s_ygtc3h2wap",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Siti Badriah",
+    "title": "Lagi Syantik",
+    "song": "s_w78gg7e4jw",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h21",
+  "place": "Indonesia",
+  "iso": "ID",
+  "year": 2022,
+  "when": "2022",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Indonesia 2022):\n1. Tulus - Hati-Hati di Jalan\n2. Pamungkas - To the Bone\n3. Keisya Levronka - Tak Ingin Usai\n4. GANGGA - Blue Jeans\n5. Farel Prayoga - Ojo Dibandingke\n6. Feby Putri, Fiersa Besari - Runtuh\n7. Anneth - Mungkin Hari Ini Esok Atau Nanti\n8. Yeni Inka, Farel Prayoga - Joko Tingkir Ngombe Dawet\n9. Mahalini - Sisa Rasa\n10. Lyodra, Andi Rianto - Sang Dewi\n11. Happy Asmara, Denny Caknan - Madiun Ngawi\n12. Tiara Andini - Merasa Indah\n13. Mahalini - Kisah Sempurna\n14. Denny Caknan, Happy Asmara - Satru 2\n15. Fabio Asher - Bertahan Terluka\n16. Nadin Amizah - Bertaut",
+  "own": 15,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Tulus",
+    "title": "Hati-Hati di Jalan",
+    "song": "s_cc80w0fkpb",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Pamungkas",
+    "title": "To the Bone",
+    "song": "s_16t10bsrmq",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Keisya Levronka",
+    "title": "Tak Ingin Usai",
+    "song": "s_sb73x92vfp",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "GANGGA",
+    "title": "Blue Jeans",
+    "song": "s_p1xzmehs5p",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Farel Prayoga",
+    "title": "Ojo Dibandingke",
+    "song": "s_jvrph635d6",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Feby Putri, Fiersa Besari",
+    "title": "Runtuh",
+    "song": "s_ay3vx8q8nz",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Anneth",
+    "title": "Mungkin Hari Ini Esok Atau Nanti",
+    "song": "s_fr95ca81x7",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Yeni Inka, Farel Prayoga",
+    "title": "Joko Tingkir Ngombe Dawet",
+    "song": "s_79e0pfdabh",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Mahalini",
+    "title": "Sisa Rasa",
+    "song": "s_w93v4n2mhb",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Lyodra, Andi Rianto",
+    "title": "Sang Dewi",
+    "song": "s_8554wjgzqk",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Happy Asmara, Denny Caknan",
+    "title": "Madiun Ngawi",
+    "song": "s_ek9kqqqbky",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Tiara Andini",
+    "title": "Merasa Indah",
+    "song": "s_hqfht3nras",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Mahalini",
+    "title": "Kisah Sempurna",
+    "song": "s_r6t18kq775",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Denny Caknan, Happy Asmara",
+    "title": "Satru 2",
+    "song": "s_5nm3yykm0p",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Fabio Asher",
+    "title": "Bertahan Terluka",
+    "song": "s_hye8xvvwfs",
+    "from": "year list"
+   },
+   {
+    "n": 16,
+    "artist": "Nadin Amizah",
+    "title": "Bertaut",
+    "song": "s_gkdhx5eb9k",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h22",
+  "place": "Indonesia",
+  "iso": "ID",
+  "year": 2023,
+  "when": "2023",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Indonesia 2023):\n1. Anggi Marito - Tak Segampang Itu\n2. Tulus - Hati-Hati di Jalan\n3. NDX A.K.A. - Nemen (HipHop Dangdut Version)\n4. Raim Laode - Komang\n5. Keisya Levronka - Tak Ingin Usai\n6. Denny Caknan - Kalih Welasku\n7. Nadin Amizah - Rayuan Perempuan Gila\n8. Nadhif Basalamah - penjaga hati\n9. Feby Putri, Fiersa Besari - Runtuh\n10. Mahalini - Sial\n11. Idgitaf - Satu-Satu\n12. Putri Ariani - Loneliness\n13. Tiara Andini - Usai\n14. Jaz - Bersamamu\n15. Mahalini - Sisa Rasa\n16. Farel Prayoga - Ojo Dibandingke",
+  "own": 14,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Anggi Marito",
+    "title": "Tak Segampang Itu",
+    "song": "s_xm2x8ycsm1",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Tulus",
+    "title": "Hati-Hati di Jalan",
+    "song": "s_cc80w0fkpb",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "NDX A.K.A.",
+    "title": "Nemen (HipHop Dangdut Version)",
+    "song": "s_dh9k6gqa99",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Raim Laode",
+    "title": "Komang",
+    "song": "s_09kfptn0xx",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Keisya Levronka",
+    "title": "Tak Ingin Usai",
+    "song": "s_sb73x92vfp",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Denny Caknan",
+    "title": "Kalih Welasku",
+    "song": "s_9dbwk31x0w",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Nadin Amizah",
+    "title": "Rayuan Perempuan Gila",
+    "song": "s_kwpvcm0s3j",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Nadhif Basalamah",
+    "title": "penjaga hati",
+    "song": "s_qrn5eq2g12",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Feby Putri, Fiersa Besari",
+    "title": "Runtuh",
+    "song": "s_ay3vx8q8nz",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Mahalini",
+    "title": "Sial",
+    "song": "s_8d6k3x24xq",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Idgitaf",
+    "title": "Satu-Satu",
+    "song": "s_35nm2hg2z4",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Putri Ariani",
+    "title": "Loneliness",
+    "song": "s_w64krpfmvm",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Tiara Andini",
+    "title": "Usai",
+    "song": "s_qx574pnz35",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Jaz",
+    "title": "Bersamamu",
+    "song": "s_g517563kqr",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Mahalini",
+    "title": "Sisa Rasa",
+    "song": "s_w93v4n2mhb",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Farel Prayoga",
+    "title": "Ojo Dibandingke",
+    "song": "s_jvrph635d6",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h23",
+  "place": "Indonesia",
+  "iso": "ID",
+  "year": 2025,
+  "when": "2025",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Indonesia 2025):\n1. Fourtwnty, Charita Utami - Mangu\n2. Bernadya - Satu Bulan\n3. Silet Open Up, Jacson Zeran, Juan Reza, Diva Aurel - Tabola Bale\n4. Tenxi, Jemsii, Naykilla - Garam & Madu (Sakit Dadaku)\n5. Nadhif Basalamah - penjaga hati\n6. NIKI - You'll Be in My Heart\n7. NDX A.K.A. - Tresno Tekan Mati New Version - Remastered 2023\n8. .Feast - Nina\n9. For Revenge - Serana\n10. Rizky Febian, Adrian Khalif - Alamak\n11. Barasuara - Terbuang Dalam Waktu\n12. Raim Laode - Lesung Pipi\n13. Juan Reza - Pica Pica\n14. Pamungkas - Monolog\n15. Adrian Khalif, Juicy Luicy - Sialan\n16. Sal Priadi - Gala bunga matahari",
+  "own": 14,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Fourtwnty, Charita Utami",
+    "title": "Mangu",
+    "song": "s_ewaqvhcb5k",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Bernadya",
+    "title": "Satu Bulan",
+    "song": "s_ps0cqm39zc",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Silet Open Up, Jacson Zeran, Juan Reza, Diva Aurel",
+    "title": "Tabola Bale",
+    "song": "s_wvr71pxr7f",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Tenxi, Jemsii, Naykilla",
+    "title": "Garam & Madu (Sakit Dadaku)",
+    "song": "s_zm9znnm2dp",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Nadhif Basalamah",
+    "title": "penjaga hati",
+    "song": "s_qrn5eq2g12",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "NIKI",
+    "title": "You'll Be in My Heart",
+    "song": "s_v2ekw6yd3s",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "NDX A.K.A.",
+    "title": "Tresno Tekan Mati New Version - Remastered 2023",
+    "song": "s_yje0ep5mpk",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": ".Feast",
+    "title": "Nina",
+    "song": "s_f1j0e9wq79",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "For Revenge",
+    "title": "Serana",
+    "song": "s_1r6h1fqqz3",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Rizky Febian, Adrian Khalif",
+    "title": "Alamak",
+    "song": "s_2bmhh4w7gz",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Barasuara",
+    "title": "Terbuang Dalam Waktu",
+    "song": "s_5vx46m5wsm",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Raim Laode",
+    "title": "Lesung Pipi",
+    "song": "s_dqa5hjshn1",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Juan Reza",
+    "title": "Pica Pica",
+    "song": "s_dfe7ve8mxz",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Pamungkas",
+    "title": "Monolog",
+    "song": "s_3evz518yj1",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Adrian Khalif, Juicy Luicy",
+    "title": "Sialan",
+    "song": "s_88d8062me7",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Sal Priadi",
+    "title": "Gala bunga matahari",
+    "song": "s_9br5cbvsme",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h24",
+  "place": "Indonesia",
+  "iso": "ID",
+  "year": 2026,
+  "when": "2026",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Indonesia 2026):\n1. Idgitaf - Sedia Aku Sebelum Hujan\n2. Nadhif Basalamah - Kota Ini Tak Sama Tanpamu\n3. Tulus - Teh Hijau\n4. Fourtwnty, Charita Utami - Mangu\n5. Silet Open Up, Jacson Zeran, Juan Reza, Diva Aurel - Tabola Bale\n6. Tenxi, Jemsii, Naykilla - Garam & Madu (Sakit Dadaku)\n7. NIKI - You'll Be in My Heart\n8. .Feast - Nina\n9. For Revenge - Serana\n10. Bernadya - Satu Bulan\n11. Nadhif Basalamah - penjaga hati\n12. Adrian Khalif, Juicy Luicy - Sialan\n13. Sal Priadi - Gala bunga matahari\n14. Lyodra - Tak Dianggap\n15. Mahalini - Mati-Matian\n16. Anggi Marito - Tak Segampang Itu",
+  "own": 6,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Idgitaf",
+    "title": "Sedia Aku Sebelum Hujan",
+    "song": "s_2sqm8d8bbv",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Nadhif Basalamah",
+    "title": "Kota Ini Tak Sama Tanpamu",
+    "song": "s_etrgt45spj",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Tulus",
+    "title": "Teh Hijau",
+    "song": "s_bjbhgxj3jp",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Fourtwnty, Charita Utami",
+    "title": "Mangu",
+    "song": "s_ewaqvhcb5k",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Silet Open Up, Jacson Zeran, Juan Reza, Diva Aurel",
+    "title": "Tabola Bale",
+    "song": "s_wvr71pxr7f",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Tenxi, Jemsii, Naykilla",
+    "title": "Garam & Madu (Sakit Dadaku)",
+    "song": "s_zm9znnm2dp",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "NIKI",
+    "title": "You'll Be in My Heart",
+    "song": "s_v2ekw6yd3s",
+    "from": "fill"
+   },
+   {
+    "n": 8,
+    "artist": ".Feast",
+    "title": "Nina",
+    "song": "s_f1j0e9wq79",
+    "from": "fill"
+   },
+   {
+    "n": 9,
+    "artist": "For Revenge",
+    "title": "Serana",
+    "song": "s_1r6h1fqqz3",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "Bernadya",
+    "title": "Satu Bulan",
+    "song": "s_ps0cqm39zc",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Nadhif Basalamah",
+    "title": "penjaga hati",
+    "song": "s_qrn5eq2g12",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Adrian Khalif, Juicy Luicy",
+    "title": "Sialan",
+    "song": "s_88d8062me7",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Sal Priadi",
+    "title": "Gala bunga matahari",
+    "song": "s_9br5cbvsme",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Lyodra",
+    "title": "Tak Dianggap",
+    "song": "s_1zgq2sbzp1",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Mahalini",
+    "title": "Mati-Matian",
+    "song": "s_kdjyk2yg11",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Anggi Marito",
+    "title": "Tak Segampang Itu",
+    "song": "s_xm2x8ycsm1",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h25",
+  "place": "Nigeria",
+  "iso": "NG",
+  "year": 1970,
+  "when": "1970",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Nigeria 1970):\n1. Eddie Okwedi - Happy Survival\n2. Victor Olaiya - Okere\n3. Ayinla Omowura - Aja To F'oju D'ejo\n4. Celestine Ukwu - Igede\n5. Cardinal Rex Lawson - Sawale\n6. Celestine Ukwu - Ije Enu\n7. Sir Victor Uwaifo - Joromi\n8. Sir Victor Uwaifo - Guitar Boy\n9. Babatunde Olatunji - Jin-Go-Lo-Ba\n10. Babatunde Olatunji - Akiwowo\n11. Babatunde Olatunji - Oya\n12. Babatunde Olatunji - Shango\n13. Babatunde Olatunji - Kiyakiya",
+  "own": 8,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Eddie Okwedi",
+    "title": "Happy Survival",
+    "song": "s_1tn2efwzw0",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Victor Olaiya",
+    "title": "Okere",
+    "song": "s_gycebf72jv",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Ayinla Omowura",
+    "title": "Aja To F'oju D'ejo",
+    "song": "s_ct9mqq0srt",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Celestine Ukwu",
+    "title": "Igede",
+    "song": "s_6b7w1tkwdz",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Cardinal Rex Lawson",
+    "title": "Sawale",
+    "song": "s_c2nx58hx0p",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Celestine Ukwu",
+    "title": "Ije Enu",
+    "song": "s_66sn7p8b00",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Sir Victor Uwaifo",
+    "title": "Joromi",
+    "song": "s_99xeh5avrs",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Sir Victor Uwaifo",
+    "title": "Guitar Boy",
+    "song": "s_wgz5sj4g2w",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Babatunde Olatunji",
+    "title": "Jin-Go-Lo-Ba",
+    "song": "s_cxh501f068",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "Babatunde Olatunji",
+    "title": "Akiwowo",
+    "song": "s_21nfvrrgfw",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Babatunde Olatunji",
+    "title": "Oya",
+    "song": "s_b849d2xd0t",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Babatunde Olatunji",
+    "title": "Shango",
+    "song": "s_9zh4v2hv35",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Babatunde Olatunji",
+    "title": "Kiyakiya",
+    "song": "s_4xeg2r5ayf",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h26",
+  "place": "Nigeria",
+  "iso": "NG",
+  "year": 1972,
+  "when": "1972",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Nigeria 1972):\n1. Wrinkar Experience - Fuel for Love\n2. Haruna Ishola - Oroki Social Club\n3. Ebenezer Obey - Board Members\n4. Chief Stephen Osita Osadebe - Monkey De Work Baboon De Chop\n5. The Strangers - Love Rock\n6. Fela Kuti - Jeun Ko Ku (Chop'n Quench)\n7. Fela Kuti - Lady\n8. Sonny Okosun - Help\n9. Fela Kuti - Shakara (Oloje)\n10. The Hygrades - In the Jungle\n11. Celestine Ukwu - Okwukwe Na Nchekwube\n12. The Wings - You'll Want Me Back\n13. Ayinla Omowura - Challenge Cup '72\n14. Ayinla Omowura - Danfo O Siere\n15. Eddie Okwedi - Happy Survival\n16. Victor Olaiya - Okere",
+  "own": 13,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Wrinkar Experience",
+    "title": "Fuel for Love",
+    "song": "s_cnq9pp3snx",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Haruna Ishola",
+    "title": "Oroki Social Club",
+    "song": "s_34p1qc9wdh",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Ebenezer Obey",
+    "title": "Board Members",
+    "song": "s_wfbd57cds0",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Chief Stephen Osita Osadebe",
+    "title": "Monkey De Work Baboon De Chop",
+    "song": "s_t8vs2wvxax",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "The Strangers",
+    "title": "Love Rock",
+    "song": "s_7a20k4j8hf",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Fela Kuti",
+    "title": "Jeun Ko Ku (Chop'n Quench)",
+    "song": "s_xw1td6qpf3",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Fela Kuti",
+    "title": "Lady",
+    "song": "s_rhwq9ze55j",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Sonny Okosun",
+    "title": "Help",
+    "song": "s_cyextvherq",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Fela Kuti",
+    "title": "Shakara (Oloje)",
+    "song": "s_97zhsapc85",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "The Hygrades",
+    "title": "In the Jungle",
+    "song": "s_gyzadg5gyv",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Celestine Ukwu",
+    "title": "Okwukwe Na Nchekwube",
+    "song": "s_dsvjddpyy8",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "The Wings",
+    "title": "You'll Want Me Back",
+    "song": "s_n3d83kttsa",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Ayinla Omowura",
+    "title": "Challenge Cup '72",
+    "song": "s_6c3yw3e5v0",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Ayinla Omowura",
+    "title": "Danfo O Siere",
+    "song": "s_vsn6edysa2",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Eddie Okwedi",
+    "title": "Happy Survival",
+    "song": "s_1tn2efwzw0",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Victor Olaiya",
+    "title": "Okere",
+    "song": "s_gycebf72jv",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h27",
+  "place": "Nigeria",
+  "iso": "NG",
+  "year": 1973,
+  "when": "1973",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Nigeria 1973):\n1. Ebenezer Obey - The Horse, the Man and His Son\n2. Wrinkar Experience - Fuel for Love\n3. Ofege - Try and Love\n4. Ebenezer Obey - Board Members\n5. The Funkees - Akula Owu Onyeara\n6. The Strangers - Love Rock\n7. Ayinla Omowura - Orin Owo Ile Eko\n8. Fela Kuti - Gentleman\n9. Ofege - Nobody Fails\n10. MonoMono - Give the Beggar a Chance\n11. Wrinkar Experience - Ballad of a Sad Young Woman\n12. The Wings - Someone Else Will\n13. Fela Kuti - Lady\n14. Sonny Okosun - Help\n15. Fela Kuti - Shakara (Oloje)\n16. Haruna Ishola - Oroki Social Club",
+  "own": 12,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Ebenezer Obey",
+    "title": "The Horse, the Man and His Son",
+    "song": "s_pzmj8tpebe",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Wrinkar Experience",
+    "title": "Fuel for Love",
+    "song": "s_cnq9pp3snx",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Ofege",
+    "title": "Try and Love",
+    "song": "s_he0wz224mg",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Ebenezer Obey",
+    "title": "Board Members",
+    "song": "s_wfbd57cds0",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "The Funkees",
+    "title": "Akula Owu Onyeara",
+    "song": "s_tppdwgw1t5",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "The Strangers",
+    "title": "Love Rock",
+    "song": "s_7a20k4j8hf",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Ayinla Omowura",
+    "title": "Orin Owo Ile Eko",
+    "song": "s_7xrxhhbf18",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Fela Kuti",
+    "title": "Gentleman",
+    "song": "s_8gym758jae",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Ofege",
+    "title": "Nobody Fails",
+    "song": "s_b09svst09s",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "MonoMono",
+    "title": "Give the Beggar a Chance",
+    "song": "s_nr62cazve5",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Wrinkar Experience",
+    "title": "Ballad of a Sad Young Woman",
+    "song": "s_5efezvhfmg",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "The Wings",
+    "title": "Someone Else Will",
+    "song": "s_saygrmmeg8",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Fela Kuti",
+    "title": "Lady",
+    "song": "s_rhwq9ze55j",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Sonny Okosun",
+    "title": "Help",
+    "song": "s_cyextvherq",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Fela Kuti",
+    "title": "Shakara (Oloje)",
+    "song": "s_97zhsapc85",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Haruna Ishola",
+    "title": "Oroki Social Club",
+    "song": "s_34p1qc9wdh",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h28",
+  "place": "Nigeria",
+  "iso": "NG",
+  "year": 1975,
+  "when": "1975",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Nigeria 1975):\n1. Fela Kuti - Water No Get Enemy\n2. King Sunny Adé - Esubiri Ebo Mi\n3. Sikiru Ayinde Barrister - Ori Mi Ewo Ni Nse\n4. Oriental Brothers International Band - Iheoma Adighi Onye Oso\n5. Ebenezer Obey - Ota Mi Dehin Lehin Mi\n6. King Sunny Adé - Synchro System\n7. Oriental Brothers International Band - Onye Oma Mmadu\n8. King Sunny Adé - E Kilo F'omo Ode\n9. Ayinla Omowura - Challenge Cup '74\n10. The Wings - Single Boy\n11. Ebenezer Obey - The Horse, the Man and His Son\n12. Ofege - Try and Love\n13. The Funkees - Akula Owu Onyeara\n14. Ofege - Nobody Fails\n15. MonoMono - Give the Beggar a Chance\n16. Fela Kuti - Gentleman",
+  "own": 7,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Fela Kuti",
+    "title": "Water No Get Enemy",
+    "song": "s_gbsf7g1s7r",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "King Sunny Adé",
+    "title": "Esubiri Ebo Mi",
+    "song": "s_gzr7wdprtr",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Sikiru Ayinde Barrister",
+    "title": "Ori Mi Ewo Ni Nse",
+    "song": "s_qgr0ans9zk",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Oriental Brothers International Band",
+    "title": "Iheoma Adighi Onye Oso",
+    "song": "s_wy1nwpe4b0",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Ebenezer Obey",
+    "title": "Ota Mi Dehin Lehin Mi",
+    "song": "s_6vf42krz4a",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "King Sunny Adé",
+    "title": "Synchro System",
+    "song": "s_yjgxvxfm8d",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Oriental Brothers International Band",
+    "title": "Onye Oma Mmadu",
+    "song": "s_8c4za412t6",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "King Sunny Adé",
+    "title": "E Kilo F'omo Ode",
+    "song": "s_fdx8pzdx6g",
+    "from": "fill"
+   },
+   {
+    "n": 9,
+    "artist": "Ayinla Omowura",
+    "title": "Challenge Cup '74",
+    "song": "s_0ftz2hf6p5",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "The Wings",
+    "title": "Single Boy",
+    "song": "s_6t30jh51k0",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Ebenezer Obey",
+    "title": "The Horse, the Man and His Son",
+    "song": "s_pzmj8tpebe",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Ofege",
+    "title": "Try and Love",
+    "song": "s_he0wz224mg",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "The Funkees",
+    "title": "Akula Owu Onyeara",
+    "song": "s_tppdwgw1t5",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Ofege",
+    "title": "Nobody Fails",
+    "song": "s_b09svst09s",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "MonoMono",
+    "title": "Give the Beggar a Chance",
+    "song": "s_nr62cazve5",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Fela Kuti",
+    "title": "Gentleman",
+    "song": "s_8gym758jae",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h29",
+  "place": "Nigeria",
+  "iso": "NG",
+  "year": 1976,
+  "when": "1976",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Nigeria 1976):\n1. Nelly Uchendu - Love Nwantinti\n2. Fela Kuti - Water No Get Enemy\n3. Salawa Abeni - Late General Murtala Ramat Mohammed\n4. Sikiru Ayinde Barrister - Ori Mi Ewo Ni Nse\n5. Fela Kuti - Zombie\n6. Ebenezer Obey - Ota Mi Dehin Lehin Mi\n7. Ayinla Omowura - Owo Udoji\n8. Celestine Ukwu - Money Palava\n9. Original Wings - Tribute to Spud Nathan\n10. Prince Nico Mbarga & Rocafil Jazz - Sweet Mother\n11. Oriental Brothers International Band - Onye Oma Mmadu\n12. King Sunny Adé - Esubiri Ebo Mi\n13. Oriental Brothers International Band - Iheoma Adighi Onye Oso\n14. King Sunny Adé - Synchro System\n15. King Sunny Adé - E Kilo F'omo Ode\n16. Ayinla Omowura - Challenge Cup '74",
+  "own": 10,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Nelly Uchendu",
+    "title": "Love Nwantinti",
+    "song": "s_ryep87n3gs",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Fela Kuti",
+    "title": "Water No Get Enemy",
+    "song": "s_gbsf7g1s7r",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Salawa Abeni",
+    "title": "Late General Murtala Ramat Mohammed",
+    "song": "s_65jww2z40c",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Sikiru Ayinde Barrister",
+    "title": "Ori Mi Ewo Ni Nse",
+    "song": "s_qgr0ans9zk",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Fela Kuti",
+    "title": "Zombie",
+    "song": "s_6kqt1gzp4g",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Ebenezer Obey",
+    "title": "Ota Mi Dehin Lehin Mi",
+    "song": "s_6vf42krz4a",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Ayinla Omowura",
+    "title": "Owo Udoji",
+    "song": "s_yv55b0b1sp",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Celestine Ukwu",
+    "title": "Money Palava",
+    "song": "s_ca5rejk1pn",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Original Wings",
+    "title": "Tribute to Spud Nathan",
+    "song": "s_zgdhrnxm0h",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Prince Nico Mbarga & Rocafil Jazz",
+    "title": "Sweet Mother",
+    "song": "s_y505trqm0g",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Oriental Brothers International Band",
+    "title": "Onye Oma Mmadu",
+    "song": "s_8c4za412t6",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "King Sunny Adé",
+    "title": "Esubiri Ebo Mi",
+    "song": "s_gzr7wdprtr",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Oriental Brothers International Band",
+    "title": "Iheoma Adighi Onye Oso",
+    "song": "s_wy1nwpe4b0",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "King Sunny Adé",
+    "title": "Synchro System",
+    "song": "s_yjgxvxfm8d",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "King Sunny Adé",
+    "title": "E Kilo F'omo Ode",
+    "song": "s_fdx8pzdx6g",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Ayinla Omowura",
+    "title": "Challenge Cup '74",
+    "song": "s_0ftz2hf6p5",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h30",
+  "place": "Nigeria",
+  "iso": "NG",
+  "year": 1978,
+  "when": "1978",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Nigeria 1978):\n1. Bongos Ikwue & The Groovies - Still Searching\n2. Prince Nico Mbarga & Rocafil Jazz - Sweet Mother\n3. Oriental Brothers International Band - Nwanne Awu Enyi\n4. Sonny Okosun - Fire in Soweto\n5. Sweet Breeze - She's My Choice\n6. Christy Essien - Freedom\n7. Ebenezer Obey - Igba Owuro Lawa\n8. Harry Mosco - Country Boy (Mr. Funkees)\n9. Christy Essien - Patience\n10. Sonny Okosun - Papa's Land\n11. Nelly Uchendu - Aka Bu Eze\n12. King Sunny Adé - Kiti Kiti\n13. Nelly Uchendu - Love Nwantinti\n14. Salawa Abeni - Late General Murtala Ramat Mohammed\n15. Fela Kuti - Zombie\n16. Celestine Ukwu - Money Palava",
+  "own": 9,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Bongos Ikwue & The Groovies",
+    "title": "Still Searching",
+    "song": "s_4dh9xywsdy",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Prince Nico Mbarga & Rocafil Jazz",
+    "title": "Sweet Mother",
+    "song": "s_y505trqm0g",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Oriental Brothers International Band",
+    "title": "Nwanne Awu Enyi",
+    "song": "s_y1czevtdwn",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Sonny Okosun",
+    "title": "Fire in Soweto",
+    "song": "s_j111966c2e",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Sweet Breeze",
+    "title": "She's My Choice",
+    "song": "s_730zawrgjg",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Christy Essien",
+    "title": "Freedom",
+    "song": "s_ybtspqyakk",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Ebenezer Obey",
+    "title": "Igba Owuro Lawa",
+    "song": "s_2n8fdmg9b3",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Harry Mosco",
+    "title": "Country Boy (Mr. Funkees)",
+    "song": "s_2jsf6yypy6",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Christy Essien",
+    "title": "Patience",
+    "song": "s_d5ch33kyk3",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Sonny Okosun",
+    "title": "Papa's Land",
+    "song": "s_1swajby90x",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Nelly Uchendu",
+    "title": "Aka Bu Eze",
+    "song": "s_h3ng4p37q6",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "King Sunny Adé",
+    "title": "Kiti Kiti",
+    "song": "s_1g7bq7ssed",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Nelly Uchendu",
+    "title": "Love Nwantinti",
+    "song": "s_ryep87n3gs",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Salawa Abeni",
+    "title": "Late General Murtala Ramat Mohammed",
+    "song": "s_65jww2z40c",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Fela Kuti",
+    "title": "Zombie",
+    "song": "s_6kqt1gzp4g",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Celestine Ukwu",
+    "title": "Money Palava",
+    "song": "s_ca5rejk1pn",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h31",
+  "place": "Nigeria",
+  "iso": "NG",
+  "year": 1979,
+  "when": "1979",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Nigeria 1979):\n1. C.A.C. Good Women Choir, Ibadan - Odun Nlo Sopin\n2. Bongos Ikwue & The Groovies - Still Searching\n3. Sikiru Ayinde Barrister - Fuji Reggae Series 2\n4. Oriental Brothers International Band - Nwanne Awu Enyi\n5. King Sunny Adé - Ariya Is Unlimited\n6. Sweet Breeze - She's My Choice\n7. Orlando Julius - Disco Hi-Life\n8. Lijadu Sisters - Orere Elejigbo\n9. Lijadu Sisters - Come On Home\n10. Harry Mosco - Country Boy (Mr. Funkees)\n11. Christy Essien - Patience\n12. Ebenezer Obey - Igba Owuro Lawa\n13. Prince Nico Mbarga & Rocafil Jazz - Sweet Mother\n14. Sonny Okosun - Fire in Soweto\n15. Christy Essien - Freedom\n16. Sonny Okosun - Papa's Land",
+  "own": 9,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "C.A.C. Good Women Choir, Ibadan",
+    "title": "Odun Nlo Sopin",
+    "song": "s_2k31p1qxsm",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Bongos Ikwue & The Groovies",
+    "title": "Still Searching",
+    "song": "s_4dh9xywsdy",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Sikiru Ayinde Barrister",
+    "title": "Fuji Reggae Series 2",
+    "song": "s_s3tbafcb9b",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Oriental Brothers International Band",
+    "title": "Nwanne Awu Enyi",
+    "song": "s_y1czevtdwn",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "King Sunny Adé",
+    "title": "Ariya Is Unlimited",
+    "song": "s_n92ysgn2sk",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Sweet Breeze",
+    "title": "She's My Choice",
+    "song": "s_730zawrgjg",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Orlando Julius",
+    "title": "Disco Hi-Life",
+    "song": "s_2vzzqzarc6",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Lijadu Sisters",
+    "title": "Orere Elejigbo",
+    "song": "s_neqhf3qmkb",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Lijadu Sisters",
+    "title": "Come On Home",
+    "song": "s_6d6ft6sspd",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Harry Mosco",
+    "title": "Country Boy (Mr. Funkees)",
+    "song": "s_2jsf6yypy6",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Christy Essien",
+    "title": "Patience",
+    "song": "s_d5ch33kyk3",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Ebenezer Obey",
+    "title": "Igba Owuro Lawa",
+    "song": "s_2n8fdmg9b3",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Prince Nico Mbarga & Rocafil Jazz",
+    "title": "Sweet Mother",
+    "song": "s_y505trqm0g",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Sonny Okosun",
+    "title": "Fire in Soweto",
+    "song": "s_j111966c2e",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Christy Essien",
+    "title": "Freedom",
+    "song": "s_ybtspqyakk",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Sonny Okosun",
+    "title": "Papa's Land",
+    "song": "s_1swajby90x",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h32",
+  "place": "Nigeria",
+  "iso": "NG",
+  "year": 2026,
+  "when": "2026",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Nigeria 2026):\n1. Fola featuring Ayra Starr - Treat U Right\n2. Asake and Wizkid - Jogodo\n3. Asake and DJ Snake - Worship\n4. Blaqbonez featuring Asake - Chanel\n5. Asake - Forgiveness\n6. Ckay featuring Mavo - Body (danz)\n7. Shoday and Fola - Paparazzi\n8. Bnxn and Sarz - Back Outside\n9. Asake - Gratitude\n10. Davido, JAZZWRLD and GL Ceejay - I Know Who I Be\n11. Asake - Lonely at the Top\n12. Ruger - Asiwaju\n13. BNXN, Kizz Daniel & Seyi Vibez - Gwagwalada\n14. Asake - 2:30\n15. Odumodublvck, Bloody Civilian & Wale - Blood On The Dance Floor\n16. Rema - Charm",
+  "own": 10,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Fola featuring Ayra Starr",
+    "title": "Treat U Right",
+    "song": "s_45gdm9142x",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Asake and Wizkid",
+    "title": "Jogodo",
+    "song": "s_4n1feyvta9",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Asake and DJ Snake",
+    "title": "Worship",
+    "song": "s_txr8zcp7nc",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Blaqbonez featuring Asake",
+    "title": "Chanel",
+    "song": "s_k3dwc8e4r0",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Asake",
+    "title": "Forgiveness",
+    "song": "s_dgwqec7n7n",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Ckay featuring Mavo",
+    "title": "Body (danz)",
+    "song": "s_79c76pe821",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Shoday and Fola",
+    "title": "Paparazzi",
+    "song": "s_zdepzfmwz0",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Bnxn and Sarz",
+    "title": "Back Outside",
+    "song": "s_4z3entzsv7",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Asake",
+    "title": "Gratitude",
+    "song": "s_aa48mv8e3h",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Davido, JAZZWRLD and GL Ceejay",
+    "title": "I Know Who I Be",
+    "song": "s_x6bhx16fw0",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Asake",
+    "title": "Lonely at the Top",
+    "song": "s_jv67tfz7fk",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Ruger",
+    "title": "Asiwaju",
+    "song": "s_q7kx176cfs",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "BNXN, Kizz Daniel & Seyi Vibez",
+    "title": "Gwagwalada",
+    "song": "s_79y6ekh260",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Asake",
+    "title": "2:30",
+    "song": "s_8v7xcmcyx8",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Odumodublvck, Bloody Civilian & Wale",
+    "title": "Blood On The Dance Floor",
+    "song": "s_axs894za15",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Rema",
+    "title": "Charm",
+    "song": "s_a4zd4gtjh7",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h33",
+  "place": "Brazil",
+  "iso": "BR",
+  "year": 1963,
+  "when": "1963",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Brazil 1963):\n1. Trio Esperança - Filme triste\n2. Moacyr Franco - Doce Amargura\n3. Moacyr Franco - Que Será De Ti\n4. Agnaldo Rayol - Acorrentados\n5. Jorge Ben - Mas Que Nada\n6. Celly Campello - Banho de Lua\n7. Celly Campello - Estúpido Cupido\n8. Dolores Duran - A Noite do Meu Bem\n9. João Gilberto - Samba de uma Nota Só\n10. João Gilberto - O Pato\n11. João Gilberto - Desafinado\n12. Luiz Bonfá - Manhã de Carnaval\n13. João Gilberto - Chega de Saudade\n14. Elza Soares - Se Acaso Você Chegasse\n15. Ataulfo Alves - Ai, Que Saudades da Amélia\n16. Francisco Alves - Aquarela do Brasil",
+  "own": 8,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Trio Esperança",
+    "title": "Filme triste",
+    "song": "s_h9ge1s1y4e",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Moacyr Franco",
+    "title": "Doce Amargura",
+    "song": "s_w15pc12f08",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Moacyr Franco",
+    "title": "Que Será De Ti",
+    "song": "s_g9983nbchd",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Agnaldo Rayol",
+    "title": "Acorrentados",
+    "song": "s_2tpf9rrn9k",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Jorge Ben",
+    "title": "Mas Que Nada",
+    "song": "s_kzf8gn94qd",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Celly Campello",
+    "title": "Banho de Lua",
+    "song": "s_hjjwf7hj9z",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Celly Campello",
+    "title": "Estúpido Cupido",
+    "song": "s_t64qgfx9vy",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Dolores Duran",
+    "title": "A Noite do Meu Bem",
+    "song": "s_ybeztg8aw5",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "João Gilberto",
+    "title": "Samba de uma Nota Só",
+    "song": "s_5r1831xg4f",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "João Gilberto",
+    "title": "O Pato",
+    "song": "s_wm9975fgk7",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "João Gilberto",
+    "title": "Desafinado",
+    "song": "s_0eqpvqj6me",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Luiz Bonfá",
+    "title": "Manhã de Carnaval",
+    "song": "s_4yvht6vdsj",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "João Gilberto",
+    "title": "Chega de Saudade",
+    "song": "s_vptj2y4yek",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Elza Soares",
+    "title": "Se Acaso Você Chegasse",
+    "song": "s_bsp4ds80y3",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Ataulfo Alves",
+    "title": "Ai, Que Saudades da Amélia",
+    "song": "s_vw1fjt94gr",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Francisco Alves",
+    "title": "Aquarela do Brasil",
+    "song": "s_wra8wnagm0",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h34",
+  "place": "Brazil",
+  "iso": "BR",
+  "year": 1966,
+  "when": "1966",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Brazil 1966):\n1. Roberto Carlos - Quero que vá tudo pro inferno\n2. Jair Rodrigues - Tristeza\n3. Chico Buarque - A Banda (Ah Bahn-da)\n4. Roberto Carlos - Esqueça\n5. Jair Rodrigues - Disparada\n6. Ronnie Von - Meu Bem\n7. Wanderléa - Ternura\n8. Elis Regina - Arrastão\n9. Erasmo Carlos - Festa de Arromba\n10. Demônios da Garoa - Trem das Onze\n11. Roberto Carlos - O Calhambeque\n12. Roberto Carlos - Não quero ver você triste\n13. Ary Toledo - Pau de Arara\n14. Jair Rodrigues - Deixa Isso Pra Lá\n15. Agnaldo Rayol - Acorrentados\n16. Giane - Dominique",
+  "own": 11,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Roberto Carlos",
+    "title": "Quero que vá tudo pro inferno",
+    "song": "s_ykev23raz0",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Jair Rodrigues",
+    "title": "Tristeza",
+    "song": "s_36vh9rxat4",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Chico Buarque",
+    "title": "A Banda (Ah Bahn-da)",
+    "song": "s_gbw97cahxg",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Roberto Carlos",
+    "title": "Esqueça",
+    "song": "s_ftcz99dfkh",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Jair Rodrigues",
+    "title": "Disparada",
+    "song": "s_hj4bzkqrf7",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Ronnie Von",
+    "title": "Meu Bem",
+    "song": "s_h6pxtj14cn",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Wanderléa",
+    "title": "Ternura",
+    "song": "s_rnt8bvmg3a",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Elis Regina",
+    "title": "Arrastão",
+    "song": "s_cs3wsk7q0y",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Erasmo Carlos",
+    "title": "Festa de Arromba",
+    "song": "s_gz7x0dd5mr",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Demônios da Garoa",
+    "title": "Trem das Onze",
+    "song": "s_eat69x1kcn",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Roberto Carlos",
+    "title": "O Calhambeque",
+    "song": "s_n1h35ks1jf",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Roberto Carlos",
+    "title": "Não quero ver você triste",
+    "song": "s_g34br2qmfz",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Ary Toledo",
+    "title": "Pau de Arara",
+    "song": "s_azk007b969",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Jair Rodrigues",
+    "title": "Deixa Isso Pra Lá",
+    "song": "s_ch6ktbc4kt",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Agnaldo Rayol",
+    "title": "Acorrentados",
+    "song": "s_2tpf9rrn9k",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Giane",
+    "title": "Dominique",
+    "song": "s_r9f7h84kya",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h35",
+  "place": "Brazil",
+  "iso": "BR",
+  "year": 1971,
+  "when": "1971",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Brazil 1971):\n1. Roberto Carlos - Detalhes\n2. Paulinho da Viola - Foi um Rio que Passou em Minha Vida\n3. Toquinho, Vinicius de Moraes & Marília Medalha - Tarde em Itapoã\n4. Coral de Joab - Pra Frente Brasil\n5. Roberto Carlos - Jesus Cristo\n6. Antônio Carlos & Jocafi - Você Abusou\n7. Luiz Gonzaga - Ovo de Codorna\n8. Tim Maia - Você\n9. Roberto Carlos - Debaixo dos Caracóis dos Seus Cabelos\n10. Clara Nunes - Ê Baiana\n11. João Só - Menina da Ladeira\n12. Gal Costa - Como 2 e 2\n13. Chico Buarque - Cotidiano\n14. Jair Rodrigues - Festa para um Rei Negro\n15. Tim Maia - Não Quero Dinheiro (Só Quero Amar)\n16. Elis Regina - Madalena",
+  "own": 15,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Roberto Carlos",
+    "title": "Detalhes",
+    "song": "s_rv9w4f1bsy",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Paulinho da Viola",
+    "title": "Foi um Rio que Passou em Minha Vida",
+    "song": "s_dw11sfb3x0",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Toquinho, Vinicius de Moraes & Marília Medalha",
+    "title": "Tarde em Itapoã",
+    "song": "s_hn8efdnhzp",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Coral de Joab",
+    "title": "Pra Frente Brasil",
+    "song": "s_bpjwkmpxk8",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Roberto Carlos",
+    "title": "Jesus Cristo",
+    "song": "s_ppfz5zg9p2",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Antônio Carlos & Jocafi",
+    "title": "Você Abusou",
+    "song": "s_g11cfjjxkw",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Luiz Gonzaga",
+    "title": "Ovo de Codorna",
+    "song": "s_adxrm360pj",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Tim Maia",
+    "title": "Você",
+    "song": "s_72fwk46fha",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Roberto Carlos",
+    "title": "Debaixo dos Caracóis dos Seus Cabelos",
+    "song": "s_4d0y4xgxvt",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Clara Nunes",
+    "title": "Ê Baiana",
+    "song": "s_ne3whcyepz",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "João Só",
+    "title": "Menina da Ladeira",
+    "song": "s_s64wjqem8p",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Gal Costa",
+    "title": "Como 2 e 2",
+    "song": "s_pj3n38j22r",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Chico Buarque",
+    "title": "Cotidiano",
+    "song": "s_abyz0qj686",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Jair Rodrigues",
+    "title": "Festa para um Rei Negro",
+    "song": "s_kaps2cdtpy",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Tim Maia",
+    "title": "Não Quero Dinheiro (Só Quero Amar)",
+    "song": "s_zawqemj1d2",
+    "from": "year list"
+   },
+   {
+    "n": 16,
+    "artist": "Elis Regina",
+    "title": "Madalena",
+    "song": "s_f8vjr6b8cr",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h36",
+  "place": "Brazil",
+  "iso": "BR",
+  "year": 1974,
+  "when": "1974",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Brazil 1974):\n1. Morris Albert - Feelings\n2. Secos & Molhados - O Vira\n3. Benito di Paula - Retalhos de Cetim\n4. Luiz Ayrão - No Silêncio da Madrugada\n5. Secos & Molhados - Sangue Latino\n6. Roberto Carlos - O Portão\n7. Sérgio Reis - João de Barro\n8. Fernando Mendes - Cadeira de Rodas\n9. Ivan Lins - Abre Alas\n10. Hyldon - Na Rua, na Chuva, na Fazenda (Casinha de Sapê)\n11. Dave Maclean - Me and You\n12. Raul Seixas - Gita\n13. Jair Rodrigues - O Mundo Melhor de Pixinguinha\n14. Vanusa - Manhãs de Setembro\n15. Martinho da Vila - Canta, Canta, Minha Gente\n16. Gilberto Gil - Eu Só Quero um Xodó",
+  "own": 15,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Morris Albert",
+    "title": "Feelings",
+    "song": "s_avtqtf7ffy",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Secos & Molhados",
+    "title": "O Vira",
+    "song": "s_fgphx4xs38",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Benito di Paula",
+    "title": "Retalhos de Cetim",
+    "song": "s_p4g5w781zp",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Luiz Ayrão",
+    "title": "No Silêncio da Madrugada",
+    "song": "s_3rxectchye",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Secos & Molhados",
+    "title": "Sangue Latino",
+    "song": "s_pscbzw4j46",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Roberto Carlos",
+    "title": "O Portão",
+    "song": "s_pagdggwnxn",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Sérgio Reis",
+    "title": "João de Barro",
+    "song": "s_zszqg6rv8c",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Fernando Mendes",
+    "title": "Cadeira de Rodas",
+    "song": "s_04jkjncnzd",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Ivan Lins",
+    "title": "Abre Alas",
+    "song": "s_12mxekfq6q",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Hyldon",
+    "title": "Na Rua, na Chuva, na Fazenda (Casinha de Sapê)",
+    "song": "s_6ae5wq430q",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Dave Maclean",
+    "title": "Me and You",
+    "song": "s_ddex4rr0j0",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Raul Seixas",
+    "title": "Gita",
+    "song": "s_5ch6pa6n9k",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Jair Rodrigues",
+    "title": "O Mundo Melhor de Pixinguinha",
+    "song": "s_7zvfag1mq7",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Vanusa",
+    "title": "Manhãs de Setembro",
+    "song": "s_nf6sgp9kzh",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Martinho da Vila",
+    "title": "Canta, Canta, Minha Gente",
+    "song": "s_mcmkjv5ges",
+    "from": "year list"
+   },
+   {
+    "n": 16,
+    "artist": "Gilberto Gil",
+    "title": "Eu Só Quero um Xodó",
+    "song": "s_8b53fd130w",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h37",
+  "place": "Brazil",
+  "iso": "BR",
+  "year": 1977,
+  "when": "1977",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Brazil 1977):\n1. Roberto Carlos - Amigo\n2. Luiz Melodia - Juventude Transviada\n3. Peninha - Sonhos\n4. Guilherme Arantes - Meu Mundo e Nada Mais\n5. Djavan - Flor de Lis\n6. Agepê - Menina dos Cabelos Longos\n7. Fernando Mendes - Sorte Tem Quem Acredita Nela\n8. Cassiano - Coleção\n9. Rita Lee - Arrombou a Festa\n10. Elis Regina - Romaria\n11. Raul Seixas - Maluco Beleza\n12. Ivan Lins - Somos Todos Iguais Nesta Noite\n13. Márcio Lott - Marcas do Que Se Foi\n14. Sidney Magal - Se Te Agarro com Outro Te Mato\n15. Chico Buarque & Milton Nascimento - O Que Será (À Flor da Terra)\n16. Chico Buarque - Meu Caro Amigo",
+  "own": 14,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Roberto Carlos",
+    "title": "Amigo",
+    "song": "s_xyewrrz5p8",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Luiz Melodia",
+    "title": "Juventude Transviada",
+    "song": "s_h50n9ckes2",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Peninha",
+    "title": "Sonhos",
+    "song": "s_sdaaaw2gxq",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Guilherme Arantes",
+    "title": "Meu Mundo e Nada Mais",
+    "song": "s_b90jnsh9dr",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Djavan",
+    "title": "Flor de Lis",
+    "song": "s_s83h76a7bz",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Agepê",
+    "title": "Menina dos Cabelos Longos",
+    "song": "s_dr4hjves6b",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Fernando Mendes",
+    "title": "Sorte Tem Quem Acredita Nela",
+    "song": "s_6g170tb5kg",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Cassiano",
+    "title": "Coleção",
+    "song": "s_gac3efsyp4",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Rita Lee",
+    "title": "Arrombou a Festa",
+    "song": "s_2v25c3cgg8",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Elis Regina",
+    "title": "Romaria",
+    "song": "s_g1jshgxc4h",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Raul Seixas",
+    "title": "Maluco Beleza",
+    "song": "s_675kym0e6x",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Ivan Lins",
+    "title": "Somos Todos Iguais Nesta Noite",
+    "song": "s_bkw4eptwpm",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Márcio Lott",
+    "title": "Marcas do Que Se Foi",
+    "song": "s_dzpn7vbk6b",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "Sidney Magal",
+    "title": "Se Te Agarro com Outro Te Mato",
+    "song": "s_wfcz7myvej",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "Chico Buarque & Milton Nascimento",
+    "title": "O Que Será (À Flor da Terra)",
+    "song": "s_sn8a9s5ych",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Chico Buarque",
+    "title": "Meu Caro Amigo",
+    "song": "s_pj7jfxzkax",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h38",
+  "place": "Brazil",
+  "iso": "BR",
+  "year": 2011,
+  "when": "2011",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Brazil 2011):\n1. Luan Santana - Amar Não é Pecado\n2. Luan Santana - Um Beijo\n3. Michel Teló - Ai Se Eu Te Pego\n4. Luan Santana - Adrenalina\n5. Luan Santana - As Lembranças Vão Na Mala\n6. Luan Santana - Nega\n7. Gusttavo Lima - Balada\n8. Luan Santana - Meteoro\n9. Victor & Leo - Borboletas\n10. Seu Jorge - Burguesinha\n11. MC Créu - Dança do Créu\n12. MC Marcinho - Glamurosa\n13. Bonde do Tigrão - Cerol na Mão\n14. Claudinho & Buchecha - Conquista\n15. Cidinho & Doca - Rap da Felicidade\n16. MC Bob Rum - Rap do Silva",
+  "own": 6,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Luan Santana",
+    "title": "Amar Não é Pecado",
+    "song": "s_rhb1fnbz9z",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Luan Santana",
+    "title": "Um Beijo",
+    "song": "s_bf07781x6x",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Michel Teló",
+    "title": "Ai Se Eu Te Pego",
+    "song": "s_pgwzqwtwp2",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Luan Santana",
+    "title": "Adrenalina",
+    "song": "s_qfc1jkn3z3",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Luan Santana",
+    "title": "As Lembranças Vão Na Mala",
+    "song": "s_ndzppqxyw8",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Luan Santana",
+    "title": "Nega",
+    "song": "s_v7h844gmrw",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Gusttavo Lima",
+    "title": "Balada",
+    "song": "s_095g61xfng",
+    "from": "fill"
+   },
+   {
+    "n": 8,
+    "artist": "Luan Santana",
+    "title": "Meteoro",
+    "song": "s_72x7y683v4",
+    "from": "fill"
+   },
+   {
+    "n": 9,
+    "artist": "Victor & Leo",
+    "title": "Borboletas",
+    "song": "s_5nc43sk3xs",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "Seu Jorge",
+    "title": "Burguesinha",
+    "song": "s_s5bjtrps60",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "MC Créu",
+    "title": "Dança do Créu",
+    "song": "s_m8hez7sfn7",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "MC Marcinho",
+    "title": "Glamurosa",
+    "song": "s_50s722wnvt",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Bonde do Tigrão",
+    "title": "Cerol na Mão",
+    "song": "s_c6d08vqt69",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Claudinho & Buchecha",
+    "title": "Conquista",
+    "song": "s_h9s7r5wepg",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Cidinho & Doca",
+    "title": "Rap da Felicidade",
+    "song": "s_yq88jg3n8r",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "MC Bob Rum",
+    "title": "Rap do Silva",
+    "song": "s_x7422xft56",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h39",
+  "place": "Brazil",
+  "iso": "BR",
+  "year": 2014,
+  "when": "2014",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Brazil 2014):\n1. Anitta - Zen\n2. Luan Santana - Cê Topa?\n3. Roberto Carlos - Esse Cara Sou Eu\n4. Luan Santana - Sogrão Caprichou\n5. Ludmilla - Hoje\n6. Anitta - Show das Poderosas\n7. Gusttavo Lima - Balada\n8. Michel Teló - Ai Se Eu Te Pego\n9. Luan Santana - Te Esperando\n10. Michel Teló - Humilde Residência\n11. Luan Santana - Incondicional\n12. Luan Santana - Te Vivo\n13. Luan Santana - Amar Não é Pecado\n14. Luan Santana - Um Beijo\n15. Luan Santana - Adrenalina\n16. Luan Santana - As Lembranças Vão Na Mala",
+  "own": 8,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Anitta",
+    "title": "Zen",
+    "song": "s_jvhxx0vht9",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Luan Santana",
+    "title": "Cê Topa?",
+    "song": "s_2ypm9t2sc5",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Roberto Carlos",
+    "title": "Esse Cara Sou Eu",
+    "song": "s_aew4rwbdtk",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Luan Santana",
+    "title": "Sogrão Caprichou",
+    "song": "s_f9mq9ts7jn",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Ludmilla",
+    "title": "Hoje",
+    "song": "s_dpsdmt9eb0",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Anitta",
+    "title": "Show das Poderosas",
+    "song": "s_ejv50wzs9x",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Gusttavo Lima",
+    "title": "Balada",
+    "song": "s_095g61xfng",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Michel Teló",
+    "title": "Ai Se Eu Te Pego",
+    "song": "s_pgwzqwtwp2",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Luan Santana",
+    "title": "Te Esperando",
+    "song": "s_dr6kzb7d1h",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "Michel Teló",
+    "title": "Humilde Residência",
+    "song": "s_yx1sfh1byw",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Luan Santana",
+    "title": "Incondicional",
+    "song": "s_ec714t475t",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Luan Santana",
+    "title": "Te Vivo",
+    "song": "s_24e9d6mg9s",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Luan Santana",
+    "title": "Amar Não é Pecado",
+    "song": "s_rhb1fnbz9z",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Luan Santana",
+    "title": "Um Beijo",
+    "song": "s_bf07781x6x",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Luan Santana",
+    "title": "Adrenalina",
+    "song": "s_qfc1jkn3z3",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Luan Santana",
+    "title": "As Lembranças Vão Na Mala",
+    "song": "s_ndzppqxyw8",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h40",
+  "place": "Brazil",
+  "iso": "BR",
+  "year": 2024,
+  "when": "2024",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Brazil 2024):\n1. Kevin o Chris and DJ Nk da Serra - Faz um Vuk Vuk (Teto Espelhado)\n2. Luísa Sonza - Chico\n3. Zé Neto & Cristiano - Barulho do Foguete\n4. Marília Mendonça - Leão\n5. Ana Castela - Nosso Quadro\n6. Simone Mendes - Erro Gostoso\n7. Hugo & Guilherme - Mal Feito\n8. Xamã - Malvadão 3\n9. Pedro Sampaio - Dançarina\n10. Gusttavo Lima and Ana Castela - Canudinho\n11. Manu Bahtidão and Simone Mendes - Daqui pra Sempre\n12. Pedro Sampaio - No Chão Novinha\n13. Kevin O Chris - Ela É do Tipo\n14. MC Fioti - Bum Bum Tam Tam\n15. Anitta - Vai Malandra\n16. MC Kevinho - Olha a Explosão",
+  "own": 9,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Kevin o Chris and DJ Nk da Serra",
+    "title": "Faz um Vuk Vuk (Teto Espelhado)",
+    "song": "s_jfcpghvmac",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Luísa Sonza",
+    "title": "Chico",
+    "song": "s_n6skp7j1j7",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Zé Neto & Cristiano",
+    "title": "Barulho do Foguete",
+    "song": "s_wrg1k6eg99",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Marília Mendonça",
+    "title": "Leão",
+    "song": "s_7g45h9ar2f",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Ana Castela",
+    "title": "Nosso Quadro",
+    "song": "s_hy5h75pm83",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Simone Mendes",
+    "title": "Erro Gostoso",
+    "song": "s_8w2tsdh1q8",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Hugo & Guilherme",
+    "title": "Mal Feito",
+    "song": "s_mj80z78z3z",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Xamã",
+    "title": "Malvadão 3",
+    "song": "s_edz0k88mvz",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Pedro Sampaio",
+    "title": "Dançarina",
+    "song": "s_71aydsgr6h",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Gusttavo Lima and Ana Castela",
+    "title": "Canudinho",
+    "song": "s_w1gsjfrbcs",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Manu Bahtidão and Simone Mendes",
+    "title": "Daqui pra Sempre",
+    "song": "s_6mtg4tzbg9",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Pedro Sampaio",
+    "title": "No Chão Novinha",
+    "song": "s_gqg7gp0gzg",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Kevin O Chris",
+    "title": "Ela É do Tipo",
+    "song": "s_2r8z8n397q",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "MC Fioti",
+    "title": "Bum Bum Tam Tam",
+    "song": "s_h44ep2hhtj",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Anitta",
+    "title": "Vai Malandra",
+    "song": "s_0tarjb4z9f",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "MC Kevinho",
+    "title": "Olha a Explosão",
+    "song": "s_eyfdq7wfyt",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h41",
+  "place": "Mexico",
+  "iso": "MX",
+  "year": 1961,
+  "when": "1961",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Mexico 1961):\n1. Los Teen Tops - Popotitos\n2. Los Teen Tops - Presumida\n3. Marco Antonio Muñiz - Escándalo\n4. César Costa - Mi pueblo\n5. Los Locos del Ritmo - Chica alborotada\n6. Juan Mendoza - Creí\n7. Javier Solís - Y...\n8. Los Hooligans - Agujetas de color de rosa\n9. Sonora Santanera - La Boa\n10. Los Teen Tops - La Plaga\n11. Los Dandys - Gema\n12. José Alfredo Jiménez - Ella\n13. Lola Beltrán - Cucurrucucú Paloma\n14. Pedro Infante - Cien Años\n15. Mariachi Vargas de Tecalitlán - El Son de la Negra\n16. Jorge Negrete - México Lindo y Querido",
+  "own": 7,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Los Teen Tops",
+    "title": "Popotitos",
+    "song": "s_wtegbt1ztb",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Los Teen Tops",
+    "title": "Presumida",
+    "song": "s_wag76q325b",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Marco Antonio Muñiz",
+    "title": "Escándalo",
+    "song": "s_9nhp3g5hdn",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "César Costa",
+    "title": "Mi pueblo",
+    "song": "s_thdn94j2h3",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Los Locos del Ritmo",
+    "title": "Chica alborotada",
+    "song": "s_wynf34nm2m",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Juan Mendoza",
+    "title": "Creí",
+    "song": "s_ravsk3601k",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Javier Solís",
+    "title": "Y...",
+    "song": "s_w2t456zx4t",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Los Hooligans",
+    "title": "Agujetas de color de rosa",
+    "song": "s_qekc0bpcm7",
+    "from": "fill"
+   },
+   {
+    "n": 9,
+    "artist": "Sonora Santanera",
+    "title": "La Boa",
+    "song": "s_jakk9sqb8t",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "Los Teen Tops",
+    "title": "La Plaga",
+    "song": "s_5tkk5p2fq4",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Los Dandys",
+    "title": "Gema",
+    "song": "s_y0xsxh4bcd",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "José Alfredo Jiménez",
+    "title": "Ella",
+    "song": "s_41s55n28zy",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Lola Beltrán",
+    "title": "Cucurrucucú Paloma",
+    "song": "s_mwv4mbd2my",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Pedro Infante",
+    "title": "Cien Años",
+    "song": "s_gfd5kaswyg",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Mariachi Vargas de Tecalitlán",
+    "title": "El Son de la Negra",
+    "song": "s_h5ksyb6bv0",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Jorge Negrete",
+    "title": "México Lindo y Querido",
+    "song": "s_7rd56h4a4r",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h42",
+  "place": "Mexico",
+  "iso": "MX",
+  "year": 1964,
+  "when": "1964",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Mexico 1964):\n1. Los Hermanos Carrión - Las cerezas\n2. Javier Solís - Entrega total\n3. Los Hermanos Carrión - Magia blanca\n4. José Alfredo Jiménez with Mariachi Vargas de Tecalitlán - Llegó borracho el borracho\n5. Sonia López - Enemigos\n6. Javier Solís - El loco\n7. Mayté Gaos - El gran Tomás\n8. Los Teen Tops - Popotitos\n9. Miguel Aceves Mejía & Marco Antonio Muñiz / / José Alfredo Jiménez - Muchacha bonita\n10. Javier Solís - Que se mueran de envidia\n11. Los Teen Tops - Presumida\n12. Marco Antonio Muñiz - Escándalo\n13. César Costa - Mi pueblo\n14. Javier Solís - Sombras\n15. José Alfredo Jiménez - Ella\n16. Lola Beltrán - Cucurrucucú Paloma",
+  "own": 7,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Los Hermanos Carrión",
+    "title": "Las cerezas",
+    "song": "s_8jky7z64gr",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Javier Solís",
+    "title": "Entrega total",
+    "song": "s_8ehbqbyqdk",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Los Hermanos Carrión",
+    "title": "Magia blanca",
+    "song": "s_xhe1npkx8p",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "José Alfredo Jiménez with Mariachi Vargas de Tecalitlán",
+    "title": "Llegó borracho el borracho",
+    "song": "s_grr9wc7kxr",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Sonia López",
+    "title": "Enemigos",
+    "song": "s_nryakp6s2g",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Javier Solís",
+    "title": "El loco",
+    "song": "s_8yv9hrpgf1",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Mayté Gaos",
+    "title": "El gran Tomás",
+    "song": "s_9se8csvq06",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Los Teen Tops",
+    "title": "Popotitos",
+    "song": "s_wtegbt1ztb",
+    "from": "fill"
+   },
+   {
+    "n": 9,
+    "artist": "Miguel Aceves Mejía & Marco Antonio Muñiz / / José Alfredo Jiménez",
+    "title": "Muchacha bonita",
+    "song": "s_ykaatax5fa",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "Javier Solís",
+    "title": "Que se mueran de envidia",
+    "song": "s_ezzzr5zm66",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Los Teen Tops",
+    "title": "Presumida",
+    "song": "s_wag76q325b",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Marco Antonio Muñiz",
+    "title": "Escándalo",
+    "song": "s_9nhp3g5hdn",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "César Costa",
+    "title": "Mi pueblo",
+    "song": "s_thdn94j2h3",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Javier Solís",
+    "title": "Sombras",
+    "song": "s_hxeqtmarj6",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "José Alfredo Jiménez",
+    "title": "Ella",
+    "song": "s_41s55n28zy",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Lola Beltrán",
+    "title": "Cucurrucucú Paloma",
+    "song": "s_mwv4mbd2my",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h43",
+  "place": "Mexico",
+  "iso": "MX",
+  "year": 1966,
+  "when": "1966",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Mexico 1966):\n1. Los Johnny Jets - Es Lupe\n2. Javier Solís - Amigo organillero\n3. Marco Antonio Muñiz - El despertar\n4. Javier Solís - Una limosna\n5. Los Apson - Fuiste a Acapulco\n6. Javier Solís - Sombras\n7. Javier Solís with Mariachi Jalisco de Pepe Villa - ¡Qué va!\n8. Javier Solís with Mariachi Jalisco de Pepe Villa - (Se te olvida) La mentira\n9. Javier Solís - Payaso\n10. Los Hermanos Carrión - Las cerezas\n11. Javier Solís - Entrega total\n12. Los Hermanos Carrión - Magia blanca\n13. José Alfredo Jiménez with Mariachi Vargas de Tecalitlán - Llegó borracho el borracho\n14. Sonia López - Enemigos\n15. Javier Solís - El loco\n16. Los Teen Tops - Popotitos",
+  "own": 6,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Los Johnny Jets",
+    "title": "Es Lupe",
+    "song": "s_wgjvf1a312",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Javier Solís",
+    "title": "Amigo organillero",
+    "song": "s_6fqsfn7js3",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Marco Antonio Muñiz",
+    "title": "El despertar",
+    "song": "s_n930n1bt4s",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Javier Solís",
+    "title": "Una limosna",
+    "song": "s_34r8ahdjna",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Los Apson",
+    "title": "Fuiste a Acapulco",
+    "song": "s_bbj5r6518c",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Javier Solís",
+    "title": "Sombras",
+    "song": "s_hxeqtmarj6",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Javier Solís with Mariachi Jalisco de Pepe Villa",
+    "title": "¡Qué va!",
+    "song": "s_h0v10tczc1",
+    "from": "fill"
+   },
+   {
+    "n": 8,
+    "artist": "Javier Solís with Mariachi Jalisco de Pepe Villa",
+    "title": "(Se te olvida) La mentira",
+    "song": "s_2d11zger1k",
+    "from": "fill"
+   },
+   {
+    "n": 9,
+    "artist": "Javier Solís",
+    "title": "Payaso",
+    "song": "s_8s8krc4sq6",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "Los Hermanos Carrión",
+    "title": "Las cerezas",
+    "song": "s_8jky7z64gr",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Javier Solís",
+    "title": "Entrega total",
+    "song": "s_8ehbqbyqdk",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Los Hermanos Carrión",
+    "title": "Magia blanca",
+    "song": "s_xhe1npkx8p",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "José Alfredo Jiménez with Mariachi Vargas de Tecalitlán",
+    "title": "Llegó borracho el borracho",
+    "song": "s_grr9wc7kxr",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Sonia López",
+    "title": "Enemigos",
+    "song": "s_nryakp6s2g",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Javier Solís",
+    "title": "El loco",
+    "song": "s_8yv9hrpgf1",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Los Teen Tops",
+    "title": "Popotitos",
+    "song": "s_wtegbt1ztb",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h44",
+  "place": "Mexico",
+  "iso": "MX",
+  "year": 1972,
+  "when": "1972",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Mexico 1972):\n1. Juan Gabriel - No tengo dinero\n2. Roberto Jordán - No se ha dado cuenta\n3. Víctor Yturbe \"El Pirulí\" - Verónica\n4. Los Baby's - ¿Por qué?\n5. Víctor Yturbe \"El Pirulí\" - Miénteme\n6. Roberto Jordán - Rosa marchita\n7. La Revolución de Emiliano Zapata - Nasty Sex\n8. Lupita D'Alessio / Nada - Mi corazón es un gitano\n9. Víctor Yturbe \"El Pirulí\" - Felicidad\n10. José José - La nave del olvido\n11. José José - El triste\n12. Vicente Fernández - Volver, Volver\n13. Los Tigres del Norte - Contrabando y traición\n14. José Alfredo Jiménez - El Rey\n15. Javier Solís - Sombras\n16. José Alfredo Jiménez - Ella",
+  "own": 6,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Juan Gabriel",
+    "title": "No tengo dinero",
+    "song": "s_hqbjzj7yrv",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Roberto Jordán",
+    "title": "No se ha dado cuenta",
+    "song": "s_shz00262j8",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Víctor Yturbe \"El Pirulí\"",
+    "title": "Verónica",
+    "song": "s_bwtjhjvmzm",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Los Baby's",
+    "title": "¿Por qué?",
+    "song": "s_k8s92ymj71",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Víctor Yturbe \"El Pirulí\"",
+    "title": "Miénteme",
+    "song": "s_gkdx53ra19",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Roberto Jordán",
+    "title": "Rosa marchita",
+    "song": "s_9m8r9f9bmx",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "La Revolución de Emiliano Zapata",
+    "title": "Nasty Sex",
+    "song": "s_def1yamcfs",
+    "from": "fill"
+   },
+   {
+    "n": 8,
+    "artist": "Lupita D'Alessio / Nada",
+    "title": "Mi corazón es un gitano",
+    "song": "s_wy8ycfnz3t",
+    "from": "fill"
+   },
+   {
+    "n": 9,
+    "artist": "Víctor Yturbe \"El Pirulí\"",
+    "title": "Felicidad",
+    "song": "s_8m13xfctrn",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "José José",
+    "title": "La nave del olvido",
+    "song": "s_hcj4r7h11h",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "José José",
+    "title": "El triste",
+    "song": "s_4qh6x0kvar",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Vicente Fernández",
+    "title": "Volver, Volver",
+    "song": "s_dx9gk25jwa",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Los Tigres del Norte",
+    "title": "Contrabando y traición",
+    "song": "s_8yyz5brsr7",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "José Alfredo Jiménez",
+    "title": "El Rey",
+    "song": "s_6t96xsgqnm",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Javier Solís",
+    "title": "Sombras",
+    "song": "s_hxeqtmarj6",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "José Alfredo Jiménez",
+    "title": "Ella",
+    "song": "s_41s55n28zy",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h45",
+  "place": "Mexico",
+  "iso": "MX",
+  "year": 1975,
+  "when": "1975",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Mexico 1975):\n1. Juan Gabriel - Se me olvidó otra vez\n2. Rigo Tovar & el Conjunto Costa Azul - Te tendré que olvidar\n3. Vicente Fernández - Volver, Volver\n4. Los Tigres del Norte - Contrabando y traición\n5. Juan Gabriel - No tengo dinero\n6. José Alfredo Jiménez - El Rey\n7. Angélica María - Me gusta estar contigo\n8. Los Baby's - Cómo sufro\n9. Los Baby's - Cebollitas verdes\n10. José José - Déjame conocerte\n11. Juan Gabriel - Que seas mi condena\n12. La Tropa Loca - Un sueño\n13. Los Freddy's - Déjenme llorar\n14. La Tropa Loca - Engaño\n15. Los Strwck / Grupo Yndio - Él\n16. Los Strwck - Él",
+  "own": 6,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Juan Gabriel",
+    "title": "Se me olvidó otra vez",
+    "song": "s_rfktq4yyjq",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Rigo Tovar & el Conjunto Costa Azul",
+    "title": "Te tendré que olvidar",
+    "song": "s_jmzy0eft0n",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Vicente Fernández",
+    "title": "Volver, Volver",
+    "song": "s_dx9gk25jwa",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Los Tigres del Norte",
+    "title": "Contrabando y traición",
+    "song": "s_8yyz5brsr7",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Juan Gabriel",
+    "title": "No tengo dinero",
+    "song": "s_hqbjzj7yrv",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "José Alfredo Jiménez",
+    "title": "El Rey",
+    "song": "s_6t96xsgqnm",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Angélica María",
+    "title": "Me gusta estar contigo",
+    "song": "s_gchxvwgw57",
+    "from": "fill"
+   },
+   {
+    "n": 8,
+    "artist": "Los Baby's",
+    "title": "Cómo sufro",
+    "song": "s_qgzjsrw091",
+    "from": "fill"
+   },
+   {
+    "n": 9,
+    "artist": "Los Baby's",
+    "title": "Cebollitas verdes",
+    "song": "s_6mg83jvcbg",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "José José",
+    "title": "Déjame conocerte",
+    "song": "s_maxw7e9brv",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "Juan Gabriel",
+    "title": "Que seas mi condena",
+    "song": "s_g1n7v5qnxy",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "La Tropa Loca",
+    "title": "Un sueño",
+    "song": "s_6qpdjke3qh",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Los Freddy's",
+    "title": "Déjenme llorar",
+    "song": "s_m1c2s13cpq",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "La Tropa Loca",
+    "title": "Engaño",
+    "song": "s_4qd5devrby",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Los Strwck / Grupo Yndio",
+    "title": "Él",
+    "song": "s_qxa9wn0ats",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Los Strwck",
+    "title": "Él",
+    "song": "s_4m11p3cyhz",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h46",
+  "place": "Mexico",
+  "iso": "MX",
+  "year": 1978,
+  "when": "1978",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Mexico 1978):\n1. Juan Gabriel - Aunque te enamores\n2. Manolo Muñoz - Llamarada\n3. Cepillín - Un día con mamá\n4. José José - Lo pasado, pasado\n5. Juan Gabriel - Siempre en mi mente\n6. José José - Gavilán o paloma\n7. Chespirito - Canción del Chapulín Colorado\n8. Los Baby's - Triángulo\n9. Grupo Miramar - Una lágrima y un recuerdo\n10. Los Baby's - Como un duende\n11. La Revolución de Emiliano Zapata - ¡Cómo te extraño!\n12. Juan Gabriel - A mi guitarra\n13. Juan Gabriel & María Victoria - 17 años\n14. Juan Gabriel - Se me olvidó otra vez\n15. Rigo Tovar & el Conjunto Costa Azul - Te tendré que olvidar\n16. Angélica María - Me gusta estar contigo",
+  "own": 6,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Juan Gabriel",
+    "title": "Aunque te enamores",
+    "song": "s_mnnqfz7t9m",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Manolo Muñoz",
+    "title": "Llamarada",
+    "song": "s_raq8360aqx",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Cepillín",
+    "title": "Un día con mamá",
+    "song": "s_msncr20885",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "José José",
+    "title": "Lo pasado, pasado",
+    "song": "s_aaebpb2emx",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Juan Gabriel",
+    "title": "Siempre en mi mente",
+    "song": "s_6wte005m06",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "José José",
+    "title": "Gavilán o paloma",
+    "song": "s_1vkfp5v2w7",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Chespirito",
+    "title": "Canción del Chapulín Colorado",
+    "song": "s_gw5fgy3tbj",
+    "from": "fill"
+   },
+   {
+    "n": 8,
+    "artist": "Los Baby's",
+    "title": "Triángulo",
+    "song": "s_x0bp4wz10p",
+    "from": "fill"
+   },
+   {
+    "n": 9,
+    "artist": "Grupo Miramar",
+    "title": "Una lágrima y un recuerdo",
+    "song": "s_1sck1kdy9m",
+    "from": "fill"
+   },
+   {
+    "n": 10,
+    "artist": "Los Baby's",
+    "title": "Como un duende",
+    "song": "s_n5306rveh6",
+    "from": "fill"
+   },
+   {
+    "n": 11,
+    "artist": "La Revolución de Emiliano Zapata",
+    "title": "¡Cómo te extraño!",
+    "song": "s_yzrsajp6xr",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Juan Gabriel",
+    "title": "A mi guitarra",
+    "song": "s_hxgzrbber7",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Juan Gabriel & María Victoria",
+    "title": "17 años",
+    "song": "s_7xw8nxjrcq",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Juan Gabriel",
+    "title": "Se me olvidó otra vez",
+    "song": "s_rfktq4yyjq",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Rigo Tovar & el Conjunto Costa Azul",
+    "title": "Te tendré que olvidar",
+    "song": "s_jmzy0eft0n",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Angélica María",
+    "title": "Me gusta estar contigo",
+    "song": "s_gchxvwgw57",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h47",
+  "place": "Mexico",
+  "iso": "MX",
+  "year": 2009,
+  "when": "2009",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Mexico 2009):\n1. Banda el Recodo - Te presumo\n2. Paulina Rubio - Causa y efecto\n3. Banda El Recodo - Me gusta todo de ti\n4. La Arrolladora Banda El Limón - La calabaza\n5. Alejandro Fernández - Estuve\n6. Kalimba - Se te olvidó\n7. Alejandro Fernández - Se me va la voz\n8. Camila - Mientes\n9. La Arrolladora Banda El Limón - Ya es muy tarde\n10. Belanova - Cada Que...\n11. Julieta Venegas - El presente\n12. Reik - Inolvidable\n13. Alejandro Fernández - No se me hace fácil\n14. Maná - Labios compartidos\n15. Camila - Todo cambió\n16. Julieta Venegas - Me voy",
+  "own": 10,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Banda el Recodo",
+    "title": "Te presumo",
+    "song": "s_75tenwywrx",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "Paulina Rubio",
+    "title": "Causa y efecto",
+    "song": "s_zvvsxv0ke2",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "Banda El Recodo",
+    "title": "Me gusta todo de ti",
+    "song": "s_4zbaqb9wry",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "La Arrolladora Banda El Limón",
+    "title": "La calabaza",
+    "song": "s_wahjekjqcy",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "Alejandro Fernández",
+    "title": "Estuve",
+    "song": "s_weaftqyqzv",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Kalimba",
+    "title": "Se te olvidó",
+    "song": "s_hxa9jesgzb",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Alejandro Fernández",
+    "title": "Se me va la voz",
+    "song": "s_m9gjc0nbkx",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Camila",
+    "title": "Mientes",
+    "song": "s_h44kyjcc86",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "La Arrolladora Banda El Limón",
+    "title": "Ya es muy tarde",
+    "song": "s_8xz7pyw3wa",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Belanova",
+    "title": "Cada Que...",
+    "song": "s_7jps23r3t9",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Julieta Venegas",
+    "title": "El presente",
+    "song": "s_6aettsayya",
+    "from": "fill"
+   },
+   {
+    "n": 12,
+    "artist": "Reik",
+    "title": "Inolvidable",
+    "song": "s_k9qz05mxtb",
+    "from": "fill"
+   },
+   {
+    "n": 13,
+    "artist": "Alejandro Fernández",
+    "title": "No se me hace fácil",
+    "song": "s_1434nc085s",
+    "from": "fill"
+   },
+   {
+    "n": 14,
+    "artist": "Maná",
+    "title": "Labios compartidos",
+    "song": "s_ybwymcy69c",
+    "from": "fill"
+   },
+   {
+    "n": 15,
+    "artist": "Camila",
+    "title": "Todo cambió",
+    "song": "s_23zv3qzvn3",
+    "from": "fill"
+   },
+   {
+    "n": 16,
+    "artist": "Julieta Venegas",
+    "title": "Me voy",
+    "song": "s_n8vbwjyvvq",
+    "from": "fill"
+   }
+  ]
+ },
+ {
+  "id": "h48",
+  "place": "Mexico",
+  "iso": "MX",
+  "year": 2012,
+  "when": "2012",
+  "mode": "home",
+  "variant": "A",
+  "prompt": "Seed songs (home-grown only, Mexico 2012):\n1. Jesse & Joy - ¡Corre!\n2. La Arrolladora Banda El Limón - Llamada De Mi Ex\n3. 3Ball MTY ft. El Bebeto & América Sierra - Inténtalo\n4. Camila - ¿De qué me sirve la vida?\n5. La Adictiva Banda San José de Mesillas - 10 segundos\n6. Jesse & Joy - La de la Mala Suerte\n7. Espinoza Paz - Un Hombre Normal\n8. Gloria Trevi - La noche\n9. Reik - Creo en ti\n10. Reik - Te fuiste de aquí\n11. Jesse & Joy - ¿Con quién se queda el perro?\n12. Thalía - Manías\n13. Calibre 50 ft. Banda Carnaval - Gente batallosa\n14. La Adictiva Banda San José de Mesillas - Se te está acabando el tiempo\n15. La Arrolladora Banda El Limón - Cabecita dura\n16. Alejandro Fernández - Tú sabes quién",
+  "own": 17,
+  "seeds": [
+   {
+    "n": 1,
+    "artist": "Jesse & Joy",
+    "title": "¡Corre!",
+    "song": "s_vybyka0zpg",
+    "from": "year list"
+   },
+   {
+    "n": 2,
+    "artist": "La Arrolladora Banda El Limón",
+    "title": "Llamada De Mi Ex",
+    "song": "s_y99fpfnzyz",
+    "from": "year list"
+   },
+   {
+    "n": 3,
+    "artist": "3Ball MTY ft. El Bebeto & América Sierra",
+    "title": "Inténtalo",
+    "song": "s_xt6bb6byp6",
+    "from": "year list"
+   },
+   {
+    "n": 4,
+    "artist": "Camila",
+    "title": "¿De qué me sirve la vida?",
+    "song": "s_2jxerzd7qn",
+    "from": "year list"
+   },
+   {
+    "n": 5,
+    "artist": "La Adictiva Banda San José de Mesillas",
+    "title": "10 segundos",
+    "song": "s_p9xavnmspp",
+    "from": "year list"
+   },
+   {
+    "n": 6,
+    "artist": "Jesse & Joy",
+    "title": "La de la Mala Suerte",
+    "song": "s_drfg6y7k7s",
+    "from": "year list"
+   },
+   {
+    "n": 7,
+    "artist": "Espinoza Paz",
+    "title": "Un Hombre Normal",
+    "song": "s_ehzt3hqxgv",
+    "from": "year list"
+   },
+   {
+    "n": 8,
+    "artist": "Gloria Trevi",
+    "title": "La noche",
+    "song": "s_r70tng5m22",
+    "from": "year list"
+   },
+   {
+    "n": 9,
+    "artist": "Reik",
+    "title": "Creo en ti",
+    "song": "s_bm5yjqbexm",
+    "from": "year list"
+   },
+   {
+    "n": 10,
+    "artist": "Reik",
+    "title": "Te fuiste de aquí",
+    "song": "s_btve7xbqty",
+    "from": "year list"
+   },
+   {
+    "n": 11,
+    "artist": "Jesse & Joy",
+    "title": "¿Con quién se queda el perro?",
+    "song": "s_9pf7wcgbyg",
+    "from": "year list"
+   },
+   {
+    "n": 12,
+    "artist": "Thalía",
+    "title": "Manías",
+    "song": "s_v1z76f9dkj",
+    "from": "year list"
+   },
+   {
+    "n": 13,
+    "artist": "Calibre 50 ft. Banda Carnaval",
+    "title": "Gente batallosa",
+    "song": "s_g2ezsf4ntj",
+    "from": "year list"
+   },
+   {
+    "n": 14,
+    "artist": "La Adictiva Banda San José de Mesillas",
+    "title": "Se te está acabando el tiempo",
+    "song": "s_5qvgs7z2z8",
+    "from": "year list"
+   },
+   {
+    "n": 15,
+    "artist": "La Arrolladora Banda El Limón",
+    "title": "Cabecita dura",
+    "song": "s_0thx55xp0f",
+    "from": "year list"
+   },
+   {
+    "n": 16,
+    "artist": "Alejandro Fernández",
+    "title": "Tú sabes quién",
+    "song": "s_79mw27m5c9",
+    "from": "year list"
+   }
+  ]
+ }
+]

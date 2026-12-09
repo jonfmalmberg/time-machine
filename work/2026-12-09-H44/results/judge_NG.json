@@ -1,0 +1,1053 @@
+{
+ "h25": {
+  "persona": {
+   "name": "Chukwuemeka Nnadi",
+   "born": 1956,
+   "town": "Onitsha, East Central State",
+   "background": "Aged 14 in 1970, a trader's son just home after the civil war. Music came from Radio Biafra's old sets now tuned to ENBC Enugu, highlife records at his uncle's bar, church choir and the Onitsha market gramophone stalls."
+  },
+  "seeds": [
+   {
+    "song": "Eddie Okwedi - Happy Survival",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Victor Olaiya - Okere",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Ayinla Omowura - Aja To F'oju D'ejo",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Celestine Ukwu - Igede",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Cardinal Rex Lawson - Sawale",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Celestine Ukwu - Ije Enu",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sir Victor Uwaifo - Joromi",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Sir Victor Uwaifo - Guitar Boy",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Babatunde Olatunji - Jin-Go-Lo-Ba",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Babatunde Olatunji - Akiwowo",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Babatunde Olatunji - Oya",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Babatunde Olatunji - Shango",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Babatunde Olatunji - Kiyakiya",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   }
+  ],
+  "score": 4,
+  "wouldSay": "Ah, Celestine Ukwu and Happy Survival, that is us after the war. But who is this American drummer doing five songs? That is not what the bar played.",
+  "missing": [
+   "Osadebe - Osondi Owendi (1970s)",
+   "Celestine Ukwu - Ndo (1960s)",
+   "Rex Lawson - Gentleman Ukwu/Jolly Papa (1960s)",
+   "Orlando Owoh - Ilu Ti Wo (c.1970)",
+   "I.K. Dairo - Salewa (1960s)",
+   "Fela Ransome-Kuti - Jealousy (1970)"
+  ],
+  "fake": "Five of thirteen are one New York-based drummer's 1959-60s concert-hall albums, which an ordinary Nigerian household in 1970 would not have heard.",
+  "missingScene": "Juju (Obey, Sunny Adé, I.K. Dairo), apala and sakara in the Yoruba West, Hausa and Northern music (Shata, Dan Maraya), post-war Igbo highlife bands, church choirs, Radio Nigeria Sunday programmes. The mix is heavily Eastern highlife plus one outlier. Unsure of exact dating for Omowura's track."
+ },
+ "h26": {
+  "persona": {
+   "name": "Adebayo Ogunleye",
+   "born": 1958,
+   "town": "Abeokuta, Western State",
+   "background": "Aged 14 in 1972, a teacher's son. Heard Radio Nigeria Ibadan and WNBS-TV Ibadan, Obey and Haruna Ishola at naming ceremonies and Saturday owambe parties, plus older brother's Fela records."
+  },
+  "seeds": [
+   {
+    "song": "Wrinkar Experience - Fuel for Love",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Haruna Ishola - Oroki Social Club",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ebenezer Obey - Board Members",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Chief Stephen Osita Osadebe - Monkey De Work Baboon De Chop",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The Strangers - Love Rock",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Fela Kuti - Jeun Ko Ku (Chop'n Quench)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Fela Kuti - Lady",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sonny Okosun - Help",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "Fela Kuti - Shakara (Oloje)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The Hygrades - In the Jungle",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Celestine Ukwu - Okwukwe Na Nchekwube",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The Wings - You'll Want Me Back",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ayinla Omowura - Challenge Cup '72",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ayinla Omowura - Danfo O Siere",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Eddie Okwedi - Happy Survival",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Victor Olaiya - Okere",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   }
+  ],
+  "score": 7,
+  "wouldSay": "Obey, Haruna Ishola, Fela's Shakara, and Ayinla Omowura at the football final - now that is Western Nigeria 1972.",
+  "missing": [
+   "Ebenezer Obey - Ketekete (1970s)",
+   "I.K. Dairo - Ma Jo Ma Je (1960s)",
+   "Orlando Owoh - Aiye Dun (1970s)",
+   "Tunde Nightingale - Alhaja Kudi (1970s)",
+   "Rex Lawson - Sawale (earlier hit)",
+   "King Sunny Adé - Challenge Cup (1972)"
+  ],
+  "fake": "Okosun's Help looks dated later (I think 1976, unsure) and a few band tracks are obscure to ordinary listeners.",
+  "missingScene": "Hausa-language and northern radio music, church songs, Sunday highlife on the radio, Sunny Adé's early juju, Igbo guitar highlife of Oliver de Coque era not yet started."
+ },
+ "h27": {
+  "persona": {
+   "name": "Funmilayo Adeyemi",
+   "born": 1960,
+   "town": "Ibadan",
+   "background": "Aged 13 in 1973, a clerk's daughter. NBC radio, Western Nigeria Television, Obey's records at weddings and her brother's Fela cassettes."
+  },
+  "seeds": [
+   {
+    "song": "Ebenezer Obey - The Horse, the Man and His Son",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Wrinkar Experience - Fuel for Love",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Ofege - Try and Love",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ebenezer Obey - Board Members",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "The Funkees - Akula Owu Onyeara",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The Strangers - Love Rock",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Ayinla Omowura - Orin Owo Ile Eko",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Fela Kuti - Gentleman",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ofege - Nobody Fails",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "MonoMono - Give the Beggar a Chance",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Wrinkar Experience - Ballad of a Sad Young Woman",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The Wings - Someone Else Will",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Fela Kuti - Lady",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Sonny Okosun - Help",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "Fela Kuti - Shakara (Oloje)",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Haruna Ishola - Oroki Social Club",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   }
+  ],
+  "score": 6,
+  "wouldSay": "Obey and Fela, yes. But the schoolboy Afro-rock bands, I only heard of those later.",
+  "missing": [
+   "Fela Kuti - Afrodisiac (1973)",
+   "Ebenezer Obey - Mo Ti Mo (1973)",
+   "Haruna Ishola - Iyawo Alalubarika (1970s)",
+   "Orlando Owoh - Ka Soro Ka Soro (1970s)",
+   "Osadebe - Osondi Owendi (1973)",
+   "Sunny Adé - Ma Jaiye Oni (1970s)"
+  ],
+  "fake": "Too many arty Afro-rock names that were popular with students in Lagos and Enugu only, and a song released later (Okosun Help).",
+  "missingScene": "Hausa and northern music, apala and sakara, Igbo highlife, church choirs, Sunday radio request programmes, wedding music."
+ },
+ "h28": {
+  "persona": {
+   "name": "Ikechukwu Okafor",
+   "born": 1961,
+   "town": "Aba, East Central (Imo) State",
+   "background": "Aged 14 in 1975, a mechanic's son. Radio Nigeria Enugu, Oriental Brothers at the motor park, Osadebe at funerals, market radios blaring Fela."
+  },
+  "seeds": [
+   {
+    "song": "Fela Kuti - Water No Get Enemy",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "King Sunny Adé - Esubiri Ebo Mi",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sikiru Ayinde Barrister - Ori Mi Ewo Ni Nse",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Oriental Brothers International Band - Iheoma Adighi Onye Oso",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ebenezer Obey - Ota Mi Dehin Lehin Mi",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "King Sunny Adé - Synchro System",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "Oriental Brothers International Band - Onye Oma Mmadu",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "King Sunny Adé - E Kilo F'omo Ode",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ayinla Omowura - Challenge Cup '74",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "The Wings - Single Boy",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ebenezer Obey - The Horse, the Man and His Son",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Ofege - Try and Love",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "The Funkees - Akula Owu Onyeara",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Ofege - Nobody Fails",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "MonoMono - Give the Beggar a Chance",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Fela Kuti - Gentleman",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   }
+  ],
+  "score": 6,
+  "wouldSay": "Oriental Brothers, wonderful, and Fela's Water No Get Enemy. The rest I would not know in Aba.",
+  "missing": [
+   "Osadebe - Osondi Owendi (1970s)",
+   "Celestine Ukwu - Ilo Abuzo Nma (1970s)",
+   "Prince Nico Mbarga - Sweet Mother (1976)",
+   "Oliver de Coque - early tracks (1970s)",
+   "Fela Kuti - Expensive Shit (1975)",
+   "Haruna Ishola - Apala hits"
+  ],
+  "fake": "Half the list is 1973 throwbacks by Lagos pop-rock bands, and Synchro System is a later Sunny Adé record (about 1978-80, unsure).",
+  "missingScene": "Hausa and northern music, apala, Osadebe's high-life, military band marches, church choirs and Muslim wéré music."
+ },
+ "h29": {
+  "persona": {
+   "name": "Folasade Bakare",
+   "born": 1962,
+   "town": "Lagos Island",
+   "background": "Aged 14 in 1976. Daughter of a market woman, Radio Lagos and NTV, the Murtala funeral tributes, Salawa Abeni on cassettes, Sweet Mother at every party."
+  },
+  "seeds": [
+   {
+    "song": "Nelly Uchendu - Love Nwantinti",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Fela Kuti - Water No Get Enemy",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Salawa Abeni - Late General Murtala Ramat Mohammed",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sikiru Ayinde Barrister - Ori Mi Ewo Ni Nse",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Fela Kuti - Zombie",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ebenezer Obey - Ota Mi Dehin Lehin Mi",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Ayinla Omowura - Owo Udoji",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Celestine Ukwu - Money Palava",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Original Wings - Tribute to Spud Nathan",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Prince Nico Mbarga & Rocafil Jazz - Sweet Mother",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Oriental Brothers International Band - Onye Oma Mmadu",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "King Sunny Adé - Esubiri Ebo Mi",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Oriental Brothers International Band - Iheoma Adighi Onye Oso",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "King Sunny Adé - Synchro System",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": true,
+    "when": "later"
+   },
+   {
+    "song": "King Sunny Adé - E Kilo F'omo Ode",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Ayinla Omowura - Challenge Cup '74",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   }
+  ],
+  "score": 8,
+  "wouldSay": "Salawa on Murtala, Sweet Mother, Zombie! This is 1976, you have found it. Who put Synchro System here?",
+  "missing": [
+   "Fela Kuti - Kalakuta Show (1976)",
+   "Ebenezer Obey - Ketekete (1976)",
+   "Haruna Ishola - Apala hits",
+   "Christy Essien - early tracks",
+   "Sunny Okosun - Help (1976)",
+   "Tunde Nightingale - Ore Mi Ma Ma Gbagbe"
+  ],
+  "fake": "Several tracks are two or three years older than the destination year, and Synchro System seems later.",
+  "missingScene": "Northern Hausa music, Igbo highlife by Osadebe, church music, TV drama theme songs, Sakara."
+ },
+ "h30": {
+  "persona": {
+   "name": "Emmanuel Eze",
+   "born": 1963,
+   "town": "Enugu",
+   "background": "Aged 15 in 1978, civil servant's son. Radio Nigeria Enugu, Eastern bands at Independence Layout clubs, Oriental Brothers at his cousin's wedding, and Sweet Mother everywhere."
+  },
+  "seeds": [
+   {
+    "song": "Bongos Ikwue & The Groovies - Still Searching",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Prince Nico Mbarga & Rocafil Jazz - Sweet Mother",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Oriental Brothers International Band - Nwanne Awu Enyi",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sonny Okosun - Fire in Soweto",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sweet Breeze - She's My Choice",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Christy Essien - Freedom",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ebenezer Obey - Igba Owuro Lawa",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Harry Mosco - Country Boy (Mr. Funkees)",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Christy Essien - Patience",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sonny Okosun - Papa's Land",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Nelly Uchendu - Aka Bu Eze",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "King Sunny Adé - Kiti Kiti",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Nelly Uchendu - Love Nwantinti",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Salawa Abeni - Late General Murtala Ramat Mohammed",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Fela Kuti - Zombie",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Celestine Ukwu - Money Palava",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   }
+  ],
+  "score": 7,
+  "wouldSay": "Oriental Brothers, Okosun, Nelly Uchendu. Yes that is us. Where is Osadebe?",
+  "missing": [
+   "Osadebe - Osondi Owendi",
+   "Oliver de Coque - early hits (1978)",
+   "Sunny Okosun - Ozzidi (1977)",
+   "Fela Kuti - Sorrow, Tears and Blood (1977)",
+   "Haruna Ishola - Apala",
+   "Bobby Benson - older highlife"
+  ],
+  "fake": "Two of the English-language soul tracks are obscure and a few songs are two years old.",
+  "missingScene": "Hausa and Northern music, Osadebe and Oliver de Coque highlife, Yoruba apala, church choirs and FESTAC 77 afterglow."
+ },
+ "h31": {
+  "persona": {
+   "name": "Kehinde Lawal",
+   "born": 1964,
+   "town": "Ilesa, Oyo State",
+   "background": "Aged 15 in 1979. Radio Nigeria Ibadan, Barrister and Sunny Adé on cassette, Christmas carol services, school disco."
+  },
+  "seeds": [
+   {
+    "song": "C.A.C. Good Women Choir, Ibadan - Odun Nlo Sopin",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Bongos Ikwue & The Groovies - Still Searching",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Sikiru Ayinde Barrister - Fuji Reggae Series 2",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Oriental Brothers International Band - Nwanne Awu Enyi",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "King Sunny Adé - Ariya Is Unlimited",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Sweet Breeze - She's My Choice",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Orlando Julius - Disco Hi-Life",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Lijadu Sisters - Orere Elejigbo",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Lijadu Sisters - Come On Home",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Harry Mosco - Country Boy (Mr. Funkees)",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Christy Essien - Patience",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ebenezer Obey - Igba Owuro Lawa",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Prince Nico Mbarga & Rocafil Jazz - Sweet Mother",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Sonny Okosun - Fire in Soweto",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Christy Essien - Freedom",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Sonny Okosun - Papa's Land",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   }
+  ],
+  "score": 7,
+  "wouldSay": "The choir, Barrister's Fuji, Obey, Sweet Mother. That is Western Nigeria 1979, good.",
+  "missing": [
+   "Ebenezer Obey - Current Affairs (1979)",
+   "King Sunny Adé - Synchro System (1980)",
+   "Sikiru Barrister - Fuji Garbage",
+   "Haruna Ishola - Apala",
+   "Osadebe - Osondi Owendi",
+   "Fela Kuti - Unknown Soldier (1979)"
+  ],
+  "fake": "Some Lagos funk/soul obscurities replace the plain wedding and radio hits.",
+  "missingScene": "Hausa and northern music, Igbo highlife, Islamic wéré, TV jingles and church choirs."
+ },
+ "h32": {
+  "persona": {
+   "name": "Tobiloba Adeyemi",
+   "born": 2008,
+   "town": "Lagos (Surulere)",
+   "background": "Aged 18 in 2026, a student. Spotify and Audiomack, TikTok, Boomplay, Soundcity TV, Cool FM and Beat 99.9 in danfos, weddings and street parties."
+  },
+  "seeds": [
+   {
+    "song": "Fola featuring Ayra Starr - Treat U Right",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Asake and Wizkid - Jogodo",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Asake and DJ Snake - Worship",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Blaqbonez featuring Asake - Chanel",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Asake - Forgiveness",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Ckay featuring Mavo - Body (danz)",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Shoday and Fola - Paparazzi",
+    "knew": "no",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Bnxn and Sarz - Back Outside",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Asake - Gratitude",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Davido, JAZZWRLD and GL Ceejay - I Know Who I Be",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Asake - Lonely at the Top",
+    "knew": "yes",
+    "origin": "local",
+    "anachronism": false,
+    "when": "throwback"
+   },
+   {
+    "song": "Ruger - Asiwaju",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "BNXN, Kizz Daniel & Seyi Vibez - Gwagwalada",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Asake - 2:30",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Odumodublvck, Bloody Civilian & Wale - Blood On The Dance Floor",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   },
+   {
+    "song": "Rema - Charm",
+    "knew": "maybe",
+    "origin": "local",
+    "anachronism": false,
+    "when": "then"
+   }
+  ],
+  "score": 6,
+  "wouldSay": "Asake, Wizkid, Davido, Rema, yes, the street-pop of now. But where is the Amapiano and the Burna Boy and the Ayra Starr and Rema of this season?",
+  "missing": [
+   "Burna Boy - recent single (2026)",
+   "Wizkid - recent single (2026)",
+   "Tems - recent single (2026)",
+   "Seyi Vibez - Chance (2023, still played)",
+   "Ayra Starr - Rush (2023, still played)",
+   "Shallipopi - Elon Musk (2024)"
+  ],
+  "fake": "I could not verify these were the actual 2026 charts, and the Asake-heavy list feels like one artist's year with little gospel, Hausa-language or Igbo pop; my knowledge of 2026 releases is thin.",
+  "missingScene": "Gospel (Mercy Chinwo, Nathaniel Bassey), Hausa and Northern pop, Igbo highlife revival, Afro-gospel in church, Amapiano, Fuji and Afrobeats at weddings, Nollywood soundtracks, TikTok dance trends."
+ }
+}

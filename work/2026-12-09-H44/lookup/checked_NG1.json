@@ -1,0 +1,504 @@
+[
+ {
+  "song": "s_gycebf72jv",
+  "artist": "Victor Olaiya",
+  "title": "Okere",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "TurnTable Charts lists \"Okere/I Feel Alright\" as its song of 1970 (by year of release), so it was current in 1970, not a throwback.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1970: “Okere/I Feel Alright,” Victor Olaiya"
+ },
+ {
+  "song": "s_gycebf72jv",
+  "artist": "Victor Olaiya",
+  "title": "Okere",
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "TurnTable Charts dates \"Okere/I Feel Alright\" to 1970, two years before 1972, which is inside the two-year window, so not a throwback.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1970: “Okere/I Feel Alright,” Victor Olaiya"
+ },
+ {
+  "song": "s_ct9mqq0srt",
+  "artist": "Ayinla Omowura",
+  "title": "Aja To F'oju D'ejo",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Emporium Magazine: Ayinla Omowura joined EMI Nigeria in 1970 and recorded the single in June 1970; its \"tremendous success\" was followed by three EPs. A hit in 1970.",
+  "data_problem": "",
+  "url": "https://emporiummagazine.blogspot.com/2017/02/ayinla-omowura-lives-on.html",
+  "quote": "The tremendous success attained by the single was quickly folowed by three other extended play records."
+ },
+ {
+  "song": "s_c2nx58hx0p",
+  "artist": "Cardinal Rex Lawson",
+  "title": "Sawale",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "undecided",
+  "finding": "English Wikipedia (Rex Lawson) says \"Sawale\" was a hit all over Africa but gives no release year; Lawson died in January 1971. No source found for the release year, so whether it was a throwback in 1970 is open.",
+  "data_problem": "Our release year 1969 has no source found in this check.",
+  "url": "",
+  "quote": ""
+ },
+ {
+  "song": "s_99xeh5avrs",
+  "artist": "Sir Victor Uwaifo",
+  "title": "Joromi",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "English Wikipedia (Victor Uwaifo): \"Joromi\" was released in 1965, five years before 1970.",
+  "data_problem": "TurnTable Charts (https://www.turntablecharts.com/news/17), which says it goes by year of release, lists \"Joromi\" under 1979, against Wikipedia's 1965; our 1965 agrees with Wikipedia, but a reader of TurnTable would see a conflict.",
+  "url": "https://en.wikipedia.org/wiki/Victor_Uwaifo?action=raw",
+  "quote": "He was the first Nigerian to win a gold disc in Africa, (Joromi) released in 1965"
+ },
+ {
+  "song": "s_wgz5sj4g2w",
+  "artist": "Sir Victor Uwaifo",
+  "title": "Guitar Boy",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "TurnTable Charts lists \"Guitar Boy\" as its song of 1966 (by year of release), four years before 1970.",
+  "data_problem": "Our release year is 1965; TurnTable Charts gives 1966.",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1966: “Guitar Boy,” Sir Victor Uwaifo"
+ },
+ {
+  "song": "s_cxh501f068",
+  "artist": "Babatunde Olatunji",
+  "title": "Jin-Go-Lo-Ba",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "undecided"
+  },
+  "finding": "English Wikipedia (Drums of Passion): the album was recorded in New York City in 1959 and released by Columbia on 15 February 1960, ten years before 1970, so the throwback flag is right. Olatunji was Nigerian-born. No source found on whether it was released or known in Nigeria; Wikipedia speaks only of its success \"in the West\", so the not-known flag is undecided.",
+  "data_problem": "No entry for this song in our lists (our_data is empty); it was offered by the listener test only.",
+  "url": "https://en.wikipedia.org/wiki/Drums_of_Passion?action=raw",
+  "quote": "| released   = {{start date|1960|02|15}}"
+ },
+ {
+  "song": "s_21nfvrrgfw",
+  "artist": "Babatunde Olatunji",
+  "title": "Akiwowo",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "undecided"
+  },
+  "finding": "English Wikipedia (Drums of Passion): the album was recorded in New York City in 1959 and released by Columbia on 15 February 1960, ten years before 1970, so the throwback flag is right. Olatunji was Nigerian-born. No source found on whether it was released or known in Nigeria; Wikipedia speaks only of its success \"in the West\", so the not-known flag is undecided.",
+  "data_problem": "No entry for this song in our lists (our_data is empty); it was offered by the listener test only.",
+  "url": "https://en.wikipedia.org/wiki/Drums_of_Passion?action=raw",
+  "quote": "| released   = {{start date|1960|02|15}}"
+ },
+ {
+  "song": "s_b849d2xd0t",
+  "artist": "Babatunde Olatunji",
+  "title": "Oya",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "undecided"
+  },
+  "finding": "English Wikipedia (Drums of Passion): the album was recorded in New York City in 1959 and released by Columbia on 15 February 1960, ten years before 1970, so the throwback flag is right. Olatunji was Nigerian-born. No source found on whether it was released or known in Nigeria; Wikipedia speaks only of its success \"in the West\", so the not-known flag is undecided.",
+  "data_problem": "No entry for this song in our lists (our_data is empty); it was offered by the listener test only.",
+  "url": "https://en.wikipedia.org/wiki/Drums_of_Passion?action=raw",
+  "quote": "| released   = {{start date|1960|02|15}}"
+ },
+ {
+  "song": "s_9zh4v2hv35",
+  "artist": "Babatunde Olatunji",
+  "title": "Shango",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "undecided"
+  },
+  "finding": "English Wikipedia (Drums of Passion): the album was recorded in New York City in 1959 and released by Columbia on 15 February 1960, ten years before 1970, so the throwback flag is right. Olatunji was Nigerian-born. No source found on whether it was released or known in Nigeria; Wikipedia speaks only of its success \"in the West\", so the not-known flag is undecided.",
+  "data_problem": "No entry for this song in our lists (our_data is empty); it was offered by the listener test only.",
+  "url": "https://en.wikipedia.org/wiki/Drums_of_Passion?action=raw",
+  "quote": "| released   = {{start date|1960|02|15}}"
+ },
+ {
+  "song": "s_4xeg2r5ayf",
+  "artist": "Babatunde Olatunji",
+  "title": "Kiyakiya",
+  "case": "h25",
+  "list": "Nigeria 1970",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "undecided"
+  },
+  "finding": "English Wikipedia (Drums of Passion): the album was recorded in New York City in 1959 and released by Columbia on 15 February 1960, ten years before 1970, so the throwback flag is right. Olatunji was Nigerian-born. No source found on whether it was released or known in Nigeria; Wikipedia speaks only of its success \"in the West\", so the not-known flag is undecided.",
+  "data_problem": "No entry for this song in our lists (our_data is empty); it was offered by the listener test only.",
+  "url": "https://en.wikipedia.org/wiki/Drums_of_Passion?action=raw",
+  "quote": "| released   = {{start date|1960|02|15}}"
+ },
+ {
+  "song": "s_cyextvherq",
+  "artist": "Sonny Okosun",
+  "title": "Help",
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "Tony Okoroji's column (sbwithto blog): Okosun \"used the period around 1972\" to announce himself at EMI Nigeria, and his 7-inch single \"Help\" (b/w \"Don't Cry\") was a major hit. The source puts it around 1972, not later; no exact release date was found.",
+  "data_problem": "",
+  "url": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+  "quote": "\"Help\" which had as its flip side another great song, \"Don't Cry\" recorded at the EMI Wharf Road Studio in Apapa, was a major hit."
+ },
+ {
+  "song": "s_cyextvherq",
+  "artist": "Sonny Okosun",
+  "title": "Help",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "flagged": [
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "Tony Okoroji's column (sbwithto blog): Okosun \"used the period around 1972\" to announce himself at EMI Nigeria, and his 7-inch single \"Help\" (b/w \"Don't Cry\") was a major hit. The source puts it around 1972, not later; no exact release date was found. For a 1973 list it is certainly not released after the year.",
+  "data_problem": "",
+  "url": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+  "quote": "\"Help\" which had as its flip side another great song, \"Don't Cry\" recorded at the EMI Wharf Road Studio in Apapa, was a major hit."
+ },
+ {
+  "song": "s_gyzadg5gyv",
+  "artist": "The Hygrades",
+  "title": "In the Jungle",
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Red Bull Music Academy (Uchenna Ikonne): \"The Hygrades - In the Jungle (1972)\"; Ikonne says this was one of their first hits.",
+  "data_problem": "",
+  "url": "https://daily.redbullmusicacademy.com/2016/12/nigerian-rock-classics",
+  "quote": "This was one of their first hits."
+ },
+ {
+  "song": "s_n3d83kttsa",
+  "artist": "The Wings",
+  "title": "You'll Want Me Back",
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Afrobeat-music blog (Nnamdi Nwuda, on Spud Nathan): the Wings' album \"You'll really really want me back some day\" gave \"smash hits of the same title\" and put the band on the road to stardom; EMI made so much money from it that it signed them to a multi-year contract. No release year is given there.",
+  "data_problem": "Our recorded source https://www.freeformportland.org/?p=6282 now returns \"Page not found\" (404), so the song currently has no checkable source.",
+  "url": "https://afrobeat-music.blogspot.com/2013/03/the-wings-tribute-to-spud-nathan.html",
+  "quote": "came their smash hits of the same title and \"Tell me why you are so cruel.\""
+ },
+ {
+  "song": "s_1tn2efwzw0",
+  "artist": "Eddie Okwedi",
+  "title": "Happy Survival",
+  "case": "h26",
+  "list": "Nigeria 1972",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Tony Okoroji's column: \"Happy Survival\" was the soundtrack of the end of the Nigeria/Biafra war (January 1970), played all day on ECBS Enugu. Released 1970, two years before 1972: inside the window, so not a throwback.",
+  "data_problem": "",
+  "url": "https://lagostimesng247.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+  "quote": "soundtrack of the end of the Nigeria/Biafra war may be found in one song, “Happy Survival” by a previously little-known artiste"
+ },
+ {
+  "song": "s_cnq9pp3snx",
+  "artist": "Wrinkar Experience",
+  "title": "Fuel for Love",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "TurnTable Charts lists \"Fuel For Love\" as its song of 1972, one year before 1973.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1972: “Fuel For Love,” Wrinkars Experience"
+ },
+ {
+  "song": "s_wfbd57cds0",
+  "artist": "Ebenezer Obey",
+  "title": "Board Members",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "English Wikipedia (Ebenezer Obey) discography lists \"Board Members\" under 1972, one year before 1973; Tony Okoroji calls it Obey's massive hit.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Ebenezer_Obey?action=raw",
+  "quote": "*1972 Late Oba Gbadelo II*Board Members*Vol.4: Aiye Wa A Toro"
+ },
+ {
+  "song": "s_7a20k4j8hf",
+  "artist": "The Strangers",
+  "title": "Love Rock",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The National (on Uchenna Ikonne's book): \"Love Rock\" was a 1972 single by Strangers of Owerri and became the fastest-selling Nigerian single of all time. One year before 1973.",
+  "data_problem": "",
+  "url": "https://www.thenationalnews.com/arts/the-golden-days-of-nigerian-rock-1.204567",
+  "quote": "Love Rock – a soulful 1972 single by the Owerri, Imo state, formed band Strangers – became the fastest-selling Nigerian single of all time"
+ },
+ {
+  "song": "s_nr62cazve5",
+  "artist": "MonoMono",
+  "title": "Give the Beggar a Chance",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Tony Okoroji's column: Monomono \"had a massive hit on EMI titled, 'Give the Beggar a Chance'\".",
+  "data_problem": "",
+  "url": "https://sbwithto.blogspot.com/2023/10/the-unwritten-book-of-nigerian.html",
+  "quote": "whose band \"Monomono\" had a massive hit on EMI titled, \"Give the Beggar a Chance\""
+ },
+ {
+  "song": "s_nr62cazve5",
+  "artist": "MonoMono",
+  "title": "Give the Beggar a Chance",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "mixed",
+  "verdicts": {
+   "throwback": "right",
+   "not known": "wrong"
+  },
+  "finding": "Austin Chronicle (2012 reissue review) calls Give the Beggar a Chance MonoMono's \"1972 debut\", three years before 1975, so the throwback flag is right; Tony Okoroji's column (sbwithto blog) says it was \"a massive hit on EMI\", so the not-known flag is wrong.",
+  "data_problem": "Our release year is 1973; the Austin Chronicle gives 1972 for the album. If 1973 is right the throwback flag for 1975 would be wrong, so the year needs settling.",
+  "url": "https://www.austinchronicle.com/music/2012-02-10/monomono-give-the-beggar-a-chance-the-dawn-of-awakening-wake-up-mind/",
+  "quote": "1972 debut Give the Beggar a Chance opens out onto the title track"
+ },
+ {
+  "song": "s_5efezvhfmg",
+  "artist": "Wrinkar Experience",
+  "title": "Ballad of a Sad Young Woman",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "undecided",
+  "finding": "Red Bull Music Academy (Uchenna Ikonne) dates it 1973 and says Wrinkar Experience were among the first Nigerian rock groups with a major hit, but adds that most of their popular hits were pop-rock and this song \"is probably a darker entry in their repertoire\". That hints it was not one of their hits but does not show it was obscure.",
+  "data_problem": "",
+  "url": "https://daily.redbullmusicacademy.com/2016/12/nigerian-rock-classics",
+  "quote": "Most of their popular hits were more in the pop-rock mold, but this is probably a darker entry in their repertoire."
+ },
+ {
+  "song": "s_saygrmmeg8",
+  "artist": "The Wings",
+  "title": "Someone Else Will",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "undecided",
+  "finding": "No source found for \"Someone Else Will\" by the Wings: the Spud Nathan tribute blog does not mention it.",
+  "data_problem": "Our recorded source https://www.freeformportland.org/?p=6282 now returns \"Page not found\" (404), so the song currently has no checkable source.",
+  "url": "",
+  "quote": ""
+ },
+ {
+  "song": "s_rhwq9ze55j",
+  "artist": "Fela Kuti",
+  "title": "Lady",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Afrocritik: in 1972 Fela released the two-track Shakara album, with \"Shakara\" and \"Lady\"; one year before 1973.",
+  "data_problem": "",
+  "url": "https://www.afrocritik.com/?p=12933",
+  "quote": "In 1972, Fela released the Shakara album. The two-track album had the songs “Shakara” and “ Lady ”."
+ },
+ {
+  "song": "s_97zhsapc85",
+  "artist": "Fela Kuti",
+  "title": "Shakara (Oloje)",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Afrocritik: in 1972 Fela released the two-track Shakara album, with \"Shakara\" and \"Lady\"; one year before 1973.",
+  "data_problem": "",
+  "url": "https://www.afrocritik.com/?p=12933",
+  "quote": "In 1972, Fela released the Shakara album. The two-track album had the songs “Shakara” and “ Lady ”."
+ },
+ {
+  "song": "s_34p1qc9wdh",
+  "artist": "Haruna Ishola",
+  "title": "Oroki Social Club",
+  "case": "h27",
+  "list": "Nigeria 1973",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "English Wikipedia (Haruna Ishola): Oroki Social Club was released in 1971 and sold over five million copies; two years before 1973, inside the window.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Haruna_Ishola?action=raw",
+  "quote": "In 1971, he released his largest selling album to date, ''Oroki Social Club'' on Decca Records"
+ },
+ {
+  "song": "s_yjgxvxfm8d",
+  "artist": "King Sunny Adé",
+  "title": "Synchro System",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "English Wikipedia (Synchro System): the 1983 Island album's title track is a re-recording of Adé's 1974 Nigerian hit of the same name. So the song was released and a hit in Nigeria in 1974, before this list's year: not released after, not a later hit, and known.",
+  "data_problem": "One song record covers two recordings: the 1974 Nigerian hit and the 1983 Island re-recording (our NG 1980s decade list holds it as 1983). The two should probably be separate songs, or the 1980s entry should name the re-recording.",
+  "url": "https://en.wikipedia.org/wiki/Synchro_System?action=raw",
+  "quote": "The title track is a re-recording of Adé's 1974 Nigerian hit of the same name."
+ },
+ {
+  "song": "s_yjgxvxfm8d",
+  "artist": "King Sunny Adé",
+  "title": "Synchro System",
+  "case": "h29",
+  "list": "Nigeria 1976",
+  "flagged": [
+   "not known",
+   "released after the year",
+   "later"
+  ],
+  "verdict": "wrong",
+  "finding": "English Wikipedia (Synchro System): the 1983 Island album's title track is a re-recording of Adé's 1974 Nigerian hit of the same name. So the song was released and a hit in Nigeria in 1974, before this list's year: not released after, not a later hit, and known.",
+  "data_problem": "One song record covers two recordings: the 1974 Nigerian hit and the 1983 Island re-recording (our NG 1980s decade list holds it as 1983). The two should probably be separate songs, or the 1980s entry should name the re-recording.",
+  "url": "https://en.wikipedia.org/wiki/Synchro_System?action=raw",
+  "quote": "The title track is a re-recording of Adé's 1974 Nigerian hit of the same name."
+ },
+ {
+  "song": "s_6t30jh51k0",
+  "artist": "The Wings",
+  "title": "Single Boy",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "flagged": [
+   "not known"
+  ],
+  "verdict": "wrong",
+  "finding": "Afrobeat-music blog (Nnamdi Nwuda): in late 1973 the Wings released an album, their last with Spud Nathan, that \"became a beer parlor debate item\"; its title song was \"I am a single boy\". Widely known by 1975.",
+  "data_problem": "Our recorded source https://www.freeformportland.org/?p=6282 now returns \"Page not found\" (404), so the song currently has no checkable source. Our release year is 1974; the blog says late 1973.",
+  "url": "https://afrobeat-music.blogspot.com/2013/03/the-wings-tribute-to-spud-nathan.html",
+  "quote": "That album became a beer parlor debate item. Even today, from the title song of that album, \"I am a single boy,\""
+ },
+ {
+  "song": "s_pzmj8tpebe",
+  "artist": "Ebenezer Obey",
+  "title": "The Horse, the Man and His Son",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "TurnTable Charts lists \"The Horse, The Man & His Son\" as its song of 1973 (Wikipedia's Obey discography agrees); two years before 1975, inside the window.",
+  "data_problem": "",
+  "url": "https://www.turntablecharts.com/news/17",
+  "quote": "1973: “The Horse, The Man & His Son,” Chief Commander Ebenezer Obey"
+ },
+ {
+  "song": "s_he0wz224mg",
+  "artist": "Ofege",
+  "title": "Try and Love",
+  "case": "h28",
+  "list": "Nigeria 1975",
+  "flagged": [
+   "not known",
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "The National (on Uchenna Ikonne's book): Ofege's debut LP Try And Love was the biggest-selling album of the era, so the not-known flag is wrong. ATQ News says Ofege stormed onto the scene in 1973 with the album and names \"Try and Love\" among its hits; 1973 is two years before 1975, inside the window, so the throwback flag is also wrong.",
+  "data_problem": "",
+  "url": "https://www.thenationalnews.com/arts/the-golden-days-of-nigerian-rock-1.204567",
+  "quote": "whose debut LP Try And Love was the biggest-selling album of the era"
+ }
+]

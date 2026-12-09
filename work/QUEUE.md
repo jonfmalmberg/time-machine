@@ -136,7 +136,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** as H48: `genres.proposed.json`, `parentage.proposed.json`, `sources.json` with the check's results, and in the report for each candidate: propose or not, why, and the songs from `work/2026-12-06-H49/none_fits.json` or `assignments.json` that would move to it.
 
 ## H44. First-pass listener check of "Made there" lists (roadmap 2.20; the judge the owner asked for, 2 Dec)
-- **State:** open
+- **State:** handed back 2026-12-09
 - **Model:** Opus for the run. Sonnet sub-agents do the judging, eight lists each. This is a screening, not the registered listener test: no score from it is recorded as a test result.
 - **Why:** "Made there" became the default on 3 Dec, so its lists are now what a visitor sees first. In the test of 3 Dec Sonnet caught 17 of 17 planted wrong songs with the listener brief, and wrongly flagged 5 of 87 real ones.
 - **Ask:** Build the home-grown seed list for 48 country-years the way the page does (`tools/legacy_data.py` gives the year lists; a song's fourth field `home` marks it as made there; take the first 16): the six most populous countries we have year lists for, eight years each spread over their range, chosen by a rule you write down. Give each Sonnet sub-agent eight cases and `tests/listener/briefs/place-time.v1.md` unchanged, no web. For every song a sub-agent flags (not known, foreign, wrong year), look it up yourself on the web and record whether the flag is right, with the page and a quoted string. Do not rescore the lists yourself.

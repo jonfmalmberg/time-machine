@@ -1,0 +1,212 @@
+[
+ {
+  "song": "s_trf731qfrz",
+  "artist": "Max Steiner",
+  "title": "Tara's Theme",
+  "case": "h9",
+  "list": "United States 1940",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Tara's Theme is the main theme of Max Steiner's score for Gone with the Wind, which premiered and was released on 15 December 1939, weeks before the 1940 list year; not a throwback.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)?action=raw",
+  "quote": "received generally positive reviews upon its release on December 15, 1939"
+ },
+ {
+  "song": "s_y8vy8v8cq4",
+  "artist": "Fred Astaire",
+  "title": "Cheek to Cheek",
+  "case": "h9",
+  "list": "United States 1940",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "right",
+  "finding": "Released August 1935 (from the film Top Hat), five years before 1940.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Cheek_to_Cheek?action=raw",
+  "quote": "| released      = August 1935"
+ },
+ {
+  "song": "s_6yxcnbqqc8",
+  "artist": "Macklemore & Ryan Lewis feat. Wanz",
+  "title": "Thrift Shop",
+  "case": "h15",
+  "list": "United States 2014",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 27 August 2012 and number one on the 2013 Billboard year-end list (our data); within two years of 2014.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Thrift_Shop?action=raw",
+  "quote": "| released      = {{Start date|2012|08|27}}"
+ },
+ {
+  "song": "s_evsy8c29c8",
+  "artist": "Robin Thicke feat. T.I. & Pharrell",
+  "title": "Blurred Lines",
+  "case": "h15",
+  "list": "United States 2014",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 26 March 2013, the year before 2014.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Blurred_Lines?action=raw",
+  "quote": "| released      = March 26, 2013"
+ },
+ {
+  "song": "s_yzcewt6jkd",
+  "artist": "Imagine Dragons",
+  "title": "Radioactive",
+  "case": "h15",
+  "list": "United States 2014",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 29 October 2012 and a 2013 hit; within two years of 2014.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Radioactive_(Imagine_Dragons_song)?action=raw",
+  "quote": "| released      = October 29, 2012"
+ },
+ {
+  "song": "s_c47jsc63e6",
+  "artist": "Baauer",
+  "title": "Harlem Shake",
+  "case": "h15",
+  "list": "United States 2014",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 22 May 2012, a hit in 2013; within two years of 2014.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Harlem_Shake_(song)?action=raw",
+  "quote": "| released      = {{Start date|2012|05|22}}"
+ },
+ {
+  "song": "s_26f6dcsgqf",
+  "artist": "Mariah Carey",
+  "title": "All I Want for Christmas Is You",
+  "case": "h16",
+  "list": "United States 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 1994, but it topped the Billboard Hot 100 again in December 2025 (and in 2026 per our data), so it was a hit within two years of 2026. Under the brief's rule this is wrong; the listener's sense that it is an old song is true of its release.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/All_I_Want_for_Christmas_Is_You?action=raw",
+  "quote": "It broke the tie on the chart dated December 20, 2025, when it topped the Hot 100 for a 20th total week"
+ },
+ {
+  "song": "s_50m1cbdhsg",
+  "artist": "Lady Gaga and Bruno Mars",
+  "title": "Die with a Smile",
+  "case": "h16",
+  "list": "United States 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 16 August 2024, two years before 2026.",
+  "data_problem": "Our data holds no release year for this song; the source gives 2024.",
+  "url": "https://en.wikipedia.org/wiki/Die_with_a_Smile?action=raw",
+  "quote": "| released      = {{start date|2024|8|16}}"
+ },
+ {
+  "song": "s_5j2drxjyws",
+  "artist": "Kendrick Lamar and SZA",
+  "title": "Luther",
+  "case": "h16",
+  "list": "United States 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 29 November 2024, two years before 2026; on the 2025 year-end list (our data).",
+  "data_problem": "Our data holds no release year for this song; the source gives 2024.",
+  "url": "https://en.wikipedia.org/wiki/Luther_(song)?action=raw",
+  "quote": "| released      = {{start date|2024|11|29}}"
+ },
+ {
+  "song": "s_9wqgtyq5kv",
+  "artist": "Shaboozey",
+  "title": "A Bar Song (Tipsy)",
+  "case": "h16",
+  "list": "United States 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 12 April 2024, two years before 2026.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/A_Bar_Song_(Tipsy)?action=raw",
+  "quote": "| released      = {{Start date|2024|4|12}}"
+ },
+ {
+  "song": "s_hpm2wwkdwx",
+  "artist": "Teddy Swims",
+  "title": "Lose Control",
+  "case": "h16",
+  "list": "United States 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 23 June 2023 (three years before 2026), but its peak was 2024: number one on the Billboard Year-End Hot 100 of 2024, two years before 2026.",
+  "data_problem": "Our data holds no release year for this song; the source gives 2023.",
+  "url": "https://en.wikipedia.org/wiki/Lose_Control_(Teddy_Swims_song)?action=raw",
+  "quote": "The song was ranked number one on the [[Billboard Year-End Hot 100 singles of 2024|''Billboard'' Year-End Hot 100 singles of 2024]]"
+ },
+ {
+  "song": "s_cjkcymg6ce",
+  "artist": "Billie Eilish",
+  "title": "Birds of a Feather",
+  "case": "h16",
+  "list": "United States 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 18 June 2024, two years before 2026.",
+  "data_problem": "Our data holds no release year for this song; the source gives 2024.",
+  "url": "https://en.wikipedia.org/wiki/Birds_of_a_Feather_(Billie_Eilish_song)?action=raw",
+  "quote": "| released      = June 18, 2024"
+ },
+ {
+  "song": "s_9cbfgd82mn",
+  "artist": "Benson Boone",
+  "title": "Beautiful Things",
+  "case": "h16",
+  "list": "United States 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 19 January 2024, two years before 2026.",
+  "data_problem": "",
+  "url": "https://en.wikipedia.org/wiki/Beautiful_Things_(Benson_Boone_song)?action=raw",
+  "quote": "| released      = {{start date|2024|1|19}}"
+ },
+ {
+  "song": "s_hfmsrpsgb0",
+  "artist": "Post Malone featuring Morgan Wallen",
+  "title": "I Had Some Help",
+  "case": "h16",
+  "list": "United States 2026",
+  "flagged": [
+   "throwback"
+  ],
+  "verdict": "wrong",
+  "finding": "Released 10 May 2024, two years before 2026.",
+  "data_problem": "Our data holds no release year for this song; the source gives 2024.",
+  "url": "https://en.wikipedia.org/wiki/I_Had_Some_Help?action=raw",
+  "quote": "| released      = {{Start date|2024|05|10}}"
+ }
+]
