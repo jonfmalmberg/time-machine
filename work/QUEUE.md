@@ -143,7 +143,7 @@ States: `open`, `handed back <date>` (helper done, waiting for the lead), `accep
 - **Hand back:** `cases.json`, the sub-agents' result files, `flags.json` (song id, list, what was flagged, right or wrong, url, quote), its `evidence-check.json`. In the report: how many flags were right, the lists scored 7 or lower, the songs that are in the wrong year or wrong country in our data (these are corrections for the lead), and the songs the listeners most often said were missing.
 
 ## H52. The last genre gaps before the classifier runs (roadmap 2.19; decisions D65, D69)
-- **State:** open
+- **State:** handed back 2026-12-09
 - **Model:** Opus; no sub-agents needed.
 - **Why:** H49 showed six more songs with no fitting genre, and H51's noha has no dated start.
 - **Ask:** As H51 (read its `REPORT.md`; its records and H48's are on branches `helper/2026-12-08-h51` and `helper/2026-12-05-h48`, not on `dev`: treat them as present). Candidates: (1) Filipino folk-pop (Sylvia La Torre, "Waray-Waray"); (2) a general rock record for rock after rock and roll that no narrower record fits (Julie, Garland Jeffreys), or say why the tree's existing rock records already hold it; (3) soft pop (Dido); (4) Dutch feestmuziek (De Bostella); (5) bembé (Celia Cruz); (6) the Irish ballad (Bridie Gallagher). For each, say first whether the literature treats it as a genre of its own and propose only those it does. (7) Noha: find a source that dates the form (the earliest dated noha, or a period a source gives), so its start rests on more than the event it mourns.

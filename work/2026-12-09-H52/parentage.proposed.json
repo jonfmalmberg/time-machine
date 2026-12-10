@@ -1,0 +1,56 @@
+[
+ {
+  "from": "iberianpop",
+  "to": "filipinofolk",
+  "kind": "principal",
+  "evidence": [
+   "filipinofolk:1"
+  ],
+  "note": "The source states Spanish-period forms, naming metrical romances; choosing iberianpop (which holds the romance) is my judgement."
+ },
+ {
+  "from": "rocknroll",
+  "to": "rock",
+  "kind": "principal",
+  "evidence": [
+   "rock:0"
+  ],
+  "note": "Stated: rock 'originated ... as \"rock and roll\"'."
+ },
+ {
+  "from": "britbeat",
+  "to": "rock",
+  "kind": "other",
+  "evidence": [
+   "rock:6"
+  ],
+  "note": "Stated in German (Beatmusik); the id is my choice."
+ },
+ {
+  "from": "irishshow",
+  "to": "countryirish",
+  "kind": "principal",
+  "evidence": [
+   "countryirish:2"
+  ],
+  "note": "Stated: 'emerged from Ireland's showband scene'."
+ },
+ {
+  "from": "nashvillesound",
+  "to": "countryirish",
+  "kind": "other",
+  "evidence": [
+   "countryirish:0"
+  ],
+  "note": "The source says 'North American country-style music'; nashvillesound (the country of the late 1950s and 1960s) is my choice of id."
+ },
+ {
+  "from": "celticfolk",
+  "to": "countryirish",
+  "kind": "other",
+  "evidence": [
+   "countryirish:5"
+  ],
+  "note": "Stated: traditional Irish songs sung in a country style."
+ }
+]

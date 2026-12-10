@@ -1,0 +1,549 @@
+{
+ "filipinofolk": [
+  {
+   "kind": "def",
+   "field": "genre, scope",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Philippine_folk_music",
+   "quote": "Aside from the music of Indigenous peoples, another major Philippine folk music tradition is the \"Spanish influenced\" tradition associated with the Philippines' lowland majority peoples.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "began (Spanish period)",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Philippine_folk_music",
+   "quote": "Some of these musical forms, notably the metrical romances, were introduced during the Philippines' Spanish period of rule, and later adopted and adapted by local artists.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "repertoire",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Philippine_folk_music",
+   "quote": "Yet others are westernized versions of tunes dating to the Philippine precolonial period",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "name",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Philippine_folk_music",
+   "quote": "these westernized lowland traditions often monopolizes the label of \"Philippine folk music.\"",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "dance forms",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Philippine_folk_music",
+   "quote": "Dance Music falling under this category may also be called Habanera, Jota, Fandango, Polka, Curacha, etc.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "song",
+   "field": "the candidate name",
+   "artist": "Sylvia La Torre",
+   "title": "Waray-Waray",
+   "url": "https://en.wikipedia.org/wiki/Waray-Waray_(song)",
+   "quote": "is a 1953 Filipino folk-pop song associated with the ethnolinguistic identity of the",
+   "read": "2026-12-09",
+   "song": "s_tmztg8ebsb",
+   "note": "from H49"
+  },
+  {
+   "kind": "song",
+   "field": "folk melody",
+   "artist": "Sylvia La Torre",
+   "title": "Waray-Waray",
+   "url": "https://en.wikipedia.org/wiki/Waray-Waray_(song)",
+   "quote": "Prior to 1953, the song already existed as a traditional regional folk melody of Samar and Leyte",
+   "read": "2026-12-09",
+   "song": "s_tmztg8ebsb"
+  },
+  {
+   "kind": "song",
+   "field": "composed setting",
+   "artist": "Sylvia La Torre",
+   "title": "Waray-Waray",
+   "url": "https://en.wikipedia.org/wiki/Waray-Waray_(song)",
+   "quote": "The Filipino version known today was composed by Juan Lorenzo Silos Jr. with lyrics by National Artist of the Philippines for Music Levi Celerio.",
+   "read": "2026-12-09",
+   "song": "s_tmztg8ebsb"
+  },
+  {
+   "kind": "song",
+   "field": "novelty",
+   "artist": "Sylvia La Torre",
+   "title": "Waray-Waray",
+   "url": "https://en.wikipedia.org/wiki/Waray-Waray_(song)",
+   "quote": "It later became one of the most recognizable novelty and regional songs in Philippine popular music",
+   "read": "2026-12-09",
+   "song": "s_tmztg8ebsb"
+  }
+ ],
+ "rock": [
+  {
+   "kind": "def",
+   "field": "name, began, parent",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Rock_music",
+   "quote": "Rock music is a genre of popular music that originated in the United States as \"rock and roll\" in the late 1940s and early 1950s, developing into a range of styles from the late 1950s to mid-1960s, primarily in the United States and United Kingdom.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "umbrella term",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Rock_music",
+   "quote": "this would eventually lead to the umbrella term \"rock\" for the genre as a whole",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "sound",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Rock_music",
+   "quote": "Rock is typically centered on the electric guitar, usually as part of a rock group with an electric bass guitar, drums, and one or more singers.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "subgenres",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Rock_music",
+   "quote": "By the late 1960s \"classic rock\" period, a few distinct rock music subgenres had emerged",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "name, began (French)",
+   "artist": null,
+   "title": null,
+   "url": "https://fr.wikipedia.org/wiki/Rock",
+   "quote": "Le rock est un genre musical apparu dans les années 1950 aux États-Unis et qui se développe en différents sous-genres à partir des années 1960",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "umbrella term, parents (German)",
+   "artist": null,
+   "title": null,
+   "url": "https://de.wikipedia.org/wiki/Rockmusik",
+   "quote": "Rockmusik, kurz auch Rock, dient als Oberbegriff für Musikrichtungen",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "parents (German)",
+   "artist": null,
+   "title": null,
+   "url": "https://de.wikipedia.org/wiki/Rockmusik",
+   "quote": "mit anderen Musikstilen wie z. B. Beatmusik und Blues entwickelt haben",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "song",
+   "field": "song genre",
+   "artist": "沢田研二",
+   "title": "勝手にしやがれ",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E6%89%8B%E3%81%AB%E3%81%97%E3%82%84%E3%81%8C%E3%82%8C_(%E6%B2%A2%E7%94%B0%E7%A0%94%E4%BA%8C%E3%81%AE%E6%9B%B2)",
+   "quote": "ロック",
+   "read": "2026-12-09",
+   "song": "s_0bcj500067",
+   "note": "from H49 (infobox genre)"
+  },
+  {
+   "kind": "song",
+   "field": "song date",
+   "artist": "沢田研二",
+   "title": "勝手にしやがれ",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E6%89%8B%E3%81%AB%E3%81%97%E3%82%84%E3%81%8C%E3%82%8C_(%E6%B2%A2%E7%94%B0%E7%A0%94%E4%BA%8C%E3%81%AE%E6%9B%B2)",
+   "quote": "1977年5月21日にポリドール・レコードより発売された",
+   "read": "2026-12-09",
+   "song": "s_0bcj500067"
+  },
+  {
+   "kind": "song",
+   "field": "album genre",
+   "artist": "Garland Jeffreys",
+   "title": "Matador",
+   "url": "https://en.wikipedia.org/wiki/American_Boy_%26_Girl",
+   "quote": "Rock",
+   "read": "2026-12-09",
+   "song": "s_5tfdqw4fyk",
+   "note": "from H49 (album infobox genre)"
+  },
+  {
+   "kind": "song",
+   "field": "song on album",
+   "artist": "Garland Jeffreys",
+   "title": "Matador",
+   "url": "https://en.wikipedia.org/wiki/American_Boy_%26_Girl",
+   "quote": "\"Matador\" became a hit in Germany, reaching number 2 on the singles chart.",
+   "read": "2026-12-09",
+   "song": "s_5tfdqw4fyk"
+  }
+ ],
+ "softpop": [
+  {
+   "kind": "def",
+   "field": "soft pop is sunshine pop",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Sunshine_pop",
+   "quote": "Sunshine pop (originally called soft pop and soft rock",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "sunshine pop period and place",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Sunshine_pop",
+   "quote": "is a loosely defined form of pop music that was first associated with early soft rock producers and songwriters based in Los Angeles, California, during the mid- to late 1960s",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "song",
+   "field": "song filed",
+   "artist": "Dido",
+   "title": "Thank You",
+   "url": "https://en.wikipedia.org/wiki/Thank_You_(Dido_song)",
+   "quote": "The song is classified as a soft pop song with pop elements.",
+   "read": "2026-12-09",
+   "song": "s_hsk5qfc9w0"
+  }
+ ],
+ "feestmuziek": [
+  {
+   "kind": "song",
+   "field": "song filed",
+   "artist": "Johnny Kraaykamp & Rijk de Gooyer",
+   "title": "De Bostella",
+   "url": "https://nl.wikipedia.org/wiki/De_bostella",
+   "quote": "Nederpop, feestmuziek, bostella",
+   "read": "2026-12-09",
+   "song": "s_wfvv4ke6r7"
+  },
+  {
+   "kind": "song",
+   "field": "song is a cover of a dance tune",
+   "artist": "Johnny Kraaykamp & Rijk de Gooyer",
+   "title": "De Bostella",
+   "url": "https://nl.wikipedia.org/wiki/De_bostella",
+   "quote": "is een cover van \"(Viens danser) la bostella\", dat werd geschreven door Perez Pilar",
+   "read": "2026-12-09",
+   "song": "s_wfvv4ke6r7"
+  },
+  {
+   "kind": "song",
+   "field": "song is by a comic duo",
+   "artist": "Johnny Kraaykamp & Rijk de Gooyer",
+   "title": "De Bostella",
+   "url": "https://nl.wikipedia.org/wiki/De_bostella",
+   "quote": "is een nummer van het Nederlandse komische duo Johnny & Rijk",
+   "read": "2026-12-09",
+   "song": "s_wfvv4ke6r7"
+  },
+  {
+   "kind": "def",
+   "field": "bostella is a dance",
+   "artist": null,
+   "title": null,
+   "url": "https://nl.wikipedia.org/wiki/Bostella",
+   "quote": "De bostella is een dans. Het is een muziekgebonden dans die alleen op een bepaald muziekstuk gedanst kan worden.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "Nederpop",
+   "artist": null,
+   "title": null,
+   "url": "https://nl.wikipedia.org/wiki/Nederpop",
+   "quote": "Nederpop is popmuziek gemaakt door Nederlandse bands en artiesten.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "levenslied is sentimental song",
+   "artist": null,
+   "title": null,
+   "url": "https://nl.wikipedia.org/wiki/Levenslied",
+   "quote": "Een levenslied is een lied dat de dingen uit met name de schaduwzijde van het leven bezingt.",
+   "read": "2026-12-09"
+  }
+ ],
+ "bembe": [
+  {
+   "kind": "def",
+   "field": "bembé is a religious fiesta",
+   "artist": null,
+   "title": null,
+   "url": "https://es.wikipedia.org/wiki/Bemb%C3%A9",
+   "quote": "El bembé es una fiesta afrocubana para los Orishas en la mitología yoruba.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "bembé as a bell pattern",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Bell_pattern",
+   "quote": "The most commonly used key pattern in sub-Saharan Africa is the seven-stroke figure known in ethnomusicology as the standard pattern",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "song",
+   "field": "song genres",
+   "artist": "Celia Cruz, La Sonora Matancera",
+   "title": "Burundanga",
+   "url": "https://es.wikipedia.org/wiki/Burundanga_(canci%C3%B3n)",
+   "quote": "Es una canción de carácter lúdico en los géneros de guaracha y son montuno, considerada un clásico de la música afrocubana.",
+   "read": "2026-12-09",
+   "song": "s_fgj42v3eay"
+  },
+  {
+   "kind": "song",
+   "field": "composer called it bembé",
+   "artist": "Celia Cruz, La Sonora Matancera",
+   "title": "Burundanga",
+   "url": "https://es.wikipedia.org/wiki/Burundanga_(canci%C3%B3n)",
+   "quote": "Es clasificado por su autor como «bembé»",
+   "read": "2026-12-09",
+   "song": "s_fgj42v3eay"
+  },
+  {
+   "kind": "song",
+   "field": "recorded 1953 in Havana",
+   "artist": "Celia Cruz, La Sonora Matancera",
+   "title": "Burundanga",
+   "url": "https://es.wikipedia.org/wiki/Burundanga_(canci%C3%B3n)",
+   "quote": "Burundanga fue originalmente grabada en La Habana el 15 de junio de 1953",
+   "read": "2026-12-09",
+   "song": "s_fgj42v3eay"
+  }
+ ],
+ "countryirish": [
+  {
+   "kind": "def",
+   "field": "genre",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Country_and_Irish",
+   "quote": "is a musical subgenre in Ireland formed by mixing North American country-style music with Irish influences",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "where",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Country_and_Irish",
+   "quote": "It is especially popular in the rural Midlands and North-West of the country.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "parent: showbands",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Country_and_Irish",
+   "quote": "Country and Irish music emerged from Ireland's showband scene, where local bands would play American pop standards tailored to Irish sensibilities.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "first songwriter",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Country_and_Irish",
+   "quote": "is regarded as the first songwriter to compose songs in an American country music style with lyrics that specifically referenced Irish subject matter",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "McCauley from 1953",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Johnny_McCauley",
+   "quote": "As a young adult, he moved to London and in 1953 began singing professionally with his band, the Westernaires, at the Galtymore Club, Cricklewood.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "Irish songs in country style",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Music_of_Ireland",
+   "quote": "This often resulted in traditional Irish songs being sung in a country music style.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "first major act",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Music_of_Ireland",
+   "quote": "Big Tom and The Mainliners were the first major contenders in this genre, having crossed over from the showband era of the 1960s.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "first major act, date",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Big_Tom",
+   "quote": "he started his career in 1966 as the frontman of the Irish showband Big Tom and The Mainliners",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "origin point",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Big_Tom",
+   "quote": "Big Tom lived in Oram, just outside Castleblayney.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "song",
+   "field": "song: her ballads",
+   "artist": "Bridie Gallagher",
+   "title": "A Mother's Love's a Blessing",
+   "url": "https://en.wikipedia.org/wiki/Bridie_Gallagher",
+   "quote": "Bridie sang mainly ballads or as they later became known as Country and Irish.",
+   "read": "2026-12-09",
+   "song": "s_n6hymnv7yp"
+  },
+  {
+   "kind": "song",
+   "field": "song: date",
+   "artist": "Bridie Gallagher",
+   "title": "A Mother's Love's a Blessing",
+   "url": "https://en.wikipedia.org/wiki/Bridie_Gallagher",
+   "quote": "Gallagher shot to fame in 1956 with her recording of \"A Mother's Love's A Blessing\"",
+   "read": "2026-12-09",
+   "song": "s_n6hymnv7yp"
+  },
+  {
+   "kind": "def",
+   "field": "Irish ballad is folk song",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/List_of_Irish_ballads",
+   "quote": "The following are often-sung Irish folk ballads and folk songs.",
+   "read": "2026-12-09"
+  }
+ ],
+ "noha": [
+  {
+   "kind": "def",
+   "field": "earliest gatherings with nawha",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Mourning_of_Muharram",
+   "quote": "may have continued to annually organize such mourning gatherings, which also featured Karbala elegies (nawha)",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "first anniversary elegies",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Mourning_of_Muharram",
+   "quote": "They are said to have gathered at his grave site on the first anniversary of his death, where they mourned his loss and recited elegies.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "Tawwabun date",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Mourning_of_Muharram",
+   "quote": "which they did in what became known as the Tawwabun uprising of 685",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "elegists at Jafar al-Sadiq",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Mourning_of_Muharram",
+   "quote": "is said to have regularly hosted poets who composed and recited Karbala elegies",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "first public processions, 963",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Mourning_of_Muharram",
+   "quote": "On Ashura 963, during the reign of the first Buyid ruler",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "chest-beating to elegies",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Mourning_of_Muharram",
+   "quote": "Another component of mourning gatherings is the self-flagellation of participants to the rhythm of Karbala elegies.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "Iran from the 12th century",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Mourning_of_Muharram",
+   "quote": "Muharram rituals had reached Iran as early as the twelfth century",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "Urdu marsiya 16th century",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Marsiya",
+   "quote": "Marsiyas in Urdu first appeared in the sixteenth century in the Deccan kingdoms of India.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "noha is a sub-part of marsiya",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Noha",
+   "quote": "The sub-parts of Marsiya are called Nowheh and Soaz, which means lamentation.",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "Kashmiri nowha 1923",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Noha",
+   "quote": "However in 1923, a first of its kind, free elegiac verses were recited from Kamangarpora in downtown city of Srinagar",
+   "read": "2026-12-09"
+  },
+  {
+   "kind": "def",
+   "field": "metre follows chest-beating",
+   "artist": null,
+   "title": null,
+   "url": "https://en.wikipedia.org/wiki/Noha",
+   "quote": "the metre of nauha should be synchronous with rhythm of flagellation or chest hitting practice",
+   "read": "2026-12-09"
+  }
+ ]
+}

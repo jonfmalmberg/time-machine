@@ -1,0 +1,170 @@
+[
+ {
+  "id": "filipinofolk",
+  "name": "Philippine lowland folk song",
+  "region": "seasia",
+  "family": "sea",
+  "tradition": "filipinosong",
+  "began": 1600,
+  "began_basis": "estimate: the source says these forms were introduced during the Spanish period of rule and adopted by local artists; it gives no year",
+  "ended": null,
+  "origin": {
+   "text": "Lowland Luzon and the Visayas (judgement: the source names the lowland majority peoples, no place; the point is Manila)",
+   "lat": 14.6,
+   "lon": 120.98,
+   "country": "PH"
+  },
+  "definition": {
+   "window": "Spanish period onward; recorded in popular arrangements from the 1950s",
+   "sound": "Folk songs and dance tunes of the Christian lowland Philippines (Tagalog, Visayan and other languages) in Spanish-era forms such as the habanera, jota and polka, sung to guitar or string band; from the 1950s also new popular settings of folk melodies, as Sylvia La Torre's 'Waray-Waray'."
+  },
+  "subgenres": [],
+  "aliases": [
+   "Philippine folk music",
+   "Awiting-bayan",
+   "Filipino folk-pop"
+  ],
+  "line": "A song goes here when it is a lowland Philippine folk song, traditional or a popular setting of a folk melody. It goes to harana when it is a serenade, to kundiman when it is the slow art song of longing, to opm for the Manila sound and later original Filipino pop.",
+  "evidence": {
+   "genre": [
+    "filipinofolk:0",
+    "filipinofolk:3"
+   ],
+   "began": [
+    "filipinofolk:1"
+   ],
+   "repertoire": [
+    "filipinofolk:2",
+    "filipinofolk:4"
+   ],
+   "song": [
+    "filipinofolk:5",
+    "filipinofolk:6",
+    "filipinofolk:7",
+    "filipinofolk:8"
+   ]
+  }
+ },
+ {
+  "id": "rock",
+  "name": "Rock",
+  "region": "nam",
+  "family": "rock",
+  "tradition": "rockt",
+  "began": 1965,
+  "began_basis": "estimate: 'developing into a range of styles from the late 1950s to mid-1960s', which 'would eventually lead to the umbrella term \"rock\" for the genre as a whole' (English); French says sub-genres from the 1960s; German says the umbrella covers styles since the end of the 1960s",
+  "ended": null,
+  "origin": {
+   "text": "United States and United Kingdom (the sources give no city; London is a judgement)",
+   "lat": 51.51,
+   "lon": -0.13,
+   "country": "GB"
+  },
+  "definition": {
+   "window": "mid-1960s onward",
+   "sound": "Songs built on electric guitars, bass guitar and drums with one or more singers, over a 4/4 backbeat, grown out of rock and roll, beat and blues. This record is the genre as a whole, for songs whose sources file them plain 'rock'."
+  },
+  "subgenres": [
+   "Classic rock"
+  ],
+  "aliases": [
+   "Rock music",
+   "Rockmusik",
+   "ロック"
+  ],
+  "line": "A song goes here only when its sources file it plain 'rock' and no narrower record fits its sound, time and place: hard rock, blues rock, folk rock and heartland rock (H33), pop rock, soft rock, punk, glam, prog, grunge, Britpop, or a national rock record (Polish, Russian, Korean, Chinese and the others). It is the parent of those records in name only; the tree's lines are the lead's choice.",
+  "evidence": {
+   "name": [
+    "rock:0",
+    "rock:4",
+    "rock:5"
+   ],
+   "began": [
+    "rock:0",
+    "rock:1",
+    "rock:4"
+   ],
+   "definition": [
+    "rock:2"
+   ],
+   "subgenres": [
+    "rock:3"
+   ],
+   "parents": [
+    "rock:0",
+    "rock:6"
+   ]
+  }
+ },
+ {
+  "id": "countryirish",
+  "name": "Country and Irish",
+  "region": "eur",
+  "family": "folk",
+  "tradition": "countryt",
+  "began": 1955,
+  "began_basis": "estimate: it 'emerged from Ireland's showband scene' (our irishshow begins 1955); its first songwriter, Johnny McCauley, sang professionally from 1953 in London; Bridie Gallagher's 1956 ballads 'later became known as Country and Irish'; the first major act began in 1966",
+  "ended": null,
+  "origin": {
+   "text": "Rural Irish Midlands and North-West (the source's words); the point at Castleblayney, home of Big Tom, the first major act, is a judgement",
+   "lat": 54.12,
+   "lon": -6.74,
+   "country": "IE"
+  },
+  "definition": {
+   "window": "mid-1950s onward; at its height from the late 1960s",
+   "sound": "American country music sung with Irish subjects and accents, and traditional and sentimental Irish songs (Donegal, mother, emigration) sung in country style, to steel guitar, accordion and a dance-hall beat."
+  },
+  "subgenres": [],
+  "aliases": [
+   "Culchie and Western",
+   "Irish country"
+  ],
+  "line": "A song goes here when it is an Irish singer's sentimental ballad or country song of the dance-hall and radio audience. It goes to celticfolk when it is a traditional ballad sung in a folk style, to irishshow when it is a showband's cover of a chart hit.",
+  "evidence": {
+   "genre": [
+    "countryirish:0",
+    "countryirish:5"
+   ],
+   "origin": [
+    "countryirish:1",
+    "countryirish:8"
+   ],
+   "began": [
+    "countryirish:2",
+    "countryirish:3",
+    "countryirish:4",
+    "countryirish:6",
+    "countryirish:7",
+    "countryirish:9",
+    "countryirish:10"
+   ]
+  }
+ },
+ {
+  "id": "noha",
+  "revision_of": "H51's noha record (held back in D69); only began, began_basis and definition.window change",
+  "began": 681,
+  "began_basis": "attested as 'said to': the Tawwabun gathered at Husayn's grave on the first anniversary of his death and recited elegies (Mourning of Muharram); gatherings 'which also featured Karbala elegies (nawha)' may have followed annually under Zayn al-Abidin and Sakina (d. 735). No source dates the sung form as such: the dated landmarks after it are public chest-beating processions in Baghdad on Ashura 963, Urdu marsiya (of which noha is a part) from the sixteenth century, and Kashmiri nowha from 1923",
+  "definition": {
+   "window": "from the first anniversary of Karbala (681, 'said to'); public processions from 963; Urdu nohas inside the marsiya tradition from the sixteenth century; Kashmiri nowha from 1923"
+  },
+  "evidence": {
+   "began": [
+    "noha:0",
+    "noha:1",
+    "noha:2",
+    "noha:3"
+   ],
+   "landmarks": [
+    "noha:4",
+    "noha:5",
+    "noha:6",
+    "noha:7",
+    "noha:8",
+    "noha:9",
+    "noha:10"
+   ]
+  }
+ }
+]
