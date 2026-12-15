@@ -2,6 +2,12 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-15 (pause and release 14)
+
+- The owner paused the project on 10 Dec (scheduled helper runs and lead check-ins switched off) to rethink strategy given model prices and Spotify's own AI features; on 15 Dec he asked for the 24 genres to go on the full site and the live site to be updated to the latest. Done: the genre branch fast-forwarded into `dev`, all five suites pass, `dev` pushed, `main` moved to `dev` (release 14). No database change.
+- Not done at the pause: H52 unreviewed; H53 never ran; the dev database unreachable (Supabase, owner: pausing in January). State for a restart is roadmap 0.16; showing estimate marks to visitors is 2.22.
+- Lead's estimate given to the owner: finishing needs about 100,000 more song entries (about 75,000 new songs): year lists about 63,000, decade lists about 10,000, essentials about 12,000 for genres on the tree and about 16,000 for the 532 future records.
+
 ## 2026-12-09 (check-in at 06:31: helper work)
 
 - Helper runs since the last check: H51 (more missing genres) and H44 (Made there listener screening). Both reports read in full. Evidence reruns: H51 104 of 104; H44's 11 year quotes read one by one, 6 more rejected because the quote does not state the year.

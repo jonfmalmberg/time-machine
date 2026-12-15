@@ -1,6 +1,20 @@
 {
  "rounds": [
   {
+   "id": "2026-12-15",
+   "date": "2026-12-15",
+   "title": "24 new genres; release 14",
+   "note": "Owner, 15 Dec: add them to the full site and update the live site to the latest. DECISIONS D64, D69.",
+   "items": [
+    {
+     "id": "t01",
+     "asked": "The genres the classifier pilots found missing (pictures G1, G2).",
+     "did": "24 genres added to the tree: pop rock and mainstream pop; Greek, former Yugoslav, Romanian, Swedish, Norwegian, Danish, Brazilian, Finnish, Polish and Dutch hip hop; children's pop; nasheed; Cuban conga; bubblegum pop; South African Afro-pop; contemporary laïko; 新民歌; Vietnamese pre-war song and nhạc trẻ; sierreño; easy listening; tropipop; dance-rock. Old-school hip hop became Hip hop as a whole; soft rock runs to 1999. Each has a sourced definition; none has a playlist yet, and their cards say so.",
+     "test": "Search for any of them on the tree. Not verified: how they read to someone who knows the scenes."
+    }
+   ]
+  },
+  {
    "id": "2026-12-09",
    "date": "2026-12-09",
    "title": "Made there lists: no songs from elsewhere; release years",

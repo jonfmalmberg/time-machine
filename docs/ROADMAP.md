@@ -13,6 +13,8 @@ The plan from where the project stands to the product described in [`vision/2026
 
 ## Where things stand
 
+**Paused (owner, 15 Dec).** "I am pausing due to price changes in AI models that may impact cost of collecting data and recent developments in Spotify and other streaming platforms feature sets and algorithms to rethink what would be a competitive strategy. … I would like to finish this project but I don't want to soak up my time and money." The helper runs and the lead's check-ins are switched off. Release 14 put everything on `dev` live. Before any restart: a rethink of what the app offers that Spotify's own AI does not, and of what the data still to collect costs (the lead's estimate of 15 Dec: about 100,000 song entries, most of them chart year lists). What was in hand at the pause is listed under 0.16.
+
 Release 1 is live: the explorer (tree, globe, tunnel, list, journeys, data), accounts with invites, travel history, a usage log for testers and for anonymous visitors, and an owner's Admin page. Song data covers a small part of the world properly; many genres have a name only. Album art is switched off.
 
 Two facts found on 23 November shape everything below. Spotify's Prompted Playlist, which the app's main action depends on, is only available to Premium subscribers in seven countries, and Spotify does not let a small public app connect to it. So for most people the app's own song lists are the only playlist it can offer, and they have to be good in their own right.
@@ -59,6 +61,12 @@ Milestone 0 comes first because everything else depends on being able to see and
 - 0.13 `dev` (owner, 28 Nov) Release notes: `docs/releases/notes.json`, a round per push to the test site; Admin, Review on the test site shows them and takes the owner's mark and comment per item (`review_marks` in the dev database, `db/010`); the lead reads the marks at the start of each session. The chat is kept for questions.
 
 **Done when:** the tracker is live, Jon has approved the style guide, and a listener test can be rerun from its recorded version.
+
+- 0.16 `open` **State at the pause (15 Dec), for a restart.**
+  - **Supabase:** the owner reports that Supabase will pause the project permanently in January because of plan changes. The dev database was already unreachable on 15 Dec; the live database still answered (3 accounts, 27 trips). Before January: decide whether to export the live database's user data (owner's approval needed; user data is immutable without it) and where accounts, trips and usage live after that. Until then the site's explorer needs no database; sign-in, trips, Review and Usage do.
+  - **Unreviewed helper work:** H52 (the last genre gaps before the classifier; branch `helper/2026-12-09-h52`, five questions for the lead). H53 (is East Wind a year late) never ran. Both stay in `work/QUEUE.md`.
+  - **Marked behind the scenes, not yet shown to visitors:** Made there answers are a model's judgement without sources (`made_basis` on `data/presence.json`, D63); presence spans are first estimates; 24 genres added from the classifier pilots have no playlist yet (their cards already say so); parents and starts a helper marked as its own judgement (`began_basis` estimate). Showing a short "estimate" mark where these drive what a visitor sees is item 2.22.
+- 2.22 `open` (lead, 15 Dec; owner: partial data may go live if it is marked, to the visitor where a mechanism exists, else on the roadmap) Show visitors where a result rests on an estimate: Made there from a model's yes (D63), presence from a first estimate, a genre's start marked estimate. The data already carries the marks; the page does not show them yet.
 
 ## 1. First visit and shuffle
 
