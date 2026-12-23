@@ -24,6 +24,21 @@ export class Shelf {
   /* Outside the library: does Apple's catalogue have it? Used for songs an agent asks for that we do not hold. */
   async apple(artist, title, cc = 'us'){ try{ for(const c of [...new Set([String(cc || 'us').toLowerCase(), 'us'])]){ const r = await fetch(`https://itunes.apple.com/search?media=music&entity=song&limit=10&country=${c}&term=${encodeURIComponent(artist + ' ' + title)}`, { cf: { cacheTtl: 86400, cacheEverything: true } }); if(!r.ok) continue; const j = await r.json(), ft = fold(title), fa = fold(artist); let best = null, bv = 0; for(const x of j.results || []){ const t = fold(x.trackName), a = fold(x.artistName); let v = t === ft ? 5 : t.startsWith(ft) || ft.startsWith(t) ? 3.5 : t.includes(ft) && ft.length > 3 ? 2 : 0; if(!v) continue; v += a === fa ? 5 : a.includes(fa) || fa.includes(a) ? 4 : fa.split(' ').some(w => w.length > 3 && a.includes(w)) ? 2 : 0; if(/karaoke|tribute|made famous|originally performed/i.test(x.trackName + x.artistName + x.collectionName)) v -= 8; if(v > bv){ bv = v; best = x; } } if(best && bv >= 7) return { ap: best.trackId, title: best.trackName, artist: best.artistName, year: +String(best.releaseDate || '').slice(0, 4) || 0, art: artRef(best.artworkUrl100), prev: prevRef(best.previewUrl) }; } }catch(e){} return null; }
 }
+/* The same library for a room. On the free plan one piece of work may open fifty files, and a long playlist needs more. So a
+   room asks the desk, many things in one question, and each question has fifty of its own. */
+export class RemoteShelf extends Shelf {
+  constructor(env){ super(env); this.R = new Map(); this.Q = []; }
+  get desk(){ return this.env.DESKS.get(this.env.DESKS.idFromName('desk')); }
+  file(p){ if(!this.F.has(p)){ if(this.F.size > 60) this.F.delete(this.F.keys().next().value); this.F.set(p, new Promise((ok, no) => { this.Q.push([p, ok, no]); if(this.Q.length === 1) setTimeout(() => this.flush(), 0); }).catch(() => { this.F.delete(p); return null; })); } return this.F.get(p); }
+  flush(){ const L = this.Q.splice(0); for(let i = 0; i < L.length; i += 24){ const part = L.slice(i, i + 24); this.desk.texts(part.map(x => x[0])).then(T => part.forEach((x, k) => x[1](T[k] ? JSON.parse(T[k]) : null)), e => part.forEach(x => x[2](e))); } }
+  async songs(ids){ const id = ids.map(i => String(i || '').replace(/^s_/, '')), want = [...new Set(id)].filter(i => !this.R.has(i)), P = []; for(let i = 0; i < want.length; i += 40){ const part = want.slice(i, i + 40); P.push(this.desk.songs(part).then(L => L.forEach((r, k) => this.R.set(part[k], r)))); } await Promise.all(P); return id.map(i => this.R.get(i) || null); }
+  async song(id){ return (await this.songs([id]))[0]; }
+  async resolveAll(refs){ const out = [], P = []; for(let i = 0; i < refs.length; i += 24) P.push(this.desk.resolveAll(refs.slice(i, i + 24)).then(L => L.forEach((r, k) => { out[i + k] = r; if(r) this.R.set(r.song.id, r); }))); await Promise.all(P); return refs.map((_, i) => out[i] || null); }
+  async resolve(ref){ return (await this.resolveAll([ref]))[0]?.song || null; }
+  byArtist(name, o){ return this.desk.byArtist(name, o); }
+  /* [{artist, title, cc}] looked up in Apple's catalogue, twenty-four at most. */
+  async appleAll(L){ const out = [], P = []; for(let i = 0; i < Math.min(24, L.length); i += 8) P.push(this.desk.appleAll(L.slice(i, i + 8)).then(R => R.forEach((r, k) => { out[i + k] = r; }))); await Promise.all(P); return L.map((_, i) => out[i] || null); }
+}
 export const artRef = u => { const m = /thumb\/([^/]+)\/v4\/..\/..\/..\/([0-9a-f-]{36})\/(.+)\/\d+x\d+/.exec(u || ''); if(m) return `${m[1]}/${m[2].replace(/-/g, '')}/${m[3]}`; const n = /\/image\/thumb\/(.+)\/\d+x\d+/.exec(u || ''); return n ? '~' + n[1] : ''; };
 export const prevRef = u => { const m = /itunes-assets\/AudioPreview(\d*)\/v4\/..\/..\/..\/([0-9a-f-]{36})\/mzaf_(\d+)\.(.+)$/.exec(u || ''); if(m) return `${m[1]}/${m[2].replace(/-/g, '')}/${m[3]}${m[4] === 'plus.aac.p.m4a' ? '' : '/' + m[4]}`; const n = /audio-ssl\.itunes\.apple\.com\/itunes-assets\/(.+)$/.exec(u || ''); return n ? '~' + n[1] : ''; };
 export { flag };
