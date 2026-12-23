@@ -1,7 +1,8 @@
 /* The library as the Worker reads it: the same small files the page uses, kept in memory while this object is awake. */
 import { DATA } from './generated.js';
 import { Kitchen } from '../shared/cook.js';
-import { fold, song, flag, bucket } from '../shared/model.js';
+import { patient } from '../shared/apple.js';
+import { fold, song, flag, bucket, sounds, alike } from '../shared/model.js';
 export class Shelf {
   constructor(env) {
     this.env = env;
@@ -30,12 +31,14 @@ export class Shelf {
     id = String(id || '').replace(/^s_/, '');
     const b = /^[a-z0-9]{6,14}$/.test(id) ? await this.file(`s/${bucket(id)}.json`) : null,
       r = b && b[id];
+    if (r?.to) return this.song(r.to); // it was joined to another
     return r ? { ...r, song: song(r.t) } : null;
   }
   async artist(id) {
     id = String(id || '').replace(/^a_/, '');
     const b = /^[a-z0-9]{6,14}$/.test(id) ? await this.file(`a/${bucket(id)}.json`) : null,
       r = b && b[id];
+    if (r?.to) return this.artist(r.to);
     return r ? { ...r, id, songs: r.s.map(song) } : null;
   }
   /* One long line of text per song, best known first: id, title, artists, year, country, how well known. A search reads it
@@ -85,15 +88,23 @@ export class Shelf {
     const L = await this.lines(q, { limit: 20, ...o });
     return (await Promise.all(L.map(x => this.song(x.id)))).filter(Boolean);
   }
-  /* An artist by name: the lines of the one meant, not of everyone with that word in the name. */
+  /* An artist by name: the lines of the one meant, not of everyone with that word in the name. In a line the artists and their
+     other names stand apart with " / ". */
   async byArtist(name, o = {}) {
-    const f = fold(name);
+    const f = fold(name),
+      bare = n => n.replace(/^the /, '');
     if (!f) return [];
     const L = (await this.lines(name, { limit: 500, ...o })).filter(l => (' ' + l.a + ' ').includes(' ' + f + ' ')),
-      N = new Map();
-    for (const l of L) N.set(l.a, (N.get(l.a) || 0) + l.pop + (l.a === f ? 400 : l.a.startsWith(f + ' ') ? 40 : 0));
-    const best = [...N].sort((a, b) => b[1] - a[1])[0]?.[0];
-    return best ? L.filter(l => (' ' + l.a + ' ').includes(' ' + best + ' ')).sort((a, b) => b.pop - a.pop) : [];
+      best = (a, b) => b.pop - a.pop,
+      own = L.filter(l => l.a.split(' / ').some(n => bare(n) === bare(f)));
+    if (own.length) return own.sort(best);
+    const N = new Map();
+    for (const l of L)
+      for (const n of l.a.split(' / '))
+        if ((' ' + n + ' ').includes(' ' + f + ' '))
+          N.set(n, (N.get(n) || 0) + l.pop + (n.startsWith(f + ' ') ? 40 : 0));
+    const who = [...N].sort((a, b) => b[1] - a[1])[0]?.[0];
+    return who ? L.filter(l => l.a.split(' / ').includes(who)).sort(best) : [];
   }
   /* "Artist - Title" or a song id, to one song of the library. */
   async resolve(ref) {
@@ -123,15 +134,26 @@ export class Shelf {
       L = await this.lines(t + ' ' + A.split(' ')[0], { limit: 3 });
       if (L.length === 1) hit = L[0];
     }
+    if (!hit && A) {
+      /* the same song spelled another way: "Vulindlela" and "Vuli Ndlela" */
+      const q = sounds(t);
+      let best = q.length > 5 ? 0.84 : 0.99;
+      for (const l of await this.byArtist(m[0])) {
+        const v = alike(sounds(l.t), q);
+        if (v > best) {
+          best = v;
+          hit = l;
+        }
+      }
+    }
     return hit ? (await this.song(hit.id))?.song || null : null;
   }
   /* Outside the library: does Apple's catalogue have it? Used for songs an agent asks for that we do not hold. */
   async apple(artist, title, cc = 'us') {
     try {
       for (const c of [...new Set([String(cc || 'us').toLowerCase(), 'us'])]) {
-        const r = await fetch(
+        const r = await patient(
           `https://itunes.apple.com/search?media=music&entity=song&limit=10&country=${c}&term=${encodeURIComponent(artist + ' ' + title)}`,
-          { cf: { cacheTtl: 86400, cacheEverything: true } },
         );
         if (!r.ok) continue;
         const j = await r.json(),

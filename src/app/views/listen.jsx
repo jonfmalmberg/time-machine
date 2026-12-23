@@ -89,7 +89,7 @@ function Hero() {
     setTimeout(() => set(false), 900);
   }
   const o = s && country(s.iso),
-    five = s ? s.songs.filter(x => x.art).slice(0, 5) : [];
+    five = s ? s.songs.filter((x, i, A) => x.art && A.findIndex(y => y.art === x.art) === i).slice(0, 5) : [];
   return (
     <div class="hero">
       <canvas ref={cv} aria-hidden="true" />

@@ -5,7 +5,7 @@
 import { signal, computed, batch } from '@preact/signals';
 import { fill } from './data.js';
 import { artUrl } from '../../shared/model.js';
-import { appleSearch, names, near } from '../../shared/apple.js';
+import { findSound, names, near } from '../../shared/apple.js';
 import { get, put, toast } from './store.js';
 import { heard } from './passport.js';
 import { track } from './track.js';
@@ -93,8 +93,9 @@ async function search(s) {
   const k = s.id,
     had = found.get(k);
   if (had === null || (had && Date.now() - had.at < 3e9)) return had;
-  const f = (await appleSearch(s)) || (await deezerSearch(s));
-  if (f?.from === 'deezer') return f;
+  const a = await findSound(s),
+    f = a || (await deezerSearch(s));
+  if (f?.from === 'deezer' || a === undefined) return f; // Deezer's address runs out, and no answer is not a "no"
   found.set(k, f);
   if (f && found.size < 900) put('found', Object.fromEntries([...found].filter(x => x[1])));
   return f;

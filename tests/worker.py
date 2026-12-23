@@ -295,6 +295,20 @@ ok(
     c['text'][:80],
 )
 call(f'/api/rooms/{P}', method='DELETE')
+# ---- a phone cannot ask Apple itself, so the site does ----
+s, r, _ = call('/api/sound?t=&a=x')
+ok('a sound for no song is refused in words', s == 400 and 'song' in r['error'], r)
+s, r, H = call('/api/sound?t=Dancing%20Queen&a=ABBA&c=SE')
+ok(
+    'half a minute of a song that has no sound here',
+    s in (200, 503)
+    and (s == 503 or r.get('url', '').startswith('https://audio-ssl.itunes.apple.com/')),  # 503: Apple is not answering
+    (s, r),
+)
+if s == 503:
+    print('note: Apple did not answer for /api/sound')
+s, r, H = call('/api/sound?t=Not%20A%20Song%20At%20All%20Xyz&a=Nobody%20Real')
+ok('no such song is said', s in (200, 503) and (s == 503 or r == {'none': True}), (s, r))
 s, r, H = call('/api/now/jp')
 ok("today's chart", s == 200 and (LOCAL or len(r['songs']) >= 20), r)  # Apple's feed may be out of reach locally
 print(f'{n - bad} of {n} Worker checks passed')

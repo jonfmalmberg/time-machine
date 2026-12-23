@@ -1,6 +1,6 @@
 /* The library as the page sees it: small files, fetched when a screen needs them and kept for the visit. */
 import { signal } from '@preact/signals';
-import { song, fold, bucket } from '../../shared/model.js';
+import { song, fold, bucket, setHan } from '../../shared/model.js';
 const BASE = '/d/' + __DATA__ + '/';
 const files = new Map();
 export function load(path) {
@@ -175,6 +175,7 @@ export async function songInfo(id) {
   const b = await load('s/' + bucket(id) + '.json');
   const r = b && b[id];
   if (!r) return null;
+  if (r.to) return songInfo(r.to); // it was joined to another
   const s = keep(song(r.t));
   return { ...r, song: s };
 }
@@ -182,6 +183,7 @@ export async function artistInfo(id) {
   const b = await load('a/' + bucket(id) + '.json');
   const r = b && b[id];
   if (!r) return null;
+  if (r.to) return artistInfo(r.to);
   return { ...r, songs: unpack(r.s) };
 }
 export async function genreInfo(id) {
@@ -201,6 +203,7 @@ export function library() {
     libP ||
     (libP = load('lib.json').then(
       async j => {
+        setHan(j.han);
         const L = shelf(j);
         await rows(L, j);
         lib.value = L;
@@ -248,6 +251,7 @@ function chunk(L, n) {
 function shelf(j) {
   const an = j.artist.split('\n'),
     alat = j.alias.split('\n'),
+    also = j.also.split('\n'),
     aid = j.aid.split(' ');
   const L = {
     n: 0,
@@ -263,6 +267,8 @@ function shelf(j) {
     med: [],
     genres: j.genres,
     ccs: j.ccs,
+    word: '',
+    words: j.words,
     artists: {
       n: an.length,
       id: aid,
@@ -274,7 +280,7 @@ function shelf(j) {
       song: new Int32Array(an.length).fill(-1),
     },
   };
-  L.hayA = an.map((t, i) => fold(t) + (alat[i] ? ' ' + fold(alat[i]) : ''));
+  L.hayA = an.map((t, i) => [t, alat[i], also[i]].filter(Boolean).map(fold).join(' '));
   L.row = i => {
     const m = L.med[i],
       o =
@@ -285,7 +291,8 @@ function shelf(j) {
           artist: L.by[i].map(k => an[k]).join(', '),
           aids: L.by[i].map(k => aid[k]),
           year: L.year[i],
-          genres: L.gen[i].map(k => j.genres[k]),
+          genres: L.gen[i].map(k => j.genres[k]).filter(g => g[0] !== '~'),
+          tags: L.gen[i].map(k => j.genres[k]),
           art: '',
           prev: '',
           dz: 0,
@@ -336,6 +343,7 @@ async function rows(L, j) {
     ['cc', j.cc],
   ])
     L[k] = at0 ? L[k].concat(v) : v;
+  L.word += j.word;
   L.n = at0 + ids.length;
 }
 /* A row from the library index may have no sound address yet; the song's own file has. */

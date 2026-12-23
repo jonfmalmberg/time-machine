@@ -2,7 +2,6 @@
 
 import sys, json, time, threading, queue, urllib.request, os
 
-sys.path.insert(0, '/home/claude/enrich')
 from common import Rate
 
 kind, src, out = sys.argv[1:4]

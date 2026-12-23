@@ -329,6 +329,9 @@
 .ghero .gpic {
   width: min(230px, 56vw);
 }
+.ghero .gpic:has(.bento) {
+  width: 100%;
+}
 .ghero .gpic .mosaic {
   box-shadow: 0 14px 40px rgba(0, 0, 0, 0.28);
 }

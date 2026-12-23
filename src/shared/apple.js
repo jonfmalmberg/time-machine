@@ -32,15 +32,28 @@ export function near(s, artist, title, extra = '') {
   if (/\blive\b|remix/i.test(title) && !/live|remix/i.test(s.title)) v -= 1.5;
   return v;
 }
-export async function appleSearch(s) {
-  const stores = [s.cc, 'us'].filter((c, i, L) => c && L.indexOf(c) === i);
+/* Apple turns away about one question in three for no reason it gives, and answers the same one a moment later. */
+export async function patient(url) {
+  for (let k = 0; ; k++) {
+    const r = await fetch(url);
+    if (r.status !== 403 || k > 1) return r;
+    await new Promise(ok => setTimeout(ok, 350 * (k + 1)));
+  }
+}
+/* Returns the song's sound and picture, null when Apple has no such song, and undefined when Apple would not answer. */
+export async function appleSearch(s, home = '') {
+  const stores = [s.cc, home, 'US'].filter((c, i, L) => c && L.indexOf(c) === i);
+  let refused = false;
   for (const first of names(s))
     for (const c of stores) {
       try {
-        const r = await fetch(
+        const r = await patient(
           `https://itunes.apple.com/search?media=music&entity=song&limit=12&country=${c.toLowerCase()}&term=${encodeURIComponent(first + ' ' + s.title)}`,
         );
-        if (!r.ok) continue;
+        if (!r.ok) {
+          refused ||= r.status !== 400; // 400 is a country without a store
+          continue;
+        }
         const j = await r.json();
         let best = null,
           bs = 0;
@@ -54,7 +67,24 @@ export async function appleSearch(s) {
         }
         if (best && bs >= 6)
           return { url: best.previewUrl, art: refOfArt(best.artworkUrl100), ap: best.trackId, at: Date.now() };
-      } catch (e) {}
+      } catch (e) {
+        refused = true;
+      }
     }
-  return null;
+  return refused ? undefined : null;
+}
+/* How a page asks. Apple answers an iPhone with a link into the Music app instead of a result, so there the question goes to our own
+   server; elsewhere the page asks Apple itself and our server only when that fails. */
+export async function findSound(s, base = '') {
+  const phone = /iP(hone|ad|od)/.test(navigator.userAgent),
+    f = phone ? undefined : await appleSearch(s);
+  if (f !== undefined) return f;
+  try {
+    const r = await fetch(`${base}/api/sound?${new URLSearchParams({ t: s.title, a: s.artist, c: s.cc || '' })}`);
+    if (r.ok) {
+      const j = await r.json();
+      return j.url ? { ...j, at: Date.now() } : null;
+    }
+  } catch (e) {}
+  return undefined;
 }

@@ -20,6 +20,7 @@ const ASSETS = {
   },
 };
 const shelf = new Shelf({ ASSETS });
+await shelf.core();
 
 let group = '',
   found = 0,

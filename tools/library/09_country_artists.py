@@ -1,9 +1,11 @@
-"""Stage C1: the artists to consider for every country (most listened to on ListenBrainz), plus every artist already in the library."""
+"""Stage C1: the artists to consider: the most listened to of every country on ListenBrainz, everyone listened to by many wherever they
+are from, and every artist already in the library."""
 
-import sys, json, collections, re
+import os, sys, json, collections, re
 
-sys.path.insert(0, '/home/claude/enrich')
 from common import *
+
+os.chdir(CACHE)
 
 C = [c['id'] for c in json.load(open(REPO + '/data/countries.json'))]
 CS = set(C)
@@ -16,7 +18,7 @@ cls = re.compile(
     re.I,
 )
 tag = {}
-for l in open('/home/claude/mb/t/mbdump/tag', encoding='utf-8'):
+for l in open(DUMP + 'tag', encoding='utf-8'):
     r = l.split('\t', 2)
     if bad.search(r[1]):
         tag[int(r[0])] = 'b'
@@ -25,7 +27,7 @@ for l in open('/home/claude/mb/t/mbdump/tag', encoding='utf-8'):
 BT = collections.Counter()
 CT = collections.Counter()
 AT = collections.Counter()
-for l in open('/home/claude/mb/t/mbdump/artist_tag', encoding='utf-8'):
+for l in open(DUMP + 'artist_tag', encoding='utf-8'):
     r = l.split('\t', 3)
     a = int(r[0])
     n = int(r[2])
@@ -46,7 +48,8 @@ for l in open('artists_mb.jsonl'):
     j = json.loads(l)
     have[j['mb']] = j['id']
 SK = re.compile(
-    r'^\[|^various|^traditional$|^unknown|orchestra$|philharmoni|symphony|sinfoni|choir of|staatskapelle', re.I
+    r'^\[|^various|^traditional$|^unknown|philharmoni|symphony orch|sinfoni|choir of|staatskapelle|chamber orch|kammerorch|radio orch|national orch|string quartet$|cast of|original .*cast|tribute',
+    re.I,
 )
 L = collections.defaultdict(list)
 keep = {}
@@ -64,7 +67,10 @@ for l in open('mb_artist_country.tsv', encoding='utf-8'):
         continue
     if CT[ii] and CT[ii] * 2.5 >= AT[ii]:
         continue
+    if t == '5' or (t == '6' and u < 30000):
+        continue  # orchestras; choirs unless very well known
     L[c].append((u, ii, m, n, b, e, t))
+WEST = set('US GB CA AU NZ IE DE AT CH NL BE LU SE NO DK FI IS FR'.split())
 N = {
     'US': 450,
     'GB': 350,
@@ -81,12 +87,11 @@ N = {
 tot = 0
 for c, x in L.items():
     x.sort(reverse=True)
-    top = x[: N.get(c, 300)]
+    many = 9000 if c in WEST else 2500  # ListenBrainz is used mostly in the West
+    top = x[: N.get(c, 300)] + [y for y in x[N.get(c, 300) :] if y[0] >= many]
     for u, ii, m, n, b, e, t in top:
         if m not in keep:
             keep[m] = (ii, n, c, b, e, t, u, 'new')
             tot += 1
 print('countries with artists', len(L), 'new artists', tot, 'all', len(keep))
 json.dump(keep, open('c1_artists.json', 'w'), ensure_ascii=False)
-for c in ('KE', 'CL', 'BR', 'VN', 'IR', 'ML', 'CA', 'GE', 'PG', 'FJ'):
-    print(c, len(L[c]), [(x[3], x[0]) for x in L[c][:14]])

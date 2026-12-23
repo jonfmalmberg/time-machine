@@ -22,6 +22,9 @@ export class Desk extends DurableObject {
     }
     return ++o.n <= max;
   }
+  may(key, max, ms) {
+    return this.allow(key, max, ms);
+  }
   async fetch(request) {
     const url = new URL(request.url),
       who = request.headers.get('X-Who') || '';
@@ -61,7 +64,8 @@ export class Desk extends DurableObject {
       }),
     );
   }
-  byArtist(name, o) {
+  async byArtist(name, o) {
+    await this.shelf.core();
     return this.shelf.byArtist(name, o);
   }
   appleAll(L) {

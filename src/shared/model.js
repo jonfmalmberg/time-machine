@@ -32,13 +32,37 @@ export function prevUrl(ref) {
   const p = ref.split('/');
   return `https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview${p[0]}/v4/${tree(p[1])}/mzaf_${p[2]}.${p[3] || 'plus.aac.p.m4a'}`;
 }
+/* A song no genre of the tree is known for carries one plain word instead, written "~jazz". */
+export const WORDS = {
+  pop: 'Pop',
+  rock: 'Rock',
+  hiphop: 'Hip hop',
+  rnb: 'Soul and R&B',
+  electronic: 'Electronic',
+  dance: 'Dance',
+  jazz: 'Jazz',
+  classical: 'Classical',
+  metal: 'Metal',
+  blues: 'Blues',
+  reggae: 'Reggae',
+  country: 'Country',
+  folk: 'Folk',
+  latin: 'Latin',
+  world: 'World',
+  soundtrack: 'Film and stage',
+  gospel: 'Christian and gospel',
+  kids: 'For children',
+  holiday: 'Holiday',
+  comedy: 'Comedy',
+};
 export const song = t => ({
   id: t[0],
   title: t[1],
   artist: t[2],
   aids: t[3] || [],
   year: t[4] || 0,
-  genres: t[5] || [],
+  genres: (t[5] || []).filter(g => g[0] !== '~'),
+  tags: t[5] || [],
   art: t[6] || '',
   prev: t[7] || '',
   dz: t[8] || 0,
@@ -46,9 +70,18 @@ export const song = t => ({
   pop: t[10] || 0,
   cc: t[11] || '',
 });
+/* Traditional Chinese characters are searched as the simplified ones, so either way of writing a title finds it. The pairs come
+   with the library (data/han.json); until they are there, a title is found as it is written. */
+let HAN = null;
+export function setHan(pairs) {
+  const c = [...(pairs || '')];
+  HAN = new Map();
+  for (let i = 0; i + 1 < c.length; i += 2) HAN.set(c[i], c[i + 1]);
+}
+const han = s => (HAN && /[\u3400-\u9fff]/.test(s) ? [...s].map(c => HAN.get(c) || c).join('') : s);
 /* Letters only, no accents, lower case: how names are compared and searched. */
 export function fold(s) {
-  return String(s || '')
+  return han(String(s || ''))
     .normalize('NFKD')
     .replace(/\p{M}+/gu, '')
     .toLowerCase()
@@ -63,6 +96,31 @@ export function fold(s) {
     .replace(/&/g, ' and ')
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim();
+}
+/* How a name sounds, roughly, so that two ways of writing it in Latin letters meet: "Awaara Hoon" and "Awara Hun", "Fairuz" and
+   "Fayrouz". Only for comparing what is already close; 1 is the same. */
+export const sounds = s =>
+  fold(s)
+    .replace(/ /g, '')
+    .replace(/ee|ie|y/g, 'i')
+    .replace(/ou|oo/g, 'u')
+    .replace(/ph/g, 'f')
+    .replace(/([bdgkst])h/g, '$1')
+    .replace(/ck|q|c(?=[aou])/g, 'k')
+    .replace(/w/g, 'v')
+    .replace(/(.)\1+/g, '$1');
+export function alike(a, b) {
+  if (a === b) return 1;
+  const n = a.length,
+    m = b.length;
+  if (!n || !m || Math.abs(n - m) > Math.max(n, m) * 0.3) return 0;
+  let p = Array.from({ length: m + 1 }, (_, j) => j);
+  for (let i = 1; i <= n; i++) {
+    const c = [i];
+    for (let j = 1; j <= m; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    p = c;
+  }
+  return 1 - p[m] / Math.max(n, m);
 }
 export const flag = iso =>
   iso && /^[A-Z]{2}$/.test(iso)

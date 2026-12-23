@@ -2,7 +2,11 @@
 
 import sys, time, re, collections, array
 
-T = '/home/claude/mb/t/mbdump/'
+from common import *
+
+os.chdir(CACHE)  # the downloads and what is made of them
+
+T = DUMP
 t0 = time.time()
 say = lambda *a: print(round(time.time() - t0), 's', *a, flush=True)
 A = re.compile(r'(?:itunes|music)\.apple\.com/(?:([a-z]{2})/)?artist/(?:[^/]+/)?(?:id)?(\d+)')

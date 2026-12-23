@@ -1,0 +1,453 @@
+"""What style a song is, from the tags people gave it and from how Apple Music files it.
+
+Two answers. `fine` is up to three genres of our tree, only where a tag or Apple's own label names one, or where the label and the
+country together do ("pop" by an artist from Turkey is Turkish pop). `broad` is one of about twenty plain words (pop, jazz,
+hip hop ...), kept for songs that no genre of the tree is known for, so that they can still be found, liked and avoided."""
+
+import collections, json, re, unicodedata
+
+NOW = 2026
+
+
+def norm(s):
+    s = unicodedata.normalize('NFKD', s.casefold().replace('&', ' and ').replace('’', "'"))
+    return ' '.join(re.sub(r'[^\w]+', ' ', ''.join(c for c in s if not unicodedata.combining(c))).split())
+
+
+# ---- plain words, in the languages Apple's stores use ----
+BROAD_WORDS = [
+    ('metal', r'\bmetal|метал|メタル'),
+    ('hiphop', r'hip ?hop|\brap\b|\btrap\b|drill|\bgrime\b|хип|рэп|ヒップホップ|嘻哈|说唱|힙합'),
+    ('kids', r'child|kids|enfant|infantil|kinder|дет|キッズ|儿童|bambini|\bbarn'),
+    ('holiday', r'christmas|holiday|navidad|noel|weihnacht|クリスマス|рождеств'),
+    ('comedy', r'comedy|comedia|humour|spoken|audiobook|podcast'),
+    ('gospel', r'christian|gospel|worship|inspira|cristian|ccm|devotional|spiritual'),
+    (
+        'soundtrack',
+        r'soundtrack|musical|colonne sonore|bande origin|banda sonora|サウンドトラック|原声|原聲|film|video ?game|テレビゲーム|\banime|アニメ|bollywood|саундтрек|\bscore',
+    ),
+    ('jazz', r'jazz|bebop|\bswing\b|ragtime|dixieland|джаз|ジャズ|爵士|big band'),
+    (
+        'classical',
+        r'classical|clasica|klassik|klassisk|classica|classique|opera|baroque|клас|クラシック|古典|orchestr|chamber music|symphon',
+    ),
+    ('blues', r'\bblues\b|блюз'),
+    ('reggae', r'reggae|\bska\b|dancehall|\bdub\b|rocksteady|регги'),
+    ('country', r'country|bluegrass|americana|honky|кантри'),
+    ('rnb', r'r ?and ?b|r b soul|\bsoul\b|\bfunk\b|motown|соул|r\u0026b'),
+    (
+        'electronic',
+        r'electr|elettr|elektr|электр|エレクトロ|电子|電子|techno|house|trance|dubstep|ambient|downtempo|jungle|drum n bass|drum and bass|idm|breakbeat|industrial|garage\b|synthwave|chillout|lo ?fi',
+    ),
+    ('dance', r'\bdance\b|danca|танц|ダンス|\bdisco\b|\bedm\b|舞曲'),
+    (
+        'latin',
+        r'latin|salsa|bachata|cumbia|mexic|tropical|urbano|bolero|balada|tango|reggaeton|en espanol|brasil|samba|\bmpb\b|forro|sertanejo|ranchera|merengue',
+    ),
+    ('folk', r'folk|singer ?songwriter|cantautor|liedermacher|acoustic|фолк|民谣|民謠|フォーク|traditional'),
+    (
+        'rock',
+        r'rock|alternativ|indie|punk|grunge|рок|альтернатив|ロック|オルタナティブ|摇滚|搖滾|另类|另類|goth|emo\b|shoegaze|hardcore',
+    ),
+    (
+        'pop',
+        r'\bpop\b|поп|ポップ|流行|\bpopu|schlager|variete|chanson|easy listening|vocal|adult contemporary|ballad|k ?pop|j ?pop|가요|댄스|歌|enka|演歌|trot|visor|schlagers',
+    ),
+    (
+        'world',
+        r'world|mundo|monde|welt|afri|afro|arab|indian|india|turk|israeli|asia|europe|caribb|balkan|celtic|hawai|punjabi|tamil|telugu|regional|iran|persian|thai|malay|indo\b|fado|flamenco|klezmer|polka|francophone|キャリ|ワールド|世界',
+    ),
+]
+BROAD_WORDS = [(k, re.compile(p, re.I)) for k, p in BROAD_WORDS]
+BROAD = [k for k, _ in BROAD_WORDS]
+
+
+def plain(label):
+    """One broad word for a label, or ''."""
+    t = norm(label)
+    return next((k for k, p in BROAD_WORDS if p.search(t) or p.search(label)), '')
+
+
+# ---- labels whose genre in the tree has another name; several where the year decides ----
+MAN = {
+    'synth pop': 'synthpop',
+    'soft rock': 'softrock',
+    'aor': 'softrock',
+    'motown': 'soul',
+    'classic soul': 'soul',
+    'dub': 'reggae',
+    'new wave': 'synthpop',
+    'teen pop': 'teenpop',
+    'boy band': 'teenpop',
+    'dirty south': 'southern',
+    'garage rock': 'garage indierock',
+    'post punk': 'postpunk',
+    'tropicalia': 'mpb',
+    'pop rap': 'poprap',
+    'singer songwriter': 'folkrev singersong',
+    'singer songwriters': 'folkrev singersong',
+    'vocal jazz': 'tinpan vocaljazz',
+    'traditional pop': 'tinpan vocaljazz',
+    'jazz pop': 'vocaljazz',
+    'soukous': 'rumbacongo',
+    'congolese rumba': 'rumbacongo',
+    'mandopop': 'shidaiqu',
+    'c pop': 'shidaiqu',
+    'folk rock': 'folkrock',
+    'classic rock': 'britbeat hardrock',
+    'indie': 'indierock',
+    'indie rock': 'indierock',
+    'pop and chart': '',
+    'alternative': 'altrock',
+    'alternative pop': 'altpop indiepop',
+    'art pop': 'altpop',
+    'electronica': 'downtempo',
+    'chillout': 'downtempo',
+    'chill out': 'downtempo',
+    'lounge': 'easylistening downtempo',
+    'death metal black metal': 'thrash',
+    'black metal': 'thrash',
+    'goth rock': 'gothrock',
+    'new age': 'newage',
+    'musicals': 'musical',
+    'original pilipino music': 'opm',
+    'indo pop': 'popindo',
+    'arabic pop': 'arabpop',
+    'french pop': 'varietefrancaise',
+    'variete francaise': 'varietefrancaise',
+    'turkish pop': 'turkpop',
+    'turkish rock': 'turkishrock anatolianpsych',
+    'turkish hip hop rap': 'turkishhiphop',
+    'children s music': 'childrenspop',
+    'childrens music': 'childrenspop',
+    'indie pop': 'indiepop',
+    'jungle drum n bass': 'jungle',
+    'folk pop': 'singersong',
+    'prog rock art rock': 'prog',
+    'art rock': 'prog',
+    'modern dancehall': 'dancehall',
+    'rock and roll': 'rocknroll',
+    'rock roll': 'rocknroll',
+    'christian': 'contemporarychrist',
+    'christian and gospel': 'contemporarychrist',
+    'bollywood': 'filmi',
+    'tamil': 'tamilfilm',
+    'アニメ': 'anison',
+    'anime': 'anison',
+    'テレビゲーム': 'vgm',
+    'video game': 'vgm',
+    'videogame': 'vgm',
+    '廣東歌 香港流行樂': 'cantopop',
+    'cantopop hk pop': 'cantopop',
+    '華語流行樂': 'shidaiqu',
+    '国语流行': 'shidaiqu',
+    'post rock': 'postrock',
+    'electro swing': 'acidjazz',
+    'contemporary r and b': 'crnb hiphopsoul y2krnb altrnb',
+    'big band': 'swing',
+    'doo wop': 'doowop',
+    'outlaw country': 'outlaw',
+    'honky tonk': 'honkytonk',
+    'rai': 'rai',
+    'baladas y boleros': 'balada',
+    'rock y alternativo': 'rockesp',
+    'alternativa y rock en espanol': 'rockesp',
+    'pop en espanol': 'latinpop',
+    'pop latino': 'latinpop',
+    'latin pop': 'latinpop',
+    'urbano latino': 'reggaeton latintrap',
+    'salsa y tropical': 'salsa',
+    'afro pop': 'safropop',
+    'afro beat': 'afrobeat',
+    'german pop': '',
+    'german rock': '',
+    'hip hop': 'hiphop',
+    'k pop': 'kpop',
+    'j pop': 'jpop',
+    'v pop': 'vpop',
+    'hebrew': '',
+    'israeli': 'israelipop',
+    'southern gospel': 'southerngospel',
+    'new wave of british heavy metal': 'metal',
+    'dance pop': 'dancepop',
+    'dance and electronica': '',
+    'rock and indie': 'indierock',
+    'psychedelic': 'psych',
+    'experimental': '',
+    'instrumental hip hop': 'lofihiphop',
+    'lo fi': 'lofihiphop',
+    'celtic': 'celticfolk',
+    'soundtrack': '',
+    'latin': '',
+    'vocal': '',
+    'world': '',
+    'pop': '',
+    'rock': '',
+    'folk': '',
+    'electronic': '',
+}
+
+# ---- the plain words "pop", "rock" and "hip hop" beside a country: its own kind, from the year it began ----
+HOME = {
+    'pop': {
+        'HK': [(1974, 'cantopop'), (1900, 'shidaiqu')],
+        'TW': [(1900, 'shidaiqu')],
+        'CN': [(1900, 'shidaiqu')],
+        'SG': [(1900, 'shidaiqu')],
+        'JP': [(1990, 'jpop'), (1930, 'kayokyoku')],
+        'KR': [(1992, 'kpop'), (1985, 'koreanballad')],
+        'VN': [(1995, 'vpop'), (1963, 'nhactre')],
+        'TR': [(1965, 'turkpop')],
+        'IR': [(1955, 'iranpop')],
+        'GR': [(1981, 'modernlaiko'), (1955, 'laiko')],
+        'EG': [(1980, 'arabpop')],
+        'LB': [(1980, 'arabpop'), (1950, 'lebsong')],
+        'SY': [(1980, 'arabpop')],
+        'JO': [(1980, 'arabpop')],
+        'IQ': [(1980, 'arabpop')],
+        'TN': [(1985, 'arabpop')],
+        'MA': [(1985, 'arabpop')],
+        'KW': [(1965, 'khaleeji')],
+        'SA': [(1965, 'khaleeji')],
+        'AE': [(1970, 'khaleeji')],
+        'BH': [(1970, 'khaleeji')],
+        'QA': [(1970, 'khaleeji')],
+        'OM': [(1970, 'khaleeji')],
+        'PK': [(1966, 'pakistanipop')],
+        'PH': [(2018, 'ppop'), (1970, 'opm')],
+        'ID': [(1965, 'popindo')],
+        'MY': [(1963, 'malaypop')],
+        'TH': [(1960, 'string')],
+        'RU': [(1988, 'popsa'), (1955, 'estrada')],
+        'UA': [(1965, 'ukrainianpop')],
+        'PL': [(1956, 'polishpop')],
+        'RO': [(1945, 'muzicausoara')],
+        'HR': [(1950, 'yugopop')],
+        'RS': [(1950, 'yugopop')],
+        'BA': [(1950, 'yugopop')],
+        'SI': [(1950, 'yugopop')],
+        'MK': [(1950, 'yugopop')],
+        'FR': [(1966, 'varietefrancaise'), (1900, 'chanson')],
+        'IT': [(1925, 'canzone')],
+        'UZ': [(1985, 'uzbekpop')],
+        'KZ': [(2014, 'qpop')],
+        'IL': [(1970, 'israelipop')],
+        'ES': [(1984, 'latinpop'), (1957, 'spanish1960slights')],
+        'MX': [(1984, 'latinpop'), (1960, 'balada')],
+        'AR': [(1984, 'latinpop'), (1958, 'nuevaola')],
+        'CO': [(1984, 'latinpop'), (1960, 'balada')],
+        'CL': [(1984, 'latinpop'), (1958, 'nuevaola')],
+        'PE': [(1984, 'latinpop')],
+        'VE': [(1984, 'latinpop'), (1960, 'balada')],
+        'PR': [(1984, 'latinpop'), (1960, 'balada')],
+        'EC': [(1984, 'latinpop')],
+        'UY': [(1984, 'latinpop')],
+        'GT': [(1984, 'latinpop')],
+    },
+    'rock': {
+        'TR': [(1997, 'turkishrock'), (1966, 'anatolianpsych')],
+        'RU': [(1965, 'russianrock')],
+        'BR': [(1980, 'brock')],
+        'AR': [(1965, 'rockesp')],
+        'MX': [(1965, 'rockesp')],
+        'CL': [(1965, 'rockesp')],
+        'CO': [(1965, 'rockesp')],
+        'UY': [(1965, 'rockesp')],
+        'PE': [(1965, 'rockesp')],
+        'VE': [(1965, 'rockesp')],
+        'ES': [(1965, 'rockesp')],
+        'IL': [(1967, 'israelirock')],
+        'PL': [(1959, 'polishrock')],
+        'HU': [(1962, 'hunbeat')],
+        'RO': [(1962, 'romanianrock')],
+        'RS': [(1968, 'yugoslavrock')],
+        'HR': [(1968, 'yugoslavrock')],
+        'BA': [(1968, 'yugoslavrock')],
+        'SI': [(1968, 'yugoslavrock')],
+        'MK': [(1968, 'yugoslavrock')],
+        'FI': [(1972, 'suomirock')],
+        'DK': [(1966, 'danishrock')],
+        'PH': [(1970, 'pinoyrock')],
+        'ID': [(1970, 'indonesianrock')],
+        'MY': [(1980, 'malaysianrock')],
+        'BD': [(1972, 'banglarock')],
+        'CN': [(1985, 'chinarock')],
+        'KR': [(1962, 'koreanrock')],
+        'IR': [(1965, 'iranianrock')],
+    },
+    'hiphop': {
+        'FR': [(1983, 'frenchhiphop')],
+        'JP': [(1985, 'japanesehiphop')],
+        'RU': [(1989, 'russianhiphop')],
+        'IT': [(1988, 'italianhiphop')],
+        'DE': [(1988, 'deutschrap')],
+        'AT': [(1990, 'deutschrap')],
+        'CH': [(1990, 'deutschrap')],
+        'KR': [(1993, 'koreanhiphop')],
+        'TR': [(1995, 'turkishhiphop')],
+        'KZ': [(1995, 'kazakhhiphop')],
+        'MA': [(1996, 'moroccanhiphop')],
+        'VN': [(1996, 'vietnamesehiphop')],
+        'IR': [(1998, 'iranianhiphop')],
+        'CN': [(1998, 'chinesehiphop')],
+        'TW': [(1998, 'chinesehiphop')],
+        'GR': [(1987, 'greekhiphop')],
+        'RS': [(1990, 'exyuhiphop')],
+        'HR': [(1990, 'exyuhiphop')],
+        'BA': [(1990, 'exyuhiphop')],
+        'RO': [(1991, 'romanianhiphop')],
+        'SE': [(1984, 'swedishhiphop')],
+        'NO': [(1984, 'norwegianhiphop')],
+        'DK': [(1988, 'danishhiphop')],
+        'BR': [(1988, 'brazilianhiphop')],
+        'FI': [(1983, 'finnishhiphop')],
+        'PL': [(1990, 'polishhiphop')],
+        'NL': [(1986, 'dutchhiphop')],
+        'PH': [(1980, 'pinoyhiphop')],
+    },
+}
+# words that mean one of the three above and nothing more
+AS_POP = 'pop,schlager and pop,ポップ,поп,流行樂,流行,mainstream pop,pop ballad,ballad'.split(',')
+AS_ROCK = 'rock,рок,ロック,摇滚,搖滾,pop rock,alternative rock,alternative,альтернатива,alternativa,alternativt,オルタナティブ,alternativ,hard rock,indie rock'.split(
+    ','
+)
+AS_HIPHOP = 'hip hop,rap,hip hop rap,hiphop rap,хип хоп,trap,pop rap,alternative rap,ヒップホップ ラップ,hiphop'.split(
+    ','
+)
+
+# Genres made all over the world; every other one belongs to its own country and its neighbours.
+WORLD_LANES = set(
+    'rockt metalt punkindie jazzt anglopop ambientt downtempo idmt retrowave noise elecart discot houset technot electrot ukbass festbass rnbt hiphopt popsong angloamfolk countryt westart hymnody bluest jamaican'.split()
+)
+NOT_WORLD = set(
+    'finnishmetal norwegianblackmeta neuedeutscheharte neuedeutschewelle ruspostpunk discopolo popcorn budots israelipsytrance bretonmusic romanianfolk australiancountrya australianpubrock hunnu cajun celticfolk celticdance zarzuela nigerianreggae mento'.split()
+)
+
+
+WIDE = set(
+    'pop rock folk jazz blues country dance electronic electronica classical latin soul cool modern classic club marches songs song music dub hard industrial traditional gothic power mountain comedy chart party easy light mainstream urban regional desi greek hebrew turkish'.split()
+)
+
+
+class Styles:
+    def __init__(self, repo, rows):
+        L = json.load(open(repo + '/data/genres.json', encoding='utf-8'))
+        self.G = {g['id']: g for g in L}
+        self.world = {
+            i
+            for i, g in self.G.items()
+            if g['tradition'] in WORLD_LANES
+            and i not in NOT_WORLD
+            and not re.search(r'hiphop$', i.replace('hiphop', '', 1) and i or '')
+        } | {'hiphop', 'lofihiphop'}
+        self.direct = collections.defaultdict(set)
+        self.loose = {}
+        for g in L:
+            for nm in [g['name']] + (g.get('aliases') or []) + (g.get('subgenres') or []):
+                self.direct[norm(nm)].add(g['id'])
+                self.direct[norm(re.sub(r'\(.*?\)', '', nm))].add(g['id'])
+                for q in re.findall(r'\(([^)]+)\)', nm):
+                    if len(q) > 3 and q[0].islower():
+                        self.direct[norm(q)].add(g['id'])
+        # "Mariachi and ranchera" is found by either word, unless the word is a genre of its own or too wide to mean this one
+        for g in L:
+            nm = re.sub(r'\(.*?\)', '', g['name'])
+            for q in re.split(r'\s+and\s+|,|/', nm) if g['id'] != 'rocknroll' else []:
+                q = norm(q)
+                if len(q) > 2 and q not in WIDE and not self.direct.get(q):
+                    self.direct[q].add(g['id'])
+        for k, v in MAN.items():
+            self.direct[norm(k)] = {i for i in v.split() if i in self.G}
+        self.direct.pop('', None)
+        for g in json.load(open(repo + '/data/groups.json', encoding='utf-8')):
+            k = norm(g['name'])
+            if not self.direct.get(k) and g.get('kind') != 'near':
+                self.loose[k] = [x for x in g['genres'] if x in self.G]
+        self.home = {}
+        for kind, words in (('pop', AS_POP), ('rock', AS_ROCK), ('hiphop', AS_HIPHOP)):
+            for w in words:
+                self.home[norm(w)] = kind
+        self.P = collections.defaultdict(dict)
+        for r in rows:
+            if len(r['place']) == 2 and r.get('from') is not None:
+                o = self.P[r['genre']].setdefault(r['place'], [9999, -9999])
+                o[0] = min(o[0], r['from'])
+                o[1] = max(o[1], r.get('to') or NOW)
+
+    def fits(self, g, cc, y):
+        """How well a genre goes with a country and a year; 0 when it had not begun."""
+        d = self.G[g]
+        f = 1.0
+        if y:
+            if y < d['began'] - 3:
+                return 0
+            if d.get('ended') and y > d['ended'] + 12:
+                f *= 0.45
+        if cc:
+            p = self.P.get(g, {})
+            if d['origin'].get('country') == cc:
+                f *= 1.5
+            elif cc in p:
+                f *= 1.15 if not y or p[cc][0] - 4 <= y <= p[cc][1] + 12 else 0.6
+            else:
+                f *= 0.85 if g in self.world else 0.4
+        return f
+
+    def own(self, kind, cc, y):
+        """The country's own pop, rock or hip hop in that year."""
+        return next((g for a, g in HOME[kind].get(cc, []) if (not y or y >= a) and g in self.G), '')
+
+    def votes(self, tags, cc, y):
+        S = collections.Counter()
+        top = max((n for _, n in tags), default=1) or 1
+        for t, n in tags:
+            k = norm(t)
+            w = 0.35 + 0.65 * n / top
+            own = self.own(self.home[k], cc, y) if k in self.home else ''
+            if own:
+                S[own] += w * 1.2
+            if k == 'jazz' and y and y >= 1980:
+                S['contempjazz'] += w * self.fits('contempjazz', cc, y)
+                continue
+            if self.direct.get(k):
+                if own and self.home[k] != 'rock':
+                    continue
+                F = [(self.fits(g, cc, y), g) for g in self.direct[k]]
+                F = [x for x in F if x[0] > 0]
+                if len(F) > 1:
+                    b = max(f for f, _ in F)
+                    F = [x for x in F if x[0] >= b * 0.6]
+                for f, g in F:
+                    S[g] += w * f / len(F) ** 0.5
+            elif k in self.loose:
+                F = [(self.fits(g, cc, y), g) for g in self.loose[k]]
+                F = [x for x in F if x[0] >= 1]
+                if len(F) == 1:
+                    S[F[0][1]] += w * 0.7 * F[0][0]
+        return S
+
+    def fine(self, tags, atags, cc, y, apple=''):
+        """At most three genres. The song's own tags come first, then the artist's, then Apple's label."""
+        S = self.votes(tags, cc, y)
+        A = self.votes([x for x in atags if x[1] >= 0.4 * max(n for _, n in atags)] if atags else [], cc, y)
+        w = 0.45 if S else 0.7
+        for g, v in A.items():
+            S[g] += v * w
+        if apple:
+            for g, v in self.votes([(apple, 1)], cc, y).items():
+                S[g] += v * (0.35 if S else 0.6)
+        L = S.most_common(4)
+        return [g for g, v in L if v >= 0.3 and v >= L[0][1] * 0.4][:3] if L else []
+
+    def broad(self, tags, atags, apple=''):
+        if apple and plain(apple):
+            return plain(apple)
+        for T in (tags, atags):
+            C = collections.Counter()
+            for t, n in T:
+                k = plain(t)
+                if k:
+                    C[k] += n
+            if C:
+                return C.most_common(1)[0][0]
+        return ''

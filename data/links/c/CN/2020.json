@@ -1,6 +1,6 @@
 [
 {"song":"s_nnkcn57e3g","scope":"c:CN:2020s","role":"home","scene":"ballad","confidence":"h"},
-{"song":"s_e0n1ba1v0e","scope":"c:CN:2020s","role":"home","scene":"pop","confidence":"h"},
+{"song":"s_7ww9sqh5st","scope":"c:CN:2020s","role":"home","scene":"pop","confidence":"h"},
 {"song":"s_vbr80dcr1k","scope":"c:CN:2020s","role":"home","scene":"pop","confidence":"m"},
 {"song":"s_bkz82h4j6x","scope":"c:CN:2020s","role":"home","scene":"pop","confidence":"m"},
 {"song":"s_w5n1bfgn60","scope":"c:CN:2020s","role":"home","scene":"film","confidence":"h"},
@@ -36,7 +36,7 @@
 {"song":"s_3dhfzkj7ke","scope":"c:CN:2022","role":"home","rank":3,"evidence":["e_vfc1kxz0y1"],"scene":"","quote":"烂泥","check":{"result":"found","date":"2026-11-28"},"chart":"combined charts","charts":[{"chart":"Dongfang 十大金曲","evidence":"e_vfc1kxz0y1","quote":"《烂泥》唐汉霄"}],"origin":{"artist":"唐汉霄","country":["CN"],"evidence":"e_471v6ft1qj"}},
 {"song":"s_6p35gvx1rp","scope":"c:CN:2022","role":"home","rank":4,"evidence":["e_vfc1kxz0y1"],"scene":"","quote":"流星也为你落下来了","check":{"result":"found","date":"2026-11-28"},"chart":"combined charts","charts":[{"chart":"Dongfang 十大金曲","evidence":"e_vfc1kxz0y1","quote":"《流星也为你落下来了》王源"}],"origin":{"artist":"王源","country":["CN"],"evidence":"e_fnaywp6tm0"}},
 {"song":"s_31dkkja29s","scope":"c:CN:2022","role":"home","rank":5,"evidence":["e_vfc1kxz0y1"],"scene":"","quote":"纵横四海","check":{"result":"found","date":"2026-11-28"},"chart":"combined charts","charts":[{"chart":"Dongfang 十大金曲","evidence":"e_vfc1kxz0y1","quote":"《纵横四海》李荣浩"}],"origin":{"artist":"李荣浩","country":["CN"],"evidence":"e_f4wwqhmpa2"}},
-{"song":"s_7g1b3nh27n","scope":"c:CN:2022","role":"foreign","rank":6,"evidence":["e_vfc1kxz0y1"],"scene":"","quote":"如愿","check":{"result":"found","date":"2026-11-28"},"chart":"combined charts","charts":[{"chart":"Dongfang 十大金曲","evidence":"e_vfc1kxz0y1","quote":"《如愿》王菲"}],"origin":{"artist":"王菲","country":["HK"],"evidence":"e_56f6jcr0p0"}},
+{"song":"s_j56esm3v5m","scope":"c:CN:2022","role":"foreign","rank":6,"evidence":["e_vfc1kxz0y1"],"scene":"","quote":"如愿","check":{"result":"found","date":"2026-11-28"},"chart":"combined charts","charts":[{"chart":"Dongfang 十大金曲","evidence":"e_vfc1kxz0y1","quote":"《如愿》王菲"}],"origin":{"artist":"王菲","country":["HK"],"evidence":"e_56f6jcr0p0"}},
 {"song":"s_1688j0aaq4","scope":"c:CN:2022","role":"home","rank":7,"evidence":["e_vfc1kxz0y1"],"scene":"","quote":"飞天","check":{"result":"found","date":"2026-11-28"},"chart":"combined charts","charts":[{"chart":"Dongfang 十大金曲","evidence":"e_vfc1kxz0y1","quote":"《飞天》张艺兴"}],"origin":{"artist":"张艺兴","country":["CN"],"evidence":"e_54spx908jn"}},
 {"song":"s_j36ka2spk6","scope":"c:CN:2022","role":"charted","rank":8,"evidence":["e_vfc1kxz0y1"],"scene":"","quote":"哪吒","check":{"result":"found","date":"2026-11-28"},"chart":"combined charts","charts":[{"chart":"Dongfang 十大金曲","evidence":"e_vfc1kxz0y1","quote":"《哪吒》时代少年团"}]},
 {"song":"s_ttxdmyk7br","scope":"c:CN:2022","role":"home","rank":9,"evidence":["e_vfc1kxz0y1"],"scene":"","quote":"光亮","check":{"result":"found","date":"2026-11-28"},"chart":"combined charts","charts":[{"chart":"Dongfang 十大金曲","evidence":"e_vfc1kxz0y1","quote":"《光亮》周深"}],"origin":{"artist":"周深","country":["CN"],"evidence":"e_g1e35pf4cs"}},

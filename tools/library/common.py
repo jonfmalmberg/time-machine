@@ -1,12 +1,12 @@
 """Shared by the library tools. The raw downloads (MusicBrainz dump, Apple, Deezer and ListenBrainz answers) are large and
 live outside the repository, in the folder named by TM_CACHE; what the site needs from them is written into data/."""
 
-import json, glob, re, unicodedata, os
+import json, glob, re, unicodedata, os, threading, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
-CACHE = os.environ.get('TM_CACHE', '/home/claude/enrich')
-DUMP = os.environ.get('TM_DUMP', '/home/claude/mb/t/mbdump/')
+CACHE = os.environ.get('TM_CACHE') or os.path.join(REPO, '.cache', 'library')
+DUMP = os.path.join(os.environ.get('TM_DUMP') or os.path.join(CACHE, 'mbdump'), '')
 
 
 def rows(p):
@@ -52,31 +52,65 @@ def latin(s):
     return not any(ord(c) > 0x24F and unicodedata.category(c)[0] == 'L' for c in s or '')
 
 
-_cc = None
+_han = None
 
 
 def key(t):
-    """A title as it is compared: no accents, no 'remastered', and Chinese in its simplified form."""
-    global _cc
+    """A title as it is compared: no accents, no 'remastered', and every Chinese character in one form (data/han.json, which the page's
+    search uses too)."""
+    global _han
     k = core(t)
     if latin(k):
         return k
-    if _cc is None:
-        import opencc
-
-        _cc = opencc.OpenCC('t2s')
-    return _cc.convert(k)
+    if _han is None:
+        q = json.load(open(os.path.join(REPO, 'data/han.json'), encoding='utf-8'))['pairs']
+        _han = {ord(a): b for a, b in zip(q[::2], q[1::2])}
+    return k.translate(_han)
 
 
 def halves(t):
     """A title or name with its reading in brackets, "الأطلال (El Atlal)", is known by either half. Returns every form it may be met in."""
-    m = re.match(r'^(.+?)\s*[(（\[]([^()（）\[\]]+)[)）\]]\s*$', t or '')
+    m = re.match(r'^(.+?)\s*[(（\[]([^()（）\[\]]+)[)）\]]\s*$', t or '') or re.match(
+        r"^([^\sA-Za-z(]+(?:\s[^\sA-Za-z(]+)*)\s+([A-Z][a-z]+(?: [A-Za-z'’]+)+)$", t or ''
+    )  # with brackets, or as "青花瓷 Qing Hua Ci"
     return [t, m[1], m[2]] if m and latin(m[1]) != latin(m[2]) else [t]
 
 
 def keys(t):
     """All the ways a title may be compared, the plain one first."""
     return list(dict.fromkeys(k for k in map(key, halves(t)) if k))
+
+
+def first_year(L):
+    """The first year of a title and, or 0, a likelier one: see 03_years.c. L holds (year, releases that say so, likelier year) of its
+    recordings."""
+    C = {}
+    for y, n, z in L:
+        if y:
+            C[y] = C.get(y, 0) + max(1, n)
+            if z:
+                C[z] = C.get(z, 0) + 3
+    Y = sorted(C)
+    if not Y:
+        return 0, 0
+    return Y[0], Y[1] if len(Y) > 1 and C[Y[0]] == 1 and Y[0] + 2 <= Y[1] <= Y[0] + 4 and C[Y[1]] >= 3 else 0
+
+
+class Rate:
+    """At most so many requests a second, over all threads."""
+
+    def __init__(self, per_s):
+        self.gap = 1 / per_s
+        self.t = 0
+        self.l = threading.Lock()
+
+    def wait(self):
+        with self.l:
+            n = time.time()
+            self.t = max(self.t + self.gap, n)
+            d = self.t - n
+        if d > 0:
+            time.sleep(d)
 
 
 def dump(path, L):

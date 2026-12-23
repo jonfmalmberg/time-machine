@@ -237,7 +237,8 @@ def main():
     pop = {r['song']: r.get('pop', 0) for r in rows('data/media/*.json')}
     by = {}
     for k, s in songs.items():
-        by.setdefault(key(s['title']), []).append(k)
+        for q in keys(s['title']):
+            by.setdefault(q, []).append(k)
     C = json.load(open(REPO + '/data/course.json'))
     miss = []
     for c, L in zip(C['chapters'], STOPS):

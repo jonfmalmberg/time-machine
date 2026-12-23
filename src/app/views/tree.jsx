@@ -128,6 +128,15 @@ export function TreeView() {
       g.fillStyle = fg;
       g.fillRect(x, 0, 1, h);
     }
+    /* where a name already stands */
+    const rows = new Map();
+    const fits = (x, y, wd) => {
+      const k = Math.round(y / 13);
+      for (const q of [k - 1, k, k + 1])
+        for (const b of rows.get(q) || []) if (x < b[1] && x + wd > b[0] && Math.abs(y - b[2]) < 13) return false;
+      (rows.get(k) || rows.set(k, []).get(k)).push([x, x + wd + 8, y]);
+      return true;
+    };
     g.textAlign = 'left';
     for (const b of geo.bands) {
       const y0 = Y(b.y0),
@@ -139,7 +148,9 @@ export function TreeView() {
       if (Z > 0.3) {
         g.globalAlpha = K ? 0.28 : 0.5;
         g.font = `600 ${Math.min(14, 11 + Z)}px ${ui}`;
-        g.fillText(b.name, 14, Math.max(y0 + 17, Math.min(y1 - 6, 96)));
+        const y = Math.max(y0 + 17, Math.min(y1 - 6, 96));
+        g.fillText(b.name, 14, y);
+        fits(14, y, g.measureText(b.name).width);
       }
     }
     const lw = Math.max(1.1, Math.min(7, 2.3 * Math.pow(Z, 0.72) * 1.5));
@@ -181,17 +192,9 @@ export function TreeView() {
         g.arc(x0, y, lw * 0.52, 0, 7);
         g.fill();
       }
-      vis.push([n, x0, y, on]);
+      vis.push([n, x0, y, on, x1]);
     }
     /* names: the important ones first, each only where there is room */
-    const rows = new Map();
-    const fits = (x, y, wd) => {
-      const k = Math.round(y / 13);
-      for (const q of [k - 1, k, k + 1])
-        for (const b of rows.get(q) || []) if (x < b[1] && x + wd > b[0] && Math.abs(y - b[2]) < 13) return false;
-      (rows.get(k) || rows.set(k, []).get(k)).push([x, x + wd + 8, y]);
-      return true;
-    };
     vis.sort(
       (a, b) =>
         (b[0].id === sr.current) - (a[0].id === sr.current) ||
@@ -200,7 +203,7 @@ export function TreeView() {
         b[0].pop - a[0].pop,
     );
     g.lineJoin = 'round';
-    for (const [n, x0, y, on] of vis) {
+    for (const [n, x0, y, on, x1] of vis) {
       if (!on || (!K && n.tier > (Z > 2.4 ? 3 : Z > 1.1 ? 2 : 1))) continue;
       const big = n.id === sr.current,
         fs = big ? 15 : n.tier === 1 ? 12.5 : 11.5;
@@ -208,7 +211,10 @@ export function TreeView() {
       const wd = g.measureText(n.name).width;
       let x = Math.max(6, x0 + 3);
       if (x + wd > w - 4) x = Math.max(6, w - 4 - wd);
-      if (!fits(x, y - 7, wd)) continue;
+      /* a name that has no room at the start of its line may stand further along it */
+      const spots = [x, x + 70, x + 140].filter((q, i) => !i || (q + wd < Math.min(w - 4, x1) && n.tier === 1));
+      x = spots.find(q => fits(q, y - 7, wd));
+      if (x === undefined) continue;
       g.globalAlpha = K && !big ? 0.86 : 1;
       g.strokeStyle = bg;
       g.lineWidth = 3.5;

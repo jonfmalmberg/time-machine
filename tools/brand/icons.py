@@ -1,7 +1,12 @@
-from mk import *
-import subprocess, io, struct
+"""Draws the site's icons from the mark into src/static/. Needs Playwright.   python3 tools/brand/icons.py"""
 
-S = '/home/claude/time-machine/src/static/'
+import os, struct
+
+from playwright.sync_api import sync_playwright
+
+from mark import *
+
+S = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'src/static/')
 svg = icon(14)
 open(S + 'icon.svg', 'w').write(svg)
 sq = icon(0)

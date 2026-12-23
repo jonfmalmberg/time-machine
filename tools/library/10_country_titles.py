@@ -1,23 +1,16 @@
 """Stage C2: every title of the chosen artists, grouped, with its number of releases, earliest year and best recordings."""
 
-import sys, json, collections, array, re, time
+import sys, json, collections, array, os, re, time
 
-sys.path.insert(0, '/home/claude/enrich')
 from common import *
-import opencc
 
-T2S = opencc.OpenCC('t2s')
+os.chdir(CACHE)
 t0 = time.time()
-
-
-def key(t):
-    k = core(t)
-    return T2S.convert(k) if not latin(k) else k
 
 
 A = json.load(open('c1_artists.json'))
 byid = {v[0]: (m,) + tuple(v) for m, v in A.items()}
-T = '/home/claude/mb/t/mbdump/'
+T = DUMP
 cred = {}
 for l in open(T + 'artist_credit_name', encoding='utf-8'):
     r = l.split('\t', 4)
@@ -92,13 +85,19 @@ for l in open('deezer_top.jsonl', encoding='utf-8'):
         for t in j['t']:
             if t[1] and not SKIP.search(t[1]):
                 must[m].add(key(t[1]))
+for f in ('deezer_found.jsonl', 'deezer_pics.jsonl'):  # step 11: artists found by name, and longer lists
+    for l in open(f, encoding='utf-8') if os.path.exists(f) else ():
+        j = json.loads(l)
+        for t in j.get('t') or []:
+            if t[1] and not SKIP.search(t[1]) and len(must[j['m']]) < 90:
+                must[j['m']].add(key(t[1]))
 print('service titles', len(must), sum(map(len, must.values())), round(time.time() - t0), flush=True)
 out = open('c2_titles.jsonl', 'w', encoding='utf-8')
 ids = set()
 nt = 0
 for a, d in G.items():
     lib = byid[a][8] == 'lib'
-    lim = 40 if byid[a][3] in ('US', 'GB') else 32
+    lim = 40
     top = sorted(d.items(), key=lambda x: -x[1][0])[:lim]
     # newest titles have had less time to be re-released: keep a few of them too
     rec = sorted((x for x in d.items() if x[1][1] >= 2015 and x not in top), key=lambda x: -x[1][0])[:8]

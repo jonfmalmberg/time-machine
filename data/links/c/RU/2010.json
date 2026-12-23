@@ -1,5 +1,5 @@
 [
-{"song":"s_j58dyxw5b5","scope":"c:RU:2010s","role":"home","scene":"pop","confidence":"h"},
+{"song":"s_1330am1tt3","scope":"c:RU:2010s","role":"home","scene":"pop","confidence":"h"},
 {"song":"s_abpqspybsr","scope":"c:RU:2010s","role":"home","scene":"pop","confidence":"m"},
 {"song":"s_25k7p7781v","scope":"c:RU:2010s","role":"home","scene":"pop","confidence":"m"},
 {"song":"s_9wxgac60pp","scope":"c:RU:2010s","role":"home","scene":"pop","confidence":"m"},
@@ -18,7 +18,7 @@
 {"song":"s_6f91b0kecq","scope":"c:RU:2010s","role":"foreign","scene":"pop","confidence":"h"},
 {"song":"s_1330am1tt3","scope":"c:RU:2011","role":"home","rank":1,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Provans","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":8,"led_from":"21 February","origin":{"artist":"Yolka","country":["RU"],"evidence":"e_v8wcv2nzf5"}},
 {"song":"s_jysx141882","scope":"c:RU:2011","role":"charted","rank":2,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Golaya","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":7,"led_from":"4 April"},
-{"song":"s_pc05tsw59j","scope":"c:RU:2011","role":"home","rank":3,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Vyshe","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":6,"led_from":"21 November","origin":{"artist":"Nyusha","country":["RU"],"evidence":"e_m4dpfe4dfs"}},
+{"song":"s_abpqspybsr","scope":"c:RU:2011","role":"home","rank":3,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Vyshe","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":6,"led_from":"21 November","origin":{"artist":"Nyusha","country":["RU"],"evidence":"e_m4dpfe4dfs"}},
 {"song":"s_v8b9w88ebr","scope":"c:RU:2011","role":"home","rank":4,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Ya prosto lyublyu tebya","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":5,"led_from":"3 January","origin":{"artist":"Dima Bilan","country":["RU"],"evidence":"e_z4d6e4se4v"}},
 {"song":"s_92ph50wtrb","scope":"c:RU:2011","role":"foreign","rank":5,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Loca People","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":5,"led_from":"11 July","origin":{"artist":"Sak Noel","country":["ES"],"evidence":"e_2vwdhc5b4y"}},
 {"song":"s_n212vmzxvg","scope":"c:RU:2011","role":"home","rank":6,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Na bolshom vozdushnom share","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":5,"led_from":"15 August","origin":{"artist":"Yolka","country":["RU"],"evidence":"e_v8wcv2nzf5"}},

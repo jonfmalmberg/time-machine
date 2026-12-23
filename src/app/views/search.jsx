@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Missing } from './playlists.jsx';
 import { core, country, genre, library, lib, size, tick, searchLib, heat } from '../core/data.js';
-import { fold, flag, NOW } from '../../shared/model.js';
+import { fold, flag, NOW, WORDS } from '../../shared/model.js';
 import {
   Top,
   SongRow,
@@ -307,7 +307,18 @@ function Browse({ c }) {
           ))}
         </div>
       </Sec>
-      <Sec title="By sound">
+      <Sec title="By style">
+        <div class="bgrid dec">
+          {c.words
+            .filter(w => w[1] > 400 && !['world', 'holiday', 'comedy'].includes(w[0]))
+            .map(([w], i) => (
+              <a key={w} class="bcard sm" href={`/library/songs?s=${w}`} style={{ '--h': HUES[(i + 5) % HUES.length] }}>
+                <b>{WORDS[w]}</b>
+              </a>
+            ))}
+        </div>
+      </Sec>
+      <Sec title="Families of music">
         <div class="bgrid">
           {fams.map((f, i) => (
             <a
@@ -393,6 +404,12 @@ export const pickCountry = on =>
       .filter(r => r[5] > 0)
       .map(r => ({ id: r[0], name: flag(r[0]) + ' ' + r[1], alt: r[1], n: r[5] }))
       .sort((a, b) => (a.alt < b.alt ? -1 : 1)),
+    on,
+  );
+const pickStyle = on =>
+  pickFrom(
+    'Style',
+    core.value.words.map(([w, n]) => ({ id: w, name: WORDS[w], n })),
     on,
   );
 const pickGenre = on =>
@@ -505,9 +522,11 @@ function Songs({ L, q, set, t, wide }) {
   const sort = q.sort || 'pop',
     cc = q.c || '',
     d = q.d ? +q.d : 0,
-    g = q.g || '';
+    g = q.g || '',
+    st = WORDS[q.s] ? q.s : '';
   const ix = useMemo(() => {
     const f = fold(t),
+      si = st ? 65 + L.words.indexOf(st) : 0,
       gi = g ? L.genres.indexOf(g) : -1,
       ci = cc ? L.ccs.indexOf(cc) : -1,
       out = [];
@@ -515,6 +534,7 @@ function Songs({ L, q, set, t, wide }) {
       if (ci >= 0 && L.cc[i] !== ci) continue;
       if (d && !(L.year[i] >= d && L.year[i] < d + 10)) continue;
       if (gi >= 0 && !L.gen[i].includes(gi)) continue;
+      if (si && L.word.charCodeAt(i) !== si) continue;
       if (f && !L.hayT[i].includes(f) && !L.by[i].some(a => L.hayA[a].includes(f))) continue;
       out.push(i);
     }
@@ -530,7 +550,7 @@ function Songs({ L, q, set, t, wide }) {
             : (a, b) => (L.hayT[a] < L.hayT[b] ? -1 : 1),
     );
     return out;
-  }, [L, size.value, t, sort, cc, d, g]);
+  }, [L, size.value, t, sort, cc, d, g, st]);
   const list = useMemo(() => ix.slice(0, 400).map(L.row), [ix]),
     ctx = { kind: 'library', title: 'Library' };
   return (
@@ -574,6 +594,12 @@ function Songs({ L, q, set, t, wide }) {
               })),
             )
           }
+        />
+        <Pick
+          label="Style"
+          value={st && WORDS[st]}
+          onClear={() => set({ s: '' })}
+          onClick={() => pickStyle(s => set({ s }))}
         />
         <Pick
           label="Genre"

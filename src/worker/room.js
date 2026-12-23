@@ -524,12 +524,20 @@ export class Room extends DurableObject {
           from: Math.max(1900, +f.from || c.from),
           to: Math.min(NOW, +f.to || c.to),
         },
-        g = (f.genres || []).map(x => K.findGenre(x)?.id).filter(Boolean);
+        st = K.styled(f.genres);
       if (leg.to < leg.from) leg.to = leg.from;
-      const oo = { ...o, avoid, genres: g.length ? g : o.legs?.length ? o.genres : [] };
+      const oo = { ...o, avoid, ...(st || (o.legs?.length ? {} : { genres: [], styles: {}, named: {} })) };
       let pool = leg.place ? await K.widePool(leg, oo, n) : [];
-      if ((!pool.length || g.length) && g.length)
-        for (const x of g) pool = pool.concat(await K.genrePool(x, { ...oo, years: [leg.from - 3, leg.to + 3] }));
+      if (st) {
+        const have = new Set(pool.map(x => x.s.id));
+        for (const x of [...new Set(Object.values(st.styles).flat())].filter(x => x[0] !== '~').slice(0, 14))
+          for (const p of await K.genrePool(x, { ...oo, years: [leg.from - 3, leg.to + 3] }))
+            if (!have.has(p.s.id)) {
+              have.add(p.s.id);
+              pool.push(p);
+            }
+        pool.sort((a, b) => b.v - a.v);
+      }
       if (!pool.length && c.genre) pool = await K.genrePool(c.genre, oo);
       if (less.size)
         pool = pool.map(x => (x.s.genres.some(q => less.has(q)) ? { ...x, v: x.v - 30 } : x)).sort((a, b) => b.v - a.v);

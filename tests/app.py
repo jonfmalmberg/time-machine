@@ -199,6 +199,31 @@ with sync_playwright() as pw:
     p.wait_for_timeout(600)
     t = p.locator('main').inner_text()
     ok('both places are on the line', 'Antofagasta' in t and 'Port Coquitlam' in t, t[:300])
+    # ---- an iPhone gets no answer from Apple's search, so the page asks our own server ----
+    asked = []
+    q = b.new_context(
+        viewport={'width': 393, 'height': 852},
+        is_mobile=True,
+        has_touch=True,
+        ignore_https_errors=True,
+        user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 19_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/19.2 Mobile/15E148 Safari/604.1',
+    ).new_page()
+    q.on(
+        'request', lambda r: asked.append(r.url) if re.search(r'/api/sound|itunes\.apple\.com/search', r.url) else None
+    )
+    q.route('**/api.deezer.com/**', lambda r: r.abort())
+    q.goto(B + '/')
+    quiet = q.evaluate("""async () => {
+        const v = '/d/' + (await (await fetch('/api/health')).json()).data,
+          ids = (await (await fetch(v + '/lib.json')).json()).id.split(' '),
+          rows = await (await fetch(v + '/m/0.json')).json();
+        return ids[rows.findIndex(r => !r[1])];
+    }""")
+    q.goto(B + '/song/' + quiet)
+    q.locator('.btn.prime', has_text='Play').first.click()
+    q.wait_for_timeout(3500)
+    ok('an iPhone asks our server for a missing sound', asked and all('/api/sound' in u for u in asked), asked)
+    q.context.close()
     # ---- light and dark ----
     p.goto(B + '/settings')
     p.locator('.seg button', has_text='Light').click()

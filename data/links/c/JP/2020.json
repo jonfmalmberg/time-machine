@@ -1,7 +1,7 @@
 [
-{"song":"s_8p829xb9vb","scope":"c:JP:2020s","role":"home","scene":"ballad","confidence":"h"},
+{"song":"s_6mwav10q6g","scope":"c:JP:2020s","role":"home","scene":"ballad","confidence":"h"},
 {"song":"s_g6bwg8xphw","scope":"c:JP:2020s","role":"home","scene":"pop","confidence":"h"},
-{"song":"s_p29dqw6bym","scope":"c:JP:2020s","role":"home","scene":"film","confidence":"h"},
+{"song":"s_k6grm9jhsg","scope":"c:JP:2020s","role":"home","scene":"film","confidence":"h"},
 {"song":"s_nbhzvn4tsg","scope":"c:JP:2020s","role":"home","scene":"ballad","confidence":"h"},
 {"song":"s_371ndqsvxz","scope":"c:JP:2020s","role":"home","scene":"rock","confidence":"h"},
 {"song":"s_9h3fy694j0","scope":"c:JP:2020s","role":"home","scene":"rock","confidence":"h"},
@@ -136,7 +136,7 @@
 {"song":"s_g2bqw0z06c","scope":"c:JP:2021","role":"charted","rank":61,"evidence":["e_vwabgb36vy"],"scene":"","quote":"Not Alone","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"May 3"},
 {"song":"s_g56smzy6p8","scope":"c:JP:2021","role":"charted","rank":62,"evidence":["e_vwabgb36vy"],"scene":"","quote":"Born to Be Wild","check":{"result":"found","date":"2026-12-23"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"May 10"},
 {"song":"s_5fpe7dsp19","scope":"c:JP:2021","role":"charted","rank":63,"evidence":["e_vwabgb36vy"],"scene":"","quote":"Magic Touch","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"May 31"},
-{"song":"s_mn88mnzd8w","scope":"c:JP:2021","role":"charted","rank":64,"evidence":["e_vwabgb36vy"],"scene":"","quote":"Fushigi","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"July 5"},
+{"song":"s_b3355xqsas","scope":"c:JP:2021","role":"charted","rank":64,"evidence":["e_vwabgb36vy"],"scene":"","quote":"Fushigi","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"July 5"},
 {"song":"s_cxym0sv864","scope":"c:JP:2021","role":"foreign","rank":65,"evidence":["e_vwabgb36vy"],"scene":"","quote":"Permission to Dance","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"August 2","origin":{"artist":"BTS","country":["KR"],"evidence":"e_pm5zgphhfk"}},
 {"song":"s_tj8807h5h3","scope":"c:JP:2021","role":"charted","rank":66,"evidence":["e_vwabgb36vy"],"scene":"","quote":"Dekkai Ai","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"August 9"},
 {"song":"s_vn4dvdmqqz","scope":"c:JP:2021","role":"charted","rank":67,"evidence":["e_vwabgb36vy"],"scene":"","quote":"Real","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"August 30"},

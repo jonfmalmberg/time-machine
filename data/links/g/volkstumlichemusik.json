@@ -17,6 +17,5 @@
 {"song":"s_gzsty68ft3","scope":"g:volkstumlichemusik","role":"reference"},
 {"song":"s_nav2txsn2c","scope":"g:volkstumlichemusik","role":"reference"},
 {"song":"s_afdwtx2bsv","scope":"g:volkstumlichemusik","role":"reference"},
-{"song":"s_gp34m87q11","scope":"g:volkstumlichemusik","role":"near miss","belongs_to":"schlager","reason":"Urban pop schlager without folk costume"},
-{"song":"s_0xm49g25br","scope":"g:volkstumlichemusik","role":"near miss","belongs_to":"polka","reason":"Instrumental Oberkrainer dance band"}
+{"song":"s_gp34m87q11","scope":"g:volkstumlichemusik","role":"near miss","belongs_to":"schlager","reason":"Urban pop schlager without folk costume"}
 ]

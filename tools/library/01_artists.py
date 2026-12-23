@@ -2,10 +2,11 @@
 
 import sys, json, collections, time, pickle, array
 
-sys.path.insert(0, '/home/claude/enrich')
 from common import *
 
-T = '/home/claude/mb/t/mbdump/'
+os.chdir(CACHE)  # the downloads and what is made of them
+
+T = DUMP
 t0 = time.time()
 
 
@@ -56,7 +57,7 @@ for a in arts.values():
 say('our names', len(names))
 A = {}  # MB artist id -> (gid,name,country,begin,end,type)
 cand = collections.defaultdict(set)  # MB artist id -> our artist ids
-allc = open('/home/claude/enrich/mb_artist_country.tsv', 'w', encoding='utf-8')
+allc = open(os.path.join(CACHE, 'mb_artist_country.tsv'), 'w', encoding='utf-8')
 n = 0
 for r in tsv('artist'):
     i = int(r[0])
@@ -92,6 +93,6 @@ for r in tsv('artist_alias'):
     if nn in names:
         cand[int(r[1])] |= names[nn]
 say('with aliases', len(cand))
-pickle.dump({k: sorted(v) for k, v in cand.items()}, open('/home/claude/enrich/mb_cand.pkl', 'wb'))
+pickle.dump({k: sorted(v) for k, v in cand.items()}, open(os.path.join(CACHE, 'mb_cand.pkl'), 'wb'))
 covered = set(x for v in cand.values() for x in v)
 say('our artists with a candidate', len(covered), 'of', len(arts))

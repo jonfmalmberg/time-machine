@@ -2,8 +2,9 @@
 
 import sys, time, pickle, collections
 
-sys.path.insert(0, '/home/claude/enrich')
 from common import *
+
+os.chdir(CACHE)  # the downloads and what is made of them
 import opencc
 
 T2S = opencc.OpenCC('t2s')
@@ -14,7 +15,7 @@ def key(t):
     return T2S.convert(k) if not latin(k) else k
 
 
-T = '/home/claude/mb/t/mbdump/'
+T = DUMP
 t0 = time.time()
 say = lambda *a: print(round(time.time() - t0), 's', *a, flush=True)
 songs, arts = load()

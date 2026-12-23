@@ -1,7 +1,7 @@
 /* The playlist engine. Given who it is for and where and when they lived, it picks songs from the library and says why.
    It works without any language model; a model, ours or the visitor's own, can choose among the same candidates with more feeling.
    `file(path)` returns a parsed file of the library, or null. */
-import { song, made, charted, decadeOf, fold, NOW } from './model.js';
+import { song, made, charted, decadeOf, fold, setHan, NOW } from './model.js';
 
 /* How much a song heard at an age stays with a person: most between about 10 and 22, little after forty. */
 export const bump = a =>
@@ -31,39 +31,49 @@ const JURY = { CN: 0.35 };
 
 /* Everyday words that mean a whole family of music, not the one genre of ours that happens to carry the name. */
 const RAP =
-    'hiphop bongoflava grime trap drill boombap gangsta gfunk southern memphis screw conscious crunk poprap chipmunk melodic cloudrap moderntrap soundcloud emorap ukdrill rage phonk pinoyhiphop frenchhiphop japanesehiphop russianhiphop italianhiphop deutschrap hiplife koreanhiphop turkishhiphop vietnamesehiphop chinesehiphop swedishhiphop norwegianhiphop danishhiphop brazilianhiphop finnishhiphop polishhiphop dutchhiphop trapsoul latintrap edmtrap',
+    'hiphop bongoflava grime trap drill boombap gangsta gfunk southern memphis screw conscious crunk poprap chipmunk melodic cloudrap moderntrap soundcloud emorap ukdrill rage phonk pinoyhiphop frenchhiphop japanesehiphop russianhiphop italianhiphop deutschrap hiplife koreanhiphop turkishhiphop vietnamesehiphop chinesehiphop swedishhiphop norwegianhiphop danishhiphop brazilianhiphop finnishhiphop polishhiphop dutchhiphop trapsoul latintrap edmtrap afroswing ~hiphop',
   CLUB =
-    'house techno trance edm eurodance deephouse tropical brostep dubstep jungle bigbeat futurebass electro italodisco hardstyle ukgarage frenchhouse';
+    'house techno trance edm eurodance deephouse tropical brostep dubstep jungle bigbeat futurebass electro italodisco hardstyle ukgarage frenchhouse hinrg freestyle gabber footwork jerseyclub indietronica ~dance ~electronic';
 const BROAD = {
-  jazz: 'jazz swing modjazz bebop gypsyjazz afrocubanjazz fusion nordicjazz capejazz',
-  classical: 'classical baroque romantic impression opera',
-  'classical music': 'classical baroque romantic impression opera',
-  latin: 'latinpop salsa son bolero mambo rumba bossa cumbia merengue bachata balada nuevatrova tango',
-  rock: 'rocknroll britbeat softrock psych prog garage glamrock poprock grunge postpunk britpop rockesp brock jovemguarda russianrock yugoslavrock anatolianpsych turkishrock israelirock polishrock koreanrock chinarock pinoyrock danishrock suomirock australianpubrock zamrock khmerrock groupsounds banglarock iranianrock hunbeat',
-  'classic rock': 'rocknroll britbeat softrock psych prog garage glamrock',
+  jazz: 'jazz swing modjazz bebop gypsyjazz afrocubanjazz fusion nordicjazz capejazz contempjazz vocaljazz smoothjazz acidjazz ~jazz',
+  classical: 'classical baroque romantic impression opera ~classical',
+  'classical music': 'classical baroque romantic impression opera ~classical',
+  latin: 'latinpop salsa son bolero mambo rumba bossa cumbia merengue bachata balada nuevatrova tango ~latin',
+  rock: 'rocknroll britbeat softrock folkrock bluesrock hardrock countryrock powerpop psych prog garage glamrock poprock altrock indierock indiepop shoegaze gothrock poppunk emo postrock numetal grunge postpunk britpop rockesp brock jovemguarda russianrock yugoslavrock anatolianpsych turkishrock israelirock polishrock koreanrock chinarock pinoyrock danishrock suomirock australianpubrock zamrock khmerrock groupsounds banglarock iranianrock hunbeat ~rock',
+  'classic rock':
+    'rocknroll britbeat softrock folkrock bluesrock hardrock countryrock powerpop psych prog garage glamrock',
   'old rock': 'rocknroll britbeat garage surfmusic psych',
   'original rock': 'rocknroll britbeat garage surfmusic psych',
   'hip hop': RAP,
   hiphop: RAP,
   rap: RAP,
   trap: 'trap moderntrap trapsoul latintrap edmtrap',
-  soul: 'soul rnb doowop funk neosoul gospel',
-  'r and b': 'rnb soul crnb hiphopsoul altrnb y2krnb neosoul',
-  rnb: 'rnb soul crnb hiphopsoul altrnb y2krnb neosoul',
-  blues: 'blues chicagoblues rnb',
-  country: 'country honkytonk nashvillesound outlaw countrypop bluegrass',
-  folk: 'folkrev indiefolk celticfolk',
-  reggae: 'reggae rocksteady ska loversrock dancehall',
-  metal: 'metal thrash glammetal finnishmetal norwegianblackmeta neuedeutscheharte',
-  'heavy metal': 'metal thrash glammetal finnishmetal norwegianblackmeta',
-  punk: 'punk postpunk garage',
-  electronic: CLUB + ' ambient triphop idm synthwave',
+  soul: 'soul rnb doowop funk neosoul gospel ~rnb',
+  'r and b': 'rnb soul crnb hiphopsoul altrnb y2krnb neosoul ~rnb',
+  rnb: 'rnb soul crnb hiphopsoul altrnb y2krnb neosoul ~rnb',
+  blues: 'blues chicagoblues boogiewoogie bluesrock rnb ~blues',
+  country:
+    'country honkytonk nashvillesound outlaw countrypop bluegrass westernswing neotrad altcountry countryrock brocountry ~country',
+  folk: 'folkrev indiefolk celticfolk folkrock singersong ~folk',
+  reggae: 'reggae rocksteady ska loversrock dancehall ~reggae',
+  metal:
+    'metal thrash glammetal numetal metalcore symphonicmetal progmetal folkmetal finnishmetal norwegianblackmeta neuedeutscheharte ~metal',
+  'heavy metal':
+    'metal thrash glammetal numetal metalcore symphonicmetal progmetal folkmetal finnishmetal norwegianblackmeta ~metal',
+  punk: 'punk poppunk emo postpunk garage',
+  electronic: CLUB + ' ambient triphop idm synthwave downtempo industrial',
   edm: CLUB,
   'dance music': CLUB,
   techno: CLUB,
-  pop: 'poprock dancepop teenpop electropop europop synthpop edmpop altpop',
+  pop: 'poprock dancepop teenpop electropop europop synthpop edmpop altpop ~pop',
   'modern pop': 'dancepop teenpop electropop edmpop altpop hyperpop',
-  indie: 'postpunk indiefolk',
+  alternative: 'altrock indierock grunge postpunk shoegaze',
+  gospel: 'gospel southerngospel contemporarychrist afgospel braziliangospel ~gospel',
+  worship: 'contemporarychrist gospel braziliangospel ~gospel',
+  'film music': 'filmscore musical ~soundtrack',
+  soundtracks: 'filmscore musical ~soundtrack',
+  'children s songs': 'childrenspop doyo ~kids',
+  indie: 'indierock indiepop shoegaze indiefolk altrock postpunk',
 };
 const XMAS =
   /christmas|x-?mas|\bno[eë]l\b|navidad|\bnatal\b|natale|weihnacht|santa (claus|baby)|jingle|sleigh|mistletoe|rudolph|let it snow|winter wonderland|silent night|drummer boy|wonderful time of the year|feliz ano|クリスマス|聖誕|圣诞|크리스마스|\bjul(en|e)?\b/i;
@@ -74,7 +84,8 @@ export class Kitchen {
   }
   async core() {
     if (!this.C) {
-      const c = await this.file('core.json');
+      const [c, h] = await Promise.all([this.file('core.json'), this.file('han.json')]);
+      setHan(h?.pairs);
       c.cty = Object.fromEntries(
         c.countries.map(r => [r[0], { id: r[0], name: r[1], region: r[2], n: r[5], years: r[6], the: r[7] }]),
       );
@@ -188,11 +199,22 @@ export class Kitchen {
         .trim(),
       k = [fold(q), f].find(x => BROAD[x]);
     if (k) {
-      const all = BROAD[k].split(' ').filter(i => this.C.gen[i]);
+      const all = BROAD[k].split(' ').filter(i => i[0] === '~' || this.C.gen[i]);
       return { id: all[0], name: k.replace(/^./, c => c.toUpperCase()), all };
     }
     const g = this.findGenre(f) || this.findGenre(q);
     return g ? { id: g.id, name: g.name, all: [g.id] } : null;
+  }
+  /* Styles in plain words, in the form a plan keeps them. */
+  styled(words) {
+    const S = (words || []).map(w => this.findStyle(w)).filter(Boolean);
+    return S.length
+      ? {
+          genres: [...new Set(S.map(s => s.id))],
+          styles: Object.fromEntries(S.map(s => [s.id, s.all])),
+          named: Object.fromEntries(S.map(s => [s.id, s.name])),
+        }
+      : null;
   }
   /* What someone does not want, in their own words: "not a fan of modern pop or hip hop" is two styles and a year. */
   dislikes(text, born) {
@@ -226,20 +248,23 @@ export class Kitchen {
     out.genres = [...new Set(out.genres)];
     return out;
   }
+  /* Styles a model read out of a request, without the wide ones it made of a narrow one: "modern pop" is not all of pop. */
+  narrow(words, names) {
+    return (words || [])
+      .map(w => String(w).slice(0, 40).toLowerCase())
+      .filter(w => !names.some(n => n.endsWith(' ' + w)));
+  }
   /* Adds what a review says is not wanted to what is known already. */
   refuse(o, text, more = {}) {
     const a = o.dislikes || { genres: [], names: [], after: 0 },
       b = this.dislikes(text, o.born),
+      said = this.narrow(more.genres, [...a.names, ...b.names]),
       liked = new Set(Object.values(o.styles || {}).flat()),
-      G = [...a.genres, ...b.genres, ...(more.genres || []).flatMap(w => this.findStyle(w)?.all || [])].filter(
-        g => !liked.has(g),
-      ),
+      G = [...a.genres, ...b.genres, ...said.flatMap(w => this.findStyle(w)?.all || [])].filter(g => !liked.has(g)),
       Y = [a.after, b.after, +more.after || 0].filter(y => y > 1900);
     o.dislikes = {
       genres: [...new Set(G)].slice(0, 80),
-      names: [
-        ...new Set([...a.names, ...b.names, ...(more.genres || []).map(w => String(w).slice(0, 40).toLowerCase())]),
-      ].slice(0, 8),
+      names: [...new Set([...a.names, ...b.names, ...said])].slice(0, 8),
       after: Y.length ? Math.min(...Y) : 0,
     };
     return o;
@@ -479,9 +504,10 @@ export class Kitchen {
     }
     const no = b.dislikes || {},
       D0 = this.dislikes(b.text, o.born),
+      said = (no.genres || []).filter(w => this.C.gen[w] || this.narrow([w], D0.names).length),
       DG = [
         ...D0.genres,
-        ...(no.genres || []).flatMap(w => (BROAD[fold(w)] || !this.C.gen[w] ? this.findStyle(w)?.all || [] : [w])),
+        ...said.flatMap(w => (BROAD[fold(w)] || !this.C.gen[w] ? this.findStyle(w)?.all || [] : [w])),
       ],
       liked = new Set(Object.values(o.styles).flat());
     o.dislikes = {
@@ -490,7 +516,7 @@ export class Kitchen {
         ...new Set([
           ...D0.names,
           ...(no.names || []),
-          ...(no.genres || []).filter(w => !this.C.gen[w]).map(w => String(w).slice(0, 40).toLowerCase()),
+          ...said.filter(w => !this.C.gen[w]).map(w => String(w).slice(0, 40).toLowerCase()),
         ]),
       ].slice(0, 8),
       after: +no.after > 1900 ? +no.after : D0.after,
@@ -621,8 +647,8 @@ export class Kitchen {
   /* What every candidate's worth is adjusted by: the genres asked for, the listener's age that year, how familiar it may be, their taste. */
   suit(v, s, y, o) {
     const T = this.tasteOf(o);
-    if (s.genres.some(x => T.no.has(x)) || (!o.xmas && XMAS.test(s.title))) return -999;
-    const own = s.genres.some(x => T.yes.has(x));
+    if (s.tags.some(x => T.no.has(x)) || (!o.xmas && XMAS.test(s.title))) return -999;
+    const own = s.tags.some(x => T.yes.has(x));
     if (T.after && y > T.after && !own && !s.aids.some(a => T.old?.has(a))) return -999;
     if (T.yes.size) v += o.born ? (own ? 16 : -3) : own ? 30 : -26;
     if (o.born) v *= 0.45 + 0.62 * bump(y - o.born);
@@ -784,9 +810,12 @@ export class Kitchen {
         own = new Set(L.map(c => c.s.id));
       for (const c of L) {
         if (c.s.aids.some(a => T.old.has(a))) c.v += 22;
-        else if (!c.s.genres.some(g => T.yes.has(g))) c.v -= 22;
+        else if (!c.s.tags.some(g => T.yes.has(g))) c.v -= 22;
       }
       for (const c of await this.tastePool(l, o)) if (!own.has(c.s.id)) L.push(c);
+      /* with enough of what they love at hand, the hits of the day are left out altogether */
+      const good = L.filter(c => c.far >= 3 || c.s.aids.some(a => T.old.has(a)) || c.s.tags.some(g => T.yes.has(g)));
+      if (good.length >= n * 3) L = good;
     }
     return L.sort((a, b) => b.v - a.v);
   }
@@ -834,7 +863,7 @@ export class Kitchen {
       .map(song)
       .filter(
         s =>
-          !s.genres.some(x => T.no.has(x)) &&
+          !s.tags.some(x => T.no.has(x)) &&
           (o.xmas || !XMAS.test(s.title)) &&
           (!Y || !s.year || (s.year >= Y[0] - 2 && s.year <= Y[1] + 2)) &&
           !av.some(a => a && fold(s.title + ' ' + s.artist).includes(a)),
@@ -965,7 +994,7 @@ export class Kitchen {
     if (!C.length && o.genres.length) {
       const per = Math.ceil(o.length / o.genres.length);
       for (const [i, g] of o.genres.entries()) {
-        const L = (await Promise.all((o.styles?.[g] || [g]).map(x => this.genrePool(x, o))))
+        const L = (await Promise.all((o.styles?.[g] || [g]).filter(x => x[0] !== '~').map(x => this.genrePool(x, o))))
             .flat()
             .sort((a, b) => b.v - a.v),
           P = this.pick(L, Math.min(per, o.length - out.length), { used, artists, cap: 2 });
@@ -1021,7 +1050,7 @@ export const line = (c, extra = {}) => ({
     c.s.artist,
     c.s.aids,
     c.s.year,
-    c.s.genres,
+    c.s.tags || c.s.genres,
     c.s.art,
     c.s.prev,
     c.s.dz,

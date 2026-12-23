@@ -391,11 +391,12 @@ for r in rows('data/links/g/*.json'):
 B = collections.defaultdict(list)
 T = collections.defaultdict(list)
 for k, s in songs.items():
-    t = key(s['title'])
     A = {c['artist'] for c in C2[k]}
-    T[t].append(k)
-    for a in A:
-        B[(a, t)].append(k)
+    # "平凡之路 (Pingfan zhi lu)" is 平凡之路: the half in its own script counts, the reading does not, since two titles can share one
+    for t in {key(s['title'])} | {key(h) for h in halves(s['title'])[1:] if not latin(h)}:
+        T[t].append(k)
+        for a in A:
+            B[(a, t)].append(k)
 par = {}
 
 

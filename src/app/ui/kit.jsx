@@ -81,7 +81,8 @@ export function Art({ s, size = 52, r, fluid, eager, children, class: c = '', px
     </span>
   );
 }
-export function Mosaic({ songs = [], r, eager }) {
+/* Four covers in a square. With `wide`, on a phone, one large and four small across the whole width. */
+export function Mosaic({ songs = [], r, eager, wide }) {
   const seen = new Set(),
     L = [];
   for (const s of songs) {
@@ -90,13 +91,16 @@ export function Mosaic({ songs = [], r, eager }) {
       seen.add(k);
       L.push(s);
     }
-    if (L.length === 4) break;
+    if (L.length === (wide ? 5 : 4)) break;
   }
   const use = L.length >= 4 ? L : L.length ? L.slice(0, 1) : songs.slice(0, 1);
   return (
-    <span class={'mosaic' + (use.length < 4 ? ' one' : '')} style={r != null ? { '--r': r + 'px' } : null}>
+    <span
+      class={'mosaic' + (use.length < 4 ? ' one' : use.length > 4 ? ' bento' : '')}
+      style={r != null ? { '--r': r + 'px' } : null}
+    >
       {use.map(s => (
-        <Art key={s.id} s={s} fluid px={use.length < 4 ? 440 : 240} eager={eager} />
+        <Art key={s.id} s={s} fluid px={use.length < 4 || (wide && use[0] === s) ? 440 : 240} eager={eager} />
       ))}
     </span>
   );

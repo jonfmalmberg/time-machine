@@ -1,10 +1,12 @@
-/* The Worker. It answers four things and leaves every other file to Cloudflare's static hosting:
-   the page itself (so a shared link shows what it links to), /api/rooms (playlists), /api/now (today's charts) and /mcp (outside agents). */
+/* The Worker. It answers five things and leaves every other file to Cloudflare's static hosting:
+   the page itself (so a shared link shows what it links to), /api/rooms (playlists), /api/now (today's charts), /api/sound (a song's
+   half minute, for phones that cannot ask Apple) and /mcp (outside agents). */
 import { Room } from './room.js';
 import { Desk } from './desk.js';
 import { newId } from './mcp.js';
 import { artRef } from './shelf.js';
 import { artUrl, bucket } from '../shared/model.js';
+import { appleSearch } from '../shared/apple.js';
 import { DATA } from './generated.js';
 export { Room, Desk };
 const DB = {
@@ -120,6 +122,27 @@ async function now(cc, ctx) {
   return out;
 }
 
+/* Half a minute of a song the library has no sound for, asked of Apple on behalf of a phone that cannot ask itself. What is found is
+   kept for a month, a song Apple does not have for a day. */
+async function sound(request, env, ctx, url) {
+  const q = (k, n) => (url.searchParams.get(k) || '').trim().slice(0, n),
+    s = { title: q('t', 160), artist: q('a', 160), cc: /^[A-Z]{2}$/.test(q('c', 2)) ? q('c', 2) : '' },
+    home = /^[A-Z]{2}$/.test(request.cf?.country || '') ? request.cf.country : '';
+  if (!s.title || !s.artist) return bad('Say which song.');
+  const key = new Request('https://cache.site/sound?' + new URLSearchParams({ ...s, home })),
+    hit = await caches.default.match(key);
+  if (hit) return hit;
+  if (!(await env.DESKS.get(env.DESKS.idFromName('desk')).may('sound' + (await who(request)), 60, 6e4)))
+    return bad('One moment, then try again.', 429);
+  const f = await appleSearch(s, home);
+  if (f === undefined) return bad('Apple is not answering just now.', 503);
+  const out = json(f ? { url: f.url, art: f.art, ap: f.ap } : { none: true }, 200, {
+    'Cache-Control': `public, max-age=${f ? 2592000 : 86400}`,
+  });
+  ctx.waitUntil(caches.default.put(key, out.clone()));
+  return out;
+}
+
 /* What a shared link should say in a chat app. */
 const NAME = 'World Music Time Machine';
 let CORE = null;
@@ -128,6 +151,10 @@ async function about(path, env) {
     file = async p => {
       const r = await env.ASSETS.fetch(new Request(`https://site/d/${DATA}/${p}`));
       return r.ok ? r.json() : null;
+    },
+    entry = async (kind, id) => {
+      const r = (await file(`${kind}/${bucket(id)}.json`))?.[id];
+      return r?.to ? entry(kind, r.to) : r; // one that was joined to another
     };
   if (a === 'p' || a === 'listen') {
     if (!ID.test(b || '')) return null;
@@ -141,7 +168,7 @@ async function about(path, env) {
       : null;
   }
   if (a === 'song' && b) {
-    const x = (await file(`s/${bucket(b)}.json`))?.[b];
+    const x = await entry('s', b);
     return x
       ? {
           t: `${x.t[1]} by ${x.t[2]}`,
@@ -151,7 +178,7 @@ async function about(path, env) {
       : null;
   }
   if (a === 'artist' && b) {
-    const x = (await file(`a/${bucket(b)}.json`))?.[b];
+    const x = await entry('a', b);
     return x ? { t: x.name, d: `${x.s.length} songs to hear.`, art: x.s.find(t => t[6])?.[6] } : null;
   }
   if (a === 'place' || a === 'globe' || a === 'genre' || a === 'now') {
@@ -227,6 +254,7 @@ export default {
           request.method === 'OPTIONS' ? new Response(null, { status: 204 }) : await rooms(request, env, url),
         );
       if (p.startsWith('/api/now/')) return await now(p.slice(9), ctx);
+      if (p === '/api/sound') return open(await sound(request, env, ctx, url));
       if (p === '/api/missing' && request.method === 'POST') {
         if (env.LIMIT && !(await env.LIMIT.limit({ key: 'miss' + (await who(request)) })).success)
           return bad('One moment, then try again.', 429);

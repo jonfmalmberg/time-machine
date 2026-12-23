@@ -2,8 +2,9 @@
 
 import sys, time, collections, pickle, array
 
-sys.path.insert(0, '/home/claude/enrich')
 from common import *
+
+os.chdir(CACHE)  # the downloads and what is made of them
 
 t0 = time.time()
 say = lambda *a: print(round(time.time() - t0), 's', *a, flush=True)
@@ -60,6 +61,9 @@ say('with a country', sum(1 for m in pick.values() if info[m[0]][2]))
 Y = array.array('H')
 Y.frombytes(open('rec_year.bin', 'rb').read())
 NR = open('rec_year.bin.n', 'rb').read()
+YC = open('rec_year.bin.c', 'rb').read()
+Y2 = array.array('H')
+Y2.frombytes(open('rec_year.bin.2', 'rb').read())
 R = {}
 for s, L in M.items():
     keep = [x for x in L if x[0] in pick and pick[x[0]][0] == x[1]]
@@ -75,21 +79,21 @@ for l in open('mb_rec_url.tsv'):
         urls[a].append(v)
 say('recordings with links', len(urls))
 isrc = collections.defaultdict(list)
-for l in open('/home/claude/mb/t/mbdump/isrc', encoding='utf-8'):
+for l in open(DUMP + 'isrc', encoding='utf-8'):
     r = l.split('\t', 4)
     a = int(r[1])
     if a in recs:
         isrc[a].append(r[2])
-tags = {int(l.split('\t', 2)[0]): l.split('\t', 2)[1] for l in open('/home/claude/mb/t/mbdump/tag', encoding='utf-8')}
+tags = {int(l.split('\t', 2)[0]): l.split('\t', 2)[1] for l in open(DUMP + 'tag', encoding='utf-8')}
 rt = collections.defaultdict(list)
-for l in open('/home/claude/mb/t/mbdump/recording_tag', encoding='utf-8'):
+for l in open(DUMP + 'recording_tag', encoding='utf-8'):
     r = l.split('\t', 3)
     a = int(r[0])
     if a in recs and int(r[2]) > 0:
         rt[a].append((tags.get(int(r[1])), int(r[2])))
 arev = {v[0]: k for k, v in pick.items()}
 at = collections.defaultdict(list)
-for l in open('/home/claude/mb/t/mbdump/artist_tag', encoding='utf-8'):
+for l in open(DUMP + 'artist_tag', encoding='utf-8'):
     r = l.split('\t', 3)
     a = int(r[0])
     if a in arev and int(r[2]) > 0:
@@ -131,8 +135,10 @@ dz = 0
 with open('songs_mb.jsonl', 'w', encoding='utf-8') as g:
     for s, L in R.items():
         by = sorted(L, key=lambda x: -NR[x[3]])
-        ys = [Y[x[3]] for x in L if Y[x[3]]]
-        o = {'s': s, 'y': min(ys) if ys else None, 'n': sum(NR[x[3]] for x in L), 'mb': by[0][4], 't': by[0][5]}
+        ys, y2 = first_year((Y[x[3]], YC[x[3]], Y2[x[3]]) for x in L)
+        o = {'s': s, 'y': ys or None, 'n': sum(NR[x[3]] for x in L), 'mb': by[0][4], 't': by[0][5]}
+        if y2:
+            o['y2'] = y2
         d = collections.defaultdict(collections.Counter)
         for x in L:
             for v in urls.get(x[3], ()):

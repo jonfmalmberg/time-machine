@@ -1,7 +1,7 @@
 /* One song, one artist, one genre. */
 import { useMemo, useState } from 'preact/hooks';
 import { songInfo, artistInfo, genreInfo, genre, country, place, inPlace, core, decade } from '../core/data.js';
-import { flag, artUrl, decadeOf } from '../../shared/model.js';
+import { flag, artUrl, decadeOf, WORDS } from '../../shared/model.js';
 import {
   Top,
   SongList,
@@ -115,6 +115,11 @@ export function SongView({ id }) {
           {loved.value[s.id] ? 'Loved' : 'Love'}
         </button>
       </div>
+      {!s.genres.length && s.tags?.[0] && (
+        <div class="wrap" style="justify-content:center;margin-top:18px">
+          <span class="chip still">{WORDS[s.tags[0].slice(1)]}</span>
+        </div>
+      )}
       {s.genres.length > 0 && (
         <div class="wrap" style="justify-content:center;margin-top:18px">
           {s.genres.map(g => (
@@ -334,7 +339,7 @@ export function GenreView({ id }) {
       </Top>
       <div class="ghero">
         <div class="gpic">
-          <Mosaic songs={L} r={22} eager />
+          <Mosaic songs={L} r={22} eager wide />
         </div>
         <div class="grow">
           <div class="eyebrow">{core.value.fam[g.family]?.name}</div>

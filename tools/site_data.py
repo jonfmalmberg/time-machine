@@ -86,10 +86,13 @@ _F = str.maketrans(
 )
 
 
+HAN = {}  # traditional characters to simplified ones, filled by build()
+
+
 def fold(s):
-    """The same folding as fold() in src/shared/model.js: letters and digits only, no accents, lower case."""
+    """The same folding as fold() in src/shared/model.js: letters and digits only, no accents, lower case, simplified Chinese."""
     s = (
-        ''.join(c for c in unicodedata.normalize('NFKD', s or '') if unicodedata.category(c)[0] != 'M')
+        ''.join(c for c in unicodedata.normalize('NFKD', (s or '').translate(HAN)) if unicodedata.category(c)[0] != 'M')
         .lower()
         .translate(_F)
     )
@@ -106,6 +109,8 @@ def bucket(i):
 
 
 def build(out_dir):
+    pairs = jl('han.json')['pairs']
+    HAN.update({ord(a): b for a, b in zip(pairs[::2], pairs[1::2])})
     songs = {r['id']: r for r in rows('data/songs/*.json')}
     arts = {r['id']: r for r in rows('data/artists/*.json')}
     media = {r['song']: r for r in rows('data/media/*.json')}
@@ -143,6 +148,8 @@ def build(out_dir):
         ):
             if x in G and x not in g:
                 g.append(x)
+        if not g and m.get('b'):
+            g = ['~' + m['b']]  # no genre of the tree is known: one plain word instead
         cc = next((a['country'] for a in A if a.get('country') in CS), '')
         cc_of[k] = cc
         t = [
@@ -321,7 +328,8 @@ def build(out_dir):
     top = collections.defaultdict(list)
     for k, t in T.items():
         for g in t[5] if len(t) > 5 else []:
-            top[g].append(k)
+            if g[0] != '~':
+                top[g].append(k)
     par = collections.defaultdict(list)
     for r in jl('parentage.json'):
         par[r['to']].append((r['kind'] != 'principal', r['from']))
@@ -454,6 +462,15 @@ def build(out_dir):
             's': [T[k] for k in L[:120]],
         }
         AB[bucket(a[2:])][a[2:]] = {x: y for x, y in r.items() if y}
+    # a key that was published once stays good (tools/library/moved.py)
+    if os.path.exists(os.path.join(ROOT, 'data', 'moved.json')):
+        gone = jl('moved.json')
+        for a, z in gone['songs'].items():
+            if z in songs and a not in songs:
+                B[bucket(sid(a))][sid(a)] = {'to': sid(z)}
+        for a, z in gone['artists'].items():
+            if z in aks and a not in aks:
+                AB[bucket(a[2:])][a[2:]] = {'to': z[2:]}
     for b, v in B.items():
         files[f's/{b}.json'] = v
     for b, v in AB.items():
@@ -469,7 +486,16 @@ def build(out_dir):
     gs = sorted({g for t in T.values() for g in (t[5] if len(t) > 5 else [])})
     gi = {g: i for i, g in enumerate(gs)}
     one = lambda s: str(s or '').replace('\n', ' ')
+    used = set(''.join(songs[k]['title'] for k in order)) | set(
+        ''.join(a['name'] + (a.get('alias') or '') for a in arts.values())
+    )
+    han = ''.join(a + b for a, b in zip(pairs[::2], pairs[1::2]) if a in used or b in used)
+    files['han.json'] = {'pairs': han}
     HEAD = 50000  # the first file holds the songs people know; the rest follows in a second one
+    # the plain word each song is filed under, one letter a song: the word's place in `words`, counted from "A"; "@" is none
+    in_word = collections.Counter(media[k]['b'] for k in order if media.get(k, {}).get('b'))
+    words = [w for w, _ in in_word.most_common()]
+    letter = {w: chr(65 + i) for i, w in enumerate(words)}
     cols = lambda O: {
         'id': ' '.join(sid(k) for k in O),
         'title': '\n'.join(one(songs[k]['title']) for k in O),
@@ -478,18 +504,22 @@ def build(out_dir):
         'gen': [[gi[g] for g in (T[k][5] if len(T[k]) > 5 else [])] for k in O],
         'pop': [pop(k) for k in O],
         'cc': [ci.get(cc_of[k], 0) for k in O],
+        'word': ''.join(letter.get(media.get(k, {}).get('b'), '@') for k in O),
         'rom': '\n'.join(one(media.get(k, {}).get('rom')) for k in O),
     }
     lib = {
         'total': len(order),
         'artist': '\n'.join(one(arts[a]['name']) for a in al),
         'alias': '\n'.join(one(arts[a].get('alias')) for a in al),
+        'also': '\n'.join(one(' '.join(arts[a].get('also') or [])) for a in al),
         'aid': ' '.join(a[2:] for a in al),
         'acc': [ci.get(arts[a].get('country'), 0) for a in al],
         'acount': [len(aks[a]) for a in al],
         'atop': [max(pop(k) for k in aks[a]) for a in al],
         'genres': gs,
         'ccs': ccs,
+        'han': han,
+        'words': words,
         **cols(order[:HEAD]),
     }
     if len(order) > HEAD:
@@ -502,14 +532,17 @@ def build(out_dir):
                 [
                     sid(k),
                     fold(songs[k]['title']) + (' ' + media[k]['rom'] if media.get(k, {}).get('rom') else ''),
-                    fold(
-                        ' '.join(
-                            arts[c['artist']]['name'] + ' ' + (arts[c['artist']].get('alias') or '')
+                    ' / '.join(  # every name of every artist, apart, so one artist is not taken for another
+                        dict.fromkeys(
+                            fold(n)
                             for c in songs[k]['credits']
                             if c['artist'] in arts
+                            for n in [arts[c['artist']]['name'], arts[c['artist']].get('alias')]
+                            + (arts[c['artist']].get('also') or [])
+                            if n and fold(n)
                         )
-                        or songs[k].get('credit_text')
-                    ),
+                    )
+                    or fold(songs[k].get('credit_text')),
                     str(T[k][4] if len(T[k]) > 4 else 0),
                     cc_of[k],
                     str(pop(k)),
@@ -570,6 +603,7 @@ def build(out_dir):
         'families': [[f['id'], f['name'], ''] for f in fam],
         'cities': crows,
         'moments': jl('moments.json'),
+        'words': in_word.most_common(),
         'stats': {
             'songs': len(T),
             'artists': len(aks),
@@ -578,7 +612,7 @@ def build(out_dir):
             'art': sum(1 for k in T if media.get(k, {}).get('art')),
             'video': sum(1 for k in T if media.get(k, {}).get('yt')),
             'year': sum(1 for t in T.values() if len(t) > 4 and t[4]),
-            'genre': sum(1 for t in T.values() if len(t) > 5 and t[5]),
+            'genre': sum(1 for t in T.values() if len(t) > 5 and t[5] and t[5][0][0] != '~'),
         },
     }
     fc = collections.defaultdict(collections.Counter)

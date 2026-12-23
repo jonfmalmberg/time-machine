@@ -1,6 +1,56 @@
 {
  "rounds": [
   {
+   "id": "2026-12-23b",
+   "date": "2026-12-23",
+   "title": "Sound on the iPhone, and a fuller library",
+   "note": "",
+   "items": [
+    {
+     "id": "iphone",
+     "asked": "Some songs on my list would not play.",
+     "did": "Apple's search does not answer an iPhone: it sends a link into the Music app instead of the song. The site now asks Apple itself and passes the sound on. Songs that have no sound anywhere stay on their card, so you can still judge them.",
+     "test": "On your phone, play One Fine Morning by Lighthouse and Petite Fleur by Chris Barber.",
+     "href": "/search?q=one%20fine%20morning"
+    },
+    {
+     "id": "dislikes",
+     "asked": "The agent ignored that she does not like modern pop, hip hop or rap.",
+     "did": "What someone dislikes is now kept as whole families of music with a year, and every song is checked against it, also for the late years of a life, where it used to fall back on chart hits. \"Asked for\" appears only on songs you named, and the reasons under songs say only what is known.",
+     "test": "Send your playlist back once more with a dislike in the comment.",
+     "href": "/playlists"
+    },
+    {
+     "id": "famous",
+     "asked": "Strong and complete song library.",
+     "did": "263,000 songs by 37,000 artists. About 7,000 well-known artists had been missing, Primus and Chet Baker among them. A list of 494 songs everyone would expect is now checked at every update; 94 of 100 are found, and the rest are being worked on.",
+     "test": "Search for ten songs you would expect.",
+     "href": "/search"
+    },
+    {
+     "id": "scripts",
+     "asked": "",
+     "did": "A song or an artist is found in simplified or traditional Chinese, in Japanese characters, in Latin letters, and by the artist's other names.",
+     "test": "Search 千千阕歌 or Zhou Xuan.",
+     "href": "/search?q=%E5%8D%83%E5%8D%83%E9%98%95%E6%AD%8C"
+    },
+    {
+     "id": "styles",
+     "asked": "",
+     "did": "62 more genres are on the family tree, each with its source: 687 in all. Search has a row of plain styles for browsing, such as jazz, soundtrack or children's songs, and the library can be filtered by them.",
+     "test": "Search, By style, Jazz.",
+     "href": "/library/songs?s=jazz"
+    },
+    {
+     "id": "false",
+     "asked": "Hur tokigt som helst is not a song.",
+     "did": "It is gone, with others like it: entries of the first library that no page, chart or catalogue knows are looked up one by one and taken out when nobody has them.",
+     "test": "",
+     "href": ""
+    }
+   ]
+  },
+  {
    "id": "2026-12-23",
    "date": "2026-12-23",
    "title": "The new Time Machine",

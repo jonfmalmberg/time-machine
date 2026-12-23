@@ -239,7 +239,7 @@ export function reviseByRule(K, doc, text) {
   for (const s of out) by[s.ch] = (by[s.ch] || 0) + 1;
   const r = K.read(text || ''),
     G = new Map();
-  for (const s of out) for (const g of s.s[5] || []) G.set(g, (G.get(g) || 0) + 1);
+  for (const s of out) for (const g of s.s[5] || []) if (g[0] !== '~') G.set(g, (G.get(g) || 0) + 1);
   const avoid = [...new Set(out.map(s => s.s[2].split(',')[0]))],
     find = Object.entries(by).map(([chapter, n]) => ({ chapter, n })),
     less = [...G].filter(x => x[1] >= 2).map(x => x[0]);

@@ -131,6 +131,18 @@ for k, a in arts.items():
 # ---- sound, pictures, genres by script ----
 ART = re.compile(r'^(~.+|dz:[0-9a-f]{32}|[^/]+/[0-9a-f]{32}/.+)$')
 PREV = re.compile(r'^(~.+|\d*/[0-9a-f]{32}/\d+(/.+)?)$')
+# the plain words a song without a genre is filed under, as src/shared/model.js names them
+WORDS = set(
+    re.findall(
+        r'^  (\w+): \'',
+        re.search(
+            r'export const WORDS = \{(.*?)\n\};',
+            open(os.path.join(ROOT, 'src/shared/model.js'), encoding='utf-8').read(),
+            re.S,
+        )[1],
+        re.M,
+    )
+)
 seen = set()
 for p in glob.glob(f'{D}/media/*.json'):
     for m in json.load(open(p, encoding='utf-8')):
@@ -144,6 +156,8 @@ for p in glob.glob(f'{D}/media/*.json'):
             bad('preview address', k, m['prev'])
         if not 0 <= m.get('pop', 0) <= 100:
             bad('popularity out of range', k, m['pop'])
+        if m.get('b') and m['b'] not in WORDS:
+            bad('song under no word', k, m['b'])
         if any(g not in G for g in m.get('g', [])):
             bad('song in no genre', k, m['g'])
 

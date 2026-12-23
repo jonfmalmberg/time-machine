@@ -404,7 +404,7 @@ export function RoomView({ id }) {
       </Top>
       <div class="ghero">
         <div class="gpic">
-          <Mosaic songs={S} r={22} eager />
+          <Mosaic songs={S} r={22} eager wide />
         </div>
         <div class="grow">
           {d.for && <div class="eyebrow">For {d.for}</div>}
