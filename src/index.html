@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>World Music Time Machine</title>
+<meta name="description" content="Spin the globe, pick a year, and hear it. Then have a playlist made for someone.">
+<meta name="theme-color" content="#0c0b0d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Time Machine">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="World Music Time Machine">
+<meta property="og:title" content="World Music Time Machine">
+<meta property="og:description" content="Spin the globe, pick a year, and hear it. Then have a playlist made for someone.">
+<meta property="og:url" content="">
+<meta property="og:image" content="/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="World Music Time Machine">
+<meta name="twitter:description" content="Spin the globe, pick a year, and hear it. Then have a playlist made for someone.">
+<meta name="twitter:image" content="/share.png">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<script>try{var t=JSON.parse(localStorage.getItem('wmtm.theme')||'"auto"'),d=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.dataset.theme=d?'dark':'light'}catch(e){}</script>
+<link rel="preconnect" href="https://is1-ssl.mzstatic.com">
+<link rel="preload" href="/d/@DATA@/core.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="/a/@CSS@">
+<style>#boot{position:fixed;inset:0;display:grid;place-items:center;background:var(--bg)}#boot svg{width:74px;height:74px;animation:bp 1.5s ease-in-out infinite alternate}@keyframes bp{from{opacity:.45;transform:scale(.96)}to{opacity:1;transform:none}}</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="boot" aria-label="Loading"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="21" fill="none" stroke="#f59a1b" stroke-width="2.6"/><ellipse cx="32" cy="32" rx="9" ry="21" fill="none" stroke="#f59a1b" stroke-width="2" opacity=".7"/><path d="M11 32h42M14 22h36M14 42h36" stroke="#f59a1b" stroke-width="2" opacity=".7"/><path d="M32 3v58" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></div>
+<noscript><p style="padding:40px;font:17px/1.5 system-ui">This page plays music from around the world and needs JavaScript to do it.</p></noscript>
+<script type="module" src="/a/@JS@"></script>
+</body>
+</html>

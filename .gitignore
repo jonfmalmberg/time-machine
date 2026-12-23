@@ -7,3 +7,7 @@ __pycache__/
 .env
 .env.*
 .cache/
+node_modules/
+.wrangler/
+# Written by build.py for the Worker.
+src/worker/generated.js

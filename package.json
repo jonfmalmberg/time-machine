@@ -1,0 +1,19 @@
+{
+  "name": "world-music-time-machine",
+  "private": true,
+  "type": "module",
+  "description": "Spin the globe, pick a year, hear it.",
+  "scripts": {
+    "build": "python3 build.py",
+    "dev": "python3 serve.py",
+    "test": "python3 tests/run.py"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/newsreader": "5.3.1",
+    "@preact/signals": "2.12.0",
+    "esbuild": "0.28.2",
+    "framework7-icons": "5.0.5",
+    "preact": "11.3.0"
+  }
+}

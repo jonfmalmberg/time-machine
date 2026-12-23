@@ -1,0 +1,16 @@
+/* The desk answers outside agents and searches. It keeps the library in memory between calls, which a plain Worker on the
+   free plan has no processor time for. */
+import { DurableObject } from 'cloudflare:workers';
+import { Shelf } from './shelf.js';
+import { mcp } from './mcp.js';
+import { suggest } from './room.js';
+export class Desk extends DurableObject {
+  constructor(ctx, env){ super(ctx, env); this.shelf = new Shelf(env); this.hits = new Map(); }
+  /* A plain limit per caller, so one visitor cannot use up the day for everyone. */
+  allow(key, max, ms){ const now = Date.now(), o = this.hits.get(key); if(!o || now - o.t > ms){ if(this.hits.size > 5000) this.hits.clear(); this.hits.set(key, { t: now, n: 1 }); return true; } return ++o.n <= max; }
+  async fetch(request){ const url = new URL(request.url), who = request.headers.get('X-Who') || ''; if(url.pathname === '/mcp'){ if(!this.allow('m' + who, 400, 6e5)) return Response.json({ jsonrpc: '2.0', id: null, error: { code: -32000, message: 'Too many calls. Wait a few minutes.' } }, { status: 429, headers: { 'Access-Control-Allow-Origin': '*' } }); return mcp(request, this.shelf, { ...pick(this.env), SITE: request.headers.get('X-Site') }); }
+    return new Response('Not found', { status: 404 }); }
+  async find(q, o){ await this.shelf.core(); return (await this.shelf.find(q, o)).map(r => r.t); }
+  async missing(items, who){ const L = []; await this.shelf.core(); for(const s of items.slice(0, 5)){ const h = await this.shelf.resolve(`${s.artist} - ${s.title}`); if(h) return { have: h.id }; const x = await this.shelf.apple(s.artist, s.title, s.place); L.push({ ...s, ap: x?.ap, year: s.year || x?.year }); } return { ok: await suggest(this.env, L, who || 'visitor') > 0 }; }
+}
+const pick = e => ({ ROOMS: e.ROOMS, ASSETS: e.ASSETS, DB_URL: e.DB_URL, DB_KEY: e.DB_KEY });

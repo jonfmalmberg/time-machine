@@ -18,6 +18,24 @@
     "Most music made before the year 1000 was never written down. It lived in memory and died with the people who carried it. What survives did so because an institution made the carrying somebody's job: a monastery, a mosque, a temple, a court. That is why this chapter is [[Gregorian chant]], [[Qur'anic recitation (tilawa) and the call to prayer]] and [[Gagaku]], and not the songs people sang at work.",
     "Listen to the two vocal traditions first. In chant and in recitation there is one line of melody, and the words come first: the music serves the text. Gagaku is the contrast. It is a court ensemble of winds, strings and drums, and its mouth organ holds chords above the melody.",
     "Be careful with the dates. The year on a stop is when the tradition is first attested, and what you hear is a living practice that has changed since. A recording made last year is evidence of last year."
+   ],
+   "stops": [
+    {
+     "id": "mraxm5gq5y",
+     "note": "One line, no beat and no harmony. The words decide how long each note lasts."
+    },
+    {
+     "id": "qc4ssff5b7",
+     "note": "Recitation rather than song, in the terms of its own tradition: fixed rules govern how every word is sounded."
+    },
+    {
+     "id": "7x2z74hdhs",
+     "note": "Court music of Japan, still played by the palace's own musicians."
+    },
+    {
+     "id": "dsabagnwtk",
+     "note": "Never written down. By the family's own count, some seventy generations handed this instrument from father to son."
+    }
    ]
   },
   {
@@ -31,6 +49,24 @@
     "In eleventh-century Europe, church musicians worked out a way to fix pitch on a set of lines. Church singers were already singing in several parts. Once notes sat on a page, a composer could plan those parts in detail and hand the plan to singers he had never met. Harmony as Europe came to know it grows from that tool.",
     "Most of the world took another road, and it is not a lesser one. In India, the northern and southern classical traditions, [[Hindustani classical]] and [[Carnatic classical]], grew apart in these centuries. Their art is a single melodic line worked out by a soloist inside a mode and a rhythmic cycle, taught from teacher to student. The depth is in the unfolding, not in the stacking.",
     "Two more stops correct the textbook. [[Georgian polyphonic singing]] is singing in several parts carried by oral tradition. [[West African drum and dance]] shows rhythm layered in the way Europe layered pitch. Remember that second one. It returns in almost every later chapter."
+   ],
+   "stops": [
+    {
+     "id": "s8gz7cghn7",
+     "note": "No chords. One set of notes explored slowly, then faster, over a drone."
+    },
+    {
+     "id": "rh7e5t59sh",
+     "note": "The other great classical tradition of India, from the south, built around composed songs."
+    },
+    {
+     "id": "71j84wm7pa",
+     "note": "Three voices on three paths, learned by ear. A recording of this song is on the Voyager spacecraft."
+    },
+    {
+     "id": "21nfvrrgfw",
+     "note": "Rhythm does here what harmony does in Europe: several parts that only make sense together."
+    }
    ]
   },
   {
@@ -44,6 +80,32 @@
     "From the sixteenth to the nineteenth century European ships carried millions of enslaved Africans to the Americas. They carried rhythm, call and response and the habit of music as something a whole gathering does. In Brazil that meeting gives [[Maracatu]]. In Morocco, [[Gnawa]] is the music of people brought north across the Sahara. The pattern of this chapter is displacement first, new music after.",
     "In Europe the first century and a half of this chapter is the [[Baroque]]. Opera appears in Italy around 1600, and harmony settles into the system of keys that Western music used for about the next two hundred and fifty years. Notice who pays: courts and churches, and by the end, a public that buys tickets.",
     "Elsewhere courts and cities refine their own arts: the [[Ghazal (Urdu)]] of Mughal India, the [[Japanese art music (koto, shamisen, shakuhachi)]] of the Edo period, and in Andalusia the first reports of [[Flamenco]] among the Gitano communities."
+   ],
+   "stops": [
+    {
+     "id": "b2bz8kh1bm",
+     "note": "Carnival drumming from Recife, descended from the crowning of Black kings and queens under slavery."
+    },
+    {
+     "id": "pgwcvxx1t3",
+     "note": "Gnawa: a three-string bass and iron castanets, from people brought north across the Sahara."
+    },
+    {
+     "id": "wewzrythpp",
+     "note": "Bach, 1741. Meanwhile, in Europe, music is a printed object."
+    },
+    {
+     "id": "0k5s3ye2jq",
+     "note": "Ghazal: a couplet completes its thought, then leaves you to sit with it."
+    },
+    {
+     "id": "sy26929k9n",
+     "note": "Cranes in their nest. One bamboo flute, once played by wandering monks as a form of meditation."
+    },
+    {
+     "id": "5ysz4rr8qy",
+     "note": "Flamenco grew among the Roma of Andalusia, out of everything that had passed through it."
+    }
    ]
   },
   {
@@ -58,6 +120,32 @@
     "The same century invents the nation, and nations want a sound. [[Romantic]] composers put folk tunes in symphonies while collectors write down songs before they vanish.",
     "The most consequential music of the century is made by people with the least power. [[Spirituals and work songs]] are roots of the blues and of gospel, and through them of much that follows in this course. In the port cities of Latin America, dancers and immigrants make [[Tango]] in Buenos Aires and Montevideo, [[Cumbia]] on Colombia's Caribbean coast, and [[Trova and bolero]] in eastern Cuba.",
     "The chapter ends with a machine. In 1877 Edison's phonograph records sound. Nothing in the next seven chapters happens without it."
+   ],
+   "stops": [
+    {
+     "id": "x39v56krfe",
+     "note": "Students of a school for freed people had carried the spirituals around the world. In 1909 they were recorded."
+    },
+    {
+     "id": "0ehmd1m3eh",
+     "note": "The piano became the furniture of the middle class, and Chopin its poet."
+    },
+    {
+     "id": "32g8f2k78t",
+     "note": "Irving Berlin's song sold more than a million copies, on paper."
+    },
+    {
+     "id": "2ktwrrsvaw",
+     "note": "Usually called the first sung tango. Before it, tango was for the feet."
+    },
+    {
+     "id": "x8qdjkp7hq",
+     "note": "A voice, a guitar and a broken heart: trova, a style that began in the cafés of eastern Cuba."
+    },
+    {
+     "id": "bnjhq3h42t",
+     "note": "Cumbia, from the coast where African drums, indigenous flutes and Spanish verse had met."
+    }
    ]
   },
   {
@@ -72,6 +160,32 @@
     "The first international recording star is an opera singer, Enrico Caruso. The music the record changes most is Black American. During the Great Migration, families leave the rural South for northern cities and take [[Early blues (Delta, country, classic)]] with them. [[Early jazz]] moves out of New Orleans the same way. Both are on record by the early 1920s.",
     "The pattern repeats in other cities with a recording studio and a radio station: [[Cuban son]] in Havana, [[Samba]] in Rio de Janeiro. [[Mariachi and ranchera]] belongs to these years too, though it grew in the countryside of western Mexico and not in a port.",
     "One technical date matters. From 1925 records are made with microphones. A singer no longer has to shout into a horn. The quiet, close voice of later popular song begins here."
+   ],
+   "stops": [
+    {
+     "id": "g774kk671g",
+     "note": "The first jazz record on sale, by a white band from the city where Black musicians had made the music."
+    },
+    {
+     "id": "vep5nzdwtk",
+     "note": "Generally given as the first samba on record."
+    },
+    {
+     "id": "9mxjywadjp",
+     "note": "The first blues recorded by a Black singer. It sold so well that companies went looking for more."
+    },
+    {
+     "id": "expwfnz11c",
+     "note": "Listen for the chorus where the band hits one beat a bar and leaves him alone in the air."
+    },
+    {
+     "id": "bnr6dczp5c",
+     "note": "Son came down from the hills of eastern Cuba to Havana, and from there went everywhere."
+    },
+    {
+     "id": "pcqj8dh2ej",
+     "note": "One man and a guitar in the Mississippi Delta, for a company that sold its records by post."
+    }
    ]
   },
   {
@@ -86,6 +200,40 @@
     "In the United States the result is [[Swing]]: large dance bands, written arrangements, a beat for dancing. In India the first sound film appears in 1931 and film song, [[Filmi (Bollywood song)]], becomes the popular music of the subcontinent. There the film industry, not the record industry, is the patron.",
     "Cuba is the era's other exporter. Cuban [[Mambo and cha-cha-chá|mambo]] becomes a craze in Mexico and the United States, and the cha-cha-chá follows from Cuba in the early 1950s. In Black American churches [[Gospel]] develops the vocal technique that soul and rock singers will borrow in the next chapter.",
     "Ask of each stop: was this chosen by listeners, or for them?"
+   ],
+   "stops": [
+    {
+     "id": "0h6ph9ds41",
+     "note": "The title named an era three years before the craze began."
+    },
+    {
+     "id": "cmwg4t23f6",
+     "note": "Fletcher Henderson's arrangement, carried across the country by radio."
+    },
+    {
+     "id": "y9c5ekb7b1",
+     "note": "From the film that led Carmen Miranda to Broadway and Hollywood."
+    },
+    {
+     "id": "vcn3xgxm6v",
+     "note": "Mexican cinema gave the singing horseman to all of Latin America."
+    },
+    {
+     "id": "e7mfej3hfd",
+     "note": "Gospel with an electric guitar, ten years before rock and roll had a name."
+    },
+    {
+     "id": "aec6m8hxwy",
+     "note": "One of the best-selling gospel records ever made."
+    },
+    {
+     "id": "bmam3nftw2",
+     "note": "It made her a star. The first copies of the record named only the character on the screen."
+    },
+    {
+     "id": "5gk49c8wgp",
+     "note": "A Cuban bandleader in Mexico City turns the mambo into a craze."
+    }
    ]
   },
   {
@@ -100,6 +248,36 @@
     "The other story of these years is independence. As colonies become countries, their cities make modern dance music. In Kinshasa and Brazzaville, bands hear Cuban records and recognise something. Cuban son blends Spanish and African elements, and [[Congolese rumba and soukous]] takes it up and makes it new. Jamaica becomes independent in 1962 with [[Ska]] as its sound.",
     "Meanwhile [[Soul and Motown]] brings the gospel voice into songs about love, and in Rio [[Bossa nova]] turns samba down to a murmur.",
     "This is the chapter where the course's lines cross. Follow one of them back on the tree before you go on."
+   ],
+   "stops": [
+    {
+     "id": "zzds783rp2",
+     "note": "A B-side, until a film set in a classroom played it over the opening titles."
+    },
+    {
+     "id": "d67yyk3a93",
+     "note": "A country tune, an electric guitar, a car chase."
+    },
+    {
+     "id": "vptj2y4yek",
+     "note": "A voice close to the microphone, and a guitar that carries the samba alone."
+    },
+    {
+     "id": "0yt4czhx8k",
+     "note": "Written in Brussels during the talks on Congo's independence, and played on radios across Africa."
+    },
+    {
+     "id": "2yrqxh0xkp",
+     "note": "Ska, from the first years of an independent Jamaica. The singer is Bob Marley, aged eighteen."
+    },
+    {
+     "id": "ny21hfw530",
+     "note": "Motown: made in a house in Detroit, by the same small band of musicians."
+    },
+    {
+     "id": "tf8zgzh3ph",
+     "note": "On the first Thursday of the month, people across the Arab world stayed by the radio for her."
+    }
    ]
   },
   {
@@ -114,6 +292,40 @@
     "Rhythm moves to the front. [[Funk]] makes every instrument a drum. [[Disco]] is made for clubs, where a DJ joins records into one long dance. In Jamaica, engineers strip songs down to bass and drums and rebuild them as [[Reggae and dub]]. The remix starts there.",
     "The traffic across the Atlantic now runs both ways. In Lagos, [[Afrobeat]] fuses highlife with American funk and jazz. In New York, Puerto Rican and Cuban musicians make [[Salsa]]. At the loud end, amplification gives [[Heavy metal]].",
     "Listen for the bass. In most of these stops it has become the lead instrument."
+   ],
+   "stops": [
+    {
+     "id": "xa9d5fp8z3",
+     "note": "Tape looped, reversed and sped up: a record no band could play on a stage."
+    },
+    {
+     "id": "4cj7j89mab",
+     "note": "Every instrument becomes a drum."
+    },
+    {
+     "id": "ja6btmp8cb",
+     "note": "A slow riff on the interval once called the devil in music, and a genre begins."
+    },
+    {
+     "id": "078bcf0azq",
+     "note": "Salsa: Cuban rhythm, Puerto Rican musicians, New York streets."
+    },
+    {
+     "id": "zbswsk9yg7",
+     "note": "Dub: the engineer plays the mixing desk, taking the song apart while it runs."
+    },
+    {
+     "id": "em973htcm9",
+     "note": "Twelve minutes against the army. In 1977 soldiers burned down his home."
+    },
+    {
+     "id": "5nprt558sm",
+     "note": "Munich, 1977. Apart from the voice and the bass drum, it is all synthesizer."
+    },
+    {
+     "id": "6sfspchcct",
+     "note": "Five years later its melody came back in the Bronx."
+    }
    ]
   },
   {
@@ -128,6 +340,36 @@
     "The new music comes from places the industry was not watching. [[House]] comes from Chicago clubs and [[Techno]] from Detroit. In Jamaica [[Dancehall]] goes digital in the middle of the decade. In Britain the early 1990s bring [[Jungle and drum and bass]], built from sped-up samples of old funk drumming.",
     "At the same time the compact disc and music television make pop a larger and more visual business, and countries outside the English-speaking world build industries of their own: [[J-pop]] in Japan, and from the early 1990s [[K-pop]] in South Korea.",
     "Compare a stop here with one from the last chapter. The groove is the same idea. A machine is playing it."
+   ],
+   "stops": [
+    {
+     "id": "ks7j9kdg1m",
+     "note": "A Bronx DJ, a German melody and a drum machine."
+    },
+    {
+     "id": "qh8b0qah3h",
+     "note": "The bass line was a preset on a small Casio keyboard. It changed Jamaican music almost overnight."
+    },
+    {
+     "id": "5bb6kr7kaj",
+     "note": "Juan Atkins in Detroit, with Kraftwerk in one ear and Parliament in the other."
+    },
+    {
+     "id": "m1r00jm0en",
+     "note": "Chicago puts a piano on top of the drum machine."
+    },
+    {
+     "id": "h9d6wnzcbf",
+     "note": "Samples stacked until they stop being quotations."
+    },
+    {
+     "id": "zg0hwfkwme",
+     "note": "Raï from Algeria, made for the world's radios."
+    },
+    {
+     "id": "gz5zjsqp09",
+     "note": "Old funk drums at double speed, and a singer floating above at half."
+    }
    ]
   },
   {
@@ -142,6 +384,36 @@
     "One producer can stand behind dozens of number ones, as in [[Teen pop (Max Martin era)]], while distribution scatters. [[Reggaeton]] rises from Puerto Rico on a Jamaican rhythm that came by way of Panama. In Lagos and Accra a new pop, [[Afrobeats]], takes shape. [[French house]] and [[Y2K R&B]] show how far the machines of the last chapter have spread.",
     "One sound marks the end of the period: the pitch-corrected voice over deep drum-machine bass, the line this course calls [[Melodic rap (the 808s line)]].",
     "Notice how short the path has become. A chain that took three centuries in chapters three to five now takes three years."
+   ],
+   "stops": [
+    {
+     "id": "3zer9pr65q",
+     "note": "An American star, written and produced in Stockholm."
+    },
+    {
+     "id": "9xn0xaxf4k",
+     "note": "The sound everyone noticed came from software meant to go unnoticed."
+    },
+    {
+     "id": "6tdxbt27hc",
+     "note": "From the best-selling album in Japan's history."
+    },
+    {
+     "id": "3mgpc47k1a",
+     "note": "Two Parisians make the computer's pitch correction part of the tune."
+    },
+    {
+     "id": "7yrdfjzjm2",
+     "note": "Reggaeton leaves Puerto Rico. Its rhythm had already come from Jamaica by way of Panama and New York."
+    },
+    {
+     "id": "jxjcwkjzm0",
+     "note": "Pitch-corrected singing over a drum machine from 1980. A decade of rap follows from here."
+    },
+    {
+     "id": "ehp6tvp3aw",
+     "note": "Named after the part of Lagos where he first recorded."
+    }
    ]
   },
   {
@@ -156,6 +428,40 @@
     "[[Amapiano]] comes out of South African townships and reaches the world's clubs without changing language. [[Latin trap]] and reggaeton put Spanish at the top of global charts. Korean pop sells out stadiums in Europe and North America. The American centre is still loud, with [[Modern trap (Atlanta sound)]] and [[EDM-pop]], but it is one voice among several.",
     "Return to the question from the first session: who can hear this, and how did it reach them? Now the answer is anyone, at once. That is the reason a site like this one can exist.",
     "The course ends here. The map does not. Pick any stop you liked and follow its line back."
+   ],
+   "stops": [
+    {
+     "id": "5n1gfsamq9",
+     "note": "The first video on YouTube to be watched a billion times."
+    },
+    {
+     "id": "5sxsdrgkrj",
+     "note": "In 2017 it became the most streamed song yet, almost all of it in Spanish."
+    },
+    {
+     "id": "52ztkn8rg0",
+     "note": "Made at home on a beat bought online for thirty dollars, then nineteen weeks at number one."
+    },
+    {
+     "id": "07rbtvr3z9",
+     "note": "A house record from Limpopo that a locked-down world danced to in 2020."
+    },
+    {
+     "id": "wqgv6rh95g",
+     "note": "A Korean group at number one in the United States for the first time."
+    },
+    {
+     "id": "4z5kgpsdpp",
+     "note": "The first Nigerian song to reach the American top ten."
+    },
+    {
+     "id": "8h89mp6rw6",
+     "note": "Amapiano, from the townships around Pretoria and Johannesburg. Listen for the log drum."
+    },
+    {
+     "id": "1vf17r3fzm",
+     "note": "The most streamed artist in the world that year, singing in Spanish only."
+    }
    ]
   }
  ],

@@ -1,23 +1,35 @@
-// Cloudflare deploy settings. build.py writes dist/ and Cloudflare serves it as static files, which is free and
-// unlimited. The Worker (src/worker/index.js) answers the page address, /api and /mcp. Free plan: 100,000 Worker
-// requests a day, no card, so no bill is possible; past a limit the call fails until midnight UTC.
+// Cloudflare settings. build.py writes dist/, which Cloudflare serves as static files: free and unlimited. The Worker
+// (src/worker/index.js) answers the page addresses, /api and /mcp. Free plan, no card on file, so no bill is possible:
+// past 100,000 Worker requests, or the day's allowance of model time, calls fail until midnight UTC.
 {
   "name": "time-machine",
   "compatibility_date": "2026-11-01",
   "main": "src/worker/index.js",
+
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "run_worker_first": ["/", "/index.html", "/api/*", "/mcp"]
+    "html_handling": "none",
+    "run_worker_first": ["/*", "!/d/*", "!/a/*", "!/earth/*"]
   },
-  // A room is one shared playlist: the agent writes to it, the listener answers in it.
-  "exports": { "Room": { "type": "durable-object", "storage": "sqlite" } },
-  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }] },
+  "exports": {
+    "Room": { "type": "durable-object", "storage": "sqlite" },
+    "Desk": { "type": "durable-object", "storage": "sqlite" }
+  },
+  // Room: one shared playlist. Desk: the library kept in memory for agents and searches.
+  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }, { "name": "DESKS", "class_name": "Desk" }] },
   "ai": { "binding": "AI" },
-  // Branch previews take nothing from the settings above, so the same bindings are named again. Each preview gets its
-  // own rooms.
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "4101", "simple": { "limit": 12, "period": 60 } }],
+  // The accounts database this copy writes to: the live project here, the dev project for every branch preview below.
+  // Both keys are publishable ones; db/*.sql decides what they can reach.
+  "vars": { "DB_URL": "https://gbexturopkketdzeopdf.supabase.co", "DB_KEY": "sb_publishable_rHZ5oxuln5GwfI1GktnHsw_ttp0e1-r" },
+  "triggers": { "crons": ["17 9 * * *"] },
+  "observability": { "enabled": true },
+  // Branch previews take nothing from the settings above, so the bindings are named again. Each preview has its own rooms.
   "previews": {
-    "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }] },
-    "ai": { "binding": "AI" }
+    "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }, { "name": "DESKS", "class_name": "Desk" }] },
+    "ai": { "binding": "AI" },
+    "ratelimits": [{ "name": "LIMIT", "namespace_id": "4102", "simple": { "limit": 12, "period": 60 } }],
+    "vars": { "DB_URL": "https://wpuowfaqrkgjqavhavcj.supabase.co", "DB_KEY": "sb_publishable_SnXygi9HXus_5GjIel4eWw_SxMS6aiI" }
   }
 }

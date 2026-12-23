@@ -1,0 +1,82 @@
+/* The pieces screens are built from. */
+import { signal } from '@preact/signals';
+import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
+import { createPortal } from 'preact/compat';
+import { Icon } from './icons.jsx';
+import { artUrl, flag } from '../../shared/model.js';
+import { back } from '../core/router.js';
+import { place, genre, tick } from '../core/data.js';
+import * as P from '../core/player.js';
+import { toastMsg, love, loved, copy, share, service } from '../core/store.js';
+
+/* ---- artwork, with a drawn sleeve where there is none ---- */
+const INKS = [['#d9643a', '#2b1410'], ['#d99a2b', '#2a1c08'], ['#6f8f4e', '#141d0e'], ['#2f8a83', '#081e1d'], ['#3f72b5', '#0a1626'], ['#7b5bb0', '#170e27'], ['#b54a78', '#280d19'], ['#8a7a66', '#1d1812']];
+export const ink = id => { let h = 7; for(const c of String(id)) h = (h * 33 + c.charCodeAt(0)) >>> 0; return INKS[h % INKS.length]; };
+export function Sleeve({ id, title }){ const [a, b] = ink(id), w = String(title || '').replace(/[("'“‘¿¡]/g, '').trim(), l = [...w][0] || '♪', cx = 30 + (String(id).charCodeAt(1) || 0) % 50;
+  return <svg class="sleeve" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="100" height="100" fill={a} />{[62, 52, 43, 35, 28].map(r => <circle key={r} cx={cx} cy="104" r={r} fill="none" stroke={b} stroke-opacity=".34" stroke-width="1.4" />)}<circle cx={cx} cy="104" r="17" fill={b} fill-opacity=".55" /><text x="11" y="43" font-size="37" font-weight="700" fill="#fff" fill-opacity=".94" font-family="var(--display)">{l.toUpperCase()}</text></svg>; }
+export function Pic({ src, alt = '', eager }){ const [ok, set] = useState(false); const r = useRef(); useLayoutEffect(() => { set(false); if(r.current?.complete && r.current.naturalWidth) set(true); }, [src]);
+  return <img ref={r} src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" class={ok ? 'in' : ''} onLoad={() => set(true)} onError={e => { e.currentTarget.style.display = 'none'; }} />; }
+export function Art({ s, size = 52, r, fluid, eager, children, class: c = '', px }){ const [a] = ink(s?.id || ''); const want = px || (size <= 60 ? 120 : size <= 120 ? 240 : size <= 220 ? 440 : 640);
+  return <span class={`art ${fluid ? 'fluid' : ''} ${c}`} style={{ '--s': size + 'px', '--c': a, ...(r != null ? { '--r': r + 'px' } : {}) }}>{!s?.art && <Sleeve id={s?.id || ''} title={s?.title} />}{s?.art && <Pic key={s.art} src={artUrl(s.art, want)} eager={eager} />}{children}</span>; }
+export function Mosaic({ songs = [], r, eager }){ const seen = new Set(), L = []; for(const s of songs){ const k = s.art; if(k && !seen.has(k)){ seen.add(k); L.push(s); } if(L.length === 4) break; } const use = L.length >= 4 ? L : L.length ? L.slice(0, 1) : songs.slice(0, 1);
+  return <span class={'mosaic' + (use.length < 4 ? ' one' : '')} style={r != null ? { '--r': r + 'px' } : null}>{use.map(s => <Art key={s.id} s={s} fluid px={use.length < 4 ? 440 : 240} eager={eager} />)}</span>; }
+
+/* ---- song rows ---- */
+export const Eq = ({ still }) => <span class={'eq' + (still ? ' still' : '')} aria-hidden="true"><i /><i /><i /><i /></span>;
+export function SongRow({ s, list, i, ctx, rank, end, sub, onClick, note }){
+  const now = P.now.value?.id === s.id, on = now && P.playing.value, mute = P.silent.value.has(s.id);
+  return <div class={`song${rank ? ' ranked' : ''}${now ? ' now' : ''}${mute ? ' mute' : ''}`} role="button" tabIndex={0} aria-label={`${s.title}, ${s.artist}. ${on ? 'Pause' : 'Play'}`}
+    onClick={onClick || (() => now ? P.toggle() : P.play(list || [s], list ? i : 0, ctx))} onKeyDown={e => { if(e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); e.currentTarget.click(); } }}>
+    {rank && <span class="rk">{rank}</span>}
+    <Art s={s} size={52}>{now ? <span class="ov">{P.waiting.value ? <span class="spin" style="border-top-color:#fff" /> : <Eq still={!on} />}</span> : <span class="ov hov"><Icon n="play" /></span>}</Art>
+    <span style="min-width:0"><span class="tt"><span>{s.title}</span>{note}</span><span class="ar" style="display:block">{sub ?? [s.artist, s.year || null].filter(Boolean).join(' · ')}</span></span>
+    <span class="end" onClick={e => e.stopPropagation()}>{end}<SongMenu s={s} ctx={ctx} /></span></div>; }
+export function SongList({ songs, ctx, ranked, cols, max, end, sub }){ const [all, set] = useState(false); const L = max && !all ? songs.slice(0, max) : songs;
+  return <><div class={'songs' + (cols ? ' cols' : '')}>{L.map((s, i) => <SongRow key={s.id} s={s} list={songs} i={i} ctx={ctx} rank={ranked ? s.rank || i + 1 : null} end={end?.(s)} sub={sub?.(s)} />)}</div>
+    {L.length < songs.length && <button class="btn small wide" style="margin-top:12px" onClick={() => set(true)}>Show all {songs.length}</button>}</>; }
+export const elsewhere = s => { const q = encodeURIComponent(`${s.artist.split(',')[0]} ${s.title}`); return { apple: s.ap ? `https://music.apple.com/song/${s.ap}` : `https://music.apple.com/search?term=${q}`, spotify: `https://open.spotify.com/search/${q}`, youtube: s.yt ? `https://www.youtube.com/watch?v=${s.yt}` : `https://www.youtube.com/results?search_query=${q}`, deezer: s.dz ? `https://www.deezer.com/track/${s.dz}` : `https://www.deezer.com/search/${q}` }; };
+export const SERVICE = { apple: 'Apple Music', spotify: 'Spotify', youtube: 'YouTube', deezer: 'Deezer' };
+export function SongMenu({ s, ctx, class: c = 'ib sm' }){ return <button class={c} aria-label={'More for ' + s.title} onClick={e => { const L = elsewhere(s), sv = service.value; openMenu(e.currentTarget, [
+  { icon: loved.value[s.id] ? 'heart_fill' : 'heart', label: loved.value[s.id] ? 'Remove from loved' : 'Love', on: () => love(s) },
+  { icon: 'next', label: 'Play next', on: () => P.enqueue(s) }, { icon: 'plus', label: 'Add to a playlist', on: () => import('../views/playlists.jsx').then(m => m.addTo(s)) }, null,
+  { icon: 'info', label: 'About this song', href: '/song/' + s.id }, s.aids?.[0] && { icon: 'person', label: s.artist.split(',')[0], href: '/artist/' + s.aids[0] }, s.cc && { icon: 'pin', label: `${place(s.cc)}${s.year ? ' in ' + s.year : ''}`, href: `/place/${s.cc}${s.year ? '/' + s.year : ''}` }, null,
+  { icon: 'ext', label: 'Open in ' + SERVICE[sv], href: L[sv], out: true }, { icon: 'share', label: 'Share', on: () => share(location.origin + '/song/' + s.id, s.title) }]); }}><Icon n="more" /></button>; }
+export function PlayPair({ songs, ctx, extra }){ const on = P.listOn(songs) && P.playing.value; return <div class="pair"><button class="btn prime" disabled={!songs?.length} onClick={() => on ? P.toggle() : P.listOn(songs) ? P.toggle() : P.play(songs, 0, ctx)}><Icon n={on ? 'pause' : 'play'} />{on ? 'Pause' : 'Play'}</button>{extra || <button class="btn tint" disabled={!songs?.length} onClick={() => P.playShuffled(songs, ctx)}><Icon n="shuffle" />Shuffle</button>}</div>; }
+
+/* ---- controls ---- */
+export function Seg({ value, options, onChange, label }){ const r = useRef(), [p, set] = useState(null); useLayoutEffect(() => { const el = r.current?.querySelector('[aria-selected=true]'); if(el) set({ x: el.offsetLeft, w: el.offsetWidth }); }, [value, options.length]);
+  useEffect(() => { const f = () => { const el = r.current?.querySelector('[aria-selected=true]'); if(el) set({ x: el.offsetLeft, w: el.offsetWidth }); }; const o = new ResizeObserver(f); o.observe(r.current); return () => o.disconnect(); }, []);
+  return <div class="seg" role="tablist" aria-label={label} ref={r}>{p && <i style={{ width: p.w + 'px', transform: `translateX(${p.x}px)` }} />}{options.map(([v, t]) => <button key={v} role="tab" aria-selected={v === value} onClick={() => onChange(v)}>{t}</button>)}</div>; }
+export const Switch = ({ on, onChange, label }) => <button class="switch" role="switch" aria-checked={!!on} aria-label={label} onClick={() => onChange(!on)} />;
+export const Flag = ({ iso }) => <span class="flag" aria-hidden="true">{flag(iso)}</span>;
+export const Spin = () => <span class="spin" role="status" aria-label="Loading" />;
+export const Skeleton = ({ n = 6 }) => <div aria-hidden="true">{Array.from({ length: n }, (_, i) => <div key={i} class="row" style="padding:7px 0"><span class="sk" style="width:52px;height:52px;flex:none" /><span class="grow"><span class="sk" style={`display:block;height:14px;width:${48 + (i * 17) % 34}%`} /><span class="sk" style={`display:block;height:12px;margin-top:8px;width:${28 + (i * 23) % 26}%`} /></span></div>)}</div>;
+export const Empty = ({ icon = 'note', title, children }) => <div class="empty"><Icon n={icon} class="pic" /><div class="h3">{title}</div><p class="sub" style="max-width:34ch">{children}</p></div>;
+export const Sec = ({ title, href, more, children, action, style }) => <section class="sec" style={style}><header><h2 class="h2">{title}</h2>{action}{href && <a href={href}>{more || 'See all'}</a>}</header>{children}</section>;
+export function Top({ title, eyebrow, onBack, backTo, children, small }){ return <><div class="top">{(onBack || backTo != null) && <button class="ib fill sm" style="width:38px;height:38px;border-radius:19px" aria-label="Back" onClick={onBack || (() => back(backTo))}><Icon n="back" /></button>}<div class="grow">{small && <div class="h3 trunc">{small}</div>}</div>{children}</div>{eyebrow && <div class="eyebrow">{eyebrow}</div>}{title && <h1 class="big" style="margin-bottom:14px">{title}</h1>}</>; }
+export const GenreChip = ({ id }) => { const g = genre(id); return g ? <a class="chip" href={'/genre/' + id}>{g.name}</a> : null; };
+export const Li = ({ icon, tint, title, sub, value, href, onClick, chev, children, out, ind }) => { const T = href ? 'a' : onClick ? 'button' : 'div'; return <T class="li" href={href} onClick={onClick} {...(out ? { target: '_blank', rel: 'noopener' } : {})} style={{ '--ind': ind || (icon ? '59px' : '16px') }}>{icon && <span class="ico" style={{ '--tint': tint }}><Icon n={icon} /></span>}<span class="grow"><span class="t" style="display:block">{title}</span>{sub && <span class="cap" style="display:block">{sub}</span>}</span>{value != null && <span class="v">{value}</span>}{children}{(chev ?? !!href) && <Icon n="chev" class="chev" />}</T>; };
+
+/* ---- sheets, menus, messages ---- */
+export const sheet = signal(null);
+export const openSheet = (render, opts = {}) => { sheet.value = { render, opts, k: Math.random() }; };
+export const closeSheet = () => { sheet.value = null; };
+export function Sheet({ title, onClose, children, action }){
+  const [on, set] = useState(false), box = useRef(), d = useRef(null);
+  const shut = () => { set(false); setTimeout(onClose, 300); };
+  useEffect(() => { const f = document.activeElement; requestAnimationFrame(() => requestAnimationFrame(() => set(true))); const k = e => { if(e.key === 'Escape') shut(); }; addEventListener('keydown', k); document.documentElement.style.overflow = 'hidden'; box.current?.focus({ preventScroll: true }); return () => { removeEventListener('keydown', k); document.documentElement.style.overflow = ''; f?.focus?.({ preventScroll: true }); }; }, []);
+  const drag = { onPointerDown: e => { d.current = e.clientY; e.currentTarget.setPointerCapture(e.pointerId); box.current.style.transition = 'none'; }, onPointerMove: e => { if(d.current != null) box.current.style.transform = `translateY(${Math.max(0, e.clientY - d.current)}px)`; }, onPointerUp: e => { const y = e.clientY - d.current; d.current = null; box.current.style.transition = ''; box.current.style.transform = ''; if(y > 90) shut(); } };
+  return createPortal(<><div class={'veil' + (on ? ' in' : '')} onClick={shut} /><div class={'sheet' + (on ? ' in' : '')} role="dialog" aria-modal="true" aria-label={title} tabIndex={-1} ref={box} style="outline:0"><div class="grab" {...drag} /><div class="sh"><div class="h2 grow trunc">{title}</div>{action}<button class="x" aria-label="Close" onClick={shut}><Icon n="x" /></button></div><div class="sb">{typeof children === 'function' ? children(shut) : children}</div></div></>, document.body); }
+export function SheetHost(){ const s = sheet.value; return s ? <s.render key={s.k} close={closeSheet} {...s.opts} /> : null; }
+const menu = signal(null);
+export function openMenu(el, items){ const r = el.getBoundingClientRect(); menu.value = { r, items: items.filter((x, i, L) => x !== undefined && x !== false && x !== '' && !(x === null && (i === 0 || i === L.length - 1))) }; }
+export function MenuHost(){ const m = menu.value, r = useRef(), [p, set] = useState(null);
+  useLayoutEffect(() => { if(!m){ set(null); return; } const b = r.current.getBoundingClientRect(), w = r.current.offsetWidth, h = r.current.offsetHeight, up = m.r.bottom + h + 12 > innerHeight && m.r.top > h, x = Math.max(10, Math.min(innerWidth - w - 10, m.r.right - w)); set({ left: x, top: up ? m.r.top - h - 6 : Math.min(m.r.bottom + 6, innerHeight - h - 10), ox: m.r.right - x + 'px', oy: up ? '100%' : '0' }); }, [m]);
+  useEffect(() => { if(!m) return; const f = () => { menu.value = null; }, k = e => e.key === 'Escape' && f(); addEventListener('scroll', f, { passive: true }); addEventListener('keydown', k); return () => { removeEventListener('scroll', f); removeEventListener('keydown', k); }; }, [m]);
+  if(!m) return null; return <><div style="position:fixed;inset:0;z-index:79" onClick={() => { menu.value = null; }} /><div class="menu glass" role="menu" ref={r} style={p ? { left: p.left + 'px', top: p.top + 'px', '--ox': p.ox, '--oy': p.oy } : { visibility: 'hidden' }}>{m.items.map((x, i) => x === null ? <hr key={i} /> : x.href ? <a key={i} role="menuitem" href={x.href} {...(x.out ? { target: '_blank', rel: 'noopener' } : {})} onClick={() => { menu.value = null; P.open.value = false; }}>{x.icon && <Icon n={x.icon} />}<span class="grow trunc">{x.label}</span></a> : <button key={i} role="menuitem" class={x.sel ? 'on' : ''} style={x.danger ? 'color:var(--no)' : ''} onClick={() => { menu.value = null; x.on(); }}>{x.icon && <Icon n={x.icon} />}<span class="grow trunc">{x.label}</span>{x.sel && <Icon n="check" />}</button>)}</div></>; }
+export function ToastHost(){ const m = toastMsg.value, [l, set] = useState(null); useEffect(() => { if(m) set(m.t); }, [m]); return <div class={'toast glass' + (m ? ' in' : '')} role="status">{m?.t || l}</div>; }
+export const ServiceMenu = e => openMenu(e.currentTarget, Object.entries(SERVICE).map(([k, l]) => ({ label: l, sel: service.value === k, on: () => { service.value = k; } })));
+export { copy, share };
+/* A section that waits until it is nearly on screen before it asks for its data. */
+export function Lazy({ h = 200, children }){ const r = useRef(), [on, set] = useState(false); useEffect(() => { const o = new IntersectionObserver(e => { if(e[0].isIntersecting){ set(true); o.disconnect(); } }, { rootMargin: '500px' }); o.observe(r.current); return () => o.disconnect(); }, []); return <div ref={r} style={on ? null : `min-height:${h}px`}>{on ? children() : null}</div>; }
+export function useLoad(f, deps){ const [v, set] = useState({ on: true }); useEffect(() => { let live = true; set(o => ({ ...o, on: true })); Promise.resolve().then(f).then(d => live && set({ d, on: false })).catch(e => live && set({ e, on: false })); return () => { live = false; }; }, deps); return v; }

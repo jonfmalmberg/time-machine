@@ -1,0 +1,189 @@
+"""Turns data/ into the small files the site reads: one for the start, one per country and decade, one per genre, and
+   buckets of songs and artists. Everything is worked out here, so the page and the agent read the same lists.
+   Called by build.py. Files go to dist/d/<version>/ and can be kept by a browser for ever, because the version changes with the data."""
+import json, glob, os, re, collections, hashlib, math, unicodedata
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); NOW = 2026; Y0 = 1900
+REG = {'eur': '#7b7bff', 'nam': '#3d9bff', 'carib': '#d65cf0', 'latam': '#3fd068', 'afr': '#d09a62', 'mena': '#42cdf5', 'sasia': '#ff9a3d', 'casia': '#ffd23d', 'easia': '#ff5c5e', 'seasia': '#24d6c0'}
+def rows(p):
+    for f in sorted(glob.glob(os.path.join(ROOT, p))):
+        with open(f, encoding='utf-8') as h:
+            for l in h:
+                l = l.strip().rstrip(',')
+                if l.startswith('{'): yield json.loads(l)
+def jl(n):
+    with open(os.path.join(ROOT, 'data', n), encoding='utf-8') as h: return json.load(h)
+_F = str.maketrans({'ø': 'o', 'æ': 'ae', 'œ': 'oe', 'ß': 'ss', 'ł': 'l', 'đ': 'd', 'ı': 'i', '&': ' and ', '’': '', "'": '', '`': '', '´': '', 'ʼ': '', '"': '', '“': '', '”': ''})
+def fold(s):
+    """The same folding as fold() in src/shared/model.js: letters and digits only, no accents, lower case."""
+    s = ''.join(c for c in unicodedata.normalize('NFKD', s or '') if unicodedata.category(c)[0] != 'M').lower().translate(_F)
+    return ' '.join(''.join(c if unicodedata.category(c)[0] in 'LN' else ' ' for c in s).split())
+def bucket(i):
+    h = 0
+    for c in i: h = (h * 31 + ord(c)) & 0xffffffff
+    h %= 512; d = '0123456789abcdefghijklmnopqrstuvwxyz'; return d[h // 36] + d[h % 36]
+
+def build(out_dir):
+    songs = {r['id']: r for r in rows('data/songs/*.json')}; arts = {r['id']: r for r in rows('data/artists/*.json')}; media = {r['song']: r for r in rows('data/media/*.json')}; ev = {r['id']: r for r in rows('data/evidence/*.json')}
+    genres = jl('genres.json'); G = {g['id']: g for g in genres}; countries = jl('countries.json'); CS = {c['id'] for c in countries}; cities = jl('cities.json')
+    # ---- one compact record per song ----
+    sid = lambda i: i[2:]; T = {}; gl = collections.defaultdict(list); in_gen = collections.defaultdict(list)
+    for r in rows('data/links/g/*.json'):
+        g = r['scope'].split(':')[1]; gl[g].append(r)
+        if r['role'] in ('intro', 'peak', 'reference'): in_gen[r['song']].append(g)
+    cc_of = {}
+    for k, s in songs.items():
+        A = [arts[c['artist']] for c in s['credits'] if c['artist'] in arts]; m = media.get(k, {}); y = (s.get('released') or {}).get('year') or 0
+        g = []
+        for x in ([s['genre']] if isinstance(s.get('genre'), str) else s.get('genre') or []) + in_gen.get(k, []) + m.get('g', []):
+            if x in G and x not in g: g.append(x)
+        cc = next((a['country'] for a in A if a.get('country') in CS), ''); cc_of[k] = cc
+        t = [sid(k), s['title'], ', '.join(a['name'] for a in A) or s.get('credit_text') or '', [a['id'][2:] for a in A], y, g[:3], m.get('art', ''), m.get('prev', ''), m.get('dz', 0), m.get('yt', ''), m.get('pop', 0), cc]
+        while t and not t[-1]: t.pop()
+        T[k] = t
+    pop = lambda k: media.get(k, {}).get('pop', 0)
+    # ---- places: made there, and on the charts there ----
+    H = collections.defaultdict(dict); FR = collections.defaultdict(dict); where = collections.defaultdict(list); srcs = collections.defaultdict(dict)
+    for r in rows('data/links/c/*/*.json'):
+        k = r['song']
+        if k not in songs: continue
+        _, c, p = r['scope'].split(':'); dec = p.endswith('s'); y = 0 if dec else int(p); d = int(p[:4]) // 10 * 10; rank = r.get('rank') or 0; home = r['role'] == 'home' or (r['role'] == 'charted' and cc_of[k] == c)
+        if home:
+            sc = .62 * pop(k) + (38 * max(.12, 1 - (rank - 1) / 45) if rank and not dec else 20); ry = T[k][4] if len(T[k]) > 4 else 0; yy = y or (ry if ry // 10 * 10 == d else 0)
+            o = H[(c, d)].get((k, yy))
+            if o is None or sc > o: H[(c, d)][(k, yy)] = sc
+        if not dec and rank:
+            o = FR[(c, d)].get((k, y))
+            if o is None or rank < o[0]: FR[(c, d)][(k, y)] = (rank, r.get('weeks') or 0, r.get('peak') or r.get('chart_pos') or 0)
+            where[k].append((c, y, rank, r.get('peak') or r.get('chart_pos') or 0, r.get('weeks') or 0))
+        elif dec and not home: where[k].append((c, d, 0, 0, 0))
+        for e in r.get('evidence') or []:
+            u = ev.get(e, {}).get('url')
+            if u: srcs[k].setdefault(u, None)
+    for k, t in T.items():
+        y = t[4] if len(t) > 4 else 0; c = cc_of[k]
+        if y and c and y >= Y0: d = y // 10 * 10; o = H[(c, d)].get((k, y)); H[(c, d)][(k, y)] = max(o or 0, pop(k) * .92 + 2)
+    files = {}; n_year = collections.Counter(); per = collections.Counter()
+    for key in sorted(set(H) | set(FR)):
+        c, d = key; ix = {}; S = []
+        def at(k):
+            if k not in ix: ix[k] = len(S); S.append(T[k])
+            return ix[k]
+        byy = collections.defaultdict(list)
+        for (k, y), sc in H.get(key, {}).items(): byy[y].append((sc, k))
+        h = []
+        for y, L in sorted(byy.items()):
+            L.sort(key=lambda x: (-x[0], x[1]))
+            for sc, k in L[:70 if y else 60]: h.append([at(k), y, round(sc)])
+            if y: n_year[(c, y)] += len(L)
+        fy = collections.defaultdict(list)
+        for (k, y), v in FR.get(key, {}).items(): fy[y].append((v, k))
+        f = []
+        for y, L in sorted(fy.items()):
+            L.sort(key=lambda x: (x[0][0], x[1]))
+            for v, k in L[:60]: f.append([at(k), y, *v][:5 if v[2] else 4 if v[1] else 3])
+            n_year[(c, y)] += min(20, len(L)) // 2
+        files[f'c/{c}/{d}.json'] = {'s': S, 'h': h, 'f': f}
+    for k, c in cc_of.items(): per[c] += 1
+    seenc = collections.defaultdict(set)
+    for k, L in where.items():
+        for x in L: seenc[x[0]].add(k)
+    for k, c in cc_of.items():
+        if c: seenc[c].add(k)
+    LV = [1, 2, 4, 7, 11, 17, 28, 45, 80]
+    def years(c):
+        o = ''
+        for y in range(Y0, NOW + 1): n = n_year[(c, y)] + .3 * (n_year[(c, y - 1)] + n_year[(c, y + 1)]); o += str(sum(n >= v for v in LV))
+        return o.rstrip('0')
+    # ---- genres ----
+    top = collections.defaultdict(list)
+    for k, t in T.items():
+        for g in (t[5] if len(t) > 5 else []): top[g].append(k)
+    par = collections.defaultdict(list)
+    for r in jl('parentage.json'): par[r['to']].append((r['kind'] != 'principal', r['from']))
+    pres = collections.defaultdict(list)
+    for r in rows('data/presence.json'):
+        if len(r['place']) == 2 and r['place'] in CS and r.get('made') == 'yes' or (len(r['place']) == 2 and r['place'] == G.get(r['genre'], {}).get('origin', {}).get('country')): pres[r['genre']].append((-(r.get('strength') or .5), r['place']))
+    crow = []
+    for g in genres:
+        i = g['id']; key = []; seen = set()
+        for role in ('peak', 'reference', 'intro'):
+            for r in gl.get(i, []):
+                if r['role'] == role and r['song'] in T and r['song'] not in seen: seen.add(r['song']); key.append(r['song'])
+        key.sort(key=lambda k: T[k][4] if len(T[k]) > 4 and T[k][4] else 9999)
+        tp = sorted(top.get(i, []), key=lambda k: (-pop(k), k))[:120]; ks = list(dict.fromkeys(key[:80] + tp)); D = g.get('definition') or {}; pl = collections.Counter(cc_of[k] for k in top.get(i, []) if cc_of[k]); ys = {}
+        for k in tp:
+            if len(T[k]) > 4 and T[k][4]: ys.setdefault(cc_of[k], T[k][4])
+        refs = {}
+        for r in gl.get(i, []):
+            for e in r.get('evidence') or []:
+                u = ev.get(e, {})
+                if u.get('url'): refs.setdefault(u['url'].split('?')[0], u.get('title') or re.sub(r'^www\.', '', u['url'].split('/')[2]))
+        rec = {'s': [T[k] for k in ks], 'key': [sid(k) for k in key[:80]], 'top': [sid(k) for k in tp], 'sound': D.get('sound', ''), 'markers': D.get('markers') or [], 'note': g.get('note', ''), 'places': [[c, n, ys.get(c, 0)] for c, n in pl.most_common(12)] or [[p, 0, 0] for _, p in sorted(set(pres.get(i, [])))[:8]], 'refs': [[t, u] for u, t in list(refs.items())[:6]]}
+        files[f'g/{i}.json'] = {a: b for a, b in rec.items() if b}
+        al = [x if isinstance(x, str) else x.get('name', '') for x in (g.get('aliases') or []) + (g.get('subgenres') or [])]; o = g['origin']; best = max([pop(k) for k in tp[:12]] or [0])
+        crow.append([i, g['name'], g['family'], g['began'], g.get('ended'), o.get('lat'), o.get('lon'), o.get('text', ''), o.get('country', ''), [p for _, p in sorted(par.get(i, []))], len(set(top.get(i, [])) | set(key)), g['tier'], round(best * .6 + 8 * (g.get('judgements') or {}).get('fame', 1)), '', ' '.join(al)[:160]])
+    # ---- songs and artists, in buckets ----
+    B = collections.defaultdict(dict); AB = collections.defaultdict(dict)
+    def short(u):
+        t = u.split('?')[0]; h = t.split('/')[2].replace('www.', ''); return ('Wikipedia, ' + __import__('urllib.parse').parse.unquote(t.rsplit('/', 1)[1]).replace('_', ' ')[:70]) if 'wikipedia.org' in h else h
+    for k, t in T.items():
+        m = media.get(k, {}); r = {'t': t}; best = {}
+        for x in where.get(k, []):
+            o = best.get(x[0]); v = (x[3] or 99, x[2] or 99)
+            if o is None or v < (o[3] or 99, o[2] or 99): best[x[0]] = x
+        if best: r['in'] = [list(x) for x in sorted(best.values(), key=lambda x: (x[3] or 99, x[2] or 99))[:16]]
+        for a in ('ap', 'sp', 'mb'):
+            if m.get(a): r[a] = m[a]
+        if srcs.get(k): r['src'] = [[short(u), u.replace('?action=raw', '')] for u in list(srcs[k])[:3]]
+        B[bucket(sid(k))][sid(k)] = r
+    aks = collections.defaultdict(list)
+    for k, s in songs.items():
+        for c in s['credits']:
+            if c['artist'] in arts: aks[c['artist']].append(k)
+    for a, L in aks.items():
+        A = arts[a]; L.sort(key=lambda k: (-pop(k), k)); r = {'name': A['name'], 'alias': A.get('alias'), 'cc': A.get('country') if A.get('country') in CS else None, 'city': A.get('city'), 'b': A.get('born'), 'e': A.get('ended'), 'person': A.get('person'), 's': [T[k] for k in L[:120]]}
+        AB[bucket(a[2:])][a[2:]] = {x: y for x, y in r.items() if y}
+    for b, v in B.items(): files[f's/{b}.json'] = v
+    for b, v in AB.items(): files[f'a/{b}.json'] = v
+    # ---- the whole library in columns, best known first ----
+    order = sorted(T, key=lambda k: (-pop(k), k)); al = sorted(aks, key=lambda a: a); ai = {a: i for i, a in enumerate(al)}; ccs = [''] + sorted(CS); ci = {c: i for i, c in enumerate(ccs)}; gs = sorted({g for t in T.values() for g in (t[5] if len(t) > 5 else [])}); gi = {g: i for i, g in enumerate(gs)}; one = lambda s: str(s or '').replace('\n', ' ')
+    lib = {'id': ' '.join(sid(k) for k in order), 'title': '\n'.join(one(songs[k]['title']) for k in order), 'artist': '\n'.join(one(arts[a]['name']) for a in al), 'alias': '\n'.join(one(arts[a].get('alias')) for a in al), 'aid': ' '.join(a[2:] for a in al), 'acc': [ci.get(arts[a].get('country'), 0) for a in al], 'acount': [len(aks[a]) for a in al], 'atop': [max(pop(k) for k in aks[a]) for a in al],
+           'by': [[ai[c['artist']] for c in songs[k]['credits'] if c['artist'] in ai] for k in order], 'year': [T[k][4] if len(T[k]) > 4 else 0 for k in order], 'gen': [[gi[g] for g in (T[k][5] if len(T[k]) > 5 else [])] for k in order], 'genres': gs, 'pop': [pop(k) for k in order], 'cc': [ci.get(cc_of[k], 0) for k in order], 'ccs': ccs, 'rom': '\n'.join(one(media.get(k, {}).get('rom')) for k in order)}
+    files['lib.json'] = lib
+    # ---- one line per song, for the agent's search ----
+    files['find.txt'] = '\n'.join('\t'.join([sid(k), fold(songs[k]['title']) + (' ' + media[k]['rom'] if media.get(k, {}).get('rom') else ''), fold(' '.join(arts[c['artist']]['name'] + ' ' + (arts[c['artist']].get('alias') or '') for c in songs[k]['credits'] if c['artist'] in arts) or songs[k].get('credit_text')), str(T[k][4] if len(T[k]) > 4 else 0), cc_of[k], str(pop(k))]) for k in order) + '\n'
+    for n in range(0, len(order), 1000): files[f'm/{n // 1000}.json'] = [[T[k][6] if len(T[k]) > 6 else '', T[k][7] if len(T[k]) > 7 else '', T[k][8] if len(T[k]) > 8 else 0, T[k][9] if len(T[k]) > 9 else ''] for k in order[n:n + 1000]]
+    # ---- cities the artists come from, by decade ----
+    CN = {(c['country'], c['name']): c for c in cities}; dots = collections.defaultdict(lambda: [0] * 13)
+    for k, s in songs.items():
+        y = T[k][4] if len(T[k]) > 4 else 0
+        if y < Y0: continue
+        for c in s['credits'][:1]:
+            a = arts.get(c['artist'], {})
+            if a.get('city') and (a.get('country'), a['city']) in CN: dots[(a['country'], a['city'])][(y - Y0) // 10] += 1
+    crows = [[n, c, CN[(c, n)]['lat'], CN[(c, n)]['lon'], v] for (c, n), v in dots.items()]; crows.sort(key=lambda r: -sum(r[4]))
+    fam = sorted(jl('families.json'), key=lambda f: f['order']); regs = {r['id']: r['name'] for r in jl('regions.json')}
+    playable = sum(1 for k in T if media.get(k, {}).get('prev') or media.get(k, {}).get('dz') or media.get(k, {}).get('yt'))
+    core = {'y0': Y0, 'countries': [[c['id'], c['name'], c['region'], c['lat'], c['lon'], len(seenc[c['id']]), years(c['id']), 1 if c.get('the') else 0, c['zoom']] for c in countries], 'regions': regs, 'regcol': REG, 'genres': crow, 'families': [[f['id'], f['name'], ''] for f in fam], 'cities': crows, 'moments': jl('moments.json'), 'stats': {'songs': len(T), 'artists': len(aks), 'places': sum(1 for c in countries if seenc[c['id']]), 'playable': playable, 'art': sum(1 for k in T if media.get(k, {}).get('art')), 'video': sum(1 for k in T if media.get(k, {}).get('yt')), 'year': sum(1 for t in T.values() if len(t) > 4 and t[4]), 'genre': sum(1 for t in T.values() if len(t) > 5 and t[5])}}
+    fc = collections.defaultdict(collections.Counter)
+    for g in genres: fc[g['family']][g['region']] += 1
+    for f in core['families']: f[2] = REG[fc[f[0]].most_common(1)[0][0]] if fc[f[0]] else '#999'
+    files['core.json'] = core
+    # ---- names for shared links ----
+    art1 = lambda L: next((T[k][6] for k in L if len(T[k]) > 6 and T[k][6]), ''); bc = collections.defaultdict(list)
+    for k in order:
+        if cc_of[k] and len(bc[cc_of[k]]) < 12: bc[cc_of[k]].append(k)
+    files['names.json'] = {'c': {c['id']: [('the ' if c.get('the') else '') + c['name'], art1(bc[c['id']])] for c in countries}, 'g': {g['id']: [g['name'], (g.get('definition') or {}).get('sound', '')[:200] or f"{g['name']}, from {g['origin'].get('text', '')}.", art1(sorted(top.get(g['id'], []), key=lambda k: -pop(k))[:12])] for g in genres}}
+    L = jl('layout.json'); trad = {t['id']: t for t in jl('traditions.json')}
+    files['tree.json'] = {'lanes': L['lanes'], 'R': L['R'], 'trad': {t: trad[t]['name'] for t in trad}, 'of': {g['id']: g['tradition'] for g in genres}, 'row': {g['id']: g['row'] for g in genres}, 'edges': [[r['from'], r['to'], 1 if r['kind'] == 'principal' else 0] for r in jl('parentage.json')]}
+    files['course.json'] = jl('course.json')
+    for f in glob.glob(os.path.join(ROOT, 'data', 'site', '*.json')): files[os.path.basename(f)] = json.load(open(f, encoding='utf-8'))
+    blob = {n: v.encode() if isinstance(v, str) else json.dumps(v, ensure_ascii=False, separators=(',', ':')).encode() for n, v in files.items()}; h = hashlib.sha256()
+    for n in sorted(blob): h.update(n.encode()); h.update(hashlib.sha256(blob[n]).digest())
+    ver = h.hexdigest()[:10]
+    for n, b in blob.items():
+        p = os.path.join(out_dir, 'd', ver, n); os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, 'wb') as f: f.write(b)
+    return ver, len(blob), sum(map(len, blob.values())), core
+if __name__ == '__main__':
+    import sys, time; t = time.time(); v = build(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'dist')); print(v[0], v[1], 'files', round(v[2] / 1e6, 1), 'MB', round(time.time() - t, 1), 's')
