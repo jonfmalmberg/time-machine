@@ -4,7 +4,7 @@ import { Room } from './room.js';
 import { Desk } from './desk.js';
 import { newId } from './mcp.js';
 import { artRef } from './shelf.js';
-import { artUrl } from '../shared/model.js';
+import { artUrl, bucket } from '../shared/model.js';
 import { DATA } from './generated.js';
 export { Room, Desk };
 const DB = { live: ['https://gbexturopkketdzeopdf.supabase.co', 'sb_publishable_rHZ5oxuln5GwfI1GktnHsw_ttp0e1-r'], dev: ['https://wpuowfaqrkgjqavhavcj.supabase.co', 'sb_publishable_SnXygi9HXus_5GjIel4eWw_SxMS6aiI'] };
@@ -26,7 +26,7 @@ async function now(cc, ctx){ cc = cc.toLowerCase(); if(!/^[a-z]{2}$/.test(cc)) r
 
 /* What a shared link should say in a chat app. */
 const NAME = 'World Music Time Machine'; let CORE = null;
-async function about(path, env){ const [, a, b, c] = path.split('/'), file = async p => { const r = await env.ASSETS.fetch(new Request(`https://site/d/${DATA}/${p}`)); return r.ok ? r.json() : null; }; const bucket = id => { let h = 0; for(let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0; return (h % 512).toString(36).padStart(2, '0'); };
+async function about(path, env){ const [, a, b, c] = path.split('/'), file = async p => { const r = await env.ASSETS.fetch(new Request(`https://site/d/${DATA}/${p}`)); return r.ok ? r.json() : null; };
   if(a === 'p' || a === 'listen'){ if(!ID.test(b || '')) return null; const d = await env.ROOMS.get(env.ROOMS.idFromName(b)).read(); return d ? { t: d.title, d: `${d.songs.length} songs${d.for ? ` for ${d.for}` : ''}. Listen, keep what fits, send the rest back.`, art: d.songs.find(s => s.s[6])?.s[6] } : null; }
   if(a === 'song' && b){ const x = (await file(`s/${bucket(b)}.json`))?.[b]; return x ? { t: `${x.t[1]} by ${x.t[2]}`, d: [x.t[4], 'Hear it on the World Music Time Machine.'].filter(Boolean).join('. '), art: x.t[6] } : null; } if(a === 'artist' && b){ const x = (await file(`a/${bucket(b)}.json`))?.[b]; return x ? { t: x.name, d: `${x.s.length} songs to hear.`, art: x.s.find(t => t[6])?.[6] } : null; }
   if(a === 'place' || a === 'globe' || a === 'genre' || a === 'now'){ CORE ||= await file('names.json'); if(!CORE) return null; if(a === 'genre') return CORE.g[b] ? { t: CORE.g[b][0], d: CORE.g[b][1], art: CORE.g[b][2] } : null; if(a !== 'globe' && CORE.c[b]) return { t: `${CORE.c[b][0]}${c ? ', ' + c : a === 'now' ? ' today' : ''}`, d: c ? `What ${CORE.c[b][0]} was listening to in ${c}.` : `The music of ${CORE.c[b][0]}, year by year.`, art: CORE.c[b][1] }; } return { history: { t: 'How music moved', d: 'Eleven short chapters, with the songs playing as you read.' }, tree: { t: 'The family tree of music', d: 'Every genre, what it came from and what it led to.' }, connect: { t: 'Connect your own agent', d: 'Let Claude or another assistant make playlists here with you.' }, life: { t: 'A life in songs', d: 'Say where you lived and when, and hear it.' } }[a] || null; }

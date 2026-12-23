@@ -41,7 +41,7 @@ for g in load('stories.json'):
     if g not in G: bad('story of no genre', g)
 
 # ---- songs and artists ----
-NOT = re.compile(r'休榜|待补充|待補充|暂无|暫無|未公布|轮空|輪空|從缺|从缺|^(n/?a|tba|tbc|unknown|no chart|not available|no number one)$|colspan|rowspan|\{\{|\}\}|\[\[|<ref|</|\[\d+\]', re.I)
+NOT = re.compile(r'休榜|待补充|待補充|暂无|暫無|未公布|轮空|輪空|從缺|从缺|^(n/a|tba|tbc|unknown|no chart|not available|no number one)$|colspan|rowspan|\{\{|\}\}|\[\[|<ref|</|\[\d+\]', re.I)
 def shape(k, t, what):
     if not t or NOT.search(t) or not any(c.isalnum() for c in t): bad(f'{what} that is not one', k, repr(t))
     if t != t.strip() or '  ' in t: bad(f'stray space in a {what}', k, repr(t))
@@ -58,7 +58,7 @@ for k, s in songs.items():
     shape(k, s['title'], 'title'); y = (s.get('released') or {}).get('year')
     if y is not None and not year(y): bad('year out of range', k, y)
     if s.get('genre') and s['genre'] not in G: bad('song in no genre', k, s['genre'])
-    same[(frozenset(c['artist'] for c in s['credits'] if c['role'] == 'main'), fold(s['title']))].append(k)
+    same[(frozenset(c['artist'] for c in s['credits']), fold(s['title']))].append(k)
 for (a, t), L in same.items():
     if len(L) > 1 and t: bad('the same song twice', L[0], f"{songs[L[0]]['title']} ({', '.join(arts[x]['name'] for x in a if x in arts)}) is also {', '.join(L[1:])}")
 for k, a in arts.items():

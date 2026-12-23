@@ -1,6 +1,6 @@
 /* The library as the page sees it: small files, fetched when a screen needs them and kept for the visit. */
 import { signal } from '@preact/signals';
-import { song, fold } from '../../shared/model.js';
+import { song, fold, bucket } from '../../shared/model.js';
 const BASE = '/d/' + __DATA__ + '/';
 const files = new Map();
 export function load(path){
@@ -30,7 +30,12 @@ export const heat = (iso, y) => { const c = country(iso); if(!c || !c.years) ret
 const decades = new Map();
 export function decade(iso, d){ const k = iso + d; if(!decades.has(k)) decades.set(k, load(`c/${iso}/${d}.json`).then(j => { if(j) for(const t of j.s) keep(song(t)); return j; })); return decades.get(k); }
 
-const bucket = id => { let h = 0; for(let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0; return (h % 512).toString(36).padStart(2, '0'); };
+/* Countries that hear much the same music are grouped (tools/site_data.py). For a year without charts of its own, a place is
+   shown what its neighbours were playing: their own best known songs, and the hits that crossed most borders. */
+export const group = iso => { const c = core.value; if(!c.groupOf){ c.groupOf = {}; for(const g in c.near) for(const i of c.near[g][1].split(' ')) c.groupOf[i] = { id: g, name: c.near[g][0], n: c.near[g][1].split(' ').length }; } return c.groupOf[iso] || null; };
+export async function around(iso, y){ const g = group(iso); if(!g) return []; const d = Math.floor(y / 10) * 10, [near, world] = await Promise.all([g.n > 1 ? load(`r/${g.id}/${d}.json`) : null, load(`r/world/${d}.json`)]), out = new Map(), nm = i => country(i)?.name || i; const add = (t, v, sub) => { const s = keep(song(t)); if(s.cc === iso) return; const o = out.get(s.id); if(!o || o.v < v) out.set(s.id, { ...s, v, sub }); };
+  for(const [i, yy, rank, n, top] of near?.f || []) if(yy === y) add(near.s[i], 60 - rank * .5 + n * 5 + (group(near.s[i][11])?.id === g.id ? 14 : 0), n > 1 ? `on the charts in ${n} countries` : `on the charts in ${nm(top)}`); for(const [i, yy, p] of near?.h || []) if(yy === y) add(near.s[i], 34 + p * .55, nm(near.s[i][11])); for(const [i, yy, rank, n] of world?.f || []) if(yy === y) add(world.s[i], 44 - rank * .6 + n, `a hit in ${n} countries`);
+  return [...out.values()].sort((a, b) => b.v - a.v).slice(0, 50); }
 export async function songInfo(id){ const b = await load('s/' + bucket(id) + '.json'); const r = b && b[id]; if(!r) return null; const s = keep(song(r.t)); return { ...r, song: s }; }
 export async function artistInfo(id){ const b = await load('a/' + bucket(id) + '.json'); const r = b && b[id]; if(!r) return null; return { ...r, songs: unpack(r.s) }; }
 export async function genreInfo(id){ const g = await load('g/' + id + '.json'); return g ? { ...g, all: unpack(g.s) } : null; }

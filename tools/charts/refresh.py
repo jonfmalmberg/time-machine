@@ -55,14 +55,19 @@ ix = collections.defaultdict(list)
 for k, s in songs.items():
     for c in s['credits']: ix[(c['artist'], key(s['title']))].append(k)
 new_s = {}
+def keep(k):
+    """A song on a chart is one of our own from now on: the next library run may not drop it."""
+    songs[k].pop('added', None)
+    for c in songs[k]['credits']: arts[c['artist']].pop('added', None)
 def song(title, credit):
     cr = credits(credit)
     for c in cr:
         L = ix.get((c['artist'], key(title)))
-        if L: return max(L, key=lambda k: (songs[k].get('added') != 'catalogue', len(songs[k]['credits'])))
+        if L:
+            k = max(L, key=lambda k: (songs[k].get('added') != 'catalogue', len(songs[k]['credits']))); keep(k); return k
     k = new_id('s', 'chart', cr[0]['artist'], key(title)); r = {'id': k, 'title': title, 'credits': list({c['artist']: c for c in reversed(cr)}.values())[::-1], 'released': {'year': Y, 'source': 'first list'}}
     if len(r['credits']) > 1: r['credit_text'] = credit
-    songs[k] = new_s[k] = r
+    songs[k] = new_s[k] = r; keep(k)
     for c in cr: ix[(c['artist'], key(title))].append(k)
     return k
 S = collections.defaultdict(list)

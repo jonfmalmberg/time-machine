@@ -13,6 +13,8 @@ export const song = t => ({ id: t[0], title: t[1], artist: t[2], aids: t[3] || [
 export function fold(s){ return String(s || '').normalize('NFKD').replace(/\p{M}+/gu, '').toLowerCase().replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/œ/g, 'oe').replace(/ß/g, 'ss').replace(/ł/g, 'l').replace(/đ/g, 'd').replace(/ı/g, 'i').replace(/[’'`´ʼ"“”]/g, '').replace(/&/g, ' and ').replace(/[^\p{L}\p{N}]+/gu, ' ').trim(); }
 export const flag = iso => iso && /^[A-Z]{2}$/.test(iso) ? (iso === 'XK' ? '🇽🇰' : String.fromCodePoint(...[...iso].map(c => 0x1F1A5 + c.charCodeAt(0)))) : '';
 export const NOW = 2026;
+/* Which small file a song or an artist is kept in. The same sum as bucket() in tools/site_data.py. */
+export const bucket = id => { let h = 0; for(let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0; return (h % 2048).toString(36).padStart(3, '0'); };
 
 /* ---- a place in a year ----
    A decade file holds: s (songs), h (made there: [song, year or 0, score]), f (on the charts there: [song, year, rank, weeks, peak]). */

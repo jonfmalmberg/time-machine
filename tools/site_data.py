@@ -23,7 +23,7 @@ def fold(s):
 def bucket(i):
     h = 0
     for c in i: h = (h * 31 + ord(c)) & 0xffffffff
-    h %= 512; d = '0123456789abcdefghijklmnopqrstuvwxyz'; return d[h // 36] + d[h % 36]
+    h %= 2048; d = '0123456789abcdefghijklmnopqrstuvwxyz'; return d[h // 1296] + d[h // 36 % 36] + d[h % 36]
 
 def build(out_dir):
     songs = {r['id']: r for r in rows('data/songs/*.json')}; arts = {r['id']: r for r in rows('data/artists/*.json')}; media = {r['song']: r for r in rows('data/media/*.json')}; ev = {r['id']: r for r in rows('data/evidence/*.json')}

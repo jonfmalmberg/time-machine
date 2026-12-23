@@ -8,7 +8,7 @@ from common import *
 from rapidfuzz import fuzz
 APPLY = '--apply' in sys.argv
 songs = {r['id']: r for r in rows('data/songs/*.json') if r.get('added') != 'catalogue'}; arts = {r['id']: r for r in rows('data/artists/*.json')}
-mb_of = {j['id']: j['mb'] for j in lines('artists_mb.jsonl')}; rec = {j['s']: j.get('mb') for j in lines('songs_mb.jsonl')}; yr = {j['s']: j.get('y') for j in lines('songs_mb.jsonl')}
+mb_of = {**{a: r['mb'] for a, r in arts.items() if r.get('mb')}, **{j['id']: j['mb'] for j in lines('artists_mb.jsonl')}}; rec = {j['s']: j.get('mb') for j in lines('songs_mb.jsonl')}; yr = {j['s']: j.get('y') for j in lines('songs_mb.jsonl')}
 mbname = {}
 for l in open(os.path.join(CACHE, 'mb_artist_country.tsv'), encoding='utf-8'): r = l.split('\t'); mbname[r[1]] = r[2]
 n = collections.Counter(c['artist'] for s in songs.values() for c in s['credits'])
@@ -35,6 +35,76 @@ for k, s in songs.items():
         if not caps(m): s['title'] = m if '(' in m or '(' not in s['title'] else small(s['title']); fixed['song titles'] += 1
     elif len(s['title'].split()) > 1 and latin(s['title']): s['title'] = small(s['title']); fixed['song titles by rule'] += 1
 print('capitals', dict(fixed))
+# ---- one credit, several artists: "EMINEM +RIHANNA", "黃耀明、林憶蓮", "SpotemGottem featuring Pooh Shiesty" ----
+n = collections.Counter(c['artist'] for s in songs.values() for c in s['credits']); by = collections.defaultdict(list)
+for a, r in arts.items():
+    for x in {norm(r['name']), norm(r.get('alias', ''))} - {''}: by[x].append(a)
+KEEP = json.load(open(os.path.join(CACHE, 'c1_artists.json'))); num = {v[0]: m for m, v in KEEP.items()}; inv = collections.defaultdict(list); other = collections.defaultdict(set)
+for a, m in mb_of.items():
+    if a in arts: inv[m].append(a)
+for l in open(DUMP + 'artist_alias', encoding='utf-8'):
+    r = l.rstrip('\n').split('\t')
+    if int(r[1]) in num: other[norm(r[2])].add(num[int(r[1])])
+CJK = re.compile(r'[\u3400-\u9fff\uac00-\ud7af]')
+def half(x):
+    if CJK.search(x) and re.search(r'[A-Za-z]{2}', x):
+        for part in (''.join(re.findall(r'[\u3400-\u9fff\uac00-\ud7af]+', x)), ' '.join(re.findall(r"[A-Za-z][A-Za-z.' -]+", x)).strip()):
+            L = [a for a in by.get(norm(part), []) if a in mb_of]
+            sure = CJK.search(part) or len(part) > 5 or f'({part})' in x      # a short Latin name alone may be someone else's
+            if len(part) > 1 and L and sure: return max(L, key=lambda a: n[a])
+    return None
+def who(x, new=False):
+    """The artist a name means: ours, or one MusicBrainz knows by another name, or the half of "JULIA吳卓源" that is known."""
+    k = norm(x)
+    if by.get(k):
+        a = max(by[k], key=lambda a: (a in mb_of, n[a])); return a if a in mb_of else half(x) or a
+    if len(other.get(k, ())) == 1:
+        m = next(iter(other[k]))
+        if inv.get(m): return max(inv[m], key=lambda a: n[a])
+    if half(x): return half(x)
+    if new and k: a = new_id('a', 'name', k); arts.setdefault(a, {'id': a, 'name': x.strip()}); by[k].append(a); return a
+    return None
+GUEST = re.compile(r'\s*[\(\[]?\b(?:featuring\s|feat\.\s*|feat\s|ft\.\s*|ft\s|duet with\s|with\s|vs\.?\s)\s*', re.I); SURE = re.compile(r'\s*(?:、|；|;|＋|\+)\s*'); MAYBE = re.compile(r'\s*(?:,|，|/|＆|&|\band\b|\by\b|\bog\b|\boch\b|\bund\b|\bet\b|\s[x×]\s)\s*', re.I); BAND = re.compile(r'\b(orchest|orquesta|band|boys|girls|ensemble|choir|chorus|group|grupo|conjunto|his|her|friends|family|brothers|sisters|the)\b', re.I)
+def parts(name, me=None):
+    """[(artist, role)] when a name holds several artists, else None."""
+    out = []
+    for i, g in enumerate(x.strip(' ]') for x in GUEST.split(name)):
+        if g.count(')') > g.count('('): g = g.rstrip(')')
+        g = re.sub(r'(?:סולן|סולנית|סולנים)\s*:\s*', '', g)                  # Hebrew lists name the singer of a troupe as "soloist:"
+        if not g: continue
+        for h in SURE.split(g):
+            if not h.strip(): continue
+            if who(h) and who(h) != me: out.append((who(h), i)); continue
+            P = [x for x in MAYBE.split(h) if x.strip()]; k = sum(bool(who(x)) for x in P)
+            if len(P) > 1 and (k == len(P) or (k and k >= len(P) / 2 and (CJK.search(h) or (',' in h and not BAND.search(h))))): out += [(who(x, True), i) for x in P]
+            else: out.append((who(h, True), i))
+    out = list(dict((a, (a, i)) for a, i in reversed(out) if a).values())[::-1]; return out if len(out) > 1 else None
+split = {}; same_as = {}
+for a, r in list(arts.items()):
+    if r.get('added') == 'catalogue' or a not in n or (a in mb_of and norm(mbname.get(mb_of[a], '')) == norm(r['name'])): continue
+    if a in mb_of:                                                       # matched by its first name only: "Shakira & Burna Boy"
+        P = parts(r['name'], a) if (GUEST.search(r['name']) or MAYBE.search(r['name']) or SURE.search(r['name'])) else None
+        if P and all(x in mb_of and x != a for x, _ in P) and len({mb_of[x] for x, _ in P}) == len(P): split[a] = P
+        continue
+    if GUEST.search(r['name']) or SURE.search(r['name']) or MAYBE.search(r['name']):
+        P = parts(r['name'], a)
+        if P and a not in [x for x, _ in P]: split[a] = P; continue
+    w = half(r['name'])
+    if w and w != a: same_as[a] = w
+for s in songs.values():
+    if any(c['artist'] in split or c['artist'] in same_as for c in s['credits']):
+        C = []
+        for c in s['credits']:
+            if c['artist'] in split:
+                s.setdefault('credit_text', arts[c['artist']]['name']); C += [{'artist': x, 'role': 'featured' if i else c['role']} for x, i in split[c['artist']]]
+            else: C.append({**c, 'artist': same_as.get(c['artist'], c['artist'])})
+        s['credits'] = list({c['artist']: c for c in reversed(C)}.values())[::-1]
+for s in songs.values():                                                 # whoever is credited by hand is kept as a record of our own
+    for c in s['credits']: arts[c['artist']].pop('added', None)
+print('credits split', len(split), 'two spellings joined', len(same_as), [(arts[a]['name'], arts[w]['name']) for a, w in list(same_as.items())[:30]], [(arts[a]['name'], [arts[x]['name'] for x, _ in P]) for a, P in list(split.items())[::max(1, len(split) // 40)]])
+n = collections.Counter(c['artist'] for s in songs.values() for c in s['credits']); G = collections.defaultdict(list)
+for a in arts:
+    if a in mb_of and arts[a].get('added') != 'catalogue': G[mb_of[a]].append(a)
 to = {}; odd = []
 for m, L in G.items():
     if len(L) < 2: continue
@@ -70,7 +140,8 @@ for (a, t), L in B.items():
     for i, x in enumerate(L):
         for y in L[i + 1:]:
             X, Y = {c['artist'] for c in C2[x]}, {c['artist'] for c in C2[y]}
-            if X <= Y or Y <= X:                                       # same artists, or one list names a guest the other leaves out
+            M1, M2 = ({c['artist'] for c in C2[q] if c['role'] == 'main'} for q in (x, y))
+            if X <= Y or Y <= X or M1 == M2:                           # same artists, or one list names a guest the other leaves out
                 y1, y2 = [(songs[q].get('released') or {}).get('year') or yr.get(q) for q in (x, y)]
                 if X != Y and y1 and y2 and abs(y1 - y2) > 6: continue  # a later version with a guest is another recording
                 join(x, y)

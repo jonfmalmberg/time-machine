@@ -11,12 +11,13 @@ songs = {r['id']: r for r in rows('data/songs/*.json')}; arts = {r['id']: r for 
 C = json.load(open(REPO + '/data/countries.json')); CS = {c['id'] for c in C}; CITY = json.load(open(REPO + '/data/cities.json'))
 old_songs = {k for k, s in songs.items() if s.get('added') != 'catalogue'}; old_arts = {k for k, a in arts.items() if a.get('added') != 'catalogue'}
 songs = {k: v for k, v in songs.items() if k in old_songs}; arts = {k: v for k, v in arts.items() if k in old_arts}   # a rerun rebuilds what an earlier run added
+known_mb = {a: r['mb'] for a, r in arts.items() if r.get('mb')}
 for r in arts.values():
     for f in ('mb', 'country', 'city', 'born', 'ended', 'alias', 'person'): r.pop(f, None)
 say('library', len(songs), 'songs', len(arts), 'artists')
 
 # ---- who is who ----
-mb_of = {}; info = {}
+mb_of = dict(known_mb); info = {}
 for j in lines('artists_mb.jsonl'): mb_of[j['id']] = j['mb']
 KEEP = json.load(open(os.path.join(CACHE, 'c1_artists.json')))
 want = set(mb_of.values()) | set(KEEP); num = {}
@@ -120,6 +121,17 @@ for j in lines('deezer_top.jsonl'):
         if not t[1] or BAD.search(t[1] + ' ' + (t[5] or '')): continue
         x = key(t[1]); r = (t[3] or 0) - (300000 if LIVE.search(t[1]) else 0)
         if x not in d or r > d[x][0]: d[x] = (r, t[0])
+found_fans = {}; cover = {}                                              # cover: Deezer song -> its album picture
+for f in ('deezer_found.jsonl', 'deezer_pics.jsonl'):
+    for j in lines(f):
+        if not j.get('d'): continue
+        m = j['m']; dsrc.setdefault(str(j['d']), m); d = dz_top.setdefault(m, {})
+        if j.get('fans'): found_fans[m] = max(found_fans.get(m, 0), j['fans'])
+        for t in j['t']:
+            if t[6]: cover[t[0]] = t[6]
+            if not t[1] or BAD.search(t[1] + ' ' + (t[5] or '')): continue
+            x = key(t[1]); r = (t[3] or 0) - (300000 if LIVE.search(t[1]) else 0)
+            if x not in d or r > d[x][0]: d[x] = (r, t[0])
 from rapidfuzz import fuzz
 dz_song = {}
 for j in lines('deezer_songs.jsonl'):
@@ -127,6 +139,7 @@ for j in lines('deezer_songs.jsonl'):
     if not s or not j.get('c'): continue
     names = [norm(arts[c['artist']]['name']) for c in s['credits'] if c['artist'] in arts] or [norm(s.get('credit_text') or '')]; t = core(s['title']); best = None
     for c in j['c']:
+        if c.get('m'): cover[c['id']] = c['m']
         if BAD.search((c['t'] or '') + ' ' + (c['a'] or '') + ' ' + (c.get('al') or '')): continue
         ct = core(c['t']); ts = max(fuzz.ratio(ct, t), 92 if t and (ct.startswith(t + ' ') or t.startswith(ct + ' ')) and len(ct) > 3 else 0); a = norm(c['a']); as_ = max(fuzz.token_set_ratio(a, n) if len(a) > 2 else 100 * (a == n) for n in names)
         if ts >= 84 and as_ >= 80:
@@ -137,15 +150,35 @@ say('deezer artists', len(dz_top), 'songs matched', len(dz_song))
 
 XMAS = re.compile(r'christmas|x-?mas|noël|noel\b|navidad|natal\b|natale|weihnacht|santa claus|santa baby|jingle|sleigh|mistletoe|rudolph|snowman|let it snow|winter wonderland|silent night|drummer boy|feliz ano|クリスマス|聖誕|圣诞|크리스마스|\bjul\b|julen|joulu', re.I)
 lg = math.log10
-def A_pop(m): return 100 * lg(1 + pop.get(m, 0)) / lg(460001)
-def fame(m, rank=0, users=0, n=0, order=None, title=''):
-    """0 to 100: how well known. Plays today (Deezer), listeners (ListenBrainz), how often it has been re-released, and its place in Apple's list for the artist."""
+WEST = set('US GB CA AU NZ IE DE AT CH NL BE LU SE NO DK FI IS FR'.split())
+FANS = collections.Counter()                                              # followers on Deezer, by MusicBrainz artist
+p = os.path.join(CACHE, 'dz_fans.tsv')
+if os.path.exists(p):
+    for l in open(p):
+        d, f_ = l.split('\t')
+        if d in dsrc: FANS[dsrc[d]] = int(f_)
+for m, f_ in found_fans.items(): FANS[m] = max(FANS[m], f_)
+CH_A = collections.Counter(); CH_S = collections.Counter(); PEAK = {}      # how often an artist and a song were on a chart anywhere
+for r in rows('data/links/c/*/*.json'):
+    if r['scope'][-1] != 's' and r.get('rank') and r['song'] in songs:
+        CH_S[r['song']] += 1; PEAK[r['song']] = min(PEAK.get(r['song'], 99), r['rank'])
+        for c in songs[r['song']]['credits']:
+            if c['artist'] in mb_of: CH_A[mb_of[c['artist']]] += 1
+def A_pop(m):
+    """How well known an artist is, 0 to 100, by whichever measure knows them best: listeners, followers, or years on the charts."""
+    return max(100 * lg(1 + pop.get(m, 0)) / lg(460001) * (1 if info.get(m, {}).get("c") in WEST else .62), 100 * lg(1 + FANS[m]) / lg(12e6) if FANS[m] > 300 else 0, min(96, 95 * lg(1 + CH_A[m]) / lg(81)))
+def fame(m, rank=0, users=0, n=0, order=None, title='', sid=None):
+    """0 to 100: how well known a song is. Plays today (Deezer), listeners (ListenBrainz), how often it was re-released, its place in
+    Apple's list for the artist, and the charts it was on. ListenBrainz and Deezer are used mostly in the West, so for artists from
+    elsewhere they count for less and Apple's order, the artist's following and the charts for more."""
     if XMAS.search(title): rank, order = rank * .45, None      # the counts were taken in December
-    P = []
-    if rank > 0: P.append((.42, rank / 9500))
-    if users: P.append((.27, 100 * lg(1 + users) / lg(120001)))
-    if n: P.append((.13, 100 * lg(1 + n) / lg(400)))
-    if order is not None and order < 200: P.append((.18, max(0, A_pop(m) * 1.02 - 6.5 * math.log2(1 + order))))
+    west = info.get(m, {}).get('c') in WEST; P = []
+    if rank > 0: P.append((.42 if west else .28, rank / 9500))
+    if users: P.append((.27 if west else .12, 100 * lg(1 + users) / lg(120001)))
+    if n: P.append((.13 if west else .08, 100 * lg(1 + n) / lg(400)))
+    if order is not None and order < 200: P.append((.18 if west else .36, max(0, A_pop(m) * 1.02 - 6.5 * math.log2(1 + order))))
+    elif not west and rank > 0: P.append((.12, A_pop(m) * .8))
+    if sid and CH_S[sid]: P.append((.10 if west else .2, min(100, 52 + 11 * math.log2(CH_S[sid]) + max(0, 14 - PEAK[sid]) * .9)))
     if not P: return 0
     w = sum(a for a, _ in P); v = sum(a * min(100, b) for a, b in P) / w; return round(max(1, min(99, v * (.78 + .22 * min(1, w / .7)))))
 
@@ -221,6 +254,7 @@ for k, s in songs.items():
             if kk in dz_top.get(m, {}): r, i = dz_top[m][kk]; D = (i, max(r, 0)); break
     if D: o['dz'] = D[0]
     elif x.get('dz'): o['dz'] = int(x['dz'][0])
+    if not o.get('art') and o.get('dz') in cover: o['art'] = 'dz:' + cover[o['dz']]
     if x.get('yt'): o['yt'] = x['yt'][0]
     if x.get('sp'): o['sp'] = x['sp'][0]
     if not A and x.get('ap'): o['ap'] = int(x['ap'][0].split(':')[0])
@@ -232,7 +266,7 @@ for k, s in songs.items():
         y = min(c) if c else None
         if y: s['released'] = {'year': y, 'source': 'musicbrainz' if ym and y == ym else 'first list'}
     cc = next((country_of(c['artist']) for c in s['credits'] if country_of(c['artist'])), '')
-    o['pop'] = fame(am, D[1] if D else 0, rpop.get(x.get('mb'), 0), x.get('n', 0), order, s['title'])
+    o['pop'] = fame(am, D[1] if D else 0, rpop.get(x.get('mb'), 0), x.get('n', 0), order, s['title'], k)
     g = genres_for(x.get('tags', []), atags.get(am, []), cc, y) if not s.get('genre') else []
     if A and not g and not s.get('genre') and A[1][3] in APG and fits(APG[A[1][3]], cc, y) >= 1: g = [APG[A[1][3]]]
     if g: o['g'] = g
@@ -332,6 +366,7 @@ for n_, x in enumerate(newS):
     o = {'mb': mb, 'pop': max(1, f)}
     if A: o.update({'ap': A[1][0], 'art': A[1][1], 'prev': A[1][2]})
     if D: o['dz'] = D[1]
+    if not o.get('art') and o.get('dz') in cover: o['art'] = 'dz:' + cover[o['dz']]
     q = U.get(n_, {})
     if q.get('y'): o['yt'] = q['y'][0]
     if q.get('s'): o['sp'] = q['s'][0]
