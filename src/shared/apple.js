@@ -32,11 +32,26 @@ export function near(s, artist, title, extra = '') {
   if (/\blive\b|remix/i.test(title) && !/live|remix/i.test(s.title)) v -= 1.5;
   return v;
 }
-/* Apple turns away about one question in three for no reason it gives, and answers the same one a moment later. */
+/* Apple turns away about one question in three for no reason it gives, and answers the same one a moment later. A browser says who
+   it is by itself; our server has to be told to. */
+const me =
+  typeof navigator === 'object' && /Mozilla/.test(navigator.userAgent)
+    ? undefined
+    : { 'User-Agent': 'WorldMusicTimeMachine/2.0 (non-commercial music map)', Accept: 'application/json' };
 export async function patient(url) {
   for (let k = 0; ; k++) {
-    const r = await fetch(url);
-    if (r.status !== 403 || k > 1) return r;
+    const r = await fetch(url, me && { headers: me });
+    if (r.status !== 403 || k > 1) {
+      globalThis.appleSaid =
+        r.status +
+        ' ' +
+        (r.headers.get('server') || '') +
+        ' ' +
+        (r.headers.get('x-cache') || '') +
+        ' ' +
+        (r.headers.get('x-apple-partner') || '');
+      return r;
+    }
     await new Promise(ok => setTimeout(ok, 350 * (k + 1)));
   }
 }

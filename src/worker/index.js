@@ -135,7 +135,7 @@ async function sound(request, env, ctx, url) {
   if (!(await env.DESKS.get(env.DESKS.idFromName('desk')).may('sound' + (await who(request)), 60, 6e4)))
     return bad('One moment, then try again.', 429);
   const f = await appleSearch(s, home);
-  if (f === undefined) return bad('Apple is not answering just now.', 503);
+  if (f === undefined) return bad('Apple is not answering just now. ' + (globalThis.appleSaid || ''), 503);
   const out = json(f ? { url: f.url, art: f.art, ap: f.ap } : { none: true }, 200, {
     'Cache-Control': `public, max-age=${f ? 2592000 : 86400}`,
   });
