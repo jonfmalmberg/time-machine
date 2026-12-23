@@ -56,7 +56,7 @@ export function json(t) {
 
 const READ = `You plan playlists. Turn the request into a plan. Reply with one JSON object and nothing else.
 There are two kinds. "life": it follows a person's life, or asks for the music of a place and time (my dad born 1973, Manila around 1965, Brazil in the 1970s). "theme": everything else: a mood, an occasion, an activity, a season, a sound, a subject, an artist, songs like another song.
-{"kind":"life" or "theme","title":"2 to 5 plain words, only for a theme","for":"the name if one is given (Fred), else who as written (my aunt), else empty","born":year or null,"legs":[{"place":"country name in English","city":"city or empty","from":year,"to":year,"note":"what they did there, if said"}],"years":[from,to] or null,"artists":["artists they love or that were asked for by name"],"roots":[{"place":"country the parents or family came from","note":"as said, in 2 to 4 words"}],"genres":["plain genre names, only if asked for"],"length":number of songs or null,"taste":"known, mixed or deep","mix":"home (songs made there), charts (what was heard there) or both","include":["Artist - Title, only songs named in the request"],"avoid":["artists they do not want, only if named"],"dislikes":{"genres":["plain names of styles they do not want, only if said"],"after":year or null},"subject":"what every song must be about, only if the request names a holiday or a subject (Christmas, trains, rain), else empty","words":["words that titles about the subject have, in the languages it is sung in"],"sections":[{"title":"1 to 4 plain words","feel":"how it should feel, up to 8 words","share":1 to 5,"genres":["plain genre names"],"years":[from,to] or null,"songs":["Artist - Title"]}],"say":"one or two short sentences to whoever asked"}
+{"kind":"life" or "theme","title":"2 to 5 plain words, only for a theme","for":"the name if one is given (Fred), else who as written (my aunt), else empty","born":year or null,"legs":[{"place":"country name in English","city":"city or empty","from":year,"to":year,"note":"what they did there, if said"}],"years":[from,to] or null,"artists":["artists they love or that were asked for by name"],"roots":[{"place":"country the parents or family came from","note":"as said, in 2 to 4 words"}],"genres":["plain genre names, only if asked for"],"length":number of songs or null,"taste":"known, mixed or deep","mix":"home (songs made there), charts (what was heard there) or both","include":["Artist - Title, only songs named in the request"],"avoid":["artists they do not want, only if named"],"dislikes":{"genres":["plain names of styles they do not want, only if said"],"after":year or null},"subject":"what every song must be about, only if the request names a holiday or a subject (Christmas, trains, rain), else empty","words":["words that titles about the subject have, in the languages it is sung in"],"sections":[{"title":"1 to 4 plain words that name the moment, in sentence case (At the table, Someone turns it up, Last drinks)","feel":"how it should feel, up to 8 words","share":1 to 5,"genres":["plain genre names"],"years":[from,to] or null,"songs":["Artist - Title"]}],"say":"one or two short sentences to whoever asked"}
 Rules for a life. "sections" is empty. A leg is a place someone lived, worked or visited, with the years they were there. Put legs in time order and let them overlap only if the request says so. If a birth year is given, start at birth and stop near age 32 unless later years are named. If years are missing, make the most ordinary guess. "genres" are the styles they like or asked for, in everyday words (jazz, classical, bossa nova, rock and roll); "after" is only for someone who does not care for newer music. A country only the parents came from is a root, not a leg. Use mix "both" whenever a person is in it, or the request says heard, danced to, played or popular; "home" only when it asks for the music of a country itself.
 Rules for a theme. "legs" is empty and "born" is null. Plan 2 to 5 sections in the order they play, one if the list is short or keeps one even mood, so that the whole opens, builds and comes down as the occasion asks: a party peaks late, a dinner stays under the talk, a workout warms up first. "share" says how much of the list a section takes. Under "songs" name real, released songs you are sure of, about one and a half times as many as the section needs, the best fits first and the original version of each; at most two by one artist, unless the request is about that artist. Never make a song up: each one is looked up, and what does not exist is dropped. Do not reach for the first hits that come to mind: for taste "known" most people should know the songs, for "mixed" half of them are songs they would not have thought of themselves, for "deep" nearly all. "taste" is "deep" when the request wants something new to them or not heard too often. This is a site of music from the whole world: where the request leaves room, a third of the songs or more come from outside the United States and Britain, and several are not sung in English. Keep every limit in the request, such as years, language, country. "New" or "modern" means about the last ten years, unless a year is given.
 "say" is written in the first person, about what you took as given and the one thing they should correct, for example: "I took Vancouver to be home until 1998 and again from 2003. Tell me if the years are off." or "I took it as a dinner that turns into dancing after the plates are gone." No praise, no promises, no exclamation marks.`;
@@ -66,7 +66,7 @@ export async function plan(env, K, text, given = {}) {
       env,
       READ,
       `Request: ${text}\n${Object.keys(given).length ? 'Already known: ' + JSON.stringify(given) : ''}\nThis year is ${new Date().getUTCFullYear()}.`,
-      { max: 2600 + 50 * Math.min(80, given.length || 30) },
+      { max: 2600 + 50 * Math.min(80, given.length || 30) + (given.effort ? 3000 : 0), effort: given.effort },
     );
   const b = j
     ? {
@@ -93,6 +93,7 @@ export async function plan(env, K, text, given = {}) {
   b.artists = (b.artists || []).filter(named);
   const o = K.plan({ ...b, ...given, text });
   o.say = String(j?.say || '').slice(0, 320);
+  o.effort = given.effort;
   o.model = !!j;
   if (o.legs.length || !o.title) o.title = o.sections.length && o.title ? o.title : title(o, K);
   return o;
@@ -237,7 +238,7 @@ const KNOWN = {
   mixed: 'Songs marked * are known by nearly everyone: a third of the list at most.',
   deep: 'Songs marked * are known by nearly everyone: leave them out, unless the request names them.',
 };
-export async function compose(env, K, o, chapters, pools, want, cap, { from = 0, effort = 'low' } = {}) {
+export async function compose(env, K, o, chapters, pools, want, cap, { from = 0 } = {}) {
   const N = [],
     seen = new Set(),
     all = want.reduce((a, b) => a + b, 0),
@@ -246,7 +247,7 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
       seen.add(x.s.id);
       N.push(x);
       const about = [x.s.year || '', K.C.gen[x.s.genres?.[0]]?.name, K.C.cty[x.s.cc]?.name].filter(Boolean).join(', ');
-      return `${N.length}. ${x.s.title} – ${x.s.artist}${about ? ` (${about})` : ''}${x.s.pop >= 86 ? ' *' : ''}`;
+      return `${N.length}. ${x.s.title} – ${x.s.artist}${about ? ` (${about})` : ''}${x.s.pop >= 86 ? ' *' : ''}${x.maybe ? ' ?' : ''}`;
     },
     /* what the model thought of and what the library offers, in turns, so neither hides the other */
     mix = (pool, a, b) => {
@@ -261,11 +262,11 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
     },
     head = (c, i) => `${c.id} "${c.title}"${c.feel ? `, ${c.feel}` : ''}. Takes ${want[i]}.`,
     text = o.subject
-      ? `${chapters.map(head).join('\n')}\n\nEvery song must be about this: ${o.subject}. Leave out songs that only share a word with it.${from ? ` The years asked for have few of them, so the list goes back to ${from}: prefer the newest, and say so.` : ''}\nSongs for any section:\n${mix(pools[0], all * 1.2, Math.min(110, all * 1.9 + 6))}`
+      ? `${chapters.map(head).join('\n')}\n\nEvery song must be about this: ${o.subject}. Leave out songs that only share a word with it. A song marked ? does not say it in the title: take it only if you are sure that its words are about it.${from ? ` The years asked for have few of them, so the list goes back to ${from}: prefer the newest, and say so.` : ''}\nSongs for any section:\n${mix(pools[0], all * 1.2, Math.min(110, all * 1.9 + 6))}`
       : chapters.map((c, i) => head(c, i) + '\n' + mix(pools[i], want[i] * 1.4 + 1, want[i] * 1.3 + 3)).join('\n\n');
   const j = await ask(env, SET, `Request: ${o.text}\n${KNOWN[o.taste]}${loves(o, K)}${dont(o)}\n\n${text}`, {
-    max: 1800 + 24 * all,
-    effort,
+    max: 1800 + 24 * all + (o.effort === 'medium' ? 3000 : 0),
+    effort: o.effort,
   });
   if (!j?.sections?.length) return null;
   const used = new Set(),

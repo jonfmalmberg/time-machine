@@ -125,6 +125,9 @@ const MOODS = [
 /* Asked for something other than the songs everybody knows. */
 const FRESH =
   /thousand times|hundred times|too (often|many times)|overplayed|not the usual|no(thing| obvious| cliches?)? (obvious|usual|cliche)|hidden gems?|deep cuts?|lesser.known|obscure|underrated|never heard|(haven.?t|have not) heard|discover/i;
+/* New songs, and not New York, New Year, new wave or new to me. */
+const RECENT =
+  /\b(?:modern|recent|newer|latest|contemporary|current|today['’]?s|new)\s+(?!york|orleans|year|zealand|jersey|england|mexico|delhi|wave|age|jack|romantic|to\b)/i;
 export class Kitchen {
   constructor(file) {
     this.file = file;
@@ -487,6 +490,7 @@ export class Kitchen {
     const len = /\b(\d{1,3})\s*(?:songs|tracks)\b/i.exec(t);
     if (len) b.length = +len[1];
     if (FRESH.test(t)) b.taste = 'deep';
+    if (!b.years && !b.born && RECENT.test(t)) b.years = [NOW - 10, NOW];
     const love =
       /\b(?:loves?|likes?|adores?|fans? of|listens? to|listened to|favou?rites?(?: (?:are|is|were|was))?|grew up on|crazy about)\s+([^.;!?\n]{3,160})/gi;
     b.artists = [];
@@ -1105,7 +1109,12 @@ export class Kitchen {
       const n = f => A.filter(s => s.year >= f && s.year <= Y[1] + 1).length;
       while (from > 1900 && n(from) < need) from -= 3;
     }
-    found.forEach((s, i) => out.put(s, 74 - i * 0.4 - (within(s, Y) ? 0 : 40), 'named'));
+    /* A song thought of by name may only seem to be about it: when the title does not say so, whoever chooses is told. */
+    const says = s => (o.xmas && s.tags?.includes('~holiday')) || o.words.some(w => fold(s.title).includes(w));
+    found.forEach(
+      (s, i) =>
+        s && out.put(s, 74 - i * 0.4 - (within(s, Y) ? 0 : 40) - (says(s) ? 0 : 25), says(s) ? 'named' : 'maybe'),
+    );
     for (const s of A)
       if (!Y || (s.year >= from && s.year <= Y[1] + 1))
         out.put(s, 24 + known(s.pop) - (Y && s.year < Y[0] ? Math.min(24, (Y[0] - s.year) * 1.5) : 0));
@@ -1126,7 +1135,7 @@ export class Kitchen {
         )
           return;
         if (!s.prev && !s.dz && !s.yt && !s.ap) v -= 14;
-        out.set(s.id, { s, y: s.year || 0, v, why: '', named: how === 'named' });
+        out.set(s.id, { s, y: s.year || 0, v, why: '', named: !!how, maybe: how === 'maybe' });
       },
       list: () => [...out.values()].sort((a, b) => b.v - a.v),
     };

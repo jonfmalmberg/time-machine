@@ -234,7 +234,7 @@ export class Shelf {
         if (x)
           return {
             ap: x.trackId,
-            title: x.trackName,
+            title: tidy(x.trackName),
             artist: x.artistName,
             year: +String(x.releaseDate || '').slice(0, 4) || 0,
             art: artRef(x.artworkUrl100),
@@ -246,7 +246,7 @@ export class Shelf {
         x = best((await r.json()).data, x => [x.title, x.artist?.name, x.album?.title]);
       if (x) {
         const m = x.md5_image || x.album?.md5_image;
-        return { dz: x.id, title: x.title, artist: x.artist.name, year: 0, art: m ? 'dz:' + m : '', prev: '' };
+        return { dz: x.id, title: tidy(x.title), artist: x.artist.name, year: 0, art: m ? 'dz:' + m : '', prev: '' };
       }
     } catch (e) {}
     return null;
@@ -374,6 +374,13 @@ export class RemoteShelf extends Shelf {
     return L.map((_, i) => out[i] || null);
   }
 }
+/* A title as people know it: "Rain", not "Rain (Remastered 2009)" or "Rain (feat. Somebody)". */
+const tidy = t =>
+  String(t || '')
+    .replace(/\s*[([](?:feat\.?|ft\.?|with (?=[A-Z0-9])(?!You\b|Me\b))[^)\]]*[)\]]/g, '')
+    .replace(/\s*[([][^)\]]*\b(?:re-?master(?:ed)?|album version|radio edit|explicit|mono|stereo)\b[^)\]]*[)\]]/gi, '')
+    .replace(/\s+-\s+(?:\d{4}\s+)?(?:digital\s+)?re-?master.*$/i, '')
+    .trim() || t;
 export const artRef = u => {
   const m = /thumb\/([^/]+)\/v4\/..\/..\/..\/([0-9a-f-]{36})\/(.+)\/\d+x\d+/.exec(u || '');
   if (m) return `${m[1]}/${m[2].replace(/-/g, '')}/${m[3]}`;
