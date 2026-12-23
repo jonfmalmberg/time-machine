@@ -5,7 +5,7 @@ Called by build.py. Files go to dist/d/<version>/ and can be kept by a browser f
 import json, glob, os, re, collections, hashlib, math, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-NOW = 2026
+NOW = 2026  # the newest year with music in the library; build() works it out
 Y0 = 1900
 REG = {
     'eur': '#7b7bff',
@@ -125,9 +125,13 @@ def bucket(i):
 
 
 def build(out_dir):
+    global NOW
     pairs = jl('han.json')['pairs']
     HAN.update({ord(a): b for a, b in zip(pairs[::2], pairs[1::2])})
     songs = {r['id']: r for r in rows('data/songs/*.json')}
+    # a new year opens when the library holds a few hundred of its songs, not on the first of January
+    heard = collections.Counter((s.get('released') or {}).get('year') for s in songs.values())
+    NOW = max(y for y, n in heard.items() if y and n >= 300)
     arts = {r['id']: r for r in rows('data/artists/*.json')}
     media = {r['song']: r for r in rows('data/media/*.json')}
     ev = {r['id']: r for r in rows('data/evidence/*.json')}
@@ -268,7 +272,13 @@ def build(out_dir):
             for v, k in L[:60]:
                 f.append([at(k), y, *v][: 5 if v[2] else 4 if v[1] else 3])
             n_year[(c, y)] += min(20, len(L)) // 2
-        files[f'c/{c}/{d}.json'] = {'s': S, 'h': h, 'f': f}
+        # which of the songs made there come from which town, for someone who lived near it
+        town = collections.defaultdict(list)
+        for k, i in ix.items():
+            a = arts.get(songs[k]['credits'][0]['artist'], {}) if songs[k]['credits'] else {}
+            if a.get('city') and a.get('country') == c:
+                town[a['city']].append(i)
+        files[f'c/{c}/{d}.json'] = {'s': S, 'h': h, 'f': f, **({'t': dict(sorted(town.items()))} if town else {})}
     # ---- what a group of neighbours was hearing, and what the whole world was ----
     grp = {c: g for g, (_, L) in NEAR.items() for c in L.split()}
     NB = collections.defaultdict(lambda: collections.defaultdict(dict))
@@ -595,6 +605,7 @@ def build(out_dir):
     core = {
         'near': {g: [n, L] for g, (n, L) in NEAR.items()},
         'y0': Y0,
+        'now': NOW,
         'countries': [
             [
                 c['id'],

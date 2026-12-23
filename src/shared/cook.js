@@ -27,6 +27,14 @@ export const bump = a =>
 
 /* Lists that record an award or a radio jury say less about what people played. China's are of that kind, and there the songs of
    Taiwan and Hong Kong were at least as big, so its own lists count for a third. */
+/* Music with a devoted few and no place on the radio. */
+const HEAVY = new Set(
+  'metal thrash finnishmetal norwegianblackmeta metalcore symphonicmetal progmetal folkmetal industrial gabber hardstyle breakcore japanoise ~metal'.split(
+    ' ',
+  ),
+);
+/* Countries whose own music fills the radio: what the neighbours play counts for little there. */
+const LARGE = new Set('US GB BR IN JP KR FR DE IT ES MX AR TR EG NG RU ID JM CU GR'.split(' '));
 const JURY = { CN: 0.35 };
 
 /* Everyday words that mean a whole family of music, not the one genre of ours that happens to carry the name. */
@@ -84,8 +92,9 @@ export class Kitchen {
   }
   async core() {
     if (!this.C) {
-      const [c, h] = await Promise.all([this.file('core.json'), this.file('han.json')]);
+      const [c, h, t] = await Promise.all(['core.json', 'han.json', 'towns.json'].map(f => this.file(f)));
       setHan(h?.pairs);
+      c.towns = t || c.cities; // name, country, latitude, longitude, older names
       c.cty = Object.fromEntries(
         c.countries.map(r => [r[0], { id: r[0], name: r[1], region: r[2], n: r[5], years: r[6], the: r[7] }]),
       );
@@ -169,14 +178,15 @@ export class Kitchen {
         local: /british|bc|quebec|california|texas|hawaii|england|scotland|wales|bali/.test(f) ? q.trim() : '',
       };
     for (const r of c.countries) if (fold(r[1]) === f) return { iso: r[0], name: r[1] };
-    for (const r of c.cities) if (fold(r[0]) === f) return { iso: r[1], name: c.cty[r[1]]?.name, city: r[0] };
+    for (const r of c.towns)
+      if (fold(r[0]) === f || r[4]?.some(n => fold(n) === f)) return { iso: r[1], name: c.cty[r[1]]?.name, city: r[0] };
     for (const r of c.countries) {
       const n = fold(r[1]);
       if (n.length > 4 && ((n.includes(f) && f.length > 4) || (' ' + f + ' ').includes(' ' + n + ' ')))
         return { iso: r[0], name: r[1] };
     }
     for (const w of f.split(' ').filter(x => x.length > 4))
-      for (const r of c.cities) if (fold(r[0]) === w) return { iso: r[1], name: c.cty[r[1]]?.name, city: r[0] };
+      for (const r of c.towns) if (fold(r[0]) === w) return { iso: r[1], name: c.cty[r[1]]?.name, city: r[0] };
     return null;
   }
   findGenre(q) {
@@ -305,7 +315,8 @@ export class Kitchen {
       f = ' ' + fold(t) + ' ',
       names = [];
     for (const r of this.C.countries) names.push([fold(r[1]), r[0], '']);
-    for (const r of this.C.cities) if (r[0].length > 3) names.push([fold(r[0]), r[1], r[0]]);
+    for (const r of this.C.towns)
+      for (const n of [r[0], ...(r[4] || [])]) if (n.length > 3) names.push([fold(n), r[1], r[0]]);
     for (const [n, i] of [
       ['usa', 'US'],
       ['america', 'US'],
@@ -326,9 +337,12 @@ export class Kitchen {
       const at = f.indexOf(' ' + n + ' ');
       if (at < 0 || taken.some(q => at < q[1] && at + n.length > q[0])) continue;
       taken.push([at, at + n.length]);
-      P.push([at, i, c]);
+      P.push([at, i, c, at + n.length]);
     }
     P.sort((a, b) => a[0] - b[0]);
+    /* "Salvador, Bahia" is one place: a second name straight after a town of the same country only says where that is */
+    for (let k = P.length - 1; k > 0; k--)
+      if (P[k - 1][2] && P[k][1] === P[k - 1][1] && P[k][0] === P[k - 1][3] + 1) P.splice(k, 1);
     const at = [];
     for (const p of P) {
       const twin = b.legs.findIndex(
@@ -369,6 +383,22 @@ export class Kitchen {
           l.to = Math.max(...Y.map(y => y[1]));
         }
     } else if (Y.length) b.years = [Math.min(...Y.map(y => y[0])), Math.max(...Y.map(y => y[1]))];
+    /* "back in Vancouver since": a place they came from, once more */
+    const home =
+        /\bback (?:in|to|home in|home to) (\p{Lu}[\p{L}' .-]*?)(?=\s+(?:since|in|from|after|ever)\b|\s*[,.;!?]|\s*$)/u.exec(
+          t,
+        ),
+      again = home && this.findPlace(home[1]),
+      last = b.legs.at(-1);
+    if (again && last?.from && last.place + (last.city || '') !== again.iso + (again.city || '')) {
+      const y = +(/^\D{0,24}((?:19|20)\d\d)/.exec(t.slice(home.index + home[0].length)) || [])[1] || 0;
+      b.legs.push({
+        place: again.iso,
+        ...(again.city ? { city: again.city } : {}),
+        from: Math.max(last.from, y || last.to || last.from),
+        to: NOW,
+      });
+    }
     {
       const no = this.dislikes(t, b.born);
       let rest = f;
@@ -644,6 +674,20 @@ export class Kitchen {
       }
     return [...out.values()].sort((a, b) => b.v - a.v).slice(0, 160);
   }
+  /* The towns on our map within two hours of where someone lived: that scene was in the clubs and on the local radio. */
+  async scene(l) {
+    if (!l.city) return null;
+    this.SC ||= new Map();
+    const k = l.place + l.city;
+    if (!this.SC.has(k)) {
+      const f = fold(l.city),
+        all = this.C.cities.filter(r => r[1] === l.place),
+        at = all.find(r => fold(r[0]) === f) || this.C.towns.find(r => r[1] === l.place && fold(r[0]) === f),
+        km = r => 111 * Math.hypot(r[2] - at[2], (r[3] - at[3]) * Math.cos((at[2] * Math.PI) / 180));
+      this.SC.set(k, at ? all.filter(r => km(r) < 130).map(r => r[0]) : null);
+    }
+    return this.SC.get(k);
+  }
   /* What every candidate's worth is adjusted by: the genres asked for, the listener's age that year, how familiar it may be, their taste. */
   suit(v, s, y, o) {
     const T = this.tasteOf(o);
@@ -651,6 +695,7 @@ export class Kitchen {
     const own = s.tags.some(x => T.yes.has(x));
     if (T.after && y > T.after && !own && !s.aids.some(a => T.old?.has(a))) return -999;
     if (T.yes.size) v += o.born ? (own ? 16 : -3) : own ? 30 : -26;
+    if (o.born && s.tags.some(x => HEAVY.has(x) && !T.yes.has(x))) v -= 16;
     if (o.born) v *= 0.45 + 0.62 * bump(y - o.born);
     if (o.taste === 'known') v += (s.pop - 50) * 0.5;
     else if (o.taste === 'deep') v -= Math.max(0, s.pop - 55) * 0.8;
@@ -674,7 +719,7 @@ export class Kitchen {
             : c.rank
               ? `On the charts in ${the}, ${c.y}`
               : s.cc === l.place
-                ? `Made in ${the}, ${s.year || c.y}`
+                ? `${c.town ? 'From ' + c.town : 'Made in ' + the}, ${s.year || c.y}`
                 : `Heard in ${the}, ${c.y}`;
     return born && age >= 4 && age <= 45 ? `${w} · age ${age}` : w;
   }
@@ -683,10 +728,14 @@ export class Kitchen {
       D = [];
     for (let d = decadeOf(l.from); d <= decadeOf(l.to); d += 10) D.push(this.decade(l.place, d));
     const F = await Promise.all(D),
-      av = o.avoid.map(fold).filter(Boolean);
+      av = o.avoid.map(fold).filter(Boolean),
+      near = new Map();
+    for (const t of (await this.scene(l)) || [])
+      for (const d of F) for (const i of d?.t?.[t] || []) near.set(d.s[i][0], t);
     const put = (s, c) => {
       const f = fold(s.title + ' ' + s.artist);
       if (av.some(a => f.includes(a))) return;
+      if (near.has(s.id)) c = { ...c, town: near.get(s.id), v: c.v + 13 };
       const v = this.suit(c.v, s, c.y, o),
         q = out.get(s.id);
       if (v < -500) return;
@@ -841,7 +890,9 @@ export class Kitchen {
           ? [0.6, 0, 0.4]
           : jury
             ? [0.4, 0.45, 0.15]
-            : [0.45, 0.28, 0.27];
+            : LARGE.has(pool.find(c => !c.far)?.at)
+              ? [0.64, 0.08, 0.28]
+              : [0.45, 0.28, 0.27];
     part = G[3].length ? [...part.map(x => x * 0.7), 0.3] : [...part, 0];
     part = G[4].length ? [...part.map(x => x * 0.55), 0.45] : [...part, 0];
     const u = new Set(used),
@@ -851,6 +902,16 @@ export class Kitchen {
       if (part[k]) out.push(...this.pick(G[k], Math.round(n * part[k]), { used: u, artists: a, cap }));
     if (out.length < n) out.push(...this.pick(pool, n - out.length, { used: u, artists: a, cap }));
     return out.sort((x, y) => x.y - y.y);
+  }
+  /* A chapter without a model's help: the short list is the choice, and what it took is noted. */
+  take(pool, n, { used, artists, cap }) {
+    const P = this.shortlist(pool, n, { used, artists, cap });
+    for (const p of P) {
+      const a = p.s.aids[0] || p.s.artist;
+      used.add(p.s.id);
+      artists.set(a, (artists.get(a) || 0) + 1);
+    }
+    return P;
   }
   async genrePool(id, o) {
     const g = await this.file(`g/${id}.json`);
@@ -1015,14 +1076,8 @@ export class Kitchen {
     const pools = {};
     for (const c of C) {
       const L = (pools[c.id] = await this.widePool(c, o, c.n)),
-        P = (this.late(c, o) ? this.shortlist : this.pick).call(this, L, c.n, { used, artists, cap });
-      if (this.late(c, o))
-        P.forEach(p => {
-          used.add(p.s.id);
-          const a = p.s.aids[0] || p.s.artist;
-          artists.set(a, (artists.get(a) || 0) + 1);
-        });
-      P.forEach(p => out.push({ ...p, ch: c.id }));
+        P = this.take(L, c.n, { used, artists, cap });
+      for (const p of P) out.push({ ...p, ch: c.id });
       on?.(c, P);
     }
     /* a quiet place gives its spare songs to the chapters that have more to offer */

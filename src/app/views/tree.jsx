@@ -6,6 +6,7 @@ import { Icon } from '../ui/icons.jsx';
 import { SearchField, findGenres } from './search.jsx';
 import { at, back, go } from '../core/router.js';
 import { isDark, fmtYear } from '../core/store.js';
+import { NOW } from '../../shared/model.js';
 import * as P from '../core/player.js';
 const W0 = 1640,
   X0 = 150,
@@ -14,7 +15,7 @@ const W0 = 1640,
   HEAD = 26,
   GAP = 7,
   T0 = -1500,
-  T1 = 2026,
+  T1 = NOW,
   lg = y => Math.log((2056 - Math.min(T1, Math.max(T0, y))) / 30),
   L0 = lg(T0),
   sx = y => X1 - (lg(y) / L0) * (X1 - X0);

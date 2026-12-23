@@ -1,13 +1,13 @@
 /* The Worker. It answers five things and leaves every other file to Cloudflare's static hosting:
    the page itself (so a shared link shows what it links to), /api/rooms (playlists), /api/now (today's charts), /api/sound (a song's
    half minute, for phones that cannot ask Apple) and /mcp (outside agents). */
+import { DATA } from './generated.js'; // first: it also sets the library's newest year
 import { Room } from './room.js';
 import { Desk } from './desk.js';
 import { newId } from './mcp.js';
 import { artRef } from './shelf.js';
 import { artUrl, bucket } from '../shared/model.js';
 import { appleSearch, names, ofDeezer, pickDeezer } from '../shared/apple.js';
-import { DATA } from './generated.js';
 export { Room, Desk };
 const DB = {
   live: ['https://gbexturopkketdzeopdf.supabase.co', 'sb_publishable_rHZ5oxuln5GwfI1GktnHsw_ttp0e1-r'],

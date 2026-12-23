@@ -400,6 +400,8 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = [
   }
   A.sort((a, b) => b[1] - a[1]);
   const near = new Set(A.slice(0, 40).map(x => x[0])),
+    whole = h => (' ' + h + ' ').includes(' ' + f + ' '), // the artist's name itself, not a word here and a word there
+    named = new Set(A.filter(x => whole(L.hayA[x[0]])).map(x => x[0])),
     S = [];
   for (let i = 0; i < L.n; i++) {
     let m = 0;
@@ -410,11 +412,13 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = [
         ? rank(L.hayT[i]) * 30 + L.pop[i]
         : (t | m) !== all
           ? 0
-          : m === all
-            ? L.by[i].some(a => near.has(a))
-              ? 12 + L.pop[i] * 0.8
-              : 0
-            : 60 + L.pop[i];
+          : L.by[i].some(a => named.has(a))
+            ? 74 + L.pop[i] * 0.7
+            : m === all
+              ? L.by[i].some(a => near.has(a))
+                ? 12 + L.pop[i] * 0.8
+                : 0
+              : 60 + L.pop[i];
     if (v) S.push([i, v]);
   }
   for (const s of more)
@@ -424,7 +428,13 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = [
       // one found by another name or spelling comes after the plain matches
       S.push([
         s,
-        t === all ? rank(fold(s.title)) * 30 + s.pop : (t | m) === all && m !== all ? 60 + s.pop : 10 + s.pop * 0.8,
+        t === all
+          ? rank(fold(s.title)) * 30 + s.pop
+          : whole(fold(s.artist)) || s.aids.some(a => named.has(L.artists.id.indexOf(a)))
+            ? 74 + s.pop * 0.7
+            : (t | m) === all && m !== all
+              ? 60 + s.pop
+              : 10 + s.pop * 0.8,
       ]);
     }
   S.sort((a, b) => b[1] - a[1]);

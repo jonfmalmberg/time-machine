@@ -577,6 +577,12 @@ async function another(d) {
 const lastKept = signal(''); // only the song just kept offers a comment; a song taken out always asks why
 function JudgeRow({ x, s, m, L, list, i, ctx }) {
   const mute = P.silent.value.has(s.id),
+    here = country(L.doc.value.chapters.find(c => c.id === x.ch)?.place),
+    /* the chapter already says where; the year and the age stay on one line */
+    why = (x.why || '')
+      .replace(here ? ` in ${here.the ? 'the ' : ''}${here.name}` : '\0', '')
+      .replace(/^(Made|From|Heard)(?=, )/, '$1 there')
+      .replace(/(\d{4}) · age (\d+)/, '$1\u00a0·\u00a0age\u00a0$2'),
     now = P.now.value?.id === s.id,
     on = now && P.playing.value,
     v = m?.v || 0,
@@ -614,7 +620,7 @@ function JudgeRow({ x, s, m, L, list, i, ctx }) {
           {x.fresh && !v ? <em>New</em> : null}
         </span>
         <span class="ar trunc">{s.artist}</span>
-        <span class="wy">{[x.note, x.why].filter(Boolean).join(' · ')}</span>
+        <span class="wy">{[x.note, why].filter(Boolean).join(' · ')}</span>
         {m?.note && (
           <span class="nt">
             <Icon n="comment" />
@@ -657,7 +663,7 @@ function JudgeRow({ x, s, m, L, list, i, ctx }) {
               {
                 icon: 'info',
                 label: 'About this song',
-                href: s.id.startsWith('ap') ? null : '/song/' + s.id,
+                href: /^(ap|dz)\d+$/.test(s.id) ? null : '/song/' + s.id,
                 on: () => {},
               },
               { icon: 'plus', label: 'Add to another playlist', on: () => addTo(s) },

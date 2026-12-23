@@ -695,6 +695,7 @@ function Artists({ L, q, set, t, wide }) {
   const ix = useMemo(() => {
       const f = fold(t),
         ci = cc ? L.ccs.indexOf(cc) : -1,
+        fame = i => A.top[i] + 4 * Math.log2(1 + Math.min(60, A.count[i])), // their best known song, and how many we have
         out = [];
       for (let i = 0; i < A.n; i++) {
         if (!A.count[i] || (ci >= 0 && A.cc[i] !== ci) || (f && !L.hayA[i].includes(f))) continue;
@@ -702,7 +703,7 @@ function Artists({ L, q, set, t, wide }) {
       }
       out.sort(
         sort === 'pop'
-          ? (a, b) => A.top[b] * 2 + A.count[b] - (A.top[a] * 2 + A.count[a])
+          ? (a, b) => fame(b) - fame(a)
           : sort === 'most'
             ? (a, b) => A.count[b] - A.count[a]
             : (a, b) => (L.hayA[a] < L.hayA[b] ? -1 : 1),

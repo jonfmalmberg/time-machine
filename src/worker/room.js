@@ -351,7 +351,7 @@ export class Room extends DurableObject {
       L = [];
     for (const s of d.songs) {
       const v = d.marks[s.id]?.v || 0;
-      if (v && was[s.id] !== v && !/^(ap|dz)\d/.test(s.id)) {
+      if (v && was[s.id] !== v && !/^(ap|dz)\d+$/.test(s.id)) {
         was[s.id] = v;
         L.push({ s: s.id, p: cc[s.ch] || '', v });
       }

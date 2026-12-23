@@ -155,7 +155,11 @@ export async function chapter(env, K, o, c, pool, { used, artists, cap = 2, n = 
     }
   }
   if (got.length < n)
-    got = got.concat(K.pick(pool, n - got.length, { used, artists, cap }).map(x => ({ ...x, ch: c.id })));
+    got = got.concat(
+      (got.length ? K.pick(pool, n - got.length, { used, artists, cap }) : K.take(pool, n, { used, artists, cap })).map(
+        x => ({ ...x, ch: c.id }),
+      ),
+    );
   return got.sort((a, b) => a.y - b.y);
 }
 /* A second look at the whole list: a few weak songs go, for spares of the same chapter. */

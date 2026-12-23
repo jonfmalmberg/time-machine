@@ -157,7 +157,8 @@ export const flag = iso =>
       ? '🇽🇰'
       : String.fromCodePoint(...[...iso].map(c => 0x1f1a5 + c.charCodeAt(0)))
     : '';
-export const NOW = 2026;
+/* The library's newest year, set by build.py. It moves on when enough of a new year's songs are in, not on the first of January. */
+export const NOW = typeof __NOW__ === 'number' ? __NOW__ : 2026;
 /* Which small file a song or an artist is kept in. The same sum as bucket() in tools/site_data.py. */
 export const bucket = id => {
   let h = 0;

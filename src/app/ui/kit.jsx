@@ -229,7 +229,7 @@ export function SongMenu({ s, ctx, class: c = 'ib sm' }) {
           null,
           { icon: 'ext', label: 'Open in ' + SERVICE[sv], href: L[sv], out: true },
           { icon: 'share', label: 'Share', on: () => share(location.origin + '/song/' + s.id, s.title) },
-          !/^(ap|dz)\d/.test(s.id) && {
+          !/^(ap|dz)\d+$/.test(s.id) && {
             icon: 'flag',
             label: 'Something is wrong',
             on: () => openSheet(({ close }) => <ReportSheet s={s} close={close} />),

@@ -90,6 +90,9 @@ def build(dev=False):
         print(f'data {ver}: {n} files, {size / 1e6:.1f} MB')
     if not os.path.isdir(os.path.join(ROOT, 'node_modules', 'preact')):
         sh('npm', 'ci', '--no-audit', '--no-fund')
+    now = json.load(open(os.path.join(DIST, 'd', ver, 'core.json'), encoding='utf-8'))[
+        'now'
+    ]  # the library's newest year
     a = os.path.join(DIST, 'a')
     shutil.rmtree(a, ignore_errors=True)
     sh(
@@ -103,6 +106,7 @@ def build(dev=False):
         '--loader:.svg=text',
         '--external:/a/*',
         f'--define:__DATA__="{ver}"',
+        f'--define:__NOW__={now}',
         '--outdir=dist/a',
         '--entry-names=[name]-[hash]',
         '--log-level=warning',
@@ -136,7 +140,7 @@ def build(dev=False):
     )
     open(os.path.join(DIST, 'plan.json'), 'w', encoding='utf-8').write(public(json.dumps(plan(), ensure_ascii=False)))
     open(os.path.join(ROOT, 'src', 'worker', 'generated.js'), 'w').write(
-        f"/* Written by build.py. */\nexport const DATA = '{ver}';\nexport const WIDGET = {json.dumps(widget())};\n"
+        f"/* Written by build.py. */\nglobalThis.__NOW__ = {now};\nexport const DATA = '{ver}';\nexport const WIDGET = {json.dumps(widget())};\n"
     )
     print(
         f'page {js} {os.path.getsize(os.path.join(a, js)) / 1e3:.0f} KB, {css} {os.path.getsize(os.path.join(a, css)) / 1e3:.0f} KB, {time.time() - t0:.1f} s'

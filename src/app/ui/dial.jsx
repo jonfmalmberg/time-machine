@@ -2,7 +2,8 @@
    The small bars under the ticks show how much there is to hear in each year. */
 import { useEffect, useRef } from 'preact/hooks';
 import { isDark, theme } from '../core/store.js';
-export function Dial({ value, onChange, onSettle, from = 1900, to = 2026, heat, height = 92, gap = 11 }) {
+import { NOW } from '../../shared/model.js';
+export function Dial({ value, onChange, onSettle, from = 1900, to = NOW, heat, height = 92, gap = 11 }) {
   const cv = useRef(),
     st = useRef({ x: value, v: 0, drag: null, raf: 0, last: value, snap: null });
   const cb = useRef({});

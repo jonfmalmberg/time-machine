@@ -4,7 +4,21 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { fold, artUrl, prevUrl, song, made, charted, flag, decadeOf } from '../src/shared/model.js';
+import {
+  fold,
+  artUrl,
+  prevUrl,
+  song,
+  made,
+  charted,
+  flag,
+  decadeOf,
+  forms,
+  bones,
+  sounds,
+  alike,
+  NOW,
+} from '../src/shared/model.js';
 import { Kitchen } from '../src/shared/cook.js';
 import { exportText } from '../src/shared/export.js';
 import { refOfArt } from '../src/shared/apple.js';
@@ -258,4 +272,34 @@ await test('the Spotify text keeps order and count, and splits when it is long',
   const csv = exportText(doc, 'csv')[0].trim().split('\n');
   assert.equal(csv.length, doc.songs.length + 1);
 });
+await test('a return, a region and an old name are read', () => {
+  const legs = t => K.plan({ ...K.read(t), text: t }).legs.map(l => `${l.city || l.place} ${l.from}-${l.to}`);
+  assert.deepEqual(
+    legs('My dad, born 1973 in Vancouver, worked in Antofagasta, Chile from 1998 to 2003, back in Vancouver since.'),
+    ['Vancouver 1973-1998', 'Antofagasta 1998-2003', `Vancouver 2003-${NOW}`],
+  );
+  assert.deepEqual(legs('A woman born 1980 in Salvador, Bahia, who moved to Lisbon in 2010').slice(0, 1), [
+    'Salvador 1980-2010',
+  ]);
+  assert.equal(legs('Born in Bombay in 1960, went to Leeds in 1985')[0], 'Mumbai 1960-1985');
+});
+await test('the scene of a town counts for someone who lived there', async () => {
+  const o = K.plan({
+      born: 1980,
+      legs: [{ place: 'BR', city: 'Salvador', from: 1990, to: 1999 }],
+      length: 12,
+      text: '',
+    }),
+    L = await K.pool(o.legs[0], o);
+  assert.ok(L.slice(0, 30).filter(c => c.why.startsWith('From Salvador')).length >= 4);
+});
+await test('a title is known by each way it is written', () => {
+  assert.deepEqual(forms('انت عمري (Enta Omri)').slice(1), ['انت عمري', 'enta omri']);
+  assert.ok(forms('真夜中のドア〜Stay With Me').includes('stay with me'));
+  assert.deepEqual(forms('Amor eterno (En Vivo)'), ['amor eterno en vivo', 'amor eterno']);
+  assert.equal(bones('Alf Leila Wa Leila'), bones('lf lylh wlylh'));
+  assert.ok(alike(sounds('Vuli Ndlela'), sounds('Vulindlela')) === 1);
+  assert.ok(alike(sounds('Hello'), sounds('Help')) < 0.84);
+});
+
 console.log(n + ' unit checks passed');
