@@ -221,11 +221,38 @@ NOW_IN = {
     'CS': ['RS', 'ME'],
     'XC': ['CZ', 'SK'],
 }
+# Where the famous live is not where they are from: Tina Turner of Tennessee stands under Switzerland, Shirley Bassey of Cardiff under
+# Monaco. For these countries the place of birth counts.
+HAVEN = set('CH MC LI AD LU BS KY BM AE GI IM JE GG'.split())
+iso = {}
+for l in open(DUMP + 'iso_3166_1', encoding='utf-8'):
+    a, c = l.split()[:2]
+    iso[int(a)] = c
+
+
+def land(a, d=0):
+    if a in iso:
+        return iso[a]
+    return next((c for p in parent.get(a, ()) if d < 7 for c in [land(p, d + 1)] if c), '')
+
+
+moved_home = []
 for l in open(DUMP + 'artist', encoding='utf-8'):
     r = l.split('\t')
     i = int(r[0])
     if i in num:
         o = info[num[i]]
+        if o['c'] in HAVEN and o['t'] == '1' and r[17] != '\\N':
+            c = land(int(r[17]))
+            c = (
+                c
+                if c not in NOW_IN
+                else next((x for x in NOW_IN[c] if city_of(int(r[17]), x) is not None), NOW_IN[c][0])
+            )
+            if c in CS and c != o['c']:
+                moved_home.append((pop.get(num[i], 0), o['n'], o['c'], c))
+                o['c'] = c
+                r[11] = r[17]
         if o['c'] in NOW_IN:
             L = NOW_IN[o['c']]
             o['c'] = next((c for a in (r[11], r[17]) if a != '\\N' for c in L if city_of(int(a), c) is not None), L[0])
@@ -246,6 +273,7 @@ for l in open(DUMP + 'artist_alias', encoding='utf-8'):
         ali[a].append(((r[3] == 'en') * 4 + (r[14] == 't') * 2 + (r[7] != '3'), -len(r[2]), r[2]))
 for a, L in ali.items():
     info[num[a]]['al'] = max(L)[2]
+say('living elsewhere', len(moved_home), sorted(moved_home, reverse=True)[:40])
 say('cities', sum('city' in o for o in info.values()), 'latin names', len(ali))
 
 # ---- the services ----
@@ -467,6 +495,13 @@ ST = Styles(REPO, rows('data/presence.json'))
 atags = {}
 for j in lines('artists_mb.jsonl'):
     atags[j['mb']] = j.get('tags') or []
+DGS = {}  # what most of an artist's records are filed under at Discogs: asked when nobody else names a genre
+p = os.path.join(CACHE, 'dg_styles.tsv')
+if os.path.exists(p):
+    for l in open(p, encoding='utf-8'):
+        m, L = l.rstrip('\n').split('\t')
+        if m in info:
+            DGS[m] = [(x.rpartition(':')[0], int(x.rpartition(':')[2])) for x in L.split('|')]
 
 # ---- first years from Wikidata, for what MusicBrainz has no date of, or only that of a reissue ----
 WD = {}  # (artist, title key) -> (year, whether the page names several performers: then the year is that of the first of them)
@@ -503,6 +538,54 @@ def wiki_year(m, K, y):
 
 
 say('years from Wikidata', len(WD))
+
+# ---- first years from Discogs (step 24): singles and albums by name ----
+DG = {}
+p = os.path.join(CACHE, 'dg_years.tsv')
+if os.path.exists(p):
+    for l in open(p, encoding='utf-8'):
+        m, k, y = l.rstrip('\n').split('\t')
+        if m in info:
+            DG[(m, k)] = int(y)
+dg = collections.Counter()
+
+
+def discogs_year(m, K, y, by, yl, ya):
+    """What Discogs changes in the year of a song: (year, source). y and by are what we have, yl is the first year on a chart, ya the year
+    of the release Apple plays. An album can bear a name before the song of that name is out, and a demo or somebody else's song can
+    be older than the record everybody knows, so it takes two to overrule a year."""
+    i = info[m]
+    if y and not plausible(i, y) and not (yl and yl <= y + 1):
+        y, by = 0, ''  # the year of the song somebody else sang first
+        dg['not theirs'] += 1
+    yd = min((DG[(m, k)] for k in K if (m, k) in DG), default=0)
+    if yd and not plausible(i, yd):
+        yd = 0
+    ya = ya if ya and plausible(i, ya) else 0
+    if not y:
+        c = [v for v in (yd, yl) if v]
+        if not c:
+            return 0, ''
+        dg['had none'] += 1
+        y = min(c)
+        if yd and ya and ya < y - 1:
+            y = ya
+        return y, 'first list' if y == yl and y != yd else 'discogs'
+    if not yd:
+        return y, by
+    if yl and y <= yl - 3 and abs(yd - yl) <= 2 and (abs(ya - yl) <= 2 or by == 'wikidata' or not ya):
+        dg['a demo, or another song'] += 1
+        return min(v for v in (yd, ya, yl) if v), 'discogs'  # Discogs, the charts and Apple agree on a later one
+    if yd < y and by == 'first list':
+        dg['before the chart'] += 1
+        return yd, 'discogs'  # the chart says when it was heard, not when it came out
+    if yd <= y - 2 and not (ya and abs(ya - y) <= 1):
+        dg['a reissue'] += 1
+        return (ya if ya and ya < yd and yd - ya < 13 else yd), 'discogs'
+    return y, by
+
+
+say('years from Discogs', len(DG))
 
 # ---- first recordings, of the time before the LP (step 21) ----
 OLD, OLD_N = {}, collections.defaultdict(list)
@@ -634,14 +717,16 @@ for k, s in songs.items():
         # Wikidata dates the song, not the version: a hit seldom charts five years after it came out
         if yw and (not y or (yw < y and not (yl and yw < yl - 4))):
             y = yw
-        o_, by = old_year(ms[0], KK, y, yl) if ms and ms[0] in info else (0, '')
-        if o_:
-            y = o_
+        by = 'musicbrainz' if ym and y == ym else 'wikidata' if yw and y == yw else 'first list'
+        if ms and ms[0] in info:
+            y, by = discogs_year(ms[0], KK, y, by, yl, ya)
+            o_, b_ = old_year(ms[0], KK, y, yl)
+            if o_:
+                y, by = o_, b_
         if y:
-            s['released'] = {
-                'year': y,
-                'source': by or ('musicbrainz' if ym and y == ym else 'wikidata' if y == yw else 'first list'),
-            }
+            s['released'] = {'year': y, 'source': by}
+        else:
+            s.pop('released', None)
     cc = next((country_of(c['artist']) for c in s['credits'] if country_of(c['artist'])), '')
     u = heard_by([x['mb']]) if x.get('mb') else 0
     o['pop'] = fame(am, D[1] if D else 0, u, x.get('n', 0), order, s['title'], k)
@@ -653,10 +738,10 @@ for k, s in songs.items():
             CHART[am][kk] = max(CHART[am].get(kk, (0, 0)), (CH_S[k], -PEAK[k]))
     style = (x.get('tags') or [], atags.get(am) or [])
     label = A[1][3] if A else ''
-    g = ST.fine(*style, cc, y, label) if not s.get('genre') else []
+    g = (ST.fine(*style, cc, y, label) or ST.fine([], DGS.get(am) or [], cc, y, label)) if not s.get('genre') else []
     if g:
         o['g'] = g
-    o['b'] = ST.broad(*style, label)
+    o['b'] = ST.broad(*style, label) or ST.broad([], DGS.get(am) or [], label)
     if s.get('added') == 'asked':
         o = {
             **{a: b for a, b in before.get(k, {}).items() if a != 'song'},
@@ -714,6 +799,9 @@ def year_of(m, j, A, D):
         y = yw
     if ya and ya < y - 1 and (not b or ya > b + 10):
         y = ya
+    y, by = discogs_year(m, [j[1]], y, 'musicbrainz', 0, ya)
+    if by == 'discogs':
+        by_session[(m, j[1])] = by
     if not y:
         # an artist of the download age, or a date within a lifetime that is over: the release, not a reissue
         ok = ya and b and (b >= (1975 if person else 1995) or (e and person and b + 11 < ya <= e))
@@ -1032,11 +1120,11 @@ for n_, x in enumerate(newS):
         o['ap'] = int(q['a'][0].split(':')[0])
     style = (RTG[n_].most_common(10) if n_ in RTG else [], AT.get(m, []))
     label = A[1][3] if A else ''
-    g = ST.fine(*style, cc, y, label)
+    g = ST.fine(*style, cc, y, label) or ST.fine([], DGS.get(m) or [], cc, y, label)
     if g:
         o['g'] = g
         g_n += 1
-    o['b'] = ST.broad(*style, label)
+    o['b'] = ST.broad(*style, label) or ST.broad([], DGS.get(m) or [], label)
     media[sid] = {a: b for a, b in o.items() if b}
     made_by[sid] = (m, k)
 say('library now', len(songs), 'new with a genre', g_n)

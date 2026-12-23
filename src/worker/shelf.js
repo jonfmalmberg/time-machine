@@ -50,7 +50,7 @@ export class Shelf {
       ),
     ));
   }
-  async lines(q, { limit = 20, cc = '', from = 0, to = 0 } = {}) {
+  async lines(q, { limit = 20, cc = '', from = 0, to = 0, known = false } = {}) {
     const W = fold(q).split(' ').filter(Boolean);
     if (!W.length) return [];
     const f = W.join(' '),
@@ -84,7 +84,7 @@ export class Shelf {
         out.push({ id, forms, a: ar, y, cc: c, pop: +pop, v: v + +pop / 16 });
       }
     }
-    return out.sort((a, b) => b.v - a.v).slice(0, limit);
+    return out.sort(known ? (a, b) => b.pop - a.pop : (a, b) => b.v - a.v).slice(0, limit);
   }
   /* The same when nothing is found, for a word written together or apart, with one letter or two: "vulindlela", "awaara hoon". */
   async loose(q, limit) {

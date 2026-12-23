@@ -13,6 +13,9 @@ const S = (v, n) =>
     .slice(0, n);
 const MAX = 120;
 
+const FIRST = 'Here is a first version. Listen, and mark what does not fit.',
+  BY_RULE =
+    'My daily allowance for thinking is used up, so this list was made by rule: well known songs that suit it, the oldest first. Mark what does not fit, or ask again tomorrow for a list with more thought in it.';
 export class Room extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env);
@@ -232,8 +235,8 @@ export class Room extends DurableObject {
       by: 'house',
       at: Date.now(),
       text: d.songs.length
-        ? o.say || 'Here is a first version. Listen, and mark what does not fit.'
-        : 'I could not place that. Name a country or city, and the years, and send it again.',
+        ? o.say || (o.model ? FIRST : BY_RULE)
+        : 'I could not make a list of that. Say what it is for (a dinner, a run), what it should be about, or whose life it follows, with a birth year and the places.',
       rev: 1,
     });
     await this.save();
@@ -300,15 +303,10 @@ export class Room extends DurableObject {
     if (c.say) o.say = c.say;
     for (const [i, L] of c.out.entries()) {
       const short = want[i] - L.length;
-      if (short > 0)
-        L.push(
-          ...K.pick(K.offer(pools[i], want[i] * 3 + 20), short, {
-            used: c.used,
-            artists: c.artists,
-            cap,
-            spread: false,
-          }),
-        );
+      if (short > 0) {
+        const more = K.offer(pools[i], short, { used: c.used, artists: c.artists, cap });
+        L.push(...(L.length ? more : more.sort((a, b) => a.y - b.y)));
+      }
     }
     await this.shelf.songs(c.out.flat().map(x => x.s.id));
     const S_ = [];

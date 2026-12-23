@@ -74,7 +74,7 @@ export class Desk extends DurableObject {
     await this.shelf.core();
     const L = new Map();
     for (const w of words)
-      for (const l of await this.shelf.lines(w, { limit: 600 }))
+      for (const l of await this.shelf.lines(w, { limit: 900, known: true }))
         if (l.forms.some(f => (' ' + f + ' ').includes(' ' + w + ' '))) L.set(l.id, l);
     return Promise.all(
       [...L.values()]
