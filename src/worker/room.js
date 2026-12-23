@@ -297,8 +297,9 @@ export class Room extends DurableObject {
     }
     return out;
   }
-  /* Songs the person named. Ones the library does not hold are looked up in Apple's catalogue. */
-  /* mine: the listener's own words, when it was the model that put the list together. What they did not name is taken only from the library, and says what it is. */
+  /* Songs the person named. Ones the library does not hold are looked up in Apple's catalogue.
+     mine: the listener's own words, when it was the model that put the list together. What they did not name is taken only from the
+     library, and says what it is. */
   async asked(list, C, dflt, mine) {
     const T = mine === undefined ? null : ' ' + fold(mine) + ' ',
       named = r =>
@@ -314,7 +315,11 @@ export class Room extends DurableObject {
       let x = s && {
         s,
         y: s.year || 0,
-        why: named(ref) ? (s.year ? `Asked for · ${s.year}` : 'Asked for') : await this.fact({ s, y: s.year }, {}),
+        why: named(ref)
+          ? s.year
+            ? `Asked for · ${s.year}`
+            : 'Asked for'
+          : await this.fact({ s, y: s.year }, C[0] || {}),
       };
       if (!x && named(ref)) {
         const m = String(ref).split(/\s+[-–—]\s+/);
@@ -478,7 +483,22 @@ export class Room extends DurableObject {
       const a = s.s[3]?.[0] || s.s[2];
       artists.set(a, (artists.get(a) || 0) + 1);
     }
-    const add = [];
+    const add = [],
+      mine = ' ' + fold(job.text) + ' ',
+      by = s => s.aids?.[0] || s.artist.split(',')[0],
+      /* two songs by one artist, unless the listener asked for that artist */
+      full = s => (artists.get(by(s)) || 0) >= 2 && !mine.includes(' ' + fold(s.artist.split(',')[0]) + ' '),
+      /* a song goes where it was heard: an older one found for a late chapter belongs to the years it comes from */
+      home = (x, c) => {
+        const y = x.y || x.s.year;
+        if (!y || !c.from || (y >= c.from - 10 && y <= c.to + 2)) return c.id;
+        return (d.chapters.find(z => z.from && y >= z.from - 1 && y <= z.to) || c).id;
+      },
+      take = (x, c) => {
+        used.add(x.s.id);
+        artists.set(by(x.s), (artists.get(by(x.s)) || 0) + 1);
+        add.push({ ...x, ch: home(x, c) });
+      };
     const less = new Set(r.less || []);
     o.avoid = avoid;
     K.refuse(o, job.text, r.dislikes || {});
@@ -488,9 +508,8 @@ export class Room extends DurableObject {
       let n = Math.max(0, Math.min(20, +f.n || 0));
       const inc = await this.asked([...(f.songs || [])], [c], c.id, job.text);
       for (const x of inc)
-        if (!used.has(x.s.id) && add.length < 40) {
-          used.add(x.s.id);
-          add.push({ ...x, ch: c.id });
+        if (!used.has(x.s.id) && add.length < 40 && !full(x.s)) {
+          take(x, c);
           n--;
         }
       for (const a of (f.artists || []).slice(0, 5)) {
@@ -504,15 +523,12 @@ export class Room extends DurableObject {
             .slice(0, Math.min(2, n)),
           L = (await Promise.all(Q.map(l => this.shelf.song(l.id)))).filter(Boolean).map(r => r.song);
         for (const s of L) {
-          used.add(s.id);
-          add.push({
-            s,
-            y: s.year,
-            why: (' ' + fold(job.text) + ' ').includes(' ' + fold(a) + ' ')
-              ? `Asked for · ${s.year || s.artist.split(',')[0]}`
-              : await this.fact({ s, y: s.year }, {}),
-            ch: c.id,
-          });
+          if (full(s)) continue;
+          const x = { s, y: s.year };
+          x.why = mine.includes(' ' + fold(a) + ' ')
+            ? `Asked for · ${s.year || s.artist.split(',')[0]}`
+            : await this.fact(x, c);
+          take(x, c);
           n--;
         }
       }
@@ -549,7 +565,7 @@ export class Room extends DurableObject {
             n,
             extra: `These replace songs the listener rejected. Their message: ${job.text || '(none)'}`,
           });
-      add.push(...got.map(x => ({ ...x, ch: c.id })));
+      add.push(...got.map(x => ({ ...x, ch: home(x, c) })));
     }
     d.rev++;
     for (const id of Object.keys(d.marks)) if (lose.has(id)) delete d.marks[id];
@@ -572,16 +588,17 @@ export class Room extends DurableObject {
       songs.splice(k + 1, 0, s);
     }
     d.songs = songs;
+    this.join();
     d.state = 'ready';
     this.spent();
     const n = add.length,
       no = [...(o.dislikes?.names || []), o.dislikes?.after ? `new pop after ${o.dislikes.after}` : ''].filter(Boolean),
       list = L => (L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1]),
-      words = r.say
-        ? S(r.say, 400)
-        : n || gone.length
-          ? `${gone.length ? `${gone.length} out` : 'Nothing out'}. ${n ? `In: ${list(add.slice(0, 5).map(x => `“${x.s.title}” by ${x.s.artist.split(',')[0]}`))}${n > 5 ? `, and ${n - 5} more` : ''}.` : 'I found nothing to put in their place.'}${no.length ? ` I am leaving out ${list(no)}.` : ''}`
-          : 'I found nothing better for that. Name an artist, a genre or a year and I will look there.';
+      did =
+        n || gone.length
+          ? `${gone.length ? `${gone.length} out` : 'Nothing out'}. ${n ? `In: ${list(add.slice(0, 5).map(x => `“${x.s.title}” by ${x.s.artist.split(',')[0]}`))}${n > 5 ? `, and ${n - 5} more` : ''}.` : 'I found nothing to put in their place.'}`
+          : 'I found nothing better for that. Name an artist, a genre or a year and I will look there.',
+      words = r.say ? `${S(r.say, 260)} ${did}` : `${did}${no.length ? ` I am leaving out ${list(no)}.` : ''}`;
     d.log.push({
       k: 'say',
       by: 'house',
@@ -709,7 +726,9 @@ export class Room extends DurableObject {
       const r = await this.shelf.song(x.s.id),
         C = this.shelf.kitchen.C,
         near = h => h[1] && (!x.s.year || Math.abs(h[1] - x.s.year) <= 3),
-        h = (r?.in || []).find(h => h[0] === ch.place && near(h)) || (ch.place ? null : (r?.in || []).find(near));
+        there = [...new Set([ch.place, ...this.doc.chapters.map(c => c.place)])].filter(Boolean),
+        L = (r?.in || []).filter(near),
+        h = there.length ? there.map(p => L.find(h => h[0] === p)).find(Boolean) : L[0];
       if (h) {
         const n = (C.cty[h[0]]?.the ? 'the ' : '') + C.cty[h[0]]?.name;
         return h[4] > 1
@@ -718,9 +737,25 @@ export class Room extends DurableObject {
             ? `No. 1 in ${n}, ${h[1]}`
             : `On the charts in ${n}, ${h[1]}`;
       }
-      return [C.cty[x.s.cc]?.name, x.s.year].filter(Boolean).join(', ');
+      return [C.gen[x.s.genres?.[0]]?.name || C.cty[x.s.cc]?.name, x.s.year].filter(Boolean).join(', ');
     } catch (e) {
       return '';
+    }
+  }
+  /* A chapter left with a song or none after a review joins the one before it, when both are of the same place. */
+  join() {
+    const d = this.doc;
+    for (let i = d.chapters.length - 1; i > 0; i--) {
+      const c = d.chapters[i],
+        b = d.chapters[i - 1];
+      if (!c.place || c.place !== b.place || d.songs.filter(s => s.ch === c.id).length > 1) continue;
+      const m = /^(.*), age (\d+) to (\d+)$/.exec(b.title),
+        k = /^(.*), age (\d+) to (\d+)$/.exec(c.title);
+      if (!m || !k || m[1] !== k[1]) continue;
+      b.title = `${m[1]}, age ${m[2]} to ${k[3]}`;
+      b.to = Math.max(b.to || 0, c.to || 0);
+      for (const s of d.songs) if (s.ch === c.id) s.ch = b.id;
+      d.chapters.splice(i, 1);
     }
   }
   async edit(e, by = 'guest') {
