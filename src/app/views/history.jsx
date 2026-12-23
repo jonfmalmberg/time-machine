@@ -10,23 +10,227 @@ import { get, put, fmtYear } from '../core/store.js';
 import { useEffect } from 'preact/hooks';
 
 const course = () => load('course.json');
-const era = e => e[0] < -5e8 ? 'Before 1000' : e[1] > 5e8 ? `${e[0]} to now` : `${e[0]} to ${e[1]}`;
+const era = e => (e[0] < -5e8 ? 'Before 1000' : e[1] > 5e8 ? `${e[0]} to now` : `${e[0]} to ${e[1]}`);
 /* The songs of a chapter: the stops chosen for it. */
-const stops = async c => { const L = await Promise.all((c.stops || []).map(async s => { const r = await songInfo(s.id); return r && { ...r.song, note: s.note }; })); return L.filter(Boolean); };
-export function History(){ const { d } = useLoad(course, []), read = get('read', {}); return <main class="page"><div class="top"><div class="grow" /><Avatar /></div><h1 class="big">How music moved</h1><p class="lead" style="margin:6px 0 22px">Eleven chapters, a few minutes each, with the songs playing as you read.</p>
-  {!d ? <Skeleton /> : <div class="chs">{d.chapters.map((c, i) => <ChapterCard key={i} c={c} i={i} read={read[i]} />)}</div>}
-  <a class="treecard" href="/tree"><TreeArt /><div><div class="h2">The family tree</div><p class="sub">All {core.value.genres.length} genres on one map of time: what each came from, and what it led to.</p></div></a>
-  <Sec title="Start from a sound" href="/library/genres"><div class="wrap">{['blues', 'son', 'tango', 'highlife', 'bossa', 'ska', 'soul', 'fado', 'gamelan', 'raga', 'disco', 'hiphop', 'house', 'afrobeat', 'cumbia', 'kpop'].filter(genre).map(g => <a key={g} class="chip" href={'/genre/' + g}>{genre(g).name}</a>)}</div></Sec></main>; }
-function ChapterCard({ c, i, read }){ const { d } = useLoad(() => stops({ stops: (c.stops || []).slice(0, 5) }), [i]); const p = d?.find(s => s.art); return <a class="chc" href={'/history/' + (i + 1)}><span class="cpic">{p ? <Pic src={artUrl(p.art, 400)} /> : null}</span><span class="grow"><small>{era(c.era)}</small><b>{c.title}</b><span>{c.q}</span></span>{read ? <Icon n="check" class="done" /> : <Icon n="chev" class="chev" />}</a>; }
+const stops = async c => {
+  const L = await Promise.all(
+    (c.stops || []).map(async s => {
+      const r = await songInfo(s.id);
+      return r && { ...r.song, note: s.note };
+    }),
+  );
+  return L.filter(Boolean);
+};
+export function History() {
+  const { d } = useLoad(course, []),
+    read = get('read', {});
+  return (
+    <main class="page">
+      <div class="top">
+        <div class="grow" />
+        <Avatar />
+      </div>
+      <h1 class="big">How music moved</h1>
+      <p class="lead" style="margin:6px 0 22px">
+        Eleven chapters, a few minutes each, with the songs playing as you read.
+      </p>
+      {!d ? (
+        <Skeleton />
+      ) : (
+        <div class="chs">
+          {d.chapters.map((c, i) => (
+            <ChapterCard key={i} c={c} i={i} read={read[i]} />
+          ))}
+        </div>
+      )}
+      <a class="treecard" href="/tree">
+        <TreeArt />
+        <div>
+          <div class="h2">The family tree</div>
+          <p class="sub">
+            All {core.value.genres.length} genres on one map of time: what each came from, and what it led to.
+          </p>
+        </div>
+      </a>
+      <Sec title="Start from a sound" href="/library/genres">
+        <div class="wrap">
+          {[
+            'blues',
+            'son',
+            'tango',
+            'highlife',
+            'bossa',
+            'ska',
+            'soul',
+            'fado',
+            'gamelan',
+            'raga',
+            'disco',
+            'hiphop',
+            'house',
+            'afrobeat',
+            'cumbia',
+            'kpop',
+          ]
+            .filter(genre)
+            .map(g => (
+              <a key={g} class="chip" href={'/genre/' + g}>
+                {genre(g).name}
+              </a>
+            ))}
+        </div>
+      </Sec>
+    </main>
+  );
+}
+function ChapterCard({ c, i, read }) {
+  const { d } = useLoad(() => stops({ stops: (c.stops || []).slice(0, 5) }), [i]);
+  const p = d?.find(s => s.art);
+  return (
+    <a class="chc" href={'/history/' + (i + 1)}>
+      <span class="cpic">{p ? <Pic src={artUrl(p.art, 400)} /> : null}</span>
+      <span class="grow">
+        <small>{era(c.era)}</small>
+        <b>{c.title}</b>
+        <span>{c.q}</span>
+      </span>
+      {read ? <Icon n="check" class="done" /> : <Icon n="chev" class="chev" />}
+    </a>
+  );
+}
 /* A small drawing of branching lines, in the colours of the regions. */
-const TreeArt = () => { const cols = Object.values(core.value.regcol); return <svg viewBox="0 0 120 90" class="tart" aria-hidden="true">{cols.slice(0, 9).map((c, i) => { const y = 9 + i * 9, x = 16 + (i * 37) % 46; return <g key={i} stroke={c} fill="none" stroke-width="3" stroke-linecap="round"><path d={`M${x} ${y}H112`} />{i > 0 && <path d={`M${x - 14} ${y - 9}C${x - 6} ${y - 9} ${x - 8} ${y} ${x} ${y}`} stroke-width="1.8" opacity=".75" />}<circle cx={x} cy={y} r="2.6" fill={c} stroke="none" /></g>; })}</svg>; };
+const TreeArt = () => {
+  const cols = Object.values(core.value.regcol);
+  return (
+    <svg viewBox="0 0 120 90" class="tart" aria-hidden="true">
+      {cols.slice(0, 9).map((c, i) => {
+        const y = 9 + i * 9,
+          x = 16 + ((i * 37) % 46);
+        return (
+          <g key={i} stroke={c} fill="none" stroke-width="3" stroke-linecap="round">
+            <path d={`M${x} ${y}H112`} />
+            {i > 0 && (
+              <path
+                d={`M${x - 14} ${y - 9}C${x - 6} ${y - 9} ${x - 8} ${y} ${x} ${y}`}
+                stroke-width="1.8"
+                opacity=".75"
+              />
+            )}
+            <circle cx={x} cy={y} r="2.6" fill={c} stroke="none" />
+          </g>
+        );
+      })}
+    </svg>
+  );
+};
 
-const text = p => p.split(/(\[\[.+?\]\])/).map((x, i) => { const m = /^\[\[([^|\]]+)(?:\|(.+?))?\]\]$/.exec(x); if(!m) return x; const g = Object.values(core.value.gen).find(g => g.name === m[1]); return g ? <a key={i} class="gl" href={'/genre/' + g.id}>{m[2] || g.name}</a> : m[2] || m[1]; });
-export function Chapter({ n }){ const i = +n - 1, { d } = useLoad(course, []), c = d?.chapters[i], { d: S } = useLoad(() => c ? stops(c) : [], [!!c, i]);
-  useEffect(() => { if(!c) return; const t = setTimeout(() => put('read', { ...get('read', {}), [i]: Date.now() }), 25000); return () => clearTimeout(t); }, [!!c, i]);
-  if(d && !c) return <main class="page narrow"><Top backTo="/history" title="No such chapter" /></main>; if(!c) return <main class="page narrow"><Top backTo="/history" /><Skeleton /></main>; const ctx = { kind: 'course', title: c.title, href: '/history/' + n }, hero = S?.find(s => s.art), nx = d.chapters[i + 1], pv = d.chapters[i - 1];
+const text = p =>
+  p.split(/(\[\[.+?\]\])/).map((x, i) => {
+    const m = /^\[\[([^|\]]+)(?:\|(.+?))?\]\]$/.exec(x);
+    if (!m) return x;
+    const g = Object.values(core.value.gen).find(g => g.name === m[1]);
+    return g ? (
+      <a key={i} class="gl" href={'/genre/' + g.id}>
+        {m[2] || g.name}
+      </a>
+    ) : (
+      m[2] || m[1]
+    );
+  });
+export function Chapter({ n }) {
+  const i = +n - 1,
+    { d } = useLoad(course, []),
+    c = d?.chapters[i],
+    { d: S } = useLoad(() => (c ? stops(c) : []), [!!c, i]);
+  useEffect(() => {
+    if (!c) return;
+    const t = setTimeout(() => put('read', { ...get('read', {}), [i]: Date.now() }), 25000);
+    return () => clearTimeout(t);
+  }, [!!c, i]);
+  if (d && !c)
+    return (
+      <main class="page narrow">
+        <Top backTo="/history" title="No such chapter" />
+      </main>
+    );
+  if (!c)
+    return (
+      <main class="page narrow">
+        <Top backTo="/history" />
+        <Skeleton />
+      </main>
+    );
+  const ctx = { kind: 'course', title: c.title, href: '/history/' + n },
+    hero = S?.find(s => s.art),
+    nx = d.chapters[i + 1],
+    pv = d.chapters[i - 1];
   /* songs sit between the paragraphs they belong to */
   const per = S ? Math.ceil(S.length / c.p.length) : 0;
-  return <main class="page narrow read"><div class="ahead">{hero && <img src={artUrl(hero.art, 600)} alt="" />}</div><Top backTo="/history" /><div class="eyebrow">Chapter {n}, {era(c.era)}</div><h1 class="ctitle serif">{c.title}</h1><p class="cq serif">{c.q}</p>{S && <div style="max-width:380px;margin:20px 0 8px"><PlayPair songs={S} ctx={ctx} /></div>}
-    {c.p.map((p, k) => <div key={k}><p class="cp serif">{text(p)}</p>{S && S.slice(k * per, (k + 1) * per).length > 0 && <div class="cs">{S.slice(k * per, (k + 1) * per).map(s => <SongRow key={s.id} s={s} list={S} i={S.indexOf(s)} ctx={ctx} sub={<><span>{s.artist}{s.year ? `, ${s.year}` : ''}</span>{s.note && <span class="sn">{s.note}</span>}</>} />)}</div>}</div>)}
-    <div class="group" style="margin-top:34px">{nx && <a class="li" href={'/history/' + (i + 2)}><span class="grow"><span class="cap" style="display:block">Next</span><span class="t">{nx.title}</span></span><Icon n="chev" class="chev" /></a>}{pv && <a class="li" href={'/history/' + i}><span class="grow"><span class="cap" style="display:block">Before</span><span class="t">{pv.title}</span></span><Icon n="chev" class="chev" /></a>}</div></main>; }
+  return (
+    <main class="page narrow read">
+      <div class="ahead">{hero && <img src={artUrl(hero.art, 600)} alt="" />}</div>
+      <Top backTo="/history" />
+      <div class="eyebrow">
+        Chapter {n}, {era(c.era)}
+      </div>
+      <h1 class="ctitle serif">{c.title}</h1>
+      <p class="cq serif">{c.q}</p>
+      {S && (
+        <div style="max-width:380px;margin:20px 0 8px">
+          <PlayPair songs={S} ctx={ctx} />
+        </div>
+      )}
+      {c.p.map((p, k) => (
+        <div key={k}>
+          <p class="cp serif">{text(p)}</p>
+          {S && S.slice(k * per, (k + 1) * per).length > 0 && (
+            <div class="cs">
+              {S.slice(k * per, (k + 1) * per).map(s => (
+                <SongRow
+                  key={s.id}
+                  s={s}
+                  list={S}
+                  i={S.indexOf(s)}
+                  ctx={ctx}
+                  sub={
+                    <>
+                      <span>
+                        {s.artist}
+                        {s.year ? `, ${s.year}` : ''}
+                      </span>
+                      {s.note && <span class="sn">{s.note}</span>}
+                    </>
+                  }
+                />
+              ))}
+            </div>
+          )}
+        </div>
+      ))}
+      <div class="group" style="margin-top:34px">
+        {nx && (
+          <a class="li" href={'/history/' + (i + 2)}>
+            <span class="grow">
+              <span class="cap" style="display:block">
+                Next
+              </span>
+              <span class="t">{nx.title}</span>
+            </span>
+            <Icon n="chev" class="chev" />
+          </a>
+        )}
+        {pv && (
+          <a class="li" href={'/history/' + i}>
+            <span class="grow">
+              <span class="cap" style="display:block">
+                Before
+              </span>
+              <span class="t">{pv.title}</span>
+            </span>
+            <Icon n="chev" class="chev" />
+          </a>
+        )}
+      </div>
+    </main>
+  );
+}

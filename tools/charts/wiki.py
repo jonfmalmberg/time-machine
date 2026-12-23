@@ -18,12 +18,15 @@ charts) and null for number-one lists, which carry a date instead. Nothing is gu
 artist cell is empty after carrying down merged cells is dropped and counted. Pages are cached in
 .cache/wiki/. This only collects candidates; it writes nothing into data/.
 """
+
 import argparse, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CACHE = os.path.join(ROOT, '.cache', 'wiki')
-UA = {'User-Agent': 'WorldMusicTimeMachine/2.0 (https://github.com/jonfmalmberg/time-machine; reads a few chart pages now and then)'}
+UA = {
+    'User-Agent': 'WorldMusicTimeMachine/2.0 (https://github.com/jonfmalmberg/time-machine; reads a few chart pages now and then)'
+}
 API = 'https://en.wikipedia.org/w/api.php?'
 
 
@@ -34,11 +37,17 @@ def api(**q):
     for attempt in range(8):
         time.sleep(PACE)
         try:
-            with urllib.request.urlopen(urllib.request.Request(API + urllib.parse.urlencode(q), headers=UA), timeout=40) as r:
+            with urllib.request.urlopen(
+                urllib.request.Request(API + urllib.parse.urlencode(q), headers=UA), timeout=40
+            ) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            if attempt == 7 or e.code not in (429, 503): raise
-            PACE = min(12, PACE + 2); time.sleep(int(e.headers.get('Retry-After') or 10) + 1)
+            if attempt == 7 or e.code not in (429, 503):
+                raise
+            PACE = min(12, PACE + 2)
+            time.sleep(int(e.headers.get('Retry-After') or 10) + 1)
+
+
 PACE = 2
 
 
@@ -65,6 +74,7 @@ def family(prefix):
 
 class Tables(HTMLParser):
     """Every <table class="wikitable"> as a grid of cell texts, with rowspan and colspan filled in."""
+
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.tables, self.t, self.row, self.cell, self.depth, self.skip = [], None, None, None, 0, 0
@@ -80,7 +90,12 @@ class Tables(HTMLParser):
         elif tag == 'tr':
             self.row = []
         elif tag in ('td', 'th') and self.row is not None:
-            self.cell = {'text': '', 'rs': int(re.sub(r'\D', '', a.get('rowspan') or '1') or 1), 'cs': int(re.sub(r'\D', '', a.get('colspan') or '1') or 1), 'th': tag == 'th'}
+            self.cell = {
+                'text': '',
+                'rs': int(re.sub(r'\D', '', a.get('rowspan') or '1') or 1),
+                'cs': int(re.sub(r'\D', '', a.get('colspan') or '1') or 1),
+                'th': tag == 'th',
+            }
         elif tag in ('sup', 'style', 'script') and self.cell is not None:
             self.skip += 1
         elif tag == 'br' and self.cell is not None:
@@ -89,27 +104,34 @@ class Tables(HTMLParser):
     def handle_endtag(self, tag):
         if tag == 'table':
             if self.depth == 1 and self.t is not None:
-                self.tables.append(self.t['rows']); self.t = None
+                self.tables.append(self.t['rows'])
+                self.t = None
             self.depth -= 1
         elif self.t is None or self.depth != 1:
             return
         elif tag in ('sup', 'style', 'script') and self.skip:
             self.skip -= 1
         elif tag in ('td', 'th') and self.cell is not None and self.row is not None:
-            self.row.append(self.cell); self.cell = None
+            self.row.append(self.cell)
+            self.cell = None
         elif tag == 'tr' and self.row is not None:
             span, out, cells, col = self.t['span'], [], list(self.row), 0
             while cells or col in span:
                 if col in span:
                     txt, left = span[col]
                     out.append(txt)
-                    if left <= 1: del span[col]
-                    else: span[col] = (txt, left - 1)
-                    col += 1; continue
-                c = cells.pop(0); txt = re.sub(r'\s+', ' ', c['text']).strip()
+                    if left <= 1:
+                        del span[col]
+                    else:
+                        span[col] = (txt, left - 1)
+                    col += 1
+                    continue
+                c = cells.pop(0)
+                txt = re.sub(r'\s+', ' ', c['text']).strip()
                 for k in range(c['cs']):
                     out.append(txt)
-                    if c['rs'] > 1: span[col] = (txt, c['rs'] - 1)
+                    if c['rs'] > 1:
+                        span[col] = (txt, c['rs'] - 1)
                     col += 1
             self.t['rows'].append((out, all(c['th'] for c in self.row) if self.row else False))
             self.row = None
@@ -119,9 +141,12 @@ class Tables(HTMLParser):
             self.cell['text'] += d
 
 
-COL = {'pos': r'^(no\.?|№|#|rank|position|pos\.?|place)$', 'title': r'^(title|song|single|song title|track)s?$',
-       'artist': r'^(artist|artists|artist\(s\)|performer|performers|act|performer\(s\)|singer)$',
-       'date': r'^(date|issue date|week|week ending|reached number one|chart date|week of)$'}
+COL = {
+    'pos': r'^(no\.?|№|#|rank|position|pos\.?|place)$',
+    'title': r'^(title|song|single|song title|track)s?$',
+    'artist': r'^(artist|artists|artist\(s\)|performer|performers|act|performer\(s\)|singer)$',
+    'date': r'^(date|issue date|week|week ending|reached number one|chart date|week of)$',
+}
 
 
 def year_row(cells):
@@ -144,8 +169,9 @@ def row_year(date, section_year, title_year):
 
 
 def rows_of(title):
-    t = Tables(); t.feed(page_html(title))
-    ym = re.search(r'(1[89]\d\d|20\d\d)(?!s)', title)      # H40: "the 2000s" names a decade, not a year
+    t = Tables()
+    t.feed(page_html(title))
+    ym = re.search(r'(1[89]\d\d|20\d\d)(?!s)', title)  # H40: "the 2000s" names a decade, not a year
     year, out, dropped = (int(ym.group(1)) if ym else None), [], 0
     url = 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(title.replace(' ', '_'))
     for grid in t.tables:
@@ -171,22 +197,36 @@ def rows_of(title):
             ti = re.sub(r'\[.*?\]', '', r[idx['title']]).strip().strip('"“”').strip()
             ar = re.sub(r'\[.*?\]', '', r[idx['artist']]).strip()
             if not ti or not ar:
-                dropped += 1; continue
+                dropped += 1
+                continue
             pos = None
             if 'pos' in idx:
                 m = re.match(r'^\d{1,3}$', r[idx['pos']].strip())
                 pos = int(m.group(0)) if m else None
             date = r[idx['date']] if 'date' in idx else None
             ry, basis = row_year(date, section_year, year)
-            row = {'page': title, 'url': url, 'year': ry, 'year_basis': basis, 'pos': pos, 'title': ti, 'artist': ar, 'date': date}
+            row = {
+                'page': title,
+                'url': url,
+                'year': ry,
+                'year_basis': basis,
+                'pos': pos,
+                'title': ti,
+                'artist': ar,
+                'date': date,
+            }
             if last and (last['title'], last['artist']) == (ti, ar) and pos is None:
-                continue                                    # a number one that stayed: one row per song
-            out.append(row); last = row
+                continue  # a number one that stayed: one row per song
+            out.append(row)
+            last = row
     return out, dropped
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('titles', nargs='*'); ap.add_argument('--family'); ap.add_argument('--out')
+    ap = argparse.ArgumentParser()
+    ap.add_argument('titles', nargs='*')
+    ap.add_argument('--family')
+    ap.add_argument('--out')
     ap.add_argument('--list', help='a JSON file: {family prefix: [page titles]}; reads every page in it')
     ap.add_argument('--cached-only', action='store_true', help='read only pages already in .cache/wiki (no requests)')
     a = ap.parse_args()
@@ -200,17 +240,21 @@ def main():
     for t in titles:
         try:
             r, d = rows_of(t)
-        except Exception as e:                              # noqa: BLE001
-            r, d = [], 0; print('failed', t, repr(e)[:120])
+        except Exception as e:  # noqa: BLE001
+            r, d = [], 0
+            print('failed', t, repr(e)[:120])
         dropped += d
-        if not r: empty.append(t)
+        if not r:
+            empty.append(t)
         allrows += r
     print('pages', len(titles), 'rows', len(allrows), 'dropped rows', dropped, 'pages with no table read', len(empty))
-    if empty: print('  none read:', empty[:12])
+    if empty:
+        print('  none read:', empty[:12])
     if a.out:
         json.dump(allrows, open(a.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     else:
-        for x in allrows[:6]: print(x)
+        for x in allrows[:6]:
+            print(x)
 
 
 if __name__ == '__main__':

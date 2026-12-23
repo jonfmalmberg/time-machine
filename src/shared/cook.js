@@ -4,117 +4,1030 @@
 import { song, made, charted, decadeOf, fold, NOW } from './model.js';
 
 /* How much a song heard at an age stays with a person: most between about 10 and 22, little after forty. */
-export const bump = a => a < 3 ? .12 : a < 7 ? .34 : a < 10 ? .6 : a < 13 ? .92 : a <= 20 ? 1.15 : a <= 24 ? .95 : a <= 30 ? .62 : a <= 40 ? .36 : a <= 50 ? .16 : .1;
+export const bump = a =>
+  a < 3
+    ? 0.12
+    : a < 7
+      ? 0.34
+      : a < 10
+        ? 0.6
+        : a < 13
+          ? 0.92
+          : a <= 20
+            ? 1.15
+            : a <= 24
+              ? 0.95
+              : a <= 30
+                ? 0.62
+                : a <= 40
+                  ? 0.36
+                  : a <= 50
+                    ? 0.16
+                    : 0.1;
 
 /* Lists that record an award or a radio jury say less about what people played. China's are of that kind, and there the songs of
    Taiwan and Hong Kong were at least as big, so its own lists count for a third. */
-const JURY = { CN: .35 };
+const JURY = { CN: 0.35 };
 
 /* Everyday words that mean a whole family of music, not the one genre of ours that happens to carry the name. */
-const RAP = 'hiphop bongoflava grime trap drill boombap gangsta gfunk southern memphis screw conscious crunk poprap chipmunk melodic cloudrap moderntrap soundcloud emorap ukdrill rage phonk pinoyhiphop frenchhiphop japanesehiphop russianhiphop italianhiphop deutschrap hiplife koreanhiphop turkishhiphop vietnamesehiphop chinesehiphop swedishhiphop norwegianhiphop danishhiphop brazilianhiphop finnishhiphop polishhiphop dutchhiphop trapsoul latintrap edmtrap', CLUB = 'house techno trance edm eurodance deephouse tropical brostep dubstep jungle bigbeat futurebass electro italodisco hardstyle ukgarage frenchhouse';
-const BROAD = { jazz: 'jazz swing modjazz bebop gypsyjazz afrocubanjazz fusion nordicjazz capejazz', classical: 'classical baroque romantic impression opera', 'classical music': 'classical baroque romantic impression opera', latin: 'latinpop salsa son bolero mambo rumba bossa cumbia merengue bachata balada nuevatrova tango', rock: 'rocknroll britbeat softrock psych prog garage glamrock poprock grunge postpunk britpop rockesp brock jovemguarda russianrock yugoslavrock anatolianpsych turkishrock israelirock polishrock koreanrock chinarock pinoyrock danishrock suomirock australianpubrock zamrock khmerrock groupsounds banglarock iranianrock hunbeat', 'classic rock': 'rocknroll britbeat softrock psych prog garage glamrock', 'old rock': 'rocknroll britbeat garage surfmusic psych', 'original rock': 'rocknroll britbeat garage surfmusic psych', 'hip hop': RAP, hiphop: RAP, rap: RAP, trap: 'trap moderntrap trapsoul latintrap edmtrap', soul: 'soul rnb doowop funk neosoul gospel', 'r and b': 'rnb soul crnb hiphopsoul altrnb y2krnb neosoul', rnb: 'rnb soul crnb hiphopsoul altrnb y2krnb neosoul', blues: 'blues chicagoblues rnb', country: 'country honkytonk nashvillesound outlaw countrypop bluegrass', folk: 'folkrev indiefolk celticfolk', reggae: 'reggae rocksteady ska loversrock dancehall', metal: 'metal thrash glammetal finnishmetal norwegianblackmeta neuedeutscheharte', 'heavy metal': 'metal thrash glammetal finnishmetal norwegianblackmeta', punk: 'punk postpunk garage', electronic: CLUB + ' ambient triphop idm synthwave', edm: CLUB, 'dance music': CLUB, techno: CLUB, pop: 'poprock dancepop teenpop electropop europop synthpop edmpop altpop', 'modern pop': 'dancepop teenpop electropop edmpop altpop hyperpop', 'indie': 'postpunk indiefolk' };
-const XMAS = /christmas|x-?mas|\bno[eë]l\b|navidad|\bnatal\b|natale|weihnacht|santa (claus|baby)|jingle|sleigh|mistletoe|rudolph|let it snow|winter wonderland|silent night|drummer boy|wonderful time of the year|feliz ano|クリスマス|聖誕|圣诞|크리스마스|\bjul(en|e)?\b/i;
+const RAP =
+    'hiphop bongoflava grime trap drill boombap gangsta gfunk southern memphis screw conscious crunk poprap chipmunk melodic cloudrap moderntrap soundcloud emorap ukdrill rage phonk pinoyhiphop frenchhiphop japanesehiphop russianhiphop italianhiphop deutschrap hiplife koreanhiphop turkishhiphop vietnamesehiphop chinesehiphop swedishhiphop norwegianhiphop danishhiphop brazilianhiphop finnishhiphop polishhiphop dutchhiphop trapsoul latintrap edmtrap',
+  CLUB =
+    'house techno trance edm eurodance deephouse tropical brostep dubstep jungle bigbeat futurebass electro italodisco hardstyle ukgarage frenchhouse';
+const BROAD = {
+  jazz: 'jazz swing modjazz bebop gypsyjazz afrocubanjazz fusion nordicjazz capejazz',
+  classical: 'classical baroque romantic impression opera',
+  'classical music': 'classical baroque romantic impression opera',
+  latin: 'latinpop salsa son bolero mambo rumba bossa cumbia merengue bachata balada nuevatrova tango',
+  rock: 'rocknroll britbeat softrock psych prog garage glamrock poprock grunge postpunk britpop rockesp brock jovemguarda russianrock yugoslavrock anatolianpsych turkishrock israelirock polishrock koreanrock chinarock pinoyrock danishrock suomirock australianpubrock zamrock khmerrock groupsounds banglarock iranianrock hunbeat',
+  'classic rock': 'rocknroll britbeat softrock psych prog garage glamrock',
+  'old rock': 'rocknroll britbeat garage surfmusic psych',
+  'original rock': 'rocknroll britbeat garage surfmusic psych',
+  'hip hop': RAP,
+  hiphop: RAP,
+  rap: RAP,
+  trap: 'trap moderntrap trapsoul latintrap edmtrap',
+  soul: 'soul rnb doowop funk neosoul gospel',
+  'r and b': 'rnb soul crnb hiphopsoul altrnb y2krnb neosoul',
+  rnb: 'rnb soul crnb hiphopsoul altrnb y2krnb neosoul',
+  blues: 'blues chicagoblues rnb',
+  country: 'country honkytonk nashvillesound outlaw countrypop bluegrass',
+  folk: 'folkrev indiefolk celticfolk',
+  reggae: 'reggae rocksteady ska loversrock dancehall',
+  metal: 'metal thrash glammetal finnishmetal norwegianblackmeta neuedeutscheharte',
+  'heavy metal': 'metal thrash glammetal finnishmetal norwegianblackmeta',
+  punk: 'punk postpunk garage',
+  electronic: CLUB + ' ambient triphop idm synthwave',
+  edm: CLUB,
+  'dance music': CLUB,
+  techno: CLUB,
+  pop: 'poprock dancepop teenpop electropop europop synthpop edmpop altpop',
+  'modern pop': 'dancepop teenpop electropop edmpop altpop hyperpop',
+  indie: 'postpunk indiefolk',
+};
+const XMAS =
+  /christmas|x-?mas|\bno[eë]l\b|navidad|\bnatal\b|natale|weihnacht|santa (claus|baby)|jingle|sleigh|mistletoe|rudolph|let it snow|winter wonderland|silent night|drummer boy|wonderful time of the year|feliz ano|クリスマス|聖誕|圣诞|크리스마스|\bjul(en|e)?\b/i;
 export class Kitchen {
-  constructor(file){ this.file = file; this.D = new Map(); }
-  async core(){ if(!this.C){ const c = await this.file('core.json'); c.cty = Object.fromEntries(c.countries.map(r => [r[0], { id: r[0], name: r[1], region: r[2], n: r[5], years: r[6], the: r[7] }])); c.gen = Object.fromEntries(c.genres.map(r => [r[0], { id: r[0], name: r[1], family: r[2], began: r[3], ended: r[4], where: r[7], cc: r[8], parents: r[9], n: r[10], alias: r[14] || '' }])); c.group = {}; for(const g in c.near || {}) for(const i of c.near[g][1].split(' ')) c.group[i] = g; this.C = c; } return this.C; }
-  decade(iso, d){ const k = iso + d; if(!this.D.has(k)) this.D.set(k, this.file(`c/${iso}/${d}.json`)); return this.D.get(k); }
-  place(iso){ return this.C.cty[iso]; }
+  constructor(file) {
+    this.file = file;
+    this.D = new Map();
+  }
+  async core() {
+    if (!this.C) {
+      const c = await this.file('core.json');
+      c.cty = Object.fromEntries(
+        c.countries.map(r => [r[0], { id: r[0], name: r[1], region: r[2], n: r[5], years: r[6], the: r[7] }]),
+      );
+      c.gen = Object.fromEntries(
+        c.genres.map(r => [
+          r[0],
+          {
+            id: r[0],
+            name: r[1],
+            family: r[2],
+            began: r[3],
+            ended: r[4],
+            where: r[7],
+            cc: r[8],
+            parents: r[9],
+            n: r[10],
+            alias: r[14] || '',
+          },
+        ]),
+      );
+      c.group = {};
+      for (const g in c.near || {}) for (const i of c.near[g][1].split(' ')) c.group[i] = g;
+      this.C = c;
+    }
+    return this.C;
+  }
+  decade(iso, d) {
+    const k = iso + d;
+    if (!this.D.has(k)) this.D.set(k, this.file(`c/${iso}/${d}.json`));
+    return this.D.get(k);
+  }
+  place(iso) {
+    return this.C.cty[iso];
+  }
 
   /* ---- finding places, genres and years in words ---- */
-  findPlace(q){ const f = fold(q); if(!f) return null; const c = this.C, up = String(q).trim().toUpperCase(); if(c.cty[up]) return { iso: up, name: c.cty[up].name };
-    const alias = { usa: 'US', us: 'US', america: 'US', 'united states of america': 'US', uk: 'GB', england: 'GB', britain: 'GB', scotland: 'GB', wales: 'GB', korea: 'KR', 'south korea': 'KR', 'north korea': 'KP', holland: 'NL', uae: 'AE', czechia: 'CZ', congo: 'CD', zaire: 'CD', 'ivory coast': 'CI', burma: 'MM', persia: 'IR', ussr: 'RU', 'soviet union': 'RU', yugoslavia: 'RS', 'mainland china': 'CN', 'british columbia': 'CA', bc: 'CA', quebec: 'CA', california: 'US', texas: 'US', hawaii: 'US', bali: 'ID', scandinavia: 'SE' }; if(alias[f]) return { iso: alias[f], name: c.cty[alias[f]].name, local: /british|bc|quebec|california|texas|hawaii|england|scotland|wales|bali/.test(f) ? q.trim() : '' };
-    for(const r of c.countries) if(fold(r[1]) === f) return { iso: r[0], name: r[1] };
-    for(const r of c.cities) if(fold(r[0]) === f) return { iso: r[1], name: c.cty[r[1]]?.name, city: r[0] };
-    for(const r of c.countries){ const n = fold(r[1]); if(n.length > 4 && (n.includes(f) && f.length > 4 || (' ' + f + ' ').includes(' ' + n + ' '))) return { iso: r[0], name: r[1] }; }
-    for(const w of f.split(' ').filter(x => x.length > 4)) for(const r of c.cities) if(fold(r[0]) === w) return { iso: r[1], name: c.cty[r[1]]?.name, city: r[0] }; return null; }
-  findGenre(q){ const f = fold(q); if(!f) return null; const G = Object.values(this.C.gen); return this.C.gen[q] || G.find(g => fold(g.name) === f) || G.filter(g => (' ' + fold(g.name) + ' ').includes(' ' + f + ' ')).sort((a, b) => b.n - a.n)[0] || G.filter(g => (' ' + fold(g.alias) + ' ').includes(' ' + f + ' ')).sort((a, b) => b.n - a.n)[0] || null; }
+  findPlace(q) {
+    const f = fold(q);
+    if (!f) return null;
+    const c = this.C,
+      up = String(q).trim().toUpperCase();
+    if (c.cty[up]) return { iso: up, name: c.cty[up].name };
+    const alias = {
+      usa: 'US',
+      us: 'US',
+      america: 'US',
+      'united states of america': 'US',
+      uk: 'GB',
+      england: 'GB',
+      britain: 'GB',
+      scotland: 'GB',
+      wales: 'GB',
+      korea: 'KR',
+      'south korea': 'KR',
+      'north korea': 'KP',
+      holland: 'NL',
+      uae: 'AE',
+      czechia: 'CZ',
+      congo: 'CD',
+      zaire: 'CD',
+      'ivory coast': 'CI',
+      burma: 'MM',
+      persia: 'IR',
+      ussr: 'RU',
+      'soviet union': 'RU',
+      yugoslavia: 'RS',
+      'mainland china': 'CN',
+      'british columbia': 'CA',
+      bc: 'CA',
+      quebec: 'CA',
+      california: 'US',
+      texas: 'US',
+      hawaii: 'US',
+      bali: 'ID',
+      scandinavia: 'SE',
+    };
+    if (alias[f])
+      return {
+        iso: alias[f],
+        name: c.cty[alias[f]].name,
+        local: /british|bc|quebec|california|texas|hawaii|england|scotland|wales|bali/.test(f) ? q.trim() : '',
+      };
+    for (const r of c.countries) if (fold(r[1]) === f) return { iso: r[0], name: r[1] };
+    for (const r of c.cities) if (fold(r[0]) === f) return { iso: r[1], name: c.cty[r[1]]?.name, city: r[0] };
+    for (const r of c.countries) {
+      const n = fold(r[1]);
+      if (n.length > 4 && ((n.includes(f) && f.length > 4) || (' ' + f + ' ').includes(' ' + n + ' ')))
+        return { iso: r[0], name: r[1] };
+    }
+    for (const w of f.split(' ').filter(x => x.length > 4))
+      for (const r of c.cities) if (fold(r[0]) === w) return { iso: r[1], name: c.cty[r[1]]?.name, city: r[0] };
+    return null;
+  }
+  findGenre(q) {
+    const f = fold(q);
+    if (!f) return null;
+    const G = Object.values(this.C.gen);
+    return (
+      this.C.gen[q] ||
+      G.find(g => fold(g.name) === f) ||
+      G.filter(g => (' ' + fold(g.name) + ' ').includes(' ' + f + ' ')).sort((a, b) => b.n - a.n)[0] ||
+      G.filter(g => (' ' + fold(g.alias) + ' ').includes(' ' + f + ' ')).sort((a, b) => b.n - a.n)[0] ||
+      null
+    );
+  }
   /* A word for a style, as everything it covers: "jazz" is swing and bebop too, "rap" is all of hip hop. */
-  findStyle(q){ const f = fold(q).replace(/\b(music|style|styles|songs?|tracks?|stuff|the|some|any|old|classic)\b/g, ' ').replace(/\s+/g, ' ').trim(), k = [fold(q), f].find(x => BROAD[x]); if(k){ const all = BROAD[k].split(' ').filter(i => this.C.gen[i]); return { id: all[0], name: k.replace(/^./, c => c.toUpperCase()), all }; } const g = this.findGenre(f) || this.findGenre(q); return g ? { id: g.id, name: g.name, all: [g.id] } : null; }
+  findStyle(q) {
+    const f = fold(q)
+        .replace(/\b(music|style|styles|songs?|tracks?|stuff|the|some|any|old|classic)\b/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim(),
+      k = [fold(q), f].find(x => BROAD[x]);
+    if (k) {
+      const all = BROAD[k].split(' ').filter(i => this.C.gen[i]);
+      return { id: all[0], name: k.replace(/^./, c => c.toUpperCase()), all };
+    }
+    const g = this.findGenre(f) || this.findGenre(q);
+    return g ? { id: g.id, name: g.name, all: [g.id] } : null;
+  }
   /* What someone does not want, in their own words: "not a fan of modern pop or hip hop" is two styles and a year. */
-  dislikes(text, born){ const out = { genres: [], names: [], after: 0 }, re = /(?:\bno\b|\bnot\b|n[’']t\b|\bnever\b|\bwithout\b|\bless\b|\bfewer\b|\bhates?\b|\bdislikes?\b|\bavoid\b|\b(?:tired|sick) of\b|\bnothing\b|\brather than\b|\binstead of\b)([^.;!?\n]{2,140})/gi, words = [...Object.keys(BROAD), ...Object.values(this.C.gen).filter(g => g.n > 5).map(g => fold(g.name))].filter(w => w.length > 2).sort((a, b) => b.length - a.length); let m;
-    while((m = re.exec(String(text || '')))){ let s = ' ' + fold(m[1]) + ' '; if(/^ (more|too much|enough) of /.test(s)) continue; if(/ (modern|new|recent|current|todays|contemporary|newer) /.test(s)) out.after = born ? Math.max(1985, Math.min(2000, born + 50)) : 2000; for(const w of words) if(s.includes(' ' + w + ' ')){ const g = this.findStyle(w); s = s.replace(' ' + w + ' ', ' . '); if(g){ out.genres.push(...g.all); out.names.push(w); } } } out.genres = [...new Set(out.genres)]; return out; }
+  dislikes(text, born) {
+    const out = { genres: [], names: [], after: 0 },
+      re =
+        /(?:\bno\b|\bnot\b|n[’']t\b|\bnever\b|\bwithout\b|\bless\b|\bfewer\b|\bhates?\b|\bdislikes?\b|\bavoid\b|\b(?:tired|sick) of\b|\bnothing\b|\brather than\b|\binstead of\b)([^.;!?\n]{2,140})/gi,
+      words = [
+        ...Object.keys(BROAD),
+        ...Object.values(this.C.gen)
+          .filter(g => g.n > 5)
+          .map(g => fold(g.name)),
+      ]
+        .filter(w => w.length > 2)
+        .sort((a, b) => b.length - a.length);
+    let m;
+    while ((m = re.exec(String(text || '')))) {
+      let s = ' ' + fold(m[1]) + ' ';
+      if (/^ (more|too much|enough) of /.test(s)) continue;
+      if (/ (modern|new|recent|current|todays|contemporary|newer) /.test(s))
+        out.after = born ? Math.max(1985, Math.min(2000, born + 50)) : 2000;
+      for (const w of words)
+        if (s.includes(' ' + w + ' ')) {
+          const g = this.findStyle(w);
+          s = s.replace(' ' + w + ' ', ' . ');
+          if (g) {
+            out.genres.push(...g.all);
+            out.names.push(w);
+          }
+        }
+    }
+    out.genres = [...new Set(out.genres)];
+    return out;
+  }
   /* Adds what a review says is not wanted to what is known already. */
-  refuse(o, text, more = {}){ const a = o.dislikes || { genres: [], names: [], after: 0 }, b = this.dislikes(text, o.born), liked = new Set(Object.values(o.styles || {}).flat()), G = [...a.genres, ...b.genres, ...(more.genres || []).flatMap(w => this.findStyle(w)?.all || [])].filter(g => !liked.has(g)), Y = [a.after, b.after, +more.after || 0].filter(y => y > 1900); o.dislikes = { genres: [...new Set(G)].slice(0, 80), names: [...new Set([...a.names, ...b.names, ...(more.genres || []).map(w => String(w).slice(0, 40).toLowerCase())])].slice(0, 8), after: Y.length ? Math.min(...Y) : 0 }; return o; }
+  refuse(o, text, more = {}) {
+    const a = o.dislikes || { genres: [], names: [], after: 0 },
+      b = this.dislikes(text, o.born),
+      liked = new Set(Object.values(o.styles || {}).flat()),
+      G = [...a.genres, ...b.genres, ...(more.genres || []).flatMap(w => this.findStyle(w)?.all || [])].filter(
+        g => !liked.has(g),
+      ),
+      Y = [a.after, b.after, +more.after || 0].filter(y => y > 1900);
+    o.dislikes = {
+      genres: [...new Set(G)].slice(0, 80),
+      names: [
+        ...new Set([...a.names, ...b.names, ...(more.genres || []).map(w => String(w).slice(0, 40).toLowerCase())]),
+      ].slice(0, 8),
+      after: Y.length ? Math.min(...Y) : 0,
+    };
+    return o;
+  }
   /* Reads a plain request without a model: a birth year, places, years, genres, who it is for. */
-  read(text){ const t = ' ' + String(text || '') + ' ', b = { text: String(text || '').trim(), legs: [], genres: [] }, m = /\b(?:born(?: in)?|b\.)\s*(?:in\s+)?(?:[a-z ,]{0,30}?)((?:18|19|20)\d\d)\b/i.exec(t); if(m) b.born = +m[1];
-    const who = /\b(?:[Ff]or|[Aa]bout)\s+(my\s+[\p{L}' -]{2,24}?|[A-Z][\p{L}'-]+(?:\s[A-Z][\p{L}'-]+)?)(?=[,.;:!?]|\s(?:who|born|from|and|with|on|at|to|she|he|they)\b|\s*$)/u.exec(t); if(who) b.for = who[1].trim();
-    const Y = [], ry = /\b((?:18|19|20)\d\d)(s)?(?:\s*(?:to|until|till|-|–|through)\s*((?:18|19|20)?\d\d|now|today|present)(s)?)?/gi; let x; while((x = ry.exec(t))){ const a = +x[1]; if(a === b.born && /born/i.test(t.slice(Math.max(0, x.index - 24), x.index))) continue; let z = x[3] ? /now|today|present/i.test(x[3]) ? NOW : +(x[3].length === 2 ? x[1].slice(0, 2) + x[3] : x[3]) : a; if(x[2] && !x[3]) z = a + 9; else if(x[4]) z += 9; Y.push([a, Math.max(a, z), x.index]); }
-    const rs = /\b(?:the\s+)?(?:early |late |mid[- ]?)?['’]?([2-9]0)['’]?s\b/gi; while((x = rs.exec(t))){ const a = 1900 + +x[1]; if(!Y.some(y => Math.abs(y[2] - x.index) < 5)) Y.push([a, a + 9, x.index]); }
-    const P = [], f = ' ' + fold(t) + ' ', names = []; for(const r of this.C.countries) names.push([fold(r[1]), r[0], '']); for(const r of this.C.cities) if(r[0].length > 3) names.push([fold(r[0]), r[1], r[0]]); for(const [n, i] of [['usa', 'US'], ['america', 'US'], ['england', 'GB'], ['scotland', 'GB'], ['uk', 'GB'], ['korea', 'KR'], ['holland', 'NL'], ['british columbia', 'CA'], ['quebec', 'CA'], ['california', 'US'], ['hawaii', 'US']]) names.push([n, i, '']);
-    names.sort((a, b) => b[0].length - a[0].length); const taken = []; for(const [n, i, c] of names){ const at = f.indexOf(' ' + n + ' '); if(at < 0 || taken.some(q => at < q[1] && at + n.length > q[0])) continue; taken.push([at, at + n.length]); P.push([at, i, c]); } P.sort((a, b) => a[0] - b[0]);
-    const at = []; for(const p of P){ const twin = b.legs.findIndex((l, i) => l.place === p[1] && (l.city === p[2] || !l.city || !p[2]) && Math.abs(at[i] - p[0]) < 40); if(twin >= 0){ if(p[2] && !b.legs[twin].city) b.legs[twin].city = p[2]; continue; } if(b.legs.some(l => l.place === p[1] && (l.city || '') === p[2])) continue; b.legs.push({ place: p[1], ...(p[2] ? { city: p[2] } : {}) }); at.push(p[0]); }
-    Y.sort((a, b) => a[2] - b[2]); if(b.legs.length && Y.length){ if(Y.length === b.legs.length) b.legs.forEach((l, i) => { l.from = Y[i][0]; l.to = Y[i][1]; }); else if(b.born && Y.length < b.legs.length){ /* each year belongs to the place named nearest to it */ for(const y of Y){ let k = 0, best = 1e9; at.forEach((p, i) => { const d = Math.abs(p - y[2]) + (p > y[2] ? 12 : 0); if(d < best){ best = d; k = i; } }); b.legs[k].from = y[0]; if(y[1] > y[0]) b.legs[k].to = y[1]; } } else for(const l of b.legs){ l.from = Math.min(...Y.map(y => y[0])); l.to = Math.max(...Y.map(y => y[1])); } } else if(Y.length) b.years = [Math.min(...Y.map(y => y[0])), Math.max(...Y.map(y => y[1]))];
-    { const no = this.dislikes(t, b.born); let rest = f; const words = [...Object.keys(BROAD), ...Object.values(this.C.gen).filter(g => g.n > 5).map(g => fold(g.name))].filter(w => w.length > 2).sort((x, y) => y.length - x.length); for(const w of words) if(rest.includes(' ' + w + ' ')){ rest = rest.replaceAll(' ' + w + ' ', ' . '); if(!no.names.includes(w) && b.genres.length < 5) b.genres.push(w); } } if(!b.born && !b.for && !/\b(my|her|his|their|our)\b|danced|listen|heard|hits?\b|charts?\b/i.test(t)) b.mix = 'home'; const len = /\b(\d{1,3})\s*(?:songs|tracks)\b/i.exec(t); if(len) b.length = +len[1];
-    const love = /\b(?:loves?|likes?|adores?|fans? of|listens? to|listened to|favou?rites?(?: (?:are|is|were|was))?|grew up on|crazy about)\s+([^.;!?\n]{3,160})/gi; b.artists = []; while((x = love.exec(t))) for(const a of x[1].split(/\s*,\s*(?:and\s+)?|\s+and\s+|\s*&\s*/)) if(/^\p{Lu}/u.test(a.trim()) && a.trim().split(/\s+/).length <= 5 && !/\b(music|styles?|songs?|genres?|classical|jazz|latin)\b/i.test(a)) b.artists.push(a.trim());
-    const fam = /\b(\p{L}+)\s+(?:immigrant\s+)?(?:parents|family|mother|father|grandparents|roots)\b|\b(?:parents|family|mother|father|grandparents)\s+(?:came |come |were |are |is |was )?from\s+(\p{Lu}\p{L}+)/gu; b.roots = []; while((x = fam.exec(t))){ const p = x[2] ? this.findPlace(x[2]) : this.nation(x[1]); if(p) b.roots.push({ place: p.iso, note: x[0].trim() }); }
-    b.legs = b.legs.filter(l => l.from || !b.roots.some(r => r.place === l.place) || b.legs.length === 1); return b; }
+  read(text) {
+    const t = ' ' + String(text || '') + ' ',
+      b = { text: String(text || '').trim(), legs: [], genres: [] },
+      m = /\b(?:born(?: in)?|b\.)\s*(?:in\s+)?(?:[a-z ,]{0,30}?)((?:18|19|20)\d\d)\b/i.exec(t);
+    if (m) b.born = +m[1];
+    const who =
+      /\b(?:[Ff]or|[Aa]bout)\s+(my\s+[\p{L}' -]{2,24}?|[A-Z][\p{L}'-]+(?:\s[A-Z][\p{L}'-]+)?)(?=[,.;:!?]|\s(?:who|born|from|and|with|on|at|to|she|he|they)\b|\s*$)/u.exec(
+        t,
+      );
+    if (who) b.for = who[1].trim();
+    const Y = [],
+      ry =
+        /\b((?:18|19|20)\d\d)(s)?(?:\s*(?:to|until|till|-|–|through)\s*((?:18|19|20)?\d\d|now|today|present)(s)?)?/gi;
+    let x;
+    while ((x = ry.exec(t))) {
+      const a = +x[1];
+      if (a === b.born && /born/i.test(t.slice(Math.max(0, x.index - 24), x.index))) continue;
+      let z = x[3]
+        ? /now|today|present/i.test(x[3])
+          ? NOW
+          : +(x[3].length === 2 ? x[1].slice(0, 2) + x[3] : x[3])
+        : a;
+      if (x[2] && !x[3]) z = a + 9;
+      else if (x[4]) z += 9;
+      Y.push([a, Math.max(a, z), x.index]);
+    }
+    const rs = /\b(?:the\s+)?(?:early |late |mid[- ]?)?['’]?([2-9]0)['’]?s\b/gi;
+    while ((x = rs.exec(t))) {
+      const a = 1900 + +x[1];
+      if (!Y.some(y => Math.abs(y[2] - x.index) < 5)) Y.push([a, a + 9, x.index]);
+    }
+    const P = [],
+      f = ' ' + fold(t) + ' ',
+      names = [];
+    for (const r of this.C.countries) names.push([fold(r[1]), r[0], '']);
+    for (const r of this.C.cities) if (r[0].length > 3) names.push([fold(r[0]), r[1], r[0]]);
+    for (const [n, i] of [
+      ['usa', 'US'],
+      ['america', 'US'],
+      ['england', 'GB'],
+      ['scotland', 'GB'],
+      ['uk', 'GB'],
+      ['korea', 'KR'],
+      ['holland', 'NL'],
+      ['british columbia', 'CA'],
+      ['quebec', 'CA'],
+      ['california', 'US'],
+      ['hawaii', 'US'],
+    ])
+      names.push([n, i, '']);
+    names.sort((a, b) => b[0].length - a[0].length);
+    const taken = [];
+    for (const [n, i, c] of names) {
+      const at = f.indexOf(' ' + n + ' ');
+      if (at < 0 || taken.some(q => at < q[1] && at + n.length > q[0])) continue;
+      taken.push([at, at + n.length]);
+      P.push([at, i, c]);
+    }
+    P.sort((a, b) => a[0] - b[0]);
+    const at = [];
+    for (const p of P) {
+      const twin = b.legs.findIndex(
+        (l, i) => l.place === p[1] && (l.city === p[2] || !l.city || !p[2]) && Math.abs(at[i] - p[0]) < 40,
+      );
+      if (twin >= 0) {
+        if (p[2] && !b.legs[twin].city) b.legs[twin].city = p[2];
+        continue;
+      }
+      if (b.legs.some(l => l.place === p[1] && (l.city || '') === p[2])) continue;
+      b.legs.push({ place: p[1], ...(p[2] ? { city: p[2] } : {}) });
+      at.push(p[0]);
+    }
+    Y.sort((a, b) => a[2] - b[2]);
+    if (b.legs.length && Y.length) {
+      if (Y.length === b.legs.length)
+        b.legs.forEach((l, i) => {
+          l.from = Y[i][0];
+          l.to = Y[i][1];
+        });
+      else if (b.born && Y.length < b.legs.length) {
+        /* each year belongs to the place named nearest to it */ for (const y of Y) {
+          let k = 0,
+            best = 1e9;
+          at.forEach((p, i) => {
+            const d = Math.abs(p - y[2]) + (p > y[2] ? 12 : 0);
+            if (d < best) {
+              best = d;
+              k = i;
+            }
+          });
+          b.legs[k].from = y[0];
+          if (y[1] > y[0]) b.legs[k].to = y[1];
+        }
+      } else
+        for (const l of b.legs) {
+          l.from = Math.min(...Y.map(y => y[0]));
+          l.to = Math.max(...Y.map(y => y[1]));
+        }
+    } else if (Y.length) b.years = [Math.min(...Y.map(y => y[0])), Math.max(...Y.map(y => y[1]))];
+    {
+      const no = this.dislikes(t, b.born);
+      let rest = f;
+      const words = [
+        ...Object.keys(BROAD),
+        ...Object.values(this.C.gen)
+          .filter(g => g.n > 5)
+          .map(g => fold(g.name)),
+      ]
+        .filter(w => w.length > 2)
+        .sort((x, y) => y.length - x.length);
+      for (const w of words)
+        if (rest.includes(' ' + w + ' ')) {
+          rest = rest.replaceAll(' ' + w + ' ', ' . ');
+          if (!no.names.includes(w) && b.genres.length < 5) b.genres.push(w);
+        }
+    }
+    if (!b.born && !b.for && !/\b(my|her|his|their|our)\b|danced|listen|heard|hits?\b|charts?\b/i.test(t))
+      b.mix = 'home';
+    const len = /\b(\d{1,3})\s*(?:songs|tracks)\b/i.exec(t);
+    if (len) b.length = +len[1];
+    const love =
+      /\b(?:loves?|likes?|adores?|fans? of|listens? to|listened to|favou?rites?(?: (?:are|is|were|was))?|grew up on|crazy about)\s+([^.;!?\n]{3,160})/gi;
+    b.artists = [];
+    while ((x = love.exec(t)))
+      for (const a of x[1].split(/\s*,\s*(?:and\s+)?|\s+and\s+|\s*&\s*/))
+        if (
+          /^\p{Lu}/u.test(a.trim()) &&
+          a.trim().split(/\s+/).length <= 5 &&
+          !/\b(music|styles?|songs?|genres?|classical|jazz|latin)\b/i.test(a)
+        )
+          b.artists.push(a.trim());
+    const fam =
+      /\b(\p{L}+)\s+(?:immigrant\s+)?(?:parents|family|mother|father|grandparents|roots)\b|\b(?:parents|family|mother|father|grandparents)\s+(?:came |come |were |are |is |was )?from\s+(\p{Lu}\p{L}+)/gu;
+    b.roots = [];
+    while ((x = fam.exec(t))) {
+      const p = x[2] ? this.findPlace(x[2]) : this.nation(x[1]);
+      if (p) b.roots.push({ place: p.iso, note: x[0].trim() });
+    }
+    b.legs = b.legs.filter(l => l.from || !b.roots.some(r => r.place === l.place) || b.legs.length === 1);
+    return b;
+  }
   /* "Swedish" is Sweden, "Chilean" is Chile: enough of the common ones, and the rest by how the word begins. */
-  nation(w){ const f = fold(w), M = { dutch: 'NL', french: 'FR', english: 'GB', british: 'GB', irish: 'IE', scottish: 'GB', welsh: 'GB', german: 'DE', swiss: 'CH', danish: 'DK', polish: 'PL', czech: 'CZ', greek: 'GR', spanish: 'ES', turkish: 'TR', chinese: 'CN', cantonese: 'HK', filipino: 'PH', filipina: 'PH', thai: 'TH', iraqi: 'IQ', persian: 'IR', american: 'US', portuguese: 'PT', norwegian: 'NO', finnish: 'FI', argentine: 'AR', austrian: 'AT', australian: 'AU', nigerian: 'NG', dominican: 'DO', slovak: 'SK', malaysian: 'MY', korean: 'KR', congolese: 'CD', guinean: 'GN', indian: 'IN' }; if(M[f]) return { iso: M[f] };
-    if(f.length < 5 || !/(an|ian|ese|ish|ic|i)$/.test(f)) return null; const r = this.C.countries.find(r => fold(r[1]).split(' ').some(n => n.length > 3 && n.slice(0, 4) === f.slice(0, 4) && Math.abs(n.length - f.length) < 5)); return r ? { iso: r[0] } : null; }
+  nation(w) {
+    const f = fold(w),
+      M = {
+        dutch: 'NL',
+        french: 'FR',
+        english: 'GB',
+        british: 'GB',
+        irish: 'IE',
+        scottish: 'GB',
+        welsh: 'GB',
+        german: 'DE',
+        swiss: 'CH',
+        danish: 'DK',
+        polish: 'PL',
+        czech: 'CZ',
+        greek: 'GR',
+        spanish: 'ES',
+        turkish: 'TR',
+        chinese: 'CN',
+        cantonese: 'HK',
+        filipino: 'PH',
+        filipina: 'PH',
+        thai: 'TH',
+        iraqi: 'IQ',
+        persian: 'IR',
+        american: 'US',
+        portuguese: 'PT',
+        norwegian: 'NO',
+        finnish: 'FI',
+        argentine: 'AR',
+        austrian: 'AT',
+        australian: 'AU',
+        nigerian: 'NG',
+        dominican: 'DO',
+        slovak: 'SK',
+        malaysian: 'MY',
+        korean: 'KR',
+        congolese: 'CD',
+        guinean: 'GN',
+        indian: 'IN',
+      };
+    if (M[f]) return { iso: M[f] };
+    if (f.length < 5 || !/(an|ian|ese|ish|ic|i)$/.test(f)) return null;
+    const r = this.C.countries.find(r =>
+      fold(r[1])
+        .split(' ')
+        .some(n => n.length > 3 && n.slice(0, 4) === f.slice(0, 4) && Math.abs(n.length - f.length) < 5),
+    );
+    return r ? { iso: r[0] } : null;
+  }
   /* Fills in what a request leaves out, and keeps every value inside its limits. */
-  plan(b){ const o = { text: String(b.text || '').slice(0, 1200), for: String(b.for || '').slice(0, 60), born: +b.born > 1890 && +b.born <= NOW ? +b.born : 0, length: Math.max(6, Math.min(100, Math.round(+b.length || 30))), genres: [], taste: ['known', 'mixed', 'deep'].includes(b.taste) ? b.taste : 'mixed', mix: ['home', 'both', 'charts'].includes(b.mix) ? b.mix : 'both', avoid: (b.avoid || []).map(x => String(x).slice(0, 80)).slice(0, 30), include: (b.include || []).map(x => String(x).slice(0, 120)).slice(0, 30), artists: [...new Set((b.artists || []).map(x => String(x).slice(0, 60).trim()).filter(Boolean))].slice(0, 12), roots: (b.roots || []).map(r => { const p = this.findPlace(r?.place || '') || this.nation(r?.place || ''); return p && { place: p.iso, note: String(r.note || '').slice(0, 80) }; }).filter(Boolean).slice(0, 3), title: String(b.title || '').slice(0, 80), skip: (b.skip || []).map(x => String(x).slice(0, 24)).slice(-400), ...(b.likes ? { likes: { artists: (b.likes.artists || []).map(x => String(x).slice(0, 60)).slice(0, 12), genres: (b.likes.genres || []).filter(g => this.C.gen[g]).slice(0, 6) } } : {}) };
-    o.styles = {}; o.named = {}; for(const w of (b.genres || []).slice(0, 8)){ const g = BROAD[fold(w)] || !this.C.gen[w] ? this.findStyle(w) : { id: w, name: this.C.gen[w].name, all: [w] }; if(!g || o.genres.includes(g.id) || o.genres.length > 5) continue; o.genres.push(g.id); o.styles[g.id] = g.all; o.named[g.id] = g.name; }
-    const no = b.dislikes || {}, D0 = this.dislikes(b.text, o.born), DG = [...D0.genres, ...(no.genres || []).flatMap(w => BROAD[fold(w)] || !this.C.gen[w] ? this.findStyle(w)?.all || [] : [w])], liked = new Set(Object.values(o.styles).flat()); o.dislikes = { genres: [...new Set(DG)].filter(g => !liked.has(g)).slice(0, 80), names: [...new Set([...D0.names, ...(no.names || []), ...(no.genres || []).filter(w => !this.C.gen[w]).map(w => String(w).slice(0, 40).toLowerCase())])].slice(0, 8), after: +no.after > 1900 ? +no.after : D0.after }; o.xmas = XMAS.test(o.text) || /holiday|carol/i.test(o.text);
-    const Y = b.years && b.years.length ? [+b.years[0], +(b.years[1] || b.years[0])] : null; let L = (b.legs || []).map(l => { const p = this.findPlace(l.place || '') || this.findPlace(l.city || ''); return p && { place: p.iso, city: String(l.city || p.city || p.local || '').slice(0, 40), from: +l.from || 0, to: +l.to || 0, note: String(l.note || '').slice(0, 160) }; }).filter(Boolean).slice(0, 14);
-    const lo = o.born ? Math.max(1900, o.born) : 0; if(o.born && L.length > 1 && L.every(l => !l.from && !l.to)){ const end = Math.min(NOW, o.born + 36), k = (end - lo) / L.length; L.forEach((l, i) => { l.from = Math.round(lo + k * i); l.to = i === L.length - 1 ? end : Math.round(lo + k * (i + 1)); }); } L.forEach((l, i) => { if(!l.from && !l.to && Y){ l.from = Y[0]; l.to = Y[1]; } if(!l.from) l.from = i ? (L[i - 1].to || lo || 1960) : lo || (Y ? Y[0] : 1960); if(!l.to) l.to = L[i + 1]?.from || (o.born ? Math.min(NOW, Math.max(l.from + 5, o.born + 32)) : Math.min(NOW, l.from === 1960 ? NOW : l.from + 9)); if(l.to < l.from) [l.from, l.to] = [l.to, l.from]; l.from = Math.max(1900, Math.min(NOW, l.from)); l.to = Math.max(l.from, Math.min(NOW, l.to)); });
-    if(!L.length && !o.genres.length && (Y || o.born)) L = [{ place: 'US', city: '', from: Y ? Y[0] : o.born + 5, to: Y ? Y[1] : Math.min(NOW, o.born + 32), note: '', guess: true }]; o.legs = L; if(Y) o.years = Y; return o; }
+  plan(b) {
+    const o = {
+      text: String(b.text || '').slice(0, 1200),
+      for: String(b.for || '').slice(0, 60),
+      born: +b.born > 1890 && +b.born <= NOW ? +b.born : 0,
+      length: Math.max(6, Math.min(100, Math.round(+b.length || 30))),
+      genres: [],
+      taste: ['known', 'mixed', 'deep'].includes(b.taste) ? b.taste : 'mixed',
+      mix: ['home', 'both', 'charts'].includes(b.mix) ? b.mix : 'both',
+      avoid: (b.avoid || []).map(x => String(x).slice(0, 80)).slice(0, 30),
+      include: (b.include || []).map(x => String(x).slice(0, 120)).slice(0, 30),
+      artists: [...new Set((b.artists || []).map(x => String(x).slice(0, 60).trim()).filter(Boolean))].slice(0, 12),
+      roots: (b.roots || [])
+        .map(r => {
+          const p = this.findPlace(r?.place || '') || this.nation(r?.place || '');
+          return p && { place: p.iso, note: String(r.note || '').slice(0, 80) };
+        })
+        .filter(Boolean)
+        .slice(0, 3),
+      title: String(b.title || '').slice(0, 80),
+      skip: (b.skip || []).map(x => String(x).slice(0, 24)).slice(-400),
+      ...(b.likes
+        ? {
+            likes: {
+              artists: (b.likes.artists || []).map(x => String(x).slice(0, 60)).slice(0, 12),
+              genres: (b.likes.genres || []).filter(g => this.C.gen[g]).slice(0, 6),
+            },
+          }
+        : {}),
+    };
+    o.styles = {};
+    o.named = {};
+    for (const w of (b.genres || []).slice(0, 8)) {
+      const g = BROAD[fold(w)] || !this.C.gen[w] ? this.findStyle(w) : { id: w, name: this.C.gen[w].name, all: [w] };
+      if (!g || o.genres.includes(g.id) || o.genres.length > 5) continue;
+      o.genres.push(g.id);
+      o.styles[g.id] = g.all;
+      o.named[g.id] = g.name;
+    }
+    const no = b.dislikes || {},
+      D0 = this.dislikes(b.text, o.born),
+      DG = [
+        ...D0.genres,
+        ...(no.genres || []).flatMap(w => (BROAD[fold(w)] || !this.C.gen[w] ? this.findStyle(w)?.all || [] : [w])),
+      ],
+      liked = new Set(Object.values(o.styles).flat());
+    o.dislikes = {
+      genres: [...new Set(DG)].filter(g => !liked.has(g)).slice(0, 80),
+      names: [
+        ...new Set([
+          ...D0.names,
+          ...(no.names || []),
+          ...(no.genres || []).filter(w => !this.C.gen[w]).map(w => String(w).slice(0, 40).toLowerCase()),
+        ]),
+      ].slice(0, 8),
+      after: +no.after > 1900 ? +no.after : D0.after,
+    };
+    o.xmas = XMAS.test(o.text) || /holiday|carol/i.test(o.text);
+    const Y = b.years && b.years.length ? [+b.years[0], +(b.years[1] || b.years[0])] : null;
+    let L = (b.legs || [])
+      .map(l => {
+        const p = this.findPlace(l.place || '') || this.findPlace(l.city || '');
+        return (
+          p && {
+            place: p.iso,
+            city: String(l.city || p.city || p.local || '').slice(0, 40),
+            from: +l.from || 0,
+            to: +l.to || 0,
+            note: String(l.note || '').slice(0, 160),
+          }
+        );
+      })
+      .filter(Boolean)
+      .slice(0, 14);
+    const lo = o.born ? Math.max(1900, o.born) : 0;
+    if (o.born && L.length > 1 && L.every(l => !l.from && !l.to)) {
+      const end = Math.min(NOW, o.born + 36),
+        k = (end - lo) / L.length;
+      L.forEach((l, i) => {
+        l.from = Math.round(lo + k * i);
+        l.to = i === L.length - 1 ? end : Math.round(lo + k * (i + 1));
+      });
+    }
+    L.forEach((l, i) => {
+      if (!l.from && !l.to && Y) {
+        l.from = Y[0];
+        l.to = Y[1];
+      }
+      if (!l.from) l.from = i ? L[i - 1].to || lo || 1960 : lo || (Y ? Y[0] : 1960);
+      if (!l.to)
+        l.to =
+          L[i + 1]?.from ||
+          (o.born
+            ? Math.min(NOW, Math.max(l.from + 5, o.born + 32))
+            : Math.min(NOW, l.from === 1960 ? NOW : l.from + 9));
+      if (l.to < l.from) [l.from, l.to] = [l.to, l.from];
+      l.from = Math.max(1900, Math.min(NOW, l.from));
+      l.to = Math.max(l.from, Math.min(NOW, l.to));
+    });
+    if (!L.length && !o.genres.length && (Y || o.born))
+      L = [
+        {
+          place: 'US',
+          city: '',
+          from: Y ? Y[0] : o.born + 5,
+          to: Y ? Y[1] : Math.min(NOW, o.born + 32),
+          note: '',
+          guess: true,
+        },
+      ];
+    o.legs = L;
+    if (Y) o.years = Y;
+    return o;
+  }
 
   /* ---- candidates ---- */
-  tasteOf(o){ this.TT ||= new WeakMap(); if(!this.TT.has(o)) this.TT.set(o, { yes: new Set(Object.values(o.styles || {}).flat().concat(o.genres)), no: new Set(o.dislikes?.genres || []), after: o.dislikes?.after || 0, old: null }); return this.TT.get(o); }
+  tasteOf(o) {
+    this.TT ||= new WeakMap();
+    if (!this.TT.has(o))
+      this.TT.set(o, {
+        yes: new Set(
+          Object.values(o.styles || {})
+            .flat()
+            .concat(o.genres),
+        ),
+        no: new Set(o.dislikes?.genres || []),
+        after: o.dislikes?.after || 0,
+        old: null,
+      });
+    return this.TT.get(o);
+  }
   /* The artists of someone's youth: whoever was heard or made music where they lived when they were 10 to 26. */
-  async youth(o){ const T = this.tasteOf(o); if(T.old || !o.born) return T.old || new Set(); const A = new Set(); for(const l of o.legs){ const a = Math.max(l.from, o.born + 10), z = Math.min(l.to, o.born + 26); for(let d = decadeOf(a); a <= z && d <= decadeOf(z); d += 10){ const f = await this.decade(l.place, d); if(f) for(let y = Math.max(a, d); y <= Math.min(z, d + 9); y++){ for(const s of charted(f, y, { want: 40 })) s.aids.forEach(i => A.add(i)); for(const s of made(f, y, { near: 0, want: 14 })) s.aids.forEach(i => A.add(i)); } } } return (T.old = A); }
+  async youth(o) {
+    const T = this.tasteOf(o);
+    if (T.old || !o.born) return T.old || new Set();
+    const A = new Set();
+    for (const l of o.legs) {
+      const a = Math.max(l.from, o.born + 10),
+        z = Math.min(l.to, o.born + 26);
+      for (let d = decadeOf(a); a <= z && d <= decadeOf(z); d += 10) {
+        const f = await this.decade(l.place, d);
+        if (f)
+          for (let y = Math.max(a, d); y <= Math.min(z, d + 9); y++) {
+            for (const s of charted(f, y, { want: 40 })) s.aids.forEach(i => A.add(i));
+            for (const s of made(f, y, { near: 0, want: 14 })) s.aids.forEach(i => A.add(i));
+          }
+      }
+    }
+    return (T.old = A);
+  }
   /* Past their early forties most people stay with what they love: the styles they like, and new records by the artists of their youth. */
-  late(l, o){ return !!o.born && (l.from + l.to) / 2 - o.born >= 42; }
+  late(l, o) {
+    return !!o.born && (l.from + l.to) / 2 - o.born >= 42;
+  }
   /* New records in the styles they love, and the classics of concert music, which belong to no year. Rock and pop are left to the
      artists they know: what is filed there today is not what they mean by it. */
-  async tastePool(l, o){ const out = new Map(); for(const id of o.genres) for(const g of o.styles?.[id] || [id]){ const G = this.C.gen[g]; if(!G || G.family === 'rock' || G.family === 'westpop') continue; const F = await this.file(`g/${g}.json`); for(const t of F?.s || []){ const s = song(t), old = G.family === 'chant' && s.year && s.year < 1930; if(!s.year || out.has(s.id) || (!old && (s.year < l.from - 2 || s.year > l.to))) continue; const v = this.suit(22 + s.pop * .42, s, o.born + 40, o); if(v > -500) out.set(s.id, { s, y: old ? l.from : s.year, v: old ? v + 6 : v, why: `${o.named?.[id] || G.name}, ${s.year}`, far: 4 }); } } return [...out.values()].sort((a, b) => b.v - a.v).slice(0, 160); }
+  async tastePool(l, o) {
+    const out = new Map();
+    for (const id of o.genres)
+      for (const g of o.styles?.[id] || [id]) {
+        const G = this.C.gen[g];
+        if (!G || G.family === 'rock' || G.family === 'westpop') continue;
+        const F = await this.file(`g/${g}.json`);
+        for (const t of F?.s || []) {
+          const s = song(t),
+            old = G.family === 'chant' && s.year && s.year < 1930;
+          if (!s.year || out.has(s.id) || (!old && (s.year < l.from - 2 || s.year > l.to))) continue;
+          const v = this.suit(22 + s.pop * 0.42, s, o.born + 40, o);
+          if (v > -500)
+            out.set(s.id, {
+              s,
+              y: old ? l.from : s.year,
+              v: old ? v + 6 : v,
+              why: `${o.named?.[id] || G.name}, ${s.year}`,
+              far: 4,
+            });
+        }
+      }
+    return [...out.values()].sort((a, b) => b.v - a.v).slice(0, 160);
+  }
   /* What every candidate's worth is adjusted by: the genres asked for, the listener's age that year, how familiar it may be, their taste. */
-  suit(v, s, y, o){ const T = this.tasteOf(o); if(s.genres.some(x => T.no.has(x)) || (!o.xmas && XMAS.test(s.title))) return -999; const own = s.genres.some(x => T.yes.has(x)); if(T.after && y > T.after && !own && !s.aids.some(a => T.old?.has(a))) return -999;
-    if(T.yes.size) v += o.born ? own ? 16 : -3 : own ? 30 : -26; if(o.born) v *= .45 + .62 * bump(y - o.born); if(o.taste === 'known') v += (s.pop - 50) * .5; else if(o.taste === 'deep') v -= Math.max(0, s.pop - 55) * .8; if(o.likes){ if(s.genres.some(x => o.likes.genres.includes(x))) v += 9; if(o.likes.artists.length && s.artist.split(', ').some(a => o.likes.artists.includes(a))) v += 12; } if(!s.prev && !s.dz && !s.yt) v -= 14; return v; }
-  why(s, c, l, born){ const the = (this.C.cty[l.place]?.the ? 'the ' : '') + (this.C.cty[l.place]?.name || ''), age = born ? c.y - born : 0; const w = c.weeks > 1 ? `No. 1 in ${the} for ${c.weeks} weeks, ${c.y}` : c.peak === 1 ? `No. 1 in ${the}, ${c.y}` : c.rank && c.rank <= 10 ? `Top ten in ${the}, ${c.y}` : c.rank ? `On the charts in ${the}, ${c.y}` : s.cc === l.place ? `Made in ${the}, ${s.year || c.y}` : `Heard in ${the}, ${c.y}`; return born && age >= 4 && age <= 45 ? `${w} · age ${age}` : w; }
-  async pool(l, o){ const out = new Map(), D = []; for(let d = decadeOf(l.from); d <= decadeOf(l.to); d += 10) D.push(this.decade(l.place, d)); const F = await Promise.all(D), av = o.avoid.map(fold).filter(Boolean);
-    const put = (s, c) => { const f = fold(s.title + ' ' + s.artist); if(av.some(a => f.includes(a))) return; const v = this.suit(c.v, s, c.y, o), q = out.get(s.id); if(v < -500) return; if(!q || v > q.v) out.set(s.id, { ...c, s, v, at: l.place, why: this.why(s, c, l, o.born) }); };
-    F.forEach((d, i) => { if(!d) return; const d0 = decadeOf(l.from) + i * 10; for(let y = Math.max(l.from, d0); y <= Math.min(l.to, d0 + 9); y++){ if(o.mix !== 'home') for(const s of charted(d, y, { want: 45 })) put(s, { y, rank: s.rank, weeks: s.weeks, peak: s.peak, v: 66 - s.rank * .75 + Math.min(12, s.weeks * 1.3) + s.pop * .24 + (s.cc === l.place ? 7 : 0) }); if(o.mix !== 'charts') for(const s of made(d, y, { near: 0, want: 40 })) put(s, { y, v: 20 + s.score * .62 }); } });
-    return [...out.values()].sort((a, b) => b.v - a.v); }
+  suit(v, s, y, o) {
+    const T = this.tasteOf(o);
+    if (s.genres.some(x => T.no.has(x)) || (!o.xmas && XMAS.test(s.title))) return -999;
+    const own = s.genres.some(x => T.yes.has(x));
+    if (T.after && y > T.after && !own && !s.aids.some(a => T.old?.has(a))) return -999;
+    if (T.yes.size) v += o.born ? (own ? 16 : -3) : own ? 30 : -26;
+    if (o.born) v *= 0.45 + 0.62 * bump(y - o.born);
+    if (o.taste === 'known') v += (s.pop - 50) * 0.5;
+    else if (o.taste === 'deep') v -= Math.max(0, s.pop - 55) * 0.8;
+    if (o.likes) {
+      if (s.genres.some(x => o.likes.genres.includes(x))) v += 9;
+      if (o.likes.artists.length && s.artist.split(', ').some(a => o.likes.artists.includes(a))) v += 12;
+    }
+    if (!s.prev && !s.dz && !s.yt) v -= 14;
+    return v;
+  }
+  why(s, c, l, born) {
+    const the = (this.C.cty[l.place]?.the ? 'the ' : '') + (this.C.cty[l.place]?.name || ''),
+      age = born ? c.y - born : 0;
+    const w =
+      c.weeks > 1
+        ? `No. 1 in ${the} for ${c.weeks} weeks, ${c.y}`
+        : c.peak === 1
+          ? `No. 1 in ${the}, ${c.y}`
+          : c.rank && c.rank <= 10
+            ? `Top ten in ${the}, ${c.y}`
+            : c.rank
+              ? `On the charts in ${the}, ${c.y}`
+              : s.cc === l.place
+                ? `Made in ${the}, ${s.year || c.y}`
+                : `Heard in ${the}, ${c.y}`;
+    return born && age >= 4 && age <= 45 ? `${w} · age ${age}` : w;
+  }
+  async pool(l, o) {
+    const out = new Map(),
+      D = [];
+    for (let d = decadeOf(l.from); d <= decadeOf(l.to); d += 10) D.push(this.decade(l.place, d));
+    const F = await Promise.all(D),
+      av = o.avoid.map(fold).filter(Boolean);
+    const put = (s, c) => {
+      const f = fold(s.title + ' ' + s.artist);
+      if (av.some(a => f.includes(a))) return;
+      const v = this.suit(c.v, s, c.y, o),
+        q = out.get(s.id);
+      if (v < -500) return;
+      if (!q || v > q.v) out.set(s.id, { ...c, s, v, at: l.place, why: this.why(s, c, l, o.born) });
+    };
+    F.forEach((d, i) => {
+      if (!d) return;
+      const d0 = decadeOf(l.from) + i * 10;
+      for (let y = Math.max(l.from, d0); y <= Math.min(l.to, d0 + 9); y++) {
+        if (o.mix !== 'home')
+          for (const s of charted(d, y, { want: 45 }))
+            put(s, {
+              y,
+              rank: s.rank,
+              weeks: s.weeks,
+              peak: s.peak,
+              v: 66 - s.rank * 0.75 + Math.min(12, s.weeks * 1.3) + s.pop * 0.24 + (s.cc === l.place ? 7 : 0),
+            });
+        if (o.mix !== 'charts')
+          for (const s of made(d, y, { near: 0, want: 40 })) put(s, { y, v: 20 + s.score * 0.62 });
+      }
+    });
+    return [...out.values()].sort((a, b) => b.v - a.v);
+  }
   /* What the neighbours were playing, and what the whole world was, for a place without charts of its own in those years. */
-  async around(l, o, g, own){ const D = [], home = this.C.group[l.place]; for(let d = Math.max(1900, decadeOf(l.from)); d <= decadeOf(l.to); d += 10) D.push(this.file(`r/${g}/${d}.json`)); const out = new Map(), av = o.avoid.map(fold).filter(Boolean), nm = i => (this.C.cty[i]?.the ? 'the ' : '') + (this.C.cty[i]?.name || i);
-    const put = (t, y, v, why) => { const s = song(t), f = fold(s.title + ' ' + s.artist); if(own.has(s.id) || av.some(a => f.includes(a))) return; v = this.suit(v, s, y, o); if(v < -500) return; const age = o.born ? y - o.born : 0, q = out.get(s.id); if(!q || v > q.v) out.set(s.id, { s, y, v, why: age >= 4 && age <= 45 && o.born ? `${why} · age ${age}` : why, far: home && this.C.group[s.cc] === home ? 1 : 2 }); };
-    for(const d of await Promise.all(D)) if(d){ for(const [i, y, rank, n, top] of d.f) if(y >= l.from && y <= l.to) put(d.s[i], y, g === 'world' ? 40 - rank * .5 + Math.min(14, n) + d.s[i][10] * .15 : 28 - rank * .4 + Math.min(24, n * 6) + (d.s[i][10] || 0) * .2, n > 3 ? `A hit in ${n} countries, ${y}` : `On the charts in ${nm(top)}, ${y}`);
-      if(g !== 'world') for(const [i, y, pop] of d.h) if(y >= l.from && y <= l.to) put(d.s[i], y, 16 + pop * .62, `Made in ${nm(d.s[i][11])}, ${y}`); }
-    return [...out.values()]; }
-  async widePool(l, o, n){ const late = this.late(l, o); if(late || this.tasteOf(o).after) await this.youth(o); let L = await this.pool(l, o); const span = l.to - l.from + 1, heard = new Set(L.filter(c => c.rank).map(c => c.y)).size / span * (JURY[l.place] || 1);
+  async around(l, o, g, own) {
+    const D = [],
+      home = this.C.group[l.place];
+    for (let d = Math.max(1900, decadeOf(l.from)); d <= decadeOf(l.to); d += 10) D.push(this.file(`r/${g}/${d}.json`));
+    const out = new Map(),
+      av = o.avoid.map(fold).filter(Boolean),
+      nm = i => (this.C.cty[i]?.the ? 'the ' : '') + (this.C.cty[i]?.name || i);
+    const put = (t, y, v, why) => {
+      const s = song(t),
+        f = fold(s.title + ' ' + s.artist);
+      if (own.has(s.id) || av.some(a => f.includes(a))) return;
+      v = this.suit(v, s, y, o);
+      if (v < -500) return;
+      const age = o.born ? y - o.born : 0,
+        q = out.get(s.id);
+      if (!q || v > q.v)
+        out.set(s.id, {
+          s,
+          y,
+          v,
+          why: age >= 4 && age <= 45 && o.born ? `${why} · age ${age}` : why,
+          far: home && this.C.group[s.cc] === home ? 1 : 2,
+        });
+    };
+    for (const d of await Promise.all(D))
+      if (d) {
+        for (const [i, y, rank, n, top] of d.f)
+          if (y >= l.from && y <= l.to)
+            put(
+              d.s[i],
+              y,
+              g === 'world'
+                ? 40 - rank * 0.5 + Math.min(14, n) + d.s[i][10] * 0.15
+                : 28 - rank * 0.4 + Math.min(24, n * 6) + (d.s[i][10] || 0) * 0.2,
+              n > 3 ? `A hit in ${n} countries, ${y}` : `On the charts in ${nm(top)}, ${y}`,
+            );
+        if (g !== 'world')
+          for (const [i, y, pop] of d.h)
+            if (y >= l.from && y <= l.to) put(d.s[i], y, 16 + pop * 0.62, `Made in ${nm(d.s[i][11])}, ${y}`);
+      }
+    return [...out.values()];
+  }
+  async widePool(l, o, n) {
+    const late = this.late(l, o);
+    if (late || this.tasteOf(o).after) await this.youth(o);
+    let L = await this.pool(l, o);
+    const span = l.to - l.from + 1,
+      heard = (new Set(L.filter(c => c.rank).map(c => c.y)).size / span) * (JURY[l.place] || 1);
     /* years with charts of their own need no help; the fewer there are, the more the neighbours and the world count */
-    if(o.mix !== 'home' && heard < .7){ const own = new Set(L.map(c => c.s.id)), g = this.C.group?.[l.place], W = await this.around(l, o, 'world', own), wide = new Map(W.map(c => [c.s.id, c])); for(const c of g ? await this.around(l, o, g, own) : []){ const w = wide.get(c.s.id); if(w) w.v = Math.max(w.v, c.v) + 4; else L.push({ ...c, v: c.v - 6 - 10 * heard }); } for(const c of W) L.push({ ...c, v: c.v - 8 - 16 * heard }); }
+    if (o.mix !== 'home' && heard < 0.7) {
+      const own = new Set(L.map(c => c.s.id)),
+        g = this.C.group?.[l.place],
+        W = await this.around(l, o, 'world', own),
+        wide = new Map(W.map(c => [c.s.id, c]));
+      for (const c of g ? await this.around(l, o, g, own) : []) {
+        const w = wide.get(c.s.id);
+        if (w) w.v = Math.max(w.v, c.v) + 4;
+        else L.push({ ...c, v: c.v - 6 - 10 * heard });
+      }
+      for (const c of W) L.push({ ...c, v: c.v - 8 - 16 * heard });
+    }
     /* too few: earlier years, never later ones, since nobody danced in 1965 to a song from 1974 */
-    for(const w of [2, 5, 9, 14]){ if(L.length >= n * 1.6) break; const have = new Set(L.map(c => c.s.id)), M = await this.pool({ ...l, from: Math.max(1900, l.from - w) }, o); for(const c of M) if(!have.has(c.s.id)) L.push({ ...c, v: c.v - 14 - w }); }
+    for (const w of [2, 5, 9, 14]) {
+      if (L.length >= n * 1.6) break;
+      const have = new Set(L.map(c => c.s.id)),
+        M = await this.pool({ ...l, from: Math.max(1900, l.from - w) }, o);
+      for (const c of M) if (!have.has(c.s.id)) L.push({ ...c, v: c.v - 14 - w });
+    }
     /* people who move as grown-ups keep up with the music of home */
-    const home = this.homeOf(l, o); if(home){ const own = new Set(L.map(c => c.s.id)); for(const c of await this.pool({ ...l, place: home }, { ...o, mix: 'both' })) if(!own.has(c.s.id)) L.push({ ...c, v: c.v - 6, far: 3 }); }
-    if(L.length < n * 1.2 && o.mix === 'home' && this.C.group?.[l.place]){ const own = new Set(L.map(c => c.s.id)); for(const c of await this.around(l, o, this.C.group[l.place], own)) L.push({ ...c, v: c.v - 24 }); }
-    if(L.length < n * 1.2 && !['US', 'GB'].includes(l.place)){ const have = new Set(L.map(c => c.s.id)); for(const p of ['US', 'GB']) for(const c of await this.pool({ ...l, place: p }, { ...o, mix: 'charts' })) if(!have.has(c.s.id)){ have.add(c.s.id); L.push({ ...c, v: c.v - 34, why: `A hit in ${p === 'US' ? 'the United States' : 'the United Kingdom'}, ${c.y}`, far: 2 }); } }
-    if(late){ const T = this.tasteOf(o), own = new Set(L.map(c => c.s.id)); for(const c of L){ if(c.s.aids.some(a => T.old.has(a))) c.v += 22; else if(!c.s.genres.some(g => T.yes.has(g))) c.v -= 22; } for(const c of await this.tastePool(l, o)) if(!own.has(c.s.id)) L.push(c); }
-    return L.sort((a, b) => b.v - a.v); }
+    const home = this.homeOf(l, o);
+    if (home) {
+      const own = new Set(L.map(c => c.s.id));
+      for (const c of await this.pool({ ...l, place: home }, { ...o, mix: 'both' }))
+        if (!own.has(c.s.id)) L.push({ ...c, v: c.v - 6, far: 3 });
+    }
+    if (L.length < n * 1.2 && o.mix === 'home' && this.C.group?.[l.place]) {
+      const own = new Set(L.map(c => c.s.id));
+      for (const c of await this.around(l, o, this.C.group[l.place], own)) L.push({ ...c, v: c.v - 24 });
+    }
+    if (L.length < n * 1.2 && !['US', 'GB'].includes(l.place)) {
+      const have = new Set(L.map(c => c.s.id));
+      for (const p of ['US', 'GB'])
+        for (const c of await this.pool({ ...l, place: p }, { ...o, mix: 'charts' }))
+          if (!have.has(c.s.id)) {
+            have.add(c.s.id);
+            L.push({
+              ...c,
+              v: c.v - 34,
+              why: `A hit in ${p === 'US' ? 'the United States' : 'the United Kingdom'}, ${c.y}`,
+              far: 2,
+            });
+          }
+    }
+    if (late) {
+      const T = this.tasteOf(o),
+        own = new Set(L.map(c => c.s.id));
+      for (const c of L) {
+        if (c.s.aids.some(a => T.old.has(a))) c.v += 22;
+        else if (!c.s.genres.some(g => T.yes.has(g))) c.v -= 22;
+      }
+      for (const c of await this.tastePool(l, o)) if (!own.has(c.s.id)) L.push(c);
+    }
+    return L.sort((a, b) => b.v - a.v);
+  }
   /* Where someone who moved at fourteen or later spent the years that count most, when that is another country than this one. */
-  homeOf(l, o){ if(!o.born) return ''; const came = o.legs.find(x => x.place === l.place && x.to >= l.from); if(!came || came.from - o.born < 14) return ''; const W = {}; for(const x of o.legs) for(let y = x.from; y <= Math.min(x.to, l.from); y++) W[x.place] = (W[x.place] || 0) + bump(y - o.born); const best = Object.keys(W).sort((a, b) => W[b] - W[a])[0]; return best && best !== l.place ? best : ''; }
+  homeOf(l, o) {
+    if (!o.born) return '';
+    const came = o.legs.find(x => x.place === l.place && x.to >= l.from);
+    if (!came || came.from - o.born < 14) return '';
+    const W = {};
+    for (const x of o.legs)
+      for (let y = x.from; y <= Math.min(x.to, l.from); y++) W[x.place] = (W[x.place] || 0) + bump(y - o.born);
+    const best = Object.keys(W).sort((a, b) => W[b] - W[a])[0];
+    return best && best !== l.place ? best : '';
+  }
   /* A shorter list to choose from: the best, spread over years and artists, with the place itself, its neighbours, the world and the listener's old home all present. */
-  shortlist(pool, n, { used = new Set(), artists = new Map(), cap = 2 } = {}){ const G = [0, 1, 2, 3, 4].map(k => pool.filter(c => (c.far || 0) === k)), jury = JURY[pool.find(c => !c.far)?.at] ? 1 : 0; let part = !G[1].length && !G[2].length ? [1, 0, 0] : !G[1].length ? [.6, 0, .4] : jury ? [.4, .45, .15] : [.45, .28, .27]; part = G[3].length ? [...part.map(x => x * .7), .3] : [...part, 0]; part = G[4].length ? [...part.map(x => x * .55), .45] : [...part, 0]; const u = new Set(used), a = new Map(artists), out = []; for(const k of [0, 1, 2, 3, 4]) if(part[k]) out.push(...this.pick(G[k], Math.round(n * part[k]), { used: u, artists: a, cap })); if(out.length < n) out.push(...this.pick(pool, n - out.length, { used: u, artists: a, cap })); return out.sort((x, y) => x.y - y.y); }
-  async genrePool(id, o){ const g = await this.file(`g/${id}.json`); if(!g) return []; const key = new Set(g.key || []), Y = o.years, av = o.avoid.map(fold), T = this.tasteOf(o); return (g.s || []).map(song).filter(s => !s.genres.some(x => T.no.has(x)) && (o.xmas || !XMAS.test(s.title)) && (!Y || !s.year || (s.year >= Y[0] - 2 && s.year <= Y[1] + 2)) && !av.some(a => a && fold(s.title + ' ' + s.artist).includes(a))).map(s => ({ s, y: s.year || this.C.gen[id].began, v: (key.has(s.id) ? 44 : 8) + s.pop * .55 - (!s.prev && !s.dz && !s.yt ? 14 : 0), why: key.has(s.id) ? `A defining ${this.C.gen[id].name} record${s.year ? ', ' + s.year : ''}` : `${this.C.gen[id].name}${s.year ? ', ' + s.year : ''}` })).sort((a, b) => b.v - a.v); }
+  shortlist(pool, n, { used = new Set(), artists = new Map(), cap = 2 } = {}) {
+    const G = [0, 1, 2, 3, 4].map(k => pool.filter(c => (c.far || 0) === k)),
+      jury = JURY[pool.find(c => !c.far)?.at] ? 1 : 0;
+    let part =
+      !G[1].length && !G[2].length
+        ? [1, 0, 0]
+        : !G[1].length
+          ? [0.6, 0, 0.4]
+          : jury
+            ? [0.4, 0.45, 0.15]
+            : [0.45, 0.28, 0.27];
+    part = G[3].length ? [...part.map(x => x * 0.7), 0.3] : [...part, 0];
+    part = G[4].length ? [...part.map(x => x * 0.55), 0.45] : [...part, 0];
+    const u = new Set(used),
+      a = new Map(artists),
+      out = [];
+    for (const k of [0, 1, 2, 3, 4])
+      if (part[k]) out.push(...this.pick(G[k], Math.round(n * part[k]), { used: u, artists: a, cap }));
+    if (out.length < n) out.push(...this.pick(pool, n - out.length, { used: u, artists: a, cap }));
+    return out.sort((x, y) => x.y - y.y);
+  }
+  async genrePool(id, o) {
+    const g = await this.file(`g/${id}.json`);
+    if (!g) return [];
+    const key = new Set(g.key || []),
+      Y = o.years,
+      av = o.avoid.map(fold),
+      T = this.tasteOf(o);
+    return (g.s || [])
+      .map(song)
+      .filter(
+        s =>
+          !s.genres.some(x => T.no.has(x)) &&
+          (o.xmas || !XMAS.test(s.title)) &&
+          (!Y || !s.year || (s.year >= Y[0] - 2 && s.year <= Y[1] + 2)) &&
+          !av.some(a => a && fold(s.title + ' ' + s.artist).includes(a)),
+      )
+      .map(s => ({
+        s,
+        y: s.year || this.C.gen[id].began,
+        v: (key.has(s.id) ? 44 : 8) + s.pop * 0.55 - (!s.prev && !s.dz && !s.yt ? 14 : 0),
+        why: key.has(s.id)
+          ? `A defining ${this.C.gen[id].name} record${s.year ? ', ' + s.year : ''}`
+          : `${this.C.gen[id].name}${s.year ? ', ' + s.year : ''}`,
+      }))
+      .sort((a, b) => b.v - a.v);
+  }
 
   /* ---- choosing ---- */
   /* Takes the best while spreading over years, artists and sounds, then puts them in the order they were lived. */
-  pick(L, n, { used = new Set(), artists = new Map(), cap = 2, spread = true } = {}){ const out = [], yr = new Map(), gn = new Map(), span = L.length ? Math.max(1, Math.max(...L.map(x => x.y)) - Math.min(...L.map(x => x.y)) + 1) : 1, per = Math.max(1, n / span), rest = L.slice(0, 700);
-    while(out.length < n && rest.length){ let b = -1, bv = -1e9; for(let i = 0; i < rest.length; i++){ const c = rest[i], s = c.s, a = s.aids[0] || s.artist; if(used.has(s.id) || (artists.get(a) || 0) >= cap) continue; const v = c.v - (spread ? 15 * (yr.get(c.y) || 0) / per * (per < 1 ? .8 : 1) : 0) - 5 * (gn.get(s.genres[0]) || 0) / Math.max(1, n / 6) - 20 * (artists.get(a) || 0); if(v > bv){ bv = v; b = i; } } if(b < 0) break; const c = rest.splice(b, 1)[0], a = c.s.aids[0] || c.s.artist; out.push(c); used.add(c.s.id); artists.set(a, (artists.get(a) || 0) + 1); yr.set(c.y, (yr.get(c.y) || 0) + 1); if(c.s.genres[0]) gn.set(c.s.genres[0], (gn.get(c.s.genres[0]) || 0) + 1); }
-    out.sort((a, b) => a.y - b.y || b.v - a.v); for(let i = 1; i < out.length; i++) if(out[i].s.artist === out[i - 1].s.artist && out[i + 1]) [out[i], out[i + 1]] = [out[i + 1], out[i]]; return out; }
+  pick(L, n, { used = new Set(), artists = new Map(), cap = 2, spread = true } = {}) {
+    const out = [],
+      yr = new Map(),
+      gn = new Map(),
+      span = L.length ? Math.max(1, Math.max(...L.map(x => x.y)) - Math.min(...L.map(x => x.y)) + 1) : 1,
+      per = Math.max(1, n / span),
+      rest = L.slice(0, 700);
+    while (out.length < n && rest.length) {
+      let b = -1,
+        bv = -1e9;
+      for (let i = 0; i < rest.length; i++) {
+        const c = rest[i],
+          s = c.s,
+          a = s.aids[0] || s.artist;
+        if (used.has(s.id) || (artists.get(a) || 0) >= cap) continue;
+        const v =
+          c.v -
+          (spread ? ((15 * (yr.get(c.y) || 0)) / per) * (per < 1 ? 0.8 : 1) : 0) -
+          (5 * (gn.get(s.genres[0]) || 0)) / Math.max(1, n / 6) -
+          20 * (artists.get(a) || 0);
+        if (v > bv) {
+          bv = v;
+          b = i;
+        }
+      }
+      if (b < 0) break;
+      const c = rest.splice(b, 1)[0],
+        a = c.s.aids[0] || c.s.artist;
+      out.push(c);
+      used.add(c.s.id);
+      artists.set(a, (artists.get(a) || 0) + 1);
+      yr.set(c.y, (yr.get(c.y) || 0) + 1);
+      if (c.s.genres[0]) gn.set(c.s.genres[0], (gn.get(c.s.genres[0]) || 0) + 1);
+    }
+    out.sort((a, b) => a.y - b.y || b.v - a.v);
+    for (let i = 1; i < out.length; i++)
+      if (out[i].s.artist === out[i - 1].s.artist && out[i + 1]) [out[i], out[i + 1]] = [out[i + 1], out[i]];
+    return out;
+  }
   /* Splits a life into chapters, longer legs into two or three, and gives each its share of the songs. */
-  chapters(o){ const C = []; for(const l of o.legs){ const len = l.to - l.from + 1, k = o.legs.length > 5 || len <= 9 ? 1 : len <= 20 ? 2 : Math.min(4, Math.ceil(len / 10)); for(let i = 0; i < k; i++){ const a = l.from + Math.round(len * i / k), z = i === k - 1 ? l.to : l.from + Math.round(len * (i + 1) / k) - 1; C.push({ ...l, from: a, to: z }); } }
-    const w = C.map(c => { let s = 0; for(let y = c.from; y <= c.to; y++) s += o.born ? bump(y - o.born) : 1; return Math.max(.6, Math.pow(s, .8)); }), W = w.reduce((a, b) => a + b, 0); let left = o.length; C.forEach((c, i) => { c.n = Math.max(1, Math.round(o.length * w[i] / W)); left -= c.n; }); for(let i = 0; left !== 0 && C.length; i = (i + 1) % C.length){ const s = Math.sign(left); if(C[i].n + s >= 1){ C[i].n += s; left -= s; } else if(C.every(c => c.n <= 1)) break; }
-    for(let i = 0; i < C.length - 1; ){ const a = C[i], b = C[i + 1]; if(a.place === b.place && (a.city || '') === (b.city || '') && (a.n < 3 || b.n < 3) && a.n + b.n <= 8 && b.from - a.to <= 1){ a.to = b.to; a.n += b.n; C.splice(i + 1, 1); } else i++; }
-    C.forEach((c, i) => { c.id = 'c' + (i + 1); const p0 = c.city || this.place(c.place).name, was = C.slice(0, i).findLastIndex(x => (x.city || this.place(x.place).name) === p0), back = was >= 0 && was < i - 1 && C.slice(was + 1, i).some(x => (x.city || this.place(x.place).name) !== p0), p = back && !C.slice(0, i).some((x, j) => j > was && x.title?.startsWith('Back')) && (C[i - 1].city || this.place(C[i - 1].place).name) !== p0 ? 'Back in ' + p0 : p0; c.title = o.born && c.from >= o.born ? c.from === c.to ? `${p}, age ${c.from - o.born}` : `${p}, age ${Math.max(0, c.from - o.born)} to ${c.to - o.born}` : `${p}, ${c.from === c.to ? c.from : `${c.from} to ${c.to}`}`; }); return C; }
-  async cook(o, { on } = {}){ const C = this.chapters(o), used = new Set(o.skip), artists = new Map(), cap = o.length > 45 ? 3 : 2, out = [];
-    if(!C.length && o.genres.length){ const per = Math.ceil(o.length / o.genres.length); for(const [i, g] of o.genres.entries()){ const L = (await Promise.all((o.styles?.[g] || [g]).map(x => this.genrePool(x, o)))).flat().sort((a, b) => b.v - a.v), P = this.pick(L, Math.min(per, o.length - out.length), { used, artists, cap: 2 }); const ch = { id: 'c' + (i + 1), title: o.named?.[g] || this.C.gen[g].name, place: o.styles?.[g]?.length > 1 ? '' : this.C.gen[g].cc || '', from: P[0]?.y || 0, to: P[P.length - 1]?.y || 0, genre: g }; C.push(ch); P.forEach(c => out.push({ ...c, ch: ch.id })); on?.(ch, P); } return { chapters: C, picks: out, pools: {} }; }
-    const pools = {}; for(const c of C){ const L = pools[c.id] = await this.widePool(c, o, c.n), P = (this.late(c, o) ? this.shortlist : this.pick).call(this, L, c.n, { used, artists, cap }); if(this.late(c, o)) P.forEach(p => { used.add(p.s.id); const a = p.s.aids[0] || p.s.artist; artists.set(a, (artists.get(a) || 0) + 1); }); P.forEach(p => out.push({ ...p, ch: c.id })); on?.(c, P); }
+  chapters(o) {
+    const C = [];
+    for (const l of o.legs) {
+      const len = l.to - l.from + 1,
+        k = o.legs.length > 5 || len <= 9 ? 1 : len <= 20 ? 2 : Math.min(4, Math.ceil(len / 10));
+      for (let i = 0; i < k; i++) {
+        const a = l.from + Math.round((len * i) / k),
+          z = i === k - 1 ? l.to : l.from + Math.round((len * (i + 1)) / k) - 1;
+        C.push({ ...l, from: a, to: z });
+      }
+    }
+    const w = C.map(c => {
+        let s = 0;
+        for (let y = c.from; y <= c.to; y++) s += o.born ? bump(y - o.born) : 1;
+        return Math.max(0.6, Math.pow(s, 0.8));
+      }),
+      W = w.reduce((a, b) => a + b, 0);
+    let left = o.length;
+    C.forEach((c, i) => {
+      c.n = Math.max(1, Math.round((o.length * w[i]) / W));
+      left -= c.n;
+    });
+    for (let i = 0; left !== 0 && C.length; i = (i + 1) % C.length) {
+      const s = Math.sign(left);
+      if (C[i].n + s >= 1) {
+        C[i].n += s;
+        left -= s;
+      } else if (C.every(c => c.n <= 1)) break;
+    }
+    for (let i = 0; i < C.length - 1;) {
+      const a = C[i],
+        b = C[i + 1];
+      if (
+        a.place === b.place &&
+        (a.city || '') === (b.city || '') &&
+        (a.n < 3 || b.n < 3) &&
+        a.n + b.n <= 8 &&
+        b.from - a.to <= 1
+      ) {
+        a.to = b.to;
+        a.n += b.n;
+        C.splice(i + 1, 1);
+      } else i++;
+    }
+    C.forEach((c, i) => {
+      c.id = 'c' + (i + 1);
+      const p0 = c.city || this.place(c.place).name,
+        was = C.slice(0, i).findLastIndex(x => (x.city || this.place(x.place).name) === p0),
+        back = was >= 0 && was < i - 1 && C.slice(was + 1, i).some(x => (x.city || this.place(x.place).name) !== p0),
+        p =
+          back &&
+          !C.slice(0, i).some((x, j) => j > was && x.title?.startsWith('Back')) &&
+          (C[i - 1].city || this.place(C[i - 1].place).name) !== p0
+            ? 'Back in ' + p0
+            : p0;
+      c.title =
+        o.born && c.from >= o.born
+          ? c.from === c.to
+            ? `${p}, age ${c.from - o.born}`
+            : `${p}, age ${Math.max(0, c.from - o.born)} to ${c.to - o.born}`
+          : `${p}, ${c.from === c.to ? c.from : `${c.from} to ${c.to}`}`;
+    });
+    return C;
+  }
+  async cook(o, { on } = {}) {
+    const C = this.chapters(o),
+      used = new Set(o.skip),
+      artists = new Map(),
+      cap = o.length > 45 ? 3 : 2,
+      out = [];
+    if (!C.length && o.genres.length) {
+      const per = Math.ceil(o.length / o.genres.length);
+      for (const [i, g] of o.genres.entries()) {
+        const L = (await Promise.all((o.styles?.[g] || [g]).map(x => this.genrePool(x, o))))
+            .flat()
+            .sort((a, b) => b.v - a.v),
+          P = this.pick(L, Math.min(per, o.length - out.length), { used, artists, cap: 2 });
+        const ch = {
+          id: 'c' + (i + 1),
+          title: o.named?.[g] || this.C.gen[g].name,
+          place: o.styles?.[g]?.length > 1 ? '' : this.C.gen[g].cc || '',
+          from: P[0]?.y || 0,
+          to: P[P.length - 1]?.y || 0,
+          genre: g,
+        };
+        C.push(ch);
+        P.forEach(c => out.push({ ...c, ch: ch.id }));
+        on?.(ch, P);
+      }
+      return { chapters: C, picks: out, pools: {} };
+    }
+    const pools = {};
+    for (const c of C) {
+      const L = (pools[c.id] = await this.widePool(c, o, c.n)),
+        P = (this.late(c, o) ? this.shortlist : this.pick).call(this, L, c.n, { used, artists, cap });
+      if (this.late(c, o))
+        P.forEach(p => {
+          used.add(p.s.id);
+          const a = p.s.aids[0] || p.s.artist;
+          artists.set(a, (artists.get(a) || 0) + 1);
+        });
+      P.forEach(p => out.push({ ...p, ch: c.id }));
+      on?.(c, P);
+    }
     /* a quiet place gives its spare songs to the chapters that have more to offer */
-    let short = o.length - out.length; for(const c of [...C].sort((a, b) => pools[b.id].length - pools[a.id].length)){ if(short <= 0) break; const P = this.pick(pools[c.id], Math.min(short, 8), { used, artists, cap: cap + 1 }); P.forEach(p => out.push({ ...p, ch: c.id })); short -= P.length; }
-    const at = Object.fromEntries(C.map((c, i) => [c.id, i])); out.sort((a, b) => at[a.ch] - at[b.ch] || a.y - b.y); return { chapters: C, picks: out, pools }; }
+    let short = o.length - out.length;
+    for (const c of [...C].sort((a, b) => pools[b.id].length - pools[a.id].length)) {
+      if (short <= 0) break;
+      const P = this.pick(pools[c.id], Math.min(short, 8), { used, artists, cap: cap + 1 });
+      P.forEach(p => out.push({ ...p, ch: c.id }));
+      short -= P.length;
+    }
+    const at = Object.fromEntries(C.map((c, i) => [c.id, i]));
+    out.sort((a, b) => at[a.ch] - at[b.ch] || a.y - b.y);
+    return { chapters: C, picks: out, pools };
+  }
 }
 /* A song as a playlist keeps it: complete, so the list still works when the library changes. */
-export const line = (c, extra = {}) => ({ id: c.s.id, ch: c.ch, y: c.y, why: c.why, s: [c.s.id, c.s.title, c.s.artist, c.s.aids, c.s.year, c.s.genres, c.s.art, c.s.prev, c.s.dz, c.s.yt, c.s.pop, c.s.cc], ...extra });
+export const line = (c, extra = {}) => ({
+  id: c.s.id,
+  ch: c.ch,
+  y: c.y,
+  why: c.why,
+  s: [
+    c.s.id,
+    c.s.title,
+    c.s.artist,
+    c.s.aids,
+    c.s.year,
+    c.s.genres,
+    c.s.art,
+    c.s.prev,
+    c.s.dz,
+    c.s.yt,
+    c.s.pop,
+    c.s.cc,
+  ],
+  ...extra,
+});

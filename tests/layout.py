@@ -7,30 +7,46 @@ Standard-library Python only. Run: python3 tests/layout.py
 2. `place` on two made-up genres (ids starting with test_): the result must be valid and no existing row may move.
 Writes nothing into data/; the test fails if any file there changes while it runs.
 """
+
 import glob, hashlib, json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'layout'))
 import optimise as O  # noqa: E402
 
-TOLERANCE = 0.0025      # relative; the residual found on 23 Nov 2026 is 0.2354%
+TOLERANCE = 0.0025  # relative; the residual found on 23 Nov 2026 is 0.2354%
 
 TEST_GENRES = [
     # A folk genre inside an existing lane: expected to fit without growing it.
-    {'id': 'test_folkvariant', 'name': 'Test folk variant', 'tradition': 'japantrad', 'family': 'eastasia',
-     'began': 1650, 'ended': None, 'tier': 3,
-     'parents': [{'id': 'minyo', 'kind': 'principal'}, {'id': 'gagaku', 'kind': 'other'}]},
+    {
+        'id': 'test_folkvariant',
+        'name': 'Test folk variant',
+        'tradition': 'japantrad',
+        'family': 'eastasia',
+        'began': 1650,
+        'ended': None,
+        'tier': 3,
+        'parents': [{'id': 'minyo', 'kind': 'principal'}, {'id': 'gagaku', 'kind': 'other'}],
+    },
     # A tier-1 genre with a long name in the fullest lane, with the other test genre as a parent.
-    {'id': 'test_rockvariant', 'name': 'Test rock variant with a long name', 'tradition': 'globalrock',
-     'family': 'rock', 'began': 1968, 'ended': None, 'tier': 1,
-     'parents': [{'id': 'yugoslavrock', 'kind': 'principal'}, {'id': 'test_folkvariant', 'kind': 'other'}]},
+    {
+        'id': 'test_rockvariant',
+        'name': 'Test rock variant with a long name',
+        'tradition': 'globalrock',
+        'family': 'rock',
+        'began': 1968,
+        'ended': None,
+        'tier': 1,
+        'parents': [{'id': 'yugoslavrock', 'kind': 'principal'}, {'id': 'test_folkvariant', 'kind': 'other'}],
+    },
 ]
 
 fails = []
 
 
 def fail(msg):
-    fails.append(msg); print('FAIL', msg)
+    fails.append(msg)
+    print('FAIL', msg)
 
 
 def snapshot():
@@ -45,16 +61,21 @@ def snapshot():
 before = snapshot()
 
 # 1. check, through the command line as a user would run it
-out = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'layout', 'optimise.py'), 'check', '--json'],
-                     capture_output=True, text=True)
+out = subprocess.run(
+    [sys.executable, os.path.join(ROOT, 'tools', 'layout', 'optimise.py'), 'check', '--json'],
+    capture_output=True,
+    text=True,
+)
 if out.returncode not in (0, 1):
     fail('check did not run: ' + out.stderr.strip())
     r = None
 else:
     r = json.loads(out.stdout)
 if r:
-    print('check: valid=%s computed %.4f stored %.4f difference %+.4f (%+.4f%%)'
-          % (r['valid'], r['cost'], r['stored_cost'], r['difference'], 100 * r['relative']))
+    print(
+        'check: valid=%s computed %.4f stored %.4f difference %+.4f (%+.4f%%)'
+        % (r['valid'], r['cost'], r['stored_cost'], r['difference'], 100 * r['relative'])
+    )
     if not r['valid']:
         fail('stored layout breaks the rule: %r %r' % (r['violations'][:10], r['lanes_too_small']))
     if abs(r['relative']) > TOLERANCE:
@@ -80,7 +101,8 @@ row = [M.by[k]['row'] for k in M.ids]
 v = M.violations(row)
 if v:
     fail('independent check finds label collisions: %r' % v)
-R = dict(data[4]['R']); R.update({t: n for t, (_, n) in p['lanes_grown'].items()})
+R = dict(data[4]['R'])
+R.update({t: n for t, (_, n) in p['lanes_grown'].items()})
 for t in range(M.nt):
     if max(row[i] for i in M.members[t]) + 1 > R[M.trads[t]]:
         fail('lane %s holds a row beyond its size' % M.trads[t])

@@ -70,13 +70,112 @@ import grid from 'framework7-icons/svg/square_grid_2x2_fill.svg';
 import bulb from 'framework7-icons/svg/lightbulb_fill.svg';
 import radio from 'framework7-icons/svg/antenna_radiowaves_left_right.svg';
 
-const RAW = { listen: music_house_fill, globe, playlists, history: book, search, play, pause, next, prev, shuffle, dice, more, chev, back, down, updown, x, check, comment, send, share, link, plus, minus, heart, heart_fill, person, people, gear, sparkles, ticket, tree, clock, pin, layers, locate, note, notes, mic, guitar, album, list, chart, tray, map, trash, pencil, copy, ext, sun, moon, info, flag, filter, sort, refresh, undo, film, logo_google, logo_apple, gift, journey, out, bolt, eye, doc, calendar, grid, bulb, radio };
+const RAW = {
+  listen: music_house_fill,
+  globe,
+  playlists,
+  history: book,
+  search,
+  play,
+  pause,
+  next,
+  prev,
+  shuffle,
+  dice,
+  more,
+  chev,
+  back,
+  down,
+  updown,
+  x,
+  check,
+  comment,
+  send,
+  share,
+  link,
+  plus,
+  minus,
+  heart,
+  heart_fill,
+  person,
+  people,
+  gear,
+  sparkles,
+  ticket,
+  tree,
+  clock,
+  pin,
+  layers,
+  locate,
+  note,
+  notes,
+  mic,
+  guitar,
+  album,
+  list,
+  chart,
+  tray,
+  map,
+  trash,
+  pencil,
+  copy,
+  ext,
+  sun,
+  moon,
+  info,
+  flag,
+  filter,
+  sort,
+  refresh,
+  undo,
+  film,
+  logo_google,
+  logo_apple,
+  gift,
+  journey,
+  out,
+  bolt,
+  eye,
+  doc,
+  calendar,
+  grid,
+  bulb,
+  radio,
+};
 const inner = {};
-export function Icon({ n, class: c, ...rest }){
-  if(!(n in inner)){ const m = /<svg[^>]*?(?:viewBox="([^"]+)")?[^>]*>([\s\S]*)<\/svg>/.exec(RAW[n] || ''); inner[n] = m ? { vb: m[1] || '0 0 56 56', html: m[2].replace(/fill="(?!none)[^"]*"/g, '') } : { vb: '0 0 56 56', html: '' }; }
+export function Icon({ n, class: c, ...rest }) {
+  if (!(n in inner)) {
+    const m = /<svg[^>]*?(?:viewBox="([^"]+)")?[^>]*>([\s\S]*)<\/svg>/.exec(RAW[n] || '');
+    inner[n] = m
+      ? { vb: m[1] || '0 0 56 56', html: m[2].replace(/fill="(?!none)[^"]*"/g, '') }
+      : { vb: '0 0 56 56', html: '' };
+  }
   const i = inner[n];
-  return <svg viewBox={i.vb} class={c} fill="currentColor" aria-hidden="true" dangerouslySetInnerHTML={{ __html: i.html }} {...rest} />;
+  return (
+    <svg
+      viewBox={i.vb}
+      class={c}
+      fill="currentColor"
+      aria-hidden="true"
+      dangerouslySetInnerHTML={{ __html: i.html }}
+      {...rest}
+    />
+  );
 }
 /* The mark: a globe held by a dial's needle. */
 /* The mark: sound bars in the shape of a globe, with the year's needle for an axis. */
-export const Mark = p => <svg viewBox="0 0 64 64" aria-hidden="true" {...p}><defs><linearGradient id="mk" x1="0" y1="8" x2="0" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc661" /><stop offset="1" stop-color="#ee7a12" /></linearGradient></defs>{[-3, -2, -1, 1, 2, 3].map(k => { const h = Math.sqrt(21.5 ** 2 - (k * 6.35) ** 2); return <rect key={k} x={29.7 + k * 6.35} y={32 - h} width="4.6" height={2 * h} rx="2.3" fill="url(#mk)" />; })}<rect x="29.7" y="4.3" width="4.6" height="55.4" rx="2.3" fill="currentColor" /></svg>;
+export const Mark = p => (
+  <svg viewBox="0 0 64 64" aria-hidden="true" {...p}>
+    <defs>
+      <linearGradient id="mk" x1="0" y1="8" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#ffc661" />
+        <stop offset="1" stop-color="#ee7a12" />
+      </linearGradient>
+    </defs>
+    {[-3, -2, -1, 1, 2, 3].map(k => {
+      const h = Math.sqrt(21.5 ** 2 - (k * 6.35) ** 2);
+      return <rect key={k} x={29.7 + k * 6.35} y={32 - h} width="4.6" height={2 * h} rx="2.3" fill="url(#mk)" />;
+    })}
+    <rect x="29.7" y="4.3" width="4.6" height="55.4" rx="2.3" fill="currentColor" />
+  </svg>
+);

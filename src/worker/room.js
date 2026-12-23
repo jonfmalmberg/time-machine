@@ -5,88 +5,842 @@ import { DurableObject } from 'cloudflare:workers';
 import { RemoteShelf } from './shelf.js';
 import { plan, chapter, polish, revise, reviseByRule, title, line, bump } from './agent.js';
 import { fold, NOW } from '../shared/model.js';
-const S = (v, n) => String(v ?? '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '').trim().slice(0, n);
+const S = (v, n) =>
+  String(v ?? '')
+    .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '')
+    .trim()
+    .slice(0, n);
 const MAX = 120;
 
 export class Room extends DurableObject {
-  constructor(ctx, env){ super(ctx, env); this.waiting = new Set(); ctx.blockConcurrencyWhile(async () => { this.doc = await ctx.storage.get('doc') || null; }); try{ ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('ping', 'pong')); }catch(e){} }
-  get shelf(){ return this._s ||= new RemoteShelf(this.env); }
+  constructor(ctx, env) {
+    super(ctx, env);
+    this.waiting = new Set();
+    ctx.blockConcurrencyWhile(async () => {
+      this.doc = (await ctx.storage.get('doc')) || null;
+    });
+    try {
+      ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('ping', 'pong'));
+    } catch (e) {}
+  }
+  get shelf() {
+    return (this._s ||= new RemoteShelf(this.env));
+  }
   /* The model, with a meter: what each playlist cost is kept with it. */
-  get ai(){ return this._a ||= { AI: this.env.AI, meter: { n: 0 } }; }
-  spent(){ const n = this.ai.meter.n; this.ai.meter.n = 0; if(n) this.doc.cost = Math.round((this.doc.cost || 0) + n); }
-  async save(quiet){ const d = this.doc; d.at = Date.now(); d.v++; await this.ctx.storage.put('doc', d); if(!quiet) this.tell({ t: 'doc', doc: d }); }
-  tell(m){ const s = JSON.stringify(m); for(const w of this.ctx.getWebSockets()) try{ w.send(s); }catch(e){} }
-  async fetch(request){ if(request.headers.get('Upgrade') !== 'websocket') return new Response('Expected a live connection', { status: 426 }); const [a, b] = Object.values(new WebSocketPair()); this.ctx.acceptWebSocket(b); if(this.doc) b.send(JSON.stringify({ t: 'doc', doc: this.doc })); return new Response(null, { status: 101, webSocket: a }); }
-  webSocketMessage(){} webSocketClose(ws, code){ try{ ws.close(code === 1006 ? 1000 : code); }catch(e){} }
-  read(){ return this.doc; }
+  get ai() {
+    return (this._a ||= { AI: this.env.AI, meter: { n: 0 } });
+  }
+  spent() {
+    const n = this.ai.meter.n;
+    this.ai.meter.n = 0;
+    if (n) this.doc.cost = Math.round((this.doc.cost || 0) + n);
+  }
+  async save(quiet) {
+    const d = this.doc;
+    d.at = Date.now();
+    d.v++;
+    await this.ctx.storage.put('doc', d);
+    if (!quiet) this.tell({ t: 'doc', doc: d });
+  }
+  tell(m) {
+    const s = JSON.stringify(m);
+    for (const w of this.ctx.getWebSockets())
+      try {
+        w.send(s);
+      } catch (e) {}
+  }
+  async fetch(request) {
+    if (request.headers.get('Upgrade') !== 'websocket')
+      return new Response('Expected a live connection', { status: 426 });
+    const [a, b] = Object.values(new WebSocketPair());
+    this.ctx.acceptWebSocket(b);
+    if (this.doc) b.send(JSON.stringify({ t: 'doc', doc: this.doc }));
+    return new Response(null, { status: 101, webSocket: a });
+  }
+  webSocketMessage() {}
+  webSocketClose(ws, code) {
+    try {
+      ws.close(code === 1006 ? 1000 : code);
+    } catch (e) {}
+  }
+  read() {
+    return this.doc;
+  }
 
   /* ---- made by the site's own agent ---- */
-  async start(id, req){ if(this.doc) return this.doc; const now = Date.now(); this.doc = { id, v: 0, title: S(req.title, 80) || 'New playlist', for: S(req.for, 60), by: S(req.by, 40), agent: 'house', state: 'reading', made: now, at: now, brief: { text: S(req.text, 1200), legs: [], genres: [], length: 30 }, chapters: [], songs: [], marks: {}, log: [{ k: 'ask', text: S(req.text, 1200), at: now }], rev: 1, gone: [] }; await this.ctx.storage.put('job', { k: 'cook', given: req.given || {}, n: 0 }); await this.save(); await this.ctx.storage.setAlarm(Date.now() + 5); return this.doc; }
-  async alarm(){ const job = await this.ctx.storage.get('job'); if(!job || !this.doc) return; if(++job.n > 3){ await this.ctx.storage.delete('job'); this.doc.state = 'ready'; this.doc.log.push({ k: 'say', text: 'Something went wrong while I was working on this. Send it again and I will retry.', at: Date.now() }); await this.save(); return; } await this.ctx.storage.put('job', job); try{ if(job.k === 'cook') await this.cook(job); else if(job.k === 'revise') await this.revise(job); await this.ctx.storage.delete('job'); }catch(e){ console.error('room', job.k, e?.stack || e); await this.ctx.storage.setAlarm(Date.now() + 1500); } }
-  async cook(job){ const K = this.shelf.kitchen, d = this.doc; await this.shelf.core(); const o = await plan(this.ai, K, d.brief.text, job.given); d.brief = o; d.title = o.title || title(o, K); if(o.for) d.for = o.for; d.chapters = []; d.songs = []; d.state = 'choosing';
-    const used = new Set(o.skip), artists = new Map(), cap = o.length > 45 ? 3 : 2, count = x => { used.add(x.s.id); const a = x.s.aids[0] || x.s.artist; artists.set(a, (artists.get(a) || 0) + 1); }, y = x => x.y || x.s?.year || 0;
-    if(!o.legs.length && (o.genres.length || o.artists.length)){ const g = o.genres.length ? await K.cook(o) : { chapters: [{ id: 'c1', title: o.title || 'Songs', place: '', from: 0, to: 0 }], picks: [] }; d.chapters = g.chapters.map(c => ({ id: c.id, title: c.title, place: c.place, from: c.from, to: c.to, genre: c.genre })); let P = g.picks; P.forEach(count); if(o.artists.length){ const L = await this.loved(o, d.chapters, { used, each: Math.max(2, Math.ceil(o.length * (o.genres.length ? .4 : 1) / o.artists.length)) }); P = [...P.slice(0, Math.max(0, o.length - L.length)), ...L]; } d.songs = P.map(p => ({ ...line(p), rev: 1 })); }
-    else if(o.legs.length){ const C = K.chapters(o); d.chapters = C.map(c => ({ id: c.id, title: c.title, place: c.place, city: c.city, from: c.from, to: c.to })); await this.save();
+  async start(id, req) {
+    if (this.doc) return this.doc;
+    const now = Date.now();
+    this.doc = {
+      id,
+      v: 0,
+      title: S(req.title, 80) || 'New playlist',
+      for: S(req.for, 60),
+      by: S(req.by, 40),
+      agent: 'house',
+      state: 'reading',
+      made: now,
+      at: now,
+      brief: { text: S(req.text, 1200), legs: [], genres: [], length: 30 },
+      chapters: [],
+      songs: [],
+      marks: {},
+      log: [{ k: 'ask', text: S(req.text, 1200), at: now }],
+      rev: 1,
+      gone: [],
+    };
+    await this.ctx.storage.put('job', { k: 'cook', given: req.given || {}, n: 0 });
+    await this.save();
+    await this.ctx.storage.setAlarm(Date.now() + 5);
+    return this.doc;
+  }
+  async alarm() {
+    const job = await this.ctx.storage.get('job');
+    if (!job || !this.doc) return;
+    if (++job.n > 3) {
+      await this.ctx.storage.delete('job');
+      this.doc.state = 'ready';
+      this.doc.log.push({
+        k: 'say',
+        text: 'Something went wrong while I was working on this. Send it again and I will retry.',
+        at: Date.now(),
+      });
+      await this.save();
+      return;
+    }
+    await this.ctx.storage.put('job', job);
+    try {
+      if (job.k === 'cook') await this.cook(job);
+      else if (job.k === 'revise') await this.revise(job);
+      await this.ctx.storage.delete('job');
+    } catch (e) {
+      console.error('room', job.k, e?.stack || e);
+      await this.ctx.storage.setAlarm(Date.now() + 1500);
+    }
+  }
+  async cook(job) {
+    const K = this.shelf.kitchen,
+      d = this.doc;
+    await this.shelf.core();
+    const o = await plan(this.ai, K, d.brief.text, job.given);
+    d.brief = o;
+    d.title = o.title || title(o, K);
+    if (o.for) d.for = o.for;
+    d.chapters = [];
+    d.songs = [];
+    d.state = 'choosing';
+    const used = new Set(o.skip),
+      artists = new Map(),
+      cap = o.length > 45 ? 3 : 2,
+      count = x => {
+        used.add(x.s.id);
+        const a = x.s.aids[0] || x.s.artist;
+        artists.set(a, (artists.get(a) || 0) + 1);
+      },
+      y = x => x.y || x.s?.year || 0;
+    if (!o.legs.length && (o.genres.length || o.artists.length)) {
+      const g = o.genres.length
+        ? await K.cook(o)
+        : { chapters: [{ id: 'c1', title: o.title || 'Songs', place: '', from: 0, to: 0 }], picks: [] };
+      d.chapters = g.chapters.map(c => ({
+        id: c.id,
+        title: c.title,
+        place: c.place,
+        from: c.from,
+        to: c.to,
+        genre: c.genre,
+      }));
+      let P = g.picks;
+      P.forEach(count);
+      if (o.artists.length) {
+        const L = await this.loved(o, d.chapters, {
+          used,
+          each: Math.max(2, Math.ceil((o.length * (o.genres.length ? 0.4 : 1)) / o.artists.length)),
+        });
+        P = [...P.slice(0, Math.max(0, o.length - L.length)), ...L];
+      }
+      d.songs = P.map(p => ({ ...line(p), rev: 1 }));
+    } else if (o.legs.length) {
+      const C = K.chapters(o);
+      d.chapters = C.map(c => ({ id: c.id, title: c.title, place: c.place, city: c.city, from: c.from, to: c.to }));
+      await this.save();
       /* first what was asked for by name, the artists they love, and the music of the family's own country */
-      const fix = []; for(const x of [...await this.asked(o.include, C), ...await this.loved(o, C, { used }), ...await this.rooted(o, C, { used })]) if(!used.has(x.s.id) && fix.length < o.length * .6){ count(x); fix.push(x); } const fixed = new Set(fix.map(x => x.s.id));
-      const pools = await Promise.all(C.map(c => K.widePool(c, o, c.n))), got = Object.fromEntries(C.map(c => [c.id, fix.filter(x => x.ch === c.id)])); const show = async () => { const seen = new Set(); d.songs = C.flatMap(c => [...got[c.id]].sort((a, b) => y(a) - y(b)).map(p => ({ ...line(p), ...(p.note ? { note: p.note } : {}), rev: 1 }))).filter(s => !seen.has(s.id) && seen.add(s.id)); await this.save(); };
+      const fix = [];
+      for (const x of [
+        ...(await this.asked(o.include, C)),
+        ...(await this.loved(o, C, { used })),
+        ...(await this.rooted(o, C, { used })),
+      ])
+        if (!used.has(x.s.id) && fix.length < o.length * 0.6) {
+          count(x);
+          fix.push(x);
+        }
+      const fixed = new Set(fix.map(x => x.s.id));
+      const pools = await Promise.all(C.map(c => K.widePool(c, o, c.n))),
+        got = Object.fromEntries(C.map(c => [c.id, fix.filter(x => x.ch === c.id)]));
+      const show = async () => {
+        const seen = new Set();
+        d.songs = C.flatMap(c =>
+          [...got[c.id]]
+            .sort((a, b) => y(a) - y(b))
+            .map(p => ({ ...line(p), ...(p.note ? { note: p.note } : {}), rev: 1 })),
+        ).filter(s => !seen.has(s.id) && seen.add(s.id));
+        await this.save();
+      };
       /* neighbouring chapters can want the same song, so odd and even chapters take turns */
-      for(const turn of [0, 1]) await Promise.all(C.map(async (c, i) => { if(i % 2 !== turn) return; const n = Math.max(c.n > 3 ? 1 : 0, c.n - got[c.id].length); const P = await chapter(this.ai, K, o, c, pools[i], { used, artists, cap, n }); got[c.id] = got[c.id].concat(P.filter(x => !Object.values(got).some(L => L.some(z => z.s.id === x.s.id)))); await show(); }));
-      let short = o.length - d.songs.length; if(short > 0){ for(const [i, c] of [...C.entries()].sort((a, b) => pools[b[0]].length - pools[a[0]].length)){ if(short <= 0) break; const P = K.pick(pools[i], Math.min(short, 8), { used, artists, cap: cap + 1 }).map(x => ({ ...x, ch: c.id })); short -= P.length; got[c.id] = got[c.id].concat(P); } }
-      const all = await polish(this.ai, K, o, C, C.flatMap(c => [...got[c.id]].sort((a, b) => y(a) - y(b))), pools, { used, artists, cap, fixed }).catch(() => null); if(all) for(const c of C) got[c.id] = all.filter(x => x.ch === c.id); await show(); }
-    this.spent(); d.state = 'ready'; d.log.push({ k: 'say', by: 'house', at: Date.now(), text: d.songs.length ? o.say || 'Here is a first version. Listen, and mark what does not fit.' : 'I could not place that. Name a country or city, and the years, and send it again.', rev: 1 }); await this.save(); }
+      for (const turn of [0, 1])
+        await Promise.all(
+          C.map(async (c, i) => {
+            if (i % 2 !== turn) return;
+            const n = Math.max(c.n > 3 ? 1 : 0, c.n - got[c.id].length);
+            const P = await chapter(this.ai, K, o, c, pools[i], { used, artists, cap, n });
+            got[c.id] = got[c.id].concat(P.filter(x => !Object.values(got).some(L => L.some(z => z.s.id === x.s.id))));
+            await show();
+          }),
+        );
+      let short = o.length - d.songs.length;
+      if (short > 0) {
+        for (const [i, c] of [...C.entries()].sort((a, b) => pools[b[0]].length - pools[a[0]].length)) {
+          if (short <= 0) break;
+          const P = K.pick(pools[i], Math.min(short, 8), { used, artists, cap: cap + 1 }).map(x => ({
+            ...x,
+            ch: c.id,
+          }));
+          short -= P.length;
+          got[c.id] = got[c.id].concat(P);
+        }
+      }
+      const all = await polish(
+        this.ai,
+        K,
+        o,
+        C,
+        C.flatMap(c => [...got[c.id]].sort((a, b) => y(a) - y(b))),
+        pools,
+        { used, artists, cap, fixed },
+      ).catch(() => null);
+      if (all) for (const c of C) got[c.id] = all.filter(x => x.ch === c.id);
+      await show();
+    }
+    this.spent();
+    d.state = 'ready';
+    d.log.push({
+      k: 'say',
+      by: 'house',
+      at: Date.now(),
+      text: d.songs.length
+        ? o.say || 'Here is a first version. Listen, and mark what does not fit.'
+        : 'I could not place that. Name a country or city, and the years, and send it again.',
+      rev: 1,
+    });
+    await this.save();
+  }
   /* The artists they love: the best known songs, leaning to the years when music stayed with them, each in its chapter. */
-  async loved(o, C, { used, each } = {}){ const out = [], k = each || (o.artists.length <= 4 && o.length >= 24 ? 2 : 1), where = yr => C.find(c => yr >= c.from && yr <= c.to) || [...C].sort((a, b) => Math.min(Math.abs(a.from - yr), Math.abs(a.to - yr)) - Math.min(Math.abs(b.from - yr), Math.abs(b.to - yr)))[0];
-    for(const name of o.artists){ const L = (await this.shelf.byArtist(name)).filter(l => !used.has(l.id)); if(!L.length) continue; const a0 = C[0].from, z0 = C[C.length - 1].to;
-      const V = L.map(l => ({ l, v: l.pop * .7 + (o.born && l.y ? 40 * bump(l.y - o.born) : 0) - (l.y && a0 && (l.y < a0 - 3 || l.y > z0 + 1) ? 25 : 0) })).sort((a, b) => b.v - a.v), P = []; for(const q of V){ if(P.length >= k) break; if(k === 2 && P.length && q.l.y && P[0].l.y && Math.abs(q.l.y - P[0].l.y) < 3) continue; P.push(q); }
-      for(const { l } of P){ const s = (await this.shelf.song(l.id))?.song; if(!s || out.some(x => x.s.id === s.id)) continue; const c = where(s.year || a0); out.push({ s, y: s.year || c?.from || 0, ch: c?.id, why: await this.fact({ s, y: s.year }, c || {}), note: o.legs.length ? 'By request' : '' }); } } return out; }
+  async loved(o, C, { used, each } = {}) {
+    const out = [],
+      k = each || (o.artists.length <= 4 && o.length >= 24 ? 2 : 1),
+      where = yr =>
+        C.find(c => yr >= c.from && yr <= c.to) ||
+        [...C].sort(
+          (a, b) =>
+            Math.min(Math.abs(a.from - yr), Math.abs(a.to - yr)) - Math.min(Math.abs(b.from - yr), Math.abs(b.to - yr)),
+        )[0];
+    for (const name of o.artists) {
+      const L = (await this.shelf.byArtist(name)).filter(l => !used.has(l.id));
+      if (!L.length) continue;
+      const a0 = C[0].from,
+        z0 = C[C.length - 1].to;
+      const V = L.map(l => ({
+          l,
+          v:
+            l.pop * 0.7 +
+            (o.born && l.y ? 40 * bump(l.y - o.born) : 0) -
+            (l.y && a0 && (l.y < a0 - 3 || l.y > z0 + 1) ? 25 : 0),
+        })).sort((a, b) => b.v - a.v),
+        P = [];
+      for (const q of V) {
+        if (P.length >= k) break;
+        if (k === 2 && P.length && q.l.y && P[0].l.y && Math.abs(q.l.y - P[0].l.y) < 3) continue;
+        P.push(q);
+      }
+      for (const { l } of P) {
+        const s = (await this.shelf.song(l.id))?.song;
+        if (!s || out.some(x => x.s.id === s.id)) continue;
+        const c = where(s.year || a0);
+        out.push({
+          s,
+          y: s.year || c?.from || 0,
+          ch: c?.id,
+          why: await this.fact({ s, y: s.year }, c || {}),
+          note: o.legs.length ? 'By request' : '',
+        });
+      }
+    }
+    return out;
+  }
   /* What the parents would have put on: a song or two from their own country, from the years around the birth. */
-  async rooted(o, C, { used } = {}){ if(!o.roots.length || !o.born || !C.length || C[0].from - o.born > 13) return []; const K = this.shelf.kitchen, each = Math.max(1, Math.round(o.length / 15 / o.roots.length)), out = []; for(const r of o.roots){ const l = { place: r.place, from: Math.max(1900, o.born - 13), to: Math.min(NOW, o.born + 7) }, L = await K.pool(l, { ...o, born: 0, genres: [], mix: 'both', taste: 'known' }); const own = L.filter(c => c.s.cc === r.place); for(const p of K.pick(own.length >= each ? own : L, each, { used: new Set(used), cap: 1 })) out.push({ ...p, ch: C[0].id, note: r.note && !/^none$/i.test(r.note) ? r.note[0].toUpperCase() + r.note.slice(1) : '' }); } return out; }
+  async rooted(o, C, { used } = {}) {
+    if (!o.roots.length || !o.born || !C.length || C[0].from - o.born > 13) return [];
+    const K = this.shelf.kitchen,
+      each = Math.max(1, Math.round(o.length / 15 / o.roots.length)),
+      out = [];
+    for (const r of o.roots) {
+      const l = { place: r.place, from: Math.max(1900, o.born - 13), to: Math.min(NOW, o.born + 7) },
+        L = await K.pool(l, { ...o, born: 0, genres: [], mix: 'both', taste: 'known' });
+      const own = L.filter(c => c.s.cc === r.place);
+      for (const p of K.pick(own.length >= each ? own : L, each, { used: new Set(used), cap: 1 }))
+        out.push({
+          ...p,
+          ch: C[0].id,
+          note: r.note && !/^none$/i.test(r.note) ? r.note[0].toUpperCase() + r.note.slice(1) : '',
+        });
+    }
+    return out;
+  }
   /* Songs the person named. Ones the library does not hold are looked up in Apple's catalogue. */
   /* mine: the listener's own words, when it was the model that put the list together. What they did not name is taken only from the library, and says what it is. */
-  async asked(list, C, dflt, mine){ const T = mine === undefined ? null : ' ' + fold(mine) + ' ', named = r => !T || String(r).split(/\s+[-–—]\s+/).some(p => fold(p) && T.includes(' ' + fold(p) + ' ')); const out = [], W = (list || []).slice(0, 12), R = await this.shelf.resolveAll(W); for(const [i, ref] of W.entries()){ const s = R[i]?.song; let x = s && { s, y: s.year || 0, why: named(ref) ? s.year ? `Asked for · ${s.year}` : 'Asked for' : await this.fact({ s, y: s.year }, {}) }; if(!x && named(ref)){ const m = String(ref).split(/\s+[-–—]\s+/); if(m.length > 1){ const a = await this.shelf.apple(m[0], m.slice(1).join(' ')); if(a){ x = outside(a, 'Asked for'); this.suggest([{ title: a.title, artist: a.artist, year: a.year, why: 'Asked for in a playlist', ap: a.ap }], 'house'); } } } if(!x || out.some(o => o.s.id === x.s.id)) continue; const c = C.find(c => x.y >= c.from && x.y <= c.to) || [...C].sort((a, b) => Math.abs((a.from + a.to) / 2 - x.y) - Math.abs((b.from + b.to) / 2 - x.y))[0]; out.push({ ...x, ch: dflt || c?.id }); } return out; }
+  async asked(list, C, dflt, mine) {
+    const T = mine === undefined ? null : ' ' + fold(mine) + ' ',
+      named = r =>
+        !T ||
+        String(r)
+          .split(/\s+[-–—]\s+/)
+          .some(p => fold(p) && T.includes(' ' + fold(p) + ' '));
+    const out = [],
+      W = (list || []).slice(0, 12),
+      R = await this.shelf.resolveAll(W);
+    for (const [i, ref] of W.entries()) {
+      const s = R[i]?.song;
+      let x = s && {
+        s,
+        y: s.year || 0,
+        why: named(ref) ? (s.year ? `Asked for · ${s.year}` : 'Asked for') : await this.fact({ s, y: s.year }, {}),
+      };
+      if (!x && named(ref)) {
+        const m = String(ref).split(/\s+[-–—]\s+/);
+        if (m.length > 1) {
+          const a = await this.shelf.apple(m[0], m.slice(1).join(' '));
+          if (a) {
+            x = outside(a, 'Asked for');
+            this.suggest(
+              [{ title: a.title, artist: a.artist, year: a.year, why: 'Asked for in a playlist', ap: a.ap }],
+              'house',
+            );
+          }
+        }
+      }
+      if (!x || out.some(o => o.s.id === x.s.id)) continue;
+      const c =
+        C.find(c => x.y >= c.from && x.y <= c.to) ||
+        [...C].sort((a, b) => Math.abs((a.from + a.to) / 2 - x.y) - Math.abs((b.from + b.to) / 2 - x.y))[0];
+      out.push({ ...x, ch: dflt || c?.id });
+    }
+    return out;
+  }
   /* How songs fare is worth more than any chart: each verdict is counted once, by song and place, without a name or a comment. */
-  async learn(){ const d = this.doc; if(d.by === 'test' || d.guest === 'Test agent') return; const was = d.told ||= {}, cc = Object.fromEntries(d.chapters.map(c => [c.id, c.place])), L = []; for(const s of d.songs){ const v = d.marks[s.id]?.v || 0; if(v && was[s.id] !== v && !/^ap/.test(s.id)){ was[s.id] = v; L.push({ s: s.id, p: cc[s.ch] || '', v }); } } if(!L.length || !this.env.DB_URL) return; try{ await rpc(this.env, 'add_verdicts', { items: L }); }catch(e){} }
+  async learn() {
+    const d = this.doc;
+    if (d.by === 'test' || d.guest === 'Test agent') return;
+    const was = (d.told ||= {}),
+      cc = Object.fromEntries(d.chapters.map(c => [c.id, c.place])),
+      L = [];
+    for (const s of d.songs) {
+      const v = d.marks[s.id]?.v || 0;
+      if (v && was[s.id] !== v && !/^ap/.test(s.id)) {
+        was[s.id] = v;
+        L.push({ s: s.id, p: cc[s.ch] || '', v });
+      }
+    }
+    if (!L.length || !this.env.DB_URL) return;
+    try {
+      await rpc(this.env, 'add_verdicts', { items: L });
+    } catch (e) {}
+  }
   /* A chapter without a place of its own, such as a pasted list, is placed by its songs: the country most of them come from, and their years. */
-  placed(c){ if(c.place || c.genre) return c; const L = this.doc.songs.filter(s => s.ch === c.id), n = {}; for(const s of L) if(s.s[11]) n[s.s[11]] = (n[s.s[11]] || 0) + 1; const place = Object.keys(n).sort((a, b) => n[b] - n[a])[0], Y = L.map(s => s.y || s.s[4]).filter(Boolean).sort((a, b) => a - b); return place && Y.length ? { ...c, place, from: Y[Math.floor(Y.length * .1)], to: Y[Math.ceil(Y.length * .9) - 1] } : c; }
-  async suggest(L, by){ try{ await suggest(this.env, L, by, this.doc?.id); }catch(e){} }
+  placed(c) {
+    if (c.place || c.genre) return c;
+    const L = this.doc.songs.filter(s => s.ch === c.id),
+      n = {};
+    for (const s of L) if (s.s[11]) n[s.s[11]] = (n[s.s[11]] || 0) + 1;
+    const place = Object.keys(n).sort((a, b) => n[b] - n[a])[0],
+      Y = L.map(s => s.y || s.s[4])
+        .filter(Boolean)
+        .sort((a, b) => a - b);
+    return place && Y.length
+      ? { ...c, place, from: Y[Math.floor(Y.length * 0.1)], to: Y[Math.ceil(Y.length * 0.9) - 1] }
+      : c;
+  }
+  async suggest(L, by) {
+    try {
+      await suggest(this.env, L, by, this.doc?.id);
+    } catch (e) {}
+  }
 
   /* ---- the listener ---- */
-  async mark(id, m){ const d = this.doc; if(!d || !d.songs.some(s => s.id === id)) return null; const o = d.marks[id] || {}; const n = { v: m.v === undefined ? o.v || 0 : Math.max(-1, Math.min(1, m.v | 0)), at: Date.now() }; const note = m.note === undefined ? o.note : S(m.note, 300); if(note) n.note = note; if(!n.v && !n.note) delete d.marks[id]; else d.marks[id] = n; d.at = Date.now(); await this.ctx.storage.put('doc', d); this.tell({ t: 'mark', id, m: d.marks[id] || null }); return d.marks[id] || {}; }
-  async review(text, by){ const d = this.doc; if(!d) return null; text = S(text, 1200); const n = { k: 'review', by: S(by, 40), text, at: Date.now(), kept: d.songs.filter(s => d.marks[s.id]?.v > 0).length, out: d.songs.filter(s => d.marks[s.id]?.v < 0).length, rev: d.rev }; d.log.push(n); d.log = d.log.slice(-80); this.ctx.waitUntil(this.learn());
-    if(d.agent === 'house'){ d.state = 'working'; await this.ctx.storage.put('job', { k: 'revise', text, n: 0 }); await this.save(); await this.ctx.storage.setAlarm(Date.now() + 5); }
-    else { d.state = 'waiting'; await this.save(); for(const f of this.waiting) f(); this.waiting.clear(); } return d; }
+  async mark(id, m) {
+    const d = this.doc;
+    if (!d || !d.songs.some(s => s.id === id)) return null;
+    const o = d.marks[id] || {};
+    const n = { v: m.v === undefined ? o.v || 0 : Math.max(-1, Math.min(1, m.v | 0)), at: Date.now() };
+    const note = m.note === undefined ? o.note : S(m.note, 300);
+    if (note) n.note = note;
+    if (!n.v && !n.note) delete d.marks[id];
+    else d.marks[id] = n;
+    d.at = Date.now();
+    await this.ctx.storage.put('doc', d);
+    this.tell({ t: 'mark', id, m: d.marks[id] || null });
+    return d.marks[id] || {};
+  }
+  async review(text, by) {
+    const d = this.doc;
+    if (!d) return null;
+    text = S(text, 1200);
+    const n = {
+      k: 'review',
+      by: S(by, 40),
+      text,
+      at: Date.now(),
+      kept: d.songs.filter(s => d.marks[s.id]?.v > 0).length,
+      out: d.songs.filter(s => d.marks[s.id]?.v < 0).length,
+      rev: d.rev,
+    };
+    d.log.push(n);
+    d.log = d.log.slice(-80);
+    this.ctx.waitUntil(this.learn());
+    if (d.agent === 'house') {
+      d.state = 'working';
+      await this.ctx.storage.put('job', { k: 'revise', text, n: 0 });
+      await this.save();
+      await this.ctx.storage.setAlarm(Date.now() + 5);
+    } else {
+      d.state = 'waiting';
+      await this.save();
+      for (const f of this.waiting) f();
+      this.waiting.clear();
+    }
+    return d;
+  }
   /* An outside agent holds the line until the listener has sent a review, or the time is up. */
-  async waitReview(ms, since){ const d = this.doc; if(!d) return null; if(d.state === 'waiting') return d; const last = [...d.log].reverse().find(l => l.k === 'review'); if(since && last && last.at > since) return d; await new Promise(ok => { const f = () => { clearTimeout(t); ok(); }, t = setTimeout(() => { this.waiting.delete(f); ok(); }, ms); this.waiting.add(f); }); return this.doc; }
+  async waitReview(ms, since) {
+    const d = this.doc;
+    if (!d) return null;
+    if (d.state === 'waiting') return d;
+    const last = [...d.log].reverse().find(l => l.k === 'review');
+    if (since && last && last.at > since) return d;
+    await new Promise(ok => {
+      const f = () => {
+          clearTimeout(t);
+          ok();
+        },
+        t = setTimeout(() => {
+          this.waiting.delete(f);
+          ok();
+        }, ms);
+      this.waiting.add(f);
+    });
+    return this.doc;
+  }
   /* The listener asks the site's agent to take over, or hands the playlist to their own. */
-  async hand(to){ const d = this.doc; if(!d) return null; d.agent = to === 'house' ? 'house' : 'guest'; if(d.agent === 'house' && d.state === 'waiting'){ const last = [...d.log].reverse().find(l => l.k === 'review'); d.state = 'working'; await this.ctx.storage.put('job', { k: 'revise', text: last?.text || '', n: 0 }); await this.ctx.storage.setAlarm(Date.now() + 5); } await this.save(); return d; }
-  async revise(job){ const K = this.shelf.kitchen, d = this.doc; await this.shelf.core(); const o = d.brief; const before = d.songs.length, r = await revise(this.ai, K, d, job.text) || reviseByRule(K, d, job.text), avoid = [...(o.avoid || []), ...(r.avoid || []).map(x => S(x, 80))].slice(-40);
-    const lose = new Set([...d.songs.filter(s => d.marks[s.id]?.v < 0).map(s => s.id), ...(r.remove || []).map(String)]), kept = d.songs.filter(s => !lose.has(s.id)); const gone = d.songs.filter(s => lose.has(s.id)); d.gone = [...(d.gone || []), ...gone.map(s => ({ id: s.id, t: s.s[1], a: s.s[2], note: d.marks[s.id]?.note || '', rev: d.rev }))].slice(-200);
-    const used = new Set([...kept.map(s => s.id), ...d.gone.map(g => g.id)]), artists = new Map(); for(const s of kept){ const a = s.s[3]?.[0] || s.s[2]; artists.set(a, (artists.get(a) || 0) + 1); } const add = []; const less = new Set(r.less || []); o.avoid = avoid; K.refuse(o, job.text, r.dislikes || {});
-    for(const f of (r.find || []).slice(0, 8)){ const c = this.placed(d.chapters.find(c => c.id === f.chapter) || d.chapters[0] || {}); if(!c.id) continue; let n = Math.max(0, Math.min(20, +f.n || 0)); const inc = await this.asked([...(f.songs || [])], [c], c.id, job.text); for(const x of inc) if(!used.has(x.s.id) && add.length < 40){ used.add(x.s.id); add.push({ ...x, ch: c.id }); n--; }
-      for(const a of (f.artists || []).slice(0, 5)){ if(n <= 0) break; const Q = (await this.shelf.byArtist(a)).filter(l => !used.has(l.id) && (!l.y || (l.y >= (f.from || c.from || 1900) - 8 && l.y <= (f.to || c.to || NOW) + 8))).slice(0, Math.min(2, n)), L = (await Promise.all(Q.map(l => this.shelf.song(l.id)))).filter(Boolean).map(r => r.song); for(const s of L){ used.add(s.id); add.push({ s, y: s.year, why: (' ' + fold(job.text) + ' ').includes(' ' + fold(a) + ' ') ? `Asked for · ${s.year || s.artist.split(',')[0]}` : await this.fact({ s, y: s.year }, {}), ch: c.id }); n--; } }
-      if(n <= 0) continue; const p = f.place && K.findPlace(f.place), leg = { ...c, place: p?.iso || c.place, from: Math.max(1900, +f.from || c.from), to: Math.min(NOW, +f.to || c.to) }, g = (f.genres || []).map(x => K.findGenre(x)?.id).filter(Boolean); if(leg.to < leg.from) leg.to = leg.from; const oo = { ...o, avoid, genres: g.length ? g : o.legs?.length ? o.genres : [] }; let pool = leg.place ? await K.widePool(leg, oo, n) : []; if((!pool.length || g.length) && g.length) for(const x of g) pool = pool.concat(await K.genrePool(x, { ...oo, years: [leg.from - 3, leg.to + 3] })); if(!pool.length && c.genre) pool = await K.genrePool(c.genre, oo); if(less.size) pool = pool.map(x => x.s.genres.some(q => less.has(q)) ? { ...x, v: x.v - 30 } : x).sort((a, b) => b.v - a.v);
-      const got = r.rule ? K.pick(pool, n, { used, artists, cap: 2 }).map(x => ({ ...x, ch: c.id })) : await chapter(this.ai, K, oo, { ...c, title: c.title }, pool, { used, artists, n, extra: `These replace songs the listener rejected. Their message: ${job.text || '(none)'}` }); add.push(...got.map(x => ({ ...x, ch: c.id }))); }
-    d.rev++; for(const id of Object.keys(d.marks)) if(lose.has(id)) delete d.marks[id]; for(const id in r.rename || {}){ const c = d.chapters.find(c => c.id === id); if(c) c.title = S(r.rename[id], 44) || c.title; }
+  async hand(to) {
+    const d = this.doc;
+    if (!d) return null;
+    d.agent = to === 'house' ? 'house' : 'guest';
+    if (d.agent === 'house' && d.state === 'waiting') {
+      const last = [...d.log].reverse().find(l => l.k === 'review');
+      d.state = 'working';
+      await this.ctx.storage.put('job', { k: 'revise', text: last?.text || '', n: 0 });
+      await this.ctx.storage.setAlarm(Date.now() + 5);
+    }
+    await this.save();
+    return d;
+  }
+  async revise(job) {
+    const K = this.shelf.kitchen,
+      d = this.doc;
+    await this.shelf.core();
+    const o = d.brief;
+    const before = d.songs.length,
+      r = (await revise(this.ai, K, d, job.text)) || reviseByRule(K, d, job.text),
+      avoid = [...(o.avoid || []), ...(r.avoid || []).map(x => S(x, 80))].slice(-40);
+    const lose = new Set([
+        ...d.songs.filter(s => d.marks[s.id]?.v < 0).map(s => s.id),
+        ...(r.remove || []).map(String),
+      ]),
+      kept = d.songs.filter(s => !lose.has(s.id));
+    const gone = d.songs.filter(s => lose.has(s.id));
+    d.gone = [
+      ...(d.gone || []),
+      ...gone.map(s => ({ id: s.id, t: s.s[1], a: s.s[2], note: d.marks[s.id]?.note || '', rev: d.rev })),
+    ].slice(-200);
+    const used = new Set([...kept.map(s => s.id), ...d.gone.map(g => g.id)]),
+      artists = new Map();
+    for (const s of kept) {
+      const a = s.s[3]?.[0] || s.s[2];
+      artists.set(a, (artists.get(a) || 0) + 1);
+    }
+    const add = [];
+    const less = new Set(r.less || []);
+    o.avoid = avoid;
+    K.refuse(o, job.text, r.dislikes || {});
+    for (const f of (r.find || []).slice(0, 8)) {
+      const c = this.placed(d.chapters.find(c => c.id === f.chapter) || d.chapters[0] || {});
+      if (!c.id) continue;
+      let n = Math.max(0, Math.min(20, +f.n || 0));
+      const inc = await this.asked([...(f.songs || [])], [c], c.id, job.text);
+      for (const x of inc)
+        if (!used.has(x.s.id) && add.length < 40) {
+          used.add(x.s.id);
+          add.push({ ...x, ch: c.id });
+          n--;
+        }
+      for (const a of (f.artists || []).slice(0, 5)) {
+        if (n <= 0) break;
+        const Q = (await this.shelf.byArtist(a))
+            .filter(
+              l =>
+                !used.has(l.id) &&
+                (!l.y || (l.y >= (f.from || c.from || 1900) - 8 && l.y <= (f.to || c.to || NOW) + 8)),
+            )
+            .slice(0, Math.min(2, n)),
+          L = (await Promise.all(Q.map(l => this.shelf.song(l.id)))).filter(Boolean).map(r => r.song);
+        for (const s of L) {
+          used.add(s.id);
+          add.push({
+            s,
+            y: s.year,
+            why: (' ' + fold(job.text) + ' ').includes(' ' + fold(a) + ' ')
+              ? `Asked for · ${s.year || s.artist.split(',')[0]}`
+              : await this.fact({ s, y: s.year }, {}),
+            ch: c.id,
+          });
+          n--;
+        }
+      }
+      if (n <= 0) continue;
+      const p = f.place && K.findPlace(f.place),
+        leg = {
+          ...c,
+          place: p?.iso || c.place,
+          from: Math.max(1900, +f.from || c.from),
+          to: Math.min(NOW, +f.to || c.to),
+        },
+        g = (f.genres || []).map(x => K.findGenre(x)?.id).filter(Boolean);
+      if (leg.to < leg.from) leg.to = leg.from;
+      const oo = { ...o, avoid, genres: g.length ? g : o.legs?.length ? o.genres : [] };
+      let pool = leg.place ? await K.widePool(leg, oo, n) : [];
+      if ((!pool.length || g.length) && g.length)
+        for (const x of g) pool = pool.concat(await K.genrePool(x, { ...oo, years: [leg.from - 3, leg.to + 3] }));
+      if (!pool.length && c.genre) pool = await K.genrePool(c.genre, oo);
+      if (less.size)
+        pool = pool.map(x => (x.s.genres.some(q => less.has(q)) ? { ...x, v: x.v - 30 } : x)).sort((a, b) => b.v - a.v);
+      const got = r.rule
+        ? K.pick(pool, n, { used, artists, cap: 2 }).map(x => ({ ...x, ch: c.id }))
+        : await chapter(this.ai, K, oo, { ...c, title: c.title }, pool, {
+            used,
+            artists,
+            n,
+            extra: `These replace songs the listener rejected. Their message: ${job.text || '(none)'}`,
+          });
+      add.push(...got.map(x => ({ ...x, ch: c.id })));
+    }
+    d.rev++;
+    for (const id of Object.keys(d.marks)) if (lose.has(id)) delete d.marks[id];
+    for (const id in r.rename || {}) {
+      const c = d.chapters.find(c => c.id === id);
+      if (c) c.title = S(r.rename[id], 44) || c.title;
+    }
     /* a new song takes its place in time among the ones that stay */
-    const songs = kept.map(({ fresh, ...s }) => s); for(const x of add){ const s = { ...line(x), ...(x.note ? { note: x.note } : {}), rev: d.rev, fresh: true }; let k = songs.findLastIndex(z => z.ch === s.ch && (z.y || 0) <= (s.y || 0)); if(k < 0){ k = songs.findIndex(z => z.ch === s.ch) - 1; if(k < -1){ const ci = d.chapters.findIndex(c => c.id === s.ch); k = songs.findLastIndex(z => d.chapters.findIndex(c => c.id === z.ch) < ci); } } songs.splice(k + 1, 0, s); } d.songs = songs; d.state = 'ready'; this.spent();
-    const n = add.length, no = [...(o.dislikes?.names || []), o.dislikes?.after ? `new pop after ${o.dislikes.after}` : ''].filter(Boolean), list = L => L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1], words = r.say ? S(r.say, 400) : n || gone.length ? `${gone.length ? `${gone.length} out` : 'Nothing out'}. ${n ? `In: ${list(add.slice(0, 5).map(x => `“${x.s.title}” by ${x.s.artist.split(',')[0]}`))}${n > 5 ? `, and ${n - 5} more` : ''}.` : 'I found nothing to put in their place.'}${no.length ? ` I am leaving out ${list(no)}.` : ''}` : 'I found nothing better for that. Name an artist, a genre or a year and I will look there.'; d.log.push({ k: 'say', by: 'house', at: Date.now(), text: words, rev: d.rev, add: add.map(x => x.s.id), out: gone.length }); void before; await this.save(); }
+    const songs = kept.map(({ fresh, ...s }) => s);
+    for (const x of add) {
+      const s = { ...line(x), ...(x.note ? { note: x.note } : {}), rev: d.rev, fresh: true };
+      let k = songs.findLastIndex(z => z.ch === s.ch && (z.y || 0) <= (s.y || 0));
+      if (k < 0) {
+        k = songs.findIndex(z => z.ch === s.ch) - 1;
+        if (k < -1) {
+          const ci = d.chapters.findIndex(c => c.id === s.ch);
+          k = songs.findLastIndex(z => d.chapters.findIndex(c => c.id === z.ch) < ci);
+        }
+      }
+      songs.splice(k + 1, 0, s);
+    }
+    d.songs = songs;
+    d.state = 'ready';
+    this.spent();
+    const n = add.length,
+      no = [...(o.dislikes?.names || []), o.dislikes?.after ? `new pop after ${o.dislikes.after}` : ''].filter(Boolean),
+      list = L => (L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1]),
+      words = r.say
+        ? S(r.say, 400)
+        : n || gone.length
+          ? `${gone.length ? `${gone.length} out` : 'Nothing out'}. ${n ? `In: ${list(add.slice(0, 5).map(x => `“${x.s.title}” by ${x.s.artist.split(',')[0]}`))}${n > 5 ? `, and ${n - 5} more` : ''}.` : 'I found nothing to put in their place.'}${no.length ? ` I am leaving out ${list(no)}.` : ''}`
+          : 'I found nothing better for that. Name an artist, a genre or a year and I will look there.';
+    d.log.push({
+      k: 'say',
+      by: 'house',
+      at: Date.now(),
+      text: words,
+      rev: d.rev,
+      add: add.map(x => x.s.id),
+      out: gone.length,
+    });
+    void before;
+    await this.save();
+  }
 
   /* ---- made or changed by an outside agent, or by hand ---- */
-  async open(id, req){ const now = Date.now(), d = this.doc = { id, v: 0, title: S(req.title, 80) || 'Playlist', for: S(req.for, 60), by: S(req.by, 40), agent: 'guest', guest: S(req.agent, 40) || 'Your agent', state: 'ready', made: now, at: now, brief: { text: S(req.about, 1200), born: +req.born || 0, legs: [], genres: [], length: 0 }, chapters: [], songs: [], marks: {}, log: [], rev: 1, gone: [] }; const miss = await this.write(req.chapters || [], 1); if(req.about) d.log.push({ k: 'say', by: 'guest', text: S(req.about, 1200), at: now, rev: 1 }); await this.save(); return { doc: d, miss }; }
-  async write(chapters, rev){ const d = this.doc, miss = []; await this.shelf.core(); for(const c of chapters.slice(0, 24)){ const p = c.place ? this.shelf.kitchen.findPlace(c.place) : null, id = 'c' + (d.chapters.reduce((m, x) => Math.max(m, +x.id.slice(1) || 0), 0) + 1), ch = { id, title: S(c.title, 60) || (p ? p.name : 'Songs'), place: p?.iso || '', city: S(p?.city, 40), from: +c.from || 0, to: +c.to || +c.from || 0 }; d.chapters.push(ch); miss.push(...await this.fill(ch, c.songs || [], rev)); } return miss; }
-  async fill(ch, songs, rev, after){ const d = this.doc, miss = []; let at = after ? d.songs.findIndex(s => s.id === after) + 1 : 0; if(!at) at = d.songs.findLastIndex(s => s.ch === ch.id) + 1; if(!at){ const ci = d.chapters.indexOf(ch); at = d.songs.findLastIndex(s => d.chapters.findIndex(c => c.id === s.ch) < ci) + 1; }
-    const W = songs.slice(0, MAX), ref_ = q => typeof q === 'string' ? q : q.id || q.song || [q.artist, q.title].filter(Boolean).join(' - '), R = await this.shelf.resolveAll(W.map(ref_)), cut = r => { const m = String(r).split(/\s+[-–—]\s+/); return m.length > 1 ? { artist: m[0], title: m.slice(1).join(' '), cc: ch.place } : null; }, lost = W.map((q, i) => R[i] ? null : cut(ref_(q))), L_ = lost.map((x, i) => x && i).filter(i => i !== null && i !== false), Z = await this.shelf.appleAll(L_.map(i => lost[i])), AP = Object.fromEntries(L_.map((i, k) => [i, Z[k]]));
-    for(const [i, q] of W.entries()){ if(d.songs.length >= MAX){ miss.push('The playlist is full at ' + MAX + ' songs.'); break; } const ref = typeof q === 'string' ? q : q.id || q.song || [q.artist, q.title].filter(Boolean).join(' - '); const s = R[i]?.song; let x = s && { s, y: s.year || ch.from, why: '' }; if(!x){ const a = AP[i]; if(a) x = outside(a, ''); if(a) this.suggest([{ title: a.title, artist: a.artist, year: a.year, place: ch.place, why: S(q.why, 200) || 'Used in a playlist', ap: a.ap }], d.guest || 'agent'); } if(!x){ miss.push(String(ref).slice(0, 120)); continue; } if(d.songs.some(z => z.id === x.s.id)) continue; const why = x.s.cc || x.y ? await this.fact(x, ch) : ''; d.songs.splice(at++, 0, { ...line({ ...x, ch: ch.id, why }), ...(q.why ? { note: S(q.why, 200) } : {}), rev, ...(rev > 1 ? { fresh: true } : {}) }); } return miss; }
+  async open(id, req) {
+    const now = Date.now(),
+      d = (this.doc = {
+        id,
+        v: 0,
+        title: S(req.title, 80) || 'Playlist',
+        for: S(req.for, 60),
+        by: S(req.by, 40),
+        agent: 'guest',
+        guest: S(req.agent, 40) || 'Your agent',
+        state: 'ready',
+        made: now,
+        at: now,
+        brief: { text: S(req.about, 1200), born: +req.born || 0, legs: [], genres: [], length: 0 },
+        chapters: [],
+        songs: [],
+        marks: {},
+        log: [],
+        rev: 1,
+        gone: [],
+      });
+    const miss = await this.write(req.chapters || [], 1);
+    if (req.about) d.log.push({ k: 'say', by: 'guest', text: S(req.about, 1200), at: now, rev: 1 });
+    await this.save();
+    return { doc: d, miss };
+  }
+  async write(chapters, rev) {
+    const d = this.doc,
+      miss = [];
+    await this.shelf.core();
+    for (const c of chapters.slice(0, 24)) {
+      const p = c.place ? this.shelf.kitchen.findPlace(c.place) : null,
+        id = 'c' + (d.chapters.reduce((m, x) => Math.max(m, +x.id.slice(1) || 0), 0) + 1),
+        ch = {
+          id,
+          title: S(c.title, 60) || (p ? p.name : 'Songs'),
+          place: p?.iso || '',
+          city: S(p?.city, 40),
+          from: +c.from || 0,
+          to: +c.to || +c.from || 0,
+        };
+      d.chapters.push(ch);
+      miss.push(...(await this.fill(ch, c.songs || [], rev)));
+    }
+    return miss;
+  }
+  async fill(ch, songs, rev, after) {
+    const d = this.doc,
+      miss = [];
+    let at = after ? d.songs.findIndex(s => s.id === after) + 1 : 0;
+    if (!at) at = d.songs.findLastIndex(s => s.ch === ch.id) + 1;
+    if (!at) {
+      const ci = d.chapters.indexOf(ch);
+      at = d.songs.findLastIndex(s => d.chapters.findIndex(c => c.id === s.ch) < ci) + 1;
+    }
+    const W = songs.slice(0, MAX),
+      ref_ = q => (typeof q === 'string' ? q : q.id || q.song || [q.artist, q.title].filter(Boolean).join(' - ')),
+      R = await this.shelf.resolveAll(W.map(ref_)),
+      cut = r => {
+        const m = String(r).split(/\s+[-–—]\s+/);
+        return m.length > 1 ? { artist: m[0], title: m.slice(1).join(' '), cc: ch.place } : null;
+      },
+      lost = W.map((q, i) => (R[i] ? null : cut(ref_(q)))),
+      L_ = lost.map((x, i) => x && i).filter(i => i !== null && i !== false),
+      Z = await this.shelf.appleAll(L_.map(i => lost[i])),
+      AP = Object.fromEntries(L_.map((i, k) => [i, Z[k]]));
+    for (const [i, q] of W.entries()) {
+      if (d.songs.length >= MAX) {
+        miss.push('The playlist is full at ' + MAX + ' songs.');
+        break;
+      }
+      const ref = typeof q === 'string' ? q : q.id || q.song || [q.artist, q.title].filter(Boolean).join(' - ');
+      const s = R[i]?.song;
+      let x = s && { s, y: s.year || ch.from, why: '' };
+      if (!x) {
+        const a = AP[i];
+        if (a) x = outside(a, '');
+        if (a)
+          this.suggest(
+            [
+              {
+                title: a.title,
+                artist: a.artist,
+                year: a.year,
+                place: ch.place,
+                why: S(q.why, 200) || 'Used in a playlist',
+                ap: a.ap,
+              },
+            ],
+            d.guest || 'agent',
+          );
+      }
+      if (!x) {
+        miss.push(String(ref).slice(0, 120));
+        continue;
+      }
+      if (d.songs.some(z => z.id === x.s.id)) continue;
+      const why = x.s.cc || x.y ? await this.fact(x, ch) : '';
+      d.songs.splice(at++, 0, {
+        ...line({ ...x, ch: ch.id, why }),
+        ...(q.why ? { note: S(q.why, 200) } : {}),
+        rev,
+        ...(rev > 1 ? { fresh: true } : {}),
+      });
+    }
+    return miss;
+  }
   /* What the library itself knows about the song in that place, for the small line under its title. */
-  async fact(x, ch){ try{ const r = await this.shelf.song(x.s.id), C = this.shelf.kitchen.C, near = h => h[1] && (!x.s.year || Math.abs(h[1] - x.s.year) <= 3), h = (r?.in || []).find(h => h[0] === ch.place && near(h)) || (ch.place ? null : (r?.in || []).find(near)); if(h){ const n = (C.cty[h[0]]?.the ? 'the ' : '') + C.cty[h[0]]?.name; return h[4] > 1 ? `No. 1 in ${n} for ${h[4]} weeks, ${h[1]}` : h[3] === 1 ? `No. 1 in ${n}, ${h[1]}` : `On the charts in ${n}, ${h[1]}`; } return [C.cty[x.s.cc]?.name, x.s.year].filter(Boolean).join(', '); }catch(e){ return ''; } }
-  async edit(e, by = 'guest'){ const d = this.doc; if(!d) return null; const miss = []; if(by === 'guest'){ d.rev++; d.agent = 'guest'; if(e.agent) d.guest = S(e.agent, 40); for(const s of d.songs) delete s.fresh; } if(e.title) d.title = S(e.title, 80); if(e.for !== undefined) d.for = S(e.for, 60); const out = new Set((e.remove || []).map(x => String(x).replace(/^s_/, ''))); let gone = d.songs.filter(s => out.has(s.id)); if(gone.length){ d.gone = [...(d.gone || []), ...gone.map(s => ({ id: s.id, t: s.s[1], a: s.s[2], note: d.marks[s.id]?.note || '', rev: d.rev }))].slice(-200); d.songs = d.songs.filter(s => !out.has(s.id)); for(const id of out) delete d.marks[id]; }
-    for(const c of e.chapters || []){ const x = c.id && d.chapters.find(z => z.id === c.id); if(x){ if(c.title) x.title = S(c.title, 60); if(c.from) x.from = +c.from; if(c.to) x.to = +c.to; if(c.songs) miss.push(...await this.fill(x, c.songs, d.rev)); } else miss.push(...await this.write([c], d.rev)); }
-    const ids = new Set(d.songs.map(s => s.id)); for(const a of e.add || []){ const c = d.chapters.find(c => c.id === a.chapter || fold(c.title) === fold(a.chapter || '')) || d.chapters[d.chapters.length - 1]; if(!c){ await this.write([{ title: 'Songs', songs: [a] }], d.rev); continue; } miss.push(...await this.fill(c, [a], d.rev, a.after)); } if(e.order){ const m = new Map(d.songs.map(s => [s.id, s])), L = e.order.map(x => m.get(String(x))).filter(Boolean); if(L.length === d.songs.length) d.songs = L; } for(const mv of e.move || []){ const i = d.songs.findIndex(s => s.id === mv.id); if(i < 0) continue; const [s] = d.songs.splice(i, 1); if(mv.ch && d.chapters.some(c => c.id === mv.ch)) s.ch = mv.ch; const k = mv.after ? d.songs.findIndex(z => z.id === mv.after) + 1 : Math.max(0, d.songs.findIndex(z => z.ch === s.ch)); d.songs.splice(k, 0, s); }
-    d.chapters = d.chapters.filter(c => d.songs.some(s => s.ch === c.id) || (e.chapters || []).some(x => x.id === c.id)); const added = d.songs.filter(s => !ids.has(s.id)); if(by === 'guest'){ d.state = 'ready'; d.log.push({ k: 'say', by: 'guest', at: Date.now(), text: S(e.say, 1200) || `${gone.length} out, ${added.length} in.`, rev: d.rev, add: added.map(s => s.id), out: gone.length }); } await this.save(); return { doc: d, miss, added: added.map(s => s.id) }; }
-  async wipe(){ this.tell({ t: 'gone' }); await this.ctx.storage.deleteAlarm(); await this.ctx.storage.deleteAll(); this.doc = null; return true; }
+  async fact(x, ch) {
+    try {
+      const r = await this.shelf.song(x.s.id),
+        C = this.shelf.kitchen.C,
+        near = h => h[1] && (!x.s.year || Math.abs(h[1] - x.s.year) <= 3),
+        h = (r?.in || []).find(h => h[0] === ch.place && near(h)) || (ch.place ? null : (r?.in || []).find(near));
+      if (h) {
+        const n = (C.cty[h[0]]?.the ? 'the ' : '') + C.cty[h[0]]?.name;
+        return h[4] > 1
+          ? `No. 1 in ${n} for ${h[4]} weeks, ${h[1]}`
+          : h[3] === 1
+            ? `No. 1 in ${n}, ${h[1]}`
+            : `On the charts in ${n}, ${h[1]}`;
+      }
+      return [C.cty[x.s.cc]?.name, x.s.year].filter(Boolean).join(', ');
+    } catch (e) {
+      return '';
+    }
+  }
+  async edit(e, by = 'guest') {
+    const d = this.doc;
+    if (!d) return null;
+    const miss = [];
+    if (by === 'guest') {
+      d.rev++;
+      d.agent = 'guest';
+      if (e.agent) d.guest = S(e.agent, 40);
+      for (const s of d.songs) delete s.fresh;
+    }
+    if (e.title) d.title = S(e.title, 80);
+    if (e.for !== undefined) d.for = S(e.for, 60);
+    const out = new Set((e.remove || []).map(x => String(x).replace(/^s_/, '')));
+    let gone = d.songs.filter(s => out.has(s.id));
+    if (gone.length) {
+      d.gone = [
+        ...(d.gone || []),
+        ...gone.map(s => ({ id: s.id, t: s.s[1], a: s.s[2], note: d.marks[s.id]?.note || '', rev: d.rev })),
+      ].slice(-200);
+      d.songs = d.songs.filter(s => !out.has(s.id));
+      for (const id of out) delete d.marks[id];
+    }
+    for (const c of e.chapters || []) {
+      const x = c.id && d.chapters.find(z => z.id === c.id);
+      if (x) {
+        if (c.title) x.title = S(c.title, 60);
+        if (c.from) x.from = +c.from;
+        if (c.to) x.to = +c.to;
+        if (c.songs) miss.push(...(await this.fill(x, c.songs, d.rev)));
+      } else miss.push(...(await this.write([c], d.rev)));
+    }
+    const ids = new Set(d.songs.map(s => s.id));
+    for (const a of e.add || []) {
+      const c =
+        d.chapters.find(c => c.id === a.chapter || fold(c.title) === fold(a.chapter || '')) ||
+        d.chapters[d.chapters.length - 1];
+      if (!c) {
+        await this.write([{ title: 'Songs', songs: [a] }], d.rev);
+        continue;
+      }
+      miss.push(...(await this.fill(c, [a], d.rev, a.after)));
+    }
+    if (e.order) {
+      const m = new Map(d.songs.map(s => [s.id, s])),
+        L = e.order.map(x => m.get(String(x))).filter(Boolean);
+      if (L.length === d.songs.length) d.songs = L;
+    }
+    for (const mv of e.move || []) {
+      const i = d.songs.findIndex(s => s.id === mv.id);
+      if (i < 0) continue;
+      const [s] = d.songs.splice(i, 1);
+      if (mv.ch && d.chapters.some(c => c.id === mv.ch)) s.ch = mv.ch;
+      const k = mv.after
+        ? d.songs.findIndex(z => z.id === mv.after) + 1
+        : Math.max(
+            0,
+            d.songs.findIndex(z => z.ch === s.ch),
+          );
+      d.songs.splice(k, 0, s);
+    }
+    d.chapters = d.chapters.filter(
+      c => d.songs.some(s => s.ch === c.id) || (e.chapters || []).some(x => x.id === c.id),
+    );
+    const added = d.songs.filter(s => !ids.has(s.id));
+    if (by === 'guest') {
+      d.state = 'ready';
+      d.log.push({
+        k: 'say',
+        by: 'guest',
+        at: Date.now(),
+        text: S(e.say, 1200) || `${gone.length} out, ${added.length} in.`,
+        rev: d.rev,
+        add: added.map(s => s.id),
+        out: gone.length,
+      });
+    }
+    await this.save();
+    return { doc: d, miss, added: added.map(s => s.id) };
+  }
+  async wipe() {
+    this.tell({ t: 'gone' });
+    await this.ctx.storage.deleteAlarm();
+    await this.ctx.storage.deleteAll();
+    this.doc = null;
+    return true;
+  }
 }
-const rpc = (env, fn, body) => fetch(`${env.DB_URL}/rest/v1/rpc/${fn}`, { method: 'POST', headers: { apikey: env.DB_KEY, Authorization: 'Bearer ' + env.DB_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-const outside = (a, why) => ({ s: { id: 'ap' + a.ap, title: a.title, artist: a.artist, aids: [], year: a.year, genres: [], art: a.art, prev: a.prev, dz: 0, yt: '', pop: 0, cc: '' }, y: a.year, why: [why, a.year].filter(Boolean).join(' · ') });
+const rpc = (env, fn, body) =>
+  fetch(`${env.DB_URL}/rest/v1/rpc/${fn}`, {
+    method: 'POST',
+    headers: { apikey: env.DB_KEY, Authorization: 'Bearer ' + env.DB_KEY, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+const outside = (a, why) => ({
+  s: {
+    id: 'ap' + a.ap,
+    title: a.title,
+    artist: a.artist,
+    aids: [],
+    year: a.year,
+    genres: [],
+    art: a.art,
+    prev: a.prev,
+    dz: 0,
+    yt: '',
+    pop: 0,
+    cc: '',
+  },
+  y: a.year,
+  why: [why, a.year].filter(Boolean).join(' · '),
+});
 /* Songs the library should have. They go to the owner's list in Admin; nothing enters the library by itself. */
-export async function suggest(env, L, by, room){ const rows = L.slice(0, 40).map(s => ({ title: S(s.title, 200), artist: S(s.artist, 200), year: +s.year || null, place: /^[A-Z]{2}$/.test(s.place || '') ? s.place : null, why: S(s.why, 400), apple: +s.ap || null, by: S(by, 40) || 'agent', room: room || null })).filter(s => s.title && s.artist); if(!rows.length || !env.DB_URL) return 0; const r = await rpc(env, 'suggest_songs', { items: rows }); return r.ok ? +(await r.text()) || rows.length : 0; }
+export async function suggest(env, L, by, room) {
+  const rows = L.slice(0, 40)
+    .map(s => ({
+      title: S(s.title, 200),
+      artist: S(s.artist, 200),
+      year: +s.year || null,
+      place: /^[A-Z]{2}$/.test(s.place || '') ? s.place : null,
+      why: S(s.why, 400),
+      apple: +s.ap || null,
+      by: S(by, 40) || 'agent',
+      room: room || null,
+    }))
+    .filter(s => s.title && s.artist);
+  if (!rows.length || !env.DB_URL) return 0;
+  const r = await rpc(env, 'suggest_songs', { items: rows });
+  return r.ok ? +(await r.text()) || rows.length : 0;
+}

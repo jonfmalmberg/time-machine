@@ -1,0 +1,4 @@
+line-length = 120
+extend-exclude = ["data", "dist", "node_modules"]
+[format]
+quote-style = "single"

@@ -3,81 +3,414 @@ import { signal } from '@preact/signals';
 import { song, fold, bucket } from '../../shared/model.js';
 const BASE = '/d/' + __DATA__ + '/';
 const files = new Map();
-export function load(path){
-  if(!files.has(path)) files.set(path, get(path).catch(e => { files.delete(path); throw e; }));
-  return files.get(path); }
+export function load(path) {
+  if (!files.has(path))
+    files.set(
+      path,
+      get(path).catch(e => {
+        files.delete(path);
+        throw e;
+      }),
+    );
+  return files.get(path);
+}
 /* A missing file means there is none, or that the site has moved to a newer library since this page was opened. The files that
    are always there get a second try, because a new version takes a moment to reach every server. */
-async function get(path, again){ const r = await fetch(BASE + path, again ? { cache: 'reload' } : undefined); if(r.ok) return r.json(); if(r.status !== 404) throw new Error('The library did not answer (' + r.status + ').'); moved(); if(!path.includes('/') && !again){ await new Promise(ok => setTimeout(ok, 1500)); return get(path, true); } return null; }
-let asked = 0; export const onMoved = { fn: () => location.reload() };       // main.jsx decides what to do while a song plays
-async function moved(){ if(Date.now() - asked < 6e4) return; asked = Date.now(); try{ const v = (await (await fetch('/api/health', { cache: 'no-store' })).json()).data; if(v && v !== __DATA__ && sessionStorage.getItem('wmtm.moved') !== v){ sessionStorage.setItem('wmtm.moved', v); onMoved.fn(); } }catch(e){} }
+async function get(path, again) {
+  const r = await fetch(BASE + path, again ? { cache: 'reload' } : undefined);
+  if (r.ok) return r.json();
+  if (r.status !== 404) throw new Error('The library did not answer (' + r.status + ').');
+  moved();
+  if (!path.includes('/') && !again) {
+    await new Promise(ok => setTimeout(ok, 1500));
+    return get(path, true);
+  }
+  return null;
+}
+let asked = 0;
+export const onMoved = { fn: () => location.reload() }; // main.jsx decides what to do while a song plays
+async function moved() {
+  if (Date.now() - asked < 6e4) return;
+  asked = Date.now();
+  try {
+    const v = (await (await fetch('/api/health', { cache: 'no-store' })).json()).data;
+    if (v && v !== __DATA__ && sessionStorage.getItem('wmtm.moved') !== v) {
+      sessionStorage.setItem('wmtm.moved', v);
+      onMoved.fn();
+    }
+  } catch (e) {}
+}
 export const core = signal(null);
 export const songs = new Map();
-export function keep(s){ const o = songs.get(s.id); if(o){ for(const k in s) if(s[k] && !o[k]) o[k] = s[k]; return o; } songs.set(s.id, s); return s; }
+export function keep(s) {
+  const o = songs.get(s.id);
+  if (o) {
+    for (const k in s) if (s[k] && !o[k]) o[k] = s[k];
+    return o;
+  }
+  songs.set(s.id, s);
+  return s;
+}
 export const unpack = L => (L || []).map(t => keep(song(t)));
 
-export async function start(){
+export async function start() {
   const c = await load('core.json');
-  c.cty = Object.fromEntries(c.countries.map((r, i) => [r[0], { id: r[0], name: r[1], region: r[2], lat: r[3], lon: r[4], n: r[5], years: r[6], i, the: r[7] || '', zoom: r[8] || 0 }]));
-  c.gen = Object.fromEntries(c.genres.map(r => [r[0], { id: r[0], name: r[1], family: r[2], began: r[3], ended: r[4], lat: r[5], lon: r[6], where: r[7], cc: r[8], parents: r[9] || [], n: r[10], tier: r[11], pop: r[12], sound: r[13] || '', alias: r[14] || '', kids: [] }]));
-  for(const g of Object.values(c.gen)) for(const p of g.parents) if(c.gen[p]) c.gen[p].kids.push(g.id);
+  c.cty = Object.fromEntries(
+    c.countries.map((r, i) => [
+      r[0],
+      {
+        id: r[0],
+        name: r[1],
+        region: r[2],
+        lat: r[3],
+        lon: r[4],
+        n: r[5],
+        years: r[6],
+        i,
+        the: r[7] || '',
+        zoom: r[8] || 0,
+      },
+    ]),
+  );
+  c.gen = Object.fromEntries(
+    c.genres.map(r => [
+      r[0],
+      {
+        id: r[0],
+        name: r[1],
+        family: r[2],
+        began: r[3],
+        ended: r[4],
+        lat: r[5],
+        lon: r[6],
+        where: r[7],
+        cc: r[8],
+        parents: r[9] || [],
+        n: r[10],
+        tier: r[11],
+        pop: r[12],
+        sound: r[13] || '',
+        alias: r[14] || '',
+        kids: [],
+      },
+    ]),
+  );
+  for (const g of Object.values(c.gen)) for (const p of g.parents) if (c.gen[p]) c.gen[p].kids.push(g.id);
   c.fam = Object.fromEntries(c.families.map(r => [r[0], { id: r[0], name: r[1], color: r[2] }]));
-  core.value = c; return c; }
+  core.value = c;
+  return c;
+}
 
 export const country = iso => core.value?.cty[iso];
 export const genre = id => core.value?.gen[id];
-export const place = iso => { const c = country(iso); return c ? c.name : iso; };
+export const place = iso => {
+  const c = country(iso);
+  return c ? c.name : iso;
+};
 /* "in the Netherlands", "in Japan" */
-export const inPlace = iso => { const c = country(iso); return c ? (c.the ? 'the ' : '') + c.name : iso; };
+export const inPlace = iso => {
+  const c = country(iso);
+  return c ? (c.the ? 'the ' : '') + c.name : iso;
+};
 /* how much there is to hear in a country in a year, 0 to 9 */
-export const heat = (iso, y) => { const c = country(iso); if(!c || !c.years) return 0; const k = y - core.value.y0; return k >= 0 && k < c.years.length ? +c.years[k] : 0; };
+export const heat = (iso, y) => {
+  const c = country(iso);
+  if (!c || !c.years) return 0;
+  const k = y - core.value.y0;
+  return k >= 0 && k < c.years.length ? +c.years[k] : 0;
+};
 
 const decades = new Map();
-export function decade(iso, d){ const k = iso + d; if(!decades.has(k)) decades.set(k, load(`c/${iso}/${d}.json`).then(j => { if(j) for(const t of j.s) keep(song(t)); return j; })); return decades.get(k); }
+export function decade(iso, d) {
+  const k = iso + d;
+  if (!decades.has(k))
+    decades.set(
+      k,
+      load(`c/${iso}/${d}.json`).then(j => {
+        if (j) for (const t of j.s) keep(song(t));
+        return j;
+      }),
+    );
+  return decades.get(k);
+}
 
 /* Countries that hear much the same music are grouped (tools/site_data.py). For a year without charts of its own, a place is
    shown what its neighbours were playing: their own best known songs, and the hits that crossed most borders. */
-export const group = iso => { const c = core.value; if(!c.groupOf){ c.groupOf = {}; for(const g in c.near) for(const i of c.near[g][1].split(' ')) c.groupOf[i] = { id: g, name: c.near[g][0], n: c.near[g][1].split(' ').length }; } return c.groupOf[iso] || null; };
-export async function around(iso, y){ const g = group(iso); if(!g) return []; const d = Math.floor(y / 10) * 10, [near, world] = await Promise.all([g.n > 1 ? load(`r/${g.id}/${d}.json`) : null, load(`r/world/${d}.json`)]), out = new Map(), nm = i => country(i)?.name || i; const add = (t, v, sub) => { const s = keep(song(t)); if(s.cc === iso) return; const o = out.get(s.id); if(!o || o.v < v) out.set(s.id, { ...s, v, sub }); };
-  for(const [i, yy, rank, n, top] of near?.f || []) if(yy === y) add(near.s[i], 60 - rank * .5 + n * 5 + (group(near.s[i][11])?.id === g.id ? 14 : 0), n > 1 ? `on the charts in ${n} countries` : `on the charts in ${nm(top)}`); for(const [i, yy, p] of near?.h || []) if(yy === y) add(near.s[i], 34 + p * .55, nm(near.s[i][11])); for(const [i, yy, rank, n] of world?.f || []) if(yy === y) add(world.s[i], 44 - rank * .6 + n, `a hit in ${n} countries`);
-  return [...out.values()].sort((a, b) => b.v - a.v).slice(0, 50); }
-export async function songInfo(id){ const b = await load('s/' + bucket(id) + '.json'); const r = b && b[id]; if(!r) return null; const s = keep(song(r.t)); return { ...r, song: s }; }
-export async function artistInfo(id){ const b = await load('a/' + bucket(id) + '.json'); const r = b && b[id]; if(!r) return null; return { ...r, songs: unpack(r.s) }; }
-export async function genreInfo(id){ const g = await load('g/' + id + '.json'); return g ? { ...g, all: unpack(g.s) } : null; }
+export const group = iso => {
+  const c = core.value;
+  if (!c.groupOf) {
+    c.groupOf = {};
+    for (const g in c.near)
+      for (const i of c.near[g][1].split(' '))
+        c.groupOf[i] = { id: g, name: c.near[g][0], n: c.near[g][1].split(' ').length };
+  }
+  return c.groupOf[iso] || null;
+};
+export async function around(iso, y) {
+  const g = group(iso);
+  if (!g) return [];
+  const d = Math.floor(y / 10) * 10,
+    [near, world] = await Promise.all([g.n > 1 ? load(`r/${g.id}/${d}.json`) : null, load(`r/world/${d}.json`)]),
+    out = new Map(),
+    nm = i => country(i)?.name || i;
+  const add = (t, v, sub) => {
+    const s = keep(song(t));
+    if (s.cc === iso) return;
+    const o = out.get(s.id);
+    if (!o || o.v < v) out.set(s.id, { ...s, v, sub });
+  };
+  for (const [i, yy, rank, n, top] of near?.f || [])
+    if (yy === y)
+      add(
+        near.s[i],
+        60 - rank * 0.5 + n * 5 + (group(near.s[i][11])?.id === g.id ? 14 : 0),
+        n > 1 ? `on the charts in ${n} countries` : `on the charts in ${nm(top)}`,
+      );
+  for (const [i, yy, p] of near?.h || []) if (yy === y) add(near.s[i], 34 + p * 0.55, nm(near.s[i][11]));
+  for (const [i, yy, rank, n] of world?.f || [])
+    if (yy === y) add(world.s[i], 44 - rank * 0.6 + n, `a hit in ${n} countries`);
+  return [...out.values()].sort((a, b) => b.v - a.v).slice(0, 50);
+}
+export async function songInfo(id) {
+  const b = await load('s/' + bucket(id) + '.json');
+  const r = b && b[id];
+  if (!r) return null;
+  const s = keep(song(r.t));
+  return { ...r, song: s };
+}
+export async function artistInfo(id) {
+  const b = await load('a/' + bucket(id) + '.json');
+  const r = b && b[id];
+  if (!r) return null;
+  return { ...r, songs: unpack(r.s) };
+}
+export async function genreInfo(id) {
+  const g = await load('g/' + id + '.json');
+  return g ? { ...g, all: unpack(g.s) } : null;
+}
 
 /* The whole library in columns, best known first, fetched when search or the library is opened: the songs people know at
    once, the rest a moment later. Artwork and sound addresses come separately, a thousand songs at a time, when a row is
    about to be seen. */
 export const lib = signal(null);
-export const size = signal(0);           // how many songs of the library have arrived
-export const tick = signal(0);           // goes up when more artwork has arrived
+export const size = signal(0); // how many songs of the library have arrived
+export const tick = signal(0); // goes up when more artwork has arrived
 let libP = null;
-export function library(){ return libP || (libP = load('lib.json').then(async j => { const L = shelf(j); await rows(L, j); lib.value = L; size.value = L.n; if(j.total > L.n) setTimeout(async () => { const k = await load('lib2.json'); if(k){ await rows(L, k); size.value = L.n; } }, 200); return L; }, e => { libP = null; throw e; })); }
+export function library() {
+  return (
+    libP ||
+    (libP = load('lib.json').then(
+      async j => {
+        const L = shelf(j);
+        await rows(L, j);
+        lib.value = L;
+        size.value = L.n;
+        if (j.total > L.n)
+          setTimeout(async () => {
+            const k = await load('lib2.json');
+            if (k) {
+              await rows(L, k);
+              size.value = L.n;
+            }
+          }, 200);
+        return L;
+      },
+      e => {
+        libP = null;
+        throw e;
+      },
+    ))
+  );
+}
 const chunks = new Map();
-function chunk(L, n){ if(chunks.has(n)) return; chunks.set(n, load('m/' + n + '.json').then(M => { if(!M) return; M.forEach((m, k) => { const i = n * 1000 + k; const s = songs.get(L.ids[i]); if(s && s.thin){ s.art = s.art || m[0]; s.prev = m[1]; s.dz = m[2]; s.yt = m[3]; s.thin = false; } L.med[i] = m; }); tick.value++; })); }
-function shelf(j){
-  const an = j.artist.split('\n'), alat = j.alias.split('\n'), aid = j.aid.split(' ');
-  const L = { n: 0, ids: [], title: [], by: [], year: [], gen: [], pop: [], cc: [], hayT: [], at: new Map(), med: [], genres: j.genres, ccs: j.ccs, artists: { n: an.length, id: aid, name: an, alias: alat, cc: j.acc, count: j.acount, top: j.atop, song: new Int32Array(an.length).fill(-1) } };
+function chunk(L, n) {
+  if (chunks.has(n)) return;
+  chunks.set(
+    n,
+    load('m/' + n + '.json').then(M => {
+      if (!M) return;
+      M.forEach((m, k) => {
+        const i = n * 1000 + k;
+        const s = songs.get(L.ids[i]);
+        if (s && s.thin) {
+          s.art = s.art || m[0];
+          s.prev = m[1];
+          s.dz = m[2];
+          s.yt = m[3];
+          s.thin = false;
+        }
+        L.med[i] = m;
+      });
+      tick.value++;
+    }),
+  );
+}
+function shelf(j) {
+  const an = j.artist.split('\n'),
+    alat = j.alias.split('\n'),
+    aid = j.aid.split(' ');
+  const L = {
+    n: 0,
+    ids: [],
+    title: [],
+    by: [],
+    year: [],
+    gen: [],
+    pop: [],
+    cc: [],
+    hayT: [],
+    at: new Map(),
+    med: [],
+    genres: j.genres,
+    ccs: j.ccs,
+    artists: {
+      n: an.length,
+      id: aid,
+      name: an,
+      alias: alat,
+      cc: j.acc,
+      count: j.acount,
+      top: j.atop,
+      song: new Int32Array(an.length).fill(-1),
+    },
+  };
   L.hayA = an.map((t, i) => fold(t) + (alat[i] ? ' ' + fold(alat[i]) : ''));
-  L.row = i => { const m = L.med[i], o = songs.get(L.ids[i]) || keep({ id: L.ids[i], title: L.title[i], artist: L.by[i].map(k => an[k]).join(', '), aids: L.by[i].map(k => aid[k]), year: L.year[i], genres: L.gen[i].map(k => j.genres[k]), art: '', prev: '', dz: 0, yt: '', pop: L.pop[i], cc: j.ccs[L.cc[i]] || '', thin: true }); if(o.thin){ if(m){ o.art = o.art || m[0]; o.prev = m[1]; o.dz = m[2]; o.yt = m[3]; o.thin = false; } else chunk(L, Math.floor(i / 1000)); } return o; };
-  L.pic = i => { const m = L.med[i]; if(m) return m[0]; if(i >= 0) chunk(L, Math.floor(i / 1000)); return ''; };
-  return L; }
+  L.row = i => {
+    const m = L.med[i],
+      o =
+        songs.get(L.ids[i]) ||
+        keep({
+          id: L.ids[i],
+          title: L.title[i],
+          artist: L.by[i].map(k => an[k]).join(', '),
+          aids: L.by[i].map(k => aid[k]),
+          year: L.year[i],
+          genres: L.gen[i].map(k => j.genres[k]),
+          art: '',
+          prev: '',
+          dz: 0,
+          yt: '',
+          pop: L.pop[i],
+          cc: j.ccs[L.cc[i]] || '',
+          thin: true,
+        });
+    if (o.thin) {
+      if (m) {
+        o.art = o.art || m[0];
+        o.prev = m[1];
+        o.dz = m[2];
+        o.yt = m[3];
+        o.thin = false;
+      } else chunk(L, Math.floor(i / 1000));
+    }
+    return o;
+  };
+  L.pic = i => {
+    const m = L.med[i];
+    if (m) return m[0];
+    if (i >= 0) chunk(L, Math.floor(i / 1000));
+    return '';
+  };
+  return L;
+}
 /* Adds songs a few thousand at a time, so the page stays smooth while the rest of the library arrives. */
-async function rows(L, j){
-  const ids = j.id.split(' '), title = j.title.split('\n'), rom = j.rom.split('\n'), at0 = L.n;
-  for(let i = 0; i < ids.length; i++){ if(i && i % 6000 === 0) await new Promise(r => setTimeout(r)); L.hayT[at0 + i] = fold(title[i]) + (rom[i] ? ' ' + rom[i] : ''); L.at.set(ids[i], at0 + i); const a = j.by[i][0]; if(a != null && L.artists.song[a] < 0) L.artists.song[a] = at0 + i; }
-  for(const [k, v] of [['ids', ids], ['title', title], ['by', j.by], ['year', j.year], ['gen', j.gen], ['pop', j.pop], ['cc', j.cc]]) L[k] = at0 ? L[k].concat(v) : v; L.n = at0 + ids.length; }
+async function rows(L, j) {
+  const ids = j.id.split(' '),
+    title = j.title.split('\n'),
+    rom = j.rom.split('\n'),
+    at0 = L.n;
+  for (let i = 0; i < ids.length; i++) {
+    if (i && i % 6000 === 0) await new Promise(r => setTimeout(r));
+    L.hayT[at0 + i] = fold(title[i]) + (rom[i] ? ' ' + rom[i] : '');
+    L.at.set(ids[i], at0 + i);
+    const a = j.by[i][0];
+    if (a != null && L.artists.song[a] < 0) L.artists.song[a] = at0 + i;
+  }
+  for (const [k, v] of [
+    ['ids', ids],
+    ['title', title],
+    ['by', j.by],
+    ['year', j.year],
+    ['gen', j.gen],
+    ['pop', j.pop],
+    ['cc', j.cc],
+  ])
+    L[k] = at0 ? L[k].concat(v) : v;
+  L.n = at0 + ids.length;
+}
 /* A row from the library index may have no sound address yet; the song's own file has. */
-export async function fill(s){ if(!s.thin) return s; const L = lib.value, i = L?.at.get(s.id); if(i != null){ chunk(L, Math.floor(i / 1000)); await chunks.get(Math.floor(i / 1000)); L.row(i); return s; } const r = await songInfo(s.id); if(r){ s.thin = false; for(const k of ['art', 'prev', 'dz', 'yt']) s[k] = s[k] || r.song[k]; } return s; }
+export async function fill(s) {
+  if (!s.thin) return s;
+  const L = lib.value,
+    i = L?.at.get(s.id);
+  if (i != null) {
+    chunk(L, Math.floor(i / 1000));
+    await chunks.get(Math.floor(i / 1000));
+    L.row(i);
+    return s;
+  }
+  const r = await songInfo(s.id);
+  if (r) {
+    s.thin = false;
+    for (const k of ['art', 'prev', 'dz', 'yt']) s[k] = s[k] || r.song[k];
+  }
+  return s;
+}
 
 /* Every word must be found, in the title or in the artist's name; short words only where a word begins. */
-export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}){
-  const L = lib.value, f = fold(q); if(!L || !f) return { songs: [], artists: [] };
-  const words = f.split(' ').slice(0, 8), W = words.length, all = (1 << W) - 1, has = (h, w) => { if(w.length > 2) return h.includes(w); for(let i = h.indexOf(w); i >= 0; i = h.indexOf(w, i + 1)) if(!i || h[i - 1] === ' ') return true; return false; };
-  const mask = h => { let m = 0; for(let k = 0; k < W; k++) if(has(h, words[k])) m |= 1 << k; return m; }, rank = h => h === f ? 4 : h.startsWith(f) ? 3 : (' ' + h).includes(' ' + f) ? 2 : 1;
-  const am = new Uint8Array(L.artists.n), A = []; for(let i = 0; i < L.artists.n; i++){ const m = am[i] = mask(L.hayA[i]); if(m === all) A.push([i, rank(L.hayA[i]) * 40 + L.artists.count[i] ** .5 * 3 + (L.artists.top[i] || 0) * .6]); } A.sort((a, b) => b[1] - a[1]);
-  const near = new Set(A.slice(0, 40).map(x => x[0])), S = [];
-  for(let i = 0; i < L.n; i++){ let m = 0; for(const a of L.by[i]) m |= am[a]; const t = mask(L.hayT[i]);
-    const v = t === all ? rank(L.hayT[i]) * 30 + L.pop[i] : (t | m) !== all ? 0 : m === all ? (L.by[i].some(a => near.has(a)) ? 12 + L.pop[i] * .8 : 0) : 60 + L.pop[i]; if(v) S.push([i, v]); }
+export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}) {
+  const L = lib.value,
+    f = fold(q);
+  if (!L || !f) return { songs: [], artists: [] };
+  const words = f.split(' ').slice(0, 8),
+    W = words.length,
+    all = (1 << W) - 1,
+    has = (h, w) => {
+      if (w.length > 2) return h.includes(w);
+      for (let i = h.indexOf(w); i >= 0; i = h.indexOf(w, i + 1)) if (!i || h[i - 1] === ' ') return true;
+      return false;
+    };
+  const mask = h => {
+      let m = 0;
+      for (let k = 0; k < W; k++) if (has(h, words[k])) m |= 1 << k;
+      return m;
+    },
+    rank = h => (h === f ? 4 : h.startsWith(f) ? 3 : (' ' + h).includes(' ' + f) ? 2 : 1);
+  const am = new Uint8Array(L.artists.n),
+    A = [];
+  for (let i = 0; i < L.artists.n; i++) {
+    const m = (am[i] = mask(L.hayA[i]));
+    if (m === all) A.push([i, rank(L.hayA[i]) * 40 + L.artists.count[i] ** 0.5 * 3 + (L.artists.top[i] || 0) * 0.6]);
+  }
+  A.sort((a, b) => b[1] - a[1]);
+  const near = new Set(A.slice(0, 40).map(x => x[0])),
+    S = [];
+  for (let i = 0; i < L.n; i++) {
+    let m = 0;
+    for (const a of L.by[i]) m |= am[a];
+    const t = mask(L.hayT[i]);
+    const v =
+      t === all
+        ? rank(L.hayT[i]) * 30 + L.pop[i]
+        : (t | m) !== all
+          ? 0
+          : m === all
+            ? L.by[i].some(a => near.has(a))
+              ? 12 + L.pop[i] * 0.8
+              : 0
+            : 60 + L.pop[i];
+    if (v) S.push([i, v]);
+  }
   S.sort((a, b) => b[1] - a[1]);
-  return { songs: S.slice(0, ns).map(x => L.row(x[0])), artists: A.slice(0, na).map(([i]) => ({ id: L.artists.id[i], name: L.artists.name[i], alias: L.artists.alias[i], cc: L.ccs[L.artists.cc[i]] || '', n: L.artists.count[i], pic: L.artists.song[i] })) }; }
+  return {
+    songs: S.slice(0, ns).map(x => L.row(x[0])),
+    artists: A.slice(0, na).map(([i]) => ({
+      id: L.artists.id[i],
+      name: L.artists.name[i],
+      alias: L.artists.alias[i],
+      cc: L.ccs[L.artists.cc[i]] || '',
+      n: L.artists.count[i],
+      pic: L.artists.song[i],
+    })),
+  };
+}

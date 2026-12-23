@@ -14,48 +14,419 @@ import { track } from '../core/track.js';
 import { log } from '../core/passport.js';
 import { heatArray, listFor, playPlace, surprise, zoomFor, placeCtx } from './globe.jsx';
 
-const spot = signal(null);      // {iso, year, songs}: what the front globe is turned to
-async function tune(iso, y){ const songs = await listFor(iso, y, 40); spot.value = { iso, year: y, songs }; return songs; }
+const spot = signal(null); // {iso, year, songs}: what the front globe is turned to
+async function tune(iso, y) {
+  const songs = await listFor(iso, y, 40);
+  spot.value = { iso, year: y, songs };
+  return songs;
+}
 
-function Hero(){
-  const cv = useRef(), g = useRef(null), c = core.value, s = spot.value, [spinning, set] = useState(false), ctx = P.context.value, mine = s && ctx?.kind === 'place' && ctx.iso === s.iso && ctx.year === s.year && P.now.value;
-  useEffect(() => { const M = c.moments, first = !spot.value; const start = first ? M[Math.floor(Math.random() * Math.min(M.length, 14))] : { c: spot.value.iso, y: spot.value.year }; const o = country(start.c), wide = innerWidth >= 900;
-    const G = g.current = new Globe(cv.current, { lon: o.lon - (first ? 42 : 0), lat: Math.max(-30, Math.min(38, o.lat * .8)), z: wide ? 1.5 : 1.32, minZ: .9, maxZ: 4, light: !isDark(), interactive: false, spin: 0, dpr: wide ? 1.5 : 2, pad: { t: wide ? 60 : 44, b: wide ? -150 : -60 } }); if(!G.failed){ G.setHeat(heatArray(start.y)); G.sel = o.i + 1; if(first) G.fly({ lat: Math.max(-34, Math.min(42, o.lat * .86)), lon: o.lon, z: G.z }, 2600, () => { if(g.current === G) G.spin = 0; }); } if(first) tune(start.c, start.y); return () => G.destroy(); }, []);
-  useEffect(() => { if(g.current && !g.current.failed){ g.current.light = isDark() ? 0 : 1; g.current.wake(); } }, [isDark()]);
-  async function spin(){ if(spinning) return; set(true); const n = surprise(), o = country(n.iso), G = g.current; track('random', { p: n.iso, y: n.year }); if(G && !G.failed){ G.setHeat(heatArray(n.year)); G.sel = 0; const d = ((o.lon - G.lon + 540) % 360) - 180; G.lon -= 0; G.fly({ lat: Math.max(-34, Math.min(42, o.lat * .86)), lon: o.lon, z: G.z }, 1900, () => { G.sel = o.i + 1; G.wake(); }); } year.value = n.year; const L = await tune(n.iso, n.year); if(L.length) P.play(L, 0, placeCtx(n.iso, n.year), true); setTimeout(() => set(false), 900); }
-  const o = s && country(s.iso), five = s ? s.songs.filter(x => x.art).slice(0, 5) : [];
-  return <div class="hero"><canvas ref={cv} aria-hidden="true" /><div class="hbar"><h1 class="vh">World Music Time Machine</h1><span class="grow" /><Avatar /></div>
-    <div class="say"><a class="fan" href={s ? `/place/${s.iso}/${s.year}` : null} aria-hidden="true" tabIndex={-1}>{five.map(x => <Art key={x.id} s={x} size={54} r={11} px={160} eager />)}</a>
-      <a class="yr num" href={s ? `/place/${s.iso}/${s.year}` : null}>{s ? s.year : ' '}</a><a class="pl" href={s ? `/place/${s.iso}/${s.year}` : null}>{o ? <><Flag iso={s.iso} /> {o.name}</> : ' '}</a>
-      <div class="acts"><button class="btn prime" style="min-width:128px" disabled={!s?.songs.length} onClick={() => mine ? P.toggle() : P.play(s.songs, 0, placeCtx(s.iso, s.year), true)}><Icon n={mine && P.playing.value ? 'pause' : 'play'} />{mine && P.playing.value ? 'Pause' : 'Play'}</button><button class="btn glass" style="min-width:128px" onClick={spin}>{spinning ? <Spin /> : <Icon n="dice" />}Spin</button></div></div></div>; }
+function Hero() {
+  const cv = useRef(),
+    g = useRef(null),
+    c = core.value,
+    s = spot.value,
+    [spinning, set] = useState(false),
+    ctx = P.context.value,
+    mine = s && ctx?.kind === 'place' && ctx.iso === s.iso && ctx.year === s.year && P.now.value;
+  useEffect(() => {
+    const M = c.moments,
+      first = !spot.value;
+    const start = first
+      ? M[Math.floor(Math.random() * Math.min(M.length, 14))]
+      : { c: spot.value.iso, y: spot.value.year };
+    const o = country(start.c),
+      wide = innerWidth >= 900;
+    const G = (g.current = new Globe(cv.current, {
+      lon: o.lon - (first ? 42 : 0),
+      lat: Math.max(-30, Math.min(38, o.lat * 0.8)),
+      z: wide ? 1.5 : 1.32,
+      minZ: 0.9,
+      maxZ: 4,
+      light: !isDark(),
+      interactive: false,
+      spin: 0,
+      dpr: wide ? 1.5 : 2,
+      pad: { t: wide ? 60 : 44, b: wide ? -150 : -60 },
+    }));
+    if (!G.failed) {
+      G.setHeat(heatArray(start.y));
+      G.sel = o.i + 1;
+      if (first)
+        G.fly({ lat: Math.max(-34, Math.min(42, o.lat * 0.86)), lon: o.lon, z: G.z }, 2600, () => {
+          if (g.current === G) G.spin = 0;
+        });
+    }
+    if (first) tune(start.c, start.y);
+    return () => G.destroy();
+  }, []);
+  useEffect(() => {
+    if (g.current && !g.current.failed) {
+      g.current.light = isDark() ? 0 : 1;
+      g.current.wake();
+    }
+  }, [isDark()]);
+  async function spin() {
+    if (spinning) return;
+    set(true);
+    const n = surprise(),
+      o = country(n.iso),
+      G = g.current;
+    track('random', { p: n.iso, y: n.year });
+    if (G && !G.failed) {
+      G.setHeat(heatArray(n.year));
+      G.sel = 0;
+      const d = ((o.lon - G.lon + 540) % 360) - 180;
+      G.lon -= 0;
+      G.fly({ lat: Math.max(-34, Math.min(42, o.lat * 0.86)), lon: o.lon, z: G.z }, 1900, () => {
+        G.sel = o.i + 1;
+        G.wake();
+      });
+    }
+    year.value = n.year;
+    const L = await tune(n.iso, n.year);
+    if (L.length) P.play(L, 0, placeCtx(n.iso, n.year), true);
+    setTimeout(() => set(false), 900);
+  }
+  const o = s && country(s.iso),
+    five = s ? s.songs.filter(x => x.art).slice(0, 5) : [];
+  return (
+    <div class="hero">
+      <canvas ref={cv} aria-hidden="true" />
+      <div class="hbar">
+        <h1 class="vh">World Music Time Machine</h1>
+        <span class="grow" />
+        <Avatar />
+      </div>
+      <div class="say">
+        <a class="fan" href={s ? `/place/${s.iso}/${s.year}` : null} aria-hidden="true" tabIndex={-1}>
+          {five.map(x => (
+            <Art key={x.id} s={x} size={54} r={11} px={160} eager />
+          ))}
+        </a>
+        <a class="yr num" href={s ? `/place/${s.iso}/${s.year}` : null}>
+          {s ? s.year : ' '}
+        </a>
+        <a class="pl" href={s ? `/place/${s.iso}/${s.year}` : null}>
+          {o ? (
+            <>
+              <Flag iso={s.iso} /> {o.name}
+            </>
+          ) : (
+            ' '
+          )}
+        </a>
+        <div class="acts">
+          <button
+            class="btn prime"
+            style="min-width:128px"
+            disabled={!s?.songs.length}
+            onClick={() => (mine ? P.toggle() : P.play(s.songs, 0, placeCtx(s.iso, s.year), true))}
+          >
+            <Icon n={mine && P.playing.value ? 'pause' : 'play'} />
+            {mine && P.playing.value ? 'Pause' : 'Play'}
+          </button>
+          <button class="btn glass" style="min-width:128px" onClick={spin}>
+            {spinning ? <Spin /> : <Icon n="dice" />}Spin
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
 
-const IDEAS = ['For my dad, born 1973, Vancouver and Chile', 'What my grandmother danced to in Manila in 1965', 'A road trip across Brazil, 1970s', 'Tokyo after midnight, 1984', 'Every summer hit from when I was a kid in Sweden'];
-function Ask(){ const [i, set] = useState(0); useEffect(() => { const t = setInterval(() => set(x => (x + 1) % IDEAS.length), 3600); return () => clearInterval(t); }, []);
-  return <a class="ask" href="/new"><div class="h2">Make a playlist for someone</div><p class="sub" style="margin-top:3px">Say who they are and where they have lived. Listen, keep what fits, send the rest back.</p><div class="fake"><span class="trunc" key={i} style="animation:page-in .5s var(--ease)">{IDEAS[i]}</span><i><Icon n="send" /></i></div></a>; }
+const IDEAS = [
+  'For my dad, born 1973, Vancouver and Chile',
+  'What my grandmother danced to in Manila in 1965',
+  'A road trip across Brazil, 1970s',
+  'Tokyo after midnight, 1984',
+  'Every summer hit from when I was a kid in Sweden',
+];
+function Ask() {
+  const [i, set] = useState(0);
+  useEffect(() => {
+    const t = setInterval(() => set(x => (x + 1) % IDEAS.length), 3600);
+    return () => clearInterval(t);
+  }, []);
+  return (
+    <a class="ask" href="/new">
+      <div class="h2">Make a playlist for someone</div>
+      <p class="sub" style="margin-top:3px">
+        Say who they are and where they have lived. Listen, keep what fits, send the rest back.
+      </p>
+      <div class="fake">
+        <span class="trunc" key={i} style="animation:page-in .5s var(--ease)">
+          {IDEAS[i]}
+        </span>
+        <i>
+          <Icon n="send" />
+        </i>
+      </div>
+    </a>
+  );
+}
 
-export function MomentCard({ m }){ const { d } = useLoad(async () => { const x = await decade(m.c, decadeOf(m.y)); return made(x, m.y, { want: 30 }); }, [m.c, m.y]); const s = d?.find(x => x.art), o = country(m.c);
-  return <a class="poster" href={`/place/${m.c}/${m.y}`} style={{ '--ar': '3/4' }}><span class="bgart">{s && <Pic src={artUrl(s.art, 600)} />}</span><button class="pplay" aria-label={`Play ${o.name}, ${m.y}`} onClick={e => { e.preventDefault(); e.stopPropagation(); playPlace(m.c, m.y); }}><Icon n="play" /></button><span class="in"><span class="yr num">{m.y}</span><span class="t" style="display:block;margin-top:4px"><Flag iso={m.c} /> {o.name}</span><span class="c" style="display:block">{m.t}</span></span></a>; }
+export function MomentCard({ m }) {
+  const { d } = useLoad(async () => {
+    const x = await decade(m.c, decadeOf(m.y));
+    return made(x, m.y, { want: 30 });
+  }, [m.c, m.y]);
+  const s = d?.find(x => x.art),
+    o = country(m.c);
+  return (
+    <a class="poster" href={`/place/${m.c}/${m.y}`} style={{ '--ar': '3/4' }}>
+      <span class="bgart">{s && <Pic src={artUrl(s.art, 600)} />}</span>
+      <button
+        class="pplay"
+        aria-label={`Play ${o.name}, ${m.y}`}
+        onClick={e => {
+          e.preventDefault();
+          e.stopPropagation();
+          playPlace(m.c, m.y);
+        }}
+      >
+        <Icon n="play" />
+      </button>
+      <span class="in">
+        <span class="yr num">{m.y}</span>
+        <span class="t" style="display:block;margin-top:4px">
+          <Flag iso={m.c} /> {o.name}
+        </span>
+        <span class="c" style="display:block">
+          {m.t}
+        </span>
+      </span>
+    </a>
+  );
+}
 
 /* The most played songs in a country today, from Apple's public feed by way of our own Worker. */
-export async function liveChart(iso){ const r = await fetch('/api/now/' + iso); if(!r.ok) return []; const j = await r.json(); return (j.songs || []).map(s => keep({ ...s, aids: [], genres: [], prev: '', dz: 0, yt: '', pop: 50, cc: '', live: iso })); }
-export async function playNow(iso){ const L = await liveChart(iso); if(L.length) P.play(L, 0, { kind: 'now', iso, year: NOW, title: `${country(iso).name} today`, href: `/now/${iso}` }); }
-const TODAY = ['US', 'NG', 'JP', 'BR', 'FR', 'IN', 'KR', 'MX', 'GB', 'ZA', 'CO', 'EG', 'DE', 'TR', 'KE', 'PH', 'IT', 'TW', 'ES', 'GH', 'CL', 'VN', 'SE', 'JM', 'ID', 'CA'];
-const today = new Date().getDate(), rot = (L, n) => [...L.slice(n % L.length), ...L.slice(0, n % L.length)];
-function NowTile({ iso }){ const { d } = useLoad(() => liveChart(iso), [iso]), s = d?.[0], on = P.context.value?.kind === 'now' && P.context.value.iso === iso && P.playing.value;
-  return <a class="tile" href={'/now/' + iso}><Art s={s || { id: iso, title: country(iso).name }} fluid r={16} px={440}><button class="pplay sm" aria-label={'Play ' + country(iso).name} onClick={e => { e.preventDefault(); e.stopPropagation(); on ? P.toggle() : playNow(iso); }}><Icon n={on ? 'pause' : 'play'} /></button></Art><div class="t"><Flag iso={iso} /> {country(iso).name}</div><div class="c trunc">{s ? s.artist : ' '}</div></a>; }
-export function NowView({ iso }){ const { d, on } = useLoad(() => liveChart(iso), [iso]), o = country(iso); return <main class="page"><div class="top"><a class="ib fill sm" href="/" aria-label="Back"><Icon n="back" /></a></div><h1 class="big"><Flag iso={iso} /> {o?.name} today</h1><p class="sub" style="margin-bottom:16px">Most played on Apple Music right now</p>{on ? <Skeleton /> : <SongList songs={d || []} ranked cols ctx={{ kind: 'now', iso, year: NOW, title: `${o?.name} today`, href: '/now/' + iso }} />}</main>; }
+export async function liveChart(iso) {
+  const r = await fetch('/api/now/' + iso);
+  if (!r.ok) return [];
+  const j = await r.json();
+  return (j.songs || []).map(s =>
+    keep({ ...s, aids: [], genres: [], prev: '', dz: 0, yt: '', pop: 50, cc: '', live: iso }),
+  );
+}
+export async function playNow(iso) {
+  const L = await liveChart(iso);
+  if (L.length) P.play(L, 0, { kind: 'now', iso, year: NOW, title: `${country(iso).name} today`, href: `/now/${iso}` });
+}
+const TODAY = [
+  'US',
+  'NG',
+  'JP',
+  'BR',
+  'FR',
+  'IN',
+  'KR',
+  'MX',
+  'GB',
+  'ZA',
+  'CO',
+  'EG',
+  'DE',
+  'TR',
+  'KE',
+  'PH',
+  'IT',
+  'TW',
+  'ES',
+  'GH',
+  'CL',
+  'VN',
+  'SE',
+  'JM',
+  'ID',
+  'CA',
+];
+const today = new Date().getDate(),
+  rot = (L, n) => [...L.slice(n % L.length), ...L.slice(0, n % L.length)];
+function NowTile({ iso }) {
+  const { d } = useLoad(() => liveChart(iso), [iso]),
+    s = d?.[0],
+    on = P.context.value?.kind === 'now' && P.context.value.iso === iso && P.playing.value;
+  return (
+    <a class="tile" href={'/now/' + iso}>
+      <Art s={s || { id: iso, title: country(iso).name }} fluid r={16} px={440}>
+        <button
+          class="pplay sm"
+          aria-label={'Play ' + country(iso).name}
+          onClick={e => {
+            e.preventDefault();
+            e.stopPropagation();
+            on ? P.toggle() : playNow(iso);
+          }}
+        >
+          <Icon n={on ? 'pause' : 'play'} />
+        </button>
+      </Art>
+      <div class="t">
+        <Flag iso={iso} /> {country(iso).name}
+      </div>
+      <div class="c trunc">{s ? s.artist : ' '}</div>
+    </a>
+  );
+}
+export function NowView({ iso }) {
+  const { d, on } = useLoad(() => liveChart(iso), [iso]),
+    o = country(iso);
+  return (
+    <main class="page">
+      <div class="top">
+        <a class="ib fill sm" href="/" aria-label="Back">
+          <Icon n="back" />
+        </a>
+      </div>
+      <h1 class="big">
+        <Flag iso={iso} /> {o?.name} today
+      </h1>
+      <p class="sub" style="margin-bottom:16px">
+        Most played on Apple Music right now
+      </p>
+      {on ? (
+        <Skeleton />
+      ) : (
+        <SongList
+          songs={d || []}
+          ranked
+          cols
+          ctx={{ kind: 'now', iso, year: NOW, title: `${o?.name} today`, href: '/now/' + iso }}
+        />
+      )}
+    </main>
+  );
+}
 
-function GenreTile({ id }){ const g = genre(id), { d } = useLoad(() => genreInfo(id), [id]); const L = d ? [...(d.key || []), ...(d.top || [])].map(i => d.all.find(s => s.id === i)).filter(Boolean) : []; return <a class="tile" href={'/genre/' + id}><Mosaic songs={L} r={16} /><div class="t trunc">{g.name}</div><div class="c trunc">{g.where}</div></a>; }
+function GenreTile({ id }) {
+  const g = genre(id),
+    { d } = useLoad(() => genreInfo(id), [id]);
+  const L = d ? [...(d.key || []), ...(d.top || [])].map(i => d.all.find(s => s.id === i)).filter(Boolean) : [];
+  return (
+    <a class="tile" href={'/genre/' + id}>
+      <Mosaic songs={L} r={16} />
+      <div class="t trunc">{g.name}</div>
+      <div class="c trunc">{g.where}</div>
+    </a>
+  );
+}
 
-export function Listen(){
-  const c = core.value, M = useMemo(() => rot(c.moments, today * 7), []), G = useMemo(() => rot(c.genres.filter(r => r[10] >= 14 && r[3] > 1890 && r[12] >= 30).map(r => r[0]).sort((a, b) => (a.charCodeAt(0) * 31 + a.length * 7) % 97 - (b.charCodeAt(0) * 31 + b.length * 7) % 97), today * 5).slice(0, 16), []), mine = rooms.value.slice(0, 10), b = born.value, last = log.value.slice(0, 40).filter((r, i, L) => r.p && r.y && L.findIndex(x => x.p === r.p && x.y === r.y) === i).slice(0, 8);
-  return <main class="page" style="padding-top:0"><Hero /><div style="margin-top:26px"><Ask /></div>
-    {mine.length > 0 && <Sec title="Your playlists" href="/playlists"><div class="rail" style={{ '--w': '148px' }}>{mine.map(r => <a key={r.id} class="tile" href={'/p/' + r.id}><Mosaic songs={(r.art || []).map((a, i) => ({ id: r.id + i, art: a, title: r.title }))} r={16} /><div class="t trunc">{r.title}</div><div class="c trunc">{r.for ? 'For ' + r.for : ago(r.at)}</div></a>)}</div></Sec>}
-    <Sec title="Places in time" href="/library/places" more="All places"><div class="rail" style={{ '--w': 'min(236px,62vw)' }}>{M.slice(0, 14).map(m => <MomentCard key={m.c + m.y} m={m} />)}</div></Sec>
-    {b > 0 && <Sec title="When you were fifteen"><Fifteen y={b + 15} /></Sec>}
-    <Lazy h={260}>{() => <Sec title="Around the world today"><div class="rail" style={{ '--w': '148px' }}>{rot(TODAY, today * 3).slice(0, 14).map(i => <NowTile key={i} iso={i} />)}</div></Sec>}</Lazy>
-    <Lazy h={260}>{() => <Sec title="A sound you may not know" href="/library/genres" more="All genres"><div class="rail" style={{ '--w': '148px' }}>{G.map(id => <GenreTile key={id} id={id} />)}</div></Sec>}</Lazy>
-    {last.length > 0 && <Sec title="Lately" href="/you"><div class="chips">{last.map(r => <a key={r.p + r.y} class="chip" href={`/place/${r.p}/${r.y}`}><Flag iso={r.p} />{country(r.p)?.name}, {r.y}</a>)}</div></Sec>}
-    <footer class="foot"><a href="/history">How music moved</a><a href="/connect">Connect your own agent</a><a href="/about">About and sources</a></footer></main>; }
-function Fifteen({ y }){ const [iso, set] = useState(() => log.value[0]?.p || 'US'); return <div class="group" style="padding:6px 14px 12px"><PlaceMini iso={iso} y={y} /></div>; }
-function PlaceMini({ iso, y }){ const { d, on } = useLoad(() => listFor(iso, y, 5), [iso, y]); return on ? <Skeleton n={4} /> : <><SongList songs={(d || []).slice(0, 5)} ctx={placeCtx(iso, y)} /><a class="btn small wide" style="margin-top:8px" href={`/place/${iso}/${y}`}>{country(iso).name}, {y}</a></>; }
+export function Listen() {
+  const c = core.value,
+    M = useMemo(() => rot(c.moments, today * 7), []),
+    G = useMemo(
+      () =>
+        rot(
+          c.genres
+            .filter(r => r[10] >= 14 && r[3] > 1890 && r[12] >= 30)
+            .map(r => r[0])
+            .sort(
+              (a, b) => ((a.charCodeAt(0) * 31 + a.length * 7) % 97) - ((b.charCodeAt(0) * 31 + b.length * 7) % 97),
+            ),
+          today * 5,
+        ).slice(0, 16),
+      [],
+    ),
+    mine = rooms.value.slice(0, 10),
+    b = born.value,
+    last = log.value
+      .slice(0, 40)
+      .filter((r, i, L) => r.p && r.y && L.findIndex(x => x.p === r.p && x.y === r.y) === i)
+      .slice(0, 8);
+  return (
+    <main class="page" style="padding-top:0">
+      <Hero />
+      <div style="margin-top:26px">
+        <Ask />
+      </div>
+      {mine.length > 0 && (
+        <Sec title="Your playlists" href="/playlists">
+          <div class="rail" style={{ '--w': '148px' }}>
+            {mine.map(r => (
+              <a key={r.id} class="tile" href={'/p/' + r.id}>
+                <Mosaic songs={(r.art || []).map((a, i) => ({ id: r.id + i, art: a, title: r.title }))} r={16} />
+                <div class="t trunc">{r.title}</div>
+                <div class="c trunc">{r.for ? 'For ' + r.for : ago(r.at)}</div>
+              </a>
+            ))}
+          </div>
+        </Sec>
+      )}
+      <Sec title="Places in time" href="/library/places" more="All places">
+        <div class="rail" style={{ '--w': 'min(236px,62vw)' }}>
+          {M.slice(0, 14).map(m => (
+            <MomentCard key={m.c + m.y} m={m} />
+          ))}
+        </div>
+      </Sec>
+      {b > 0 && (
+        <Sec title="When you were fifteen">
+          <Fifteen y={b + 15} />
+        </Sec>
+      )}
+      <Lazy h={260}>
+        {() => (
+          <Sec title="Around the world today">
+            <div class="rail" style={{ '--w': '148px' }}>
+              {rot(TODAY, today * 3)
+                .slice(0, 14)
+                .map(i => (
+                  <NowTile key={i} iso={i} />
+                ))}
+            </div>
+          </Sec>
+        )}
+      </Lazy>
+      <Lazy h={260}>
+        {() => (
+          <Sec title="A sound you may not know" href="/library/genres" more="All genres">
+            <div class="rail" style={{ '--w': '148px' }}>
+              {G.map(id => (
+                <GenreTile key={id} id={id} />
+              ))}
+            </div>
+          </Sec>
+        )}
+      </Lazy>
+      {last.length > 0 && (
+        <Sec title="Lately" href="/you">
+          <div class="chips">
+            {last.map(r => (
+              <a key={r.p + r.y} class="chip" href={`/place/${r.p}/${r.y}`}>
+                <Flag iso={r.p} />
+                {country(r.p)?.name}, {r.y}
+              </a>
+            ))}
+          </div>
+        </Sec>
+      )}
+      <footer class="foot">
+        <a href="/history">How music moved</a>
+        <a href="/connect">Connect your own agent</a>
+        <a href="/about">About and sources</a>
+      </footer>
+    </main>
+  );
+}
+function Fifteen({ y }) {
+  const [iso, set] = useState(() => log.value[0]?.p || 'US');
+  return (
+    <div class="group" style="padding:6px 14px 12px">
+      <PlaceMini iso={iso} y={y} />
+    </div>
+  );
+}
+function PlaceMini({ iso, y }) {
+  const { d, on } = useLoad(() => listFor(iso, y, 5), [iso, y]);
+  return on ? (
+    <Skeleton n={4} />
+  ) : (
+    <>
+      <SongList songs={(d || []).slice(0, 5)} ctx={placeCtx(iso, y)} />
+      <a class="btn small wide" style="margin-top:8px" href={`/place/${iso}/${y}`}>
+        {country(iso).name}, {y}
+      </a>
+    </>
+  );
+}

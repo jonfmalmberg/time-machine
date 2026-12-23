@@ -1,29 +1,261 @@
 /* The parts that need no browser: names, addresses, charts, the playlist engine, the export text. node tests/unit.mjs */
-import assert from 'node:assert/strict'; import { execFileSync } from 'node:child_process'; import { readFileSync, readdirSync } from 'node:fs'; import { fileURLToPath } from 'node:url'; import path from 'node:path';
-import { fold, artUrl, prevUrl, song, made, charted, flag, decadeOf } from '../src/shared/model.js'; import { Kitchen } from '../src/shared/cook.js'; import { exportText } from '../src/shared/export.js'; import { refOfArt } from '../src/shared/apple.js'; import { readList } from '../src/shared/paste.js';
-const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))), V = readdirSync(ROOT + '/dist/d')[0], file = async p => { try{ return JSON.parse(readFileSync(`${ROOT}/dist/d/${V}/${p}`, 'utf8')); }catch(e){ return null; } }; let n = 0; const test = async (t, f) => { try{ await f(); n++; }catch(e){ console.log('FAIL ' + t + '\n  ' + String(e.message).split('\n').slice(0, 12).join('\n  ')); process.exitCode = 1; } };
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { readFileSync, readdirSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import { fold, artUrl, prevUrl, song, made, charted, flag, decadeOf } from '../src/shared/model.js';
+import { Kitchen } from '../src/shared/cook.js';
+import { exportText } from '../src/shared/export.js';
+import { refOfArt } from '../src/shared/apple.js';
+import { readList } from '../src/shared/paste.js';
+const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))),
+  V = readdirSync(ROOT + '/dist/d')[0],
+  file = async p => {
+    try {
+      return JSON.parse(readFileSync(`${ROOT}/dist/d/${V}/${p}`, 'utf8'));
+    } catch (e) {
+      return null;
+    }
+  };
+let n = 0;
+const test = async (t, f) => {
+  try {
+    await f();
+    n++;
+  } catch (e) {
+    console.log('FAIL ' + t + '\n  ' + String(e.message).split('\n').slice(0, 12).join('\n  '));
+    process.exitCode = 1;
+  }
+};
 
-await test('names fold the same way in Python and JavaScript', () => { const L = readFileSync(`${ROOT}/dist/d/${V}/lib.json`, 'utf8'), j = JSON.parse(L), T = [...j.title.split('\n').filter((_, i) => i % 23 === 0), ...j.artist.split('\n').filter((_, i) => i % 17 === 0)]; const py = JSON.parse(execFileSync('python3', ['-c', 'import sys,json;sys.path.insert(0,"tools");from site_data import fold;print(json.dumps([fold(x) for x in json.load(sys.stdin)]))'], { cwd: ROOT, input: JSON.stringify(T), maxBuffer: 1e8 })); const bad = T.map((t, i) => [t, fold(t), py[i]]).filter(x => x[1] !== x[2]); assert.deepEqual(bad.slice(0, 5), []); assert.ok(T.length > 2000); });
-await test('Beyoncé, Sigur Rós and 鄧麗君 fold', () => { assert.equal(fold('Beyoncé'), 'beyonce'); assert.equal(fold('Sigur  Rós!'), 'sigur ros'); assert.equal(fold('鄧麗君'), '鄧麗君'); assert.equal(fold("Don't Stop 'Til"), 'dont stop til'); });
-await test('an artwork address survives being taken apart and put back', () => { const u = 'https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/100x100bb.jpg', r = refOfArt(u); assert.equal(r, 'Music115/60f8a6bce875238df2f8f34a6034e6d2/14UMGIM07615.rgb.jpg'); assert.equal(artUrl(r, 100), u.replace('bb.jpg', 'bb.webp')); assert.equal(artUrl(''), ''); assert.match(prevUrl('211/5a153d97651660022b384fec70a10c32/10077693738786116788'), /AudioPreview211\/v4\/5a\/15\/3d\/5a153d97-6516-6002-2b38-4fec70a10c32\/mzaf_10077693738786116788\.plus\.aac\.p\.m4a$/); });
-await test('flags and decades', () => { assert.equal(flag('BR'), '🇧🇷'); assert.equal(flag('x'), ''); assert.equal(decadeOf(1987), 1980); });
+await test('names fold the same way in Python and JavaScript', () => {
+  const L = readFileSync(`${ROOT}/dist/d/${V}/lib.json`, 'utf8'),
+    j = JSON.parse(L),
+    T = [...j.title.split('\n').filter((_, i) => i % 23 === 0), ...j.artist.split('\n').filter((_, i) => i % 17 === 0)];
+  const py = JSON.parse(
+    execFileSync(
+      'python3',
+      [
+        '-c',
+        'import sys,json;sys.path.insert(0,"tools");from site_data import fold;print(json.dumps([fold(x) for x in json.load(sys.stdin)]))',
+      ],
+      { cwd: ROOT, input: JSON.stringify(T), maxBuffer: 1e8 },
+    ),
+  );
+  const bad = T.map((t, i) => [t, fold(t), py[i]]).filter(x => x[1] !== x[2]);
+  assert.deepEqual(bad.slice(0, 5), []);
+  assert.ok(T.length > 2000);
+});
+await test('Beyoncé, Sigur Rós and 鄧麗君 fold', () => {
+  assert.equal(fold('Beyoncé'), 'beyonce');
+  assert.equal(fold('Sigur  Rós!'), 'sigur ros');
+  assert.equal(fold('鄧麗君'), '鄧麗君');
+  assert.equal(fold("Don't Stop 'Til"), 'dont stop til');
+});
+await test('an artwork address survives being taken apart and put back', () => {
+  const u =
+      'https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/100x100bb.jpg',
+    r = refOfArt(u);
+  assert.equal(r, 'Music115/60f8a6bce875238df2f8f34a6034e6d2/14UMGIM07615.rgb.jpg');
+  assert.equal(artUrl(r, 100), u.replace('bb.jpg', 'bb.webp'));
+  assert.equal(artUrl(''), '');
+  assert.match(
+    prevUrl('211/5a153d97651660022b384fec70a10c32/10077693738786116788'),
+    /AudioPreview211\/v4\/5a\/15\/3d\/5a153d97-6516-6002-2b38-4fec70a10c32\/mzaf_10077693738786116788\.plus\.aac\.p\.m4a$/,
+  );
+});
+await test('flags and decades', () => {
+  assert.equal(flag('BR'), '🇧🇷');
+  assert.equal(flag('x'), '');
+  assert.equal(decadeOf(1987), 1980);
+});
 const d70 = await file('c/BR/1970.json');
-await test('a place in a year: made there, on the charts there', () => { const L = made(d70, 1972); assert.ok(L.length >= 12, 'Brazil 1972 has ' + L.length); assert.ok(L.every(s => s.title && s.artist)); const c = charted(d70, 1972); assert.ok(c.every((s, i) => !i || s.rank >= c[i - 1].rank)); assert.equal(made(null, 1972).length, 0); });
-await test('every country with songs has files for the years it claims', async () => { const c = await file('core.json'); let k = 0; for(const r of c.countries.filter((_, i) => i % 6 === 0)) for(let y = 0; y < (r[6] || '').length; y += 10) if(/[1-9]/.test(r[6].slice(y, y + 10)) && [...r[6].slice(y, y + 10)].some(x => +x > 2)){ const f = await file(`c/${r[0]}/${1900 + y}.json`); assert.ok(f.s.length, r[0] + (1900 + y)); k++; } assert.ok(k > 60); });
+await test('a place in a year: made there, on the charts there', () => {
+  const L = made(d70, 1972);
+  assert.ok(L.length >= 12, 'Brazil 1972 has ' + L.length);
+  assert.ok(L.every(s => s.title && s.artist));
+  const c = charted(d70, 1972);
+  assert.ok(c.every((s, i) => !i || s.rank >= c[i - 1].rank));
+  assert.equal(made(null, 1972).length, 0);
+});
+await test('every country with songs has files for the years it claims', async () => {
+  const c = await file('core.json');
+  let k = 0;
+  for (const r of c.countries.filter((_, i) => i % 6 === 0))
+    for (let y = 0; y < (r[6] || '').length; y += 10)
+      if (/[1-9]/.test(r[6].slice(y, y + 10)) && [...r[6].slice(y, y + 10)].some(x => +x > 2)) {
+        const f = await file(`c/${r[0]}/${1900 + y}.json`);
+        assert.ok(f.s.length, r[0] + (1900 + y));
+        k++;
+      }
+  assert.ok(k > 60);
+});
 
-await test('the plan and the release notes on the site do not name who hosts it', () => { for(const f of ['plan.json', 'notes.json']){ const t = readFileSync(`${ROOT}/dist/${f}`, 'utf8'); JSON.parse(t); assert.doesNotMatch(t, /cloudflare|supabase|workers\.dev/i, f); } assert.ok(JSON.parse(readFileSync(`${ROOT}/dist/plan.json`, 'utf8')).sections.length >= 5); });
-const K = new Kitchen(file); await K.core();
-const cook = async given => { const o = K.plan({ text: '', ...given }); return { o, ...await K.cook(o) }; };
-await test('a life becomes chapters in order, the right length, two songs an artist at most', async () => { const r = await cook({ born: 1973, legs: [{ place: 'CA', from: 1973, to: 2005 }, { place: 'Antofagasta', from: 2006, to: 2015 }], length: 30 }); assert.ok(r.picks.length >= 28 && r.picks.length <= 30, r.picks.length + ' songs'); const c = {}; for(const p of r.picks) c[p.s.aids[0] || p.s.artist] = (c[p.s.aids[0] || p.s.artist] || 0) + 1; assert.ok(Math.max(...Object.values(c)) <= 2, JSON.stringify(Object.entries(c).filter(x => x[1] > 2))); assert.equal(new Set(r.picks.map(p => p.s.id)).size, r.picks.length); const F = r.chapters.map(x => x.from); assert.deepEqual(F, [...F].sort((a, b) => a - b)); assert.ok(r.chapters.some(x => x.place === 'CL')); });
-await test('plain words are understood without a model', () => { const o = K.read('For my dad Fred, born 1973 in Vancouver, he worked in Antofagasta Chile'); const p = K.plan({ text: 'For my dad Fred, born 1973 in Vancouver, he worked in Antofagasta Chile', ...o }); assert.equal(p.born, 1973); assert.ok(p.legs.some(l => l.place === 'CA')); assert.ok(p.legs.some(l => l.place === 'CL')); });
-await test('a country without charts gets its neighbours and the world', async () => { const o = K.plan({ born: 1973, legs: [{ place: 'CL', from: 1998, to: 2003 }], length: 20 }), P = await K.widePool(o.legs[0], o, 20), L = K.shortlist(P, 30); assert.ok(L.some(x => !x.far) && L.some(x => x.far === 1) && L.some(x => x.far === 2), JSON.stringify([0, 1, 2].map(k => L.filter(x => (x.far || 0) === k).length))); assert.ok(L.length === 30); });
-await test('coming home is called that', () => { const o = K.plan({ born: 1973, legs: [{ place: 'Vancouver', from: 1973, to: 1998 }, { place: 'Antofagasta', from: 1998, to: 2003 }, { place: 'Vancouver', from: 2003, to: 2026 }] }), C = K.chapters(o).map(c => c.title); assert.ok(C.some(t => t.startsWith('Back in Vancouver')), C.join(' | ')); assert.equal(new Set(C).size, C.length); });
-await test('taste and family are read without a model', () => { const b = K.read('For my dad, born 1973 in Vancouver to Swedish parents. He loves Clapton, Tiësto and Maná.'); assert.deepEqual(b.artists, ['Clapton', 'Tiësto', 'Maná']); assert.equal(b.roots[0]?.place, 'SE'); });
-await test('a list for 1965 has nothing newer than 1965', async () => { for(const mix of ['home', 'both']){ const r = await cook({ legs: [{ place: 'Manila', from: 1965, to: 1965 }], length: 14, mix }); assert.ok(r.picks.length === 14, r.picks.length + ' songs'); assert.ok(r.picks.every(p => (p.s.year || 0) <= 1965 && p.y <= 1965), r.picks.map(p => p.s.title + ' ' + p.s.year).join(' | ')); } });
-await test('someone who moved as an adult still hears home', async () => { const o = K.plan({ born: 1960, legs: [{ place: 'HK', from: 1960, to: 1995 }, { place: 'Vancouver', from: 1995, to: 2010 }], length: 20 }), l = o.legs[1]; assert.equal(K.homeOf(l, o), 'HK'); const L = K.shortlist(await K.widePool(l, o, 6), 30); assert.ok(L.filter(x => x.far === 3).length >= 6); const c = K.plan({ born: 1990, legs: [{ place: 'HK', from: 1990, to: 1995 }, { place: 'CA', from: 1995, to: 2010 }] }); assert.equal(K.homeOf(c.legs[1], c), ''); });
-await test('a place no one knows gives nothing, not a crash', async () => { const r = await cook({ legs: [{ place: 'Nowhereland', from: 1980, to: 1990 }] }); assert.equal(r.picks.length, 0); });
-await test('old years still give songs', async () => { const r = await cook({ legs: [{ place: 'US', from: 1925, to: 1932 }], length: 12 }); assert.ok(r.picks.length >= 10, r.picks.length + ' songs'); });
-await test('a pasted playlist is read, however it was written', () => { const one = (t, title, artist) => assert.deepEqual(readList(t)[0], { title, artist }, t); one('Eric Clapton - Layla', 'Layla', 'Eric Clapton'); one('12. Maná – Rayando el sol  4:10', 'Rayando el sol', 'Maná'); one('Waka Waka by Shakira', 'Waka Waka', 'Shakira'); one('99 Luftballons - Nena', 'Nena', '99 Luftballons'); one('22 - Taylor Swift', 'Taylor Swift', '22'); one('Layla\tEric Clapton\tLayla and Other Songs', 'Layla', 'Eric Clapton'); one('- 平凡之路 — 朴树', '朴树', '平凡之路'); const c = readList('"Track URI","Track Name","Album Name","Artist Name(s)"\n"x","Don\'t Stop, Baby","A","Queen;Someone"\n"y","Two ""2""","B","Prince"'); assert.deepEqual(c, [{ title: "Don't Stop, Baby", artist: 'Queen' }, { title: 'Two "2"', artist: 'Prince' }]); assert.equal(readList('https://open.spotify.com/track/abc\nhttps://open.spotify.com/track/def').length, 0); });
-await test('taste leans the choice, and songs already offered stay out', async () => { const q = { born: 1973, legs: [{ place: 'GB', from: 1973, to: 2003 }], length: 30 }, a = await cook(q), count = new Map(); for(const p of a.picks) for(const x of p.s.genres) count.set(x, (count.get(x) || 0) + 1); let up = 0; for(const [some, was] of [...count].filter(x => x[1] > 1 && x[1] < 6).slice(0, 5)) up += (await cook({ ...q, likes: { artists: [], genres: [some] } })).picks.filter(p => p.s.genres.includes(some)).length - was; assert.ok(up >= 4, 'only ' + up + ' more songs in the genres loved'); const c = await cook({ ...q, skip: a.picks.map(p => p.s.id) }), had = new Set(a.picks.map(p => p.s.id)); assert.ok(c.picks.length >= 28 && c.picks.every(p => !had.has(p.s.id))); });
-await test('the Spotify text keeps order and count, and splits when it is long', async () => { const r = await cook({ legs: [{ place: 'GB', from: 1977, to: 1999 }], length: 60 }), doc = { title: 'T', chapters: r.chapters, songs: r.picks.map(p => ({ id: p.s.id, ch: p.ch, s: [p.s.id, p.s.title, p.s.artist, [], p.s.year] })), marks: {} }; const P = exportText(doc, 'spotify', 1000); assert.ok(P.length > 1); assert.ok(P.every(x => x.length <= 1000), P.map(x => x.length).join()); const all = P.join(' '), at = doc.songs.map(s => all.indexOf(s.s[1])); assert.ok(at.every(i => i >= 0)); const csv = exportText(doc, 'csv')[0].trim().split('\n'); assert.equal(csv.length, doc.songs.length + 1); });
+await test('the plan and the release notes on the site do not name who hosts it', () => {
+  for (const f of ['plan.json', 'notes.json']) {
+    const t = readFileSync(`${ROOT}/dist/${f}`, 'utf8');
+    JSON.parse(t);
+    assert.doesNotMatch(t, /cloudflare|supabase|workers\.dev/i, f);
+  }
+  assert.ok(JSON.parse(readFileSync(`${ROOT}/dist/plan.json`, 'utf8')).sections.length >= 5);
+});
+const K = new Kitchen(file);
+await K.core();
+const cook = async given => {
+  const o = K.plan({ text: '', ...given });
+  return { o, ...(await K.cook(o)) };
+};
+await test('a life becomes chapters in order, the right length, two songs an artist at most', async () => {
+  const r = await cook({
+    born: 1973,
+    legs: [
+      { place: 'CA', from: 1973, to: 2005 },
+      { place: 'Antofagasta', from: 2006, to: 2015 },
+    ],
+    length: 30,
+  });
+  assert.ok(r.picks.length >= 28 && r.picks.length <= 30, r.picks.length + ' songs');
+  const c = {};
+  for (const p of r.picks) c[p.s.aids[0] || p.s.artist] = (c[p.s.aids[0] || p.s.artist] || 0) + 1;
+  assert.ok(Math.max(...Object.values(c)) <= 2, JSON.stringify(Object.entries(c).filter(x => x[1] > 2)));
+  assert.equal(new Set(r.picks.map(p => p.s.id)).size, r.picks.length);
+  const F = r.chapters.map(x => x.from);
+  assert.deepEqual(
+    F,
+    [...F].sort((a, b) => a - b),
+  );
+  assert.ok(r.chapters.some(x => x.place === 'CL'));
+});
+await test('plain words are understood without a model', () => {
+  const o = K.read('For my dad Fred, born 1973 in Vancouver, he worked in Antofagasta Chile');
+  const p = K.plan({ text: 'For my dad Fred, born 1973 in Vancouver, he worked in Antofagasta Chile', ...o });
+  assert.equal(p.born, 1973);
+  assert.ok(p.legs.some(l => l.place === 'CA'));
+  assert.ok(p.legs.some(l => l.place === 'CL'));
+});
+await test('a country without charts gets its neighbours and the world', async () => {
+  const o = K.plan({ born: 1973, legs: [{ place: 'CL', from: 1998, to: 2003 }], length: 20 }),
+    P = await K.widePool(o.legs[0], o, 20),
+    L = K.shortlist(P, 30);
+  assert.ok(
+    L.some(x => !x.far) && L.some(x => x.far === 1) && L.some(x => x.far === 2),
+    JSON.stringify([0, 1, 2].map(k => L.filter(x => (x.far || 0) === k).length)),
+  );
+  assert.ok(L.length === 30);
+});
+await test('coming home is called that', () => {
+  const o = K.plan({
+      born: 1973,
+      legs: [
+        { place: 'Vancouver', from: 1973, to: 1998 },
+        { place: 'Antofagasta', from: 1998, to: 2003 },
+        { place: 'Vancouver', from: 2003, to: 2026 },
+      ],
+    }),
+    C = K.chapters(o).map(c => c.title);
+  assert.ok(
+    C.some(t => t.startsWith('Back in Vancouver')),
+    C.join(' | '),
+  );
+  assert.equal(new Set(C).size, C.length);
+});
+await test('taste and family are read without a model', () => {
+  const b = K.read('For my dad, born 1973 in Vancouver to Swedish parents. He loves Clapton, Tiësto and Maná.');
+  assert.deepEqual(b.artists, ['Clapton', 'Tiësto', 'Maná']);
+  assert.equal(b.roots[0]?.place, 'SE');
+});
+await test('a list for 1965 has nothing newer than 1965', async () => {
+  for (const mix of ['home', 'both']) {
+    const r = await cook({ legs: [{ place: 'Manila', from: 1965, to: 1965 }], length: 14, mix });
+    assert.ok(r.picks.length === 14, r.picks.length + ' songs');
+    assert.ok(
+      r.picks.every(p => (p.s.year || 0) <= 1965 && p.y <= 1965),
+      r.picks.map(p => p.s.title + ' ' + p.s.year).join(' | '),
+    );
+  }
+});
+await test('someone who moved as an adult still hears home', async () => {
+  const o = K.plan({
+      born: 1960,
+      legs: [
+        { place: 'HK', from: 1960, to: 1995 },
+        { place: 'Vancouver', from: 1995, to: 2010 },
+      ],
+      length: 20,
+    }),
+    l = o.legs[1];
+  assert.equal(K.homeOf(l, o), 'HK');
+  const L = K.shortlist(await K.widePool(l, o, 6), 30);
+  assert.ok(L.filter(x => x.far === 3).length >= 6);
+  const c = K.plan({
+    born: 1990,
+    legs: [
+      { place: 'HK', from: 1990, to: 1995 },
+      { place: 'CA', from: 1995, to: 2010 },
+    ],
+  });
+  assert.equal(K.homeOf(c.legs[1], c), '');
+});
+await test('a place no one knows gives nothing, not a crash', async () => {
+  const r = await cook({ legs: [{ place: 'Nowhereland', from: 1980, to: 1990 }] });
+  assert.equal(r.picks.length, 0);
+});
+await test('old years still give songs', async () => {
+  const r = await cook({ legs: [{ place: 'US', from: 1925, to: 1932 }], length: 12 });
+  assert.ok(r.picks.length >= 10, r.picks.length + ' songs');
+});
+await test('a pasted playlist is read, however it was written', () => {
+  const one = (t, title, artist) => assert.deepEqual(readList(t)[0], { title, artist }, t);
+  one('Eric Clapton - Layla', 'Layla', 'Eric Clapton');
+  one('12. Maná – Rayando el sol  4:10', 'Rayando el sol', 'Maná');
+  one('Waka Waka by Shakira', 'Waka Waka', 'Shakira');
+  one('99 Luftballons - Nena', 'Nena', '99 Luftballons');
+  one('22 - Taylor Swift', 'Taylor Swift', '22');
+  one('Layla\tEric Clapton\tLayla and Other Songs', 'Layla', 'Eric Clapton');
+  one('- 平凡之路 — 朴树', '朴树', '平凡之路');
+  const c = readList(
+    '"Track URI","Track Name","Album Name","Artist Name(s)"\n"x","Don\'t Stop, Baby","A","Queen;Someone"\n"y","Two ""2""","B","Prince"',
+  );
+  assert.deepEqual(c, [
+    { title: "Don't Stop, Baby", artist: 'Queen' },
+    { title: 'Two "2"', artist: 'Prince' },
+  ]);
+  assert.equal(readList('https://open.spotify.com/track/abc\nhttps://open.spotify.com/track/def').length, 0);
+});
+await test('taste leans the choice, and songs already offered stay out', async () => {
+  const q = { born: 1973, legs: [{ place: 'GB', from: 1973, to: 2003 }], length: 30 },
+    a = await cook(q),
+    count = new Map();
+  for (const p of a.picks) for (const x of p.s.genres) count.set(x, (count.get(x) || 0) + 1);
+  let up = 0;
+  for (const [some, was] of [...count].filter(x => x[1] > 1 && x[1] < 6).slice(0, 5))
+    up +=
+      (await cook({ ...q, likes: { artists: [], genres: [some] } })).picks.filter(p => p.s.genres.includes(some))
+        .length - was;
+  assert.ok(up >= 4, 'only ' + up + ' more songs in the genres loved');
+  const c = await cook({ ...q, skip: a.picks.map(p => p.s.id) }),
+    had = new Set(a.picks.map(p => p.s.id));
+  assert.ok(c.picks.length >= 28 && c.picks.every(p => !had.has(p.s.id)));
+});
+await test('the Spotify text keeps order and count, and splits when it is long', async () => {
+  const r = await cook({ legs: [{ place: 'GB', from: 1977, to: 1999 }], length: 60 }),
+    doc = {
+      title: 'T',
+      chapters: r.chapters,
+      songs: r.picks.map(p => ({ id: p.s.id, ch: p.ch, s: [p.s.id, p.s.title, p.s.artist, [], p.s.year] })),
+      marks: {},
+    };
+  const P = exportText(doc, 'spotify', 1000);
+  assert.ok(P.length > 1);
+  assert.ok(
+    P.every(x => x.length <= 1000),
+    P.map(x => x.length).join(),
+  );
+  const all = P.join(' '),
+    at = doc.songs.map(s => all.indexOf(s.s[1]));
+  assert.ok(at.every(i => i >= 0));
+  const csv = exportText(doc, 'csv')[0].trim().split('\n');
+  assert.equal(csv.length, doc.songs.length + 1);
+});
 console.log(n + ' unit checks passed');

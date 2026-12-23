@@ -12,24 +12,58 @@ const read = p => readFileSync(`${ROOT}/dist/d/${version}/${p}`, 'utf8');
 /* the library as the Worker sees it, read from disk */
 const ASSETS = {
   fetch: async r => {
-    try{ return new Response(read(new URL(r.url).pathname.split('/').slice(3).join('/'))); }
-    catch(e){ return new Response('', { status: 404 }); } } };
+    try {
+      return new Response(read(new URL(r.url).pathname.split('/').slice(3).join('/')));
+    } catch (e) {
+      return new Response('', { status: 404 });
+    }
+  },
+};
 const shelf = new Shelf({ ASSETS });
 
-let group = '', found = 0, high = 0, sound = 0, n = 0;
-const miss = [], low = [], by = {};
-for(const line of readFileSync(ROOT + '/tests/canon.txt', 'utf8').split('\n')){
-  if(line.startsWith('## ')) group = line.slice(3);
-  if(!line.trim() || line.startsWith('#')) continue;
-  n++; const o = by[group] ||= { n: 0, found: 0 }; o.n++;
+let group = '',
+  found = 0,
+  high = 0,
+  sound = 0,
+  n = 0;
+const miss = [],
+  low = [],
+  by = {};
+for (const line of readFileSync(ROOT + '/tests/canon.txt', 'utf8').split('\n')) {
+  if (line.startsWith('## ')) group = line.slice(3);
+  if (!line.trim() || line.startsWith('#')) continue;
+  n++;
+  const o = (by[group] ||= { n: 0, found: 0 });
+  o.n++;
   const s = await shelf.resolve(line);
-  if(!s){ miss.push(`${group}: ${line}`); continue; }
-  found++; o.found++; if(s.prev || s.dz) sound++;
+  if (!s) {
+    miss.push(`${group}: ${line}`);
+    continue;
+  }
+  found++;
+  o.found++;
+  if (s.prev || s.dz) sound++;
   let rank = 99;
-  for(const id of s.aids){ const a = await shelf.artist(id); const i = a ? a.songs.findIndex(x => x.id === s.id) : -1; if(i >= 0) rank = Math.min(rank, i); }
-  if(rank < 20) high++; else low.push(`${line}: number ${rank + 1} of the artist`); }
-const pct = (a, b) => Math.round(100 * a / b) + '%';
-if(process.argv[2] === 'list'){ console.log(miss.join('\n')); console.log('\nfound, but low:\n' + low.join('\n')); console.log(Object.entries(by).map(([k, o]) => `${pct(o.found, o.n).padStart(5)}  ${k}`).join('\n')); }
-console.log(`${found} of ${n} expected songs found (${pct(found, n)}), ${pct(sound, found)} of them with sound, ${pct(high, found)} among the artist's twenty best known`);
-process.exitCode = found / n >= .95 ? 0 : 1;
+  for (const id of s.aids) {
+    const a = await shelf.artist(id);
+    const i = a ? a.songs.findIndex(x => x.id === s.id) : -1;
+    if (i >= 0) rank = Math.min(rank, i);
+  }
+  if (rank < 20) high++;
+  else low.push(`${line}: number ${rank + 1} of the artist`);
+}
+const pct = (a, b) => Math.round((100 * a) / b) + '%';
+if (process.argv[2] === 'list') {
+  console.log(miss.join('\n'));
+  console.log('\nfound, but low:\n' + low.join('\n'));
+  console.log(
+    Object.entries(by)
+      .map(([k, o]) => `${pct(o.found, o.n).padStart(5)}  ${k}`)
+      .join('\n'),
+  );
+}
+console.log(
+  `${found} of ${n} expected songs found (${pct(found, n)}), ${pct(sound, found)} of them with sound, ${pct(high, found)} among the artist's twenty best known`,
+);
+process.exitCode = found / n >= 0.95 ? 0 : 1;
 void fold;

@@ -1,109 +1,194 @@
 #!/usr/bin/env python3
 """The music data against its own rules (docs/ARCHITECTURE.md, "The data"). Standard library only.
-   Prints every breach and exits non-zero if there is one.   python3 tests/data.py"""
+Prints every breach and exits non-zero if there is one.   python3 tests/data.py"""
+
 import collections, glob, json, os, re, sys, unicodedata
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D = os.path.join(ROOT, 'data'); NOW = 2026
-KEY = re.compile(r'^([sare])_[0-9a-hjkmnp-tv-z]{10}$'); B = collections.defaultdict(list); bad = lambda rule, where, msg='': B[rule].append(f'{where}: {msg}')
-load = lambda n: json.load(open(os.path.join(D, n), encoding='utf-8')); rel = lambda p: os.path.relpath(p, D)
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+D = os.path.join(ROOT, 'data')
+NOW = 2026
+KEY = re.compile(r'^([sare])_[0-9a-hjkmnp-tv-z]{10}$')
+B = collections.defaultdict(list)
+bad = lambda rule, where, msg='': B[rule].append(f'{where}: {msg}')
+load = lambda n: json.load(open(os.path.join(D, n), encoding='utf-8'))
+rel = lambda p: os.path.relpath(p, D)
+
+
 def keyed(folder, prefix):
     out = {}
     for p in sorted(glob.glob(f'{D}/{folder}/*.json')):
         for r in json.load(open(p, encoding='utf-8')):
-            k = r['id']; m = KEY.match(k)
-            if not m or m[1] != prefix: bad('key format', rel(p), k)
-            elif os.path.basename(p) != k[2] + '.json': bad('key in the wrong file', rel(p), k)
-            if k in out: bad('key used twice', rel(p), k)
+            k = r['id']
+            m = KEY.match(k)
+            if not m or m[1] != prefix:
+                bad('key format', rel(p), k)
+            elif os.path.basename(p) != k[2] + '.json':
+                bad('key in the wrong file', rel(p), k)
+            if k in out:
+                bad('key used twice', rel(p), k)
             out[k] = r
     return out
-songs, arts, ev = keyed('songs', 's'), keyed('artists', 'a'), keyed('evidence', 'e'); releases = {r['id']: r for r in load('releases.json')}
-G = {g['id']: g for g in load('genres.json')}; C = {c['id']: c for c in load('countries.json')}; FAM = {f['id'] for f in load('families.json')}; TR = {t['id']: t for t in load('traditions.json')}; REG = {r['id'] for r in load('regions.json')}
+
+
+songs, arts, ev = keyed('songs', 's'), keyed('artists', 'a'), keyed('evidence', 'e')
+releases = {r['id']: r for r in load('releases.json')}
+G = {g['id']: g for g in load('genres.json')}
+C = {c['id']: c for c in load('countries.json')}
+FAM = {f['id'] for f in load('families.json')}
+TR = {t['id']: t for t in load('traditions.json')}
+REG = {r['id'] for r in load('regions.json')}
 year = lambda y, a=1850: isinstance(y, int) and a <= y <= NOW
-fold = lambda s: ' '.join(re.sub(r'[^\w]+', ' ', ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c)).casefold()).split())
+fold = lambda s: ' '.join(
+    re.sub(
+        r'[^\w]+', ' ', ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c)).casefold()
+    ).split()
+)
 
 # ---- places ----
 for c in C.values():
-    if c['region'] not in REG: bad('country without a region', c['id'])
-    if not (-90 <= c['lat'] <= 90 and -180 <= c['lon'] <= 180) or not c.get('zoom'): bad('country not placed on the globe', c['id'])
+    if c['region'] not in REG:
+        bad('country without a region', c['id'])
+    if not (-90 <= c['lat'] <= 90 and -180 <= c['lon'] <= 180) or not c.get('zoom'):
+        bad('country not placed on the globe', c['id'])
 for c in load('cities.json'):
-    if c['country'] not in C and c['country'] not in ('GI', 'TV', 'NR'): bad('city without a country', c['name'], c['country'])
+    if c['country'] not in C and c['country'] not in ('GI', 'TV', 'NR'):
+        bad('city without a country', c['name'], c['country'])
 
 # ---- genres and their tree: one principal parent, two others at most ----
 for g in G.values():
-    if g['tradition'] not in TR or g['family'] not in FAM or g['region'] not in REG or g['origin'].get('country') not in C: bad('genre points at nothing', g['id'])
-    if g.get('ended') and g['ended'] < g['began']: bad('genre ends before it begins', g['id'])
+    if (
+        g['tradition'] not in TR
+        or g['family'] not in FAM
+        or g['region'] not in REG
+        or g['origin'].get('country') not in C
+    ):
+        bad('genre points at nothing', g['id'])
+    if g.get('ended') and g['ended'] < g['began']:
+        bad('genre ends before it begins', g['id'])
 P = collections.defaultdict(collections.Counter)
 for e in load('parentage.json'):
-    if e['from'] not in G or e['to'] not in G or e['from'] == e['to']: bad('family line to nothing', f"{e['from']} to {e['to']}")
+    if e['from'] not in G or e['to'] not in G or e['from'] == e['to']:
+        bad('family line to nothing', f'{e["from"]} to {e["to"]}')
     P[e['to']][e['kind']] += 1
 for g, c in P.items():
-    if c['principal'] != 1 or c['other'] > 2: bad('parents of a genre', g, dict(c))
+    if c['principal'] != 1 or c['other'] > 2:
+        bad('parents of a genre', g, dict(c))
 for g in load('stories.json'):
-    if g not in G: bad('story of no genre', g)
+    if g not in G:
+        bad('story of no genre', g)
 
 # ---- songs and artists ----
-NOT = re.compile(r'休榜|待补充|待補充|暂无|暫無|未公布|轮空|輪空|從缺|从缺|^(n/a|tba|tbc|unknown|no chart|not available|no number one)$|colspan|rowspan|\{\{|\}\}|\[\[|<ref|</|\[\d+\]', re.I)
+NOT = re.compile(
+    r'休榜|待补充|待補充|暂无|暫無|未公布|轮空|輪空|從缺|从缺|^(n/a|tba|tbc|unknown|no chart|not available|no number one)$|colspan|rowspan|\{\{|\}\}|\[\[|<ref|</|\[\d+\]',
+    re.I,
+)
+
+
 def shape(k, t, what):
-    if not t or NOT.search(t) or not any(c.isalnum() for c in t): bad(f'{what} that is not one', k, repr(t))
-    if t != t.strip() or '  ' in t: bad(f'stray space in a {what}', k, repr(t))
+    if not t or NOT.search(t) or not any(c.isalnum() for c in t):
+        bad(f'{what} that is not one', k, repr(t))
+    if t != t.strip() or '  ' in t:
+        bad(f'stray space in a {what}', k, repr(t))
+
+
 pointed = set()
 for k, s in list(songs.items()) + list(releases.items()):
-    if not s.get('credits'): bad('nobody credited', k, s.get('title'))
+    if not s.get('credits'):
+        bad('nobody credited', k, s.get('title'))
     for c in s.get('credits', []):
-        if isinstance(c, str): c = {'artist': c, 'role': 'main'}          # a release names its artists alone
+        if isinstance(c, str):
+            c = {'artist': c, 'role': 'main'}  # a release names its artists alone
         pointed.add(c['artist'])
-        if c['artist'] not in arts: bad('credit to nobody', k, c['artist'])
-        if c['role'] not in ('main', 'featured', 'with'): bad('credit role', k, c['role'])
+        if c['artist'] not in arts:
+            bad('credit to nobody', k, c['artist'])
+        if c['role'] not in ('main', 'featured', 'with'):
+            bad('credit role', k, c['role'])
 same = collections.defaultdict(list)
 for k, s in songs.items():
-    shape(k, s['title'], 'title'); y = (s.get('released') or {}).get('year')
-    if y is not None and not year(y): bad('year out of range', k, y)
-    if s.get('genre') and s['genre'] not in G: bad('song in no genre', k, s['genre'])
+    shape(k, s['title'], 'title')
+    y = (s.get('released') or {}).get('year')
+    if y is not None and not year(y):
+        bad('year out of range', k, y)
+    if s.get('genre') and s['genre'] not in G:
+        bad('song in no genre', k, s['genre'])
     same[(frozenset(c['artist'] for c in s['credits']), fold(s['title']))].append(k)
 for (a, t), L in same.items():
-    if len(L) > 1 and t: bad('the same song twice', L[0], f"{songs[L[0]]['title']} ({', '.join(arts[x]['name'] for x in a if x in arts)}) is also {', '.join(L[1:])}")
+    if len(L) > 1 and t:
+        bad(
+            'the same song twice',
+            L[0],
+            f'{songs[L[0]]["title"]} ({", ".join(arts[x]["name"] for x in a if x in arts)}) is also {", ".join(L[1:])}',
+        )
 for k, a in arts.items():
     shape(k, a['name'], 'name')
-    if k not in pointed: bad('artist without a song', k, a['name'])
-    if a.get('country') and a['country'] not in C: bad('artist from nowhere', k, a['country'])
-    if a.get('born') and a.get('ended') and a['ended'] < a['born']: bad('artist ends before the start', k, a['name'])
+    if k not in pointed:
+        bad('artist without a song', k, a['name'])
+    if a.get('country') and a['country'] not in C:
+        bad('artist from nowhere', k, a['country'])
+    if a.get('born') and a.get('ended') and a['ended'] < a['born']:
+        bad('artist ends before the start', k, a['name'])
 
 # ---- sound, pictures, genres by script ----
-ART = re.compile(r'^(~.+|dz:[0-9a-f]{32}|[^/]+/[0-9a-f]{32}/.+)$'); PREV = re.compile(r'^(~.+|\d*/[0-9a-f]{32}/\d+(/.+)?)$'); seen = set()
+ART = re.compile(r'^(~.+|dz:[0-9a-f]{32}|[^/]+/[0-9a-f]{32}/.+)$')
+PREV = re.compile(r'^(~.+|\d*/[0-9a-f]{32}/\d+(/.+)?)$')
+seen = set()
 for p in glob.glob(f'{D}/media/*.json'):
     for m in json.load(open(p, encoding='utf-8')):
-        k = m['song']; seen.add(k)
-        if k not in songs: bad('sound for no song', rel(p), k)
-        if m.get('art') and not ART.match(m['art']): bad('artwork address', k, m['art'])
-        if m.get('prev') and not PREV.match(m['prev']): bad('preview address', k, m['prev'])
-        if not 0 <= m.get('pop', 0) <= 100: bad('popularity out of range', k, m['pop'])
-        if any(g not in G for g in m.get('g', [])): bad('song in no genre', k, m['g'])
+        k = m['song']
+        seen.add(k)
+        if k not in songs:
+            bad('sound for no song', rel(p), k)
+        if m.get('art') and not ART.match(m['art']):
+            bad('artwork address', k, m['art'])
+        if m.get('prev') and not PREV.match(m['prev']):
+            bad('preview address', k, m['prev'])
+        if not 0 <= m.get('pop', 0) <= 100:
+            bad('popularity out of range', k, m['pop'])
+        if any(g not in G for g in m.get('g', [])):
+            bad('song in no genre', k, m['g'])
 
 # ---- lists: which songs belong to which genre, and to which country and year ----
 near = 0
 for p in glob.glob(f'{D}/links/*/*.json') + glob.glob(f'{D}/links/*/*/*.json'):
     ranks = collections.defaultdict(list)
     for l in json.load(open(p, encoding='utf-8')):
-        w = l['scope'].split(':'); who = l.get('song') or l.get('release')
-        if who not in songs and who not in releases: bad('entry for no song', rel(p), who)
-        if any(e not in ev for e in l.get('evidence') or []): bad('entry with a missing source', rel(p), who)
+        w = l['scope'].split(':')
+        who = l.get('song') or l.get('release')
+        if who not in songs and who not in releases:
+            bad('entry for no song', rel(p), who)
+        if any(e not in ev for e in l.get('evidence') or []):
+            bad('entry with a missing source', rel(p), who)
         if w[0] == 'g':
-            if w[1] not in G or os.path.basename(p) != w[1] + '.json': bad('entry in the wrong file', rel(p), l['scope'])
+            if w[1] not in G or os.path.basename(p) != w[1] + '.json':
+                bad('entry in the wrong file', rel(p), l['scope'])
         else:
-            if w[1] not in C or not re.fullmatch(r'\d{4}|\d{3}0s', w[2]) or f'/{w[1]}/{w[2][:3]}0.json' not in p: bad('entry in the wrong file', rel(p), l['scope'])
-            if l.get('rank'): ranks[l['scope']].append(l['song'])
+            if w[1] not in C or not re.fullmatch(r'\d{4}|\d{3}0s', w[2]) or f'/{w[1]}/{w[2][:3]}0.json' not in p:
+                bad('entry in the wrong file', rel(p), l['scope'])
+            if l.get('rank'):
+                ranks[l['scope']].append(l['song'])
             y = (songs.get(l.get('song'), {}).get('released') or {}).get('year')
-            if len(w[2]) == 4 and y and y > int(w[2]) + 1: near += 1
+            if len(w[2]) == 4 and y and y > int(w[2]) + 1:
+                near += 1
     for s, L in ranks.items():
-        if len(L) != len(set(L)): bad('a song twice in one list', rel(p), s)
-        if len(L) > 330: bad('a list too long for one year', rel(p), f'{s} has {len(L)}')
+        if len(L) != len(set(L)):
+            bad('a song twice in one list', rel(p), s)
+        if len(L) > 330:
+            bad('a list too long for one year', rel(p), f'{s} has {len(L)}')
 
 # ---- the history chapters and the moments ----
 for i, c in enumerate(load('course.json')['chapters'], 1):
     for s in c.get('stops', []):
-        if 's_' + s['id'].replace('s_', '') not in songs: bad('chapter plays no song', f'chapter {i}', s['id'])
+        if 's_' + s['id'].replace('s_', '') not in songs:
+            bad('chapter plays no song', f'chapter {i}', s['id'])
 for m in load('moments.json'):
-    if m['c'] not in C or not year(m['y'], 1900) or (m.get('g') and m['g'] not in G): bad('moment nowhere', m['t'])
+    if m['c'] not in C or not year(m['y'], 1900) or (m.get('g') and m['g'] not in G):
+        bad('moment nowhere', m['t'])
 
 n = sum(map(len, B.values()))
-for r, L in sorted(B.items()): print(f'BREACH {r} ({len(L)})'); [print('   ', x[:200]) for x in L[:8]]
-print(f'{len(songs):,} songs, {len(arts):,} artists, {len(G)} genres, {len(ev):,} sources; {len(songs.keys() - seen):,} songs without sound or picture data, {near} list entries earlier than the release year on record: {"ok" if not n else f"{n} breaches"}'); sys.exit(1 if n else 0)
+for r, L in sorted(B.items()):
+    print(f'BREACH {r} ({len(L)})')
+    [print('   ', x[:200]) for x in L[:8]]
+print(
+    f'{len(songs):,} songs, {len(arts):,} artists, {len(G)} genres, {len(ev):,} sources; {len(songs.keys() - seen):,} songs without sound or picture data, {near} list entries earlier than the release year on record: {"ok" if not n else f"{n} breaches"}'
+)
+sys.exit(1 if n else 0)

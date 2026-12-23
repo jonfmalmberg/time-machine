@@ -21,28 +21,120 @@ import { Life } from './views/life.jsx';
 import { Connect } from './views/connect.jsx';
 import { Admin } from './views/admin.jsx';
 import { track } from './core/track.js';
-import './styles/base.css'; import './styles/kit.css'; import './styles/views.css'; import './styles/more.css';
+import './styles/base.css';
+import './styles/kit.css';
+import './styles/views.css';
+import './styles/more.css';
 
 const ROUTES = [
-  ['/', () => <Listen />, 'Listen'], ['/globe', () => <GlobeView />, 'Globe'], ['/place/:iso/:y?', p => <PlaceView key={p.iso} {...p} />, p => `${country(p.iso)?.name || 'Place'}${p.y ? ', ' + p.y : ''}`],
-  ['/now/:iso', p => <NowView key={p.iso} {...p} />, p => `${country(p.iso)?.name} today`], ['/song/:id', p => <SongView key={p.id} {...p} />, 'Song'], ['/artist/:id', p => <ArtistView key={p.id} {...p} />, 'Artist'], ['/genre/:id', p => <GenreView key={p.id} {...p} />, p => genre(p.id)?.name || 'Genre'],
-  ['/search', () => <SearchView />, 'Search'], ['/library/:kind?', p => <LibraryView key={p.kind} {...p} />, 'Library'],
-  ['/playlists', () => <Playlists />, 'Playlists'], ['/new', () => <NewPlaylist />, 'New playlist'], ['/p/:id', p => <RoomView key={p.id} {...p} />, 'Playlist'], ['/listen/:id', p => <RoomListen key={p.id} {...p} />, 'Listen through'], ['/life', () => <Life />, 'Life soundtrack'],
-  ['/history', () => <History />, 'How music moved'], ['/history/:n', p => <Chapter key={p.n} {...p} />, 'How music moved'], ['/tree', () => <TreeView />, 'Family tree'],
-  ['/you', () => <You />, 'You'], ['/settings', () => <Settings />, 'Settings'], ['/connect', () => <Connect />, 'Connect an agent'], ['/about', () => <About />, 'About'], ['/admin/:tab?', p => <Admin {...p} />, 'Admin']];
-export const setTitle = t => { document.title = t ? t + ' · World Music Time Machine' : 'World Music Time Machine'; };
+  ['/', () => <Listen />, 'Listen'],
+  ['/globe', () => <GlobeView />, 'Globe'],
+  [
+    '/place/:iso/:y?',
+    p => <PlaceView key={p.iso} {...p} />,
+    p => `${country(p.iso)?.name || 'Place'}${p.y ? ', ' + p.y : ''}`,
+  ],
+  ['/now/:iso', p => <NowView key={p.iso} {...p} />, p => `${country(p.iso)?.name} today`],
+  ['/song/:id', p => <SongView key={p.id} {...p} />, 'Song'],
+  ['/artist/:id', p => <ArtistView key={p.id} {...p} />, 'Artist'],
+  ['/genre/:id', p => <GenreView key={p.id} {...p} />, p => genre(p.id)?.name || 'Genre'],
+  ['/search', () => <SearchView />, 'Search'],
+  ['/library/:kind?', p => <LibraryView key={p.kind} {...p} />, 'Library'],
+  ['/playlists', () => <Playlists />, 'Playlists'],
+  ['/new', () => <NewPlaylist />, 'New playlist'],
+  ['/p/:id', p => <RoomView key={p.id} {...p} />, 'Playlist'],
+  ['/listen/:id', p => <RoomListen key={p.id} {...p} />, 'Listen through'],
+  ['/life', () => <Life />, 'Life soundtrack'],
+  ['/history', () => <History />, 'How music moved'],
+  ['/history/:n', p => <Chapter key={p.n} {...p} />, 'How music moved'],
+  ['/tree', () => <TreeView />, 'Family tree'],
+  ['/you', () => <You />, 'You'],
+  ['/settings', () => <Settings />, 'Settings'],
+  ['/connect', () => <Connect />, 'Connect an agent'],
+  ['/about', () => <About />, 'About'],
+  ['/admin/:tab?', p => <Admin {...p} />, 'Admin'],
+];
+export const setTitle = t => {
+  document.title = t ? t + ' · World Music Time Machine' : 'World Music Time Machine';
+};
 
-function App(){
-  const path = at.value.path, c = core.value; let hit = null; for(const [pat, view, title] of ROUTES){ const p = match(pat, path); if(p){ hit = { p, view, title, pat }; break; } }
-  useEffect(() => { if(!hit) return; setTitle(hit.pat === '/' ? '' : typeof hit.title === 'function' ? hit.title(hit.p) : hit.title); track('view', { v: hit.pat.split('/')[1] || 'home' }); }, [hit?.pat]);
+function App() {
+  const path = at.value.path,
+    c = core.value;
+  let hit = null;
+  for (const [pat, view, title] of ROUTES) {
+    const p = match(pat, path);
+    if (p) {
+      hit = { p, view, title, pat };
+      break;
+    }
+  }
+  useEffect(() => {
+    if (!hit) return;
+    setTitle(hit.pat === '/' ? '' : typeof hit.title === 'function' ? hit.title(hit.p) : hit.title);
+    track('view', { v: hit.pat.split('/')[1] || 'home' });
+  }, [hit?.pat]);
   document.documentElement.classList.toggle('has-player', !!now.value);
-  if(!c) return <Shell><main class="page" /></Shell>;
-  return <Shell>{hit ? hit.view(hit.p) : <main class="page narrow"><h1 class="big" style="margin-top:20vh">Nothing at this address</h1><p class="lead" style="margin:10px 0 24px">The link may be old, or cut short.</p><a class="btn prime" href="/">Go to the start</a></main>}</Shell>; }
+  if (!c)
+    return (
+      <Shell>
+        <main class="page" />
+      </Shell>
+    );
+  return (
+    <Shell>
+      {hit ? (
+        hit.view(hit.p)
+      ) : (
+        <main class="page narrow">
+          <h1 class="big" style="margin-top:20vh">
+            Nothing at this address
+          </h1>
+          <p class="lead" style="margin:10px 0 24px">
+            The link may be old, or cut short.
+          </p>
+          <a class="btn prime" href="/">
+            Go to the start
+          </a>
+        </main>
+      )}
+    </Shell>
+  );
+}
 
-onMoved.fn = () => { if(playing.value) toast('There is a newer version. Reload to see it.'); else location.reload(); };
-(async () => { const after = await finishSignIn(); oldLink(); if(after) go(after, { replace: true });
-  try{ await start(); }catch(e){ document.getElementById('app').innerHTML = '<div class="page narrow" style="padding-top:26vh"><h1 class="h1">The music did not load</h1><p class="lead" style="margin:8px 0 22px">Check the connection and try again.</p><button class="btn prime" onclick="location.reload()">Try again</button></div>'; return; }
-  document.getElementById('boot')?.remove(); render(<App />, document.getElementById('app')); if(user.value) setTimeout(pullLoves, 2500);
+onMoved.fn = () => {
+  if (playing.value) toast('There is a newer version. Reload to see it.');
+  else location.reload();
+};
+(async () => {
+  const after = await finishSignIn();
+  oldLink();
+  if (after) go(after, { replace: true });
+  try {
+    await start();
+  } catch (e) {
+    document.getElementById('app').innerHTML =
+      '<div class="page narrow" style="padding-top:26vh"><h1 class="h1">The music did not load</h1><p class="lead" style="margin:8px 0 22px">Check the connection and try again.</p><button class="btn prime" onclick="location.reload()">Try again</button></div>';
+    return;
+  }
+  document.getElementById('boot')?.remove();
+  render(<App />, document.getElementById('app'));
+  if (user.value) setTimeout(pullLoves, 2500);
   /* Cloudflare Web Analytics, without cookies, on the live address only. The token is a public one. */
-  if(env === 'live'){ const s = document.createElement('script'); s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.dataset.cfBeacon = '{"token": "1a68b2352ce34986a6aed9ef144f8f73"}'; document.head.append(s); }
-  track('session', { ...(localStorage.getItem('wmft-own') === '1' ? { own: '1' } : {}), w: innerWidth, h: innerHeight, dark: matchMedia('(prefers-color-scheme: dark)').matches, lang: navigator.language, ref: (document.referrer ? new URL(document.referrer).hostname : '') || null, v: at.value.path.split('/')[1] || 'home' }); })();
+  if (env === 'live') {
+    const s = document.createElement('script');
+    s.defer = true;
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.dataset.cfBeacon = '{"token": "1a68b2352ce34986a6aed9ef144f8f73"}';
+    document.head.append(s);
+  }
+  track('session', {
+    ...(localStorage.getItem('wmft-own') === '1' ? { own: '1' } : {}),
+    w: innerWidth,
+    h: innerHeight,
+    dark: matchMedia('(prefers-color-scheme: dark)').matches,
+    lang: navigator.language,
+    ref: (document.referrer ? new URL(document.referrer).hostname : '') || null,
+    v: at.value.path.split('/')[1] || 'home',
+  });
+})();

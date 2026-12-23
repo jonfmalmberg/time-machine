@@ -6,7 +6,8 @@
   "scripts": {
     "build": "python3 build.py",
     "dev": "python3 serve.py",
-    "test": "python3 tests/run.py"
+    "test": "python3 tests/run.py",
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\" \"tests/*.mjs\" && (ruff format . || echo \"Python was not laid out: pip install ruff\")"
   },
   "devDependencies": {
     "@fontsource-variable/inter": "5.3.2",
@@ -14,6 +15,7 @@
     "@preact/signals": "2.12.0",
     "esbuild": "0.28.2",
     "framework7-icons": "5.0.5",
-    "preact": "11.3.0"
+    "preact": "11.3.0",
+    "prettier": "3.10.2"
   }
 }

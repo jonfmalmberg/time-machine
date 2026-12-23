@@ -1,0 +1,7 @@
+data
+dist
+node_modules
+src/worker/generated.js
+src/static
+docs
+*.md
