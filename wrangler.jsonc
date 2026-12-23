@@ -1,7 +1,6 @@
 // Cloudflare deploy settings. build.py writes dist/ and Cloudflare serves it as static files, which is free and
-// unlimited. One small Worker (src/worker/index.js) runs for the page address only, to put a shared view's
-// description into the title and link-preview tags. Free plan: 100,000 Worker requests a day, no card, so no bill
-// is possible; past the limit the page address answers "too many requests" until midnight UTC.
+// unlimited. The Worker (src/worker/index.js) answers the page address, /api and /mcp. Free plan: 100,000 Worker
+// requests a day, no card, so no bill is possible; past a limit the call fails until midnight UTC.
 {
   "name": "time-machine",
   "compatibility_date": "2026-11-01",
@@ -9,8 +8,16 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "run_worker_first": ["/", "/index.html"]
+    "run_worker_first": ["/", "/index.html", "/api/*", "/mcp"]
   },
-  // Needed for branch previews; empty because previews use the same settings.
-  "previews": {}
+  // A room is one shared playlist: the agent writes to it, the listener answers in it.
+  "exports": { "Room": { "type": "durable-object", "storage": "sqlite" } },
+  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }] },
+  "ai": { "binding": "AI" },
+  // Branch previews take nothing from the settings above, so the same bindings are named again. Each preview gets its
+  // own rooms.
+  "previews": {
+    "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }] },
+    "ai": { "binding": "AI" }
+  }
 }
