@@ -1,12 +1,13 @@
 /* The small player in the dock, and the now-playing screen. */
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { useSignal } from '@preact/signals';
 import * as P from '../core/player.js';
 import { Icon } from './icons.jsx';
 import { Art, SongRow, Spin, elsewhere, SERVICE, SongMenu, openMenu, ink } from './kit.jsx';
+import { place as spot, pull } from './whole.jsx';
 import { artUrl, flag } from '../../shared/model.js';
-import { place, genre, songInfo } from '../core/data.js';
-import { love, loved, service } from '../core/store.js';
+import { place, genre } from '../core/data.js';
+import { love, loved, service, shape } from '../core/store.js';
 
 export function Mini() {
   const s = P.now.value;
@@ -27,16 +28,18 @@ export function Mini() {
         <b class="trunc">{s.title}</b>
         <span class="trunc">{s.artist}</span>
       </div>
-      <button
-        class="ib"
-        aria-label={on ? 'Pause' : 'Play'}
-        onClick={e => {
-          e.stopPropagation();
-          P.toggle();
-        }}
-      >
-        {P.waiting.value ? <Spin /> : <Icon n={on ? 'pause' : 'play'} />}
-      </button>
+      {!P.deaf.value && (
+        <button
+          class="ib"
+          aria-label={on ? 'Pause' : 'Play'}
+          onClick={e => {
+            e.stopPropagation();
+            P.toggle();
+          }}
+        >
+          {P.waiting.value ? <Spin /> : <Icon n={on ? 'pause' : 'play'} />}
+        </button>
+      )}
       <button
         class="ib"
         style="width:38px"
@@ -48,9 +51,11 @@ export function Mini() {
       >
         <Icon n="next" />
       </button>
-      <span class="bar">
-        <i />
-      </span>
+      {!P.deaf.value && (
+        <span class="bar">
+          <i />
+        </span>
+      )}
     </div>
   );
 }
@@ -108,141 +113,19 @@ export function palette(s) {
   return p;
 }
 
-let ytApi = null;
-const yt = () =>
-  (ytApi ||= new Promise(ok => {
-    if (window.YT?.Player) return ok(window.YT);
-    window.onYouTubeIframeAPIReady = () => ok(window.YT);
-    const s = document.createElement('script');
-    s.src = 'https://www.youtube.com/iframe_api';
-    document.head.append(s);
-  }));
-/* YouTube plays the whole song on any device, and tells the page when it ends, so the queue goes on. */
-function YouTube({ s }) {
-  const box = useRef(),
-    pl = useRef(null),
-    [bad, set] = useState(false);
-  useEffect(() => {
-    let live = true;
-    set(false);
-    if (!s.yt) {
-      set(true);
-      return;
-    }
-    yt().then(YT => {
-      if (!live || !box.current) return;
-      if (pl.current?.loadVideoById) {
-        pl.current.loadVideoById(s.yt);
-        return;
-      }
-      const el = document.createElement('div');
-      box.current.replaceChildren(el);
-      pl.current = new YT.Player(el, {
-        width: '100%',
-        height: '236',
-        videoId: s.yt,
-        host: 'https://www.youtube-nocookie.com',
-        playerVars: { autoplay: 1, playsinline: 1, rel: 0 },
-        events: {
-          onStateChange: e => {
-            if (e.data === 0) P.next(true);
-            P.playing.value = e.data === 1 || e.data === 3;
-          },
-          onError: () => set(true),
-        },
-      });
-    });
-    return () => {
-      live = false;
-    };
-  }, [s.id]);
-  useEffect(
-    () => () => {
-      try {
-        pl.current?.destroy();
-      } catch (e) {}
-    },
-    [],
-  );
-  return (
-    <div style="width:100%">
-      <div ref={box} hidden={bad} style="border-radius:16px;overflow:hidden;background:#000;min-height:200px" />
-      {bad && (
-        <div class="empty" style="color:#fff">
-          <Icon n="film" class="pic" style="color:rgba(255,255,255,.6)" />
-          <div class="h3">No video linked to this song yet</div>
-          <a
-            class="btn small"
-            style="background:rgba(255,255,255,.16);color:#fff"
-            target="_blank"
-            rel="noopener"
-            href={elsewhere(s).youtube}
-          >
-            Search YouTube
-          </a>
-        </div>
-      )}
-    </div>
-  );
-}
-function Embed({ kind, s }) {
-  const [ap, set] = useState(s.ap || ''),
-    [sp, setSp] = useState('');
-  useEffect(() => {
-    let live = true;
-    songInfo(s.id).then(r => {
-      if (!live) return;
-      if (r?.ap) set(r.ap);
-      if (r?.sp) setSp(r.sp);
-      else setSp('-');
-      if (!r?.ap && !s.ap) P.source(s).then(() => live && set(s.ap || '-'));
-    });
-    return () => {
-      live = false;
-    };
-  }, [s.id]);
-  const none = (
-    <div class="empty" style="color:#fff">
-      <div class="h3">{SERVICE[kind]} has no link for this song here</div>
-      <a
-        class="btn small"
-        style="background:rgba(255,255,255,.16);color:#fff"
-        target="_blank"
-        rel="noopener"
-        href={elsewhere(s)[kind]}
-      >
-        Search {SERVICE[kind]}
-      </a>
-    </div>
-  );
-  if (kind === 'apple')
-    return !ap ? (
-      <Spin />
-    ) : ap === '-' ? (
-      none
-    ) : (
-      <iframe
-        title="Apple Music"
-        height="175"
-        style="background:transparent"
-        allow="autoplay *; encrypted-media *;"
-        sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"
-        src={`https://embed.music.apple.com/us/song/${ap}`}
-      />
-    );
-  return !sp ? (
-    <Spin />
-  ) : sp === '-' ? (
-    none
-  ) : (
-    <iframe
-      title="Spotify"
-      height="352"
-      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-      src={`https://open.spotify.com/embed/track/${sp}?theme=0`}
-    />
-  );
-}
+/* Who plays: thirty seconds of any song, or the whole of it with a service that has it. */
+const WAYS = [
+  ['', 'note', 'Previews', 'Every song, 30 seconds'],
+  ['youtube', 'film', 'YouTube', 'Whole songs, one after another'],
+  ['spotify', 'radio', 'Spotify', 'Whole songs if you are signed in there'],
+  ['apple', 'logo_apple', 'Apple Music', 'One at a time, 1:30 of each on a phone'],
+];
+export const wayName = () => WAYS.find(w => w[0] === P.full.value)[2];
+export const waysMenu = (e, more = []) =>
+  openMenu(e.currentTarget, [
+    ...WAYS.map(([k, icon, label, sub]) => ({ icon, label, sub, sel: P.full.value === k, on: () => P.setFull(k) })),
+    ...more,
+  ]);
 
 const mmss = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 export function NowPlaying() {
@@ -251,7 +134,22 @@ export function NowPlaying() {
     [col, set] = useState(null),
     list = useSignal(false),
     box = useRef(),
+    hole = useRef(),
     dg = useRef(null);
+  /* Where the service's player has to stand: measured against this screen, which may still be on its way up. */
+  const lay = () => {
+    const h = hole.current?.getBoundingClientRect(),
+      n = box.current,
+      b = n?.getBoundingClientRect(),
+      r = h && { x: n.offsetLeft + h.left - b.left, y: n.offsetTop + h.top - b.top, w: h.width, h: h.height },
+      o = spot.peek();
+    if (!r ? o : !o || ['x', 'y', 'w', 'h'].some(k => Math.abs(o[k] - r[k]) > 0.5)) spot.value = r || null;
+  };
+  useLayoutEffect(lay);
+  useEffect(() => {
+    addEventListener('resize', lay);
+    return () => removeEventListener('resize', lay);
+  }, []);
   useEffect(() => {
     let live = true;
     if (s) palette(s).then(c => live && set(c || ink(s.id).map((x, i) => (i ? '#2a1c14' : x))));
@@ -274,18 +172,20 @@ export function NowPlaying() {
   if (!s) return null;
   const c = P.context.value,
     f = P.full.value,
+    v = P.via.value,
     L = s.id in loved.value;
   const drag = {
     onPointerDown: e => {
-      if (e.target.closest('button,a,iframe,.scrub,.queue,.full')) return;
+      if (e.target.closest('button,a,.scrub,.queue')) return;
       dg.current = { y: e.clientY, d: 0 };
       e.currentTarget.setPointerCapture(e.pointerId);
     },
     onPointerMove: e => {
-      if (!dg.current || innerWidth >= 900) return;
+      if (!dg.current || shape.value === 'wide') return;
       const d = (dg.current.d = Math.max(0, e.clientY - dg.current.y));
       box.current.style.transition = 'none';
       box.current.style.transform = `translateY(${d}px)`;
+      pull.value = d;
     },
     onPointerUp: () => {
       if (!dg.current) return;
@@ -294,6 +194,7 @@ export function NowPlaying() {
       box.current.style.transition = '';
       box.current.style.transform = '';
       if (d > 110) P.open.value = false;
+      pull.value = 0;
     },
   };
   const scrub = e => {
@@ -302,7 +203,7 @@ export function NowPlaying() {
   };
   return (
     <div
-      class={'np' + (on ? ' in' : '')}
+      class={'np' + (on ? ' in' : '') + (v ? ' whole-' + v : '') + (list.value ? ' listed' : '')}
       ref={box}
       role="dialog"
       aria-label="Now playing"
@@ -328,7 +229,16 @@ export function NowPlaying() {
             P.open.value = false;
           }}
         />
-        {list.value ? (
+        {(v || !list.value) && (
+          <div class="stage">
+            {v ? (
+              <div class="hole" ref={hole} />
+            ) : (
+              <Art key={s.id} s={s} px={640} eager class={P.playing.value ? '' : 'rest'} />
+            )}
+          </div>
+        )}
+        {list.value && (
           <div class="queue">
             <div class="h3" style="padding:8px 0 6px">
               {c?.title || 'Up next'}
@@ -336,16 +246,6 @@ export function NowPlaying() {
             {P.queue.value.map((q, i) => (
               <SongRow key={q.id + i} s={q} i={i} rank={i + 1} onClick={() => P.jump(i)} />
             ))}
-          </div>
-        ) : (
-          <div class="stage">
-            {f === 'youtube' ? (
-              <YouTube s={s} />
-            ) : f ? (
-              <Embed key={f + s.id} kind={f} s={s} />
-            ) : (
-              <Art key={s.id} s={s} px={640} eager class={P.playing.value ? '' : 'rest'} />
-            )}
           </div>
         )}
         <div class="ttl">
@@ -400,7 +300,7 @@ export function NowPlaying() {
             .filter(Boolean)
             .reduce((a, x, i) => (i ? [...a, <span key={'d' + i}>·</span>, x] : [x]), [])}
         </a>
-        {!f && (
+        {!P.deaf.value && (
           <>
             <div
               class="scrub"
@@ -419,8 +319,8 @@ export function NowPlaying() {
             </div>
             <div class="tm">
               <span>{mmss(P.progress.value * P.length.value)}</span>
-              <span>Preview</span>
-              <span>{mmss(P.length.value)}</span>
+              <span>{v && !(P.length.value > 0 && P.length.value < 32) ? SERVICE[v] : 'Preview'}</span>
+              <span>{P.length.value ? mmss(P.length.value) : '–:––'}</span>
             </div>
           </>
         )}
@@ -428,7 +328,7 @@ export function NowPlaying() {
           <button aria-label="Previous" onClick={P.prev}>
             <Icon n="prev" />
           </button>
-          {!f && (
+          {!P.deaf.value && (
             <button class="pp" aria-label={P.playing.value ? 'Pause' : 'Play'} onClick={P.toggle}>
               {P.waiting.value ? (
                 <span class="spin" style="width:30px;height:30px;border-top-color:#fff" />
@@ -456,21 +356,7 @@ export function NowPlaying() {
             class="chip"
             style="background:rgba(255,255,255,.16);color:#fff;height:40px;border-radius:20px"
             onClick={e =>
-              openMenu(e.currentTarget, [
-                f && { icon: 'note', label: 'Back to previews', on: () => P.setFull(f) },
-                {
-                  icon: 'film',
-                  label: 'Play whole songs with YouTube',
-                  sel: f === 'youtube',
-                  on: () => P.setFull('youtube'),
-                },
-                {
-                  icon: 'logo_apple',
-                  label: 'Play it with Apple Music',
-                  sel: f === 'apple',
-                  on: () => P.setFull('apple'),
-                },
-                { icon: 'radio', label: 'Play it with Spotify', sel: f === 'spotify', on: () => P.setFull('spotify') },
+              waysMenu(e, [
                 null,
                 ...Object.entries(elsewhere(s))
                   .filter(([k]) => k === service.value)
@@ -478,7 +364,7 @@ export function NowPlaying() {
               ])
             }
           >
-            {f ? SERVICE[f] : 'Whole song'}
+            {f ? SERVICE[f] : 'Whole songs'}
             <Icon n="down" />
           </button>
           <a
@@ -492,6 +378,14 @@ export function NowPlaying() {
             <Icon n="info" />
           </a>
         </div>
+        {f && !v && !P.waiting.value && (
+          <div class="src">
+            No {SERVICE[f]} link for this song yet, so this is the preview.{' '}
+            <a target="_blank" rel="noopener" href={elsewhere(s)[f]}>
+              Search {SERVICE[f]}
+            </a>
+          </div>
+        )}
         {!f && (
           <div class="src">
             {s.from === 'deezer' || (!s.prev && s.dz && s.from !== 'apple') ? (

@@ -7,7 +7,7 @@ import { Art, Pic, Flag, Sec, Mosaic, SongRow, SongList, Lazy, useLoad, Skeleton
 import { Avatar } from '../ui/shell.jsx';
 import { core, country, genre, genreInfo, heat, keep, decade } from '../core/data.js';
 import { artUrl, flag, NOW, made, decadeOf } from '../../shared/model.js';
-import { isDark, year, rooms, born, ago } from '../core/store.js';
+import { isDark, year, rooms, born, ago, shape } from '../core/store.js';
 import * as P from '../core/player.js';
 import { go } from '../core/router.js';
 import { track } from '../core/track.js';
@@ -21,6 +21,12 @@ async function tune(iso, y) {
   return songs;
 }
 
+/* The front globe: large and half below the edge, or whole at the left on a phone held sideways. */
+const FRONT = {
+  wide: () => ({ z: 1.5, pad: { t: 60, b: -150 } }),
+  flat: () => ({ z: 1.02, pad: { t: 12, b: 6, x: -innerWidth * 0.22 } }),
+  tall: () => ({ z: 1.32, pad: { t: 44, b: -60 } }),
+};
 function Hero() {
   const cv = useRef(),
     g = useRef(null),
@@ -36,18 +42,18 @@ function Hero() {
       ? M[Math.floor(Math.random() * Math.min(M.length, 14))]
       : { c: spot.value.iso, y: spot.value.year };
     const o = country(start.c),
-      wide = innerWidth >= 900;
+      F = FRONT[shape.value]();
     const G = (g.current = new Globe(cv.current, {
       lon: o.lon - (first ? 42 : 0),
       lat: Math.max(-30, Math.min(38, o.lat * 0.8)),
-      z: wide ? 1.5 : 1.32,
+      z: F.z,
       minZ: 0.9,
       maxZ: 4,
       light: !isDark(),
       interactive: false,
       spin: 0,
-      dpr: wide ? 1.5 : 2,
-      pad: { t: wide ? 60 : 44, b: wide ? -150 : -60 },
+      dpr: shape.value === 'wide' ? 1.5 : 2,
+      pad: F.pad,
     }));
     if (!G.failed) {
       G.setHeat(heatArray(start.y));
@@ -60,6 +66,12 @@ function Hero() {
     if (first) tune(start.c, start.y);
     return () => G.destroy();
   }, []);
+  useEffect(() => {
+    if (g.current && !g.current.failed) {
+      Object.assign(g.current, FRONT[shape.value]());
+      g.current.size();
+    }
+  }, [shape.value]);
   useEffect(() => {
     if (g.current && !g.current.failed) {
       g.current.light = isDark() ? 0 : 1;

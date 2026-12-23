@@ -228,7 +228,11 @@ export function SongMenu({ s, ctx, class: c = 'ib sm' }) {
           },
           null,
           { icon: 'ext', label: 'Open in ' + SERVICE[sv], href: L[sv], out: true },
-          { icon: 'share', label: 'Share', on: () => share(location.origin + '/song/' + s.id, s.title) },
+          {
+            icon: 'share',
+            label: 'Share',
+            on: () => share(location.origin + '/song/' + s.id, `${s.title} by ${s.artist}`),
+          },
           !/^(ap|dz)\d+$/.test(s.id) && {
             icon: 'flag',
             label: 'Something is wrong',
@@ -339,6 +343,46 @@ export function PlayPair({ songs, ctx, extra }) {
   );
 }
 
+/* Only the rows near the screen are drawn, so a hundred thousand songs scroll as easily as ten. */
+export function Virtual({ n, h, render, cols = 1 }) {
+  tick.value;
+  const r = useRef(),
+    [w, set] = useState([0, 30]);
+  const rows = Math.ceil(n / cols);
+  useEffect(() => {
+    let k = 0;
+    const f = () => {
+      k = 0;
+      const b = r.current?.getBoundingClientRect();
+      if (!b) return;
+      const a = Math.max(0, Math.floor(-b.top / h) - 6),
+        z = Math.min(rows, Math.ceil((innerHeight - b.top) / h) + 8);
+      set(o => (o[0] === a && o[1] === z ? o : [a, z]));
+    };
+    const g = () => {
+      k ||= requestAnimationFrame(f);
+    };
+    f();
+    addEventListener('scroll', g, { passive: true });
+    addEventListener('resize', g);
+    return () => {
+      removeEventListener('scroll', g);
+      removeEventListener('resize', g);
+    };
+  }, [n, cols]);
+  const out = [];
+  for (let i = w[0] * cols; i < Math.min(n, w[1] * cols); i++) out.push(render(i));
+  return (
+    <div ref={r} style={`position:relative;height:${rows * h}px`}>
+      <div
+        style={`position:absolute;left:0;right:0;top:${w[0] * h}px;display:grid;grid-template-columns:repeat(${cols},minmax(0,1fr));column-gap:36px`}
+      >
+        {out}
+      </div>
+    </div>
+  );
+}
+
 /* ---- controls ---- */
 export function Seg({ value, options, onChange, label }) {
   const r = useRef(),
@@ -369,6 +413,32 @@ export function Seg({ value, options, onChange, label }) {
 }
 export const Switch = ({ on, onChange, label }) => (
   <button class="switch" role="switch" aria-checked={!!on} aria-label={label} onClick={() => onChange(!on)} />
+);
+/* A filter: its name until something is chosen, then what was chosen and a way to take it off. */
+export const Pick = ({ label, value, onClear, onClick }) => (
+  <span
+    class={'chip' + (value ? ' on' : '')}
+    role="button"
+    tabIndex={0}
+    onClick={onClick}
+    onKeyDown={e => e.key === 'Enter' && onClick(e)}
+  >
+    {value || label}
+    {value ? (
+      <button
+        aria-label={'Clear ' + label}
+        onClick={e => {
+          e.stopPropagation();
+          onClear();
+        }}
+        style="display:grid;place-items:center;width:20px;height:20px;margin-right:-6px"
+      >
+        <Icon n="x" style="width:9px;height:9px" />
+      </button>
+    ) : (
+      <Icon n="down" />
+    )}
+  </span>
 );
 export const Flag = ({ iso }) => (
   <span class="flag" aria-hidden="true">
@@ -640,7 +710,12 @@ export function MenuHost() {
               }}
             >
               {x.icon && <Icon n={x.icon} />}
-              <span class="grow trunc">{x.label}</span>
+              <span class="grow">
+                <span class="trunc" style="display:block">
+                  {x.label}
+                </span>
+                {x.sub && <small>{x.sub}</small>}
+              </span>
               {x.sel && <Icon n="check" />}
             </button>
           ),

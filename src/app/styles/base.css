@@ -346,7 +346,7 @@ img {
   min-width: 0;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 900px) and (min-height: 500px) {
   :root {
     --side: 248px;
     --gut: 36px;

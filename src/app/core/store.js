@@ -31,7 +31,7 @@ export const theme = saved('theme', 'auto'); // auto, light, dark
 export const service = saved('service', 'apple'); // where "listen in full" goes first
 export const year = saved('year', 1985); // the year on the dial, shared by the globe and the places
 export const born = saved('born', 0);
-export const loved = saved('loved', {}); // song id -> {at, t title, a artist, art, g genres, r in the database}
+export const loved = saved('loved', {}); // song id -> {at, t title, a artist, art, g genres, y year, c country, r in the database}
 export const rooms = saved('rooms', []); // playlists opened on this device: {id, title, for, art[], n, at, mine}
 export const seen = saved('seen', {}); // one-time notices already shown
 
@@ -47,6 +47,16 @@ effect(() => {
   for (const m of document.querySelectorAll('meta[name=theme-color]')) m.content = d ? '#0c0b0d' : '#f6f4ef';
 });
 
+/* How much room there is, asked the way the styles ask it: 'wide' has the sidebar, 'flat' is a phone on its side, 'tall' is a phone. */
+const WIDE = matchMedia('(min-width: 900px) and (min-height: 500px)'),
+  FLAT = matchMedia('(max-height: 499px) and (min-width: 560px)'),
+  look = () => (WIDE.matches ? 'wide' : FLAT.matches ? 'flat' : 'tall');
+export const shape = signal(look());
+for (const q of [WIDE, FLAT])
+  q.addEventListener('change', () => {
+    shape.value = look();
+  });
+
 export const toastMsg = signal(null);
 let tt = 0;
 export function toast(t) {
@@ -60,7 +70,15 @@ export const hooks = {}; // set by core/passport.js: what else happens when a he
 export function love(s) {
   const L = { ...loved.value },
     on = !L[s.id];
-  if (on) L[s.id] = { at: Date.now(), t: s.title, a: s.artist, art: s.art, g: (s.genres || []).slice(0, 3) };
+  if (on)
+    L[s.id] = {
+      at: Date.now(),
+      t: s.title,
+      a: s.artist,
+      art: s.art,
+      g: (s.genres || []).slice(0, 3),
+      ...(s.year || s.cc ? { y: s.year || 0, c: s.cc || '' } : {}),
+    };
   else delete L[s.id];
   loved.value = L;
   hooks.love?.(s.id, on);

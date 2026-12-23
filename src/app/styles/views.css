@@ -137,7 +137,10 @@
 .gspin {
   order: -1;
 }
-@media (min-width: 900px) {
+.gv .gspin {
+  background: var(--glass);
+}
+@media (min-width: 900px) and (min-height: 500px) {
   .gbot {
     bottom: 104px;
   }
@@ -258,7 +261,7 @@
   width: 16px;
   height: 16px;
 }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (min-height: 500px) {
   .hero {
     height: min(68vh, 620px);
     margin: -26px calc(var(--gut) * -1) 0;

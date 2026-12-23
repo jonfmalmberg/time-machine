@@ -5,7 +5,9 @@ import { isDark, theme } from '../core/store.js';
 import { NOW } from '../../shared/model.js';
 export function Dial({ value, onChange, onSettle, from = 1900, to = NOW, heat, height = 92, gap = 11 }) {
   const cv = useRef(),
-    st = useRef({ x: value, v: 0, drag: null, raf: 0, last: value, snap: null });
+    /* `led` while it turns to a year set elsewhere, and says nothing on the way; `said` are the years it has just told, which come back
+       as `value` a moment later and must not be taken for an order */
+    st = useRef({ x: value, v: 0, drag: null, raf: 0, last: value, snap: null, led: false, said: new Set() });
   const cb = useRef({});
   cb.current = { onChange, onSettle, heat, value };
   const draw = () => {
@@ -76,8 +78,9 @@ export function Dial({ value, onChange, onSettle, from = 1900, to = NOW, heat, h
   const emit = () => {
     const s = st.current,
       y = Math.max(from, Math.min(to, Math.round(s.x)));
-    if (y !== s.last) {
+    if (y !== s.last && !s.led) {
       s.last = y;
+      s.said.add(y);
       if (s.drag || Math.abs(s.v) > 0.001) {
         try {
           navigator.vibrate?.(3);
@@ -87,8 +90,11 @@ export function Dial({ value, onChange, onSettle, from = 1900, to = NOW, heat, h
     }
   };
   const settle = () => {
-    const y = Math.round(st.current.x);
-    cb.current.onSettle?.(Math.max(from, Math.min(to, y)));
+    const s = st.current,
+      y = Math.round(s.x);
+    if (!s.led) cb.current.onSettle?.(Math.max(from, Math.min(to, y)));
+    s.led = false;
+    setTimeout(() => s.said.clear(), 250);
   };
   const run = () => {
     const s = st.current;
@@ -127,18 +133,22 @@ export function Dial({ value, onChange, onSettle, from = 1900, to = NOW, heat, h
   const kick = () => {
     if (!st.current.raf) st.current.raf = requestAnimationFrame(run);
   };
-  const goTo = y => {
+  const goTo = (y, led = false) => {
     const s = st.current;
+    s.led = led;
     s.v = 0;
     s.snap = Math.max(from, Math.min(to, y));
     kick();
   };
   useEffect(() => {
     const s = st.current;
-    if (!s.drag && Math.round(s.x) !== value && s.snap !== value) {
-      s.last = value;
-      Math.abs(s.x - value) > 45 ? ((s.x = value), draw()) : goTo(value);
-    }
+    if (s.drag || s.said.has(value) || s.snap === value || (Math.round(s.x) === value && s.snap == null)) return;
+    s.last = value;
+    if (Math.abs(s.x - value) > 45) {
+      s.x = value;
+      s.snap = null;
+      draw();
+    } else goTo(value, true);
   }, [value]);
   useEffect(() => {
     draw();
@@ -151,6 +161,7 @@ export function Dial({ value, onChange, onSettle, from = 1900, to = NOW, heat, h
       if (!d) return;
       e.preventDefault();
       const s = st.current;
+      s.led = false;
       s.snap = null;
       s.v = 0;
       s.x = Math.max(from, Math.min(to, s.x + d / gap / 1.4));
@@ -171,6 +182,7 @@ export function Dial({ value, onChange, onSettle, from = 1900, to = NOW, heat, h
     const s = st.current;
     cancelAnimationFrame(s.raf);
     s.raf = 0;
+    s.led = false;
     s.snap = null;
     s.drag = { x0: e.clientX, y0: s.x, t: [[performance.now(), e.clientX]], moved: 0 };
     s.v = 0;

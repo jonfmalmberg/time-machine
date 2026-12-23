@@ -1,7 +1,7 @@
 /* The agent that comes with the site. It reads the request, chooses among songs the library offers, and answers a review.
    It runs on Cloudflare's free daily allowance of model time; when that is used up, or the model fails, the playlist engine
    does the whole job by rule and says so in plain words. It never invents a song: it only picks numbers from a list. */
-import { bump, line } from '../shared/cook.js';
+import { bump, had, line, note } from '../shared/cook.js';
 import { fold } from '../shared/model.js';
 const MODELS = ['@cf/openai/gpt-oss-120b', '@cf/openai/gpt-oss-20b'];
 /* What a word costs, in the units the daily allowance is counted in (10,000 a day): read, written. */
@@ -130,7 +130,7 @@ const loves = (o, K) =>
     : '';
 /* One chapter: the model picks from the best candidates; the engine fills whatever it leaves out. */
 export async function chapter(env, K, o, c, pool, { used, artists, cap = 2, n = c.n, extra = '' } = {}) {
-  const free = pool.filter(x => !used.has(x.s.id) && (artists.get(x.s.aids[0] || x.s.artist) || 0) < cap),
+  const free = pool.filter(x => !had(used, x.s) && (artists.get(x.s.aids[0] || x.s.artist) || 0) < cap),
     L = K.shortlist(free, Math.min(48, Math.max(16, Math.round(n * 3.2))), { used, artists, cap });
   let got = [];
   if (L.length > n && n > 0) {
@@ -144,12 +144,12 @@ export async function chapter(env, K, o, c, pool, { used, artists, cap = 2, n = 
       const seen = new Set();
       for (const p of j.picks || []) {
         const x = L[+(p?.n ?? p) - 1];
-        if (!x || seen.has(x.s.id) || used.has(x.s.id) || got.length >= n) continue;
+        if (!x || seen.has(x.s.id) || had(used, x.s) || got.length >= n) continue;
         const a = x.s.aids[0] || x.s.artist;
         if ((artists.get(a) || 0) >= cap) continue;
         seen.add(x.s.id);
         artists.set(a, (artists.get(a) || 0) + 1);
-        used.add(x.s.id);
+        note(used, x.s);
         got.push({ ...x, ch: c.id });
       }
     }
@@ -205,13 +205,13 @@ export async function polish(env, K, o, chapters, songs, pools, { used, artists,
             .trim()
             .toUpperCase()
         ];
-    if (!x || !y || fixed.has(x.s.id) || x.ch !== y.ch || used.has(y.s.id) || k >= most) continue;
+    if (!x || !y || fixed.has(x.s.id) || x.ch !== y.ch || had(used, y.s) || k >= most) continue;
     const a = y.s.aids[0] || y.s.artist;
     if ((artists.get(a) || 0) >= cap) continue;
     const i = out.indexOf(x);
     if (i < 0) continue;
     out[i] = y;
-    used.add(y.s.id);
+    note(used, y.s);
     artists.set(a, (artists.get(a) || 0) + 1);
     k++;
   }

@@ -170,6 +170,8 @@ def build(out_dir):
                 g.append(x)
         if not g and m.get('b'):
             g = ['~' + m['b']]  # no genre of the tree is known: one plain word instead
+        elif m.get('b') == 'holiday':
+            g.append('~holiday')  # a Christmas song whatever its style: no playlist wants it unasked
         cc = next((a['country'] for a in A if a.get('country') in CS), '')
         cc_of[k] = cc
         t = [

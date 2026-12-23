@@ -5,7 +5,7 @@ import { useLoad, Spin, Mosaic, openSheet, Sheet, Li } from '../ui/kit.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { SearchField, findGenres } from './search.jsx';
 import { at, back, go } from '../core/router.js';
-import { isDark, fmtYear } from '../core/store.js';
+import { isDark, fmtYear, shape } from '../core/store.js';
 import { NOW } from '../../shared/model.js';
 import * as P from '../core/player.js';
 const W0 = 1640,
@@ -100,7 +100,8 @@ export function TreeView() {
     if (!C || !V || !geo) return;
     const r = Math.min(2, devicePixelRatio || 1),
       w = C.clientWidth,
-      h = C.clientHeight;
+      h = C.clientHeight,
+      edge = shape.value === 'flat' ? C.parentElement.querySelector('.ttop')?.offsetLeft || 14 : 14; // clear of a phone's camera
     if (C.width !== Math.round(w * r) || C.height !== Math.round(h * r)) {
       C.width = Math.round(w * r);
       C.height = Math.round(h * r);
@@ -150,8 +151,8 @@ export function TreeView() {
         g.globalAlpha = K ? 0.28 : 0.5;
         g.font = `600 ${Math.min(14, 11 + Z)}px ${ui}`;
         const y = Math.max(y0 + 17, Math.min(y1 - 6, 96));
-        g.fillText(b.name, 14, y);
-        fits(14, y, g.measureText(b.name).width);
+        g.fillText(b.name, edge, y);
+        fits(edge, y, g.measureText(b.name).width);
       }
     }
     const lw = Math.max(1.1, Math.min(7, 2.3 * Math.pow(Z, 0.72) * 1.5));

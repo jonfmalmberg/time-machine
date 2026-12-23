@@ -3,6 +3,15 @@
    `file(path)` returns a parsed file of the library, or null. */
 import { song, made, charted, decadeOf, fold, setHan, NOW } from './model.js';
 
+/* What a playlist has taken: the song, and its title with it, so the same title is not sung twice by two singers. */
+const titles = new WeakMap(),
+  called = s => {
+    if (!titles.has(s)) titles.set(s, 't:' + (fold(s.title.replace(/\s*[([（].*$/, '')) || fold(s.title)));
+    return titles.get(s);
+  };
+export const note = (used, s) => used.add(s.id).add(called(s));
+export const had = (used, s) => used.has(s.id) || used.has(called(s));
+
 /* How much a song heard at an age stays with a person: most between about 10 and 22, little after forty. */
 export const bump = a =>
   a < 3
@@ -36,6 +45,8 @@ const HEAVY = new Set(
 /* Countries whose own music fills the radio: what the neighbours play counts for little there. */
 const LARGE = new Set('US GB BR IN JP KR FR DE IT ES MX AR TR EG NG RU ID JM CU GR'.split(' '));
 const JURY = { CN: 0.35 };
+/* Years in which a country's radio and shops carried no music from its neighbours or the West. */
+const CLOSED = { CN: [1950, 1977], KP: [1948, 2100], AL: [1948, 1989], KH: [1975, 1979] };
 
 /* Everyday words that mean a whole family of music, not the one genre of ours that happens to carry the name. */
 const RAP =
@@ -213,7 +224,12 @@ export class Kitchen {
       return { id: all[0], name: k.replace(/^./, c => c.toUpperCase()), all };
     }
     const g = this.findGenre(f) || this.findGenre(q);
-    return g ? { id: g.id, name: g.name, all: [g.id] } : null;
+    if (!g) return null;
+    /* "house" is deep house and French house too, but "funk" is not the funk of Rio */
+    const kin = Object.values(this.C.gen).filter(
+      x => x.id !== g.id && x.family === g.family && f && (' ' + fold(x.name) + ' ').includes(' ' + f + ' '),
+    );
+    return { id: g.id, name: g.name, all: [g.id, ...kin.map(x => x.id)] };
   }
   /* Styles in plain words, in the form a plan keeps them. */
   styled(words) {
@@ -691,7 +707,7 @@ export class Kitchen {
   /* What every candidate's worth is adjusted by: the genres asked for, the listener's age that year, how familiar it may be, their taste. */
   suit(v, s, y, o) {
     const T = this.tasteOf(o);
-    if (s.tags.some(x => T.no.has(x)) || (!o.xmas && XMAS.test(s.title))) return -999;
+    if (s.tags.some(x => T.no.has(x)) || (!o.xmas && (XMAS.test(s.title) || s.tags.includes('~holiday')))) return -999;
     const own = s.tags.some(x => T.yes.has(x));
     if (T.after && y > T.after && !own && !s.aids.some(a => T.old?.has(a))) return -999;
     if (T.yes.size) v += o.born ? (own ? 16 : -3) : own ? 30 : -26;
@@ -719,7 +735,7 @@ export class Kitchen {
             : c.rank
               ? `On the charts in ${the}, ${c.y}`
               : s.cc === l.place
-                ? `${c.town ? 'From ' + c.town : 'Made in ' + the}, ${s.year || c.y}`
+                ? `${c.town ? 'From ' + c.town : 'From ' + the}, ${s.year || c.y}`
                 : `Heard in ${the}, ${c.y}`;
     return born && age >= 4 && age <= 45 ? `${w} · age ${age}` : w;
   }
@@ -752,7 +768,13 @@ export class Kitchen {
               rank: s.rank,
               weeks: s.weeks,
               peak: s.peak,
-              v: 66 - s.rank * 0.75 + Math.min(12, s.weeks * 1.3) + s.pop * 0.24 + (s.cc === l.place ? 7 : 0),
+              v:
+                66 -
+                s.rank * 0.75 +
+                Math.min(12, s.weeks * 1.3) +
+                s.pop * 0.24 +
+                (s.cc === l.place ? 7 : 0) -
+                (s.year && y - s.year > 4 ? 18 : 0), // an old song that came back, for a film or a feast
             });
         if (o.mix !== 'charts')
           for (const s of made(d, y, { near: 0, want: 40 })) put(s, { y, v: 20 + s.score * 0.62 });
@@ -799,7 +821,7 @@ export class Kitchen {
             );
         if (g !== 'world')
           for (const [i, y, pop] of d.h)
-            if (y >= l.from && y <= l.to) put(d.s[i], y, 16 + pop * 0.62, `Made in ${nm(d.s[i][11])}, ${y}`);
+            if (y >= l.from && y <= l.to) put(d.s[i], y, 16 + pop * 0.62, `From ${nm(d.s[i][11])}, ${y}`);
       }
     return [...out.values()];
   }
@@ -810,12 +832,14 @@ export class Kitchen {
     const span = l.to - l.from + 1,
       heard = (new Set(L.filter(c => c.rank).map(c => c.y)).size / span) * (JURY[l.place] || 1);
     /* years with charts of their own need no help; the fewer there are, the more the neighbours and the world count */
+    const shut = CLOSED[l.place] || [0, 0],
+      open = c => c.y < shut[0] || c.y > shut[1];
     if (o.mix !== 'home' && heard < 0.7) {
       const own = new Set(L.map(c => c.s.id)),
         g = this.C.group?.[l.place],
-        W = await this.around(l, o, 'world', own),
+        W = (await this.around(l, o, 'world', own)).filter(open),
         wide = new Map(W.map(c => [c.s.id, c]));
-      for (const c of g ? await this.around(l, o, g, own) : []) {
+      for (const c of g ? (await this.around(l, o, g, own)).filter(open) : []) {
         const w = wide.get(c.s.id);
         if (w) w.v = Math.max(w.v, c.v) + 4;
         else L.push({ ...c, v: c.v - 6 - 10 * heard });
@@ -866,6 +890,8 @@ export class Kitchen {
       const good = L.filter(c => c.far >= 3 || c.s.aids.some(a => T.old.has(a)) || c.s.tags.some(g => T.yes.has(g)));
       if (good.length >= n * 3) L = good;
     }
+    const yes = this.tasteOf(o).yes;
+    if (yes.size) for (const c of L) c.own = c.s.tags.some(x => yes.has(x));
     return L.sort((a, b) => b.v - a.v);
   }
   /* Where someone who moved at fourteen or later spent the years that count most, when that is another country than this one. */
@@ -898,6 +924,17 @@ export class Kitchen {
     const u = new Set(used),
       a = new Map(artists),
       out = [];
+    /* styles the listener named come first: at least two songs in five, where there are that many */
+    if (pool.some(c => c.own)) {
+      out.push(
+        ...this.pick(
+          pool.filter(c => c.own),
+          Math.round(n * 0.4),
+          { used: u, artists: a, cap },
+        ),
+      );
+      part = part.map(x => (x * (n - out.length)) / n);
+    }
     for (const k of [0, 1, 2, 3, 4])
       if (part[k]) out.push(...this.pick(G[k], Math.round(n * part[k]), { used: u, artists: a, cap }));
     if (out.length < n) out.push(...this.pick(pool, n - out.length, { used: u, artists: a, cap }));
@@ -908,7 +945,7 @@ export class Kitchen {
     const P = this.shortlist(pool, n, { used, artists, cap });
     for (const p of P) {
       const a = p.s.aids[0] || p.s.artist;
-      used.add(p.s.id);
+      note(used, p.s);
       artists.set(a, (artists.get(a) || 0) + 1);
     }
     return P;
@@ -956,7 +993,7 @@ export class Kitchen {
         const c = rest[i],
           s = c.s,
           a = s.aids[0] || s.artist;
-        if (used.has(s.id) || (artists.get(a) || 0) >= cap) continue;
+        if (had(used, s) || (artists.get(a) || 0) >= cap) continue;
         const v =
           c.v -
           (spread ? ((15 * (yr.get(c.y) || 0)) / per) * (per < 1 ? 0.8 : 1) : 0) -
@@ -971,7 +1008,7 @@ export class Kitchen {
       const c = rest.splice(b, 1)[0],
         a = c.s.aids[0] || c.s.artist;
       out.push(c);
-      used.add(c.s.id);
+      note(used, c.s);
       artists.set(a, (artists.get(a) || 0) + 1);
       yr.set(c.y, (yr.get(c.y) || 0) + 1);
       if (c.s.genres[0]) gn.set(c.s.genres[0], (gn.get(c.s.genres[0]) || 0) + 1);

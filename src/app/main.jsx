@@ -16,7 +16,8 @@ import { SearchView, LibraryView } from './views/search.jsx';
 import { Playlists, NewPlaylist, RoomView, RoomListen } from './views/playlists.jsx';
 import { History, Chapter } from './views/history.jsx';
 import { TreeView } from './views/tree.jsx';
-import { You, Settings, About } from './views/you.jsx';
+import { You, Stamps, Trips, Settings, About } from './views/you.jsx';
+import { SmartView } from './views/smart.jsx';
 import { Life } from './views/life.jsx';
 import { Connect } from './views/connect.jsx';
 import { Admin } from './views/admin.jsx';
@@ -25,6 +26,7 @@ import './styles/base.css';
 import './styles/kit.css';
 import './styles/views.css';
 import './styles/more.css';
+import './styles/flat.css';
 
 const ROUTES = [
   ['/', () => <Listen />, 'Listen'],
@@ -48,7 +50,10 @@ const ROUTES = [
   ['/history', () => <History />, 'How music moved'],
   ['/history/:n', p => <Chapter key={p.n} {...p} />, 'How music moved'],
   ['/tree', () => <TreeView />, 'Family tree'],
+  ['/smart/:kind', p => <SmartView key={p.kind} {...p} />, 'Your songs'],
   ['/you', () => <You />, 'You'],
+  ['/you/stamps', () => <Stamps />, 'Stamps'],
+  ['/you/trips', () => <Trips />, 'Trips'],
   ['/settings', () => <Settings />, 'Settings'],
   ['/connect', () => <Connect />, 'Connect an agent'],
   ['/about', () => <About />, 'About'],

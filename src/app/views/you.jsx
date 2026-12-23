@@ -1,66 +1,25 @@
 /* You: the passport (what you have heard, stamped by place), what you loved, and the settings. */
-import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icon } from '../ui/icons.jsx';
-import {
-  Art,
-  Sec,
-  Li,
-  Seg,
-  Switch,
-  SongRow,
-  SongList,
-  Flag,
-  Empty,
-  Sheet,
-  openSheet,
-  openMenu,
-  SERVICE,
-  ServiceMenu,
-  Top,
-  Spin,
-} from '../ui/kit.jsx';
+import { Sec, Li, Seg, Flag, Empty, Sheet, openSheet, openMenu, SERVICE, ServiceMenu, Top, Spin } from '../ui/kit.jsx';
 import { Globe, countryGrid } from '../ui/globe.js';
 import { Dial } from '../ui/dial.jsx';
-import { core, country, place, keep, genre } from '../core/data.js';
+import { core, country, place, genre } from '../core/data.js';
 import { user, profile, isOwner, signIn, signOut, setHandle, busy, initials, env, dbDown } from '../core/account.js';
-import { stats, log, forget, pull, pullLoves, pullTrips, trips } from '../core/passport.js';
-import { theme, service, born, loved, isDark, plural, toast, ago } from '../core/store.js';
+import * as P from '../core/player.js';
+import { wayName, waysMenu } from '../ui/player.jsx';
+import { stats, forget, pull, pullLoves, pullTrips, trips } from '../core/passport.js';
+import { KINDS, rowsOf } from '../core/smart.js';
+import { get, theme, service, born, isDark, plural, toast } from '../core/store.js';
 import { go } from '../core/router.js';
 import { zoomFor } from './globe.jsx';
+import { NOW } from '../../shared/model.js';
 
-const heardSong = r =>
-  keep({
-    id: r.s,
-    title: r.t,
-    artist: r.a,
-    aids: [],
-    year: 0,
-    genres: [],
-    art: r.art,
-    prev: '',
-    dz: 0,
-    yt: '',
-    pop: 0,
-    cc: '',
-    thin: true,
-  });
 export function You() {
   const S = stats.value,
-    L = log.value,
-    love = Object.entries(loved.value).sort((a, b) => b[1].at - a[1].at),
     u = user.value,
     p = profile.value,
-    recent = useMemo(() => {
-      const seen = new Set(),
-        o = [];
-      for (const r of L) {
-        if (seen.has(r.s)) continue;
-        seen.add(r.s);
-        o.push(r);
-        if (o.length >= 60) break;
-      }
-      return o;
-    }, [L]);
+    trip = tripsOf(trips.value).length;
   useEffect(() => {
     pull();
     pullLoves();
@@ -70,6 +29,11 @@ export function You() {
     <main class="page">
       <div class="top">
         <div class="grow" />
+        {isOwner.value && (
+          <a class="ib fill sm" href={'/admin/' + get('admin', 'overview')} aria-label="Admin">
+            <Icon n="chart" />
+          </a>
+        )}
         <a class="ib fill sm" href="/settings" aria-label="Settings">
           <Icon n="gear" />
         </a>
@@ -100,17 +64,23 @@ export function You() {
           </button>
         )}
       </div>
+      <div class="ways">
+        {['loved', 'lately', 'most'].map(k => (
+          <Way key={k} href={'/smart/' + k} {...KINDS[k]} n={rowsOf(k).length} />
+        ))}
+        <Way href="/you/stamps" title="Stamps" icon="ticket" tint="#b8761c" n={S.places.length} />
+      </div>
       {S.places.length ? (
         <>
           <World S={S} />
-          <Years S={S} />
-          <Sec title="Stamps">
-            <div class="stamps">
-              {S.places.slice(0, 60).map(o => (
+          <Sec title="Newest stamps" href="/you/stamps" more={`All ${S.places.length}`}>
+            <div class="stamps rail" style={{ '--w': '138px' }}>
+              {S.places.slice(0, 12).map(o => (
                 <Stamp key={o.p} o={o} />
               ))}
             </div>
           </Sec>
+          <Years S={S} />
         </>
       ) : (
         <div class="card" style="text-align:center;padding:34px 22px">
@@ -138,48 +108,10 @@ export function You() {
           </a>
         </div>
       )}
-      {love.length > 0 && (
-        <Sec title="Loved">
-          <SongList
-            songs={love.map(([id, x]) =>
-              keep({
-                id,
-                title: x.t,
-                artist: x.a,
-                aids: [],
-                year: 0,
-                genres: [],
-                art: x.art,
-                prev: '',
-                dz: 0,
-                yt: '',
-                pop: 0,
-                cc: '',
-                thin: true,
-              }),
-            )}
-            ctx={{ kind: 'loved', title: 'Loved', href: '/you' }}
-            max={8}
-            cols
-          />
-        </Sec>
-      )}
-      {recent.length > 0 && (
-        <Sec title="Lately">
-          <SongList
-            songs={recent.map(heardSong)}
-            ctx={{ kind: 'recent', title: 'Lately', href: '/you' }}
-            max={8}
-            cols
-            sub={s => {
-              const r = recent.find(r => r.s === s.id);
-              return [s.artist, r?.p && r?.y ? `${place(r.p)}, ${r.y}` : null].filter(Boolean).join(' · ');
-            }}
-          />
-        </Sec>
-      )}
-      {trips.value.length > 0 && <Trips L={trips.value} />}
       <div class="group" style="margin-top:34px">
+        {trip > 0 && (
+          <Li icon="journey" tint="#4f6b8a" title="Trips from the first version" value={trip} href="/you/trips" />
+        )}
         <Li
           icon="bolt"
           tint="#8d6bff"
@@ -187,21 +119,60 @@ export function You() {
           sub="Claude, or another assistant"
           href="/connect"
         />
-        <Li icon="gear" tint="#8e8e93" title="Settings" href="/settings" />
-        {isOwner.value && <Li icon="chart" tint="#2f8a83" title="Admin" href="/admin" />}
       </div>
+    </main>
+  );
+}
+/* One of the four ways in at the top: a sign, a number, a name. */
+const Way = ({ href, title, icon, tint, n }) => (
+  <a class="way" href={href} style={{ '--tint': tint }}>
+    <i>
+      <Icon n={icon} />
+    </i>
+    <b class="num">{n.toLocaleString('en')}</b>
+    <span class="trunc">{title}</span>
+  </a>
+);
+export function Stamps() {
+  const L = stats.value.places;
+  return (
+    <main class="page">
+      <Top backTo="/you" title="Stamps" />
+      {L.length ? (
+        <>
+          <p class="sub" style="margin:-6px 0 16px">
+            {plural(L.length, 'place')}, the newest first. Tap one to go back there.
+          </p>
+          <div class="stamps">
+            {L.map(o => (
+              <Stamp key={o.p} o={o} />
+            ))}
+          </div>
+        </>
+      ) : (
+        <Empty icon="ticket" title="No stamps yet">
+          Listen to a song from somewhere for a few seconds and that place stamps your passport.
+        </Empty>
+      )}
     </main>
   );
 }
 
 /* What was kept from the first version of the site: where someone asked for a playlist, and what they thought of it. */
-function Trips({ L }) {
-  const [all, set] = useState(false),
-    T = L.filter(t => t.p || genre(t.g) || t.l);
+const tripsOf = L => L.filter(t => t.p || genre(t.g) || t.l);
+export function Trips() {
+  const T = tripsOf(trips.value);
+  useEffect(() => {
+    pullTrips();
+  }, [user.value?.id]);
   return (
-    <Sec title="Trips from the first version">
+    <main class="page narrow">
+      <Top backTo="/you" title="Trips" />
+      <p class="sub" style="margin:-6px 0 16px">
+        From the first version of this site.
+      </p>
       <div class="group">
-        {(all ? T : T.slice(0, 5)).map((t, i) => {
+        {T.map((t, i) => {
           const g = genre(t.g),
             when = new Date(t.at).toLocaleDateString('en', { day: 'numeric', month: 'short', year: 'numeric' });
           return (
@@ -226,12 +197,7 @@ function Trips({ L }) {
           );
         })}
       </div>
-      {!all && T.length > 5 && (
-        <button class="btn small wide" style="margin-top:12px" onClick={() => set(true)}>
-          Show all {T.length}
-        </button>
-      )}
-    </Sec>
+    </main>
   );
 }
 /* The globe again, lit only where you have been. */
@@ -300,7 +266,7 @@ function Years({ S }) {
     <Sec title="Years you have heard">
       <div class="card" style="padding:18px 18px 12px">
         <div class="yb" role="img" aria-label={`Most often ${best[0]}`}>
-          {Array.from({ length: 127 }, (_, i) => 1900 + i).map(y => (
+          {Array.from({ length: NOW - 1899 }, (_, i) => 1900 + i).map(y => (
             <i
               key={y}
               title={m.get(y) ? `${y}: ${m.get(y)}` : null}
@@ -324,46 +290,79 @@ function Years({ S }) {
 
 /* ---- a stamp, drawn from the country's own letters so it is always the same one ---- */
 const INK = ['#2f6fc4', '#c24a3c', '#2d8a57', '#7a55bd', '#b8761c', '#1f8b93', '#b0447d', '#4f6b8a'];
+/* Each shape, and the room its inner line leaves for the name, the years and the date. */
+const SHAPES = [
+  {
+    room: [100, 98, 90],
+    draw: (
+      <>
+        <rect x="8" y="16" width="124" height="88" rx="9" />
+        <rect x="13" y="21" width="114" height="78" rx="6" stroke-width="1.1" />
+      </>
+    ),
+  },
+  {
+    room: [68, 82, 64],
+    draw: (
+      <>
+        <circle cx="70" cy="60" r="53" />
+        <circle cx="70" cy="60" r="47.500" stroke-width="1.1" />
+      </>
+    ),
+  },
+  {
+    room: [84, 102, 78],
+    draw: (
+      <>
+        <ellipse cx="70" cy="60" rx="66" ry="48" />
+        <ellipse cx="70" cy="60" rx="60" ry="42.500" stroke-width="1.1" />
+      </>
+    ),
+  },
+  {
+    room: [98, 102, 88],
+    draw: (
+      <>
+        <path d="M30 12h80l24 24v48l-24 24H30L6 84V36z" />
+        <path d="M32.500 18h75L128 38.500v43L107.500 102h-75L12 81.500v-43z" stroke-width="1.1" />
+      </>
+    ),
+  },
+  {
+    room: [78, 96, 74],
+    draw: (
+      <>
+        <path d="M38 14h64l32 46-32 46H38L6 60z" stroke-linejoin="round" />
+        <path d="M41 19.500h58L127 60l-28 40.500H41L13 60z" stroke-width="1.1" stroke-linejoin="round" />
+      </>
+    ),
+  },
+];
+const fit = (text, room, most, wide = 0.69) => Math.min(most, room / (Math.max(1, text.length) * wide));
 export function Stamp({ o }) {
   const c = country(o.p);
   if (!c) return null;
   const h = (o.p.charCodeAt(0) * 31 + o.p.charCodeAt(1) * 17) >>> 0,
-    ink = INK[h % INK.length],
-    kind = h % 5,
-    rot = (h % 15) - 7,
-    d = new Date(o.first),
-    Y = [...o.years.keys()].sort((a, b) => a - b),
-    yrs = Y.length ? (Y[0] === Y[Y.length - 1] ? String(Y[0]) : `${Y[0]}–${String(Y[Y.length - 1]).slice(2)}`) : '',
     nm = c.name.toUpperCase(),
-    dt = d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }).toUpperCase(),
-    fs = Math.min(15, 150 / Math.max(6, nm.length)),
+    ink = INK[h % INK.length],
+    { room, draw } = SHAPES[nm.length > 10 ? [0, 2, 3][h % 3] : h % 5], // a long name needs a broad stamp
+    rot = (h % 13) - 6,
+    Y = [...o.years.keys()].sort((a, b) => a - b),
+    a = Y[0],
+    z = Y[Y.length - 1],
+    yrs = !Y.length
+      ? ''
+      : a === z
+        ? String(a)
+        : `${a}–${Math.floor(a / 100) === Math.floor(z / 100) ? String(z).slice(2) : z}`,
+    dt = new Date(o.first)
+      .toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })
+      .toUpperCase(),
     id = 'st' + o.p;
-  const frame = [
-    <>
-      <rect x="8" y="20" width="124" height="80" rx="9" />
-      <rect x="13" y="25" width="114" height="70" rx="6" stroke-width="1.1" />
-    </>,
-    <>
-      <circle cx="70" cy="60" r="52" />
-      <circle cx="70" cy="60" r="46" stroke-width="1.1" />
-    </>,
-    <>
-      <ellipse cx="70" cy="60" rx="65" ry="45" />
-      <ellipse cx="70" cy="60" rx="59" ry="39.500" stroke-width="1.1" />
-    </>,
-    <>
-      <path d="M30 12h80l24 24v48l-24 24H30L6 84V36z" />
-      <path d="M32.500 18h75L128 38.500v43L107.500 102h-75L12 81.500v-43z" stroke-width="1.1" />
-    </>,
-    <>
-      <path d="M70 8 132 60 70 112 8 60z" stroke-linejoin="round" />
-      <path d="M70 16.500 122 60 70 103.500 18 60z" stroke-width="1.1" />
-    </>,
-  ][kind];
   return (
     <a
       class="stamp"
-      href={`/place/${o.p}${Y.length ? '/' + Y[Y.length - 1] : ''}`}
+      href={`/place/${o.p}${Y.length ? '/' + z : ''}`}
       aria-label={`${c.name}, ${plural(o.n, 'listen')}`}
       style={{ '--rot': rot + 'deg', color: ink }}
     >
@@ -376,27 +375,21 @@ export function Stamp({ o }) {
           </filter>
         </defs>
         <g filter={`url(#${id})`} fill="none" stroke="currentColor" stroke-width="2.6">
-          {frame}
-          <g fill="currentColor" stroke="none" text-anchor="middle" font-family="var(--ui)">
-            <text
-              x="70"
-              y={kind === 4 ? 49 : 45}
-              font-size={kind === 4 ? Math.min(11, fs) : fs}
-              font-weight="800"
-              letter-spacing=".6"
-            >
+          {draw}
+          <g fill="currentColor" stroke="none" text-anchor="middle" font-family="var(--ui)" font-weight="800">
+            <text x="70" y="44" font-size={fit(nm, room[0], 14.5, 0.76)} letter-spacing=".4">
               {nm}
             </text>
             <text
               x="70"
-              y={kind === 4 ? 70 : 71}
-              font-size={yrs.length > 4 ? 21 : 25}
-              font-weight="800"
+              y="69"
+              font-size={fit(yrs, room[1], 25, 0.63)}
+              dominant-baseline="auto"
               font-family="var(--round)"
             >
               {yrs}
             </text>
-            <text x="70" y="86" font-size="8.500" font-weight="700" letter-spacing=".8">
+            <text x="70" y="85" font-size={fit(dt, room[2], 8.5, 0.74)} font-weight="700" letter-spacing=".5">
               {dt}
             </text>
           </g>
@@ -504,6 +497,14 @@ export function Settings() {
       />
       <div class="gh">Listening</div>
       <div class="group">
+        <Li
+          icon="play"
+          tint="#3a9d6e"
+          title="Songs play with"
+          sub={P.full.value ? 'A song it lacks plays its preview' : null}
+          value={wayName()}
+          onClick={waysMenu}
+        />
         <Li
           icon="note"
           tint="#e0524d"

@@ -15,6 +15,9 @@ Each numbered `.sql` file is one change to the Supabase database, kept here so t
 | `009_admin_usage_series.sql` | `admin_usage_series(days)`: day-by-day visits, people, actions and time, and what was searched for; owner only | 28 Nov 2026 | 2 Dec 2026 |
 | `010_review_marks.sql` | The owner's marks on release notes (test site only) | 28 Nov 2026 | not for prod |
 | `011_admin_usage_fixes.sql` | Replaces the two usage functions: time per visit no longer counts a tab left open, days follow the owner's time zone, and the owner's own visits can be left out | 3 Dec 2026 | 3 Dec 2026 |
+| `012_listen.sql` | What the new app keeps: songs heard, the list of a person's playlists, songs an agent asks for; usage counts for the owner | 23 Dec 2026 | at the next release |
+| `013_feedback.sql` | Hearts that follow an account, counts of songs kept and turned down, and reports of mistakes | 23 Dec 2026 | at the next release |
+| `014_smart_lists.sql` | Lists that keep themselves, made by a listener: only the rule is stored | 23 Dec 2026 | at the next release |
 | `001_make_owner.sql` | Makes the first signed-in person the owner | 22 Nov 2026 | 22 Nov 2026 |
 
 ## How changes are applied

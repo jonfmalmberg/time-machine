@@ -35,6 +35,8 @@ import { artUrl, song, flag } from '../../shared/model.js';
 import { exportText } from '../../shared/export.js';
 import { readList } from '../../shared/paste.js';
 import { SearchField, findPlaces, useSearch } from './search.jsx';
+import { SmartTiles } from './smart.jsx';
+import { rowsOf } from '../core/smart.js';
 import { user } from '../core/account.js';
 
 /* ---- the list ---- */
@@ -70,8 +72,15 @@ export function Playlists() {
           <span>Connect Claude or another assistant.</span>
         </a>
       </div>
+      {(rowsOf('loved').length > 0 || rowsOf('lately').length > 0) && (
+        <Sec title="Your songs">
+          <div class="rail" style={{ '--w': '148px' }}>
+            <SmartTiles few />
+          </div>
+        </Sec>
+      )}
       {L.length ? (
-        <Sec title="Yours">
+        <Sec title="Your playlists">
           <div class="grid">
             {L.map(r => (
               <a key={r.id} class="tile" href={'/p/' + r.id}>
@@ -790,6 +799,12 @@ export function RoomListen({ id }) {
     m = x && d.marks[x.id],
     mute = !!s && P.silent.value.has(s.id);
   useEffect(() => {
+    P.hold.value = true;
+    return () => {
+      P.hold.value = false;
+    };
+  }, []);
+  useEffect(() => {
     if (s)
       P.play(
         Q.map(q => songsOf({ songs: [q] })[0]),
@@ -800,12 +815,6 @@ export function RoomListen({ id }) {
   useEffect(() => {
     if (s) palette(s).then(c => setCol(c || ink(s.id)));
   }, [s?.id, s?.art]);
-  useEffect(() => {
-    P.hold.value = true;
-    return () => {
-      P.hold.value = false;
-    };
-  }, []);
   /* the next and back keys of a headset or the lock screen move the card too */
   useEffect(() => {
     const n = P.now.value;

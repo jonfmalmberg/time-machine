@@ -1,12 +1,14 @@
 /* The player. One queue, played in the page.
    Sound comes from, in order: Apple's 30-second preview, Deezer's, or a search of Apple's catalogue made at that moment.
-   Two audio elements take turns so one song can fade into the next. Whole songs play in the now-playing screen inside
-   YouTube's, Apple Music's or Spotify's own player, which is the only way those services allow. */
+   Two audio elements take turns so one song can fade into the next. When the listener asks for whole songs they come from a service's own
+   player (core/whole.js), and a song that service lacks plays its preview, so the queue never stops. Whatever plays, everything on the site
+   reads and steers it here. */
 import { signal, computed, batch } from '@preact/signals';
-import { fill, artistInfo } from './data.js';
+import { fill, artistInfo, songInfo } from './data.js';
 import { artUrl } from '../../shared/model.js';
-import { findSound, askServer, names, ofDeezer, pickDeezer } from '../../shared/apple.js';
-import { get, put, toast } from './store.js';
+import { findSound, askServer, inStore, names, ofDeezer, pickDeezer } from '../../shared/apple.js';
+import * as W from './whole.js';
+import { get, put, saved, toast } from './store.js';
 import { heard } from './passport.js';
 import { track } from './track.js';
 
@@ -18,7 +20,9 @@ export const progress = signal(0);
 export const length = signal(30);
 export const context = signal(null); // {title, href, kind, iso, year}: where the queue came from
 export const open = signal(false); // now-playing screen
-export const full = signal(''); // '', 'youtube', 'apple', 'spotify'
+export const full = saved('full', ''); // who plays whole songs: 'youtube', 'spotify' or 'apple', or '' for previews
+export const via = signal(''); // who plays the song that is on: one of those, or '' for our own preview
+export const deaf = computed(() => via.value === 'apple'); // Apple's player takes no orders and does not say what it does
 export const now = computed(() => queue.value[at.value] || null);
 export const silent = signal(new Set()); // songs no service had sound for
 export const hold = signal(false); // while songs are judged one by one, a silent one stays on screen instead of being passed over
@@ -120,19 +124,28 @@ export async function source(s) {
 
 let loggedFor = '',
   again = 0; // a song being judged plays twice, then waits
+/* After eight seconds a song counts as heard. */
+function count(t) {
+  const s = now.value;
+  if (!s || t <= 8 || loggedFor === s.id + at.value) return;
+  loggedFor = s.id + at.value;
+  heard(s, context.value);
+  track('played', {
+    s: s.id,
+    c: context.value?.kind,
+    p: context.value?.iso,
+    y: context.value?.year,
+    w: via.value || undefined,
+  });
+}
 function wire(a, i) {
   a.addEventListener('timeupdate', () => {
-    if (i !== cur || !a.duration || a.src.startsWith('data:')) return;
+    if (i !== cur || via.value || !a.duration || a.src.startsWith('data:')) return;
     batch(() => {
       length.value = a.duration || 30;
       progress.value = a.currentTime / (a.duration || 30);
     });
-    const s = now.value;
-    if (s && a.currentTime > 8 && loggedFor !== s.id + at.value) {
-      loggedFor = s.id + at.value;
-      heard(s, context.value);
-      track('played', { s: s.id, c: context.value?.kind, p: context.value?.iso, y: context.value?.year });
-    }
+    count(a.currentTime);
     if (
       !hold.value &&
       a.duration - a.currentTime < 1.15 &&
@@ -157,13 +170,13 @@ function wire(a, i) {
     }
   });
   a.addEventListener('playing', () => {
-    if (i === cur) waiting.value = false;
+    if (i === cur && !via.value) waiting.value = false;
   });
   a.addEventListener('pause', () => {
-    if (i === cur && !fading && !a.ended) playing.value = false;
+    if (i === cur && !fading && !a.ended && !via.value) playing.value = false;
   });
   a.addEventListener('error', () => {
-    if (i !== cur || !a.src || a.src.startsWith('data:')) return;
+    if (i !== cur || via.value || !a.src || a.src.startsWith('data:')) return;
     const s = now.value;
     if (!s || !s.src) return;
     s.src = '';
@@ -214,11 +227,17 @@ async function start(i, soft = false, pick = false) {
     waiting.value = true;
     playing.value = true;
   });
-  if (full.value) {
-    stopSound();
-    waiting.value = false;
-    meta(s);
-    return;
+  /* While songs are judged one after another the previews do it: a minute a song, and nothing in front of the card. */
+  const kind = hold.value ? '' : full.value,
+    id = kind ? await numberAt(kind, s) : '';
+  if (my !== token) return;
+  if (id) return whole(kind, id, s);
+  if (via.value) {
+    W.pause(via.value);
+    batch(() => {
+      via.value = '';
+      length.value = 30;
+    });
   }
   const url = await source(s);
   if (my !== token) return;
@@ -270,6 +289,81 @@ function stopSound() {
   token++;
   for (const a of A) a.pause();
 }
+
+/* ---- whole songs ---- */
+/* The song's number with a service that plays it whole, or '' when there is none or its player refused it. */
+async function numberAt(kind, s) {
+  if (s.no?.has(kind)) return '';
+  if (kind === 'youtube') {
+    if (s.thin) await fill(s);
+    return s.yt || '';
+  }
+  if (s.sp === undefined || !s.ap) {
+    const r = await songInfo(s.id).catch(() => null);
+    s.sp = r?.sp || '';
+    s.ap = s.ap || r?.ap || 0;
+  }
+  if (kind === 'spotify') return s.sp;
+  return (s.store ??= await inStore(s, async () =>
+    s.aids?.[0] ? (await artistInfo(s.aids[0]).catch(() => null))?.ap : 0,
+  ));
+}
+function whole(kind, id, s) {
+  if (via.value && via.value !== kind) W.pause(via.value);
+  for (const a of A) a.pause();
+  batch(() => {
+    via.value = kind;
+    length.value = 0;
+    if (kind === 'apple') playing.value = waiting.value = false;
+  });
+  meta(s);
+  W.load(kind, id);
+}
+W.listen((kind, what, t, n) => {
+  if (kind !== via.value) return;
+  if (what === 'time') {
+    if (n)
+      batch(() => {
+        length.value = n;
+        progress.value = Math.min(1, t / n);
+      });
+    return count(t);
+  }
+  W.begun();
+  if (what === 'ended') {
+    if (at.value < queue.value.length - 1) return next(true);
+    return batch(() => {
+      playing.value = waiting.value = false;
+      progress.value = 0;
+    });
+  }
+  if (what === 'failed' || (what === 'stuck' && !picked)) {
+    (now.value.no ||= new Set()).add(kind);
+    return start(at.value, false, picked);
+  }
+  batch(() => {
+    playing.value = what === 'playing' || what === 'waiting';
+    waiting.value = what === 'waiting';
+  });
+});
+/* Who plays whole songs from now on, beginning with the one that is on. */
+export function setFull(kind) {
+  if (full.value === kind) return;
+  full.value = kind;
+  track('full', { k: kind || 'off' });
+  if (now.value) start(at.value, false, true);
+}
+/* The window of a service's player is shut: quiet, and previews from here on. */
+export function shut() {
+  W.pause(via.value);
+  token++;
+  batch(() => {
+    full.value = via.value = '';
+    playing.value = waiting.value = false;
+    progress.value = 0;
+    length.value = 30;
+  });
+}
 function meta(s) {
   if (!('mediaSession' in navigator)) return;
   try {
@@ -319,8 +413,14 @@ export function toggle() {
   unlock();
   const s = now.value;
   if (!s) return;
-  if (full.value) {
+  if (deaf.value) {
+    open.value = true; // only the button in Apple's own player can start or stop it
+    return;
+  }
+  if (via.value) {
+    playing.value ? W.pause(via.value) : W.play(via.value);
     playing.value = !playing.value;
+    waiting.value = false;
     return;
   }
   const a = A[cur];
@@ -346,6 +446,11 @@ export function jump(i) {
   else start(i, false, true);
 }
 export function seek(f) {
+  if (via.value) {
+    W.seek(via.value, f * length.value);
+    if (!deaf.value) progress.value = f;
+    return;
+  }
   const a = A[cur];
   if (a.duration) {
     a.currentTime = f * a.duration;
@@ -353,10 +458,7 @@ export function seek(f) {
   }
 }
 export function pause() {
-  if (playing.value && !full.value) {
-    A[cur].pause();
-    playing.value = false;
-  }
+  if (playing.value) toggle();
 }
 export function enqueue(s) {
   if (!now.value) return play([s], 0, null);
@@ -364,26 +466,6 @@ export function enqueue(s) {
   L.splice(at.value + 1, 0, s);
   queue.value = L;
   toast('Plays next');
-}
-export function setFull(kind) {
-  if (full.value === kind) kind = '';
-  full.value = kind;
-  if (kind) {
-    stopSound();
-    playing.value = true;
-    waiting.value = false;
-    track('full', { k: kind });
-  } else start(at.value);
-}
-export function close() {
-  stopSound();
-  batch(() => {
-    queue.value = [];
-    at.value = -1;
-    playing.value = false;
-    open.value = false;
-    full.value = '';
-  });
 }
 export const isNow = s => now.value?.id === s.id;
 /* Which song of a list is on, if any. */

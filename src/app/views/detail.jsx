@@ -65,7 +65,7 @@ export function SongView({ id }) {
   return (
     <main class="page narrow">
       <Top backTo="/">
-        <button class="ib fill sm" aria-label="Share" onClick={() => share(location.href, s.title)}>
+        <button class="ib fill sm" aria-label="Share" onClick={() => share(location.href, `${s.title} by ${s.artist}`)}>
           <Icon n="share" />
         </button>
       </Top>

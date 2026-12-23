@@ -1,6 +1,70 @@
 {
  "rounds": [
   {
+   "id": "2026-12-23c",
+   "date": "2026-12-23",
+   "title": "Whole songs everywhere, your own songs, and a globe without gaps",
+   "note": "",
+   "items": [
+    {
+     "id": "whole",
+     "asked": "The list button stops the player, a song without a link gets stuck, and play buttons across the site do not know what is playing.",
+     "did": "There is now one player for the whole site. With YouTube or Spotify it plays on while you open the list, slide the screen down or go to another page, as a small window you can move or tuck into the side. Every play and pause button steers it and shows what it is really doing. A song without a video, or whose owner does not allow it elsewhere, plays its preview, and the list goes on by itself.",
+     "test": "Play a list, choose YouTube on the playing screen, then open the list, slide it down and go to the globe. I could test this only with a stand-in for YouTube, so please say if a song does not begin by itself on your phone.",
+     "href": "/place/GB/1985"
+    },
+    {
+     "id": "apple",
+     "asked": "Apple Music plays 1:30, and the next song does not start.",
+     "did": "Apple's embedded player takes no orders from a page and does not say what it is doing, so no page can start, stop or follow it. The site no longer shows buttons that pretend to: only Apple's own button is there. It also opens the song from your own country's store now, which was why Take On Me showed an empty box. Whole Apple Music songs one after another inside the page need Apple's developer programme, 99 US dollars a year. That is your decision.",
+     "test": "Take On Me with Apple Music.",
+     "href": "/search?q=take%20on%20me"
+    },
+    {
+     "id": "earth",
+     "asked": "Russia ran round the pole, Antarctica had a hole, a thin line crossed Brazil, Angola and Australia, and the border between Canada and the United States did not follow its curve.",
+     "did": "The countries and their outlines are drawn anew from one source, so they fit each other everywhere. Antarctica has its ice shelves and its pole. French Guiana, Réunion, Martinique and Guadeloupe are on the globe for the first time. Names on the globe keep clear of the year, the buttons and the panel.",
+     "test": "Look at Russia and Antarctica from above, and at the 49th parallel.",
+     "href": "/globe?p=AQ&y=1999"
+    },
+    {
+     "id": "yours",
+     "asked": "Filter search on liked songs, or see them as a smart playlist.",
+     "did": "Loved songs, Heard lately and Played most are lists that keep themselves. Each can be searched, narrowed by country, decade and genre, sorted, played, kept as a list of its own under a name, or turned into a playlist. Search has Everything, Loved and Heard under the field.",
+     "test": "Playlists, Loved songs, narrow it by decade, then keep it as a list.",
+     "href": "/smart/loved"
+    },
+    {
+     "id": "you",
+     "asked": "The stamps push Admin to the bottom of the page.",
+     "did": "Admin and Settings stand at the top of your page, and Admin is one tap from every main page. Stamps are one row that slides, with a page of their own. Names no longer run over a stamp's edge.",
+     "test": "",
+     "href": "/you"
+    },
+    {
+     "id": "side",
+     "asked": "A phone on its side brings up the desktop site.",
+     "did": "A phone on its side keeps the phone's own layout, with things laid beside each other instead of below: the globe with its panel, the playing screen, listening through.",
+     "test": "Turn the phone on the globe and on the playing screen.",
+     "href": "/globe"
+    },
+    {
+     "id": "named",
+     "asked": "",
+     "did": "A playlist keeps to the styles you name: at least two songs in five, with their near relatives. China from 1950 to 1977 no longer gets songs from Hong Kong or Japan that nobody there could hear. The same title is not sung twice by two singers.",
+     "test": "Ask for someone who loves house music and read the list.",
+     "href": "/new"
+    },
+    {
+     "id": "share",
+     "asked": "The picture is missing in the iPhone's share menu.",
+     "did": "That is the iPhone: it gives a web page no way to put a picture there, and the app that receives the link builds the preview. The title in the menu now names the artist too.",
+     "test": "",
+     "href": ""
+    }
+   ]
+  },
+  {
    "id": "2026-12-23b",
    "date": "2026-12-23",
    "title": "Sound on the iPhone, and a fuller library",

@@ -31,6 +31,8 @@ JUNK = re.compile(
     r'\((?:[^()]*\b(?:remaster(?:ed)?|version|edit|mix|live|feat|ft|with|from|theme|soundtrack|mono|stereo|bonus|acoustic|radio|single|original|vivo|directo|remasteri[sz]\w*|versi[oó]n|versão|unplugged|sped up|slowed)\b[^()]*)\)|\[[^\]]*\]|\s-\s.*\b(?:remaster(?:ed)?|version|edit|mix|live|mono|stereo|radio|single|original|vivo|directo|remasteri[sz]\w*|versi[oó]n|versão|unplugged|sped up|slowed)\b.*$',
     re.I,
 )
+# What a chart page says where a week had no list, "Summer break - no chart", is not a song.
+NOTE = re.compile(r'\bno (?:chart|ranking|top \d+|information|data)\b', re.I)
 FEAT = re.compile(r'\s*[\(\[]?\b(?:feat\.?|ft\.?|featuring|con|duet with|with)\b.*$', re.I)
 
 

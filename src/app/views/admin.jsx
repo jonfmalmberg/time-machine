@@ -1,6 +1,6 @@
 /* Admin, for the owner: what people do, who they are, the songs asked for, the state of the library, what to review, the plan. */
 import { useEffect, useMemo, useState } from 'preact/hooks';
-import { saved } from '../core/store.js';
+import { put, saved } from '../core/store.js';
 import { Icon } from '../ui/icons.jsx';
 import {
   Seg,
@@ -16,9 +16,10 @@ import {
   openSheet,
   Sheet,
   Skeleton,
+  Top,
 } from '../ui/kit.jsx';
 import { core, country, genre, place, songInfo } from '../core/data.js';
-import { isOwner, user, profile, sb, signIn, env, dbDown } from '../core/account.js';
+import { isOwner, user, profile, sb, signIn, env, dbDown, initials } from '../core/account.js';
 import { plural, ago, toast } from '../core/store.js';
 import { go } from '../core/router.js';
 import { flag } from '../../shared/model.js';
@@ -31,6 +32,7 @@ const TABS = [
   ['plan', 'Plan'],
 ];
 export function Admin({ tab = 'overview' }) {
+  useEffect(() => put('admin', tab), [tab]); // the short way in leads back to where he was
   if (user.value && !profile.value)
     return (
       <main class="page">
@@ -54,13 +56,13 @@ export function Admin({ tab = 'overview' }) {
     );
   return (
     <main class="page">
-      <div class="top">
-        <div class="grow">
-          <span class="badge q">{env === 'live' ? 'Live site' : 'Test site'}</span>
-        </div>
-      </div>
+      <Top backTo="/you">
+        <a class="avatar" href="/you" aria-label="You">
+          {initials()}
+        </a>
+      </Top>
       <h1 class="big" style="margin-bottom:14px">
-        Admin
+        Admin <span class="badge q">{env === 'live' ? 'Live site' : 'Test site'}</span>
       </h1>
       <div class="atabs">
         <Seg label="Section" value={tab} onChange={t => go('/admin/' + t, { replace: true })} options={TABS} />

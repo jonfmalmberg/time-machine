@@ -128,6 +128,24 @@ export async function findSound(s, artist) {
     }
   return undefined;
 }
+/* The song in the listener's own store, as the address Apple's player wants it. A number from another country's store shows an empty box
+   there: the one "Take On Me" has in Canada, Norway and Britain is unknown in the United States. */
+export async function inStore(s, artist) {
+  const home = /-([A-Z]{2})\b/.exec(navigator.language || '')?.[1] || 'US';
+  for (const c of new Set([home, 'US'])) {
+    const cc = c.toLowerCase();
+    try {
+      if (s.ap) {
+        const r = await patient(`https://itunes.apple.com/lookup?id=${s.ap}&country=${cc}`);
+        if (r.ok && (await r.json()).resultCount) return `${cc}/song/${s.ap}`;
+      }
+      const id = await artist(),
+        g = id && pick(await ofArtist(id, c), s, names(s)[0]);
+      if (g) return `${cc}/song/${g.ap}`;
+    } catch (e) {}
+  }
+  return '';
+}
 /* The same question put by our own server, to Apple and then to Deezer. It is one of many that Apple counts together, so Apple often
    tells it to wait. */
 export async function askServer(s, base = '') {

@@ -4,9 +4,10 @@ import { signal } from '@preact/signals';
 import { at } from '../core/router.js';
 import { Icon, Mark } from './icons.jsx';
 import { Mini, NowPlaying } from './player.jsx';
+import { Whole } from './whole.jsx';
 import { SheetHost, MenuHost, ToastHost, Mosaic } from './kit.jsx';
 import { user, profile, isOwner, initials } from '../core/account.js';
-import { rooms } from '../core/store.js';
+import { get, loved, rooms } from '../core/store.js';
 import * as P from '../core/player.js';
 
 const TABS = [
@@ -20,7 +21,7 @@ const tabOf = p =>
     ? '/'
     : p.startsWith('/globe')
       ? '/globe'
-      : /^\/(playlists|p\/|new|life)/.test(p)
+      : /^\/(playlists|p\/|new|life|smart)/.test(p)
         ? '/playlists'
         : /^\/(history|tree|genre)/.test(p)
           ? '/history'
@@ -29,9 +30,16 @@ const tabOf = p =>
             : '';
 export const slim = signal(false);
 export const Avatar = () => (
-  <a class="avatar" href="/you" aria-label="You">
-    {profile.value?.handle ? initials() : <Icon n="person" />}
-  </a>
+  <>
+    {isOwner.value && (
+      <a class="ib sm own" href={'/admin/' + get('admin', 'overview')} aria-label="Admin">
+        <Icon n="chart" />
+      </a>
+    )}
+    <a class="avatar" href="/you" aria-label="You">
+      {profile.value?.handle ? initials() : <Icon n="person" />}
+    </a>
+  </>
 );
 
 export function Shell({ children }) {
@@ -97,6 +105,12 @@ export function Shell({ children }) {
           <Icon n="plus" />
           New playlist
         </a>
+        {Object.keys(loved.value).length > 0 && (
+          <a class={'nav' + (p === '/smart/loved' ? ' on' : '')} href="/smart/loved">
+            <Icon n="heart_fill" />
+            Loved songs
+          </a>
+        )}
         {rooms.value.slice(0, 8).map(r => (
           <a key={r.id} class={'nav' + (p === '/p/' + r.id ? ' on' : '')} href={'/p/' + r.id}>
             <Icon n="playlists" style="color:var(--fg-3)" />
@@ -151,6 +165,7 @@ export function Shell({ children }) {
         </div>
       )}
       <NowPlaying />
+      <Whole low={slim.value} />
       <SheetHost />
       <MenuHost />
       <ToastHost />

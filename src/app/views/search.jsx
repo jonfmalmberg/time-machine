@@ -17,11 +17,14 @@ import {
   Spin,
   openSheet,
   Sheet,
+  Pick,
+  Virtual,
 } from '../ui/kit.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { Avatar } from '../ui/shell.jsx';
 import { go, at } from '../core/router.js';
-import { get, put, fmtYear, plural, year } from '../core/store.js';
+import { get, put, fmtYear, plural, shape } from '../core/store.js';
+import { KINDS as OWN, facts, narrow, rowsOf } from '../core/smart.js';
 import * as P from '../core/player.js';
 import { track } from '../core/track.js';
 
@@ -160,6 +163,7 @@ const HUES = [
 ];
 export function SearchView() {
   const q = at.value.q.q || '',
+    own = OWN[at.value.q.in] ? at.value.q.in : '', // among the songs with a heart, or those heard, instead of the whole library
     L = lib.value,
     [t, set] = useState(q),
     tm = useRef(0);
@@ -169,25 +173,29 @@ export function SearchView() {
   const input = v => {
     set(v);
     clearTimeout(tm.current);
-    tm.current = setTimeout(
-      () => go('/search' + (v.trim() ? '?q=' + encodeURIComponent(v.trim()) : ''), { quiet: true }),
-      160,
-    );
+    tm.current = setTimeout(() => look(v, own), 160);
   };
-  const F = useSearch(q),
+  const look = (v, w) => {
+    const u = new URLSearchParams();
+    if (v.trim()) u.set('q', v.trim());
+    if (w) u.set('in', w);
+    go('/search' + (u.size ? '?' + u : ''), { quiet: true });
+  };
+  const F = useSearch(own ? '' : q),
     R = q ? { ...F, places: findPlaces(q), genres: findGenres(q) } : null,
     none = R && L && R.done && !R.songs.length && !R.artists.length && !R.places.length && !R.genres.length;
   useEffect(() => {
-    if (!q) return;
+    if (!q || own) return;
     const x = setTimeout(() => {
       track('search', { q: q.slice(0, 60), n: R ? R.songs.length + R.artists.length : -1 });
       const rec = [q, ...get('recent', []).filter(r => !q.startsWith(r) && r !== q)].slice(0, 8);
       put('recent', rec);
     }, 1600);
     return () => clearTimeout(x);
-  }, [q, !!L]);
+  }, [q, own, !!L]);
   const ctx = { kind: 'search', title: 'Search: ' + q },
-    c = core.value;
+    c = core.value,
+    mine = rowsOf('loved').length + rowsOf('lately').length > 0;
   return (
     <main class="page">
       <div class="top">
@@ -200,7 +208,23 @@ export function SearchView() {
       <div class="stickys">
         <SearchField value={t} onInput={input} auto />
       </div>
-      {!q ? (
+      {mine && (
+        <div style="margin:10px 0 2px;max-width:420px">
+          <Seg
+            label="Where to search"
+            value={own}
+            onChange={w => look(t, w)}
+            options={[
+              ['', 'Everything'],
+              ['loved', 'Loved'],
+              ['lately', 'Heard'],
+            ]}
+          />
+        </div>
+      )}
+      {own ? (
+        <Own kind={own} q={q} />
+      ) : !q ? (
         <>
           <Browse c={c} />
         </>
@@ -266,6 +290,33 @@ export function SearchView() {
         </div>
       )}
     </main>
+  );
+}
+/* A search among one's own songs. Without words it is the whole list. */
+function Own({ kind, q }) {
+  useEffect(() => {
+    facts();
+  }, []);
+  const all = rowsOf(kind),
+    L = useMemo(() => narrow(all, { q, sort: 'new' }), [all, q]);
+  return L.length ? (
+    <>
+      <div class="row" style="margin:14px 0 2px">
+        <span class="cap grow num">{plural(L.length, 'song')}</span>
+        <a
+          class="cap"
+          style="color:var(--accent);font-weight:600"
+          href={'/smart/' + kind + (q ? '?q=' + encodeURIComponent(q) : '')}
+        >
+          {OWN[kind].title}
+        </a>
+      </div>
+      <SongsOf rows={L.slice(0, 300).map(r => r.s)} ctx={{ kind, title: OWN[kind].title, href: '/smart/' + kind }} />
+    </>
+  ) : (
+    <Empty icon={OWN[kind].icon} title={q ? `Nothing for “${q}” here` : 'Nothing here yet'}>
+      {kind === 'loved' ? 'Tap the heart on a song and it is found here.' : 'Songs you listen to are found here.'}
+    </Empty>
   );
 }
 export function ArtistTile({ a }) {
@@ -361,31 +412,6 @@ function Browse({ c }) {
 }
 
 /* ---- the library ---- */
-const Pick = ({ label, value, onClear, onClick }) => (
-  <span
-    class={'chip' + (value ? ' on' : '')}
-    role="button"
-    tabIndex={0}
-    onClick={onClick}
-    onKeyDown={e => e.key === 'Enter' && onClick(e)}
-  >
-    {value || label}
-    {value ? (
-      <button
-        aria-label={'Clear ' + label}
-        onClick={e => {
-          e.stopPropagation();
-          onClear();
-        }}
-        style="display:grid;place-items:center;width:20px;height:20px;margin-right:-6px"
-      >
-        <Icon n="x" style="width:9px;height:9px" />
-      </button>
-    ) : (
-      <Icon n="down" />
-    )}
-  </span>
-);
 export function pickFrom(title, rows, on) {
   openSheet(({ close }) => <PickSheet title={title} rows={rows} on={on} close={close} />);
 }
@@ -446,46 +472,6 @@ const pickGenre = on =>
     on,
   );
 
-/* Only the rows near the screen are drawn, so a hundred thousand songs scroll as easily as ten. */
-function Virtual({ n, h, render, cols = 1 }) {
-  tick.value;
-  const r = useRef(),
-    [w, set] = useState([0, 30]);
-  const rows = Math.ceil(n / cols);
-  useEffect(() => {
-    let k = 0;
-    const f = () => {
-      k = 0;
-      const b = r.current?.getBoundingClientRect();
-      if (!b) return;
-      const a = Math.max(0, Math.floor(-b.top / h) - 6),
-        z = Math.min(rows, Math.ceil((innerHeight - b.top) / h) + 8);
-      set(o => (o[0] === a && o[1] === z ? o : [a, z]));
-    };
-    const g = () => {
-      k ||= requestAnimationFrame(f);
-    };
-    f();
-    addEventListener('scroll', g, { passive: true });
-    addEventListener('resize', g);
-    return () => {
-      removeEventListener('scroll', g);
-      removeEventListener('resize', g);
-    };
-  }, [n, cols]);
-  const out = [];
-  for (let i = w[0] * cols; i < Math.min(n, w[1] * cols); i++) out.push(render(i));
-  return (
-    <div ref={r} style={`position:relative;height:${rows * h}px`}>
-      <div
-        style={`position:absolute;left:0;right:0;top:${w[0] * h}px;display:grid;grid-template-columns:repeat(${cols},minmax(0,1fr));column-gap:36px`}
-      >
-        {out}
-      </div>
-    </div>
-  );
-}
-
 const KINDS = [
   ['songs', 'Songs'],
   ['artists', 'Artists'],
@@ -506,7 +492,7 @@ export function LibraryView({ kind = 'songs' }) {
     go('/library/' + kind + (s ? '?' + s : ''), { quiet: true });
   };
   const [t, setT] = useState('');
-  const wide = innerWidth >= 900;
+  const wide = shape.value === 'wide';
   const body = () => {
     if (kind === 'songs') {
       if (!L) return <Skeleton n={10} />;

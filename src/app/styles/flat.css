@@ -1,0 +1,294 @@
+/* A phone on its side: wide, but with little height, and a camera or a round corner at each end. It keeps the phone's own layout with
+   everything laid beside instead of below. The page asks the same question in core/store.js (`shape`). */
+@media (max-height: 499px) and (min-width: 560px) {
+  :root {
+    --ends: max(22px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+    --gut: var(--ends);
+    --tabs: 46px;
+    --low: max(8px, calc(var(--safe-b) - 6px));
+    --dock: calc(var(--tabs) + var(--low) + 8px);
+  }
+  .page {
+    padding-top: calc(var(--safe-t) + 10px);
+    padding-bottom: calc(var(--dock) + 18px);
+  }
+  .big {
+    font-size: 29px;
+  }
+  .sec {
+    margin-top: 26px;
+  }
+  .toast {
+    bottom: calc(var(--dock) + 6px);
+  }
+
+  /* the dock: tabs, player and search in one row */
+  .dock {
+    left: var(--ends);
+    right: var(--ends);
+    bottom: var(--low);
+  }
+  .tabs {
+    width: 352px;
+    padding: 3px;
+    border-radius: 23px;
+  }
+  .tabs a {
+    grid-auto-flow: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: 12px;
+    border-radius: 20px;
+  }
+  .tabs a svg {
+    width: 18px;
+    height: 18px;
+  }
+  .find {
+    border-radius: 23px;
+  }
+  .find svg {
+    width: 19px;
+    height: 19px;
+  }
+  .mini {
+    left: 360px;
+    right: calc(var(--tabs) + 8px);
+    bottom: 0;
+    height: var(--tabs);
+    border-radius: 23px;
+    gap: 9px;
+    padding: 0 5px 0 7px;
+  }
+  .mini .art {
+    --s: 32px;
+    --r: 8px;
+  }
+  .mini .tx b {
+    font-size: 13.5px;
+  }
+  .mini .tx span {
+    font-size: 11.5px;
+  }
+  .dock.slim .mini {
+    bottom: 0;
+  }
+
+  /* the front page: the globe at the left, the year at the right */
+  .hero {
+    height: calc(100dvh - var(--dock) + 6px);
+  }
+  .hero canvas {
+    -webkit-mask: linear-gradient(#000 82%, transparent 99%);
+    mask: linear-gradient(#000 82%, transparent 99%);
+  }
+  .hero .say {
+    left: 50%;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    align-content: center;
+    padding-left: 0;
+  }
+  .hero .say .yr {
+    font-size: 72px;
+  }
+  .hero .say .pl {
+    font-size: 22px;
+  }
+  .hero .acts {
+    margin-top: 12px;
+  }
+
+  /* the globe: its panel at the right */
+  .gtop,
+  .ttop {
+    left: var(--ends);
+    right: var(--ends);
+    top: 12px;
+  }
+  .gy b {
+    font-size: 42px;
+  }
+  .gbot,
+  .has-player .gbot {
+    left: auto;
+    right: var(--ends);
+    width: 380px;
+    bottom: calc(var(--dock) + 2px);
+  }
+  .gpanel {
+    border-radius: 26px;
+  }
+  .tpick,
+  .has-player .tpick {
+    left: auto;
+    right: var(--ends);
+    width: 400px;
+    bottom: calc(var(--dock) + 2px);
+  }
+
+  /* now playing: the picture at the left, everything else at the right */
+  .np .body {
+    max-width: none;
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+    grid-template-rows: 22px 1fr repeat(7, auto) 1fr;
+    column-gap: 34px;
+    padding: 6px var(--ends) var(--low);
+  }
+  .np .grab {
+    grid-column: 1 / -1;
+    height: 22px;
+  }
+  .np .stage,
+  .np .queue {
+    grid-column: 1;
+    grid-row: 2 / -1;
+    padding: 0;
+  }
+  .np .stage .art {
+    width: min(100%, calc(100dvh - 66px));
+  }
+  .np.listed[class*='whole-'] .stage {
+    grid-row: 2 / 6;
+    align-self: start;
+  }
+  .np.listed[class*='whole-'] .queue {
+    grid-row: 6 / -1;
+  }
+
+  /* the small window of a service's player */
+  .whole.small,
+  .whole.off,
+  .whole.small.low {
+    right: var(--ends);
+    bottom: calc(var(--dock) + 4px);
+  }
+  .whole[data-by='apple'].small,
+  .whole[data-by='spotify'].small {
+    width: 320px;
+  }
+  .whole.small.over-globe {
+    top: auto;
+    bottom: calc(var(--dock) + 4px);
+    left: var(--ends);
+    right: auto;
+  }
+  .np .ttl,
+  .np .from,
+  .np .scrub,
+  .np .tm,
+  .np .ctl,
+  .np .alt,
+  .np .src {
+    grid-column: 2;
+  }
+  .np .ttl {
+    grid-row: 3;
+    margin-top: 0;
+  }
+  .np .ttl b {
+    font-size: 21px;
+  }
+  .np .ttl .ar {
+    font-size: 16px;
+  }
+  .np .from {
+    grid-row: 4;
+    justify-self: start;
+  }
+  .np .scrub {
+    grid-row: 5;
+    margin-top: 8px;
+  }
+  .np .tm {
+    grid-row: 6;
+  }
+  .np .ctl {
+    grid-row: 7;
+    margin: 4px 0;
+  }
+  .np .alt {
+    grid-row: 8;
+  }
+  .np .ctl button {
+    width: 54px;
+    height: 54px;
+  }
+  .np .ctl svg {
+    width: 28px;
+    height: 28px;
+  }
+  .np .ctl .pp svg {
+    width: 36px;
+    height: 36px;
+  }
+  .np .src {
+    grid-row: 9;
+    margin-top: 6px;
+  }
+
+  /* sheets stand in the middle and may use the whole height */
+  .sheet {
+    left: max(var(--ends), calc(50% - 320px));
+    right: max(var(--ends), calc(50% - 320px));
+    max-height: calc(100dvh - 10px);
+    border-radius: 28px 28px 0 0;
+  }
+  .sheet .grab {
+    height: 20px;
+  }
+
+  /* listening through: the picture beside the words */
+  .lt {
+    padding: 12px var(--ends) var(--low);
+  }
+  .lt header,
+  .lc {
+    max-width: 720px;
+  }
+  .lc-ch {
+    margin-top: 6px;
+  }
+  .lc {
+    display: grid;
+    grid-template-columns: min(44dvh, 210px) minmax(0, 1fr);
+    grid-auto-rows: min-content;
+    column-gap: 28px;
+    align-content: center;
+    text-align: left;
+  }
+  .lart {
+    grid-row: 1 / span 8;
+    width: 100%;
+    margin: 0;
+  }
+  .lc h2 {
+    font-size: 23px;
+  }
+  .lw {
+    margin-top: 8px;
+    font-size: 15px;
+  }
+  .lb {
+    margin: 6px 0 2px;
+  }
+  .r {
+    width: 54px;
+    height: 54px;
+  }
+  .r.sm {
+    width: 44px;
+    height: 44px;
+  }
+  .r svg,
+  .r.yes svg {
+    width: 23px;
+    height: 23px;
+  }
+  .world {
+    height: 300px;
+  }
+}

@@ -623,7 +623,7 @@ button.li:active {
     display: none;
   }
 }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (min-height: 500px) {
   .songs.cols {
     columns: 2;
     column-gap: 36px;
@@ -865,7 +865,7 @@ button.li:active {
   width: 12px;
   height: 12px;
 }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (min-height: 500px) {
   .sheet {
     left: 50%;
     right: auto;
@@ -943,6 +943,13 @@ button.li:active {
 }
 .menu .on {
   font-weight: 600;
+}
+.menu small {
+  display: block;
+  color: var(--fg-2);
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.3;
 }
 .menu hr {
   border: 0;
@@ -1127,7 +1134,7 @@ button.li:active {
 .side {
   display: none;
 }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (min-height: 500px) {
   .dock {
     left: calc(var(--side) + 24px);
     right: 24px;
@@ -1233,6 +1240,142 @@ button.li:active {
   height: 17px;
 }
 
+/* ---- the player of a service that plays whole songs: in the now-playing screen, or a small window above the bars ---- */
+.whole {
+  position: fixed;
+  z-index: 62;
+  border-radius: 18px;
+  background: #000;
+  color: #fff;
+  overflow: hidden;
+}
+.whole.off {
+  visibility: hidden;
+  pointer-events: none;
+}
+.whole.big {
+  border-radius: 16px;
+}
+.whole.small,
+.whole.off {
+  right: 14px;
+  bottom: calc(var(--dock) + 70px);
+  width: 200px;
+  box-shadow:
+    0 0 0 0.5px rgba(255, 255, 255, 0.14),
+    0 16px 44px rgba(0, 0, 0, 0.42);
+  transition: bottom 0.5s var(--spring);
+}
+.whole.small.low {
+  bottom: calc(var(--dock) + 8px);
+}
+.wh-bar {
+  display: flex;
+  align-items: center;
+  height: 34px;
+  cursor: grab;
+  touch-action: none;
+}
+.whole.big .wh-bar {
+  display: none;
+}
+.wh-bar:active {
+  cursor: grabbing;
+}
+.wh-bar i {
+  width: 36px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.32);
+  margin: 0 auto;
+}
+.wh-bar button {
+  width: 52px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  color: rgba(255, 255, 255, 0.78);
+}
+.wh-bar svg {
+  width: 14px;
+  height: 14px;
+}
+.wh-in {
+  position: relative;
+  height: 200px;
+}
+.whole[data-by='spotify'] .wh-in {
+  height: 80px;
+}
+.whole[data-by='apple'] .wh-in {
+  height: 175px;
+}
+.whole.big .wh-in {
+  height: 100%;
+}
+.whole[data-by='spotify'].big,
+.whole[data-by='apple'].big {
+  background: none;
+}
+.wh-in > div {
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+}
+.whole:not(.off) .wh-in > .on {
+  visibility: visible;
+}
+.whole iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.whole[data-by='spotify'].small,
+.whole[data-by='apple'].small {
+  width: min(356px, calc(100vw - 28px));
+}
+/* on the globe the foot is taken, so it stands at the top */
+.whole.small.over-globe {
+  top: calc(var(--safe-t) + 74px);
+  bottom: auto;
+}
+/* what lies under it can be scrolled out from under it */
+[data-whole='youtube'] .page {
+  padding-bottom: calc(var(--dock) + 320px);
+}
+[data-whole='spotify'] .page {
+  padding-bottom: calc(var(--dock) + 210px);
+}
+[data-whole='apple'] .page {
+  padding-bottom: calc(var(--dock) + 305px);
+}
+@media (min-width: 900px) and (min-height: 500px) {
+  .whole.small,
+  .whole.off,
+  .whole.small.low {
+    right: 24px;
+    bottom: 98px;
+    width: 400px;
+  }
+  .whole.small .wh-in {
+    height: 225px;
+  }
+  .whole.small.over-globe {
+    top: 84px;
+    width: 356px;
+  }
+  .whole.small.over-globe .wh-in {
+    height: 200px;
+  }
+  .np.whole-youtube {
+    width: 640px;
+  }
+  .np.whole-youtube .body {
+    max-width: none;
+  }
+}
+
 /* ---- now playing ---- */
 .np {
   position: fixed;
@@ -1294,6 +1437,7 @@ button.li:active {
   flex: 1;
   min-height: 0;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
   padding: 10px 0;
 }
@@ -1308,11 +1452,27 @@ button.li:active {
 .np .stage .art.rest {
   transform: scale(0.82);
 }
-.np .stage iframe {
+/* the place kept free for the player of YouTube, Spotify or Apple Music */
+.np .hole {
   width: 100%;
-  border: 0;
   border-radius: 16px;
-  background: #000;
+}
+.np.whole-youtube .hole {
+  aspect-ratio: 16 / 9;
+  min-height: 200px;
+}
+.np.whole-spotify .hole {
+  height: min(352px, 44dvh);
+}
+.np.whole-apple .hole {
+  height: 175px;
+}
+.np.listed .stage {
+  flex: none;
+  padding: 6px 0 4px;
+}
+.np.listed.whole-spotify .hole {
+  height: 152px;
 }
 .np .ttl {
   display: flex;
@@ -1418,23 +1578,6 @@ button.li:active {
 .np .alt .ib.on {
   background: rgba(255, 255, 255, 0.2);
 }
-.np .full {
-  display: flex;
-  gap: 8px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  margin: 10px -26px 0;
-  padding: 0 26px;
-}
-.np .full .chip {
-  background: rgba(255, 255, 255, 0.14);
-  color: #fff;
-  height: 38px;
-}
-.np .full .chip.on {
-  background: #fff;
-  color: #111;
-}
 .np .src {
   color: rgba(255, 255, 255, 0.5);
   font-size: 11.5px;
@@ -1464,7 +1607,7 @@ button.li:active {
 .np .queue .song + .song::before {
   background: rgba(255, 255, 255, 0.12);
 }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (min-height: 500px) {
   .np {
     left: auto;
     right: 18px;

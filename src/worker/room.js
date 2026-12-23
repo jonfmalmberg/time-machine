@@ -4,7 +4,8 @@
 import { DurableObject } from 'cloudflare:workers';
 import { RemoteShelf } from './shelf.js';
 import { plan, chapter, polish, revise, reviseByRule, title, line, bump } from './agent.js';
-import { fold, NOW } from '../shared/model.js';
+import { note } from '../shared/cook.js';
+import { fold, song, NOW } from '../shared/model.js';
 const S = (v, n) =>
   String(v ?? '')
     .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '')
@@ -133,7 +134,7 @@ export class Room extends DurableObject {
       artists = new Map(),
       cap = o.length > 45 ? 3 : 2,
       count = x => {
-        used.add(x.s.id);
+        note(used, x.s);
         const a = x.s.aids[0] || x.s.artist;
         artists.set(a, (artists.get(a) || 0) + 1);
       },
@@ -480,6 +481,7 @@ export class Room extends DurableObject {
     const used = new Set([...kept.map(s => s.id), ...d.gone.map(g => g.id)]),
       artists = new Map();
     for (const s of kept) {
+      note(used, song(s.s));
       const a = s.s[3]?.[0] || s.s[2];
       artists.set(a, (artists.get(a) || 0) + 1);
     }
@@ -495,7 +497,7 @@ export class Room extends DurableObject {
         return (d.chapters.find(z => z.from && y >= z.from - 1 && y <= z.to) || c).id;
       },
       take = (x, c) => {
-        used.add(x.s.id);
+        note(used, x.s);
         artists.set(by(x.s), (artists.get(by(x.s)) || 0) + 1);
         add.push({ ...x, ch: home(x, c) });
       };

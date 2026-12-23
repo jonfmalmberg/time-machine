@@ -3,7 +3,7 @@
 
 python3 tests/app.py [address]      default http://localhost:8787"""
 
-import re, sys, time
+import io, os, re, sys, time, wave
 from playwright.sync_api import sync_playwright, expect
 
 B = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8787').rstrip('/')
@@ -44,7 +44,10 @@ PAGES = [
     '/tree?g=bossa',
     '/genre/bossa',
     '/genre/afrobeat',
+    '/smart/loved',
+    '/smart/lately',
     '/you',
+    '/you/stamps',
     '/settings',
     '/connect',
     '/about',
@@ -64,9 +67,13 @@ with sync_playwright() as pw:
 
     def device(kind, theme='dark', w=None):
         c = b.new_context(
-            viewport={'width': w or 393, 'height': 852} if kind == 'phone' else {'width': 1360, 'height': 860},
-            is_mobile=kind == 'phone',
-            has_touch=kind == 'phone',
+            viewport={
+                'phone': {'width': w or 393, 'height': 852},
+                'flat': {'width': w or 956, 'height': 440 if w is None else 360},
+                'desk': {'width': 1360, 'height': 860},
+            }[kind],
+            is_mobile=kind != 'desk',
+            has_touch=kind != 'desk',
             color_scheme=theme,
             ignore_https_errors=True,
         )
@@ -79,7 +86,13 @@ with sync_playwright() as pw:
         return p
 
     # ---- every screen opens, has a heading, fits the width and raises no error ----
-    for kind, theme, w in (('phone', 'dark', 360), ('phone', 'light', 393), ('desk', 'dark', None)):
+    for kind, theme, w in (
+        ('phone', 'dark', 360),
+        ('phone', 'light', 393),
+        ('desk', 'dark', None),
+        ('flat', 'dark', None),  # a phone on its side
+        ('flat', 'light', 640),
+    ):
         p = device(kind, theme, w)
         for u in PAGES:
             p.errs.clear()
@@ -94,6 +107,9 @@ with sync_playwright() as pw:
             ok(f'{kind} {theme} {u} fits', wide <= 0, f'{wide}px too wide')
             ok(f'{kind} {theme} {u} shows something', text > 20, text)
             ok(f'{kind} {theme} {u} without errors', not p.errs, p.errs)
+            if kind == 'flat':
+                side = p.evaluate("getComputedStyle(document.querySelector('.side')).display")
+                ok(f'{kind} {theme} {u} keeps the phone layout', side == 'none', side)
         p.context.close()
     p = device('phone')
     title = lambda: p.locator('.mini .t, .mini b').first.inner_text(timeout=8000)
@@ -113,7 +129,44 @@ with sync_playwright() as pw:
     p.wait_for_timeout(600)
     p.goto(B + '/you')
     p.wait_for_timeout(1200)
-    ok('and is kept', 'loved' in p.locator('main').inner_text().lower(), p.locator('main').inner_text()[:300])
+    ok('and is kept', p.locator('a.way', has_text='Loved songs').locator('b').inner_text() == '1')
+    top = p.evaluate("document.querySelector('.ways').getBoundingClientRect().bottom")
+    ok('the ways on are at the top of the page', top < 852, top)
+    # ---- loved songs: a list that keeps itself, searched, narrowed and kept under a name ----
+    p.locator('a.way', has_text='Loved songs').click()
+    p.wait_for_selector('.shead')
+    name = p.locator('.song .tt').first.inner_text()
+    p.locator('main input').fill('zzzqqq')
+    p.wait_for_timeout(400)
+    ok('a search among loved songs leaves out what does not fit', p.locator('.song').count() == 0)
+    p.locator('main input').fill(name.split()[0])
+    p.wait_for_timeout(400)
+    ok('and finds what does', p.locator('.song .tt').first.inner_text() == name)
+    p.locator('main [aria-label=More]').click()
+    p.locator('.menu button', has_text='Keep as a list').click()
+    p.locator('.sheet input').fill('My test list')
+    p.locator('.sheet .btn.prime').click()
+    p.wait_for_timeout(700)
+    ok(
+        'a way of looking is kept as a list',
+        p.locator('h1').inner_text() == 'My test list',
+        p.locator('h1').inner_text(),
+    )
+    p.goto(B + '/playlists')
+    p.wait_for_timeout(700)
+    t = p.locator('main').inner_text()
+    ok('and stands among the playlists', 'My test list' in t and 'Loved songs' in t, t[:300])
+    p.goto(B + '/search?in=loved')
+    p.wait_for_timeout(900)
+    ok('search can look among loved songs only', p.locator('.song').count() == 1, p.locator('.song').count())
+    # ---- a link to a year keeps the year while the dial turns to it ----
+    p.goto(B + '/globe?p=JP&y=1964')
+    p.wait_for_timeout(3000)
+    ok(
+        'the globe opens at the year of the link',
+        p.locator('.gy b').inner_text() == '1964',
+        p.locator('.gy b').inner_text(),
+    )
     # ---- search ----
     p.goto(B + '/search')
     p.locator('input').first.fill('teresa teng')
@@ -224,6 +277,128 @@ with sync_playwright() as pw:
     q.wait_for_timeout(3500)
     ok('an iPhone asks our server for a missing sound', asked and all('/api/sound' in u for u in asked), asked)
     q.context.close()
+    # ---- whole songs: one player for the whole visit, and every button tells the truth ----
+    STAND = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'stand')
+    js = lambda name: dict(
+        body=open(os.path.join(STAND, name), encoding='utf-8').read(), content_type='text/javascript'
+    )
+    f = io.BytesIO()
+    with wave.open(f, 'wb') as w:
+        w.setparams((1, 2, 8000, 0, 'NONE', ''))
+        w.writeframes(bytes(16000 * 4))  # four seconds of nothing, for a preview
+    for kind in ('phone', 'flat', 'desk'):
+        q = device(kind)
+        video = {}
+
+        def place(r):
+            a = r.fetch()
+            j = a.json()
+            for i, s in enumerate(j['s']):
+                s[9] = ['video%06d' % i, '', 'dead%07d' % i][
+                    i % 3
+                ]  # one with a video, one without, one whose owner forbids it
+                video[s[1]] = s[9]
+            r.fulfill(response=a, json=j)
+
+        q.route('https://www.youtube.com/iframe_api', lambda r: r.fulfill(**js('youtube.js')))
+        q.route('https://open.spotify.com/embed/iframe-api/v1', lambda r: r.fulfill(**js('spotify.js')))
+        q.route('**/d/*/c/GB/1980.json', place)
+        q.route(re.compile(r'\.m4a'), lambda r: r.fulfill(body=f.getvalue(), content_type='audio/wav'))
+        q.goto(B + '/place/GB/1985')
+        q.locator('.song').first.click()
+        q.wait_for_selector('.mini')
+        on = lambda: q.locator('.np .ttl b').inner_text()
+        by = lambda: q.locator('.whole').get_attribute('data-by')
+        state = lambda: q.evaluate('window.yt?.now?.state')
+        button = lambda: q.locator('.mini [aria-label=Pause], .mini [aria-label=Play]').get_attribute('aria-label')
+
+        def until(what, yes, wait=6000):
+            for _ in range(wait // 100):
+                if yes():
+                    return ok(f'{kind}: {what}', True)
+                q.wait_for_timeout(100)
+            ok(f'{kind}: {what}', False, (on(), video.get(on()), by(), state(), button()))
+
+        def songs_until(yes):
+            for _ in range(12):
+                if yes(video.get(on(), '')):
+                    return
+                q.locator('.np [aria-label=Next]').click()
+                q.wait_for_timeout(500)
+
+        q.locator('.mini').click()
+        q.wait_for_selector('.np.in')
+        q.locator('.np .chip').click()
+        q.locator('.menu button', has_text='YouTube').click()
+        songs_until(lambda v: v.startswith('video'))
+        until('a whole song plays with YouTube', lambda: by() == 'youtube' and state() == 1)
+        q.evaluate('window.yt.length = 60')
+        until('and the small player knows it', lambda: button() == 'Pause')
+        a = on()
+        q.locator('.np [aria-label=Queue]').click()
+        q.wait_for_timeout(800)
+        ok(f'{kind}: the list does not stop it', state() == 1 and q.evaluate('window.yt.made') == 1)
+        q.locator('.np .grab').click()
+        q.wait_for_timeout(900)
+        r = q.evaluate(
+            "(({left, top, right, bottom}) => [left, top, right - left, bottom - top, innerWidth - right, innerHeight - bottom])(document.querySelector('.wh-in').getBoundingClientRect())"
+        )
+        ok(f'{kind}: it stays in sight, large enough', min(r[:2] + r[4:]) >= 0 and r[2] >= 200 and r[3] >= 200, r)
+        ok(f'{kind}: and plays on', state() == 1 and q.evaluate('window.yt.made') == 1)
+        q.locator('.mini [aria-label=Pause]').click()
+        until('the small player pauses it', lambda: state() == 2 and button() == 'Play')
+        ok(f'{kind}: the page says so too', q.locator('main .song.now .eq.still').count() == 1)
+        q.evaluate('window.yt.now.playVideo()')  # as if its own button were pressed
+        until('its own button is noticed', lambda: button() == 'Pause')
+        q.evaluate("history.pushState(null, '', '/song/x'); dispatchEvent(new PopStateEvent('popstate'))")
+        q.wait_for_timeout(500)
+        q.go_back()
+        q.wait_for_timeout(500)
+        ok(f'{kind}: it plays on from page to page', state() == 1 and q.evaluate('window.yt.made') == 1)
+        q.evaluate('window.yt.now.seekTo(59.7)')
+        until('the next song begins by itself', lambda: on() != a)
+        seen = set()
+        for _ in range(60):  # songs of six seconds, some without a video: the music must never stop
+            v = video.get(on(), '?')
+            seen.add((v[:4], by() or 'preview', button()))
+            if by() == 'youtube':
+                q.evaluate('window.yt.now.t = Math.max(window.yt.now.t, window.yt.length - 0.5)')
+            q.wait_for_timeout(150)
+        ok(
+            f'{kind}: a song without a video plays its preview and the list goes on',
+            {('vide', 'youtube', 'Pause'), ('', 'preview', 'Pause'), ('dead', 'preview', 'Pause')} <= seen,
+            seen,
+        )
+        q.locator('.mini').click()
+        q.wait_for_timeout(700)
+        songs_until(lambda v: v.startswith('video'))
+        until('YouTube again', lambda: by() == 'youtube' and state() == 1)
+        q.locator('.np .grab').click()
+        q.wait_for_timeout(900)
+        q.locator('.whole [aria-label^=Close]').click()
+        until('closing the window ends it', lambda: state() == 2 and not by() and button() == 'Play')
+        # Spotify, and Apple's player, which nobody can steer
+        q.goto(B + '/song/4dzkbe7vmb')
+        q.locator('.btn.prime', has_text='Play').first.click()
+        q.locator('.mini').click()
+        q.wait_for_selector('.np.in')
+        q.locator('.np .chip').click()
+        q.locator('.menu button', has_text='Spotify').click()
+        until('Spotify plays', lambda: by() == 'spotify' and button() == 'Pause')
+        q.locator('.np .pp').click()
+        until('and pauses', lambda: button() == 'Play')
+        q.locator('.np .chip').click()
+        q.locator('.menu button', has_text='Apple Music').first.click()
+        until('Apple Music is there', lambda: by() == 'apple')
+        ok(f'{kind}: no button pretends to steer it', q.locator('.np .pp').count() == 0)
+        q.locator('.np .grab').click()
+        q.wait_for_timeout(700)
+        ok(f'{kind}: nor on the page', q.locator('.btn.prime').first.inner_text().strip() == 'Play')
+        q.locator('.btn.prime').first.click()
+        q.wait_for_timeout(700)
+        ok(f'{kind}: it leads to its own', q.locator('.np.in').count() == 1)
+        ok(f'{kind}: no errors with whole songs', not q.errs, q.errs)
+        q.context.close()
     # ---- light and dark ----
     p.goto(B + '/settings')
     p.locator('.seg button', has_text='Light').click()

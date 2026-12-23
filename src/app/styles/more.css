@@ -608,7 +608,7 @@
   display: grid;
   gap: 12px;
 }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (min-height: 500px) {
   .chs {
     grid-template-columns: 1fr 1fr;
   }
@@ -796,7 +796,7 @@
 .has-player .tpick {
   bottom: calc(var(--dock) + 68px);
 }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (min-height: 500px) {
   .has-player .tpick {
     bottom: 100px;
   }
@@ -847,6 +847,132 @@
   -webkit-box-orient: vertical;
 }
 /* passport */
+.ways {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+@media (min-width: 560px) {
+  .ways {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.way {
+  position: relative;
+  display: grid;
+  gap: 1px;
+  padding: 14px 16px 13px;
+  border-radius: 22px;
+  background: var(--bg-2);
+  transition: transform 0.35s var(--spring);
+}
+:root:not([data-theme='dark']) .way {
+  box-shadow: 0 0 0 0.5px var(--glass-line);
+}
+.way:active {
+  transform: scale(0.97);
+}
+.way i {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 10px;
+  border-radius: 16px;
+  color: #fff;
+  background: var(--tint);
+}
+.way i svg {
+  width: 16px;
+  height: 16px;
+}
+.way b {
+  position: absolute;
+  right: 16px;
+  top: 15px;
+  font: 700 25px/1.15 var(--round);
+  letter-spacing: -0.025em;
+}
+.way span {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--fg-2);
+}
+.world {
+  margin-top: 10px !important;
+}
+/* lists that keep themselves */
+.scov {
+  position: relative;
+  display: block;
+}
+.scov .blank {
+  display: block;
+  aspect-ratio: 1;
+  border-radius: 18px;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--tint) 70%, #fff), var(--tint));
+}
+.scov > i {
+  position: absolute;
+  left: 9px;
+  bottom: 9px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  color: #fff;
+  background: var(--tint);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+}
+.scov > i svg {
+  width: 16px;
+  height: 16px;
+}
+.shead {
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+  margin: 4px 0 18px;
+}
+.shead .scov {
+  width: 128px;
+  flex: none;
+}
+.shead .grow {
+  min-width: 0;
+}
+.shead .big {
+  font-size: 27px;
+}
+.shead .sub {
+  margin: 3px 0 12px;
+}
+.shead .pair {
+  gap: 8px;
+}
+.shead .pair .btn {
+  min-height: 42px;
+  padding: 0 10px;
+  font-size: 15px;
+}
+@media (min-width: 700px) {
+  .shead .scov {
+    width: 190px;
+  }
+  .shead .big {
+    font-size: 40px;
+  }
+  .shead .pair {
+    max-width: 320px;
+  }
+}
+.own {
+  color: var(--fg-2);
+}
+.hbar .own {
+  margin-right: 6px;
+}
 .world {
   position: relative;
   height: min(100vw, 430px);
@@ -878,7 +1004,7 @@
   color: var(--fg-2);
   font-size: 13px;
 }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (min-height: 500px) {
   .world {
     height: 480px;
   }
@@ -923,6 +1049,15 @@
 }
 :root:not([data-theme='dark']) .stamps {
   box-shadow: 0 0 0 0.5px var(--glass-line);
+}
+/* On the You page they lie in one row that slides. */
+.stamps.rail {
+  grid-template-columns: none;
+  grid-auto-columns: var(--w);
+  gap: 4px;
+  padding: 16px 14px;
+  margin: 0;
+  scroll-padding: 0 14px;
 }
 .stamp {
   display: block;
@@ -1228,7 +1363,7 @@
   color: var(--accent);
   margin-bottom: 4px;
 }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (min-height: 500px) {
   .pair {
     max-width: 460px;
   }

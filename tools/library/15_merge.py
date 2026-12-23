@@ -11,6 +11,14 @@ from rapidfuzz import fuzz
 APPLY = '--apply' in sys.argv
 songs = {r['id']: r for r in rows('data/songs/*.json') if r.get('added') != 'catalogue'}
 arts = {r['id']: r for r in rows('data/artists/*.json')}
+notes = {
+    k
+    for k, s in songs.items()
+    if s['credits'] and NOTE.search(s['title']) and arts[s['credits'][0]['artist']]['name'] == s['title']
+}
+for k in notes:
+    del songs[k]
+print('notes read as songs', len(notes))
 mb_of = {
     **{a: r['mb'] for a, r in arts.items() if r.get('mb')},
     **{j['id']: j['mb'] for j in lines('artists_mb.jsonl')},
@@ -158,6 +166,29 @@ def parts(name, me=None):
     return out if len(out) > 1 else None
 
 
+# Some charts name everyone who sang a hit there, "The Beatles/Los Tammys": the song is that of the first one known for it, or of the
+# first one named. Where a service knows the name as it stands ("Miksu/Macloud") it stays.
+TK = collections.defaultdict(set)
+for s in rows('data/songs/*.json'):
+    for c in s['credits']:
+        TK[c['artist']] |= set(keys(s['title']))
+heard_ = {m['song'] for m in rows('data/media/*.json') if m.get('prev') or m.get('dz')}
+sung = 0
+for k, s in songs.items():
+    a = s['credits'][0]['artist'] if len(s['credits']) == 1 else None
+    name = arts[a]['name'] if a else ''
+    P = [x.strip() for x in name.split('/') if len(x.strip()) > 2]
+    if len(P) < 2 or a in mb_of:
+        continue
+    w = next((w for w in map(who, P) if w and w != a and TK[w] & set(keys(s['title']))), None)
+    if not w and k not in heard_:
+        w = who(P[0], True)
+    if w and w != a:
+        s['credits'] = [{'artist': w, 'role': 'main'}]
+        s['credit_text'] = name
+        sung += 1
+print('several singers of one hit, filed under the first', sung)
+n = collections.Counter(c['artist'] for s in songs.values() for c in s['credits'])
 split = {}
 same_as = {}
 for a, r in list(arts.items()):
@@ -531,6 +562,9 @@ for f in glob.glob(REPO + '/data/links/c/*/*.json') + glob.glob(REPO + '/data/li
     O = {}
     ch = False
     for r in L:
+        if r.get('song') in notes:
+            ch = True
+            continue
         if r.get('song') in same:
             r['song'] = same[r['song']]
             ch = True

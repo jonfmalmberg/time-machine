@@ -7,7 +7,7 @@ import { Icon } from '../ui/icons.jsx';
 import { Art, Flag, Seg, Spin, Eq, openSheet, Sheet, share } from '../ui/kit.jsx';
 import { core, country, heat, decade, genre } from '../core/data.js';
 import { made, charted, decadeOf, NOW, flag } from '../../shared/model.js';
-import { year, toast } from '../core/store.js';
+import { year, toast, shape } from '../core/store.js';
 import { at, go } from '../core/router.js';
 import * as P from '../core/player.js';
 import { track } from '../core/track.js';
@@ -88,33 +88,48 @@ export const zoomFor = iso => {
 };
 
 /* Names and sleeves that float over the globe. They are ordinary elements moved each frame, so they are sharp and can be tapped. */
+const OVER = '.gy b, .gy span, .gtop button, .gpanel, .gspin, .whole.small';
 function Pins({ g, items, onPick, sel }) {
   const box = useRef(),
     els = useRef(new Map());
   useEffect(() => {
     if (!g.current) return;
+    let over = [],
+      asked = 0;
     const place = G => {
-      const taken = [];
+      /* what lies over the globe, and so must not have a name under it; looked at a few times a second, because looking is slow */
+      const now = performance.now();
+      if (now - asked > 200) {
+        asked = now;
+        over = [...document.querySelectorAll(OVER)].map(e => e.getBoundingClientRect());
+      }
+      const at = box.current.getBoundingClientRect(),
+        taken = [];
       for (const it of items) {
         const el = els.current.get(it.k);
         if (!el) continue;
-        const p = G.project(it.lat, it.lon);
-        let on =
-          p.front &&
-          p.x > -30 &&
-          p.x < G.w + 30 &&
-          p.y > G.pad.t - 20 &&
-          p.y < G.h - G.pad.b + 26 &&
-          G.z >= (it.min || 0);
-        if (on && it.k !== sel)
-          for (const t of taken)
-            if (Math.abs(t[0] - p.x) < 64 && Math.abs(t[1] - p.y) < 56) {
+        const p = G.project(it.lat, it.lon),
+          half = Math.max(24, Math.min(48, it.name.length * 3.4)), // how far the name reaches to each side
+          x = p.x + at.left,
+          y = p.y + at.top;
+        let on = p.front && G.z >= (it.min || 0) && p.y > G.pad.t - 20 && p.y < G.h + 20;
+        if (on)
+          for (const r of over)
+            if (x + half > r.left && x - half < r.right && y + 38 > r.top && y - 26 < r.bottom) {
               on = false;
               break;
             }
-        if (on) taken.push([p.x, p.y]);
+        if (on && it.k !== sel)
+          for (const t of taken)
+            if (Math.abs(t[0] - p.x) < Math.max(64, half + t[2] + 6) && Math.abs(t[1] - p.y) < 56) {
+              on = false;
+              break;
+            }
+        if (on) taken.push([p.x, p.y, half]);
         el.style.transform = `translate(${p.x.toFixed(1)}px,${p.y.toFixed(1)}px) translate(-50%,-50%)`;
-        const o = on ? Math.min(1, (p.z - 0.28) * 5) : 0;
+        /* it fades towards the rim of the globe, and at the side of the screen before its name would be cut */
+        const side = (Math.min(p.x, G.w - p.x) - half * 0.6) / (half * 0.4 + 4),
+          o = on ? Math.max(0, Math.min(1, (p.z - 0.28) * 5, side)) : 0;
         el.style.opacity = o;
         el.style.pointerEvents = o > 0.4 ? 'auto' : 'none';
       }
@@ -142,6 +157,8 @@ function Pins({ g, items, onPick, sel }) {
 }
 
 const layer = signal('songs');
+/* Where the globe sits: clear of the panel, which lies below it, or beside it on a phone held sideways. */
+const PAD = { wide: { t: 40, b: 210 }, flat: { t: 6, b: 62, x: -190 }, tall: { t: 96, b: 300 } };
 export function GlobeView() {
   const c = core.value,
     cv = useRef(),
@@ -153,7 +170,8 @@ export function GlobeView() {
     [tops, setTops] = useState([]),
     [full, setFull] = useState(false),
     sy = useRef(y);
-  const wide = innerWidth >= 900;
+  const form = shape.value,
+    wide = form === 'wide';
   useEffect(() => {
     const Y = parseInt(q.y, 10);
     if (Y >= 1900 && Y <= NOW) year.value = Y;
@@ -166,7 +184,7 @@ export function GlobeView() {
       maxZ: 12,
       light: false,
       spin: s0 ? 0 : 2.2,
-      pad: wide ? { t: 40, b: 210 } : { t: 96, b: 300 },
+      pad: PAD[form],
       onTap: async p => {
         if (!p) return;
         const gr = await countryGrid(),
@@ -178,7 +196,7 @@ export function GlobeView() {
     }));
     if (G.failed) return;
     G.hover = async p => {
-      if (!wide) return;
+      if (shape.value !== 'wide') return;
       const w = G.pick(...p),
         gr = w && (await countryGrid()),
         i = w ? gr.at(w.lat, w.lon) : 0;
@@ -191,6 +209,12 @@ export function GlobeView() {
     G.setHeat(heatArray(year.value));
     return () => G.destroy();
   }, []);
+  useEffect(() => {
+    const G = g.current;
+    if (!G || G.failed) return;
+    G.pad = PAD[form];
+    G.size();
+  }, [form]);
   useEffect(() => {
     const G = g.current;
     if (!G || G.failed) return;
