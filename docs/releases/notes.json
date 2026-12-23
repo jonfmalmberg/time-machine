@@ -1,6 +1,56 @@
 {
  "rounds": [
   {
+   "id": "2026-12-23",
+   "date": "2026-12-23",
+   "title": "The new Time Machine",
+   "note": "",
+   "items": [
+    {
+     "id": "listen",
+     "asked": "Songs that play on the device without leaving the page, for each streaming service.",
+     "did": "Every list plays in the page on phone and desktop: 30 seconds a song, one after another, with no sign-in. For the whole song, the player's Whole song button opens YouTube, Apple Music or Spotify inside the page. Spotify and Apple Music play whole songs only to someone signed in to them in that browser; otherwise they play their own preview.",
+     "test": "Open a place, press Play, then Whole song. I could not hear a whole song from here, because that needs your own sign-in.",
+     "href": "/place/CL/2001"
+    },
+    {
+     "id": "agent",
+     "asked": "An agent cooks a playlist, I judge it song by song, and send it back.",
+     "did": "New playlist: say who it is for, and the site's own agent writes one in chapters with a reason for each song. Keep or take out each song, comment on it, then send it back and it answers with a new version. Listen through plays them one at a time, full screen, with two buttons.",
+     "test": "Make one for someone you know well and send it back once.",
+     "href": "/new"
+    },
+    {
+     "id": "mcp",
+     "asked": "An option to connect an agent directly, that can look things up and suggest missing songs.",
+     "did": "Your own Claude can do the same work through a connector: search the library, start a playlist, wait for your verdicts, edit it, export it, and suggest songs we lack. In a chat that supports it the playlist appears as a player with the same buttons.",
+     "test": "Settings, Connectors, add the address on this page, and ask for a playlist.",
+     "href": "/connect"
+    },
+    {
+     "id": "library",
+     "asked": "Song data up to date, and a strong and complete library.",
+     "did": "167,000 songs, up from 42,000, from every country, built by script from MusicBrainz, Apple, Deezer and ListenBrainz. Most have artwork and sound. The best known songs of every known artist are in.",
+     "test": "Search for ten songs you would expect. Release years for old recordings are sometimes those of a later pressing.",
+     "href": "/search"
+    },
+    {
+     "id": "globe",
+     "asked": "Keep the globe and the history of music.",
+     "did": "A new globe, drawn sharp at any zoom, with day and night where they really are, and countries that glow by how much there is to hear in the year on the dial. The course is eleven chapters with 72 songs playing as you read. The 55 genre stories that were held back in November are on their genres' pages.",
+     "test": "Spin the globe and drag the years.",
+     "href": "/globe"
+    },
+    {
+     "id": "me",
+     "asked": "The logbook, journey and data tabs, and the admin dashboards.",
+     "did": "All rebuilt. Your passport stamps a place when you listen there. A life in songs replaces the journeys: add places by pointing, drag the years. The library replaces the data tab. Admin has an overview, people, songs asked for, this review list and the plan.",
+     "test": "Sign in, then look at Admin.",
+     "href": "/admin"
+    }
+   ]
+  },
+  {
    "id": "2026-12-15",
    "date": "2026-12-15",
    "title": "24 new genres; release 14",

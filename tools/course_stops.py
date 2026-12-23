@@ -22,7 +22,7 @@ def main():
         c['stops'] = []
         for ref, note in L:
             a, t = ref.split(' - ', 1); A = {norm(x) for x in a.split(', ')}; best = None
-            for k in by.get(key(t), []):
+            for k in by.get(key(t), []) or [k for q, L in by.items() if q.startswith(key(t) + ' ') for k in L]:
                 N = [norm(arts[x['artist']]['name']) for x in songs[k]['credits'] if x['artist'] in arts] + [norm(arts[x['artist']].get('alias', '')) for x in songs[k]['credits'] if x['artist'] in arts]; v = max((3 if n in A else 1.5 if n and any(n in q or q in n for q in A) else 0 for n in N), default=0)
                 if v and (best is None or (v, pop.get(k, 0)) > best[0]): best = ((v, pop.get(k, 0)), k)
             if best: c['stops'].append({'id': best[1][2:], 'note': note})

@@ -11,6 +11,8 @@ songs = {r['id']: r for r in rows('data/songs/*.json')}; arts = {r['id']: r for 
 C = json.load(open(REPO + '/data/countries.json')); CS = {c['id'] for c in C}; CITY = json.load(open(REPO + '/data/cities.json'))
 old_songs = {k for k, s in songs.items() if s.get('added') != 'catalogue'}; old_arts = {k for k, a in arts.items() if a.get('added') != 'catalogue'}
 songs = {k: v for k, v in songs.items() if k in old_songs}; arts = {k: v for k, v in arts.items() if k in old_arts}   # a rerun rebuilds what an earlier run added
+for r in arts.values():
+    for f in ('mb', 'country', 'city', 'born', 'ended', 'alias', 'person'): r.pop(f, None)
 say('library', len(songs), 'songs', len(arts), 'artists')
 
 # ---- who is who ----
@@ -30,6 +32,22 @@ for l in open(os.path.join(CACHE, 'lb_r.tsv')):
     m, u, _ = l.split('\t'); u = int(u)
     if u: rpop[m] = u
 say('artists known', len(info), 'recordings with listeners', len(rpop))
+# artists of ours that had no match before: the same name and at least one title in common with an artist the catalogue brings
+byname = collections.defaultdict(set)
+for m in KEEP:
+    if m in info: byname[norm(info[m]['n'])].add(m)
+mine = collections.defaultdict(set)
+for s in songs.values():
+    for c in s['credits']:
+        if c['artist'] not in mb_of and norm(arts.get(c['artist'], {}).get('name', '')) in byname: mine[c['artist']].add(key(s['title']))
+want2 = {info[m]['i']: m for a in mine for m in byname[norm(arts[a]['name'])]}; tk = collections.defaultdict(set)
+for j in lines('c2_titles.jsonl'):
+    if j[0] in want2: tk[want2[j[0]]].add(j[1])
+taken = set(mb_of.values()); late = 0
+for a, K in mine.items():
+    L = sorted(((len(K & tk[m]), m) for m in byname[norm(arts[a]['name'])]), reverse=True)
+    if L and L[0][0] and (len(L) == 1 or L[0][0] > L[1][0]): mb_of[a] = L[0][1]; late += 1
+say('matched by name and title', late, 'of', len(mine))
 
 # city: walk up MusicBrainz's areas until one is a city on our map
 by_city = {}
@@ -180,16 +198,18 @@ APG = {'Reggae': 'reggae', 'Bossa Nova': 'bossa', 'MPB': 'mpb', 'K-Pop': 'kpop',
 APG = {k: v for k, v in APG.items() if v in GD}
 
 # ---- songs already in the library ----
-S_mb = {j['s']: j for j in lines('songs_mb.jsonl')}; media = {}; first = {}
+S_mb = {j['s']: j for j in lines('songs_mb.jsonl')}; media = {}; first = {}; before = {r['song']: r for r in rows('data/media/*.json')}
 for r in rows('data/links/c/*/*.json'):
     p = r['scope'].split(':')[2]
     if len(p) == 4: first[r['song']] = min(first.get(r['song'], 9999), int(p))
 stat = collections.Counter(); used = collections.defaultdict(set)      # mb artist id -> title keys the library already holds
+sq = lambda k: k.replace(' ', ''); near = collections.defaultdict(set)     # the same, with the spaces out: "Im Nin'alu" and "Im Nin' Alu" are one song
+NOT = re.compile(r'colspan|rowspan|\{\{|\}\}|\[\[|<ref|</|\[\d+\]|^unknown$', re.I)
 def country_of(a):
     m = mb_of.get(a); return info[m]['c'] if m in info and info[m]['c'] in CS else ''
 for k, s in songs.items():
     kk = key(s['title']); ms = [mb_of[c['artist']] for c in s['credits'] if c['artist'] in mb_of]
-    for m in ms: used[m].add(kk)
+    for m in ms: used[m].add(kk); near[m] |= {sq(kk), sq(norm(s['title']))}
     x = S_mb.get(k, {}); o = {}; A = None; order = None; am = ms[0] if ms else None
     for m in ms:
         A = apple.get(m, {}).get(kk)
@@ -216,6 +236,7 @@ for k, s in songs.items():
     g = genres_for(x.get('tags', []), atags.get(am, []), cc, y) if not s.get('genre') else []
     if A and not g and not s.get('genre') and A[1][3] in APG and fits(APG[A[1][3]], cc, y) >= 1: g = [APG[A[1][3]]]
     if g: o['g'] = g
+    if s.get('added') == 'asked': o = {**{a: b for a, b in before.get(k, {}).items() if a != 'song'}, **{a: b for a, b in o.items() if b and a != 'pop'}}      # added by name: what was found then stays
     media[k] = {a: b for a, b in o.items() if b}; stat['with sound'] += bool(o.get('prev') or o.get('dz')); stat['with art'] += bool(o.get('art')); stat['video'] += 'yt' in o; stat['genre'] += bool(g or s.get('genre')); stat['year'] += bool(y); stat['n'] += 1
 say('existing songs', dict(stat))
 
@@ -226,7 +247,7 @@ for j in lines('c2_titles.jsonl'):
     m = num.get(j[0])
     if not m or not j[4]: continue
     i = info[m]; y = j[4]; b, e, t = i['b'], i['e'], i['t']
-    if i['c'] not in CS or j[1] in used[m] or SKIPN.match(j[1]) or not j[1] or XMAS.search(j[2]) or re.search(r'\(.*\b(the|your|my|of|a|love|in)\b.*\)$', j[2], re.I) and not b_known(i): continue
+    if i['c'] not in CS or sq(j[1]) in near[m] or sq(norm(j[2])) in near[m] or SKIPN.match(j[1]) or not j[1] or NOT.search(j[2]) or not any(c.isalnum() for c in j[2]) or not any(c.isalnum() for c in i['n']) or XMAS.search(j[2]) or re.search(r'\(.*\b(the|your|my|of|a|love|in)\b.*\)$', j[2], re.I) and not b_known(i): continue
     pen = 0
     if t == '1' and b:
         age = y - b
@@ -251,8 +272,31 @@ for cc, L in T.items():
         few = len(L) < 500
         if dec[d] >= cap or yr[y] >= max(9, cap // 7) or ad[(m, d)] >= (9 if few else 5) or ay[(m, y)] >= (4 if few else 2) or tot[m] >= (26 if few else 14): continue
         dec[d] += 1; yr[y] += 1; ad[(m, d)] += 1; ay[(m, y)] += 1; tot[m] += 1; newS.append(x + (cc,)); per[cc] += 1
-say('new songs', len(newS), 'countries', len(per), 'dropped without sound', sel['no sound'], per.most_common(12), per.most_common()[-25:])
+say('first pass', len(newS))
+# Second pass: whoever is well known, in the world or at home, brings the songs they are known for, whatever the country's list already holds.
+chosen = {(x[1], x[2]) for x in newS}; ranked = sorted(info, key=lambda m: -pop.get(m, 0)); R1 = {m: i for i, m in enumerate(ranked)}; R2 = {}; k_ = collections.Counter()
+for m in ranked:
+    c = info[m]['c']; R2[m] = k_[c]; k_[c] += 1
+STEP = lambda r, S: next((n for lim, n in S if r < lim), 0)
+def target(m): return max(STEP(R1[m], ((60, 44), (250, 34), (1000, 22), (3000, 13), (8000, 7), (16000, 4))), STEP(R2[m], ((6, 24), (20, 16), (60, 9), (150, 5), (400, 3))))
+byart = collections.defaultdict(list)
+for cc, L in T.items():
+    for x in L:
+        if (x[5] or x[6]) and (x[1], x[2]) not in chosen: byart[x[1]].append(x + (cc,))
+extra = 0; first_n = collections.Counter(x[1] for x in newS)
+for m, L in byart.items():
+    t = target(m); n_ = len(used.get(m, ())) + first_n[m]; got = 0
+    L.sort(key=lambda x: (x[5][0] if x[5] else 400, -x[0])); top = [x for x in L if x[5] and x[5][0] < t * .6]; rest = sorted((x for x in L if x not in top), key=lambda x: -x[0])
+    for i, x in enumerate(top + rest):
+        if x[0] < 14 or got >= t or (i >= len(top) and n_ + got >= t): break      # the artist's own best known songs always, others up to the target
+        newS.append(x); per[x[-1]] += 1; got += 1; extra += 1
+say('new songs', len(newS), 'of them by who made them', extra, 'countries', len(per), 'dropped without sound', sel['no sound'], per.most_common(12), per.most_common()[-25:])
 
+seen_ = set(); L_ = []
+for x in newS:                                                          # two spellings of one new title
+    q = {(x[1], sq(x[2])), (x[1], sq(norm(x[3])))}
+    if not q & seen_: seen_ |= q; L_.append(x)
+print('spelled twice', len(newS) - len(L_)); newS = L_
 # streaming addresses and tags for the chosen recordings
 rid = {}
 for n_, x in enumerate(newS):
@@ -272,7 +316,10 @@ for l in open(DUMP + 'artist_tag', encoding='utf-8'):
     r = l.split('\t', 3); a = int(r[0])
     if a in need and int(r[2]) > 0: AT[need[a]].append((tag[int(r[1])], int(r[2])))
 del tag
-ours = {m: a for a, m in mb_of.items()}; made_a = {}
+ours = {}
+for a, m in mb_of.items():
+    if a in arts: ours.setdefault(m, a)
+made_a = {}
 def artist_id(m):
     if m in ours: return ours[m]
     if m not in made_a: made_a[m] = new_id('a', m); arts[made_a[m]] = {'id': made_a[m], 'name': info[m]['n'], 'added': 'catalogue'}; mb_of[made_a[m]] = m
@@ -316,7 +363,7 @@ for a, r in arts.items():
     m = mb_of.get(a)
     if not m or m not in info: continue
     i = info[m]; r['mb'] = m
-    for k, v in (('country', i['c']), ('born', i['b']), ('ended', i['e']), ('alias', i.get('al'))):
+    for k, v in (('country', i['c'] if i['c'] in CS else ''), ('born', i['b']), ('ended', i['e']), ('alias', i.get('al'))):
         if v: r[k] = v
     if i['t'] == '1': r['person'] = True
     if 'city' in i: r['city'] = CITY[i['city']]['name']

@@ -4,7 +4,8 @@
    YouTube's, Apple Music's or Spotify's own player, which is the only way those services allow. */
 import { signal, computed, batch } from '@preact/signals';
 import { fill } from './data.js';
-import { artUrl, fold } from '../../shared/model.js';
+import { artUrl } from '../../shared/model.js';
+import { appleSearch } from '../../shared/apple.js';
 import { get, put, toast } from './store.js';
 import { heard } from './passport.js';
 import { track } from './track.js';
@@ -29,17 +30,8 @@ function unlock(){ if(unlocked) return; unlocked = true; const o = A[1 - cur]; i
 
 const jsonp = url => new Promise((ok, no) => { const cb = 'dz' + Math.random().toString(36).slice(2), s = document.createElement('script'), t = setTimeout(() => end(null), 8000); const end = v => { clearTimeout(t); delete window[cb]; s.remove(); v ? ok(v) : no(new Error('no answer')); }; window[cb] = end; s.onerror = () => end(null); s.src = url + (url.includes('?') ? '&' : '?') + 'output=jsonp&callback=' + cb; document.head.append(s); });
 const found = new Map(Object.entries(get('found', {})));
-const refOfArt = u => { const m = /thumb\/([^/]+)\/v4\/..\/..\/..\/([0-9a-f-]{36})\/(.+?)\/\d+x\d+/.exec(u || ''); return m ? `${m[1]}/${m[2].replace(/-/g, '')}/${m[3]}` : ''; };
 /* The library may hold a song that no list of ours has a sound address for. Apple's free search usually has it. */
-async function search(s){
-  const k = s.id; if(found.has(k)){ const f = found.get(k); if(f && Date.now() - f.at < 3e9) return f; }
-  const stores = [s.cc, 'us'].filter((c, i, L) => c && L.indexOf(c) === i), first = s.artist.split(/,| & | feat/i)[0];
-  for(const c of stores){ try{
-    const r = await fetch(`https://itunes.apple.com/search?media=music&entity=song&limit=12&country=${c.toLowerCase()}&term=${encodeURIComponent(first + ' ' + s.title)}`); if(!r.ok) continue;
-    const j = await r.json(), ft = fold(s.title), fa = fold(first); let best = null, bs = 0;
-    for(const x of j.results || []){ if(!x.previewUrl) continue; const t = fold(x.trackName), a = fold(x.artistName); let v = 0; if(t === ft) v += 5; else if(t.startsWith(ft) || ft.startsWith(t)) v += 3.4; else if(t.includes(ft)) v += 2; if(a === fa) v += 5; else if(a.includes(fa) || fa.includes(a)) v += 3.6; if(/karaoke|tribute|made famous|originally performed|cover/i.test(x.trackName + x.artistName + x.collectionName)) v -= 6; if(/\blive\b|remix/i.test(x.trackName) && !/live|remix/i.test(s.title)) v -= 1.5; if(v > bs){ bs = v; best = x; } }
-    if(best && bs >= 6){ const f = { url: best.previewUrl, art: refOfArt(best.artworkUrl100), ap: best.trackId, at: Date.now() }; found.set(k, f); if(found.size < 900) put('found', Object.fromEntries(found)); return f; } }catch(e){} }
-  found.set(k, null); return null; }
+async function search(s){ const k = s.id, had = found.get(k); if(had === null || (had && Date.now() - had.at < 3e9)) return had; const f = await appleSearch(s); found.set(k, f); if(f && found.size < 900) put('found', Object.fromEntries([...found].filter(x => x[1]))); return f; }
 export async function source(s){
   if(s.src && (!s.srcTill || s.srcTill > Date.now())) return s.src;
   await fill(s);

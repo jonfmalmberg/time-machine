@@ -8,8 +8,8 @@
 {"song":"s_afq1yn0ghf","scope":"c:AR:2010s","role":"home","scene":"pop","confidence":"m"},
 {"song":"s_xffnc3940n","scope":"c:AR:2010s","role":"home","scene":"pop","confidence":"h"},
 {"song":"s_kwg00fdbvv","scope":"c:AR:2010s","role":"home","scene":"pop","confidence":"h"},
-{"song":"s_4emcdn9wwt","scope":"c:AR:2010s","role":"foreign","scene":"dance","confidence":"h"},
-{"song":"s_aqmfgcvpmf","scope":"c:AR:2010s","role":"foreign","scene":"dance","confidence":"h"},
+{"song":"s_5jkceaf9pb","scope":"c:AR:2010s","role":"foreign","scene":"dance","confidence":"h"},
+{"song":"s_5sxsdrgkrj","scope":"c:AR:2010s","role":"foreign","scene":"dance","confidence":"h"},
 {"song":"s_vwd32a78ft","scope":"c:AR:2010s","role":"foreign","scene":"dance","confidence":"h"},
 {"song":"s_tjf6znfabz","scope":"c:AR:2010s","role":"foreign","scene":"dance","confidence":"h"},
 {"song":"s_5r7vdj1gvv","scope":"c:AR:2017","role":"home","rank":1,"evidence":["e_sdx63nvy8n"],"scene":"","quote":"Despacito","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","origin":{"artist":"Charly García","country":["AR"],"evidence":"e_q0qztaeftb"}},
@@ -26,7 +26,7 @@
 {"song":"s_01bwbqc7z2","scope":"c:AR:2018","role":"foreign","rank":3,"evidence":["e_jkyga9ytg4"],"scene":"","quote":"X","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","origin":{"artist":"Nicky Jam","country":["US"],"evidence":"e_snc72f2mbm"}},
 {"song":"s_vwatqvw0v4","scope":"c:AR:2018","role":"charted","rank":4,"evidence":["e_jkyga9ytg4"],"scene":"","quote":"Te Boté (Remix)","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones"},
 {"song":"s_m2rram93d9","scope":"c:AR:2018","role":"foreign","rank":5,"evidence":["e_jkyga9ytg4"],"scene":"","quote":"Sin Pijama","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","origin":{"artist":"Becky G","country":["US"],"evidence":"e_zfegkqpbvz"}},
-{"song":"s_v3v22wqe3y","scope":"c:AR:2018","role":"foreign","rank":6,"evidence":["e_jkyga9ytg4"],"scene":"","quote":"Cuando Te Besé","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","origin":{"artist":"Becky G","country":["US"],"evidence":"e_zfegkqpbvz"}},
+{"song":"s_r1chqrk9ys","scope":"c:AR:2018","role":"foreign","rank":6,"evidence":["e_jkyga9ytg4"],"scene":"","quote":"Cuando Te Besé","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","origin":{"artist":"Becky G","country":["US"],"evidence":"e_zfegkqpbvz"}},
 {"song":"s_t03a96vsf2","scope":"c:AR:2018","role":"foreign","rank":7,"evidence":["e_jkyga9ytg4"],"scene":"","quote":"Taki Taki","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","origin":{"artist":"DJ Snake","country":["FR"],"evidence":"e_ajeapspxtw"}},
 {"song":"s_f4x3r302ve","scope":"c:AR:2018","role":"home","rank":8,"evidence":["e_jkyga9ytg4"],"scene":"","quote":"Adán y Eva","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","origin":{"artist":"Paulo Londra","country":["AR"],"evidence":"e_ravjfhsk2v"}}
 ]

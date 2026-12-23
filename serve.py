@@ -1,71 +1,41 @@
 #!/usr/bin/env python3
-"""Run the site on this computer: build it, serve it, and rebuild whenever a source file changes.
+"""Runs the whole site on this computer and rebuilds it whenever a source file changes.
 
     python3 serve.py            then open http://localhost:8000
-    python3 serve.py 8080       to use another port
+    python3 serve.py 8080       another port
 
-Standard-library Python only. Nothing is uploaded and no Cloudflare build is used.
-A local copy talks to the dev database (see src/mods/04_config.js). Signing in with Google
-works here once http://localhost:8000/** is on the dev project's list of allowed redirect
-addresses in Supabase (Authentication > URL Configuration).
-Stop with Ctrl+C.
-"""
-import functools, http.server, os, sys, threading, time
+Needs Python 3.10 or later and Node 20 or later. The first run fetches the build tools and Cloudflare's own local runner
+(npm). Nothing is uploaded and no Cloudflare build is used. A local copy uses the dev database, keeps its playlists on
+this computer, and makes them with the rules alone, because the model runs at Cloudflare only.
+Stop with Ctrl+C."""
+import os, shutil, subprocess, sys, time
 import build
-
-ROOT = os.path.dirname(os.path.abspath(__file__))
-WATCH = [os.path.join(ROOT, d) for d in ('src', 'data')]
-
+ROOT = os.path.dirname(os.path.abspath(__file__)); WATCH = ('src', 'data', 'docs')
 
 def stamp():
-    """Newest change time of any source or data file."""
-    latest = 0
-    for top in WATCH:
-        for folder, _, files in os.walk(top):
-            for name in files:
-                try:
-                    latest = max(latest, os.path.getmtime(os.path.join(folder, name)))
-                except OSError:
-                    pass
-    return latest
+    """The newest change in the sources. What the build itself writes does not count."""
+    t = 0
+    for d in WATCH:
+        for f, _, names in os.walk(os.path.join(ROOT, d)):
+            for n in names:
+                if n == 'generated.js': continue
+                try: t = max(t, os.stat(os.path.join(f, n)).st_mtime_ns)
+                except OSError: pass
+    return t
 
-
-def rebuild_on_change():
-    seen = stamp()
-    while True:
-        time.sleep(1)
-        now = stamp()
-        if now != seen:
-            seen = now
-            try:
-                build.main()
-                print('rebuilt', time.strftime('%H:%M:%S'), '- reload the page')
-            except Exception as e:          # a half-saved file must not stop the server
-                print('build failed:', e)
-
-
-class Quiet(http.server.SimpleHTTPRequestHandler):
-    def log_message(self, *args):
-        pass
-
-    def end_headers(self):                  # always serve the newest build
-        self.send_header('Cache-Control', 'no-store')
-        super().end_headers()
-
-
-def main():
-    port = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
-    build.main()
-    threading.Thread(target=rebuild_on_change, daemon=True).start()
-    handler = functools.partial(Quiet, directory=os.path.join(ROOT, 'dist'))
-    # 127.0.0.1 only: the copy is reachable from this computer and nowhere else.
-    with http.server.ThreadingHTTPServer(('127.0.0.1', port), handler) as server:
-        print('Serving http://localhost:%d  (Ctrl+C to stop)' % port)
-        try:
-            server.serve_forever()
-        except KeyboardInterrupt:
-            print()
-
+def runner(port):
+    have = shutil.which('wrangler'); npx = shutil.which('npx')
+    if not have and not npx: sys.exit('Node is missing. Install it from https://nodejs.org and run this again.')
+    return ([have] if have else [npx, '--yes', 'wrangler@4']) + ['dev', '--local', '--port', str(port), '--log-level', 'warn']
 
 if __name__ == '__main__':
-    main()
+    port = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
+    build.build(dev=True); p = subprocess.Popen(runner(port), cwd=ROOT); print(f'http://localhost:{port}  (Ctrl+C to stop)'); seen = stamp()
+    try:
+        while p.poll() is None:
+            time.sleep(1); now = stamp()
+            if now != seen:
+                seen = now
+                try: build.build(dev=True); print(time.strftime('%H:%M:%S'), 'rebuilt, reload the page')
+                except Exception as e: print('build failed:', e)          # a half-saved file must not stop the server
+    except KeyboardInterrupt: p.terminate(); print()

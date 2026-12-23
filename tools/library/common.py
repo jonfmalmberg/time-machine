@@ -19,7 +19,7 @@ FEAT = re.compile(r'\s*[\(\[]?\b(?:feat\.?|ft\.?|featuring|con|duet with|with)\b
 def norm(s):
     s = unicodedata.normalize('NFKD', s or '').lower(); s = ''.join(c for c in s if not unicodedata.combining(c))
     for a, b in (('&', ' and '), ('ß', 'ss'), ('ø', 'o'), ('æ', 'ae'), ('œ', 'oe'), ('ł', 'l'), ('đ', 'd'), ('ı', 'i')): s = s.replace(a, b)
-    s = re.sub(r"[’'`´ʼ]", '', s); return ' '.join(re.sub(r'[^\w]+', ' ', s, flags=re.U).split())
+    s = re.sub(r"\s?[’'`´ʼ]\s?(?=s\b|t\b|m\b|ll\b|re\b|ve\b|d\b)|[’'`´ʼ]", '', s); return ' '.join(re.sub(r'[^\w]+', ' ', s, flags=re.U).split())
 def core(t):
     x = FEAT.sub('', JUNK.sub(' ', t or '')).strip(); return norm(x) or norm(t)
 def latin(s): return not any(ord(c) > 0x24f and unicodedata.category(c)[0] == 'L' for c in s or '')

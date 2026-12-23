@@ -3,8 +3,8 @@ export const F = { id: 0, title: 1, artist: 2, aids: 3, year: 4, genres: 5, art:
 const dash = h => `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
 const tree = h => `${h.slice(0, 2)}/${h.slice(2, 4)}/${h.slice(4, 6)}/${dash(h)}`;
 /* Apple's artwork and 30-second previews live at long addresses made of a folder, a number and a file name. The library
-   stores the parts; these put the address back together. */
-export function artUrl(ref, size = 100){ if(!ref) return ''; if(ref[0] === '~') return `https://is1-ssl.mzstatic.com/image/thumb/${ref.slice(1)}/${size}x${size}bb.webp`; const i = ref.indexOf('/'), j = ref.indexOf('/', i + 1);
+   stores the parts; these put the address back together. A picture that only Deezer has is kept as dz:number. */
+export function artUrl(ref, size = 100){ if(!ref) return ''; if(ref.startsWith('dz:')) return `https://cdn-images.dzcdn.net/images/cover/${ref.slice(3)}/${size}x${size}-000000-80-0-0.jpg`; if(ref[0] === '~') return `https://is1-ssl.mzstatic.com/image/thumb/${ref.slice(1)}/${size}x${size}bb.webp`; const i = ref.indexOf('/'), j = ref.indexOf('/', i + 1);
   return `https://is1-ssl.mzstatic.com/image/thumb/${ref.slice(0, i)}/v4/${tree(ref.slice(i + 1, j))}/${ref.slice(j + 1)}/${size}x${size}bb.webp`; }
 export function prevUrl(ref){ if(!ref) return ''; if(ref[0] === '~') return 'https://audio-ssl.itunes.apple.com/itunes-assets/' + ref.slice(1); const p = ref.split('/');
   return `https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview${p[0]}/v4/${tree(p[1])}/mzaf_${p[2]}.${p[3] || 'plus.aac.p.m4a'}`; }

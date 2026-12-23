@@ -3,7 +3,8 @@ import { signal } from '@preact/signals';
 const read = () => ({ path: decodeURI(location.pathname).replace(/\/+$/, '') || '/', q: Object.fromEntries(new URLSearchParams(location.search)) });
 export const at = signal(read());
 const spots = new Map(); let key = history.state?.k || 0; try{ history.scrollRestoration = 'manual'; }catch(e){}
-function swap(fn){ if(document.startViewTransition && !matchMedia('(prefers-reduced-motion:reduce)').matches && document.visibilityState === 'visible'){ try{ document.startViewTransition(() => new Promise(r => { fn(); requestAnimationFrame(() => r()); })); return; }catch(e){} } fn(); }
+/* One screen melts into the next. The browser stops drawing until the change is done, so nothing here may wait for a frame. */
+function swap(fn){ if(document.startViewTransition && !matchMedia('(prefers-reduced-motion:reduce)').matches && document.visibilityState === 'visible'){ let done = false; const run = () => { if(!done){ done = true; fn(); } }; try{ const t = document.startViewTransition(() => new Promise(r => { run(); setTimeout(r, 0); })); for(const p of [t.ready, t.finished, t.updateCallbackDone]) p?.catch(() => {}); return; }catch(e){ run(); return; } } fn(); }
 export function go(to, { replace = false, quiet = false } = {}){
   const u = new URL(to, location.origin); if(u.href === location.href) { scrollTo({ top: 0, behavior: 'smooth' }); return; }
   if(replace || quiet) history.replaceState({ k: key }, '', u); else { spots.set(key, scrollY); history.pushState({ k: ++key }, '', u); }

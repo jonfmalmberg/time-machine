@@ -171,8 +171,8 @@ a.li:active,button.li:active{background:var(--press)}
 .mini .bar i{display:block;height:100%;background:var(--accent-fill);transform-origin:left;transform:scaleX(var(--p,0))}
 .dock.slim .tabs{width:var(--tabs);grid-template-columns:repeat(4,0) }
 .dock.slim .tabs a{opacity:0;pointer-events:none}
-.dock.slim .tabs a.on{opacity:1;pointer-events:auto;position:absolute;inset:4px;background:none}
-.dock.slim .tabs a.on span{display:none}
+.dock.slim .tabs a.on,.dock.slim .tabs a.rep{opacity:1;pointer-events:auto;position:absolute;inset:4px;background:none}
+.dock.slim .tabs a.on span,.dock.slim .tabs a.rep span{display:none}
 .dock.slim .mini{left:calc(var(--tabs) + 8px);right:calc(var(--tabs) + 8px);bottom:2px}
 .side{display:none}
 @media (min-width:900px){

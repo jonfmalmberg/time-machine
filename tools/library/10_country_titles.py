@@ -32,13 +32,33 @@ for l in open(T+'recording',encoding='utf-8'):
     if y and (not g[1] or y<g[1]): g[1]=y
     g[2].append((NR[i],i,r[1],t)); n+=1
 print('recordings',n,round(time.time()-t0),flush=True)
+# what the services show first for each artist counts too, however often it was re-released
+must=collections.defaultdict(set); mbo={}; src={}
+for l in open('artists_mb.jsonl',encoding='utf-8'): j=json.loads(l); mbo[j['id']]=j['mb']
+for f in ('apple_src1.tsv','apple_src2.tsv'):
+    for l in open(f): a,cc,who=l.split(); src[a]=mbo.get(who,who)
+for f in ('apple_artists.jsonl','apple_artists2.jsonl'):
+    for l in open(f,encoding='utf-8'):
+        j=json.loads(l); m=src.get(j['a'])
+        if m and len(must[m])<60:
+            for t in j['t'][:80]:
+                if t[1] and t[6] and not SKIP.search(t[1]): must[m].add(key(t[1]))
+dsrc={}
+for l in open('deezer_src2.tsv'): d_,m=l.split(); dsrc[d_]=m
+for l in open('deezer_top.jsonl',encoding='utf-8'):
+    j=json.loads(l); m=dsrc.get(j['d'])
+    if m:
+        for t in j['t']:
+            if t[1] and not SKIP.search(t[1]): must[m].add(key(t[1]))
+print('service titles',len(must),sum(map(len,must.values())),round(time.time()-t0),flush=True)
 out=open('c2_titles.jsonl','w',encoding='utf-8'); ids=set(); nt=0
 for a,d in G.items():
     lib=byid[a][8]=='lib'; lim=40 if byid[a][3] in ('US','GB') else 32
     top=sorted(d.items(),key=lambda x:-x[1][0])[:lim]
     # newest titles have had less time to be re-released: keep a few of them too
     rec=sorted((x for x in d.items() if x[1][1]>=2015 and x not in top),key=lambda x:-x[1][0])[:8]
-    for k,(c,y,L) in top+rec:
+    has={x[0] for x in top+rec}; more=[(k,d[k]) for k in must.get(byid[a][0],()) if k in d and k not in has]
+    for k,(c,y,L) in top+rec+more:
         L.sort(reverse=True); names=collections.Counter()
         for x in L: names[x[3]]+=x[0]
         out.write(json.dumps([a,k,names.most_common(1)[0][0],c,y,[x[2] for x in L[:3]],[x[1] for x in L[:12]]],ensure_ascii=False)+'\n'); nt+=1

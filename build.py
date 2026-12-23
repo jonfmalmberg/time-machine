@@ -16,6 +16,12 @@ def data_stamp():
         s = os.stat(f); h.update(f'{f}{s.st_size}{s.st_mtime_ns}'.encode())
     return h.hexdigest()
 
+def widget():
+    """The playlist player that opens inside a chat: one page, script and styles inside it."""
+    one = lambda f, *a: subprocess.run(['node_modules/.bin/esbuild', f, '--bundle', '--minify', '--legal-comments=none', '--charset=utf8', *a], cwd=ROOT, check=True, capture_output=True).stdout.decode()
+    js = one('src/widget/widget.js', '--format=iife', '--target=es2022').replace('</script', '<\\/script'); css = one('src/widget/widget.css')
+    return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Playlist</title><style>{css}</style></head><body><div id="app"><p class="wait">Getting the playlist</p></div><script>{js}</script></body></html>'
+
 def plan():
     """docs/ROADMAP.md as data, for the Plan page in Admin. A line reads: - [x] 1.2 **Title.** Detail.   x done, ~ partly, blank to do, - dropped."""
     out = []; mark = {'x': 'done', '~': 'part', ' ': 'open', '-': 'drop'}
@@ -48,7 +54,7 @@ def build(dev=False):
         if os.path.exists(f): os.remove(f)
     if os.path.isdir(os.path.join(ROOT, 'docs', 'releases')): shutil.copy(os.path.join(ROOT, 'docs', 'releases', 'notes.json'), os.path.join(DIST, 'notes.json'))
     json.dump(plan(), open(os.path.join(DIST, 'plan.json'), 'w'), ensure_ascii=False)
-    open(os.path.join(ROOT, 'src', 'worker', 'generated.js'), 'w').write(f"/* Written by build.py. */\nexport const DATA = '{ver}';\n")
+    open(os.path.join(ROOT, 'src', 'worker', 'generated.js'), 'w').write(f"/* Written by build.py. */\nexport const DATA = '{ver}';\nexport const WIDGET = {json.dumps(widget())};\n")
     print(f'page {js} {os.path.getsize(os.path.join(a, js)) / 1e3:.0f} KB, {css} {os.path.getsize(os.path.join(a, css)) / 1e3:.0f} KB, {time.time() - t0:.1f} s')
     return ver
 if __name__ == '__main__': build(dev='--dev' in sys.argv)

@@ -10,7 +10,7 @@
 {"song":"s_38gfkv303x","scope":"c:CN:2020s","role":"home","scene":"ballad","confidence":"m"},
 {"song":"s_hkz67gaxax","scope":"c:CN:2020s","role":"home","scene":"folk","confidence":"h"},
 {"song":"s_be4y9ybjpt","scope":"c:CN:2020s","role":"foreign","scene":"dance","confidence":"m"},
-{"song":"s_3qa5pge5zk","scope":"c:CN:2020s","role":"foreign","scene":"pop","confidence":"m"},
+{"song":"s_q990t9n4dn","scope":"c:CN:2020s","role":"foreign","scene":"pop","confidence":"m"},
 {"song":"s_4ytz3b8a2v","scope":"c:CN:2020","role":"home","rank":1,"evidence":["e_vfc1kxz0y1"],"scene":"","quote":"随风","check":{"result":"found","date":"2026-11-28"},"chart":"combined charts","charts":[{"chart":"Dongfang 十大金曲","evidence":"e_vfc1kxz0y1","quote":"《随风》周深"}],"origin":{"artist":"周深","country":["CN"],"evidence":"e_g1e35pf4cs"}},
 {"song":"s_h6mb4zda4w","scope":"c:CN:2020","role":"foreign","rank":2,"evidence":["e_vfc1kxz0y1"],"scene":"","quote":"大碗宽面","check":{"result":"found","date":"2026-11-28"},"chart":"combined charts","charts":[{"chart":"Dongfang 十大金曲","evidence":"e_vfc1kxz0y1","quote":"《大碗宽面》吴亦凡"}],"origin":{"artist":"吴亦凡","country":["CA"],"evidence":"e_2bg0vy07bx"}},
 {"song":"s_wvpfr26n2z","scope":"c:CN:2020","role":"home","rank":3,"evidence":["e_vfc1kxz0y1"],"scene":"","quote":"大象之歌","check":{"result":"found","date":"2026-11-28"},"chart":"combined charts","charts":[{"chart":"Dongfang 十大金曲","evidence":"e_vfc1kxz0y1","quote":"《大象之歌》周笔畅"}],"origin":{"artist":"周笔畅","country":["CN"],"evidence":"e_ke3xpkdgp0"}},

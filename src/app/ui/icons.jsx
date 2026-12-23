@@ -78,5 +78,5 @@ export function Icon({ n, class: c, ...rest }){
   return <svg viewBox={i.vb} class={c} fill="currentColor" aria-hidden="true" dangerouslySetInnerHTML={{ __html: i.html }} {...rest} />;
 }
 /* The mark: a globe held by a dial's needle. */
-export const Mark = p => <svg viewBox="0 0 64 64" aria-hidden="true" {...p}><defs><linearGradient id="mk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc05c" /><stop offset="1" stop-color="#ef7f1a" /></linearGradient></defs>
-  <rect width="64" height="64" rx="15" fill="#141216" /><circle cx="32" cy="32" r="17.5" fill="none" stroke="url(#mk)" stroke-width="2.6" /><ellipse cx="32" cy="32" rx="7.6" ry="17.5" fill="none" stroke="url(#mk)" stroke-width="2" opacity=".75" /><path d="M14.5 32h35M17 23.5h30M17 40.500h30" stroke="url(#mk)" stroke-width="2" opacity=".75" /><path d="M32 7v50" stroke="#fff" stroke-width="3" stroke-linecap="round" /></svg>;
+/* The mark: sound bars in the shape of a globe, with the year's needle for an axis. */
+export const Mark = p => <svg viewBox="0 0 64 64" aria-hidden="true" {...p}><defs><linearGradient id="mk" x1="0" y1="8" x2="0" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc661" /><stop offset="1" stop-color="#ee7a12" /></linearGradient></defs>{[-3, -2, -1, 1, 2, 3].map(k => { const h = Math.sqrt(21.5 ** 2 - (k * 6.35) ** 2); return <rect key={k} x={29.7 + k * 6.35} y={32 - h} width="4.6" height={2 * h} rx="2.3" fill="url(#mk)" />; })}<rect x="29.7" y="4.3" width="4.6" height="55.4" rx="2.3" fill="currentColor" /></svg>;

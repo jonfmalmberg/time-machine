@@ -25,6 +25,10 @@ def bucket(i):
 def build(out_dir):
     songs = {r['id']: r for r in rows('data/songs/*.json')}; arts = {r['id']: r for r in rows('data/artists/*.json')}; media = {r['song']: r for r in rows('data/media/*.json')}; ev = {r['id']: r for r in rows('data/evidence/*.json')}
     genres = jl('genres.json'); G = {g['id']: g for g in genres}; countries = jl('countries.json'); CS = {c['id'] for c in countries}; cities = jl('cities.json')
+    # ---- a name most visitors can read comes first, the artist's own spelling second ----
+    latin = lambda t: not any(ord(c) > 0x24f and unicodedata.category(c)[0] == 'L' for c in t or '')
+    for a in arts.values():
+        if a.get('alias') and not latin(a['name']) and latin(a['alias']): a['name'], a['alias'] = a['alias'], a['name']
     # ---- one compact record per song ----
     sid = lambda i: i[2:]; T = {}; gl = collections.defaultdict(list); in_gen = collections.defaultdict(list)
     for r in rows('data/links/g/*.json'):
@@ -37,7 +41,7 @@ def build(out_dir):
         for x in ([s['genre']] if isinstance(s.get('genre'), str) else s.get('genre') or []) + in_gen.get(k, []) + m.get('g', []):
             if x in G and x not in g: g.append(x)
         cc = next((a['country'] for a in A if a.get('country') in CS), ''); cc_of[k] = cc
-        t = [sid(k), s['title'], ', '.join(a['name'] for a in A) or s.get('credit_text') or '', [a['id'][2:] for a in A], y, g[:3], m.get('art', ''), m.get('prev', ''), m.get('dz', 0), m.get('yt', ''), m.get('pop', 0), cc]
+        t = [sid(k), s['title'], ', '.join(c.get('as') or arts[c['artist']]['name'] for c in s['credits'] if c['artist'] in arts) or s.get('credit_text') or '', [a['id'][2:] for a in A], y, g[:3], m.get('art', ''), m.get('prev', ''), m.get('dz', 0), m.get('yt', ''), m.get('pop', 0), cc]
         while t and not t[-1]: t.pop()
         T[k] = t
     pop = lambda k: media.get(k, {}).get('pop', 0)
@@ -72,8 +76,10 @@ def build(out_dir):
         for (k, y), sc in H.get(key, {}).items(): byy[y].append((sc, k))
         h = []
         for y, L in sorted(byy.items()):
-            L.sort(key=lambda x: (-x[0], x[1]))
-            for sc, k in L[:70 if y else 60]: h.append([at(k), y, round(sc)])
+            L.sort(key=lambda x: (-x[0], x[1])); again = collections.Counter(); M = []          # each further song by one artist in one year steps down, so a year is not one album
+            for sc, k in L: a = (T[k][3] or [T[k][2]])[0]; M.append((sc - min(48, 9 * again[a] + 2.5 * again[a] ** 2), k)); again[a] += 1
+            M.sort(key=lambda x: (-x[0], x[1]))
+            for sc, k in M[:70 if y else 60]: h.append([at(k), y, max(1, round(sc))])
             if y: n_year[(c, y)] += len(L)
         fy = collections.defaultdict(list)
         for (k, y), v in FR.get(key, {}).items(): fy[y].append((v, k))
@@ -103,7 +109,7 @@ def build(out_dir):
     pres = collections.defaultdict(list)
     for r in rows('data/presence.json'):
         if len(r['place']) == 2 and r['place'] in CS and r.get('made') == 'yes' or (len(r['place']) == 2 and r['place'] == G.get(r['genre'], {}).get('origin', {}).get('country')): pres[r['genre']].append((-(r.get('strength') or .5), r['place']))
-    crow = []
+    crow = []; stories = jl('stories.json')
     for g in genres:
         i = g['id']; key = []; seen = set()
         for role in ('peak', 'reference', 'intro'):
@@ -118,7 +124,7 @@ def build(out_dir):
             for e in r.get('evidence') or []:
                 u = ev.get(e, {})
                 if u.get('url'): refs.setdefault(u['url'].split('?')[0], u.get('title') or re.sub(r'^www\.', '', u['url'].split('/')[2]))
-        rec = {'s': [T[k] for k in ks], 'key': [sid(k) for k in key[:80]], 'top': [sid(k) for k in tp], 'sound': D.get('sound', ''), 'markers': D.get('markers') or [], 'note': g.get('note', ''), 'places': [[c, n, ys.get(c, 0)] for c, n in pl.most_common(12)] or [[p, 0, 0] for _, p in sorted(set(pres.get(i, [])))[:8]], 'refs': [[t, u] for u, t in list(refs.items())[:6]]}
+        rec = {'s': [T[k] for k in ks], 'key': [sid(k) for k in key[:80]], 'top': [sid(k) for k in tp], 'sound': D.get('sound', ''), 'markers': D.get('markers') or [], 'note': g.get('note', ''), 'places': [[c, n, ys.get(c, 0)] for c, n in pl.most_common(12)] or [[p, 0, 0] for _, p in sorted(set(pres.get(i, [])))[:8]], 'refs': [[t, u] for u, t in list(refs.items())[:6]], 'hook': stories.get(i, {}).get('hook', ''), 'story': [stories[i]['beats'][b] if b in stories[i]['beats'] else '' for b in ('before', 'who', 'why', 'after')] if i in stories else None}
         files[f'g/{i}.json'] = {a: b for a, b in rec.items() if b}
         al = [x if isinstance(x, str) else x.get('name', '') for x in (g.get('aliases') or []) + (g.get('subgenres') or [])]; o = g['origin']; best = max([pop(k) for k in tp[:12]] or [0])
         crow.append([i, g['name'], g['family'], g['began'], g.get('ended'), o.get('lat'), o.get('lon'), o.get('text', ''), o.get('country', ''), [p for _, p in sorted(par.get(i, []))], len(set(top.get(i, [])) | set(key)), g['tier'], round(best * .6 + 8 * (g.get('judgements') or {}).get('fame', 1)), '', ' '.join(al)[:160]])
@@ -146,9 +152,11 @@ def build(out_dir):
     for b, v in B.items(): files[f's/{b}.json'] = v
     for b, v in AB.items(): files[f'a/{b}.json'] = v
     # ---- the whole library in columns, best known first ----
-    order = sorted(T, key=lambda k: (-pop(k), k)); al = sorted(aks, key=lambda a: a); ai = {a: i for i, a in enumerate(al)}; ccs = [''] + sorted(CS); ci = {c: i for i, c in enumerate(ccs)}; gs = sorted({g for t in T.values() for g in (t[5] if len(t) > 5 else [])}); gi = {g: i for i, g in enumerate(gs)}; one = lambda s: str(s or '').replace('\n', ' ')
-    lib = {'id': ' '.join(sid(k) for k in order), 'title': '\n'.join(one(songs[k]['title']) for k in order), 'artist': '\n'.join(one(arts[a]['name']) for a in al), 'alias': '\n'.join(one(arts[a].get('alias')) for a in al), 'aid': ' '.join(a[2:] for a in al), 'acc': [ci.get(arts[a].get('country'), 0) for a in al], 'acount': [len(aks[a]) for a in al], 'atop': [max(pop(k) for k in aks[a]) for a in al],
-           'by': [[ai[c['artist']] for c in songs[k]['credits'] if c['artist'] in ai] for k in order], 'year': [T[k][4] if len(T[k]) > 4 else 0 for k in order], 'gen': [[gi[g] for g in (T[k][5] if len(T[k]) > 5 else [])] for k in order], 'genres': gs, 'pop': [pop(k) for k in order], 'cc': [ci.get(cc_of[k], 0) for k in order], 'ccs': ccs, 'rom': '\n'.join(one(media.get(k, {}).get('rom')) for k in order)}
+    order = sorted(T, key=lambda k: (-pop(k), k)); rk = {}; [rk.setdefault(c['artist'], len(rk)) for k in order for c in songs[k]['credits'] if c['artist'] in arts]; al = sorted(aks, key=lambda a: rk[a]); ai = {a: i for i, a in enumerate(al)}; ccs = [''] + sorted(CS); ci = {c: i for i, c in enumerate(ccs)}; gs = sorted({g for t in T.values() for g in (t[5] if len(t) > 5 else [])}); gi = {g: i for i, g in enumerate(gs)}; one = lambda s: str(s or '').replace('\n', ' ')
+    HEAD = 50000                       # the first file holds the songs people know; the rest follows in a second one
+    cols = lambda O: {'id': ' '.join(sid(k) for k in O), 'title': '\n'.join(one(songs[k]['title']) for k in O), 'by': [[ai[c['artist']] for c in songs[k]['credits'] if c['artist'] in ai] for k in O], 'year': [T[k][4] if len(T[k]) > 4 else 0 for k in O], 'gen': [[gi[g] for g in (T[k][5] if len(T[k]) > 5 else [])] for k in O], 'pop': [pop(k) for k in O], 'cc': [ci.get(cc_of[k], 0) for k in O], 'rom': '\n'.join(one(media.get(k, {}).get('rom')) for k in O)}
+    lib = {'total': len(order), 'artist': '\n'.join(one(arts[a]['name']) for a in al), 'alias': '\n'.join(one(arts[a].get('alias')) for a in al), 'aid': ' '.join(a[2:] for a in al), 'acc': [ci.get(arts[a].get('country'), 0) for a in al], 'acount': [len(aks[a]) for a in al], 'atop': [max(pop(k) for k in aks[a]) for a in al], 'genres': gs, 'ccs': ccs, **cols(order[:HEAD])}
+    if len(order) > HEAD: files['lib2.json'] = cols(order[HEAD:])
     files['lib.json'] = lib
     # ---- one line per song, for the agent's search ----
     files['find.txt'] = '\n'.join('\t'.join([sid(k), fold(songs[k]['title']) + (' ' + media[k]['rom'] if media.get(k, {}).get('rom') else ''), fold(' '.join(arts[c['artist']]['name'] + ' ' + (arts[c['artist']].get('alias') or '') for c in songs[k]['credits'] if c['artist'] in arts) or songs[k].get('credit_text')), str(T[k][4] if len(T[k]) > 4 else 0), cc_of[k], str(pop(k))]) for k in order) + '\n'
@@ -176,7 +184,7 @@ def build(out_dir):
     files['names.json'] = {'c': {c['id']: [('the ' if c.get('the') else '') + c['name'], art1(bc[c['id']])] for c in countries}, 'g': {g['id']: [g['name'], (g.get('definition') or {}).get('sound', '')[:200] or f"{g['name']}, from {g['origin'].get('text', '')}.", art1(sorted(top.get(g['id'], []), key=lambda k: -pop(k))[:12])] for g in genres}}
     L = jl('layout.json'); trad = {t['id']: t for t in jl('traditions.json')}
     files['tree.json'] = {'lanes': L['lanes'], 'R': L['R'], 'trad': {t: trad[t]['name'] for t in trad}, 'of': {g['id']: g['tradition'] for g in genres}, 'row': {g['id']: g['row'] for g in genres}, 'edges': [[r['from'], r['to'], 1 if r['kind'] == 'principal' else 0] for r in jl('parentage.json')]}
-    files['course.json'] = jl('course.json')
+    files['course.json'] = jl('course.json'); files['towns.json'] = [[c['name'], c['country'], c['lat'], c['lon']] + ([[x[1] for x in c['names']]] if c.get('names') else []) for c in cities]
     for f in glob.glob(os.path.join(ROOT, 'data', 'site', '*.json')): files[os.path.basename(f)] = json.load(open(f, encoding='utf-8'))
     blob = {n: v.encode() if isinstance(v, str) else json.dumps(v, ensure_ascii=False, separators=(',', ':')).encode() for n, v in files.items()}; h = hashlib.sha256()
     for n in sorted(blob): h.update(n.encode()); h.update(hashlib.sha256(blob[n]).digest())

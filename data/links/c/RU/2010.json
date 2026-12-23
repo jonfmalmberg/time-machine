@@ -12,7 +12,7 @@
 {"song":"s_tahskz6hsz","scope":"c:RU:2010s","role":"home","scene":"dance","confidence":"h"},
 {"song":"s_c5hrvg0s7f","scope":"c:RU:2010s","role":"home","scene":"pop","confidence":"h"},
 {"song":"s_qjxpwr9v9f","scope":"c:RU:2010s","role":"foreign","scene":"dance","confidence":"h"},
-{"song":"s_re8xjafymj","scope":"c:RU:2010s","role":"foreign","scene":"dance","confidence":"h"},
+{"song":"s_fdhzw869mc","scope":"c:RU:2010s","role":"foreign","scene":"dance","confidence":"h"},
 {"song":"s_z96hm66zdf","scope":"c:RU:2010s","role":"foreign","scene":"pop","confidence":"h"},
 {"song":"s_ecfe8766q3","scope":"c:RU:2010s","role":"foreign","scene":"pop","confidence":"h"},
 {"song":"s_6f91b0kecq","scope":"c:RU:2010s","role":"foreign","scene":"pop","confidence":"h"},
@@ -25,8 +25,8 @@
 {"song":"s_1n8m6ry85p","scope":"c:RU:2011","role":"foreign","rank":7,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Love You like a Love Song","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":5,"led_from":"26 September","origin":{"artist":"Selena Gomez & the Scene","country":["US"],"evidence":"e_x31ddntmjj"}},
 {"song":"s_g0n8ggb6z0","scope":"c:RU:2011","role":"foreign","rank":8,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Wet","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":4,"led_from":"6 June","origin":{"artist":"Snoop Dogg","country":["US"],"evidence":"e_cp4ray32ya"}},
 {"song":"s_f3d8mqsqpt","scope":"c:RU:2011","role":"foreign","rank":9,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Mr. Saxobeat","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":2,"led_from":"7 February","origin":{"artist":"Alexandra Stan","country":["RO"],"evidence":"e_5pgx3jdav6"}},
-{"song":"s_010ym52g2q","scope":"c:RU:2011","role":"foreign","rank":10,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Moves Like Jagger","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":2,"led_from":"7 November","origin":{"artist":"Maroon 5","country":["US"],"evidence":"e_b4kec8xeyz"}},
+{"song":"s_wvm84jdqdh","scope":"c:RU:2011","role":"foreign","rank":10,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Moves Like Jagger","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":2,"led_from":"7 November","origin":{"artist":"Maroon 5","country":["US"],"evidence":"e_b4kec8xeyz"}},
 {"song":"s_wx6scsy5fb","scope":"c:RU:2011","role":"foreign","rank":11,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Never Be Alone","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"27 June","origin":{"artist":"Deepside Deejays","country":["RO"],"evidence":"e_p5hy62hhvy"}},
-{"song":"s_c49j219250","scope":"c:RU:2011","role":"foreign","rank":12,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Give Me Everything","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"5 September","origin":{"artist":"Pitbull","country":["US"],"evidence":"e_f3dv753e0e"}},
+{"song":"s_n4jwdvbyme","scope":"c:RU:2011","role":"foreign","rank":12,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"Give Me Everything","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"5 September","origin":{"artist":"Pitbull","country":["US"],"evidence":"e_f3dv753e0e"}},
 {"song":"s_f29c5q3pwv","scope":"c:RU:2011","role":"foreign","rank":13,"evidence":["e_ac1c8r9fpn"],"scene":"","quote":"In the Dark","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"17 October","origin":{"artist":"Dev","country":["US"],"evidence":"e_xd7gh831p1"}}
 ]
