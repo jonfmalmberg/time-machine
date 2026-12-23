@@ -103,11 +103,35 @@ const clean = j => {
   for (const k in j) if (j[k] !== null && j[k] !== '' && !(Array.isArray(j[k]) && !j[k].length)) o[k] = j[k];
   return o;
 };
+/* A name from the request itself: its first words, without the asking. "Make me a playlist for a long drive that …" is "A long drive". */
+const ASKING =
+  /^(please|hi|hello|hey|could you|can you|would you|i want|i would like|i'd like|i need|give me|make|create|build|cook|put together|me|us|a list|a playlist|playlist|a mix|mix|some music|music|songs?|something|of|for|to|with|about)\s+/i;
+export const short = text => {
+  let t = String(text || '')
+      .split(/[.!?;:\n]/)[0]
+      .trim(),
+    u;
+  while (
+    (u = t.replace(ASKING, '')) !== t &&
+    u &&
+    !/^(songs?|music) (about|for|like|from|to)\b/i.test(t) &&
+    (/\s/.test(u) || /^(for|of|about|with|to) /i.test(t))
+  )
+    t = u;
+  t = t.split(/,| (?:that|which|who|where|when|while|so|but|starting|with songs|with music)\b/)[0].trim();
+  if (t.length > 40) {
+    const at = t.lastIndexOf(' for ');
+    if (at > 9 && at <= 40) t = t.slice(0, at);
+    while (t.length > 40 && /\s/.test(t)) t = t.replace(/\s+\S+$/, '');
+    t = t.slice(0, 40).replace(/\s+(and|or|for|with|a|an|the|of|to|in|on|at|by|from)$/i, '');
+  }
+  return t.length > 2 ? t[0].toUpperCase() + t.slice(1) : '';
+};
 export const title = (o, K) =>
   o.genres.length && !o.legs.length
     ? o.named?.[o.genres[0]] || K.C.gen[o.genres[0]].name
     : o.sections?.length
-      ? o.sections[0].title
+      ? short(o.text) || o.sections[0].title
       : o.legs.length === 1
         ? `${o.legs[0].city || K.place(o.legs[0].place).name}, ${o.legs[0].from === o.legs[0].to ? o.legs[0].from : o.legs[0].from + ' to ' + o.legs[0].to}`
         : o.legs.length

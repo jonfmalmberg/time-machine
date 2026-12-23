@@ -5,10 +5,11 @@ import { DATA } from './generated.js'; // first: it also sets the library's newe
 import { Room } from './room.js';
 import { Desk } from './desk.js';
 import { newId } from './mcp.js';
-import { artRef } from './shelf.js';
+import { Files } from './files.js';
+import { artRef } from './outside.js';
 import { artUrl, bucket } from '../shared/model.js';
 import { appleSearch, names, ofDeezer, pickDeezer } from '../shared/apple.js';
-export { Room, Desk };
+export { Room, Desk, Files };
 const DB = {
   live: ['https://gbexturopkketdzeopdf.supabase.co', 'sb_publishable_rHZ5oxuln5GwfI1GktnHsw_ttp0e1-r'],
   dev: ['https://wpuowfaqrkgjqavhavcj.supabase.co', 'sb_publishable_SnXygi9HXus_5GjIel4eWw_SxMS6aiI'],
@@ -230,7 +231,13 @@ async function about(path, env) {
   }
   return (
     {
-      history: { t: 'How music moved', d: 'Eleven short chapters, with the songs playing as you read.' },
+      history:
+        b === 'china'
+          ? {
+              t: 'Music history, told from China',
+              d: 'Nine short chapters, from the scholar’s strings to the internet, with the songs playing as you read.',
+            }
+          : { t: 'How music moved', d: 'Eleven short chapters, with the songs playing as you read.' },
       tree: { t: 'The family tree of music', d: 'Every genre, what it came from and what it led to.' },
       connect: { t: 'Connect your own agent', d: 'Let Claude or another assistant make playlists here with you.' },
       life: { t: 'A life in songs', d: 'Say where you lived and when, and hear it.' },

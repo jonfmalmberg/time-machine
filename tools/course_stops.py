@@ -1,5 +1,6 @@
 """The songs that carry each chapter of the course, with one line each. Run after a change: it finds every song in the
-library and writes the stops into data/course.json. A song the library does not hold is reported and left out."""
+library and writes the stops into data/course.json and data/course_china.json. A song the library does not hold is reported and left
+out."""
 
 import json, glob, os, re, sys
 
@@ -230,6 +231,100 @@ STOPS = [
     ],
 ]
 
+# The same for the course told from China (data/course_china.json). An artist may be given under either name; the number is the
+# paragraph a song stands under, counted from 0.
+CHINA = [
+    [
+        ('Guan Pinghu - 流水', 'Flowing Water. On its way out of the solar system since 1977.', 0),
+        ('Liu Fang - Ambush from Ten Sides', 'A battle, told by one lute.', 1),
+        ('餘彬 - 牡丹亭 遊園: 皂羅袍', 'Kunqu, from The Peony Pavilion. The flute walks beside the voice.', 2),
+        ('梅蘭芳 - 霸王別姬', 'Mei Lanfang as the concubine who comforts a beaten king.', 2),
+        ('閔惠芬 - 二泉映月', "Abing's piece, which had no name until 1950.", 3),
+    ],
+    [
+        ('黎明暉 - 毛毛雨', 'Drizzle, the song it began with.', 0),
+        ('周璇 - 四季歌', "The other song of Street Angel, sung by a girl from Li Jinhui's troupe.", 1),
+        (
+            "Count Basie - One O'Clock Jump",
+            'New York, 1937. Buck Clayton is among the trumpets, not long out of Shanghai.',
+            2,
+        ),
+    ],
+    [
+        ('周璇 - 天涯歌女', 'An old ballad of Suzhou, and the song that made her a star.', 0),
+        ('周璇 - 夜上海', 'Shanghai by night, remembered as it was about to end.', 1),
+        (
+            '鄧麗君 - 何日君再來',
+            "When Will You Return? Teresa Teng's version of 1978. Zhou Xuan sang it first, in 1937.",
+            1,
+        ),
+        ('李香蘭 - 夜來香', 'The Evening Primrose. The singer was Japanese, and the public was not told.', 2),
+        ('姚莉 - 玫瑰玫瑰我爱你', 'Shanghai, 1940.', 3),
+        (
+            'Frankie Laine - Rose, Rose I Love You',
+            'The same tune eleven years later, with other words, at number three in America.',
+            3,
+        ),
+    ],
+    [
+        ('中國交響樂團合唱團 - 保衛黃河', 'Defend the Yellow River, the best known part of the cantata.', 0),
+        ('郭兰英 - 我的祖国', 'My Motherland, from a film of 1956 about the war in Korea.', 1),
+        ('盛中國 - 梁祝小提琴協奏曲', 'A love story of old, for violin and symphony orchestra.', 1),
+        ('新時代藝術團 - 東方紅', 'It was a love song once.', 0),
+        (
+            '殷承宗 - 紅燈記: 都有一顆紅亮的心',
+            'A revolutionary opera, arranged for the piano by the man who plays it here.',
+            2,
+        ),
+    ],
+    [
+        ('葛蘭 - 我要你的愛', 'Grace Chang: Hong Kong, by way of Shanghai and New York.', 1),
+        ('葛蘭 - 我愛恰恰', 'The cha-cha, a few years after Havana.', 1),
+        ('崔萍 - 南屏晚鐘', 'Evening Bell at Nanping, from 1958. The old Shanghai style, at home in its new city.', 0),
+        (
+            '蔡琴 - 不了情',
+            'A Hong Kong film song of the 1960s, in the voice of a Taiwanese singer who kept the old songs alive.',
+            0,
+        ),
+    ],
+    [
+        (
+            '鄧麗君 - 月亮代表我的心',
+            'The Moon Represents My Heart. One of the first songs from outside that people on the mainland had heard in years.',
+            1,
+        ),
+        ('鄧麗君 - 甜蜜蜜', 'The tune is Indonesian.', 0),
+        ('李谷一 - 乡恋', 'Homeland Love. The mainland tries it too, and is told to stop.', 2),
+        ('Chyi Yu - 橄欖樹', 'The Olive Tree, on words by a writer who had gone to live in the Sahara.', 3),
+        ('李建復 - 龍的傳人', 'Descendants of the Dragon. Two governments have claimed it.', 3),
+        ('羅大佑 - 童年', 'Childhood, by Lo Ta-yu, who brought rock and sharper words to the pop of Taiwan.', 3),
+    ],
+    [
+        ('許冠傑 - 鬼馬雙星', 'Games Gamblers Play. Hong Kong hears itself.', 0),
+        ('羅文 - 鐵血丹心', 'The song of a television serial, as so many of them were.', 1),
+        ('張國榮 - Monica', 'Leslie Cheung in 1984, when Cantopop had just begun to fill the new Coliseum.', 1),
+        ('Beyond - 海闊天空', 'Boundless Oceans, Vast Skies.', 2),
+        ('張學友 - 吻別', 'The Goodbye Kiss. Hong Kong sings in Mandarin.', 1),
+        ('王菲 - 容易受傷的女人', 'Faye Wong of Beijing, singing in Cantonese.', 1),
+    ],
+    [
+        ('崔健 - 一无所有', 'Wait for the suona.', 0),
+        ('崔健 - 花房姑娘', 'From the same album, in a gentler mood.', 1),
+        ('高凌風 - 黃土高坡', 'The Northwest Wind blew as far as Taipei: a Taiwanese singer in 1989.', 1),
+        ('黑豹 - 无地自容', 'Beijing rock, five years on.', 1),
+        ('唐朝樂隊 - 夢回唐朝', 'Heavy metal that dreams of the Tang dynasty.', 1),
+        ('艾敬 - 我的1997', 'She counts the years until Hong Kong comes back, because her boyfriend is there.', 1),
+    ],
+    [
+        ('周杰倫 - 東風破', 'East Wind Breaks. A lute enters, and a style has its name.', 0),
+        ('周杰倫 - 青花瓷', 'Blue and White Porcelain.', 0),
+        ('杨臣刚 - 老鼠爱大米', 'Mice Love Rice, by its author.', 1),
+        ('筷子兄弟 - 小苹果', 'Little Apple. Try to sit still.', 1),
+        ('Higher Brothers - Made in China', 'Chengdu answers the world.', 2),
+        ('刀郎 - 罗刹海市', 'Three hundred years old, and about somebody you know.', 2),
+    ],
+]
+
 
 def main():
     songs = {r['id']: r for r in rows('data/songs/*.json')}
@@ -239,27 +334,33 @@ def main():
     for k, s in songs.items():
         for q in keys(s['title']):
             by.setdefault(q, []).append(k)
-    C = json.load(open(REPO + '/data/course.json'))
-    miss = []
-    for c, L in zip(C['chapters'], STOPS):
-        c['stops'] = []
-        for ref, note in L:
-            a, t = ref.split(' - ', 1)
-            A = {norm(x) for x in a.split(', ')}
-            best = None
-            for k in by.get(key(t), []) + [k for q, L in by.items() if q.startswith(key(t) + ' ') for k in L]:
-                N = [norm(arts[x['artist']]['name']) for x in songs[k]['credits'] if x['artist'] in arts] + [
-                    norm(arts[x['artist']].get('alias', '')) for x in songs[k]['credits'] if x['artist'] in arts
-                ]
-                v = max((3 if n in A else 1.5 if n and any(n in q or q in n for q in A) else 0 for n in N), default=0)
-                if v and (best is None or (v, pop.get(k, 0)) > best[0]):
-                    best = ((v, pop.get(k, 0)), k)
-            if best:
-                c['stops'].append({'id': best[1][2:], 'note': note})
-            else:
-                miss.append(ref)
-    json.dump(C, open(REPO + '/data/course.json', 'w'), ensure_ascii=False, indent=1)
-    print('stops', sum(len(c['stops']) for c in C['chapters']), 'not found', miss)
+    for name, stops in (('course', STOPS), ('course_china', CHINA)):
+        C = json.load(open(f'{REPO}/data/{name}.json', encoding='utf-8'))
+        miss = []
+        assert len(C['chapters']) == len(stops), name
+        for c, L in zip(C['chapters'], stops):
+            c['stops'] = []
+            for ref, note, *place in L:
+                a, t = ref.split(' - ', 1)
+                A = {key(x) for x in a.split(', ')}
+                best = None
+                for k in by.get(key(t), []) + [k for q, L in by.items() if q.startswith(key(t) + ' ') for k in L]:
+                    N = [key(arts[x['artist']]['name']) for x in songs[k]['credits'] if x['artist'] in arts] + [
+                        key(arts[x['artist']].get('alias', '')) for x in songs[k]['credits'] if x['artist'] in arts
+                    ]
+                    v = max(
+                        (3 if n in A else 1.5 if n and any(n in q or q in n for q in A) else 0 for n in N), default=0
+                    )
+                    if v and (best is None or (v, pop.get(k, 0)) > best[0]):
+                        best = ((v, pop.get(k, 0)), k)
+                if best:
+                    c['stops'].append({'id': best[1][2:], 'note': note, **({'p': place[0]} if place else {})})
+                else:
+                    miss.append(ref)
+        with open(f'{REPO}/data/{name}.json', 'w', encoding='utf-8') as g:
+            json.dump(C, g, ensure_ascii=False, indent=1)
+            g.write('\n')
+        print(name, 'stops', sum(len(c['stops']) for c in C['chapters']), 'not found', miss)
 
 
 if __name__ == '__main__':

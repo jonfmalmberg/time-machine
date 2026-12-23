@@ -2,7 +2,7 @@
 
 Spin the globe, pick a year, and hear it. Ask for a playlist for someone, judge it by ear, and send it back until it is right.
 
-The site holds 167,000 songs from 215 countries and territories, with the charts of 53 countries. Songs play in the page. A playlist is made by the agent that comes with the site, or by your own assistant through a connector, and both work on the same list you see.
+The site holds 388,000 songs by 40,000 artists from 218 countries and territories, with the charts of 53 countries. Songs play in the page. A playlist is made by the agent that comes with the site, or by your own assistant through a connector, and both work on the same list you see.
 
 ## Run it on your computer
 
@@ -18,7 +18,7 @@ It rebuilds when a file changes. A local copy uses the test accounts, keeps its 
 ## Test it
 
 ```
-python3 tests/run.py        # everything, about four minutes
+python3 tests/run.py        # everything, about ten minutes
 python3 tests/run.py quick  # without the browser and the database
 ```
 
@@ -45,7 +45,7 @@ The connector's address is the site's own with `/mcp` at the end. It speaks the 
 
 ## Sources
 
-Songs, artists and years: [MusicBrainz](https://musicbrainz.org) (core data CC0; tags CC BY-NC-SA). Listening counts: [ListenBrainz](https://listenbrainz.org) and [Deezer](https://www.deezer.com). Charts: Wikipedia and the pages it cites, each named beside its entry. Previews and artwork: Apple Music, provided courtesy of iTunes, and Deezer; streamed, never stored. Earth: NASA Blue Marble and Black Marble. Borders: Natural Earth.
+Songs, artists and years: [MusicBrainz](https://musicbrainz.org) (core data CC0; tags CC BY-NC-SA). Years and videos: [Discogs](https://www.discogs.com) monthly data (CC0), [Wikidata](https://www.wikidata.org) (CC0) and the Internet Archive. Listening counts: [ListenBrainz](https://listenbrainz.org) and [Deezer](https://www.deezer.com). Charts: Wikipedia and the pages it cites, each named beside its entry. Previews and artwork: Apple Music, provided courtesy of iTunes, and Deezer; streamed, never stored. Earth: NASA Blue Marble and Black Marble. Borders: Natural Earth.
 
 ## Licence
 

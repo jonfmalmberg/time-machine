@@ -4,22 +4,29 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { Shelf } from '../src/worker/shelf.js';
-import { fold } from '../src/shared/model.js';
+import { fold, bucket } from '../src/shared/model.js';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const version = readdirSync(ROOT + '/dist/d')[0];
 const read = p => readFileSync(`${ROOT}/dist/d/${version}/${p}`, 'utf8');
 /* the library as the Worker sees it, read from disk */
-const ASSETS = {
-  fetch: async r => {
-    try {
-      return new Response(read(new URL(r.url).pathname.split('/').slice(3).join('/')));
-    } catch (e) {
-      return new Response('', { status: 404 });
-    }
-  },
+const text = p => {
+  try {
+    return read(p);
+  } catch (e) {
+    return null;
+  }
 };
-const shelf = new Shelf({ ASSETS });
+const files = {
+  texts: async L => L.map(text),
+  records: async (kind, ids) =>
+    ids.map(i => {
+      const r = JSON.parse(text(`${kind}/${bucket(i)}.json`) || '{}')[i];
+      return r ? JSON.stringify(r) : null;
+    }),
+};
+const ASSETS = { fetch: async r => new Response(text(new URL(r.url).pathname.split('/').slice(3).join('/'))) };
+const shelf = new Shelf({ ASSETS }, files);
 await shelf.core();
 
 let group = '',

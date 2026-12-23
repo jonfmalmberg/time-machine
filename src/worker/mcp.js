@@ -22,7 +22,7 @@ A playlist for a person, following their life:
 A playlist for a mood, an occasion or a subject (a dinner, a run, rain, new Christmas songs, one artist's world):
 1. Do not ask for a birth year or places. Decide what the listener should feel, from the first song to the last.
 2. Plan two to five sections in the order they play, each with its own feel, and give them plain titles.
-3. Look with songs_from by genre, without a place, and with search_library. Name songs you know that fit better than what the lists give.
+3. Look with songs_from by genre, without a place, and with search_library, many names in one call. Name songs you know that fit better than what the lists give.
 4. Order them so that each song follows well from the one before: energy rises and falls once or twice, and years need not be in order.
 
 For both:
@@ -81,19 +81,22 @@ export const TOOLS = [
     name: 'search_library',
     title: 'Search the library',
     description:
-      'Find songs, artists, genres or places by name. Names in other scripts can be searched in Latin letters. Use it to check whether the library has a song and to get its id.',
+      'Find songs, artists, genres or places by name. Names in other scripts can be searched in Latin letters. Use it to check whether the library has a song and to get its id. To look up many, send them together in "queries" with one call.',
     annotations: RO,
-    inputSchema: obj(
-      {
-        query: str('Title, artist, both, a genre or a place'),
-        kind: str('Limit to one kind', { enum: ['song', 'artist', 'genre', 'place'] }),
-        place: str('Only songs by artists from this country'),
-        from: int('Earliest year'),
-        to: int('Latest year'),
-        limit: int('Up to 40 (default 15)'),
+    inputSchema: obj({
+      query: str('Title, artist, both, a genre or a place'),
+      queries: {
+        type: 'array',
+        items: { type: 'string' },
+        maxItems: 40,
+        description: 'Several searches in one call, each like query. The answer lists the best few for each',
       },
-      ['query'],
-    ),
+      kind: str('Limit to one kind', { enum: ['song', 'artist', 'genre', 'place'] }),
+      place: str('Only songs by artists from this country'),
+      from: int('Earliest year'),
+      to: int('Latest year'),
+      limit: int('Up to 40 (default 15, or 4 each for queries)'),
+    }),
   },
   {
     name: 'about',
@@ -379,6 +382,22 @@ export class Tools {
     );
   }
   async search_library(a) {
+    if (a.queries?.length) {
+      const Q = a.queries.slice(0, 40).map(q => String(q || '').trim()),
+        R = await Promise.all(
+          Q.map(q => (q ? this.search({ ...a, query: q, limit: Math.min(15, +a.limit || 4) }) : [])),
+        );
+      return text(Q.map((q, i) => `# ${q}\n${R[i].join('\n') || 'not in the library'}`).join('\n\n'));
+    }
+    if (!String(a.query || '').trim()) return fail('Say what to look for, in query or queries.');
+    const O = await this.search(a);
+    return text(
+      O.length
+        ? O.join('\n')
+        : `Nothing found for "${a.query}". You can still use a song by writing "Artist - Title" in start_playlist or edit_playlist: it is checked in Apple Music's catalogue.`,
+    );
+  }
+  async search(a) {
     const K = this.shelf.kitchen,
       n = Math.max(1, Math.min(40, +a.limit || 15)),
       O = [],
@@ -426,11 +445,7 @@ export class Tools {
           ),
         );
     }
-    return text(
-      O.length
-        ? O.join('\n')
-        : `Nothing found for "${a.query}". You can still use a song by writing "Artist - Title" in start_playlist or edit_playlist: it is checked in Apple Music's catalogue.`,
-    );
+    return O;
   }
   async about(a) {
     const K = this.shelf.kitchen;
@@ -614,26 +629,22 @@ export class Tools {
   }
   async suggest_songs(a) {
     const K = this.shelf.kitchen,
-      L = [],
-      have = [],
-      no = [];
-    for (const s of a.songs.slice(0, 25)) {
-      const h = await this.shelf.resolve(`${s.artist} - ${s.title}`);
-      if (h) {
-        have.push(`${h.title} – ${h.artist}`);
-        continue;
-      }
-      const p = s.place && K.findPlace(s.place)?.iso,
-        x = await this.shelf.outside(s.artist, s.title, p);
-      L.push({ ...s, place: p, ap: x?.ap, year: s.year || x?.year });
-      if (!x) no.push(`${s.title} – ${s.artist}`);
-    }
+      S = a.songs.slice(0, 25),
+      H = await Promise.all(S.map(s => this.shelf.resolve(`${s.artist} - ${s.title}`))),
+      have = H.filter(Boolean).map(h => `${h.title} – ${h.artist}`),
+      L = S.filter((s, i) => !H[i]).map(s => ({ ...s, place: s.place && K.findPlace(s.place)?.iso })),
+      X = await this.shelf.outsideAll(L.map(s => ({ artist: s.artist, title: s.title, cc: s.place }))),
+      those = v => L.filter((s, i) => X[i] === v).map(s => `${s.title} – ${s.artist}`),
+      no = those(null),
+      unsaid = those(false);
+    L.forEach((s, i) => Object.assign(s, { ap: X[i]?.ap, year: s.year || X[i]?.year }));
     const n = await suggest(this.env, L, this.client).catch(() => 0);
     return text(
       [
         L.length ? `${n || L.length} passed on to the owner.` : 'Nothing new to pass on.',
         have.length ? `Already in the library: ${have.join('; ')}.` : '',
         no.length ? `Not found in Apple Music or Deezer, passed on for a person to check: ${no.join('; ')}.` : '',
+        unsaid.length ? `Neither Apple Music nor Deezer answered just now about ${unsaid.join('; ')}.` : '',
       ]
         .filter(Boolean)
         .join(' '),
@@ -872,7 +883,9 @@ export async function mcp(request, shelf, env) {
           run = () =>
             T.call(p.name, p.arguments || {}).catch(e => {
               console.error('tool', p.name, e?.stack || e);
-              return fail('That did not work on our side. Try again, or with fewer songs.');
+              return fail(
+                'The library did not answer just now. That says nothing about whether a song is there. Ask again in a moment.',
+              );
             });
         if (p.name === 'wait_for_review' && /event-stream/.test(request.headers.get('Accept') || '')) {
           const ts = new TransformStream(),

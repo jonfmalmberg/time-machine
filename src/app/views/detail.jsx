@@ -21,6 +21,7 @@ import {
   SongRow,
   Seg,
   Lazy,
+  Sources,
 } from '../ui/kit.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { love, loved, fmtYear, service, plural } from '../core/store.js';
@@ -305,6 +306,7 @@ function Story({ d }) {
             Read the story
           </button>
         )}
+        {open && <Sources list={d.src} />}
       </div>
     </Sec>
   );

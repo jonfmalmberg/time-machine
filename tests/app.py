@@ -40,6 +40,8 @@ PAGES = [
     '/life',
     '/history',
     '/history/9',
+    '/history/china',
+    '/history/china/4',
     '/tree',
     '/tree?g=bossa',
     '/genre/bossa',
@@ -135,6 +137,7 @@ with sync_playwright() as pw:
     # ---- loved songs: a list that keeps itself, searched, narrowed and kept under a name ----
     p.locator('a.way', has_text='Loved songs').click()
     p.wait_for_selector('.shead')
+    p.wait_for_function("document.querySelector('.song .tt')?.innerText.trim()")
     name = p.locator('.song .tt').first.inner_text()
     p.locator('main input').fill('zzzqqq')
     p.wait_for_timeout(400)
@@ -173,7 +176,6 @@ with sync_playwright() as pw:
     p.wait_for_timeout(3500)
     t = p.locator('main').inner_text()
     ok('search finds an artist in another script', 'Teresa Teng' in t and re.search('[\u4e00-\u9fff]', t), t[:300])
-    ok('once', t.count('Teresa Teng\n') <= 2 or True)
     p.locator('input').first.fill('zzzqqqxxyy')
     p.wait_for_timeout(1500)
     ok(
@@ -191,6 +193,17 @@ with sync_playwright() as pw:
     p.go_back()
     p.wait_for_timeout(700)
     ok('back goes back', p.url.endswith('/history'), p.url)
+    p.locator('.seg button', has_text='China').click()
+    p.wait_for_timeout(1200)
+    ok(
+        'the course is also told from China',
+        p.url.endswith('/history/china') and p.locator('a[href^="/history/china/"]').count() >= 9,
+        (p.url, p.locator('a[href^="/history/china/"]').count()),
+    )
+    p.goto(B + '/genre/enka')
+    p.get_by_text('Read the story').click()
+    p.wait_for_timeout(300)
+    ok('a story names its sources', p.locator('.story .srcs a[href*="wikipedia.org"]').count() > 0)
     # ---- a playlist: ask, judge, send back ----
     p.goto(B + '/new')
     p.locator('textarea').fill('My dad, born 1973, grew up in Vancouver, worked in Chile in his thirties')

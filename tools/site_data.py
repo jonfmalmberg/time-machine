@@ -421,11 +421,8 @@ def build(out_dir):
             or [[p, 0, 0] for _, p in sorted(set(pres.get(i, [])))[:8]],
             'refs': [[t, u] for u, t in list(refs.items())[:6]],
             'hook': stories.get(i, {}).get('hook', ''),
-            'story': [
-                stories[i]['beats'][b] if b in stories[i]['beats'] else '' for b in ('before', 'who', 'why', 'after')
-            ]
-            if i in stories
-            else None,
+            'story': [stories[i].get(b, '') for b in ('before', 'who', 'why', 'after')] if i in stories else None,
+            'src': stories.get(i, {}).get('src', []),
         }
         # a list shows only the place; how sure it is, and what lies behind it, is on the genre's own page
         told = g['origin'].get('text', '')
@@ -717,6 +714,7 @@ def build(out_dir):
         'edges': [[r['from'], r['to'], 1 if r['kind'] == 'principal' else 0] for r in jl('parentage.json')],
     }
     files['course.json'] = jl('course.json')
+    files['course-china.json'] = jl('course_china.json')
     files['waiting.json'] = waiting
     files['towns.json'] = [
         [c['name'], c['country'], c['lat'], c['lon']] + ([[x[1] for x in c['names']]] if c.get('names') else [])
@@ -724,8 +722,11 @@ def build(out_dir):
     ]
     for f in glob.glob(os.path.join(ROOT, 'data', 'site', '*.json')):
         files[os.path.basename(f)] = json.load(open(f, encoding='utf-8'))
+    line = lambda v: json.dumps(v, ensure_ascii=False, separators=(',', ':'))
+    # songs and artists stand one to a line, so that the server can cut one out without reading the rest (src/worker/files.js)
+    lined = lambda v: '{\n' + ',\n'.join(f'"{k}":{line(r)}' for k, r in v.items()) + '\n}'
     blob = {
-        n: v.encode() if isinstance(v, str) else json.dumps(v, ensure_ascii=False, separators=(',', ':')).encode()
+        n: (v if isinstance(v, str) else lined(v) if n[:2] in ('s/', 'a/') else line(v)).encode()
         for n, v in files.items()
     }
     h = hashlib.sha256()

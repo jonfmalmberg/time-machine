@@ -5,7 +5,7 @@
 
 Against a deployed address it also proves the model answers, because the model is not there locally."""
 
-import json, re, sys, time, urllib.error, urllib.request
+import concurrent.futures, json, re, sys, time, urllib.error, urllib.request
 
 B = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8787').rstrip('/')
 LOCAL = 'localhost' in B or '127.0.0.1' in B
@@ -82,6 +82,7 @@ for path, want in (
     ('/place/BR/1972', 'Brazil, 1972'),
     ('/genre/bossa', 'Bossa nova'),
     ('/history', 'How music moved'),
+    ('/history/china', 'told from China'),
     ('/nothing/here', 'World Music Time Machine'),
 ):
     s, t, _ = call(path)
@@ -267,6 +268,24 @@ ok('a place that is not one', 'No country' in t, t)
 for q in ('teresa teng', 'dancing queen abba', 'plastic love'):
     t, _ = tool('search_library', query=q)
     ok('search ' + q, ' | ' in t, t)
+names = """The Weeknd;Miles Davis;ABBA;Fairuz;Umm Kulthum;Teresa Teng;Jay Chou;Bob Marley;Fela Kuti;Miriam Makeba;Youssou N'Dour
+Cesária Évora;Caetano Veloso;Elis Regina;Victor Jara;Violeta Parra;Mercedes Sosa;Celia Cruz;Rubén Blades;Juan Gabriel;Shakira
+Édith Piaf;Jacques Brel;Amália Rodrigues;Paco de Lucía;Kraftwerk;Nena;Goran Bregović;Vladimir Vysotsky;Sezen Aksu;Googoosh
+Lata Mangeshkar;Asha Bhosle;Nusrat Fateh Ali Khan;BTS;Hikaru Utada;Kyu Sakamoto;Oscar Peterson;Joni Mitchell;Drake""".replace(
+    '\n', ';'
+).split(';')
+with concurrent.futures.ThreadPoolExecutor(40) as E:
+    R = list(E.map(lambda q: tool('search_library', query=q, limit=8)[0], names))
+no = [(q, t[:80]) for q, t in zip(names, R) if ' | ' not in t]
+ok('forty searches sent at once all get their answer', len(names) == 40 and not no, no)
+t, _ = tool('search_library', queries=[*names[:38], 'zzz qqq xxx'])
+ok(
+    'or in one call, with what is not there said for each',
+    t.count('\n# ') == 38 and t.count('not in the library') == 1 and t.count(' | ') > 200,
+    [x[:60] for x in t.split('\n\n') if ' | ' not in x],
+)
+t, _ = tool('search_library', query='zzz qqq xxx')
+ok('nothing found is said only when that is so', 'Nothing found' in t, t)
 t, _ = tool('about', genre='fado')
 ok('about fado', 'Portugal' in t or 'Lisbon' in t, t)
 t, _ = tool('about', place='Kenya')

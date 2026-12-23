@@ -1,28 +1,42 @@
-/* How music moved: eleven short chapters. Each is a page to read with its songs playing. */
-import { useMemo } from 'preact/hooks';
-import { load, core, genre, genreInfo, songInfo, place } from '../core/data.js';
-import { song, flag, artUrl } from '../../shared/model.js';
-import { Top, Sec, SongRow, Mosaic, useLoad, Skeleton, PlayPair, Art, Pic, Lazy } from '../ui/kit.jsx';
+/* How music moved, told twice: as it is usually told, and from China. Each chapter is a page to read with its songs playing. */
+import { load, core, genre, songInfo } from '../core/data.js';
+import { artUrl } from '../../shared/model.js';
+import { Top, Sec, SongRow, useLoad, Skeleton, PlayPair, Pic, Seg, Sources } from '../ui/kit.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { Avatar } from '../ui/shell.jsx';
 import * as P from '../core/player.js';
-import { get, put, fmtYear } from '../core/store.js';
+import { get, put } from '../core/store.js';
+import { go } from '../core/router.js';
 import { useEffect } from 'preact/hooks';
 
-const course = () => load('course.json');
-const era = e => (e[0] < -5e8 ? 'Before 1000' : e[1] > 5e8 ? `${e[0]} to now` : `${e[0]} to ${e[1]}`);
+const COURSES = {
+  world: {
+    file: 'course.json',
+    at: '/history/',
+    key: i => i,
+    lead: 'Eleven chapters, a few minutes each, with the songs playing as you read.',
+  },
+  china: {
+    file: 'course-china.json',
+    at: '/history/china/',
+    key: i => 'c' + i,
+    lead: 'The same story from another place, in nine chapters. The jazz age is Shanghai’s, and for thirty years the songs live in Hong Kong and Taiwan.',
+  },
+};
+const era = e => (e[0] < -400 ? `Before ${e[1]}` : e[1] > 5e8 ? `${e[0]} to now` : `${e[0]} to ${e[1]}`);
 /* The songs of a chapter: the stops chosen for it. */
 const stops = async c => {
   const L = await Promise.all(
     (c.stops || []).map(async s => {
       const r = await songInfo(s.id);
-      return r && { ...r.song, note: s.note };
+      return r && { ...r.song, note: s.note, p: s.p };
     }),
   );
-  return L.filter(Boolean);
+  return L.filter(Boolean).sort((a, b) => (a.p || 0) - (b.p || 0)); // as they stand on the page
 };
-export function History() {
-  const { d } = useLoad(course, []),
+export function History({ from = 'world' }) {
+  const K = COURSES[from],
+    { d } = useLoad(() => load(K.file), [from]),
     read = get('read', {});
   return (
     <main class="page">
@@ -31,15 +45,26 @@ export function History() {
         <Avatar />
       </div>
       <h1 class="big">How music moved</h1>
-      <p class="lead" style="margin:6px 0 22px">
-        Eleven chapters, a few minutes each, with the songs playing as you read.
+      <div style="margin:14px 0 0;max-width:400px">
+        <Seg
+          label="Told from"
+          value={from}
+          onChange={v => go(COURSES[v].at.replace(/\/$/, ''), { replace: true })}
+          options={[
+            ['world', 'As usually told'],
+            ['china', 'Told from China'],
+          ]}
+        />
+      </div>
+      <p class="lead" style="margin:16px 0 22px">
+        {K.lead}
       </p>
       {!d ? (
         <Skeleton />
       ) : (
         <div class="chs">
           {d.chapters.map((c, i) => (
-            <ChapterCard key={i} c={c} i={i} read={read[i]} />
+            <ChapterCard key={from + i} c={c} href={K.at + (i + 1)} read={read[K.key(i)]} />
           ))}
         </div>
       )}
@@ -83,11 +108,11 @@ export function History() {
     </main>
   );
 }
-function ChapterCard({ c, i, read }) {
-  const { d } = useLoad(() => stops({ stops: (c.stops || []).slice(0, 5) }), [i]);
+function ChapterCard({ c, href, read }) {
+  const { d } = useLoad(() => stops({ stops: (c.stops || []).slice(0, 5) }), [href]);
   const p = d?.find(s => s.art);
   return (
-    <a class="chc" href={'/history/' + (i + 1)}>
+    <a class="chc" href={href}>
       <span class="cpic">{p ? <Pic src={artUrl(p.art, 400)} /> : null}</span>
       <span class="grow">
         <small>{era(c.era)}</small>
@@ -137,39 +162,42 @@ const text = p =>
       m[2] || m[1]
     );
   });
-export function Chapter({ n }) {
+export function Chapter({ n, from = 'world' }) {
   const i = +n - 1,
-    { d } = useLoad(course, []),
+    K = COURSES[from],
+    home = K.at.replace(/\/$/, ''),
+    { d } = useLoad(() => load(K.file), [from]),
     c = d?.chapters[i],
     { d: S } = useLoad(() => (c ? stops(c) : []), [!!c, i]);
   useEffect(() => {
     if (!c) return;
-    const t = setTimeout(() => put('read', { ...get('read', {}), [i]: Date.now() }), 25000);
+    const t = setTimeout(() => put('read', { ...get('read', {}), [K.key(i)]: Date.now() }), 25000);
     return () => clearTimeout(t);
   }, [!!c, i]);
   if (d && !c)
     return (
       <main class="page narrow">
-        <Top backTo="/history" title="No such chapter" />
+        <Top backTo={home} title="No such chapter" />
       </main>
     );
   if (!c)
     return (
       <main class="page narrow">
-        <Top backTo="/history" />
+        <Top backTo={home} />
         <Skeleton />
       </main>
     );
-  const ctx = { kind: 'course', title: c.title, href: '/history/' + n },
+  const ctx = { kind: 'course', title: c.title, href: K.at + n },
     hero = S?.find(s => s.art),
     nx = d.chapters[i + 1],
     pv = d.chapters[i - 1];
-  /* songs sit between the paragraphs they belong to */
-  const per = S ? Math.ceil(S.length / c.p.length) : 0;
+  /* songs sit under the paragraph they belong to, or are spread over all of them where none is named */
+  const per = S ? Math.ceil(S.length / c.p.length) : 0,
+    under = k => (S ? (S.some(s => s.p != null) ? S.filter(s => s.p === k) : S.slice(k * per, (k + 1) * per)) : []);
   return (
     <main class="page narrow read">
       <div class="ahead">{hero && <img src={artUrl(hero.art, 600)} alt="" />}</div>
-      <Top backTo="/history" />
+      <Top backTo={home} />
       <div class="eyebrow">
         Chapter {n}, {era(c.era)}
       </div>
@@ -183,9 +211,9 @@ export function Chapter({ n }) {
       {c.p.map((p, k) => (
         <div key={k}>
           <p class="cp serif">{text(p)}</p>
-          {S && S.slice(k * per, (k + 1) * per).length > 0 && (
+          {under(k).length > 0 && (
             <div class="cs">
-              {S.slice(k * per, (k + 1) * per).map(s => (
+              {under(k).map(s => (
                 <SongRow
                   key={s.id}
                   s={s}
@@ -207,9 +235,10 @@ export function Chapter({ n }) {
           )}
         </div>
       ))}
+      {c.src && <Sources list={c.src} />}
       <div class="group" style="margin-top:34px">
         {nx && (
-          <a class="li" href={'/history/' + (i + 2)}>
+          <a class="li" href={K.at + (i + 2)}>
             <span class="grow">
               <span class="cap" style="display:block">
                 Next
@@ -220,7 +249,7 @@ export function Chapter({ n }) {
           </a>
         )}
         {pv && (
-          <a class="li" href={'/history/' + i}>
+          <a class="li" href={K.at + i}>
             <span class="grow">
               <span class="cap" style="display:block">
                 Before

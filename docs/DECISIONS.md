@@ -2,6 +2,86 @@
 
 The lead's standing choices: what was decided, why, and what is not known. Newest first. An entry is changed by adding a dated line to it, not by rewriting it. Day-to-day events are in [`WORKLOG.md`](WORKLOG.md); this file is for choices that later work depends on, so that any of them can be defended from its reasoning.
 
+## 23 December 2026, later the same day: finishing it with the owner
+
+He used the test site on his phone all day and wrote what he met. The rounds are in `releases/notes.json`, his words in the vision file and in Admin, Review.
+
+### D94. One player for the whole visit
+- **Choice:** YouTube's or Spotify's player is made once and kept (`core/whole.js`). It moves between the playing screen and a small window, and every play button on the site steers it and shows what it is doing. A song the service lacks, or whose owner allows it nowhere else, plays its preview, and the list goes on.
+- **Why (owner):** opening the list stopped the music, a song without a link stopped the list, and the buttons could not tell whether anything played.
+- **What the services demand:** YouTube wants its picture at least 200 by 200 points and in sight, so the window never disappears while a video plays.
+- **Apple Music:** its embedded player takes no orders and says nothing, so the site no longer pretends to steer it. Whole Apple songs one after another need Apple's developer programme (roadmap 8.5).
+
+### D95. An iPhone looks songs up by number
+- **Choice:** the app never uses Apple's search. It looks up an artist's or a song's number, and the server answers searches from the library and Deezer.
+- **Why:** Apple answers a search from an iPhone with an address only its own app can open, and refuses most searches that come from a server. Lookups work from both. This was why songs had no sound on the owner's phone and played on a computer.
+
+### D96. A list need not follow a life
+- **Choice:** a request is a life or a theme. A theme (a mood, an occasion, a subject) becomes two to five sections in the order they play. The model may think of songs by name; each is looked up, and only what exists is offered. The library adds its own candidates from many countries, and the model then puts the sections together from numbers.
+- **What it changes:** D82 said the model never names a song. It may now propose one, and it still never writes one into a list: title, artist and year always come from a catalogue.
+- **A subject is the library's word:** for Christmas or trains the songs come from what the library has on them, and a song whose title does not say so is marked for the model as doubtful. On the first try the model invented a dozen Christmas songs, and the rest of the list was the hits of the year.
+
+### D97. The order is the listener's
+- **Choice:** under Edit the whole playlist is sent as it should stand (`layout`): sections, and songs in them. The agent may order for the best flow when asked, and changes no songs then. In a review it leaves the order alone.
+- **Why (owner):** by year is one order among several, and a list for an evening wants another.
+
+### D98. TuneMyMusic first, Spotify's AI second
+- **Choice:** taking a list to a service copies one song a line and opens TuneMyMusic, which builds exactly that. The prompt for Spotify's own AI stays as the second way.
+- **Why (owner):** Spotify's AI writes remarks of its own under every song. The first version had this export and the rebuild had dropped it by mistake.
+
+### D99. What is not placed is counted in Admin
+- **Choice:** 497 styles are known by name and wait for their place and year. The count and the list are in Admin, Songs. The public pages show the 687 that are placed.
+- **Why (owner):** the pages stay uncluttered; he wants to see the count.
+
+### D100. Long lists fold
+- **Choice:** genres by style or by area, places by part of the world, closed until tapped, with the open ones in the address so that going back finds them. A filter shows its matches without groups.
+
+### D101. Three shapes of screen
+- **Choice:** wide (a computer, a tablet), tall (a phone) and flat (a phone on its side). A flat screen keeps the phone's layout and sets things beside each other.
+- **Why (owner):** a phone on its side was given the desktop site.
+
+### D102. Countries drawn from one source
+- **Choice:** the colour of a country and its outline come from the same file (`tools/earth.py`, Natural Earth), and long straight borders get a point every two degrees.
+- **Why (owner):** Russia ran round the pole, Antarctica had a hole, and the 49th parallel was straight for one and curved for the other.
+
+### D103. Discogs for years and videos
+- **Choice:** Discogs' monthly file (CC0) is read beside MusicBrainz, and artists are matched by the links MusicBrainz keeps, not by name. Its year is taken when it is earlier than a chart's or a reissue's, or when it agrees with the charts and Apple against a demo; not when MusicBrainz and Apple agree on ours.
+- **Why:** the two give the same year for three songs in four. Where Discogs is five years earlier or more it is nearly always right (Another One Bites the Dust stood in 1998). Where it is later it is mostly wrong.
+- **Left:** an album can bear a song's name before the song is out, so a few years are now too early.
+
+### D104. An artist is from where they were born, when they live in a haven
+- **Choice:** for artists MusicBrainz files under Switzerland, Monaco and a dozen like them, the place of birth counts.
+- **Why:** Tina Turner was a Swiss singer and Shirley Bassey a Monegasque one.
+
+### D105. A Christmas song is a style of its own
+- **Choice:** songs that Apple files under Holiday, or whose title says Christmas in one of a dozen languages, carry that mark whatever else they are. No list gets one unasked. Eighteen that Apple files wrongly are named in `data/not_holiday.json`.
+
+### D106. The course is told twice
+- **Choice:** beside the usual account there is one told from China, in nine chapters, each naming the articles it rests on. Both are at the same address, one tap apart.
+- **Why:** the usual account runs from the European court to the American studio. Seen from Shanghai the century has another middle.
+
+### D107. Files are read by a helper with an allowance of its own
+- **Choice:** the library's files, and the questions to Apple and Deezer, go through `files.js`. Each call to it is a piece of work of its own. Questions of the same moment are put together, one that fails is asked again up to three times, and one that keeps failing is an error in words.
+- **Why (owner):** his agent sent about 40 searches at once and most came back "Nothing found", The Weeknd among them. One piece of work may open 50 files, and a Desk that answers many callers at the same moment does it all on one allowance. The old code took the refusal for an empty answer.
+- **Measured:** 40 searches at once on the test site answered 5; through the helper all 40, in about two seconds.
+- **The rule behind it:** "not there" and "could not look" are different things to say. An agent acts on the first.
+
+### D108. Where an artist is from, when the catalogue is wrong
+- **Choice:** `data/home.json` names artists whose place of birth counts instead of the country MusicBrainz gives (Rihanna, Thomas Mapfumo), and a few whose country we state ourselves. A band named after a person takes that person's country, so the Oscar Peterson Trio is Canadian.
+- **Not done:** birthplace for everybody. Many artists belong to where they grew up or worked, and MusicBrainz is right for them.
+
+### D109. The first year is the year one could first hear it
+- **Choice:** a song first out on an album has the album's year, not that of the single taken from it later. A year from 1985 on that stands alone years before anything else of the artist's gives way when Discogs and Apple agree on a later one.
+- **Why (owner):** J. Cole's "Love Yourz" stood at 2016 and "Work Out" at 2001. Both came from rules, so 58 and 8 other songs were wrong with them.
+
+### D110. A song nobody has labelled takes its artist's style
+- **Choice:** when four in five of an artist's labelled songs carry one genre, the unlabelled ones get it too.
+- **What it costs:** a rare song in another style is filed under the usual one.
+
+### D111. A story names what it rests on
+- **Choice:** each genre story lists the Wikipedia articles it was written from, and the page links them.
+- **Why:** 121 stories are more than anyone will check. A reader can.
+
 ## 23 December 2026: the site rebuilt
 
 The owner's request is in [`vision/2026-12-23-listen-and-agent.md`](vision/2026-12-23-listen-and-agent.md). He gave a free hand with the code and the database, with a checkpoint in git.
@@ -61,6 +141,7 @@ The owner's request is in [`vision/2026-12-23-listen-and-agent.md`](vision/2026-
 - **Choice:** the site's agent reads the request, picks from numbered candidates, and reads reviews. The engine finds the candidates. When the model is not available the engine finishes the job by rule.
 - **Why:** asked to recall songs, models invent titles, years and pairings. Given a list, they choose well.
 - **The model:** `gpt-oss-120b` at Cloudflare, with the smaller `gpt-oss-20b` behind it, inside the free allowance. It was the best of those offered there at reading a life from a paragraph and answering in the form asked for.
+- **Later the same day:** for a list that follows no life the model may propose songs, and only what a catalogue has is offered (D96).
 
 ### D83. A note only when it answers the brief
 - **Choice:** the line under a song is a fact from the library ("No. 1 in Hong Kong for 5 weeks, 1991 · age 31"). The model may add a few words only if they speak of something the request said, and a script drops the rest.

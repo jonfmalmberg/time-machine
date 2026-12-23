@@ -4,11 +4,10 @@ import { DurableObject } from 'cloudflare:workers';
 import { Shelf } from './shelf.js';
 import { mcp } from './mcp.js';
 import { suggest } from './room.js';
-import { DATA } from './generated.js';
 export class Desk extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env);
-    this.shelf = new Shelf(env);
+    this.shelf = new Shelf(env, ctx.exports.Files);
     this.hits = new Map();
   }
   /* A plain limit per caller, so one visitor cannot use up the day for everyone. */
@@ -29,7 +28,7 @@ export class Desk extends DurableObject {
     const url = new URL(request.url),
       who = request.headers.get('X-Who') || '';
     if (url.pathname === '/mcp') {
-      if (!this.allow('m' + who, 400, 6e5))
+      if (!this.allow('m' + who, 1500, 6e5))
         return Response.json(
           { jsonrpc: '2.0', id: null, error: { code: -32000, message: 'Too many calls. Wait a few minutes.' } },
           { status: 429, headers: { 'Access-Control-Allow-Origin': '*' } },
@@ -43,19 +42,7 @@ export class Desk extends DurableObject {
     await this.shelf.core();
     return (await this.shelf.find(q, { limit: 40 })).map(r => r.t);
   }
-  /* What rooms ask, in batches. */
-  texts(paths) {
-    return Promise.all(
-      paths
-        .slice(0, 24)
-        .map(p =>
-          this.env.ASSETS.fetch(new Request(`https://site/d/${DATA}/${p}`)).then(r => (r.ok ? r.text() : null)),
-        ),
-    );
-  }
-  songs(ids) {
-    return Promise.all(ids.slice(0, 40).map(i => this.shelf.song(i)));
-  }
+  /* What rooms ask. */
   async resolveAll(refs) {
     await this.shelf.core();
     return Promise.all(
@@ -76,15 +63,8 @@ export class Desk extends DurableObject {
     for (const w of words)
       for (const l of await this.shelf.lines(w, { limit: 900, known: true }))
         if (l.forms.some(f => (' ' + f + ' ').includes(' ' + w + ' '))) L.set(l.id, l);
-    return Promise.all(
-      [...L.values()]
-        .sort((a, b) => b.pop - a.pop)
-        .slice(0, 45)
-        .map(l => this.shelf.song(l.id)),
-    );
-  }
-  outsideAll(L) {
-    return Promise.all(L.slice(0, 8).map(x => this.shelf.outside(x.artist, x.title, x.cc)));
+    const best = [...L.values()].sort((a, b) => b.pop - a.pop).slice(0, 160);
+    return (await this.shelf.songs(best.map(l => l.id))).filter(Boolean);
   }
   async missing(items, who) {
     const L = [];

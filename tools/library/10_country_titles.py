@@ -92,12 +92,18 @@ for f in ('deezer_found.jsonl', 'deezer_pics.jsonl'):  # step 11: artists found 
             if t[1] and not SKIP.search(t[1]) and len(must[j['m']]) < 90:
                 must[j['m']].add(key(t[1]))
 print('service titles', len(must), sum(map(len, must.values())), round(time.time() - t0), flush=True)
+HEARD = {}
+for l in open('lb_a.tsv'):
+    m, u, _ = l.split('\t')
+    if m in A:
+        HEARD[A[m][0]] = int(u)
 out = open('c2_titles.jsonl', 'w', encoding='utf-8')
 ids = set()
 nt = 0
 for a, d in G.items():
     lib = byid[a][8] == 'lib'
-    lim = 40
+    # whoever everybody listens to made more than forty songs people know: Sinatra's "Fly Me to the Moon" is his fiftieth by pressings
+    lim = 140 if HEARD.get(a, 0) >= 20000 else 70 if HEARD.get(a, 0) >= 3000 else 40
     top = sorted(d.items(), key=lambda x: -x[1][0])[:lim]
     # newest titles have had less time to be re-released: keep a few of them too
     rec = sorted((x for x in d.items() if x[1][1] >= 2015 and x not in top), key=lambda x: -x[1][0])[:8]

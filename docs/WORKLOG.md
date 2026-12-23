@@ -2,6 +2,28 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-23 (the second version)
+
+The owner asked at 00:06 for the whole roadmap to be finished in one go, with a free hand in code and data and a checkpoint in git, and wrote to the lead through the day while using the test site on his phone. His words are in `vision/2026-12-23-listen-and-agent.md` and, item by item, in Admin, Review. The first version is the branch `checkpoint/2026-12-23`; the live site still shows it.
+
+**Built, in this order**
+- 00:30 to 04:40: a new app in place of the old one: songs that play in the page, playlists as rooms with an agent of the site's own and a connector for others, a new globe, passport, history, admin, tests. The old front end, the helper runs and their files are removed (D71 to D86).
+- 04:30 to 10:10: his first notes from the phone. A song being judged waits for its verdict; songs without a stored preview get their sound through our own server, because an iPhone cannot use Apple's search (D95). The library grew from 167,000 songs to 350,000 by taking the best known songs of every artist from Apple, Deezer and MusicBrainz.
+- 10:26 to 11:20: his screenshots. The globe is drawn anew from one source (D102), a phone on its side has a layout of its own (D101), one player lasts the whole visit (D94), loved songs can be filtered and kept as smart playlists, the owner's pages open from everywhere.
+- 11:26 to 12:55: a playlist from any request, not just a life (D96); order and sections by hand (D97); TuneMyMusic back (D98); long lists fold (D100); artists have the filters songs have; the count of styles that wait is in Admin (D99).
+- 13:00 on: the library built again with Discogs for years, videos and styles (D103), artists filed where they were born (D104), 143 artists who stood twice joined; the history told from China (D106); 121 genre stories, up from 55, each naming its articles.
+
+**Went wrong, and what was learned**
+- The model invented a dozen Christmas songs on the first try. It now sees what the library has on a subject, and only what a catalogue knows is offered.
+- The lead's own tests used up the agent's allowance for the day at 12:35. It is shared by the test site and the live site. CLAUDE.md now says to count the units.
+- The largest library step was killed for want of memory beside a running test server. It now frees what it no longer needs, and nothing else large runs beside it.
+- A list of songs everyone would expect (`tests/canon.txt`) found more faults in an hour than reading lists had in a night.
+
+**Untested**
+- Whole songs from Apple and Spotify as a subscriber: only the owner can hear them.
+- The connector in assistants other than Claude.
+- Whether the lists please the people they are for. The verdicts are counted from today (3.14).
+
 ## 2026-12-15 (pause and release 14)
 
 - The owner paused the project on 10 Dec (scheduled helper runs and lead check-ins switched off) to rethink strategy given model prices and Spotify's own AI features; on 15 Dec he asked for the 24 genres to go on the full site and the live site to be updated to the latest. Done: the genre branch fast-forwarded into `dev`, all five suites pass, `dev` pushed, `main` moved to `dev` (release 14). No database change.

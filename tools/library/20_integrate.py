@@ -4,7 +4,8 @@
    data/songs/     new songs for every country, and first years for songs that had none
 Nothing already recorded from a checked source is overwritten. Songs already in the library keep their keys."""
 
-import sys, collections, itertools, math, re, time, os
+import sys, array, bisect, collections, gc, itertools, math, re, time, os
+import pypinyin
 from common import *
 from styles import Styles
 
@@ -224,6 +225,10 @@ NOW_IN = {
 # Where the famous live is not where they are from: Tina Turner of Tennessee stands under Switzerland, Shirley Bassey of Cardiff under
 # Monaco. For these countries the place of birth counts.
 HAVEN = set('CH MC LI AD LU BS KY BM AE GI IM JE GG'.split())
+# The same for the artists in data/home.json, "born": known everywhere as being from where they were born, or the band was formed,
+# though MusicBrainz files them under where they live now (Rihanna, Thomas Mapfumo, Little Big). "is" says it outright, where
+# MusicBrainz has neither place right.
+HOME = json.load(open(os.path.join(REPO, 'data', 'home.json'), encoding='utf-8'))
 iso = {}
 for l in open(DUMP + 'iso_3166_1', encoding='utf-8'):
     a, c = l.split()[:2]
@@ -242,7 +247,7 @@ for l in open(DUMP + 'artist', encoding='utf-8'):
     i = int(r[0])
     if i in num:
         o = info[num[i]]
-        if o['c'] in HAVEN and o['t'] == '1' and r[17] != '\\N':
+        if (o['c'] in HAVEN and o['t'] == '1' or num[i] in HOME['born']) and r[17] != '\\N':
             c = land(int(r[17]))
             c = (
                 c
@@ -261,6 +266,28 @@ for l in open(DUMP + 'artist', encoding='utf-8'):
                 x = city_of(int(a), o['c'])
                 if x is not None:
                     o['city'] = x
+for m, (n, c) in HOME['is'].items():
+    if m in info and info[m]['c'] != c:
+        info[m]['c'] = c
+        info[m].pop('city', None)
+# A band without a country that bears a person's name is from where that person is: the Dick Hyman Trio, the Jan Garbarek Group.
+PERSON = {norm(o['n']): o for o in info.values() if o['t'] == '1' and o['c'] and ' ' in o['n'].strip()}
+for o in info.values():
+    if o['t'] != '1' and not o['c']:
+        w = re.sub(r'^the ', '', o['n'].lower()).split()
+        p = next(
+            (
+                p
+                for i in range(len(w) - 1, 1, -1)
+                for p in [PERSON.get(norm(re.sub(r"['’]s?$", '', ' '.join(w[:i]))))]
+                if p
+            ),
+            None,
+        )
+        if p:
+            o['c'] = p['c']
+            if 'city' in p:
+                o['city'] = p['city']
 # the name in Latin letters, where the artist's own name is written in another script
 ali = collections.defaultdict(list)
 for l in open(DUMP + 'artist_alias', encoding='utf-8'):
@@ -270,7 +297,11 @@ for l in open(DUMP + 'artist_alias', encoding='utf-8'):
         re.search('[\x80-\xbf]', r[2]) or sum(ord(c) > 127 for c in r[2]) > len(r[2]) / 3
     )  # another alphabet read as Latin
     if a in num and not latin(info[num[a]]['n']) and latin(r[2]) and not broken:
-        ali[a].append(((r[3] == 'en') * 4 + (r[14] == 't') * 2 + (r[7] != '3'), -len(r[2]), r[2]))
+        # on the mainland a name is written as it is read today: Zhou Xuan, not Chow Hsuan
+        own = info[num[a]]['c'] == 'CN' and norm(r[2]).replace(' ', '') == ''.join(
+            pypinyin.lazy_pinyin(info[num[a]]['n'])
+        )
+        ali[a].append((own * 9 + (r[3] == 'en') * 4 + (r[14] == 't') * 2 + (r[7] != '3'), -len(r[2]), r[2]))
 for a, L in ali.items():
     info[num[a]]['al'] = max(L)[2]
 say('living elsewhere', len(moved_home), sorted(moved_home, reverse=True)[:40])
@@ -550,6 +581,13 @@ if os.path.exists(p):
 dg = collections.Counter()
 
 
+def alone(m, y):
+    """Whether a year is the artist's first by a long way, with nothing else from two years before to three after: mostly a slip.
+    J. Cole's Work Out stood in 2001, six years before his next title."""
+    L = TITLE_YEARS.get(m, ())
+    return len(L) > 5 and bisect.bisect_left(L, y) == 0 and bisect.bisect_right(L, y + 3) < 2
+
+
 def discogs_year(m, K, y, by, yl, ya):
     """What Discogs changes in the year of a song: (year, source). y and by are what we have, yl is the first year on a chart, ya the year
     of the release Apple plays. An album can bear a name before the song of that name is out, and a demo or somebody else's song can
@@ -562,6 +600,9 @@ def discogs_year(m, K, y, by, yl, ya):
     if yd and not plausible(i, yd):
         yd = 0
     ya = ya if ya and plausible(i, ya) else 0
+    if by == 'musicbrainz' and 1985 <= y <= yd - 3 and abs(yd - ya) <= 1 and alone(m, y):
+        dg['one odd date'] += 1
+        return min(yd, ya), 'discogs'
     if not y:
         c = [v for v in (yd, yl) if v]
         if not c:
@@ -592,14 +633,15 @@ OLD, OLD_N = {}, collections.defaultdict(list)
 for m, k, y, by in lines('old_years.jsonl'):
     OLD[(m, k)] = (y, by)
     OLD_N[m].append(y)
-SOON = collections.defaultdict(list)  # the years of the titles of these artists as they were released
+TITLE_YEARS = collections.defaultdict(lambda: array.array('h'))  # of every artist: the years their titles were released
 for l in open(os.path.join(CACHE, 'c2_titles.jsonl'), encoding='utf-8'):
     m = num.get(int(l[1 : l.index(',')]))
-    if m in OLD_N:
+    if m:
         y = json.loads(l)[4]
         if y:
-            SOON[m].append(y)
-SOON = {m: sorted(L)[min(1, len(L) - 1)] for m, L in SOON.items()}
+            TITLE_YEARS[m].append(y)
+TITLE_YEARS = {m: array.array('h', sorted(L)) for m, L in TITLE_YEARS.items()}
+SOON = {m: L[min(1, len(L) - 1)] for m, L in TITLE_YEARS.items() if m in OLD_N}
 
 
 def old_year(m, K, y, yl):
@@ -856,8 +898,12 @@ for a_, J in itertools.groupby(lines('c2_titles.jsonl'), key=lambda j: j[0]):
         f = fame(m, max(D[0], 0) if D else 0, u, n, A[0] if A else None, t)
         if TRANSLATED.search(t) and not i['b'] and f < 35:
             continue
-        T[i['c']].append((f - y[1], m, k, t, y[0], A, D, j[5][0], j[6], u, n))
+        if not (A or D) and n < 5 and (f < 12 or u < 2):
+            continue  # nobody would take it, and there are hundreds of thousands of them
+        T[i['c']].append((f - y[1], m, k, t, y[0], A, D, j[5][0], tuple(j[6][:8]), u, n))
 say('candidate titles', sum(map(len, T.values())))
+WD.clear(), DG.clear(), OLD.clear(), OLD_N.clear()  # the machine has eight gigabytes for all of this
+gc.collect()
 BIG = {
     'US': 190,
     'GB': 170,
@@ -1041,6 +1087,9 @@ for x in newS:  # two spellings of one new title
         L_.append(x)
 print('spelled twice', len(newS) - len(L_))
 newS = L_
+del L_, seen_, silent, cand
+T.clear(), apple.clear(), dz_top.clear(), DZ_ASKED.clear()  # the chosen titles carry what they need with them
+gc.collect()
 # streaming addresses and tags for the chosen recordings
 rid = {}
 for n_, x in enumerate(newS):
@@ -1136,6 +1185,22 @@ for k, s in songs.items():
 for k, s in songs.items():
     if k in media and not media[k].get('b') and s['credits'] and B_of[s['credits'][0]['artist']]:
         media[k]['b'] = B_of[s['credits'][0]['artist']].most_common(1)[0][0]
+# and has the genre that four in five of them have
+G_of, G_n = collections.defaultdict(collections.Counter), collections.Counter()
+KEYED = collections.defaultdict(set)  # songs that stand under a genre as its examples
+for r in rows('data/links/g/*.json'):
+    if r.get('song'):
+        KEYED[r['song']].add(r['scope'].split(':')[1])
+for k, s in songs.items():
+    g = set(media.get(k, {}).get('g') or ()) | KEYED.get(k, set())
+    if g and s['credits']:
+        G_of[s['credits'][0]['artist']].update(g)
+        G_n[s['credits'][0]['artist']] += 1
+for k, s in songs.items():
+    if k in media and s['credits'] and not media[k].get('g') and k not in KEYED and media[k].get('b') != 'holiday':
+        a = s['credits'][0]['artist']
+        if G_n[a] >= 4 and G_of[a].most_common(1)[0][1] >= 0.8 * G_n[a]:
+            media[k]['g'] = [G_of[a].most_common(1)[0][0]]
 say('filed', sum(bool(o.get('g')) for o in media.values()), 'broadly', sum(bool(o.get('b')) for o in media.values()))
 
 
@@ -1265,7 +1330,7 @@ say('songs put in order for', len(mine_), 'artists')
 
 # ---- titles spelled in Latin letters, for search only ----
 from unidecode import unidecode
-import pypinyin, pykakasi
+import pykakasi
 
 KK = pykakasi.kakasi()
 

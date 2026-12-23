@@ -73,9 +73,13 @@ for e in load('parentage.json'):
 for g, c in P.items():
     if c['principal'] != 1 or c['other'] > 2:
         bad('parents of a genre', g, dict(c))
-for g in load('stories.json'):
+for g, s in load('stories.json').items():
     if g not in G:
         bad('story of no genre', g)
+    if not s.get('src'):
+        bad('story without a source', g)
+    if not 60 < len(s.get('hook', '')) < 345 or sum(bool(s.get(x)) for x in ('before', 'who', 'why', 'after')) < 3:
+        bad('story without a beginning, or with too little to it', g, len(s.get('hook', '')))
 
 # ---- songs and artists ----
 NOT = re.compile(
@@ -190,10 +194,13 @@ for p in glob.glob(f'{D}/links/*/*.json') + glob.glob(f'{D}/links/*/*/*.json'):
             bad('a list too long for one year', rel(p), f'{s} has {len(L)}')
 
 # ---- the history chapters and the moments ----
-for i, c in enumerate(load('course.json')['chapters'], 1):
-    for s in c.get('stops', []):
-        if 's_' + s['id'].replace('s_', '') not in songs:
-            bad('chapter plays no song', f'chapter {i}', s['id'])
+for f in ('course.json', 'course_china.json'):
+    for i, c in enumerate(load(f)['chapters'], 1):
+        if len(c.get('stops', [])) < 3:
+            bad('chapter with hardly a song', f, f'chapter {i}')
+        for s in c.get('stops', []):
+            if 's_' + s['id'].replace('s_', '') not in songs:
+                bad('chapter plays no song', f, f'chapter {i}', s['id'])
 for m in load('moments.json'):
     if m['c'] not in C or not year(m['y'], 1900) or (m.get('g') and m['g'] not in G):
         bad('moment nowhere', m['t'])

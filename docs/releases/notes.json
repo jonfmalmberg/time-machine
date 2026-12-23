@@ -1,6 +1,56 @@
 {
  "rounds": [
   {
+   "id": "2026-12-23e",
+   "date": "2026-12-23",
+   "title": "Search that keeps up with an agent, better years, and more history",
+   "note": "",
+   "items": [
+    {
+     "id": "load",
+     "asked": "With about 40 searches sent at once, most came back \"Nothing found\", including The Weeknd and Miles Davis.",
+     "did": "The site refused the rest and said so in the wrong words. It now answers 40 and more at once. An agent can also send up to 40 names in a single question. If the library ever fails to answer, it says that, and never that a song is not there.",
+     "test": "Let your agent look up a long list at once.",
+     "href": "/connect"
+    },
+    {
+     "id": "years",
+     "asked": "J. Cole's \"Work Out\" is listed as 2001 and \"Love Yourz\" as 2016.",
+     "did": "They are 2011 and 2014 now. Each was one of a kind, so I looked for the others: 58 songs had the year of a later single instead of the album (Skinny Love, Don't Look Back in Anger, A Vava Inouva), and 8 stood years before the artist's first record.",
+     "test": "",
+     "href": "/search?q=j%20cole"
+    },
+    {
+     "id": "home",
+     "asked": "The Oscar Peterson Trio is listed as US, though Peterson was from Montreal.",
+     "did": "It is Canadian now, and a band named after a person takes that person's country. 123 more artists went back to where they are from, such as Rihanna to Barbados and Thomas Mapfumo to Zimbabwe.",
+     "test": "",
+     "href": "/library/artists?c=CA"
+    },
+    {
+     "id": "lib",
+     "asked": "Song data up to date, a strong and complete library.",
+     "did": "388,200 songs by 40,249 artists. First years were checked against a second catalogue, 143 artists who stood twice are one, and nine songs in ten carry a genre. Of 494 songs that people everywhere would expect, 479 are there.",
+     "test": "Search for songs you would expect, and tell me what is missing.",
+     "href": "/search"
+    },
+    {
+     "id": "stories",
+     "asked": "We keep the music history aspect.",
+     "did": "121 genres now tell how they came about, up from 55, and each names the articles it rests on. The new ones include hip hop, punk, Cantopop, enka, rai, fado and city pop.",
+     "test": "",
+     "href": "/genre/hiphop"
+    },
+    {
+     "id": "china",
+     "asked": "",
+     "did": "The history of music can be read a second way: told from China, in nine chapters with 47 songs, from the scholars' zither through Shanghai's jazz age, Hong Kong and Taiwan to today.",
+     "test": "",
+     "href": "/history/china"
+    }
+   ]
+  },
+  {
    "id": "2026-12-23d",
    "date": "2026-12-23",
    "title": "Any playlist, changed by hand, and a library that folds",

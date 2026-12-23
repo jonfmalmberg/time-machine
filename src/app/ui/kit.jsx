@@ -478,6 +478,30 @@ export const Sec = ({ title, href, more, children, action, style }) => (
     {children}
   </section>
 );
+/* The Wikipedia articles a text was written from. "es:Bolero" is the Spanish one. */
+export const Sources = ({ list }) =>
+  list?.length > 0 && (
+    <p class="gf srcs">
+      {list.length > 1 ? 'Sources, all on Wikipedia: ' : 'Source: Wikipedia, '}
+      {list.map((x, k) => {
+        const [, lang = 'en', t] = /^(?:([a-z]{2,3}):)?(.+)$/.exec(x);
+        return (
+          <span key={x}>
+            {k > 0 && ', '}
+            <a
+              target="_blank"
+              rel="noopener"
+              href={`https://${lang}.wikipedia.org/wiki/${encodeURIComponent(t.replaceAll(' ', '_'))}`}
+            >
+              {t.replace(/ \((?:song|band|singer|album|music)\)$/, '')}
+            </a>
+            {lang !== 'en' && ` in ${new Intl.DisplayNames(['en'], { type: 'language' }).of(lang)}`}
+          </span>
+        );
+      })}
+      .
+    </p>
+  );
 export function Top({ title, eyebrow, onBack, backTo, children, small }) {
   return (
     <>

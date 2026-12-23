@@ -7,25 +7,26 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 ## 1. Hear it
 
 - [x] 1.1 **Songs play in the page.** One tap plays half a minute of a song, on a phone or a computer, without an account. The sound is Apple Music's or Deezer's own preview; a song without a known one is looked up at that moment.
-- [x] 1.2 **Whole songs in the page.** The player opens YouTube, Apple Music or Spotify inside the page. YouTube plays whole songs to anyone. The other two play them to a person who is signed in to that service in the same browser, and a preview to everyone else.
-- [x] 1.3 **A player to leave open.** A queue, next and back, shuffle, hearts, the lock screen's own controls, and a screen coloured by the artwork.
+- [x] 1.2 **Whole songs in the page.** The player opens YouTube, Apple Music or Spotify inside the page. YouTube plays whole songs to anyone. The other two play them to a person who is signed in to that service in the same browser, and a preview to everyone else. One player lasts the whole visit: the music goes on while you look around, and every play button shows and does the truth. Apple's is the exception, since its player takes no orders (8.5).
+- [x] 1.3 **A player to leave open.** A queue, next and back, shuffle, hearts, the lock screen's own controls, and a screen coloured by the artwork. A song that a service lacks plays its half minute, and the list goes on.
 - [x] 1.4 **The first screen is music.** A place and a year are ready to play, with nothing to read first.
 - [x] 1.5 **Spin.** A place and a year at random and the music starts. It favours places with a full list, never picks the same part of the world twice running, and goes again with one tap.
 - [x] 1.6 **What is playing there today.** Apple's most played songs in any country, read when the page asks for them.
 - [ ] 1.7 **Learn from the first month.** How many visits play a song, how many play three, and how many spins it takes before someone stays. Admin counts all of it already; this is to read it on 23 January and change what it shows to be weak.
+- [x] 1.8 **Sound on an iPhone.** An iPhone cannot use Apple's public search, so songs without a stored preview were silent there. The app now looks songs up by number and asks our own server for the rest.
 
 ## 2. Explore
 
 - [x] 2.1 **The globe.** Sharp at any zoom, with day and night where they are now. Countries glow by how much there is to hear in the year on the dial.
 - [x] 2.2 **A place in a year.** What was made there and what was on the charts there. A year with no chart on record shows what the neighbours and the world were playing, and says so.
-- [x] 2.3 **Every screen has an address.** A link opens the same place, year, genre, song or playlist for anyone, and shows its name and picture in a chat.
-- [x] 2.4 **Genres.** 625 of them: where and when each began, what it came from, what it led to, and the songs that define it.
+- [x] 2.3 **Every screen has an address.** A link opens the same place, year, genre, song or playlist for anyone, and shows its name and picture in a chat. (The picture is missing in the iPhone's own share menu, for every site: that menu shows none.)
+- [x] 2.4 **Genres.** 687 of them: where and when each began, what it came from, what it led to, and the songs that define it. Another 497 are known by name and wait for a place and a year; Admin, Songs lists them.
 - [x] 2.5 **The family tree.** Every genre by region and decade, to wander through.
 - [x] 2.6 **How music moved.** The history of music in eleven short chapters, with 73 songs that play as you read.
-- [x] 2.7 **Search.** Songs, artists, places and genres in one field, in any script, under the names people use.
-- [x] 2.8 **The library.** All songs, artists, genres and places as lists, filtered by country, years and genre, with a view of what is covered by decade.
-- [ ] 2.9 **A story for more genres.** 55 genres tell how they came about: what led up to them, where, who, and how they spread. The next ones are those people open most.
-- [ ] 2.10 **The course, told from somewhere else.** The present course follows the usual Western account. A second one would start from China or from Africa.
+- [x] 2.7 **Search.** Songs, artists, places and genres in one field, in any script and in Latin letters, under the names people use.
+- [x] 2.8 **The library.** All songs, artists, genres and places as lists, filtered by country, years and genre, with a view of what is covered by decade. Long lists fold into groups. A filter can be kept as a smart playlist.
+- [~] 2.9 **A story for more genres.** 121 genres tell how they came about: what led up to them, where, who, and how they spread, each with the articles it rests on. The next ones are those people open most.
+- [x] 2.10 **The course, told from China.** The usual account and one told from Shanghai, Hong Kong, Taipei and Beijing stand side by side, one tap apart. A third could start in Africa.
 - [-] 2.11 **The tunnel.** A flight through time with genres as stars. It was handsome and nobody could use it; the globe and the tree do its work.
 
 ## 3. Playlists made with an agent
@@ -38,7 +39,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 3.6 **The playlist inside the chat.** Where an assistant can show it, the same player appears in the conversation, with the same buttons.
 - [x] 3.7 **Songs the library lacks.** An agent or a visitor can ask for one. It waits in Admin for the owner's yes.
 - [x] 3.8 **A life in songs.** Places and years set by pointing and dragging, any town on earth, former names included, then made into a playlist.
-- [x] 3.9 **Take it anywhere.** The text that makes Spotify's AI build the same list in the same order, a plain list for the other services, or a CSV file.
+- [x] 3.9 **Take it anywhere.** One song a line for TuneMyMusic, which builds the same list in Spotify, Apple Music or YouTube Music; a text for Spotify's own AI; or a CSV file.
 - [x] 3.10 **Bring one from elsewhere.** Paste a playlist from any service, judge it here, and let the agent improve it.
 - [x] 3.11 **Another, with new songs.** The same request again, with none of the songs already offered.
 - [x] 3.12 **Lean on my taste.** A playlist can follow the songs you gave a heart. It is a switch, off unless you turn it on.
@@ -46,21 +47,26 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [ ] 3.14 **Learn from the verdicts.** Each time a playlist is sent back, what was kept and turned down is counted by song and place, without names. Once 200 songs have three verdicts or more, let them move a song up or down in its place.
 - [-] 3.15 **Remastered or as recorded.** A choice for the Spotify text. The songs that play here are the ones the services have, so the choice had nothing left to choose.
 - [-] 3.16 **Journeys by formula.** The traveller and discovery routes. Spin does the second better, and asking the agent does the first.
+- [x] 3.17 **Or say what it is for.** A mood, an occasion, a subject or a sound: a dinner that turns into dancing, new Christmas songs, songs about rain. The list gets sections in the order they play, and draws on the whole world.
+- [x] 3.18 **Change it by hand.** Drag songs and sections, add and remove, rename, put in order by year, or ask the agent for the best flow of the songs that are there.
+- [ ] 3.19 **More thinking.** The site's agent has a free allowance of about 30 playlists a day, and testing uses it too. Your own Claude, connected, is not limited by it. If the site grows, a paid plan at 5 US dollars a month would allow more, at about 11 US cents for every further 30 playlists.
 
 ## 4. The library
 
-- [x] 4.1 **Songs from every country.** 167,000 songs by 30,000 artists from 215 countries and territories, put together by script from open data. The best known songs of every known artist are in it.
+- [x] 4.1 **Songs from every country.** 388,200 songs by 40,249 artists from 218 countries and territories, put together by script from open data. The best known songs of every known artist are in it, and 97 in 100 of a list of songs that people everywhere would expect.
 - [x] 4.2 **Charts up to now.** Year lists for 53 countries, 1,400 country-years in all, up to December 2026.
-- [x] 4.3 **Sound and pictures.** Nine songs in ten have a known preview and eight in ten their artwork. The rest are looked up when played, or get a drawn sleeve.
+- [x] 4.3 **Sound and pictures.** 97 in a hundred songs have half a minute at a known address and 96 their artwork. The rest are looked up when played, or get a drawn sleeve. 18,947 have a video.
 - [x] 4.4 **One record for one song.** Spellings, reissues and joint credits are folded together, so a song's charts, plays and hearts meet in one place.
 - [x] 4.5 **Chinese-language music.** Hong Kong from 1977, Taiwan from 1998 and the mainland from 1983 have year lists. The mainland's come from awards and radio juries, so the agent gives them less weight and takes as much from Taiwan and Hong Kong, as people there did.
-- [x] 4.6 **Genres on songs.** Three songs in five carry a genre, from what listeners wrote on MusicBrainz.
+- [x] 4.6 **Genres on songs.** 91 songs in a hundred carry a genre of the tree, from what listeners wrote on MusicBrainz, from Discogs and from Apple. Most of the others are filed under a plain word, such as pop or rock.
 - [x] 4.7 **Mistakes can be reported.** From any song's menu, in one tap. They wait in Admin.
 - [ ] 4.8 **Keep it fresh.** Twice a year: read the year's charts again, then run the library scripts. The steps are in `tools/library/README.md`. Next: July 2027.
-- [ ] 4.9 **Years of old recordings.** The earliest year on record is sometimes that of a later pressing, most of all before 1960. It shows as a song that stands a few years too late.
-- [ ] 4.10 **The thin countries.** 76 countries and territories have fewer than 60 songs, and 11 have none. Most are islands. The ones that matter are Somalia, Yemen, Oman, Eritrea, Laos, Tajikistan, Turkmenistan, Chad and Liberia, whose music open data hardly knows.
-- [ ] 4.11 **Genres without songs.** 64 genres have a place in the tree and no song tied to them.
+- [x] 4.9 **Years of old recordings.** Discogs, Wikidata and the Internet Archive's old records correct the first year where it was that of a reissue. What is left: a few songs that stand a year or two too early, because an album had their name before they came out.
+- [~] 4.10 **The thin countries.** 53 countries and territories have fewer than 60 songs. Most are islands. The ones that matter are countries whose music open data hardly knows.
+- [~] 4.11 **Genres without songs.** 48 genres have a place in the tree and no song tied to them.
 - [-] 4.12 **Research by helpers and synthetic listeners.** Collecting songs a page at a time with helper agents, and scoring lists with models that play a listener. It cost more than it returned; open data by script gave four times the songs in a night, and real verdicts say more than imagined ones.
+- [~] 4.13 **Whole songs for the best known.** 18,947 songs have a video. A script asks YouTube whether each is still there and may be shown elsewhere, and leaves out the others.
+- [ ] 4.14 **The 497 styles that wait.** Each needs its place, its year and its parents from a source before it can stand on the globe and in the tree.
 
 ## 5. You
 
@@ -69,6 +75,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 5.3 **Nothing asks you to sign in.** Everything works without an account. Signing in with Google carries the passport, hearts and playlists to other devices.
 - [x] 5.4 **Trips from the first version.** They became stamps and are listed in the passport as they were.
 - [x] 5.5 **Your settings.** Light or dark, your music service, and the year you were born, which adds the songs from when you were fifteen.
+- [x] 5.6 **Smart playlists.** Any filter of the library, or of the songs you loved, can be kept as a list that fills itself.
 
 ## 6. The owner's page
 
@@ -78,23 +85,25 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 6.4 **Review.** Each round of work, item by item, with your mark and comment.
 - [x] 6.5 **Plan.** This file.
 - [-] 6.6 **Ideas, tester issues and voting.** Three lists for one job. What people ask for arrives as songs, mistakes and verdicts; the plan is here.
+- [x] 6.7 **Reached from everywhere.** The owner's pages open from the picture at the top of every screen.
 
 ## 7. How it is made
 
-- [x] 7.1 **Fast.** The page is about 115 KB of script. The library is six thousand small files, and a screen loads only what it shows.
+- [x] 7.1 **Fast.** The page is about 132 KB of script. The library is 6,900 small files, and a screen loads only what it shows.
 - [x] 7.2 **Free.** Everything runs on free plans without a payment card, so no bill is possible. When the day's allowance of model time runs out, the agent works by rule until midnight UTC.
 - [x] 7.3 **One command for all checks.** `python3 tests/run.py`: the data, the tree, the engine, the server, every screen in a real browser on a phone and a desktop, and who may read what in the database.
 - [x] 7.4 **People's data stays private.** What someone heard, loved and made can be read by them alone. The usage counts have no names and can be read by the owner alone.
 - [x] 7.5 **Nothing sleeps.** A daily question keeps the accounts databases from being paused for want of use.
 - [ ] 7.6 **What a new version does to an open page.** A page left open while the site changes loads itself again when it next needs a file. Built on 23 December; to be watched at the next release.
+- [x] 7.7 **Three shapes of screen.** A computer, a phone, and a phone on its side, each with a layout of its own.
 
 ## 8. Waiting on the owner
 
-- [ ] 8.1 **Try the connector.** In Claude: Settings, Connectors, add the address from the Connect page, then ask for a playlist. It has been tested against the protocol, not yet inside Claude itself.
-- [ ] 8.2 **Sign in once.** The new sign-in with Google was written from scratch and needs one real try.
+- [x] 8.1 **Try the connector.** Done on 23 December, from Claude, with one of the owner's playlists.
+- [x] 8.2 **Sign in once.** Done on 23 December, on the phone.
 - [ ] 8.3 **The notice about January.** You said on 15 December that the accounts database will be paused for good because of plan changes. Both databases answer today. If the notice stands, send what it says: everything but signing in works without them, and the accounts can move.
 - [ ] 8.4 **An address of its own.** A domain costs about 10 US dollars a year and would take your name out of the address people share.
-- [ ] 8.5 **Whole songs inside our own player.** Apple allows it for Apple Music subscribers, through its developer programme at 99 US dollars a year. Spotify allows it for Premium subscribers, but gives a small app five users. Worth it only if people ask.
+- [ ] 8.5 **Whole songs from Apple in our own player.** Apple's embedded player takes no orders from a page and does not say when a song has ended, so a list cannot go on by itself, as you found. Apple allows a site to play whole songs to subscribers through its developer programme, at 99 US dollars a year. Spotify allows the same for Premium subscribers, but gives a small app five users.
 
 ## Where the first plan went
 

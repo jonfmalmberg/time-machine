@@ -48,6 +48,8 @@ const ROUTES = [
   ['/listen/:id', p => <RoomListen key={p.id} {...p} />, 'Listen through'],
   ['/life', () => <Life />, 'Life soundtrack'],
   ['/history', () => <History />, 'How music moved'],
+  ['/history/china', () => <History from="china" />, 'Music history, told from China'],
+  ['/history/china/:n', p => <Chapter key={'c' + p.n} from="china" {...p} />, 'Music history, told from China'],
   ['/history/:n', p => <Chapter key={p.n} {...p} />, 'How music moved'],
   ['/tree', () => <TreeView />, 'Family tree'],
   ['/smart/:kind', p => <SmartView key={p.kind} {...p} />, 'Your songs'],

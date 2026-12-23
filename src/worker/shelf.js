@@ -1,54 +1,106 @@
 /* The library as the Worker reads it: the same small files the page uses, kept in memory while this object is awake. */
 import { DATA } from './generated.js';
 import { Kitchen } from '../shared/cook.js';
-import { patient } from '../shared/apple.js';
-import { fold, song, flag, bucket, bare, forms, sounds, bones, alike } from '../shared/model.js';
+import { fold, song, bare, forms, sounds, bones, alike } from '../shared/model.js';
+const PART = 40, // files one call to files.js reads: a call may open fifty addresses
+  ABROAD = 5; // songs one call looks for elsewhere, each of which may take nine questions
+/* Askers of the same moment share one question of at most `size` things. A question that fails is asked again, and one that keeps
+   failing is an error and never an empty answer: "not there" and "could not look" are different things to say. */
+export const together = (size, ask) => {
+  let Q = [];
+  const go = (L, n) =>
+      ask(L.map(x => x.k)).then(
+        R => L.forEach((x, i) => x.ok(R[i] ?? null)),
+        e => (n < 3 ? setTimeout(() => go(L, n + 1), 150 * 3 ** n) : L.forEach(x => x.no(e))),
+      ),
+    flush = () => {
+      const L = Q;
+      Q = [];
+      for (let i = 0; i < L.length; i += size) go(L.slice(i, i + size), 0);
+    };
+  return k =>
+    new Promise((ok, no) => {
+      if (Q.push({ k, ok, no }) === 1) setTimeout(flush, 0);
+    });
+};
+/* Kept while there is room; what failed is not kept. */
+const keep = (M, k, max, make) => {
+  if (!M.has(k)) {
+    if (M.size >= max) M.delete(M.keys().next().value);
+    const p = make();
+    M.set(k, p);
+    p.catch(() => M.get(k) === p && M.delete(k));
+  }
+  return M.get(k);
+};
 export class Shelf {
-  constructor(env) {
+  constructor(env, files) {
     this.env = env;
+    this.files = files; // files.js
     this.F = new Map();
+    this.R = new Map();
+    this.texts = new Map();
+    this.read = together(24, L => files.texts(L));
+    this.one = {
+      s: together(PART, L => files.records('s', L)),
+      a: together(PART, L => files.records('a', L)),
+    };
     this.kitchen = new Kitchen(p => this.file(p));
   }
+  /* A file of the library, or null where there is none. */
   file(p) {
-    if (!this.F.has(p)) {
-      if (this.F.size > 48) this.F.delete(this.F.keys().next().value);
-      this.F.set(
-        p,
-        this.env.ASSETS.fetch(new Request(`https://site/d/${DATA}/${p}`))
-          .then(r => (r.ok ? r.json() : null))
-          .catch(() => {
-            this.F.delete(p);
-            return null;
-          }),
-      );
-    }
-    return this.F.get(p);
+    return keep(this.F, p, 60, async () => {
+      const t = await this.read(p);
+      return t === null ? null : JSON.parse(t);
+    });
   }
   core() {
     return this.kitchen.core();
   }
+  async record(kind, id) {
+    id = String(id || '').replace(/^[as]_/, '');
+    if (!/^[a-z0-9]{6,14}$/.test(id)) return null;
+    const r = await keep(this.R, kind + id, 2500, async () => {
+      const t = await this.one[kind](id);
+      return t === null ? null : JSON.parse(t);
+    });
+    return r?.to ? this.record(kind, r.to) : r && { ...r, id }; // "to": it was joined to another
+  }
   async song(id) {
-    id = String(id || '').replace(/^s_/, '');
-    const b = /^[a-z0-9]{6,14}$/.test(id) ? await this.file(`s/${bucket(id)}.json`) : null,
-      r = b && b[id];
-    if (r?.to) return this.song(r.to); // it was joined to another
-    return r ? { ...r, song: song(r.t) } : null;
+    const r = await this.record('s', id);
+    return r && { ...r, song: song(r.t) };
+  }
+  songs(ids) {
+    return Promise.all(ids.map(i => this.song(i)));
   }
   async artist(id) {
-    id = String(id || '').replace(/^a_/, '');
-    const b = /^[a-z0-9]{6,14}$/.test(id) ? await this.file(`a/${bucket(id)}.json`) : null,
-      r = b && b[id];
-    if (r?.to) return this.artist(r.to);
-    return r ? { ...r, id, songs: r.s.map(song) } : null;
+    const r = await this.record('a', id);
+    return r && { ...r, songs: r.s.map(song) };
+  }
+  /* [{artist, title, cc}] looked up outside the library. */
+  async outsideAll(L) {
+    const P = [];
+    for (let i = 0; i < L.length; i += ABROAD) P.push(this.files.outside(L.slice(i, i + ABROAD)));
+    return (await Promise.all(P)).flat();
+  }
+  async outside(artist, title, cc) {
+    return (await this.outsideAll([{ artist, title, cc }]))[0];
   }
   /* One long line of text per song, best known first: id, title, artists, year, country, how well known. A search reads it
      straight through and loads only the songs that are needed. */
   text() {
-    return (this.T ||= Promise.all(
-      ['find.txt', 'find2.txt'].map(f =>
-        this.env.ASSETS.fetch(new Request(`https://site/d/${DATA}/${f}`)).then(r => r.text()),
-      ),
-    ));
+    const get = async (f, n = 0) => {
+      try {
+        const r = await this.env.ASSETS.fetch(new Request(`https://site/d/${DATA}/${f}`));
+        if (!r.ok) throw new Error(`${f}: ${r.status}`);
+        return await r.text();
+      } catch (e) {
+        if (n > 2) throw e;
+        await new Promise(ok => setTimeout(ok, 200 * 3 ** n));
+        return get(f, n + 1);
+      }
+    };
+    return keep(this.texts, 'all', 1, () => Promise.all(['find.txt', 'find2.txt'].map(f => get(f))));
   }
   async lines(q, { limit = 20, cc = '', from = 0, to = 0, known = false } = {}) {
     const W = fold(q).split(' ').filter(Boolean);
@@ -110,7 +162,7 @@ export class Shelf {
   async find(q, o = {}) {
     let L = await this.lines(q, { limit: 20, ...o });
     if (!L.length) L = await this.loose(q, o.limit || 20);
-    return (await Promise.all(L.map(x => this.song(x.id)))).filter(Boolean);
+    return (await this.songs(L.map(x => x.id))).filter(Boolean);
   }
   /* An artist by name: the lines of the one meant, not of everyone with that word in the name. In a line the artists and their
      other names stand apart with " / ". */
@@ -192,65 +244,6 @@ export class Shelf {
     }
     return hit ? (await this.song(hit.id))?.song || null : null;
   }
-  /* Outside the library: does Apple's catalogue have it, or Deezer's when Apple has no time for us (it answers our server seldom)?
-     For songs an agent asks for that we do not hold. */
-  async outside(artist, title, cc = 'us') {
-    const ft = fold(title),
-      fa = fold(artist),
-      near = (name, by, more) => {
-        const t = fold(name),
-          a = fold(by);
-        let v = t === ft ? 5 : t.startsWith(ft) || ft.startsWith(t) ? 3.5 : t.includes(ft) && ft.length > 3 ? 2 : 0;
-        if (!v) return 0;
-        v +=
-          a === fa
-            ? 5
-            : a.includes(fa) || fa.includes(a)
-              ? 4
-              : fa.split(' ').some(w => w.length > 3 && a.includes(w))
-                ? 2
-                : 0;
-        return /karaoke|tribute|made famous|originally performed/i.test(name + by + more) ? v - 8 : v;
-      },
-      best = (L, of) => {
-        let b = null,
-          bv = 6.9;
-        for (const x of L || []) {
-          const v = near(...of(x));
-          if (v > bv) {
-            bv = v;
-            b = x;
-          }
-        }
-        return b;
-      };
-    for (const c of new Set([String(cc || 'us').toLowerCase(), 'us']))
-      try {
-        const r = await patient(
-          `https://itunes.apple.com/search?media=music&entity=song&limit=10&country=${c}&term=${encodeURIComponent(artist + ' ' + title)}`,
-        );
-        if (!r.ok) continue;
-        const x = best((await r.json()).results, x => [x.trackName, x.artistName, x.collectionName]);
-        if (x)
-          return {
-            ap: x.trackId,
-            title: tidy(x.trackName),
-            artist: x.artistName,
-            year: +String(x.releaseDate || '').slice(0, 4) || 0,
-            art: artRef(x.artworkUrl100),
-            prev: prevRef(x.previewUrl),
-          };
-      } catch (e) {}
-    try {
-      const r = await patient(`https://api.deezer.com/search?limit=10&q=${encodeURIComponent(artist + ' ' + title)}`),
-        x = best((await r.json()).data, x => [x.title, x.artist?.name, x.album?.title]);
-      if (x) {
-        const m = x.md5_image || x.album?.md5_image;
-        return { dz: x.id, title: tidy(x.title), artist: x.artist.name, year: 0, art: m ? 'dz:' + m : '', prev: '' };
-      }
-    } catch (e) {}
-    return null;
-  }
 }
 /* Whether a line's song is by the artist someone wrote down: one of several named together, or the name with more or less around it. */
 const has = (a, b) => (' ' + a + ' ').includes(' ' + b + ' '); // as whole words
@@ -278,71 +271,20 @@ function madeBy(by) {
         ),
       );
 }
-/* The same library for a room. On the free plan one piece of work may open fifty files, and a long playlist needs more. So a
-   room asks the desk, many things in one question, and each question has fifty of its own. */
+/* The same library for a room, which leaves to the desk what needs the text of every title: that takes 25 MB of memory, and the desk
+   has it at hand. */
 export class RemoteShelf extends Shelf {
-  constructor(env) {
-    super(env);
-    this.R = new Map();
-    this.Q = [];
-  }
   get desk() {
     return this.env.DESKS.get(this.env.DESKS.idFromName('desk'));
   }
-  file(p) {
-    if (!this.F.has(p)) {
-      if (this.F.size > 60) this.F.delete(this.F.keys().next().value);
-      this.F.set(
-        p,
-        new Promise((ok, no) => {
-          this.Q.push([p, ok, no]);
-          if (this.Q.length === 1) setTimeout(() => this.flush(), 0);
-        }).catch(() => {
-          this.F.delete(p);
-          return null;
-        }),
-      );
-    }
-    return this.F.get(p);
-  }
-  flush() {
-    const L = this.Q.splice(0);
-    for (let i = 0; i < L.length; i += 24) {
-      const part = L.slice(i, i + 24);
-      this.desk.texts(part.map(x => x[0])).then(
-        T => part.forEach((x, k) => x[1](T[k] ? JSON.parse(T[k]) : null)),
-        e => part.forEach(x => x[2](e)),
-      );
-    }
-  }
-  async songs(ids) {
-    const id = ids.map(i => String(i || '').replace(/^s_/, '')),
-      want = [...new Set(id)].filter(i => !this.R.has(i)),
-      P = [];
-    for (let i = 0; i < want.length; i += 40) {
-      const part = want.slice(i, i + 40);
-      P.push(this.desk.songs(part).then(L => L.forEach((r, k) => this.R.set(part[k], r))));
-    }
-    await Promise.all(P);
-    return id.map(i => this.R.get(i) || null);
-  }
-  async song(id) {
-    return (await this.songs([id]))[0];
+  got(r) {
+    if (r) this.R.set('s' + r.song.id, Promise.resolve(r));
+    return r;
   }
   async resolveAll(refs) {
-    const out = [],
-      P = [];
-    for (let i = 0; i < refs.length; i += 24)
-      P.push(
-        this.desk.resolveAll(refs.slice(i, i + 24)).then(L =>
-          L.forEach((r, k) => {
-            out[i + k] = r;
-            if (r) this.R.set(r.song.id, r);
-          }),
-        ),
-      );
-    await Promise.all(P);
-    return refs.map((_, i) => out[i] || null);
+    const P = [];
+    for (let i = 0; i < refs.length; i += 24) P.push(this.desk.resolveAll(refs.slice(i, i + 24)));
+    return (await Promise.all(P)).flat().map(r => this.got(r));
   }
   async resolve(ref) {
     return (await this.resolveAll([ref]))[0]?.song || null;
@@ -350,47 +292,8 @@ export class RemoteShelf extends Shelf {
   byArtist(name, o) {
     return this.desk.byArtist(name, o);
   }
-  /* Songs that have one of these words in the title. Two words a call: the desk may open fifty files at a time. */
+  /* Songs that have one of these words in the title. */
   async titled(words) {
-    const P = [];
-    for (let i = 0; i < words.length; i += 2) P.push(this.desk.titled(words.slice(i, i + 2)));
-    const L = (await Promise.all(P)).flat().filter(Boolean);
-    for (const r of L) this.R.set(r.song.id, r);
-    return L.map(r => r.song);
-  }
-  /* [{artist, title, cc}] looked up outside the library, twenty-four at most. */
-  async outsideAll(L) {
-    const out = [],
-      P = [];
-    for (let i = 0; i < Math.min(24, L.length); i += 8)
-      P.push(
-        this.desk.outsideAll(L.slice(i, i + 8)).then(R =>
-          R.forEach((r, k) => {
-            out[i + k] = r;
-          }),
-        ),
-      );
-    await Promise.all(P);
-    return L.map((_, i) => out[i] || null);
+    return (await this.desk.titled(words)).map(r => this.got(r).song);
   }
 }
-/* A title as people know it: "Rain", not "Rain (Remastered 2009)" or "Rain (feat. Somebody)". */
-const tidy = t =>
-  String(t || '')
-    .replace(/\s*[([](?:feat\.?|ft\.?|with (?=[A-Z0-9])(?!You\b|Me\b))[^)\]]*[)\]]/g, '')
-    .replace(/\s*[([][^)\]]*\b(?:re-?master(?:ed)?|album version|radio edit|explicit|mono|stereo)\b[^)\]]*[)\]]/gi, '')
-    .replace(/\s+-\s+(?:\d{4}\s+)?(?:digital\s+)?re-?master.*$/i, '')
-    .trim() || t;
-export const artRef = u => {
-  const m = /thumb\/([^/]+)\/v4\/..\/..\/..\/([0-9a-f-]{36})\/(.+)\/\d+x\d+/.exec(u || '');
-  if (m) return `${m[1]}/${m[2].replace(/-/g, '')}/${m[3]}`;
-  const n = /\/image\/thumb\/(.+)\/\d+x\d+/.exec(u || '');
-  return n ? '~' + n[1] : '';
-};
-export const prevRef = u => {
-  const m = /itunes-assets\/AudioPreview(\d*)\/v4\/..\/..\/..\/([0-9a-f-]{36})\/mzaf_(\d+)\.(.+)$/.exec(u || '');
-  if (m) return `${m[1]}/${m[2].replace(/-/g, '')}/${m[3]}${m[4] === 'plus.aac.p.m4a' ? '' : '/' + m[4]}`;
-  const n = /audio-ssl\.itunes\.apple\.com\/itunes-assets\/(.+)$/.exec(u || '');
-  return n ? '~' + n[1] : '';
-};
-export { flag };

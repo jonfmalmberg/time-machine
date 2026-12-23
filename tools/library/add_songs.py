@@ -5,7 +5,8 @@
 
 list.json: [{"artist": "E.T. Mensah", "title": "Ghana Freedom", "year": 1957, "place": "GH", "apple": 201599702}, ...]
 Only artist and title are needed. `year` is the year first released: without it the song takes Apple's, which for old
-recordings is that of a later pressing. A song the library already has is left alone."""
+recordings is that of a later pressing; 0 says that it is not known. `store` is the country whose Apple store has it, when that is not
+the artist's own. `alias` is another name of a new artist. A song the library already has is left alone."""
 
 import sys, time, urllib.parse, urllib.request, collections
 from common import *
@@ -37,7 +38,9 @@ def find(x):
     if x.get('apple'):
         R = [
             r
-            for r in ask(f'https://itunes.apple.com/lookup?id={x["apple"]}&country={(x.get("place") or "us").lower()}')
+            for r in ask(
+                f'https://itunes.apple.com/lookup?id={x["apple"]}&country={(x.get("store") or x.get("place") or "us").lower()}'
+            )
             or ask(f'https://itunes.apple.com/lookup?id={x["apple"]}')
             if r.get('trackName')
         ]
@@ -79,10 +82,14 @@ for x in L:
         print('has    ', x['artist'], '-', x['title'])
         continue
     r = find(x)
-    y = x.get('year') or (int(r['releaseDate'][:4]) if r and r.get('releaseDate') else None)
+    y = x['year'] if 'year' in x else int(r['releaseDate'][:4]) if r and r.get('releaseDate') else None
     if not a:
         a = new_id('a', 'name', norm(x['artist']))
-        arts[a] = {'id': a, 'name': x['artist'], **({'country': x['place']} if x.get('place') else {})}
+        arts[a] = {
+            'id': a,
+            'name': x['artist'],
+            **{q: x[f] for q, f in (('country', 'place'), ('alias', 'alias')) if x.get(f)},
+        }
         names[norm(x['artist'])].append(a)
     sid = new_id('s', 'asked', a, k)
     have.add((a, k))

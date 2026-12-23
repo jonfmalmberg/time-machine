@@ -28,7 +28,7 @@ export class Room extends DurableObject {
     } catch (e) {}
   }
   get shelf() {
-    return (this._s ||= new RemoteShelf(this.env));
+    return (this._s ||= new RemoteShelf(this.env, this.ctx.exports.Files));
   }
   /* The model, with a meter: what each playlist cost is kept with it. */
   get ai() {
@@ -837,7 +837,10 @@ export class Room extends DurableObject {
           );
       }
       if (!x) {
-        miss.push(String(ref).slice(0, 120));
+        miss.push(
+          String(ref).slice(0, 120) +
+            (AP[i] === false ? ' (no catalogue answered just now, so try it again later)' : ''),
+        );
         continue;
       }
       if (d.songs.some(z => z.id === x.s.id)) continue;

@@ -29,6 +29,52 @@ mbname = {}
 for l in open(os.path.join(CACHE, 'mb_artist_country.tsv'), encoding='utf-8'):
     r = l.split('\t')
     mbname[r[1]] = r[2]
+
+
+# ---- an artist a chart page names in its own way, "Southern All Stars" for サザンオールスターズ, is the one the catalogue has under
+# that other name: when only one bears it and it is long enough to be nobody else's, or when the chart is of the artist's own country ----
+def bare(x):
+    x = re.sub(r'["“”„«»][^"“”„«»]{1,20}["“”„«»]', ' ', x or '')  # Israel "IZ" Kamakawiwoʻole
+    return re.sub(r'[ʻʼ‘’\'` ]', '', norm(x))
+
+
+alias = collections.defaultdict(set)
+for m, x in mbname.items():
+    alias[bare(x)].add(m)
+KEPT = json.load(open(os.path.join(CACHE, 'c1_artists.json')))
+nr = {v[0]: m for m, v in KEPT.items()}
+for l in open(DUMP + 'artist_alias', encoding='utf-8'):
+    r = l.split('\t', 3)
+    if int(r[1]) in nr:
+        alias[bare(r[2])].add(nr[int(r[1])])
+from_ = {m: v[2] for m, v in KEPT.items()}
+home = collections.defaultdict(collections.Counter)  # artist -> the countries whose charts name them
+main_ = {k: s['credits'][0]['artist'] for k, s in songs.items() if s['credits']}
+for r in rows('data/links/c/*/*.json'):
+    if r['song'] in main_:
+        home[main_[r['song']]][r['scope'].split(':')[1]] += 1
+told = []
+for a, r in arts.items():
+    if (
+        a in mb_of
+        or r.get('added') == 'catalogue'
+        or norm(r['name']) in ('various artists', 'unknown', 'unknown artist', '群星')
+    ):
+        continue
+    b = bare(r['name'])
+    L = {m for m in alias.get(b, ()) if m in from_}
+    near = {m for m in L if home[a][from_[m]]}
+    m = (
+        next(iter(near))
+        if len(near) == 1
+        else next(iter(L))
+        if len(L) == 1 and (len(b) > 9 or (' ' in r['name'].strip() and len(b) > 6))
+        else None
+    )
+    if m:
+        mb_of[a] = r['mb'] = m  # step 20 goes by it
+        told.append(f'{r["name"]} = {KEPT[m][1]}')
+print('known by another name', len(told), told[:40])
 n = collections.Counter(c['artist'] for s in songs.values() for c in s['credits'])
 G = collections.defaultdict(list)
 for a in arts:

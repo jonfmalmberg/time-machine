@@ -23,6 +23,7 @@ import { Kitchen } from '../src/shared/cook.js';
 import { exportText } from '../src/shared/export.js';
 import { refOfArt } from '../src/shared/apple.js';
 import { readList } from '../src/shared/paste.js';
+import { short } from '../src/worker/agent.js';
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))),
   V = readdirSync(ROOT + '/dist/d')[0],
   file = async p => {
@@ -342,6 +343,20 @@ await test('a title is known by each way it is written', () => {
   assert.equal(bones('Alf Leila Wa Leila'), bones('lf lylh wlylh'));
   assert.ok(alike(sounds('Vuli Ndlela'), sounds('Vulindlela')) === 1);
   assert.ok(alike(sounds('Hello'), sounds('Help')) < 0.84);
+});
+await test('a list without a title is named after the request', () => {
+  assert.equal(short('Friends over for dinner. Starts quietly, ends with dancing.'), 'Friends over for dinner');
+  assert.equal(
+    short('Make me a playlist for a long drive through the desert, mostly instrumental'),
+    'A long drive through the desert',
+  );
+  assert.equal(
+    short('please create a playlist of modern Christmas songs for a family party'),
+    'Modern Christmas songs',
+  );
+  assert.equal(short('songs about rain'), 'Songs about rain');
+  assert.equal(short('Something for cooking'), 'Cooking');
+  assert.equal(short('圣诞歌曲'), '圣诞歌曲');
 });
 
 console.log(n + ' unit checks passed');
