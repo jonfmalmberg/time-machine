@@ -12,6 +12,9 @@ def rows(p):
                 if l.startswith('{'): yield json.loads(l)
 def jl(n):
     with open(os.path.join(ROOT, 'data', n), encoding='utf-8') as h: return json.load(h)
+# Countries that hear much the same music, mostly because they share a language. A country with no charts of its own for a
+# year is shown what its neighbours were playing.
+NEAR = {'es': ('the Spanish-speaking world', 'MX GT HN SV NI CR PA CO VE EC PE BO CL AR UY PY CU DO PR ES GQ AD'), 'pt': ('the Portuguese-speaking world', 'BR PT AO MZ CV GW ST TL'), 'carib': ('the English-speaking Caribbean', 'JM TT BS BB LC GD VC AG DM KN VI KY BM MS TC GY BZ'), 'antilles': ('the French-speaking Caribbean', 'HT MQ GP GF'), 'enafr': ('English-speaking Africa', 'NG GH GM SL LR KE UG TZ RW BI SS ET ER SO ZM ZW MW ZA NA BW LS SZ MU SC'), 'frafr': ('French-speaking Africa', 'SN ML GN CI BF NE TG BJ CM TD CF GA CG CD MG RE KM DJ TF'), 'arab': ('the Arab world', 'MA DZ TN LY EG SD EH PS LB SY JO IQ SA YE OM AE QA BH KW MR'), 'persia': ('the Persian-speaking world', 'IR AF TJ'), 'turk': ('Turkey and Azerbaijan', 'TR AZ'), 'soviet': ('the former Soviet Union', 'RU UA BY KZ KG MD EE LV LT AM GE UZ TM MN'), 'nordic': ('the Nordic countries', 'SE NO DK FI IS FO GL'), 'german': ('the German-speaking countries', 'DE AT CH LI LU'), 'french': ('France and Belgium', 'FR BE MC'), 'dutch': ('the Dutch-speaking world', 'NL CW AW SR'), 'isles': ('Britain and Ireland', 'GB IE IM JE FK SH'), 'italy': ('Italy and its neighbours', 'IT SM VA MT'), 'yugo': ('the former Yugoslavia', 'RS HR SI BA ME MK XK'), 'east': ('Central and Eastern Europe', 'PL CZ SK HU RO BG AL GR CY'), 'south': ('South Asia', 'IN PK BD LK NP BT MV'), 'china': ('the Chinese-speaking world', 'CN TW HK MO SG'), 'malay': ('Indonesia and Malaysia', 'ID MY BN'), 'korea': ('Korea', 'KR KP'), 'sea': ('Southeast Asia', 'TH LA KH VN MM PH GU MP PW'), 'pacific': ('Australia, New Zealand and the Pacific', 'AU NZ PG FJ SB VU NC WS TO PF KI FM MH CK AQ AS NU'), 'north': ('North America', 'US CA PM')}
 _F = str.maketrans({'ø': 'o', 'æ': 'ae', 'œ': 'oe', 'ß': 'ss', 'ł': 'l', 'đ': 'd', 'ı': 'i', '&': ' and ', '’': '', "'": '', '`': '', '´': '', 'ʼ': '', '"': '', '“': '', '”': ''})
 def fold(s):
     """The same folding as fold() in src/shared/model.js: letters and digits only, no accents, lower case."""
@@ -89,6 +92,35 @@ def build(out_dir):
             for v, k in L[:60]: f.append([at(k), y, *v][:5 if v[2] else 4 if v[1] else 3])
             n_year[(c, y)] += min(20, len(L)) // 2
         files[f'c/{c}/{d}.json'] = {'s': S, 'h': h, 'f': f}
+    # ---- what a group of neighbours was hearing, and what the whole world was ----
+    grp = {c: g for g, (_, L) in NEAR.items() for c in L.split()}; NB = collections.defaultdict(lambda: collections.defaultdict(dict)); MB = collections.defaultdict(lambda: collections.defaultdict(list))
+    for (c, d), L in FR.items():
+        g = grp.get(c)
+        for (k, y), v in L.items():
+            w = max(.25, 1 - (v[0] - 1) / 40)
+            for q in (g, 'world'):
+                if q: NB[q][y].setdefault(k, {})[c] = w
+    for k, t in T.items():
+        y = t[4] if len(t) > 4 else 0; g = grp.get(cc_of[k])
+        if g and y >= Y0 and pop(k) >= 26: MB[g][y].append(k)
+    for g in list(NEAR) + ['world']:
+        dec = collections.defaultdict(lambda: {'s': [], 'f': [], 'h': [], 'ix': {}})
+        def at(D, k):
+            if k not in D['ix']: D['ix'][k] = len(D['s']); D['s'].append(T[k])
+            return D['ix'][k]
+        for y in sorted(set(NB[g]) | set(MB[g])):
+            D = dec[y // 10 * 10]; L = []
+            for k, W in NB[g][y].items():
+                spread = len({grp.get(c) for c in W})
+                if g == 'world' and (spread < 3 or len(W) < 4): continue
+                L.append((sum(W.values()) + (spread if g == 'world' else 0) + pop(k) / 90, len(W), max(W, key=lambda c: (c != cc_of[k], W[c])), k))
+            L.sort(key=lambda x: (-x[0], x[3]))
+            for i, (sc, n, c, k) in enumerate(L[:46 if g != 'world' else 40]): D['f'].append([at(D, k), y, i + 1, n, c])
+            again = collections.Counter(); m = 0
+            for k in sorted(MB[g][y], key=lambda k: (-pop(k), k)):
+                a = (T[k][3] or [T[k][2]])[0]
+                if again[a] < 3 and m < 40: again[a] += 1; m += 1; D['h'].append([at(D, k), y, pop(k)])
+        for d, D in dec.items(): files[f'r/{g}/{d}.json'] = {x: D[x] for x in ('s', 'h', 'f')}
     for k, c in cc_of.items(): per[c] += 1
     seenc = collections.defaultdict(set)
     for k, L in where.items():
@@ -172,7 +204,7 @@ def build(out_dir):
     crows = [[n, c, CN[(c, n)]['lat'], CN[(c, n)]['lon'], v] for (c, n), v in dots.items()]; crows.sort(key=lambda r: -sum(r[4]))
     fam = sorted(jl('families.json'), key=lambda f: f['order']); regs = {r['id']: r['name'] for r in jl('regions.json')}
     playable = sum(1 for k in T if media.get(k, {}).get('prev') or media.get(k, {}).get('dz') or media.get(k, {}).get('yt'))
-    core = {'y0': Y0, 'countries': [[c['id'], c['name'], c['region'], c['lat'], c['lon'], len(seenc[c['id']]), years(c['id']), 1 if c.get('the') else 0, c['zoom']] for c in countries], 'regions': regs, 'regcol': REG, 'genres': crow, 'families': [[f['id'], f['name'], ''] for f in fam], 'cities': crows, 'moments': jl('moments.json'), 'stats': {'songs': len(T), 'artists': len(aks), 'places': sum(1 for c in countries if seenc[c['id']]), 'playable': playable, 'art': sum(1 for k in T if media.get(k, {}).get('art')), 'video': sum(1 for k in T if media.get(k, {}).get('yt')), 'year': sum(1 for t in T.values() if len(t) > 4 and t[4]), 'genre': sum(1 for t in T.values() if len(t) > 5 and t[5])}}
+    core = {'near': {g: [n, L] for g, (n, L) in NEAR.items()}, 'y0': Y0, 'countries': [[c['id'], c['name'], c['region'], c['lat'], c['lon'], len(seenc[c['id']]), years(c['id']), 1 if c.get('the') else 0, c['zoom']] for c in countries], 'regions': regs, 'regcol': REG, 'genres': crow, 'families': [[f['id'], f['name'], ''] for f in fam], 'cities': crows, 'moments': jl('moments.json'), 'stats': {'songs': len(T), 'artists': len(aks), 'places': sum(1 for c in countries if seenc[c['id']]), 'playable': playable, 'art': sum(1 for k in T if media.get(k, {}).get('art')), 'video': sum(1 for k in T if media.get(k, {}).get('yt')), 'year': sum(1 for t in T.values() if len(t) > 4 and t[4]), 'genre': sum(1 for t in T.values() if len(t) > 5 and t[5])}}
     fc = collections.defaultdict(collections.Counter)
     for g in genres: fc[g['family']][g['region']] += 1
     for f in core['families']: f[2] = REG[fc[f[0]].most_common(1)[0][0]] if fc[f[0]] else '#999'
