@@ -28,7 +28,7 @@ def lines(name):
 
 
 JUNK = re.compile(
-    r'\((?:[^()]*\b(?:remaster(?:ed)?|version|edit|mix|live|feat|ft|with|from|theme|soundtrack|mono|stereo|bonus|acoustic|radio|single|original)\b[^()]*)\)|\[[^\]]*\]|\s-\s.*\b(?:remaster(?:ed)?|version|edit|mix|live|mono|stereo|radio|single|original)\b.*$',
+    r'\((?:[^()]*\b(?:remaster(?:ed)?|version|edit|mix|live|feat|ft|with|from|theme|soundtrack|mono|stereo|bonus|acoustic|radio|single|original|vivo|directo|remasteri[sz]\w*|versi[oó]n|versão|unplugged|sped up|slowed)\b[^()]*)\)|\[[^\]]*\]|\s-\s.*\b(?:remaster(?:ed)?|version|edit|mix|live|mono|stereo|radio|single|original|vivo|directo|remasteri[sz]\w*|versi[oó]n|versão|unplugged|sped up|slowed)\b.*$',
     re.I,
 )
 FEAT = re.compile(r'\s*[\(\[]?\b(?:feat\.?|ft\.?|featuring|con|duet with|with)\b.*$', re.I)

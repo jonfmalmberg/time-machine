@@ -319,7 +319,7 @@ export class Room extends DurableObject {
       if (!x && named(ref)) {
         const m = String(ref).split(/\s+[-–—]\s+/);
         if (m.length > 1) {
-          const a = await this.shelf.apple(m[0], m.slice(1).join(' '));
+          const a = await this.shelf.outside(m[0], m.slice(1).join(' '));
           if (a) {
             x = outside(a, 'Asked for');
             this.suggest(
@@ -346,7 +346,7 @@ export class Room extends DurableObject {
       L = [];
     for (const s of d.songs) {
       const v = d.marks[s.id]?.v || 0;
-      if (v && was[s.id] !== v && !/^ap/.test(s.id)) {
+      if (v && was[s.id] !== v && !/^(ap|dz)\d/.test(s.id)) {
         was[s.id] = v;
         L.push({ s: s.id, p: cc[s.ch] || '', v });
       }
@@ -660,7 +660,7 @@ export class Room extends DurableObject {
       },
       lost = W.map((q, i) => (R[i] ? null : cut(ref_(q)))),
       L_ = lost.map((x, i) => x && i).filter(i => i !== null && i !== false),
-      Z = await this.shelf.appleAll(L_.map(i => lost[i])),
+      Z = await this.shelf.outsideAll(L_.map(i => lost[i])),
       AP = Object.fromEntries(L_.map((i, k) => [i, Z[k]]));
     for (const [i, q] of W.entries()) {
       if (d.songs.length >= MAX) {
@@ -818,7 +818,7 @@ const rpc = (env, fn, body) =>
   });
 const outside = (a, why) => ({
   s: {
-    id: 'ap' + a.ap,
+    id: a.ap ? 'ap' + a.ap : 'dz' + a.dz, // not a key of ours: it is known by the service's number
     title: a.title,
     artist: a.artist,
     aids: [],
@@ -826,7 +826,7 @@ const outside = (a, why) => ({
     genres: [],
     art: a.art,
     prev: a.prev,
-    dz: 0,
+    dz: a.dz || 0,
     yt: '',
     pop: 0,
     cc: '',

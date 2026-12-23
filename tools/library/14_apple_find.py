@@ -36,7 +36,7 @@ def ask(kind, **q):
         except urllib.error.HTTPError as e:
             if e.code in (400, 404):
                 return []
-            time.sleep((3, 6, 12, 25, 40, 40)[tries])  # Apple turns away about one question in three, whatever the pace
+            time.sleep((1, 1, 2, 4, 15, 40)[tries])  # Apple turns away about one question in three, whatever the pace
         except (urllib.error.URLError, ValueError, TimeoutError):
             time.sleep(5)
     return None
@@ -99,9 +99,14 @@ def songs(L):
 
 def artists(L):
     """One question finds the artists of a name; the songs of ten artists come in one answer."""
-    done = {l.split()[2] for l in open('apple_src2.tsv')} | {
-        l.strip() for l in (open('apple_asked.txt') if os.path.exists('apple_asked.txt') else ())
-    }
+    good = {j['a'] for f in ('apple_artists.jsonl', 'apple_artists2.jsonl') for j in lines(f) if j['t']}
+    mbo = {j['id']: j['mb'] for j in lines('artists_mb.jsonl')}
+    done = {  # a number that leads to no songs is as good as none
+        mbo.get(who, who)
+        for f in ('apple_src1.tsv', 'apple_src2.tsv')
+        for a, _, who in map(str.split, open(f))
+        if a in good
+    } | {l.strip() for l in (open('apple_asked.txt') if os.path.exists('apple_asked.txt') else ())}
     L = [x for x in L if x['m'] not in done]
     print('to ask', len(L), flush=True)
     hit = n = 0
@@ -148,6 +153,8 @@ def artists(L):
             waiting.setdefault(cc, []).append((x, C[:3]))
             if len(waiting[cc]) >= 10:
                 settle(cc)
+            elif sum(map(len, waiting.values())) >= 60:
+                settle(max(waiting, key=lambda c: len(waiting[c])))
         if n % 50 == 0:
             print(n, 'asked', hit, 'found', flush=True)
     for cc in list(waiting):

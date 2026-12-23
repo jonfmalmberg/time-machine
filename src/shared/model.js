@@ -97,6 +97,21 @@ export function fold(s) {
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim();
 }
+/* A title or a name without the article it begins with. */
+export const bare = s => s.replace(/^(the|an?|el|la|los|las|les?|une?|der|die|das|il|gli|os?) (?=.)/, '');
+/* The ways a title may be written down, folded: whole, without what stands in brackets or after a dash, and what stands in brackets
+   by itself when that is another name of the song. The same as forms() in tools/site_data.py. */
+const TAIL =
+  /\b(live|remix|mix|version|edit|remaster\w*|feat|ft|with|from|mono|stereo|vivo|directo|acoustic|instrumental)\b/i;
+export function forms(t) {
+  const cut = t
+      .replace(/\s*[([（【][^)\]）】]*[)\]）】]/g, ' ')
+      .replace(/\s[-–—]\s.*$/, '')
+      .replace(/\s(feat|ft|featuring)\b.*$/i, ''),
+    inner = [...t.matchAll(/[([（【]([^)\]）】]+)[)\]）】]/g)].map(m => m[1]).filter(x => !TAIL.test(x)),
+    parts = cut.split(/\s*[~〜～]\s*|\s+\/\s+/).filter(x => x.length > 3); // 真夜中のドア〜Stay With Me
+  return [...new Set([t, cut, ...inner, ...(parts.length > 1 ? parts : [])].map(fold).filter(Boolean))];
+}
 /* How a name sounds, roughly, so that two ways of writing it in Latin letters meet: "Awaara Hoon" and "Awara Hun", "Fairuz" and
    "Fayrouz". Only for comparing what is already close; 1 is the same. */
 export const sounds = s =>
@@ -108,6 +123,20 @@ export const sounds = s =>
     .replace(/([bdgkst])h/g, '$1')
     .replace(/ck|q|c(?=[aou])/g, 'k')
     .replace(/w/g, 'v')
+    .replace(/(.)\1+/g, '$1');
+/* The consonants of a word, for titles written in Arabic, Persian or Hebrew letters, where most vowels are not written: "Alf Leila"
+   and ألف ليلة are both l-f-l. */
+export const bones = s =>
+  fold(s)
+    .replace(/ /g, '')
+    .replace(/kh/g, 'k')
+    .replace(/([dgst])h/g, '$1')
+    .replace(/ph/g, 'f')
+    .replace(/[qc]/g, 'k')
+    .replace(/[gj]/g, 'j')
+    .replace(/p/g, 'b')
+    .replace(/z/g, 's')
+    .replace(/[aeiouywvh]/g, '')
     .replace(/(.)\1+/g, '$1');
 export function alike(a, b) {
   if (a === b) return 1;

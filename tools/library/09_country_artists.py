@@ -87,7 +87,7 @@ N = {
 tot = 0
 for c, x in L.items():
     x.sort(reverse=True)
-    many = 9000 if c in WEST else 2500  # ListenBrainz is used mostly in the West
+    many = 7500 if c in WEST else 2000  # ListenBrainz is used mostly in the West
     top = x[: N.get(c, 300)] + [y for y in x[N.get(c, 300) :] if y[0] >= many]
     for u, ii, m, n, b, e, t in top:
         if m not in keep:

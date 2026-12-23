@@ -1,7 +1,7 @@
 /* Search, and the library behind it: every song, artist, genre and place, sorted and filtered as you like. */
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Missing } from './playlists.jsx';
-import { core, country, genre, library, lib, size, tick, searchLib, heat } from '../core/data.js';
+import { core, country, genre, library, lib, size, tick, searchLib, dig, heat } from '../core/data.js';
 import { fold, flag, NOW, WORDS } from '../../shared/model.js';
 import {
   Top,
@@ -117,6 +117,35 @@ export function SearchField({ value, onInput, placeholder = 'Songs, artists, pla
   );
 }
 
+/* What a search finds: at once among the best known songs, which the page holds, and a moment later in the whole library. */
+export function useSearch(q, n) {
+  const [more, set] = useState({ q: '', songs: [] }),
+    L = lib.value,
+    whole = L && size.value >= L.total;
+  useEffect(() => {
+    library();
+  }, []);
+  useEffect(() => {
+    if (!q || whole) return;
+    const c = new AbortController(),
+      t = setTimeout(
+        () =>
+          dig(q, c.signal).then(
+            songs => set({ q, songs }),
+            () => c.signal.aborted || set({ q, songs: [] }),
+          ),
+        180,
+      );
+    return () => {
+      clearTimeout(t);
+      c.abort();
+    };
+  }, [q, whole]);
+  const here = more.q === q,
+    R = useMemo(() => searchLib(q, n, here ? more.songs : []), [q, L, size.value, here && more]);
+  return { ...R, done: whole || here };
+}
+
 const HUES = [
   '#e2683c',
   '#3f72b5',
@@ -135,9 +164,6 @@ export function SearchView() {
     [t, set] = useState(q),
     tm = useRef(0);
   useEffect(() => {
-    library();
-  }, []);
-  useEffect(() => {
     set(q);
   }, [q]);
   const input = v => {
@@ -148,11 +174,9 @@ export function SearchView() {
       160,
     );
   };
-  const R = useMemo(
-      () => (q ? { ...searchLib(q), places: findPlaces(q), genres: findGenres(q) } : null),
-      [q, L, size.value],
-    ),
-    none = R && L && !R.songs.length && !R.artists.length && !R.places.length && !R.genres.length;
+  const F = useSearch(q),
+    R = q ? { ...F, places: findPlaces(q), genres: findGenres(q) } : null,
+    none = R && L && R.done && !R.songs.length && !R.artists.length && !R.places.length && !R.genres.length;
   useEffect(() => {
     if (!q) return;
     const x = setTimeout(() => {
@@ -231,7 +255,7 @@ export function SearchView() {
               )}
             </>
           )}
-          {none && size.value >= c.stats.songs && (
+          {none && (
             <>
               <Empty icon="search" title={`Nothing for “${q}”`}>
                 Check the spelling, or try the artist's name.
@@ -249,7 +273,7 @@ export function ArtistTile({ a }) {
   const L = lib.value;
   return (
     <a class="tile" href={'/artist/' + a.id} style="text-align:center">
-      <Art s={{ id: a.id, title: a.name, art: L ? L.pic(a.pic) : '' }} fluid r={80} px={240} />
+      <Art s={{ id: a.id, title: a.name, art: (L && L.pic(a.pic)) || a.art || '' }} fluid r={80} px={240} />
       <div class="t trunc">{a.name}</div>
       <div class="c trunc">{a.alias || (a.cc ? country(a.cc)?.name : '')}</div>
     </a>
@@ -473,7 +497,7 @@ export function LibraryView({ kind = 'songs' }) {
     L = lib.value,
     c = core.value;
   useEffect(() => {
-    if (kind === 'songs' || kind === 'artists') library();
+    if (kind === 'songs' || kind === 'artists') library(true);
   }, [kind]);
   const set = o => {
     const u = new URLSearchParams(q);

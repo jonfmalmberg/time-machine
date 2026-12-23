@@ -38,9 +38,10 @@ export class Desk extends DurableObject {
     }
     return new Response('Not found', { status: 404 });
   }
-  async find(q, o) {
+  /* What the page asks when a search goes deeper than the songs it holds. */
+  async find(q) {
     await this.shelf.core();
-    return (await this.shelf.find(q, o)).map(r => r.t);
+    return (await this.shelf.find(q, { limit: 40 })).map(r => r.t);
   }
   /* What rooms ask, in batches. */
   texts(paths) {
@@ -68,8 +69,8 @@ export class Desk extends DurableObject {
     await this.shelf.core();
     return this.shelf.byArtist(name, o);
   }
-  appleAll(L) {
-    return Promise.all(L.slice(0, 8).map(x => this.shelf.apple(x.artist, x.title, x.cc)));
+  outsideAll(L) {
+    return Promise.all(L.slice(0, 8).map(x => this.shelf.outside(x.artist, x.title, x.cc)));
   }
   async missing(items, who) {
     const L = [];
@@ -77,7 +78,7 @@ export class Desk extends DurableObject {
     for (const s of items.slice(0, 5)) {
       const h = await this.shelf.resolve(`${s.artist} - ${s.title}`);
       if (h) return { have: h.id };
-      const x = await this.shelf.apple(s.artist, s.title, s.place);
+      const x = await this.shelf.outside(s.artist, s.title, s.place);
       L.push({ ...s, ap: x?.ap, year: s.year || x?.year });
     }
     return { ok: (await suggest(this.env, L, who || 'visitor')) > 0 };

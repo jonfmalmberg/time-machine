@@ -30,11 +30,11 @@ import * as P from '../core/player.js';
 import { rooms, ago, toast, plural, born, get, put, taste as tasteOf } from '../core/store.js';
 import { create, Live, songsOf, wipe, editRoom, pullRooms } from '../core/rooms.js';
 import { at, go, back } from '../core/router.js';
-import { core, country, library, lib, size, searchLib, tick, place } from '../core/data.js';
+import { core, country, lib, tick, place } from '../core/data.js';
 import { artUrl, song, flag } from '../../shared/model.js';
 import { exportText } from '../../shared/export.js';
 import { readList } from '../../shared/paste.js';
-import { SearchField, findPlaces } from './search.jsx';
+import { SearchField, findPlaces, useSearch } from './search.jsx';
 import { user } from '../core/account.js';
 
 /* ---- the list ---- */
@@ -1155,12 +1155,10 @@ function HandSheet({ d, L, close }) {
 }
 function AddSheet({ L, close }) {
   const [q, set] = useState(''),
-    Z = lib.value;
-  useEffect(() => {
-    library();
-  }, []);
+    Z = lib.value,
+    F = useSearch(q, { songs: 24 });
   tick.value;
-  const R = useMemo(() => (q && Z ? searchLib(q, { songs: 24 }).songs : []), [q, Z, size.value]),
+  const R = q ? F.songs : [],
     have = new Set(L.doc.value.songs.map(s => s.id));
   return (
     <Sheet title="Add a song" onClose={close}>
@@ -1198,7 +1196,7 @@ function AddSheet({ L, close }) {
             </div>
           ))
         )}
-        {q && Z && !R.length && <Missing q={q} L={L} />}
+        {q && F.done && !R.length && <Missing q={q} L={L} />}
       </div>
     </Sheet>
   );

@@ -99,6 +99,22 @@ def fold(s):
     return ' '.join(''.join(c if unicodedata.category(c)[0] in 'LN' else ' ' for c in s).split())
 
 
+TAIL = re.compile(
+    r'\b(live|remix|mix|version|edit|remaster\w*|feat|ft|with|from|mono|stereo|vivo|directo|acoustic|instrumental)\b',
+    re.I,
+)
+
+
+def forms(t):
+    """The ways a title may be written down, folded. The same as forms() in src/shared/model.js."""
+    cut = re.sub(r'\s*[(\[（【][^)\]）】]*[)\]）】]', ' ', t)
+    cut = re.sub(r'\s[-–—]\s.*$', '', cut)
+    cut = re.sub(r'\s(feat|ft|featuring)\b.*$', '', cut, flags=re.I)
+    inner = [x for x in re.findall(r'[(\[（【]([^)\]）】]+)[)\]）】]', t) if not TAIL.search(x)]
+    parts = [x for x in re.split(r'\s*[~〜～]\s*|\s+/\s+', cut) if len(x) > 3]
+    return list(dict.fromkeys(x for x in map(fold, [t, cut, *inner, *(parts if len(parts) > 1 else [])]) if x))
+
+
 def bucket(i):
     h = 0
     for c in i:
@@ -459,6 +475,7 @@ def build(out_dir):
             'b': A.get('born'),
             'e': A.get('ended'),
             'person': A.get('person'),
+            'ap': A.get('apple'),
             's': [T[k] for k in L[:120]],
         }
         AB[bucket(a[2:])][a[2:]] = {x: y for x, y in r.items() if y}
@@ -525,33 +542,28 @@ def build(out_dir):
     if len(order) > HEAD:
         files['lib2.json'] = cols(order[HEAD:])
     files['lib.json'] = lib
-    # ---- one line per song, for the agent's search ----
-    files['find.txt'] = (
-        '\n'.join(
-            '\t'.join(
-                [
-                    sid(k),
-                    fold(songs[k]['title']) + (' ' + media[k]['rom'] if media.get(k, {}).get('rom') else ''),
-                    ' / '.join(  # every name of every artist, apart, so one artist is not taken for another
-                        dict.fromkeys(
-                            fold(n)
-                            for c in songs[k]['credits']
-                            if c['artist'] in arts
-                            for n in [arts[c['artist']]['name'], arts[c['artist']].get('alias')]
-                            + (arts[c['artist']].get('also') or [])
-                            if n and fold(n)
-                        )
-                    )
-                    or fold(songs[k].get('credit_text')),
-                    str(T[k][4] if len(T[k]) > 4 else 0),
-                    cc_of[k],
-                    str(pop(k)),
-                ]
-            )
-            for k in order
+    # ---- one line per song, for the server's search: in one file what is written in Latin letters, in another the rest, because
+    #      a text with one Chinese character in it takes twice the room in memory ----
+    L_ = ([], [])
+    names = {  # every name of an artist, apart, so one artist is not taken for another
+        a: list(dict.fromkeys(x for x in map(fold, [r['name'], r.get('alias'), *(r.get('also') or [])]) if x))
+        for a, r in arts.items()
+    }
+    for k in order:
+        t = '|'.join(dict.fromkeys(forms(songs[k]['title']) + [x for x in [media.get(k, {}).get('rom')] if x]))
+        who = ' / '.join(dict.fromkeys(n for c in songs[k]['credits'] for n in names.get(c['artist'], ())))
+        l = '\t'.join(
+            [
+                sid(k),
+                t,
+                who or fold(songs[k].get('credit_text')),
+                str(T[k][4] if len(T[k]) > 4 else 0),
+                cc_of[k],
+                str(pop(k)),
+            ]
         )
-        + '\n'
-    )
+        L_[not l.isascii()].append(l)
+    files['find.txt'], files['find2.txt'] = ('\n'.join(x) for x in L_)
     for n in range(0, len(order), 1000):
         files[f'm/{n // 1000}.json'] = [
             [

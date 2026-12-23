@@ -1,7 +1,7 @@
 /* The playlist inside a chat (MCP Apps). The same room as on the site: play each song, keep it or take it out, and send it
    back, which also tells the agent in the conversation to look. Plain script, bundled into one page by build.py. */
 import { artUrl, prevUrl, song } from '../shared/model.js';
-import { findSound } from '../shared/apple.js';
+import { findSound, askServer } from '../shared/apple.js';
 const ORIGIN = '__ORIGIN__',
   $ = document.getElementById('app'),
   P = window.parent;
@@ -211,7 +211,7 @@ async function play(i) {
   const x = song(s.s);
   let u = prevUrl(x.prev);
   if (!u) {
-    const f = await findSound(x, ORIGIN);
+    const f = (await findSound(x)) || (await askServer(x, ORIGIN));
     u = f?.url || '';
     if (f?.art && !s.s[6]) s.s[6] = f.art;
   }

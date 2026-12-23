@@ -9,7 +9,7 @@
     {
      "id": "iphone",
      "asked": "Some songs on my list would not play.",
-     "did": "Apple's search does not answer an iPhone: it sends a link into the Music app instead of the song. The site now asks Apple itself and passes the sound on. Songs that have no sound anywhere stay on their card, so you can still judge them.",
+     "did": "Apple's search does not answer an iPhone: it sends a link into the Music app instead of the song. On an iPhone the site now looks the artist up at Apple by number, which does work, and then asks Deezer. Songs that have no sound anywhere stay on their card, so you can still judge them.",
      "test": "On your phone, play One Fine Morning by Lighthouse and Petite Fleur by Chris Barber.",
      "href": "/search?q=one%20fine%20morning"
     },
@@ -23,16 +23,16 @@
     {
      "id": "famous",
      "asked": "Strong and complete song library.",
-     "did": "263,000 songs by 37,000 artists. About 7,000 well-known artists had been missing, Primus and Chet Baker among them. A list of 494 songs everyone would expect is now checked at every update; 94 of 100 are found, and the rest are being worked on.",
+     "did": "350,000 songs by 39,000 artists. About 8,000 well-known artists had been missing, Primus and Chet Baker among them. An artist's songs now stand in the order people know them. A list of 494 songs everyone would expect is checked at every update; 97 of 100 are found, all but the odd one with sound.",
      "test": "Search for ten songs you would expect.",
      "href": "/search"
     },
     {
      "id": "scripts",
      "asked": "",
-     "did": "A song or an artist is found in simplified or traditional Chinese, in Japanese characters, in Latin letters, and by the artist's other names.",
-     "test": "Search 千千阕歌 or Zhou Xuan.",
-     "href": "/search?q=%E5%8D%83%E5%8D%83%E9%98%95%E6%AD%8C"
+     "did": "A song or an artist is found in simplified or traditional Chinese, in Japanese characters, in Latin letters, by the artist's other names, and written together or apart. A playlist you paste, or that your agent writes, is matched the same way, and never to a different song.",
+     "test": "Search Zhou Xuan, 千千阕歌 or vulindlela.",
+     "href": "/search?q=zhou%20xuan"
     },
     {
      "id": "styles",
@@ -44,7 +44,7 @@
     {
      "id": "false",
      "asked": "Hur tokigt som helst is not a song.",
-     "did": "It is gone, with others like it: entries of the first library that no page, chart or catalogue knows are looked up one by one and taken out when nobody has them.",
+     "did": "It is gone. Entries of the first library that no page, chart or catalogue knows are looked up one by one, and taken out when nobody has them: 95 so far, about 850 still to be asked.",
      "test": "",
      "href": ""
     }

@@ -197,33 +197,40 @@ export async function genreInfo(id) {
 export const lib = signal(null);
 export const size = signal(0); // how many songs of the library have arrived
 export const tick = signal(0); // goes up when more artwork has arrived
-let libP = null;
-export function library() {
-  return (
-    libP ||
-    (libP = load('lib.json').then(
-      async j => {
-        setHan(j.han);
-        const L = shelf(j);
-        await rows(L, j);
-        lib.value = L;
+let libP = null,
+  restP = null;
+/* Search keeps the best known songs here and asks the server for the rest; the library's own lists need every song. */
+export async function library(every) {
+  const L = await (libP ||= load('lib.json').then(
+    async j => {
+      setHan(j.han);
+      const L = shelf(j);
+      await rows(L, j);
+      L.total = j.total;
+      lib.value = L;
+      size.value = L.n;
+      return L;
+    },
+    e => {
+      libP = null;
+      throw e;
+    },
+  ));
+  if (every && L.total > L.n)
+    await (restP ||= load('lib2.json').then(
+      async k => {
+        if (k) await rows(L, k);
         size.value = L.n;
-        if (j.total > L.n)
-          setTimeout(async () => {
-            const k = await load('lib2.json');
-            if (k) {
-              await rows(L, k);
-              size.value = L.n;
-            }
-          }, 200);
-        return L;
       },
-      e => {
-        libP = null;
-        throw e;
+      () => {
+        restP = null;
       },
-    ))
-  );
+    ));
+  return L;
+}
+export async function dig(q, signal) {
+  const r = await fetch('/api/find?q=' + encodeURIComponent(q), { signal });
+  return r.ok ? unpack((await r.json()).songs) : [];
 }
 const chunks = new Map();
 function chunk(L, n) {
@@ -365,8 +372,9 @@ export async function fill(s) {
   return s;
 }
 
-/* Every word must be found, in the title or in the artist's name; short words only where a word begins. */
-export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}) {
+/* Every word must be found, in the title or in the artist's name; short words only where a word begins. `more` are songs the server
+   found deeper in the library. */
+export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = []) {
   const L = lib.value,
     f = fold(q);
   if (!L || !f) return { songs: [], artists: [] };
@@ -409,9 +417,19 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}) {
             : 60 + L.pop[i];
     if (v) S.push([i, v]);
   }
+  for (const s of more)
+    if (!L.at.has(s.id)) {
+      const t = mask(fold(s.title)),
+        m = mask(fold(s.artist));
+      // one found by another name or spelling comes after the plain matches
+      S.push([
+        s,
+        t === all ? rank(fold(s.title)) * 30 + s.pop : (t | m) === all && m !== all ? 60 + s.pop : 10 + s.pop * 0.8,
+      ]);
+    }
   S.sort((a, b) => b[1] - a[1]);
   return {
-    songs: S.slice(0, ns).map(x => L.row(x[0])),
+    songs: S.slice(0, ns).map(x => (typeof x[0] === 'number' ? L.row(x[0]) : x[0])),
     artists: A.slice(0, na).map(([i]) => ({
       id: L.artists.id[i],
       name: L.artists.name[i],
@@ -419,6 +437,7 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}) {
       cc: L.ccs[L.artists.cc[i]] || '',
       n: L.artists.count[i],
       pic: L.artists.song[i],
+      art: more.find(s => s.art && s.aids.includes(L.artists.id[i]))?.art,
     })),
   };
 }

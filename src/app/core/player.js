@@ -3,9 +3,9 @@
    Two audio elements take turns so one song can fade into the next. Whole songs play in the now-playing screen inside
    YouTube's, Apple Music's or Spotify's own player, which is the only way those services allow. */
 import { signal, computed, batch } from '@preact/signals';
-import { fill } from './data.js';
+import { fill, artistInfo } from './data.js';
 import { artUrl } from '../../shared/model.js';
-import { findSound, names, near } from '../../shared/apple.js';
+import { findSound, askServer, names, ofDeezer, pickDeezer } from '../../shared/apple.js';
 import { get, put, toast } from './store.js';
 import { heard } from './passport.js';
 import { track } from './track.js';
@@ -67,25 +67,9 @@ const found = new Map(Object.entries(get('found', {})));
 async function deezerSearch(s) {
   for (const a of names(s))
     try {
-      const j = await jsonp('https://api.deezer.com/search?limit=10&q=' + encodeURIComponent(a + ' ' + s.title));
-      let best = null,
-        bs = 0;
-      for (const x of j.data || []) {
-        if (!x.preview) continue;
-        const v = near(s, a, x.title, `${x.artist?.name}|${x.album?.title}`);
-        if (v > bs) {
-          bs = v;
-          best = x;
-        }
-      }
-      if (best && bs >= 6)
-        return {
-          url: best.preview,
-          till: Date.now() + 6e5,
-          dz: best.id,
-          art: best.md5_image ? 'dz:' + best.md5_image : '',
-          from: 'deezer',
-        };
+      const j = await jsonp('https://api.deezer.com/search?limit=10&q=' + encodeURIComponent(a + ' ' + s.title)),
+        f = pickDeezer(j.data, s, a);
+      if (f) return f;
     } catch (e) {}
   return null;
 }
@@ -93,8 +77,12 @@ async function search(s) {
   const k = s.id,
     had = found.get(k);
   if (had === null || (had && Date.now() - had.at < 3e9)) return had;
-  const a = await findSound(s),
-    f = a || (await deezerSearch(s));
+  const number = async () => (s.aids?.[0] ? (await artistInfo(s.aids[0]).catch(() => null))?.ap : 0);
+  let a = await findSound(s, number),
+    d = null;
+  if (a === undefined) [a, d] = await Promise.all([askServer(s), deezerSearch(s)]);
+  else if (!a) d = await deezerSearch(s);
+  const f = a || d;
   if (f?.from === 'deezer' || a === undefined) return f; // Deezer's address runs out, and no answer is not a "no"
   found.set(k, f);
   if (f && found.size < 900) put('found', Object.fromEntries([...found].filter(x => x[1])));
@@ -111,10 +99,10 @@ export async function source(s) {
     try {
       const j = await jsonp('https://api.deezer.com/track/' + s.dz);
       if (j.preview) {
-        s.src = j.preview;
-        s.srcTill = Date.now() + 6e5;
-        s.from = 'deezer';
-        return s.src;
+        const f = ofDeezer(j);
+        s.srcTill = f.till;
+        s.from = f.from;
+        return (s.src = f.url);
       }
     } catch (e) {}
   }

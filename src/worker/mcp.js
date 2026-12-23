@@ -552,7 +552,7 @@ export class Tools {
         continue;
       }
       const p = s.place && K.findPlace(s.place)?.iso,
-        x = await this.shelf.apple(s.artist, s.title, p);
+        x = await this.shelf.outside(s.artist, s.title, p);
       L.push({ ...s, place: p, ap: x?.ap, year: s.year || x?.year });
       if (!x) no.push(`${s.title} – ${s.artist}`);
     }
@@ -561,7 +561,7 @@ export class Tools {
       [
         L.length ? `${n || L.length} passed on to the owner.` : 'Nothing new to pass on.',
         have.length ? `Already in the library: ${have.join('; ')}.` : '',
-        no.length ? `Not found in Apple Music, passed on for a person to check: ${no.join('; ')}.` : '',
+        no.length ? `Not found in Apple Music or Deezer, passed on for a person to check: ${no.join('; ')}.` : '',
       ]
         .filter(Boolean)
         .join(' '),
@@ -780,7 +780,7 @@ export async function mcp(request, shelf, env) {
                       connectDomains: [origin, origin.replace(/^http/, 'ws'), 'https://itunes.apple.com'],
                       resourceDomains: [
                         'https://*.mzstatic.com',
-                        'https://cdn-images.dzcdn.net',
+                        'https://*.dzcdn.net',
                         'https://audio-ssl.itunes.apple.com',
                         origin,
                       ],

@@ -17,7 +17,8 @@ if os.path.exists(out):
 jobs = {}
 for l in open(src):
     a, cc = l.split()[:2]
-    if a not in done:
+    a = a.rsplit('/', 1)[-1]  # some are written with the name in front
+    if a.isdigit() and a not in done:
         jobs.setdefault(cc, []).append(a)
 Q = queue.Queue()
 n = 0

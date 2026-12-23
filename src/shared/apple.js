@@ -37,30 +37,52 @@ export function near(s, artist, title, extra = '') {
 const me =
   typeof navigator === 'object' && /Mozilla/.test(navigator.userAgent)
     ? undefined
-    : { 'User-Agent': 'WorldMusicTimeMachine/2.0 (non-commercial music map)', Accept: 'application/json' };
+    : { headers: { 'User-Agent': 'WorldMusicTimeMachine/2.0 (non-commercial music map)', Accept: 'application/json' } };
 export async function patient(url) {
   for (let k = 0; ; k++) {
-    const r = await fetch(url, me && { headers: me });
-    if (r.status !== 403 || k > 1) {
-      globalThis.appleSaid =
-        r.status +
-        ' ' +
-        (r.headers.get('server') || '') +
-        ' ' +
-        (r.headers.get('x-cache') || '') +
-        ' ' +
-        (r.headers.get('x-apple-partner') || '');
-      return r;
-    }
+    const r = await fetch(url, me);
+    if (r.status !== 403 || k > 1) return r;
     await new Promise(ok => setTimeout(ok, 350 * (k + 1)));
   }
 }
+/* The one of Apple's answers that is this song, with its sound and picture. */
+function pick(L, s, first) {
+  let best = null,
+    bs = 6;
+  for (const x of L || []) {
+    if (!x.previewUrl) continue;
+    const v = near(s, first, x.trackName, `${x.artistName}|${x.collectionName}`);
+    if (v >= bs) {
+      bs = v + 0.001; // of two alike, the first
+      best = x;
+    }
+  }
+  return best && { url: best.previewUrl, art: refOfArt(best.artworkUrl100), ap: best.trackId, at: Date.now() };
+}
+/* The same for Deezer, whose sound addresses run out after a while. */
+export function pickDeezer(L, s, first) {
+  let best = null,
+    bs = 6;
+  for (const x of L || []) {
+    if (!x.preview) continue;
+    const v = near(s, first, x.title, `${x.artist?.name}|${x.album?.title}`);
+    if (v >= bs) {
+      bs = v + 0.001;
+      best = x;
+    }
+  }
+  return best && ofDeezer(best);
+}
+export const ofDeezer = x => {
+  const m = x.md5_image || x.album?.md5_image;
+  return { url: x.preview, till: Date.now() + 6e5, dz: x.id, art: m ? 'dz:' + m : '', from: 'deezer' };
+};
 /* Returns the song's sound and picture, null when Apple has no such song, and undefined when Apple would not answer. */
 export async function appleSearch(s, home = '') {
   const stores = [s.cc, home, 'US'].filter((c, i, L) => c && L.indexOf(c) === i);
   let refused = false;
   for (const first of names(s))
-    for (const c of stores) {
+    for (const c of stores)
       try {
         const r = await patient(
           `https://itunes.apple.com/search?media=music&entity=song&limit=12&country=${c.toLowerCase()}&term=${encodeURIComponent(first + ' ' + s.title)}`,
@@ -69,33 +91,49 @@ export async function appleSearch(s, home = '') {
           refused ||= r.status !== 400; // 400 is a country without a store
           continue;
         }
-        const j = await r.json();
-        let best = null,
-          bs = 0;
-        for (const x of j.results || []) {
-          if (!x.previewUrl) continue;
-          const v = near(s, first, x.trackName, `${x.artistName}|${x.collectionName}`);
-          if (v > bs) {
-            bs = v;
-            best = x;
-          }
-        }
-        if (best && bs >= 6)
-          return { url: best.previewUrl, art: refOfArt(best.artworkUrl100), ap: best.trackId, at: Date.now() };
+        const f = pick((await r.json()).results, s, first);
+        if (f) return f;
       } catch (e) {
         refused = true;
       }
-    }
   return refused ? undefined : null;
 }
-/* How a page asks. Apple answers an iPhone with a link into the Music app instead of a result, so there the question goes to our own
-   server; elsewhere the page asks Apple itself and our server only when that fails. */
-export async function findSound(s, base = '') {
-  const phone = /iP(hone|ad|od)/.test(navigator.userAgent),
-    f = phone ? undefined : await appleSearch(s);
+/* The songs Apple lists for an artist, by the artist's number there. */
+const lists = new Map();
+function ofArtist(id, cc) {
+  const k = id + cc;
+  if (!lists.has(k))
+    lists.set(
+      k,
+      patient(`https://itunes.apple.com/lookup?id=${id}&entity=song&limit=200&country=${cc.toLowerCase()}`)
+        .then(r => (r.ok ? r.json() : null))
+        .then(j => j?.results || [])
+        .catch(() => {
+          lists.delete(k);
+          return [];
+        }),
+    );
+  return lists.get(k);
+}
+/* How a page asks. Apple answers an iPhone's search with a link into the Music app instead of a result, but it does let an iPhone
+   look up an artist's songs by number; `artist` finds that number when it is needed. */
+export async function findSound(s, artist) {
+  const f = /iP(hone|ad|od)/.test(navigator.userAgent) ? undefined : await appleSearch(s);
   if (f !== undefined) return f;
+  const id = await artist?.();
+  if (id)
+    for (const c of new Set([s.cc || 'US', 'US'])) {
+      const g = pick(await ofArtist(id, c), s, names(s)[0]);
+      if (g) return g;
+    }
+  return undefined;
+}
+/* The same question put by our own server, to Apple and then to Deezer. It is one of many that Apple counts together, so Apple often
+   tells it to wait. */
+export async function askServer(s, base = '') {
+  const q = new URLSearchParams({ t: s.title, a: s.artist, c: s.cc || '', d: s.dz || '' });
   try {
-    const r = await fetch(`${base}/api/sound?${new URLSearchParams({ t: s.title, a: s.artist, c: s.cc || '' })}`);
+    const r = await fetch(`${base}/api/sound?${q}`);
     if (r.ok) {
       const j = await r.json();
       return j.url ? { ...j, at: Date.now() } : null;

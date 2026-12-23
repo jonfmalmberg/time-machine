@@ -53,6 +53,23 @@ for (const line of readFileSync(ROOT + '/tests/canon.txt', 'utf8').split('\n')) 
   if (rank < 20) high++;
   else low.push(`${line}: number ${rank + 1} of the artist`);
 }
+/* What is not there must not be mistaken for something else. */
+const wrong = [];
+for (const q of [
+  'The Beatles - Blue June Morning',
+  'Chet Baker - Dancing Queen',
+  'Serge Gainsbourg - Angel',
+  'Josephine Baker - Bohemian Rhapsody',
+  'U2 - Tree of Hearts',
+  'Nobody Real - Yesterday',
+  'ABBA - Hotel California',
+  'Frank Sinatra - Purple Haze',
+  'Miles Davis - Song for My Father',
+  'Julio Iglesias - La Bamba',
+]) {
+  const s = await shelf.resolve(q);
+  if (s) wrong.push(`${q} gave ${s.title} by ${s.artist}`);
+}
 const pct = (a, b) => Math.round((100 * a) / b) + '%';
 if (process.argv[2] === 'list') {
   console.log(miss.join('\n'));
@@ -66,5 +83,6 @@ if (process.argv[2] === 'list') {
 console.log(
   `${found} of ${n} expected songs found (${pct(found, n)}), ${pct(sound, found)} of them with sound, ${pct(high, found)} among the artist's twenty best known`,
 );
-process.exitCode = found / n >= 0.95 ? 0 : 1;
+if (wrong.length) console.log('mistaken for another song: ' + wrong.join('; '));
+process.exitCode = found / n >= 0.95 && !wrong.length ? 0 : 1;
 void fold;

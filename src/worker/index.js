@@ -6,7 +6,7 @@ import { Desk } from './desk.js';
 import { newId } from './mcp.js';
 import { artRef } from './shelf.js';
 import { artUrl, bucket } from '../shared/model.js';
-import { appleSearch } from '../shared/apple.js';
+import { appleSearch, names, ofDeezer, pickDeezer } from '../shared/apple.js';
 import { DATA } from './generated.js';
 export { Room, Desk };
 const DB = {
@@ -122,11 +122,12 @@ async function now(cc, ctx) {
   return out;
 }
 
-/* Half a minute of a song the library has no sound for, asked of Apple on behalf of a phone that cannot ask itself. What is found is
-   kept for a month, a song Apple does not have for a day. */
+/* Half a minute of a song the library has no sound for, on behalf of a page that cannot find it itself: Apple first, then Deezer.
+   What is found at Apple is kept a month, and that a song is not there a day; Deezer's addresses run out after some minutes. */
 async function sound(request, env, ctx, url) {
   const q = (k, n) => (url.searchParams.get(k) || '').trim().slice(0, n),
     s = { title: q('t', 160), artist: q('a', 160), cc: /^[A-Z]{2}$/.test(q('c', 2)) ? q('c', 2) : '' },
+    dz = /^\d{1,12}$/.test(q('d', 12)) ? q('d', 12) : '',
     home = /^[A-Z]{2}$/.test(request.cf?.country || '') ? request.cf.country : '';
   if (!s.title || !s.artist) return bad('Say which song.');
   const key = new Request('https://cache.site/sound?' + new URLSearchParams({ ...s, home })),
@@ -134,11 +135,40 @@ async function sound(request, env, ctx, url) {
   if (hit) return hit;
   if (!(await env.DESKS.get(env.DESKS.idFromName('desk')).may('sound' + (await who(request)), 60, 6e4)))
     return bad('One moment, then try again.', 429);
-  const f = await appleSearch(s, home);
-  if (f === undefined) return bad('Apple is not answering just now. ' + (globalThis.appleSaid || ''), 503);
-  const out = json(f ? { url: f.url, art: f.art, ap: f.ap } : { none: true }, 200, {
-    'Cache-Control': `public, max-age=${f ? 2592000 : 86400}`,
-  });
+  let f = await appleSearch(s, home);
+  const said = f !== undefined;
+  const ask = async path => {
+    try {
+      const r = await fetch('https://api.deezer.com/' + path);
+      return r.ok ? await r.json() : {};
+    } catch (e) {
+      return {};
+    }
+  };
+  if (!f && dz) {
+    const x = await ask('track/' + dz);
+    if (x.preview) f = ofDeezer(x);
+  }
+  for (const a of names(s))
+    f ||= pickDeezer((await ask('search?limit=10&q=' + encodeURIComponent(a + ' ' + s.title))).data, s, a);
+  if (!f && !said) return bad('Nobody is answering just now.', 503);
+  const age = !f ? 86400 : f.from === 'deezer' ? 300 : 2592000,
+    { at, ...rest } = f || { none: true },
+    out = json(rest, 200, { 'Cache-Control': 'public, max-age=' + age });
+  ctx.waitUntil(caches.default.put(key, out.clone()));
+  return out;
+}
+
+/* Songs beyond the best known ones a page keeps for itself, for the search field. */
+async function find(request, env, ctx, url) {
+  const q = (url.searchParams.get('q') || '').trim().slice(0, 80);
+  if (q.length < 2) return bad('Say what to look for.');
+  const key = new Request('https://cache.site/find?' + new URLSearchParams({ q: q.toLowerCase(), v: DATA })),
+    hit = await caches.default.match(key);
+  if (hit) return hit;
+  const desk = env.DESKS.get(env.DESKS.idFromName('desk'));
+  if (!(await desk.may('find' + (await who(request)), 240, 6e4))) return bad('One moment, then try again.', 429);
+  const out = json({ songs: await desk.find(q) }, 200, { 'Cache-Control': 'public, max-age=3600' });
   ctx.waitUntil(caches.default.put(key, out.clone()));
   return out;
 }
@@ -255,6 +285,7 @@ export default {
         );
       if (p.startsWith('/api/now/')) return await now(p.slice(9), ctx);
       if (p === '/api/sound') return open(await sound(request, env, ctx, url));
+      if (p === '/api/find') return await find(request, env, ctx, url);
       if (p === '/api/missing' && request.method === 'POST') {
         if (env.LIMIT && !(await env.LIMIT.limit({ key: 'miss' + (await who(request)) })).success)
           return bad('One moment, then try again.', 429);

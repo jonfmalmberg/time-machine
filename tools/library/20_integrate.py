@@ -21,14 +21,18 @@ CS = {c['id'] for c in C}
 CITY = json.load(open(REPO + '/data/cities.json'))
 old_songs = {k for k, s in songs.items() if s.get('added') != 'catalogue'}
 published = {
-    k: arts.get(s['credits'][0]['artist'], {}).get('mb') for k, s in songs.items() if k not in old_songs and s['credits']
-}  # chosen by an earlier run: song -> artist
+    k: arts.get(s['credits'][0]['artist'], {}).get('mb')
+    for k, s in songs.items()
+    if k not in old_songs and s['credits']
+}  # chosen by an earlier run: song -> artist. They stay, so that links and playlists keep working; TM_FRESH=1 starts over
+if os.environ.get('TM_FRESH'):
+    published = {}
 old_arts = {k for k, a in arts.items() if a.get('added') != 'catalogue'}
 songs = {k: v for k, v in songs.items() if k in old_songs}
 arts = {k: v for k, v in arts.items() if k in old_arts}  # a rerun rebuilds what an earlier run added
 known_mb = {a: r['mb'] for a, r in arts.items() if r.get('mb')}
 for r in arts.values():
-    for f in ('mb', 'country', 'city', 'born', 'ended', 'alias', 'person'):
+    for f in ('mb', 'country', 'city', 'born', 'ended', 'alias', 'person', 'apple'):
         r.pop(f, None)
 say('library', len(songs), 'songs', len(arts), 'artists')
 
@@ -166,7 +170,7 @@ BAD = re.compile(
     re.I,
 )
 LIVE = re.compile(
-    r'\b(live|remix|mix|instrumental|acoustic|demo|version|edit|sped up|slowed|nightcore|a cappella|acapella)\b|ライブ|现场|現場|伴奏',
+    r'\b(live|vivo|directo|unplugged|remix|mix|instrumental|acoustic|demo|version|edit|sped up|slowed|nightcore|a cappella|acapella)\b|ライブ|现场|現場|伴奏',
     re.I,
 )
 apple = {}  # mb id -> {title key: (order, track)}: the track to play, a studio version before a live one
@@ -184,11 +188,13 @@ for f in ('apple_src1.tsv', 'apple_src2.tsv'):
             if m:
                 src[a] = m
 seen = 0
+apple_id = {}  # the artist's own number at Apple: an iPhone may look up an artist's songs, though it may not search
 for f in ('apple_artists.jsonl', 'apple_artists2.jsonl'):
     for j in lines(f):
         m = src.get(j['a'])
-        if not m:
+        if not m or not j['t']:
             continue
+        apple_id[m] = max((len(j['t']), int(j['a'])), apple_id.get(m, (0, 0)))
         d = apple.setdefault(m, {})
         for k, t in enumerate(j['t']):
             if not t[1] or BAD.search((t[1] or '') + ' ' + (t[3] or '')):
@@ -332,8 +338,8 @@ def fame(m, rank=0, users=0, n=0, order=None, title='', sid=None):
         P.append((0.12, A_pop(m) * 0.8))
     if sid and CH_S[sid]:
         P.append((0.10 if west else 0.2, min(100, 52 + 11 * math.log2(CH_S[sid]) + max(0, 14 - PEAK[sid]) * 0.9)))
-    if not P:
-        return 0
+    if not P:  # nothing is known of the song: a little for the artist's name
+        return round(0.3 * A_pop(m))
     w = sum(a for a, _ in P)
     v = sum(a * min(100, b) for a, b in P) / w
     return round(max(1, min(99, v * (0.78 + 0.22 * min(1, w / 0.7)))))
@@ -426,7 +432,7 @@ made_by = {}  # song -> (artist, title key), for the order of an artist's songs
 used = collections.defaultdict(set)  # mb artist id -> title keys the library already holds
 sq = lambda k: k.replace(' ', '')
 near = collections.defaultdict(set)  # the same, with the spaces out: "Im Nin'alu" and "Im Nin' Alu" are one song
-NOT = re.compile(r'colspan|rowspan|\{\{|\}\}|\[\[|<ref|</|\[\d+\]|^(unknown|tbc|tba|tbd)$', re.I)
+NOT = re.compile(r'colspan|rowspan|\{\{|\}\}|\[\[|<ref|</|\[\d+\]|^\W*(unknown|tbc|tba|tbd|n/?a)\W*$', re.I)
 
 
 def country_of(a):
@@ -694,7 +700,7 @@ say('first pass', len(newS))
 newS_of = collections.defaultdict(list)
 for x in newS:
     newS_of[x[1]].append(x)
-WELL_KNOWN = 48
+WELL_KNOWN = 52
 ranked = sorted(info, key=lambda m: -pop.get(m, 0))
 R1 = {m: i for i, m in enumerate(ranked)}
 R2 = {}
@@ -711,7 +717,7 @@ def target(m):
         STEP(R1[m], ((100, 44), (400, 34), (1500, 22), (5000, 13), (12000, 8), (22000, 4))),
         STEP(R2[m], ((6, 24), (20, 16), (60, 9), (150, 5), (400, 3)))
         if info[m]['c'] in WEST
-        else STEP(R2[m], ((8, 32), (30, 22), (90, 13), (200, 7), (450, 4))),
+        else STEP(R2[m], ((8, 60), (30, 38), (90, 20), (200, 10), (450, 5))),
     )
 
 
@@ -738,12 +744,12 @@ for m, L in cand.items():
         if XMAS.search(x[3]):
             ok = f >= 52 and xmas < 2 and 'christmas'
             xmas += bool(ok)
-        elif f < 14 or (not x[4] and f < 34):
+        elif f < 14 or (not x[4] and f < 34 and i > t / 3):  # without a year only what is well known, there or anywhere
             ok = False
         else:
             ok = (
                 (i < t and 'among the best known of the artist')
-                or (f >= WELL_KNOWN and 'well known by itself')
+                or (f >= WELL_KNOWN - 6 * (info[m]['c'] not in WEST) and 'well known by itself')
                 or (new_id('s', m, k) in was.get(m, ()) and 'published before')
             )
         if ok:
@@ -799,7 +805,7 @@ say('classics no list brought', dict(quiet), 'of', len(ask_dz))
 seen_ = set()
 L_ = []
 for x in newS:  # two spellings of one new title
-    q = {(x[1], sq(x[2])), (x[1], sq(norm(x[3]))), (x[1], sq(fold(x[3])))}
+    q = {(x[1], sq(x[2])), (x[1], sq(norm(x[3]))), (x[1], sq(norm(x[3].replace('&', ' ').replace('+', ' '))))}
     if not q & seen_:
         seen_ |= q
         L_.append(x)
@@ -960,6 +966,7 @@ for a, r in arts.items():
         ('country', i['c'] if i['c'] in CS else ''),
         ('born', i['b']),
         ('ended', i['e']),
+        ('apple', apple_id.get(m, (0, 0))[1]),
         ('alias', other),
     ):
         if v:
@@ -983,7 +990,12 @@ for a, r in arts.items():
     r.pop('also', None)
     own = [r['name'], r.get('alias') or '']
     seen = {fold_(x) for x in own}
-    L = [roman(x, r.get('country', '')) for x in own if x and not latin(x)]
+    L = []
+    for x in own:
+        if x and not latin(x):
+            w = roman(x, r.get('country', '')).split()
+            joined = len(w) > 2 and w[-1] == ''.join(w[:-1])  # a Chinese name syllable by syllable, and in one word
+            L += [' '.join(w[:-1]), w[-1]] if joined else [' '.join(w)]
     L += [x for _, _, x in sorted(also[a], key=lambda x: x[:2])]
     out = []
     for x in L:
