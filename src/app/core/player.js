@@ -329,7 +329,6 @@ W.listen((kind, what, t, n) => {
       });
     return count(t);
   }
-  W.begun();
   if (what === 'ended') {
     if (at.value < queue.value.length - 1) return next(true);
     return batch(() => {

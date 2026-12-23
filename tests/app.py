@@ -387,6 +387,18 @@ with sync_playwright() as pw:
         until('Spotify plays', lambda: by() == 'spotify' and button() == 'Pause')
         q.locator('.np .pp').click()
         until('and pauses', lambda: button() == 'Play')
+        q.goto(B + '/place/GB/1985')
+        q.locator('.song').first.click()  # Spotify is remembered from here on
+        a = on()
+        for _ in range(8):
+            if by() == 'spotify':
+                break
+            q.locator('.mini [aria-label=Next]').click()
+            q.wait_for_timeout(600)
+        a = on()
+        until('Spotify hands over to the next song', lambda: on() != a, 9000)
+        q.locator('.mini').click()
+        q.wait_for_selector('.np.in')
         q.locator('.np .chip').click()
         q.locator('.menu button', has_text='Apple Music').first.click()
         until('Apple Music is there', lambda: by() == 'apple')

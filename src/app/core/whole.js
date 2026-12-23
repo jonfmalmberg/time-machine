@@ -3,10 +3,21 @@
    says what it is doing, so every button on the site shows the truth. Apple's cannot be steered and says nothing: its player obeys only
    the finger on it. The elements they live in are laid out by ui/whole.jsx. */
 
-let say = () => {};
+let hear = () => {};
 /* f(service, what, seconds, length): what is 'playing', 'waiting', 'paused', 'time', 'ended', 'failed' or 'stuck' */
 export const listen = f => {
-  say = f;
+  hear = f;
+};
+/* A song that has not begun, or not gone on, after this long is waiting for a finger, or cannot be played here. */
+let watch = 0;
+const expect = kind => {
+  clearTimeout(watch);
+  if (kind !== 'apple') watch = setTimeout(() => hear(kind, 'stuck'), 12000);
+};
+const say = (kind, what, ...rest) => {
+  if (what === 'waiting') expect(kind);
+  else if (what !== 'time') clearTimeout(watch);
+  hear(kind, what, ...rest);
 };
 const rooms = {}, // service -> the element its player lives in
   players = {}, // service -> promise of the player
@@ -100,12 +111,15 @@ const make = {
           c.addListener('playback_update', ({ data: d }) => {
             const t = d.position / 1000,
               n = d.duration / 1000;
-            /* at the end it stands still, on the last moment or back on the first */
-            const over = d.isPaused && on && n > 0 && (t > n - 0.7 || (t < 0.3 && last > n - 2.5));
-            on = !d.isPaused && !d.isBuffering;
+            /* It does not say that a song is over. It stands on the last moment and calls itself playing, or it stops there or at the
+               beginning. */
+            const over = on && n > 0 && (t > n - 0.06 || (d.isPaused && (t > n - 0.7 || (t < 0.3 && last > n - 2.5))));
+            if (t < n - 0.7) on = on || (!d.isPaused && !d.isBuffering);
             last = t;
             say('spotify', 'time', t, n);
-            say('spotify', over ? 'ended' : d.isPaused ? 'paused' : d.isBuffering ? 'waiting' : 'playing');
+            if (over) on = false;
+            if (over || t < n - 0.06)
+              say('spotify', over ? 'ended' : d.isPaused ? 'paused' : d.isBuffering ? 'waiting' : 'playing');
           });
           ok({
             load: v => {
@@ -138,14 +152,6 @@ const make = {
     return { load, play() {}, pause: () => load(want.apple), seek() {} };
   },
 };
-
-/* A song that has not begun after this long is waiting for a finger, or cannot be played here. */
-let watch = 0;
-const expect = kind => {
-  clearTimeout(watch);
-  if (kind !== 'apple') watch = setTimeout(() => say(kind, 'stuck'), 12000);
-};
-export const begun = () => clearTimeout(watch);
 
 export async function load(kind, id) {
   want[kind] = id;

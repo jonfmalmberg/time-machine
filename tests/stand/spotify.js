@@ -19,9 +19,10 @@ window.onSpotifyIframeApiReady?.({
           t += 250;
           if (t >= window.sp.length) {
             clearInterval(clock);
-            t = 0; // as Spotify does: it stops, back at the start
-            say(true);
-          } else say(false);
+            t = window.sp.length; // as Spotify does (seen 23 December 2026): it stands on the last moment, says so twice, and calls itself playing
+            say(false);
+          }
+          say(false);
         }, 250);
       };
     const c = {

@@ -627,9 +627,10 @@ export function openMenu(el, items) {
   const r = el.getBoundingClientRect();
   menu.value = {
     r,
-    items: items.filter(
-      (x, i, L) => x !== undefined && x !== false && x !== '' && !(x === null && (i === 0 || i === L.length - 1)),
-    ),
+    /* `null` is a line between groups; whatever else is empty was left out by a condition */
+    items: items
+      .filter(x => x || x === null)
+      .filter((x, i, L) => x !== null || (i > 0 && i < L.length - 1 && L[i - 1] !== null)),
   };
 }
 export function MenuHost() {
