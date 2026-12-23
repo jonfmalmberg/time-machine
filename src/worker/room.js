@@ -5,7 +5,7 @@ import { DurableObject } from 'cloudflare:workers';
 import { RemoteShelf } from './shelf.js';
 import { plan, chapter, polish, compose, flow, revise, reviseByRule, title, line, bump } from './agent.js';
 import { note } from '../shared/cook.js';
-import { fold, song, NOW } from '../shared/model.js';
+import { fold, song, NOW, WORDS } from '../shared/model.js';
 const S = (v, n) =>
   String(v ?? '')
     .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '')
@@ -277,31 +277,38 @@ export class Room extends DurableObject {
       })),
       'house',
     );
-    let at = 0;
-    const pools = [];
-    for (const [i, s] of SEC.entries()) {
-      const mine = got.slice(at, (at += s.songs.length));
-      pools.push(
-        await K.sectionPool(
-          s,
-          o,
-          [...(i ? [] : own.map(r => r?.song)), ...mine],
-          await this.shelf.titled(s.words, s.years),
-        ),
-      );
-    }
+    let at = 0,
+      from = 0;
+    const pools = [],
+      named = own.map(r => r?.song);
+    if (o.subject) {
+      const r = await K.subjectPool(o, [...named, ...got], await this.shelf.titled(o.words));
+      from = r.from;
+      for (const _ of SEC) pools.push(r.pool);
+    } else
+      for (const [i, s] of SEC.entries())
+        pools.push(await K.sectionPool(s, o, [...(i ? [] : named), ...got.slice(at, (at += s.songs.length))]));
     /* a list about one or two artists may have more than two songs by each */
     const by = new Map();
     for (const s of got) if (s) by.set(s.artist, (by.get(s.artist) || 0) + 1);
     const cap = Math.max(0, ...by.values()) > 5 ? 99 : 2,
-      c = (await compose(this.ai, K, o, d.chapters, pools, want, cap)) || {
+      c = (await compose(this.ai, K, o, d.chapters, pools, want, cap, { from })) || {
         out: d.chapters.map(() => []),
         used: new Set(),
         artists: new Map(),
       };
+    if (c.say) o.say = c.say;
     for (const [i, L] of c.out.entries()) {
       const short = want[i] - L.length;
-      if (short > 0) L.push(...K.pick(pools[i], short, { used: c.used, artists: c.artists, cap, spread: false }));
+      if (short > 0)
+        L.push(
+          ...K.pick(K.offer(pools[i], want[i] * 3 + 20), short, {
+            used: c.used,
+            artists: c.artists,
+            cap,
+            spread: false,
+          }),
+        );
     }
     await this.shelf.songs(c.out.flat().map(x => x.s.id));
     const S_ = [];
@@ -309,7 +316,7 @@ export class Room extends DurableObject {
       for (const x of L) {
         const asked = own.some(r => r?.song.id === x.s.id);
         S_.push({
-          ...line({ ...x, ch: d.chapters[i].id, why: await this.fact(x, d.chapters[i]) }),
+          ...line({ ...x, ch: d.chapters[i].id, why: this.kind(x.s) }),
           ...(asked ? { note: 'Asked for' } : {}),
           rev: 1,
         });
@@ -867,6 +874,13 @@ export class Room extends DurableObject {
     } catch (e) {
       return '';
     }
+  }
+  /* In a list that follows no life a chart in Norway says little: what kind of song it is, and where from. */
+  kind(s) {
+    const C = this.shelf.kitchen.C,
+      g = C.gen[s.genres?.[0]]?.name.replace(/\s*\(.*\)/, ''),
+      w = (s.tags?.[0] || '').slice(1);
+    return [g || (w === 'holiday' ? '' : WORDS[w]), C.cty[s.cc]?.name].filter(Boolean).join(', ');
   }
   /* A chapter left with a song or none after a review joins the one before it, when both are of the same place. */
   join() {

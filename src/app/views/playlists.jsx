@@ -158,7 +158,7 @@ export function NewPlaylist() {
         text: t.trim(),
         given: {
           length: n,
-          taste,
+          ...(taste === 'mixed' ? {} : { taste }), // left as it is, the request itself may say it
           ...(lean && mine.n > 4 ? { likes: { artists: mine.artists, genres: mine.genres } } : {}),
         },
       });

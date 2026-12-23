@@ -350,8 +350,11 @@ export class RemoteShelf extends Shelf {
   byArtist(name, o) {
     return this.desk.byArtist(name, o);
   }
-  async titled(words, years) {
-    const L = words.length ? (await this.desk.titled(words, years)).filter(Boolean) : [];
+  /* Songs that have one of these words in the title. Two words a call: the desk may open fifty files at a time. */
+  async titled(words) {
+    const P = [];
+    for (let i = 0; i < words.length; i += 2) P.push(this.desk.titled(words.slice(i, i + 2)));
+    const L = (await Promise.all(P)).flat().filter(Boolean);
     for (const r of L) this.R.set(r.song.id, r);
     return L.map(r => r.song);
   }

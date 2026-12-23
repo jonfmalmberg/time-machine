@@ -21,6 +21,17 @@ REG = {
 }
 
 
+# Titles that say Christmas in the languages it is sung in, without the towns and people named Santa, Noel or Natalie.
+XMAS = re.compile(
+    r'christmas|\bx-?mas\b|\bno[eë]l\b|navidad|navide|\bnatal\b|\bnatale\b|weihnacht|father christmas|jingle|\bsleigh\b|mistletoe'
+    r'|\bsanta\b(?! (mar|fe|mon|cruz|barb|cl[ao]ra|lucia|lucía|muerte|ana|rosa|teresa|catalina|in|esm|isabel))|rudolph|let it snow'
+    r'|winter wonderland|silent night|holy night|little town of bethlehem|star of bethlehem|o,? come,? all|o come,? o come|adeste fideles'
+    r'|hark!? the|god rest ye|holly jolly|deck the hall|carol of|carols|drummer boy|wonderful time of the year|feliz ano|stille nacht'
+    r'|tannenbaum|away in a manger|frosty the|クリスマス|聖誕|圣诞|크리스마스|рождеств|\bjul(en|e|afton|sang|sång|etid)?\b|joulu',
+    re.I,
+)
+
+
 def rows(p):
     for f in sorted(glob.glob(os.path.join(ROOT, p))):
         with open(f, encoding='utf-8') as h:
@@ -134,6 +145,7 @@ def build(out_dir):
     NOW = max(y for y, n in heard.items() if y and n >= 300)
     arts = {r['id']: r for r in rows('data/artists/*.json')}
     media = {r['song']: r for r in rows('data/media/*.json')}
+    NOT_XMAS = set(json.load(open('data/not_holiday.json', encoding='utf-8'))['songs'])
     ev = {r['id']: r for r in rows('data/evidence/*.json')}
     genres = jl('genres.json')
     G = {g['id']: g for g in genres}
@@ -168,10 +180,10 @@ def build(out_dir):
         ):
             if x in G and x not in g:
                 g.append(x)
-        if not g and m.get('b'):
+        if (m.get('b') == 'holiday' and k not in NOT_XMAS) or XMAS.search(s['title']):
+            g = g[:2] + ['~holiday']  # a Christmas song whatever its style: no playlist wants it unasked
+        elif not g and m.get('b'):
             g = ['~' + m['b']]  # no genre of the tree is known: one plain word instead
-        elif m.get('b') == 'holiday':
-            g.append('~holiday')  # a Christmas song whatever its style: no playlist wants it unasked
         cc = next((a['country'] for a in A if a.get('country') in CS), '')
         cc_of[k] = cc
         t = [
@@ -527,6 +539,14 @@ def build(out_dir):
     )
     han = ''.join(a + b for a, b in zip(pairs[::2], pairs[1::2]) if a in used or b in used)
     files['han.json'] = {'pairs': han}
+    # ---- the best known songs filed under one plain word and no genre, and every Christmas song: a mood can ask for them ----
+    by_word = collections.defaultdict(list)
+    for k in order:
+        for g in T[k][5] if len(T[k]) > 5 else ():
+            if g[0] == '~' and (len(by_word[g]) < 1200 or g == '~holiday'):
+                by_word[g].append(T[k])
+    for g, L in by_word.items():
+        files[f'w/{g[1:]}.json'] = {'s': L}
     HEAD = 50000  # the first file holds the songs people know; the rest follows in a second one
     # the plain word each song is filed under, one letter a song: the word's place in `words`, counted from "A"; "@" is none
     in_word = collections.Counter(media[k]['b'] for k in order if media.get(k, {}).get('b'))

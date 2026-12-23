@@ -70,11 +70,11 @@ export class Desk extends DurableObject {
     return this.shelf.byArtist(name, o);
   }
   /* Well known songs that have one of these words in the title, for a list about a subject. */
-  async titled(words, years) {
+  async titled(words) {
     await this.shelf.core();
     const L = new Map();
-    for (const w of words.slice(0, 5))
-      for (const l of await this.shelf.lines(w, { limit: 400, from: years?.[0], to: years?.[1] }))
+    for (const w of words)
+      for (const l of await this.shelf.lines(w, { limit: 600 }))
         if (l.forms.some(f => (' ' + f + ' ').includes(' ' + w + ' '))) L.set(l.id, l);
     return Promise.all(
       [...L.values()]

@@ -1,7 +1,7 @@
 /* The playlist engine. Given who it is for and where and when they lived, it picks songs from the library and says why.
    It works without any language model; a model, ours or the visitor's own, can choose among the same candidates with more feeling.
    `file(path)` returns a parsed file of the library, or null. */
-import { song, made, charted, decadeOf, fold, setHan, NOW } from './model.js';
+import { song, made, charted, decadeOf, fold, setHan, NOW, WORDS } from './model.js';
 
 /* What a playlist has taken: the song, and its title with it, so the same title is not sung twice by two singers. */
 const titles = new WeakMap(),
@@ -96,9 +96,17 @@ const BROAD = {
 };
 const XMAS =
   /christmas|x-?mas|\bno[eë]l\b|navidad|\bnatal\b|natale|weihnacht|santa (claus|baby)|jingle|sleigh|mistletoe|rudolph|let it snow|winter wonderland|silent night|drummer boy|wonderful time of the year|feliz ano|クリスマス|聖誕|圣诞|크리스마스|\bjul(en|e)?\b/i;
-/* What a mood or an occasion asks for when no model is there to think of songs: styles, or words in titles. */
+const cap = s => (s ? s[0].toUpperCase() + s.slice(1) : s),
+  within = (s, Y) => !Y || !s?.year || (s.year >= Y[0] - 1 && s.year <= Y[1] + 1);
+/* What being well known is worth, by taste. Whoever wants something else is not offered what everybody knows. */
+const KNOWN = {
+  known: p => p * 0.75,
+  mixed: p => p * 0.55 - Math.max(0, p - 88) * 1.5,
+  deep: p => p * 0.3 - Math.max(0, p - 72) * 1.6,
+};
+/* The styles a mood or an occasion asks for when no model is there to think of songs. */
 const MOODS = [
-  [XMAS, 'Christmas', [], ['christmas', 'santa', 'xmas', 'navidad', 'noel']],
+  [XMAS, 'Christmas', []],
   [/\b(work ?out|gym|running|training|lifting|cycling)\b/i, 'Workout', ['dance music', 'hip hop', 'hard rock']],
   [/\b(dinner|cooking|kitchen|wine|supper)\b/i, 'Dinner', ['bossa nova', 'jazz', 'soul']],
   [/\b(party|dancing|dance|wedding|birthday)\b/i, 'Party', ['disco', 'funk', 'dance music', 'pop']],
@@ -110,10 +118,13 @@ const MOODS = [
   ],
   [/\b(rainy?|sunday|morning|coffee|breakfast)\b/i, 'Slow morning', ['folk', 'jazz', 'soul']],
   [/\b(sad|heart ?break|cry|break ?up|lonely)\b/i, 'Heartbreak', ['soul', 'country', 'folk']],
-  [/\b(love|romantic|romance|date|slow dance|valentine\w*)\b/i, 'Love songs', ['soul', 'rnb', 'jazz'], ['love']],
+  [/\b(love|romantic|romance|date|slow dance|valentine\w*)\b/i, 'Love songs', ['soul', 'rnb', 'jazz']],
   [/\b(summer|beach|barbecue|bbq|pool|sunny)\b/i, 'Summer', ['reggae', 'funk', 'bossa nova', 'pop']],
   [/\b(kids|children|toddlers?|baby)\b/i, 'For children', ["children's songs"]],
 ];
+/* Asked for something other than the songs everybody knows. */
+const FRESH =
+  /thousand times|hundred times|too (often|many times)|overplayed|not the usual|no(thing| obvious| cliches?)? (obvious|usual|cliche)|hidden gems?|deep cuts?|lesser.known|obscure|underrated|never heard|(haven.?t|have not) heard|discover/i;
 export class Kitchen {
   constructor(file) {
     this.file = file;
@@ -475,6 +486,7 @@ export class Kitchen {
       b.mix = 'home';
     const len = /\b(\d{1,3})\s*(?:songs|tracks)\b/i.exec(t);
     if (len) b.length = +len[1];
+    if (FRESH.test(t)) b.taste = 'deep';
     const love =
       /\b(?:loves?|likes?|adores?|fans? of|listens? to|listened to|favou?rites?(?: (?:are|is|were|was))?|grew up on|crazy about)\s+([^.;!?\n]{3,160})/gi;
     b.artists = [];
@@ -495,8 +507,13 @@ export class Kitchen {
     }
     b.legs = b.legs.filter(l => l.from || !b.roots.some(r => r.place === l.place) || b.legs.length === 1);
     if (!b.legs.length && !b.born && !b.genres.length && !b.artists.length) {
-      const m = MOODS.find(m => m[0].test(t));
-      if (m) b.sections = [{ title: m[1], genres: m[2], words: m[3] || [] }];
+      const m = MOODS.find(m => m[0].test(t)),
+        about = /\b(?:songs?|tracks|music)\s+(?:about|on)\s+(?:the\s+|a\s+)?(\p{L}{3,20}(?:\s\p{L}{3,20})?)/iu.exec(t);
+      if (about) {
+        b.subject = about[1].toLowerCase();
+        b.words = b.subject.split(' ').flatMap(w => [w, w.replace(/s$/, '')]);
+        b.sections = [{ title: 'About ' + b.subject }];
+      } else if (m) b.sections = [{ title: m[1], genres: m[2] }];
     }
     return b;
   }
@@ -613,24 +630,36 @@ export class Kitchen {
     o.xmas = XMAS.test(o.text) || /holiday|carol/i.test(o.text);
     const span = y => (y && y.length && +y[0] > 1800 ? [+y[0], +(y[1] || y[0])].sort((p, q) => p - q) : null),
       Y = span(b.years);
-    /* A list that follows no life: a mood, an occasion, a subject. Its sections stand in the order they play. */
+    /* A list that follows no life: a mood, an occasion, a subject. Its sections stand in the order they play. With a subject every song
+       must be about it, and the library says which songs are. */
+    const about = b.kind !== 'life' && !b.legs?.length;
+    o.subject = about ? String(b.subject || '').slice(0, 40) || (o.xmas ? 'Christmas' : '') : '';
+    o.words = o.subject
+      ? [...new Set([...(b.words || []), ...(b.sections || []).flatMap(s => s.words || [])].map(w => fold(w)))]
+          .filter(w => w.length > 2)
+          .slice(0, 10)
+      : [];
     o.sections = (b.kind === 'life' ? [] : b.sections || [])
       .slice(0, 6)
       .map(s => ({
-        title: String(s.title || '').slice(0, 44) || 'Songs',
+        title: cap(String(s.title || '').slice(0, 44)) || 'Songs',
         feel: String(s.feel || '')
           .replace(/[.\s]+$/, '')
           .slice(0, 90),
         share: Math.max(1, Math.min(9, +s.share || 1)),
         years: span(s.years) || Y,
-        words: (s.words || [])
-          .map(w => fold(w))
-          .filter(w => w.length > 2)
-          .slice(0, 5),
-        songs: [...new Set((s.songs || []).map(x => String(x).slice(0, 120)))].slice(0, 70),
+        songs: [
+          ...new Set(
+            (s.songs || []).map(x =>
+              String(x)
+                .slice(0, 120)
+                .replace(/\s*\((19|20)\d\d\)\s*$/, ''),
+            ),
+          ),
+        ].slice(0, 70),
         ...(this.styled((s.genres || []).slice(0, 5)) || { genres: [], styles: {}, named: {} }),
       }))
-      .filter(s => s.songs.length || s.genres.length || s.words.length);
+      .filter(s => s.songs.length || s.genres.length || o.subject);
     let L = (b.legs || [])
       .map(l => {
         const p = this.findPlace(l.place || '') || this.findPlace(l.city || '');
@@ -1014,7 +1043,9 @@ export class Kitchen {
     return P;
   }
   async genrePool(id, o) {
-    const g = await this.file(`g/${id}.json`);
+    const plain = id[0] === '~',
+      g = await this.file(plain ? `w/${id.slice(1)}.json` : `g/${id}.json`),
+      name = plain ? WORDS[id.slice(1)] || '' : this.C.gen[id]?.name;
     if (!g) return [];
     const key = new Set(g.key || []),
       Y = o.years,
@@ -1031,11 +1062,11 @@ export class Kitchen {
       )
       .map(s => ({
         s,
-        y: s.year || this.C.gen[id].began,
+        y: s.year || this.C.gen[id]?.began || 0,
         v: (key.has(s.id) ? 44 : 8) + s.pop * 0.55 - (!s.prev && !s.dz && !s.yt ? 14 : 0),
         why: key.has(s.id)
-          ? `A defining ${this.C.gen[id].name} record${s.year ? ', ' + s.year : ''}`
-          : `${this.C.gen[id].name}${s.year ? ', ' + s.year : ''}`,
+          ? `A defining ${name} record${s.year ? ', ' + s.year : ''}`
+          : `${name}${s.year ? ', ' + s.year : ''}`,
       }))
       .sort((a, b) => b.v - a.v);
   }
@@ -1049,30 +1080,86 @@ export class Kitchen {
     return N;
   }
   /* What can go into one section of a list without a life: the songs that were thought of by name, as far as they exist (`found`), then the
-     best of the styles, and songs that have the subject in their title (`lines`). */
-  async sectionPool(sec, o, found, lines = []) {
+     best of its styles. */
+  async sectionPool(sec, o, found) {
+    const out = this.sifter(o),
+      known = KNOWN[o.taste],
+      most = Math.floor(30 / o.sections.length), // files: a room may ask for fifty things at a time
+      S = [...new Set(sec.genres.flatMap(g => sec.styles[g] || [g]))].slice(0, most);
+    found.forEach((s, i) => out.put(s, 70 - i * 0.5 + (s?.pop || 0) * 0.1 - (within(s, sec.years) ? 0 : 40), 'named'));
+    for (const L of await Promise.all(S.map(g => this.genrePool(g, { ...o, years: sec.years, genres: sec.genres }))))
+      for (const c of L) out.put(c.s, 6 + known(c.s.pop));
+    return out.list();
+  }
+  /* What can go into a list about a subject: every song the library has on it. Songs of the years asked for come first; when there are few
+     of them, the nearest years help out, and `from` says how far back the list had to go. */
+  async subjectPool(o, found, lines) {
+    const out = this.sifter(o),
+      known = KNOWN[o.taste],
+      xmas = o.xmas ? ((await this.file('w/holiday.json'))?.s || []).map(song) : [],
+      A = [...xmas, ...lines],
+      Y = o.years,
+      need = o.length * 2.4;
+    let from = Y?.[0] || 0;
+    if (Y) {
+      const n = f => A.filter(s => s.year >= f && s.year <= Y[1] + 1).length;
+      while (from > 1900 && n(from) < need) from -= 3;
+    }
+    found.forEach((s, i) => out.put(s, 74 - i * 0.4 - (within(s, Y) ? 0 : 40), 'named'));
+    for (const s of A)
+      if (!Y || (s.year >= from && s.year <= Y[1] + 1))
+        out.put(s, 24 + known(s.pop) - (Y && s.year < Y[0] ? Math.min(24, (Y[0] - s.year) * 1.5) : 0));
+    return { pool: out.list(), from: Y && from < Y[0] ? from : 0 };
+  }
+  sifter(o) {
     const out = new Map(),
       T = this.tasteOf(o),
-      known = { known: 0.75, mixed: 0.55, deep: 0.25 }[o.taste] || 0.55,
-      in_ = s => !sec.years || !s.year || (s.year >= sec.years[0] - 1 && s.year <= sec.years[1] + 1),
-      put = (s, v) => {
+      av = o.avoid.map(fold).filter(Boolean);
+    return {
+      put(s, v, how) {
         if (
           !s ||
           out.has(s.id) ||
-          s.tags?.some(x => T.no.has(x)) ||
-          o.avoid.some(a => a && fold(s.title + ' ' + s.artist).includes(fold(a)))
+          s.tags?.some(x => T.no.has(x) && !(o.xmas && x === '~holiday')) ||
+          av.some(a => fold(s.title + ' ' + s.artist).includes(a)) ||
+          (!o.xmas && (XMAS.test(s.title) || s.tags?.includes('~holiday')))
         )
           return;
-        if (!o.xmas && (XMAS.test(s.title) || s.tags?.includes('~holiday'))) return;
         if (!s.prev && !s.dz && !s.yt && !s.ap) v -= 14;
-        out.set(s.id, { s, y: s.year || 0, v, why: '' });
-      };
-    found.forEach((s, i) => s && put(s, 70 - i * 0.5 + s.pop * 0.1 - (in_(s) ? 0 : 40)));
-    lines.forEach(s => in_(s) && put(s, 18 + s.pop * known));
-    for (const g of [...new Set(sec.genres.flatMap(g => sec.styles[g] || [g]))].filter(x => x[0] !== '~').slice(0, 12))
-      for (const c of await this.genrePool(g, { ...o, years: sec.years, genres: sec.genres }))
-        put(c.s, 6 + c.s.pop * known);
-    return [...out.values()].sort((a, b) => b.v - a.v);
+        out.set(s.id, { s, y: s.year || 0, v, why: '', named: how === 'named' });
+      },
+      list: () => [...out.values()].sort((a, b) => b.v - a.v),
+    };
+  }
+
+  /* Songs to offer for a mood, from all over: each further one from the same country, decade or style, or by the same artist, counts less. */
+  offer(L, n) {
+    const out = [],
+      seen = new Map(),
+      rest = L.slice(0, 900),
+      part = Math.max(1, n / 10);
+    while (out.length < n && rest.length) {
+      let b = -1,
+        bv = -1e9;
+      for (let i = 0; i < rest.length; i++) {
+        const s = rest[i].s,
+          k = x => seen.get(x) || 0,
+          v =
+            rest[i].v -
+            (7 * k('c' + s.cc) + 4 * k('d' + ((s.year / 10) | 0)) + 4 * k('g' + s.genres[0])) / part -
+            30 * k('a' + (s.aids[0] || s.artist));
+        if (v > bv) {
+          bv = v;
+          b = i;
+        }
+      }
+      const x = rest.splice(b, 1)[0],
+        s = x.s;
+      out.push(x);
+      for (const w of ['c' + s.cc, 'd' + ((s.year / 10) | 0), 'g' + s.genres[0], 'a' + (s.aids[0] || s.artist)])
+        seen.set(w, (seen.get(w) || 0) + 1);
+    }
+    return out;
   }
 
   /* ---- choosing ---- */
@@ -1190,7 +1277,7 @@ export class Kitchen {
     if (!C.length && o.genres.length) {
       const per = Math.ceil(o.length / o.genres.length);
       for (const [i, g] of o.genres.entries()) {
-        const L = (await Promise.all((o.styles?.[g] || [g]).filter(x => x[0] !== '~').map(x => this.genrePool(x, o))))
+        const L = (await Promise.all((o.styles?.[g] || [g]).map(x => this.genrePool(x, o))))
             .flat()
             .sort((a, b) => b.v - a.v),
           P = this.pick(L, Math.min(per, o.length - out.length), { used, artists, cap: 2 });

@@ -282,25 +282,37 @@ await test('a mood, an occasion or a subject is a plan with sections and no life
   assert.ok((await K.sectionPool(o.sections[0], o, [])).length > 100);
   const m = K.plan({
     kind: 'theme',
-    text: 'Rain, from the 1970s on',
+    text: 'Soul, from the 1970s on',
     years: [1970, 2026],
     sections: [
-      {
-        title: 'First drops',
-        share: 1,
-        genres: ['soul'],
-        words: ['rain'],
-        songs: ['Ann Peebles - I Can’t Stand the Rain'],
-      },
+      { title: 'first', share: 1, genres: ['soul'], songs: ['Ann Peebles - I Can’t Stand the Rain (1973)'] },
       { title: 'Nothing' },
     ],
   });
   assert.equal(m.sections.length, 1);
+  assert.equal(m.sections[0].title, 'First');
   assert.deepEqual(m.sections[0].years, [1970, 2026]);
+  assert.deepEqual(m.sections[0].songs, ['Ann Peebles - I Can’t Stand the Rain']);
+  const L = K.offer(await K.sectionPool(o.sections[0], o, []), 30),
+    lands = new Set(L.map(p => p.s.cc));
+  assert.ok(L.length === 30 && lands.size >= 6, [...lands].join());
   assert.equal(
     K.plan({ kind: 'life', born: 1973, text: 'x', sections: [{ title: 'a', genres: ['soul'] }] }).sections.length,
     0,
   );
+});
+await test('a list about a subject holds to it, and goes back in years when there are few', async () => {
+  const text = 'New Christmas songs, nothing I have heard a thousand times',
+    x = K.plan({ ...K.read(text), text, years: [2016, 2026] });
+  assert.equal(x.subject, 'Christmas');
+  assert.equal(x.taste, 'deep');
+  const { pool, from } = await K.subjectPool(x, [], []);
+  assert.ok(pool.length >= 60, pool.length + ' Christmas songs');
+  assert.ok(pool.every(p => p.s.tags.includes('~holiday')));
+  assert.ok(pool.slice(0, 20).filter(p => p.y >= 2010).length >= 15, 'the newest first, back to ' + from);
+  const o = K.plan({ ...K.read('Songs about trains'), text: 'Songs about trains' });
+  assert.equal(o.subject, 'trains');
+  assert.ok(o.words.includes('train'));
 });
 await test('a return, a region and an old name are read', () => {
   const legs = t => K.plan({ ...K.read(t), text: t }).legs.map(l => `${l.city || l.place} ${l.from}-${l.to}`);
