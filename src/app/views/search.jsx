@@ -19,6 +19,7 @@ import {
   Sheet,
   Pick,
   Virtual,
+  Fold,
 } from '../ui/kit.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { Avatar } from '../ui/shell.jsx';
@@ -412,38 +413,43 @@ function Browse({ c }) {
 }
 
 /* ---- the library ---- */
-export function pickFrom(title, rows, on) {
-  openSheet(({ close }) => <PickSheet title={title} rows={rows} on={on} close={close} />);
+/* `groups` folds a long choice: [{id, name, sub, n, rows}], shown until something is typed. */
+export function pickFrom(title, rows, on, groups) {
+  openSheet(({ close }) => <PickSheet title={title} rows={rows} groups={groups} on={on} close={close} />);
 }
-function PickSheet({ title, rows, on, close }) {
+function PickSheet({ title, rows, groups, on, close }) {
   const [q, set] = useState(''),
+    [open, setOpen] = useState([]),
     f = fold(q),
     L = f ? rows.filter(r => (' ' + fold(r.name) + ' ' + fold(r.alt || '')).includes(' ' + f)) : rows;
   return (
-    <Sheet title={title} onClose={close}>
-      {shut => (
-        <>
-          <div style="position:sticky;top:0;z-index:2;padding-bottom:10px;background:var(--bg)">
-            <SearchField value={q} onInput={set} placeholder={'Find a ' + title.toLowerCase()} auto />
-          </div>
-          <div class="group">
-            {L.slice(0, 260).map(r => (
-              <button
-                key={r.id}
-                class="li"
-                onClick={() => {
-                  on(r.id);
-                  shut();
-                }}
-              >
-                <span class="grow t">{r.name}</span>
-                {r.n != null && <span class="v cap">{r.n.toLocaleString('en')}</span>}
-              </button>
-            ))}
-          </div>
-          {!L.length && <Empty icon="search" title="No match" />}
-        </>
-      )}
+    <Sheet
+      title={title}
+      onClose={close}
+      head={<SearchField value={q} onInput={set} placeholder={'Find a ' + title.toLowerCase()} auto={!groups} />}
+    >
+      {shut => {
+        const row = r => (
+          <button
+            key={r.id}
+            class="li"
+            onClick={() => {
+              on(r.id);
+              shut();
+            }}
+          >
+            <span class="grow t">{r.name}</span>
+            {r.n != null && <span class="v cap">{r.n.toLocaleString('en')}</span>}
+          </button>
+        );
+        return groups && !f ? (
+          <Fold groups={groups} open={open} set={setOpen} row={row} />
+        ) : L.length ? (
+          <div class="group">{L.slice(0, 300).map(row)}</div>
+        ) : (
+          <Empty icon="search" title="No match" />
+        );
+      }}
     </Sheet>
   );
 }
@@ -462,15 +468,44 @@ const pickStyle = on =>
     core.value.words.map(([w, n]) => ({ id: w, name: WORDS[w], n })),
     on,
   );
-const pickGenre = on =>
+const asRow = r => ({ id: r[0], name: r[1], alt: r[14], n: r[10] });
+const pickGenre = on => {
+  const G = core.value.genres.filter(r => r[10] > 0);
   pickFrom(
     'Genre',
-    core.value.genres
-      .filter(r => r[10] > 0)
-      .map(r => ({ id: r[0], name: r[1], alt: r[14], n: r[10] }))
-      .sort((a, b) => (a.name < b.name ? -1 : 1)),
+    G.map(asRow).sort((a, b) => (a.name < b.name ? -1 : 1)),
     on,
+    families(G).map(g => ({ ...g, rows: g.rows.sort((a, b) => b[10] - a[10]).map(asRow) })),
   );
+};
+/* Genres in the families of the tree, or in the parts of the world where they began. The largest group comes first. */
+const byN = (a, b) => b[10] - a[10],
+  names = R =>
+    [...R]
+      .sort(byN)
+      .slice(0, 4)
+      .map(r => r[1])
+      .join(', ');
+function families(G, area) {
+  const c = core.value,
+    of = new Map(),
+    n = new Map();
+  for (const r of G) {
+    const k = area ? country(r[8])?.region || '' : r[2];
+    (of.get(k) || of.set(k, []).get(k)).push(r);
+    n.set(k, (n.get(k) || 0) + r[10]);
+  }
+  return (area ? Object.entries(c.regions) : c.families)
+    .filter(f => of.has(f[0]))
+    .sort((a, b) => n.get(b[0]) - n.get(a[0]))
+    .map(f => ({
+      id: f[0],
+      name: f[1],
+      n: of.get(f[0]).length,
+      sub: names(of.get(f[0])),
+      rows: of.get(f[0]),
+    }));
+}
 
 const KINDS = [
   ['songs', 'Songs'],
@@ -527,24 +562,93 @@ export function LibraryView({ kind = 'songs' }) {
     </main>
   );
 }
+/* What a song must have: decade, plain style, genre. Null when nothing is asked. */
+function sieve(L, q) {
+  const d = +q.d || 0,
+    si = WORDS[q.s] ? 65 + L.words.indexOf(q.s) : 0,
+    gi = q.g ? L.genres.indexOf(q.g) : -1;
+  if (!d && !si && !q.g) return null;
+  return i =>
+    (!d || (L.year[i] >= d && L.year[i] < d + 10)) &&
+    (!q.g || L.gen[i].includes(gi)) &&
+    (!si || L.word.charCodeAt(i) === si);
+}
+/* While the second half of the library is on its way, the number says that there are more. */
+const count = (L, n, w) => (L.n < L.total ? `${n.toLocaleString('en')}+ ${w}s` : plural(n, w));
+function Filters({ q, set, sorts }) {
+  const sort = q.sort || 'pop',
+    cc = q.c || '',
+    d = +q.d || 0,
+    st = WORDS[q.s] ? q.s : '',
+    menu = (e, L) => openMenu(e.currentTarget, L);
+  return (
+    <div class="chips" style="margin-top:12px">
+      <span
+        class="chip"
+        role="button"
+        tabIndex={0}
+        onClick={e =>
+          menu(
+            e,
+            Object.entries(sorts).map(([k, l]) => ({
+              label: l,
+              sel: k === sort,
+              on: () => set({ sort: k === 'pop' ? '' : k }),
+            })),
+          )
+        }
+      >
+        <Icon n="sort" />
+        {sorts[sort] || sorts.pop}
+      </span>
+      <Pick
+        label="Country"
+        value={cc && flag(cc) + ' ' + country(cc)?.name}
+        onClear={() => set({ c: '' })}
+        onClick={() => pickCountry(c => set({ c }))}
+      />
+      <Pick
+        label="Decade"
+        value={d ? d + 's' : ''}
+        onClear={() => set({ d: '' })}
+        onClick={e =>
+          menu(
+            e,
+            [2020, 2010, 2000, 1990, 1980, 1970, 1960, 1950, 1940, 1930, 1920].map(x => ({
+              label: x + 's',
+              sel: x === d,
+              on: () => set({ d: String(x) }),
+            })),
+          )
+        }
+      />
+      <Pick
+        label="Style"
+        value={st && WORDS[st]}
+        onClear={() => set({ s: '' })}
+        onClick={() => pickStyle(s => set({ s }))}
+      />
+      <Pick
+        label="Genre"
+        value={q.g && genre(q.g)?.name}
+        onClear={() => set({ g: '' })}
+        onClick={() => pickGenre(g => set({ g }))}
+      />
+    </div>
+  );
+}
 const SORT = { pop: 'Best known', new: 'Newest', old: 'Oldest', az: 'A to Z' };
 function Songs({ L, q, set, t, wide }) {
   const sort = q.sort || 'pop',
-    cc = q.c || '',
-    d = q.d ? +q.d : 0,
-    g = q.g || '',
-    st = WORDS[q.s] ? q.s : '';
+    cc = q.c || '';
   const ix = useMemo(() => {
     const f = fold(t),
-      si = st ? 65 + L.words.indexOf(st) : 0,
-      gi = g ? L.genres.indexOf(g) : -1,
+      fits = sieve(L, q),
       ci = cc ? L.ccs.indexOf(cc) : -1,
       out = [];
     for (let i = 0; i < L.n; i++) {
       if (ci >= 0 && L.cc[i] !== ci) continue;
-      if (d && !(L.year[i] >= d && L.year[i] < d + 10)) continue;
-      if (gi >= 0 && !L.gen[i].includes(gi)) continue;
-      if (si && L.word.charCodeAt(i) !== si) continue;
+      if (fits && !fits(i)) continue;
       if (f && !L.hayT[i].includes(f) && !L.by[i].some(a => L.hayA[a].includes(f))) continue;
       out.push(i);
     }
@@ -560,66 +664,14 @@ function Songs({ L, q, set, t, wide }) {
             : (a, b) => (L.hayT[a] < L.hayT[b] ? -1 : 1),
     );
     return out;
-  }, [L, size.value, t, sort, cc, d, g, st]);
+  }, [L, size.value, t, sort, cc, q.d, q.g, q.s]);
   const list = useMemo(() => ix.slice(0, 400).map(L.row), [ix]),
     ctx = { kind: 'library', title: 'Library' };
   return (
     <>
-      <div class="chips" style="margin-top:12px">
-        <span
-          class="chip"
-          role="button"
-          tabIndex={0}
-          onClick={e =>
-            openMenu(
-              e.currentTarget,
-              Object.entries(SORT).map(([k, l]) => ({
-                label: l,
-                sel: k === sort,
-                on: () => set({ sort: k === 'pop' ? '' : k }),
-              })),
-            )
-          }
-        >
-          <Icon n="sort" />
-          {SORT[sort]}
-        </span>
-        <Pick
-          label="Country"
-          value={cc && flag(cc) + ' ' + country(cc)?.name}
-          onClear={() => set({ c: '' })}
-          onClick={() => pickCountry(c => set({ c }))}
-        />
-        <Pick
-          label="Decade"
-          value={d ? d + 's' : ''}
-          onClear={() => set({ d: '' })}
-          onClick={e =>
-            openMenu(
-              e.currentTarget,
-              [2020, 2010, 2000, 1990, 1980, 1970, 1960, 1950, 1940, 1930, 1920].map(x => ({
-                label: x + 's',
-                sel: x === d,
-                on: () => set({ d: String(x) }),
-              })),
-            )
-          }
-        />
-        <Pick
-          label="Style"
-          value={st && WORDS[st]}
-          onClear={() => set({ s: '' })}
-          onClick={() => pickStyle(s => set({ s }))}
-        />
-        <Pick
-          label="Genre"
-          value={g && genre(g)?.name}
-          onClear={() => set({ g: '' })}
-          onClick={() => pickGenre(g => set({ g }))}
-        />
-      </div>
+      <Filters q={q} set={set} sorts={SORT} />
       <div class="row" style="margin:14px 0 8px">
-        <span class="cap grow num">{plural(ix.length, 'song')}</span>
+        <span class="cap grow num">{count(L, ix.length, 'song')}</span>
         <button class="btn small tint" disabled={!ix.length} onClick={() => P.play(list, 0, ctx, true)}>
           <Icon n="play" />
           Play
@@ -674,59 +726,53 @@ function Songs({ L, q, set, t, wide }) {
     </>
   );
 }
+const ASORT = { pop: 'Best known', most: 'Most songs', az: 'A to Z' };
 function Artists({ L, q, set, t, wide }) {
   const cc = q.c || '',
     sort = q.sort || 'pop',
     A = L.artists;
-  const ix = useMemo(() => {
-      const f = fold(t),
-        ci = cc ? L.ccs.indexOf(cc) : -1,
-        fame = i => A.top[i] + 4 * Math.log2(1 + Math.min(60, A.count[i])), // their best known song, and how many we have
-        out = [];
-      for (let i = 0; i < A.n; i++) {
-        if (!A.count[i] || (ci >= 0 && A.cc[i] !== ci) || (f && !L.hayA[i].includes(f))) continue;
-        out.push(i);
+  /* An artist fits a decade, a style or a genre with any of their songs, and then counts with those songs alone. */
+  const M = useMemo(() => {
+    const fits = sieve(L, q);
+    if (!fits) return A;
+    const count = new Int32Array(A.n),
+      top = new Uint8Array(A.n),
+      song = new Int32Array(A.n).fill(-1);
+    for (let i = 0; i < L.n; i++) {
+      if (!fits(i)) continue;
+      for (const a of L.by[i]) {
+        count[a]++;
+        if (song[a] < 0 || L.pop[i] > top[a]) {
+          top[a] = L.pop[i];
+          song[a] = i;
+        }
       }
-      out.sort(
-        sort === 'pop'
-          ? (a, b) => fame(b) - fame(a)
-          : sort === 'most'
-            ? (a, b) => A.count[b] - A.count[a]
-            : (a, b) => (L.hayA[a] < L.hayA[b] ? -1 : 1),
-      );
-      return out;
-    }, [L, t, cc, sort]),
-    S = { pop: 'Best known', most: 'Most songs', az: 'A to Z' };
+    }
+    return { count, top, song };
+  }, [L, size.value, q.d, q.g, q.s]);
+  const ix = useMemo(() => {
+    const f = fold(t),
+      ci = cc ? L.ccs.indexOf(cc) : -1,
+      fame = i => M.top[i] + 4 * Math.log2(1 + Math.min(60, M.count[i])), // their best known song, and how many we have
+      out = [];
+    for (let i = 0; i < A.n; i++) {
+      if (!M.count[i] || (ci >= 0 && A.cc[i] !== ci) || (f && !L.hayA[i].includes(f))) continue;
+      out.push(i);
+    }
+    out.sort(
+      sort === 'pop'
+        ? (a, b) => fame(b) - fame(a)
+        : sort === 'most'
+          ? (a, b) => M.count[b] - M.count[a]
+          : (a, b) => (L.hayA[a] < L.hayA[b] ? -1 : 1),
+    );
+    return out;
+  }, [L, M, t, cc, sort]);
   return (
     <>
-      <div class="chips" style="margin-top:12px">
-        <span
-          class="chip"
-          role="button"
-          tabIndex={0}
-          onClick={e =>
-            openMenu(
-              e.currentTarget,
-              Object.entries(S).map(([k, l]) => ({
-                label: l,
-                sel: k === sort,
-                on: () => set({ sort: k === 'pop' ? '' : k }),
-              })),
-            )
-          }
-        >
-          <Icon n="sort" />
-          {S[sort]}
-        </span>
-        <Pick
-          label="Country"
-          value={cc && flag(cc) + ' ' + country(cc)?.name}
-          onClear={() => set({ c: '' })}
-          onClick={() => pickCountry(c => set({ c }))}
-        />
-      </div>
+      <Filters q={q} set={set} sorts={ASORT} />
       <p class="cap num" style="margin:14px 0 8px">
-        {plural(ix.length, 'artist')}
+        {M === A ? plural(ix.length, 'artist') : count(L, ix.length, 'artist')}
       </p>
       <Virtual
         n={ix.length}
@@ -737,7 +783,7 @@ function Artists({ L, q, set, t, wide }) {
             c = L.ccs[A.cc[a]];
           return (
             <a key={a} class="song" href={'/artist/' + A.id[a]} style="height:66px;grid-template-columns:auto 1fr auto">
-              <Art s={{ id: A.id[a], title: A.name[a], art: L.pic(A.song[a]) }} size={52} r={26} />
+              <Art s={{ id: A.id[a], title: A.name[a], art: L.pic(M.song[a]) }} size={52} r={26} />
               <span style="min-width:0">
                 <span class="tt">
                   <span>{A.name[a]}</span>
@@ -747,7 +793,7 @@ function Artists({ L, q, set, t, wide }) {
                 </span>
               </span>
               <span class="end num" style="padding-right:4px">
-                {A.count[a]}
+                {M.count[a]}
               </span>
             </a>
           );
@@ -756,49 +802,45 @@ function Artists({ L, q, set, t, wide }) {
     </>
   );
 }
+const opened = q => (q.f || '').split(',').filter(Boolean);
 function Genres({ c, q, set, t }) {
-  const fam = q.f || '',
+  const area = q.by === 'area',
     f = fold(t),
-    rows = c.genres.filter(
-      r => (!fam || r[2] === fam) && (!f || (' ' + fold(r[1]) + ' ' + fold(r[14] || '')).includes(' ' + f)),
-    ),
-    by = new Map();
-  for (const r of rows) (by.get(r[2]) || by.set(r[2], []).get(r[2])).push(r);
-  const w = new Map();
-  for (const r of c.genres) w.set(r[2], (w.get(r[2]) || 0) + r[10]);
-  const fams = [...c.families].sort((a, b) => (w.get(b[0]) || 0) - (w.get(a[0]) || 0)),
-    F = fams.filter(x => by.has(x[0]));
+    G = f ? c.genres.filter(r => (' ' + fold(r[1]) + ' ' + fold(r[14] || '')).includes(' ' + f)) : c.genres,
+    L = families(G, area);
   return (
     <>
-      <div class="chips" style="margin-top:12px">
-        {[['', 'All'], ...fams.map(x => [x[0], x[1]])].map(([k, l]) => (
-          <button key={k} class={'chip' + (fam === k ? ' on' : '')} onClick={() => set({ f: k })}>
-            {l}
-          </button>
-        ))}
+      <div style="margin:14px 0;max-width:320px">
+        <Seg
+          label="Group"
+          value={area ? 'area' : 'style'}
+          onChange={v => set({ by: v === 'area' ? v : '', f: '' })}
+          options={[
+            ['style', 'By style'],
+            ['area', 'By area'],
+          ]}
+        />
       </div>
-      {F.map(x => (
-        <section key={x[0]}>
-          <div class="gh" style="margin-left:4px">
-            {x[1]}
-          </div>
-          <div class="group">
-            {by
-              .get(x[0])
-              .sort((a, b) => a[3] - b[3])
-              .map(r => (
-                <Li
-                  key={r[0]}
-                  href={'/genre/' + r[0]}
-                  title={r[1]}
-                  sub={[r[7], fmtYear(r[3])].filter(Boolean).join(', ')}
-                  value={r[10] ? r[10].toLocaleString('en') : ''}
-                />
-              ))}
-          </div>
-        </section>
-      ))}
-      {!F.length && <Empty icon="filter" title="No genre by that name" />}
+      {L.length ? (
+        <Fold
+          key={area}
+          groups={L.map(g => ({ ...g, rows: g.rows.sort((a, b) => a[3] - b[3]) }))}
+          all={!!f}
+          open={opened(q)}
+          set={o => set({ f: o.join(',') })}
+          row={r => (
+            <Li
+              key={r[0]}
+              href={'/genre/' + r[0]}
+              title={r[1]}
+              sub={[r[7], fmtYear(r[3])].filter(Boolean).join(', ')}
+              value={r[10] ? r[10].toLocaleString('en') : ''}
+            />
+          )}
+        />
+      ) : (
+        <Empty icon="filter" title="No genre by that name" />
+      )}
     </>
   );
 }
@@ -807,17 +849,24 @@ function Places({ c, q, set, t }) {
   const f = fold(t),
     mode = q.view || 'list',
     R = c.countries.filter(r => !f || (' ' + fold(r[1])).includes(' ' + f)),
-    dec = [1900, 1910, 1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020],
-    cell = (r, d) => {
-      let m = 0,
-        s = 0;
-      for (let y = d; y < d + 10; y++) {
-        const h = heat(r[0], y);
-        m = Math.max(m, h);
-        s += h;
-      }
-      return Math.round((m + s / 10) / 2);
-    };
+    open = opened(q),
+    L = Object.entries(c.regions)
+      .map(([id, name]) => {
+        const rows = R.filter(r => r[2] === id).sort((a, b) => b[5] - a[5]);
+        return {
+          id,
+          name,
+          rows,
+          n: rows.length,
+          sub: rows
+            .slice(0, 4)
+            .map(r => r[1])
+            .join(', '),
+          songs: rows.reduce((a, r) => a + r[5], 0),
+        };
+      })
+      .filter(g => g.n)
+      .sort((a, b) => b.songs - a.songs);
   return (
     <>
       <div style="margin:14px 0;max-width:320px">
@@ -831,63 +880,100 @@ function Places({ c, q, set, t }) {
           ]}
         />
       </div>
-      {Object.entries(c.regions).map(([k, n]) => {
-        const L = R.filter(r => r[2] === k).sort((a, b) => b[5] - a[5]);
-        if (!L.length) return null;
+      {!L.length ? (
+        <Empty icon="filter" title="No place by that name" />
+      ) : mode === 'list' ? (
+        <Fold
+          groups={L}
+          all={!!f}
+          open={open}
+          set={o => set({ f: o.join(',') })}
+          row={r => (
+            <Li
+              key={r[0]}
+              href={`/place/${r[0]}`}
+              title={
+                <>
+                  <Flag iso={r[0]} /> {r[1]}
+                </>
+              }
+              value={r[5] ? r[5].toLocaleString('en') : ''}
+            />
+          )}
+        />
+      ) : (
+        <Cover L={L} all={!!f} open={open} set={o => set({ f: o.join(',') })} />
+      )}
+    </>
+  );
+}
+/* How much there is of each decade: a line for every part of the world, and under it, when opened, its countries. */
+const DEC = [1900, 1910, 1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
+const much = (iso, d) => {
+  let m = 0,
+    s = 0;
+  for (let y = d; y < d + 10; y++) {
+    const h = heat(iso, y);
+    m = Math.max(m, h);
+    s += h;
+  }
+  return (m + s / 10) / 2;
+};
+function Cover({ L, all, open, set }) {
+  return (
+    <div class="cov">
+      <div class="covh">
+        <span />
+        {DEC.map(d => (
+          <span key={d} class="num">
+            {String(d).slice(2)}
+          </span>
+        ))}
+      </div>
+      {L.map(g => {
+        const on = all || open.includes(g.id);
         return (
-          <section key={k}>
-            <div class="gh" style="margin-left:4px">
-              {n}
-            </div>
-            {mode === 'list' ? (
-              <div class="group">
-                {L.map(r => (
-                  <Li
-                    key={r[0]}
-                    href={`/place/${r[0]}`}
-                    title={
-                      <>
-                        <Flag iso={r[0]} /> {r[1]}
-                      </>
-                    }
-                    value={r[5] ? r[5].toLocaleString('en') : ''}
-                  />
-                ))}
-              </div>
-            ) : (
-              <div class="cov">
-                <div class="covh">
-                  <span />
-                  {dec.map(d => (
-                    <span key={d} class="num">
-                      {String(d).slice(2)}
-                    </span>
-                  ))}
+          <section key={g.id} class={on ? 'on' : ''}>
+            <button
+              class="covr covg"
+              aria-expanded={on}
+              onClick={() => set(on ? open.filter(x => x !== g.id) : [...open, g.id])}
+            >
+              <span class="n">
+                {g.name}
+                <Icon n="chev" class="chev" />
+              </span>
+              <span class="cap">{plural(g.n, 'place')}</span>
+              {DEC.map(d => {
+                /* the ten countries with the most: a small island does not make a continent look empty */
+                const A = g.rows.map(r => much(r[0], d)).sort((a, b) => b - a),
+                  v = Math.round(A.slice(0, 10).reduce((a, b) => a + b, 0) / Math.min(10, A.length));
+                return <i key={d} style={{ '--v': lum(v) }} class={v ? 'has' : ''} />;
+              })}
+            </button>
+            {on &&
+              g.rows.map(r => (
+                <div key={r[0]} class="covr">
+                  <a href={'/place/' + r[0]} class="trunc">
+                    <Flag iso={r[0]} /> {r[1]}
+                  </a>
+                  {DEC.map(d => {
+                    const v = Math.round(much(r[0], d));
+                    return (
+                      <a
+                        key={d}
+                        href={`/place/${r[0]}/${d + 5}`}
+                        aria-label={`${r[1]}, ${d}s`}
+                        style={{ '--v': lum(v) }}
+                        class={v ? 'has' : ''}
+                      />
+                    );
+                  })}
                 </div>
-                {L.map(r => (
-                  <div key={r[0]} class="covr">
-                    <a href={'/place/' + r[0]} class="trunc">
-                      <Flag iso={r[0]} /> {r[1]}
-                    </a>
-                    {dec.map(d => {
-                      const v = cell(r, d);
-                      return (
-                        <a
-                          key={d}
-                          href={`/place/${r[0]}/${d + 5}`}
-                          aria-label={`${r[1]}, ${d}s`}
-                          style={{ '--v': lum(v) }}
-                          class={v ? 'has' : ''}
-                        />
-                      );
-                    })}
-                  </div>
-                ))}
-              </div>
-            )}
+              ))}
           </section>
         );
       })}
-    </>
+    </div>
   );
 }

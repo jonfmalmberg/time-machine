@@ -6,6 +6,8 @@ const read = () => ({
 });
 export const at = signal(read());
 const spots = new Map();
+/* Whether the page was reached by going back: then its old place on the page is restored, and nothing else may scroll it. */
+export const came = { back: false };
 let key = history.state?.k || 0;
 try {
   history.scrollRestoration = 'manual';
@@ -43,6 +45,7 @@ function swap(fn) {
 }
 export function go(to, { replace = false, quiet = false } = {}) {
   const u = new URL(to, location.origin);
+  if (!quiet) came.back = false;
   if (u.href === location.href) {
     scrollTo({ top: 0, behavior: 'smooth' });
     return;
@@ -67,6 +70,7 @@ export function back(fallback = '/') {
 }
 addEventListener('popstate', e => {
   spots.set(key, scrollY);
+  came.back = true;
   key = e.state?.k || 0;
   const y = spots.get(key) || 0;
   at.value = read();

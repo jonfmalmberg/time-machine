@@ -507,8 +507,8 @@
 .covh,
 .covr {
   display: grid;
-  grid-template-columns: minmax(84px, 1.6fr) repeat(13, minmax(0, 1fr));
-  gap: 3px;
+  grid-template-columns: minmax(112px, 1.6fr) repeat(13, minmax(0, 1fr));
+  gap: 3px 2px;
   align-items: center;
   font-size: 14px;
 }
@@ -524,11 +524,38 @@
 .covr > a:first-child {
   font-size: 13.5px;
 }
+.covr > i,
 .covr > a:not(:first-child) {
   height: 20px;
   border-radius: 5px;
   background: var(--fill);
 }
+.covr.covg {
+  width: 100%;
+  height: auto;
+  padding: 10px 0 8px;
+  text-align: left;
+}
+.covg > i {
+  height: 24px;
+}
+.covg .n {
+  display: flex;
+  grid-column: 1/-1;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 15px;
+}
+.covg .chev {
+  width: 8px;
+  height: 12px;
+  color: var(--fg-3);
+}
+.cov section.on {
+  padding-bottom: 12px;
+}
+.covr > i.has,
 .covr > a.has {
   background: color-mix(in srgb, var(--accent-fill) calc(var(--v) * 100%), var(--bg-3));
 }

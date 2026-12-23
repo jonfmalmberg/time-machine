@@ -48,7 +48,7 @@ export function History() {
         <div>
           <div class="h2">The family tree</div>
           <p class="sub">
-            All {core.value.genres.length} genres on one map of time: what each came from, and what it led to.
+            {core.value.genres.length} genres on one map of time: what each came from, and what it led to.
           </p>
         </div>
       </a>

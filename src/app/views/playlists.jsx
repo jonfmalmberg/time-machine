@@ -27,7 +27,7 @@ import {
 import { Avatar } from '../ui/shell.jsx';
 import { palette } from '../ui/player.jsx';
 import * as P from '../core/player.js';
-import { rooms, ago, toast, plural, born, get, put, taste as tasteOf } from '../core/store.js';
+import { rooms, ago, toast, plural, born, get, put, service, taste as tasteOf } from '../core/store.js';
 import { create, Live, songsOf, wipe, editRoom, pullRooms } from '../core/rooms.js';
 import { at, go, back } from '../core/router.js';
 import { core, country, lib, tick, place } from '../core/data.js';
@@ -36,11 +36,18 @@ import { exportText } from '../../shared/export.js';
 import { readList } from '../../shared/paste.js';
 import { SearchField, findPlaces, useSearch } from './search.jsx';
 import { SmartTiles } from './smart.jsx';
+import { EditRoom } from './edit.jsx';
 import { rowsOf } from '../core/smart.js';
 import { user } from '../core/account.js';
 
 /* ---- the list ---- */
-const STATE = { reading: 'Being made', choosing: 'Being made', working: 'Being changed', waiting: 'Sent back' };
+const STATE = {
+  reading: 'Being made',
+  choosing: 'Being made',
+  working: 'Being changed',
+  ordering: 'Being changed',
+  waiting: 'Sent back',
+};
 export function Playlists() {
   const L = rooms.value;
   useEffect(() => {
@@ -58,8 +65,8 @@ export function Playlists() {
       <div class="choices">
         <a class="choice" href="/new">
           <Icon n="sparkles" />
-          <b>For someone</b>
-          <span>Say who they are. A list is made, you judge it by ear.</span>
+          <b>Ask for one</b>
+          <span>A person, a mood, an occasion. A list is made, you judge it by ear.</span>
         </a>
         <a class="choice" href="/life">
           <Icon n="journey" />
@@ -117,10 +124,14 @@ export function Playlists() {
 /* ---- asking for one ---- */
 const IDEAS = [
   ['My dad', 'For my dad. Born 1973, grew up in Vancouver, worked in Antofagasta in Chile around 1999 to 2003.'],
+  ['Dinner', 'Dinner for eight. Starts quietly, ends with everyone dancing in the kitchen.'],
+  ['Christmas', 'Christmas songs from the last fifteen years, none of the old ones everybody plays.'],
+  ['Rainy Sunday', 'A rainy Sunday morning with coffee and a book. Nothing sad.'],
+  ['One night', 'Tokyo after midnight, 1984. City pop.'],
+  ['Workout', 'An hour in the gym: warm up, heavy lifting, cool down. Loud guitars.'],
   ['Grandmother', 'What my grandmother danced to in Manila around 1965.'],
   ['A road trip', 'A road trip across Brazil in the 1970s. Only Brazilian music.'],
-  ['One night', 'Tokyo after midnight, 1984. City pop.'],
-  ['A friend', 'For a friend born 1995 who grew up in Chengdu and moved to Toronto in 2018.'],
+  ['Like this song', 'Songs that feel like Dreams by Fleetwood Mac, from anywhere in the world.'],
   ['A sound', '25 songs that explain highlife and Afrobeat.'],
 ];
 export function NewPlaylist() {
@@ -161,9 +172,9 @@ export function NewPlaylist() {
   return (
     <main class="page narrow">
       <Top backTo="/playlists" />
-      <h1 class="big">Who is it for?</h1>
+      <h1 class="big">What should it be?</h1>
       <p class="lead" style="margin:6px 0 18px">
-        When they were born and where they lived matter most. Say it the way you would tell a friend.
+        A person, a place, a mood, an occasion, a sound. For someone, say when they were born and where they lived.
       </p>
       <textarea
         ref={r}
@@ -171,12 +182,12 @@ export function NewPlaylist() {
         rows={5}
         value={t}
         maxLength={1200}
-        placeholder="My dad, born 1973. Grew up in Vancouver, worked in the north of Chile in his twenties. Loves a big chorus."
+        placeholder="Friends over for dinner. Starts quietly, ends with everyone dancing in the kitchen."
         onInput={e => set(e.currentTarget.value)}
         onKeyDown={e => {
           if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) send();
         }}
-        aria-label="Who the playlist is for"
+        aria-label="What the playlist should be"
       />
       <div class="chips" style="margin-top:12px">
         {IDEAS.map(([l, x]) => (
@@ -360,15 +371,17 @@ function useRoom(id) {
 }
 const ctxOf = d => ({ kind: 'room', room: d.id, title: d.title, href: '/p/' + d.id });
 const BUSY = {
-  reading: ['Reading your request', 'Working out the places and the years.'],
-  choosing: ['Choosing songs', 'Chapter by chapter, from what was heard and made there.'],
+  reading: ['Reading your request', 'Working out what it needs.'],
+  choosing: ['Choosing songs', 'Section by section, from songs that can be heard.'],
   working: ['Reading your notes', 'Keeping what you kept, replacing what you did not.'],
+  ordering: ['Finding the best order', 'No song is added or taken out.'],
 };
 /* What to do next is always one sentence and one button at the foot of the list. */
 export function RoomView({ id }) {
   const L = useRoom(id),
     d = L.doc.value,
-    say = useSignal('');
+    say = useSignal(''),
+    editing = useSignal(false);
   if (L.gone.value)
     return (
       <main class="page narrow">
@@ -387,6 +400,24 @@ export function RoomView({ id }) {
         </div>
       </main>
     );
+  const addSong = to => openSheet(({ close }) => <AddSheet L={L} to={to} close={close} />),
+    flow = () => {
+      editing.value = false;
+      scrollTo(0, 0);
+      L.flow();
+    };
+  if (editing.value && !BUSY[d.state])
+    return (
+      <EditRoom
+        d={d}
+        L={L}
+        add={addSong}
+        flow={flow}
+        done={() => {
+          editing.value = false;
+        }}
+      />
+    );
   const S = songsOf(d),
     by = Object.fromEntries(S.map(s => [s.id, s])),
     M = d.marks,
@@ -404,10 +435,25 @@ export function RoomView({ id }) {
     <main class="page room">
       <Wash s={S.find(s => s.art)} />
       <Top backTo="/playlists">
+        {d.songs.length > 0 && !busy && (
+          <button
+            class="btn small"
+            onClick={() => {
+              editing.value = true;
+              scrollTo(0, 0);
+            }}
+          >
+            Edit
+          </button>
+        )}
         <button class="ib fill sm" aria-label="Share" onClick={() => share(location.origin + '/p/' + d.id, d.title)}>
           <Icon n="share" />
         </button>
-        <button class="ib fill sm" aria-label="More" onClick={e => openMenu(e.currentTarget, roomMenu(d, L))}>
+        <button
+          class="ib fill sm"
+          aria-label="More"
+          onClick={e => openMenu(e.currentTarget, roomMenu(d, L, addSong, flow))}
+        >
           <Icon n="more" />
         </button>
       </Top>
@@ -486,7 +532,7 @@ export function RoomView({ id }) {
                     c.from ? (c.to && c.to !== c.from ? `${c.from} to ${c.to}` : c.from) : null,
                   ]
                     .filter(Boolean)
-                    .join(' · ')}
+                    .join(' · ') || c.feel}
                 </p>
               </div>
             </header>
@@ -531,13 +577,14 @@ function Wash({ s }) {
     />
   );
 }
-const roomMenu = (d, L) => [
+const roomMenu = (d, L, addSong, flow) => [
   {
     icon: 'doc',
     label: 'Take it to Spotify or elsewhere',
     on: () => openSheet(({ close }) => <ExportSheet d={d} close={close} />),
   },
-  { icon: 'plus', label: 'Add a song', on: () => openSheet(({ close }) => <AddSheet L={L} close={close} />) },
+  { icon: 'plus', label: 'Add a song', on: () => addSong() },
+  d.songs.length > 3 && { icon: 'sort', label: 'Order for the best flow', on: flow },
   { icon: 'pencil', label: 'Rename', on: () => openSheet(({ close }) => <RenameSheet d={d} L={L} close={close} />) },
   d.brief?.text &&
     d.agent === 'house' && { icon: 'refresh', label: 'Make another, with new songs', on: () => another(d) },
@@ -1005,46 +1052,80 @@ function DoneCard({ d, L, id, kept, out, again }) {
 }
 
 /* ---- sheets ---- */
+/* TuneMyMusic builds a playlist of exactly these songs in any service. Spotify's own AI can do it too, but adds notes of its own. */
+const TUNE = { spotify: 'spotify', apple: 'apple-music', youtube: 'youtube-music' };
+const TO = [
+  ['spotify', 'Spotify'],
+  ['apple', 'Apple Music'],
+  ['youtube', 'YouTube'],
+  ['', 'Other'],
+];
 function ExportSheet({ d, close }) {
-  const [k, set] = useState('spotify'),
-    P2 = exportText(d, k, 1950);
+  const [k, set] = useState(TUNE[service.value] ? service.value : 'spotify'),
+    [ai, setAi] = useState(false),
+    name = k === 'youtube' ? 'YouTube Music' : SERVICE[k],
+    lines = exportText(d, 'lines')[0],
+    parts = ai && k === 'spotify' ? exportText(d, 'spotify', 1950) : [];
   return (
     <Sheet title="Take it elsewhere" onClose={close}>
-      <Seg
-        label="Format"
-        value={k}
-        onChange={set}
-        options={[
-          ['spotify', 'Spotify'],
-          ['text', 'List'],
-          ['csv', 'Table'],
-        ]}
-      />
-      <p class="sub" style="margin:14px 2px">
-        {k === 'spotify' ? (
-          <>
-            In Spotify, tap Create, then AI or Prompted Playlist, and paste this. It asks for exactly these songs in
-            this order. {P2.length > 1 ? `It is long, so it comes in ${P2.length} parts.` : ''}
-          </>
-        ) : k === 'text' ? (
-          'Artist and title, by chapter. Most transfer services read this.'
-        ) : (
-          'For a spreadsheet.'
-        )}
-      </p>
-      {P2.map((p, i) => (
-        <div key={k + i} class="paste">
-          <pre>{p}</pre>
-          <button class="btn small prime" onClick={() => copy(p, P2.length > 1 ? `Part ${i + 1} copied` : 'Copied')}>
+      <Seg label="Where to" value={k} onChange={set} options={TO} />
+      {k ? (
+        <>
+          <ol class="steps">
+            <li>The button copies the {plural(lines.split('\n').length, 'song')} and opens TuneMyMusic.</li>
+            <li>Paste them there.</li>
+            <li>Sign in to {name} and start. The songs arrive in this order.</li>
+          </ol>
+          <a
+            class="btn prime wide"
+            href={`https://www.tunemymusic.com/transfer/freetext-to-${TUNE[k]}`}
+            target="_blank"
+            rel="noopener"
+            onClick={() => copy(lines, 'Songs copied')}
+          >
             <Icon n="copy" />
-            {P2.length > 1 ? `Copy part ${i + 1}` : 'Copy'}
-          </button>
+            Copy and open TuneMyMusic
+          </a>
+          <p class="gf" style="margin:10px 2px 0;text-align:center">
+            Free for up to 500 songs.
+          </p>
+          {k === 'spotify' && !ai && (
+            <button class="btn wide" style="margin-top:18px" onClick={() => setAi(true)}>
+              Or with Spotify's own AI
+            </button>
+          )}
+          {parts.length > 0 && (
+            <p class="sub" style="margin:22px 2px 10px">
+              In Spotify, tap Create, then AI or Prompted Playlist, and paste this. It needs Premium, and Spotify writes
+              a note under every song.{parts.length > 1 ? ` It is long, so it comes in ${parts.length} parts.` : ''}
+            </p>
+          )}
+          {parts.map((p, i) => (
+            <div key={i} class="paste">
+              <pre>{p}</pre>
+              <button
+                class="btn small prime"
+                onClick={() => copy(p, parts.length > 1 ? `Part ${i + 1} copied` : 'Copied')}
+              >
+                <Icon n="copy" />
+                {parts.length > 1 ? `Copy part ${i + 1}` : 'Copy'}
+              </button>
+            </div>
+          ))}
+        </>
+      ) : (
+        <div class="stack" style="margin-top:18px">
+          {[
+            ['text', 'Copy as a list', 'Artist and title, with the sections'],
+            ['lines', 'Copy the songs only', 'One on each line, for any service that moves playlists'],
+            ['csv', 'Copy as a table', 'For a spreadsheet'],
+          ].map(([f, l, sub]) => (
+            <button key={f} class="btn wide two" onClick={() => copy(exportText(d, f)[0], 'Copied')}>
+              <span>{l}</span>
+              <small>{sub}</small>
+            </button>
+          ))}
         </div>
-      ))}
-      {k === 'spotify' && (
-        <p class="gf" style="margin:12px 2px">
-          Prompted playlists need Spotify Premium and are not offered in every country.
-        </p>
       )}
     </Sheet>
   );
@@ -1168,56 +1249,95 @@ function HandSheet({ d, L, close }) {
     </Sheet>
   );
 }
-function AddSheet({ L, close }) {
+/* `to`: the section it goes into. In a list that follows a life the year says where a song belongs, until another section is chosen. */
+function AddSheet({ L, close, to }) {
   const [q, set] = useState(''),
-    Z = lib.value,
+    d = L.doc.value,
+    C = d.chapters,
+    years = C.some(c => c.place && c.from),
+    [ch, setCh] = useState(to || (years ? '' : C[C.length - 1]?.id || '')),
     F = useSearch(q, { songs: 24 });
   tick.value;
   const R = q ? F.songs : [],
-    have = new Set(L.doc.value.songs.map(s => s.id));
+    have = new Set(d.songs.map(s => s.id)),
+    sec = s => C.find(c => c.id === ch) || C.find(c => s?.year >= c.from && s?.year <= c.to) || C[C.length - 1];
   return (
-    <Sheet title="Add a song" onClose={close}>
-      <SearchField value={q} onInput={set} placeholder="Title or artist" auto />
-      <div style="margin-top:10px;min-height:44vh">
-        {!Z ? (
+    <Sheet
+      title="Add a song"
+      onClose={close}
+      head={
+        <>
+          <SearchField value={q} onInput={set} placeholder="Title or artist" auto />
+          {C.length > 1 && (
+            <button
+              class="chip"
+              style="margin-top:10px;max-width:100%"
+              onClick={e =>
+                openMenu(e.currentTarget, [
+                  years && { label: 'Where its year fits', sel: !ch, on: () => setCh('') },
+                  years && null,
+                  ...C.map(c => ({ label: c.title, sel: ch === c.id, on: () => setCh(c.id) })),
+                ])
+              }
+            >
+              <span class="trunc">{ch ? `At the end of “${sec().title}”` : 'Where its year fits'}</span>
+              <Icon n="down" />
+            </button>
+          )}
+        </>
+      }
+    >
+      <div style="min-height:44vh">
+        {!lib.value ? (
           <div class="empty">
             <Spin />
           </div>
         ) : (
-          R.map(s => (
-            <div key={s.id} class="song" style="cursor:default">
-              <Art s={s} size={48} />
-              <span style="min-width:0">
-                <span class="tt">
-                  <span>{s.title}</span>
+          R.map(s => {
+            const now = P.now.value?.id === s.id;
+            return (
+              <div key={s.id} class="song" style="cursor:default">
+                <button
+                  aria-label={(now && P.playing.value ? 'Pause ' : 'Play ') + s.title}
+                  onClick={() => (now ? P.toggle() : P.play([s], 0, null))}
+                >
+                  <Art s={s} size={48}>
+                    <span class={'ov' + (now ? '' : ' hov')}>
+                      {now ? <Eq still={!P.playing.value} /> : <Icon n="play" />}
+                    </span>
+                  </Art>
+                </button>
+                <span style="min-width:0">
+                  <span class="tt">
+                    <span>{s.title}</span>
+                  </span>
+                  <span class="ar" style="display:block">
+                    {s.artist}
+                    {s.year ? ` · ${s.year}` : ''}
+                  </span>
                 </span>
-                <span class="ar" style="display:block">
-                  {s.artist}
-                  {s.year ? ` · ${s.year}` : ''}
-                </span>
-              </span>
-              <button
-                class="btn small"
-                disabled={have.has(s.id)}
-                onClick={() => {
-                  const c = L.doc.value.chapters,
-                    k = c.find(c => s.year >= c.from && s.year <= c.to) || c[c.length - 1];
-                  L.edit({ add: [{ id: s.id, chapter: k?.id }] });
-                  toast('Added');
-                }}
-              >
-                {have.has(s.id) ? 'In it' : 'Add'}
-              </button>
-            </div>
-          ))
+                <button
+                  class="btn small"
+                  disabled={have.has(s.id)}
+                  onClick={() => {
+                    const c = sec(s);
+                    L.edit({ add: [{ id: s.id, chapter: c?.id }] });
+                    toast(c && C.length > 1 ? `Added to “${c.title}”` : 'Added');
+                  }}
+                >
+                  {have.has(s.id) ? 'In it' : 'Add'}
+                </button>
+              </div>
+            );
+          })
         )}
-        {q && F.done && !R.length && <Missing q={q} L={L} />}
+        {q && F.done && !R.length && <Missing q={q} L={L} ch={ch} />}
       </div>
     </Sheet>
   );
 }
 /* A song the library lacks: Apple's catalogue is asked, and the wish is passed on. Inside a playlist the song goes in at once. */
-export function Missing({ q, L }) {
+export function Missing({ q, L, ch }) {
   const cut = q.split(/\s+[-–—]\s+/),
     [a, setA] = useState(cut[1] ? cut[0] : ''),
     [t, setT] = useState(cut[1] || q),
@@ -1226,7 +1346,7 @@ export function Missing({ q, L }) {
     setS('busy');
     try {
       if (L) {
-        const r = await L.edit({ add: [{ song: `${a.trim()} - ${t.trim()}`, why: '' }] });
+        const r = await L.edit({ add: [{ song: `${a.trim()} - ${t.trim()}`, why: '', chapter: ch || undefined }] });
         toast(r?.added?.length ? 'Added' : 'No such song was found');
         setS('');
       } else {

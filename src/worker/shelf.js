@@ -350,6 +350,11 @@ export class RemoteShelf extends Shelf {
   byArtist(name, o) {
     return this.desk.byArtist(name, o);
   }
+  async titled(words, years) {
+    const L = words.length ? (await this.desk.titled(words, years)).filter(Boolean) : [];
+    for (const r of L) this.R.set(r.song.id, r);
+    return L.map(r => r.song);
+  }
   /* [{artist, title, cc}] looked up outside the library, twenty-four at most. */
   async outsideAll(L) {
     const out = [],

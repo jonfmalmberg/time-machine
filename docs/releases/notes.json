@@ -1,6 +1,63 @@
 {
  "rounds": [
   {
+   "id": "2026-12-23d",
+   "date": "2026-12-23",
+   "title": "Any playlist, changed by hand, and a library that folds",
+   "note": "",
+   "items": [
+    {
+     "id": "any",
+     "asked": "Any playlist from a prompt, not just a life.",
+     "did": "The new-playlist page asks \"What should it be?\". A mood, an occasion, a subject or a person all work: a dinner that turns into dancing, new Christmas songs, songs like one you name. Such a list gets sections in the order they play, each with its own feel, and nobody is asked for a birth year. A list for a person still follows the life.",
+     "test": "Ask for something that is not a life, and judge the order as much as the songs.",
+     "href": "/new"
+    },
+    {
+     "id": "hand",
+     "asked": "Drag songs out of chronological order, change the sections, remove a song without asking the agent.",
+     "did": "Every playlist has Edit. Drag by the handle, also from one section to another. Sections can be renamed, moved, added and removed: the first ones come from the agent and are yours from then on. A song goes with one tap and Undo brings it back. Order offers oldest first, newest first, shuffle and \"The best flow\", where the agent orders the songs you have and changes none.",
+     "test": "Open your Christmas playlist, choose Edit, and drag a song into another section. Then try Order, The best flow.",
+     "href": "/playlists"
+    },
+    {
+     "id": "add",
+     "asked": "A song is added at the bottom of the first section, and the keyboard pushes the field off the screen.",
+     "did": "Add a song asks which section, and plays a preview before you add. Under Edit every section has its own Add a song. The sheet stands on the keyboard with its search field in sight. The empty row in the menu is gone.",
+     "test": "I tested the keyboard only with a stand-in, so please try the field on your phone.",
+     "href": "/playlists"
+    },
+    {
+     "id": "take",
+     "asked": "What happened to the export with TuneMyMusic? Spotify's AI writes comments under the songs.",
+     "did": "I had dropped it by mistake. It is back and now comes first: Spotify, Apple Music or YouTube Music copies the songs and opens TuneMyMusic, where you paste them. It builds exactly these songs in this order and writes no comments. Spotify's own AI is still there as the second way, and its prompt now asks for notes about the music only.",
+     "test": "Share or export, Spotify.",
+     "href": "/playlists"
+    },
+    {
+     "id": "wait",
+     "asked": "660 genres waited for their place, and now it says all 687.",
+     "did": "In November 625 were placed and 667 waited. Now 687 are placed and 497 wait. The count and the list are in Admin, Songs.",
+     "test": "",
+     "href": "/admin/songs"
+    },
+    {
+     "id": "fold",
+     "asked": "The lists of genres and places are very long on a phone, and artists have only one filter.",
+     "did": "Genres fold by style or by area, places by part of the world. A group opens where it stands, its name stays in sight while you scroll, and going back finds it as you left it. Typing in the filter shows matches at once. Artists have the filters songs have, and count with the songs that fit.",
+     "test": "Library, Genres, By area. Library, Artists, 1980s and Metal.",
+     "href": "/library/genres"
+    },
+    {
+     "id": "mcp",
+     "asked": "",
+     "did": "Agents connected to the library can do the same: songs of a genre from anywhere, a draft by sections, a new order, and the text for TuneMyMusic.",
+     "test": "",
+     "href": "/connect"
+    }
+   ]
+  },
+  {
    "id": "2026-12-23c",
    "date": "2026-12-23",
    "title": "Whole songs everywhere, your own songs, and a globe without gaps",

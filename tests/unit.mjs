@@ -271,6 +271,36 @@ await test('the Spotify text keeps order and count, and splits when it is long',
   assert.ok(at.every(i => i >= 0));
   const csv = exportText(doc, 'csv')[0].trim().split('\n');
   assert.equal(csv.length, doc.songs.length + 1);
+  const lines = exportText(doc, 'lines')[0].split('\n');
+  assert.equal(lines.length, doc.songs.length);
+  assert.ok(lines.every(l => / - /.test(l)));
+});
+await test('a mood, an occasion or a subject is a plan with sections and no life', async () => {
+  const o = K.plan({ ...K.read('A rainy Sunday with coffee'), text: 'A rainy Sunday with coffee' });
+  assert.equal(o.legs.length, 0);
+  assert.equal(o.sections.length, 1);
+  assert.ok((await K.sectionPool(o.sections[0], o, [])).length > 100);
+  const m = K.plan({
+    kind: 'theme',
+    text: 'Rain, from the 1970s on',
+    years: [1970, 2026],
+    sections: [
+      {
+        title: 'First drops',
+        share: 1,
+        genres: ['soul'],
+        words: ['rain'],
+        songs: ['Ann Peebles - I Can’t Stand the Rain'],
+      },
+      { title: 'Nothing' },
+    ],
+  });
+  assert.equal(m.sections.length, 1);
+  assert.deepEqual(m.sections[0].years, [1970, 2026]);
+  assert.equal(
+    K.plan({ kind: 'life', born: 1973, text: 'x', sections: [{ title: 'a', genres: ['soul'] }] }).sections.length,
+    0,
+  );
 });
 await test('a return, a region and an old name are read', () => {
   const legs = t => K.plan({ ...K.read(t), text: t }).legs.map(l => `${l.city || l.place} ${l.from}-${l.to}`);

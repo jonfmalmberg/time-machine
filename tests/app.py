@@ -236,6 +236,166 @@ with sync_playwright() as pw:
     p.wait_for_timeout(700)
     ok('it is listed', room.split('/p/')[1] in p.content())
     p.context.request.delete(room.replace('/p/', '/api/rooms/'))
+    # ---- a playlist changed by hand: order, sections, songs ----
+    for kind in ('phone', 'desk'):
+        r = p.context.request.post(
+            B + '/api/rooms',
+            data={
+                'kind': 'paste',
+                'title': 'By hand',
+                'chapters': [
+                    {'title': 'First', 'songs': ['A-ha - Take On Me', 'Queen - Radio Ga Ga', 'Toto - Africa']},
+                    {'title': 'Second', 'songs': ['Madonna - La Isla Bonita', 'Prince - Kiss']},
+                ],
+            },
+        ).json()
+        room = f'{B}/p/{r["id"]}'
+        q = device(kind)
+        q.goto(room)
+        q.get_by_role('button', name='Edit', exact=True).click()
+        q.wait_for_selector('.edr')
+        names = lambda: q.evaluate(
+            "[...document.querySelectorAll('.ed [data-k]')].filter(n => n.dataset.k[0] !== 'a').map(n => n.querySelector('input')?.value || n.querySelector('.tt').innerText)"
+        )
+        doc = lambda: p.context.request.get(f'{B}/api/rooms/{r["id"]}').json()
+        kept = lambda: [
+            x
+            for c in doc()['chapters']
+            for x in [c['title'], *(s['s'][1] for s in doc()['songs'] if s['ch'] == c['id'])]
+        ]
+        was = names()
+        a, z = q.locator('.grip').first.bounding_box(), q.locator('.grip').last.bounding_box()
+        q.mouse.move(a['x'] + 20, a['y'] + 30)
+        q.mouse.down()
+        q.mouse.move(a['x'] + 20, a['y'] + 80, steps=4)
+        q.mouse.move(z['x'] + 20, z['y'] + 45, steps=8)
+        q.wait_for_timeout(200)
+        q.mouse.up()
+        q.wait_for_timeout(1300)
+        now = names()
+        ok(f'{kind}: a song is dragged to the end of the next section', now[-1] == was[1] and len(now) == len(was), now)
+        ok(f'{kind}: and the playlist has it so', kept() == now, kept())
+        q.locator('.edx').first.click()
+        q.wait_for_timeout(900)
+        ok(f'{kind}: a song is taken out at once', now[1] not in kept(), kept())
+        q.locator('.toast button').click()
+        q.wait_for_timeout(1300)
+        ok(f'{kind}: and comes back to its place', kept() == now, kept())
+        q.locator('.grip').first.focus()
+        q.keyboard.press('ArrowDown')
+        q.wait_for_timeout(1100)
+        ok(f'{kind}: the arrow keys move a song', kept()[1:3] == now[1:3][::-1], kept())
+        q.locator('.edh input').first.fill('Renamed ' + kind)
+        q.get_by_role('button', name='Add a section').click()
+        q.wait_for_timeout(300)
+        q.get_by_role('button', name='Done').click()
+        q.wait_for_timeout(1000)
+        k = kept()
+        ok(f'{kind}: a section is renamed, another added', k[0] == 'Renamed ' + kind and 'New section' in k, k)
+        ok(f'{kind}: no errors while editing', not q.errs, q.errs)
+        q.context.close()
+    # ---- the keyboard of a phone covers half the page: the sheet stands on it, with its search field in sight ----
+    q = device('phone')
+    q.add_init_script(
+        """(() => { const v = new EventTarget(); Object.assign(v, {height: innerHeight, offsetTop: 0, width: innerWidth, scale: 1});
+        Object.defineProperty(window, 'visualViewport', {value: v, configurable: true});
+        window.keyboard = (h, top) => { v.height = innerHeight - h; v.offsetTop = top; v.dispatchEvent(new Event('resize')); }; })()"""
+    )
+    q.goto(room)
+    q.locator('[aria-label=More]').first.click()
+    q.locator('.menu button', has_text='Add a song').click()
+    q.locator('.sheet input').fill('christmas')
+    q.wait_for_timeout(2500)
+    q.evaluate('keyboard(380, 110)')
+    q.wait_for_timeout(700)
+    s, f, v = q.evaluate(
+        """[document.querySelector('.sheet'), document.querySelector('.sheet input')].map(n => { const r = n.getBoundingClientRect(); return [r.top, r.bottom]; })
+        .concat([[visualViewport.offsetTop, visualViewport.offsetTop + visualViewport.height]])"""
+    )
+    ok('a sheet stands on the keyboard', s[0] >= v[0] and s[1] <= v[1] + 1, (s, v))
+    ok('and its search field is in sight', f[0] >= v[0] and f[1] <= v[1], (f, v))
+    ok(
+        'no menu has an empty row',
+        q.evaluate("[...document.querySelectorAll('.menu > *')].every(n => n.tagName === 'HR' || n.innerText.trim())"),
+    )
+    q.context.close()
+    p.context.request.delete(room.replace('/p/', '/api/rooms/'))
+    # ---- a list that follows no life ----
+    r = p.context.request.post(
+        B + '/api/rooms', data={'text': 'Dinner for eight that ends with dancing', 'given': {'length': 12}}
+    ).json()
+    for _ in range(80):
+        d = p.context.request.get(f'{B}/api/rooms/{r["id"]}').json()
+        if d['state'] == 'ready':
+            break
+        p.wait_for_timeout(1000)
+    ok('a mood is enough for a playlist', len(d['songs']) >= 10 and d['chapters'], (d['state'], len(d['songs'])))
+    p.context.request.delete(f'{B}/api/rooms/{r["id"]}')
+    # ---- long lists are folded, and opened where they stand ----
+    q = device('phone')
+    q.goto(B + '/library/genres')
+    q.wait_for_selector('.fold .hd')
+    heads = q.locator('.fold .hd').count()
+    ok('genres are folded by style', 15 <= heads <= 25 and q.locator('.fold .in').count() == 0, heads)
+    ok('and the page is short', q.evaluate('document.documentElement.scrollHeight') < 2200)
+    q.locator('.fold .hd').nth(1).click()
+    q.wait_for_timeout(400)
+    ok('a tap opens one', q.locator('.fold .in').count() == 1 and q.locator('.fold .in .li').count() > 10)
+    q.locator('.fold .in .li').nth(9).scroll_into_view_if_needed()
+    was = q.evaluate('scrollY')
+    q.locator('.fold .in .li').nth(9).click()
+    q.wait_for_url('**/genre/**')
+    q.go_back()
+    q.wait_for_timeout(900)
+    ok(
+        'going back finds it open, at the same place',
+        q.locator('.fold .in').count() == 1 and abs(q.evaluate('scrollY') - was) < 60,
+        (was, q.evaluate('scrollY')),
+    )
+    q.get_by_role('tab', name='By area').or_(q.get_by_text('By area', exact=True)).first.click()
+    q.wait_for_timeout(400)
+    ok('by area', 'Europe' in q.locator('.fold').inner_text() and q.locator('.fold .in').count() == 0)
+    q.locator('.lhead input').fill('samba')
+    q.wait_for_timeout(400)
+    ok('a filter shows what it finds at once', q.locator('.fold .in .li', has_text='Samba').count() >= 1)
+    q.goto(B + '/library/places')
+    q.wait_for_selector('.fold .hd')
+    ok('places are folded by part of the world', q.locator('.fold .hd').count() == 10, q.locator('.fold .hd').count())
+    q.goto(B + '/library/places?view=map&f=sasia')
+    q.wait_for_selector('.covg')
+    ok('decades too', q.locator('.covg').count() == 10 and q.locator('.cov .covr:not(.covg)').count() == 8)
+    q.goto(B + '/library/artists?d=1980&s=metal')
+    q.wait_for_function("/\\d artists$/.test(document.querySelector('p.cap.num')?.innerText || '')", timeout=60000)
+    few = q.locator('p.cap.num').inner_text()
+    ok('artists by decade and style', 20 < int(few.split()[0].replace(',', '')) < 5000, few)
+    five = ' '.join(q.locator('.song').all_inner_texts()[:6])
+    ok('with the best known first', 'Metallica' in five, five)
+    q.goto(B + '/library/songs')
+    q.wait_for_selector('.chips .chip')
+    q.locator('.chips .chip', has_text='Genre').click()
+    q.wait_for_selector('.sheet .fold')
+    q.locator('.sheet .hd', has_text='Brazil').click()
+    q.locator('.sheet .in .li', has_text='Bossa nova').click()
+    q.wait_for_timeout(700)
+    ok('a genre is picked from its group', 'g=bossa' in q.url, q.url)
+    q.evaluate(
+        "localStorage.setItem('wmtm.heard', JSON.stringify([{s:'wzg34zgyxp',t:'Whole Lotta Love',a:'Led Zeppelin',art:'',p:'GB',y:1985,at:Date.now()}]))"
+    )
+    q.goto(B + '/smart/lately')
+    q.wait_for_selector('.song')
+    q.evaluate(
+        "{ const a = document.createElement('a'); a.href = '/library/songs?q=1'; document.body.append(a); a.click(); a.remove(); }"
+    )
+    q.wait_for_function("document.querySelectorAll('.song').length > 5", timeout=60000)
+    s = q.locator('.song', has_text='Led Zeppelin').first.inner_text()
+    ok('a song heard before keeps its year in the library', 'Whole Lotta Love' in s and '1969' in s, s)
+    ok('no errors in the library', not q.errs, q.errs)
+    q.context.close()
+    # ---- what is not placed yet is said ----
+    v = p.context.request.get(B + '/api/health').json()['data']
+    W = p.context.request.get(f'{B}/d/{v}/waiting.json').json()
+    C = p.context.request.get(f'{B}/d/{v}/core.json').json()
+    ok('the styles that wait for their place are kept for Admin', C['waiting'] == len(W) > 100, (C['waiting'], len(W)))
     # ---- a life ----
     p.goto(B + '/life')
     p.locator('button', has_text='Add the first place').click()

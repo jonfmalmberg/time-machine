@@ -148,6 +148,17 @@ export class Live {
       this.first();
     }
   }
+  /* The same songs in the order that flows best. */
+  async flow() {
+    this.doc.value = { ...this.doc.value, state: 'ordering' };
+    try {
+      await api(`/${this.id}/flow`, 'POST', {});
+      track('flow', { n: this.doc.value.songs.length });
+    } catch (e) {
+      toast(e.message);
+      this.first();
+    }
+  }
   edit(e) {
     return api(`/${this.id}/edit`, 'POST', e).catch(x => toast(x.message));
   }

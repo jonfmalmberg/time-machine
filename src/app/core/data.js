@@ -42,10 +42,12 @@ async function moved() {
 }
 export const core = signal(null);
 export const songs = new Map();
+/* One record for each song, wherever it is met. A list of plays knows only a title and a name; whoever knows more adds it. */
+const none = v => !v || (Array.isArray(v) && !v.length);
 export function keep(s) {
   const o = songs.get(s.id);
   if (o) {
-    for (const k in s) if (s[k] && !o[k]) o[k] = s[k];
+    for (const k in s) if (none(o[k]) && !none(s[k])) o[k] = s[k];
     return o;
   }
   songs.set(s.id, s);
@@ -290,8 +292,9 @@ function shelf(j) {
   L.hayA = an.map((t, i) => [t, alat[i], also[i]].filter(Boolean).map(fold).join(' '));
   L.row = i => {
     const m = L.med[i],
+      met = songs.get(L.ids[i]),
       o =
-        songs.get(L.ids[i]) ||
+        (met?.pop && met) ||
         keep({
           id: L.ids[i],
           title: L.title[i],

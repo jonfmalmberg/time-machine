@@ -333,7 +333,11 @@ function PlaceSheet({ on, close }) {
           ].slice(0, 40)
         : null;
   return (
-    <Sheet title="Where" onClose={close}>
+    <Sheet
+      title="Where"
+      onClose={close}
+      head={<SearchField value={q} onInput={set} placeholder="City or country" auto />}
+    >
       {shut => {
         const pick = r => {
           on({ iso: r.iso, city: r.city || '' });
@@ -341,7 +345,6 @@ function PlaceSheet({ on, close }) {
         };
         return (
           <>
-            <SearchField value={q} onInput={set} placeholder="City or country" auto />
             {near ? (
               <>
                 <p class="gf" style="margin:14px 4px 8px">

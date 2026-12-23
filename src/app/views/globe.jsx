@@ -7,7 +7,7 @@ import { Icon } from '../ui/icons.jsx';
 import { Art, Flag, Seg, Spin, Eq, openSheet, Sheet, share } from '../ui/kit.jsx';
 import { core, country, heat, decade, genre } from '../core/data.js';
 import { made, charted, decadeOf, NOW, flag } from '../../shared/model.js';
-import { year, toast, shape } from '../core/store.js';
+import { year, toast, shape, plural } from '../core/store.js';
 import { at, go } from '../core/router.js';
 import * as P from '../core/player.js';
 import { track } from '../core/track.js';
@@ -349,6 +349,8 @@ export function GlobeView() {
               <>
                 <Flag iso={sel} /> {o.name}
               </>
+            ) : layer.value === 'genres' ? (
+              'Where each genre began'
             ) : (
               'Tap a country, or spin'
             )}
@@ -431,8 +433,12 @@ export function GlobeView() {
           ) : (
             <div class="gcard">
               <div class="grow">
-                <div class="h3">{plays(y)}</div>
-                <div class="cap">The brighter a country, the more there is to hear</div>
+                <div class="h3">{layer.value === 'genres' ? `${plural(begun(y), 'genre')} by ${y}` : plays(y)}</div>
+                <div class="cap">
+                  {layer.value === 'genres'
+                    ? 'Each stands where it began'
+                    : 'The brighter a country, the more there is to hear'}
+                </div>
               </div>
               <button class="btn prime small" onClick={spin} style="min-height:42px;border-radius:21px;padding:0 18px">
                 <Icon n="dice" />
@@ -491,6 +497,7 @@ export function GlobeView() {
     </div>
   );
 }
+const begun = y => core.value.genres.filter(r => r[3] <= y && r[5] != null).length;
 const plays = y => {
   const c = core.value;
   let n = 0;

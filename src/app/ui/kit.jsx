@@ -4,7 +4,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { createPortal } from 'preact/compat';
 import { Icon } from './icons.jsx';
 import { artUrl, flag } from '../../shared/model.js';
-import { back } from '../core/router.js';
+import { back, came } from '../core/router.js';
 import { place, genre, tick } from '../core/data.js';
 import * as P from '../core/player.js';
 import { toastMsg, toast, love, loved, copy, share, service } from '../core/store.js';
@@ -544,6 +544,50 @@ export const Li = ({ icon, tint, title, sub, value, href, onClick, chev, childre
   );
 };
 
+/* A long list in closed groups: [{id, name, sub, n, rows}]. A tap opens one in its place, and its head stays in sight while its rows
+   go by, so it can be closed from anywhere. `open` holds the ids of the open ones; with `all` every group is open and only named. */
+export function Fold({ groups, open, set, row, all }) {
+  const box = useRef();
+  useEffect(() => {
+    if (all || came.back || open.length !== 1) return;
+    const n = box.current?.querySelector('section.on');
+    if (n && n.getBoundingClientRect().top > innerHeight * 0.6) n.scrollIntoView({ block: 'start' });
+  }, []);
+  const tap = (g, on, n) => {
+    set(on ? open.filter(x => x !== g.id) : [...open, g.id]);
+    if (on)
+      requestAnimationFrame(() => {
+        if (n.getBoundingClientRect().top < n.firstElementChild.offsetHeight) n.scrollIntoView({ block: 'nearest' });
+      });
+  };
+  return (
+    <div class="group fold" ref={box}>
+      {groups.map(g => {
+        const on = all || open.includes(g.id);
+        return (
+          <section key={g.id} class={on ? 'on' : ''}>
+            {all ? (
+              <div class="li hd all">
+                <span class="grow cap">{g.name}</span>
+              </div>
+            ) : (
+              <button class="li hd" aria-expanded={on} onClick={e => tap(g, on, e.currentTarget.parentElement)}>
+                <span class="grow">
+                  <span class="t">{g.name}</span>
+                  {g.sub && <span class="cap trunc">{g.sub}</span>}
+                </span>
+                <span class="v">{g.n}</span>
+                <Icon n="chev" class="chev" />
+              </button>
+            )}
+            {on && <div class="in">{g.rows.map(row)}</div>}
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
 /* ---- sheets, menus, messages ---- */
 export const sheet = signal(null);
 export const openSheet = (render, opts = {}) => {
@@ -552,7 +596,8 @@ export const openSheet = (render, opts = {}) => {
 export const closeSheet = () => {
   sheet.value = null;
 };
-export function Sheet({ title, onClose, children, action }) {
+/* `head` stays in its place above what scrolls: a search field, say. */
+export function Sheet({ title, onClose, children, action, head }) {
   const [on, set] = useState(false),
     box = useRef(),
     d = useRef(null);
@@ -569,7 +614,21 @@ export function Sheet({ title, onClose, children, action }) {
     addEventListener('keydown', k);
     document.documentElement.style.overflow = 'hidden';
     box.current?.focus({ preventScroll: true });
+    /* The keyboard of a phone lies over the page and does not tell the layout, so the sheet stands on it and keeps to what is left. */
+    const v = window.visualViewport,
+      fit = () => {
+        const under = document.documentElement.clientHeight - v.offsetTop - v.height,
+          up = under > 80;
+        box.current?.classList.toggle('typing', up);
+        box.current?.style.setProperty('--kb', (up ? under : 0) + 'px');
+        box.current?.style.setProperty('--left', v.height + 'px');
+      };
+    v?.addEventListener('resize', fit);
+    v?.addEventListener('scroll', fit);
+    if (v) fit();
     return () => {
+      v?.removeEventListener('resize', fit);
+      v?.removeEventListener('scroll', fit);
       removeEventListener('keydown', k);
       document.documentElement.style.overflow = '';
       f?.focus?.({ preventScroll: true });
@@ -612,6 +671,7 @@ export function Sheet({ title, onClose, children, action }) {
             <Icon n="x" />
           </button>
         </div>
+        {head && <div class="sf">{head}</div>}
         <div class="sb">{typeof children === 'function' ? children(shut) : children}</div>
       </div>
     </>,
@@ -732,8 +792,18 @@ export function ToastHost() {
     if (m) set(m.t);
   }, [m]);
   return (
-    <div class={'toast glass' + (m ? ' in' : '')} role="status">
+    <div class={'toast glass' + (m ? ' in' : '') + (m?.act ? ' act' : '')} role="status">
       {m?.t || l}
+      {m?.act && (
+        <button
+          onClick={() => {
+            toastMsg.value = null;
+            m.act[1]();
+          }}
+        >
+          {m.act[0]}
+        </button>
+      )}
     </div>
   );
 }

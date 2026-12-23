@@ -3,7 +3,7 @@
    Whoever has the playlist's address can open it, listen and mark songs. */
 import { DurableObject } from 'cloudflare:workers';
 import { RemoteShelf } from './shelf.js';
-import { plan, chapter, polish, revise, reviseByRule, title, line, bump } from './agent.js';
+import { plan, chapter, polish, compose, flow, revise, reviseByRule, title, line, bump } from './agent.js';
 import { note } from '../shared/cook.js';
 import { fold, song, NOW } from '../shared/model.js';
 const S = (v, n) =>
@@ -112,6 +112,7 @@ export class Room extends DurableObject {
     await this.ctx.storage.put('job', job);
     try {
       if (job.k === 'cook') await this.cook(job);
+      else if (job.k === 'flow') await this.flow(job);
       else if (job.k === 'revise') await this.revise(job);
       await this.ctx.storage.delete('job');
     } catch (e) {
@@ -139,7 +140,8 @@ export class Room extends DurableObject {
         artists.set(a, (artists.get(a) || 0) + 1);
       },
       y = x => x.y || x.s?.year || 0;
-    if (!o.legs.length && (o.genres.length || o.artists.length)) {
+    if (o.sections.length) await this.themed(o);
+    else if (!o.legs.length && (o.genres.length || o.artists.length)) {
       const g = o.genres.length
         ? await K.cook(o)
         : { chapters: [{ id: 'c1', title: o.title || 'Songs', place: '', from: 0, to: 0 }], picks: [] };
@@ -236,6 +238,113 @@ export class Room extends DurableObject {
     });
     await this.save();
   }
+  /* A list that follows no life. The model thinks of songs, the library and the catalogues say which of them exist, and the model puts the
+     sections together from those. Without the model the styles and the words of the request do it. */
+  async themed(o) {
+    const K = this.shelf.kitchen,
+      d = this.doc,
+      SEC = o.sections,
+      want = K.shares(o);
+    d.chapters = SEC.map((s, i) => ({
+      id: 'c' + (i + 1),
+      title: s.title,
+      place: '',
+      city: '',
+      from: 0,
+      to: 0,
+      feel: s.feel,
+    }));
+    await this.save();
+    const own = await this.shelf.resolveAll(o.include),
+      refs = SEC.flatMap(s => s.songs),
+      R = await this.shelf.resolveAll(refs),
+      lost = refs
+        .map((r, i) => [i, r.split(/\s+[-–—]\s+/)])
+        .filter(([i, m]) => !R[i] && m.length > 1)
+        .slice(0, 16),
+      Z = await this.shelf.outsideAll(lost.map(([, m]) => ({ artist: m[0], title: m.slice(1).join(' ') })));
+    const got = R.map(r => r?.song || null);
+    lost.forEach(([i], k) => {
+      if (Z[k]) got[i] = outside(Z[k], '').s;
+    });
+    this.suggest(
+      Z.filter(Boolean).map(a => ({
+        title: a.title,
+        artist: a.artist,
+        year: a.year,
+        ap: a.ap,
+        why: 'Fits a playlist: ' + o.title,
+      })),
+      'house',
+    );
+    let at = 0;
+    const pools = [];
+    for (const [i, s] of SEC.entries()) {
+      const mine = got.slice(at, (at += s.songs.length));
+      pools.push(
+        await K.sectionPool(
+          s,
+          o,
+          [...(i ? [] : own.map(r => r?.song)), ...mine],
+          await this.shelf.titled(s.words, s.years),
+        ),
+      );
+    }
+    /* a list about one or two artists may have more than two songs by each */
+    const by = new Map();
+    for (const s of got) if (s) by.set(s.artist, (by.get(s.artist) || 0) + 1);
+    const cap = Math.max(0, ...by.values()) > 5 ? 99 : 2,
+      c = (await compose(this.ai, K, o, d.chapters, pools, want, cap)) || {
+        out: d.chapters.map(() => []),
+        used: new Set(),
+        artists: new Map(),
+      };
+    for (const [i, L] of c.out.entries()) {
+      const short = want[i] - L.length;
+      if (short > 0) L.push(...K.pick(pools[i], short, { used: c.used, artists: c.artists, cap, spread: false }));
+    }
+    await this.shelf.songs(c.out.flat().map(x => x.s.id));
+    const S_ = [];
+    for (const [i, L] of c.out.entries())
+      for (const x of L) {
+        const asked = own.some(r => r?.song.id === x.s.id);
+        S_.push({
+          ...line({ ...x, ch: d.chapters[i].id, why: await this.fact(x, d.chapters[i]) }),
+          ...(asked ? { note: 'Asked for' } : {}),
+          rev: 1,
+        });
+      }
+    d.songs = S_;
+    d.chapters = d.chapters.filter(c => S_.some(s => s.ch === c.id));
+  }
+  /* The same songs in the order that flows best, whoever made the list. */
+  async order() {
+    const d = this.doc;
+    if (!d || d.songs.length < 3) return d;
+    await this.ctx.storage.put('job', { k: 'flow', was: d.state, n: 0 });
+    d.state = 'ordering';
+    await this.save();
+    await this.ctx.storage.setAlarm(Date.now() + 5);
+    return d;
+  }
+  async flow(job) {
+    await this.shelf.core();
+    const d = this.doc,
+      r = await flow(this.ai, this.shelf.kitchen, d);
+    if (r) this.arrange(r.layout);
+    d.state = job.was === 'waiting' ? 'waiting' : 'ready';
+    d.log.push({
+      k: 'say',
+      by: 'house',
+      at: Date.now(),
+      rev: d.rev,
+      text: r
+        ? r.say || 'The same songs, in another order.'
+        : 'I could not work on the order just now. Drag the songs yourself under Edit, or ask me again later.',
+    });
+    this.spent();
+    await this.save();
+  }
   /* The artists they love: the best known songs, leaning to the years when music stayed with them, each in its chapter. */
   async loved(o, C, { used, each } = {}) {
     const out = [],
@@ -309,7 +418,7 @@ export class Room extends DurableObject {
           .split(/\s+[-–—]\s+/)
           .some(p => fold(p) && T.includes(' ' + fold(p) + ' '));
     const out = [],
-      W = (list || []).slice(0, 12),
+      W = (list || []).slice(0, 24),
       R = await this.shelf.resolveAll(W);
     for (const [i, ref] of W.entries()) {
       const s = R[i]?.song;
@@ -508,9 +617,11 @@ export class Room extends DurableObject {
       const c = this.placed(d.chapters.find(c => c.id === f.chapter) || d.chapters[0] || {});
       if (!c.id) continue;
       let n = Math.max(0, Math.min(20, +f.n || 0));
-      const inc = await this.asked([...(f.songs || [])], [c], c.id, job.text);
+      /* what the listener names goes in; what the model thinks of, as many as are needed */
+      const named = s => mine.includes(' ' + fold(s.title) + ' '),
+        inc = await this.asked([...(f.songs || [])], [c], c.id, job.text);
       for (const x of inc)
-        if (!used.has(x.s.id) && add.length < 40 && !full(x.s)) {
+        if (!used.has(x.s.id) && add.length < 40 && !full(x.s) && (n > 0 || named(x.s))) {
           take(x, c);
           n--;
         }
@@ -575,11 +686,22 @@ export class Room extends DurableObject {
       const c = d.chapters.find(c => c.id === id);
       if (c) c.title = S(r.rename[id], 44) || c.title;
     }
-    /* a new song takes its place in time among the ones that stay */
-    const songs = kept.map(({ fresh, ...s }) => s);
+    /* A new song takes its place in time among the ones that stay. In a list without years it takes the place of one that went. */
+    const songs = kept.map(({ fresh, ...s }) => s),
+      were = d.songs.map(s => s.id),
+      free = gone.map(s => [s.ch, were.indexOf(s.id)]);
     for (const x of add) {
-      const s = { ...line(x), ...(x.note ? { note: x.note } : {}), rev: d.rev, fresh: true };
+      const s = { ...line(x), ...(x.note ? { note: x.note } : {}), rev: d.rev, fresh: true },
+        c = d.chapters.find(c => c.id === s.ch);
       let k = songs.findLastIndex(z => z.ch === s.ch && (z.y || 0) <= (s.y || 0));
+      if (c && !c.place && !c.from && !c.genre) {
+        const f = free.findIndex(q => q[0] === s.ch),
+          spot = f < 0 ? Infinity : free.splice(f, 1)[0][1];
+        k = songs.findLastIndex(
+          z => z.ch === s.ch && (were.includes(z.id) ? were.indexOf(z.id) : (z.spot ?? 0)) < spot,
+        );
+        if (spot < Infinity) s.spot = spot;
+      }
       if (k < 0) {
         k = songs.findIndex(z => z.ch === s.ch) - 1;
         if (k < -1) {
@@ -589,7 +711,7 @@ export class Room extends DurableObject {
       }
       songs.splice(k + 1, 0, s);
     }
-    d.songs = songs;
+    d.songs = songs.map(({ spot, ...s }) => s);
     this.join();
     d.state = 'ready';
     this.spent();
@@ -661,9 +783,11 @@ export class Room extends DurableObject {
     }
     return miss;
   }
-  async fill(ch, songs, rev, after) {
+  /* `hand`: the listener puts it in, so it is no news to them. */
+  async fill(ch, songs, rev, after, hand) {
     const d = this.doc,
       miss = [];
+    await this.shelf.core();
     let at = after ? d.songs.findIndex(s => s.id === after) + 1 : 0;
     if (!at) at = d.songs.findLastIndex(s => s.ch === ch.id) + 1;
     if (!at) {
@@ -717,7 +841,7 @@ export class Room extends DurableObject {
         ...line({ ...x, ch: ch.id, why }),
         ...(q.why ? { note: S(q.why, 200) } : {}),
         rev,
-        ...(rev > 1 ? { fresh: true } : {}),
+        ...(rev > 1 && !hand ? { fresh: true } : {}),
       });
     }
     return miss;
@@ -760,6 +884,40 @@ export class Room extends DurableObject {
       d.chapters.splice(i, 1);
     }
   }
+  /* The whole order at once, sections and songs: [{id, title, songs: [ids]}]. A section nobody knew is made. A song the sender did not
+     know of, because it came in a moment ago, stays in its section. */
+  arrange(layout) {
+    const d = this.doc,
+      left = new Map(d.songs.map(s => [s.id, s])),
+      C = [],
+      put = new Map();
+    for (const c of layout.slice(0, 40)) {
+      const old = d.chapters.find(x => x.id === c.id),
+        id =
+          old || /^c\d{1,4}$/.test(c.id || '')
+            ? c.id
+            : 'c' + (Math.max(0, ...d.chapters.map(x => +x.id.slice(1) || 0)) + 1 + C.length);
+      if (put.has(id)) continue;
+      C.push({
+        ...(old || { place: '', city: '', from: 0, to: 0, own: true }),
+        id,
+        title: S(c.title, 60) || old?.title || 'Songs',
+      });
+      put.set(id, []);
+      for (const k of c.songs || []) {
+        const s = left.get(String(k));
+        if (s) put.get(id).push({ ...s, ch: id });
+        left.delete(String(k));
+      }
+    }
+    if (!C.length) return;
+    for (const s of left.values()) {
+      const id = put.has(s.ch) ? s.ch : C[C.length - 1].id;
+      put.get(id).push({ ...s, ch: id });
+    }
+    d.chapters = C;
+    d.songs = C.flatMap(c => put.get(c.id));
+  }
   async edit(e, by = 'guest') {
     const d = this.doc;
     if (!d) return null;
@@ -788,7 +946,7 @@ export class Room extends DurableObject {
         if (c.title) x.title = S(c.title, 60);
         if (c.from) x.from = +c.from;
         if (c.to) x.to = +c.to;
-        if (c.songs) miss.push(...(await this.fill(x, c.songs, d.rev)));
+        if (c.songs) miss.push(...(await this.fill(x, c.songs, d.rev, '', by === 'listener')));
       } else miss.push(...(await this.write([c], d.rev)));
     }
     const ids = new Set(d.songs.map(s => s.id));
@@ -800,13 +958,14 @@ export class Room extends DurableObject {
         await this.write([{ title: 'Songs', songs: [a] }], d.rev);
         continue;
       }
-      miss.push(...(await this.fill(c, [a], d.rev, a.after)));
+      miss.push(...(await this.fill(c, [a], d.rev, a.after, by === 'listener')));
     }
     if (e.order) {
       const m = new Map(d.songs.map(s => [s.id, s])),
         L = e.order.map(x => m.get(String(x))).filter(Boolean);
       if (L.length === d.songs.length) d.songs = L;
     }
+    if (e.layout) this.arrange(e.layout);
     for (const mv of e.move || []) {
       const i = d.songs.findIndex(s => s.id === mv.id);
       if (i < 0) continue;
@@ -821,7 +980,7 @@ export class Room extends DurableObject {
       d.songs.splice(k, 0, s);
     }
     d.chapters = d.chapters.filter(
-      c => d.songs.some(s => s.ch === c.id) || (e.chapters || []).some(x => x.id === c.id),
+      c => c.own || d.songs.some(s => s.ch === c.id) || (e.chapters || []).some(x => x.id === c.id),
     );
     const added = d.songs.filter(s => !ids.has(s.id));
     if (by === 'guest') {

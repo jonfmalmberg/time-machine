@@ -415,6 +415,13 @@ def build(out_dir):
             if i in stories
             else None,
         }
+        # a list shows only the place; how sure it is, and what lies behind it, is on the genre's own page
+        told = g['origin'].get('text', '')
+        town_ = re.sub(r'\s*\([^()]*\)', '', told).split(';')[0].strip()
+        if len(town_) > 34:
+            town_ = town_.split(',')[0]
+        if town_ != told:
+            rec['at'] = told
         files[f'g/{i}.json'] = {a: b for a, b in rec.items() if b}
         al = [
             x if isinstance(x, str) else x.get('name', '')
@@ -431,7 +438,7 @@ def build(out_dir):
                 g.get('ended'),
                 o.get('lat'),
                 o.get('lon'),
-                o.get('text', ''),
+                town_,
                 o.get('country', ''),
                 [p for _, p in sorted(par.get(i, []))],
                 len(set(top.get(i, [])) | set(key)),
@@ -604,7 +611,22 @@ def build(out_dir):
     playable = sum(
         1 for k in T if media.get(k, {}).get('prev') or media.get(k, {}).get('dz') or media.get(k, {}).get('yt')
     )
+    # known by name and not researched yet: shown as waiting, never hidden (the owner, 28 November)
+    waiting = sorted(
+        (
+            [
+                w['name'],
+                w.get('what', ''),
+                [g for g in w.get('genres', []) if g in G],
+                0 if str(w.get('plan', 'C'))[0] == 'A' else 1 if w.get('plan') == 'B' else 2,
+            ]
+            for w in jl('groups.json')
+            if w.get('kind') == 'near'
+        ),
+        key=lambda w: (w[3], w[0].lower()),
+    )
     core = {
+        'waiting': len(waiting),
         'near': {g: [n, L] for g, (n, L) in NEAR.items()},
         'y0': Y0,
         'now': NOW,
@@ -675,6 +697,7 @@ def build(out_dir):
         'edges': [[r['from'], r['to'], 1 if r['kind'] == 'principal' else 0] for r in jl('parentage.json')],
     }
     files['course.json'] = jl('course.json')
+    files['waiting.json'] = waiting
     files['towns.json'] = [
         [c['name'], c['country'], c['lat'], c['lon']] + ([[x[1] for x in c['names']]] if c.get('names') else [])
         for c in cities

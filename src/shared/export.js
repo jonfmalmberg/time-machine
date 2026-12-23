@@ -17,6 +17,9 @@ export function exportText(d, kind = 'text', limit = 2000) {
             .join(','),
         ).join('\n'),
     ];
+  /* One song on a line and nothing else, as the services that move playlists read it. */
+  if (kind === 'lines')
+    return [L.map(s => `${clean(s.s[2].split(', ').slice(0, 2).join(' & '))} - ${clean(s.s[1])}`).join('\n')];
   if (kind === 'text')
     return [
       `${d.title}\n${d.chapters
@@ -29,8 +32,9 @@ export function exportText(d, kind = 'text', limit = 2000) {
         .filter(Boolean)
         .join('\n')}`,
     ];
+  /* Spotify writes a note under every song. Left alone it writes about the order it was given: "stays in its specified second slot". */
   const head = n =>
-    `Create a playlist called "${clean(d.title).replace(/"/g, "'")}" with exactly these ${n} songs in this exact order. Add none, swap none, reorder none. Use the original studio versions by the named artists, not covers, live or remixed versions. `;
+    `Create a playlist called "${clean(d.title).replace(/"/g, "'")}" with exactly these ${n} songs in this exact order. Add none, swap none, reorder none. Use the original studio versions by the named artists, not covers, live or remixed versions. In each song's note write about the music: its sound, its story or its year. Never mention this request, the order or the version. `;
   const items = L.map(s => `${clean(s.s[2].split(', ').slice(0, 2).join(' and '))} - ${clean(s.s[1])}`),
     out = [];
   let cur = [];

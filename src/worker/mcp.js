@@ -11,13 +11,25 @@ const NEW = ['2026-07-28'],
   UI = 'ui://time-machine/playlist.html';
 const GUIDE = `World Music Time Machine: a library of songs from every country, by the year they were made or heard, with 30-second previews the listener can play in the page.
 
-Use it to make a playlist for someone. The way that works:
+Use it to make a playlist. Two kinds are asked for, and they are made differently.
+
+A playlist for a person, following their life:
 1. Find out who it is for: birth year, and each place they lived with the years. Ask one short question if the birth year or the places are missing; do not interview.
 2. Look with songs_from for each place and span of years. "charts" is what people there were hearing, imports included; "made_there" is music by artists from there. A real memory is a mix of both.
 3. Songs heard between about 10 and 22 stay with people most. Weight the list there, and by how long they lived in each place. Chart position alone is a poor guide: prefer what people of that place and age still remember.
-4. Put it in the order the life was lived, in chapters. At most two songs by one artist. One song that would make them laugh for every hour or two. Give each song a short reason that belongs to this person.
-5. start_playlist returns a link. Give it to the listener: they listen, keep or reject each song, comment, and send it back.
-6. wait_for_review, or read_playlist when they say they are done. Rejections are information: look for the pattern, not only the song. Keep what they kept. edit_playlist with a short note saying what you changed.
+4. Put it in the order the life was lived, in chapters. One song that would make them laugh for every hour or two.
+
+A playlist for a mood, an occasion or a subject (a dinner, a run, rain, new Christmas songs, one artist's world):
+1. Do not ask for a birth year or places. Decide what the listener should feel, from the first song to the last.
+2. Plan two to five sections in the order they play, each with its own feel, and give them plain titles.
+3. Look with songs_from by genre, without a place, and with search_library. Name songs you know that fit better than what the lists give.
+4. Order them so that each song follows well from the one before: energy rises and falls once or twice, and years need not be in order.
+
+For both:
+- At most two songs by one artist, unless the artist is the subject. Give each song a short reason that belongs to this listener or this occasion.
+- start_playlist returns a link. Give it to the listener: they listen, keep or reject each song, comment, reorder, and send it back.
+- wait_for_review, or read_playlist when they say they are done. Rejections are information: look for the pattern, not only the song. Keep what they kept, and leave the order they made. edit_playlist with a short note saying what you changed.
+- export_playlist with "lines" gives the text to paste into tunemymusic.com, which builds the list in Spotify, Apple Music or YouTube Music.
 Songs you name that the library lacks are looked up in Apple Music's catalogue, added if they exist, and passed on as suggestions. Never invent a song.`;
 const str = (d, x = {}) => ({ type: 'string', description: d, ...x }),
   int = (d, x = {}) => ({ type: 'integer', description: d, ...x }),
@@ -51,18 +63,18 @@ export const TOOLS = [
     name: 'songs_from',
     title: 'Songs from a place and time',
     description:
-      'List songs of a country (or city) in a year or span of years. list "charts": what people there were hearing, from published charts, imports included. "made_there": songs by artists from that country, best known first. "both" (default) mixes them. Returns id, year, title, artist and what is known about each. This is the main way to find songs for someone who lived somewhere.',
+      'List songs of a country (or city) in a year or span of years. list "charts": what people there were hearing, from published charts, imports included. "made_there": songs by artists from that country, best known first. "both" (default) mixes them. Without a place, songs of one genre from anywhere, best known first. Returns id, year, title, artist and what is known about each. This is the main way to find songs, for someone who lived somewhere or for a mood.',
     annotations: RO,
     inputSchema: obj(
       {
-        place: str('Country or city, in English, or a two-letter country code'),
-        from: int('First year, 1900 or later'),
+        place: str('Country or city, in English, or a two-letter country code. Leave out for a genre from anywhere'),
+        from: int('First year, 1900 or later. Needed with a place'),
         to: int('Last year; leave out for a single year'),
-        list: str('Which songs', { enum: ['both', 'charts', 'made_there'] }),
-        genre: str('Only this genre, by name'),
+        list: str('Which songs of the place', { enum: ['both', 'charts', 'made_there'] }),
+        genre: str('Only this genre, by name. Needed without a place'),
         limit: int('How many, up to 80 (default 40)'),
       },
-      ['place', 'from'],
+      [],
     ),
   },
   {
@@ -117,9 +129,9 @@ export const TOOLS = [
   },
   {
     name: 'draft_playlist',
-    title: 'Draft songs for a life or a place',
+    title: 'Draft songs for a life, a place or a mood',
     description:
-      "Get a proposed list, chapter by chapter, from the library's own engine: it weights the ages when music stays with people and the time spent in each place. Nothing is created. Improve it with what you know, then pass your version to start_playlist.",
+      "Get a proposed list from the library's own engine. With legs it follows a life: it weights the ages when music stays with people and the time spent in each place. With sections it follows a mood or an occasion: the best known songs of the genres you give, section by section. Nothing is created. Improve it with what you know, then pass your version to start_playlist.",
     annotations: RO,
     inputSchema: obj({
       born: int('Birth year'),
@@ -127,6 +139,21 @@ export const TOOLS = [
         type: 'array',
         description: 'Where they lived, in order',
         items: obj({ place: str('Country or city'), from: int('First year'), to: int('Last year') }, ['place']),
+      },
+      sections: {
+        type: 'array',
+        description: 'Instead of legs: the parts of a playlist that follows no life, in the order they play',
+        items: obj(
+          {
+            title: str('A few plain words'),
+            genres: { type: 'array', items: str('Genre name') },
+            songs: { type: 'array', items: str('"Artist - Title" of songs that belong here') },
+            from: int('First year'),
+            to: int('Last year'),
+            share: int('How large against the other sections, 1 to 5'),
+          },
+          ['title', 'genres'],
+        ),
       },
       genres: { type: 'array', items: str('Genre name') },
       length: int('Number of songs, up to 100 (default 30)'),
@@ -158,7 +185,7 @@ export const TOOLS = [
     name: 'edit_playlist',
     title: 'Edit a playlist',
     description:
-      'Change a playlist after a review, or at any time: remove songs by id, add songs to a chapter, add or retitle chapters. The listener sees the change at once, with new songs marked, and your note.',
+      'Change a playlist after a review, or at any time: remove songs by id, add songs to a chapter, add or retitle chapters, put everything in another order. The listener sees the change at once, with new songs marked, and your note.',
     annotations: RW,
     _meta: LINK,
     inputSchema: obj(
@@ -190,6 +217,19 @@ export const TOOLS = [
             songs: { type: 'array', items: SONGREF },
           }),
         },
+        layout: {
+          type: 'array',
+          description:
+            'Only to put the playlist in another order: every chapter as it should stand, with the ids of its songs in the order they play',
+          items: obj(
+            {
+              id: str('Existing chapter id, or empty for a new chapter'),
+              title: str('Title'),
+              songs: { type: 'array', items: str('Song id') },
+            },
+            ['title', 'songs'],
+          ),
+        },
         title: str('New title'),
         agent: str('Your name'),
       },
@@ -200,12 +240,12 @@ export const TOOLS = [
     name: 'export_playlist',
     title: 'Export a playlist',
     description:
-      'The playlist as text to take elsewhere: "spotify" is a prompt for Spotify\'s AI playlist that asks for exactly these songs in this order (split into parts if long), "text" a plain list, "csv" a table.',
+      'The playlist as text to take elsewhere. "lines" is one song on each line, to paste into tunemymusic.com, which builds exactly these songs in this order in Spotify, Apple Music, YouTube Music or another service: the best way for a listener. "spotify" is a prompt for Spotify\'s own AI playlist (split into parts if long), which adds notes of its own; "text" a list with the sections; "csv" a table.',
     annotations: RO,
     inputSchema: obj(
       {
         playlist: str('Playlist id or link'),
-        format: str('Which form', { enum: ['spotify', 'text', 'csv'] }),
+        format: str('Which form', { enum: ['lines', 'spotify', 'text', 'csv'] }),
         limit: int('Longest prompt in characters: 2000 in the Spotify app, 1000 through a connector'),
       },
       ['playlist'],
@@ -301,14 +341,25 @@ export class Tools {
   }
   async songs_from(a) {
     const K = this.shelf.kitchen,
-      p = K.findPlace(a.place);
-    if (!p) return fail(`No country or city called "${a.place}" here. Try the country's English name.`);
-    const from = Math.max(1900, Math.min(NOW, +a.from || 1980)),
-      to = Math.max(from, Math.min(NOW, +a.to || from)),
+      p = a.place ? K.findPlace(a.place) : null,
       n = Math.max(1, Math.min(80, +a.limit || 40)),
       g = a.genre ? K.findGenre(a.genre) : null;
+    if (a.place && !p) return fail(`No country or city called "${a.place}" here. Try the country's English name.`);
     if (a.genre && !g)
       return fail(`No genre called "${a.genre}" here. search_library with kind "genre" lists near names.`);
+    if (!p && !g) return fail('Give a place and a year, or a genre.');
+    if (!p) {
+      const one = Math.max(1900, Math.min(NOW, +a.from || 1900)),
+        two = a.from && !a.to ? one : Math.max(one, Math.min(NOW, +a.to || NOW)),
+        o = K.plan({ genres: [g.id], years: [one, two], length: n, taste: 'known' }),
+        L = (await K.genrePool(g.id, o)).filter(c => c.s.year >= one && c.s.year <= two),
+        P = K.pick(L, n, { cap: 3 });
+      return text(
+        `${P.length} songs, ${g.name}, from anywhere, ${one === two ? one : one + ' to ' + two}. ${L.length > P.length ? `${L.length} are available; narrow the years or raise the limit for more.` : ''}\n\n${P.map(c => row(c.s, c.why)).join('\n')}`,
+      );
+    }
+    const from = Math.max(1900, Math.min(NOW, +a.from || 1980)),
+      to = Math.max(from, Math.min(NOW, +a.to || from));
     const o = K.plan({
       legs: [{ place: p.iso, from, to }],
       mix: a.list === 'charts' ? 'charts' : a.list === 'made_there' ? 'home' : 'both',
@@ -469,12 +520,16 @@ export class Tools {
   }
   async draft_playlist(a) {
     const K = this.shelf.kitchen,
-      o = K.plan({ ...a, text: '' });
-    if (!o.legs.length && !o.genres.length)
-      return fail('Give at least one place that is a country or city, or a genre.');
-    const r = await K.cook(o);
+      o = K.plan({
+        ...a,
+        text: '',
+        sections: (a.sections || []).map(s => ({ ...s, years: s.from && [s.from, s.to || s.from] })),
+      });
+    if (!o.legs.length && !o.genres.length && !o.sections.length)
+      return fail('Give at least one place that is a country or city, a section, or a genre.');
+    const r = o.sections.length ? await this.themed(o) : await K.cook(o);
     return text(
-      `A draft of ${r.picks.length} songs. The engine only knows charts and popularity: replace what does not fit the person.\n${r.chapters
+      `A draft of ${r.picks.length} songs. The engine only knows charts and popularity: replace what does not fit.\n${r.chapters
         .map(
           c =>
             `\n## ${c.title}\n${r.picks
@@ -492,6 +547,23 @@ export class Tools {
         )
         .join('\n')}`,
     );
+  }
+  /* A draft that follows a mood: the songs named for a section first, then the best known of its styles. */
+  async themed(o) {
+    const K = this.shelf.kitchen,
+      N = K.shares(o),
+      used = new Set(),
+      artists = new Map(),
+      r = { chapters: [], picks: [], pools: {} };
+    for (const [i, s] of o.sections.entries()) {
+      const id = 'c' + (i + 1),
+        own = [];
+      for (const x of s.songs) own.push(await this.shelf.resolve(x));
+      r.chapters.push({ id, title: s.title });
+      r.pools[id] = await K.sectionPool(s, o, own);
+      r.picks.push(...K.pick(r.pools[id], N[i], { used, artists, spread: false }).map(p => ({ ...p, ch: id })));
+    }
+    return r;
   }
   async start_playlist(a) {
     const id = newId(),
@@ -537,7 +609,7 @@ export class Tools {
   async export_playlist(a) {
     const d = await this.room(a.playlist)?.read();
     if (!d) return fail('No playlist with that id.');
-    const P = exportText(d, a.format || 'spotify', +a.limit || 2000);
+    const P = exportText(d, a.format || 'lines', +a.limit || 2000);
     return text(P.length > 1 ? P.map((p, i) => `Part ${i + 1} of ${P.length}\n${p}`).join('\n\n') : P[0]);
   }
   async suggest_songs(a) {
@@ -607,6 +679,12 @@ const PROMPTS = [
     title: 'A playlist for someone',
     description: "Make a playlist that follows a person's life, then improve it with them.",
     arguments: [{ name: 'who', description: 'Who they are: birth year, places, anything you know', required: true }],
+  },
+  {
+    name: 'playlist_for_an_occasion',
+    title: 'A playlist for a mood or an occasion',
+    description: 'Make a playlist for a dinner, a run, a season or a subject, then improve it with the listener.',
+    arguments: [{ name: 'what', description: 'What it is for, and how it should feel', required: true }],
   },
 ];
 const CORS = {
@@ -732,21 +810,18 @@ export async function mcp(request, shelf, env) {
         return done({ tools: TOOLS }, 36e5);
       case 'prompts/list':
         return done({ prompts: PROMPTS }, 36e5);
-      case 'prompts/get':
-        return p.name === 'playlist_for_someone'
-          ? done({
-              description: PROMPTS[0].description,
-              messages: [
-                {
-                  role: 'user',
-                  content: {
-                    type: 'text',
-                    text: `Make a playlist for this person with the World Music Time Machine tools: ${p.arguments?.who || '(ask me who it is for)'}\n\n${GUIDE}`,
-                  },
-                },
-              ],
-            })
-          : error(id, -32602, 'Unknown prompt: ' + p.name);
+      case 'prompts/get': {
+        const q = PROMPTS.find(x => x.name === p.name);
+        if (!q) return error(id, -32602, 'Unknown prompt: ' + p.name);
+        const ask =
+          q === PROMPTS[0]
+            ? `Make a playlist for this person with the World Music Time Machine tools: ${p.arguments?.who || '(ask me who it is for)'}`
+            : `Make this playlist with the World Music Time Machine tools: ${p.arguments?.what || '(ask me what it is for)'}`;
+        return done({
+          description: q.description,
+          messages: [{ role: 'user', content: { type: 'text', text: `${ask}\n\n${GUIDE}` } }],
+        });
+      }
       case 'resources/list':
         return done(
           {

@@ -369,6 +369,79 @@ button.li:active {
   font-size: 13px;
   line-height: 1.4;
 }
+/* a long list in closed groups */
+.group.fold {
+  overflow: clip;
+}
+.fold section {
+  position: relative;
+  overflow: clip;
+  scroll-margin-top: calc(var(--safe-t) + 8px);
+}
+.fold section + section {
+  border-top: 0.5px solid var(--sep);
+}
+.li.hd {
+  z-index: 1;
+  min-height: 62px;
+  background: var(--bg-2);
+}
+.fold .on > button.hd {
+  position: sticky;
+  top: var(--safe-t);
+  box-shadow: 0 0.5px 0 var(--sep);
+}
+/* while the head is held at the top, the rows end under it and do not show behind the clock; before that the group cuts this off */
+.page .fold .on > button.hd::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  left: 0;
+  height: calc(var(--safe-t) + 1px);
+  background: inherit;
+}
+.li.hd .t {
+  display: block;
+  font-weight: 600;
+}
+.li.hd .cap {
+  display: block;
+}
+.li.hd .chev,
+.covg .chev {
+  transition: transform 0.28s var(--ease);
+}
+.li.hd[aria-expanded='true'] .chev,
+.covg[aria-expanded='true'] .chev {
+  transform: rotate(90deg);
+}
+.li.hd.all {
+  min-height: 0;
+  padding-block: 14px 4px;
+  font-weight: 600;
+}
+.fold .in {
+  animation: unfold 0.28s var(--ease);
+}
+.fold .hd.all + .in {
+  animation: none;
+}
+@keyframes unfold {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+@media (min-width: 900px) {
+  .page .fold .in {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .page .fold .in .li::before {
+    display: none;
+  }
+}
 
 /* ---- artwork ---- */
 .art {
@@ -822,6 +895,10 @@ button.li:active {
 .sheet.in {
   transform: none;
 }
+.sheet.typing {
+  bottom: var(--kb);
+  max-height: calc(var(--left) - var(--safe-t) - 6px);
+}
 .sheet .grab {
   flex: none;
   height: 26px;
@@ -843,6 +920,13 @@ button.li:active {
   align-items: center;
   gap: 10px;
   padding: 0 20px 12px;
+}
+.sheet .sf {
+  flex: none;
+  padding: 4px 20px 10px;
+}
+.sheet.typing .sb {
+  padding-bottom: 20px;
 }
 .sheet .sb {
   flex: 1;

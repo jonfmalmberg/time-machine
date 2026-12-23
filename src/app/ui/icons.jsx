@@ -70,6 +70,8 @@ import grid from 'framework7-icons/svg/square_grid_2x2_fill.svg';
 import bulb from 'framework7-icons/svg/lightbulb_fill.svg';
 import radio from 'framework7-icons/svg/antenna_radiowaves_left_right.svg';
 import expand from 'framework7-icons/svg/arrow_up_left_arrow_down_right.svg';
+import grip from 'framework7-icons/svg/line_horizontal_3.svg';
+import downward from 'framework7-icons/svg/arrow_down.svg';
 
 const RAW = {
   listen: music_house_fill,
@@ -77,6 +79,8 @@ const RAW = {
   playlists,
   history: book,
   expand,
+  grip,
+  downward,
   search,
   play,
   pause,

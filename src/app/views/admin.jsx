@@ -18,11 +18,12 @@ import {
   Skeleton,
   Top,
 } from '../ui/kit.jsx';
-import { core, country, genre, place, songInfo } from '../core/data.js';
+import { core, country, genre, load, place, songInfo } from '../core/data.js';
 import { isOwner, user, profile, sb, signIn, env, dbDown, initials } from '../core/account.js';
 import { plural, ago, toast } from '../core/store.js';
 import { go } from '../core/router.js';
-import { flag } from '../../shared/model.js';
+import { flag, fold } from '../../shared/model.js';
+import { SearchField } from './search.jsx';
 
 const TABS = [
   ['overview', 'Overview'],
@@ -635,6 +636,17 @@ function Songs() {
           ))}
         </div>
         <p class="gf">A song without a known address is looked up in Apple's catalogue the moment someone plays it.</p>
+        <div class="group" style="margin-top:14px">
+          <Li
+            icon="tree"
+            tint="#8d6bff"
+            title="Styles known, not placed yet"
+            sub="Their place and year still have to be looked up"
+            value={C.waiting}
+            chev
+            onClick={() => openSheet(({ close }) => <WaitingSheet close={close} />)}
+          />
+        </div>
       </Sec>
       <div class="two">
         <Sec title="Thinnest countries">
@@ -666,6 +678,50 @@ function Songs() {
         See coverage by decade
       </a>
     </>
+  );
+}
+
+/* Styles known by name whose origin has not been looked up yet, so they are not on the tree or the map. The owner sees them here (23 December:
+   visitors need not). */
+const STAGE = ['Next to be placed', 'Planned', 'Known by name'];
+function WaitingSheet({ close }) {
+  const [L, setL] = useState(null),
+    [t, set] = useState(''),
+    f = fold(t);
+  useEffect(() => {
+    load('waiting.json').then(setL);
+  }, []);
+  const R = (L || []).filter(w => !f || (' ' + fold(w[0])).includes(' ' + f));
+  return (
+    <Sheet
+      title="Not placed yet"
+      onClose={close}
+      head={<SearchField value={t} onInput={set} placeholder="Find a style" auto />}
+    >
+      {!L && <Spin />}
+      {STAGE.map((title, k) => {
+        const S = R.filter(w => w[3] === k);
+        return S.length ? (
+          <section key={k}>
+            <div class="gh" style="margin-left:4px">
+              {title}, {S.length}
+            </div>
+            <div class="group">
+              {S.map(w => (
+                <Li
+                  key={w[0]}
+                  title={w[0]}
+                  sub={[w[1], w[2].length && 'Near ' + w[2].map(g => genre(g).name).join(', ')]
+                    .filter(Boolean)
+                    .join(' ')}
+                />
+              ))}
+            </div>
+          </section>
+        ) : null;
+      })}
+      {L && !R.length && <Empty icon="filter" title="No style by that name" />}
+    </Sheet>
   );
 }
 

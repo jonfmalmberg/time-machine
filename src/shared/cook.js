@@ -96,6 +96,24 @@ const BROAD = {
 };
 const XMAS =
   /christmas|x-?mas|\bno[eë]l\b|navidad|\bnatal\b|natale|weihnacht|santa (claus|baby)|jingle|sleigh|mistletoe|rudolph|let it snow|winter wonderland|silent night|drummer boy|wonderful time of the year|feliz ano|クリスマス|聖誕|圣诞|크리스마스|\bjul(en|e)?\b/i;
+/* What a mood or an occasion asks for when no model is there to think of songs: styles, or words in titles. */
+const MOODS = [
+  [XMAS, 'Christmas', [], ['christmas', 'santa', 'xmas', 'navidad', 'noel']],
+  [/\b(work ?out|gym|running|training|lifting|cycling)\b/i, 'Workout', ['dance music', 'hip hop', 'hard rock']],
+  [/\b(dinner|cooking|kitchen|wine|supper)\b/i, 'Dinner', ['bossa nova', 'jazz', 'soul']],
+  [/\b(party|dancing|dance|wedding|birthday)\b/i, 'Party', ['disco', 'funk', 'dance music', 'pop']],
+  [/\b(road ?trip|driving|drive|highway)\b/i, 'On the road', ['classic rock', 'country', 'soul']],
+  [
+    /\b(sleep|calm|quiet|relax\w*|chill\w*|study\w*|focus|reading|meditat\w*)\b/i,
+    'Quiet',
+    ['ambient', 'classical', 'jazz'],
+  ],
+  [/\b(rainy?|sunday|morning|coffee|breakfast)\b/i, 'Slow morning', ['folk', 'jazz', 'soul']],
+  [/\b(sad|heart ?break|cry|break ?up|lonely)\b/i, 'Heartbreak', ['soul', 'country', 'folk']],
+  [/\b(love|romantic|romance|date|slow dance|valentine\w*)\b/i, 'Love songs', ['soul', 'rnb', 'jazz'], ['love']],
+  [/\b(summer|beach|barbecue|bbq|pool|sunny)\b/i, 'Summer', ['reggae', 'funk', 'bossa nova', 'pop']],
+  [/\b(kids|children|toddlers?|baby)\b/i, 'For children', ["children's songs"]],
+];
 export class Kitchen {
   constructor(file) {
     this.file = file;
@@ -327,6 +345,27 @@ export class Kitchen {
       const a = 1900 + +x[1];
       if (!Y.some(y => Math.abs(y[2] - x.index) < 5)) Y.push([a, a + 9, x.index]);
     }
+    const lately =
+      /\b(?:last|past) (\d{1,2}|two|three|four|five|six|seven|eight|nine|ten|fifteen|twenty|thirty) years\b/i.exec(t);
+    if (lately && !Y.length) {
+      const n =
+        +lately[1] ||
+        {
+          two: 2,
+          three: 3,
+          four: 4,
+          five: 5,
+          six: 6,
+          seven: 7,
+          eight: 8,
+          nine: 9,
+          ten: 10,
+          fifteen: 15,
+          twenty: 20,
+          thirty: 30,
+        }[lately[1].toLowerCase()];
+      Y.push([NOW - n, NOW, lately.index]);
+    }
     const P = [],
       f = ' ' + fold(t) + ' ',
       names = [];
@@ -455,6 +494,10 @@ export class Kitchen {
       if (p) b.roots.push({ place: p.iso, note: x[0].trim() });
     }
     b.legs = b.legs.filter(l => l.from || !b.roots.some(r => r.place === l.place) || b.legs.length === 1);
+    if (!b.legs.length && !b.born && !b.genres.length && !b.artists.length) {
+      const m = MOODS.find(m => m[0].test(t));
+      if (m) b.sections = [{ title: m[1], genres: m[2], words: m[3] || [] }];
+    }
     return b;
   }
   /* "Swedish" is Sweden, "Chilean" is Chile: enough of the common ones, and the rest by how the word begins. */
@@ -568,7 +611,26 @@ export class Kitchen {
       after: +no.after > 1900 ? +no.after : D0.after,
     };
     o.xmas = XMAS.test(o.text) || /holiday|carol/i.test(o.text);
-    const Y = b.years && b.years.length ? [+b.years[0], +(b.years[1] || b.years[0])] : null;
+    const span = y => (y && y.length && +y[0] > 1800 ? [+y[0], +(y[1] || y[0])].sort((p, q) => p - q) : null),
+      Y = span(b.years);
+    /* A list that follows no life: a mood, an occasion, a subject. Its sections stand in the order they play. */
+    o.sections = (b.kind === 'life' ? [] : b.sections || [])
+      .slice(0, 6)
+      .map(s => ({
+        title: String(s.title || '').slice(0, 44) || 'Songs',
+        feel: String(s.feel || '')
+          .replace(/[.\s]+$/, '')
+          .slice(0, 90),
+        share: Math.max(1, Math.min(9, +s.share || 1)),
+        years: span(s.years) || Y,
+        words: (s.words || [])
+          .map(w => fold(w))
+          .filter(w => w.length > 2)
+          .slice(0, 5),
+        songs: [...new Set((s.songs || []).map(x => String(x).slice(0, 120)))].slice(0, 70),
+        ...(this.styled((s.genres || []).slice(0, 5)) || { genres: [], styles: {}, named: {} }),
+      }))
+      .filter(s => s.songs.length || s.genres.length || s.words.length);
     let L = (b.legs || [])
       .map(l => {
         const p = this.findPlace(l.place || '') || this.findPlace(l.city || '');
@@ -609,7 +671,8 @@ export class Kitchen {
       l.from = Math.max(1900, Math.min(NOW, l.from));
       l.to = Math.max(l.from, Math.min(NOW, l.to));
     });
-    if (!L.length && !o.genres.length && (Y || o.born))
+    if (o.sections.length) L = [];
+    if (!L.length && !o.sections.length && !o.genres.length && (Y || o.born))
       L = [
         {
           place: 'US',
@@ -975,6 +1038,41 @@ export class Kitchen {
           : `${this.C.gen[id].name}${s.year ? ', ' + s.year : ''}`,
       }))
       .sort((a, b) => b.v - a.v);
+  }
+
+  /* How many songs each section gets. */
+  shares(o) {
+    const sum = o.sections.reduce((a, s) => a + s.share, 0),
+      N = o.sections.map(s => Math.max(2, Math.round((o.length * s.share) / sum)));
+    for (let k = N.reduce((a, b) => a + b, 0) - o.length; k; k -= Math.sign(k))
+      N[N.indexOf(Math.max(...N))] -= Math.sign(k);
+    return N;
+  }
+  /* What can go into one section of a list without a life: the songs that were thought of by name, as far as they exist (`found`), then the
+     best of the styles, and songs that have the subject in their title (`lines`). */
+  async sectionPool(sec, o, found, lines = []) {
+    const out = new Map(),
+      T = this.tasteOf(o),
+      known = { known: 0.75, mixed: 0.55, deep: 0.25 }[o.taste] || 0.55,
+      in_ = s => !sec.years || !s.year || (s.year >= sec.years[0] - 1 && s.year <= sec.years[1] + 1),
+      put = (s, v) => {
+        if (
+          !s ||
+          out.has(s.id) ||
+          s.tags?.some(x => T.no.has(x)) ||
+          o.avoid.some(a => a && fold(s.title + ' ' + s.artist).includes(fold(a)))
+        )
+          return;
+        if (!o.xmas && (XMAS.test(s.title) || s.tags?.includes('~holiday'))) return;
+        if (!s.prev && !s.dz && !s.yt && !s.ap) v -= 14;
+        out.set(s.id, { s, y: s.year || 0, v, why: '' });
+      };
+    found.forEach((s, i) => s && put(s, 70 - i * 0.5 + s.pop * 0.1 - (in_(s) ? 0 : 40)));
+    lines.forEach(s => in_(s) && put(s, 18 + s.pop * known));
+    for (const g of [...new Set(sec.genres.flatMap(g => sec.styles[g] || [g]))].filter(x => x[0] !== '~').slice(0, 12))
+      for (const c of await this.genrePool(g, { ...o, years: sec.years, genres: sec.genres }))
+        put(c.s, 6 + c.s.pop * known);
+    return [...out.values()].sort((a, b) => b.v - a.v);
   }
 
   /* ---- choosing ---- */

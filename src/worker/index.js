@@ -63,7 +63,7 @@ async function rooms(request, env, url) {
       await room.hand('house');
       return json({ id: n, doc: { ...r.doc, agent: 'house' }, miss: r.miss });
     }
-    if (!String(b.text || '').trim()) return bad('Say who or what it is for.');
+    if (!String(b.text || '').trim()) return bad('Say what it should be.');
     return json({ id: n, doc: await room.start(n, b) });
   }
   if (!ID.test(id)) return bad('Not found', 404);
@@ -89,6 +89,12 @@ async function rooms(request, env, url) {
   if (act === 'edit') {
     const r = await room.edit(b, 'listener');
     return r ? json({ ok: true, miss: r.miss, added: r.added }) : bad('No such playlist', 404);
+  }
+  if (act === 'flow') {
+    if (env.LIMIT && !(await env.LIMIT.limit({ key: 'rev' + (await who(request)) })).success)
+      return bad('One moment, then try again.', 429);
+    const d = await room.order();
+    return d ? json({ ok: true, state: d.state }) : bad('No such playlist', 404);
   }
   if (act === 'hand') {
     const d = await room.hand(b.to);

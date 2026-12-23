@@ -54,17 +54,19 @@ export function json(t) {
   return null;
 }
 
-const READ = `You plan playlists that follow a person's life or a place in time. Turn the request into a plan. Reply with one JSON object and nothing else:
-{"title":"2 to 5 plain words, only if the request is about a genre or a mood","for":"the name if one is given (Fred), else who as written (my aunt), else empty","born":year or null,"legs":[{"place":"country name in English","city":"city or empty","from":year,"to":year,"note":"what they did there, if said"}],"years":[from,to] or null,"artists":["artists they love or that were asked for by name"],"roots":[{"place":"country the parents or family came from","note":"as said, in 2 to 4 words"}],"genres":["plain genre names, only if asked for"],"length":number of songs or null,"taste":"known, mixed or deep","mix":"home (songs made there), charts (what was heard there) or both","include":["Artist - Title, only songs named"],"avoid":["artists they do not want, only if named"],"dislikes":{"genres":["plain names of styles they do not want, only if said"],"after":year or null},"say":"one or two short sentences to whoever asked"}
-Rules. A leg is a place someone lived, worked or visited, with the years they were there. Put legs in time order and let them overlap only if the request says so. If a birth year is given, start at birth and stop near age 32 unless later years are named. If years are missing, make the most ordinary guess. "genres" are the styles they like or asked for, in everyday words (jazz, classical, bossa nova, rock and roll); "after" is only for someone who does not care for newer music. A country only the parents came from is a root, not a leg. A trip or a mood with no person has no birth year. Use mix "both" whenever a person is in it, or the request says heard, danced to, played or popular; "home" only when it asks for the music of a country itself.
-"say" is written in the first person, about what you took as given and the one thing they should correct, for example: "I took Vancouver to be home until 1998 and again from 2003. Tell me if the years are off." No praise, no promises, no exclamation marks.`;
+const READ = `You plan playlists. Turn the request into a plan. Reply with one JSON object and nothing else.
+There are two kinds. "life": it follows a person's life, or asks for the music of a place and time (my dad born 1973, Manila around 1965, Brazil in the 1970s). "theme": everything else: a mood, an occasion, an activity, a season, a sound, a subject, an artist, songs like another song.
+{"kind":"life" or "theme","title":"2 to 5 plain words, only for a theme","for":"the name if one is given (Fred), else who as written (my aunt), else empty","born":year or null,"legs":[{"place":"country name in English","city":"city or empty","from":year,"to":year,"note":"what they did there, if said"}],"years":[from,to] or null,"artists":["artists they love or that were asked for by name"],"roots":[{"place":"country the parents or family came from","note":"as said, in 2 to 4 words"}],"genres":["plain genre names, only if asked for"],"length":number of songs or null,"taste":"known, mixed or deep","mix":"home (songs made there), charts (what was heard there) or both","include":["Artist - Title, only songs named in the request"],"avoid":["artists they do not want, only if named"],"dislikes":{"genres":["plain names of styles they do not want, only if said"],"after":year or null},"sections":[{"title":"1 to 4 plain words","feel":"how it should feel, up to 8 words","share":1 to 5,"genres":["plain genre names"],"years":[from,to] or null,"words":["words a title would have, only for a subject such as rain or trains"],"songs":["Artist - Title"]}],"say":"one or two short sentences to whoever asked"}
+Rules for a life. "sections" is empty. A leg is a place someone lived, worked or visited, with the years they were there. Put legs in time order and let them overlap only if the request says so. If a birth year is given, start at birth and stop near age 32 unless later years are named. If years are missing, make the most ordinary guess. "genres" are the styles they like or asked for, in everyday words (jazz, classical, bossa nova, rock and roll); "after" is only for someone who does not care for newer music. A country only the parents came from is a root, not a leg. Use mix "both" whenever a person is in it, or the request says heard, danced to, played or popular; "home" only when it asks for the music of a country itself.
+Rules for a theme. "legs" is empty and "born" is null. Plan 2 to 5 sections in the order they play, one if the list is short or keeps one even mood, so that the whole opens, builds and comes down as the occasion asks: a party peaks late, a dinner stays under the talk, a workout warms up first. "share" says how much of the list a section takes. Under "songs" name real, released songs you are sure of, about twice as many as the section needs, the best fits first and the best known version of each; at most two by one artist, unless the request is about that artist. Spread them over years, countries and voices where the request leaves room. Never make a song up: each one is looked up, and what does not exist is dropped. Keep every limit in the request, such as years, language, country, new songs only. For taste "deep" name songs that few people know.
+"say" is written in the first person, about what you took as given and the one thing they should correct, for example: "I took Vancouver to be home until 1998 and again from 2003. Tell me if the years are off." or "I took it as a dinner that turns into dancing after the plates are gone." No praise, no promises, no exclamation marks.`;
 export async function plan(env, K, text, given = {}) {
   const rule = K.read(text),
     j = await ask(
       env,
       READ,
       `Request: ${text}\n${Object.keys(given).length ? 'Already known: ' + JSON.stringify(given) : ''}\nThis year is ${new Date().getUTCFullYear()}.`,
-      { max: 2200 },
+      { max: 2600 + 50 * Math.min(80, given.length || 30) },
     );
   const b = j
     ? {
@@ -72,6 +74,7 @@ export async function plan(env, K, text, given = {}) {
         ...clean(j),
         genres: j.genres?.length ? j.genres : rule.genres,
         artists: j.artists?.length ? j.artists : rule.artists,
+        ...(j.sections?.length ? {} : { sections: rule.sections }),
         roots: j.roots?.length ? j.roots : rule.roots,
       }
     : rule;
@@ -89,7 +92,7 @@ export async function plan(env, K, text, given = {}) {
   const o = K.plan({ ...b, ...given, text });
   o.say = String(j?.say || '').slice(0, 320);
   o.model = !!j;
-  if (o.legs.length || !o.title) o.title = title(o, K);
+  if (o.legs.length || !o.title) o.title = o.sections.length && o.title ? o.title : title(o, K);
   return o;
 }
 const clean = j => {
@@ -100,15 +103,17 @@ const clean = j => {
 export const title = (o, K) =>
   o.genres.length && !o.legs.length
     ? o.named?.[o.genres[0]] || K.C.gen[o.genres[0]].name
-    : o.legs.length === 1
-      ? `${o.legs[0].city || K.place(o.legs[0].place).name}, ${o.legs[0].from === o.legs[0].to ? o.legs[0].from : o.legs[0].from + ' to ' + o.legs[0].to}`
-      : o.legs.length
-        ? o.legs
-            .map(l => l.city || K.place(l.place).name)
-            .filter((x, i, L) => L.indexOf(x) === i)
-            .slice(0, 3)
-            .join(' to ')
-        : 'New playlist';
+    : o.sections?.length
+      ? o.sections[0].title
+      : o.legs.length === 1
+        ? `${o.legs[0].city || K.place(o.legs[0].place).name}, ${o.legs[0].from === o.legs[0].to ? o.legs[0].from : o.legs[0].from + ' to ' + o.legs[0].to}`
+        : o.legs.length
+          ? o.legs
+              .map(l => l.city || K.place(l.place).name)
+              .filter((x, i, L) => L.indexOf(x) === i)
+              .slice(0, 3)
+              .join(' to ')
+          : 'New playlist';
 
 const LATE =
   'By this age most people go on with what they already love: prefer the styles they like and records by the artists of their youth to the hits of the day.';
@@ -218,9 +223,97 @@ export async function polish(env, K, o, chapters, songs, pools, { used, artists,
   return out;
 }
 
+/* A list without a life: from songs that can be had, the ones that fit, in an order that flows. */
+const SET = `You finish a playlist. You get the request, its sections with how each should feel and how many songs it takes, and a numbered list of songs that can be had. Reply with one JSON object and nothing else:
+{"sections":[{"id":"c1","songs":[numbers in the order they play]}]}
+Give every section exactly the number of songs it takes, each number at most once. A song may go into another section than the one it is listed under.
+First what fits: whoever asked must feel understood by every song. Leave out what only carries the right word or label, and any second version of a song. Two songs by one artist at most, unless the request is about that artist.
+Then the flow: open with something that sets the tone at once, let energy and tempo move in small steps, save the strongest song of a section for its middle or end, never three slow ones in a row unless the mood is slow, never one artist twice in a row, and close on a song that feels like an ending.`;
+export async function compose(env, K, o, chapters, pools, want, cap) {
+  const N = [],
+    seen = new Set(),
+    text = chapters
+      .map((c, i) => {
+        const L = [];
+        for (const x of pools[i]) {
+          if (L.length >= want[i] * 2.2 + 4) break;
+          if (seen.has(x.s.id)) continue;
+          seen.add(x.s.id);
+          N.push(x);
+          L.push(
+            `${N.length}. ${x.s.title} – ${x.s.artist}${x.s.year ? `, ${x.s.year}` : ''}${x.s.genres?.[0] ? `, ${K.C.gen[x.s.genres[0]]?.name}` : ''}`,
+          );
+        }
+        return `${c.id} "${c.title}"${c.feel ? `, ${c.feel}` : ''}. Takes ${want[i]}.\n${L.join('\n')}`;
+      })
+      .join('\n\n');
+  const j = await ask(
+    env,
+    SET,
+    `Request: ${o.text}${o.taste !== 'mixed' ? `\nTaste: ${o.taste}.` : ''}${loves(o, K)}${dont(o)}\n\n${text}`,
+    { max: 1600 + 22 * want.reduce((a, b) => a + b, 0) },
+  );
+  if (!j?.sections?.length) return null;
+  const used = new Set(),
+    artists = new Map(),
+    out = chapters.map(() => []);
+  for (const s of j.sections) {
+    const i = chapters.findIndex(c => c.id === s.id);
+    if (i < 0) continue;
+    for (const n of s.songs || []) {
+      const x = N[+(n?.n ?? n) - 1],
+        a = x && (x.s.aids[0] || x.s.artist);
+      if (!x || had(used, x.s) || (artists.get(a) || 0) >= cap || out[i].length >= want[i]) continue;
+      note(used, x.s);
+      artists.set(a, (artists.get(a) || 0) + 1);
+      out[i].push(x);
+    }
+  }
+  return { out, used, artists };
+}
+
+/* The same songs in a better order. In a list that follows a life every song stays in its section. */
+const FLOW = `You put the songs of a playlist in the order that flows best. You get what the playlist is for, its sections and its songs with numbers. Reply with one JSON object and nothing else:
+{"sections":[{"id":"section id","songs":[every number, once, in the order they play]}],"say":"one short sentence: the idea of the order"}
+Think of how each song feels: its energy, its tempo, its mood, how it begins and ends. Open with something that sets the tone at once, move in small steps, save the strongest song for the middle or the end of its section, never three slow ones in a row unless the mood is slow, never one artist twice in a row, and close on a song that feels like an ending. "say" is plain: no praise, no exclamation marks.`;
+export async function flow(env, K, doc) {
+  const N = [],
+    life = doc.chapters.some(c => c.place && c.from),
+    text = doc.chapters
+      .map(
+        c =>
+          `${c.id} "${c.title}"${c.feel ? `, ${c.feel}` : ''}\n${doc.songs
+            .filter(s => s.ch === c.id)
+            .map(s => {
+              N.push(s);
+              return `${N.length}. ${s.s[1]} – ${s.s[2]}${s.y ? `, ${s.y}` : ''}`;
+            })
+            .join('\n')}`,
+      )
+      .join('\n\n');
+  const j = await ask(
+    env,
+    FLOW,
+    `Playlist: ${doc.title}${doc.brief?.text ? `\nAsked for: ${doc.brief.text}` : ''}\n${life ? 'Every song stays in its section.' : 'Songs may move to another section where they fit better; keep about as many in each.'}\n\n${text}`,
+    { max: 1600 + 24 * N.length },
+  );
+  if (!j?.sections?.length) return null;
+  const left = new Set(N),
+    L = doc.chapters.map(c => ({ id: c.id, title: c.title, songs: [] }));
+  for (const s of j.sections)
+    for (const n of s.songs || []) {
+      const x = N[+n - 1],
+        c = x && L.find(c => c.id === (life ? x.ch : s.id));
+      if (!c || !left.delete(x)) continue;
+      c.songs.push(x.id);
+    }
+  for (const x of left) L.find(c => c.id === x.ch).songs.push(x.id); // what it forgot stays in its section
+  return { layout: L, say: String(j.say || '').slice(0, 240) };
+}
+
 const REVISE = `You are improving a playlist after its listener judged it. You get the brief, the chapters, what was kept, what was rejected with their comments, and their message. Work out what to change. Reply with one JSON object and nothing else:
 {"say":"one short sentence to the listener: what you understood. The changes themselves are listed after it, so do not name them","remove":["song id, only songs they asked to lose beyond the ones they rejected"],"avoid":["artist names they do not want"],"dislikes":{"genres":["plain names of the styles they do not want, such as hip hop or modern pop"],"after":the year after which new songs stop suiting them, or null},"find":[{"chapter":"chapter id","n":how many,"place":"country or empty","from":year or null,"to":year or null,"genres":["plain names"],"artists":["names they asked for or clearly imply"],"songs":["Artist - Title they asked for"]}],"rename":{"chapter id":"new title, only if they asked"}}
-Rules. Kept songs stay. Replace every rejected song, so the numbers under "find" add up to the rejected songs unless they asked for more or fewer. Read the pattern, not only the words: three rejected ballads mean fewer ballads, and rejections that are all recent chart songs mean "after" is a year before the oldest of them. What they say they do not like must not come back in any form: look in the styles they do like instead, and name those under "genres". If a comment corrects a date or a place, change the years you search. Write "say" plainly: no praise, no exclamation marks, no promises.`;
+Rules. Kept songs stay. Replace every rejected song, so the numbers under "find" add up to the rejected songs unless they asked for more or fewer. Read the pattern, not only the words: three rejected ballads mean fewer ballads, and rejections that are all recent chart songs mean "after" is a year before the oldest of them. What they say they do not like must not come back in any form: look in the styles they do like instead, and name those under "genres". If a comment corrects a date or a place, change the years you search. A playlist about a mood, an occasion or a subject has sections without years: for it name real, released songs under "songs", twice as many as are needed, the best fits first; each is looked up, and what does not exist is dropped. Write "say" plainly: no praise, no exclamation marks, no promises.`;
 export async function revise(env, K, doc, text) {
   const o = doc.brief,
     m = doc.marks,
@@ -231,7 +324,7 @@ export async function revise(env, K, doc, text) {
   return ask(
     env,
     REVISE,
-    `Brief: ${o.text}${o.born ? ` Born ${o.born}.` : ''}\n${dont(o).trim()}${o.genres?.length ? `\nLikes: ${o.genres.map(g => o.named?.[g] || K.C.gen[g]?.name).join(', ')}.` : ''}\nChapters: ${doc.chapters.map(c => `${c.id} "${c.title}" ${c.place ? K.place(c.place)?.name : ''} ${c.from}-${c.to}`).join('; ')}\n\nKept:\n${kept.map(s => `${s.id} [${s.ch}] ${name(s)}, ${s.y}${m[s.id]?.v > 0 ? ' (liked)' : ''}`).join('\n')}\n\nRejected:\n${out.map(s => `${s.id} [${s.ch}] ${name(s)}, ${s.y}${m[s.id].note ? `: "${m[s.id].note}"` : ''}`).join('\n') || 'none'}\n${said.length ? `\nComments on kept songs:\n${said.map(s => `${name(s)}: "${m[s.id].note}"`).join('\n')}` : ''}\n\nTheir message: ${text || '(none)'}`,
+    `Brief: ${o.text}${o.born ? ` Born ${o.born}.` : ''}\n${dont(o).trim()}${o.genres?.length ? `\nLikes: ${o.genres.map(g => o.named?.[g] || K.C.gen[g]?.name).join(', ')}.` : ''}\nChapters: ${doc.chapters.map(c => `${c.id} "${c.title}" ${c.place ? `${K.place(c.place)?.name} ${c.from}-${c.to}` : c.feel || ''}`).join('; ')}\n\nKept:\n${kept.map(s => `${s.id} [${s.ch}] ${name(s)}, ${s.y}${m[s.id]?.v > 0 ? ' (liked)' : ''}`).join('\n')}\n\nRejected:\n${out.map(s => `${s.id} [${s.ch}] ${name(s)}, ${s.y}${m[s.id].note ? `: "${m[s.id].note}"` : ''}`).join('\n') || 'none'}\n${said.length ? `\nComments on kept songs:\n${said.map(s => `${name(s)}: "${m[s.id].note}"`).join('\n')}` : ''}\n\nTheir message: ${text || '(none)'}`,
     { max: 4000, effort: 'medium' },
   );
 }

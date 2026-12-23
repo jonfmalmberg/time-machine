@@ -96,7 +96,7 @@ s, t, H = call('/p/aaaaaaaaaaaa')
 ok('search engines leave playlists alone', 'noindex' in (H.get('X-Robots-Tag') or ''), H.get('X-Robots-Tag'))
 # ---- a playlist: made, marked, sent back, deleted ----
 s, r, _ = call('/api/rooms', {'text': ''})
-ok('an empty request is refused in words', s == 400 and 'who' in r['error'], r)
+ok('an empty request is refused in words', s == 400 and 'should be' in r['error'], r)
 s, r, H = call(
     '/api/rooms',
     {'text': 'For my aunt, born 1958 in Lagos, moved to London in 1984', 'by': 'test', 'given': {'length': 20}},
@@ -137,6 +137,45 @@ had = I + [g['id'] for g in d['gone']]
 s, r, _ = call(f'/api/rooms/{P}', method='DELETE')
 s, r, _ = call('/api/rooms/' + P)
 ok('deleted means gone', s == 404, s)
+# ---- a list that follows no life, and one put in order by hand ----
+s, r, _ = call('/api/rooms', {'text': 'A rainy Sunday morning with coffee', 'by': 'test', 'given': {'length': 14}})
+P = r['id']
+for _ in range(110):
+    s, d, _ = call('/api/rooms/' + P)
+    if d['state'] == 'ready':
+        break
+    time.sleep(1)
+ok('a mood is enough', d['state'] == 'ready' and 12 <= len(d['songs']) <= 15, (d['state'], len(d['songs'])))
+ok('and nobody is given a life', not any(c.get('place') for c in d['chapters']), d['chapters'])
+ok('every song says why it is there', all(x.get('why') for x in d['songs']), [x.get('why') for x in d['songs']])
+I = [x['id'] for x in d['songs']]
+C = d['chapters']
+lay = [
+    {'id': '', 'title': 'New first', 'songs': [I[-1], I[0]]},
+    *({'id': c['id'], 'title': c['title'], 'songs': [x['id'] for x in d['songs'] if x['ch'] == c['id']]} for c in C),
+    {'id': '', 'title': 'Empty', 'songs': []},
+]
+s, r, _ = call(f'/api/rooms/{P}/edit', {'layout': lay})
+s, d, _ = call('/api/rooms/' + P)
+J = [x['id'] for x in d['songs']]
+ok('the order sent is the order kept', J == [I[-1], I[0], *I[1:-1]], (I, J))
+ok(
+    'a new section stands where it was put, and an empty one stays',
+    [c['title'] for c in d['chapters']] == ['New first', *(c['title'] for c in C), 'Empty'],
+    d['chapters'],
+)
+s, r, _ = call(f'/api/rooms/{P}/edit', {'layout': [{'id': C[0]['id'], 'title': 'One', 'songs': J[::-1][:3]}]})
+s, d, _ = call('/api/rooms/' + P)
+ok('an order that forgets songs loses none', sorted(x['id'] for x in d['songs']) == sorted(I), len(d['songs']))
+s, r, _ = call(f'/api/rooms/{P}/flow', {})
+for _ in range(110):
+    s, d, _ = call('/api/rooms/' + P)
+    if d['state'] == 'ready':
+        break
+    time.sleep(1)
+ok('the best flow moves songs and changes none', sorted(x['id'] for x in d['songs']) == sorted(I), len(d['songs']))
+ok('and says what it did', d['log'][-1]['by'] == 'house' and len(d['log'][-1]['text']) > 20, d['log'][-1])
+call(f'/api/rooms/{P}', method='DELETE')
 # ---- the same again with new songs, and a playlist brought from elsewhere ----
 s, r, _ = call(
     '/api/rooms',
@@ -239,6 +278,23 @@ t, _ = tool(
     length=12,
 )
 ok('a draft', t.count(' | ') >= 18, t)
+t, _ = tool('songs_from', genre='Bossa nova', to=1969, limit=20)
+ok('a genre from anywhere', t.count(' | ') >= 20 and 'from anywhere' in t, t)
+t, _ = tool('songs_from', limit=5)
+ok('neither place nor genre is said', 'Give a place' in t, t)
+t, _ = tool(
+    'draft_playlist',
+    length=16,
+    sections=[
+        {'title': 'Food', 'genres': ['Bossa nova', 'Soul'], 'share': 2, 'songs': ['Bill Withers - Lovely Day']},
+        {'title': 'Dancing', 'genres': ['Disco'], 'from': 1975, 'to': 1983},
+    ],
+)
+ok(
+    'a draft for an evening, section by section',
+    '## Food' in t and '## Dancing' in t and 'Lovely Day' in t and t.count(' | ') >= 14,
+    t,
+)
 t, r = tool(
     'start_playlist',
     title='Test',
@@ -285,6 +341,23 @@ t, _ = tool(
 ok('the agent edits', 'Version 2 has 3 songs' in t, t)
 t, _ = tool('export_playlist', playlist=P, format='spotify')
 ok('export', 'El baile de los que sobran' in t, t)
+t, _ = tool('export_playlist', playlist=P)
+ok(
+    'one line for each song, as it is by itself',
+    len(t.split('\n')) == 3 and 'Los Prisioneros - El baile de los que sobran' in t.split('\n'),
+    t,
+)
+t, _ = tool(
+    'edit_playlist',
+    playlist=P,
+    say='Chile first.',
+    layout=[
+        {'id': 'c2', 'title': 'Antofagasta', 'songs': [q['id'] for q in d['songs'] if q['ch'] == 'c2']},
+        {'id': 'c1', 'title': 'Vancouver', 'songs': [q['id'] for q in d['songs'] if q['ch'] == 'c1']},
+    ],
+)
+s, d, _ = call('/api/rooms/' + P)
+ok('an agent puts it in another order', [c['id'] for c in d['chapters']] == ['c2', 'c1'], d['chapters'])
 t, _ = tool('read_playlist', playlist='zzzzzzzzzzzz')
 ok('no such playlist for an agent', 'No playlist' in t, t)
 s, r, _ = rpc('resources/read', {'uri': 'ui://time-machine/playlist.html'})

@@ -59,12 +59,16 @@ for (const q of [WIDE, FLAT])
 
 export const toastMsg = signal(null);
 let tt = 0;
-export function toast(t) {
-  toastMsg.value = { t, k: Date.now() };
+/* `act`: [label, what it does], for a change that can be taken back. */
+export function toast(t, act) {
+  toastMsg.value = { t, act, k: Date.now() };
   clearTimeout(tt);
-  tt = setTimeout(() => {
-    toastMsg.value = null;
-  }, 2600);
+  tt = setTimeout(
+    () => {
+      toastMsg.value = null;
+    },
+    act ? 5000 : 2600,
+  );
 }
 export const hooks = {}; // set by core/passport.js: what else happens when a heart changes
 export function love(s) {

@@ -434,8 +434,13 @@ export function GenreView({ id }) {
           </div>
         </Sec>
       )}
-      {d?.refs?.length > 0 && (
+      {d?.at && (
         <p class="gf" style="margin:26px 0 0">
+          Place: {d.at}.
+        </p>
+      )}
+      {d?.refs?.length > 0 && (
+        <p class="gf" style={d.at ? 'margin:6px 0 0' : 'margin:26px 0 0'}>
           Sources:{' '}
           {d.refs.slice(0, 5).map((u, i) => (
             <span key={i}>

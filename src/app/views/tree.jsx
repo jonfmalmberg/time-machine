@@ -60,6 +60,8 @@ function geometry(t, c) {
     E = t.edges.filter(e => by[e[0]] && by[e[1]]).map(e => ({ a: by[e[0]], b: by[e[1]], w: e[2] }));
   return { G, by, E, bands, H: y };
 }
+/* The years stand under the title, which lies below a phone's clock. */
+const head = C => (C.parentElement.querySelector('.ttop')?.offsetTop ?? 8) + 66;
 export function TreeView() {
   const { d: t } = useLoad(() => load('tree.json'), []),
     c = core.value,
@@ -101,6 +103,7 @@ export function TreeView() {
     const r = Math.min(2, devicePixelRatio || 1),
       w = C.clientWidth,
       h = C.clientHeight,
+      top = head(C),
       edge = shape.value === 'flat' ? C.parentElement.querySelector('.ttop')?.offsetLeft || 14 : 14; // clear of a phone's camera
     if (C.width !== Math.round(w * r) || C.height !== Math.round(h * r)) {
       C.width = Math.round(w * r);
@@ -150,7 +153,7 @@ export function TreeView() {
       if (Z > 0.3) {
         g.globalAlpha = K ? 0.28 : 0.5;
         g.font = `600 ${Math.min(14, 11 + Z)}px ${ui}`;
-        const y = Math.max(y0 + 17, Math.min(y1 - 6, 96));
+        const y = Math.max(y0 + 17, Math.min(y1 - 6, top + 22));
         g.fillText(b.name, edge, y);
         fits(edge, y, g.measureText(b.name).width);
       }
@@ -227,7 +230,7 @@ export function TreeView() {
     /* the years stay in sight */
     g.globalAlpha = 0.92;
     g.fillStyle = bg;
-    g.fillRect(0, 0, w, 74);
+    g.fillRect(0, 0, w, top);
     last = -99;
     g.textAlign = 'center';
     g.font = `600 12px ${rd}`;
@@ -237,10 +240,10 @@ export function TreeView() {
       last = x;
       g.globalAlpha = 0.6;
       g.fillStyle = fg;
-      g.fillText(k < 0 ? `${-k} BCE` : k === 0 ? '1' : k, x, 66);
+      g.fillText(k < 0 ? `${-k} BCE` : k === 0 ? '1' : k, x, top - 8);
     }
     g.globalAlpha = 0.1;
-    g.fillRect(0, 74, w, 0.5);
+    g.fillRect(0, top, w, 0.5);
     g.globalAlpha = 1;
   };
   const soon = () => {
@@ -259,7 +262,8 @@ export function TreeView() {
     const cw = W0 * V.s,
       ch = geo.H * V.s;
     V.x = cw < w ? (w - cw) / 2 : Math.max(w - cw - 40, Math.min(30, V.x));
-    V.y = ch < h - 160 ? 84 : Math.max(h - ch - 190, Math.min(90, V.y));
+    const top = head(C);
+    V.y = ch < h - 160 ? top + 10 : Math.max(h - ch - 190, Math.min(top + 16, V.y));
   };
   const fly = (to, ms = 620) => {
     const V = v.current,
@@ -292,7 +296,7 @@ export function TreeView() {
       w = C.clientWidth,
       h = C.clientHeight,
       min = Math.min(w / W0, (h - 200) / geo.H);
-    v.current = { s: Math.max(min, w / W0), min, x: 0, y: 84 };
+    v.current = { s: Math.max(min, w / W0), min, x: 0, y: head(C) + 10 };
     clamp();
     draw();
     if (sel) setTimeout(() => focus(sel), 60);
@@ -477,11 +481,10 @@ function FindGenre({ close, pick }) {
           .sort((a, b) => b.pop - a.pop)
           .slice(0, 30);
   return (
-    <Sheet title="Find a genre" onClose={close}>
+    <Sheet title="Find a genre" onClose={close} head={<SearchField value={q} onInput={set} placeholder="Genre" auto />}>
       {shut => (
         <>
-          <SearchField value={q} onInput={set} placeholder="Genre" auto />
-          <div class="group" style="margin-top:12px">
+          <div class="group">
             {L.map(g => (
               <button
                 key={g.id}

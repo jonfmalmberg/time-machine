@@ -23,7 +23,7 @@
 {"id":"LV","name":"Latvia","region":"eur","lat":56.85,"lon":24.91,"zoom":6.14},
 {"id":"LT","name":"Lithuania","region":"eur","lat":55.33,"lon":23.89,"zoom":6.47},
 {"id":"PL","name":"Poland","region":"eur","langs":["pl"],"lat":52.13,"lon":19.39,"zoom":5.24},
-{"id":"CZ","name":"Czechia","region":"eur","langs":["cs"],"map_names":["Czech Rep.","Czech Republic","Czechia"],"lat":49.73,"lon":15.31,"zoom":5.94,"the":true},
+{"id":"CZ","name":"Czechia","region":"eur","langs":["cs"],"map_names":["Czech Rep.","Czech Republic","Czechia"],"lat":49.73,"lon":15.31,"zoom":5.94},
 {"id":"SK","name":"Slovakia","region":"eur","lat":48.71,"lon":19.48,"zoom":6.23},
 {"id":"HU","name":"Hungary","region":"eur","langs":["hu"],"lat":47.16,"lon":19.4,"zoom":5.83},
 {"id":"RO","name":"Romania","region":"eur","langs":["ro"],"lat":45.85,"lon":24.97,"zoom":5.12},
