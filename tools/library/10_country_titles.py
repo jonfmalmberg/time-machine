@@ -36,7 +36,9 @@ print('recordings',n,round(time.time()-t0),flush=True)
 must=collections.defaultdict(set); mbo={}; src={}
 for l in open('artists_mb.jsonl',encoding='utf-8'): j=json.loads(l); mbo[j['id']]=j['mb']
 for f in ('apple_src1.tsv','apple_src2.tsv'):
-    for l in open(f): a,cc,who=l.split(); src[a]=mbo.get(who,who)
+    for l in open(f):
+        a,cc,who=l.split(); m=mbo.get(who) or (who if not who.startswith('a_') else None)
+        if m: src[a]=m
 for f in ('apple_artists.jsonl','apple_artists2.jsonl'):
     for l in open(f,encoding='utf-8'):
         j=json.loads(l); m=src.get(j['a'])

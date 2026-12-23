@@ -2,11 +2,12 @@
 import { render } from 'preact';
 import { useEffect } from 'preact/hooks';
 import { at, match, oldLink, go } from './core/router.js';
-import { start, core, country, genre } from './core/data.js';
+import { start, core, country, genre, onMoved } from './core/data.js';
 import { finishSignIn, user, env } from './core/account.js';
 import { pullLoves } from './core/passport.js';
 import { Shell } from './ui/shell.jsx';
-import { now } from './core/player.js';
+import { now, playing } from './core/player.js';
+import { toast } from './core/store.js';
 import { Listen, NowView } from './views/listen.jsx';
 import { GlobeView } from './views/globe.jsx';
 import { PlaceView } from './views/place.jsx';
@@ -38,6 +39,7 @@ function App(){
   if(!c) return <Shell><main class="page" /></Shell>;
   return <Shell>{hit ? hit.view(hit.p) : <main class="page narrow"><h1 class="big" style="margin-top:20vh">Nothing at this address</h1><p class="lead" style="margin:10px 0 24px">The link may be old, or cut short.</p><a class="btn prime" href="/">Go to the start</a></main>}</Shell>; }
 
+onMoved.fn = () => { if(playing.value) toast('There is a newer version. Reload to see it.'); else location.reload(); };
 (async () => { const after = await finishSignIn(); oldLink(); if(after) go(after, { replace: true });
   try{ await start(); }catch(e){ document.getElementById('app').innerHTML = '<div class="page narrow" style="padding-top:26vh"><h1 class="h1">The music did not load</h1><p class="lead" style="margin:8px 0 22px">Check the connection and try again.</p><button class="btn prime" onclick="location.reload()">Try again</button></div>'; return; }
   document.getElementById('boot')?.remove(); render(<App />, document.getElementById('app')); if(user.value) setTimeout(pullLoves, 2500);

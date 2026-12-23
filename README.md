@@ -1,61 +1,52 @@
 # World Music Time Machine
 
-Pick a place and a year and hear what people there were listening to. The site explores world music history as a family tree, a map and a timeline, and writes playlist prompts for a place and time or for a genre.
+Spin the globe, pick a year, and hear it. Ask for a playlist for someone, judge it by ear, and send it back until it is right.
 
-## Layout
-
-| Path | What it is |
-| :- | :- |
-| `src/template.html` | The page: markup, core styles and core script. |
-| `src/mods/NN_name.js`, `.css` | Feature modules, added to the page in file-name order. |
-| `data/` | The music data: songs, artists, genres, places and research state as records with keys (see `docs/ARCHITECTURE.md`). One record per line so changes show up clearly in a diff. |
-| `build.py` | Joins the three into `dist/index.html`. Standard-library Python only. |
-| `serve.py` | Runs the site on your own computer and rebuilds on every change. |
-| `db/*.sql` | Database changes for Supabase, in order. See `db/README.md`. |
-| `tests/smoke.py` | Loads the built page at phone and desktop size, opens every tab, fails on any script error. |
-| `tests/account.py` | Checks accounts, travels and the admin page with a stand-in for the sign-in library. |
-
-`dist/` is build output and is never committed.
+The site holds 167,000 songs from 215 countries and territories, with the charts of 53 countries. Songs play in the page. A playlist is made by the agent that comes with the site, or by your own assistant through a connector, and both work on the same list you see.
 
 ## Run it on your computer
 
+You need Python 3.10 or later and Node 20 or later.
+
 ```
+npm ci
 python3 serve.py            # then open http://localhost:8000
 ```
 
-Needs Python 3 only. A local copy talks to the dev database.
+It rebuilds when a file changes. A local copy uses the test accounts, keeps its playlists on your computer, and makes them by rule, because the language model runs on the site only.
 
-## Build and test
+## Test it
 
 ```
-python3 build.py
-python3 tests/smoke.py    # needs Python Playwright with Chromium
-python3 tests/account.py
-bash db/test.sh           # needs a local Postgres server
+python3 tests/run.py        # everything, about four minutes
+python3 tests/run.py quick  # without the browser and the database
 ```
 
-Open `dist/index.html` in a browser, or serve the `dist` folder from any static host.
+The browser checks need Playwright for Python with Chromium. The database checks need a local Postgres server and are left out without one.
 
-## Branches
+## Where things are
 
-- `main` is production. It changes only when the owner approves a release from `dev`.
-- `dev` holds finished, approved features and must always run.
-- Each feature is built on its own branch and squash-merged into `dev` once the owner approves it. Unfinished work stays on its feature branch.
+| Path | What it is |
+| :- | :- |
+| `src/app/` | The app: `core/` what it knows, `ui/` the pieces, `views/` the screens, `styles/` the look |
+| `src/shared/` | What the app and the server must agree on, the playlist engine among it |
+| `src/worker/` | The server: playlists, the site's agent, the connector for outside agents |
+| `src/widget/` | The playlist player that opens inside a chat |
+| `data/` | The library: songs, artists, charts, genres and places, one record per line |
+| `tools/` | Scripts that collect songs and charts from open sources, and cut the library into files for the page |
+| `db/` | The rules of the accounts database, as numbered files |
+| `docs/` | The plan, how it is built and why, and what was decided |
 
-Pull requests are welcome; open them against `dev`.
+Start with [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for how it works, and [`docs/ROADMAP.md`](docs/ROADMAP.md) for what is next.
 
-## Builds
+## Connect an assistant
 
-Cloudflare builds and publishes every push: `main` to the live site, every other branch to its own preview address (`<branch>-time-machine…workers.dev`). Builds are a limited free allowance, so:
+The connector's address is the site's own with `/mcp` at the end. It speaks the Model Context Protocol and needs no sign-in. The tools are described in [`src/worker/mcp.js`](src/worker/mcp.js).
 
-- Work is built and tested locally (`build.py`, `tests/`, `db/test.sh`) and pushed once per review round, not once per change.
-- Pushes that touch only `db/`, `tests/` or `*.md` files should not build at all: set **Build watch paths** in Cloudflare to exclude `db/*`, `tests/*` and `*.md`.
-- Data updates (`data/`) change the site, so they do build; they are batched into one push.
+## Sources
 
-## Loads from other sites
-
-Google Fonts, jsDelivr (world map outlines, satellite image fallback, the sign-in library for people who sign in) and Supabase (sign-in, tester data, the anonymous usage log). Album art from MusicBrainz and the Cover Art Archive is switched off for now (`COVERS_ENABLED` in `src/template.html`). Links open YouTube, Google, Wikipedia and TuneMyMusic in a new tab.
+Songs, artists and years: [MusicBrainz](https://musicbrainz.org) (core data CC0; tags CC BY-NC-SA). Listening counts: [ListenBrainz](https://listenbrainz.org) and [Deezer](https://www.deezer.com). Charts: Wikipedia and the pages it cites, each named beside its entry. Previews and artwork: Apple Music, provided courtesy of iTunes, and Deezer; streamed, never stored. Earth: NASA Blue Marble and Black Marble. Borders: Natural Earth.
 
 ## Licence
 
-MIT. See `LICENSE`.
+The code is under the MIT licence, see [`LICENSE`](LICENSE). The data keeps the terms of its sources.

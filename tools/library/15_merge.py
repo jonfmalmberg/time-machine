@@ -102,7 +102,45 @@ for s in songs.values():
 for s in songs.values():                                                 # whoever is credited by hand is kept as a record of our own
     for c in s['credits']: arts[c['artist']].pop('added', None)
 print('credits split', len(split), 'two spellings joined', len(same_as), [(arts[a]['name'], arts[w]['name']) for a, w in list(same_as.items())[:30]], [(arts[a]['name'], [arts[x]['name'] for x, _ in P]) for a, P in list(split.items())[::max(1, len(split) // 40)]])
-n = collections.Counter(c['artist'] for s in songs.values() for c in s['credits']); G = collections.defaultdict(list)
+# ---- an artist without a match whose name is another name of one we have: 周璇 and Zhou Xuan, 罗大佑 and Lo Ta-yu ----
+n = collections.Counter(c['artist'] for s in songs.values() for c in s['credits']); T_ = collections.defaultdict(set)
+tight = lambda x: key(x).replace(' ', '')
+for s in songs.values():
+    for c in s['credits']: T_[c['artist']] |= {k.replace(' ', '') for k in keys(s['title'])}
+known = {m for a, m in mb_of.items() if a in n}; idx = collections.defaultdict(set); numof = {}
+for l in open(DUMP + 'artist', encoding='utf-8'):
+    r = l.split('\t', 3)
+    if r[1] in known: numof[int(r[0])] = r[1]; idx[tight(r[2])].add(r[1])
+for l in open(DUMP + 'artist_alias', encoding='utf-8'):
+    r = l.split('\t', 4)
+    if int(r[1]) in numof: idx[tight(r[2])].add(numof[int(r[1])])
+idx.pop('', None); cand = {}
+for a, r in arts.items():
+    if a in mb_of or a not in n or r['name'].startswith('Various'): continue
+    L = set().union(*[idx.get(tight(x), set()) for x in halves(r['name']) + halves(r.get('alias') or '')])
+    if len(L) == 1: cand[a] = next(iter(L))
+# the name alone is not proof: at least one of our titles must be among that artist's recordings, unless it is the same name written
+# with other characters, or nobody else on MusicBrainz goes by it
+WN = {tight(x) for a in cand for x in halves(arts[a]['name'])}; bear = collections.defaultdict(set)
+for f, i, j in (('artist', 0, 2), ('artist_alias', 1, 2)):
+    for l in open(DUMP + f, encoding='utf-8'):
+        r = l.split('\t', 4); q = tight(r[j]) if len(r[j]) < 60 else ''
+        if q in WN: bear[q].add(r[i])
+only = lambda a: any(len(bear[tight(x)]) == 1 and len(tight(x)) > (5 if latin(x) else 2) for x in halves(arts[a]['name']))
+back = {m: i for i, m in numof.items()}; need = {back[m] for m in cand.values()}; cr = collections.defaultdict(set); have = collections.defaultdict(set)
+for l in open(DUMP + 'artist_credit_name', encoding='utf-8'):
+    r = l.split('\t', 4)
+    if int(r[2]) in need: cr[r[0]].add(numof[int(r[2])])
+for l in open(DUMP + 'recording', encoding='utf-8'):
+    r = l.split('\t', 4)
+    if r[3] in cr:
+        for m in cr[r[3]]: have[m] |= {k.replace(' ', '') for k in keys(r[2])}
+alike = lambda a, m: not latin(arts[a]['name']) and tight(arts[a]['name']) == tight(mbname.get(m, ''))
+# read by the lead on 23 December 2026: our titles for these are the romanised names of songs of theirs ("Jiang Nan" is 江南)
+SEEN = {'Zhou Xuan', 'JJ Lin', 'Mayday', 'Sung Si-kyung', 'Kan', 'DDT', 'Agatha Christie', 'J. Arie', 'Tuki', 'Eito', 'Kara', 'China Dolls', 'Tokio', 'W-inds', 'The Blue Hearts', 'Yolka', 'Marinella', 'Tube', 'The Peanuts', 'Kino', 'Samul Nori'}
+joined = {a: m for a, m in cand.items() if arts[a]['name'] in SEEN or T_[a] & have[m] or alike(a, m) or only(a)}; mb_of.update(joined)
+print('another name of an artist we have', len(joined), 'not proved', [(arts[a]['name'], mbname.get(m)) for a, m in cand.items() if a not in joined])
+G = collections.defaultdict(list)
 for a in arts:
     if a in mb_of and arts[a].get('added') != 'catalogue': G[mb_of[a]].append(a)
 to = {}; odd = []
@@ -113,6 +151,35 @@ for m, L in G.items():
         to[a] = k; x, y = norm(arts[k]['name']), norm(arts[a]['name'])
         if latin(x) and latin(y) and fuzz.token_set_ratio(x, y) < 70: odd.append((arts[k]['name'], arts[a]['name'], mbname.get(m)))
 print('artists', len(arts), 'folded into another', len(to)); print('least alike:', len(odd), odd[:60])
+# ---- one song under a romanised title and under its own: "Qing Hua Ci" is 青花瓷 ----
+from roman import roman, loose, plain, bones, bones_of, script
+lead = lambda s: to.get(s['credits'][0]['artist'], s['credits'][0]['artist']) if s['credits'] else ''
+home = {}
+for l in open(os.path.join(CACHE, 'mb_artist_country.tsv'), encoding='utf-8'): r = l.split('\t'); home[r[1]] = r[3]
+OWN = collections.defaultdict(dict)                                      # artist -> their titles in their own script, with how often each was released
+gidn = {v[0]: m for m, v in KEEP.items()}; mine_ = {mb_of[a] for a in arts if a in mb_of and not latin(mbname.get(mb_of[a], ''))}
+for j in lines('c2_titles.jsonl'):
+    m = gidn.get(j[0])
+    if m in mine_ and not latin(j[2]) and '(' not in j[2]: OWN[m][j[2]] = max(OWN[m].get(j[2], 0), j[3])
+for s in songs.values():
+    m = mb_of.get(lead(s))
+    if m in mine_ and not latin(s['title']) and len(halves(s['title'])) > 1: OWN[m].setdefault(next(h for h in halves(s['title'])[1:] if not latin(h)), 1)
+renamed = []
+for k, s in songs.items():
+    m = mb_of.get(lead(s)); t = s['title']
+    if m not in OWN or not latin(t): continue
+    best = (0, 0, '')
+    for o, c in OWN[m].items():
+        q = script(o)
+        if q in ('ar', 'he'):
+            a, b = bones_of(o), bones(t).replace('j', 'g'); b = b.replace('f', 'p') if q == 'he' else b
+            v = 100 if a == b and len(a) > 2 else 0
+        else:
+            a, b = loose(roman(o, home.get(m, '')), q), loose(plain(re.sub(r'\(.*?\)', '', t)), q); v = fuzz.ratio(a, b) if len(b) > 3 else 0
+            if v < (92 if len(b) < 9 else 86): v = 0
+        best = max(best, (v, c, o))
+    if best[0]: renamed.append((t, best[2], arts[lead(s)]['name'], round(best[0]))); s['title'] = best[2] if home.get(m) in ('CN', 'TW', 'HK', 'SG') else f'{best[2]} ({t})' if '(' not in t else best[2]
+print('romanised titles given their own', len(renamed)); print(renamed)
 def credit(c):
     a = c['artist']; k = to.get(a)
     if not k: return c
@@ -124,9 +191,9 @@ links = collections.Counter(); hand = set()
 for r in rows('data/links/c/*/*.json'): links[r['song']] += 1
 for r in rows('data/links/g/*.json'):
     if r.get('song'): links[r['song']] += 3; hand.add(r['song'])
-B = collections.defaultdict(list)
+B = collections.defaultdict(list); T = collections.defaultdict(list)
 for k, s in songs.items():
-    t = key(s['title']); A = {c['artist'] for c in C2[k]}
+    t = key(s['title']); A = {c['artist'] for c in C2[k]}; T[t].append(k)
     for a in A: B[(a, t)].append(k)
 par = {}
 def root(k):
@@ -144,7 +211,21 @@ for (a, t), L in B.items():
             if X <= Y or Y <= X or M1 == M2:                           # same artists, or one list names a guest the other leaves out
                 y1, y2 = [(songs[q].get('released') or {}).get('year') or yr.get(q) for q in (x, y)]
                 if X != Y and y1 and y2 and abs(y1 - y2) > 6: continue  # a later version with a guest is another recording
+                if X != Y and any(z not in (x, y) and Z.isdisjoint(min(X, Y, key=len)) and Z < max(X, Y, key=len) for z in T.get(t, ()) for Z in [{c['artist'] for c in C2[z]}]): continue  # two artists charted with the same song, and the list names both
                 join(x, y)
+# titles in Arabic, Persian and Hebrew are romanised in every way there is: compare them without vowels
+Q = collections.defaultdict(list); alike_ = []
+for k, s in songs.items():
+    m = mb_of.get(to.get(s['credits'][0]['artist'], s['credits'][0]['artist'])) if s['credits'] else None
+    if m not in mine_ or script(mbname.get(m, '')) not in ('ar', 'he'): continue
+    for h in halves(s['title'])[-2:] if len(halves(s['title'])) > 1 else [s['title']]:
+        b = bones_of(h) or bones(h).replace('j', 'g')
+        if script(mbname[m]) == 'he': b = b.replace('f', 'p')
+        if len(b) > 2: Q[(m, b)].append(k)
+for L in Q.values():
+    for y in dict.fromkeys(L[1:]):
+        if y != L[0] and root(y) != root(L[0]): alike_.append((songs[L[0]]['title'], songs[y]['title'])); join(L[0], y)
+print('the same but for the vowels', len(alike_), alike_)
 R = collections.defaultdict(list)
 for k in songs:
     if rec.get(k): R[rec[k]].append(k)

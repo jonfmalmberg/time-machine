@@ -30,7 +30,7 @@ def runner(port):
 
 if __name__ == '__main__':
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
-    build.build(dev=True); p = subprocess.Popen(runner(port), cwd=ROOT); print(f'http://localhost:{port}  (Ctrl+C to stop)'); seen = stamp()
+    build.build(dev=True); p = subprocess.Popen(runner(port), cwd=ROOT, env={**os.environ, 'WRANGLER_HIDE_BANNER': 'true'}); print(f'http://localhost:{port}  (Ctrl+C to stop)'); seen = stamp()
     try:
         while p.poll() is None:
             time.sleep(1); now = stamp()

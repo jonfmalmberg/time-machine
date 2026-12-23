@@ -31,6 +31,13 @@ def key(t):
     if _cc is None:
         import opencc; _cc = opencc.OpenCC('t2s')
     return _cc.convert(k)
+def halves(t):
+    """A title or name with its reading in brackets, "الأطلال (El Atlal)", is known by either half. Returns every form it may be met in."""
+    m = re.match(r'^(.+?)\s*[(（\[]([^()（）\[\]]+)[)）\]]\s*$', t or '')
+    return [t, m[1], m[2]] if m and latin(m[1]) != latin(m[2]) else [t]
+def keys(t):
+    """All the ways a title may be compared, the plain one first."""
+    return list(dict.fromkeys(k for k in map(key, halves(t)) if k))
 def dump(path, L):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w', encoding='utf-8') as g:

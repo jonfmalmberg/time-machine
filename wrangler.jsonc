@@ -9,8 +9,9 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "html_handling": "none",
-    "run_worker_first": ["/*", "!/d/*", "!/a/*", "!/earth/*"]
+    // "/" is not turned into index.html here: page addresses have no file, so they reach the Worker, which fills in the
+    // title and picture a shared link shows. A file that is missing reaches it too, and is answered with a 404 nobody keeps.
+    "html_handling": "none"
   },
   "exports": {
     "Room": { "type": "durable-object", "storage": "sqlite" },

@@ -4,8 +4,13 @@ import { song, fold, bucket } from '../../shared/model.js';
 const BASE = '/d/' + __DATA__ + '/';
 const files = new Map();
 export function load(path){
-  if(!files.has(path)) files.set(path, fetch(BASE + path).then(r => r.ok ? r.json() : null).catch(e => { files.delete(path); throw e; }));
+  if(!files.has(path)) files.set(path, get(path).catch(e => { files.delete(path); throw e; }));
   return files.get(path); }
+/* A missing file means there is none, or that the site has moved to a newer library since this page was opened. The files that
+   are always there get a second try, because a new version takes a moment to reach every server. */
+async function get(path, again){ const r = await fetch(BASE + path, again ? { cache: 'reload' } : undefined); if(r.ok) return r.json(); if(r.status !== 404) throw new Error('The library did not answer (' + r.status + ').'); moved(); if(!path.includes('/') && !again){ await new Promise(ok => setTimeout(ok, 1500)); return get(path, true); } return null; }
+let asked = 0; export const onMoved = { fn: () => location.reload() };       // main.jsx decides what to do while a song plays
+async function moved(){ if(Date.now() - asked < 6e4) return; asked = Date.now(); try{ const v = (await (await fetch('/api/health', { cache: 'no-store' })).json()).data; if(v && v !== __DATA__ && sessionStorage.getItem('wmtm.moved') !== v){ sessionStorage.setItem('wmtm.moved', v); onMoved.fn(); } }catch(e){} }
 export const core = signal(null);
 export const songs = new Map();
 export function keep(s){ const o = songs.get(s.id); if(o){ for(const k in s) if(s[k] && !o[k]) o[k] = s[k]; return o; } songs.set(s.id, s); return s; }

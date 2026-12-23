@@ -2,85 +2,55 @@
 
 Read this before changing anything. The owner is Jon (GitHub `jonfmalmberg`).
 
-## Start here, every session
-1. `docs/vision/` holds dated records of what the owner wants and why. Their text is not rewritten: a change of direction is a new dated file, and anything in a record later found wrong gets a dated correction added inline at that spot. Errors are never left standing uncorrected. Read the newest, and the two founding ones if you have not: `2026-11-23-origins.md` (where the app came from and what it is) and `2026-11-23-direction.md` (where it is going). `2026-11-23-positioning.md` says how people should meet the app: a way to explore the world's music, not a prompt generator.
-2. `docs/PRINCIPLES.md`: how to judge a choice when no rule covers it.
-3. `docs/ARCHITECTURE.md`: how the site is built and why, written for the owner. Update it in the same change as any work that alters the data model, the database, the tests or how the parts fit.
-4. `docs/ROADMAP.md`: the plan and its order. GitHub milestones and issues track the same items; keep the two in step.
-5. `docs/DECISIONS.md`: the lead's standing choices with their reasons and what is not known. Add an entry whenever a choice is made that later work depends on (a rule, an ordering, a grouping, a method). If you cannot say why something is the way it is, find out or record that it is not known.
-6. `docs/WORKLOG.md`: add an entry at the end of every session (what was done, what was decided and why, what is untested).
-The app only succeeds if it feels good to use. Rules here are a floor; the vision record is the intent.
+**The purpose:** spin the globe, pick a year, and hear it; ask for a playlist for someone, judge it by ear, and send it back until it is right. Work that serves none of the three (exploring by place and time, making a playlist with an agent, understanding where music came from) does not belong.
 
-## Run, build, test (all local, no Cloudflare build used)
-- `python3 serve.py` builds, serves http://localhost:8000 and rebuilds on every change to `src/` or `data/`.
-- `python3 build.py` writes `dist/index.html` (never committed).
-- `python3 tests/smoke.py` and `python3 tests/account.py` need Python Playwright with Chromium.
-- `python3 tests/data.py` checks the music data against the data model's rules (standard library only).
-- `python3 tests/layout.py` checks the stored tree layout with the layout method (`tools/layout/optimise.py`; standard library only).
-- `python3 tests/links.py` checks shareable links: opening an address puts the app in its state, the address follows the state, Copy link (Python Playwright with Chromium).
-- `bash db/test.sh` checks the database access rules on a throwaway local Postgres.
-- `python3 tests/evidence.py` checks the evidence-check script against pages the owner has looked at himself. It needs web access; run it after any change to `tools/check_evidence.py`.
-- All tests must pass before anything is pushed.
+## Start here
+1. `docs/vision/`: dated records of what the owner wants and why. Read the newest, `2026-12-23-listen-and-agent.md`. Their text is not rewritten; a change of direction is a new file, and an error gets a dated correction inline.
+2. `docs/ROADMAP.md`: the plan. Admin, Plan is drawn from it, so keep the form `- [x] 1.2 **Title.** Detail.` (x done, ~ partly, blank to do, - dropped).
+3. `docs/ARCHITECTURE.md`: how it is built, for the owner. Change it in the same commit as the shape it describes.
+4. `docs/DECISIONS.md`: standing choices with their reasons. Add an entry when later work will depend on a choice. If you cannot say why something is as it is, find out or write that it is not known.
+5. `docs/PRINCIPLES.md`: how to judge when no rule covers it.
+6. `docs/WORKLOG.md`: an entry at the end of every session: what was done, what is untested.
 
-## Branches and approval
-- `main` is the live site and changes only when the owner explicitly approves a release; `dev` is where testing goes: it holds what is ready for the owner to try, and he tests it at dev's preview address.
-- The lead works on local branches that are never pushed, shows layout changes as screenshots made locally, then merges into `dev` and pushes `dev` once per review round. There is no `review` branch.
-- `dev` must always run: all tests pass before it is pushed. A release is `main` moved forward to `dev`.
-- Helper branches (`helper/...`) touch `work/` alone and do not build.
-- Owner, 28 Nov: "You can make as many branches as is appropriate for a good and efficient and long lasting workflow, we just want to avoid unnecessary cloudflare builds." Other branches may therefore be pushed when they serve the work; a push that changes `src/`, `data/`, `build.py` or `wrangler.jsonc` on any branch spends a build, so such pushes stay rare.
-- Work that is held back from the site lives in `paused/` on `dev` (see `paused/README.md`); the build does not read it.
+## Commands
+- `python3 serve.py` runs the site on this computer and rebuilds on every change.
+- `python3 build.py` builds into `dist/` (never committed). `--dev` leaves the script readable.
+- `python3 tests/run.py` runs every check. All must pass before a push; `quick` is enough while working.
+- `npm run format` lays out the code. Run it before a commit.
+- `npx wrangler dev` offers to install another tool, `cf`. That needs the owner's yes; ignore it.
 
-## Cloudflare builds are a limited free allowance
-- Every push that changes `src/`, `data/`, `build.py` or `wrangler.jsonc` builds. Work and test locally; push `dev` only when there is something for the owner to review, once per review round.
-- Batch data updates (`data/`) into one push.
-- A change to how something looks goes to the owner first as before-and-after screenshots (phone width), made locally. It is pushed only after he has reacted to the pictures. A build is not spent on a first impression of a layout.
-- One demo per review round: everything waiting for the owner goes onto `dev`, pushed once. Not one branch and one build per feature.
+## Branches and releases
+- `main` is the live site and moves only when the owner approves a release. `dev` is the test site and must always run. `checkpoint/2026-12-23` is the first version, kept as it was.
+- Push to `dev` whenever something is worth seeing. Builds are not scarce (3,000 minutes a month, about two each).
+- Each push that shows him something new gets a round in `docs/releases/notes.json`: what he asked, what was done, what to try, what could not be checked. He marks the items in Admin, Review on the test site; read his marks (`review_marks` in the dev database) before the next round.
+- What the site publishes (pages, plan, release notes) does not name who hosts it or keeps its accounts. A test checks.
 
-## How the owner and the lead work (owner, 28 Nov)
-- A comment from the owner goes onto the roadmap where it belongs, by the lead's judgement, unless he says he wants it done right away. The lead then keeps working the roadmap, most valuable first, with the resources it has.
-- When the owner asks the lead to work on outstanding items on its own, stopping and starting is not the target: he is not always at the computer. The lead goes from one item to the next and does not end a session while it has work it can do.
-- When the two are working together on something, the lead answers what he is commenting on.
-- The site is updated in significant chunks, perhaps once or twice a day or less, to save Cloudflare builds. The lead presents what it has done clearly for the owner to review and approve; a release to `main` follows his approval.
-- Large runs are staged: a pilot, read in full, the brief adjusted, then a few in parallel, checked before the next few. Never the whole job at once.
+## The databases
+- Two projects, dev and live. `db/NNN_name.sql` are run in number order, on dev first.
+- What people stored in the live database is never deleted or rewritten without the owner's explicit yes. Changes there only add.
+- Every table: `revoke all`, row-level security on, and only the grants the site uses. `db/test.sh` proves it.
+- Nobody but the owner can read usage; nobody but the person can read what they heard, loved or made.
+- Only publishable keys in the repository. Free plans, no payment card.
+- Call them "dev database" and "live database".
 
-## Reporting to the owner
-- Release notes, not chat (owner, 28 Nov): every push to `dev` adds a round to `docs/releases/notes.json`, one item per thing he asked for: what he asked, what was done, what to look at and test, and what the lead could not verify. He reads them in Admin, Review on the test site and marks each item (OK, needs work, later) with a comment. The lead reads his marks from the dev database (`review_marks`) at the start of every session and before each push, and acts on them. The chat is for important questions and for what he asks there; a push is announced in one or two lines, not explained again.
-- When the owner asks for something to be removed or replaced, remove it. No compatibility cases kept alive for old behaviour unless he asks for them.
-- Write to the owner as to a manager: the outcome, what needs his decision, what is blocked. No account of each run, rerun or count unless it changes a decision.
-- Open questions are kept in one numbered list and re-presented whole until answered.
-- Next steps are reported in two separate lists: what the lead can do now on its own, and what is blocked, each blocked item with what it waits for and the time the lead will check back. The lead schedules that check so the work resumes without the owner having to ask.
-- When a piece of work keeps failing or stops paying for its cost, the lead decides to put it on hold and moves on, and says so in one line. Do not rerun what has already agreed.
+## The library
+- **No made-up data.** Songs come from open catalogues by script (`tools/library/README.md`). A chart entry names its page, and `tools/charts/check_evidence.py` finds its words there. A model never writes a song, a year or a credit.
+- One record per line; records point at each other by key, never by name or position.
+- What the data says is said plainly: an estimate is called one, a thin year is shown as thin.
 
-## Database (Supabase)
-- Two projects: dev and prod. Addresses and public keys are in `src/mods/04_config.js`. The prod address uses prod; every other address, including localhost, uses dev.
-- Work freely in dev. Change prod only with the owner's approval, by running the numbered files in `db/` in order.
-- User data in prod is immutable without the owner's explicit approval: no change may delete, rewrite or break it.
-- Every table: `revoke all` first, row-level security on, explicit grants for exactly what the site uses. Nothing is readable by visitors who are not signed in; the only things they can do are add rows to `anon_events` and file a request through `request_add()` or `request_many()`.
-- Never commit a secret key. Only publishable keys appear in the repository.
-- Stay on free plans with no payment card, so no bill is possible.
+## The app
+- It should feel like an app Apple made: quiet, quick, one clear action on a screen, real artwork, motion that explains. Build from the parts in `src/app/ui/kit.jsx` and the tokens in `src/app/styles/base.css`; do not draw a new control for a job that has one.
+- Works at 360 px without sideways scrolling, in light and dark, with a keyboard and a screen reader.
+- Look at every screen you change, on a phone and a desktop, in both themes, before you call it done.
+- Words are plain and few. No praise, no exclamation marks, no word a visitor has to learn.
 
-## Data and profiles
-- **No made-up data.** Nothing enters `data/` as sourced unless `python3 tools/check_evidence.py` finds its recorded string on its recorded page. A claim that cannot be checked (the site refuses scripts, the page is gone) stays out, or is stored marked unverified and is never shown as sourced. A model's reading of a page is not evidence: quotes are copied from the raw page text.
-- A profile holds the minimum. Saved history points at site data by stable key (country code, city key `ISO:name`, region id, genre id), never by copied name or list position.
+## The agent
+- The model never names a song; it picks from candidates the engine found (`docs/DECISIONS.md` D82). Change the engine first and the prompt second.
+- After a change to `src/shared/cook.js` or `src/worker/agent.js`, make at least four playlists on the test site for different lives and read every line.
 
-## Look and feel
-- Clean, minimal, modern native iOS feel on phone and desktop: grouped inset lists, segmented controls, sheets. Not generic or older-Android styling.
-- Works at 400px wide with no sideways page scroll, in light and dark themes. Use the colour tokens in `src/mods/95_app.css`.
-- One place per function: do not add a second permanent control for something that already has one.
-
-## Code layout
-- `src/template.html`: markup, core styles, core script. `src/mods/NN_name.js|css`: feature modules, joined in file-name order; each script module runs in its own function and reaches the page's top-level names directly.
-- `src/worker/`: the only Worker code. It runs for the page address alone and writes a shared view's description into the title and link-preview tags (`title.js` is shared with the page). `src/static/`: the icon and the preview image, copied to `dist/`.
-- `data/`: the music data in the model described in `docs/proposals/2026-11-23-schema.md` and `docs/ARCHITECTURE.md`. Songs, artists and evidence are central files with standalone keys; `data/scopes/` holds research state and `data/links/` says which songs belong to which genre or country-year. One record per line. Only the lead's master-table step adds songs, artists or evidence.
-- The page still reads the old data shape, which `tools/legacy_data.py` rebuilds from the new files at build time. `data/legacy-order.json` exists only for that.
-- A synthetic-listener test that has been run is recorded in its scope file under `tests` (use `python3 tests/listener/run.py record --apply`).
-
-## Helpers
-- A daily scheduled run works as a helper: it takes one assignment from `work/QUEUE.md`, writes only inside `work/`, pushes one `helper/<date>-<id>` branch and reports on the run log issue. Rules, roles and which model does which work are in `work/README.md`.
-- The session the owner talks to is the lead: it is responsible for the project, writes the queue, reviews helper branches at the start of each session, and moves accepted work into `data/`, `src/` or `docs/`.
-- The lead is the editor of everything a helper or sub-agent writes. It reads every piece in full before the owner sees it, sends back or rewrites what does not sit right, and does not present work with a caveat in place of fixing it. A sentence that leaves the reader asking "which one?" or "says who?" is not finished. A script check proves a quote is on a page; it does not prove the writing is good or that the sentence says only what the quote says.
-- Cloudflare builds only when `src/`, `data/`, `build.py` or `wrangler.jsonc` change (build watch paths), so helper branches and documentation do not use builds.
-
-## People
-- Issues the owner raises can be worked on directly. Issues from other users need the owner's approval first.
-- The owner's email address is private: it must not appear in the repository or be sent to any service.
+## Working with the owner
+- Write to him as to a manager: the outcome, what needs his decision, what is blocked. Few words. Open questions in one numbered list.
+- He judges by four stages (purpose, structure, form, texture) and four faults (amount, error, gap, cost), with a feel from 0 to 10 where 8 is work he would share unprompted. Rate your own work that way before handing it over, and fix the weakest stage first.
+- When he asks for something to be removed, remove it. Keep no old path alive.
+- His email address is private: never in the repository, never sent to a service.
+- Issues from other people need his approval before work starts.

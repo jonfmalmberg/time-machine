@@ -96,8 +96,9 @@ src = {}
 for f in ('apple_src1.tsv', 'apple_src2.tsv'):
     p = os.path.join(CACHE, f)
     if os.path.exists(p):
-        for l in open(p):
-            a, cc, who = l.split(); src[a] = mb_of.get(who, who)
+        for l in open(p):                                                # one Apple artist may stand under several old records of ours; those folded away since do not count
+            a, cc, who = l.split(); m = mb_of.get(who) or (who if who in info else None)
+            if m: src[a] = m
 seen = 0
 for f in ('apple_artists.jsonl', 'apple_artists2.jsonl'):
     for j in lines(f):
@@ -241,17 +242,18 @@ NOT = re.compile(r'colspan|rowspan|\{\{|\}\}|\[\[|<ref|</|\[\d+\]|^unknown$', re
 def country_of(a):
     m = mb_of.get(a); return info[m]['c'] if m in info and info[m]['c'] in CS else ''
 for k, s in songs.items():
-    kk = key(s['title']); ms = [mb_of[c['artist']] for c in s['credits'] if c['artist'] in mb_of]
-    for m in ms: used[m].add(kk); near[m] |= {sq(kk), sq(norm(s['title']))}
+    KK = keys(s['title']); kk = KK[0] if KK else key(s['title']); ms = [mb_of[c['artist']] for c in s['credits'] if c['artist'] in mb_of]
+    for m in ms: used[m].add(kk); near[m] |= {sq(kk), sq(norm(s['title']))} | {sq(k_) for k_ in KK}
     x = S_mb.get(k, {}); o = {}; A = None; order = None; am = ms[0] if ms else None
     for m in ms:
-        A = apple.get(m, {}).get(kk)
+        A = min((apple[m][k_] for k_ in KK if k_ in apple.get(m, {})), default=None, key=lambda v: v[0])
         if A: am = m; order = A[0]; break
     if A: o.update({'ap': A[1][0], 'art': A[1][1], 'prev': A[1][2]})
     D = dz_song.get(k)
     if not D:
         for m in ms:
-            if kk in dz_top.get(m, {}): r, i = dz_top[m][kk]; D = (i, max(r, 0)); break
+            hit = [dz_top[m][k_] for k_ in KK if k_ in dz_top.get(m, {})]
+            if hit: r, i = max(hit); D = (i, max(r, 0)); break
     if D: o['dz'] = D[0]
     elif x.get('dz'): o['dz'] = int(x['dz'][0])
     if not o.get('art') and o.get('dz') in cover: o['art'] = 'dz:' + cover[o['dz']]
@@ -281,7 +283,7 @@ for j in lines('c2_titles.jsonl'):
     m = num.get(j[0])
     if not m or not j[4]: continue
     i = info[m]; y = j[4]; b, e, t = i['b'], i['e'], i['t']
-    if i['c'] not in CS or sq(j[1]) in near[m] or sq(norm(j[2])) in near[m] or SKIPN.match(j[1]) or not j[1] or NOT.search(j[2]) or not any(c.isalnum() for c in j[2]) or not any(c.isalnum() for c in i['n']) or XMAS.search(j[2]) or re.search(r'\(.*\b(the|your|my|of|a|love|in)\b.*\)$', j[2], re.I) and not b_known(i): continue
+    if i['c'] not in CS or sq(j[1]) in near[m] or sq(norm(j[2])) in near[m] or any(sq(k_) in near[m] for k_ in keys(j[2])) or SKIPN.match(j[1]) or not j[1] or NOT.search(j[2]) or not any(c.isalnum() for c in j[2]) or not any(c.isalnum() for c in i['n']) or XMAS.search(j[2]) or re.search(r'\(.*\b(the|your|my|of|a|love|in)\b.*\)$', j[2], re.I) and not b_known(i): continue
     pen = 0
     if t == '1' and b:
         age = y - b

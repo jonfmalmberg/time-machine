@@ -1,8 +1,119 @@
 # Decisions
 
-The lead's standing choices: what was decided, why, and what is not known. One entry per choice, newest first. An entry is changed by adding a dated line to it, not by rewriting it. Day-to-day events go in `WORKLOG.md`; this file is for choices that later work depends on, so that any of them can be defended from its original reasoning.
+The lead's standing choices: what was decided, why, and what is not known. Newest first. An entry is changed by adding a dated line to it, not by rewriting it. Day-to-day events are in [`WORKLOG.md`](WORKLOG.md); this file is for choices that later work depends on, so that any of them can be defended from its reasoning.
 
-## 2026-11-23
+## 23 December 2026: the site rebuilt
+
+The owner's request is in [`vision/2026-12-23-listen-and-agent.md`](vision/2026-12-23-listen-and-agent.md). He gave a free hand with the code and the database, with a checkpoint in git.
+
+### D71. Rebuilt, not repaired
+- **Choice:** a new app beside the old one, and the old one removed when the new one covered it. The old state is the branch `checkpoint/2026-12-23`.
+- **Why:** the first version was one 2.5 MB page whose main act was to write a prompt for Spotify. Sound in the page, playlists that can be judged and sent back, and a library four times as large each needed a different foundation.
+- **What it cost:** tests, tools and habits of the first version were rewritten or dropped (D88, D89).
+
+### D72. Preact, one address per screen
+- **Choice:** the app is written in Preact with JSX, and every screen, place, genre, song and playlist has an address of its own (`/place/BR/1972`). Old links with a `#` or `?` are sent on to the new ones.
+- **Why:** Preact is 5 KB and reads like React, which most developers and agents know. Addresses make the back button, sharing and link previews work without special cases.
+
+### D73. The library in small files
+- **Choice:** `tools/site_data.py` cuts the library into about 6,500 files, loaded as a screen needs them, under an address that changes with the library.
+- **Why:** 167,000 songs in one file would be 35 MB. Files cost nothing to serve and are kept by the browser.
+- **Not known:** Cloudflare allows 20,000 files; the way songs and artists are grouped (2,048 groups each) leaves room for about a million songs before the files grow uncomfortable.
+
+### D74. Songs come from open data by script
+- **Choice:** the MusicBrainz dump for who, where and when; Apple and Deezer for artwork, previews and today's plays; ListenBrainz for listeners; Wikipedia's lists for charts. No model writes or reads a song.
+- **Why:** in one night the library went from 42,000 to 167,000 songs with sound and pictures. Helpers reading pages had taken a month for the first part and the cost was the reason for the pause.
+- **What it gives up:** a source quoted for each song. Chart entries still name the page they were read from. A song in "Made there" rests on MusicBrainz's word for its artist's country and first year.
+
+### D75. How well known a song is
+- **Choice:** a number from 0 to 100 mixing Deezer's plays, ListenBrainz's listeners, how often it was reissued, its place in Apple's list for the artist, and its time on charts. For artists from outside North America, Europe, Australia and New Zealand the first two count for less and Apple's order, the artist's following and the charts for more. Songs with Christmas in the title count for less than half their plays, because the counts were taken in December.
+- **Why:** ListenBrainz's listeners are mostly Western and fond of metal; on its numbers alone, a Finnish band outranked every star of Cairo.
+- **Its bias:** it says what is streamed today. Old music, and music from places that stream little, stands lower than it deserves. The About page says so.
+
+### D76. Genres only where a tag names one plainly
+- **Choice:** a song gets at most three genres, from listeners' tags on MusicBrainz that name one of ours outright, or a broad tag when the place and the year leave a single possibility. 102,000 songs have one; the rest have none.
+- **Why:** a wrong genre is worse than none, since it puts a song in a list it spoils.
+
+### D77. One song, one record
+- **Choice:** songs by the same artists with the same title, spelling aside, are one record, and so are artists that MusicBrainz knows as one. Credits that name several acts are split between them.
+- **Why:** duplicates hid famous songs and split their charts and plays. "Here Comes the Sun" was in the first library three times and could not be found.
+- **An exception:** when two artists charted with the same song at the same time and a list names both, as with "This Is My Song" in 1967, their versions stay apart.
+
+### D78. A name most visitors can read comes first
+- **Choice:** an artist with a name in Latin letters on record is shown by it, with their own spelling as the second name. Search finds both. Titles stay as they were released.
+- **Why:** a visitor who cannot read 鄧麗君 may well know Teresa Teng.
+
+### D79. A year without a chart shows its neighbours
+- **Choice:** countries that hear much the same music are grouped by language and region (25 groups). A place with no chart in a year gets a third list, "Heard around it": what the group was playing and what crossed most borders. The page says what it is.
+- **Why:** made there is not the same as heard there. In Antofagasta in 1999 people heard Maná and Shakira as much as anything Chilean.
+- **Not known:** how alike the groups really are. They are the lead's judgement.
+
+### D80. China's year lists count as juries, not as charts
+- **Choice:** the mainland's lists (awards, a radio jury, the Spring Festival Gala) weigh about a third of a sales chart when the agent chooses, and about half of a mainland listener's songs come from Taiwan and Hong Kong.
+- **Why:** on 15 December the first version's list for a listener born in 1995 shared one song of forty with the list the owner and the lead worked out by hand.
+
+### D81. A playlist is a room, and its link is its key
+- **Choice:** each playlist is an object at Cloudflare with its own small store. Whoever has the address can open, mark, send back and delete it. Addresses are twelve random characters and search engines are told to leave them alone.
+- **Why:** it needs no account, works for a father who is sent a link, and lets an agent and a listener look at the same thing at the same moment.
+- **The risk:** someone who passes the link on passes on the right to change it. Accepted, as with any document shared by link.
+
+### D82. The model never names a song
+- **Choice:** the site's agent reads the request, picks from numbered candidates, and reads reviews. The engine finds the candidates. When the model is not available the engine finishes the job by rule.
+- **Why:** asked to recall songs, models invent titles, years and pairings. Given a list, they choose well.
+- **The model:** `gpt-oss-120b` at Cloudflare, with the smaller `gpt-oss-20b` behind it, inside the free allowance. It was the best of those offered there at reading a life from a paragraph and answering in the form asked for.
+
+### D83. A note only when it answers the brief
+- **Choice:** the line under a song is a fact from the library ("No. 1 in Hong Kong for 5 weeks, 1991 · age 31"). The model may add a few words only if they speak of something the request said, and a script drops the rest.
+- **Why:** left free, it invented memories: a first dance, a summer.
+
+### D84. Nothing newer than the years asked for
+- **Choice:** a thin year is filled from earlier years, the neighbours and the world, never from later years. For someone who moved at fourteen or older, a third of the candidates after the move come from the country they left.
+- **Why:** a list for Manila in 1965 had a song from 1974 in it. And people who move as adults keep up with the music of home.
+
+### D85. Outside agents work through a connector
+- **Choice:** `/mcp` speaks the Model Context Protocol in its 2026 form and the older ones, without sign-in, with ten tools. The playlist can also appear inside the chat as a small app.
+- **Why:** it is what Claude, ChatGPT and others use for connectors, so one address serves all of them.
+- **Limits:** twelve new playlists or reviews a minute from one address.
+
+### D86. Where the sound comes from
+- **Choice:** previews from Apple first, then Deezer, straight from their servers with a link back. Whole songs only in the services' own players, inside the page: YouTube, Apple Music, Spotify.
+- **Why:** previews work for everyone at once, and half a minute is enough to judge a song by. Playing whole songs in our own player needs a paid developer account at Apple, or falls under Spotify's limit of five users for small apps.
+- **The risk:** Apple allows previews to promote its store, not as entertainment in themselves, and a page that plays one after another is at the edge of that. If Apple objected, Deezer's previews would take over. What each service allows, with sources, is in [`research/2026-12-23-playback.md`](research/2026-12-23-playback.md).
+
+### D87. What people tell us waits for the owner
+- **Choice:** songs asked for and mistakes reported go to lists in Admin; nothing enters the library by itself. Verdicts are counted by song and place without a name or a comment.
+- **Why:** anyone can send them, so anyone could spoil the library.
+
+### D88. What was dropped from the app
+- **The tunnel** (a flight through time): the globe and the tree do its work and people understand them.
+- **The traveller and discovery journeys:** spinning, and asking the agent, do both better.
+- **Remastered or as recorded:** the services have the versions they have.
+- **The filter bar** with its slots, any-of and all-of, and three degrees of rigour: replaced by plain lists with a country, years and a genre.
+- **Ideas, voting, trip feedback:** replaced by songs asked for, mistakes, and verdicts.
+
+### D89. Helpers and synthetic listeners retired
+- **Choice:** the daily helper, its queue, the listener tests and the research state per scope are gone. What they produced is in the library.
+- **Why:** 263 flags raised by synthetic listeners held 85 real faults and 166 wrong ones (D70), and every playlist judged by a person now says more. Open data covers in a night what helpers covered in weeks.
+
+### D90. One plan
+- **Choice:** `ROADMAP.md` is the plan, drawn in Admin. The GitHub issues and milestones that mirrored it are closed. Issues are for people who find a fault in the code.
+- **Why:** two copies of a plan disagree.
+
+### D91. Builds are not scarce
+- **Found:** Cloudflare's free plan gives 3,000 build minutes a month and a build takes about two. The rule of one push per review round came from a belief that they were few.
+- **Choice:** push to the test site whenever something is worth seeing.
+
+### D92. The site does not name its host
+- **Choice (owner):** pages, the plan and the release notes that the site publishes do not name who hosts it or keeps its accounts. The build replaces the names and a test checks.
+- **Not solved:** the site's address and the public repository both show it. A domain (roadmap 8.4) and a private repository would.
+
+### D93. A missing file is never remembered
+- **Found:** a file that did not exist was answered with "keep this for a year", so a browser that asked during an update could have been left with an empty library.
+- **Choice:** missing files are answered by the Worker with "do not keep", and an open page that misses one asks whether the site has moved on, then loads itself again.
+
+## Before 23 December 2026: the first version
+
+These entries are kept as they were written. Many speak of code, tools and folders that no longer exist (`work/`, `tools/ingest.py`, the filter bar, the tunnel); they are in the branch `checkpoint/2026-12-23`. Those that still hold: D1 (no made-up data), D7 and D54 (what counts as heard), D9 and D10 (what is a genre, sub-genres), D36, D59, D66 to D68 (where the chart lists came from).
 
 ### D46. Release notes the owner can mark, in place of explanations in chat (owner, 28 Nov)
 - **Owner:** repeated pushes each came with a full explanation in chat that he then had to read twice. He wants release notes in the repository and a place in the test site's Admin to review them: everything he asked for that a push addresses, part by part, with what to look for and test, and a way to set a status and comment on each. Chat is for important questions.

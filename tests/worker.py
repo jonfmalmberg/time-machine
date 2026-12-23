@@ -26,7 +26,8 @@ s, r, H = call('/d/' + DATA + '/core.json'); ok('the start file is there and may
 # ---- shared links say what they lead to ----
 for path, want in (('/', 'World Music Time Machine'), ('/place/BR/1972', 'Brazil, 1972'), ('/genre/bossa', 'Bossa nova'), ('/history', 'How music moved'), ('/nothing/here', 'World Music Time Machine')):
     s, t, _ = call(path); m = re.search(r'<title>(.*?)</title>', t); ok('title of ' + path, s == 200 and want in (m[1] if m else ''), m and m[1]); ok('picture of ' + path, re.search(r'og:image" content="https?://', t), re.findall(r'og:image[^>]*', t))
-s, t, _ = call('/no-such-file.png'); ok('a missing file is not the page', s == 404, s)
+s, t, H = call('/no-such-file.png'); ok('a missing file is not the page', s == 404, s); s, t, H = call('/d/' + DATA + '/no-such.json'); ok('a missing file is not remembered', s == 404 and H.get('Cache-Control') == 'no-store', (s, H.get('Cache-Control')))
+s, t, H = call('/p/aaaaaaaaaaaa'); ok('search engines leave playlists alone', 'noindex' in (H.get('X-Robots-Tag') or ''), H.get('X-Robots-Tag'))
 # ---- a playlist: made, marked, sent back, deleted ----
 s, r, _ = call('/api/rooms', {'text': ''}); ok('an empty request is refused in words', s == 400 and 'who' in r['error'], r)
 s, r, H = call('/api/rooms', {'text': 'For my aunt, born 1958 in Lagos, moved to London in 1984', 'by': 'test', 'given': {'length': 20}}); ok('a playlist starts', s == 200 and len(r['id']) == 12, r); ok('open to the player in a chat', H.get('Access-Control-Allow-Origin') == '*'); P = r['id']

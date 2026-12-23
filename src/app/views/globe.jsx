@@ -18,7 +18,7 @@ export async function listFor(iso, y, want = 40){ const d = await decade(iso, de
   if(L.length < 6){ const e = await Promise.all([decade(iso, decadeOf(y) - 10), decade(iso, decadeOf(y) + 10)]); const have = new Set(L.map(s => s.id)); for(const x of e) for(const s of made(x, y, { near: 9, want: 14 })) if(!have.has(s.id)){ have.add(s.id); L.push(s); } }
   return L; }
 export const placeCtx = (iso, y) => ({ kind: 'place', iso, year: y, title: `${country(iso)?.name}, ${y}`, href: `/place/${iso}/${y}` });
-export async function playPlace(iso, y){ const L = await listFor(iso, y); if(!L.length){ toast('Nothing here for ' + y + ' yet'); return []; } P.play(L, 0, placeCtx(iso, y)); return L; }
+export async function playPlace(iso, y){ const L = await listFor(iso, y); if(!L.length){ toast('Nothing here for ' + y + ' yet'); return []; } P.play(L, 0, placeCtx(iso, y), true); return L; }
 
 /* A surprise worth hearing: weighted toward places with a full list, and never the same region twice running. */
 let lastReg = '';

@@ -22,6 +22,10 @@ def widget():
     js = one('src/widget/widget.js', '--format=iife', '--target=es2022').replace('</script', '<\\/script'); css = one('src/widget/widget.css')
     return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Playlist</title><style>{css}</style></head><body><div id="app"><p class="wait">Getting the playlist</p></div><script>{js}</script></body></html>'
 
+def public(t):
+    """What the site publishes does not name who hosts it, which is the owner's rule."""
+    return re.sub(r'Cloudflare(?: dashboard)?', 'the host', re.sub(r'Supabase', 'the accounts database', t))
+
 def plan():
     """docs/ROADMAP.md as data, for the Plan page in Admin. A line reads: - [x] 1.2 **Title.** Detail.   x done, ~ partly, blank to do, - dropped."""
     out = []; mark = {'x': 'done', '~': 'part', ' ': 'open', '-': 'drop'}
@@ -52,8 +56,8 @@ def build(dev=False):
     open(os.path.join(DIST, 'index.html'), 'w', encoding='utf-8').write(page)
     for f in glob.glob(os.path.join(DIST, 'app.*.js')) + [os.path.join(DIST, 'names.json')]:
         if os.path.exists(f): os.remove(f)
-    if os.path.isdir(os.path.join(ROOT, 'docs', 'releases')): shutil.copy(os.path.join(ROOT, 'docs', 'releases', 'notes.json'), os.path.join(DIST, 'notes.json'))
-    json.dump(plan(), open(os.path.join(DIST, 'plan.json'), 'w'), ensure_ascii=False)
+    open(os.path.join(DIST, 'notes.json'), 'w', encoding='utf-8').write(public(open(os.path.join(ROOT, 'docs', 'releases', 'notes.json'), encoding='utf-8').read()))
+    open(os.path.join(DIST, 'plan.json'), 'w', encoding='utf-8').write(public(json.dumps(plan(), ensure_ascii=False)))
     open(os.path.join(ROOT, 'src', 'worker', 'generated.js'), 'w').write(f"/* Written by build.py. */\nexport const DATA = '{ver}';\nexport const WIDGET = {json.dumps(widget())};\n")
     print(f'page {js} {os.path.getsize(os.path.join(a, js)) / 1e3:.0f} KB, {css} {os.path.getsize(os.path.join(a, css)) / 1e3:.0f} KB, {time.time() - t0:.1f} s')
     return ver

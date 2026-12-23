@@ -1,0 +1,514 @@
+# Songs anyone would expect to find: a check of the library, not a source for it. One per line, artist - title.
+# tests/canon.mjs counts how many the site finds and how many stand among the artist's twenty best known. Add a line when a song is missed.
+
+## Chinese-language
+Teresa Teng - 月亮代表我的心
+Teresa Teng - 甜蜜蜜
+Teresa Teng - 我只在乎你
+Teresa Teng - 何日君再來
+Teresa Teng - 時の流れに身をまかせ
+Faye Wong - 紅豆
+Faye Wong - 我願意
+Faye Wong - 容易受傷的女人
+Faye Wong - 傳奇
+Jay Chou - 青花瓷
+Jay Chou - 稻香
+Jay Chou - 七里香
+Jay Chou - 晴天
+Jay Chou - 夜曲
+Jay Chou - 告白氣球
+Jay Chou - 雙截棍
+Beyond - 海闊天空
+Beyond - 光輝歲月
+Beyond - 喜歡你
+Beyond - 真的愛你
+Leslie Cheung - Monica
+Leslie Cheung - 當年情
+Leslie Cheung - 風繼續吹
+Anita Mui - 女人花
+Anita Mui - 夕陽之歌
+Anita Mui - 似水流年
+Sam Hui - 半斤八兩
+Sam Hui - 浪子心聲
+Jacky Cheung - 吻別
+Jacky Cheung - 每天愛你多一些
+Andy Lau - 忘情水
+Andy Lau - 冰雨
+Eason Chan - 十年
+Eason Chan - K歌之王
+Eason Chan - 富士山下
+Eason Chan - 孤勇者
+Cui Jian - 一無所有
+Luo Dayou - 童年
+Luo Dayou - 東方之珠
+Emil Chau - 朋友
+Emil Chau - 花心
+Mayday - 倔強
+Mayday - 溫柔
+Mayday - 知足
+S.H.E - Super Star
+S.H.E - 中國話
+JJ Lin - 江南
+JJ Lin - 曹操
+Leehom Wang - 唯一
+Leehom Wang - 大城小愛
+Jolin Tsai - 舞孃
+Jolin Tsai - 日不落
+David Tao - 普通朋友
+Stefanie Sun - 遇見
+Stefanie Sun - 天黑黑
+Tsai Chin - 恰似你的溫柔
+Na Ying - 征服
+Pu Shu - 平凡之路
+Pu Shu - 那些花兒
+Li Jian - 貝加爾湖畔
+Zhao Lei - 成都
+Song Dongye - 董小姐
+Xu Wei - 藍蓮花
+Wang Feng - 春天裡
+Phoenix Legend - 最炫民族風
+G.E.M. - 泡沫
+G.E.M. - 光年之外
+Joker Xue - 演員
+Wanting Qu - 我的歌声里
+Zhou Xuan - 夜上海
+Zhou Xuan - 天涯歌女
+Bai Guang - 如果沒有你
+Li Xianglan - 夜來香
+Wu Bai - 挪威的森林
+Priscilla Chan - 千千闕歌
+Shirley Kwan - 難得有情人
+Alan Tam - 愛在深秋
+Roman Tam - 獅子山下
+Danny Chan - 偏偏喜歡你
+
+## Japan and Korea
+Kyu Sakamoto - Sukiyaki
+Hibari Misora - 川の流れのように
+Hibari Misora - 悲しい酒
+Hibari Misora - リンゴ追分
+Momoe Yamaguchi - プレイバック Part 2
+Momoe Yamaguchi - いい日旅立ち
+Seiko Matsuda - 赤いスイートピー
+Akina Nakamori - 少女A
+Anri - Cat's Eye
+Mariya Takeuchi - Plastic Love
+Miki Matsubara - 真夜中のドア
+Tatsuro Yamashita - クリスマス・イブ
+Yumi Arai - ひこうき雲
+Yutaka Ozaki - I Love You
+X Japan - 紅
+X Japan - Endless Rain
+B'z - Ultra Soul
+Mr.Children - Tomorrow never knows
+Spitz - ロビンソン
+Hikaru Utada - First Love
+Hikaru Utada - Automatic
+Ayumi Hamasaki - Seasons
+SMAP - 世界に一つだけの花
+Kenshi Yonezu - Lemon
+Yoasobi - 夜に駆ける
+Yoasobi - アイドル
+Official Hige Dandism - Pretender
+Ado - うっせぇわ
+LiSA - 紅蓮華
+Yellow Magic Orchestra - Rydeen
+Cho Yong-pil - 돌아와요 부산항에
+Lee Moon-sae - 옛사랑
+Kim Kwang-seok - 서른 즈음에
+Seo Taiji and Boys - 난 알아요
+BoA - No. 1
+Big Bang - 거짓말
+Girls' Generation - Gee
+Wonder Girls - Nobody
+Super Junior - Sorry, Sorry
+Psy - Gangnam Style
+IU - 좋은 날
+BTS - Dynamite
+BTS - 봄날
+Blackpink - Ddu-Du Ddu-Du
+NewJeans - Hype Boy
+Lee Mi-ja - 동백 아가씨
+
+## South and Southeast Asia
+Lata Mangeshkar - Lag Ja Gale
+Lata Mangeshkar - Ajeeb Dastan Hai Yeh
+Lata Mangeshkar - Pyar Kiya To Darna Kya
+Mohammed Rafi - Chaudhvin Ka Chand Ho
+Mohammed Rafi - Baharo Phool Barsao
+Kishore Kumar - Roop Tera Mastana
+Kishore Kumar - Mere Sapno Ki Rani
+Asha Bhosle - Dum Maro Dum
+Asha Bhosle - Piya Tu Ab To Aaja
+Mukesh - Awaara Hoon
+Mukesh - Kabhi Kabhie Mere Dil Mein
+R. D. Burman - Mehbooba Mehbooba
+A. R. Rahman - Jai Ho
+A. R. Rahman - Chaiyya Chaiyya
+Arijit Singh - Tum Hi Ho
+Nusrat Fateh Ali Khan - Dam Mast Qalandar
+Nazia Hassan - Aap Jaisa Koi
+Daler Mehndi - Tunak Tunak Tun
+Panjabi MC - Mundian To Bach Ke
+Junoon - Sayonee
+Noor Jehan - Mujhse Pehli Si Mohabbat
+Freddie Aguilar - Anak
+Eraserheads - Ang Huling El Bimbo
+Hotdog - Manila
+Rico J. Puno - May Bukas Pa
+Regine Velasquez - Araw Gabi
+P. Ramlee - Getaran Jiwa
+Siti Nurhaliza - Cindai
+Sheila Majid - Lagenda
+Chrisye - Lilin-Lilin Kecil
+Iwan Fals - Bento
+Dewa 19 - Kangen
+Sheila on 7 - Dan
+Rhoma Irama - Begadang
+Carabao - Made in Thailand
+Sinn Sisamouth - Champa Battambang
+Ros Serey Sothea - Chnam Oun Dop-Pram Muoy
+
+## Middle East, North Africa, Iran, Turkey
+Umm Kulthum - Enta Omri
+Umm Kulthum - Al Atlal
+Umm Kulthum - Alf Leila Wa Leila
+Fairuz - Nassam Alayna El Hawa
+Fairuz - Li Beirut
+Fairuz - Kifak Inta
+Abdel Halim Hafez - Ahwak
+Abdel Halim Hafez - Sawah
+Abdel Halim Hafez - Qariat El Fingan
+Mohammed Abdel Wahab - Cleopatra
+Farid El Atrache - Zeina
+Warda - Batwannes Beek
+Amr Diab - Nour El Ain
+Amr Diab - Tamally Maak
+Nancy Ajram - Ah W Noss
+Khaled - Didi
+Khaled - Aïcha
+Cheb Mami - Desert Rose
+Rachid Taha - Ya Rayah
+Dahmane El Harrachi - Ya Rayah
+Nass El Ghiwane - Essiniya
+Googoosh - Pol
+Googoosh - Man Amadeam
+Hayedeh - Shabe Eshgh
+Vigen - Mara Beboos
+Barış Manço - Dönence
+Sezen Aksu - Gidiyorum
+Tarkan - Şımarık
+Tarkan - Dudu
+Ajda Pekkan - Petrol
+Zeki Müren - Şimdi Uzaklardasın
+Erkin Koray - Fesuphanallah
+Ofra Haza - Im Nin'Alu
+Arik Einstein - Ani Ve'ata
+Zohar Argov - HaPerach BeGani
+
+## Africa
+Miriam Makeba - Pata Pata
+Hugh Masekela - Grazing in the Grass
+Brenda Fassie - Vulindlela
+Ladysmith Black Mambazo - Homeless
+Johnny Clegg - Asimbonanga
+Fela Kuti - Zombie
+Fela Kuti - Water No Get Enemy
+Fela Kuti - Lady
+King Sunny Adé - Ja Funmi
+Chief Stephen Osita Osadebe - Osondi Owendi
+Prince Nico Mbarga - Sweet Mother
+Wizkid - Essence
+Burna Boy - Last Last
+Davido - Fall
+Rema - Calm Down
+CKay - Love Nwantiti
+P-Square - Do Me
+2Baba - African Queen
+E.T. Mensah - All for You
+Osibisa - Sunshine Day
+Youssou N'Dour - 7 Seconds
+Orchestra Baobab - Utrus Horas
+Salif Keita - Madan
+Salif Keita - Mandjou
+Ali Farka Touré - Ai Du
+Amadou & Mariam - Dimanche à Bamako
+Oumou Sangaré - Diaraby Nene
+Mory Kanté - Yé ké yé ké
+Bembeya Jazz National - Whisky Soda
+Franco - Mario
+Grand Kallé - Indépendance Cha Cha
+Tabu Ley Rochereau - Maze
+Mbilia Bel - Nakei Nairobi
+Papa Wemba - Maria Valencia
+Koffi Olomide - Loi
+Awilo Longomba - Coupé Bibamba
+Manu Dibango - Soul Makossa
+Alpha Blondy - Brigadier Sabari
+Magic System - Premier Gaou
+Angélique Kidjo - Agolo
+Cesária Évora - Sodade
+Bonga - Mona Ki Ngi Xica
+Mahmoud Ahmed - Ere Mela Mela
+Tilahun Gessesse - Tizita
+Aster Aweke - Kabu
+Fadhili William - Malaika
+Diamond Platnumz - Number One
+Thomas Mapfumo - Chimurenga
+Bhundu Boys - Simbimbino
+Tinariwen - Matadjem Yinmixan
+Tyla - Water
+
+## Latin America
+Carlos Gardel - Por una cabeza
+Carlos Gardel - El día que me quieras
+Astor Piazzolla - Libertango
+Mercedes Sosa - Gracias a la vida
+Mercedes Sosa - Alfonsina y el mar
+Soda Stereo - De música ligera
+Soda Stereo - Persiana americana
+Charly García - Demoliendo hoteles
+Los Fabulosos Cadillacs - Matador
+Violeta Parra - Gracias a la vida
+Víctor Jara - Te recuerdo Amanda
+Los Prisioneros - El baile de los que sobran
+Los Prisioneros - Tren al sur
+La Ley - El duelo
+Los Bunkers - Llueve sobre la ciudad
+Los Tres - Déjate caer
+Los Jaivas - Todos juntos
+Ana Tijoux - 1977
+Mon Laferte - Tu falta de querer
+Juan Gabriel - Querida
+Juan Gabriel - Amor eterno
+Vicente Fernández - El rey
+Vicente Fernández - Volver, volver
+José José - El triste
+José Alfredo Jiménez - El rey
+Pedro Infante - Cien años
+Luis Miguel - La incondicional
+Los Panchos - Bésame mucho
+Los Tigres del Norte - Contrabando y traición
+Selena - Como la flor
+Selena - Bidi Bidi Bom Bom
+Maná - Rayando el sol
+Maná - Oye mi amor
+Café Tacvba - Ingrata
+Molotov - Gimme tha Power
+Shakira - Hips Don't Lie
+Shakira - Ojos así
+Carlos Vives - La gota fría
+Juanes - La camisa negra
+Aterciopelados - Bolero falaz
+Joe Arroyo - La rebelión
+Karol G - Tusa
+Celia Cruz - Quimbara
+Celia Cruz - La vida es un carnaval
+Benny Moré - Cómo fue
+Compay Segundo - Chan Chan
+Silvio Rodríguez - Ojalá
+Pablo Milanés - Yolanda
+Gloria Estefan - Conga
+Tito Puente - Oye cómo va
+Willie Colón - Pedro Navaja
+Héctor Lavoe - El cantante
+Daddy Yankee - Gasolina
+Luis Fonsi - Despacito
+Don Omar - Danza Kuduro
+Bad Bunny - Tití me preguntó
+Ricky Martin - Livin' la Vida Loca
+Marc Anthony - Vivir mi vida
+Juan Luis Guerra - Ojalá que llueva café
+Juan Luis Guerra - Burbujas de amor
+Aventura - Obsesión
+Elis Regina - Águas de Março
+Elis Regina - Como nossos pais
+João Gilberto - Chega de saudade
+Tom Jobim - Garota de Ipanema
+Jorge Ben - Mas que nada
+Jorge Ben - Taj Mahal
+Gilberto Gil - Aquele abraço
+Caetano Veloso - Alegria, alegria
+Caetano Veloso - Sozinho
+Gal Costa - Baby
+Os Mutantes - Panis et circenses
+Tim Maia - Não quero dinheiro
+Roberto Carlos - Detalhes
+Chico Buarque - Construção
+Milton Nascimento - Travessia
+Cartola - O mundo é um moinho
+Novos Baianos - Preta pretinha
+Legião Urbana - Tempo perdido
+Anitta - Envolver
+Michel Teló - Ai se eu te pego
+Los Kjarkas - Llorando se fue
+Susana Baca - Maria Landó
+Chabuca Granda - La flor de la canela
+Los Shapis - El aguajal
+
+## Caribbean
+Bob Marley - No Woman, No Cry
+Bob Marley - Redemption Song
+Jimmy Cliff - The Harder They Come
+Desmond Dekker - Israelites
+Toots and the Maytals - Pressure Drop
+Millie Small - My Boy Lollipop
+Sister Nancy - Bam Bam
+Shaggy - Boombastic
+Sean Paul - Get Busy
+Harry Belafonte - Day-O
+Mighty Sparrow - Jean and Dinah
+Arrow - Hot Hot Hot
+Kassav' - Zouk la sé sèl médikaman nou ni
+Rihanna - Umbrella
+Buju Banton - Murderer
+Wayne Smith - Under Mi Sleng Teng
+
+## Europe
+Édith Piaf - La vie en rose
+Édith Piaf - Non, je ne regrette rien
+Jacques Brel - Ne me quitte pas
+Charles Aznavour - La bohème
+Serge Gainsbourg - Je t'aime... moi non plus
+Françoise Hardy - Tous les garçons et les filles
+Johnny Hallyday - Que je t'aime
+France Gall - Poupée de cire, poupée de son
+Indochine - L'aventurier
+Mylène Farmer - Désenchantée
+MC Solaar - Bouge de là
+Daft Punk - One More Time
+Stromae - Alors on danse
+Stromae - Papaoutai
+Plastic Bertrand - Ça plane pour moi
+Domenico Modugno - Nel blu dipinto di blu
+Mina - Tintarella di luna
+Adriano Celentano - Azzurro
+Lucio Battisti - Il mio canto libero
+Toto Cutugno - L'italiano
+Umberto Tozzi - Gloria
+Eros Ramazzotti - Più bella cosa
+Laura Pausini - La solitudine
+Måneskin - Zitti e buoni
+Nena - 99 Luftballons
+Kraftwerk - Autobahn
+Falco - Rock Me Amadeus
+Udo Jürgens - Griechischer Wein
+Rammstein - Du hast
+Marlene Dietrich - Lili Marleen
+Helene Fischer - Atemlos durch die Nacht
+Modern Talking - You're My Heart, You're My Soul
+Scorpions - Wind of Change
+Julio Iglesias - La vida sigue igual
+Joan Manuel Serrat - Mediterráneo
+Mecano - Hijo de la luna
+Camarón de la Isla - La leyenda del tiempo
+Paco de Lucía - Entre dos aguas
+Héroes del Silencio - Entre dos tierras
+Los del Río - Macarena
+Rosalía - Malamente
+Amália Rodrigues - Uma casa portuguesa
+Amália Rodrigues - Estranha forma de vida
+Zeca Afonso - Grândola, vila morena
+Mariza - Ó gente da minha terra
+ABBA - Dancing Queen
+ABBA - Waterloo
+Roxette - The Look
+Ace of Base - All That She Wants
+Robyn - Dancing on My Own
+Hep Stars - Sunny Girl
+a-ha - Take On Me
+Björk - Army of Me
+Sigur Rós - Hoppípolla
+Aqua - Barbie Girl
+The Beatles - Hey Jude
+The Beatles - Here Comes the Sun
+Queen - Bohemian Rhapsody
+David Bowie - Heroes
+Oasis - Wonderwall
+Amy Winehouse - Back to Black
+Adele - Someone Like You
+U2 - With or Without You
+The Cranberries - Zombie
+Sinéad O'Connor - Nothing Compares 2 U
+The Dubliners - Whiskey in the Jar
+Eric Clapton - Tears in Heaven
+Mikis Theodorakis - Zorba's Dance
+Nana Mouskouri - Hartino to fengaraki
+Demis Roussos - Forever and Ever
+Vladimir Vysotsky - Кони привередливые
+Alla Pugacheva - Миллион алых роз
+Kino - Группа крови
+Kino - Перемен
+t.A.T.u. - Нас не догонят
+Leonid Utyosov - У Чёрного моря
+Czesław Niemen - Dziwny jest ten świat
+Maanam - Kocham cię, kochanie moje
+Karel Gott - Trezor
+Omega - Gyöngyhajú lány
+Goran Bregović - Kalašnjikov
+Bijelo Dugme - Đurđevdan
+O-Zone - Dragostea din tei
+Inna - Hot
+Golden Earring - Radar Love
+Shocking Blue - Venus
+Vengaboys - Boom, Boom, Boom, Boom!!
+Tiësto - Adagio for Strings
+Armin van Buuren - This Is What It Feels Like
+
+## North America, Australia, Oceania
+Elvis Presley - Suspicious Minds
+Chuck Berry - Johnny B. Goode
+Aretha Franklin - Respect
+Marvin Gaye - What's Going On
+Stevie Wonder - Superstition
+Michael Jackson - Billie Jean
+Prince - Purple Rain
+Madonna - Like a Prayer
+Whitney Houston - I Will Always Love You
+Nirvana - Smells Like Teen Spirit
+Eagles - Hotel California
+Fleetwood Mac - Dreams
+Bob Dylan - Like a Rolling Stone
+Billie Holiday - Strange Fruit
+Louis Armstrong - What a Wonderful World
+Miles Davis - So What
+Nina Simone - Feeling Good
+Johnny Cash - Ring of Fire
+Dolly Parton - Jolene
+Hank Williams - I'm So Lonesome I Could Cry
+Ella Fitzgerald - Summertime
+Frank Sinatra - My Way
+Robert Johnson - Cross Road Blues
+Beyoncé - Crazy in Love
+Outkast - Hey Ya!
+Eminem - Lose Yourself
+2Pac - California Love
+The Notorious B.I.G. - Juicy
+Kendrick Lamar - Alright
+Taylor Swift - Shake It Off
+Billie Eilish - Bad Guy
+Neil Young - Heart of Gold
+Joni Mitchell - A Case of You
+Leonard Cohen - Hallelujah
+Bryan Adams - Summer of '69
+Céline Dion - My Heart Will Go On
+Alanis Morissette - You Oughta Know
+Shania Twain - Man! I Feel Like a Woman!
+The Tragically Hip - Ahead by a Century
+Sarah McLachlan - Angel
+Nickelback - How You Remind Me
+Drake - Hotline Bling
+The Weeknd - Blinding Lights
+Arcade Fire - Wake Up
+K'naan - Wavin' Flag
+Robert Charlebois - Lindberg
+AC/DC - Highway to Hell
+Men at Work - Down Under
+INXS - Need You Tonight
+Midnight Oil - Beds Are Burning
+Kylie Minogue - Can't Get You Out of My Head
+Crowded House - Don't Dream It's Over
+Tame Impala - The Less I Know the Better
+Lorde - Royals
+Poi E - Pātea Māori Club
+Israel Kamakawiwoʻole - Somewhere over the Rainbow
