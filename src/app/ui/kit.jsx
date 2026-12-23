@@ -7,7 +7,7 @@ import { artUrl, flag } from '../../shared/model.js';
 import { back } from '../core/router.js';
 import { place, genre, tick } from '../core/data.js';
 import * as P from '../core/player.js';
-import { toastMsg, love, loved, copy, share, service } from '../core/store.js';
+import { toastMsg, toast, love, loved, copy, share, service } from '../core/store.js';
 
 /* ---- artwork, with a drawn sleeve where there is none ---- */
 const INKS = [['#d9643a', '#2b1410'], ['#d99a2b', '#2a1c08'], ['#6f8f4e', '#141d0e'], ['#2f8a83', '#081e1d'], ['#3f72b5', '#0a1626'], ['#7b5bb0', '#170e27'], ['#b54a78', '#280d19'], ['#8a7a66', '#1d1812']];
@@ -40,7 +40,13 @@ export function SongMenu({ s, ctx, class: c = 'ib sm' }){ return <button class={
   { icon: loved.value[s.id] ? 'heart_fill' : 'heart', label: loved.value[s.id] ? 'Remove from loved' : 'Love', on: () => love(s) },
   { icon: 'next', label: 'Play next', on: () => P.enqueue(s) }, { icon: 'plus', label: 'Add to a playlist', on: () => import('../views/playlists.jsx').then(m => m.addTo(s)) }, null,
   { icon: 'info', label: 'About this song', href: '/song/' + s.id }, s.aids?.[0] && { icon: 'person', label: s.artist.split(',')[0], href: '/artist/' + s.aids[0] }, s.cc && { icon: 'pin', label: `${place(s.cc)}${s.year ? ' in ' + s.year : ''}`, href: `/place/${s.cc}${s.year ? '/' + s.year : ''}` }, null,
-  { icon: 'ext', label: 'Open in ' + SERVICE[sv], href: L[sv], out: true }, { icon: 'share', label: 'Share', on: () => share(location.origin + '/song/' + s.id, s.title) }]); }}><Icon n="more" /></button>; }
+  { icon: 'ext', label: 'Open in ' + SERVICE[sv], href: L[sv], out: true }, { icon: 'share', label: 'Share', on: () => share(location.origin + '/song/' + s.id, s.title) }, !/^ap/.test(s.id) && { icon: 'flag', label: 'Something is wrong', on: () => openSheet(({ close }) => <ReportSheet s={s} close={close} />) }]); }}><Icon n="more" /></button>; }
+/* A mistake in the library, said in one tap; words are welcome and not needed. It goes to the owner's list in Admin. */
+const WRONG = [['year', 'The year'], ['place', 'The country'], ['credit', 'The title or the artist'], ['sound', 'The recording that plays, or there is none'], ['genre', 'The genre'], ['other', 'Something else']];
+function ReportSheet({ s, close }){ const [k, set] = useState(''), [t, setT] = useState(''), [b, busy] = useState(false); return <Sheet title="What is wrong?" onClose={close}>{shut => <><div class="row" style="margin-bottom:16px"><Art s={s} size={46} /><span class="grow" style="min-width:0"><span class="t trunc" style="display:block;font-weight:600">{s.title}</span><span class="cap trunc" style="display:block">{[s.artist, s.year].filter(Boolean).join(', ')}</span></span></div>
+  <div class="group" role="radiogroup" aria-label="What is wrong">{WRONG.map(([v, l]) => <button key={v} class="li" role="radio" aria-checked={k === v} onClick={() => set(v)}><span class="grow t">{l}</span>{k === v && <Icon n="check" style="width:18px;height:18px;color:var(--accent)" />}</button>)}</div>
+  <textarea class="ta" style="margin-top:14px" rows={2} maxLength={300} value={t} placeholder="What it should be, if you know" aria-label="What it should be" onInput={e => setT(e.currentTarget.value)} />
+  <button class="btn prime wide" style="margin-top:14px" disabled={!k || b} onClick={async () => { busy(true); try{ const { sb } = await import('../core/account.js'); const ok = await sb.rpc('report_song', { song: s.id, title: s.title, artist: s.artist, kind: k, note: t.trim() || null }); shut(); toast(ok ? 'Thank you. It will be looked at.' : 'Not taken just now. Try again later.'); }catch(e){ toast(e.message); } busy(false); }}>Send</button></>}</Sheet>; }
 export function PlayPair({ songs, ctx, extra }){ const on = P.listOn(songs) && P.playing.value; return <div class="pair"><button class="btn prime" disabled={!songs?.length} onClick={() => on ? P.toggle() : P.listOn(songs) ? P.toggle() : P.play(songs, 0, ctx)}><Icon n={on ? 'pause' : 'play'} />{on ? 'Pause' : 'Play'}</button>{extra || <button class="btn tint" disabled={!songs?.length} onClick={() => P.playShuffled(songs, ctx)}><Icon n="shuffle" />Shuffle</button>}</div>; }
 
 /* ---- controls ---- */

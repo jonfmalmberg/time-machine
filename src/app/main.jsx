@@ -3,7 +3,8 @@ import { render } from 'preact';
 import { useEffect } from 'preact/hooks';
 import { at, match, oldLink, go } from './core/router.js';
 import { start, core, country, genre } from './core/data.js';
-import { finishSignIn } from './core/account.js';
+import { finishSignIn, user, env } from './core/account.js';
+import { pullLoves } from './core/passport.js';
 import { Shell } from './ui/shell.jsx';
 import { now } from './core/player.js';
 import { Listen, NowView } from './views/listen.jsx';
@@ -39,5 +40,7 @@ function App(){
 
 (async () => { const after = await finishSignIn(); oldLink(); if(after) go(after, { replace: true });
   try{ await start(); }catch(e){ document.getElementById('app').innerHTML = '<div class="page narrow" style="padding-top:26vh"><h1 class="h1">The music did not load</h1><p class="lead" style="margin:8px 0 22px">Check the connection and try again.</p><button class="btn prime" onclick="location.reload()">Try again</button></div>'; return; }
-  document.getElementById('boot')?.remove(); render(<App />, document.getElementById('app'));
+  document.getElementById('boot')?.remove(); render(<App />, document.getElementById('app')); if(user.value) setTimeout(pullLoves, 2500);
+  /* Cloudflare Web Analytics, without cookies, on the live address only. The token is a public one. */
+  if(env === 'live'){ const s = document.createElement('script'); s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.dataset.cfBeacon = '{"token": "1a68b2352ce34986a6aed9ef144f8f73"}'; document.head.append(s); }
   track('session', { ...(localStorage.getItem('wmft-own') === '1' ? { own: '1' } : {}), w: innerWidth, h: innerHeight, dark: matchMedia('(prefers-color-scheme: dark)').matches, lang: navigator.language, ref: (document.referrer ? new URL(document.referrer).hostname : '') || null, v: at.value.path.split('/')[1] || 'home' }); })();

@@ -8,7 +8,7 @@ export const theme = saved('theme', 'auto');           // auto, light, dark
 export const service = saved('service', 'apple');      // where "listen in full" goes first
 export const year = saved('year', 1985);               // the year on the dial, shared by the globe and the places
 export const born = saved('born', 0);
-export const loved = saved('loved', {});               // song id -> time
+export const loved = saved('loved', {});               // song id -> {at, t title, a artist, art, g genres, r in the database}
 export const rooms = saved('rooms', []);               // playlists opened on this device: {id, title, for, art[], n, at, mine}
 export const seen = saved('seen', {});                 // one-time notices already shown
 
@@ -19,7 +19,10 @@ effect(() => { const d = isDark(); document.documentElement.dataset.theme = d ? 
 
 export const toastMsg = signal(null); let tt = 0;
 export function toast(t){ toastMsg.value = { t, k: Date.now() }; clearTimeout(tt); tt = setTimeout(() => { toastMsg.value = null; }, 2600); }
-export function love(s){ const L = { ...loved.value }; if(L[s.id]) delete L[s.id]; else L[s.id] = { at: Date.now(), t: s.title, a: s.artist, art: s.art }; loved.value = L; return !!L[s.id]; }
+export const hooks = {};                                // set by core/passport.js: what else happens when a heart changes
+export function love(s){ const L = { ...loved.value }, on = !L[s.id]; if(on) L[s.id] = { at: Date.now(), t: s.title, a: s.artist, art: s.art, g: (s.genres || []).slice(0, 3) }; else delete L[s.id]; loved.value = L; hooks.love?.(s.id, on); return on; }
+/* What the hearts say about taste: the artists and genres that come back most. A playlist can lean on it. */
+export function taste(){ const A = new Map(), G = new Map(), L = Object.values(loved.value); for(const x of L){ for(const a of (x.a || '').split(', ').slice(0, 2)) if(a) A.set(a, (A.get(a) || 0) + 1); for(const g of x.g || []) G.set(g, (G.get(g) || 0) + 1); } const top = (M, n) => [...M].sort((a, b) => b[1] - a[1]).slice(0, n).map(x => x[0]); return { n: L.length, artists: top(A, 12), genres: top(G, 6) }; }
 export function remember(r){ const L = rooms.value.filter(x => x.id !== r.id), old = rooms.value.find(x => x.id === r.id) || {}; rooms.value = [{ ...old, ...r, at: Date.now() }, ...L].slice(0, 200); }
 export const fmtYear = y => y < 0 ? `${-y} BCE` : y < 1000 ? `${y} CE` : String(y);
 export const plural = (n, a, b = a + 's') => `${n.toLocaleString('en')} ${n === 1 ? a : b}`;

@@ -29,13 +29,13 @@ for path, want in (('/', 'World Music Time Machine'), ('/place/BR/1972', 'Brazil
 s, t, _ = call('/no-such-file.png'); ok('a missing file is not the page', s == 404, s)
 # ---- a playlist: made, marked, sent back, deleted ----
 s, r, _ = call('/api/rooms', {'text': ''}); ok('an empty request is refused in words', s == 400 and 'who' in r['error'], r)
-s, r, H = call('/api/rooms', {'text': 'For my aunt, born 1958 in Lagos, moved to London in 1984', 'given': {'length': 20}}); ok('a playlist starts', s == 200 and len(r['id']) == 12, r); ok('open to the player in a chat', H.get('Access-Control-Allow-Origin') == '*'); P = r['id']
+s, r, H = call('/api/rooms', {'text': 'For my aunt, born 1958 in Lagos, moved to London in 1984', 'by': 'test', 'given': {'length': 20}}); ok('a playlist starts', s == 200 and len(r['id']) == 12, r); ok('open to the player in a chat', H.get('Access-Control-Allow-Origin') == '*'); P = r['id']
 for _ in range(110):
     s, d, _ = call('/api/rooms/' + P)
     if d['state'] == 'ready': break
     time.sleep(1)
 ok('it is made', d['state'] == 'ready' and 17 <= len(d['songs']) <= 23, (d['state'], len(d['songs']))); ok('in both places', {'NG', 'GB'} <= {c['place'] for c in d['chapters']}, d['chapters']); ok('no song twice', len({x['id'] for x in d['songs']}) == len(d['songs'])); ok('she was understood', d['brief'].get('born') == 1958, d['brief'])
-if not LOCAL: ok('the model wrote it', any(x.get('note') for x in d['songs']), d['log'][-1])
+if not LOCAL: ok('the model read it, not the rules', d['brief'].get('model') is True, d['log'][-1])
 a, b = d['songs'][0]['id'], d['songs'][1]['id']; call(f'/api/rooms/{P}/mark', {'id': a, 'v': 1}); s, r, _ = call(f'/api/rooms/{P}/mark', {'id': b, 'v': -1, 'note': 'too slow'}); ok('a verdict is kept', r.get('v') == -1 and r.get('note') == 'too slow', r)
 s, r, _ = call(f'/api/rooms/{P}/mark', {'id': 'nope', 'v': 1}); ok('a verdict on no song does nothing', r == {}, r)
 call(f'/api/rooms/{P}/review', {'text': 'More highlife please'})
@@ -44,7 +44,21 @@ for _ in range(110):
     if d['state'] == 'ready' and d['rev'] > 1: break
     time.sleep(1)
 I = [x['id'] for x in d['songs']]; ok('sent back and changed', d['rev'] == 2 and a in I and b not in I and any(x.get('fresh') for x in d['songs']), (d['rev'], d['log'][-1]))
-s, r, _ = call(f'/api/rooms/{P}', method='DELETE'); s, r, _ = call('/api/rooms/' + P); ok('deleted means gone', s == 404, s)
+had = I + [g['id'] for g in d['gone']]; s, r, _ = call(f'/api/rooms/{P}', method='DELETE'); s, r, _ = call('/api/rooms/' + P); ok('deleted means gone', s == 404, s)
+# ---- the same again with new songs, and a playlist brought from elsewhere ----
+s, r, _ = call('/api/rooms', {'text': 'For my aunt, born 1958 in Lagos, moved to London in 1984', 'by': 'test', 'given': {'length': 20, 'skip': had, 'likes': {'artists': ['Sade'], 'genres': ['soul']}}}); P = r['id']
+for _ in range(110):
+    s, d, _ = call('/api/rooms/' + P)
+    if d['state'] == 'ready': break
+    time.sleep(1)
+ok('another one has none of the songs already offered', len(d['songs']) >= 17 and not set(had) & {x['id'] for x in d['songs']}, set(had) & {x['id'] for x in d['songs']}); call(f'/api/rooms/{P}', method='DELETE')
+s, r, _ = call('/api/rooms', {'title': 'Pasted', 'by': 'test', 'songs': ['Eric Clapton - Layla', 'Rayando el sol - Maná', 'ABBA - Dancing Queen', 'Los Prisioneros - El baile de los que sobran', 'Nobody Real - Not A Song At All Xyz']}); P = r['id']; ok('a pasted playlist is found, in either order', len(r['doc']['songs']) == 4 and len(r['miss']) == 1, (r['miss'], [x['s'][1:3] for x in r['doc']['songs']]))
+call(f'/api/rooms/{P}/mark', {'id': r['doc']['songs'][2]['id'], 'v': -1}); call(f'/api/rooms/{P}/review', {'text': ''})
+for _ in range(110):
+    s, d, _ = call('/api/rooms/' + P)
+    if d['state'] == 'ready' and d['rev'] > 1: break
+    time.sleep(1)
+ok('and the agent can improve it', d['rev'] == 2 and len(d['songs']) == 4 and any(x.get('fresh') for x in d['songs']), (d['rev'], d['log'][-1])); call(f'/api/rooms/{P}', method='DELETE')
 s, r, _ = call('/api/rooms/aaaaaaaaaaaa'); ok('no such playlist', s == 404, s)
 # ---- the agent connection, new protocol and old ----
 s, r, _ = rpc('server/discover'); ok('discover', '2026-07-28' in r['result']['supportedVersions'], r)
