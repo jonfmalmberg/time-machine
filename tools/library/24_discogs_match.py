@@ -5,7 +5,8 @@ Run after steps 5 and 23, before steps 20 and 25.
     python3 24_discogs_match.py <folder with dg_masters.tsv and dg_videos.tsv>
 
 Writes dg_years.tsv (MusicBrainz artist, title key, year of the first single or album of that name), dg_styles.tsv (MusicBrainz artist, the styles most of their records are filed
-under) and dg_yt.tsv (MusicBrainz artist, title key, video, seconds, how it was read, how often it was linked)."""
+under), dg_yt.tsv (MusicBrainz artist, title key, video, seconds, how it was read, how often it was linked) and dg_artists.tsv (Discogs
+artist, MusicBrainz artist), which step 37 goes by."""
 
 import collections, os, re, sys
 from common import *
@@ -61,6 +62,10 @@ for n, A in there.items():
         of[best[0][1]].add(m)
         late += 1
 print('matched by name and title', late, flush=True)
+with open(os.path.join(CACHE, 'dg_artists.tsv'), 'w', encoding='utf-8') as g:
+    for a, M in of.items():
+        for m in M:
+            g.write(f'{a}\t{m}\n')
 del there, titles
 
 Y, STYLE, WORKS = {}, collections.defaultdict(collections.Counter), collections.Counter()

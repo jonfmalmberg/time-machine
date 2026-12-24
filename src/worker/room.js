@@ -3,6 +3,7 @@
    Whoever holds the playlist's key is its maker. Others who have the address may do what the maker lets them, and never see what was asked
    or said. */
 import { DurableObject } from 'cloudflare:workers';
+import { DATA } from './generated.js';
 import { RemoteShelf } from './shelf.js';
 import { plan, chapter, polish, compose, flow, revise, reviseByRule, short, title, line, bump } from './agent.js';
 import { newKey } from './ids.js';
@@ -87,9 +88,10 @@ export class Room extends DurableObject {
     if (!new URL(request.url).searchParams.has('hello')) this.greet(b, '');
     return new Response(null, { status: 101, webSocket: a });
   }
-  greet(ws, k) {
+  async greet(ws, k) {
     ws.serializeAttachment({ k: S(k, 16) });
     if (!this.doc) return;
+    if (this.level(k)) await this.fresh();
     const n = this.level(k);
     ws.send(JSON.stringify(n ? { t: 'doc', doc: this.view(n) } : { t: 'shut' }));
   }
@@ -104,11 +106,28 @@ export class Room extends DurableObject {
       ws.close(code === 1006 ? 1000 : code);
     } catch (e) {}
   }
+  /* The library moves on after a list is made: a song gets a video, another sound, a better year. A list takes that over the first time it
+     is opened after the library has changed. What an agent or the listener wrote stays, and so do songs the library does not have. */
+  async fresh() {
+    const d = this.doc;
+    if (d.lib === DATA || !d.songs.length || !['ready', 'waiting'].includes(d.state)) return;
+    d.lib = DATA;
+    try {
+      const R = await this.shelf.songs(d.songs.map(s => (/^(ap|dz)\d+$/.test(s.id) ? '' : s.id)));
+      d.songs.forEach((s, i) => {
+        if (R[i]) s.s = [s.id, ...R[i].t.slice(1)];
+      });
+      await this.ctx.storage.put('doc', d);
+    } catch (e) {
+      delete d.lib; // the next time, then
+    }
+  }
   /* ---- the one door for everything from outside: `k` is the key someone holds, `act` one of MAY ---- */
   async ask(k, act, ...a) {
     if (!this.doc) return { none: true };
     const n = this.level(k);
     if (n < MAY[act]) return { shut: true, sees: n > 0 };
+    if (act === 'read') await this.fresh();
     const v = act === 'read' ? null : await this[act](...a);
     return { v: v === null || v === this.doc ? this.view(n) : v?.doc ? { ...v, doc: this.view(n) } : v };
   }
@@ -120,7 +139,7 @@ export class Room extends DurableObject {
   }
   /* The playlist as one of them may see it. */
   view(n) {
-    const { key, told, ...d } = this.doc;
+    const { key, told, lib, ...d } = this.doc;
     if (n === MAKER) return { ...d, may: n, kept: !!key };
     const S = n === FRIEND ? d.songs : d.songs.filter(s => !(d.marks[s.id]?.v < 0));
     return {
@@ -164,6 +183,7 @@ export class Room extends DurableObject {
       id,
       key: newKey(),
       open: '',
+      lib: DATA,
       v: 0,
       title: S(req.title, 80) || 'New playlist',
       for: S(req.for, 60),
@@ -195,6 +215,7 @@ export class Room extends DurableObject {
       id,
       key: newKey(),
       open: '',
+      lib: DATA,
       v: 0,
       title: short(text) || 'New playlist',
       for: '',
@@ -878,6 +899,7 @@ export class Room extends DurableObject {
         id,
         key: newKey(),
         open: '',
+        lib: DATA,
         v: 0,
         title: S(req.title, 80) || 'Playlist',
         for: S(req.for, 60),
@@ -1241,6 +1263,7 @@ const outside = (a, why) => ({
     yt: '',
     pop: 0,
     cc: '',
+    sv: a.ap ? 2 : 0,
   },
   y: a.year,
   why: [why, a.year].filter(Boolean).join(' · '),

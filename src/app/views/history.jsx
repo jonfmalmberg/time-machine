@@ -2,7 +2,8 @@
    playing. */
 import { load, core, genre, songInfo } from '../core/data.js';
 import { artUrl } from '../../shared/model.js';
-import { Top, Sec, SongRow, useLoad, Skeleton, PlayPair, Pic, Seg, Sources } from '../ui/kit.jsx';
+import { Top, Sec, SongRow, useLoad, Skeleton, Pic, Seg, Sources } from '../ui/kit.jsx';
+import { PlayPair } from '../ui/ways.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { Avatar } from '../ui/shell.jsx';
 import * as P from '../core/player.js';

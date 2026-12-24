@@ -28,7 +28,24 @@ export function saved(k, d) {
 }
 
 export const theme = saved('theme', 'auto'); // auto, light, dark
-export const service = saved('service', 'apple'); // where "listen in full" goes first
+export const service = saved('service', 'apple'); // the listener's own music service: it stands first where a song or a list can be opened
+export const dots = saved('dots', false); // beside every song, which services have it
+/* The country whose Apple store the listener shops in: where they are, as our server sees it, else where their language is spoken. */
+const shop = saved('shop', null); // {cc, at}
+export const shopOf = () => {
+  if (!shop.value || Date.now() - shop.value.at > 2.6e9) findShop();
+  return (shop.value?.cc || /-([A-Z]{2})\b/.exec(navigator.language || '')?.[1] || 'us').toLowerCase();
+};
+let finding = false;
+export async function findShop() {
+  if (finding || (shop.value && Date.now() - shop.value.at < 2.6e9)) return;
+  finding = true;
+  try {
+    const { cc } = await (await fetch('/api/where')).json();
+    if (cc) shop.value = { cc, at: Date.now() };
+  } catch (e) {}
+  finding = false;
+}
 export const year = saved('year', 1985); // the year on the dial, shared by the globe and the places
 export const born = saved('born', 0);
 export const loved = saved('loved', {}); // song id -> {at, t title, a artist, art, g genres, y year, c country, r in the database}
@@ -70,7 +87,7 @@ export function toast(t, act) {
     act ? 5000 : 2600,
   );
 }
-export const hooks = {}; // set by core/passport.js: what else happens when a heart changes
+export const hooks = {}; // what else happens when a heart changes: `love` is set by core/passport.js, `loved` by main.jsx
 export function love(s) {
   const L = { ...loved.value },
     on = !L[s.id];
@@ -86,6 +103,7 @@ export function love(s) {
   else delete L[s.id];
   loved.value = L;
   hooks.love?.(s.id, on);
+  if (on) hooks.loved?.();
   return on;
 }
 /* What the hearts say about taste: the artists and genres that come back most. A playlist can lean on it. */

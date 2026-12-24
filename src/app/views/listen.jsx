@@ -3,10 +3,11 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { signal } from '@preact/signals';
 import { Globe } from '../ui/globe.js';
 import { Icon } from '../ui/icons.jsx';
+import { KeepAll } from '../ui/keep.jsx';
 import { Art, Pic, Flag, Sec, Mosaic, SongRow, SongList, Lazy, useLoad, Skeleton, Spin } from '../ui/kit.jsx';
 import { Avatar } from '../ui/shell.jsx';
 import { core, country, genre, genreInfo, heat, keep, decade } from '../core/data.js';
-import { artUrl, flag, NOW, made, decadeOf } from '../../shared/model.js';
+import { artUrl, flag, NOW, made, decadeOf, song } from '../../shared/model.js';
 import { isDark, year, rooms, born, ago, shape } from '../core/store.js';
 import * as P from '../core/player.js';
 import { go } from '../core/router.js';
@@ -218,8 +219,10 @@ export async function liveChart(iso) {
   const r = await fetch('/api/now/' + iso);
   if (!r.ok) return [];
   const j = await r.json();
-  return (j.songs || []).map(s =>
-    keep({ ...s, aids: [], genres: [], prev: '', dz: 0, yt: '', pop: 50, cc: '', live: iso }),
+  return (j.songs || []).map(({ t, ...s }) =>
+    keep(
+      t ? { ...song(t), ap: s.ap } : { ...s, aids: [], genres: [], prev: '', dz: 0, yt: '', pop: 50, cc: '', sv: 2 },
+    ),
   );
 }
 export async function playNow(iso) {
@@ -351,6 +354,7 @@ export function Listen() {
     <main class="page" style="padding-top:0">
       <Hero />
       <div style="margin-top:26px">
+        <KeepAll />
         <Ask />
       </div>
       {mine.length > 0 && (

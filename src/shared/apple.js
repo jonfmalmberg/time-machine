@@ -128,11 +128,10 @@ export async function findSound(s, artist) {
     }
   return undefined;
 }
-/* The song in the listener's own store, as the address Apple's player wants it. A number from another country's store shows an empty box
-   there: the one "Take On Me" has in Canada, Norway and Britain is unknown in the United States. */
-export async function inStore(s, artist) {
-  const home = /-([A-Z]{2})\b/.exec(navigator.language || '')?.[1] || 'US';
-  for (const c of new Set([home, 'US'])) {
+/* The song in the listener's own store (`home`, a country), as the address Apple's player wants it. A number from another country's store
+   shows an empty box there: the one "Take On Me" has in Canada, Norway and Britain is unknown in the United States. */
+export async function inStore(s, artist, home = 'us') {
+  for (const c of new Set([home.toUpperCase(), 'US'])) {
     const cc = c.toLowerCase();
     try {
       if (s.ap) {

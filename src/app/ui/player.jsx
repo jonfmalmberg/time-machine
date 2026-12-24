@@ -3,11 +3,12 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { useSignal } from '@preact/signals';
 import * as P from '../core/player.js';
 import { Icon } from './icons.jsx';
-import { Art, SongRow, Spin, elsewhere, SERVICE, SongMenu, openMenu, ink } from './kit.jsx';
+import { Art, SongRow, Spin, SERVICE, SongMenu, doors, ink } from './kit.jsx';
+import { Ways } from './ways.jsx';
 import { place as spot, pull } from './whole.jsx';
 import { artUrl, flag } from '../../shared/model.js';
 import { place, genre } from '../core/data.js';
-import { love, loved, service, shape } from '../core/store.js';
+import { love, loved, shape } from '../core/store.js';
 
 export function Mini() {
   const s = P.now.value;
@@ -113,20 +114,6 @@ export function palette(s) {
   return p;
 }
 
-/* Who plays: thirty seconds of any song, or the whole of it with a service that has it. */
-const WAYS = [
-  ['', 'note', 'Previews', 'Every song, 30 seconds'],
-  ['youtube', 'film', 'YouTube', 'Whole songs, one after another'],
-  ['spotify', 'radio', 'Spotify', 'Whole songs if you are signed in there'],
-  ['apple', 'logo_apple', 'Apple Music', 'One at a time, 1:30 of each on a phone'],
-];
-export const wayName = () => WAYS.find(w => w[0] === P.full.value)[2];
-export const waysMenu = (e, more = []) =>
-  openMenu(e.currentTarget, [
-    ...WAYS.map(([k, icon, label, sub]) => ({ icon, label, sub, sel: P.full.value === k, on: () => P.setFull(k) })),
-    ...more,
-  ]);
-
 const mmss = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 export function NowPlaying() {
   const s = P.now.value,
@@ -171,8 +158,8 @@ export function NowPlaying() {
   }, []);
   if (!s) return null;
   const c = P.context.value,
-    f = P.full.value,
     v = P.via.value,
+    door = Object.fromEntries(doors(s).map(o => [o.k, o.href])),
     L = s.id in loved.value;
   const drag = {
     onPointerDown: e => {
@@ -352,59 +339,32 @@ export function NowPlaying() {
           >
             <Icon n="list" />
           </button>
-          <button
-            class="chip"
-            style="background:rgba(255,255,255,.16);color:#fff;height:40px;border-radius:20px"
-            onClick={e =>
-              waysMenu(e, [
-                null,
-                ...Object.entries(elsewhere(s))
-                  .filter(([k]) => k === service.value)
-                  .map(([k, u]) => ({ icon: 'ext', label: 'Open in ' + SERVICE[k], href: u, out: true })),
-              ])
-            }
-          >
-            {f ? SERVICE[f] : 'Whole songs'}
-            <Icon n="down" />
-          </button>
-          <a
-            class="ib"
-            aria-label="About this song"
-            href={'/song/' + s.id}
-            onClick={() => {
-              P.open.value = false;
-            }}
-          >
-            <Icon n="info" />
-          </a>
+          <Ways songs={P.queue.value} value={P.wayNow.value} short />
         </div>
-        {f && !v && !P.waiting.value && (
-          <div class="src">
-            No {SERVICE[f]} link for this song yet, so this is the preview.{' '}
-            <a target="_blank" rel="noopener" href={elsewhere(s)[f]}>
-              Search {SERVICE[f]}
-            </a>
-          </div>
-        )}
-        {!f && (
-          <div class="src">
-            {s.from === 'deezer' || (!s.prev && s.dz && s.from !== 'apple') ? (
-              <>
-                Preview from{' '}
-                <a target="_blank" rel="noopener" href={elsewhere(s).deezer}>
-                  Deezer
-                </a>
-              </>
-            ) : (
-              <>
-                Preview provided courtesy of iTunes.{' '}
-                <a target="_blank" rel="noopener" href={elsewhere(s).apple}>
-                  Listen on Apple Music
-                </a>
-              </>
-            )}
-          </div>
-        )}
+        <div class="src">
+          {v ? (
+            P.piece.value && 'A piece of the video, because no service has a preview of it.'
+          ) : (
+            <>
+              {P.way.value === 'auto' && 'It cannot be played whole here. '}
+              {s.from === 'deezer' || (!s.prev && s.dz && s.from !== 'apple') ? (
+                <>
+                  Preview from{' '}
+                  <a target="_blank" rel="noopener" href={door.deezer}>
+                    Deezer
+                  </a>
+                </>
+              ) : (
+                <>
+                  Preview provided courtesy of iTunes.{' '}
+                  <a target="_blank" rel="noopener" href={door.apple}>
+                    Listen on Apple Music
+                  </a>
+                </>
+              )}
+            </>
+          )}
+        </div>
       </div>
     </div>
   );

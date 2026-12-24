@@ -7,7 +7,7 @@ import { Dial } from '../ui/dial.jsx';
 import { core, country, place, genre } from '../core/data.js';
 import { user, profile, isOwner, signIn, signOut, setHandle, busy, initials, env, dbDown } from '../core/account.js';
 import * as P from '../core/player.js';
-import { wayName, waysMenu } from '../ui/player.jsx';
+import { DotsSwitch, wayName, waysSheet } from '../ui/ways.jsx';
 import { stats, forget, pull, pullLoves, pullTrips, trips } from '../core/passport.js';
 import { KINDS, rowsOf } from '../core/smart.js';
 import { get, theme, service, born, isDark, plural, toast } from '../core/store.js';
@@ -498,14 +498,8 @@ export function Settings() {
       />
       <div class="gh">Listening</div>
       <div class="group">
-        <Li
-          icon="play"
-          tint="#3a9d6e"
-          title="Songs play with"
-          sub={P.full.value ? 'A song it lacks plays its preview' : null}
-          value={wayName()}
-          onClick={waysMenu}
-        />
+        <Li icon="play" tint="#3a9d6e" title="How songs play" value={wayName()} onClick={() => waysSheet({})} />
+        <DotsSwitch icon="list" tint="#7b5cd6" />
         <Li
           icon="note"
           tint="#e0524d"

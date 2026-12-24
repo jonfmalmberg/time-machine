@@ -162,14 +162,16 @@
   height: min(66dvh, 560px);
   margin: 0 calc(var(--gut) * -1);
   overflow: hidden;
+  overflow: clip visible; /* the buttons stand at the foot, and their shadow goes past it */
 }
 .hero canvas {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  -webkit-mask: linear-gradient(#000 62%, transparent 96%);
-  mask: linear-gradient(#000 62%, transparent 96%);
+  /* gone where the year stands: by day the land behind it is pale, by night the sea is dark, and the year is white or black */
+  -webkit-mask: linear-gradient(#000 36%, transparent 78%);
+  mask: linear-gradient(#000 36%, transparent 78%);
 }
 .hero .say {
   position: absolute;

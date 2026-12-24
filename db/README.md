@@ -18,6 +18,7 @@ Each numbered `.sql` file is one change to the Supabase database, kept here so t
 | `012_listen.sql` | What the new app keeps: songs heard, the list of a person's playlists, songs an agent asks for; usage counts for the owner | 23 Dec 2026 | at the next release |
 | `013_feedback.sql` | Hearts that follow an account, counts of songs kept and turned down, and reports of mistakes | 23 Dec 2026 | at the next release |
 | `014_smart_lists.sql` | Lists that keep themselves, made by a listener: only the rule is stored | 23 Dec 2026 | at the next release |
+| `017_returning.sql` | How many devices come back, how many are asked to sign in and do, how songs are heard, which videos were refused: the owner's page only | 24 Dec 2026 | at the next release |
 | `015_problems.sql` | What agents say went wrong with a tool: owner-only reading and settling, no person and no playlist stored with it | 24 Dec 2026 | at the next release |
 | `016_connections.sql` | Which assistant may reach a person's playlists, hashes of its keys, and the only functions that take one; the key of a playlist in its maker's list | 24 Dec 2026 | at the next release |
 | `001_make_owner.sql` | Makes the first signed-in person the owner | 22 Nov 2026 | 22 Nov 2026 |

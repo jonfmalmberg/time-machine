@@ -125,15 +125,21 @@ const b64 = b =>
     .replace(/\+/g, '-')
     .replace(/\//g, '_')
     .replace(/=+$/, '');
-export async function signIn() {
+/* `at`: where on the site the question was that led here. */
+export async function signIn(at) {
   busy.value = true;
+  at = typeof at === 'string' ? at : 'page';
   const v = b64(crypto.getRandomValues(new Uint8Array(48))),
     ch = b64(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(v)));
   try {
     sessionStorage.setItem('wmtm.pkce', v);
     sessionStorage.setItem('wmtm.after', location.pathname + location.search);
+    sessionStorage.setItem('wmtm.asked', at);
     localStorage.setItem('wmtm.pkce', v);
   } catch (e) {}
+  const { track, flush } = await import('./track.js');
+  track('signin', { at });
+  await Promise.race([flush(), new Promise(ok => setTimeout(ok, 700))]);
   location.href = `${url}/auth/v1/authorize?provider=google&redirect_to=${encodeURIComponent(location.origin + '/')}&code_challenge=${ch}&code_challenge_method=s256`;
 }
 /* The way back from Google. Returns where the person was, so the page can go there. */
@@ -143,10 +149,12 @@ export async function finishSignIn() {
     bad = q.get('error_description');
   if (!code && !bad) return null;
   let after = '/',
+    from = 'page',
     v = '';
   try {
     v = sessionStorage.getItem('wmtm.pkce') || localStorage.getItem('wmtm.pkce') || '';
     after = sessionStorage.getItem('wmtm.after') || '/';
+    from = sessionStorage.getItem('wmtm.asked') || 'page';
     sessionStorage.removeItem('wmtm.pkce');
     localStorage.removeItem('wmtm.pkce');
   } catch (e) {}
@@ -161,6 +169,7 @@ export async function finishSignIn() {
     store(await r.json());
     await loadProfile();
     toast('Signed in');
+    (await import('./track.js')).track('signed', { at: from });
   } catch (e) {
     toast('Sign-in did not finish. Try again.');
   }

@@ -113,7 +113,7 @@ export function Whole({ low }) {
           <Icon n="expand" />
         </button>
         <i />
-        <button aria-label={'Close ' + (SERVICE[kind] || 'the player')} onClick={P.shut}>
+        <button aria-label={'Close ' + (SERVICE[kind] || 'the player')} onClick={P.stop}>
           <Icon n="x" />
         </button>
       </div>

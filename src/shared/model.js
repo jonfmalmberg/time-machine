@@ -12,6 +12,7 @@ export const F = {
   yt: 9,
   pop: 10,
   cc: 11,
+  sv: 12, // who has it, added up: 1 Spotify, 2 Apple Music, 4 YouTube
 };
 const dash = h => `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
 const tree = h => `${h.slice(0, 2)}/${h.slice(2, 4)}/${h.slice(4, 6)}/${dash(h)}`;
@@ -69,6 +70,7 @@ export const song = t => ({
   yt: t[9] || '',
   pop: t[10] || 0,
   cc: t[11] || '',
+  sv: t[12] ?? (t[9] ? 4 : 0) + (/^ap\d/.test(t[0]) ? 2 : 0), // records from before 24 December 2026 do not say
 });
 /* Traditional Chinese characters are searched as the simplified ones, so either way of writing a title finds it. The pairs come
    with the library (data/han.json); until they are there, a title is found as it is written. */

@@ -4,7 +4,8 @@
    the finger on it. The elements they live in are laid out by ui/whole.jsx. */
 
 let hear = () => {};
-/* f(service, what, seconds, length): what is 'playing', 'waiting', 'paused', 'time', 'ended', 'failed' or 'stuck' */
+/* f(service, what, seconds, length): what is 'playing', 'waiting', 'paused', 'time', 'ended', 'failed', 'stuck', or 'blocked' when the
+   browser wants a finger on the player itself before it lets the first sound out */
 export const listen = f => {
   hear = f;
 };
@@ -61,7 +62,7 @@ const inside = kind => {
 
 /* ---- one maker for each service ---- */
 const make = {
-  async youtube(id) {
+  async youtube(id, from) {
     const YT = await script('youtube');
     return new Promise(ok => {
       let beat = 0;
@@ -77,11 +78,11 @@ const make = {
         height: '100%',
         videoId: id,
         host: 'https://www.youtube-nocookie.com',
-        playerVars: { autoplay: 1, playsinline: 1, rel: 0 },
+        playerVars: { autoplay: 1, playsinline: 1, rel: 0, start: from },
         events: {
           onReady: () =>
             ok({
-              load: v => p.loadVideoById(v),
+              load: (v, t) => p.loadVideoById(v, t),
               play: () => p.playVideo(),
               pause: () => p.pauseVideo(),
               seek: t => p.seekTo(t, true),
@@ -91,7 +92,7 @@ const make = {
             if (what) told(what);
           },
           onError: () => say('youtube', 'failed'),
-          onAutoplayBlocked: () => say('youtube', 'paused'),
+          onAutoplayBlocked: () => say('youtube', 'blocked'),
         },
       });
     });
@@ -153,16 +154,17 @@ const make = {
   },
 };
 
-export async function load(kind, id) {
+/* `from`: the second to begin at, for a piece of a video. */
+export async function load(kind, id, from = 0) {
   want[kind] = id;
   hush[kind] = false;
   expect(kind);
   try {
     if (!players[kind]) {
-      const p = await (players[kind] = make[kind](id));
+      const p = await (players[kind] = make[kind](id, from));
       if (want[kind] !== id) p.load(want[kind]); // another song was chosen while the player was being made
       if (hush[kind]) p.pause();
-    } else (await players[kind]).load(id);
+    } else (await players[kind]).load(id, from);
   } catch (e) {
     delete players[kind];
     if (want[kind] === id) say(kind, 'failed');

@@ -707,6 +707,14 @@ ok(
 )
 s, r, H = call('/api/sound?t=Not%20A%20Song%20At%20All%20Xyz&a=Nobody%20Real')
 ok('no such song is said', s in (200, 503) and (s == 503 or r == {'none': True}), (s, r))
+s, r, H = call('/api/songs', {'ids': ['fac7hxgn46', 'zzzzzzzzzz', 'no way']})
+ok(
+    'a page that knows a song by name gets its record',
+    s == 200 and r['songs'][0][1][1] == 'Africa' and r['songs'][0][1][12] & 4 and r['songs'][1] == ['zzzzzzzzzz', None],
+    r,
+)
+s, r, H = call('/api/where')
+ok('the page learns which country it is in, and nothing else', s == 200 and set(r) == {'cc'}, r)
 s, r, H = call('/api/now/jp')
 ok("today's chart", s == 200 and (LOCAL or len(r['songs']) >= 20), r)  # Apple's feed may be out of reach locally
 print(f'{n - bad} of {n} Worker checks passed')

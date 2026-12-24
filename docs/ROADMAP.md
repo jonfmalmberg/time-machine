@@ -7,13 +7,18 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 ## 1. Hear it
 
 - [x] 1.1 **Songs play in the page.** One tap plays half a minute of a song, on a phone or a computer, without an account. The sound is Apple Music's or Deezer's own preview; a song without a known one is looked up at that moment.
-- [x] 1.2 **Whole songs in the page.** The player opens YouTube, Apple Music or Spotify inside the page. YouTube plays whole songs to anyone. The other two play them to a person who is signed in to that service in the same browser, and a preview to everyone else. One player lasts the whole visit: the music goes on while you look around, and every play button shows and does the truth. Apple's is the exception, since its player takes no orders (8.5).
+- [x] 1.2 **Whole songs in the page.** YouTube plays them to anyone, on a phone and a computer. Spotify and Apple Music play them on a computer to a person who is signed in to them there; on a phone they stop after 30 and 90 seconds. One player lasts the whole visit: the music goes on while you look around, and every play button shows and does the truth. Apple's is the exception, since its player takes no orders (8.5).
 - [x] 1.3 **A player to leave open.** A queue, next and back, shuffle, hearts, the lock screen's own controls, and a screen coloured by the artwork. A song that a service lacks plays its half minute, and the list goes on.
 - [x] 1.4 **The first screen is music.** A place and a year are ready to play, with nothing to read first.
 - [x] 1.5 **Spin.** A place and a year at random and the music starts. It favours places with a full list, never picks the same part of the world twice running, and goes again with one tap.
 - [x] 1.6 **What is playing there today.** Apple's most played songs in any country, read when the page asks for them.
 - [ ] 1.7 **Learn from the first month.** How many visits play a song, how many play three, and how many spins it takes before someone stays. Admin counts all of it already; this is to read it on 23 January and change what it shows to be weak.
 - [x] 1.8 **Sound on an iPhone.** An iPhone cannot use Apple's public search, so songs without a stored preview were silent there. The app now looks songs up by number and asks our own server for the rest.
+- [x] 1.9 **Choose how it plays.** Auto, a single service, or previews. Every list says beforehand how many of its songs play whole, songs that will only be a preview are marked, and a service that lacks a song passes it over instead of swapping it.
+- [x] 1.10 **Open in… on every list.** A genre, a chapter of the history, a place, an artist, your loved songs: YouTube takes the list directly, Apple Music and Spotify through TuneMyMusic.
+- [x] 1.11 **Who has each song.** Three small dots beside a title, for those who switch them on.
+- [ ] 1.12 **Your own Spotify, in our player.** Spotify lets a small app play whole songs in its own player for at most five named Premium members. It would serve you and four others. Spotify says it works on an iPhone too; some developers report trouble there. It needs an app registered in your name, about ten minutes.
+- [ ] 1.13 **Recordings nobody owns any more.** In the United States records published before 1926 are in the public domain, and from 1 January those of 1926. The Internet Archive has many of them whole. They could play in our own player, with the phone locked too.
 
 ## 2. Explore
 
@@ -77,14 +82,15 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 
 - [x] 5.1 **The passport.** Listen somewhere for a few seconds and the place is stamped. A globe lit where you have been, the years you have heard, and what you played lately.
 - [x] 5.2 **Hearts.** Kept on the device, and with your account on every device once signed in.
-- [x] 5.3 **Nothing asks you to sign in.** Everything works without an account. Signing in with Google carries the passport, hearts and playlists to other devices.
+- [x] 5.3 **Signing in, when there is something to keep.** Everything works without an account. A playlist you have judged, your third loved song, or coming back with something on the phone brings up the question, once in each place. Signing in with Google carries passport, hearts and playlists to other devices.
 - [x] 5.4 **Trips from the first version.** They became stamps and are listed in the passport as they were.
 - [x] 5.5 **Your settings.** Light or dark, your music service, and the year you were born, which adds the songs from when you were fifteen.
 - [x] 5.6 **Smart playlists.** Any filter of the library, or of the songs you loved, can be kept as a list that fills itself.
 
 ## 6. The owner's page
 
-- [x] 6.1 **Overview.** Visits, how many played something, how many made a playlist, and where and when they listened, against the period before. Your own visits are left out unless you ask for them.
+- [x] 6.1 **Overview.** Visits, how many played something, how many made a playlist, how many devices came back, how many were asked to sign in and did, and where and when they listened, against the period before. Your own visits are left out unless you ask for them.
+- [ ] 6.8 **Read the sign-in numbers.** With the first hundred visitors after the release: if fewer than one in ten of those asked sign in, try the page before the music.
 - [x] 6.2 **People.** Accounts, when they were last seen, and how much they have heard as a number only.
 - [x] 6.3 **Inbox and library.** What agents ran into, songs asked for and mistakes reported wait in one place. Beside it, what listeners kept and turned down, and how complete the library is.
 - [x] 6.4 **Review.** Each round of work, item by item, with your mark and comment.
@@ -108,7 +114,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 8.2 **Sign in once.** Done on 23 December, on the phone.
 - [ ] 8.3 **The notice about January.** You said on 15 December that the accounts database will be paused for good because of plan changes. Both databases answer today. If the notice stands, send what it says: everything but signing in works without them, and the accounts can move.
 - [ ] 8.4 **An address of its own.** A domain costs about 10 US dollars a year and would take your name out of the address people share.
-- [ ] 8.5 **Whole songs from Apple in our own player.** Apple's embedded player takes no orders from a page and does not say when a song has ended, so a list cannot go on by itself, as you found. Apple allows a site to play whole songs to subscribers through its developer programme, at 99 US dollars a year. Spotify allows the same for Premium subscribers, but gives a small app five users.
+- [ ] 8.5 **Whole songs from Apple in our own player.** Apple's embedded player takes no orders from a page and does not say when a song has ended, so a list cannot go on by itself, as you found. Apple allows a site to play whole songs to subscribers through its developer programme, at 99 US dollars a year. Spotify allows the same for Premium subscribers, but gives a small app five users (1.12).
 
 ## Where the first plan went
 

@@ -189,6 +189,9 @@ def build(out_dir):
             a['name'], a['alias'] = a['alias'], a['name']
     # ---- one compact record per song ----
     sid = lambda i: i[2:]
+    has = lambda m: (
+        bool(m.get('sp')) + 2 * bool(m.get('ap')) + 4 * bool(m.get('yt'))
+    )  # who has it: 1 Spotify, 2 Apple Music, 4 YouTube
     T = {}
     gl = collections.defaultdict(list)
     in_gen = collections.defaultdict(list)
@@ -234,6 +237,7 @@ def build(out_dir):
             m.get('yt', ''),
             m.get('pop', 0),
             cc,
+            has(m),
         ]
         while t and not t[-1]:
             t.pop()
@@ -535,7 +539,7 @@ def build(out_dir):
                 best[x[0]] = x
         if best:
             r['in'] = [list(x) for x in sorted(best.values(), key=lambda x: (x[3] or 99, x[2] or 99))[:16]]
-        for a in ('ap', 'sp', 'mb'):
+        for a in ('ap', 'sp', 'mb', 'y2'):  # y2: another video, for when the first is gone
             if m.get(a):
                 r[a] = m[a]
         if songs[k].get('also') and m.get('b') != 'classical' and not songs[k].get('work'):
@@ -618,6 +622,7 @@ def build(out_dir):
         'pop': [pop(k) for k in O],
         'cc': [ci.get(cc_of[k], 0) for k in O],
         'word': ''.join(letter.get(media.get(k, {}).get('b'), '@') for k in O),
+        'sv': ''.join(str(has(media.get(k, {}))) for k in O),
         # how it is said in Latin letters, and what it is called besides: "Moonlight Sonata", "Plastic Love"
         'rom': '\n'.join(
             one(' '.join(x for x in [media.get(k, {}).get('rom'), *map(fold, songs[k].get('also', [])[:4])] if x))
@@ -759,6 +764,8 @@ def build(out_dir):
             'playable': playable,
             'art': sum(1 for k in T if media.get(k, {}).get('art')),
             'video': sum(1 for k in T if media.get(k, {}).get('yt')),
+            'apple': sum(1 for k in T if media.get(k, {}).get('ap')),
+            'spotify': sum(1 for k in T if media.get(k, {}).get('sp')),
             'year': sum(1 for t in T.values() if len(t) > 4 and t[4]),
             'genre': sum(1 for t in T.values() if len(t) > 5 and t[5] and t[5][0][0] != '~'),
         },

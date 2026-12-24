@@ -5,9 +5,10 @@ import { createPortal } from 'preact/compat';
 import { Icon } from './icons.jsx';
 import { artUrl, flag } from '../../shared/model.js';
 import { back, came } from '../core/router.js';
-import { place, genre, tick } from '../core/data.js';
+import { complete, place, genre, songInfo, tick } from '../core/data.js';
+import { inStore } from '../../shared/apple.js';
 import * as P from '../core/player.js';
-import { toastMsg, toast, love, loved, copy, share, service } from '../core/store.js';
+import { toastMsg, toast, love, loved, copy, dots, share, service, shopOf } from '../core/store.js';
 
 /* ---- artwork, with a drawn sleeve where there is none ---- */
 const INKS = [
@@ -118,7 +119,7 @@ export const Eq = ({ still }) => (
 export function SongRow({ s, list, i, ctx, rank, end, sub, onClick, note }) {
   const now = P.now.value?.id === s.id,
     on = now && P.playing.value,
-    mute = P.silent.value.has(s.id),
+    mute = P.silent.value.has(s.id) || P.plays(s) === null,
     parts = s.title.length > 34 && s.title.includes(': '); // "The Nutcracker, Op. 71: Miniature Overture": the end tells it apart
   return (
     <div
@@ -150,6 +151,7 @@ export function SongRow({ s, list, i, ctx, rank, end, sub, onClick, note }) {
         <span class="tt">
           <span>{s.title}</span>
           {note}
+          <Marks s={s} />
         </span>
         <span class="ar" style="display:block">
           {sub ?? [s.artist, s.year || null].filter(Boolean).join(' · ')}
@@ -157,7 +159,7 @@ export function SongRow({ s, list, i, ctx, rank, end, sub, onClick, note }) {
       </span>
       <span class="end" onClick={e => e.stopPropagation()}>
         {end}
-        <SongMenu s={s} ctx={ctx} />
+        <SongMenu s={s} />
       </span>
     </div>
   );
@@ -189,63 +191,116 @@ export function SongList({ songs, ctx, ranked, cols, max, end, sub }) {
     </>
   );
 }
-export const elsewhere = s => {
-  const q = encodeURIComponent(`${s.artist.split(',')[0]} ${s.title}`);
-  return {
-    apple: s.ap ? `https://music.apple.com/song/${s.ap}` : `https://music.apple.com/search?term=${q}`,
-    spotify: `https://open.spotify.com/search/${q}`,
-    youtube: s.yt ? `https://www.youtube.com/watch?v=${s.yt}` : `https://www.youtube.com/results?search_query=${q}`,
-    deezer: s.dz ? `https://www.deezer.com/track/${s.dz}` : `https://www.deezer.com/search/${q}`,
-  };
-};
 export const SERVICE = { apple: 'Apple Music', spotify: 'Spotify', youtube: 'YouTube', deezer: 'Deezer' };
-export function SongMenu({ s, ctx, class: c = 'ib sm' }) {
+/* Beside a title: that only half a minute of it will be heard, and, for those who want to see it, which services have it. Each keeps its
+   place in the row of three, so nobody has to tell the colours apart. */
+export function Marks({ s }) {
+  useEffect(() => complete([s]), [s.id]);
+  const half = P.how.value === 'auto' && P.plays(s) === '';
+  if (s.sv === undefined || (!half && !dots.value)) return null;
+  const on = ['youtube', 'spotify', 'apple'].filter(k => P.has(k, s));
   return (
-    <button
-      class={c}
-      aria-label={'More for ' + s.title}
-      onClick={e => {
-        const L = elsewhere(s),
-          sv = service.value;
-        openMenu(e.currentTarget, [
-          {
-            icon: loved.value[s.id] ? 'heart_fill' : 'heart',
-            label: loved.value[s.id] ? 'Remove from loved' : 'Love',
-            on: () => love(s),
-          },
-          { icon: 'next', label: 'Play next', on: () => P.enqueue(s) },
-          {
-            icon: 'plus',
-            label: 'Add to a playlist',
-            on: () => import('../views/playlists.jsx').then(m => m.addTo(s)),
-          },
-          null,
-          { icon: 'info', label: 'About this song', href: '/song/' + s.id },
-          s.aids?.[0] && { icon: 'person', label: s.artist.split(',')[0], href: '/artist/' + s.aids[0] },
-          s.cc && {
-            icon: 'pin',
-            label: `${place(s.cc)}${s.year >= 1900 ? ' in ' + s.year : ''}`,
-            href: `/place/${s.cc}${s.year >= 1900 ? '/' + s.year : ''}`,
-          },
-          null,
-          { icon: 'ext', label: 'Open in ' + SERVICE[sv], href: L[sv], out: true },
-          {
-            icon: 'share',
-            label: 'Share',
-            on: () => share(location.origin + '/song/' + s.id, `${s.title} by ${s.artist}`),
-          },
-          !/^(ap|dz)\d+$/.test(s.id) && {
-            icon: 'flag',
-            label: 'Something is wrong',
-            on: () => openSheet(({ close }) => <ReportSheet s={s} close={close} />),
-          },
-        ]);
-      }}
-    >
-      <Icon n="more" />
-    </button>
+    <span class="marks">
+      {half && <span class="half">Preview</span>}
+      {dots.value && (
+        <span
+          class="svcs"
+          role="img"
+          aria-label={on.length ? 'On ' + on.map(k => SERVICE[k]).join(', ') : 'On none of the services'}
+        >
+          {['youtube', 'spotify', 'apple'].map(k => (
+            <i key={k} class={'svc ' + (on.includes(k) ? k : '')} />
+          ))}
+        </span>
+      )}
+    </span>
   );
 }
+/* Where the song itself can be opened, the listener's own service first: [{k, label, sub, href}]. `x` is what its file says beyond the
+   list's record, and `ap` its address in the listener's own store: '' when it is not sold there, nothing while that is not known. On a
+   Mac a web address of Apple Music stays in the browser, so there the app has a line of its own. */
+export function doors(s, x, ap) {
+  const q = encodeURIComponent(`${s.artist.split(',')[0]} ${s.title}`),
+    n = ap === '' ? 0 : x?.ap || s.ap,
+    sp = x?.sp || s.sp,
+    at = ap || `${shopOf()}/${n ? 'song/' + n : 'search?term=' + q}`,
+    mac = /Mac/.test(navigator.userAgent) && !P.HAND,
+    L = {
+      apple: [
+        mac && n && { label: 'Apple Music, the app', href: 'music://music.apple.com/' + at },
+        { label: mac && n ? 'Apple Music in the browser' : '', href: 'https://music.apple.com/' + at, sure: n },
+      ],
+      spotify: [{ href: 'https://open.spotify.com/' + (sp ? 'track/' + sp : 'search/' + q), sure: sp }],
+      youtube: [
+        {
+          href: s.yt ? 'https://www.youtube.com/watch?v=' + s.yt : 'https://www.youtube.com/results?search_query=' + q,
+          sure: s.yt,
+        },
+      ],
+      deezer: [{ href: 'https://www.deezer.com/' + (s.dz ? 'track/' + s.dz : 'search/' + q), sure: s.dz }],
+    };
+  return [...new Set([service.value, ...Object.keys(SERVICE)])].flatMap(k =>
+    L[k].filter(Boolean).map(o => ({
+      k,
+      ...o,
+      label: o.label || SERVICE[k],
+      sub: o.label || o.sure ? null : 'A search there',
+    })),
+  );
+}
+/* What that takes beyond the row of a list: the song's numbers with the services, and its place in the listener's own store at Apple. */
+export async function whereabouts(s) {
+  const x = /^(ap|dz)\d+$/.test(s.id) ? null : await songInfo(s.id).catch(() => null),
+    n = x?.ap || s.ap;
+  return [x, n ? await inStore({ ...s, ap: n }, async () => 0, shopOf()).catch(() => undefined) : undefined];
+}
+/* The same menu for a song wherever it stands. `first` and `last` are what a place adds of its own, each a group. */
+export function songMenu(el, s, { first = [], last = [] } = {}) {
+  const ours = !/^(ap|dz)\d+$/.test(s.id),
+    on = !!loved.value[s.id];
+  openMenu(el, [
+    ...first,
+    null,
+    { icon: on ? 'heart_fill' : 'heart', label: on ? 'Remove from loved' : 'Love', on: () => love(s) },
+    { icon: 'next', label: 'Play next', on: () => P.enqueue(s) },
+    { icon: 'plus', label: 'Add to a playlist', on: () => import('../views/playlists.jsx').then(m => m.addTo(s)) },
+    null,
+    ours && { icon: 'info', label: 'About this song', href: '/song/' + s.id },
+    s.aids?.[0] && { icon: 'person', label: s.artist.split(',')[0], href: '/artist/' + s.aids[0] },
+    s.cc && {
+      icon: 'pin',
+      label: `${place(s.cc)}${s.year >= 1900 ? ' in ' + s.year : ''}`,
+      href: `/place/${s.cc}${s.year >= 1900 ? '/' + s.year : ''}`,
+    },
+    null,
+    {
+      icon: 'ext',
+      label: 'Open in…',
+      on: () => {
+        const rows = (x, ap) => doors(s, x, ap).map(o => ({ ...o, svc: o.k, out: true })),
+          renew = openMenu(el, rows());
+        whereabouts(s).then(([x, ap]) => renew(rows(x, ap)));
+      },
+    },
+    ours && {
+      icon: 'share',
+      label: 'Share',
+      on: () => share(location.origin + '/song/' + s.id, `${s.title} by ${s.artist}`),
+    },
+    ours && {
+      icon: 'flag',
+      label: 'Something is wrong',
+      on: () => openSheet(({ close }) => <ReportSheet s={s} close={close} />),
+    },
+    null,
+    ...last,
+  ]);
+}
+export const SongMenu = ({ s, class: c = 'ib sm' }) => (
+  <button class={c} aria-label={'More for ' + s.title} onClick={e => songMenu(e.currentTarget, s)}>
+    <Icon n="more" />
+  </button>
+);
 /* A mistake in the library, said in one tap; words are welcome and not needed. It goes to the owner's list in Admin. */
 const WRONG = [
   ['year', 'The year'],
@@ -322,28 +377,6 @@ function ReportSheet({ s, close }) {
     </Sheet>
   );
 }
-export function PlayPair({ songs, ctx, extra }) {
-  const on = P.listOn(songs) && P.playing.value;
-  return (
-    <div class="pair">
-      <button
-        class="btn prime"
-        disabled={!songs?.length}
-        onClick={() => (on ? P.toggle() : P.listOn(songs) ? P.toggle() : P.play(songs, 0, ctx, true))}
-      >
-        <Icon n={on ? 'pause' : 'play'} />
-        {on ? 'Pause' : 'Play'}
-      </button>
-      {extra || (
-        <button class="btn tint" disabled={!songs?.length} onClick={() => P.playShuffled(songs, ctx)}>
-          <Icon n="shuffle" />
-          Shuffle
-        </button>
-      )}
-    </div>
-  );
-}
-
 /* Only the rows near the screen are drawn, so a hundred thousand songs scroll as easily as ten. */
 export function Virtual({ n, h, render, cols = 1 }) {
   tick.value;
@@ -707,15 +740,19 @@ export function SheetHost() {
   const s = sheet.value;
   return s ? <s.render key={s.k} close={closeSheet} {...s.opts} /> : null;
 }
-const menu = signal(null);
-export function openMenu(el, items) {
-  const r = el.getBoundingClientRect();
-  menu.value = {
-    r,
-    /* `null` is a line between groups; whatever else is empty was left out by a condition */
-    items: items
+const menu = signal(null),
+  /* `null` is a line between groups; whatever else is empty was left out by a condition */
+  tidy = items =>
+    items
       .filter(x => x || x === null)
-      .filter((x, i, L) => x !== null || (i > 0 && i < L.length - 1 && L[i - 1] !== null)),
+      .filter((x, i, L) => x !== null || (i > 0 && i < L.length - 1 && L[i - 1] !== null));
+/* Returns a way to renew the rows while this menu is still the one that is open. */
+export function openMenu(el, items) {
+  const m = { r: el.getBoundingClientRect(), items: tidy(items) };
+  menu.value = m;
+  let now = m;
+  return next => {
+    if (menu.value === now) menu.value = now = { ...m, items: tidy(next) };
   };
 }
 export function MenuHost() {
@@ -782,7 +819,13 @@ export function MenuHost() {
               }}
             >
               {x.icon && <Icon n={x.icon} />}
-              <span class="grow trunc">{x.label}</span>
+              {x.svc && <i class={'svc ' + x.svc} />}
+              <span class="grow">
+                <span class="trunc" style="display:block">
+                  {x.label}
+                </span>
+                {x.sub && <small>{x.sub}</small>}
+              </span>
             </a>
           ) : (
             <button

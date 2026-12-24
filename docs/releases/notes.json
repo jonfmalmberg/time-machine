@@ -1,6 +1,106 @@
 {
  "rounds": [
   {
+   "id": "2026-12-24c",
+   "date": "2026-12-24",
+   "title": "Asked to sign in when there is something to keep",
+   "note": "",
+   "items": [
+    {
+     "id": "asked",
+     "asked": "There is no more push for users to log in, so we can understand usage.",
+     "did": "The question comes where someone has something to lose: in a playlist they have judged, with their third loved song, on the page of loved songs, and on the front page when they come back with something on the phone. One line says what is only on this phone, with a Sign in button. A no counts for that place for good. Nothing stands before the music.",
+     "test": "In a private window, love three songs.",
+     "href": "/"
+    },
+    {
+     "id": "numbers",
+     "asked": "I just worry about login rates being affected.",
+     "did": "Admin, Overview has a new section: new devices, how many came a second time, how many were asked to sign in and where, and how many did. Coming back is counted by a number the device keeps, so it works without an account and says nothing about who it is. The section also shows how songs were heard: previews, YouTube, Spotify or Apple Music.",
+     "test": "Admin, Overview, Who comes back. It counts from today.",
+     "href": "/admin/overview"
+    },
+    {
+     "id": "front",
+     "asked": "The front page, seen by the lead.",
+     "did": "The globe now fades out before it reaches the year, so 1984 reads well over a dark sea in the light theme and over a pale desert in the dark one. A round button that was cut off at the top of the front page on a computer is gone; the sidebar has it.",
+     "test": "Open the front page on the Mac in the light theme.",
+     "href": "/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24b",
+   "date": "2026-12-24",
+   "title": "Whole songs you can count on, and every list can go along",
+   "note": "",
+   "items": [
+    {
+     "id": "ways",
+     "asked": "Segmented control with each service, plus preview, plus an auto mode.",
+     "did": "It is in the playing card and behind the line under every list's buttons. Under each choice stands how many songs of that list it plays. Auto plays the whole song where your device can, and marks the ones that will only be a preview. YouTube alone plays only what YouTube has; the others stand back in the list and are skipped. Preview is thirty seconds of each. On a computer Spotify and Apple Music are there too. On a phone they are not, because inside a web page Spotify stops at thirty seconds there and Apple Music at ninety.",
+     "test": "Open a genre, tap the line under Play, and switch between the ways. Then play it.",
+     "href": "/genre/rocknroll"
+    },
+    {
+     "id": "videos",
+     "asked": "Most things or everything are preview only so I can't hear the entire songs.",
+     "did": "223,000 songs now have a video, up from 55,000. Of the first songs of each genre, about half play whole instead of a quarter; for well known music it is nearly all. 168,000 of these videos have not been checked with YouTube one by one: that check stopped at its time limit after 43,000. If YouTube refuses one, the player goes to another video of the song, then to the preview.",
+     "test": "Play a playlist or a genre you know in Auto. Tell me when a video is the wrong song.",
+     "href": "/genre/polishrock"
+    },
+    {
+     "id": "openin",
+     "asked": "Genre lists and music history lists don't have a way to export.",
+     "did": "“Open in…” stands beside that line on every list: genres, history chapters, places, artists, loved songs, the library with a filter on. YouTube takes the whole list in one tap, up to 50 songs at a time, and lets you save it there. Apple Music and Spotify go through TuneMyMusic as before.",
+     "test": "Open a chapter of the history, tap Open in…, then YouTube.",
+     "href": "/history/9"
+    },
+    {
+     "id": "dots",
+     "asked": "Small brand-colored dots on each track that show what services it is offered on, even as an optional setting.",
+     "did": "Settings, Show who has each song. YouTube is red, Spotify green, Apple Music white, or black in light mode, because Apple's own red looks the same as YouTube's at that size. Each keeps its place. Off for everyone else. Spotify's numbers were missing for most songs; they are in now for more than half the library.",
+     "test": "Switch it on and look at a playlist.",
+     "href": "/settings"
+    },
+    {
+     "id": "menu",
+     "asked": "They should have the same base options plus or minus a few with good justification.",
+     "did": "A song has one menu everywhere, also in a playlist on the phone, where the button was missing. A playlist adds Comment. “Open in…” lists every service and says where it would only be a search.",
+     "test": "Tap the three dots of a song in a playlist, and in the library.",
+     "href": "/library/songs"
+    },
+    {
+     "id": "apple-link",
+     "asked": "On the history page the open in Apple Music does not work on the desktop.",
+     "did": "The link had no country in it, so it went to the American store, or to a search. It now leads to the song in your own store. On a Mac there are two lines: one opens the Music app, one stays in the browser. I could not try the app from here.",
+     "test": "On the Mac: a song's menu, Open in…, Apple Music, the app.",
+     "href": "/history/1"
+    },
+    {
+     "id": "flicker",
+     "asked": "UI flickering at the bottom of the Polish rock page in Safari.",
+     "did": "Songs out of sight were measured a little too tall, so the page changed height while you scrolled and songs jumped between the two columns. Gone on every page. I now also check pages in Safari's own engine.",
+     "test": "Scroll to the bottom in Safari on the Mac.",
+     "href": "/genre/polishrock"
+    },
+    {
+     "id": "nopreview",
+     "asked": "Would it make sense to fall back to the first thirty seconds of a service where both don't exist?",
+     "did": "Yes. When neither Apple nor Deezer has a preview and YouTube has the song, thirty seconds of the video play, from the fortieth second on, past the introduction.",
+     "test": "",
+     "href": ""
+    },
+    {
+     "id": "today",
+     "asked": "",
+     "did": "Songs in today's charts that the library knows are now the library's own: they have their year, their page, and play whole where there is a video. The Shuffle button of a shared playlist did not shuffle. It does now.",
+     "test": "",
+     "href": "/now/CA"
+    }
+   ]
+  },
+  {
    "id": "2026-12-24",
    "date": "2026-12-24",
    "title": "Your own assistant, private playlists, and editing in the chat",

@@ -21,6 +21,12 @@ A dated record of what the owner wrote in the night from 23 to 24 December, afte
 
 **On a landing page** (24 December, 00:41)
 - "We totally removed the landing page, so there is no more push for users to log in, so we can understand usage. Tell me your thoughts and rationale."
+- "I don't need the page, I just worry about login rates being affected."
+
+**On marks and menus** (24 December, 01:01 and 01:07)
+- "Small brand-colour dots on each track that show what services it is offered on, even as an optional setting. It may feel like clutter to other users."
+- "Would it make sense to fall back to the first thirty seconds of a service where both previews don't exist?"
+- "To me it feels like the menus should have the same base options, plus or minus a few with good justification."
 
 ## What the lead made of it
 
@@ -29,3 +35,5 @@ A dated record of what the owner wrote in the night from 23 to 24 December, afte
 **Whole songs are what a listener expects**, and half a minute is for judging. A page can keep that promise only as far as the services let it: on a phone YouTube alone plays whole songs inside a page. So the site says before the first note what will be whole, plays what was chosen and nothing else, and hands any list over to the listener's own service in two taps.
 
 **The landing page** had been the owner's own decision in November (D41, D44). The lead dropped it in the rebuild without asking, which was wrong whatever the reasons. The reasons: it asks for something before it gives anything, no account was made after it became the door, and usage is counted without accounts. What an account adds is knowing that the same person came back, and that can be counted by device without a name. In its place comes a welcome shown once, and the question to sign in when there is something to keep.
+
+*Corrected on 24 December: there is no welcome either. The owner answered at 01:01, "those are both fair takes, I don't need the page, I just worry about login rates being affected". So the question comes where there is something to keep, and Admin shows how many were asked and how many signed in (D144).*

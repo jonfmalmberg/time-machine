@@ -46,14 +46,17 @@ export function Shell({ children }) {
   const p = at.value.path,
     tab = tabOf(p),
     bare = p.startsWith('/listen/');
-  /* Scrolling down makes room: the tabs shrink to one button and the player moves in beside it. */
+  /* Scrolling down makes room: the tabs shrink to one button and the player moves in beside it. A page that is pulled past its end and
+     springs back has not been scrolled up. */
   useEffect(() => {
-    let y0 = scrollY,
+    const at = () => Math.max(0, Math.min(scrollY, document.documentElement.scrollHeight - innerHeight));
+    let y0 = at(),
       acc = 0;
     const f = () => {
-      const d = scrollY - y0;
-      y0 = scrollY;
-      if (scrollY < 40) {
+      const y = at(),
+        d = y - y0;
+      y0 = y;
+      if (y < 40) {
         slim.value = false;
         acc = 0;
         return;

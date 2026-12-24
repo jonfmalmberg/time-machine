@@ -40,6 +40,43 @@ The owner made playlists with Claude through the connector and wrote down what g
 ### D137. No dictation of our own
 - **Choice (owner):** the keyboard of a phone has a microphone, which works in every field here.
 
+### D138. How songs are heard is chosen, and said before the first note
+- **Choice (the owner's idea):** one control with Auto, each service that plays here, and Preview. It stands in the playing card and behind the line under every list's buttons, and shows how many songs of that list each way plays. Auto plays the whole song where the device can and marks the rest "Preview". A single service plays only what it has: the others stand back in the list and are passed over, and one that is tapped says so and offers its preview.
+- **Why:** whole songs fell back to previews almost without a word, and the only way to learn what a list could do was to play it through (owner, 24 December).
+- **Which services:** on a phone YouTube alone. Spotify gives phones thirty seconds, members included, and Apple's player ninety, and neither goes on by itself in a way the page can steer. The app looks at the device and offers only what works there; the others are one tap away under "Open in…".
+- **Before anyone has chosen:** the globe plays previews, which start at once and without a window, and the first list that is played turns the setting to Auto. Auto counts on Spotify only after Spotify has played a whole song in that browser.
+- **Closing the service's window** stops the music and leaves the choice as it was.
+- **"Preview" and not "30 s":** it is the word on the control, and thirty seconds beside a title could be the length of the song.
+
+### D139. Three dots, for those who want them
+- **Choice (owner):** a setting, off at first, shows beside every song which services have it: YouTube red, Spotify green, Apple Music white, or black on a light page. Each has its own place in the row.
+- **Why not Apple's own red:** at this size it cannot be told from YouTube's. The fixed places are for people who do not see red and green apart.
+
+### D140. Every list can be taken along
+- **Choice:** "Open in…" stands under the buttons of every list: genres, chapters of the history, places, artists, loved songs, the library under a filter, playlists. YouTube takes up to fifty videos in one address (`watch_videos`), without an account; Apple Music and Spotify go through TuneMyMusic (D98).
+- **Why (owner):** the first version could do this for a genre, the second only for playlists.
+- **Not documented by YouTube:** the address has worked for more than ten years and is on no page of theirs. If it stops, TuneMyMusic is the other way there.
+
+### D141. A song has one menu
+- **Choice:** the same menu wherever a song stands; a playlist adds "Comment" on top. "Open in…" lists every service, and says where it would only be a search. The menu had been written twice, and the rows of a playlist on a phone had none.
+- **Apple's links lead into the listener's own store.** The page asks our server which country it is in (`/api/where`, answered and forgotten), because a link without a country goes to the American store, where a song may have another number or none. On a Mac a web address of Apple Music stays in the browser, so the app has a line of its own (`music://`).
+
+### D142. Videos nobody has asked YouTube about
+- **Found:** of the first fifty songs of each genre 28% had a video, in the typical genre 4%. Open catalogues knew videos for 168,000 more songs, held back because only 43,000 had been checked with YouTube when that check ran out of time.
+- **Choice:** they are shown. Of 45 taken at random YouTube had all 45. When it refuses one, the player tries the next best video of the same song, then the preview, remembers it on the device, and counts it (`refused` in the usage log), so that the library can drop it.
+- **And taken out:** 205 confirmed videos on YouTube's page of another artist ("Somebody - Topic"), which were covers.
+- **Spotify's numbers** come from ListenBrainz, which matches recordings to services in the open.
+
+### D144. A welcome is not a door
+- **Choice:** no page stands before the music. Signing in is asked for where somebody has something that would be lost with the phone: a playlist they have judged, the third loved song, the page of loved songs, and the front page on coming back, in one line that says what would be lost. A no counts for that place for good.
+- **Why:** see the vision of 24 December. The owner agreed to do without the page and worries about the number of sign-ins, so the numbers decide: Admin shows how many were asked, where, and how many signed in. If that stays low with real visitors, the page is the next thing to try.
+- **Coming back is counted by device, without a name:** the device keeps a number, the visit says it, and nothing says whose it is. First visits are the devices, second visits the ones that came back (`db/017`).
+- **Open question:** what share is good. There were 49 visits without an account in the first weeks, too few to measure anything against.
+
+### D143. No row is guessed at
+- **Found (owner, in Safari on a Mac):** the foot of a genre page flickered. Rows out of sight were not drawn and counted 14 points too tall, so the page changed its height while it was scrolled, and a list in two columns moved songs from one to the other.
+- **Choice:** all rows of a list are drawn. Lists of thousands draw only what is near the screen, at a height that is known. The checks on a new layout are also run in Safari's engine (`python3 -m playwright install webkit`).
+
 ## 23 December 2026, later the same day: finishing it with the owner
 
 He used the test site on his phone all day and wrote what he met. The rounds are in `releases/notes.json`, his words in the vision file and in Admin, Review.

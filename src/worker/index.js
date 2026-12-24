@@ -7,6 +7,7 @@ import { Desk } from './desk.js';
 import { newId } from './ids.js';
 import { CONNECT, connect } from './connect.js';
 import { Files } from './files.js';
+import { Shelf } from './shelf.js';
 import { artRef } from './outside.js';
 import { artUrl, bucket } from '../shared/model.js';
 import { appleSearch, names, ofDeezer, pickDeezer } from '../shared/apple.js';
@@ -145,8 +146,9 @@ async function helper(request, env) {
   );
 }
 
-/* Today's most played songs in a country, from Apple's public feed, kept for three hours. */
-async function now(cc, ctx) {
+/* Today's most played songs in a country, from Apple's public feed, kept for three hours. A song that the library has comes with its record
+   (`t`), and so with its video, its year and its page. */
+async function now(cc, env, ctx) {
   cc = cc.toLowerCase();
   if (!/^[a-z]{2}$/.test(cc)) return bad('Not found', 404);
   const key = new Request('https://cache.site/now/' + cc),
@@ -164,6 +166,12 @@ async function now(cc, ctx) {
       art: artRef(x.artworkUrl100),
       year: +String(x.releaseDate || '').slice(0, 4) || 0,
     }));
+    const desk = env.DESKS.get(env.DESKS.idFromName('desk')),
+      parts = [0, 24, 48].map(i => songs.slice(i, i + 24)).filter(L => L.length),
+      R = await Promise.all(parts.map(L => desk.resolveAll(L.map(s => `${s.artist} - ${s.title}`)))).catch(() => []);
+    R.flat().forEach((r, i) => {
+      if (r && !r.other) songs[i].t = r.t;
+    });
   }
   const out = json({ songs }, 200, { 'Cache-Control': `public, max-age=${songs.length ? 10800 : 3600}` });
   ctx.waitUntil(caches.default.put(key, out.clone()));
@@ -219,6 +227,16 @@ async function find(request, env, ctx, url) {
   const out = json({ songs: await desk.find(q) }, 200, { 'Cache-Control': 'public, max-age=3600' });
   ctx.waitUntil(caches.default.put(key, out.clone()));
   return out;
+}
+
+/* The records of up to 120 songs, for a page that knows them only by name: [[id asked for, record]]. */
+async function records(request, env, ctx) {
+  const b = await request.json().catch(() => ({})),
+    ids = (Array.isArray(b.ids) ? b.ids : []).filter(i => /^[0-9a-z]{10}$/.test(i)).slice(0, 120);
+  if (!(await env.DESKS.get(env.DESKS.idFromName('desk')).may('songs' + (await who(request)), 240, 6e4)))
+    return bad('One moment, then try again.', 429);
+  const R = await new Shelf(env, ctx.exports.Files).songs(ids);
+  return json({ songs: ids.map((id, i) => [id, R[i]?.t || null]) });
 }
 
 /* What a shared link should say in a chat app. */
@@ -354,8 +372,9 @@ export default {
           request.method === 'OPTIONS' ? new Response(null, { status: 204 }) : await rooms(request, env, url),
         );
       if (p === '/api/helper' && request.method === 'POST') return await helper(request, env);
-      if (p.startsWith('/api/now/')) return await now(p.slice(9), ctx);
+      if (p.startsWith('/api/now/')) return await now(p.slice(9), env, ctx);
       if (p === '/api/sound') return open(await sound(request, env, ctx, url));
+      if (p === '/api/songs' && request.method === 'POST') return await records(request, env, ctx);
       if (p === '/api/find') return open(await find(request, env, ctx, url)); // the chat's player asks too
       if (p === '/api/missing' && request.method === 'POST') {
         if (env.LIMIT && !(await env.LIMIT.limit({ key: 'miss' + (await who(request)) })).success)
@@ -377,6 +396,10 @@ export default {
         );
       }
       if (p === '/api/health') return json({ ok: true, data: DATA });
+      /* The country the question comes from, given back to the one who asks and written down nowhere: a song is sold under another
+         number in each country's store. */
+      if (p === '/api/where')
+        return json({ cc: /^[A-Z]{2}$/.test(request.cf?.country || '') ? request.cf.country : '' });
       if (p.startsWith('/api/')) return bad('Not found', 404);
       if (/\.[a-z0-9]{2,12}$/i.test(p) && p !== '/index.html') {
         const r = await env.ASSETS.fetch(request);

@@ -144,7 +144,9 @@ The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance tha
 | YouTube | No | Yes, in YouTube's player, to anyone | Play, pause, next, and it goes on by itself |
 | Spotify | No | In Spotify's own player, for someone signed in | The same as YouTube |
 
-There is one player for the whole visit. A service's player is made once and moves between the playing screen and a small window, so music goes on while the page around it changes. Where a service lacks a song, its half minute plays and the list goes on.
+There is one player for the whole visit. A service's player is made once and moves between the playing screen and a small window, so music goes on while the page around it changes.
+
+Each song's record says who has it (`sv` in `model.js`: 1 Spotify, 2 Apple Music, 4 YouTube). From that and the listener's choice (`way` in `core/player.js`) one function, `plays`, tells of any song who would play it: a service, our own preview, or nobody. The queue, the counts under a list, the marks beside a title and the control all ask it, so they cannot disagree.
 
 Of a hundred songs, 97 have half a minute at a known address: 83 at Apple, the others at Deezer. For the rest, and when an address has gone stale, the app looks the song up by its number at Apple, and otherwise asks our server (`/api/sound`), which looks in the library and at Deezer. An iPhone cannot use Apple's search, so the app never does. Browsers on phones do not allow sound before the first tap, so the first song always needs one. What was tried, and what each service allows, is in [`research/2026-12-23-playback.md`](research/2026-12-23-playback.md).
 
@@ -155,13 +157,13 @@ Of a hundred songs, 97 have half a minute at a known address: 83 at Apple, the o
 | `profiles` | A handle, a role, a status | The person; the owner |
 | `plays`, `loves`, `playlists`, `smart_lists` | What a signed-in person heard, gave a heart, and made | The person alone. The owner sees counts |
 | `trips` | Playlists asked for with the first version | The person; never written to any more |
-| `events`, `anon_events` | An action and a place, song or screen, for a visit; no name, no address | The owner, as totals |
+| `events`, `anon_events` | An action and a place, song or screen, for a visit, and how many times its device has been here; no name, no address | The owner, as totals |
 | `connections`, `connection_keys` | Which assistant may reach someone's playlists, and hashes of its keys | The person sees and ends their own; nobody reads the hashes |
 | `suggestions`, `reports`, `problems`, `verdicts` | Songs asked for, mistakes found, what agents ran into, how songs fared | The owner |
 
 The access rules live in the database itself, so a mistake in the page cannot open what they close. `db/test.sh` tries every rule as a visitor, a member, another member and the owner. The keys in the source are the public kind and can do only what the rules allow.
 
-Someone who does not sign in has all of this on their own device instead, and nothing asks them to sign in.
+Someone who does not sign in has all of this on their own device instead. The app asks them once in each place where there is something to lose (`src/app/ui/keep.jsx`): a playlist they have judged, their third loved song, the page of loved songs, and the front page on coming back. A no is kept on the device and not asked again.
 
 ## Hosting, and what happens at the limits
 

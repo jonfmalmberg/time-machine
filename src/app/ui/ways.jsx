@@ -1,0 +1,177 @@
+/* How a list is heard, said before the first note: who plays it here, how many of its songs whole, and where else it can go. */
+import * as P from '../core/player.js';
+import { dots } from '../core/store.js';
+import { Icon } from './icons.jsx';
+import { Li, openSheet, Seg, SERVICE, Sheet, Switch } from './kit.jsx';
+import { take, TAKERS } from './take.jsx';
+
+const NAME = { auto: 'Auto', preview: 'Preview', ...SERVICE };
+export const wayName = () => NAME[P.how.value];
+/* The choice itself. Under each way stands how many songs of the list it plays. */
+export function Ways({ songs, short, value = P.how.value }) {
+  const name = w => (short && w === 'apple' ? 'Apple' : NAME[w]);
+  return (
+    <Seg
+      label="How to listen"
+      value={value}
+      onChange={P.setWay}
+      options={P.WAYS.map(w => [
+        w,
+        songs?.length ? (
+          <>
+            {name(w)}
+            <small class="num">{P.count(songs, w).n}</small>
+          </>
+        ) : (
+          name(w)
+        ),
+      ])}
+    />
+  );
+}
+/* What the choice means for this list, or in general where there is none. */
+function meaning(w, songs) {
+  const of = songs?.length || 0,
+    { n, whole } = P.count(songs || [], w),
+    left = of - n,
+    rest = !of ? 'The ones it does not have are passed over.' : !left ? '' : `The other ${left} are passed over.`;
+  if (w === 'preview') return 'Thirty seconds of every song.';
+  if (w === 'auto')
+    return !of
+      ? 'The whole song where this device can play it, thirty seconds of the others.'
+      : whole === of
+        ? 'Every song of this list plays whole.'
+        : whole
+          ? `${whole} of ${of} songs play whole, the other ${of - whole} for thirty seconds.`
+          : 'None of these can be played whole here, so you hear thirty seconds of each.';
+  if (of && !n) return `${SERVICE[w]} has none of these.`;
+  return {
+    youtube: `One whole song after another, with the video in sight. YouTube may put an advertisement in between. ${rest}`,
+    spotify: `Whole songs, if you have Premium and are signed in to Spotify in this browser. Without it, thirty seconds. ${rest}`,
+    apple: `Whole songs, if you subscribe and sign in inside Apple's player. It obeys nobody else: start each song with the button in it. ${rest}`,
+  }[w];
+}
+const listen = o => openSheet(({ close }) => <WaysSheet {...o} close={close} />);
+export { listen as waysSheet };
+function WaysSheet({ songs, list, close }) {
+  return (
+    <Sheet title="How to listen" onClose={close}>
+      {shut => (
+        <>
+          <Ways songs={songs} />
+          <p class="sub" style="margin:12px 4px 0;min-height:2.7em">
+            {meaning(P.how.value, songs)}
+          </p>
+          {list && (
+            <>
+              <div class="gh">Or open the list in</div>
+              <div class="group">
+                {TAKERS.map(k => (
+                  <Li
+                    key={k}
+                    title={k === 'more' ? 'Another service, or a file' : SERVICE[k]}
+                    value={k === 'more' ? null : `${songs.filter(s => P.has(k, s)).length} of ${songs.length}`}
+                    chev
+                    onClick={() => {
+                      shut();
+                      setTimeout(() => take(list, k), 320);
+                    }}
+                  />
+                ))}
+              </div>
+            </>
+          )}
+          {P.HAND && <p class="gf">On a phone, Spotify and Apple Music play whole songs only in their own apps.</p>}
+          {songs && (
+            <div class="group" style="margin-top:22px">
+              <DotsSwitch />
+            </div>
+          )}
+        </>
+      )}
+    </Sheet>
+  );
+}
+export const DotsSwitch = ({ icon, tint }) => (
+  <Li
+    icon={icon}
+    tint={tint}
+    title="Show who has each song"
+    sub={
+      <span class="key">
+        {['youtube', 'spotify', 'apple'].map(k => (
+          <span key={k}>
+            <i class={'svc ' + k} />
+            {SERVICE[k]}
+          </span>
+        ))}
+      </span>
+    }
+  >
+    <Switch on={dots.value} label="Show who has each song" onChange={v => (dots.value = v)} />
+  </Li>
+);
+
+/* Under the buttons of every list. `list` is what goes elsewhere: {title, songs}, or a playlist as it is. */
+export function Heard({ songs, list, n, of }) {
+  const w = P.how.value,
+    all = of ?? songs.length,
+    c = n ? n(w) : P.count(songs, w);
+  if (!all) return null;
+  return (
+    <div class="heard">
+      <button onClick={() => listen({ songs, list })}>
+        <Icon n="listen" />
+        <span class="trunc">
+          {w === 'preview' ? (
+            'Previews, 30 seconds each'
+          ) : w === 'auto' ? (
+            c.whole === all ? (
+              'All songs whole'
+            ) : (
+              <>
+                <b class="num">{c.whole.toLocaleString('en')}</b> of <span class="num">{all.toLocaleString('en')}</span>{' '}
+                whole
+              </>
+            )
+          ) : (
+            <>
+              <b class="num">{c.n.toLocaleString('en')}</b> of <span class="num">{all.toLocaleString('en')}</span> on{' '}
+              {SERVICE[w]}
+            </>
+          )}
+        </span>
+        <Icon n="down" class="dn" />
+      </button>
+      <button onClick={() => take(list)}>
+        <span>Open in…</span>
+      </button>
+    </div>
+  );
+}
+export function PlayPair({ songs, ctx, list }) {
+  const on = P.listOn(songs) && P.playing.value;
+  return (
+    <>
+      <div class="pair">
+        <button
+          class="btn prime"
+          disabled={!songs?.length || !P.count(songs).n}
+          onClick={() => (P.listOn(songs) ? P.toggle() : P.play(songs, 0, ctx, true))}
+        >
+          <Icon n={on ? 'pause' : 'play'} />
+          {on ? 'Pause' : 'Play'}
+        </button>
+        <button
+          class="btn tint"
+          disabled={!songs?.length || !P.count(songs).n}
+          onClick={() => P.playShuffled(songs, ctx)}
+        >
+          <Icon n="shuffle" />
+          Shuffle
+        </button>
+      </div>
+      {songs?.length > 0 && <Heard songs={songs} list={list || { title: ctx.title, songs }} />}
+    </>
+  );
+}

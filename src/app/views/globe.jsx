@@ -35,6 +35,7 @@ export async function listFor(iso, y, want = 40) {
   return L;
 }
 export const placeCtx = (iso, y) => ({
+  quick: true, // see `play` in core/player.js
   kind: 'place',
   iso,
   year: y,

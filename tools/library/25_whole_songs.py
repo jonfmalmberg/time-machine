@@ -1,14 +1,17 @@
 """Where a whole song can be heard: its video at YouTube and its number at Spotify, for songs that have none. The candidates come from
-MusicBrainz (step 22) and Discogs (step 24); YouTube is asked whether a video is still there and may be shown on another site.
+MusicBrainz (step 22) and Discogs (steps 24 and 37); YouTube is asked whether a video is still there and may be shown on another site.
 Run after step 20.
 
     python3 25_whole_songs.py plan [songs]    which videos to ask about, the best known songs first, to yt_plan.jsonl
     python3 25_whole_songs.py ask             ask YouTube about them. Takes hours and little memory; it can be stopped and started
                                               again, since what was asked is kept in yt_ok.jsonl
-    python3 25_whole_songs.py write           write what is known into data/media/"""
+    python3 25_whole_songs.py write           write it into data/media/: `yt` is the video shown, `y2` the next best for the day the
+                                              first is gone. A video nobody asked about is written too: of 45 taken at random all were
+                                              there (24 December 2026), and the page passes on when YouTube refuses one"""
 
 import collections, os, queue, sys, threading, time, urllib.error, urllib.parse, urllib.request
 from common import *
+from rapidfuzz import fuzz
 
 WHAT = sys.argv[1] if len(sys.argv) > 1 else 'write'
 MOST = int(sys.argv[2]) if len(sys.argv) > 2 else 60000
@@ -16,9 +19,15 @@ DONE = {j['v']: j for j in lines('yt_ok.jsonl')}  # {v, s: 200 or the refusal, t
 
 
 def right(title, names, j):
-    """The video is there, may be shown elsewhere, and its title or channel names the song or the artist."""
+    """The video is there, may be shown elsewhere, and its title or channel names the song or the artist. A channel called "Somebody -
+    Topic" is YouTube's own page for one artist's records: when that is another artist, it is another recording of the song."""
     if j.get('s') != 200:
         return False
+    of = re.fullmatch(r'(.+) - Topic', j.get('a', ''))
+    if of and of[1] != 'Release':
+        who = norm(of[1])
+        if not any(n in who or who in n or fuzz.token_sort_ratio(n, who) >= 78 for n in names):
+            return False
     hay = ' ' + norm(j.get('t', '') + ' ' + j.get('a', '')) + ' '
     return bool(title and title in hay) or any(n in hay for n in names if len(n) > 2)
 
@@ -117,20 +126,21 @@ for m, q, L in lines('song_links.jsonl'):
             offer(k, v, 6 - i * 0.5)
         if L.get('sp') and k not in SP:
             SP[k] = L['sp'][0]
-p = os.path.join(CACHE, 'dg_yt.tsv')
-for l in open(p, encoding='utf-8') if os.path.exists(p) else ():
-    m, q, v, sec, how, n = l.rstrip('\n').split('\t')
-    if how.isupper():
-        continue  # live, remixed, or otherwise another take
-    for k in at.get((m, q), ()):
-        d = long.get(media[k].get('ap'))
-        off = abs(int(sec) - d) if d else 9
-        w = (
-            {'p': 5, 't': 3.5, 'n': 2}[how]
-            + min(3, int(n) * 0.5)
-            - (0 if off < 6 else 1 if off < 20 else 3 if off < 45 else 6)
-        )
-        offer(k, v, w)
+for f in ('dg_yt.tsv', 'dg_yt2.tsv'):  # Discogs, by works and by records
+    p = os.path.join(CACHE, f)
+    for l in open(p, encoding='utf-8') if os.path.exists(p) else ():
+        m, q, v, sec, how, n, *off = l.rstrip('\n').split('\t')
+        if how.isupper():
+            continue  # live, remixed, or otherwise another take
+        for k in at.get((m, q), ()):
+            d = long.get(media[k].get('ap'))
+            far = abs(int(sec) - d) if d else int(off[0]) if off and off[0] else 9
+            w = (
+                {'p': 5, 't': 3.5, 'n': 2}[how]
+                + min(3, int(n) * 0.5)
+                - (0 if far < 6 else 1 if far < 20 else 3 if far < 45 else 6)
+            )
+            offer(k, v, w)
 C = {k: sorted(((w, v) for v, w in L.items() if w > 0), reverse=True)[:5] for k, L in C.items()}
 order = sorted((k for k in C if C[k]), key=lambda k: -media[k].get('pop', 0))
 print(
@@ -166,11 +176,15 @@ else:
         if old and not right(*told(k), old):
             del m['yt']  # taken down, or its owner lets nobody else show it
             n['videos gone'] += 1
-        if not m.get('yt'):
-            v = next((v for _, v in C.get(k, ()) if v in DONE and right(*told(k), DONE[v])), None)
-            if v:
-                m['yt'] = v
-                n['videos'] += 1
+        V = [v for _, v in C.get(k, ()) if v not in DONE or right(*told(k), DONE[v])]
+        V.sort(key=lambda v: v not in DONE)  # the ones YouTube has confirmed first
+        if not m.get('yt') and V:
+            m['yt'] = V[0]
+            n['videos'] += 1
+            n['of them never asked about'] += V[0] not in DONE
+        m.pop('y2', None)
+        if m.get('yt') and (V := [v for v in V if v != m['yt']]):
+            m['y2'] = V[:2]
         if not m.get('sp') and k in SP:
             m['sp'] = SP[k]
             n['Spotify'] += 1

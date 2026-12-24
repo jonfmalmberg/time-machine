@@ -22,6 +22,7 @@ import {
   Fold,
 } from '../ui/kit.jsx';
 import { Icon } from '../ui/icons.jsx';
+import { Heard } from '../ui/ways.jsx';
 import { Avatar } from '../ui/shell.jsx';
 import { go, at } from '../core/router.js';
 import { get, put, fmtYear, plural, shape } from '../core/store.js';
@@ -652,6 +653,17 @@ function Filters({ q, set, sorts }) {
   );
 }
 const SORT = { pop: 'Best known', new: 'Newest', old: 'Oldest', az: 'A to Z' };
+/* How many of the songs shown play that way, from the library's columns. */
+const reach = (L, ix, w) => {
+  let n = 0,
+    whole = 0;
+  for (const i of ix) {
+    const k = P.plays({ sv: +L.sv[i] }, w);
+    n += k !== null;
+    whole += !!k;
+  }
+  return { n, whole };
+};
 function Songs({ L, q, set, t, wide }) {
   const sort = q.sort || 'pop',
     cc = q.c || '';
@@ -708,6 +720,9 @@ function Songs({ L, q, set, t, wide }) {
           Shuffle
         </button>
       </div>
+      {ix.length > 0 && (
+        <Heard songs={list} list={{ title: 'From the library', songs: list }} of={ix.length} n={w => reach(L, ix, w)} />
+      )}
       {ix.length ? (
         <Virtual
           n={ix.length}

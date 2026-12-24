@@ -81,8 +81,14 @@
 }
 .pair {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
+}
+@media (max-width: 380px) {
+  .pair .btn {
+    padding: 0 8px;
+    font-size: 15.5px;
+  }
 }
 .ib {
   display: grid;
@@ -199,6 +205,27 @@
 }
 .seg button[aria-selected='true'] {
   color: var(--fg);
+}
+/* with a number under each word */
+.seg:has(small) {
+  border-radius: 16px;
+}
+.seg:has(small) button {
+  display: grid;
+  align-content: center;
+  height: 44px;
+  padding: 0 4px;
+  gap: 2px;
+  font-size: 13px;
+  line-height: 1.15;
+  border-radius: 13px;
+}
+.seg:has(small) i {
+  border-radius: 13px;
+}
+.seg small {
+  font: 500 11px/1 var(--ui);
+  color: var(--fg-3);
 }
 .seg i {
   position: absolute;
@@ -547,8 +574,6 @@ button.li:active {
   text-align: left;
   border-radius: 14px;
   cursor: pointer;
-  contain-intrinsic-size: auto 66px;
-  content-visibility: auto;
 }
 .song + .song::before {
   content: '';
@@ -619,8 +644,108 @@ button.li:active {
 .song.now .tt {
   color: var(--accent);
 }
-.song.mute {
-  opacity: 0.5;
+.song.mute,
+.jr.off .jart,
+.jr.off .jt {
+  opacity: 0.45;
+}
+/* beside a title: only a preview here, and who has the song */
+.marks {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  vertical-align: 1px;
+}
+.half {
+  font: 600 10px/1 var(--ui);
+  letter-spacing: 0.01em;
+  color: var(--fg-3);
+  padding: 3px 5px;
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px var(--fg-4);
+}
+.svcs {
+  display: inline-flex;
+  gap: 3.5px;
+}
+.svc {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  flex: none;
+  box-shadow: inset 0 0 0 1px var(--fg-4);
+}
+.svc.youtube {
+  background: #ff0033;
+  box-shadow: none;
+}
+.svc.spotify {
+  background: #1ed760;
+  box-shadow: none;
+}
+.svc.apple {
+  background: var(--fg);
+  box-shadow: none;
+}
+.svc.deezer {
+  background: #a238ff;
+  box-shadow: none;
+}
+.li > .svc,
+.menu .svc {
+  width: 9px;
+  height: 9px;
+  border-radius: 5px;
+  margin: 0 5px 0 3px;
+}
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+}
+.key > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+/* under the buttons of a list: how it will be heard, and the way out of here */
+.heard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 8px;
+}
+.heard button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  height: 40px;
+  padding: 0 4px;
+  font-size: 14.5px;
+  color: var(--fg-2);
+}
+.heard button:last-child {
+  color: var(--accent);
+  font-weight: 600;
+  flex: none;
+}
+.heard b {
+  font-weight: 600;
+  color: var(--fg);
+}
+.heard svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+.heard .dn {
+  width: 9px;
+  height: 9px;
+  opacity: 0.7;
 }
 .song:active {
   background: var(--press);
@@ -1074,6 +1199,7 @@ button.li:active {
   padding: 11px 18px;
   font-size: 15px;
   font-weight: 500;
+  width: max-content; /* from the middle of the screen it would otherwise get half of it */
   max-width: min(420px, calc(100vw - 40px));
   text-align: center;
   transition:
@@ -1677,6 +1803,33 @@ button.li:active {
   justify-content: space-between;
   align-items: center;
   gap: 8px;
+}
+.np .alt .seg {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.13);
+}
+.np .alt .seg button {
+  color: rgba(255, 255, 255, 0.7);
+}
+.np .alt .seg button[aria-selected='true'] {
+  color: #fff;
+}
+.np .alt .seg small {
+  color: rgba(255, 255, 255, 0.55);
+}
+.np .alt .seg i {
+  background: rgba(255, 255, 255, 0.24);
+  box-shadow: none;
+}
+.np .queue .half {
+  color: rgba(255, 255, 255, 0.6);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28);
+}
+.np .queue .svc {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+}
+.np .queue .svc.apple {
+  background: #fff;
 }
 .np .alt .ib {
   color: rgba(255, 255, 255, 0.82);

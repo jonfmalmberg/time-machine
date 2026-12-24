@@ -1,9 +1,11 @@
 /* Loved songs, Heard lately, Played most, and the lists made from them. */
 import { useEffect, useMemo, useState } from 'preact/hooks';
-import { Art, Empty, Mosaic, Pick, PlayPair, Sheet, SongRow, Top, Virtual, openMenu, openSheet } from '../ui/kit.jsx';
+import { Art, Empty, Mosaic, Pick, Sheet, SongRow, Top, Virtual, openMenu, openSheet } from '../ui/kit.jsx';
+import { KeepLoved } from '../ui/keep.jsx';
+import { PlayPair } from '../ui/ways.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { SearchField, pickFrom } from './search.jsx';
-import { core, country } from '../core/data.js';
+import { complete, core, country } from '../core/data.js';
 import { at, go } from '../core/router.js';
 import { plural, shape, toast } from '../core/store.js';
 import { user } from '../core/account.js';
@@ -83,6 +85,7 @@ export function SmartView({ kind: id }) {
   }, [user.value?.id]);
   useEffect(() => {
     if (kind === 'loved') facts();
+    complete(all.map(r => r.s));
   }, [all.length]);
   const set = o => {
     const n = { ...rule, ...o },
@@ -159,6 +162,7 @@ export function SmartView({ kind: id }) {
           <PlayPair songs={songs} ctx={ctx} />
         </div>
       </div>
+      {kind === 'loved' && <KeepLoved />}
       <SearchField value={rule.q || ''} onInput={v => set({ q: v })} placeholder={'Search ' + title.toLowerCase()} />
       <div class="chips" style="margin-top:12px;margin-bottom:10px">
         <span

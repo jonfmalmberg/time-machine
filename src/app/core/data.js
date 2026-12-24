@@ -48,6 +48,7 @@ export function keep(s) {
   const o = songs.get(s.id);
   if (o) {
     for (const k in s) if (none(o[k]) && !none(s[k])) o[k] = s[k];
+    if (s.sv !== undefined) o.sv |= s.sv;
     return o;
   }
   songs.set(s.id, s);
@@ -277,6 +278,7 @@ function shelf(j) {
     genres: j.genres,
     ccs: j.ccs,
     word: '',
+    sv: '',
     words: j.words,
     artists: P,
   };
@@ -299,6 +301,7 @@ function shelf(j) {
           yt: '',
           pop: L.pop[i],
           cc: j.ccs[L.cc[i]] || '',
+          sv: +L.sv[i],
           thin: true,
         });
     if (o.thin) {
@@ -359,6 +362,7 @@ async function rows(L, j) {
   ])
     L[k] = at0 ? L[k].concat(v) : v;
   L.word += j.word;
+  L.sv += j.sv;
   L.n = at0 + ids.length;
   P.n = P.id.length;
 }
@@ -379,6 +383,42 @@ export async function fill(s) {
     for (const k of ['art', 'prev', 'dz', 'yt']) s[k] = s[k] || r.song[k];
   }
   return s;
+}
+
+/* A heart, or the log of what was heard, keeps a song's name and little else. Whoever shows such a song asks for the rest here; what is
+   asked for in one moment goes to the server together. */
+export const filled = signal(0); // goes up when some have arrived
+let want = new Set();
+export function complete(L) {
+  const first = !want.size;
+  for (const s of L) if (s.sv === undefined && !s.asked && /^[0-9a-z]{10}$/.test(s.id)) want.add(s);
+  for (const s of want) s.asked = true;
+  if (first && want.size) setTimeout(send, 20);
+}
+async function send() {
+  const L = [...want],
+    part = async P => {
+      try {
+        const r = await fetch('/api/songs', { method: 'POST', body: JSON.stringify({ ids: P.map(s => s.id) }) });
+        if (!r.ok) return;
+        const got = new Map((await r.json()).songs);
+        for (const s of P) {
+          const t = got.get(s.id);
+          if (!t) continue;
+          keep({ ...song(t), id: s.id });
+          s.thin = false;
+        }
+        filled.value++;
+      } catch (e) {}
+    };
+  want = new Set();
+  for (let i = 0; i < L.length; i += 300)
+    await Promise.all(
+      [0, 100, 200]
+        .map(k => L.slice(i + k, i + k + 100))
+        .filter(P => P.length)
+        .map(part),
+    );
 }
 
 /* Every word must be found, in the title or in the artist's name; short words only where a word begins. `more` are songs the server

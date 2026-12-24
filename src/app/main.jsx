@@ -7,7 +7,7 @@ import { finishSignIn, user, env } from './core/account.js';
 import { pullLoves } from './core/passport.js';
 import { Shell } from './ui/shell.jsx';
 import { now, playing } from './core/player.js';
-import { toast } from './core/store.js';
+import { findShop, hooks, toast } from './core/store.js';
 import { Listen, NowView } from './views/listen.jsx';
 import { GlobeView } from './views/globe.jsx';
 import { PlaceView } from './views/place.jsx';
@@ -21,7 +21,8 @@ import { SmartView } from './views/smart.jsx';
 import { Life } from './views/life.jsx';
 import { Allow, Connect } from './views/connect.jsx';
 import { Admin } from './views/admin.jsx';
-import { track } from './core/track.js';
+import { track, visit } from './core/track.js';
+import { thirdHeart } from './ui/keep.jsx';
 import './styles/base.css';
 import './styles/kit.css';
 import './styles/views.css';
@@ -113,6 +114,7 @@ function App() {
   );
 }
 
+hooks.loved = thirdHeart;
 onMoved.fn = () => {
   if (playing.value) toast('There is a newer version. Reload to see it.');
   else location.reload();
@@ -131,6 +133,7 @@ onMoved.fn = () => {
   document.getElementById('boot')?.remove();
   render(<App />, document.getElementById('app'));
   if (user.value) setTimeout(pullLoves, 2500);
+  setTimeout(findShop, 6000);
   /* Cloudflare Web Analytics, without cookies, on the live address only. The token is a public one. */
   if (env === 'live') {
     const s = document.createElement('script');
@@ -140,6 +143,7 @@ onMoved.fn = () => {
     document.head.append(s);
   }
   track('session', {
+    ...(visit.begins ? { n: String(visit.n), d: visit.days } : {}),
     ...(localStorage.getItem('wmft-own') === '1' ? { own: '1' } : {}),
     w: innerWidth,
     h: innerHeight,

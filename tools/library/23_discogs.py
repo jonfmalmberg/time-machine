@@ -8,10 +8,11 @@ Writes dg_videos.tsv (Discogs artist, artist key, title key, video, seconds, how
 dg_masters.tsv (Discogs artist, artist key, title key, year, styles). The artist's number there is what MusicBrainz links to, so two
 artists of one name are not mixed up."""
 
-import collections, gzip, html, os, re, sys
+import collections, gzip, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import key  # noqa: E402
+from video_titles import HOM, plain, said  # noqa: E402
 
 FILE, OUT = sys.argv[1:3]
 MASTER = re.compile(r'<master id="\d+">(.*?)</master>', re.S)
@@ -21,35 +22,6 @@ VIDEO = re.compile(
     r'(?:<description>(.*?)</description>)?',
     re.S,
 )
-HOM = re.compile(r' \(\d+\)$')  # "Soleil (2)": Discogs numbers people of one name
-SPLIT = re.compile(r'\s+[-–—―~|:]\s+|\s*[–—―]\s*|:\s+|\s+-|-\s+')
-ODD = re.compile(
-    r'\b(live|karaoke|instrumental|cover|remix|re-?mix|mix|rmx|teaser|trailer|making of|interview|reaction|snippet|preview|demo|rehearsal|'
-    r'session|unplugged|acoustic|sped up|slowed|8d|tutorial|lesson|full album|album|full lp|medley|megamix|mashup|version|edit|dub|'
-    r'en vivo|en directo|ao vivo|dal vivo|playback|a ?cappella|part \d|side [ab12])\b|伴奏|現場|现场|ライブ',
-    re.I,
-)
-FINE = re.compile(
-    r'\b(original|single|album|7"?|7 inch|45|radio|stereo|mono|official|studio|remaster\w*|hq|hd) (version|edit|mix)\b',
-    re.I,
-)
-WASTE = re.compile(
-    r'\s*[\[(【「](?:[^\])】」]*)[\])】」]\s*|\s*\b(?:official (?:music |lyric )?(?:video|audio|clip)|clip officiel|video ?clip|videoclip oficial|'
-    r'lyrics?|hq|hd|4k|1080p|720p|audio|\d{4}|stereo|mono|vinyl|45 ?rpm|78 ?rpm)\b\s*',
-    re.I,
-)
-
-
-def plain(t):
-    return html.unescape(html.unescape(t)).replace('\r', '').strip()
-
-
-def title(t):
-    """The song's own title out of a video's: without brackets and the words uploaders add."""
-    bare = WASTE.sub(' ', t).strip(' -–—|.,:"“”\'')
-    return bare or t
-
-
 seen = {}
 works = collections.defaultdict(lambda: [9999, collections.Counter()])
 n = nv = 0
@@ -83,38 +55,13 @@ def one(b):
             continue
         nv += 1
         vt, vd = plain(vt), plain(vd)
-        got = None
-        if vd.startswith('Provided to YouTube by'):
-            line = [x for x in vd.split('\n') if x.strip()][1:2]
-            if line and ' · ' in line[0]:
-                p = line[0].split(' · ')
-                got = ('p', p[0], p[1:])
-        if not got:
-            p = [x for x in SPLIT.split(vt, 1) if x]
-            if len(p) == 2:
-                l, r = p
-                lk, rk = key(title(l)), key(title(r))
-                if any(a == lk or (len(a) > 3 and a in key(l)) for a in ak):
-                    got = ('t', r, [l])
-                elif any(a == rk or (len(a) > 3 and a in key(r)) for a in ak):
-                    got = ('t', l, [r])
-            elif key(title(vt)) in sides:
-                got = ('n', vt, [])  # only the title, and it is the title of the single
+        line = [x for x in vd.split('\n') if x.strip()][1:2] if vd.startswith('Provided to YouTube by') else []
+        got = said(vt, line[0] if line else '', ak, sides)
         if not got:
             continue
-        how, name, who = got
-        if ODD.search(FINE.sub('', name)):
-            how = how.upper()  # a live, remixed or otherwise different take: kept apart
-        k = (
-            key(title(name))
-            if how.lower() != 'p'
-            else key(re.sub(r'\s*[(\[][^)\]]*(?:remaster|version|mix|mono|stereo)[^)\]]*[)\]]', '', name, flags=re.I))
-        )
-        if not k:
-            continue
-        said = {key(w) for w in who}
+        how, k, by = got
         for a in who_:
-            if how.lower() == 'p' and a[1] not in said:
+            if how.lower() == 'p' and a[1] not in by:
                 continue
             q = (a, k, v)
             if q in seen:

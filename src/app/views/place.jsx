@@ -2,8 +2,9 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { country, decade, genre, heat, inPlace, core, around, group } from '../core/data.js';
 import { made, charted, decadeOf, flag, NOW } from '../../shared/model.js';
-import { Top, Seg, SongList, PlayPair, Skeleton, Empty, Flag, Sec, GenreChip, useLoad, share } from '../ui/kit.jsx';
+import { Top, Seg, SongList, Skeleton, Empty, Flag, Sec, GenreChip, useLoad, share } from '../ui/kit.jsx';
 import { Dial } from '../ui/dial.jsx';
+import { PlayPair } from '../ui/ways.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { year, fmtYear } from '../core/store.js';
 import { go } from '../core/router.js';

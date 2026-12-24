@@ -302,6 +302,20 @@ check "nobody makes one by hand"                "permission denied" "$(as authen
 check "nobody calls the inner one"              "permission denied" "$(as anon '' "select public.connect_user('$(X b)')")"
 check "ended by the person, the key is dead"    "" "$(as authenticated $O 'delete from public.connections' >/dev/null; as anon '' "select public.connect_who('$(X b)')")"
 check "no more than 20 for one person"          "20" "$(for i in $(seq 25); do as authenticated $O "select public.connect_allow('c$i', 'n', 'r', '$CH', '$(X c)$i')" >/dev/null; done; $P -At -c "select count(*) from public.connections where user_id = '$O'")"
+# --- 017_returning.sql ---
+$P -f "$HERE/017_returning.sql"
+$P -c "delete from public.anon_events; delete from public.events" >/dev/null
+EV() { as anon '' "insert into public.anon_events (session, action, ref) values ('$1', '$2', '$3')" >/dev/null; }
+EV dev1visit001 session '{"n":"1"}'; EV dev1visit002 session '{"n":"2","d":3}'; EV dev2visit001 session '{"n":"1"}'; EV dev3visit009 session '{"n":"9"}'
+EV dev1visit002 asked '{"at":"home"}'; EV dev1visit002 asked '{"at":"playlist"}'; EV dev3visit009 asked '{"at":"home"}'; EV dev1visit002 signin '{"at":"home"}'
+EV dev2visit001 played '{"s":"fac7hxgn46","w":"youtube"}'; EV dev2visit001 played '{"s":"fac7hxgn46"}'; EV dev2visit001 refused '{"s":"fac7hxgn46","v":"dead0000001"}'
+EV ownvisit0001 session '{"n":"1","own":"1"}'
+check "the owner counts who comes back"         '"first_visits":2,"second_visits":1,"later_visits":1,"asked":2,"began":1' "$(as authenticated $A 'select public.admin_more(30)' | tr -d ' \n')"
+check "his own visits when he wants them"       '"first_visits":3' "$(as authenticated $A 'select public.admin_more(30, false)' | tr -d ' \n')"
+check "how songs were heard"                    '"k":"preview","n":1' "$(as authenticated $A 'select public.admin_more(30)' | tr -d ' \n')"
+check "which videos were refused"               'dead0000001' "$(as authenticated $A 'select public.admin_more(30)')"
+check "nobody else counts"                      "Owner only" "$(as authenticated $B 'select public.admin_more(30)')"
+check "nor a visitor"                           "permission denied" "$(as anon '' 'select public.admin_more(30)')"
 $P -c "insert into auth.users (id) select gen_random_uuid() from generate_series(1,997)"
 check "sign-ups refused at the cap"             "user cap" "$($P -c "insert into auth.users (id) values (gen_random_uuid())" 2>&1 | tr '\n' ' ')"
 check "cap holds at 1000 profiles"              "1000" "$($P -At -c "select count(*) from public.profiles")"

@@ -14,9 +14,16 @@ He had made playlists with Claude through the connector the evening before and w
 - Agents report what went wrong (`db/015`); Admin has an Inbox.
 - The checks run against a throwaway accounts database with the real rules in it. They had never touched the live one, but a local copy of the site asked the live address until tonight.
 
+**Built, 00:35 to 01:50, from his messages while testing**
+- How songs are heard is chosen and said beforehand (D138), three dots (D139), "Open in…" on every list (D140), one menu for a song (D141), no more flicker in Safari (D143).
+- 168,000 more videos and the numbers at Spotify (D142). A playlist takes over what the library has learned since it was made, the first time it is opened after a change.
+- Nobody was asked to sign in any more. The question now comes where there is something to keep, and Admin counts how many were asked, how many did, and how many devices come back (D144, `db/017`).
+- Safari's engine runs here now. It showed the flicker's cause in a minute: the page's height shrank from 1,867 to 1,755 points while it was scrolled.
+
 **Untested**
 - The sign-in from a real chat, and a run started at Claude: both need the owner's account.
 - The chat's player inside Claude itself; it was tried in a stand-in for a chat, on a phone and a desktop.
+- `music://` links into the Mac's Music app, YouTube's address for a whole list, and the first tap on a video on an iPhone.
 - The site's own agent with its model: the allowance is still locked (D129), so its lists are made by rule until about noon.
 
 ## 2026-12-23 (the second version)

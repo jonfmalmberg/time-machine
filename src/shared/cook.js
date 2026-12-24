@@ -1383,6 +1383,7 @@ export const line = (c, extra = {}) => ({
     c.s.yt,
     c.s.pop,
     c.s.cc,
+    c.s.sv || 0,
   ],
   ...extra,
 });

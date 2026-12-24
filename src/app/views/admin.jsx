@@ -175,6 +175,55 @@ const fillDays = (L, n) => {
   }
   return o;
 };
+/* Who comes back, and who signs in when asked. A visit says how often its device has been here, so the first visits are the devices, and
+   the second ones those that came back. */
+const ASKED = {
+  home: 'Front page, on coming back',
+  playlist: 'In a playlist',
+  heart: 'After the third loved song',
+  loved: 'Loved songs',
+};
+const HEARD = { preview: 'Previews', youtube: 'YouTube', apple: 'Apple Music', spotify: 'Spotify' };
+function Returning() {
+  const { d } = useLoad(
+    () => sb.rpc('admin_more', { days: range.value, others_only: others.value }),
+    [range.value, others.value],
+  );
+  if (!d) return null;
+  const n = d.now || {},
+    b = d.before || {};
+  return (
+    <>
+      <Sec title="Who comes back, and who signs in">
+        <div class="stats">
+          <Tile label="New devices" n={n.first_visits} before={b.first_visits} />
+          <Tile
+            label="Came a second time"
+            n={n.second_visits}
+            help={n.first_visits ? `${pct(n.second_visits, n.first_visits)}% of the new ones` : null}
+            before={b.second_visits}
+          />
+          <Tile label="Asked to sign in" n={n.asked} before={b.asked} />
+          <Tile
+            label="Signed in"
+            n={n.signed}
+            help={n.asked ? `${pct(n.signed, n.asked)}% of those asked` : null}
+            before={b.signed}
+          />
+        </div>
+        <p class="gf">Counted since 24 December 2026. No visit says whose device it is.</p>
+      </Sec>
+      <div class="two">
+        <Sec title="Where they were asked">
+          <Rank L={d.asked_at} name={r => ASKED[r.k] || r.k} empty="Nobody has been asked yet." />
+        </Sec>
+        <Sec title="How songs were heard">
+          <Rank L={d.ways} name={r => HEARD[r.k] || r.k} empty="Nothing has been played yet." />
+        </Sec>
+      </div>
+    </>
+  );
+}
 function Overview() {
   const { d, on, e } = useDash(),
     days = useMemo(() => (d ? fillDays(d.by_day, d.days) : []), [d]),
@@ -271,6 +320,7 @@ function Overview() {
           ))}
         </div>
       </Sec>
+      <Returning />
       <div class="two">
         <Sec title="Places">
           <Rank
@@ -323,12 +373,8 @@ function Overview() {
             empty="Nothing yet."
           />
         </Sec>
-        <Sec title="Whole songs">
-          <Rank
-            L={d.full}
-            name={r => ({ youtube: 'YouTube', apple: 'Apple Music', spotify: 'Spotify' })[r.k] || r.k}
-            empty="Nobody has played a whole song yet."
-          />
+        <Sec title="Languages">
+          <Rank L={d.langs} name={r => tongue(r.k)} empty="Nothing yet." />
         </Sec>
       </div>
       <p class="gf" style="margin-top:22px">
@@ -338,6 +384,13 @@ function Overview() {
     </div>
   );
 }
+const tongue = k => {
+  try {
+    return new Intl.DisplayNames(['en'], { type: 'language' }).of(k);
+  } catch (e) {
+    return k;
+  }
+};
 const VIEW = {
   home: 'Listen',
   globe: 'Globe',

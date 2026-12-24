@@ -26,6 +26,10 @@ def ok(what, yes, got=''):
 QUIET = re.compile(
     r'GPU stall|GL Driver|ERR_CERT|ERR_FAILED|Failed to load resource|net::|supabase', re.I
 )  # other people's servers, and the database when it is out of reach
+IPHONE = (
+    'Mozilla/5.0 (iPhone; CPU iPhone OS 26_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2'
+    ' Mobile/15E148 Safari/604.1 HeadlessChrome'
+)
 PAGES = [
     '/',
     '/globe',
@@ -84,6 +88,8 @@ with sync_playwright() as pw:
             has_touch=kind != 'desk',
             color_scheme=theme,
             ignore_https_errors=True,
+            # a phone says that it is one; the last word keeps these visits out of the usage counts
+            **({'user_agent': IPHONE} if kind != 'desk' else {}),
         )
         p = c.new_page()
         p.errs = []
@@ -728,6 +734,7 @@ with sync_playwright() as pw:
         'request', lambda r: asked.append(r.url) if re.search(r'/api/sound|itunes\.apple\.com/search', r.url) else None
     )
     q.route('**/api.deezer.com/**', lambda r: r.abort())
+    q.add_init_script("localStorage.setItem('wmtm.way', '\"preview\"')")
     q.goto(B + '/')
     quiet = q.evaluate("""async () => {
         const v = '/d/' + (await (await fetch('/api/health')).json()).data,
@@ -757,15 +764,25 @@ with sync_playwright() as pw:
             a = r.fetch()
             j = a.json()
             for i, s in enumerate(j['s']):
-                s[9] = ['video%06d' % i, '', 'dead%07d' % i][
-                    i % 3
-                ]  # one with a video, one without, one whose owner forbids it
+                s += [0] * (13 - len(s))
+                s[9] = ['video%06d' % i, '', 'dead%07d' % i][i % 3]  # with a video, without, with one its owner forbids
+                s[12] = 3 + 4 * bool(s[9])
                 video[s[1]] = s[9]
+            r.fulfill(response=a, json=j)
+
+        def file(r):  # the songs' own files know no other video
+            a = r.fetch()
+            j = a.json()
+            for x in j.values():
+                if 't' in x and len(x['t']) > 9:
+                    x['t'][9] = ''
+                x.pop('y2', None)
             r.fulfill(response=a, json=j)
 
         q.route('https://www.youtube.com/iframe_api', lambda r: r.fulfill(**js('youtube.js')))
         q.route('https://open.spotify.com/embed/iframe-api/v1', lambda r: r.fulfill(**js('spotify.js')))
         q.route('**/d/*/c/GB/1980.json', place)
+        q.route('**/d/*/s/*.json', file)
         q.route(re.compile(r'\.m4a'), lambda r: r.fulfill(body=f.getvalue(), content_type='audio/wav'))
         q.goto(B + '/place/GB/1985')
         q.locator('.song').first.click()
@@ -791,8 +808,9 @@ with sync_playwright() as pw:
 
         q.locator('.mini').click()
         q.wait_for_selector('.np.in')
-        q.locator('.np .chip').click()
-        q.locator('.menu button', has_text='YouTube').click()
+        WAYS = ['Auto', 'YouTube', 'Preview'] if kind != 'desk' else ['Auto', 'YouTube', 'Spotify', 'Apple', 'Preview']
+        said = [re.sub(r'\d+', '', x).strip() for x in q.locator('.np .seg button').all_inner_texts()]
+        ok(f'{kind}: offered is what plays here', said == WAYS, said)
         songs_until(lambda v: v.startswith('video'))
         until('a whole song plays with YouTube', lambda: by() == 'youtube' and state() == 1)
         q.evaluate('window.yt.length = 60')
@@ -840,13 +858,41 @@ with sync_playwright() as pw:
         q.wait_for_timeout(900)
         q.locator('.whole [aria-label^=Close]').click()
         until('closing the window ends it', lambda: state() == 2 and not by() and button() == 'Play')
+        # one service: only the songs it has
+        q.locator('.mini').click()
+        q.wait_for_selector('.np.in')
+        q.locator('.np .seg button', has_text='YouTube').click()
+        q.locator('.np .pp').click()
+        until('YouTube alone', lambda: by() == 'youtube' and state() == 1)
+        met = set()
+        for _ in range(5):
+            met.add(video.get(on(), '')[:4])
+            q.locator('.np [aria-label=Next]').click()
+            q.wait_for_timeout(700)
+        ok(f'{kind}: the songs it lacks are passed over', met == {'vide'}, met)
+        q.locator('.np .grab').click()
+        q.wait_for_timeout(500)
+        a = on()
+        dim = q.locator('main .song.mute')
+        ok(f'{kind}: and stand back in the list', dim.count() > 2)
+        dim.first.click()
+        q.wait_for_timeout(300)
+        ok(
+            f'{kind}: tapped, one says why and stops nothing',
+            'Not on YouTube' in q.locator('.toast').inner_text() and on() == a,
+        )
+        q.locator('.toast button').click()
+        until('its preview is one tap away', lambda: not by() and on() != a and button() == 'Pause')
+        if kind != 'desk':
+            ok(f'{kind}: no errors with whole songs', not q.errs, q.errs)
+            q.context.close()
+            continue
         # Spotify, and Apple's player, which nobody can steer
         q.goto(B + '/song/4dzkbe7vmb')
         q.locator('.btn.prime', has_text='Play').first.click()
         q.locator('.mini').click()
         q.wait_for_selector('.np.in')
-        q.locator('.np .chip').click()
-        q.locator('.menu button', has_text='Spotify').click()
+        q.locator('.np .seg button', has_text='Spotify').click()
         until('Spotify plays', lambda: by() == 'spotify' and button() == 'Pause')
         q.locator('.np .pp').click()
         until('and pauses', lambda: button() == 'Play')
@@ -862,8 +908,7 @@ with sync_playwright() as pw:
         until('Spotify hands over to the next song', lambda: on() != a, 9000)
         q.locator('.mini').click()
         q.wait_for_selector('.np.in')
-        q.locator('.np .chip').click()
-        q.locator('.menu button', has_text='Apple Music').first.click()
+        q.locator('.np .seg button', has_text='Apple').click()
         until('Apple Music is there', lambda: by() == 'apple')
         ok(f'{kind}: no button pretends to steer it', q.locator('.np .pp').count() == 0)
         q.locator('.np .grab').click()
@@ -873,6 +918,85 @@ with sync_playwright() as pw:
         q.wait_for_timeout(700)
         ok(f'{kind}: it leads to its own', q.locator('.np.in').count() == 1)
         ok(f'{kind}: no errors with whole songs', not q.errs, q.errs)
+        q.context.close()
+    # ---- signing in is asked for where there is something to keep, and a no is a no ----
+    q = device('phone')
+    q.add_init_script(
+        "if (!sessionStorage.t) { sessionStorage.t = 1; localStorage.setItem('wmtm.visits', JSON.stringify({n: 1, at: Date.now() - 9e7}));"
+        " localStorage.setItem('wmtm.loved', JSON.stringify({fac7hxgn46: {at: 1, t: 'Africa', a: 'Toto', art: '', g: [], y: 1982, c: 'US'},"
+        " zz11111111: {at: 2, t: 'Two', a: 'B', art: '', g: [], y: 1990, c: 'US'}})) }"
+    )
+    q.goto(B + '/')
+    q.wait_for_selector('.keep')
+    ok('whoever comes back with something here is asked once', '2 loved songs' in q.locator('.keep').inner_text())
+    q.locator('.keep [aria-label="Not now"]').click()
+    q.reload()
+    q.wait_for_selector('.ask')
+    ok('and not again after a no', q.locator('.keep').count() == 0)
+    q.goto(B + '/smart/loved')
+    q.wait_for_function("document.querySelector('.heard')?.innerText.includes('1 of 2')")
+    ok('a heart kept by name alone finds out who has the song', True)
+    q.goto(B + '/song/4dzkbe7vmb')
+    q.locator('.btn', has_text='Love').click()
+    q.wait_for_timeout(400)
+    t = q.locator('.toast')
+    ok(
+        'the third heart asks too, on one line',
+        '3 loved songs' in t.inner_text() and t.bounding_box()['height'] < 60,
+        t.inner_text(),
+    )
+    ok('no errors while asking', not q.errs, q.errs)
+    q.context.close()
+    # ---- before the first note: how much of a list plays whole, who has each song, and the way to a service ----
+    for kind in ('phone', 'desk'):
+        q = device(kind)
+        q.route('**/api/where', lambda r: r.fulfill(json={'cc': 'CA'}))
+        # Apple answers a few questions a minute; what is checked here is what the page does with an answer
+        q.route('**/itunes.apple.com/lookup**', lambda r: r.fulfill(json={'resultCount': 1, 'results': [{}]}))
+        q.goto(B + '/genre/bossa')
+        q.wait_for_selector('.heard')
+        t = q.locator('.heard').inner_text()
+        ok(f'{kind}: a list says how much of it plays whole', re.search(r'\d+ of \d+ whole|All songs whole', t), t)
+        q.locator('.heard button').first.click()
+        q.wait_for_selector('.sheet.in')
+        q.locator('.sheet .switch').click()
+        q.locator('.sheet .x').click()
+        q.wait_for_timeout(500)
+        ok(f'{kind}: and who has each song, for those who want it', q.locator('.song .svcs').count() > 5)
+        q.locator('.heard button').last.click()
+        q.wait_for_selector('.sheet.in')
+        q.locator('.sheet .seg button', has_text='YouTube').click()
+        a = q.locator('.sheet a.btn.prime', has_text='YouTube')
+        a.wait_for(timeout=9000)
+        ids = a.get_attribute('href').split('video_ids=')[1].split(',')
+        ok(f'{kind}: YouTube takes the list as it stands', 5 < len(ids) <= 50 and all(len(x) == 11 for x in ids), ids)
+        q.locator('.sheet .seg button', has_text='Apple Music').click()
+        a = q.locator('.sheet a.btn.prime')
+        ok(f'{kind}: the others by way of TuneMyMusic', 'to-apple-music' in a.get_attribute('href'))
+        q.locator('.sheet .x').click()
+        q.wait_for_timeout(500)
+        q.locator('.song .ib').first.scroll_into_view_if_needed()
+        q.wait_for_timeout(500)  # a menu shuts when the page moves
+        q.locator('.song .ib').first.click()
+        base = q.locator('.menu [role=menuitem]').all_inner_texts()
+        q.locator('.menu [role=menuitem]', has_text='Open in').click()
+        q.wait_for_timeout(1500)
+        doors = {x.inner_text().split('\n')[0]: x.get_attribute('href') for x in q.locator('.menu a').all()}
+        ok(
+            f"{kind}: a song opens in the listener's own store",
+            any('music.apple.com/ca/' in h for h in doors.values()) and {'Spotify', 'YouTube', 'Deezer'} <= set(doors),
+            doors,
+        )
+        R = Room(kind='paste', title='Menus', chapters=[{'title': 'A', 'songs': ['Toto - Africa', 'Prince - Kiss']}])
+        q.goto(R.mine)
+        q.locator('.jm').first.scroll_into_view_if_needed()
+        q.wait_for_timeout(500)
+        q.locator('.jm').first.click()
+        L = q.locator('.menu [role=menuitem]').all_inner_texts()
+        same = {'Love', 'Play next', 'Add to a playlist', 'About this song', 'Open in…', 'Share', 'Something is wrong'}
+        ok(f'{kind}: a song has the same menu everywhere', same <= set(L) and same <= set(base), (L, base))
+        R.gone()
+        ok(f'{kind}: no errors on the way out', not q.errs, q.errs)
         q.context.close()
     # ---- light and dark ----
     p.goto(B + '/settings')

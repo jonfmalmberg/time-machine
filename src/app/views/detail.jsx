@@ -5,7 +5,6 @@ import { flag, artUrl, decadeOf, WORDS } from '../../shared/model.js';
 import {
   Top,
   SongList,
-  PlayPair,
   Skeleton,
   Empty,
   Flag,
@@ -16,14 +15,15 @@ import {
   Art,
   Li,
   Mosaic,
-  elsewhere,
-  SERVICE,
+  doors,
+  whereabouts,
   SongRow,
   Seg,
   Lazy,
   Sources,
 } from '../ui/kit.jsx';
 import { Icon } from '../ui/icons.jsx';
+import { PlayPair } from '../ui/ways.jsx';
 import { love, loved, fmtYear, service, plural } from '../core/store.js';
 import * as P from '../core/player.js';
 
@@ -52,9 +52,7 @@ export function SongView({ id }) {
       </main>
     );
   const s = d.song,
-    now = P.now.value?.id === s.id,
-    L = elsewhere({ ...s, ap: d.ap || s.ap });
-  if (d.sp) L.spotify = 'https://open.spotify.com/track/' + d.sp;
+    now = P.now.value?.id === s.id;
   const ctx = { kind: 'song', title: s.title, href: '/song/' + id };
   /* where it was heard: one line per country, its best year first */
   const seen = new Map();
@@ -177,14 +175,31 @@ export function SongView({ id }) {
           )}
         </>
       )}
-      <div class="gh">Listen to all of it</div>
-      <div class="group">
-        {Object.entries(L).map(([k, u]) => (
-          <Li key={k} href={u} out title={SERVICE[k]} value={service.value === k ? 'Yours' : null} />
-        ))}
-      </div>
+      <Whole s={s} d={d} />
       <Lazy>{() => <More s={s} />}</Lazy>
     </main>
+  );
+}
+/* Every service, and what it does with this song: plays it here, opens it, or only has a search for it. */
+function Whole({ s, d }) {
+  const { d: ap } = useLoad(async () => (await whereabouts(s))[1], [s.id]);
+  return (
+    <>
+      <div class="gh">Hear all of it</div>
+      <div class="group">
+        {doors(s, d, ap).map(o => (
+          <Li
+            key={o.href}
+            href={o.href}
+            out
+            title={o.label}
+            sub={o.sub || (P.PLAYERS.includes(o.k) && P.has(o.k, s) && o.sure ? 'Also plays whole on this page' : null)}
+          >
+            <i class={'svc ' + o.k} style="order:-1" />
+          </Li>
+        ))}
+      </div>
+    </>
   );
 }
 function More({ s }) {
