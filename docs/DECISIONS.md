@@ -874,3 +874,17 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **Choice:** such a song stands in the years its artist was recording in: the bulk of the years his other songs have, or, if none has one, the years between 21 and 45 of a singer and the first twelve of a band (`recording` in `tools/site_data.py`). A page takes them only where fewer than sixteen songs with a year are at hand, puts them after those, and says "year not known" beside each. The site's agent and others that connect get them the same way.
 - **Why those ages:** half of the singers here made half of their songs between 26 and 37, nine in ten between 21 and 49. Half of the bands did within five years of their beginning.
 - **Not done:** no year is written into the library, and where neither an artist's years nor his age are known the song stays off the globe.
+
+### D157. A part for dancing takes what people dance to
+- **Found:** with energy alone, the agent's first dance floor had Complicated and Torn on it: loud and fast, and nobody dances to them. No machine had measured it either; AcousticBrainz calls Torn more danceable than Get Lucky.
+- **Choice:** where the title or the feel of a section speaks of dancing, its songs come from about 240 styles that people dance to, from swing to amapiano (`DANCE` in `src/shared/cook.js`). Songs of other styles are neither offered nor taken there, unless the listener named them, or named a style of their own to dance to.
+
+### D158. R&B is not hip hop, and an original has its own genres
+- **Found:** Discogs keeps R&B on its shelf for hip hop, so All of Me and Un-Break My Heart stood under hip hop first. And the originals of D149 had come with the genres of the later remix: Forever Young by Alphaville was EDM.
+- **Choice:** hip hop is taken from songs that the shops file elsewhere, when their singer is no rapper to the shops or to those who tag artists at MusicBrainz (2,440 songs). An original takes the genres its artist's other songs of the time have (75 songs). Both are in `styles.py` and run with step 34.
+- **And:** one track at Apple or Deezer, or one recording at MusicBrainz, that stood under two singers in the same year is one song by both (128, such as Seven Spanish Angels).
+
+### D159. YouTube is asked officially, by a job on GitHub
+- **Why:** the videos come from what people played and linked to. About one in twenty is gone, may not be shown elsewhere or is another song, and 240,000 songs have none. Only YouTube knows, and its official interface answers 10,000 questions a day for free.
+- **Choice:** the key belongs to the owner and is a secret of the repository on GitHub. Only the job `.github/workflows/videos.yml` can use it; the lead never sees it. The job runs `45_videos.py ask` and leaves the answers under the tag `videos-said`, from where they are read here.
+- **Every month:** YouTube lets nobody keep its answers for more than 30 days without asking again. Once the job's file is on `main`, it runs once a day and asks again about whatever is older than 25 days.

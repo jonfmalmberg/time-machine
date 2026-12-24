@@ -372,6 +372,84 @@ def in_french(songs, media, arts, shown=()):
     return n
 
 
+RAP_TAG = re.compile(r'hip.?hop|\brap|\btrap\b(?! soul)|rapper|grime|drill|crunk')
+SONG_TAG = re.compile(r'r&b|rnb|soul|pop|dance|funk|disco|rock|reggae|latin|house|electro')
+
+
+def not_rap(songs, media, arts, dump, shown=()):
+    """Discogs keeps R&B on its shelf for hip hop, so "All of Me" by John Legend was hip hop here. Where the shops file a song under something
+    else, and its singer is no rapper, neither to the shops nor to those who tag artists at MusicBrainz, hip hop is taken from it. `dump` is
+    the folder of MusicBrainz' tables."""
+    filed, mine = collections.defaultdict(collections.Counter), collections.defaultdict(list)
+    for i, m in media.items():
+        if i in songs and songs[i]['credits'] and m.get('b'):
+            a = songs[i]['credits'][0]['artist']
+            filed[a][m['b']] += 1
+            if (
+                'hiphop' in m.get('g', ())
+                and m['b'] in ('rnb', 'pop', 'dance', 'soundtrack')
+                and (i, 'hiphop') not in shown
+            ):
+                mine[a].append(i)
+    number = {arts[a]['mb']: a for a in mine if arts.get(a, {}).get('mb')}
+    who = {}
+    for l in open(dump + 'artist', encoding='utf-8'):
+        r = l.split('\t', 2)
+        if r[1] in number:
+            who[r[0]] = number[r[1]]
+    tag = {r[0]: r[1] for r in (l.split('\t', 2) for l in open(dump + 'tag', encoding='utf-8'))}
+    votes = collections.defaultdict(lambda: [0, 0])
+    for l in open(dump + 'artist_tag', encoding='utf-8'):
+        r = l.split('\t', 3)
+        if r[0] in who and int(r[2]) > 0:
+            for k, test in enumerate((RAP_TAG, SONG_TAG)):
+                if test.search(tag[r[1]]):
+                    votes[who[r[0]]][k] = max(votes[who[r[0]]][k], int(r[2]))
+    n = 0
+    for a, L in mine.items():
+        most = filed[a].most_common(1)[0][0]
+        rap, song = votes[a]
+        if most == 'rnb' and rap <= song or most == 'pop' and rap < song:
+            for i in L:
+                media[i]['g'] = [g for g in media[i]['g'] if g != 'hiphop']
+                if not media[i]['g']:
+                    del media[i]['g']
+                n += 1
+    return n
+
+
+def of_their_artist(songs, media, originals):
+    """An original that the library first had as a later duet or remix (step 41) came with the genres of that one: "Forever Young" by Alphaville
+    was EDM. It takes those that its artist's other songs of the time have."""
+    his = collections.defaultdict(list)
+    first = {s['credits'][0]['artist'] for i, s in songs.items() if i in originals}
+    year = lambda s: (s.get('released') or {}).get('year') or 0
+    for i, s in songs.items():
+        if s['credits'] and s['credits'][0]['artist'] in first and i not in originals and media.get(i):
+            his[s['credits'][0]['artist']].append((year(s), media[i]))
+    n = 0
+    for i in originals:
+        L, y, m = his[songs[i]['credits'][0]['artist']], year(songs[i]), media.get(i)
+        near = [x for z, x in L if z and y and abs(z - y) <= 12]
+        L = near if len(near) > 4 else [x for _, x in L]
+        of, filed = collections.Counter(), collections.Counter(x['b'] for x in L if x.get('b') not in (None, 'holiday'))
+        for x in L:
+            of.update({g: 3 - k for k, g in enumerate(x.get('g', ())[:3])})
+        if not m or sum(bool(x.get('g')) for x in L) < 5:
+            continue
+        top = of.most_common(1)[0][1]
+        G = [g for g, w in of.most_common(2) if w >= 0.6 * top]
+        # what it has stays where its artist plays that too
+        g = [x for x in m.get('g', ()) if of[x] >= 0.3 * top] or G
+        b = filed.most_common(1)[0][0] if filed else m.get('b')
+        if g != m.get('g') or b != m.get('b'):
+            m['g'] = g
+            if b:
+                m['b'] = b
+            n += 1
+    return n
+
+
 def drop_odd(media, least=40, share=0.005):
     """Takes away genres that do not go with how the song is filed as a whole: hip hop for "A Bar Song (Tipsy)", trance for "Glamorous".
     They come from tags given to an artist who also does something else, or who shares a name with somebody. A genre is odd for a song filed

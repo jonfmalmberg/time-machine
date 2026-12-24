@@ -21,7 +21,7 @@ import {
   alike,
   NOW,
 } from '../src/shared/model.js';
-import { Kitchen } from '../src/shared/cook.js';
+import { dances, Kitchen } from '../src/shared/cook.js';
 import { exportText } from '../src/shared/export.js';
 import { refOfArt } from '../src/shared/apple.js';
 import { readList } from '../src/shared/paste.js';
@@ -483,6 +483,37 @@ await test('without a model the sound of the records chooses: a dinner is calm, 
   assert.deepEqual(run.o.pace, [170, 170]);
   assert.ok(run.out[0].filter(f => [85, 170].some(b => Math.abs((f?.bpm || 0) - b) < 4)).length > 18);
 });
+await test('a part for dancing takes what people dance to, however loud the rest is', async () => {
+  const text = 'A dinner with friends that turns into dancing after the plates are gone',
+    plan = more =>
+      K.plan({
+        text,
+        length: 24,
+        sections: [
+          { title: 'Dinner conversation', feel: 'relaxed, warm', energy: [3, 4], genres: ['jazz', 'pop'] },
+          {
+            title: 'Dancing after plates are gone',
+            feel: 'upbeat, energetic',
+            energy: [6, 9],
+            genres: ['pop', 'funk'],
+          },
+          ...more,
+        ],
+      }),
+    o = plan([]);
+  assert.deepEqual(
+    o.sections.map(s => !!s.dance),
+    [false, true],
+  );
+  const L = (await K.sectionPool(o.sections[1], o, [])).slice(0, 60);
+  assert.deepEqual(
+    L.filter(x => !dances(x.s)).map(x => x.s.title),
+    [],
+  );
+  assert.ok(new Set(L.map(x => x.s.genres[0])).size > 4, 'not one style alone');
+  /* somebody who dances to thrash gets thrash */
+  assert.ok(!K.plan({ text, sections: [{ title: 'Dancing', energy: [8, 9], genres: ['thrash'] }] }).sections[0].dance);
+});
 await test('a return, a region and an old name are read', () => {
   const legs = t => K.plan({ ...K.read(t), text: t }).legs.map(l => `${l.city || l.place} ${l.from}-${l.to}`);
   assert.deepEqual(
@@ -539,8 +570,14 @@ await test('what the agent says keeps its instructions to itself', () => {
     'I took it as talk until the plates are gone. I kept starred tracks under the limit.',
     'I could not include any of the *‑marked hits because they would exceed the one‑third limit.',
     'I arranged them into three eight‑song sections. Tell me if it should start faster',
+    'I used ten relaxed tracks that keep the talk easy, then switched to fourteen upbeat numbers.',
   ].map(plainly);
-  assert.deepEqual(said, ['I took it as talk until the plates are gone.', '', 'Tell me if it should start faster.']);
+  assert.deepEqual(said, [
+    'I took it as talk until the plates are gone.',
+    '',
+    'Tell me if it should start faster.',
+    '',
+  ]);
 });
 await test('a list made by rule is named after what it holds', () => {
   const t = 'Highlife and Afrobeat for a barbecue in the park',

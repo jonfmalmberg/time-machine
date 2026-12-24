@@ -7,7 +7,7 @@ import { DATA } from './generated.js';
 import { RemoteShelf } from './shelf.js';
 import { plan, chapter, polish, compose, flow, revise, reviseByRule, short, title, line, bump } from './agent.js';
 import { newKey } from './ids.js';
-import { note } from '../shared/cook.js';
+import { dances, note } from '../shared/cook.js';
 import { carried, fit } from '../shared/flow.js';
 import { fold, song, NOW, WORDS } from '../shared/model.js';
 const S = (v, n) =>
@@ -402,6 +402,7 @@ export class Room extends DurableObject {
       to: 0,
       feel: s.feel,
       ...(s.energy ? { energy: s.energy } : {}),
+      ...(s.dance ? { dance: true } : {}),
     }));
     await this.save();
     const own = await this.shelf.resolveAll(o.include),
@@ -854,9 +855,15 @@ export class Room extends DurableObject {
         pool.sort((a, b) => b.v - a.v);
       }
       if (!pool.length && c.genre) pool = await K.genrePool(c.genre, oo);
-      if (c.energy || o.pace || o.plays)
+      if (c.energy || c.dance || o.pace || o.plays)
         pool = pool
-          .map(x => ({ ...x, v: x.v + fit(x.s.feel, { energy: c.energy, pace: o.pace, plays: o.plays }) }))
+          .map(x => ({
+            ...x,
+            v:
+              x.v +
+              fit(x.s.feel, { energy: c.energy, pace: o.pace, plays: o.plays }) -
+              (c.dance && !dances(x.s) ? 30 : 0),
+          }))
           .sort((a, b) => b.v - a.v);
       if (less.size)
         pool = pool.map(x => (x.s.genres.some(q => less.has(q)) ? { ...x, v: x.v - 30 } : x)).sort((a, b) => b.v - a.v);

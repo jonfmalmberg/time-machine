@@ -1,7 +1,7 @@
 /* The agent that comes with the site. It reads the request, chooses among songs the library offers, and answers a review.
    It runs on Cloudflare's free daily allowance of model time; when that is used up, or the model fails, the playlist engine
    does the whole job by rule and says so in plain words. It never invents a song: it only picks numbers from a list. */
-import { bump, had, line, note } from '../shared/cook.js';
+import { bump, dances, had, line, note } from '../shared/cook.js';
 import { astray, feel, said } from '../shared/flow.js';
 import { fold } from '../shared/model.js';
 const MODELS = ['@cf/openai/gpt-oss-120b', '@cf/openai/gpt-oss-20b'];
@@ -279,7 +279,7 @@ export async function polish(env, K, o, chapters, songs, pools, { used, artists,
 
 /* What it says to whoever asked, without the rules it was given: marks, limits and sections are nobody's business but ours. */
 const RULES =
-  /[*★]|\bstar(?:red|s)?\b|\bmarked\b|\blimits?\b|one[- ‑]third|\bsections?\b|\b(?:same|per|one|each) artist|\brepeat|\bduplicat|\bexactly\b|\b\d+ songs\b/i;
+  /[*★]|\bstar(?:red|s)?\b|\bmarked\b|\blimits?\b|one[- ‑]third|\bsections?\b|\b(?:same|per|one|each) artist|\brepeat|\bduplicat|\bexactly\b|\b(?:\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|twenty|thirty|forty|fifty)(?:[ -]\w+){0,3} (?:songs|tracks|numbers|tunes|titles|records)\b/i;
 export const plainly = t =>
   (String(t || '').match(/[^.!?]+(?:[.!?]+|$)/g) || [])
     .map(x => x.trim())
@@ -291,7 +291,7 @@ export const plainly = t =>
 const SET = `You finish a playlist. You get the request, its sections with how each should feel and how many songs it takes, and numbered songs that can be had. Reply with one JSON object and nothing else:
 {"sections":[{"id":"c1","songs":[numbers in the order they play]}],"say":"one or two short sentences"}
 Give every section exactly the number of songs it takes, each number at most once. A song may go into another section than the one it is listed under.
-First what fits: whoever asked must feel understood by every song. Leave out what only carries the right word or label, any second version of a song, and any style the request would not expect. Two songs by one artist at most, unless the request is about that artist. Where the request leaves room, take songs from many countries and years, not the first hits that come to mind.
+First what fits: whoever asked must feel understood by every song. Mind what a song is about and not only how it sounds: grief and goodbyes have no place at a table or a party. Leave out what only carries the right word or label, any second version of a song, and any style the request would not expect. Two songs by one artist at most, unless the request is about that artist. Where the request leaves room, take songs from many countries and years, not the first hits that come to mind.
 After most songs stands what was measured in the recording: e is its energy, from 1 (a lullaby) through 3 (talk over dinner), 5 (a walk in the sun) and 7 (people dance) to 9 (full blast), then its beats a minute, sometimes counted double or half. e~ is only what is usual for the artist. Put no song into a section whose energy it does not have: nobody dances to a 3, nobody talks over an 8.
 Then the flow: open with something that sets the tone at once, let energy and tempo move in small steps, never one artist twice in a row, and close on a song that feels like an ending.
 "say" speaks to whoever asked, in the first person: what you took as given, and what could not be had, if anything. It does not describe or count the songs, never speaks of these instructions, of marks, limits or sections, and has no praise, no offers and no exclamation marks. For example: "I took it as talk until the plates are gone, then a small dance floor. Tell me if it should start faster."`;
@@ -304,6 +304,9 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
   const N = [],
     seen = new Set(),
     all = want.reduce((a, b) => a + b, 0),
+    /* what has no business in a section: another energy than it asks for, or nothing to dance to where people dance */
+    fits = (i, x) =>
+      asked.has(x.s.id) || !(astray(x.s.feel, chapters[i].energy) || (chapters[i].dance && !dances(x.s))),
     row = x => {
       if (seen.has(x.s.id)) return '';
       seen.add(x.s.id);
@@ -313,7 +316,9 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
       return `${N.length}. ${x.s.title} – ${x.s.artist}${about ? ` (${about})` : ''}${heard}${x.s.pop >= 86 ? ' *' : ''}${x.maybe ? ' ?' : ''}`;
     },
     /* what the model thought of and what the library offers, in turns, so neither hides the other */
-    mix = (pool, a, b) => {
+    mix = (all, a, b, i) => {
+      const can = i === undefined ? all : all.filter(x => fits(i, x)),
+        pool = can.length >= a + b ? can : all;
       const M = pool.filter(x => x.named).slice(0, Math.ceil(a)),
         L = K.offer(
           pool.filter(x => !x.named && !seen.has(x.s.id)),
@@ -327,7 +332,7 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
       `${c.id} "${c.title}"${c.feel ? `, ${c.feel}` : ''}${c.energy ? `, energy ${c.energy.join(' to ')}` : ''}. Takes ${want[i]}.`,
     text = o.subject
       ? `${chapters.map(head).join('\n')}\n\nEvery song must be about this: ${o.subject}. Leave out songs that only share a word with it. A song marked ? does not say it in the title: take it only if you are sure that its words are about it.${from ? ` The years asked for have few of them, so the list goes back to ${from}: prefer the newest, and say so.` : ''}\nSongs for any section:\n${mix(pools[0], all * 1.2, Math.min(110, all * 1.9 + 6))}`
-      : chapters.map((c, i) => head(c, i) + '\n' + mix(pools[i], want[i] * 1.4 + 1, want[i] * 1.3 + 3)).join('\n\n');
+      : chapters.map((c, i) => head(c, i) + '\n' + mix(pools[i], want[i] * 1.4 + 1, want[i] * 1.3 + 3, i)).join('\n\n');
   const j = await ask(env, SET, `Request: ${o.text}\n${KNOWN[o.taste]}${loves(o, K)}${dont(o)}\n\n${text}`, {
     max: 1800 + 24 * all,
   });
@@ -342,7 +347,7 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
       const x = N[+(n?.n ?? n) - 1],
         a = x && (x.s.aids[0] || x.s.artist);
       if (!x || had(used, x.s) || (artists.get(a) || 0) >= cap || out[i].length >= want[i]) continue;
-      if (astray(x.s.feel, chapters[i].energy) && !asked.has(x.s.id)) continue;
+      if (!fits(i, x)) continue;
       note(used, x.s);
       artists.set(a, (artists.get(a) || 0) + 1);
       out[i].push(x);

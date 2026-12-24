@@ -170,6 +170,7 @@
   {"keep": ["András Kállay-Saunders", "10ce315a-6dca-47e3-a197-0cafb1bcec6e"], "gone": [["Kállay Saunders", ""]]},
   {"keep": ["Sir Neville Marriner", "afb8d624-52d7-4a72-8d0b-62fff3e29f79"], "gone": [["Neville Marriner", ""]]},
   {"keep": ["Alhaji K. Frimpong", "0b11004f-3b38-45c1-9ccb-7a69666d2fd3"], "gone": [["K. Frimpong", ""]]},
-  {"keep": ["African Jazz", "70a225ea-a4cf-485b-b10b-7383e212e6ce"], "gone": [["Le Grand Kallé et l'African Jazz", ""], ["Joseph Kabasele & L'African Jazz", ""]], "why": "Joseph Kabasele, called Le Grand Kallé, led it"}
+  {"keep": ["African Jazz", "70a225ea-a4cf-485b-b10b-7383e212e6ce"], "gone": [["Le Grand Kallé et l'African Jazz", ""], ["Joseph Kabasele & L'African Jazz", ""]], "why": "Joseph Kabasele, called Le Grand Kallé, led it"},
+  {"keep": ["Joy Division", "9a58fda3-f4ed-4080-a3a5-f457aac9fcdd"], "gone": [["Warsaw", "bb4adc50-5455-45c1-8600-6fb22e202f83"]], "why": "their first name"}
  ]
 }

@@ -33,6 +33,7 @@ The site is a small app that runs in the visitor's browser, and a library of son
 | The music data | `data/` | Songs, artists, charts, genres and places, one record per line, so a change can be read |
 | The build | `build.py`, `tools/site_data.py` | Turns `data/` into the small files, joins the app with esbuild, copies pictures and fonts. About a minute |
 | Library tools | `tools/library/`, `tools/charts/` | Scripts that collect songs from open catalogues and charts from Wikipedia. Run by hand, twice a year. The order is in `tools/library/README.md` |
+| Asking YouTube | `.github/workflows/videos.yml` | A job on GitHub, where the key for YouTube's official interface is kept. It asks which videos still play and looks for missing ones (`tools/library/45_videos.py`) |
 | Pictures of countries | `tools/earth.py` | Draws every country and its outline from one file, for the globe and for the countries' own pages |
 | The accounts database | `db/NNN_name.sql` | Numbered files, run in order on both databases (one for the test site, one for the live site) |
 | Tests | `tests/`, `db/test.sh` | `python3 tests/run.py` runs all of them |

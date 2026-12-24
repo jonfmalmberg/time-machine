@@ -137,6 +137,32 @@ const MOODS = [
   [/\b(angry|anger|rage|furious|loud)\b/i, 'Loud', ['heavy metal', 'punk', 'grunge'], [8, 9]],
   [/\b(late night|midnight|after dark|at night)\b/i, 'Late', ['trip hop', 'neo-soul', 'synth-pop'], [3, 4]],
 ];
+/* What people dance to. A song can be loud and fast and still clear the floor, so a part of a list that is for dancing takes its songs from
+   these styles. */
+const DANCE = new Set(
+    `rnb soul funk crnb hiphopsoul y2krnb zydeco boogiewoogie swing danceband acidjazz rocknroll britbeat dancerock madchester neuedeutschewelle
+    synthpop dancepop teenpop soulpop electropop edmpop synthrevival europop hyperpop indietronica ~dance ~electronic ~rnb ~latin ~hiphop
+    disco italodisco electro house techno miamibass trance jungle ukgarage frenchhouse edm deephouse bigbeat bloghouse brostep ukhouse edmtrap
+    tropical rave eurodance discopolo eurobeatandparapar afrohouse italodance hardstyle popcorn budots hinrg freestyle footwork jerseyclub nudisco
+    boogie newbeat hardhouse brokenbeat ukfunky futurehouse handsup hardbass moombahton arabelec
+    hiphop poprap crunk hyphy bongoflava hiplife kapuka genge afroswing hipco latintrap
+    calypso ska soca chutney dancehall reggaeton dembow twotone reggaeesp puntaandpuntarock rkt reparto junkanoo palodemayo kaneka steelband
+    bomba merengue rumba son plena mambo kompa bachata salsa boogaloo zouk timba songo meringue biguine colombiansalsa venezuelansalsa
+    cadencelypso mizikrasin conga guaracha changui pachanga bouyon kaseko latinpop
+    cumbia vallenato chicha tejano champeta villera mexcumbia cuarteto argentinecumbia chileancumbia technocumbia duranguense porro banda
+    frevo samba baiao pagode axe maracatu sambarock carimbo marchinha arrocha bregafunk piseiro funkcarioca tecnobrega
+    kizomba highlife juju rumbacongo semba mbaqanga afrobeat benga mbalax coupe afrobeats marabi mandepop sega funana maskandi coladeira
+    marrabenta bikutsi makossa dansi fuji kidandali ziglibithy kalindula sungura burgerhighlife zouglou zoblazo ndombolo salegy gumbe jit afrorock
+    seggae batuku guayla kwaito kuduro amapiano gqom shangaanelectrotso singeli bubblegum
+    rai shaabi mahraganat mezwed dabke staifi bandari arabpop khaleeji modernlaiko rabiz turkpop saidimusic
+    bhangra bhangra2 punjabipop garbaanddandiyaraa bhojpuri indianpop baila dangdut dangdutkoplo jaipongan kantrum morlam
+    kpop citypop yeye popsa toimusic pimba irishshow humppa dansband dansktop changga
+    polka turbofolk romabrass celticdance tarantella manele musette rumbaflam sevillanas tanchaz cajun westernswing klezmer oberkrainer`.split(
+      /\s+/,
+    ),
+  ),
+  DANCING = /\b(danc\w+|disco|club(?:bing)?|rave|floor|party|parties)\b/i;
+export const dances = s => (s.tags || []).slice(0, 2).some(g => DANCE.has(g));
 /* Asked for something other than the songs everybody knows. */
 const FRESH =
   /thousand times|hundred times|too (often|many times)|overplayed|not the usual|no(thing| obvious| cliches?)? (obvious|usual|cliche)|hidden gems?|deep cuts?|lesser.known|obscure|underrated|never heard|(haven.?t|have not) heard|discover/i;
@@ -730,6 +756,14 @@ export class Kitchen {
         ...(this.styled((s.genres || []).slice(0, 5)) || { genres: [], styles: {}, named: {} }),
       }))
       .filter(s => s.songs.length || s.genres.length || o.subject);
+    for (const s of o.sections)
+      if (
+        !o.subject &&
+        DANCING.test([s.title, s.feel, o.sections.length > 1 ? '' : o.text].join(' ')) &&
+        !(s.energy && Math.max(...s.energy) < 5) &&
+        (!s.genres.length || Object.values(s.styles).some(L => L.some(g => DANCE.has(g))))
+      )
+        s.dance = true;
     let L = (b.legs || [])
       .map(l => {
         const p = this.findPlace(l.place || '') || this.findPlace(l.city || '');
@@ -1165,7 +1199,7 @@ export class Kitchen {
   /* What can go into one section of a list without a life: the songs that were thought of by name, as far as they exist (`found`), then the
      best of its styles. */
   async sectionPool(sec, o, found) {
-    const out = this.sifter(o, sec.energy),
+    const out = this.sifter(o, sec.energy, sec.dance),
       known = KNOWN[o.taste],
       most = Math.floor(30 / o.sections.length), // files: a room may ask for fifty things at a time
       S = [...new Set(sec.genres.flatMap(g => sec.styles[g] || [g]))].slice(0, most);
@@ -1204,7 +1238,7 @@ export class Kitchen {
         out.put(s, 24 + known(s.pop) - (Y && s.year < Y[0] ? Math.min(24, (Y[0] - s.year) * 1.5) : 0));
     return { pool: out.list(), from: Y && from < Y[0] ? from : 0 };
   }
-  sifter(o, energy) {
+  sifter(o, energy, dance) {
     const out = new Map(),
       T = this.tasteOf(o),
       av = o.avoid.map(fold).filter(Boolean);
@@ -1221,7 +1255,7 @@ export class Kitchen {
         out.set(s.id, {
           s,
           y: s.year || 0,
-          v: v - unheard(s) + fit(s.feel, { energy, pace: o.pace, plays: o.plays }),
+          v: v - unheard(s) + fit(s.feel, { energy, pace: o.pace, plays: o.plays }) - (dance && !dances(s) ? 30 : 0),
           why: '',
           named: !!how,
           maybe: how === 'maybe',

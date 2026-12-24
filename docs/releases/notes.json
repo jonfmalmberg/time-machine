@@ -1,6 +1,35 @@
 {
  "rounds": [
   {
+   "id": "2026-12-24f",
+   "date": "2026-12-24",
+   "title": "What people dance to, and genres put right",
+   "note": "",
+   "items": [
+    {
+     "id": "dance",
+     "asked": "The agent cooks a starting playlist from user request.",
+     "did": "The agent's first dance floor had Avril Lavigne and Natalie Imbruglia on it: loud and fast, and nobody dances to them. A part of a list that is for dancing now takes its songs from about 240 styles that people dance to, from swing to amapiano. If you name a style of your own to dance to, it takes that.",
+     "test": "Ask for a dinner that turns into dancing.",
+     "href": "/new"
+    },
+    {
+     "id": "genres",
+     "asked": "",
+     "did": "2,400 songs by R&B and pop singers stood under hip hop, among them All of Me by John Legend and Un-Break My Heart by Toni Braxton, because Discogs keeps R&B on that shelf. And 75 originals had the genre of a later remix: Forever Young by Alphaville was EDM. All are put right.",
+     "test": "",
+     "href": "/search?q=alphaville%20forever%20young"
+    },
+    {
+     "id": "once",
+     "asked": "",
+     "did": "128 recordings stood twice, once under each singer, such as Seven Spanish Angels under Willie Nelson and under Ray Charles. Each is one song by both now.",
+     "test": "",
+     "href": "/search?q=seven%20spanish%20angels"
+    }
+   ]
+  },
+  {
    "id": "2026-12-24e",
    "date": "2026-12-24",
    "title": "Playlists that sound right, singers people know at home, and the first records",

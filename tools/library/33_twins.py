@@ -89,9 +89,9 @@ OWN_TAKE = {
     ('Devin Townsend Project', 'Hyperdrive'),
     ('Dave Brubeck', 'The Duke'),
     ('Taylor Swift', 'Babe'),
-    ('Styles P', 'Locked Up'),
     ('Crookers', "Day 'n' Nite"),
     ('Mickael Carreira', 'Bailando'),
+    ('Andrea Bocelli', 'Musica è'),
 }
 LANGUAGES = {'EXO-K', 'EXO-M', 'SUPER JUNIOR-M'}  # one song in Korean and in Chinese
 # Who is on it besides is a remixer, a composer or a mistake.
@@ -619,6 +619,13 @@ def main():
                 X_, Y_ = ({c['artist'] for c in songs[z]['credits']} for z in (x, y))
                 shared_ = {v[0] for v in at_(x) & at_(y)}
                 gap = abs(year(x) - year(root(y))) if year(x) and year(root(y)) else None
+                # one recording at MusicBrainz, or one track at a service, in the same year: it belongs to everyone it was found under
+                one_ = shared_ & {'ap', 'dz'} or media[x].get('mb') and media[x]['mb'] == media[y].get('mb')
+                if one_ and (gap or 0) <= 1:
+                    if join(x, y):
+                        told('one recording', x, y)
+                        both[x] = y
+                    continue
                 if X_ < Y_ or Y_ < X_:
                     if original(songs[x]) or original(songs[y]):
                         continue
@@ -744,6 +751,8 @@ def main():
         print('##', why, len(L))
         for x in L if 'all' in sys.argv else L[:12] + random.sample(L[12:], min(30, len(L[12:]))):
             print('   ', x)
+    # an original of step 41 has the genres of the remix it was found under; those of the other entry are its own
+    borrowed = {root(x) for x in to if original(songs[root(x)])}
     # ---- everyone who is on it, unless it is the leader beside his own band ----
     for x, y in both.items():
         r = root(y)
@@ -787,6 +796,8 @@ def main():
         for f in ('prev', 'dz', 'yt', 'sp', 'ap', 'art', 'mb', 'g', 'b', 'rom', 'whole'):
             if not m.get(f) and o.get(f):
                 m[f] = o[f]
+        if r in borrowed and o.get('g') and not original(b):
+            m.update({f: o[f] for f in ('g', 'b') if o.get(f)})
         m['pop'] = max(m.get('pop', 0), o.get('pop', 0))
     for i, t in title.items():
         songs[root(i)]['title'] = t

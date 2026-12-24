@@ -1,13 +1,13 @@
 """Settles the genres again after songs were added: what was decided by hand in data/not_genre.json, the genres of the concert hall, Afrobeat and
-Afrobeats, dance genres that came with a remix, and genres that do not go with how a song is filed. Step 20 does the same for its own songs; this is for the songs that steps 30 to 33 and
+Afrobeats, dance genres that came with a remix, chanson sung in English, R&B that Discogs calls hip hop, and genres that do not go with how a song is filed. Step 20 does the same for its own songs; this is for the songs that steps 30 to 33 and
 35 bring after it.
 
 python3 34_settle_genres.py --write      without --write it only counts"""
 
 import collections, json, sys
 
-from common import REPO, dump, rows
-from styles import afrobeats, concert_only, drop_odd, in_french, only_style, remixed
+from common import DUMP, REPO, dump, original, rows
+from styles import afrobeats, concert_only, drop_odd, in_french, not_rap, of_their_artist, only_style, remixed
 
 songs = {s['id']: s for s in rows('data/songs/*.json')}
 media = {m['song']: m for m in rows('data/media/*.json')}
@@ -24,12 +24,17 @@ for i, s in songs.items():
             del m['g']
         n += 1
 print('settled by hand', n)
+print(
+    'originals that take the genres of their artist',
+    of_their_artist(songs, media, {i for i, s in songs.items() if original(s)}),
+)
 print('genres of the concert hall taken from other songs', concert_only(songs, media))
 print('Afrobeat told from Afrobeats', afrobeats(songs, media, arts))
 shown = {(r['song'], r['scope'][2:]) for r in rows('data/links/g/*.json') if r.get('song')}
 print('dance genres that came with a remix', remixed(songs, media, shown))
 print('genres that do not go with the filing taken out', drop_odd(media.values()))
 print('chanson taken from songs in English', in_french(songs, media, arts, shown))
+print('hip hop taken from singers who are no rappers', not_rap(songs, media, arts, DUMP, shown))
 print('songs that take the only style of their artist', only_style(songs, media, arts))
 if '--write' in sys.argv:
     by = collections.defaultdict(list)

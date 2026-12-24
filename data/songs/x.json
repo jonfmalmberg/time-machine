@@ -972,7 +972,7 @@
 {"id":"s_x1jhr2mnf8","title":"Seven Steps","credits":[{"artist":"a_rmwjnrpmzf","role":"main"}],"released":{"year":2007,"source":"musicbrainz"},"added":"catalogue"},
 {"id":"s_x1jkxcb0x6","title":"Al-Mashoub (Idiot)","credits":[{"artist":"a_nq0ct01wkk","role":"main"}],"released":{"year":2014,"source":"musicbrainz"},"added":"catalogue"},
 {"id":"s_x1jmvgr225","title":"Abaddon","credits":[{"artist":"a_m8v6xhyk1d","role":"main"}],"released":{"year":1991,"source":"musicbrainz"},"added":"catalogue"},
-{"id":"s_x1jpy56hdc","title":"Swanee","credits":[{"artist":"a_ccqnjqj760","role":"main"}],"released":{"year":1920,"source":"archive"},"added":"asked"},
+{"id":"s_x1jpy56hdc","title":"Swanee","credits":[{"artist":"a_ccqnjqj760","role":"main"},{"artist":"a_z1rx99egnn","role":"main"}],"released":{"year":1920,"source":"archive"},"added":"asked"},
 {"id":"s_x1jtran3bm","title":"May Your Days Be Gold","credits":[{"artist":"a_1dgw3k38tg","role":"main"}],"released":{"year":2009,"source":"musicbrainz"},"added":"catalogue"},
 {"id":"s_x1jya8ex7v","title":"Rock the Boat","credits":[{"artist":"a_w2wh0x99ws","role":"main"}],"genre":"disco","genre_basis":"chosen for the genre","released":{"year":1974,"check":{"by":"wikipedia","state":"checked","year":1974,"basis":"song article","evidence":"e_4559x44cn7"}}},
 {"id":"s_x1k2zfxdha","title":"Já Não Sou Quem Era","credits":[{"artist":"a_hp9t0p806w","role":"main"}],"released":{"year":2004,"source":"musicbrainz"},"added":"catalogue"},
