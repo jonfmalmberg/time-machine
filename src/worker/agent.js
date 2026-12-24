@@ -339,7 +339,15 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
   if (!j?.sections?.length) return null;
   const used = new Set(),
     artists = new Map(),
-    out = chapters.map(() => []);
+    out = chapters.map(() => []),
+    /* What the model leans to has a share in each section and no more: the songs nearly everybody knows, and, where the request leaves it
+       open, those from the United States and Britain. */
+    shares = [
+      [x => x.s.pop >= 86, { known: 1, mixed: 0.4, deep: 0.1 }[o.taste] ?? 1],
+      [x => /^(US|GB)$/.test(x.s.cc), o.open ? (o.taste === 'known' ? 0.7 : 0.55) : 1],
+    ],
+    full = (i, x) =>
+      !asked.has(x.s.id) && shares.some(([of, part]) => of(x) && out[i].filter(of).length >= Math.ceil(want[i] * part));
   for (const s of j.sections) {
     const i = chapters.findIndex(c => c.id === s.id);
     if (i < 0) continue;
@@ -347,7 +355,7 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
       const x = N[+(n?.n ?? n) - 1],
         a = x && (x.s.aids[0] || x.s.artist);
       if (!x || had(used, x.s) || (artists.get(a) || 0) >= cap || out[i].length >= want[i]) continue;
-      if (!fits(i, x)) continue;
+      if (!fits(i, x) || full(i, x)) continue;
       note(used, x.s);
       artists.set(a, (artists.get(a) || 0) + 1);
       out[i].push(x);

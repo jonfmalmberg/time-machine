@@ -161,7 +161,21 @@ const DANCE = new Set(
       /\s+/,
     ),
   ),
-  DANCING = /\b(danc\w+|disco|club(?:bing)?|rave|floor|party|parties)\b/i;
+  DANCING = /\b(danc\w+|groov\w+|disco|club(?:bing)?|rave|floor|party|parties)\b/i;
+/* Styles from around the world, by how lively a part of a list is: calm, in between, for dancing. When a request leaves open where the music
+   comes from, they are offered beside the styles somebody thought of, except where those are music for something else (ALONE). */
+const WORLD = [
+    [4.4, 'bossa chanson bolero fado mpb morna canzone desertblues'],
+    [6.4, 'highlife son cumbia reggae samba citypop mbalax rai'],
+    [10, 'salsa cumbia afrobeats samba soca zouk rai bhangra'],
+  ].map(([e, L]) => [e, L.split(' ')]),
+  ALONE = new Set(
+    `childrenspop doyo classical baroque romantic opera modernism impression ambient newage drone minimal postminimal filmscore musical vgm metal
+    thrash metalcore symphonicmetal progmetal numetal punk poppunk emo grunge hardrock industrial gospel contemporarychrist hymns ~classical ~metal
+    ~kids ~gospel ~soundtrack`.split(/\s+/),
+  ),
+  TONGUE =
+    /\b(english|spanish|french|german|italian|portuguese|arabic|hindi|punjabi|mandarin|cantonese|chinese|japanese|korean|russian|ukrainian|polish|turkish|greek|hebrew|persian|dutch|swedish|danish|norwegian|finnish|latin|african|asian|caribbean|nordic|balkan|american|british|irish|scottish|western)\b/i;
 export const dances = s => (s.tags || []).slice(0, 2).some(g => DANCE.has(g));
 /* Asked for something other than the songs everybody knows. */
 const FRESH =
@@ -764,6 +778,11 @@ export class Kitchen {
         (!s.genres.length || Object.values(s.styles).some(L => L.some(g => DANCE.has(g))))
       )
         s.dance = true;
+    /* whether it is left open where the music comes from */
+    if (o.sections.length && !o.genres.length && !o.artists.length && !TONGUE.test(o.text)) {
+      const r = this.read(o.text);
+      if (!r.legs.length && !r.genres.length && !r.roots.length) o.open = true;
+    }
     let L = (b.legs || [])
       .map(l => {
         const p = this.findPlace(l.place || '') || this.findPlace(l.city || '');
@@ -1202,12 +1221,29 @@ export class Kitchen {
     const out = this.sifter(o, sec.energy, sec.dance),
       known = KNOWN[o.taste],
       most = Math.floor(30 / o.sections.length), // files: a room may ask for fifty things at a time
-      S = [...new Set(sec.genres.flatMap(g => sec.styles[g] || [g]))].slice(0, most);
+      own = [...new Set(sec.genres.flatMap(g => sec.styles[g] || [g]))],
+      lively = sec.energy ? (sec.energy[0] + sec.energy[1]) / 2 : 0,
+      wide =
+        o.open && !o.subject && lively && (sec.dance || lively <= 6.4) && !own.some(g => ALONE.has(g))
+          ? (sec.dance && lively > 5 ? WORLD[2] : WORLD.find(w => lively <= w[0]))[1]
+          : [],
+      also = [...(sec.dance ? ['disco', 'funk', 'soul', 'dancepop'] : []), ...wide].filter(g => !own.includes(g)),
+      S = [...own.slice(0, Math.max(3, most - also.length)), ...also].slice(0, most);
     found.forEach((s, i) => out.put(s, 70 - i * 0.5 + (s?.pop || 0) * 0.1 - (within(s, sec.years) ? 0 : 40), 'named'));
     /* A song's genres stand in the order of how sure they are: one that is of this style first of all fits better than one that also is. */
     const sure = s => {
       const i = s.genres.findIndex(g => S.includes(g));
-      return i === 0 ? (sec.genres.includes(s.genres[0]) ? 12 : 8) : i === 1 ? -4 : i > 1 ? -12 : 0;
+      return i === 0
+        ? sec.genres.includes(s.genres[0])
+          ? 12
+          : also.includes(s.genres[0])
+            ? 6
+            : 8
+        : i === 1
+          ? -4
+          : i > 1
+            ? -12
+            : 0;
     };
     for (const L of await Promise.all(S.map(g => this.genrePool(g, { ...o, years: sec.years, genres: sec.genres }))))
       for (const c of L) out.put(c.s, 6 + known(c.s.pop) + sure(c.s));
@@ -1265,14 +1301,20 @@ export class Kitchen {
     };
   }
 
-  /* Songs for a mood, from all over: each further one from the same country, decade or style, or by the same artist, counts less. */
-  offer(L, n, { used, artists, cap = 9, energy } = {}) {
+  /* Songs for a mood, from all over: each further one from the same country, decade or style, or by the same artist, counts less. `have`
+     is what stands there already. */
+  offer(L, n, { used, artists, cap = 9, energy, have = [] } = {}) {
     const out = [],
       seen = new Map(),
+      kinds = s => ['c' + s.cc, 'd' + ((s.year / 10) | 0), 'g' + s.genres[0], 'a' + (s.aids[0] || s.artist)],
+      count = s => {
+        for (const w of kinds(s)) seen.set(w, (seen.get(w) || 0) + 1);
+      },
       part = Math.max(1, n / 10),
       rest = L.slice(0, 900)
         .filter(x => !used || !had(used, x.s))
         .map(x => (energy ? { ...x, v: x.v + fit(x.s.feel, { energy }) } : x));
+    for (const x of have) count(x.s);
     while (out.length < n && rest.length) {
       let b = -1,
         bv = -1e9;
@@ -1297,8 +1339,7 @@ export class Kitchen {
         artists.set(a, (artists.get(a) || 0) + 1);
       }
       out.push(x);
-      for (const w of ['c' + s.cc, 'd' + ((s.year / 10) | 0), 'g' + s.genres[0], 'a' + (s.aids[0] || s.artist)])
-        seen.set(w, (seen.get(w) || 0) + 1);
+      count(s);
     }
     return out;
   }

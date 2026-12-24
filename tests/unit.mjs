@@ -25,7 +25,7 @@ import { dances, Kitchen } from '../src/shared/cook.js';
 import { exportText } from '../src/shared/export.js';
 import { refOfArt } from '../src/shared/apple.js';
 import { readList } from '../src/shared/paste.js';
-import { plainly, short, title } from '../src/worker/agent.js';
+import { compose, plainly, short, title } from '../src/worker/agent.js';
 import { astray, carried, carry, feel, fit, said } from '../src/shared/flow.js';
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))),
   V = readdirSync(ROOT + '/dist/d')[0],
@@ -513,6 +513,47 @@ await test('a part for dancing takes what people dance to, however loud the rest
   assert.ok(new Set(L.map(x => x.s.genres[0])).size > 4, 'not one style alone');
   /* somebody who dances to thrash gets thrash */
   assert.ok(!K.plan({ text, sections: [{ title: 'Dancing', energy: [8, 9], genres: ['thrash'] }] }).sections[0].dance);
+});
+await test('however the model leans, a list that may draw on the whole world does', async () => {
+  const text = 'Songs for a Sunday with friends in the garden',
+    make = async (more = {}) => {
+      const o = K.plan({
+          text,
+          length: 20,
+          sections: [{ title: 'In the garden', feel: 'easy, sunny', energy: [4, 6], genres: ['pop', 'soul'] }],
+          ...more,
+        }),
+        pool = await K.sectionPool(o.sections[0], o, []),
+        /* a model that takes the best known American and British songs it is shown */
+        env = {
+          AI: {
+            run: async (_, { messages }) => {
+              const L = [...messages[1].content.matchAll(/^(\d+)\. .*$/gm)].map(m => [+m[1], m[0]]),
+                west = L.filter(x => /United States|United Kingdom/.test(x[1])),
+                stars = west.filter(x => / \*/.test(x[1]));
+              return {
+                response: JSON.stringify({
+                  sections: [{ id: 'c1', songs: [...stars, ...west, ...L].map(x => x[0]) }],
+                  say: 'Tell me if it should be livelier.',
+                }),
+              };
+            },
+          },
+        },
+        C = [{ id: 'c1', title: 'In the garden', energy: [4, 6] }],
+        r = await compose(env, K, o, C, [pool], [20], 2);
+      return { o, L: r.out[0], more: K.offer(pool, 20 - r.out[0].length, { ...r, cap: 2, have: r.out[0] }) };
+    },
+    west = L => L.filter(x => /^(US|GB)$/.test(x.s.cc)).length,
+    { o, L, more } = await make();
+  assert.equal(o.open, true);
+  assert.ok(west(L) <= 11 && L.filter(x => x.s.pop >= 86).length <= 8, `${west(L)} of ${L.length}`);
+  assert.equal(L.length + more.length, 20);
+  assert.ok(west(more) <= more.length / 2, 'what is added makes up for it: ' + west(more) + ' of ' + more.length);
+  assert.ok(new Set([...L, ...more].map(x => x.s.cc)).size > 6);
+  /* whoever names a country or a style gets that */
+  assert.ok(!K.plan({ text: 'American songs for a garden party', sections: o.sections }).open);
+  assert.ok(!K.plan({ text, genres: ['country'], sections: o.sections }).open);
 });
 await test('a return, a region and an old name are read', () => {
   const legs = t => K.plan({ ...K.read(t), text: t }).legs.map(l => `${l.city || l.place} ${l.from}-${l.to}`);

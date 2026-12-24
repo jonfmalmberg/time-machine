@@ -457,6 +457,7 @@ export class Room extends DurableObject {
           artists: c.artists,
           cap,
           energy: o.subject ? SEC[i].energy : null, // the songs of a subject are one pool for all sections
+          have: L,
         });
         L.push(...(L.length ? more : more.sort((a, b) => a.y - b.y)));
       }
