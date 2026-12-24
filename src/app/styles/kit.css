@@ -617,11 +617,10 @@ button.li:active {
 }
 .vrow {
   height: 66px;
-  overflow: hidden;
 }
 .vrow > .song {
   height: 66px;
-  padding: 0;
+  padding-block: 0;
 }
 .vrow .song.parts .tt {
   line-height: 1.22;

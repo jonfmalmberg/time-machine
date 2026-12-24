@@ -250,6 +250,41 @@ class Rate:
             time.sleep(d)
 
 
+def in_parts(url, hands):
+    """Writes a large file to standard output as it arrives, fetched in pieces of 64 MB, several at once: one connection alone slows down,
+    and one that breaks would mean starting over."""
+    import concurrent.futures, sys
+
+    part = 1 << 26
+
+    def piece(i, to=part):
+        for go in range(12):
+            try:
+                q = urllib.request.Request(
+                    url,
+                    headers={
+                        'Range': f'bytes={i * part}-{i * part + to - 1}',
+                        'User-Agent': 'world-music-time-machine/2.0',
+                    },
+                )
+                with urllib.request.urlopen(q, timeout=60) as r:
+                    b, whole = r.read(), int(r.headers['Content-Range'].split('/')[1])
+                if len(b) == min(to, whole - i * part):
+                    return b, whole
+            except OSError:
+                pass
+            time.sleep(3 + go * 5)
+        raise OSError(f'part {i} does not come')
+
+    n = -(-piece(0, 1)[1] // part)
+    with concurrent.futures.ThreadPoolExecutor(hands) as pool:
+        ahead = collections.deque(pool.submit(piece, i) for i in range(min(hands + 1, n)))
+        for i in range(n):
+            sys.stdout.buffer.write(ahead.popleft().result()[0])
+            if i + hands + 1 < n:
+                ahead.append(pool.submit(piece, i + hands + 1))
+
+
 def dump(path, L):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w', encoding='utf-8') as g:

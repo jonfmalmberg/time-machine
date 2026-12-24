@@ -5,8 +5,8 @@ import { Globe, countryGrid } from '../ui/globe.js';
 import { Dial } from '../ui/dial.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { Art, Flag, Seg, Spin, Eq, openSheet, Sheet, share } from '../ui/kit.jsx';
-import { core, country, heat, decade, genre } from '../core/data.js';
-import { made, charted, decadeOf, NOW, flag } from '../../shared/model.js';
+import { core, country, heat, decade, genre, keep, load } from '../core/data.js';
+import { made, charted, decadeOf, NOW, flag, song } from '../../shared/model.js';
 import { year, toast, shape, plural } from '../core/store.js';
 import { at, go } from '../core/router.js';
 import * as P from '../core/player.js';
@@ -249,30 +249,9 @@ export function GlobeView() {
   useEffect(() => {
     let live = true;
     const t = setTimeout(async () => {
-      const R = c.countries
-          .map(r => [r[0], heat(r[0], y)])
-          .filter(x => x[1] > 2)
-          .sort((a, b) => b[1] - a[1]),
-        reg = {},
-        use = [];
-      for (const [i] of R) {
-        const k = c.cty[i].region;
-        if ((reg[k] = (reg[k] || 0) + 1) <= 4) use.push(i);
-        if (use.length >= 26) break;
-      }
-      const L = await Promise.all(
-        use.map(async i => {
-          try {
-            const d = await decade(i, decadeOf(y)),
-              m = made(d, y, { want: 6 });
-            return { k: i, song: m.find(s => s.art) || m[0] };
-          } catch (e) {
-            return null;
-          }
-        }),
-      );
-      if (live) setTops(L.filter(x => x?.song));
-    }, 420);
+      const L = (await load(`y/${y}.json`).catch(() => null)) || [];
+      if (live) setTops(L.map(([k, t]) => ({ k, song: keep(song(t)) })));
+    }, 240);
     return () => {
       live = false;
       clearTimeout(t);

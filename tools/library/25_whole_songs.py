@@ -1,15 +1,16 @@
 """Where a whole song can be heard: its video at YouTube and its number at Spotify, for songs that have none. The candidates come from
-MusicBrainz (step 22) and Discogs (steps 24 and 37); YouTube is asked whether a video is still there and may be shown on another site.
-Run after step 20.
+MusicBrainz (step 22), Discogs (steps 24 and 37) and what people played (step 38); YouTube is asked whether a video is still there and
+may be shown on another site. Run after step 20.
 
     python3 25_whole_songs.py plan [songs]    which videos to ask about, the best known songs first, to yt_plan.jsonl
     python3 25_whole_songs.py ask             ask YouTube about them. Takes hours and little memory; it can be stopped and started
                                               again, since what was asked is kept in yt_ok.jsonl
     python3 25_whole_songs.py write           write it into data/media/: `yt` is the video shown, `y2` the next best for the day the
-                                              first is gone. A video nobody asked about is written too: of 45 taken at random all were
-                                              there (24 December 2026), and the page passes on when YouTube refuses one"""
+                                              first is gone. A video nobody asked about is written too: of 90 taken at random 88 were
+                                              there (24 December 2026), and the page passes on when YouTube refuses one. What YouTube
+                                              has confirmed stays; for the others the best candidate is chosen anew"""
 
-import collections, os, queue, sys, threading, time, urllib.error, urllib.parse, urllib.request
+import collections, math, os, queue, sys, threading, time, urllib.error, urllib.parse, urllib.request
 from common import *
 from rapidfuzz import fuzz
 
@@ -105,12 +106,16 @@ for f in ('apple_artists.jsonl', 'apple_artists2.jsonl'):
         for t in j['t']:
             if t[0] in want and t[8]:
                 long[t[0]] = t[8] / 1000
+alone = {(s['credits'][0]['artist'], q) for s in songs.values() if len(s['credits']) == 1 for q in keys(s['title'])}
 at = collections.defaultdict(list)  # (MusicBrainz artist, title key) -> our songs
+twofold = set()  # duets of somebody who sang the song alone as well: what is filed under that one name is not the duet
 for k, s in songs.items():
     for c in s['credits'][:2]:
         m = arts.get(c['artist'], {}).get('mb')
-        if m:
-            for q in keys(s['title']):
+        for q in keys(s['title']):
+            if len(s['credits']) > 1 and (c['artist'], q) in alone:
+                twofold.add(k)
+            elif m:
                 at[(m, q)].append(k)
 C = collections.defaultdict(dict)  # song -> {video: worth}
 SP = {}
@@ -141,6 +146,26 @@ for f in ('dg_yt.tsv', 'dg_yt2.tsv'):  # Discogs, by works and by records
                 - (0 if far < 6 else 1 if far < 20 else 3 if far < 45 else 6)
             )
             offer(k, v, w)
+p = os.path.join(CACHE, 'lb_yt.tsv')
+for l in open(p, encoding='utf-8') if os.path.exists(p) else ():  # what people played: m in YouTube Music, y at YouTube
+    k, v, sec, how, n = l.rstrip('\n').split('\t')
+    if how == 'O' or k not in media:
+        continue
+    d = long.get(media[k].get('ap'))
+    far = abs(int(sec) - d) if d and int(sec) else 9
+    offer(
+        k,
+        v,
+        {'m': 4.5, 'y': 3}[how]
+        + min(4, math.log2(int(n) + 1) * 0.6)
+        - (0 if far < 6 else 1 if far < 20 else 3 if far < 45 else 6),
+    )
+PLAYED = {}  # song -> (its number at Spotify that was played most, how often)
+p = os.path.join(CACHE, 'lb_sp.tsv')
+for l in open(p, encoding='utf-8') if os.path.exists(p) else ():
+    k, sp, n = l.rstrip('\n').split('\t')
+    if k not in twofold:  # the reader had both under one number
+        PLAYED[k] = (sp, int(n))
 C = {k: sorted(((w, v) for v, w in L.items() if w > 0), reverse=True)[:5] for k, L in C.items()}
 order = sorted((k for k in C if C[k]), key=lambda k: -media[k].get('pop', 0))
 print(
@@ -178,16 +203,28 @@ else:
             n['videos gone'] += 1
         V = [v for _, v in C.get(k, ()) if v not in DONE or right(*told(k), DONE[v])]
         V.sort(key=lambda v: v not in DONE)  # the ones YouTube has confirmed first
-        if not m.get('yt') and V:
+        if V and m.get('yt') != V[0] and m.get('yt') not in DONE:
+            n['another video' if m.get('yt') else 'videos'] += 1
             m['yt'] = V[0]
-            n['videos'] += 1
-            n['of them never asked about'] += V[0] not in DONE
         m.pop('y2', None)
         if m.get('yt') and (V := [v for v in V if v != m['yt']]):
             m['y2'] = V[:2]
-        if not m.get('sp') and k in SP:
-            m['sp'] = SP[k]
-            n['Spotify'] += 1
+        sp, often = PLAYED.get(k, ('', 0))
+        if often < 10:  # a number that people play is better than one somebody once wrote down
+            sp = m.get('sp') or SP.get(k) or sp
+        if sp and sp != m.get('sp'):
+            n['another number at Spotify' if m.get('sp') else 'Spotify'] += 1
+            m['sp'] = sp
+    solo = {(s['credits'][0]['artist'], key(s['title'])): k for k, s in songs.items() if len(s['credits']) == 1}
+    for k in twofold:  # one video for the duet and for the song sung alone: it shows the better known one
+        for c in songs[k]['credits']:
+            m = media.get(solo.get((c['artist'], key(songs[k]['title']))))
+            if m and m.get('yt') and m['yt'] == media[k].get('yt') and m.get('pop', 0) < media[k].get('pop', 0):
+                V = [v for v in m.pop('y2', []) if v != m['yt']]
+                del m['yt']
+                n['videos of the duet'] += 1
+                if V:
+                    m['yt'] = V[0]
     parts = collections.defaultdict(list)
     for f in glob.glob(REPO + '/data/media/*.json'):
         for r in rows(os.path.relpath(f, REPO)):

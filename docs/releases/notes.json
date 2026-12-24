@@ -1,6 +1,84 @@
 {
  "rounds": [
   {
+   "id": "2026-12-24d",
+   "date": "2026-12-24",
+   "title": "Most songs play whole, and the site opens faster",
+   "note": "",
+   "items": [
+    {
+     "id": "whole",
+     "asked": "Most things or everything are preview only so I can't hear the entire songs.",
+     "did": "357,000 songs have a video that plays whole, up from 223,000 last night. Nearly every song many people know is among them. Of the fifty songs a genre opens with, 36 play whole in the middle genre; it was 18. They come from ListenBrainz, which publishes what people have played: the video stands there beside artist and title. Still thin are the charts of India, mainland China, Hong Kong, Israel and Japan.",
+     "test": "Play a genre or a place in Auto. Tell me when a video is the wrong song.",
+     "href": "/genre/highlife"
+    },
+    {
+     "id": "years",
+     "asked": "J. Cole's Work Out is listed as 2001 (should be 2011).",
+     "did": "I looked for every song with that fault. 4,900 songs had a year that only a label had given, and stand in the right one now. About 150 whose year nobody knows stand in none. A year now needs a witness: a chart, a recording session or a second catalogue.",
+     "test": "Turn the globe to a year you know well and tell me what does not belong.",
+     "href": "/globe"
+    },
+    {
+     "id": "originals",
+     "asked": "",
+     "did": "The library took two records for one when the first name and the title were the same. So One by U2, The Twist by Chubby Checker and Crying by Roy Orbison were missing: it only had a later duet or remix. 101 such originals are in now. 131 songs stood under another artist of the same name, such as a French hit of 1975 under the rapper Dave; they are with whoever made them.",
+     "test": "",
+     "href": "/search?q=chubby%20checker%20twist"
+    },
+    {
+     "id": "safari",
+     "asked": "Segmented control with each service.",
+     "did": "Correction to the last round: in Safari, Spotify is not in the control any more. Spotify's own player gives thirty seconds in Safari and on phones, whoever is signed in; its script says so. In Chrome, Edge and Firefox on a computer it plays whole songs for anyone signed in, Premium or not. If nobody is, the site now says so and offers the way to sign in.",
+     "test": "On the Mac, look at the control in Safari and in Chrome.",
+     "href": "/genre/bossa"
+    },
+    {
+     "id": "fast",
+     "asked": "",
+     "did": "The globe read 1.3 MB of songs to show 26 small pictures, and again at each new decade. It now reads about 6 KB a year. The front page shows the year and the place at once instead of after its songs have come, and the cards in a row load when you get to them.",
+     "test": "Turn the dial on the globe quickly through several decades.",
+     "href": "/globe"
+    },
+    {
+     "id": "today-list",
+     "asked": "Every list should say how much of it plays whole.",
+     "did": "The lists of today's charts have Play, Shuffle, that line and Open in… now, like the others.",
+     "test": "",
+     "href": "/now/CA"
+    },
+    {
+     "id": "judge",
+     "asked": "Some songs not available.",
+     "did": "When you listen through a playlist and a song has no preview anywhere but a video, thirty seconds of the video play in the place of the picture. Until now that card stayed silent.",
+     "test": "",
+     "href": "/playlists"
+    },
+    {
+     "id": "asked-songs",
+     "asked": "Songs your playlist agent asked for last night.",
+     "did": "The library has them: Plus tôt by Alexandra Stréliski, Víkingur Ólafsson's Aria, Murray Perahia's Schubert, Glenn Gould's Aria of 1981, also at the end, and three more from other lists. Gould's Aria of 1955 had the sound of the later recording; it has its own now. One is missing: no catalogue here finds Trio X of Sweden's Vid Frösö kyrka.",
+     "test": "Search for Gould Goldberg.",
+     "href": "/search?q=gould%20goldberg"
+    },
+    {
+     "id": "stories",
+     "asked": "",
+     "did": "90 more genres tell how they came about: trap, drill, hyperpop, vaporwave, free jazz, Chicago blues, honky-tonk, the waltz, choro, forró, rumba, zydeco, trot, yé-yé and others. 372 of 788 have a story, each with the articles it rests on.",
+     "test": "",
+     "href": "/genre/freejazz"
+    },
+    {
+     "id": "small",
+     "asked": "",
+     "did": "On a computer: the pictures in the long lists of the library and of your loved songs had their left edge cut off, the sidebar marked two lines at once, and the buttons on a song's page stood to the left. All three are put right.",
+     "test": "",
+     "href": "/library/songs"
+    }
+   ]
+  },
+  {
    "id": "2026-12-24c",
    "date": "2026-12-24",
    "title": "Asked to sign in when there is something to keep",
@@ -38,7 +116,7 @@
     {
      "id": "ways",
      "asked": "Segmented control with each service, plus preview, plus an auto mode.",
-     "did": "It is in the playing card and behind the line under every list's buttons. Under each choice stands how many songs of that list it plays. Auto plays the whole song where your device can, and marks the ones that will only be a preview. YouTube alone plays only what YouTube has; the others stand back in the list and are skipped. Preview is thirty seconds of each. On a computer Spotify and Apple Music are there too. On a phone they are not, because inside a web page Spotify stops at thirty seconds there and Apple Music at ninety.",
+     "did": "It is in the playing card and behind the line under every list's buttons. Under each choice stands how many songs of that list it plays. Auto plays the whole song where your device can, and marks the ones that will only be a preview. YouTube alone plays only what YouTube has; the others stand back in the list and are skipped. Preview is thirty seconds of each. On a computer Spotify and Apple Music are there too, Spotify not in Safari. On a phone they are not, because inside a web page Spotify stops at thirty seconds there and Apple Music at ninety.",
      "test": "Open a genre, tap the line under Play, and switch between the ways. Then play it.",
      "href": "/genre/rocknroll"
     },

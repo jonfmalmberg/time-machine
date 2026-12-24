@@ -11,14 +11,15 @@ import { Icon } from './icons.jsx';
 import { SERVICE } from './kit.jsx';
 
 export const place = signal(null); // the free place in the now-playing screen: {x, y, w, h}
+export const card = signal(null); // the picture of a song that is judged, which its video takes: {x, y, w, h}
 export const pull = signal(0); // how far a finger has pulled that screen down
 
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 /* `low`: the bars at the foot have drawn together, so the window may stand lower. */
 export function Whole({ low }) {
   const kind = P.via.value,
-    spot = place.value,
-    big = !!kind && P.open.value && !!spot,
+    spot = card.value || place.value,
+    big = !!kind && !!spot && (!!card.value || P.open.value),
     globe = at.value.path.startsWith('/globe'),
     win = useRef(),
     glass = useRef(),
@@ -95,10 +96,11 @@ export function Whole({ low }) {
         big
           ? {
               left: spot.x + 'px',
-              top: spot.y + pull.value + 'px',
+              top: spot.y + (card.value ? 0 : pull.value) + 'px',
               width: spot.w + 'px',
               height: spot.h + 'px',
               translate: '',
+              zIndex: card.value ? 66 : null,
             }
           : null
       }

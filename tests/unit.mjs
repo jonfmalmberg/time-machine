@@ -70,6 +70,21 @@ await test('Beyoncé, Sigur Rós and 鄧麗君 fold', () => {
   assert.equal(fold('鄧麗君'), '鄧麗君');
   assert.equal(fold("Don't Stop 'Til"), 'dont stop til');
 });
+await test('the pictures on the globe are the ones the page itself would choose', async () => {
+  for (const y of [1931, 1959, 1985, 2012, NOW - 1]) {
+    const L = await file(`y/${y}.json`);
+    assert.ok(L.length <= 26 && (y < 1950 || L.length > 15), `${y}: ${L.length}`);
+    for (const [c, t] of L) {
+      const m = made(await file(`c/${c}/${decadeOf(y)}.json`), y, { want: 6 });
+      assert.equal(t[0], (m.find(s => s.art) || m[0]).id, `${c} ${y}`);
+    }
+  }
+  const M = (await file('core.json')).moments;
+  assert.ok(
+    M.every(m => m.a),
+    'every place in time has its picture',
+  );
+});
 await test('an artwork address survives being taken apart and put back', () => {
   const u =
       'https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/100x100bb.jpg',

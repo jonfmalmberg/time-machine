@@ -401,6 +401,40 @@ def build(out_dir):
             o += str(sum(n >= v for v in LV))
         return o.rstrip('0')
 
+    # ---- the pictures on the globe, one small file a year: the places with most to hear, at most four of a region, each with the first of
+    #      its songs that has a picture. Without it the page would read a decade of 26 countries to show 26 pictures ----
+    def leads(c, y, want):
+        """The songs `made` in src/shared/model.js would put first."""
+        D = files.get(f'c/{c}/{y // 10 * 10}.json')
+        if not D:
+            return []
+        L = sorted((x for x in D['h'] if x[1] == y), key=lambda x: -x[2])
+        if len(L) < want:
+            near = [
+                (x[0], x[1], x[2] - (18 * abs(x[1] - y) if x[1] else 25))
+                for x in D['h']
+                if x[1] != y and (not x[1] or abs(x[1] - y) <= 2)
+            ]
+            L += sorted(near, key=lambda x: -x[2])[: want - len(L)]
+        return [D['s'][x[0]] for x in L[:want]]
+
+    def pictured(L):
+        return next((t for t in L if len(t) > 6 and t[6]), None)
+
+    much = {c['id']: years(c['id']) for c in countries}
+    for y in range(Y0, NOW + 1):
+        of = lambda c: int(much[c][y - Y0]) if y - Y0 < len(much[c]) else 0
+        region, L = collections.Counter(), []
+        for c in sorted(countries, key=lambda c: -of(c['id'])):
+            if of(c['id']) <= 2 or len(L) == 26:
+                break
+            if region[c['region']] < 4:
+                region[c['region']] += 1
+                A = leads(c['id'], y, 6)
+                if A:
+                    L.append([c['id'], pictured(A) or A[0]])
+        files[f'y/{y}.json'] = L
+
     # ---- genres ----
     top = collections.defaultdict(list)
     for k, t in T.items():
@@ -744,7 +778,7 @@ def build(out_dir):
                 c['lat'],
                 c['lon'],
                 len(seenc[c['id']]),
-                years(c['id']),
+                much[c['id']],
                 1 if c.get('the') else 0,
                 c['zoom'],
             ]
@@ -755,7 +789,7 @@ def build(out_dir):
         'genres': crow,
         'families': [[f['id'], f['name'], ''] for f in fam],
         'cities': crows,
-        'moments': jl('moments.json'),
+        'moments': [{**m, 'a': (pictured(leads(m['c'], m['y'], 30)) or [''] * 7)[6]} for m in jl('moments.json')],
         'words': in_word.most_common(),
         'stats': {
             'songs': len(T),

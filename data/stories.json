@@ -112,6 +112,21 @@
   ],
   "checked": "2026-12-23"
  },
+ "andean": {
+  "hook": "One panpipe, two players: each has every other note, so a tune only comes about when the two of them blow in turn. That is how the siku has always been played by the Aymara around Lake Titicaca.",
+  "before": "The pipes and flutes were there before the Spanish. The Spanish brought strings, and out of them people in the Andes made the charango, which is small and used to have the shell of an armadillo for a back.",
+  "who": "Los Jairas of La Paz brought this music to the city in 1965. Los Incas played it in Paris, where Paul Simon heard them. In Chile the Parra family took it up.",
+  "why": "The tunes use five notes, the voices are high, and the huayno, the dance everybody knows, has one long step and two short ones.",
+  "after": "El Cóndor Pasa was written for a theatre in Lima in 1913, and there are said to be four thousand versions of it. The singers of the nueva canción took up the charango and the flutes in the 1970s, and with them this music was heard where nobody had known it.",
+  "src": [
+   "Andean music",
+   "Siku (instrument)",
+   "Charango",
+   "El Cóndor Pasa (song)",
+   "Huayno"
+  ],
+  "checked": "2026-12-24"
+ },
  "anison": {
   "hook": "At Takadanobaba station in Tokyo the trains leave to the tune of Astro Boy. The words of that song, from 1963, are by a well known poet, Shuntarō Tanikawa.",
   "before": "Cartoons had had songs since before the war, but it was television that made one play every week.",
@@ -167,6 +182,18 @@
   ],
   "checked": "2026-12-23"
  },
+ "axe": {
+  "hook": "In 1974 a group of black activists in Salvador founded Ilê Aiyê, a carnival band of their own, because many clubs did not let them in. They came with drums from the religious ceremonies of the candomblé. Ten years later the whole city danced to that beat.",
+  "before": "The carnival of Salvador had its trucks with electric guitars, playing frevo at top speed. The drums were heard in the temples.",
+  "who": "Ilê Aiyê, Olodum and Timbalada with their drums; Luiz Caldas, whose Fricote of 1985 set it off; and later Daniela Mercury and Carlinhos Brown.",
+  "why": "Samba and reggae met in the drums and made samba-reggae. On top came guitars, keyboards, a horn section and a singer on a truck, who has to move thousands of people for hours.",
+  "after": "With Daniela Mercury's O Canto da Cidade of 1992 it became one of the most popular kinds of music in Brazil. The name is a word from the Yoruba for spirit and strength, and people in Salvador use it as a wish.",
+  "src": [
+   "Axé (music)",
+   "Frevo"
+  ],
+  "checked": "2026-12-24"
+ },
  "bachata": {
   "hook": "For thirty years bachata was music that better-off Dominicans would not touch. It was heard in bars, brothels and corner shops, and was called amargue, bitterness. Only one radio station cared for it. In 1992 Juan Luis Guerra won a Grammy with an album called Bachata Rosa, and the word became respectable.",
   "before": "A bachata was a party in the countryside, with guitars and sad songs close to the bolero. The dictator Trujillo despised it, and the better-off did too.",
@@ -177,6 +204,18 @@
    "Bachata (music)"
   ],
   "checked": "2026-12-23"
+ },
+ "baiao": {
+  "hook": "An accordion, a triangle and a flat bass drum: with these three Luiz Gonzaga, who came from Pernambuco, sang of the north-east on the radio in Rio. From 1946 all of Brazil danced to it.",
+  "before": "A dance in a village of the north-east was called forrobodó, a big party with some uproar, and later simply forró. The baião was one of the rhythms played there.",
+  "who": "Luiz Gonzaga and Humberto Teixeira, who wrote words for him, Jackson do Pandeiro, Marinês, Dominguinhos and the Trio Nordestino.",
+  "why": "The drum gives one low note and one high one, the triangle never stops, and three players are enough for a night.",
+  "after": "Many in the cities thought of it as country music for the poor. The musicians of the 1960s took it up again. Forró is danced all over Brazil in June, and by now in Europe too.",
+  "src": [
+   "Baião (music)",
+   "Forró"
+  ],
+  "checked": "2026-12-24"
  },
  "balada": {
   "hook": "Take a bolero, slow it down, give it an orchestra and a singer with a very large voice. That is the balada, and in the 1970s Spanish was full of them, on both sides of the ocean.",
@@ -189,6 +228,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "banda": {
+  "hook": "In the middle of the nineteenth century villages in Mexico heard the military bands of the emperor and wanted something like it. So they founded bands of their own, with trumpets, tubas and clarinets.",
+  "before": "In Sinaloa on the Pacific coast there lived many Germans, and with them came the polka.",
+  "who": "For a century the bands played without a singer, or behind somebody else's. In 1989 Banda El Recodo recorded songs with a singer of its own, and the others did the same. Later stars were Jenni Rivera, Valentín Elizalde and Julión Álvarez.",
+  "why": "Ten to twenty players, and not one stringed instrument: clarinets and trumpets have the tune, a tuba has the bass, and the big drum called tambora goes along.",
+  "after": "Emigrants took it to California, Texas and Arizona, and later all over the United States. El Sinaloense, written in 1944, has been recorded by hundreds of these bands.",
+  "src": [
+   "Banda music"
+  ],
+  "checked": "2026-12-24"
+ },
  "barbershop": {
   "hook": "Louis Armstrong told how, as a boy, he had harmonized with friends on the street corners of New Orleans. In those years a barber's shop was a place where men waited, talked and made music, and four of them were enough for a chord.",
   "before": "A New York paper wrote about quartets of young Black men in 1882, and said where the habit came from: they were shut out of theatres and concert halls. They called it cracking up a chord.",
@@ -199,6 +249,17 @@
    "Barbershop music"
   ],
   "checked": "2026-12-23"
+ },
+ "bard": {
+  "hook": "A flat in Moscow around 1965, a guitar, and a tape recorder on the table. The song was in no shop and on no radio. All the same people everywhere came to know it, because whoever had a tape copied it for a friend.",
+  "before": "Before the revolution everyone in Russia sang city romances, sad songs with a guitar.",
+  "who": "Bulat Okudzhava, Vladimir Vysotsky and Alexander Galich, who was forced to leave the country. Yuri Vizbor sang for those who went into the mountains.",
+  "why": "The voice does not have to be beautiful. The words count, about friends, the war, the mountains and what one did not say aloud. A tape of Galich could mean prison.",
+  "after": "The hikers' songs were tolerated, and there were clubs for them. They are still sung today, and no concert goes by without one about pirates.",
+  "src": [
+   "Bard (Soviet Union)"
+  ],
+  "checked": "2026-12-24"
  },
  "baroque": {
   "hook": "In late Renaissance Florence a circle of humanists and musicians rejected the many-voiced polyphony of their day and looked to ancient Greek drama; the earliest opera that survives is from 1600. In 1637 Venice opened Europe's first public opera house.",
@@ -225,6 +286,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "benga": {
+  "hook": "The Luo of western Kenya have a lyre with eight strings, the nyatiti. When the first guitars arrived, the young tried to play on them what their elders played on the lyre, fast and with a jumping bass.",
+  "before": "In the 1940s the radio in Nairobi played Congolese rumba, Cuban records and kwela from South Africa.",
+  "who": "George Ramogi, Daniel Owino Misiani, who founded Shirati Jazz in 1967, and their rivals Victoria Jazz with Ochieng Nelly. Later Okatch Biggy and Princess Jully.",
+  "why": "The bass guitar is the sign of it: it jumps like the low strings of the lyre, and the other guitars run round it.",
+  "after": "In the 1970s its records were the greatest hits in all of East Africa. The Kamba have benga of their own, and in the 2000s Dola Kabarry and Musa Juma carried it on.",
+  "src": [
+   "Benga music"
+  ],
+  "checked": "2026-12-24"
+ },
  "berlinschool": {
   "hook": "The tape was running while three men in a studio tried out a Moog synthesizer. It went out of tune as it warmed up, and you can still hear it drift. They kept the recording. It became the title piece of Phaedra by Tangerine Dream, and in 1974 the album reached number 15 in Britain, which nobody had expected.",
   "before": "Edgar Froese had come to West Berlin in the 1960s to study art. His group played at the Zodiak, an arts lab, and began with guitar, organ and loops of tape.",
@@ -236,6 +308,17 @@
    "Klaus Schulze"
   ],
   "checked": "2026-12-23"
+ },
+ "bhangra": {
+  "hook": "In the middle of the 1980s bhangra bands sold more than fifty thousand cassettes a week in Britain, and not one of them was in the charts. They were sold in the shops of the neighbourhood, and the charts only counted the big record stores.",
+  "before": "In Punjab bhangra was a dance, with a big drum, the dhol. People from there had settled in Birmingham, Bradford, Leicester and the west of London, and in the 1970s they began to add the instruments of their new country.",
+  "who": "The Bhujhangy Group of Birmingham, Alaap from Southall, Heera, Apna Sangeet and Malkit Singh; later Bally Sagoo, Apache Indian and Panjabi MC.",
+  "why": "The dhol and the tumbi with synthesizer, guitar and bass. The young danced to it at parties in the daytime, for which many of them stayed away from school. It was theirs, and neither their parents' music nor that of the English.",
+  "after": "In the 1990s it took in hip-hop, house and reggae. By the end of the decade DJs with a laptop had taken the place of most of the bands.",
+  "src": [
+   "Bhangra (music)"
+  ],
+  "checked": "2026-12-24"
  },
  "bigbeat": {
   "hook": "On Friday nights between 1995 and 2001 a club in Brighton played whatever made people jump: hip hop, old rock and soul, sirens, bits of film, and under it all the largest drums that would fit. It was called the Big Beat Boutique, and one of its DJs was Norman Cook, better known as Fatboy Slim.",
@@ -291,6 +374,39 @@
    "Trova"
   ],
   "checked": "2026-11-24"
+ },
+ "bomba": {
+  "hook": "In most dances the dancer follows the drum. In bomba it is the other way round: she steps up to the drummer, bows to him, and then he has to put into sound every movement she makes.",
+  "before": "It is the oldest music of Puerto Rico. The enslaved on the sugar plantations of the coast came from many peoples and had no language in common, but they had drums. They danced at baptisms and weddings, and planned revolts under cover of the dance.",
+  "who": "The towns of Loíza, Ponce, Mayagüez and San Juan, each with a manner of its own. In the 1950s Rafael Cortijo and the singer Ismael Rivera took it to the dance halls and abroad.",
+  "why": "Low barrel drums hold the beat, a high one answers the dancer, and there are maracas and a singer whom the others answer. When the dancer has had enough, she bows and the next one comes.",
+  "after": "For a long time it was looked down on as primitive. Since the 1990s families of musicians have taken it back into the streets, at gatherings called bombazos, where anyone may step up to the drum.",
+  "src": [
+   "Bomba (Puerto Rico)"
+  ],
+  "checked": "2026-12-24"
+ },
+ "bongoflava": {
+  "hook": "Bongo means brains, and it is also what people call Dar es Salaam: one needs them to get by there. When young people in the city began to rap in Swahili, that became the name of the music.",
+  "before": "Tanzania had its dance bands and the taarab of the coast. In the 1980s the young discovered American hip-hop, and rapped at concerts on the beach.",
+  "who": "Saleh Jabir, who rapped in Swahili over Ice Ice Baby and so became the first rapper on the state radio; Juma Nature; and today Diamond Platnumz, Alikiba, Zuchu and Harmonize.",
+  "why": "At first it was rap about poverty, corruption and AIDS, and some of it was meant to teach. Then it was sung more and more, with the long, winding lines of the coast, and the subject became love.",
+  "after": "Radio One gave the first of them a programme in 1994. Since about 2014 it has been heard in Nigeria and South Africa as well, and in the 2020s it was mixed with amapiano.",
+  "src": [
+   "Bongo Flava"
+  ],
+  "checked": "2026-12-24"
+ },
+ "boogaloo": {
+  "hook": "In the clubs of New York in the 1960s young Puerto Ricans and Cubans danced beside black Americans. The bands had to please both, so they put a soul beat under the mambo, clapped their hands and sang in English.",
+  "before": "Their parents danced mambo and cha-cha-chá at the Palladium, with big bands. They themselves had grown up with doo-wop and rhythm and blues.",
+  "who": "Joe Cuba, whose Bang Bang sold a million copies in 1966, Pete Rodríguez with I Like It like That, Johnny Colón, Ray Barretto and Joe Bataan. Some of the musicians were in their teens.",
+  "why": "A piano figure that goes round and round, congas, hand claps and a room full of people shouting. The words were a joke more often than not.",
+  "after": "By 1970 it was over. Some of the musicians say that the older bands and the agents saw to that; others say that it was a fashion like any other. Salsa came next, in Spanish, and with it the older stars came back.",
+  "src": [
+   "Boogaloo"
+  ],
+  "checked": "2026-12-24"
  },
  "boogie": {
   "hook": "By the early 1980s the word disco could ruin a record. The dancers had not gone anywhere, and neither had the musicians. They used fewer strings, more synthesizer, and a slower beat with a loud clap on two and four. In London, where people collected the records, they called it boogie.",
@@ -393,6 +509,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "candombe": {
+  "hook": "A fire in the street, and round it drums whose skins are being warmed until they sound right. Then the drummers set off through Montevideo in rows.",
+  "before": "Enslaved people from the Congo and Angola were brought to the Río de la Plata from the seventeenth century on. On Sundays and holidays they danced and drummed for their saints.",
+  "who": "The families of the quarters Barrio Sur and Palermo. The bands at carnival still have figures from old times who make fun of the masters.",
+  "why": "Three drums talk to each other. The small chico keeps the time like a pendulum, the repique makes things up, and the big one, called piano, is the bass.",
+  "after": "In Buenos Aires the young toughs who danced the first milongas had watched black dancers do the candombe. In February its bands fill the streets at the parade called Llamadas, and since 2009 it has been on UNESCO's list.",
+  "src": [
+   "Candombe"
+  ],
+  "checked": "2026-12-24"
+ },
  "cantopop": {
   "hook": "In the Hong Kong of the 1960s young people listened to the Beatles, and to like songs in Cantonese was old-fashioned. Then came television. Around 1971 a series opened with a song in Cantonese, it topped the charts, and within a few years the city sang in its own language.",
   "before": "Many musicians had fled from Shanghai around 1950 and sang in Mandarin. Cantonese was for opera and for funny versions of Western hits.",
@@ -414,6 +541,17 @@
    "Italian popular music"
   ],
   "checked": "2026-12-23"
+ },
+ "capejazz": {
+  "hook": "In the 1970s the pianist Abdullah Ibrahim recorded a piece with musicians from Cape Town and called it Mannenberg, after a township the government had built for people it had driven out of the city. When Cape jazz is spoken of, this is the piece people name first.",
+  "before": "At the new year troupes in bright costumes march through Cape Town with banjos and a barrel-shaped drum, the ghoema. They are descendants of the enslaved, and the jazz of the city marches along with them.",
+  "who": "Abdullah Ibrahim, first known as Dollar Brand, and the saxophonists Basil Coetzee and Robbie Jansen. The Jazz Epistles had made a beginning in 1959.",
+  "why": "Folk songs, carnival songs and the blues over the beat of the ghoema, with instruments one can carry in a parade.",
+  "after": "Many of the musicians had lived in District Six, the old quarter that was torn down. Younger bands such as the Goema Captains have carried their music on.",
+  "src": [
+   "Cape jazz"
+  ],
+  "checked": "2026-12-24"
  },
  "carnatic": {
   "hook": "South India's classical music is still traditionally taught by the system Purandara Dasa formulated in the 16th century. Its violin came from Fort St. George, where the composer Dikshitar and his brothers heard Western orchestral music and one brother brought the instrument in.",
@@ -461,6 +599,28 @@
   ],
   "checked": "2026-12-23"
  },
+ "chamame": {
+  "hook": "The word is said to mean a party, or a mess, in Guaraní. In the north-east of Argentina it is what comes about when the accordion of German immigrants meets the language and the songs of the Guaraní.",
+  "before": "Jesuits had run settlements there until they were expelled in the eighteenth century, and in them the Guaraní learned European instruments. Germans from the Volga later brought the schottische.",
+  "who": "Tránsito Cocomarola, Ramona Galarza and Teresa Parodi; today Chango Spasiuk and Alejandro Brittes, who has played it in the Library of Congress.",
+  "why": "An accordion and a guitar in a swaying three, for couples who dance close.",
+  "after": "Up to about 1930 it was called the polka of Corrientes. It is at home in Paraguay and Uruguay as well, and has been on UNESCO's list since 2020.",
+  "src": [
+   "Chamamé"
+  ],
+  "checked": "2026-12-24"
+ },
+ "champeta": {
+  "hook": "In Cartagena a champeta is a short, curved knife, and the rich called the poor quarters by its name. The people there took the word and gave it to their music.",
+  "before": "In the 1970s records from Africa came in through the port, soukous, highlife and mbaqanga. The owners of the great sound systems, the picós, played them at full volume, and each of them wanted records that none of the others had.",
+  "who": "Musicians from Cartagena and from Palenque de San Basilio, a village that escaped slaves had founded: Viviano Torres, Elio Boom and El Sayayín.",
+  "why": "A guitar that ripples as in Kinshasa, a drum loop, and at the end the espeluque, when the beat is let loose and nobody stands still. It was called therapy as well, because one forgot one's worries.",
+  "after": "The better quarters were of two minds about it. In 2000 it became the great success of the Colombian coast, and today it can be heard in Bogotá too.",
+  "src": [
+   "Champeta"
+  ],
+  "checked": "2026-12-24"
+ },
  "changui": {
   "hook": "In the hills behind Guantánamo, where sugar and coffee grew, a party could go on for days. Four or five people played for it, and what they played is older than anything else that led to salsa.",
   "before": "Spanish verses and the guitar met African drumming among the people who worked on the plantations in the 19th century.",
@@ -482,6 +642,28 @@
    "Chanson"
   ],
   "checked": "2026-12-23"
+ },
+ "chicagoblues": {
+  "hook": "Muddy Waters came up from Mississippi in 1943. He knew the blues as one man with a guitar plays it at home. The clubs of Chicago were loud, so he took an electric guitar and a band with drums.",
+  "before": "In the first half of the century a great many black Americans left the South for the factories of the North, away from the laws that kept them down. The blues of the Mississippi Delta went with them.",
+  "who": "Muddy Waters, Howlin' Wolf, Little Walter with his harmonica, and Willie Dixon, who wrote many of the songs. Big Bill Broonzy was there before them. Chess Records brought much of it out.",
+  "why": "On the open market in Maxwell Street and in the bars one had to be heard. The harmonica was played through an amplifier too, until it growled.",
+  "after": "Chuck Berry and Bo Diddley learned from it, and in Britain Eric Clapton, Led Zeppelin and the Rolling Stones, who took their name from a song by Muddy Waters.",
+  "src": [
+   "Chicago blues"
+  ],
+  "checked": "2026-12-24"
+ },
+ "chicha": {
+  "hook": "Chicha is beer made from maize, and the Incas drank it. In the 1960s bands in the oil towns of the Peruvian jungle mixed the cumbia of Colombia with the five notes of the Andes and the guitars of surf music. Someone sang about a woman who sells chicha, and there was the name.",
+  "before": "Country people were moving to Lima in great numbers. Their huaynos sounded old in the city, and the city had not been waiting for them.",
+  "who": "Los Destellos, founded in 1966, Juaneco y su Combo, Los Mirlos and Los Diablos Rojos; in the 1980s Chacalón and Los Shapis.",
+  "why": "No accordion: electric guitars have the tune, with fuzz and a wah-wah pedal, and an organ stands behind them. The words are about love, and nearly always about leaving home, selling things in the street and being alone too.",
+  "after": "By the middle of the 1980s it was the most widespread music in the cities of Peru. After a pause it came back in 2007, the year in which a small company in Brooklyn brought out the old records.",
+  "src": [
+   "Peruvian cumbia"
+  ],
+  "checked": "2026-12-24"
  },
  "childrenspop": {
   "hook": "The first words ever recorded were a children's song. A Paris printer sang Au clair de la lune to a machine in 1860. He had no means of playing it back.",
@@ -527,6 +709,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "choro": {
+  "hook": "The name means weeping, and most choros are quick and cheerful. In Rio at the end of the nineteenth century men from the post office, the railway and the telegraph met after work and played the polkas and waltzes of Europe in their own way.",
+  "before": "Polka, waltz, schottische and habanera had come over the sea with sheet music. The lundu and the batuque were the dances of the Africans in Brazil.",
+  "who": "Joaquim Calado, a flautist, who had a group called Choro Carioca in the 1870s; Chiquinha Gonzaga and Ernesto Nazareth at the piano; later Pixinguinha and Jacob do Bandolim.",
+  "why": "A flute or a mandolin has the tune, a guitar walks through the bass, and the small cavaquinho keeps the rhythm. It takes quick fingers.",
+  "after": "Many of the first records made in Brazil were choros. Samba pushed it off the radio in the 1950s, but it lived on at people's homes, and two festivals on television brought it back in 1977 and 1978.",
+  "src": [
+   "Choro"
+  ],
+  "checked": "2026-12-24"
+ },
  "citypop": {
   "hook": "In the 1980s it was the sound of a rich and hopeful Japan, for the Walkman and the car stereo. Twenty years later many Japanese found it cheap and laughed at it. Then YouTube began to suggest Mariya Takeuchi's Plastic Love, from 1984, to millions of people around the world.",
   "before": "From the mid-1970s Japanese musicians took to American soft rock, funk and disco. The band Sugar Babe made one album, Songs, in 1975. Both Tatsuro Yamashita and Taeko Onuki came out of it.",
@@ -537,6 +730,17 @@
    "City pop"
   ],
   "checked": "2026-12-23"
+ },
+ "cloudrap": {
+  "hook": "In 2009 the rapper Lil B showed a journalist a picture of a castle in the clouds and said that this was the kind of music he wanted to make. A blogger remembered it, not quite correctly, and the next year he wrote of cloud rap.",
+  "before": "Rap in the South was slow and heavy already. At the same time young people were making hazy, washed-out pop on their computers.",
+  "who": "Lil B, the producer Clams Casino, the Californian duo Main Attrakionz, ASAP Rocky, and Yung Lean of Sweden.",
+  "why": "A line of Sade or Imogen Heap or a tune from a video game, stretched until it is only mist, with slow drums under it. It needed no record company: it was put on the internet.",
+  "after": "ASAP Rocky made it known in 2011, and in 2013 a video by Yung Lean went round the world. Emo rap learned from it, and so did much of what came later on SoundCloud.",
+  "src": [
+   "Cloud rap"
+  ],
+  "checked": "2026-12-24"
  },
  "conscious": {
   "hook": "In 1998 two young men from Brooklyn, Mos Def and Talib Kweli, made an album named after the ships of Marcus Garvey, Black Star. The radio was full of champagne. They rapped about reading, police and what a neighbourhood owes its children.",
@@ -570,6 +774,28 @@
    "Contemporary Christian music"
   ],
   "checked": "2026-12-23"
+ },
+ "copla": {
+  "hook": "Each copla is a whole novel in three minutes: a sailor with a tattoo, a woman who waits for him in the harbour bar, a coin that turns out to be false. Its heroes are people one did not speak of in good company.",
+  "before": "Before it there was the cuplé, the song of the variety stage. Raquel Meller sang it, and then the first coplas.",
+  "who": "Rafael de León, Antonio Quintero and Manuel Quiroga wrote hundreds of them. Concha Piquer, Miguel de Molina, Lola Flores and Juanita Reina sang them.",
+  "why": "Sailors, prostitutes, escaped prisoners, and love that is not allowed. A copla has to be acted as well as sung.",
+  "after": "It was at its height in the 1930s and 1940s. Later it was thought old-fashioned and hard on women. Carlos Cano brought it back, and singers of today choose the songs in which the woman has the last word.",
+  "src": [
+   "Copla (music)"
+  ],
+  "checked": "2026-12-24"
+ },
+ "corrido": {
+  "hook": "Many Mexicans could not read during the revolution of 1910, and the newspapers belonged to the president. What had really happened one heard in a song: who had won, who had fallen, and which day it was.",
+  "before": "The Spanish had brought long ballads of love and betrayal, the romances. In Mexico they turned into reports.",
+  "who": "Hardly anyone knows who made the old ones. La Cucaracha, an older song with new words, praised Pancho Villa's army and made fun of General Huerta. Later came bands such as Los Tigres del Norte.",
+  "why": "It begins with a greeting, tells the story verse by verse to a march or a waltz, and ends with a moral and a farewell.",
+  "after": "When radio and television brought the news, the corrido turned to others who had nobody to speak for them, farm workers, migrants, and also smugglers. That last branch is called narcocorrido, and some of its songs are paid for by the men they praise.",
+  "src": [
+   "Corrido"
+  ],
+  "checked": "2026-12-24"
  },
  "country": {
   "hook": "In the first days of August 1927 a record company's man sat in Bristol, on the edge of the Appalachian mountains, and recorded whoever came. Among them were the Carter Family, who had learned to read music from hymn books. The American Congress has since named the town the birthplace of country music.",
@@ -605,6 +831,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "coupe": {
+  "hook": "In the early 2000s a few young men from Abidjan were throwing banknotes into the crowd in a nightclub in Paris. In the slang of Abidjan coupé means to cheat somebody and décalé to run off with the money.",
+  "before": "Abidjan had zouglou, and from Kinshasa came the dances and the men who shout the crowd on.",
+  "who": "Douk Saga and his friends, who called themselves the Jet Set. After them came the DJs, above all DJ Arafat.",
+  "why": "A quick beat from the computer, deep bass, few words, and a new dance step with nearly every song.",
+  "after": "Sagacité was the first great hit, when there was war in the Ivory Coast. There was a curfew, and people met in the bars and danced all the same. DJ Arafat later made it harder and carried it further.",
+  "src": [
+   "Coupé-décalé"
+  ],
+  "checked": "2026-12-24"
+ },
  "crnb": {
   "hook": "Teddy Riley of Harlem said that before him rappers and singers wanted nothing to do with each other, because singers were soft and rappers were street. He was about nineteen when he put the one on top of the other. In 1987 the Village Voice gave it a name.",
   "before": "Janet Jackson's Control, made by Jimmy Jam and Terry Lewis in 1986, had already mixed rhythm and blues, rap and funk with electronic drums.",
@@ -615,6 +852,17 @@
    "New jack swing"
   ],
   "checked": "2026-12-23"
+ },
+ "crunk": {
+  "hook": "Someone who is cranked up is crunk. In Memphis two DJs slowed the beat down and repeated one line until it was a chant. In Atlanta Lil Jon shouted it, and in the middle of the 2000s it was in the charts.",
+  "before": "Miami bass was the music of the strip clubs in the South, those of Memphis among them, and DJs there made mixtapes of their own.",
+  "who": "DJ Paul and Juicy J, who became Three 6 Mafia, and Lil Jon, whose album of 1997 was called Get Crunk, Who U Wit.",
+  "why": "A few synthesizer notes, a heavy bass, a machine that claps, and shouting that the crowd answers. It was made for the club, and the words come second.",
+  "after": "For some years people outside called everything from the South crunk. Lil Jon sold a drink under the name as well.",
+  "src": [
+   "Crunk"
+  ],
+  "checked": "2026-12-24"
  },
  "cumbia": {
   "hook": "Cumbia began on Colombia's Caribbean coast as a dance to drums and flutes, with no singing at all. Record companies on the coast carried it abroad from the 1940s, and by the 1960s bands in Peru were leading it with electric guitars.",
@@ -682,6 +930,18 @@
   ],
   "checked": "2026-12-23"
  },
+ "dembow": {
+  "hook": "When reggaeton in Puerto Rico grew smooth and romantic, the Dominican Republic went the other way: faster, rougher, with hardly any tune.",
+  "before": "The beat comes from Jamaica. In 1990 Shabba Ranks sang Dem Bow over it, and Puerto Rico built reggaeton on that. In Santo Domingo people had always danced fast, to merengue.",
+  "who": "El Alfa, Chimbala, Rochy RD, Bulin 47 and Tokischa.",
+  "why": "One short beat that goes round without mercy, a line of slang shouted over and over, and little else. It is made for loudspeakers in the street.",
+  "after": "In the 2010s it reached Spain, Chile and the United States. Bad Bunny took it up in Tití Me Preguntó.",
+  "src": [
+   "Dominican dembow",
+   "Dembow"
+  ],
+  "checked": "2026-12-24"
+ },
  "desertblues": {
   "hook": "The Tuareg word for this music comes from the French for the unemployed. In the drought of 1973 the herds died, and young men of the Sahara went to the towns to look for work. Some ended in the training camps of Gaddafi in Libya. In one of them, in 1979, a band was formed: Tinariwen.",
   "before": "The Tuareg had been divided among several new states in 1960 and at home in none. Women sang to a one-stringed fiddle, and men recited poems.",
@@ -716,6 +976,17 @@
   ],
   "checked": "2026-11-24"
  },
+ "discopolo": {
+  "hook": "At first it was called pavement music, because it was sold from stalls in the street and at markets. In 1993 the owner of a small record company thought of Italo disco and gave it a better name.",
+  "before": "Bands played folk songs and wedding songs at Polish weddings. In the 1980s they put their old instruments away and bought keyboards.",
+  "who": "Bayer Full and Top One began it, and Akcent, Boys and Fanatic followed, many of them from around Białystok in the north-east.",
+  "why": "A few chords, a tune one can sing after the first verse, and words about love, holidays and a wink. Mydełko Fa of 1991 was meant to make fun of it and only made it more popular.",
+  "after": "From 1994 it had its own show on television, and politicians used it in their campaigns. Ten years later a newspaper announced its death. It came back with a channel of its own in 2011, and for years the most watched Polish songs on YouTube were Ona tańczy dla mnie by Weekend and one by Akcent.",
+  "src": [
+   "Disco polo"
+  ],
+  "checked": "2026-12-24"
+ },
  "doowop": {
   "hook": "They sang on street corners without instruments, so voices took the part of the drums with syllables such as doo-wop, and a deep voice that of the bass. In 1954 Sh-Boom by the Chords was the first rhythm and blues record to reach the American top ten. A few months later a white group's copy was number one for nine weeks.",
   "before": "The Mills Brothers and the Ink Spots had made close harmony popular in the 1930s and 1940s. The young singers had learned to sing together in church.",
@@ -737,6 +1008,17 @@
    "Downtempo"
   ],
   "checked": "2026-12-23"
+ },
+ "drill": {
+  "hook": "To drill means to hit back. In 2010 a rapper called Pac Man, from a few blocks on Chicago's South Side, put the word on a track. Two years later Chief Keef and his videos had made it known all over the country.",
+  "before": "Trap had come from Atlanta with its slow, heavy beat. In Chicago the old gangs of thousands had broken up into small groups that held a few blocks each, and their quarrels were personal.",
+  "who": "Chief Keef, Lil Durk, Lil Reese, G Herbo and King Louie, with the producer Young Chop.",
+  "why": "It went round at parties, in high schools and on YouTube before the industry took notice. The words are about real people, and a quarrel in a song and one in the street ran into each other.",
+  "after": "From 2013 rappers in Brixton in London made a drill of their own, faster, with bass notes that slide. Brooklyn took over that beat, and with Pop Smoke and Fivio Foreign it was heard everywhere again.",
+  "src": [
+   "Drill music"
+  ],
+  "checked": "2026-12-24"
  },
  "drone": {
   "hook": "As a boy La Monte Young listened to the wind and to the hum of the transformers on the telephone poles. In 1962 he founded a group in New York that did little else than hold long notes, and he called it the Theatre of Eternal Music.",
@@ -831,6 +1113,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "emorap": {
+  "hook": "The guitars came from the sad punk of the 2000s, the drums from Atlanta. Young people who had grown up with both sang about how badly they were doing, and put it on SoundCloud.",
+  "before": "Emo was a kind of punk that spoke of feelings. Cloud rap had already made hip-hop slow and dreamy.",
+  "who": "Bones and the circle called GothBoiClique came first, then Lil Peep, XXXTentacion, Lil Uzi Vert, Trippie Redd and Juice WRLD.",
+  "why": "A guitar that goes round in a circle, a trap beat, and a voice between singing and complaining. The words speak plainly of loneliness, drugs and despair.",
+  "after": "In 2018 no other genre grew as fast on Spotify. By the end of 2019 Lil Peep, XXXTentacion and Juice WRLD were dead. In 2020 the mixture of rap and pop-punk was everywhere in the American charts.",
+  "src": [
+   "Emo rap"
+  ],
+  "checked": "2026-12-24"
+ },
  "enka": {
   "hook": "Enka sounds like the oldest music in Japan, and most of it is younger than rock and roll. The word was first used in the 19th century for political speeches sung in the street, to get around limits on public speaking. It was hardly used after the war, until Keiko Fuji, 18 years old, brought it back in 1969.",
   "before": "In the late 19th century opponents of the government set their speeches to music, since speaking in public was restricted. Later street singers added a violin, then a guitar. From the 1920s record companies made popular songs of another kind, and the word fell out of use.",
@@ -874,6 +1167,17 @@
    "Europop"
   ],
   "checked": "2026-12-23"
+ },
+ "exotica": {
+  "hook": "In 1957 Martin Denny recorded Quiet Village with a vibraphone and musicians who imitated birds. No island in particular sounds like that. He said himself that it was pure fantasy.",
+  "before": "The composer Les Baxter had written the piece in 1951 for a large orchestra, with Ravel and Stravinsky in his ear.",
+  "who": "Les Baxter, Martin Denny, Arthur Lyman, Juan García Esquivel and the singer Yma Sumac.",
+  "why": "It was music for Americans who had been young during the war. Stereo was new, too, and gongs, bamboo and bird calls were just the thing to show it off.",
+  "after": "When Hawaii had become a state in 1959, the fashion for the islands began to pass. In the 1990s collectors found the records again and filed them under lounge.",
+  "src": [
+   "Exotica"
+  ],
+  "checked": "2026-12-24"
  },
  "experimentalrock": {
   "hook": "Pete Townshend smashed guitars because a teacher at art school had told him about art that destroys itself. Syd Barrett of Pink Floyd slid a cigarette lighter along the strings, as he had seen a free improviser do. In the middle of the 1960s rock groups began to ask what else could be done with their instruments.",
@@ -979,6 +1283,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "freejazz": {
+  "hook": "In December 1960 Ornette Coleman put two quartets into a studio at once, one for each loudspeaker, and let them play for thirty-seven minutes without agreed chords. He called the record Free Jazz, and the name stuck.",
+  "before": "Bebop ran through its chords at great speed, and by the late 1950s some players felt shut in by them. The pianist Lennie Tristano had tried to improvise without any in the 1940s.",
+  "who": "Ornette Coleman, the pianist Cecil Taylor and the saxophonist Albert Ayler. John Coltrane and Pharoah Sanders came to it in the 1960s.",
+  "why": "No fixed beat, no chords, no turn to wait for: the players listen and answer. Many heard the years of the civil rights movement in it.",
+  "after": "In Europe musicians went on from there, further away from jazz, to what they called free improvisation.",
+  "src": [
+   "Free jazz"
+  ],
+  "checked": "2026-12-24"
+ },
  "frenchhiphop": {
   "hook": "In November 1982 Afrika Bambaataa and the Rock Steady Crew came to France on tour. Two years later French television had a weekly programme about hip hop, which America had not. France has been the second largest market for it for a long time.",
   "before": "Radio in Paris had just been set free, and small stations played whatever they liked.",
@@ -1002,6 +1317,17 @@
   ],
   "checked": "2026-11-24"
  },
+ "frevo": {
+  "hook": "The word comes from ferver, to boil. At carnival in Recife the bands of two regiments marched against each other, each faster and louder than the other, and in front of them went men who fought with their feet.",
+  "before": "The army bands played marches and the music of church processions. The men in front were capoeiras, and some of them carried knives.",
+  "who": "The bands known as Espanha and the Fourteenth in the beginning; later the composer Capiba, the singer Claudionor Germano, and the dance teacher Nascimento do Passo.",
+  "why": "When the police went after the fighters, they took umbrellas instead of knives and made a dance of their kicks. The umbrella is small and bright today, and the dancers still leap as if they had to get out of the way.",
+  "after": "In Salvador Dodô and Osmar played it on electric guitars in the early 1950s, and from that came the trio elétrico, the truck full of loudspeakers at the carnival there. In 2012 the frevo of Recife was put on UNESCO's list of the world's heritage.",
+  "src": [
+   "Frevo"
+  ],
+  "checked": "2026-12-24"
+ },
  "fuji": {
   "hook": "It is named after a mountain on a poster. Sikiru Ayinde Barrister saw Mount Fuji advertised in an airport and gave its name to his new music. The music itself comes from before dawn: young Yoruba Muslims sang in the streets to wake people for the meal before a day of fasting.",
   "before": "In Ibadan, Lagos and Ilorin many such groups sang at Ramadan in the 1950s and 1960s. Their music was called wéré.",
@@ -1024,6 +1350,17 @@
    "Funk"
   ],
   "checked": "2026-11-24"
+ },
+ "funkcarioca": {
+  "hook": "DJs from Rio changed planes in Miami and bought the newest American records there. That is how the bass of Miami came to the dances in the favelas. Then people began to rap over it in Portuguese.",
+  "before": "In the 1970s the clubs of Rio had played American soul and funk, at parties called bailes da pesada, heavy dances.",
+  "who": "DJ Marlboro, who put out the first records with Brazilian voices at the end of the 1980s, and hundreds of MCs from the hills around the city.",
+  "why": "For years one drum pattern, called Volt Mix after the American record it came from, served for nearly every song. Later the tamborzão took its place, with drums that sound like those of Afro-Brazilian worship.",
+  "after": "São Paulo made styles of its own, and since the 2010s it has been one of the most heard kinds of music in Brazil. Abroad it is known as baile funk.",
+  "src": [
+   "Funk carioca"
+  ],
+  "checked": "2026-12-24"
  },
  "fusion": {
   "hook": "In 1968 Miles Davis was listening to Jimi Hendrix, James Brown and Sly and the Family Stone. A jazz magazine had just declared jazz as we know it dead. In 1969 he put electric pianos and an electric guitar in his band, dropped the swing beat for a rock beat, and made Bitches Brew.",
@@ -1071,6 +1408,18 @@
    "Gamelan"
   ],
   "checked": "2026-12-23"
+ },
+ "gangsta": {
+  "hook": "A squealing synthesizer on a funk record of the 1970s, Funky Worm by the Ohio Players, gave Los Angeles its sound twenty years later. Dr. Dre slowed the funk down, laid a tone like that over it, and in 1992 made The Chronic.",
+  "before": "N.W.A had put the streets of Los Angeles into rap in the late 1980s, loud and angry. Dr. Dre made their beats, and in 1987 he was already using that synthesizer.",
+  "who": "Dr. Dre, Snoop Dogg, Ice Cube, Warren G, Eazy-E and 2Pac. Cold 187um of the group Above the Law says that the sound, and its name, G-funk, were his.",
+  "why": "The grooves of Parliament and Funkadelic, slowed down, with a deep bass, women's voices behind and a high synthesizer line in front. The music was relaxed and the words were not.",
+  "after": "The Chronic sold three million copies within a year, and Snoop Dogg's first album went straight to number one. Its great years were 1992 to 1997.",
+  "src": [
+   "G-funk",
+   "Gangsta rap"
+  ],
+  "checked": "2026-12-24"
  },
  "garage": {
   "hook": "Between 1963 and 1968 thousands of young people in the United States and Canada started bands, many of them in the family garage. They had a few chords, a fuzzbox and a local radio station, and hundreds of them made a record that was a hit where they lived.",
@@ -1210,6 +1559,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "griot": {
+  "hook": "In the old Mali every king had his griot, and every griot his king. He knew by heart who had been born, married and beaten in battle, going back for centuries, and sang it to the kora. He was also the one who could tell a king to his face that he was wrong.",
+  "before": "West Africa kept its history in the memory of families who did nothing else. A father or an uncle taught it to the children.",
+  "who": "The Kouyaté trace their line back to Balla Fasséké, the first griot of the empire. Toumani Diabaté and Keletigui Diabaté took the music to other countries. Women sing, and are trained for it from childhood.",
+  "why": "The words come first: praise, family trees, great deeds. The kora, the balafon or the small lute called ngoni plays under them and answers.",
+  "after": "They still sing at weddings and settle quarrels. With a pickup on the kora they now fill halls all over the world as well.",
+  "src": [
+   "Griot"
+  ],
+  "checked": "2026-12-24"
+ },
  "grunge": {
   "hook": "Recording was expensive, so bands around Seattle left the sound dirty and turned it up. In 1988 a small label there used the word grunge in its catalogue. Three years later Nirvana's Nevermind was selling 400,000 copies a week, and in January 1992 it took the place of Michael Jackson at number one.",
   "before": "In the 1980s bands in Washington State had little money and little experience of studios. For the compilation Deep Six, in 1986, each of six bands got four hours of studio time.",
@@ -1243,6 +1603,29 @@
   ],
   "checked": "2026-12-23"
  },
+ "gypsyjazz": {
+  "hook": "Django Reinhardt had learned his trade in the dance halls of Paris, behind accordions. In 1931 a painter in Toulon played him records of Louis Armstrong and Duke Ellington. Three years later he and the violinist Stéphane Grappelli had a swing band with no drums and no brass.",
+  "before": "Romani musicians played guitar and violin in the cafés and dance halls of Paris. Jazz had come over from America after the First World War.",
+  "who": "Reinhardt and Grappelli with the Quintette du Hot Club de France, and the brothers Baro, Sarane and Matelo Ferret.",
+  "why": "Guitars take the place of the drums, with a quick stroke up and down called la pompe, the pump. Over them one guitar or the violin plays the solo.",
+  "after": "The war parted the two in 1939, and afterwards Reinhardt took up the electric guitar and bebop. From the 1970s young Romani players went back to the first records. They meet at a festival in Samois, the village where he last lived.",
+  "src": [
+   "Gypsy jazz"
+  ],
+  "checked": "2026-12-24"
+ },
+ "habanera": {
+  "hook": "In 1879 the bandleader Miguel Faílde of Matanzas in Cuba played a new dance in which the couples stop. While the introduction comes round again they stand about, talk, greet their friends, and all start again on the same beat.",
+  "before": "The English country dance had come to Cuba by way of France and Spain. By 1836 it had an African rhythm in the bass. The world called it habanera, after Havana; the Cubans themselves did not.",
+  "who": "Manuel Saumell wrote contradanzas, and Faílde the first danzón, Las alturas de Simpson. The pianist Antonio María Romeu led the best known band for many years.",
+  "why": "Brass and drums played it at first, later flute, violins and a piano. It is slow, and one danced it close, which the newspapers thought a scandal.",
+  "after": "The danzón ruled Cuba until the son came in the 1920s. Mambo and cha-cha-chá were made from it. The bass of the habanera went into the tango and early jazz.",
+  "src": [
+   "Danzón",
+   "Contradanza"
+  ],
+  "checked": "2026-12-24"
+ },
  "hardrock": {
   "hook": "In 1964 the Kinks recorded You Really Got Me with a guitar that was distorted on purpose. The Who, the Rolling Stones, Cream and Jimi Hendrix each made it louder. In the 1970s it was one of the main kinds of popular music, and in 1980 AC/DC's Back in Black became one of the best selling albums of all time.",
   "before": "Muddy Waters, Howlin' Wolf and Elmore James played electric blues in Chicago. Young British bands learned their songs and turned up the volume.",
@@ -1253,6 +1636,29 @@
    "Hard rock"
   ],
   "checked": "2026-12-23"
+ },
+ "hardstyle": {
+  "hook": "The bass drum is distorted until it rings, and then it is tuned, so that it can play the bass line as well. The Dutch company that gave the first parties for this music had the name registered in 2002.",
+  "before": "The Netherlands had hardcore, Belgium had new beat, and Germany had hard trance, from which it took its bass between the beats.",
+  "who": "DJs such as Zany and the Prophet, later Headhunterz, and the company Q-dance, whose parties Qlubtempo, Qlimax and Defqon.1 grew along with it.",
+  "why": "About 150 beats a minute, and between the hard passages a tune that a whole field can sing.",
+  "after": "Around 2010 the tunes grew sweeter, and people called that euphoric. Others wanted it dark again and made rawstyle. Its festivals have travelled to Australia, Asia and the Americas.",
+  "src": [
+   "Hardstyle"
+  ],
+  "checked": "2026-12-24"
+ },
+ "hawaiian": {
+  "hook": "Cowboys from Mexico brought the guitar to Hawaii in the early nineteenth century and showed people how to play it. That is how Hawaiians tell it. They themselves slackened the strings until the open guitar gave a chord, and each family kept its tunings secret.",
+  "before": "Hawaii had its chants and the hula, and hymns from the missionaries. In the late nineteenth century King Kalākaua wanted a music the nation could be proud of, and all of it went in, marches included.",
+  "who": "Gabby Pahinui, who made the first records of slack-key in 1946, Leonard Kwan, Raymond Kāne and Sonny Chillingworth, and later Keola Beamer and Ledward Kaapana.",
+  "why": "The thumb plays the bass, the other fingers the tune, and nothing is in a hurry. The other Hawaiian guitar lies flat, and a steel bar slides over its strings; Joseph Kekuku came upon that around 1890.",
+  "after": "In 1916 no other records sold as well in the United States as Hawaiian ones, and the steel guitar went from there into country music. Slack-key stayed in the family until the 1970s, when Hawaiians turned to what was their own again.",
+  "src": [
+   "Slack-key guitar",
+   "Steel guitar"
+  ],
+  "checked": "2026-12-24"
  },
  "highlife": {
   "hook": "The name came from the people outside. In the 1920s the best clubs of the Gold Coast asked a high entrance fee and full evening dress, and those who could not go in called the music inside the high life. In May 1956 its star, E. T. Mensah, played with Louis Armstrong in Accra.",
@@ -1299,6 +1705,18 @@
   ],
   "checked": "2026-12-23"
  },
+ "honkytonk": {
+  "hook": "A honky-tonk was a rough bar, and the word stood in a newspaper as early as 1874. A bar like that is noisy, so the bands were among the first to plug their instruments in, and they hit the beat hard.",
+  "before": "The first music of that name was played on pianos that were out of tune and had dead keys. Rhythm counted for more than melody, and boogie-woogie learned from it.",
+  "who": "Ernest Tubb and Bob Wills, and in the 1950s Hank Williams, Lefty Frizzell, Webb Pierce, Faron Young and George Jones.",
+  "why": "A steady beat to dance to, a steel guitar, a fiddle, and songs about drinking, cheating and being left.",
+  "after": "Nashville smoothed it out later, and singers who wanted it rough again, the outlaws of the 1970s among them, went back to it.",
+  "src": [
+   "Honky-tonk",
+   "Outlaw country"
+  ],
+  "checked": "2026-12-24"
+ },
  "house": {
   "hook": "In Chicago, dance music passed from major labels to DJs in underground clubs, where Frankie Knuckles mixed records together and added a drum machine for dancers who were mainly black gay men. In 1987 a Chicago house record was number one in Britain.",
   "before": "In Chicago, dance music passed from major labels to DJs in the underground clubs.",
@@ -1309,6 +1727,17 @@
    "House music"
   ],
   "checked": "2026-11-24"
+ },
+ "hyperpop": {
+  "hook": "In 2018 someone who sorts songs at Spotify put the label hyperpop on a group of artists. The next year a song by the duo 100 gecs went round the internet, the service made a playlist, and a scene had a name. Many of those in it did not want one.",
+  "before": "In London A. G. Cook had started PC Music in the early 2010s, a label and a circle of artists who took the shiniest pop of the day and pushed it until it tipped over.",
+  "who": "A. G. Cook, Sophie, Hannah Diamond and Charli XCX, and then 100 gecs.",
+  "why": "Voices tuned until they sound artificial, and beats from happy hardcore, hard house and Eurodance, all of it turned up too far on purpose.",
+  "after": "It grew during the lockdowns of 2020, above all on TikTok, and broke up as a scene soon after. In 2024 Charli XCX took what she had learned there to Brat, her greatest success.",
+  "src": [
+   "Hyperpop"
+  ],
+  "checked": "2026-12-24"
  },
  "hyphy": {
   "hook": "On some nights in East Oakland cars turn in circles until the tyres smoke, and people dance around them, or get out and let the car roll on without a driver. The rapper Keak da Sneak had a word for the mood: hyphy, too much of everything.",
@@ -1331,6 +1760,17 @@
    "Intelligent dance music"
   ],
   "checked": "2026-12-23"
+ },
+ "impression": {
+  "hook": "Claude Monet called a picture Impression, Sunrise, and a critic made a word of it. When people used the same word for Claude Debussy's music, he wrote to his publisher that only imbeciles did so.",
+  "before": "Orchestras had grown huge, and composers after Wagner told of great feelings at great length.",
+  "who": "Debussy and Maurice Ravel, who did not care for the word either.",
+  "why": "A mood or a scene counts, not a story: chords that are left hanging, scales from the Middle Ages and from the East, the pedal of the piano held down until the notes run into each other.",
+  "after": "Film music has used its colours ever since, and jazz pianists its chords.",
+  "src": [
+   "Impressionism in music"
+  ],
+  "checked": "2026-12-24"
  },
  "indianpop": {
   "hook": "In India pop songs come from films. The exceptions have a name of their own, Indipop, and the first great one was not Indian: Nazia Hassan of Karachi was fifteen when she sang Aap jaisa koi for a film in 1980, and the album she made next with Biddu sold as nothing had sold before.",
@@ -1446,6 +1886,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "italodisco": {
+  "hook": "In the summer of 1979 a crowd in Chicago blew up a crate of disco records between two baseball games, and in America disco was finished. In Italy it went on, with drum machines, synthesizers and English words in a strong accent.",
+  "before": "Giorgio Moroder had shown in the 1970s how far a synthesizer could drive a dance record, and Patrick Cowley in San Francisco made it faster still.",
+  "who": "La Bionda, Ryan Paris, Baltimora, Spagna and Sabrina, and labels such as Discomagic, which brought out more than thirty singles in 1983 alone.",
+  "why": "The machines did the playing, the tunes were easy to hum, and the words were about love, robots and space, sometimes all three at once.",
+  "after": "The German label ZYX sold it to the rest of Europe from 1982 and made the name known. When it faded at the end of the decade, some producers turned to house and others made Eurobeat for Japan.",
+  "src": [
+   "Italo disco"
+  ],
+  "checked": "2026-12-24"
+ },
  "jamband": {
   "hook": "No two evenings are alike, so people follow the band from town to town. The Grateful Dead had thousands of such followers in the 1980s, and from 1984 they kept a part of the hall for those who brought a tape recorder. The tapes were swapped from hand to hand.",
   "before": "San Francisco in the 1960s: blues, country, folk and jazz in one band, and nobody in a hurry to finish a song.",
@@ -1493,6 +1944,28 @@
    "Jazz"
   ],
   "checked": "2026-11-24"
+ },
+ "joik": {
+  "hook": "One does not joik about a friend, one joiks the friend. A joik is that person, or that wolf, or that mountain, for as long as it lasts. Many Sámi are given one of their own when they are born.",
+  "before": "The Sámi of northern Scandinavia had no written language, and nobody knows how old the joik is. The story goes that fairies and elves gave it to them.",
+  "who": "Most are handed down and have no known maker. Mari Boine, Jon Henrik Fjällgren and the band Korpiklaani have joined it with jazz, rock and metal.",
+  "why": "Few words or none, mostly five notes, and as a rule nothing but the voice.",
+  "after": "The church took it for magic and called it a sin, and in the 1950s it was forbidden in schools. Norway has twice sent one to the Eurovision Song Contest, and Disney's Frozen begins with one.",
+  "src": [
+   "Joik"
+  ],
+  "checked": "2026-12-24"
+ },
+ "joropo": {
+  "hook": "A joropo was a party, on the great plains between Colombia and Venezuela. In the eighteenth century the cattle men there stopped saying fandango and used this word, and in time it came to mean the music.",
+  "before": "The Spanish brought the harp and the fandango. Africans and the people of the plains gave it other rhythms.",
+  "who": "Pedro Elías Gutiérrez wrote Alma llanera, which Venezuelans sing almost like an anthem. In Colombia the same is said of Ay mi llanura by Arnulfo Briceño.",
+  "why": "A harp, a small guitar called cuatro and maracas are the whole band. In the version from the centre of the country two people are enough: one plays the harp, the other sings and shakes the maracas. Often two singers try to outdo each other in verses made up on the spot.",
+  "after": "In 1882 it became the national dance of Venezuela, and in 2025 UNESCO put it on its list.",
+  "src": [
+   "Joropo"
+  ],
+  "checked": "2026-12-24"
  },
  "jpop": {
   "hook": "The word J-pop came from a Tokyo radio station that at first played no Japanese music and chose a \"J\" to label the Japanese records it let in around 1989. Ten years later Hikaru Utada's First Love became the best-selling album in Oricon chart history.",
@@ -1572,6 +2045,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "katajjaq": {
+  "hook": "Two women stand face to face and hold each other by the arms. One pants a short rhythm, the other drops her own into the gaps. Whoever laughs or runs out of breath first has lost.",
+  "before": "The Inuit in northern Canada did this while the men were hunting. They thought of it as a game and not as music.",
+  "who": "It is handed down from the old women to the girls. Tanya Tagaq sings it alone, and groups such as the Jerry Cans have put it into rock.",
+  "why": "The sounds come breathing in as well as out, and imitate wind, water and animals. A round lasts one to three minutes.",
+  "after": "Today it belongs to every celebration in Nunavik in the north of Québec, and people there are proud of it. The Ainu of northern Japan once had something like it.",
+  "src": [
+   "Inuit throat singing"
+  ],
+  "checked": "2026-12-24"
+ },
  "kayokyoku": {
   "hook": "Around 1927 Japanese radio needed a decent word for popular songs. It took the one that had been used for the songs of Schubert, and that is how the music of three generations came to be called kayōkyoku.",
   "before": "Records had come to Japan with American dance music, and composers tried how a Japanese tune would sit on it.",
@@ -1594,6 +2078,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "kizomba": {
+  "hook": "Kizomba is the word for a party in Kimbundu. In Angola around 1980 bands slowed the semba down and put a deeper bass under it, and couples danced to it with the steps they already knew.",
+  "before": "Semba was the dance music of Luanda. After 1975 there was war, few new records were made, and people listened to zouk from the Caribbean.",
+  "who": "Eduardo Paím and his band are named as the ones who made it, and Paulo Flores was among its first stars.",
+  "why": "Zouk's keyboards and drum machine with the feeling of semba, sung in Portuguese and slow enough to stay close.",
+  "after": "Angolans brought it to Lisbon, where it has its own clubs. By now it is taught all over the world, often beside salsa and bachata, by people who have never been to Angola.",
+  "src": [
+   "Kizomba"
+  ],
+  "checked": "2026-12-24"
+ },
  "klapa": {
   "hook": "The word means a group of friends, and that is how it is still sung on the coast of Dalmatia: in the street in the evening, over food and wine, and usually without an instrument. The songs are about love, wine, the sea and home.",
   "before": "Its roots are in the singing of the churches along the coast.",
@@ -1615,6 +2110,17 @@
    "Klezmer"
   ],
   "checked": "2026-12-23"
+ },
+ "kompa": {
+  "hook": "In 1955 the saxophonist Nemours Jean-Baptiste founded a band in Port-au-Prince and gave the old Haitian méringue a pulse that never changes. He called it konpa dirèk, the direct beat.",
+  "before": "Haiti danced the méringue, and jazz and Latin dance music were coming in from all sides.",
+  "who": "Nemours Jean-Baptiste, and Webert Sicot, also a saxophonist, who called his own version cadence rampa.",
+  "why": "A steady drum, electric guitars, saxophones and brass. Once the beat has begun, a couple can stay on it all evening.",
+  "after": "Haitian bands toured the islands in the 1960s and 1970s. In Guadeloupe and Martinique their music became one of the roots of zouk.",
+  "src": [
+   "Compas"
+  ],
+  "checked": "2026-12-24"
  },
  "koreanhiphop": {
   "hook": "In 1993 Seo Taiji and Boys put a taepyeongso, the shrill oboe of the farmers' bands, into a rap song. The three of them had made hip hop popular in Korea in one year, and that solo answered those who said that it was only borrowed.",
@@ -1660,6 +2166,28 @@
    "Kroncong"
   ],
   "checked": "2026-12-23"
+ },
+ "kuduro": {
+  "hook": "Tony Amado of Luanda says that he saw Jean-Claude Van Damme dance drunk in a bar, in the film Kickboxer, and thought that he could make something of it. The dance came first, and the music after.",
+  "before": "At the end of the 1980s producers in Luanda put African drums together with soca and hard zouk from the Caribbean, and with the house and techno that was coming from Europe. They called it batida, the beat.",
+  "who": "Tony Amado and Sebem in Luanda, and Buraka Som Sistema in Lisbon, who are named after a suburb where many Angolans live.",
+  "why": "There was war in the country. The young people of the poor quarters had little, and with this music they made themselves heard. Some of the steps look like the walk of people whom mines had injured.",
+  "after": "It is heard in all the African countries where Portuguese is spoken. Buraka Som Sistema took it from Lisbon to the clubs of Europe.",
+  "src": [
+   "Kuduro"
+  ],
+  "checked": "2026-12-24"
+ },
+ "kunqu": {
+  "hook": "In the sixteenth century Wei Liangfu polished the songs of the town of Kunshan until they were so smooth that people called them water mill tunes. For two hundred years China's theatre sang like that.",
+  "before": "The plays of the south had flutes, those of the north plucked strings. He took something from both.",
+  "who": "Liang Chenyu wrote the first famous play for it and Tang Xianzu the most famous, The Peony Pavilion. In the twentieth century Mei Lanfang sang it too.",
+  "why": "A flute goes along with the voice, and music, dance, poetry and acting are one. By 1760 people mostly saw single scenes, and more than four hundred of them were known.",
+  "after": "From the eighteenth century on people wanted something livelier, and Peking opera, which had learned a great deal from it, took its place. It was forbidden in the Cultural Revolution. In 2001 UNESCO named it a masterpiece, and since then it has had full houses again.",
+  "src": [
+   "Kunqu"
+  ],
+  "checked": "2026-12-24"
  },
  "kwaito": {
   "hook": "In the townships of South Africa most schools had no music lessons, no instruments and nowhere to practise. When apartheid ended, young people in Soweto slowed down house music, talked over it in the languages of the street, and needed none of those things. It became the sound of the first years of freedom.",
@@ -1718,6 +2246,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "loversrock": {
+  "hook": "In 1975 a girl of fourteen, Louisa Mark, sang an old American soul song over a reggae beat in London and had a hit. Reggae in Jamaica was about faith and politics just then. In South London it was about being in love.",
+  "before": "Jamaican singers such as Ken Boothe and John Holt had sung love songs since the days of rocksteady. The parents of these girls had come from the Caribbean, and there was a sound system in every quarter.",
+  "who": "Louisa Mark, Brown Sugar, Carroll Thompson and Janet Kay, and the producers Lloyd Coxsone, Dennis Harris and Dennis Bovell. A label Harris started gave the music its name.",
+  "why": "The smooth soul of Chicago and Philadelphia over a bass line from Jamaica. It was for dancing slowly at house parties, and most of its stars were women.",
+  "after": "Janet Kay's Silly Games reached number two in Britain in 1979. Sade named an album after the music, and Steve McQueen a film.",
+  "src": [
+   "Lovers rock"
+  ],
+  "checked": "2026-12-24"
+ },
  "lukthung": {
   "hook": "In May 1964 Thai television tried a programme with singers from the temple fairs. Viewers disliked it and it was taken off. It came back in December under a new name, Phleng Luk Thung, songs of the child of the fields, and within six months it had won the country over.",
   "before": "Thai pop took Western orchestras for its model and was run for years by the government. After the war songs began to tell of high prices, the shortage of rice and the lives of ordinary people. People called it market music.",
@@ -1761,6 +2300,17 @@
    "Cha-cha-chá (music)"
   ],
   "checked": "2026-11-24"
+ },
+ "manele": {
+  "hook": "Many Romanians say that they cannot stand manele, and most radio and television stations do not play them. People marry to them all the same.",
+  "before": "The word is Turkish. Around 1800, when the Romanian principalities were under Turkish rule, Romani musicians brought such dances from Istanbul. In the 1960s they began to put words to them.",
+  "who": "Adrian Copilul Minune, Florin Salam, Nicolae Guță and Vali Vijelie. Most of the singers are Roma.",
+  "why": "In the 1980s singers put Romanian words to Turkish and Arabic hits, with a synthesizer in the place of the band. The voice is full of ornaments, and the words are about love, money and enemies.",
+  "after": "Critics have called it kitsch, and there have been calls to forbid it. Others remember that people once spoke of rock and roll in the same way. Bulgaria's chalga and Serbia's turbo-folk are its cousins.",
+  "src": [
+   "Manele"
+  ],
+  "checked": "2026-12-24"
  },
  "marabi": {
   "hook": "Nobody recorded the first people who played it. It was made on cheap pedal organs in the slums around Johannesburg's gold mines, for parties that lasted from Friday to Sunday, and everybody respectable took it for a sign of drink, sex and trouble with the police.",
@@ -1843,6 +2393,19 @@
   ],
   "checked": "2026-12-23"
  },
+ "mbube": {
+  "hook": "In 1939 Solomon Linda and his Evening Birds sang of a lion hunt in a studio in Johannesburg. He sold the rights to the song for ten shillings and did not know what he had signed. In America it became The Lion Sleeps Tonight.",
+  "before": "Zulu men went to the mines and the towns to work and lived in hostels, far from home. They knew their own choral songs and had seen American minstrel shows.",
+  "who": "Solomon Linda, and later Joseph Shabalala, who said that voices had taught him in his dreams for six months. He founded Ladysmith Black Mambazo.",
+  "why": "Many low voices stand like a wall, and one high voice goes over them. Mbube means lion, and it is loud. Its successor isicathamiya is soft, and its name comes from a word for walking lightly: the men dance as if on tiptoe.",
+  "after": "Ladysmith Black Mambazo sang on Paul Simon's Graceland and were known all over the world. In Durban and Johannesburg choirs still compete on Saturday nights, from eight in the evening until eight in the morning.",
+  "src": [
+   "Isicathamiya",
+   "Mbube (song)",
+   "Mbube (genre)"
+  ],
+  "checked": "2026-12-24"
+ },
  "melodic": {
   "hook": "After his mother died and his engagement ended, Kanye West felt rapping could not carry what he felt. He mostly sang, through Auto-Tune, over an 808 drum machine, and rappers mocked him. The album is credited with starting emo rap.",
   "who": "After his mother Donda died in November 2007 and his engagement to Alexis Phifer ended in April 2008, West recorded 808s & Heartbreak in September and October 2008 in Burbank, California and Honolulu.",
@@ -1853,6 +2416,17 @@
    "So Far Gone (mixtape)"
   ],
   "checked": "2026-11-24"
+ },
+ "mento": {
+  "hook": "Day-O and Jamaica Farewell, which Harry Belafonte made famous in 1956, were sold as calypso, and both are mento from Jamaica. The hotels wanted calypso too, so the bands on the island called their mento that and went on playing.",
+  "before": "Enslaved musicians had to play European songs and quadrilles for the planters. They made something of their own from them. The word itself probably came back from Cuba with men who had cut cane there.",
+  "who": "Louise Bennett, Count Lasher, Lord Flea, Lord Fly, Laurel Aitken and Chin's Calypso Sextet.",
+  "why": "Banjo, guitar, hand drums, a bamboo flute, and a wooden box with metal tongues that gives the bass and serves as a seat. The words make fun of the neighbours, and often mean something else.",
+  "after": "The first records made in Jamaica were mento, and it was at its height around 1950. Ska and reggae both learned from it, also to speak of poverty with a joke.",
+  "src": [
+   "Mento"
+  ],
+  "checked": "2026-12-24"
  },
  "merengue": {
   "hook": "Good society in the Dominican Republic thought merengue immoral, and one kind of it is said to be named after a brothel. Then the dictator Rafael Trujillo, who came from a poor family in the country, made it the national music. He ordered songs in his own praise, with titles such as Trujillo the Great Architect.",
@@ -1886,6 +2460,17 @@
    "Metalcore"
   ],
   "checked": "2026-12-23"
+ },
+ "miamibass": {
+  "hook": "In Miami the DJs set up their loudspeakers on beaches and in parks, and they wanted records with a bass that could be felt: the drum of the Roland 808, held for as long as it would last.",
+  "before": "Hip-hop in New York had found the drum machine in the early 1980s. Bass Machine, made there by Kurtis Mantronik with the rapper T La Rock in 1986, showed Miami the way.",
+  "who": "James McCauley is often called its father, and says that it was Amos Larkins. MC A.D.E. and 2 Live Crew made it known.",
+  "why": "A quick beat for dancing, hissing cymbals, a very deep bass, and words that were often about nothing but sex.",
+  "after": "2 Live Crew and shops that sold their album were taken to court over those words, and in the end cleared. In the 1990s it had its largest hits with Whoomp! (There It Is) and Tootsee Roll. Baltimore club and the funk of Rio have it in them.",
+  "src": [
+   "Miami bass"
+  ],
+  "checked": "2026-12-24"
  },
  "minimal": {
   "hook": "In 1964 Terry Riley of San Francisco wrote a piece with 53 short phrases on one page. Any number of people may play it on any instruments, and each goes on to the next phrase when he likes. It is called In C, and it has no other instructions worth mentioning.",
@@ -1980,6 +2565,40 @@
   ],
   "checked": "2026-12-23"
  },
+ "musette": {
+  "hook": "A musette was a bagpipe. People from the Auvergne had brought it to Paris and danced to it in their cafés. Then Italians came with the accordion. There were quarrels, and the bagpipe lost.",
+  "before": "In the nineteenth century so many people from the Auvergne lived in Paris that whole quarters had their bars, where the bourrée was danced.",
+  "who": "Antoine Bouscatel on the bagpipe, Émile Vacher and Charles Péguri on the accordion, and later Gus Viseur.",
+  "why": "The rooms were small, so couples stood close and turned on the spot. They paid for each dance with a metal token.",
+  "after": "In the 1930s Django Reinhardt's jazz drew on it. After the war it was the most popular dance music in France, until about 1960.",
+  "src": [
+   "Bal-musette",
+   "Gypsy jazz"
+  ],
+  "checked": "2026-12-24"
+ },
+ "musichall": {
+  "hook": "In 1852 a London publican built a hall beside his pub where the skittle alley had been. One could sit down there, eat, drink and smoke, and on the stage someone sang a song whose chorus the whole room took up.",
+  "before": "In the 1830s there was singing in the back rooms of pubs. The cities had filled with people from the country who had left their songs behind and wanted new ones.",
+  "who": "Charles Morton built that hall, the Canterbury. George Leybourne sang Champagne Charlie; Marie Lloyd, Dan Leno and Little Tich were its great names. Paris had Mistinguett and Maurice Chevalier.",
+  "why": "The verses tell of things everyone in the room knew, such as moving house by night or being left waiting at the church. The chorus has the tune. The hall earned its money from drink, and some of the songs praise it.",
+  "after": "Films, radio and the gramophone took its public away, and television closed the last halls around 1960. The songs lived on in pubs and in musicals such as Oliver!.",
+  "src": [
+   "Music hall"
+  ],
+  "checked": "2026-12-24"
+ },
+ "napoletana": {
+  "hook": "From the 1830s Naples held a contest for the best new song every year, at the feast of the Madonna of Piedigrotta. The first to win was Te voglio bene assaje, and nobody is quite sure who wrote it.",
+  "before": "The city sang in its own language, love songs and serenades above all, as a rule with one man's voice.",
+  "who": "'O sole mio, Torna a Surriento and Funiculì, Funiculà are three of hundreds. Enrico Caruso, who was from Naples, sang such songs as encores at the Metropolitan Opera in New York.",
+  "why": "Many of them long for a Naples that is gone, or far away.",
+  "after": "Between about 1880 and 1920 a great many people left southern Italy, and the songs went with them. Opera singers have sung them ever since. In the city itself Roberto Murolo collected them and Renato Carosone gave them a new beat.",
+  "src": [
+   "Canzone napoletana"
+  ],
+  "checked": "2026-12-24"
+ },
  "nashvillesound": {
   "hook": "Someone asked Chet Atkins what the Nashville sound was. He put his hand in his pocket and shook his change. That is what it is, he said: the sound of money.",
   "before": "Rock and roll had taken the young listeners away, and Hank Williams was dead.",
@@ -2024,6 +2643,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "neuedeutschewelle": {
+  "hook": "The German wave got its name from a Dutch disc jockey, whom many Germans listened to. In 1979 a shop in Berlin used it in an advertisement, a magazine took it over, and bands that had only wanted to sing punk in their own language were a movement.",
+  "before": "Punk and new wave had come from Britain. Most German rock bands sang in English.",
+  "who": "Ideal, Spliff, Trio, Joachim Witt and Nena, from West Berlin, Düsseldorf, Hamburg, Hanover and Hagen.",
+  "why": "Short words and hard consonants suit machines. Some bands sang about life in a divided country, others only played with the sound of the language.",
+  "after": "When it sold, the record companies put together new bands and stuck the name on anyone who sang in German. By the middle of the 1980s the first ones had turned away. Abroad it was found again in 2003.",
+  "src": [
+   "Neue Deutsche Welle"
+  ],
+  "checked": "2026-12-24"
+ },
  "newage": {
   "hook": "In 1964 the jazz clarinettist Tony Scott sat down in Tokyo with a koto player and a flautist and recorded Music for Zen Meditation. Nobody knew what shelf to put it on. Twenty years later there was a shelf.",
   "before": "Jazz players had looked to Asia, and composers of electronic music had learnt to let a sound stand still.",
@@ -2056,6 +2686,17 @@
    "Noise music"
   ],
   "checked": "2026-12-23"
+ },
+ "norteno": {
+  "hook": "Germans, Poles and Czechs who settled in northern Mexico brought the polka and the accordion. Their neighbours took over both and set a Mexican guitar with twelve strings beside them, the bajo sexto.",
+  "before": "The corrido, a ballad that tells what happened, had its great time in the 1910s and 1920s, after the revolution. Singers from both sides of the border went to San Antonio in Texas and recorded in hotel rooms.",
+  "who": "Los Alegres de Terán and Los Donneños were among the first bands. Los Relámpagos del Norte and Los Tigres del Norte filled much larger halls.",
+  "why": "Two voices, an accordion that fills every gap, and a polka or a waltz underneath. The songs are about love, about the border, and about what is in the news.",
+  "after": "It is at home on both sides of the border, in the villages and in the big cities, and people play it as far away as Chile.",
+  "src": [
+   "Norteño (music)"
+  ],
+  "checked": "2026-12-24"
  },
  "norwegianblackmeta": {
   "hook": "Around 1991 a record shop in Oslo was called Helvete, hell. The young men who met there painted their faces like corpses and wanted a music so raw and cold that nobody else would want it. Some of them burned down churches, and two of them committed murder.",
@@ -2101,6 +2742,28 @@
   ],
   "checked": "2026-12-23"
  },
+ "nuevatrova": {
+  "hook": "Cuba after the revolution: a young man with a guitar sings about injustice and doubt instead of the moon. In 1967 the Casa de las Américas in Havana held a festival of protest songs, and soon the new songs had a name.",
+  "before": "The trova was the old art of the Cuban singer with a guitar. In the 1950s there was also filin, soft songs of feeling, which Pablo Milanés sang before he sang of politics.",
+  "who": "Silvio Rodríguez, Pablo Milanés and Noel Nicola. Carlos Puebla, who was older, wrote Hasta siempre, the song about Che Guevara.",
+  "why": "The words are poems, and the guitar leaves them room. The singers had listened to the Beatles and Bob Dylan as well as to Violeta Parra of Chile.",
+  "after": "The state supported it, and its great time was the 1970s. Puerto Rico had singers of the same kind. Later ones such as Carlos Varela sang about what was wrong in Cuba itself.",
+  "src": [
+   "Nueva trova"
+  ],
+  "checked": "2026-12-24"
+ },
+ "nuevotango": {
+  "hook": "In the 1950s Astor Piazzolla put an electric guitar and a saxophone into the tango and gave it other harmonies and other forms. Until then a tango had been something to dance to. One sat down to listen to his.",
+  "before": "The tango had been the music of the dance halls of Buenos Aires for half a century, and it was meant to sound as it always had.",
+  "who": "Astor Piazzolla, who played the bandoneon, and the musicians of his quintet: Fernando Suárez Paz, Pablo Ziegler, Horacio Malvicino and Héctor Console.",
+  "why": "The bandoneon and the pull of the tango are still there, and jazz is in it too: with the saxophonist Gerry Mulligan Piazzolla made the album Summit.",
+  "after": "His quintet of 1978 to 1988 made it known all over the world. When Argentina was a democracy again from 1983, the young came back to the tango as well, and began to take the dance apart and put it together anew.",
+  "src": [
+   "Nuevo tango"
+  ],
+  "checked": "2026-12-24"
+ },
  "numetal": {
   "hook": "On one day, 18 August 1998, Korn, Kid Rock and Orgy all brought out albums, and Korn's went to number one. Billboard later called it the biggest day in the history of nu metal. Five years later there were too many bands that sounded alike, and the public had moved on.",
   "before": "In 1987 the thrash metal band Anthrax had made a record that joined rap and metal. Pantera had made metal groove, and Faith No More had a singer with a very wide range.",
@@ -2134,6 +2797,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "outlaw": {
+  "hook": "In Nashville the record companies chose the producer, the studio and the players. Waylon Jennings and Willie Nelson wanted to record with their own people. When they had won the right to, they were called outlaws.",
+  "before": "The smooth Nashville sound had ruled country music since the 1950s. Meanwhile the Beatles and Bob Dylan wrote and recorded as they liked.",
+  "who": "Waylon Jennings, Willie Nelson, Kris Kristofferson, Johnny Cash, David Allan Coe and Jerry Jeff Walker. Austin in Texas, a long way from Nashville, became their town.",
+  "why": "More rock in the beat, fewer instruments, and words about the singer himself.",
+  "after": "In 1976 Wanted! The Outlaws, a collection of songs by Jennings, Nelson, Jessi Colter and Tompall Glaser, became the first country album to sell a million copies.",
+  "src": [
+   "Outlaw country"
+  ],
+  "checked": "2026-12-24"
+ },
  "pachanga": {
   "hook": "The dancers sank and rose at the knees and slid from one foot to the other, so that they seemed to float. In 1961 a club in the Bronx, the Caravana, was the place to see it, and Charlie Palmieri recorded an album there. For a year or two nobody in Latin New York wanted to dance anything else.",
   "before": "Bands with flute and violins, the charangas, had given Cuba the danzón and the cha-cha-chá. This was livelier, and pushed on the first beat, with something of the merengue in it.",
@@ -2155,6 +2829,39 @@
    "fr:Paghjella"
   ],
   "checked": "2026-12-23"
+ },
+ "pagode": {
+  "hook": "A pagode was simply a party, with food, music and dancing. In Rio in the 1970s people played samba at such parties in a way of their own. In 1978 the singer Beth Carvalho heard it, liked it, and made a record of it.",
+  "before": "Samba had its schools, with hundreds of drummers and dancers for the carnival. At home it was played by whoever was there.",
+  "who": "The group Fundo de Quintal and Zeca Pagodinho. Almir Guineto brought in the banjo, Sereno the hand drum called tan-tan, and Ubirany the small repique.",
+  "why": "The banjo was louder than the little cavaquinho and could be heard over all the singing. The drums are played with bare hands, so that one can sit at a table with them. The words are full of slang and mockery.",
+  "after": "Later groups made smooth love songs of it for the market, and for many people that is what the word means today.",
+  "src": [
+   "Pagode"
+  ],
+  "checked": "2026-12-24"
+ },
+ "palmwine": {
+  "hook": "Palm wine is the sap of the oil palm, and it ferments by itself. Where it was poured on the West African coast, dockers, sailors and fishermen sat together in the evening, and one of them had a guitar that had come on a ship.",
+  "before": "The Kru of Liberia and Sierra Leone got their guitars from Portuguese sailors. They plucked them with two fingers, as the harps and lutes at home are plucked, and mixed in calypso from Trinidad.",
+  "who": "Jacob Sam, whose Kumasi Trio recorded in London in 1928, Ebenezer Calendar and S. E. Rogie of Sierra Leone, and Koo Nimo of Ghana.",
+  "why": "A guitar, a bottle or a box to beat time on, and a story told without hurry. It was cheap, and it could be carried.",
+  "after": "Inland it met the harp of the Akan and became a blues of its own; before the war such records sold two hundred thousand copies a year. Highlife grew from it, and so, in part, did soukous.",
+  "src": [
+   "Palm-wine music"
+  ],
+  "checked": "2026-12-24"
+ },
+ "pansori": {
+  "hook": "One singer, one drummer and a fan, and it may last eight hours. The singer is the narrator, the lover, the wicked official and the rabbit, and the audience shouts at the right moments to keep her going.",
+  "before": "From the seventeenth century on entertainers sang such stories for the common people of Korea.",
+  "who": "There were twelve such stories in the eighteenth century, and five are still sung, among them the tale of faithful Chunhyang. A pupil learns them alone with a master.",
+  "why": "The voice is hoarse and strong and moves between singing and speaking. One drummer is worth two singers, goes a saying.",
+  "after": "In the nineteenth century the nobility came to love it, in the twentieth hardly anyone did. Since 1964 the state has protected it, and its best singers are called living treasures.",
+  "src": [
+   "Pansori"
+  ],
+  "checked": "2026-12-24"
  },
  "parang": {
   "hook": "At night before Christmas a band of friends comes to the house, sings under the window until everybody is awake, and is given rum and pastelles. In Trinidad they sing in Spanish, although hardly anybody there speaks it any more.",
@@ -2178,6 +2885,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "phonk": {
+  "hook": "In the early 1990s rappers in Memphis made dark, rough records with a drum machine. Twenty-five years later producers in Russia cut those records up and let the machine's cowbell play the tune, and it ran under videos of cars going sideways round corners.",
+  "before": "Around 2011 the American rapper SpaceGhostPurrp and his friends brought the old Memphis sound back. He called it phonk, his word for funk.",
+  "who": "Kaito Shoma, whose Scary Garry of 2016 was one of the first, Kordhell, Interworld from Russia and DXRK from Algeria.",
+  "why": "A bass turned up until it breaks, a cowbell that plays the melody, and scraps of rap nobody can make out. The pieces are short and loud, made for videos of cars, fights and weights.",
+  "after": "TikTok carried it round the world in 2020, and from then on most people who said phonk meant this and not the American kind. What is called Brazilian phonk is really a sort of funk from Brazil.",
+  "src": [
+   "Phonk"
+  ],
+  "checked": "2026-12-24"
+ },
  "pinoyrock": {
   "hook": "When the Beatles played in Manila on 4 July 1966, the band who opened for them had a drummer called Pepe Smith. A few years later he sang Himig Natin with the Juan de la Cruz Band, our music, and Filipino rock had found out that it could use Tagalog.",
   "before": "In the early 1960s there were bands all over the country who played like the Ventures. They were called combos.",
@@ -2199,6 +2917,17 @@
    "Pinpeat"
   ],
   "checked": "2026-12-23"
+ },
+ "plena": {
+  "hook": "A sung newspaper, people called it. If someone drowned, if a bishop came to town or a hurricane struck, there was soon a plena about it.",
+  "before": "Ponce in the south of Puerto Rico, around 1900: people of many origins worked and lived side by side in the San Antón quarter. The older bomba was danced there.",
+  "who": "Manuel Jiménez, called El Canario, was perhaps its greatest name in the early days. Later came Mon Rivera, Rafael Cortijo and Ismael Rivera, and today Los Pleneros de la 21 and Plena Libre.",
+  "why": "Three hand drums of different sizes, like tambourines without the jingles, a scraper and an accordion. One can walk with them, so a plena may start anywhere.",
+  "after": "In 1917 Ponce banned the dance from the town. Ten years later the better families listened to it too. It is sung at Christmas and at protest marches, and in 2025 Bad Bunny put it on an album.",
+  "src": [
+   "Plena"
+  ],
+  "checked": "2026-12-24"
  },
  "polishrock": {
   "hook": "In the first years the word rock was better avoided, so in Poland they said big beat. Twenty years later, in 1982, with the country under martial law, a radio chart began that listeners voted for themselves, and it filled up with Polish bands.",
@@ -2431,6 +3160,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "rave": {
+  "hook": "In the early 1990s ten or twenty thousand people danced in warehouses and fields in Britain. The DJs had house from Chicago and techno from Belgium, and the drums of hip-hop records, played too fast.",
+  "before": "Acid house had begun the great parties in 1988. British rappers such as Hijack and Demon Boyz had already sped up the drum breaks of old records.",
+  "who": "Shut Up and Dance, Rebel MC, Double Trouble and the Prodigy, whose Liam Howlett had come from hip-hop. Slipmatt, Carl Cox, Fabio and Grooverider were among the DJs.",
+  "why": "A straight bass drum with a broken beat on top, a bright house piano, a synthesizer that howls like a vacuum cleaner. An ordinary home computer was enough to make it.",
+  "after": "At the end of 1992 it broke up: the dark side and the reggae bass became jungle, and those who kept the piano made happy hardcore.",
+  "src": [
+   "Breakbeat hardcore"
+  ],
+  "checked": "2026-12-24"
+ },
  "rebetiko": {
   "hook": "When Smyrna burned in 1922 its musicians fled to Greece, and the refugees brought the songs of its cafés to the harbour of Piraeus. There they met the bouzouki and the songs of the poor, about love, prison and hashish. In 1937 a dictatorship began to censor the words.",
   "before": "In the ports of Asia Minor, Greeks heard Ottoman and Italian music side by side. Musicians of Smyrna such as Rita Abatzi and Panagiotis Toundas had made a style of it.",
@@ -2532,6 +3272,18 @@
   ],
   "checked": "2026-12-23"
  },
+ "roma": {
+  "hook": "In many towns of the Balkans the people who play at a wedding are Roma, and have been for centuries. They play the music of the country, only with more notes and more fire, until it is hard to say whose it is.",
+  "before": "The Roma came from India by way of Persia and Byzantium and were in Europe by about 1400. In Wallachia a musician is named in 1558: one prince made a present of him to another.",
+  "who": "The lăutari of Romania, families who marry among themselves and play at weddings and funerals; the bands of Hungary, which played for the soldiers in the revolution of 1848; and clarinet players such as Mustafa Kandıralı in Turkey.",
+  "why": "There is music for the guests and music for themselves. At home there may be no instrument at all: they sing, clap, click their tongues and drum on wooden spoons.",
+  "after": "Flamenco is to a very large part their work, and so is the jazz of Django Reinhardt.",
+  "src": [
+   "Romani music",
+   "Lăutari"
+  ],
+  "checked": "2026-12-24"
+ },
  "romantic": {
   "hook": "Composers had lived on aristocratic patronage; in the 19th century they often wrote for public concerts with large paying audiences. Wagner took chromatic harmony to its extreme, and Schoenberg and Debussy answered as Romanticism came apart.",
   "before": "In 1810 E. T. A. Hoffmann reviewed Beethoven's Fifth Symphony and set out the principles of musical Romanticism, holding instrumental music to be the art best suited to expressing emotion. Composers had lived under aristocratic patronage; now they often wrote for public concerts with large paying audiences.",
@@ -2543,6 +3295,17 @@
    "de:Musik der Romantik"
   ],
   "checked": "2026-11-24"
+ },
+ "rumba": {
+  "hook": "The first drums were boxes and drawers, and the beat was tapped on frying pans with spoons. In the 1880s people sang and danced to them in the courtyards of the big poor houses near the docks of Havana and Matanzas. Rumba was their word for a party.",
+  "before": "The drums and dances of the Congo and of the Abakuá brotherhoods had lived on among the enslaved, and the Spanish had brought choirs that sang in the streets.",
+  "who": "Malanga was a famous dancer of the early days. Los Muñequitos de Matanzas, Los Papines and Clave y Guaguancó made its best known records, and Chano Pozo took it to the big bands.",
+  "why": "One voice, a choir that answers, drums that cross each other and a dancer. The slow yambú and the quicker guaguancó are for couples; the columbia belongs to one man alone.",
+  "after": "For a long time the better off looked down on it. After the revolution of 1959 the state made it part of the national culture. The rumba of the ballrooms is another dance.",
+  "src": [
+   "Cuban rumba"
+  ],
+  "checked": "2026-12-24"
  },
  "rumbacongo": {
   "hook": "In the early 1940s Radio Congo Belge in Léopoldville played records of Cuban son, and Congolese musicians moved its piano, drum and trumpet parts onto electric guitars and saxophones. The imported records were often labelled \"rumba\", so the new music took that name, and soukous grew out of it.",
@@ -2633,6 +3396,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "screw": {
+  "hook": "Around 1990 a DJ in Houston turned the speed of his record player far down and left it there. The voices sank and the beat dragged. Some say that it was an accident, others that he had heard another DJ do it. He was called DJ Screw.",
+  "before": "The South danced to fast records, above all to the bass music of Miami.",
+  "who": "DJ Screw and the rappers who rapped over his mixes. In the north of the city Michael Watts and OG Ron C took it up, and the two sides argued over who had been first. Watts himself always said that it was Screw.",
+  "why": "A song slowed to 60 or 70 beats a minute, with words cut out, skipped and repeated by hand. The slowness is often linked to the cough syrup that many in the scene took; he himself did not agree.",
+  "after": "DJ Screw died in 2000. More than a thousand of his records are kept at the University of Houston, and the slowed songs that people put on the internet today go back to him.",
+  "src": [
+   "Chopped and screwed"
+  ],
+  "checked": "2026-12-24"
+ },
  "seggae": {
   "hook": "Joseph Topize called himself Kaya, after a record by Bob Marley. In Mauritius in the 1980s he laid the beat of reggae over sega, the dance of the island's Creoles, and gave the two together one name.",
   "before": "A group of Mauritians in London had tried it in 1974, with a song called Regsegae Kung Fu that sold nearly 15,000 copies at home.",
@@ -2644,6 +3418,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "semba": {
+  "hook": "The name means a touch of the belly buttons: two dancers come towards each other, meet for a moment, and part.",
+  "before": "It grew from an older dance, the massemba, and it was popular long before Angola became independent of Portugal in 1975.",
+  "who": "Bonga, more than anyone, made it known abroad. In Angola new singers come up every year and bow to the old ones.",
+  "why": "The words tell a story from daily life with a wink, often as a warning. It can carry any feeling, and so it is played at parties and at funerals.",
+  "after": "Kizomba is its slow child, kuduro its wild one.",
+  "src": [
+   "Semba"
+  ],
+  "checked": "2026-12-24"
+ },
  "sertanejo": {
   "hook": "Two voices, usually brothers, a third apart, and a broken heart: it is the most played music on Brazilian radio, and has been since the 1990s. Abroad hardly anyone knows it, except for one song, Ai se eu te pego.",
   "before": "In 1929 the writer Cornélio Pires paid from his own pocket to have the country people of São Paulo recorded, with their ten-stringed viola. No company had wanted to.",
@@ -2654,6 +3439,28 @@
    "Sertanejo music"
   ],
   "checked": "2026-12-23"
+ },
+ "sevdah": {
+  "hook": "Sevdah comes from the Turkish word for love, and that from the Arabic for black bile. In Bosnia it is a longing that hurts and is enjoyed all the same.",
+  "before": "In the sixteenth century an Italian passing through Visoko heard the people there sing and grew sad himself. It began in towns under Ottoman rule, where Slavic songs met the music of the East.",
+  "who": "Women sang it at home, and nobody wrote down who had made the songs. From 1945 Radio Sarajevo made its singers known, Zaim Imamović, Himzo Polovina, Safet Isović and Zehra Deović.",
+  "why": "It is slow, the voice takes its time, and the instruments wait for it. Once there were none; then came the saz, and today mostly an accordion.",
+  "after": "It was heard all over Yugoslavia. After the war of the 1990s Mostar Sevdah Reunion, Amira and Damir Imamović brought it to the stages of Europe, and since 2024 it has been on UNESCO's list.",
+  "src": [
+   "Sevdalinka"
+  ],
+  "checked": "2026-12-24"
+ },
+ "shibuyakei": {
+  "hook": "In the Tokyo of the early 1990s there were shops with every forgotten record of the West: French girls of the sixties, film music from Rome, bossa nova. Young people bought them, took them apart and made pop songs out of the pieces.",
+  "before": "Japan was rich, and its hit parade was made by a few big companies.",
+  "who": "Flipper's Guitar, Pizzicato Five, Cornelius, Kahimi Karie and Fantastic Plastic Machine. The shops stood in the quarter of Shibuya, and that is where the name comes from.",
+  "why": "They quoted and sampled everything, and the covers and videos mattered as much as the songs.",
+  "after": "Pizzicato Five and Cornelius were heard in America too. At the end of the decade everybody's pop sounded a little like that, and the scene fell apart.",
+  "src": [
+   "Shibuya-kei"
+  ],
+  "checked": "2026-12-24"
  },
  "shidaiqu": {
   "hook": "In Shanghai in the 1920s Li Jinhui put a Chinese folk tune over a jazz band and had his daughter sing it. The writer Lu Xun thought that it sounded like a cat being strangled. Fifty years later people in China said that Deng Xiaoping ruled by day, and by night Deng Lijun, the singer Teresa Teng.",
@@ -2753,6 +3560,17 @@
    "Son cubano"
   ],
   "checked": "2026-11-24"
+ },
+ "sonjarocho": {
+  "hook": "La Bamba is a song nobody wrote. It comes from the coast of Veracruz, where people had long been stamping it out on wooden boards when Ritchie Valens put an electric guitar to it in 1958.",
+  "before": "The Spanish brought the songs and the fandango of Andalusia, enslaved Africans brought their rhythms, and the people of the coast had a high way of singing of their own.",
+  "who": "It belongs to everybody. Groups such as Mono Blanco, Son de Madera and Los Cojolites play it today, and Los Lobos and Natalia Lafourcade have taken it up.",
+  "why": "Small guitars called jaranas are strummed, a harp runs up and down, and people dance on a wooden platform: their heels are the drum. The singers make up verses against each other, and the verses are not always decent.",
+  "after": "It is a cousin of the Cuban son, the joropo of Venezuela and the cueca of Chile. Mexican Americans have taken it up again, and there are bands for it in many cities of the United States.",
+  "src": [
+   "Son jarocho"
+  ],
+  "checked": "2026-12-24"
  },
  "sophistipop": {
   "hook": "Nobody who made it called it that. The word was found later, for a kind of British record of the mid-1980s: singers in good suits, a studio in which nothing was left to chance, and chords that came from jazz.",
@@ -2945,6 +3763,17 @@
   ],
   "checked": "2026-11-24"
  },
+ "tejano": {
+  "hook": "Narciso Martínez listened to the brass bands of his German, Polish and Czech neighbours in Texas and learned their tunes on the accordion. In the 1930s he and Santiago Almeida, who played the bajo sexto, set the pattern for all who came after.",
+  "before": "Mexican families in Texas lived from cattle and farming. A musician who went from ranch to ranch was often the only entertainment.",
+  "who": "Narciso Martínez; Valerio Longoria, who added words in the 1940s; Isidro López and Little Joe, who brought in a whole band; La Mafia; and Selena.",
+  "why": "It belongs to people between two countries: Spanish words, the polka, and whatever American radio was playing at the time.",
+  "after": "The 1990s were its greatest years. Selena, its best known singer, was the first woman in this music to win a Grammy. She died in 1995, at 23, and most of the others have never again played to so many.",
+  "src": [
+   "Tejano music"
+  ],
+  "checked": "2026-12-24"
+ },
  "thirdstream": {
   "hook": "If jazz is one river and classical music another, said the composer Gunther Schuller in a lecture in 1957, then there could be a third. He played the horn in the orchestra of the Metropolitan Opera and had recorded with Miles Davis, so he knew both.",
   "before": "Composers had borrowed from jazz since the 1920s, and Ellington had long written pieces that were too long for a dance. What was new was to ask of the players that they should be at home in both.",
@@ -2967,6 +3796,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "throat": {
+  "hook": "One man, two voices: below, a drone like that of an engine, and above it a thin whistle that has a tune. He sings a single note and shapes the overtones in it with his tongue and lips.",
+  "before": "The herders of Tuva and Mongolia listen closely to water, wind and animals, for all of them are thought to have a spirit. On the open steppe such a sound carries a long way.",
+  "who": "The herders themselves. It was a thing for men; by now women sing it too.",
+  "why": "Khoomei is the soft kind, sygyt whistles, and kargyraa growls far down. Singers still go out to a river or up a mountainside to find the right place for it.",
+  "after": "Since 2009 it has been on UNESCO's list. Beatboxers have borrowed the growl for their bass.",
+  "src": [
+   "Tuvan throat singing"
+  ],
+  "checked": "2026-12-24"
+ },
  "tilawa": {
   "hook": "The first call to prayer was given by Bilal ibn Rabah, a freed slave chosen for his loud voice. Scholars wrote down the rules of recitation as Islam spread beyond Arabic speakers, and from the 1940s Egyptian Radio's reciters were recorded and broadcast in other Arab countries.",
   "before": "Islamic tradition holds that Muhammad received his first revelation in 610 in the Cave of Hira, and further revelations over 23 years.",
@@ -2983,6 +3823,17 @@
    "Mahmoud Khalil Al-Hussary"
   ],
   "checked": "2026-11-24"
+ },
+ "timba": {
+  "hook": "When the Soviet Union fell apart, Cuba lost its most important customer, and the hardest years since the revolution began. In those years Havana danced to a music that was louder, wilder and harder to play than any salsa.",
+  "before": "In the 1970s Los Van Van had given the old son a new beat, the songo, and Irakere had joined Cuban drums with jazz.",
+  "who": "José Luis Cortés, called El Tosco, founded NG La Banda in 1988 and says that he gave the music its name. Los Van Van played it too, and so did many younger bands.",
+  "why": "It breaks rules that salsa keeps. The band changes gear when nobody expects it, the brass is at times as quick as in bebop, and there is a bass drum, which salsa does not have.",
+  "after": "Tourists were let into the country again and took to it. The songs used the language of the street and hinted at things others did not mention, crime and prostitution among them, and there was trouble over that.",
+  "src": [
+   "Timba"
+  ],
+  "checked": "2026-12-24"
  },
  "tinpan": {
   "hook": "On West 28th Street in Manhattan, publishers who had been corset and button salesmen turned songwriting into a trade, with pluggers such as George Gershwin playing new songs in music stores to sell the sheet music. The phonograph, radio and film then replaced sheet music, and rock and roll later upstaged it.",
@@ -3006,6 +3857,18 @@
   ],
   "checked": "2026-12-23"
  },
+ "trap": {
+  "hook": "A trap is a house in Atlanta where drugs are sold. For years rappers only sang about it. Then the word passed to the music itself: a bass drum so low that it hums, and hi-hats that rattle.",
+  "before": "Rappers in the South had told of dealing since the early 1990s; UGK did it in Pocket Full of Stones in 1992. Producers in Memphis, New Orleans and Atlanta built their beats on the Roland TR-808, a drum machine that can be made to hold its bass note.",
+  "who": "T.I., Jeezy and Gucci Mane, who rapped as men from that house, and the producers DJ Toomp, Shawty Redd and Zaytoven. In 2010 Lex Luger's beats for Flockaveli, an album by Waka Flocka Flame, set the pattern for the years that followed.",
+  "why": "Little is needed: a tuned bass drum that is also the bass line, a snare, fast hi-hats, and a synthesizer that imitates strings and brass.",
+  "after": "In the 2010s it became one of the most common sounds in American pop. Drill in Chicago grew out of it.",
+  "src": [
+   "Trap music",
+   "Drill music"
+  ],
+  "checked": "2026-12-24"
+ },
  "triphop": {
   "hook": "Bristol had grown up on Jamaican sound systems when hip-hop arrived. A crew called the Wild Bunch slowed the beat down, and Massive Attack and Tricky came out of it. Portishead, who made the sound famous, hated the name: people in London had thought of it, they said, and people in Bristol had to put up with it.",
   "before": "Sound systems gave parties in public spaces around Bristol, often on the poorer council estates, and played slow and heavy beats drawn from dub. In the 1980s they took up hip-hop.",
@@ -3016,6 +3879,51 @@
    "Trip hop"
   ],
   "checked": "2026-12-23"
+ },
+ "tropical": {
+  "hook": "The Australian Thomas Jack called his music tropical house as a joke. In 2014 it was in the charts everywhere.",
+  "before": "Dance music lived on building up the tension and letting it burst. Some producers wanted to sit in the sun instead.",
+  "who": "Kygo from Norway, Klingande from France, Robin Schulz and Felix Jaehn from Germany and Lost Frequencies from Belgium. Many of them began by putting remixes on the internet.",
+  "why": "Slower than usual, with a marimba, a flute or a saxophone where the singing leaves off. Nothing explodes.",
+  "after": "Jaehn's version of Cheerleader and Schulz's of Prayer in C were its great hits. Then Justin Bieber and Ed Sheeran took over the sound, and with that it was simply pop.",
+  "src": [
+   "Tropical house"
+  ],
+  "checked": "2026-12-24"
+ },
+ "trot": {
+  "hook": "The name comes from the foxtrot. Where the music comes from is an old quarrel in Korea. In 1965 Lee Mi-ja's Camellia Lady, one of the greatest hits of its time, was banned because it was said to sound Japanese. The ban lasted until 1987.",
+  "before": "Korea was a Japanese colony until 1945. Hymns, Western songs and Japanese ones came into the country, and Korean singers made records in the same rhythm.",
+  "who": "Lee Mi-ja, Bae Ho, Nam Jin, Na Hoon-a and Joo Hyun-mi.",
+  "why": "Two beats, a scale of five notes, and a voice that bends and trembles on the long ones.",
+  "after": "K-pop made it look old in the 1990s. Since the 2000s young singers such as Jang Yoon-jeong and Hong Jin-young have brought it back, and members of K-pop groups have tried it too.",
+  "src": [
+   "Trot (music)"
+  ],
+  "checked": "2026-12-24"
+ },
+ "troubadour": {
+  "hook": "The first troubadour whose songs have come down to us was a duke, William of Aquitaine. He came back from the crusade of 1101 and, before kings and lords, turned the misery he had been through into witty verses.",
+  "before": "Nobody knows for certain where the art came from. Scholars have at least eleven theories: some look to Arab Spain, others to church music, to Latin poets or to the songs of the village.",
+  "who": "Bernart de Ventadorn, Giraut de Bornelh and Bertran de Born; some 450 names are known. About twenty of them are women, and one tune by one of them, the Comtessa de Dia, has survived.",
+  "why": "They did not wander as the story has it, but stayed for long at one court. They sang in Occitan, the language of the south, of a lady who could not be reached, of politics, or of each other's bad verses.",
+  "after": "It spread to Italy, Catalonia and Portugal, and northern France and Germany made their own of it. It died out around the time of the plague of 1348.",
+  "src": [
+   "Troubadour"
+  ],
+  "checked": "2026-12-24"
+ },
+ "tumbados": {
+  "hook": "In 2019 Natanael Cano sang ballads of the underworld as if they were rap, but with guitars and a small double bass instead of a machine. He called his album Corridos Tumbados, laid-back ballads, and the music had its name.",
+  "before": "The corrido had told of heroes and smugglers for more than a hundred years. In the 2010s groups from the mountains played it with a small lead guitar and no drums.",
+  "who": "Natanael Cano, Junior H, Fuerza Regida, Gabito Ballesteros and Peso Pluma. A small record company in Los Angeles, Rancho Humilde, put many of them out.",
+  "why": "The lead guitar runs, the bass hums, and a trombone puts in a word. The songs are about money, parties and the drug trade. Ten Mexican states have forbidden such songs, and concerts have been called off after threats.",
+  "after": "By 2025 it made up three quarters of all Mexican music played on Spotify.",
+  "src": [
+   "Corridos tumbados",
+   "Corrido"
+  ],
+  "checked": "2026-12-24"
  },
  "turbofolk": {
   "hook": "The name began as a joke by the Montenegrin singer Rambo Amadeus. In the Serbia of the 1990s it stopped being one: folk melodies over techno beats filled the television, while next door there was war.",
@@ -3050,6 +3958,29 @@
   ],
   "checked": "2026-12-23"
  },
+ "twotone": {
+  "hook": "Coventry, 1979: a band plays the Jamaican ska its members grew up with, at the speed of punk, black and white musicians on one stage. The keyboard player starts a label, calls it 2 Tone, and has a man in a black suit and white socks drawn for it.",
+  "before": "Ska and reggae had come to Britain with people from Jamaica. By the late 1970s racial tension was high, and punk had shown that anybody could start a band.",
+  "who": "Jerry Dammers and the Specials, the Selecter, Madness, the Beat, Bad Manners and the Bodysnatchers.",
+  "why": "The beat of ska with the guitars of punk. The black and white checks were a statement as well: they came from the caps of the British police.",
+  "after": "It was over within a few years and hardly known outside Britain. At the end of the 1980s American bands took it up and made ska punk of it.",
+  "src": [
+   "2 tone (music genre)"
+  ],
+  "checked": "2026-12-24"
+ },
+ "ukdrill": {
+  "hook": "Rappers in Brixton had heard Chicago's drill and used its dark beats for their own streets. Around 2013 it was a copy. Then producers who knew grime put sliding bass notes and quick snares under it, and in the end New York bought its beats in London.",
+  "before": "Britain already had road rap, a hard rap about life on the estates, and grime, which is fast and made for dancing.",
+  "who": "The groups 150, from the Angell Town estate, 67, 410 and Harlem Spartans, and producers such as Carns Hill, AXL Beats and 808Melo, who worked with Pop Smoke of Brooklyn.",
+  "why": "The hi-hats fall in threes across the beat and the bass bends from note to note, so that slow and fast seem to happen at once.",
+  "after": "The police read the words, and some were used in court. Rappers learned to cut out names and weapons and put a shh in their place. Ireland, Australia and the Netherlands have scenes of their own.",
+  "src": [
+   "UK drill",
+   "Drill music"
+  ],
+  "checked": "2026-12-24"
+ },
  "ukgarage": {
   "hook": "At jungle raves in London in the early 1990s there was a second room for people who wanted something softer: American house, with most of the voice cut out. In 1994 DJ EZ played one of those records too fast, to match the speed of British dance music. Out of that came speed garage, and then UK garage.",
   "before": "Jungle was at its height in Britain, then turned harsh, and many of its dancers left, most of them women. In the garage room the music was slower and closer to soul.",
@@ -3072,6 +4003,28 @@
   ],
   "checked": "2026-12-23"
  },
+ "valscriollo": {
+  "hook": "The waltz came to Lima with the Spanish. In the working quarters people played it on guitars around 1900, clapped along in their own way, and soon it was no longer a European waltz.",
+  "before": "From 1900 to 1920, a time that is called the old guard, European, African and Andean music met in the city.",
+  "who": "Felipe Pinglo Alva wrote about the life of working people in the 1920s. Chabuca Granda's La flor de la canela, of the 1950s, is thought of as the song of Lima. Lucha Reyes, Eva Ayllón and Arturo Zambo Cavero sang them all.",
+  "why": "One guitar sings and the other walks through the bass. Since the middle of the century the beat has come from the cajón, a wooden box one sits on, the drum of the black Peruvians.",
+  "after": "Argentina wrote such waltzes too: Amarraditos and Que nadie sepa mi sufrir come from there. The tango has a waltz of its own that goes back to it.",
+  "src": [
+   "Peruvian waltz"
+  ],
+  "checked": "2026-12-24"
+ },
+ "vaporwave": {
+  "hook": "Take the kind of song that played in department stores in the 1980s, slow it down until the singer sounds drugged, and put a Greek bust on the cover. That was vaporwave, a joke on the internet that people went on listening to.",
+  "before": "In 2009 young musicians were making pop that sounded like a worn tape from their childhood. People called it chillwave.",
+  "who": "Daniel Lopatin, whose Eccojams came out in 2010, James Ferraro, and Ramona Langley, whose Floral Shoppe of 2011 became the model. All of them worked under other names.",
+  "why": "The music of shops, lifts and advertisements is made so that nobody notices it. Slowed down and cut up, one does. Some heard a joke about buying things, others heard longing.",
+  "after": "It lived on Reddit, 4chan and Bandcamp and split into ever smaller kinds, such as mallsoft and future funk. Most of them have faded since.",
+  "src": [
+   "Vaporwave"
+  ],
+  "checked": "2026-12-24"
+ },
  "varietefrancaise": {
   "hook": "In France the word variétés covers whatever a whole family may watch on a Saturday evening: a singer, a band, a good tune and words that can be understood.",
   "before": "The music hall had Charles Trenet and Maurice Chevalier. After the war came the great names of the chanson, and around 1960 the yé-yé singers brought the electric guitar and the twist.",
@@ -3093,6 +4046,17 @@
    "Video game music"
   ],
   "checked": "2026-12-23"
+ },
+ "villera": {
+  "hook": "In 1999 Argentina was sliding into bankruptcy. Pablo Lescano, who played keyboards in a cumbia band, wrote songs about the slum he lived in. His band would not have them, so he saved up, bought equipment and founded another one.",
+  "before": "Cumbia had come from Colombia and Peru, and the bands in Argentina sang about love and parties.",
+  "who": "Pablo Lescano, whose new band was called Flor de Piedra, and many others who followed.",
+  "why": "A keyboard hung round the neck like a guitar, a rasping scraper, and words about drugs, football, prison and the police, in the slang of the villas.",
+  "after": "The big record companies were not interested, so the first record went to a pirate radio station. Soon it was on the air everywhere, and it went on to the rest of Latin America. It has been compared to gangsta rap, and other bands have since mixed it with hip-hop and punk.",
+  "src": [
+   "Cumbia villera"
+  ],
+  "checked": "2026-12-24"
  },
  "visualkei": {
   "hook": "Psychedelic violence crime of visual shock, it says on the sleeve of X Japan's album of 1989. The editor of a new magazine shortened that to visual kei, visual style. He was tired of hearing people call it make-up style.",
@@ -3141,6 +4105,17 @@
   ],
   "checked": "2026-11-24"
  },
+ "waltz": {
+  "hook": "Around 1750 country people in Bavaria, Tyrol and Styria danced in pairs, close together, turning. At court one still danced the minuet, at arm's length, and bored noblemen slipped away to the balls of their servants.",
+  "before": "The minuet was the dance of polite society. In the villages there was the ländler, also in three, but with stamping.",
+  "who": "Joseph Lanner and the Strauss family in Vienna made it the music of a whole city. Chopin and others wrote waltzes that nobody was meant to dance to.",
+  "why": "One strong beat and two light ones, and the arm around the partner. That was the scandal: a novel of 1771 calls it a shameless, indecent whirling-dance of the Germans.",
+  "after": "From the 1780s it was the fashion in Vienna, and then everywhere. In California the priests of the missions forbade it until 1834. Nearly all ballroom dances have kept its hold.",
+  "src": [
+   "Waltz"
+  ],
+  "checked": "2026-12-24"
+ },
  "y2krnb": {
   "hook": "In the late 1990s Timbaland took hip-hop's drum breaks into R&B, breaking up a track's smooth flow on records for Aaliyah and Missy Elliott. In Britain, bootleg garage remixes of songs such as \"The Boy Is Mine\" fed the rise of UK garage.",
   "who": "In Virginia Beach in 1991, Pharrell Williams and Chad Hugo, entering a talent contest against their friends Missy Elliott and Timbaland & Magoo, were found by producer Teddy Riley. Timbaland, born in Norfolk and schooled in Virginia Beach, went to New York with Elliott when DeVante Swing of Jodeci signed her group Sista.",
@@ -3154,6 +4129,17 @@
   ],
   "checked": "2026-11-24"
  },
+ "yeye": {
+  "hook": "In February 1962 Françoise Hardy, eighteen years old, sang a song on French television that began with yeah yeah yeah yeah. The hostess asked her what that was supposed to mean.",
+  "before": "Rock and roll had come from America and Britain. From December 1959 the radio programme Salut les copains played it for the young, and French singers began to make their own.",
+  "who": "Françoise Hardy, Sylvie Vartan and France Gall, and Johnny Hallyday, who admits that he was imitating. Serge Gainsbourg wrote some of the songs.",
+  "why": "Each week the programme named a sweetheart, and whatever it named went to the top. There was a magazine to go with it, and the singers stood in the fashion pages as well.",
+  "after": "France Gall won the Eurovision Song Contest at seventeen. Spain and Italy had yé-yé of their own, and girls in Japan bought the records.",
+  "src": [
+   "Yé-yé"
+  ],
+  "checked": "2026-12-24"
+ },
  "yugoslavrock": {
   "hook": "On 22 August 1977 about 80,000 people came to a park in Belgrade to hear a band from Sarajevo. Bijelo Dugme, white button, were the biggest group in a country where rock was allowed, was on television, and was played for President Tito himself.",
   "before": "Yugoslavia belonged to neither bloc, and its people could travel. The young musicians of the 1950s called themselves electricians. In the 1960s every city had bands who played the Shadows and then the Beatles.",
@@ -3164,6 +4150,17 @@
    "Popular music in Yugoslavia"
   ],
   "checked": "2026-12-23"
+ },
+ "zamacueca": {
+  "hook": "He is the cock and she is the hen. He circles, stamps and swings his handkerchief, she turns away, and at the end she may put her foot on his knee. The dance came from Peru, went to Chile, and came back to Peru under the name of the Chilean.",
+  "before": "The Spanish brought the fandango. In Peru it mixed with what the people there danced, and that was the zamacueca.",
+  "who": "Nobody in particular: in the nineteenth century it belonged to the taverns. In Chile a harp or a guitar played for it, with a hand slapping the wood and high voices.",
+  "why": "Two people, two handkerchiefs, circles and half-turns. He is bold and she is hard to get, and that is the whole story, told anew each time.",
+  "after": "In 1879 Chile and Peru were at war, and the Peruvians renamed their dance marinera, after their sailors. Exactly a hundred years later the military government declared the cueca the national dance of Chile. The year before, women whose husbands had disappeared had begun to dance it alone, with his photograph in their hand.",
+  "src": [
+   "Cueca"
+  ],
+  "checked": "2026-12-24"
  },
  "zouk": {
   "hook": "Musicians from Guadeloupe wanted to put the island's carnival on record, with the polish of a Paris studio. French companies thought the first records of Kassav' too ethnic. In 1985 the band had a hit whose title says that zouk is the only medicine we have, and the Caribbean, Europe and Africa danced to it.",
@@ -3176,5 +4173,16 @@
    "Kassav'"
   ],
   "checked": "2026-12-23"
+ },
+ "zydeco": {
+  "hook": "Les haricots ne sont pas salés, the beans have no salt: in Louisiana that is a way of saying that times are hard. Said quickly in the French of the country, les haricots turns into zydeco. That, at least, is the best known story of the name.",
+  "before": "French-speaking black families in the countryside of southwest Louisiana danced in their houses to an accordion and a washboard. Amédé Ardoin put that music on record from 1929.",
+  "who": "Clifton Chenier, who played a large accordion with piano keys and mixed in the blues. In 1946, when he and his brother worked at an oil refinery, he had a washboard made that is worn like a vest.",
+  "why": "The accordion leads, the metal vest is scraped, and under them stands a rhythm and blues band.",
+  "after": "In the middle of the 1950s Chenier's records brought it to the edge of the American mainstream. It moved from the house to church halls and dance halls, and people still go out to dance to it.",
+  "src": [
+   "Zydeco"
+  ],
+  "checked": "2026-12-24"
  }
 }

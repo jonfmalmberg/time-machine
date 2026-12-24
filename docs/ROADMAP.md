@@ -7,7 +7,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 ## 1. Hear it
 
 - [x] 1.1 **Songs play in the page.** One tap plays half a minute of a song, on a phone or a computer, without an account. The sound is Apple Music's or Deezer's own preview; a song without a known one is looked up at that moment.
-- [x] 1.2 **Whole songs in the page.** YouTube plays them to anyone, on a phone and a computer. Spotify and Apple Music play them on a computer to a person who is signed in to them there; on a phone they stop after 30 and 90 seconds. One player lasts the whole visit: the music goes on while you look around, and every play button shows and does the truth. Apple's is the exception, since its player takes no orders (8.5).
+- [x] 1.2 **Whole songs in the page.** YouTube plays them to anyone, on a phone and a computer. Spotify (not in Safari) and Apple Music play them on a computer to a person who is signed in to them there; on a phone they stop after 30 and 90 seconds. One player lasts the whole visit: the music goes on while you look around, and every play button shows and does the truth. Apple's is the exception, since its player takes no orders (8.5).
 - [x] 1.3 **A player to leave open.** A queue, next and back, shuffle, hearts, the lock screen's own controls, and a screen coloured by the artwork. A song that a service lacks plays its half minute, and the list goes on.
 - [x] 1.4 **The first screen is music.** A place and a year are ready to play, with nothing to read first.
 - [x] 1.5 **Spin.** A place and a year at random and the music starts. It favours places with a full list, never picks the same part of the world twice running, and goes again with one tap.
@@ -30,7 +30,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 2.6 **How music moved.** The history of music in eleven short chapters, with 73 songs that play as you read.
 - [x] 2.7 **Search.** Songs, artists, places and genres in one field, in any script and in Latin letters, under the names people use.
 - [x] 2.8 **The library.** All songs, artists, genres and places as lists, filtered by country, years and genre, with a view of what is covered by decade. Long lists fold into groups. A filter can be kept as a smart playlist.
-- [~] 2.9 **A story for more genres.** 282 genres tell how they came about: what led up to them, where, who, and how they spread, each with the articles it rests on. The next ones are those people open most.
+- [~] 2.9 **A story for more genres.** 372 genres tell how they came about: what led up to them, where, who, and how they spread, each with the articles it rests on. The next ones are those people open most.
 - [x] 2.10 **The course, told from other places.** The usual account, one from China and one from Africa stand side by side, one tap apart: nine chapters each, resting on named articles, with songs under the paragraph they belong to.
 - [-] 2.11 **The tunnel.** A flight through time with genres as stars. It was handsome and nobody could use it; the globe and the tree do its work.
 
@@ -63,19 +63,19 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 
 ## 4. The library
 
-- [x] 4.1 **Songs from every country.** 559,475 songs by 68,373 artists from 219 countries and territories, put together by script from open data. The best known songs of every known artist are in it, and 98 in 100 of a list of songs that people everywhere would expect. Duets stand under everyone who sings, and the concert hall and the opera have 2,270 works with the year each was written.
+- [x] 4.1 **Songs from every country.** 559,576 songs by 68,404 artists from 219 countries and territories, put together by script from open data. The best known songs of every known artist are in it, and 98 in 100 of a list of songs that people everywhere would expect. Duets stand under everyone who sings, and the concert hall and the opera have 2,270 works with the year each was written.
 - [x] 4.2 **Charts up to now.** Year lists for 53 countries, 1,400 country-years in all, up to December 2026.
-- [x] 4.3 **Sound and pictures.** 98 in a hundred songs have half a minute at a known address and 97 their artwork. The rest are looked up when played, or get a drawn sleeve. 54,976 have a video.
+- [x] 4.3 **Sound and pictures.** 98 in a hundred songs have half a minute at a known address and 97 their artwork. The rest are looked up when played, or get a drawn sleeve. 357,000 have a video, 483,000 a number at Spotify and 450,000 one at Apple.
 - [x] 4.4 **One record for one song.** Spellings, reissues and joint credits are folded together, so a song's charts, plays and hearts meet in one place.
 - [x] 4.5 **Chinese-language music.** Hong Kong from 1977, Taiwan from 1998 and the mainland from 1983 have year lists. The mainland's come from awards and radio juries, so the agent gives them less weight and takes as much from Taiwan and Hong Kong, as people there did.
 - [x] 4.6 **Genres on songs.** 92 songs in a hundred carry a genre of the tree, from what listeners wrote on MusicBrainz, from Discogs and from Apple. Most of the others are filed under a plain word, such as pop or rock.
 - [x] 4.7 **Mistakes can be reported.** From any song's menu, in one tap. They wait in Admin.
 - [ ] 4.8 **Keep it fresh.** Twice a year: read the year's charts again, then run the library scripts. The steps are in `tools/library/README.md`. Next: July 2027.
-- [x] 4.9 **Years of old recordings.** Discogs, Wikidata and the Internet Archive's old records correct the first year where it was that of a reissue. What is left: a few songs that stand a year or two too early, because an album had their name before they came out.
+- [x] 4.9 **Years of old recordings.** Discogs, Wikidata and the Internet Archive's old records correct the first year where it was that of a reissue. A year needs a witness: 4,900 songs that only a label had dated were put right, and about 150 whose year nobody knows stand in none. What is left: about 5,000 old songs where one source alone suggests a later year.
 - [x] 4.10 **The thin countries.** For 60 of them the artists were named one by one and looked up. 27 countries and territories still have fewer than 60 songs, most of them islands; open data hardly knows the music of the Central African Republic, Chad, Eswatini, Laos and Timor-Leste.
 - [x] 4.11 **Genres without songs.** There were 48. Every genre has songs now; the ones with hardly any are ritual and court music.
 - [-] 4.12 **Research by helpers and synthetic listeners.** Collecting songs a page at a time with helper agents, and scoring lists with models that play a listener. It cost more than it returned; open data by script gave four times the songs in a night, and real verdicts say more than imagined ones.
-- [x] 4.13 **Whole songs for the best known.** 54,976 songs have a video. A script asks YouTube whether each is still there and may be shown elsewhere, and leaves out the others.
+- [x] 4.13 **Whole songs for most.** 357,000 songs have a video, nearly every well known one among them. They come from what people played, which ListenBrainz publishes without a claim to it. For the best known YouTube was asked whether the video is still there and may be shown elsewhere. India, mainland China, Hong Kong, Israel and Japan are still thin (8.6).
 - [x] 4.14 **The styles that waited.** 101 of them now have a place, a year and parents, each from a named article: minstrel songs, guaracha, maxixe, spiritual jazz, art pop, instrumental hip hop, Cuban reparto. The other 371 names are small branches of genres that are in the tree.
 
 ## 5. You
@@ -115,6 +115,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [ ] 8.3 **The notice about January.** You said on 15 December that the accounts database will be paused for good because of plan changes. Both databases answer today. If the notice stands, send what it says: everything but signing in works without them, and the accounts can move.
 - [ ] 8.4 **An address of its own.** A domain costs about 10 US dollars a year and would take your name out of the address people share.
 - [ ] 8.5 **Whole songs from Apple in our own player.** Apple's embedded player takes no orders from a page and does not say when a song has ended, so a list cannot go on by itself, as you found. Apple allows a site to play whole songs to subscribers through its developer programme, at 99 US dollars a year. Spotify allows the same for Premium subscribers, but gives a small app five users (1.12).
+- [ ] 8.6 **A free key for YouTube.** With one in your name (no card, about ten minutes) a script could ask YouTube itself, within a day, which of the 357,000 videos still play, and within about a week find the songs of artists from the places where few people share what they play: India, China, Hong Kong, Israel, Japan. YouTube lets such answers be kept for 30 days, so it would run once a month.
 
 ## Where the first plan went
 

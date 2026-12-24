@@ -1046,7 +1046,8 @@
   .shead .big {
     font-size: 40px;
   }
-  .shead .pair {
+  .shead .pair,
+  .shead .pair + .heard {
     max-width: 320px;
   }
 }
@@ -1480,7 +1481,8 @@
   margin-bottom: 4px;
 }
 @media (min-width: 900px) and (min-height: 500px) {
-  .pair {
+  .pair,
+  .pair + .heard {
     max-width: 460px;
   }
   .top .avatar,

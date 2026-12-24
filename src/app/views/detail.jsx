@@ -105,7 +105,7 @@ export function SongView({ id }) {
             .reduce((a, x, i) => (i ? [...a, ' · ', x] : [x]), [])}
         </div>
       </div>
-      <div class="pair" style="margin-top:20px">
+      <div class="pair" style="margin:20px auto 0">
         <button class="btn prime" onClick={() => (now ? P.toggle() : P.play([s], 0, ctx))}>
           <Icon n={now && P.playing.value ? 'pause' : 'play'} />
           {now && P.playing.value ? 'Pause' : 'Play'}

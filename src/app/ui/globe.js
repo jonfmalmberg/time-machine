@@ -70,7 +70,7 @@ const image = src => {
 let lines = null,
   idGrid = null;
 async function getLines() {
-  return (lines ||= fetch('/earth/lines.bin')
+  return (lines ||= fetch('/earth/lines.bin', { priority: 'low' })
     .then(r => r.arrayBuffer())
     .then(buf => {
       const v = new DataView(buf),

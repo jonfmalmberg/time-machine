@@ -4,10 +4,11 @@ import { signal } from '@preact/signals';
 import { Globe } from '../ui/globe.js';
 import { Icon } from '../ui/icons.jsx';
 import { KeepAll } from '../ui/keep.jsx';
-import { Art, Pic, Flag, Sec, Mosaic, SongRow, SongList, Lazy, useLoad, Skeleton, Spin } from '../ui/kit.jsx';
+import { Art, Pic, Flag, Sec, Mosaic, SongRow, SongList, Lazy, useLoad, useNear, Skeleton, Spin } from '../ui/kit.jsx';
 import { Avatar } from '../ui/shell.jsx';
-import { core, country, genre, genreInfo, heat, keep, decade } from '../core/data.js';
-import { artUrl, flag, NOW, made, decadeOf, song } from '../../shared/model.js';
+import { PlayPair } from '../ui/ways.jsx';
+import { core, country, genre, genreInfo, keep } from '../core/data.js';
+import { artUrl, flag, NOW, song } from '../../shared/model.js';
 import { isDark, year, rooms, born, ago, shape } from '../core/store.js';
 import * as P from '../core/player.js';
 import { go } from '../core/router.js';
@@ -17,6 +18,7 @@ import { heatArray, listFor, playPlace, surprise, zoomFor, placeCtx } from './gl
 
 const spot = signal(null); // {iso, year, songs}: what the front globe is turned to
 async function tune(iso, y) {
+  if (spot.value?.iso !== iso || spot.value.year !== y) spot.value = { iso, year: y, songs: [] }; // where and when at once, its songs after
   const songs = await listFor(iso, y, 40);
   spot.value = { iso, year: y, songs };
   return songs;
@@ -181,15 +183,10 @@ function Ask() {
 }
 
 export function MomentCard({ m }) {
-  const { d } = useLoad(async () => {
-    const x = await decade(m.c, decadeOf(m.y));
-    return made(x, m.y, { want: 30 });
-  }, [m.c, m.y]);
-  const s = d?.find(x => x.art),
-    o = country(m.c);
+  const o = country(m.c);
   return (
     <a class="poster" href={`/place/${m.c}/${m.y}`} style={{ '--ar': '3/4' }}>
-      <span class="bgart">{s && <Pic src={artUrl(s.art, 600)} />}</span>
+      <span class="bgart">{m.a && <Pic src={artUrl(m.a, 600)} />}</span>
       <button
         class="pplay"
         aria-label={`Play ${o.name}, ${m.y}`}
@@ -225,9 +222,10 @@ export async function liveChart(iso) {
     ),
   );
 }
+const nowCtx = iso => ({ kind: 'now', iso, year: NOW, title: `${country(iso)?.name} today`, href: '/now/' + iso });
 export async function playNow(iso) {
   const L = await liveChart(iso);
-  if (L.length) P.play(L, 0, { kind: 'now', iso, year: NOW, title: `${country(iso).name} today`, href: `/now/${iso}` });
+  if (L.length) P.play(L, 0, nowCtx(iso));
 }
 const TODAY = [
   'US',
@@ -260,11 +258,12 @@ const TODAY = [
 const today = new Date().getDate(),
   rot = (L, n) => [...L.slice(n % L.length), ...L.slice(0, n % L.length)];
 function NowTile({ iso }) {
-  const { d } = useLoad(() => liveChart(iso), [iso]),
+  const [r, near] = useNear('260px'),
+    { d } = useLoad(() => near && liveChart(iso), [iso, near]),
     s = d?.[0],
     on = P.context.value?.kind === 'now' && P.context.value.iso === iso && P.playing.value;
   return (
-    <a class="tile" href={'/now/' + iso}>
+    <a ref={r} class="tile" href={'/now/' + iso}>
       <Art s={s || { id: iso, title: country(iso).name }} fluid r={16} px={440}>
         <button
           class="pplay sm"
@@ -287,7 +286,7 @@ function NowTile({ iso }) {
 }
 export function NowView({ iso }) {
   const { d, on } = useLoad(() => liveChart(iso), [iso]),
-    o = country(iso);
+    ctx = nowCtx(iso);
   return (
     <main class="page">
       <div class="top">
@@ -296,7 +295,7 @@ export function NowView({ iso }) {
         </a>
       </div>
       <h1 class="big">
-        <Flag iso={iso} /> {o?.name} today
+        <Flag iso={iso} /> {ctx.title}
       </h1>
       <p class="sub" style="margin-bottom:16px">
         Most played on Apple Music right now
@@ -304,12 +303,10 @@ export function NowView({ iso }) {
       {on ? (
         <Skeleton />
       ) : (
-        <SongList
-          songs={d || []}
-          ranked
-          cols
-          ctx={{ kind: 'now', iso, year: NOW, title: `${o?.name} today`, href: '/now/' + iso }}
-        />
+        <>
+          {d?.length > 0 && <PlayPair songs={d} ctx={ctx} />}
+          <SongList songs={d || []} ranked cols ctx={ctx} />
+        </>
       )}
     </main>
   );
@@ -317,10 +314,11 @@ export function NowView({ iso }) {
 
 function GenreTile({ id }) {
   const g = genre(id),
-    { d } = useLoad(() => genreInfo(id), [id]);
+    [r, near] = useNear('260px'),
+    { d } = useLoad(() => near && genreInfo(id), [id, near]);
   const L = d ? [...(d.key || []), ...(d.top || [])].map(i => d.all.find(s => s.id === i)).filter(Boolean) : [];
   return (
-    <a class="tile" href={'/genre/' + id}>
+    <a ref={r} class="tile" href={'/genre/' + id}>
       <Mosaic songs={L} r={16} />
       <div class="t trunc">{g.name}</div>
       <div class="c trunc">{g.where}</div>

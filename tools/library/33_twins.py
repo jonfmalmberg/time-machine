@@ -4,6 +4,7 @@ to the record everyone knows. The catalogues keep every pressing, mix and spelli
     python3 33_twins.py ask        asks Deezer who is on a recording that stands twice, or that stands under a name two artists have
     python3 33_twins.py            says what it would join
     python3 33_twins.py --write
+    python3 33_twins.py bands --write    only the last of the rules, for a library that step 41 has already been through
 
 It compares the songs of one artist, "T (X)" with "T". When X says that this is another take, T stays. Otherwise X is the rest of the name or
 the name of a mix, and the better known of the two stays, and what it lacks (sound, video, artwork, an earlier year) comes from the other. Two that lie
@@ -17,6 +18,7 @@ from common import *
 from rapidfuzz import fuzz
 
 WRITE = '--write' in sys.argv
+BANDS = 'bands' in sys.argv
 TAKE = re.compile(
     r're-?\s?record|re-?\s?work|\brework|re-?fix|bootleg|sing-?\s?along|shuffle|revisit|reconstruct|re-?load|re-?mi?x|rem/x|remake|revamp|re-?interpret|'
     r're-?imagin|re-?anima|re-?strung|re-?rub|re-?edit|re-?touch|re-?con|mixx|\bmi(?:x|xe|xes)\b|mix\b|ultimix|\bvip\b|\bdub\b|dub\b|\brub\b|\brmx\b|\bcut\b|piano|'
@@ -65,6 +67,49 @@ APART = {
 }
 # A recording at Deezer that is not the one its title makes one think of: this "Bring the Noise" is the remix of 2007, by both.
 NOT_ITS = {69170898: 'Public Enemy'}
+# A leader and his band are one performer, and a song that stands under a guest alone is the song of both, but for these: a remix that was a
+# hit of its own, a version with somebody else, another language, a night on a stage that has a name of its own.
+OWN_TAKE = {
+    ('Mariah Carey', 'Fantasy'),
+    ('Randy Newman', 'You’ve Got a Friend in Me'),
+    ('Milton Nascimento', 'Ponta de areia'),
+    ('Nat Adderley', 'Work Song'),
+    ('Nara Leão', 'Odara'),
+    ('Caetano Veloso', 'Odara'),
+    ('Os Mutantes', 'Bat Macumba'),
+    ('Pitbull', 'Como yo le doy'),
+    ('Burna Boy', 'Pull Up'),
+    ('Geraldo Azevedo', 'Chorando e cantando'),
+    ('Alice Babs', 'Come Sunday'),
+    ('Rihanna', 'Talk That Talk'),
+    ('John Mayer Trio', 'Gravity'),
+    ('John Mayer Trio', 'Daughters'),
+    ('John Mayer Trio', 'Vultures'),
+    ('John Mayer Trio', 'Something’s Missing'),
+    ('Devin Townsend Project', 'Hyperdrive'),
+    ('Dave Brubeck', 'The Duke'),
+    ('Taylor Swift', 'Babe'),
+}
+LANGUAGES = {'EXO-K', 'EXO-M', 'SUPER JUNIOR-M'}  # one song in Korean and in Chinese
+# Who is on it besides is a remixer, a composer or a mistake.
+NOT_ALSO = {
+    'Beautiful',
+    "Roman's Revenge",
+    'O Saki Saki',
+    'Mežrozīte',
+    'The Prayer',
+    'Pretend',
+    "Toca's Miracle",
+    'Tempera',
+    "Let's Get Loud",
+    '5',
+    'Wild Is the Wind',
+    'A tonga da mironga do kabuletê',
+}
+SMALL = set(
+    'the a an and his her their with feat featuring presents starring of de la le los las les el y e und et as orchestra band orkest orchester orquesta orchestre '
+    'group trio quartet quintet sextet ensemble chief dr sir mr mrs prince king'.split()
+)
 WHOLE = re.compile(
     r',?\s*[(\[]?\b(?:pts?|parts?)\.?\s*(?:1|i)\s*(?:&|and|[-–])\s*(?:2|ii)\b[)\]]?', re.I
 )  # both sides of one record
@@ -210,6 +255,7 @@ def main():
     pop = lambda i: media.get(i, {}).get('pop', 0)
     year = lambda i: (songs[i].get('released') or {}).get('year') or 0
     to, title, take = {}, {}, set()
+    last = [False]  # whether the last of the rules is at work
 
     def root(x):
         while x in to:
@@ -218,7 +264,7 @@ def main():
 
     def join(x, y, name=None, other=False):
         x, y = root(x), root(y)
-        if x == y:
+        if x == y or BANDS and not last[0]:
             return False
         to[x] = y
         if other:
@@ -258,7 +304,7 @@ def main():
         for x in L[1:]:
             if join(x, L[0], r['title']):
                 told('by hand', x, L[0])
-        if L:
+        if L and not BANDS:
             songs[L[0]]['released'] = {'year': r['year'], 'source': 'by hand' if r['also'] else 'musicbrainz'}
     # ---- the same title twice under one first artist ----
     for a, T in of.items():
@@ -372,7 +418,7 @@ def main():
             r.get('born') and y < r['born'] + (8 if r.get('person') else -1) or r.get('ended') and y > r['ended'] + 4
         )
 
-    for i, a, b, why in maybe:
+    for i, a, b, why in [] if BANDS else maybe:
         if not a or not b or i in to or not any(c['artist'] == a for c in songs[i]['credits']):
             continue
         k = key(songs[i]['title'])
@@ -506,7 +552,7 @@ def main():
             else:
                 not_his.append(x)
                 told('has a number that is not its own', x, y)
-    for x in not_his:
+    for x in [] if BANDS else not_his:
         media[x].pop('dz', None)
     for y, r in first.items():
         songs[root(y)]['released'] = r
@@ -525,6 +571,64 @@ def main():
                     and join(i, j, other=True)
                 ):  # Frida's own "Fernando" came before ABBA's
                     told("under a member's name", i, j)
+    # ---- a leader and his band are one performer: "Fire" by Jimi Hendrix and by The Jimi Hendrix Experience ----
+    # ---- and a song under one of its two singers is the song of both: "Hard" by Young Jeezy is Rihanna's ----
+    last[0] = True
+    W = {a: {w for w in norm(x['name']).split() if w not in SMALL and len(w) > 1} for a, x in arts.items()}
+    called = {norm(x['name']) for x in arts.values()}
+    pair = {
+        a
+        for a, x in arts.items()
+        if sum(norm(v) in called for v in re.split(r'\s(?:&|and|y|e|und|et|con|with|\+)\s', x['name'], flags=re.I)) > 1
+    }
+    apart_ = {(norm(a), key(t)) for a, t in OWN_TAKE}
+    at_ = lambda i: (
+        {('yt', v) for v in (media[i].get('yt'), *(media[i].get('y2') or ())) if v}
+        | {(k, media[i][k]) for k in ('sp', 'dz', 'ap') if media[i].get(k)}
+    )
+    T = collections.defaultdict(list)
+    for i, s in songs.items():
+        if i not in to and s['credits'] and not s.get('work') and i in media and not MANY.match(s['title']):
+            T[key(s['title'])].append(i)
+    both, led = {}, set()
+    for k, L in T.items():
+        if not k or not 1 < len(L) < 400:
+            continue
+        L.sort(key=lambda i: (-pop(i), i))
+        for n_, x in enumerate(L):
+            if any(
+                (norm(arts[c['artist']]['name']), k) in apart_ or arts[c['artist']]['name'] in LANGUAGES
+                for c in songs[x]['credits']
+            ):
+                continue
+            for y in L[:n_]:
+                if root(x) == root(y):
+                    continue
+                X_, Y_ = ({c['artist'] for c in songs[z]['credits']} for z in (x, y))
+                shared_ = {v[0] for v in at_(x) & at_(y)}
+                gap = abs(year(x) - year(root(y))) if year(x) and year(root(y)) else None
+                if X_ < Y_ or Y_ < X_:
+                    if gap == 0 or shared_ - {'yt'} and (gap or 0) <= 1:
+                        if join(x, y):
+                            told('under one of its singers', x, y)
+                            both[x] = y
+                    continue
+                if X_ & Y_:
+                    continue
+                w, v = (set().union(*(W[a] for a in Z)) for Z in (X_, Y_))
+                (lo, _), (hi, B) = sorted(((w, X_), (v, Y_)), key=lambda z: len(z[0]))
+                if not lo or not lo <= hi or len(lo) < 2 and lo != hi:
+                    continue
+                if any(W[a] and not W[a] & lo for a in B):  # somebody else sings along
+                    continue
+                if lo == hi and len(lo) < 2 or (X_ | Y_) & pair and lo != hi:
+                    fits_ = gap == 0 or shared_ and (gap or 0) <= 3
+                else:
+                    fits_ = (gap or 0) <= 2
+                if fits_ and join(x, y):
+                    told('the leader and his band', x, y)
+                    led.add(x)
+    last[0] = False
     # ---- "T (X)" and "T" ----
     P = []
     for a, T in of.items():
@@ -600,7 +704,7 @@ def main():
                     break
     # ---- a new recording by the old artist, and the old one is not here: it goes by the song's name, without the year of the new one ----
     alone = []
-    for i, s in songs.items():
+    for i, s in {} if BANDS else songs.items():
         t = re.sub(r'\s*[(（\[]\s*re-?\s?record(?:ed|ing)?\b[^)）\]]*[)）\]]', '', s['title'], flags=re.I).strip()
         if i not in to and t and t != s['title']:
             alone.append((i, t))
@@ -622,6 +726,27 @@ def main():
         print('##', why, len(L))
         for x in L if 'all' in sys.argv else L[:12] + random.sample(L[12:], min(30, len(L[12:]))):
             print('   ', x)
+    # ---- everyone who is on it, unless it is the leader beside his own band ----
+    for x, y in both.items():
+        r = root(y)
+        C, D = songs[r]['credits'], songs[x]['credits']
+        have = {c['artist'] for c in C}
+        new = [c for c in D if c['artist'] not in have]
+        if (
+            new
+            and songs[r]['title'] not in NOT_ALSO
+            and not any(
+                W[c['artist']] & W[a] or a in band[c['artist']] or c['artist'] in band[a] for c in new for a in have
+            )
+        ):
+            print(
+                '    credits',
+                songs[r]['title'],
+                [arts[c['artist']]['name'] for c in C],
+                '->',
+                [arts[c['artist']]['name'] for c in D],
+            )
+            songs[r]['credits'] = C + new
     # ---- what stays takes what it lacks ----
     for x in to:
         r = root(x)
@@ -636,6 +761,8 @@ def main():
             and 0 < y - z <= 3
         ):
             a['released'] = b['released']  # the year of the better known one was looked at closely in step 20
+        if z and y and 0 < y - z <= 2 and x in led:
+            a['released'] = b['released']
         for f in ('genre', 'genre_basis'):
             if not a.get(f) and b.get(f):
                 a[f] = b[f]

@@ -47,10 +47,17 @@ function meaning(w, songs) {
   if (of && !n) return `${SERVICE[w]} has none of these.`;
   return {
     youtube: `One whole song after another, with the video in sight. YouTube may put an advertisement in between. ${rest}`,
-    spotify: `Whole songs, if you have Premium and are signed in to Spotify in this browser. Without it, thirty seconds. ${rest}`,
+    spotify: `Whole songs, if you are signed in to Spotify in this browser, and thirty seconds if you are not. ${rest}`,
     apple: `Whole songs, if you subscribe and sign in inside Apple's player. It obeys nobody else: start each song with the button in it. ${rest}`,
   }[w];
 }
+/* What goes along. Apple Music and Spotify get the names of all the songs and find them; YouTube gets the videos we know. */
+const value = (k, songs) =>
+  k === 'more'
+    ? null
+    : k === 'youtube'
+      ? `${songs.filter(s => P.has(k, s)).length} of ${songs.length}`
+      : 'All, by name';
 const listen = o => openSheet(({ close }) => <WaysSheet {...o} close={close} />);
 export { listen as waysSheet };
 function WaysSheet({ songs, list, close }) {
@@ -70,7 +77,7 @@ function WaysSheet({ songs, list, close }) {
                   <Li
                     key={k}
                     title={k === 'more' ? 'Another service, or a file' : SERVICE[k]}
-                    value={k === 'more' ? null : `${songs.filter(s => P.has(k, s)).length} of ${songs.length}`}
+                    value={value(k, songs)}
                     chev
                     onClick={() => {
                       shut();
@@ -81,7 +88,19 @@ function WaysSheet({ songs, list, close }) {
               </div>
             </>
           )}
-          {P.HAND && <p class="gf">On a phone, Spotify and Apple Music play whole songs only in their own apps.</p>}
+          {P.HAND ? (
+            <p class="gf">
+              On a phone, Spotify and Apple Music play whole songs only in their own apps. A video stops when the phone
+              is locked, and previews go on.
+            </p>
+          ) : (
+            P.SAFARI && (
+              <p class="gf">
+                In Safari, Spotify gives this page only thirty seconds of a song. In Chrome, Edge and Firefox it plays
+                whole.
+              </p>
+            )
+          )}
           {songs && (
             <div class="group" style="margin-top:22px">
               <DotsSwitch />

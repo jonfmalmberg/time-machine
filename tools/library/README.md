@@ -23,6 +23,7 @@ The scripts are numbered in the order they were written. They are run in this or
 | 12 | `TM_FRESH=1 20_integrate.py` | everything above | writes `data/media/`, new songs, artists, years and styles. Without `TM_FRESH` the songs of the last run stay in |
 | 13 | `29_homes.py`, `16_deezer_songs.py quiet_need.json`, then 12 again | Wikidata, Deezer | where the artists are from who still have no country; sound for classics that no artist's list brought |
 | 14 | `37_discogs_releases.py artists`, `discogs_releases.c`, `37_discogs_releases.py match` | Discogs | the videos people linked to every pressing of a record, ten times as many as step 9 finds |
+| | `38_listens.py want`, `listens.c`, `38_listens.py match` | ListenBrainz | which video, and which number at Spotify, people played each song under. Reads 115 GB as they arrive, in two hours and a half |
 | | `25_whole_songs.py ask`, then `write` | YouTube | which videos are still there and may be shown on another site, the best known songs first |
 | | `36_spotify.py ask`, then `write` | ListenBrainz | the number at Spotify of songs that have none |
 | 15 | `27_famous_songs.py 8 missing.json` once more, then `add_songs.py missing.json --write` | Wikidata | how many of those famous songs are here now, and the ones that are not |
@@ -34,7 +35,10 @@ The scripts are numbered in the order they were written. They are run in this or
 | 21 | `35_put_back.py COMMIT --write` | our own data, MusicBrainz | songs an earlier commit had and the rebuild lost; then 20 once more |
 | 22 | `34_settle_genres.py --write` | our own data | the rules for genres, applied to what steps 16 to 21 brought |
 | 23 | `../genre_songs.py ask`, then `write` | our own data | the songs that show what a genre is |
-| 24 | `moved.py`, `../course_stops.py` | our own data | where the songs and artists went that had another key, so that old links and playlists still open; the songs of the three courses |
+| 24 | `39_namesakes.py write` | MusicBrainz, Discogs | songs that hang on another artist of the same name go to the one who made them |
+| 25 | `40_right_years.py fetch`, `ask`, then `write` | MusicBrainz, Discogs, Wikidata, Deezer | years that no witness speaks for: duets, covers, demos, and the dates labels make up |
+| 26 | `41_originals.py`, then `write`, then `sound`; after it 38 `match`, 36 `ask` and `write`, and 25 `write` once more | MusicBrainz, Apple, Deezer | originals that the library only had as a later duet or remix, because both begin with the same name and title: One by U2 stood under Mary J. Blige |
+| 27 | `moved.py`, `../course_stops.py` | our own data | where the songs and artists went that had another key, so that old links and playlists still open; the songs of the three courses |
 
 `styles.py` says which genre of our tree a tag, a label or a country means, and which of twenty plain words a song is filed under when no genre fits. `roman.py` reads a title in Latin letters back into its own script, and `han.py` makes the table that lets Chinese characters old and new be compared. `add_songs.py` adds songs by name, such as the ones accepted in Admin. With `--sure` it takes one Deezer finds under that very name and title even where no other catalogue confirms it. `video_titles.py` tells from a video's title which song it is and whether it is another take. `common.py` holds what they share.
 
@@ -44,9 +48,9 @@ The downloads are large (about 60 GB unpacked) and stay outside the repository: 
 
 **Whose country is taken.** MusicBrainz's, except for the artists in `data/home.json`: those listed under `born` get the country they were born in, those under `is` the one written there. A band named after a person takes that person's country.
 
-**What was settled by hand.** `data/homes.json` holds artists whom no catalogue places right, `not_genre.json` labels that mean somebody else, `not_holiday.json` songs that only sound like Christmas, `same_song.json` one song under two titles, and `same_artist.json` one artist under two entries. Each step reads them, so they outlast a rebuild.
+**What was settled by hand.** `data/homes.json` holds artists whom no catalogue places right, `not_genre.json` labels that mean somebody else, `not_holiday.json` songs that only sound like Christmas, `same_song.json` one song under two titles, `same_artist.json` one artist under two entries, `same_name.json` whose song it is where two artists share a name, and `right_year.json` years, each with who says so. Each step reads them, so they outlast a rebuild.
 
-**What is added and what is rebuilt.** Records marked `"added": "catalogue"` are dropped and made again when step 12 runs; steps 17 to 24 then have to be run again too. Those marked `"asked"` stay. Two steps that write `data/` never run at the same time. Do not pipe a step's output into `head`: a tool that prints before it writes is stopped before it writes.
+**What is added and what is rebuilt.** Records marked `"added": "catalogue"` are dropped and made again when step 12 runs; steps 17 to 26 then have to be run again too. Those marked `"asked"` stay. Two steps that write `data/` never run at the same time. Do not pipe a step's output into `head`: a tool that prints before it writes is stopped before it writes.
 
 **Whose year is taken.** MusicBrainz first. Wikidata, Discogs, the Internet Archive and Apple correct it where they show it to be a reissue, a demo or somebody else's song; `discogs_year` and `old_year` in `20_integrate.py` hold the rules, and `docs/DECISIONS.md` D103 the reasons.
 

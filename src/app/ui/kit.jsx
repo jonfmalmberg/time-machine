@@ -888,22 +888,28 @@ export const ServiceMenu = e =>
   );
 export { copy, share };
 /* A section that waits until it is nearly on screen before it asks for its data. */
-export function Lazy({ h = 200, children }) {
+/* Whether something has come near the screen, or in a row that is moved sideways near the part of it one sees: until then it loads
+   nothing. */
+export function useNear(margin = '500px') {
   const r = useRef(),
     [on, set] = useState(false);
   useEffect(() => {
     const o = new IntersectionObserver(
       e => {
-        if (e[0].isIntersecting) {
+        if (e.some(x => x.isIntersecting)) {
           set(true);
           o.disconnect();
         }
       },
-      { rootMargin: '500px' },
+      { root: r.current.closest('.rail'), rootMargin: margin },
     );
     o.observe(r.current);
     return () => o.disconnect();
   }, []);
+  return [r, on];
+}
+export function Lazy({ h = 200, children }) {
+  const [r, on] = useNear();
   return (
     <div ref={r} style={on ? null : `min-height:${h}px`}>
       {on ? children() : null}

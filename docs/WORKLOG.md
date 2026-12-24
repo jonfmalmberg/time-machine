@@ -20,6 +20,15 @@ He had made playlists with Claude through the connector the evening before and w
 - Nobody was asked to sign in any more. The question now comes where there is something to keep, and Admin counts how many were asked, how many did, and how many devices come back (D144, `db/017`).
 - Safari's engine runs here now. It showed the flicker's cause in a minute: the page's height shrank from 1,867 to 1,755 points while it was scrolled.
 
+**Built, 02:00 to 07:30: what the night's round had left**
+- ListenBrainz' whole file of what people have shared, 1.8 TB unpacked, was read once as it arrived, in two hours and 34 minutes (D145). 357,000 songs have a video now, up from 223,000. Of 60 new ones looked up at YouTube 56 were right, three were refused and one was a whole album; a video that stands under several songs is dropped since.
+- Two wrong years his agent had named turned out to be one song in forty (D147). Each song's year now has a witness or is gone: 4,900 changed. The 620 best known of them were read one by one: seven were still wrong and are set by hand.
+- Songs under a namesake (D148), and originals the library only had as a later duet (D149), found while reading those lists.
+- A page loads what is on the screen (D146): the globe reads 0.2 MB instead of 1.3, the front page 0.4 instead of 0.9.
+- 90 more genre stories, eight songs that playlist agents had asked for, and Play, Shuffle and the line about whole songs on today's charts.
+- A song without a preview but with a video is judged by thirty seconds of the video. The first version showed no picture every other time, because two parts of the page set its place; each has its own now.
+- Spotify is gone from the control in Safari: its player plays thirty seconds there, whoever is signed in.
+
 **Untested**
 - The sign-in from a real chat, and a run started at Claude: both need the owner's account.
 - The chat's player inside Claude itself; it was tried in a stand-in for a chat, on a phone and a desktop.

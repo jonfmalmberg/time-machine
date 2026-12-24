@@ -43,7 +43,7 @@ The owner made playlists with Claude through the connector and wrote down what g
 ### D138. How songs are heard is chosen, and said before the first note
 - **Choice (the owner's idea):** one control with Auto, each service that plays here, and Preview. It stands in the playing card and behind the line under every list's buttons, and shows how many songs of that list each way plays. Auto plays the whole song where the device can and marks the rest "Preview". A single service plays only what it has: the others stand back in the list and are passed over, and one that is tapped says so and offers its preview.
 - **Why:** whole songs fell back to previews almost without a word, and the only way to learn what a list could do was to play it through (owner, 24 December).
-- **Which services:** on a phone YouTube alone. Spotify gives phones thirty seconds, members included, and Apple's player ninety, and neither goes on by itself in a way the page can steer. The app looks at the device and offers only what works there; the others are one tap away under "Open in…".
+- **Which services:** on a phone YouTube alone. Spotify gives phones thirty seconds, members included, and Apple's player ninety, and neither goes on by itself in a way the page can steer. In Safari on a computer Spotify is left out as well: its player chooses thirty seconds whenever the browser is Safari or the device a phone (read in its own script on 24 December 2026), and elsewhere whenever nobody is signed in, which the page then says. The app looks at the device and offers only what works there; the others are one tap away under "Open in…".
 - **Before anyone has chosen:** the globe plays previews, which start at once and without a window, and the first list that is played turns the setting to Auto. Auto counts on Spotify only after Spotify has played a whole song in that browser.
 - **Closing the service's window** stops the music and leaves the choice as it was.
 - **"Preview" and not "30 s":** it is the word on the control, and thirty seconds beside a title could be the length of the song.
@@ -67,15 +67,38 @@ The owner made playlists with Claude through the connector and wrote down what g
 - **And taken out:** 205 confirmed videos on YouTube's page of another artist ("Somebody - Topic"), which were covers.
 - **Spotify's numbers** come from ListenBrainz, which matches recordings to services in the open.
 
+### D143. No row is guessed at
+- **Found (owner, in Safari on a Mac):** the foot of a genre page flickered. Rows out of sight were not drawn and counted 14 points too tall, so the page changed its height while it was scrolled, and a list in two columns moved songs from one to the other.
+- **Choice:** all rows of a list are drawn. Lists of thousands draw only what is near the screen, at a height that is known. The checks on a new layout are also run in Safari's engine (`python3 -m playwright install webkit`).
+
 ### D144. A welcome is not a door
 - **Choice:** no page stands before the music. Signing in is asked for where somebody has something that would be lost with the phone: a playlist they have judged, the third loved song, the page of loved songs, and the front page on coming back, in one line that says what would be lost. A no counts for that place for good.
 - **Why:** see the vision of 24 December. The owner agreed to do without the page and worries about the number of sign-ins, so the numbers decide: Admin shows how many were asked, where, and how many signed in. If that stays low with real visitors, the page is the next thing to try.
 - **Coming back is counted by device, without a name:** the device keeps a number, the visit says it, and nothing says whose it is. First visits are the devices, second visits the ones that came back (`db/017`).
 - **Open question:** what share is good. There were 49 visits without an account in the first weeks, too few to measure anything against.
 
-### D143. No row is guessed at
-- **Found (owner, in Safari on a Mac):** the foot of a genre page flickered. Rows out of sight were not drawn and counted 14 points too tall, so the page changed its height while it was scrolled, and a list in two columns moved songs from one to the other.
-- **Choice:** all rows of a list are drawn. Lists of thousands draw only what is near the screen, at a height that is known. The checks on a new layout are also run in Safari's engine (`python3 -m playwright install webkit`).
+### D145. What people played tells which video is the song
+- **Found:** after D142 still only half of the first songs of a genre played whole, and "Us and Them" was among those without a video. Catalogues list what somebody wrote down; nobody writes down everything.
+- **Choice:** ListenBrainz publishes every listen people have shared (CC0). Those from YouTube Music and Spotify name the video or the number beside artist, title and length. The whole file, 115 GB, is read once as it arrives (`tools/library/38_listens.py`, `listens.c`), and what is kept is which video and which number our songs were played under, and how often. Who listened, and when, is neither read nor kept.
+- **Which one is taken:** what YouTube has confirmed stays. For the rest a video that many people played as this song beats one that somebody linked to a record, and a live take, a remix or a wrong length falls behind.
+- **What came of it:** 357,000 songs with a video, up from 223,000 (64 in 100), and 483,000 with a number at Spotify, up from 312,000 (86 in 100). Of the fifty songs a genre opens with, 36 play whole in the middle genre, up from 18. Nearly every song many people know has a video; among the least known it is one in ten.
+- **Where it is still thin:** the charts of India (16 in 100), mainland China (23), Hong Kong and Israel (28), Japan (44) and Taiwan (54). Few people there share what they play with ListenBrainz.
+- **What it costs:** two hours and a half of one computer, twice a year with the rest (4.8).
+
+### D146. A page loads what is on the screen
+- **Found:** the globe read a decade of 26 countries, 1.3 MB, to show 26 small pictures, and again at every new decade. The front page read fourteen such files for a row of which two cards can be seen, and showed no year until its own songs had come.
+- **Choice:** the build writes one file a year with those 26 songs (`y/<year>.json`, about 6 KB) and puts the picture of each moment into the first file. Cards further along a row, and rows further down, load when they come near. The year and the place stand there at once.
+
+### D147. A year counts only with a witness
+- **Found (the owner's playlist agent, 23 December):** "Work Out" of 2011 stood in 2001. Looking for its kind: about one song in forty had a year that nobody had given it. A label dates an old record by the start of a career or by 1 January 1950; a duet took the year in which one of the two sang alone; a cover took the year the song was written; and a tape that three people had in 1998 counted before the album everybody knows.
+- **Choice:** Apple's date alone no longer makes a song older. It has to agree with a chart, a recording session, Discogs, Wikidata or a release at MusicBrainz, and falls when two others agree on a later year (`tools/library/40_right_years.py`). A song everybody knows from 2000 stands there, although a demo of 1998 exists.
+- **Where nobody knows the year the song has none.** It is found by name and by artist, and stands in no year.
+- **By hand:** `data/right_year.json`, with who says so.
+- **Left alone:** where only MusicBrainz speaks for a later year, and that may be a reissue. About 5,000 songs, most of them from before 1980.
+
+### D148. A name is not a person
+- **Found:** the rapper Dave, born in 1998, had a hit in France in 1975. Charts name an artist and no number, and the library had one Dave.
+- **Choice:** a song whose title no catalogue has under its artist, and MusicBrainz has under another of exactly that name, moves there, and the artist is added if need be (`39_namesakes.py`). What no catalogue settles is in `data/same_name.json`.
 
 ## 23 December 2026, later the same day: finishing it with the owner
 
@@ -809,3 +832,7 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 
 ### D1. No made-up data
 - **Choice (owner):** nothing is shown as sourced unless the script found its words on its page. Quotes come from raw page text, never from a model's reading. See `CLAUDE.md`.
+
+### D149. A duet does not stand for the song sung alone
+- **Found:** the library counted two records as one song when the first name and the title were the same. So One stood under U2 and Mary J. Blige in 2005, The Twist under Chubby Checker and the Fat Boys in 1988, and the originals were missing.
+- **Choice:** where MusicBrainz has a recording by the first artist alone, older and much released, it is a song of its own (`41_originals.py`): 101 were added, and 22 places in charts and lists moved to them. A video or a preview belongs to the one it was played as.

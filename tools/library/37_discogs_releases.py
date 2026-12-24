@@ -1,11 +1,11 @@
 """Discogs (CC0): the monthly file of releases, that is of every pressing of every record. Far more videos are linked there than to the
 masters of step 23, each beside the titles and lengths of the songs on that record, compilations with the artist of each song included.
-Run after steps 20 and 24, before step 25. The file, 10.6 GB in December 2026, is read as it arrives and need not be kept:
+Run after steps 20 and 24, before step 25. The file, 11.4 GB in December 2026, is read as it arrives and need not be kept:
 
     python3 37_discogs_releases.py artists     whose records to look for, to dg_want.txt
     cc -O3 -o discogs_releases discogs_releases.c
-    curl -sL "https://data.discogs.com/?download=data%2F2026%2Fdiscogs_20261201_releases.xml.gz" \\
-        | gzip -dc | ./discogs_releases $TM_CACHE/dg_want.txt > $TM_CACHE/dg_short.txt
+    python3 37_discogs_releases.py fetch 20261201 | gzip -dc | ./discogs_releases $TM_CACHE/dg_want.txt > $TM_CACHE/dg_short.txt
+                                               (in four parts at a time: a single connection slows down to two megabytes a second)
     python3 37_discogs_releases.py match       the videos of our songs, to dg_yt2.tsv: MusicBrainz artist, title key, video, seconds,
                                                how it was read, on how many records, seconds between it and the song on the record"""
 
@@ -13,6 +13,10 @@ import collections, functools, os, re, sys
 from common import *
 import video_titles
 
+if sys.argv[1] == 'fetch':
+    day = sys.argv[2]
+    in_parts(f'https://data.discogs.com/?download=data%2F{day[:4]}%2Fdiscogs_{day}_releases.xml.gz', 4)
+    sys.exit()
 HOM, plain = video_titles.HOM, video_titles.plain
 video_titles.key = key = functools.lru_cache(1 << 20)(key)
 

@@ -7,6 +7,7 @@ window.YT = {
       window.yt.made++;
       window.yt.now = this;
       this.on = o.events;
+      this.from = o.playerVars?.start || 0;
       const f = document.createElement('iframe');
       f.style.background = 'linear-gradient(#000 0 22%, #264653 22%, #e76f51 78%, #000 78%)';
       f.title = 'YouTube';
@@ -14,25 +15,25 @@ window.YT = {
       this.t = 0;
       setTimeout(() => {
         o.events.onReady({ target: this });
-        this.begin(o.videoId);
+        this.begin(o.videoId, this.from);
       }, 60);
     }
     say(n) {
       this.state = n;
       this.on.onStateChange({ data: n });
     }
-    begin(id) {
+    begin(id, from = 0) {
       window.yt.calls.push(id);
       clearInterval(this.clock);
       this.id = id;
-      this.t = 0;
+      this.t = from;
       this.say(-1);
       if (id.startsWith('dead')) return setTimeout(() => this.on.onError({ data: 150 }), 60);
       setTimeout(() => this.say(3), 30);
       setTimeout(() => this.playVideo(), 120);
     }
-    loadVideoById(id) {
-      this.begin(id);
+    loadVideoById(id, from) {
+      this.begin(id, from);
     }
     playVideo() {
       clearInterval(this.clock);

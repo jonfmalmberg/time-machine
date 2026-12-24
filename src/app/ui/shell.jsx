@@ -28,6 +28,14 @@ const tabOf = p =>
           : /^\/(search|library)/.test(p)
             ? '/search'
             : '';
+/* Pages that have a line of their own in the sidebar: a playlist, the loved songs. One line is marked, not two. */
+const own = p =>
+  p === '/new' ||
+  (p === '/smart/loved' && Object.keys(loved.value).length > 0) ||
+  rooms.value
+    .filter(r => r.title)
+    .slice(0, 8)
+    .some(r => p === '/p/' + r.id);
 export const slim = signal(false);
 export const Avatar = () => (
   <>
@@ -89,12 +97,12 @@ export function Shell({ children }) {
           <br />
           Time Machine
         </a>
-        <a class={'nav' + (tab === '/search' ? ' on' : '')} href="/search">
+        <a class={'nav' + (p.startsWith('/search') ? ' on' : '')} href="/search">
           <Icon n="search" />
           Search
         </a>
         {TABS.map(([h, i, l]) => (
-          <a key={h} class={'nav' + (tab === h ? ' on' : '')} href={h}>
+          <a key={h} class={'nav' + (tab === h && !own(p) ? ' on' : '')} href={h}>
             <Icon n={i} />
             {l}
           </a>

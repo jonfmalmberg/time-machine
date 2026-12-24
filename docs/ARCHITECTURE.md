@@ -56,6 +56,7 @@ The files of the library sit under an address that changes when the library does
 | :- | :- |
 | `core.json` | Countries, genres, and how much there is to hear, by year |
 | `c/<country>/<decade>.json` | A place in a decade |
+| `y/<year>.json` | The 26 pictures on the globe in a year |
 | `g/<genre>.json`, `more/<genre>.json` | A genre: where, when, its story, its songs; and for the agent, less played ones of every decade |
 | `a/`, `s/` | All of an artist's songs; all about a song, with its number at each service |
 | `w/<word>.json` | Songs filed under a plain word where no genre fits (pop, rock, holiday), for the agent |
@@ -63,7 +64,7 @@ The files of the library sit under an address that changes when the library does
 | `find1.txt` and on, `han.json` | The same as text, for the server's search |
 | `towns.json`, `tree.json`, `course.json`, `course-china.json`, `course-africa.json`, `waiting.json` | Towns for a life, the family tree, the three courses, the styles that wait for a place |
 
-**Why small files and not a database:** files cost nothing to serve however many people come, and are fast everywhere. **What it costs:** the library changes only with a new build, and Cloudflare allows 20,000 files; we use about 7,900.
+**Why small files and not a database:** files cost nothing to serve however many people come, and are fast everywhere. **What it costs:** the library changes only with a new build, and Cloudflare allows 20,000 files; we use about 8,000.
 
 ## The library
 
@@ -78,7 +79,7 @@ Everything is in `data/`, one record per line, and records point at each other b
 | `links/g/` | 658 files | Which songs define a genre |
 | `evidence/` | 11,418 | The pages behind the charts |
 | `genres.json`, `parentage.json`, `presence.json` | 788, 1,591, 5,634 | Genres, what came from what, and where each was heard |
-| `stories.json`, `course.json`, `course_china.json`, `course_africa.json`, `moments.json` | 282, 11 chapters, 9 chapters, 9 chapters, 48 | The history: how genres came about, the course as usually told, from China and from Africa, moments for the globe. Each names what it rests on |
+| `stories.json`, `course.json`, `course_china.json`, `course_africa.json`, `moments.json` | 372, 11 chapters, 9 chapters, 9 chapters, 48 | The history: how genres came about, the course as usually told, from China and from Africa, moments for the globe. Each names what it rests on |
 | `groups.json` | 434 | Styles known by name: 371 wait for their place and year, the others are part of a genre |
 | `countries.json`, `cities.json` | 226, 1,619 | Places |
 | `home.json` | 124 | Artists filed under another country than their catalogue says, because they are known to come from there |
@@ -142,7 +143,7 @@ The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance tha
 | Apple Music | Half a minute, to anyone | In Apple's own player, for a signed-in subscriber | Nothing: it takes no orders and says nothing |
 | Deezer | Half a minute, to anyone | No | |
 | YouTube | No | Yes, in YouTube's player, to anyone | Play, pause, next, and it goes on by itself |
-| Spotify | No | In Spotify's own player, for someone signed in | The same as YouTube |
+| Spotify | No | In Spotify's own player, for someone signed in, on a computer and not in Safari | The same as YouTube |
 
 There is one player for the whole visit. A service's player is made once and moves between the playing screen and a small window, so music goes on while the page around it changes.
 

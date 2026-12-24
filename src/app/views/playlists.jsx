@@ -1,5 +1,5 @@
 /* Playlists: the list of them, asking for one, and the playlist itself, where a person listens, judges and sends it back. */
-import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { signal, useSignal } from '@preact/signals';
 import { Icon } from '../ui/icons.jsx';
 import {
@@ -30,6 +30,7 @@ import { palette } from '../ui/player.jsx';
 import { KeepList } from '../ui/keep.jsx';
 import { take } from '../ui/take.jsx';
 import { Heard, PlayPair } from '../ui/ways.jsx';
+import { card as spot } from '../ui/whole.jsx';
 import * as P from '../core/player.js';
 import { rooms, ago, toast, plural, born, get, put, taste as tasteOf } from '../core/store.js';
 import {
@@ -1216,6 +1217,7 @@ export function RoomListen({ id }) {
     [fly, setFly] = useState(''),
     dg = useRef(null),
     card = useRef(),
+    frame = useRef(null), // where the video stands on the card
     [col, setCol] = useState(null);
   if (d && !order.current && d.songs.length) {
     const un = d.songs.filter(s => !d.marks[s.id]),
@@ -1244,6 +1246,23 @@ export function RoomListen({ id }) {
   useEffect(() => {
     if (s) palette(s).then(c => setCol(c || ink(s.id)));
   }, [s?.id, s?.art]);
+  /* A song that has no preview but a video plays a piece of it, in the place of the picture. */
+  const film = !!P.via.value && !!s && P.now.value?.id === s.id;
+  useLayoutEffect(() => {
+    if (!film) return;
+    const lay = () => {
+      const r = card.current?.querySelector('.lart')?.getBoundingClientRect();
+      if (r) spot.value = frame.current = { x: r.left, y: r.top, w: r.width, h: r.height };
+    };
+    lay();
+    const t = setTimeout(lay, 420); // the card has come to rest
+    addEventListener('resize', lay);
+    return () => {
+      clearTimeout(t);
+      removeEventListener('resize', lay);
+      spot.value = null;
+    };
+  }, [film, s?.id]);
   /* the next and back keys of a headset or the lock screen move the card too */
   useEffect(() => {
     const n = P.now.value;
@@ -1265,6 +1284,7 @@ export function RoomListen({ id }) {
   const step = v => {
     if (!x || fly) return;
     if (v !== null) L.mark(x.id, { v });
+    if (film) P.stop();
     setFly(v > 0 ? 'r' : v < 0 ? 'l' : 'u');
     setTimeout(() => {
       setFly('');
@@ -1286,6 +1306,7 @@ export function RoomListen({ id }) {
       card.current.style.transform = `translateX(${k}px) rotate(${k / 26}deg)`;
       card.current.style.setProperty('--y', Math.max(0, Math.min(1, k / 90)));
       card.current.style.setProperty('--n', Math.max(0, Math.min(1, -k / 90)));
+      if (film) spot.value = { ...frame.current, x: frame.current.x + k };
     },
     onPointerUp: () => {
       if (!dg.current) return;
@@ -1298,6 +1319,7 @@ export function RoomListen({ id }) {
       if (Math.abs(k) > 96) step(k > 0 ? 1 : -1);
       else {
         c.style.transform = '';
+        if (film) spot.value = frame.current;
         if (Math.abs(k) < 6) P.toggle();
       }
     },
@@ -1388,7 +1410,13 @@ export function RoomListen({ id }) {
             </button>
           </div>
           <div class="src">
-            {mute ? '' : s.from === 'deezer' ? 'Preview from Deezer' : <>Preview provided courtesy of iTunes</>}
+            {mute
+              ? ''
+              : film
+                ? 'Thirty seconds of the video, from YouTube'
+                : s.from === 'deezer'
+                  ? 'Preview from Deezer'
+                  : 'Preview provided courtesy of iTunes'}
           </div>
         </>
       )}

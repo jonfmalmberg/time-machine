@@ -30,6 +30,10 @@ IPHONE = (
     'Mozilla/5.0 (iPhone; CPU iPhone OS 26_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2'
     ' Mobile/15E148 Safari/604.1 HeadlessChrome'
 )
+SAFARI = (
+    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2'
+    ' Safari/605.1.15 bot'
+)
 PAGES = [
     '/',
     '/globe',
@@ -77,7 +81,7 @@ with sync_playwright() as pw:
         ]
     )
 
-    def device(kind, theme='dark', w=None):
+    def device(kind, theme='dark', w=None, agent=None):
         c = b.new_context(
             viewport={
                 'phone': {'width': w or 393, 'height': 852},
@@ -89,7 +93,7 @@ with sync_playwright() as pw:
             color_scheme=theme,
             ignore_https_errors=True,
             # a phone says that it is one; the last word keeps these visits out of the usage counts
-            **({'user_agent': IPHONE} if kind != 'desk' else {}),
+            **({'user_agent': agent or IPHONE} if agent or kind != 'desk' else {}),
         )
         p = c.new_page()
         p.errs = []
@@ -919,6 +923,54 @@ with sync_playwright() as pw:
         ok(f'{kind}: it leads to its own', q.locator('.np.in').count() == 1)
         ok(f'{kind}: no errors with whole songs', not q.errs, q.errs)
         q.context.close()
+    # ---- a song that has no preview anywhere but a video is judged by a piece of it, in the place of the picture ----
+    q = device('phone')
+    film = js('youtube.js')
+    film['body'] = film['body'].replace('length: 6', 'length: 200')  # longer than the piece that is played
+    q.route('https://www.youtube.com/iframe_api', lambda r: r.fulfill(**film))
+    q.route(re.compile(r'api\.deezer\.com|/api/sound'), lambda r: r.abort())
+    q.goto(B + '/')
+    quiet = q.evaluate("""async () => {
+        const v = '/d/' + (await (await fetch('/api/health')).json()).data,
+          ids = (await (await fetch(v + '/lib.json')).json()).id.split(' ');
+        for (let k = 0; k < 40; k++) {
+          const rows = await (await fetch(v + '/m/' + k + '.json')).json(), i = rows.findIndex(r => !r[1] && !r[2] && r[3]);
+          if (i >= 0 && k * 1000 + i < ids.length) return ids[k * 1000 + i];
+        }
+    }""")
+    R = agent(
+        'start_playlist', title='Quiet', chapters=[{'title': 'A', 'songs': [{'song': quiet}, {'song': 'fac7hxgn46'}]}]
+    )
+    q.goto(B + re.search(r'/p/\w+#\w+', R['content'][0]['text'])[0])
+    q.wait_for_selector('.jr')
+    q.locator('.btn.prime', has_text='Listen through').click()
+    q.wait_for_selector('.whole.big[data-by=youtube]', timeout=9000)
+    q.wait_for_timeout(900)
+    a, c = q.locator('.lart').bounding_box(), q.locator('.whole').bounding_box()
+    ok(
+        'the video stands where the picture was',
+        abs(a['x'] - c['x']) < 2 and abs(a['y'] - c['y']) < 2 and c['width'] >= 200,
+        (a, c),
+    )
+    ok('and says whose it is', 'from YouTube' in q.locator('.lt .src').inner_text())
+    ok('it begins past the introduction', q.evaluate('window.yt.now.t') >= 40)
+    q.evaluate('window.yt.now.t = 69.8')
+    q.wait_for_timeout(1500)
+    ok(
+        'it plays twice, and the card waits',
+        40 <= q.evaluate('window.yt.now.t') < 45 and q.locator('.lart').count() == 1,
+    )
+    q.evaluate('window.yt.now.t = 69.8')
+    q.wait_for_timeout(1200)
+    ok('and then stops', q.evaluate('window.yt.now.state') == 2 and q.locator('.big-play').count() == 1)
+    q.locator('.lb .yes').click()
+    q.wait_for_timeout(900)
+    ok(
+        'the next card has its own sound again',
+        q.locator('.whole.big').count() == 0 and 'Africa' in q.locator('.lc h2').inner_text(),
+    )
+    ok('no errors while judging a video', not q.errs, q.errs)
+    q.context.close()
     # ---- signing in is asked for where there is something to keep, and a no is a no ----
     q = device('phone')
     q.add_init_script(
@@ -963,6 +1015,15 @@ with sync_playwright() as pw:
         q.locator('.sheet .x').click()
         q.wait_for_timeout(500)
         ok(f'{kind}: and who has each song, for those who want it', q.locator('.song .svcs').count() > 5)
+        q.goto(B + '/library/songs')
+        q.wait_for_selector('.vrow .art')
+        ok(
+            f'{kind}: the pictures of a long list are not cut off',
+            q.evaluate("""() => { const a = document.querySelector('.vrow .art'), r = a.getBoundingClientRect();
+                return document.elementFromPoint(r.left + 2, r.top + r.height / 2)?.closest('.art') === a }"""),
+        )
+        q.goto(B + '/genre/bossa')
+        q.wait_for_selector('.heard')
         q.locator('.heard button').last.click()
         q.wait_for_selector('.sheet.in')
         q.locator('.sheet .seg button', has_text='YouTube').click()
@@ -998,6 +1059,23 @@ with sync_playwright() as pw:
         R.gone()
         ok(f'{kind}: no errors on the way out', not q.errs, q.errs)
         q.context.close()
+    # Spotify's player gives thirty seconds whenever the browser is Safari, so there it is no way to hear whole songs
+    ways = {}
+    for name, agent in (('Safari', SAFARI), ('Chrome', None)):
+        q = device('desk', agent=agent)
+        q.goto(B + '/genre/bossa')
+        q.wait_for_selector('.heard')
+        q.locator('.heard button').first.click()
+        q.wait_for_selector('.sheet.in')
+        ways[name] = [x.split('\n')[0] for x in q.locator('.sheet .seg button').all_inner_texts()]
+        if agent:
+            ok('and Safari says why', 'In Safari, Spotify' in q.locator('.sheet').inner_text())
+        q.context.close()
+    ok(
+        'Spotify is offered where it plays whole songs, and not in Safari',
+        'Spotify' in ways['Chrome'] and 'Spotify' not in ways['Safari'] and 'Apple Music' in ways['Safari'],
+        ways,
+    )
     # ---- light and dark ----
     p.goto(B + '/settings')
     p.locator('.seg button', has_text='Light').click()

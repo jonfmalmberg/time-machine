@@ -107,6 +107,13 @@ for k, s in list(songs.items()) + list(releases.items()):
             bad('credit to nobody', k, c['artist'])
         if c['role'] not in ('main', 'featured', 'with'):
             bad('credit role', k, c['role'])
+    N = [
+        arts[a]['name'].casefold()
+        for c in s.get('credits', [])
+        if (a := c['artist'] if isinstance(c, dict) else c) in arts
+    ]
+    if len(set(N)) < len(N):
+        bad('one name twice on a song', k, f'{s.get("title")}: {", ".join(N)}')
 same = collections.defaultdict(list)
 for k, s in songs.items():
     shape(k, s['title'], 'title')

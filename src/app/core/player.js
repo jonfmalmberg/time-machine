@@ -31,10 +31,12 @@ export const hold = signal(false); // while songs are judged one by one, a silen
    a service  the whole songs that service has; the others are passed over
    'preview'  half a minute of each
    Nobody has chosen yet (null): the globe plays previews, which start at once, and the first list that is played makes it 'auto'. */
-/* A phone plays whole songs inside a page from YouTube alone: there Spotify gives thirty seconds and Apple ninety, member or not. */
+/* A phone plays whole songs inside a page from YouTube alone: there Spotify gives thirty seconds and Apple ninety, member or not. In
+   Safari Spotify's player gives thirty seconds on a computer too (its own script asks `isSafari`, read on 24 December 2026). */
 const ua = navigator.userAgent;
 export const HAND = /iP(hone|ad|od)|Android/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1);
-export const PLAYERS = HAND ? ['youtube'] : ['youtube', 'spotify', 'apple'];
+export const SAFARI = /Safari\//.test(ua) && !/Chrom|Android|CriOS|FxiOS|Edg|OPR/.test(ua);
+export const PLAYERS = HAND ? ['youtube'] : SAFARI ? ['youtube', 'apple'] : ['youtube', 'spotify', 'apple'];
 export const WAYS = ['auto', ...PLAYERS, 'preview'];
 const old = get('full', null); // the setting of 23 December: '' or a service, with previews for what it lacked
 if (old !== null) {
@@ -297,7 +299,7 @@ async function start(i, soft = false, pick = false, so = '') {
   const url = await source(s);
   if (my !== token) return;
   if (!url) {
-    const v = !hold.value && has('youtube', s) && (await numberAt('youtube', s));
+    const v = has('youtube', s) && (await numberAt('youtube', s));
     if (my !== token) return;
     return v ? whole('youtube', v, s, true) : mute(s, i, soft, pick);
   }
@@ -384,10 +386,13 @@ async function numberAt(kind, s) {
     shopOf(),
   ));
 }
+let asked = false; // to sign in at Spotify: once a visit
 const PIECE = [40, 30]; // where a video is played in place of a preview: from here, and for so long
 export const piece = signal(false); // it is such a piece that plays
+let inside = false; // and it has begun: the player still names the old place for a moment after it was stopped or sent back
 function whole(kind, id, s, part = false) {
   piece.value = part;
+  inside = false;
   if (via.value && via.value !== kind) W.pause(via.value);
   for (const a of A) a.pause();
   batch(() => {
@@ -403,8 +408,9 @@ W.listen((kind, what, t, n) => {
   if (what === 'time' && piece.value) {
     t -= PIECE[0];
     n = PIECE[1];
-    if (t < 0) return;
-    if (t >= n) {
+    if (t < 0 || (t >= n && !inside)) return;
+    inside = t < n;
+    if (!inside) {
       W.pause(kind);
       what = 'ended';
     }
@@ -415,7 +421,16 @@ W.listen((kind, what, t, n) => {
         length.value = n;
         progress.value = Math.min(1, t / n);
       });
-    if (kind === 'spotify' && t > 1 && n > 40) member.value = true;
+    if (kind === 'spotify' && t > 1) {
+      if (n > 40) member.value = true;
+      else if (n > 0 && !asked) {
+        asked = true;
+        toast('Spotify plays only thirty seconds until you sign in there', [
+          'Sign in',
+          () => window.open('https://open.spotify.com/', '_blank', 'noopener'),
+        ]);
+      }
+    }
     return tick(t);
   }
   if (what === 'blocked') {
@@ -425,7 +440,8 @@ W.listen((kind, what, t, n) => {
     return toast('Tap the video to start it');
   }
   if (what === 'ended') {
-    if (after(at.value) >= 0) return next(true);
+    if (hold.value && again++ < 1) return whole(kind, now.value.yt, now.value, true);
+    if (!hold.value && after(at.value) >= 0) return next(true);
     return batch(() => {
       playing.value = waiting.value = false;
       progress.value = 0;
@@ -548,6 +564,7 @@ export function toggle() {
     return;
   }
   if (via.value) {
+    if (piece.value && !playing.value && !progress.value) return start(at.value, false, true, only); // it was over
     playing.value ? W.pause(via.value) : W.play(via.value);
     playing.value = !playing.value;
     waiting.value = false;

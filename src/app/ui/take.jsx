@@ -117,10 +117,10 @@ function Tube({ list, doc }) {
     <>
       <p class="sub" style="margin:16px 4px 16px">
         {V.length === S.length
-          ? `YouTube has all ${plural(S.length, 'song')}. They open there as one list, whole songs, no account needed.`
+          ? `All ${plural(S.length, 'song')} have a video. They open there as one list, whole songs, no account needed.`
           : V.length
-            ? `YouTube has ${V.length} of the ${plural(S.length, 'song')}. They open there as one list, no account needed.`
-            : 'None of these songs has a video we know of.'}
+            ? `We know a video of ${V.length} of the ${plural(S.length, 'song')}. They open there as one list, no account needed. A playlist in YouTube Music finds the others by name.`
+            : 'We know no video of these songs. A playlist in YouTube Music finds them by name.'}
       </p>
       <div class="stack">
         {rows.map((R, i) => (

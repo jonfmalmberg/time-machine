@@ -1,5 +1,5 @@
 {
- "note": "Songs that stood under the wrong one of two artists with one name, where no catalogue settles it. [title, whose it was, whose it is], artists by their first eight signs at MusicBrainz. Under stay are those a rule would move wrongly. By hand, after Deezer had named the other one; 33_twins.py reads it.",
+ "note": "Songs that stood under the wrong one of two artists with one name, where no catalogue settles it. [title, whose it was, whose it is], artists by their first eight signs at MusicBrainz. Under stay are those a rule would move wrongly, under not those who are credited and had no part in it, under country where somebody is from when MusicBrainz says it only in words. By hand; 33_twins.py and 39_namesakes.py read it.",
  "songs": [
   ["How Deep Is Your Love", "3ea50b79", "bac7f942"],
   ["Tonto", "aa114151", "31445b1e"],
@@ -18,10 +18,61 @@
   ["Should've Been Me", "e77c1703", "b1cfbd77"],
   ["Yeah Yeah", "d161f97e", "8003cec5"],
   ["T.I.N.A.", "4ddb8322", "d08b68b3"],
-  ["I'm Still in Love with You", "68be8273", "d2461c0a"]
+  ["I'm Still in Love with You", "68be8273", "d2461c0a"],
+  ["Just the Two of Us", "7b674b02", "fd1a2d9d"],
+  ["Sad Sweet Dreamer", "0d2ae2cd", "e8916411"],
+  ["Romeo", "bd1180c4", "7ca0e014"],
+  ["Hallelujah", "5673ce85", "ab59e540"],
+  ["My Boyfriend's Back", "06e4547a", "359e1d48"],
+  ["Say a Little Prayer", "c3aff0da", "7512259c"],
+  ["J'ai faim de toi", "54e6b4e4", "94c3961d"],
+  ["Baby Love", "ecaa332e", "0888209e"],
+  ["Last Chance", "311dc522", "593ce7c1"],
+  ["Michael", "c685765c", "5bf05dd4"],
+  ["Cotton Fields", "c685765c", "5bf05dd4"],
+  ["Asia Minor", "f64ac507", "76717222"],
+  ["Barnum and Bailey's Favorite", "e6b770d2", "e61da5fd"],
+  ["Tijuana", "f053e984", "d923a8be"],
+  ["Ain't No Stoppin' Us", "cce9ace8", "5e6942c4"],
+  ["Mr. Summertime", "ce666c40", "30204bb1"],
+  ["White Horses", "63f2624e", "468ab365"],
+  ["Oh Julie", "5b31cb95", "f7fcba0c"],
+  ["Para llenarme de ti", "152c7865", "5c5aae76"],
+  ["Sømanden og stjernen", "77db7b1e", "08e2eb48"],
+  ["잊혀진 계절 (Ichyeojin gyejeol)", "aa62f973", "eb767701"],
+  ["Bamboogie", "82cb9ad1", "5279fa97"],
+  ["Strange Love", "447f6316", "646e65eb"],
+  ["Hymn", "2cf020ab", "a9d2230a"],
+  ["Making Up Again", "c5393047", "4d4ab11e"]
  ],
  "stay": [
   ["Ibiza", "777cf761"],
   ["Hooked on a Feeling", "71f23212"]
+ ],
+ "not": [
+  ["Monkey Spanner", "f93bac9e"],
+  ["Monkey Spanner", "efe20b1a"],
+  ["Double Barrel", "f93bac9e"],
+  ["Double Barrel", "efe20b1a"],
+  ["Race with the Devil", "4507dabf"],
+  ["Love Changes Everything", "e555f0c3"],
+  ["El rancho 'e la Cambicha", "dbe1d6c8"],
+  ["Es preferible", "ff1d5d24"],
+  ["Es preferible", "03e76712"],
+  ["תותים", "1bac0f84"]
+ ],
+ "country": [
+  ["18dab8bf", "PT"],
+  ["1a9975e8", "BR"],
+  ["e407647c", "GB"],
+  ["c32428cd", "ZA"],
+  ["24a3d957", "GB"],
+  ["cdd2d811", "DE"],
+  ["47b8b8d3", "US"],
+  ["5a3634fe", "IT"],
+  ["646e65eb", "IT"],
+  ["7512259c", "GB"],
+  ["d923a8be", "US"],
+  ["76717222", "US"]
  ]
 }
