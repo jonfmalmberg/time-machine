@@ -13,7 +13,7 @@
 {"song":"s_neb19gk6e4","scope":"c:FI:2010s","role":"foreign","scene":"pop","confidence":"h"},
 {"song":"s_9r5gm6tqz9","scope":"c:FI:2010s","role":"foreign","scene":"dance","confidence":"h"},
 {"song":"s_k2dxb55rth","scope":"c:FI:2010s","role":"foreign","scene":"dance","confidence":"m"},
-{"song":"s_f3mtqjxqgh","scope":"c:FI:2010s","role":"foreign","scene":"pop","confidence":"h"},
+{"song":"s_5sxsdrgkrj","scope":"c:FI:2010s","role":"foreign","scene":"pop","confidence":"h"},
 {"song":"s_c2hxn1m86n","scope":"c:FI:2012","role":"foreign","rank":1,"evidence":["e_tww33nd71s"],"scene":"","quote":"Euphoria","check":{"result":"found","date":"2026-11-24"},"chart_pos":1,"chart":"year-end chart","origin":{"artist":"Loreen","country":["SE"],"evidence":"e_wcmddgftgr"}},
 {"song":"s_xs90z6hfnz","scope":"c:FI:2012","role":"charted","rank":2,"evidence":["e_tww33nd71s"],"scene":"","quote":"Frontside Ollie","check":{"result":"found","date":"2026-11-24"},"chart_pos":2,"chart":"year-end chart"},
 {"song":"s_pgwzqwtwp2","scope":"c:FI:2012","role":"foreign","rank":3,"evidence":["e_tww33nd71s"],"scene":"","quote":"Ai Se Eu Te Pego","check":{"result":"found","date":"2026-11-24"},"chart_pos":3,"chart":"year-end chart","origin":{"artist":"Michel Teló","country":["BR"],"evidence":"e_s7xg14mkjt"}},

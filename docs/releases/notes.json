@@ -1,6 +1,63 @@
 {
  "rounds": [
   {
+   "id": "2026-12-23f",
+   "date": "2026-12-23",
+   "title": "A complete library, each song once, and history told from Africa",
+   "note": "",
+   "items": [
+    {
+     "id": "library",
+     "asked": "We want our song data up to date. We want strong and complete song library.",
+     "did": "559,063 songs by 68,419 artists, up from 388,200 this afternoon. New are the best known songs of everyone the world's encyclopedias write about, artists of 60 countries that had stayed thin, named one by one, and songs that exist only from a stage, as half of Brazil's hits of the last fifteen years do. A duet is found under everyone who sings it. Of 600 songs that people everywhere would expect, 586 are there.",
+     "test": "Search for songs you would expect, and tell me what is missing.",
+     "href": "/search"
+    },
+    {
+     "id": "once",
+     "asked": "",
+     "did": "Each song is there once. About 3,460 stood twice, the famous ones most often, because catalogues keep every pressing apart: Sweet Dreams beside Sweet Dreams (Are Made of This). Links to the ones that went lead to the one that stayed.",
+     "test": "",
+     "href": "/search?q=sweet%20dreams"
+    },
+    {
+     "id": "concert",
+     "asked": "",
+     "did": "The concert hall and the opera are in: 2,270 works, each in the recording people play most, with the composer first and the year it was written. They are found by the names people use, such as Moonlight Sonata, Für Elise or Nessun dorma. Songs can be filtered to before 1900.",
+     "test": "Search for a piece the way you would say it.",
+     "href": "/library/songs?d=1"
+    },
+    {
+     "id": "genres",
+     "asked": "I just want to confirm what happened with the genres that needed to be placed.",
+     "did": "101 of them have a place in the tree now, 788 in all, and 371 names of small branches wait in Admin, Songs. Of the 48 genres that had no song, one is left. Dance labels that only came from a remix are gone from about 1,200 pop songs; Beautiful Day had been trance.",
+     "test": "",
+     "href": "/tree"
+    },
+    {
+     "id": "africa",
+     "asked": "We keep music history aspect and globe.",
+     "did": "The history can be read a third way: told from Africa, in nine chapters with 58 songs. 282 genres tell how they came about, up from 121, each naming the articles it rests on.",
+     "test": "",
+     "href": "/history/africa"
+    },
+    {
+     "id": "whole",
+     "asked": "Many songs don't have link Apple or YouTube.",
+     "did": "54,976 songs can play whole from YouTube, up from 18,947. Each was checked: it is still there, and its owner lets other sites show it.",
+     "test": "",
+     "href": ""
+    },
+    {
+     "id": "ask",
+     "asked": "",
+     "did": "The first page has a card for asking for a playlist. When the site's own agent has used up its free allowance for the day it says so, and the list it makes by rule has improved: neighbours count only where people hear the same music, and a run in the morning is a list for running.",
+     "test": "",
+     "href": "/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-23e",
    "date": "2026-12-23",
    "title": "Search that keeps up with an agent, better years, and more history",

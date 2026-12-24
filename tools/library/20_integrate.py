@@ -7,7 +7,7 @@ Nothing already recorded from a checked source is overwritten. Songs already in 
 import sys, array, bisect, collections, gc, itertools, math, re, time, os
 import pypinyin
 from common import *
-from styles import Styles
+from styles import Styles, afrobeats, concert_only, drop_odd, remixed
 
 sys.path.append(os.path.join(REPO, 'tools'))
 from site_data import fold  # as the site's search compares titles
@@ -31,6 +31,8 @@ if os.environ.get('TM_FRESH'):
 old_arts = {k for k, a in arts.items() if a.get('added') != 'catalogue'}
 songs = {k: v for k, v in songs.items() if k in old_songs}
 arts = {k: v for k, v in arts.items() if k in old_arts}  # a rerun rebuilds what an earlier run added
+for s in songs.values():  # and so are the other singers it credited the old songs to
+    s['credits'] = [c for i, c in enumerate(s['credits']) if i == 0 or c['artist'] in arts]
 known_mb = {a: r['mb'] for a, r in arts.items() if r.get('mb')}
 for r in arts.values():
     for f in ('mb', 'country', 'city', 'born', 'ended', 'alias', 'person', 'apple'):
@@ -40,14 +42,16 @@ say('library', len(songs), 'songs', len(arts), 'artists')
 # ---- who is who ----
 mb_of = dict(known_mb)
 info = {}
-for j in lines('artists_mb.jsonl'):
+for j in matched():
     mb_of[j['id']] = j['mb']
 KEEP = json.load(open(os.path.join(CACHE, 'c1_artists.json')))
 want = set(mb_of.values()) | set(KEEP)
+p = os.path.join(CACHE, 'joint_artists.txt')  # whoever stands beside a chosen artist in a credit (step 10)
+BESIDE = {int(l) for l in open(p)} if os.path.exists(p) else set()
 num = {}
 for l in open(os.path.join(CACHE, 'mb_artist_country.tsv'), encoding='utf-8'):
     i, m, n, c, b, e, t, _ = (l.rstrip('\n').split('\t') + [''])[:8]
-    if m in want:
+    if m in want or int(i) in BESIDE:
         info[m] = {
             'i': int(i),
             'n': n.replace('\u2010', '-').replace('\u2011', '-'),
@@ -75,6 +79,12 @@ if os.path.exists(p):
     CANON = dict(l.split() for l in open(p))
 heard_by = lambda L: max((max(rpop.get(x, 0), rpop.get(CANON.get(x), 0)) for x in L), default=0)
 say('artists known', len(info), 'recordings with listeners', len(rpop))
+# worked out here for every title, line by line, so that three million recordings need not stay in memory
+HEARD = array.array('I', (heard_by(j[5]) for j in lines('c2_titles.jsonl')))
+HEARD_MB = {j['mb']: heard_by([j['mb']]) for j in lines('songs_mb.jsonl') if j.get('mb')}
+del rpop, CANON
+gc.collect()
+say('titles', len(HEARD))
 # artists of ours that had no match before: the same name and at least one title in common with an artist the catalogue brings
 byname = collections.defaultdict(set)
 for m in KEEP:
@@ -83,7 +93,7 @@ for m in KEEP:
 mine = collections.defaultdict(set)
 for s in songs.values():
     for c in s['credits']:
-        if c['artist'] not in mb_of and norm(arts.get(c['artist'], {}).get('name', '')) in byname:
+        if c['artist'] in arts and c['artist'] not in mb_of and norm(arts[c['artist']]['name']) in byname:
             mine[c['artist']].add(key(s['title']))
 want2 = {info[m]['i']: m for a in mine for m in byname[norm(arts[a]['name'])]}
 tk = collections.defaultdict(set)
@@ -288,6 +298,41 @@ for o in info.values():
             o['c'] = p['c']
             if 'city' in p:
                 o['city'] = p['city']
+# Whoever still has no country is from where the members are from, or the person behind the name: System F is Ferry Corsten.
+kind_ = {l.split('\t')[0]: l.split('\t')[6] for l in open(DUMP + 'link_type', encoding='utf-8')}
+type_ = {}
+for l in open(DUMP + 'link', encoding='utf-8'):
+    r = l.split('\t', 2)
+    if kind_.get(r[1]) in ('member of band', 'is person'):
+        type_[r[0]] = r[1]
+behind = collections.defaultdict(list)
+for l in open(DUMP + 'l_artist_artist', encoding='utf-8'):
+    r = l.split('\t', 4)
+    if r[1] in type_ and int(r[3]) in num and not info[num[int(r[3])]]['c']:
+        behind[int(r[3])].append(int(r[2]))
+need_ = {p for L in behind.values() for p in L}
+home_ = {}
+for l in open(os.path.join(CACHE, 'mb_artist_country.tsv'), encoding='utf-8'):
+    r = l.split('\t', 4)
+    if int(r[0]) in need_ and r[3] in CS:
+        home_[int(r[0])] = r[3]
+found_ = 0
+for i, L in behind.items():
+    c = collections.Counter(home_[p] for p in L if p in home_).most_common(1)
+    if c:
+        info[num[i]]['c'] = c[0][0]
+        found_ += 1
+del kind_, type_, behind, need_, home_
+say('from where their members are', found_)
+found_ = 0
+for j in lines('wd_home.jsonl'):  # step 29
+    if j['c'] in CS and j['mb'] in info and not info[j['mb']]['c']:
+        info[j['mb']]['c'] = j['c']
+        found_ += 1
+say('from where Wikidata says', found_)
+for j in json.load(open(REPO + '/data/homes.json', encoding='utf-8'))['artists']:
+    if j['mb'] in info:
+        info[j['mb']]['c'] = j['country']
 # the name in Latin letters, where the artist's own name is written in another script
 ali = collections.defaultdict(list)
 for l in open(DUMP + 'artist_alias', encoding='utf-8'):
@@ -308,12 +353,27 @@ say('living elsewhere', len(moved_home), sorted(moved_home, reverse=True)[:40])
 say('cities', sum('city' in o for o in info.values()), 'latin names', len(ali))
 
 # ---- the services ----
+# An artist's list at a service also has other people's songs with the artist as a guest. "Mirror" in Lil Wayne's list is Bobby V's as
+# well as his own, so a title alone does not say which is meant: the service has to name the artist as one who made it.
+GUEST = 2000  # added to the place of a song that is somebody else's
+
+
+def own_songs(m, *names):
+    """Says of the names a service writes beside a song whether this artist is among them."""
+    N = {f' {norm(x)} ' for x in (*names, info[m]['n'], info[m].get('al')) if x and norm(x)}
+    told = {}
+
+    def own(who):
+        if who not in told:
+            w = f' {norm(who)} '
+            told[who] = any(n in w for n in N)
+        return told[who]
+
+    return own
+
+
 BAD = re.compile(
     r'karaoke|tribute|made famous|in the style of|originally performed|cover version|8.?bit|lullaby|ringtone|music box',
-    re.I,
-)
-LIVE = re.compile(
-    r'\b(live|vivo|directo|unplugged|remix|mix|instrumental|acoustic|demo|version|edit|sped up|slowed|nightcore|a cappella|acapella)\b|ライブ|现场|現場|伴奏',
     re.I,
 )
 apple = {}  # mb id -> {title key: (order, track)}: the track to play, a studio version before a live one
@@ -330,8 +390,25 @@ for f in ('apple_src1.tsv', 'apple_src2.tsv'):
             m = mb_of.get(who) or (who if who in info else None)
             if m:
                 src[a] = m
+
+
+class Track(str):
+    """What Apple says of a song: number, artwork, sound, style, year, length, and whom it names. One text instead of seven objects,
+    as there are two million of them."""
+
+    __slots__ = ()
+
+    def __getitem__(self, i):
+        v = self.split('\t')[i]
+        return int(v) if i in (0, 5) else v
+
+
 seen = 0
-by_ap = {}  # Apple's song -> whom Apple names, and the year of the release
+S_mb = {j['s']: j for j in lines('songs_mb.jsonl')}
+BY_MB = {
+    int(j['ap'][0].split(':')[0]) for j in S_mb.values() if j.get('ap')
+}  # songs of Apple's that MusicBrainz links to
+by_ap = {}  # Apple's song -> whom Apple names, and the year of the release: for the songs we link to, not for the millions of others
 apple_id = {}  # the artist's own number at Apple: an iPhone may look up an artist's songs, though it may not search
 for f in ('apple_artists.jsonl', 'apple_artists2.jsonl'):
     for j in lines(f):
@@ -341,40 +418,75 @@ for f in ('apple_artists.jsonl', 'apple_artists2.jsonl'):
         apple_id[m] = max((len(j['t']), int(j['a'])), apple_id.get(m, (0, 0)))
         d = apple.setdefault(m, {})
         alone = collections.Counter(t[2] for t in j['t'] if t[2]).most_common(1)[0][0]
+        own = own_songs(m, j.get('n'))
+        if sum(own(t[2] or '') for t in j['t']) < 0.1 * len(j['t']):
+            own = own_songs(m, j.get('n'), alone)  # a name we do not know the artist by
         for k, t in enumerate(j['t']):
             if not t[1] or BAD.search((t[1] or '') + ' ' + (t[3] or '')):
                 continue
             x = key(t[1])
-            ap_pos[m][x] = min(k, ap_pos[m].get(x, 999))
-            by_ap[t[0]] = (t[2] or '', int((t[4] or '0')[:4] or 0))
+            if t[0] in BY_MB:
+                by_ap[t[0]] = (t[2] or '', int((t[4] or '0')[:4] or 0))
+            mine_too = own(t[2] or '')
+            if mine_too:
+                ap_pos[m][x] = min(k, ap_pos[m].get(x, 999))
             # the artist's own version before a live one, or one with a guest: Tina Turner's, not Kygo's
-            p = k + (40 if LIVE.search(t[1]) else 0) + (0 if t[6] else 500) + (25 if t[2] != alone else 0)
+            p = k + (40 if other_take(t[1]) else 0) + (0 if t[6] else 500) + (25 if t[2] != alone else 0)
+            p += 0 if mine_too else GUEST
             if x not in d or p < d[x][0]:
-                d[x] = (p, [t[0], art_ref(t[7]), prev_ref(t[6]), t[5] or '', (t[4] or '')[:4], t[8] or 0])
+                d[x] = (
+                    p,
+                    Track(
+                        '\t'.join(
+                            map(
+                                str,
+                                (
+                                    t[0],
+                                    art_ref(t[7]),
+                                    prev_ref(t[6]),
+                                    t[5] or '',
+                                    (t[4] or '')[:4],
+                                    t[8] or 0,
+                                    t[2] or '',
+                                ),
+                            )
+                        )
+                    ),
+                )
                 seen += 1
 say('apple artists', len(apple), 'titles', seen)
-dz_top = {}
-by_dz = {}  # Deezer's song -> whom Deezer names
+dz_top = {}  # mb id -> {title key: (plays, Deezer's song, whom Deezer names)}
+by_dz = {}  # Deezer's song -> whom Deezer names, for the songs we link to
 dsrc = {}
 p = os.path.join(CACHE, 'deezer_src2.tsv')
 if os.path.exists(p):
     for l in open(p):
         d, m = l.split()
         dsrc[d] = m
-for j in lines('deezer_top.jsonl'):
-    m = dsrc.get(j['d'])
-    if not m:
-        continue
+DZ_GUEST = -2e6  # added to the plays of a song that is somebody else's
+
+
+def dz_list(m, L):
     d = dz_top.setdefault(m, {})
-    for t in j['t']:
+    own = own_songs(m)
+    if L and sum(own(t[2] or '') for t in L) < 0.1 * len(L):
+        own = own_songs(m, collections.Counter(t[2] for t in L if t[2]).most_common(1)[0][0])
+    for t in L:
         if not t[1] or BAD.search(t[1] + ' ' + (t[5] or '')):
             continue
         x = key(t[1])
-        by_dz[t[0]] = t[2] or ''
-        dz_rank[m][x] = max(t[3] or 0, dz_rank[m].get(x, 0))
-        r = (t[3] or 0) - (300000 if LIVE.search(t[1]) else 0)
+        mine_too = own(t[2] or '')
+        if mine_too:
+            dz_rank[m][x] = max(t[3] or 0, dz_rank[m].get(x, 0))
+        r = (t[3] or 0) - (300000 if other_take(t[1]) else 0) + (0 if mine_too else DZ_GUEST)
         if x not in d or r > d[x][0]:
-            d[x] = (r, t[0])
+            d[x] = (r, t[0], sys.intern(t[2] or ''))
+
+
+for j in lines('deezer_top.jsonl'):
+    m = dsrc.get(j['d'])
+    if m and m in info:
+        dz_list(m, j['t'])
 found_fans = {}
 cover = {}  # cover: Deezer song -> its album picture
 for f in ('deezer_found.jsonl', 'deezer_pics.jsonl'):
@@ -382,28 +494,26 @@ for f in ('deezer_found.jsonl', 'deezer_pics.jsonl'):
         if not j.get('d'):
             continue
         m = j['m']
+        if m not in info:
+            continue
         dsrc.setdefault(str(j['d']), m)
-        d = dz_top.setdefault(m, {})
         if j.get('fans'):
             found_fans[m] = max(found_fans.get(m, 0), j['fans'])
-        for t in j['t']:
-            if t[6]:
+        dz_list(m, j['t'])
+wanted = {v[1] for d in dz_top.values() for v in d.values()}
+for f in ('deezer_found.jsonl', 'deezer_pics.jsonl'):
+    for j in lines(f):
+        for t in j.get('t') or ():
+            if t[6] and t[0] in wanted:
                 cover[t[0]] = t[6]
-            if not t[1] or BAD.search(t[1] + ' ' + (t[5] or '')):
-                continue
-            x = key(t[1])
-            by_dz[t[0]] = t[2] or ''
-            dz_rank[m][x] = max(t[3] or 0, dz_rank[m].get(x, 0))
-            r = (t[3] or 0) - (300000 if LIVE.search(t[1]) else 0)
-            if x not in d or r > d[x][0]:
-                d[x] = (r, t[0])
+del wanted
 from rapidfuzz import fuzz
 
 DZ_ASKED = {j['s']: j['c'] for j in lines('deezer_songs.jsonl') if j.get('c')}
 
 
 def dz_match(title, names, found):
-    """Of Deezer's answers for one song, the one with this title by this artist: (id, how much it is played), or None."""
+    """Of Deezer's answers for one song, the one with this title by this artist: (id, how much it is played, whom it names), or None."""
     t = core(title)
     best = None
     for c in found or ():
@@ -418,9 +528,9 @@ def dz_match(title, names, found):
         a = norm(c['a'])
         as_ = max(fuzz.token_set_ratio(a, n) if len(a) > 2 else 100 * (a == n) for n in names)
         if ts >= 84 and as_ >= 80:
-            v = ts + as_ + (c['r'] or 0) / 1e5 - (12 if LIVE.search(c['t']) and not LIVE.search(title) else 0)
+            v = ts + as_ + (c['r'] or 0) / 1e5 - (12 if other_take(c['t']) and not other_take(title) else 0)
             if best is None or v > best[0]:
-                best = (v, c['id'], c['r'] or 0)
+                best = (v, c['id'], c['r'] or 0, c['a'] or '')
     return best and best[1:]
 
 
@@ -498,6 +608,13 @@ def fame(m, rank=0, users=0, n=0, order=None, title='', sid=None):
 EAST = set('CN TW HK MO SG JP KR KP VN TH KH LA MM IN PK BD LK NP ID MY PH MN'.split())
 
 
+# What is known of a title: listeners, releases and year in one number. There are three million of them.
+pack = lambda u, n, y: u << 28 | min(n, 65535) << 12 | (y or 0)
+heard_ = lambda v: v >> 28
+times_ = lambda v: v >> 12 & 65535
+since_ = lambda v: v & 4095
+
+
 def best_known(m):
     """An artist's title keys, best known first. Five lists are asked at once: Apple's order, plays on Deezer, listeners on
     ListenBrainz, how often a title was released, and the charts. A place near the top of any of them counts for much, a low place
@@ -509,14 +626,14 @@ def best_known(m):
     lists = (
         sorted((k for k in S if k in A), key=lambda k: A[k]),
         sorted((k for k in S if D.get(k, 0) > 0), key=lambda k: -D[k]),
-        sorted((k for k in S if S[k][0]), key=lambda k: -S[k][0]),
-        sorted((k for k in S if S[k][1] > 1), key=lambda k: -S[k][1])[:80],
+        sorted((k for k in S if heard_(S[k])), key=lambda k: -heard_(S[k])),
+        sorted((k for k in S if times_(S[k]) > 1), key=lambda k: -times_(S[k]))[:80],
         sorted(C, key=lambda k: C[k], reverse=True),
     )
     v = collections.Counter()
     for n_, L in enumerate(lists):
         for i, k in enumerate(L):
-            new = n_ < 2 and S.get(k, (0, 0, 0))[2] >= NOW - 1  # what is new is played most, for now
+            new = n_ < 2 and since_(S.get(k, 0)) >= NOW - 1  # what is new is played most, for now
             v[k] += w[n_] / (6 + i) * (0.7 if new else 1)
     return [k for k, _ in v.most_common()]
 
@@ -533,6 +650,19 @@ if os.path.exists(p):
         m, L = l.rstrip('\n').split('\t')
         if m in info:
             DGS[m] = [(x.rpartition(':')[0], int(x.rpartition(':')[2])) for x in L.split('|')]
+
+# ---- who plays a genre that tags do not know, from Wikidata and the genres' own articles (step 26) ----
+PLAYS = collections.defaultdict(list)
+for m, g, _ in lines('genre_artists.jsonl'):
+    if m in info and g in ST.G and g not in ST.world:
+        PLAYS[m].append(g)
+
+
+def and_known(g, m, cc, y):
+    """The genres of a song, and one its artist is known for, if the song is of the right country and age and there is room."""
+    more = [x for x in PLAYS.get(m, ()) if x not in g and ST.fits(x, cc, y) >= 1]
+    return [*g[:2], more[0]] if more else g
+
 
 # ---- first years from Wikidata, for what MusicBrainz has no date of, or only that of a reissue ----
 WD = {}  # (artist, title key) -> (year, whether the page names several performers: then the year is that of the first of them)
@@ -565,6 +695,8 @@ def wiki_year(m, K, y):
     yw, shared = min(L)
     if not plausible(info[m], yw) or (shared and y and y - yw > 3):
         return 0
+    if yw == y - 1:
+        return 0  # when it was written or announced: Killer Queen is of 1974 and Ticket to Ride of 1965
     return yw
 
 
@@ -665,7 +797,6 @@ by_session = {}  # which of the new songs took their year from there
 ASKED = {j['s']: j['r'] for j in lines('apple_songs.jsonl')}
 
 # ---- songs already in the library ----
-S_mb = {j['s']: j for j in lines('songs_mb.jsonl')}
 media = {}
 first = {}
 before = {r['song']: r for r in rows('data/media/*.json')}
@@ -674,7 +805,7 @@ for r in rows('data/links/c/*/*.json'):
     if len(p) == 4:
         first[r['song']] = min(first.get(r['song'], 9999), int(p))
 stat = collections.Counter()
-SIG = collections.defaultdict(dict)  # artist -> title key -> (listeners, releases, year)
+SIG = collections.defaultdict(dict)  # artist -> title key -> listeners, releases and year, packed
 CHART = collections.defaultdict(dict)  # artist -> title key -> (charts it was on, best place)
 made_by = {}  # song -> (artist, title key), for the order of an artist's songs
 used = collections.defaultdict(set)  # mb artist id -> title keys the library already holds
@@ -686,6 +817,12 @@ NOT = re.compile(r'colspan|rowspan|\{\{|\}\}|\[\[|<ref|</|\[\d+\]|^\W*(unknown|t
 def country_of(a):
     m = mb_of.get(a)
     return info[m]['c'] if m in info and info[m]['c'] in CS else ''
+
+
+def names_one(s, who):
+    """Whether a service's line of names has one of the artists a song is credited to."""
+    w = f' {norm(who)} '
+    return any(f' {norm(arts[c["artist"]]["name"])} ' in w for c in s['credits'] if c['artist'] in arts)
 
 
 for k, s in songs.items():
@@ -702,25 +839,29 @@ for k, s in songs.items():
     am = ms[0] if ms else None
     for m in ms:
         A = min((apple[m][k_] for k_ in KK if k_ in apple.get(m, {})), default=None, key=lambda v: v[0])
+        if A and A[0] >= GUEST and not names_one(s, A[1][6]):
+            A = None
         if A:
             am = m
             order = A[0]
             break
     if not A and ASKED.get(k):
         r = ASKED[k]
-        A = (None, [r[0], art_ref(r[7]), prev_ref(r[6]), r[5] or '', (r[4] or '')[:4], r[8] or 0])
+        A = (None, [r[0], art_ref(r[7]), prev_ref(r[6]), r[5] or '', (r[4] or '')[:4], r[8] or 0, r[2] or ''])
     if A:
         o.update({'ap': A[1][0], 'art': A[1][1], 'prev': A[1][2]})
+        by_ap[o['ap']] = (A[1][6], int(A[1][4] or 0))
     D = dz_song.get(k)
     if not D:
         for m in ms:
             hit = [dz_top[m][k_] for k_ in KK if k_ in dz_top.get(m, {})]
-            if hit:
-                r, i = max(hit)
-                D = (i, max(r, 0))
+            if hit and (max(hit)[0] > DZ_GUEST / 2 or names_one(s, max(hit)[2])):
+                r, i, w = max(hit)
+                D = (i, max(r, 0), w)
                 break
     if D:
         o['dz'] = D[0]
+        by_dz[D[0]] = D[2]
     elif x.get('dz'):
         o['dz'] = int(x['dz'][0])
     if not o.get('art') and o.get('dz') in cover:
@@ -770,17 +911,19 @@ for k, s in songs.items():
         else:
             s.pop('released', None)
     cc = next((country_of(c['artist']) for c in s['credits'] if country_of(c['artist'])), '')
-    u = heard_by([x['mb']]) if x.get('mb') else 0
+    u = HEARD_MB.get(x.get('mb'), 0)
     o['pop'] = fame(am, D[1] if D else 0, u, x.get('n', 0), order, s['title'], k)
     if am:
         kk = next((q for q in KK if q in ap_pos.get(am, {}) or q in dz_rank.get(am, {})), kk)
         made_by[k] = (am, kk)
-        SIG[am][kk] = (u, x.get('n', 0), y or 0)
+        SIG[am][kk] = pack(u, x.get('n', 0), y)
         if CH_S[k]:
             CHART[am][kk] = max(CHART[am].get(kk, (0, 0)), (CH_S[k], -PEAK[k]))
     style = (x.get('tags') or [], atags.get(am) or [])
     label = A[1][3] if A else ''
     g = (ST.fine(*style, cc, y, label) or ST.fine([], DGS.get(am) or [], cc, y, label)) if not s.get('genre') else []
+    if not s.get('genre'):
+        g = and_known(g, am, cc, y)
     if g:
         o['g'] = g
     o['b'] = ST.broad(*style, label) or ST.broad([], DGS.get(am) or [], label)
@@ -852,7 +995,7 @@ def year_of(m, j, A, D):
         if person and b and y - b > 66:  # mostly the year of a reissue
             if said and ((A and A[0] < 12) or yw == y or (D and D[0] > 500000 and y > 2004)):
                 return y, 6
-            return None
+            return 0, 0  # it is taken without a year, if it is well known
         if person and b and y - b > 52:
             return y, 4 if said else 14
         return y, 0 if b else 3
@@ -861,7 +1004,27 @@ def year_of(m, j, A, D):
     return None
 
 
-for a_, J in itertools.groupby(lines('c2_titles.jsonl'), key=lambda j: j[0]):
+LONG = set('EG LB SY IQ JO PS SA KW BH AE QA OM YE MA TN DZ LY SD IN PK BD IR AF AZ'.split())  # as in step 10
+FAMOUS = collections.defaultdict(
+    dict
+)  # artist -> title key -> year: songs with an article in eight Wikipedias or more (step 27)
+for _, names, who, y, _ in lines('wd_famous.jsonl'):
+    if not y and len(who) > 3:
+        continue  # an old song that many have sung, and nothing says which of them made it known
+    for t in names:
+        for k in {*keys(t), key(re.sub(r'\s*\([^()]*\)$', '', t))}:
+            for m, _ in who:
+                FAMOUS[m][k] = y or 0
+
+
+def famous(m, k, y):
+    """Whether everybody should find this song here. The article names those who sang it later as well: the year tells them apart."""
+    w = FAMOUS[m].get(k) if m in FAMOUS else None
+    return w is not None and (not w or not y or abs(y - w) < 4)
+
+
+JOINT = {}  # (artist, title key) -> everyone credited, by number; guests with a minus
+for a_, J in itertools.groupby(enumerate(lines('c2_titles.jsonl')), key=lambda x: x[1][0]):
     m = num.get(a_)
     if not m or (info[m]['c'] and info[m]['c'] not in CS) or not any(c.isalnum() for c in info[m]['n']):
         continue
@@ -869,23 +1032,29 @@ for a_, J in itertools.groupby(lines('c2_titles.jsonl'), key=lambda j: j[0]):
     J = list(J)
     if i['t'] == '1' and i['b'] >= 1980:
         # some artists are entered with the year they began as their year of birth
-        early = sum(0 <= j[4] - i['b'] < 9 and (j[1] in ap_pos[m] or j[1] in dz_rank[m]) for j in J if j[4])
+        early = sum(0 <= j[4] - i['b'] < 9 and (j[1] in ap_pos[m] or j[1] in dz_rank[m]) for _, j in J if j[4])
         if early > 2:
             i['b'] = 0
-    for j in J:
+    for line, j in J:
         k, t, n = j[1], j[2], j[3]
         if not k or SKIPN.match(k) or NOT.search(t) or not any(c.isalnum() for c in t):
             continue
+        if len(j) > 7:
+            JOINT[(m, k)] = j[7]
         A = apple.get(m, {}).get(k)
+        if A and A[0] >= GUEST:
+            A = None
         D = dz_top.get(m, {}).get(k)
-        if A and A[1][5] and not 50000 < A[1][5] < 960000:
+        if D and D[0] < DZ_GUEST / 2:
+            D = None
+        if A and A[1][5] and not 50000 < A[1][5] < (5400000 if i['c'] in LONG else 960000):
             if not D:
                 continue
             A = None
-        u = heard_by(j[5])
+        u = HEARD[line]
         if A or D or u or n > 1:
-            o = SIG[m].get(k, (0, 0, 0))
-            SIG[m][k] = (max(o[0], u), max(o[1], n), o[2] or j[4])
+            o = SIG[m].get(k, 0)
+            SIG[m][k] = pack(max(heard_(o), u), max(times_(o), n), since_(o) or j[4])
         if sq(k) in near[m] or sq(norm(t)) in near[m] or any(sq(q) in near[m] for q in keys(t)):
             continue
         y = year_of(m, j, A, D)
@@ -898,9 +1067,9 @@ for a_, J in itertools.groupby(lines('c2_titles.jsonl'), key=lambda j: j[0]):
         f = fame(m, max(D[0], 0) if D else 0, u, n, A[0] if A else None, t)
         if TRANSLATED.search(t) and not i['b'] and f < 35:
             continue
-        if not (A or D) and n < 5 and (f < 12 or u < 2):
+        if not (A or D) and n < 5 and (f < 12 or u < 2) and not famous(m, k, y[0]):
             continue  # nobody would take it, and there are hundreds of thousands of them
-        T[i['c']].append((f - y[1], m, k, t, y[0], A, D, j[5][0], tuple(j[6][:8]), u, n))
+        T[i['c']].append((f - y[1], m, k, t, y[0], A, D, line, 0, u, n, i['c']))
 say('candidate titles', sum(map(len, T.values())))
 WD.clear(), DG.clear(), OLD.clear(), OLD_N.clear()  # the machine has eight gigabytes for all of this
 gc.collect()
@@ -947,7 +1116,7 @@ for cc, L in T.items():
     cap = BIG.get(cc, 84)
     sound = sum(1 for x in L if x[5] or x[6])
     for x in L:
-        f, m, k, t, y, A, D, mb, rec, u, n = x
+        f, m, k, t, y, A, D, _, _, u, n, _ = x
         d = y // 10 * 10
         if d < 1900 or XMAS.search(t):
             continue  # with no year it belongs to no decade; the second pass may still take it
@@ -968,7 +1137,7 @@ for cc, L in T.items():
         ad[(m, d)] += 1
         ay[(m, y)] += 1
         tot[m] += 1
-        newS.append(x + (cc,))
+        newS.append(x)
         per[cc] += 1
 say('first pass', len(newS))
 # Second pass: whoever is well known, in the world or at home, brings the songs they are known for, whatever the country's list already
@@ -976,8 +1145,8 @@ say('first pass', len(newS))
 newS_of = collections.defaultdict(list)
 for x in newS:
     newS_of[x[1]].append(x)
-WELL_KNOWN = 52
-ranked = sorted(info, key=lambda m: -pop.get(m, 0))
+WELL_KNOWN = 50
+ranked = sorted((m for m in info if m in want), key=lambda m: -pop.get(m, 0))
 R1 = {m: i for i, m in enumerate(ranked)}
 R2 = {}
 k_ = collections.Counter()
@@ -990,7 +1159,7 @@ STEP = lambda r, S: next((n for lim, n in S if r < lim), 0)
 
 def target(m):
     return max(
-        STEP(R1[m], ((100, 44), (400, 34), (1500, 22), (5000, 13), (12000, 8), (22000, 4))),
+        STEP(R1[m], ((100, 50), (400, 40), (1500, 28), (5000, 18), (12000, 12), (22000, 8))),
         STEP(R2[m], ((6, 24), (20, 16), (60, 9), (150, 5), (400, 3)))
         if info[m]['c'] in WEST
         else STEP(R2[m], ((8, 60), (30, 38), (90, 20), (200, 10), (450, 5))),
@@ -1001,13 +1170,14 @@ cand = collections.defaultdict(dict)
 for cc, L in T.items():
     for x in L:
         if x[5] or x[6]:
-            cand[x[1]][x[2]] = x + (cc,)
+            cand[x[1]][x[2]] = x
 was = collections.defaultdict(
     set
 )  # what an earlier version of the library had stays, as long as it is still a candidate
 for k, m in published.items():
     was[m].add(k)
 why = collections.Counter()
+left_out = collections.Counter()  # how well known the songs are that were not taken
 for m, L in cand.items():
     t = target(m)
     have = {x[2] for x in newS_of[m]}
@@ -1018,8 +1188,10 @@ for m, L in cand.items():
             continue
         f = x[0]
         if XMAS.search(x[3]):
-            ok = f >= 52 and xmas < 2 and 'christmas'
+            ok = (f >= 46 and xmas < 4 and 'christmas') or (famous(m, k, x[4]) and 'an article in many languages')
             xmas += bool(ok)
+        elif famous(m, k, x[4]):
+            ok = 'an article in many languages'
         elif f < 14 or (not x[4] and f < 34 and i > t / 3):  # without a year only what is well known, there or anywhere
             ok = False
         else:
@@ -1032,10 +1204,14 @@ for m, L in cand.items():
             newS.append(x)
             per[x[-1]] += 1
             why[ok] += 1
+        elif f >= 30:
+            left_out[int(f) // 3 * 3] += 1
 say(
     'new songs',
     len(newS),
     dict(why),
+    'not taken, by how well known',
+    sorted(left_out.items()),
     'countries',
     len(per),
     'dropped without sound',
@@ -1053,27 +1229,28 @@ most = collections.Counter()
 for cc, L in T.items():
     for x in L:
         most[x[1]] = max(most[x[1]], x[10])
-        if not (x[5] or x[6]) and x[4] and x[10] >= 5 and (x[1], x[2]) not in chosen:
-            silent[x[1]].append(x + (cc,))
+        if not (x[5] or x[6]) and x[4] and (x[1], x[2]) not in chosen and (x[10] >= 5 or famous(x[1], x[2], x[4])):
+            silent[x[1]].append(x)
 quiet = collections.Counter()
 ask_dz = []
 for m, L in silent.items():
     t = target(m)
-    if t < 5:
-        continue
     L.sort(key=lambda x: -x[10])
-    for i, x in enumerate(L[: 2 + (t >= 9) + 2 * (t >= 22)]):
-        if x[10] < 0.3 * most[m]:
+    F = [x for x in L if famous(m, x[2], x[4])]
+    L = [x for x in L if x not in F and x[10] >= 5] if t >= 5 else []
+    for i, x in enumerate(F + L[: 2 + (t >= 9) + 2 * (t >= 22)]):
+        i -= len(F)
+        if i >= 0 and x[10] < 0.3 * most[m]:
             break
         sid = new_id('s', m, x[2])
         names = [norm(n) for n in (info[m]['n'], info[m].get('al')) if n]
         ask_dz.append({'s': sid, 't': x[3], 'a': info[m]['n']})
         D = dz_match(x[3], names, DZ_ASKED.get(sid))
         if D:  # asked for by name (step 16)
-            D = (D[1], D[0])
+            D = (D[1], D[0], D[2])
             newS.append((fame(m, D[0], x[9], x[10], None, x[3]), *x[1:6], D, *x[7:]))
             quiet['found by name'] += 1
-        elif i < 2 and t >= 9 and x[10] >= max(8, 0.6 * most[m]):
+        elif i < 0 or (i < 2 and t >= 9 and x[10] >= max(8, 0.6 * most[m])):
             newS.append(x)
             quiet['still silent'] += 1
 json.dump(ask_dz, open(os.path.join(CACHE, 'quiet_need.json'), 'w'), ensure_ascii=False)
@@ -1090,10 +1267,16 @@ newS = L_
 del L_, seen_, silent, cand
 T.clear(), apple.clear(), dz_top.clear(), DZ_ASKED.clear()  # the chosen titles carry what they need with them
 gc.collect()
+place_ = {x[7]: i for i, x in enumerate(newS)}  # line of c2_titles.jsonl -> song
+for line, j in enumerate(lines('c2_titles.jsonl')):
+    i = place_.get(line)
+    if i is not None:
+        newS[i] = (*newS[i][:7], j[5][0], array.array('i', j[6][:8]).tobytes(), *newS[i][9:])
+del place_
 # streaming addresses and tags for the chosen recordings
 rid = {}
 for n_, x in enumerate(newS):
-    for r in x[8]:
+    for r in array.array('i', x[8]):
         rid[r] = n_
 U = collections.defaultdict(lambda: collections.defaultdict(list))
 for l in open(os.path.join(CACHE, 'mb_rec_url.tsv')):
@@ -1141,7 +1324,7 @@ g_n = 0
 for n_, x in enumerate(newS):
     f, m, k, t, y, A, D, mb, rec, u, n, cc = x
     sid = new_id('s', m, k)
-    t = t.replace('\u2010', '-').replace('\u2019', "'")
+    t = plain_title(t).replace('\u2010', '-').replace('\u2019', "'")
     if sid in songs:
         continue
     songs[sid] = {
@@ -1154,8 +1337,10 @@ for n_, x in enumerate(newS):
     o = {'mb': mb, 'pop': max(1, f)}
     if A:
         o.update({'ap': A[1][0], 'art': A[1][1], 'prev': A[1][2]})
+        by_ap[o['ap']] = (A[1][6], int(A[1][4] or 0))
     if D:
         o['dz'] = D[1]
+        by_dz[D[1]] = D[2]
     if not o.get('art') and o.get('dz') in cover:
         o['art'] = 'dz:' + cover[o['dz']]
     q = U.get(n_, {})
@@ -1169,7 +1354,7 @@ for n_, x in enumerate(newS):
         o['ap'] = int(q['a'][0].split(':')[0])
     style = (RTG[n_].most_common(10) if n_ in RTG else [], AT.get(m, []))
     label = A[1][3] if A else ''
-    g = ST.fine(*style, cc, y, label) or ST.fine([], DGS.get(m) or [], cc, y, label)
+    g = and_known(ST.fine(*style, cc, y, label) or ST.fine([], DGS.get(m) or [], cc, y, label), m, cc, y)
     if g:
         o['g'] = g
         g_n += 1
@@ -1177,6 +1362,25 @@ for n_, x in enumerate(newS):
     media[sid] = {a: b for a, b in o.items() if b}
     made_by[sid] = (m, k)
 say('library now', len(songs), 'new with a genre', g_n)
+# A song by several is credited to all of them, in the order of the record's own credit: "I Remember" is Kaskade's and deadmau5's.
+n_joint = 0
+for k, s in songs.items():
+    if len(s['credits']) != 1:
+        continue
+    a = s['credits'][0]['artist']
+    m = mb_of.get(a)
+    J = next(
+        (JOINT[(m, q)] for q in ([made_by[k][1]] if k in made_by else []) + keys(s['title']) if (m, q) in JOINT), ()
+    )
+    for i in J:
+        x = num.get(abs(i))
+        if x and x != m:
+            b = artist_id(x)
+            if b not in {c['artist'] for c in s['credits']}:
+                s['credits'].append({'artist': b, 'role': 'featured' if i < 0 else 'main'})
+    n_joint += len(s['credits']) > 1
+JOINT.clear()
+say('credited to several', n_joint, 'artists now', len(arts))
 # a song nobody labelled is filed as most of its artist's songs are
 B_of = collections.defaultdict(collections.Counter)
 for k, s in songs.items():
@@ -1238,6 +1442,9 @@ for k, o in media.items():
         for f in ('ap', 'dz', 'mb'):
             if o.get(f):
                 shared[(f, o[f], sq(core(songs[k]['title'])))].append(k)
+        if len(songs[k]['credits']) > 1:
+            who = ' '.join(sorted(c['artist'] for c in songs[k]['credits']))
+            shared[('who', who, sq(core(songs[k]['title'])))].append(k)
 into, muted = {}, 0
 
 
@@ -1247,20 +1454,35 @@ def end(k):
     return k
 
 
+def fold(a, b):
+    """The second song becomes part of the first."""
+    for g, v in media[b].items():
+        media[a].setdefault(g, v)
+    media[a]['pop'] = max(media[a].get('pop', 0), media[b].get('pop', 0))
+    if not year_(a) and year_(b):
+        songs[a]['released'] = songs[b]['released']
+    if not songs[a].get('genre') and songs[b].get('genre'):
+        songs[a].update({g: songs[b][g] for g in ('genre', 'genre_basis') if songs[b].get(g)})
+    into[b] = a
+    del songs[b], media[b]
+    made_by.pop(b, None)
+
+
 for (f, i, _), L in sorted(shared.items(), key=lambda x: str(x[0])):
     L = list(dict.fromkeys(map(end, L)))
     if len(L) < 2:
         continue
     R, ry = by_ap.get(i, ('', 0)) if f == 'ap' else (by_dz.get(i, ''), 0)
+    same = lambda k: f == 'who' or media[k].get(f) == i
     L.sort(key=lambda k: (songs[k].get('added') == 'catalogue', -CH_S[k], -fit(k, R), -media[k].get('pop', 0), k))
     for b in L[1:]:
         a = L[0]
-        if a not in songs or b not in songs or media[a].get(f) != i or media[b].get(f) != i:
+        if a not in songs or b not in songs or not same(a) or not same(b):
             continue
         both = {c['artist'] for c in songs[a]['credits']} & {c['artist'] for c in songs[b]['credits']}
         apart = abs(year_(a) - year_(b)) if year_(a) and year_(b) else 0
         cats = songs[a].get('added') == songs[b].get('added') == 'catalogue'
-        if f == 'mb' and not both and apart > 1:
+        if (f == 'mb' and not both and apart > 1) or (f == 'who' and apart > 3):
             continue
         if apart > 3 and not (cats and R and fit(a, R) >= 1 and fit(b, R) >= 1):
             # two versions: the sound stays with the one the service names, or whose year is nearer
@@ -1285,16 +1507,30 @@ for (f, i, _), L in sorted(shared.items(), key=lambda x: str(x[0])):
             }
             songs[a]['credits'] = [first_[x] for x in sorted(dict.fromkeys(told), key=lambda x: place_[x])]
             songs[a]['credits'][0] = {**songs[a]['credits'][0], 'role': 'main'}
-        for g, v in media[b].items():
-            media[a].setdefault(g, v)
-        media[a]['pop'] = max(media[a].get('pop', 0), media[b].get('pop', 0))
-        if not year_(a) and year_(b):
-            songs[a]['released'] = songs[b]['released']
-        if not songs[a].get('genre') and songs[b].get('genre'):
-            songs[a].update({g: songs[b][g] for g in ('genre', 'genre_basis') if songs[b].get(g)})
-        into[b] = a
-        del songs[b], media[b]
-        made_by.pop(b, None)
+        fold(a, b)
+# one song under titles that no rule would join, written down by hand
+for r in json.load(open(os.path.join(REPO, 'data', 'same_song.json'), encoding='utf-8')):
+    A_ = {a for a, x in arts.items() if norm(x['name']) == norm(r['artist'])}
+    T_ = {sq(core(x)) for x in (r['title'], *r['also'])}
+    L = [k for k, s in songs.items() if s['credits'] and s['credits'][0]['artist'] in A_ and sq(core(s['title'])) in T_]
+    L.sort(key=lambda k: (songs[k].get('added') == 'catalogue', -CH_S[k], -media[k].get('pop', 0), k))
+    for b in L[1:]:
+        fold(L[0], b)
+    if L:
+        songs[L[0]].update(title=r['title'], released={'year': r['year'], 'source': 'by hand'})
+# the same people and the same title are one song, however far the years on record are apart. The earlier year is the song's, unless
+# far fewer people know that recording: then it was somebody else's idea of the song
+twice = collections.defaultdict(list)
+for k, s in songs.items():
+    twice[frozenset(c['artist'] for c in s['credits']), norm(s['title']).replace(' ', '')].append(k)
+for (_, x), L in twice.items():
+    if len(L) > 1 and x:
+        L.sort(key=lambda k: (songs[k].get('added') == 'catalogue', -CH_S[k], -media[k].get('pop', 0), k))
+        a = L[0]
+        for b in L[1:]:
+            if 0 < year_(b) < year_(a) and media[b].get('pop', 0) >= 0.7 * media[a].get('pop', 0):
+                songs[a]['released'] = songs[b]['released']
+            fold(a, b)
 if into:
     for p in glob.glob(REPO + '/data/links/*/**/*.json', recursive=True):
         L = list(rows(os.path.relpath(p, REPO)))
@@ -1371,7 +1607,7 @@ for a, r in arts.items():
     for k, v in (
         ('country', i['c'] if i['c'] in CS else ''),
         ('born', i['b']),
-        ('ended', i['e']),
+        ('ended', i['e'] if i['e'] >= i['b'] else 0),
         ('apple', apple_id.get(m, (0, 0))[1]),
         ('alias', other),
     ):
@@ -1433,6 +1669,19 @@ used_ = {c['artist'] for s in songs.values() for c in s['credits']} | {
 for a in [a for a in arts if a not in used_]:
     del arts[a]
 
+for j in json.load(open(REPO + '/data/not_genre.json', encoding='utf-8'))['artists']:
+    for k, x in songs.items():
+        if (
+            k in media
+            and arts[x['credits'][0]['artist']].get('mb') == j['mb']
+            and set(media[k].get('g', ())) & set(j['not'])
+        ):
+            media[k]['g'] = [g for g in media[k]['g'] if g not in j['not']] or [j['genre']]
+say('genres of the concert hall taken from other songs', concert_only(songs, media))
+say('Afrobeat told from Afrobeats', afrobeats(songs, media, arts))
+shown = {(r['song'], r['scope'][2:]) for r in rows('data/links/g/*.json') if r.get('song')}
+say('dance genres that came with a remix', remixed(songs, media, shown))
+say('genres that do not go with the filing taken out', drop_odd(media.values()))
 shard('songs', songs.values(), 'id')
 shard('artists', arts.values(), 'id')
 shard('media', ({'song': k, **v} for k, v in media.items()), 'song')

@@ -237,7 +237,12 @@ async function about(path, env) {
               t: 'Music history, told from China',
               d: 'Nine short chapters, from the scholar’s strings to the internet, with the songs playing as you read.',
             }
-          : { t: 'How music moved', d: 'Eleven short chapters, with the songs playing as you read.' },
+          : b === 'africa'
+            ? {
+                t: 'Music history, told from Africa',
+                d: 'Nine short chapters, from the griots of Mali to amapiano, with the songs playing as you read.',
+              }
+            : { t: 'How music moved', d: 'Eleven short chapters, with the songs playing as you read.' },
       tree: { t: 'The family tree of music', d: 'Every genre, what it came from and what it led to.' },
       connect: { t: 'Connect your own agent', d: 'Let Claude or another assistant make playlists here with you.' },
       life: { t: 'A life in songs', d: 'Say where you lived and when, and hear it.' },

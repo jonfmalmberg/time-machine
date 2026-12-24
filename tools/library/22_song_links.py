@@ -59,7 +59,7 @@ for l in open(DUMP + 'recording', encoding='utf-8'):
     i = int(r[0])
     if (i not in link and i not in pair) or int(r[3]) not in credit:
         continue
-    odd = bool(OTHER.search(r[2]) or OTHER.search(r[5]))
+    odd = other_take(r[2]) or bool(OTHER.search(r[5]))
     if odd:
         continue
     video = r[6] == 't'

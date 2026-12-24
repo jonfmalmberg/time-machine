@@ -17,7 +17,7 @@
 {"song":"s_gq7s42dba2","scope":"c:JP:1960s","role":"foreign","scene":"pop","confidence":"m"},
 {"song":"s_6g4vbmynsx","scope":"c:JP:1960s","role":"foreign","scene":"rock","confidence":"m"},
 {"song":"s_xbczfs6dft","scope":"c:JP:1960s","role":"foreign","scene":"pop","confidence":"h"},
-{"song":"s_bpdk1g6mmd","scope":"c:JP:1960s","role":"foreign","scene":"ballad","confidence":"m"},
+{"song":"s_hzctv0cypx","scope":"c:JP:1960s","role":"foreign","scene":"ballad","confidence":"m"},
 {"song":"s_dwesxccjq6","scope":"c:JP:1960s","role":"foreign","scene":"rock","confidence":"h"},
 {"song":"s_xpw1p2fyxx","scope":"c:JP:1961","role":"foreign","rank":1,"evidence":["e_pqhd52scg6"],"scene":"","quote":"Greenfields","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","led_from":"January","origin":{"artist":"The Brothers Four","country":["US"],"evidence":"e_0v0s641pp3"}},
 {"song":"s_64w7bfas9s","scope":"c:JP:1961","role":"foreign","rank":2,"evidence":["e_pqhd52scg6"],"scene":"","quote":"The Green Leaves of Summer","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","led_from":"February","origin":{"artist":"The Brothers Four","country":["US"],"evidence":"e_0v0s641pp3"}},
@@ -40,12 +40,12 @@
 {"song":"s_p6g5ff2x7f","scope":"c:JP:1968","role":"charted","rank":11,"evidence":["e_0c8sjjg5nf"],"scene":"","quote":"Massachusetts","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"April 1"},
 {"song":"s_1830t12npv","scope":"c:JP:1968","role":"charted","rank":12,"evidence":["e_0c8sjjg5nf"],"scene":"","quote":"Ima wa Shiawasekai","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"December 16"},
 {"song":"s_qte8fevmwz","scope":"c:JP:1969","role":"charted","rank":1,"evidence":["e_13g369bvcj"],"scene":"","quote":"Kinjirareta Koi","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":12,"led_from":"June 14"},
-{"song":"s_97bb4f3nxt","scope":"c:JP:1969","role":"charted","rank":2,"evidence":["e_13g369bvcj"],"scene":"","quote":"Blue Light Yokohama","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":9,"led_from":"February 10"},
+{"song":"s_g67nxpyb7z","scope":"c:JP:1969","role":"charted","rank":2,"evidence":["e_13g369bvcj"],"scene":"","quote":"Blue Light Yokohama","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":9,"led_from":"February 10"},
 {"song":"s_pssxepemwj","scope":"c:JP:1969","role":"charted","rank":3,"evidence":["e_13g369bvcj"],"scene":"","quote":"Yoake no Scat","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":8,"led_from":"April 14"},
 {"song":"s_awk5m40krc","scope":"c:JP:1969","role":"charted","rank":4,"evidence":["e_13g369bvcj"],"scene":"","quote":"Kuroneko no Tango","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":7,"led_from":"November 10"},
 {"song":"s_5d1rcvasch","scope":"c:JP:1969","role":"charted","rank":5,"evidence":["e_13g369bvcj"],"scene":"","quote":"Ikebukuro no Yoru","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":6,"led_from":"September 8"},
 {"song":"s_2xyddk0n39","scope":"c:JP:1969","role":"charted","rank":6,"evidence":["e_13g369bvcj"],"scene":"","quote":"Koi no Kisetsu","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":3,"led_from":"January 6"},
 {"song":"s_jtrdpyca0z","scope":"c:JP:1969","role":"charted","rank":7,"evidence":["e_13g369bvcj"],"scene":"","quote":"Ningyō no Ie","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":3,"led_from":"October 20"},
 {"song":"s_j8m8yqdcy3","scope":"c:JP:1969","role":"charted","rank":8,"evidence":["e_13g369bvcj"],"scene":"","quote":"Namida no Kisetsu","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"February 3"},
-{"song":"s_1qbv15pn9v","scope":"c:JP:1969","role":"charted","rank":9,"evidence":["e_13g369bvcj"],"scene":"","quote":"Minatomachi Blues","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"June 9"}
+{"song":"s_9whwnztpsj","scope":"c:JP:1969","role":"charted","rank":9,"evidence":["e_13g369bvcj"],"scene":"","quote":"Minatomachi Blues","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","weeks":1,"led_from":"June 9"}
 ]

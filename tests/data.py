@@ -2,7 +2,7 @@
 """The music data against its own rules (docs/ARCHITECTURE.md, "The data"). Standard library only.
 Prints every breach and exits non-zero if there is one.   python3 tests/data.py"""
 
-import collections, glob, json, os, re, sys, unicodedata
+import collections, glob, json, os, re, subprocess, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(ROOT, 'data')
@@ -113,6 +113,10 @@ for k, s in songs.items():
     y = (s.get('released') or {}).get('year')
     if y is not None and not year(y):
         bad('year out of range', k, y)
+    if s.get('written') is not None and not year(s['written'], 600):  # the recitation of the Quran is the oldest
+        bad('written in no year', k, s['written'])
+    if s.get('work') and not re.fullmatch(r'Q\d+', s['work']):
+        bad('work without a number', k, s['work'])
     if s.get('genre') and s['genre'] not in G:
         bad('song in no genre', k, s['genre'])
     same[(frozenset(c['artist'] for c in s['credits']), fold(s['title']))].append(k)
@@ -124,7 +128,8 @@ for (a, t), L in same.items():
             f'{songs[L[0]]["title"]} ({", ".join(arts[x]["name"] for x in a if x in arts)}) is also {", ".join(L[1:])}',
         )
 for k, a in arts.items():
-    shape(k, a['name'], 'name')
+    if a['name'] != '!!!':  # a band from Sacramento
+        shape(k, a['name'], 'name')
     if k not in pointed:
         bad('artist without a song', k, a['name'])
     if a.get('country') and a['country'] not in C:
@@ -194,16 +199,30 @@ for p in glob.glob(f'{D}/links/*/*.json') + glob.glob(f'{D}/links/*/*/*.json'):
             bad('a list too long for one year', rel(p), f'{s} has {len(L)}')
 
 # ---- the history chapters and the moments ----
-for f in ('course.json', 'course_china.json'):
+for f in ('course.json', 'course_china.json', 'course_africa.json'):
     for i, c in enumerate(load(f)['chapters'], 1):
         if len(c.get('stops', [])) < 3:
             bad('chapter with hardly a song', f, f'chapter {i}')
         for s in c.get('stops', []):
             if 's_' + s['id'].replace('s_', '') not in songs:
-                bad('chapter plays no song', f, f'chapter {i}', s['id'])
+                bad('chapter plays no song', f'{f} chapter {i}', s['id'])
 for m in load('moments.json'):
     if m['c'] not in C or not year(m['y'], 1900) or (m.get('g') and m['g'] not in G):
         bad('moment nowhere', m['t'])
+
+# ---- what was there at the last commit is still there, or is known under another key ----
+git = lambda *a: subprocess.run(['git', *a], cwd=ROOT, capture_output=True, text=True)
+if git('diff', '--quiet', 'HEAD', '--', 'data/songs').returncode == 1:
+    then = set(
+        re.findall(r's_[0-9a-z]{10}', git('grep', '-ohE', '"id": ?"s_[0-9a-z]{10}"', 'HEAD', '--', 'data/songs').stdout)
+    )
+    lost = then - songs.keys() - load('moved.json')['songs'].keys()
+    if len(lost) > len(then) / 100:
+        bad(
+            'songs lost since the last commit',
+            f'{len(lost):,} of {len(then):,}',
+            'tools/library/35_put_back.py HEAD lists them',
+        )
 
 n = sum(map(len, B.values()))
 for r, L in sorted(B.items()):

@@ -1,7 +1,7 @@
 """Shared by the library tools. The raw downloads (MusicBrainz dump, Apple, Deezer and ListenBrainz answers) are large and
 live outside the repository, in the folder named by TM_CACHE; what the site needs from them is written into data/."""
 
-import json, glob, re, unicodedata, os, threading, time
+import array, collections, json, glob, re, unicodedata, os, threading, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
@@ -27,10 +27,119 @@ def lines(name):
                 pass
 
 
+def known(W):
+    """What MusicBrainz knows of (artist, title key): the first year of a recording of that title under that name, and who the artist is:
+    (id, country)."""
+    want = collections.defaultdict(set)
+    for a, k in W:
+        want[norm(a)].add(k)
+    credit, out, by = {}, {}, {}
+    for l in open(DUMP + 'artist_credit', encoding='utf-8'):
+        r = l.split('\t', 2)
+        n = norm(r[1])
+        if n in want:
+            credit[r[0]] = n
+    Y = array.array('H')
+    Y.frombytes(open(os.path.join(CACHE, 'rec_year.bin'), 'rb').read())
+    for l in open(DUMP + 'recording', encoding='utf-8'):
+        r = l.split('\t', 4)
+        n = credit.get(r[3])
+        if n and not other_take(r[2]):
+            for k in keys(r[2]):
+                if k in want[n]:
+                    by.setdefault(n, r[3])
+                    y = Y[int(r[0])]
+                    if y:
+                        out[n, k] = min(y, out.get((n, k), 9999))
+    first = {}  # credit -> the first artist named in it
+    for l in open(DUMP + 'artist_credit_name', encoding='utf-8'):
+        r = l.split('\t', 3)
+        if r[1] == '0':
+            first[r[0]] = r[2]
+    num = {first[c]: n for n, c in by.items()}
+    who = {}
+    for l in open(os.path.join(CACHE, 'mb_artist_country.tsv'), encoding='utf-8'):
+        r = l.split('\t', 4)
+        if r[0] in num:
+            who[num[r[0]]] = (r[1], r[3])
+    return out, who
+
+
+def deezer(path, rate, **q):
+    """Deezer's answer: a list or a record, None when it has no such thing. OSError when it does not answer."""
+    u = f'https://api.deezer.com/{path}' + ('?' + urllib.parse.urlencode(q) if q else '')
+    for i in range(6):
+        rate.wait()
+        try:
+            r = urllib.request.Request(u, headers={'User-Agent': 'world-music-time-machine/2.0'})
+            d = json.load(urllib.request.urlopen(r, timeout=25))
+            if 'error' not in d:
+                return d.get('data', d)
+            if d['error'].get('code') == 800:
+                return None
+        except (OSError, ValueError):
+            pass
+        time.sleep(2 + 2 * i)
+    raise OSError('Deezer does not answer')
+
+
+def matched():
+    """Who our artists are at MusicBrainz: by their songs and names (step 2), and under names charts give them (step 28)."""
+    yield from lines('artists_mb.jsonl')
+    yield from lines('artists_more.jsonl')
+
+
 JUNK = re.compile(
     r'\((?:[^()]*\b(?:remaster(?:ed)?|version|edit|mix|live|feat|ft|with|from|theme|soundtrack|mono|stereo|bonus|acoustic|radio|single|original|vivo|directo|remasteri[sz]\w*|versi[oó]n|versão|unplugged|sped up|slowed)\b[^()]*)\)|\[[^\]]*\]|\s-\s.*\b(?:remaster(?:ed)?|version|edit|mix|live|mono|stereo|radio|single|original|vivo|directo|remasteri[sz]\w*|versi[oó]n|versão|unplugged|sped up|slowed)\b.*$',
     re.I,
 )
+# Another take of a song says so beside its title: "Creep (Live)", "Creep - Acoustic", "Creep remix". In "Live Forever", "Enjoy the Silence"
+# and "Interlude for Two" those words are the song.
+_TAKE = (
+    r'(?:live|vivo|directo|remix|rmx|mix|mixed|karaoke|instrumental|demo|acoustic|a cappella|acapella|acappella|commentary|interview|'
+    r'rehearsal|outtake|alternate|extended|bonus|sessions?|unplugged|excerpt|reprise|intro|outro|interlude|skit|medley|chapter|take \d+|'
+    r'sped up|slowed|nightcore|8d|cover|dub|teaser|trailer|making of|reaction|snippet|preview)'
+)
+ASIDE = re.compile(
+    r'(?:[(\[（【](?![^)\]）】]*\b(?:i|you|we|me|my|your)\b)[^)\]）】]*|\s[-–—~]\s.*|\s/\s.*)\b' + _TAKE + r'\b', re.I
+)
+ANYWHERE = re.compile(
+    r'^\[|\b(?:remix|rmx|karaoke|megamix|medley|backing track|audiobook|hörbuch|kapitel|teil \d+|track \d+|dj mix|dub mix|club mix|'
+    r'extended (?:mix|version|edit)|live (?:at|from|version|session)|live \d{4}|(?:demo|instrumental|alternate|acoustic) (?:version|take|mix)|'
+    r'chapter (?:\d+|[ivx]+|one|two|three|four|five)|bwv|op\.? ?\d+|k\. ?\d+|no\. ?\d+ in|prelude (?:and|in|no|op)|prélude (?:en|et)|'
+    r'overture (?:to|from))\b|\b(?:overture|instrumental|reprise|excerpt)$|\w,? act [ivx]+\b|ライブ|カラオケ|现场|現場|演唱會|伴奏',
+    re.I,
+)
+ALONE = re.compile(
+    r'^(?:intro|outro|interlude|skit|prelude|overture|untitled|live|demo|instrumental|interview|commentary|session|bonus|reprise|chapter)'
+    r'(?:\W*(?:\d+|[ivx]+|no\W*\d+))?\W*$|^(?:intro|outro|interlude|skit|interview|commentary|overture|prelude)\s*[:#–-]',
+    re.I,
+)
+
+
+def other_take(t):
+    """Whether a title says that this is a live, remixed or otherwise different take, or no song at all."""
+    return bool(ASIDE.search(t) or ANYWHERE.search(t) or ALONE.match(t))
+
+
+_SORT = (
+    r'(?:(?:the |original |single |album |radio |lp |ep |video |film |movie |full(?:[- ]length)? |full band |band |long |short |main |clean |'
+    r'explicit |dirty |airplay |regular |standard |official |studio |digital |cd |uk |us |international |pop |mono |stereo |new |old |'
+    r'5\.1 |surround |vinyl |itunes originals |\d{1,4}(?:["″”]| ?-?inch)? )*(?:version|mix|edit|ver\.?|remaster(?:ed)?|remasteri[sz]ed|'
+    r'remasteris[eé]e?|remasterizad[oa]|mono|stereo|lp|single|album)(?: (?:in |en )?\d{4})?)'
+)
+PLAIN = re.compile(r'\s*[(\[]\s*' + _SORT + r'(?:\s*[/,–-]\s*' + _SORT + r')*\s*[)\]]\s*$', re.I)
+
+
+def plain_title(t):
+    """A title without "(single version)", "(2004 remaster)" and the like: they tell pressings apart, not songs. A remix keeps its name."""
+    while True:
+        n = PLAIN.sub('', t).strip()
+        if not n or n == t:
+            return t
+        t = n
+
+
 # What a chart page says where a week had no list, "Summer break - no chart", is not a song.
 NOTE = re.compile(r'\bno (?:chart|ranking|top \d+|information|data)\b', re.I)
 FEAT = re.compile(r'\s*[\(\[]?\b(?:feat\.?|ft\.?|featuring|con|duet with|with)\b.*$', re.I)
@@ -96,6 +205,32 @@ def first_year(L):
     if not Y:
         return 0, 0
     return Y[0], Y[1] if len(Y) > 1 and C[Y[0]] == 1 and Y[0] + 2 <= Y[1] <= Y[0] + 4 and C[Y[1]] >= 3 else 0
+
+
+def chosen():
+    """The artists of step 4 with the names and the titles they are known by, the most heard first:
+    [{'m': MusicBrainz id, 'a': [names], 'cc': country, 'k': [title keys]}]. A name in another script is joined by its Latin one."""
+    KEEP = json.load(open(os.path.join(CACHE, 'c1_artists.json')))
+    num = {v[0]: m for m, v in KEEP.items()}
+    also, K = {}, {}
+    for l in open(DUMP + 'artist_alias', encoding='utf-8'):
+        r = l.rstrip('\n').split('\t')
+        a = int(r[1])
+        if a in num and latin(r[2]) and not latin(KEEP[num[a]][1]):
+            best = (r[14] == 't') * 4 + (r[3][:2] == 'en') * 2 + (r[6] == '1')
+            also.setdefault(num[a], []).append((-best, len(r[2]), r[2]))
+    for j in lines('c2_titles.jsonl'):
+        if j[0] in num:
+            K.setdefault(num[j[0]], []).append(j[1])
+    return [
+        {
+            'm': m,
+            'a': list(dict.fromkeys([v[1], *(x[2] for x in sorted(also.get(m, ()))[:2])])),
+            'cc': v[2],
+            'k': K.get(m, []),
+        }
+        for m, v in sorted(KEEP.items(), key=lambda x: -x[1][6])
+    ]
 
 
 class Rate:

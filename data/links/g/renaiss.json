@@ -14,5 +14,6 @@
 {"song":"s_5qxf5egm8h","scope":"g:renaiss","role":"peak"},
 {"song":"s_5zj6628x9m","scope":"g:renaiss","role":"reference"},
 {"song":"s_cdmknxyrf7","scope":"g:renaiss","role":"reference"},
-{"song":"s_72wf44b9bg","scope":"g:renaiss","role":"near miss","belongs_to":"medpoly","reason":"Sacred polyphony, but 1300s open fifths, hocket and angular rhythm"}
+{"song":"s_72wf44b9bg","scope":"g:renaiss","role":"near miss","belongs_to":"medpoly","reason":"Sacred polyphony, but 1300s open fifths, hocket and angular rhythm"},
+{"song":"s_a86esa36df","scope":"g:renaiss","role":"peak"}
 ]

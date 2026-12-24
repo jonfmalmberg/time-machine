@@ -1,4 +1,5 @@
-/* How music moved, told twice: as it is usually told, and from China. Each chapter is a page to read with its songs playing. */
+/* How music moved, told three times: for the whole world, from China and from Africa. Each chapter is a page to read with its songs
+   playing. */
 import { load, core, genre, songInfo } from '../core/data.js';
 import { artUrl } from '../../shared/model.js';
 import { Top, Sec, SongRow, useLoad, Skeleton, PlayPair, Pic, Seg, Sources } from '../ui/kit.jsx';
@@ -11,16 +12,25 @@ import { useEffect } from 'preact/hooks';
 
 const COURSES = {
   world: {
+    name: 'The world',
     file: 'course.json',
     at: '/history/',
     key: i => i,
     lead: 'Eleven chapters, a few minutes each, with the songs playing as you read.',
   },
   china: {
+    name: 'China',
     file: 'course-china.json',
     at: '/history/china/',
     key: i => 'c' + i,
     lead: 'The same story from another place, in nine chapters. The jazz age is Shanghai’s, and for thirty years the songs live in Hong Kong and Taiwan.',
+  },
+  africa: {
+    name: 'Africa',
+    file: 'course-africa.json',
+    at: '/history/africa/',
+    key: i => 'a' + i,
+    lead: 'The same story from another place, in nine chapters. Records from Cuba come home as rumba, a lion hunt is sold for ten shillings, and new countries found orchestras.',
   },
 };
 const era = e => (e[0] < -400 ? `Before ${e[1]}` : e[1] > 5e8 ? `${e[0]} to now` : `${e[0]} to ${e[1]}`);
@@ -46,14 +56,14 @@ export function History({ from = 'world' }) {
       </div>
       <h1 class="big">How music moved</h1>
       <div style="margin:14px 0 0;max-width:400px">
+        <div class="cap" style="margin:0 0 6px">
+          Told from
+        </div>
         <Seg
           label="Told from"
           value={from}
           onChange={v => go(COURSES[v].at.replace(/\/$/, ''), { replace: true })}
-          options={[
-            ['world', 'As usually told'],
-            ['china', 'Told from China'],
-          ]}
+          options={Object.entries(COURSES).map(([k, c]) => [k, c.name])}
         />
       </div>
       <p class="lead" style="margin:16px 0 22px">

@@ -6,6 +6,11 @@ import { fold } from '../shared/model.js';
 const MODELS = ['@cf/openai/gpt-oss-120b', '@cf/openai/gpt-oss-20b'];
 /* What a word costs, in the units the daily allowance is counted in (10,000 a day): read, written. */
 const COST = { '@cf/openai/gpt-oss-120b': [0.031818, 0.068182], '@cf/openai/gpt-oss-20b': [0.018182, 0.027273] };
+/* Why the model gave nothing, for the room's record and its words: the allowance is used up, it was too slow, its answer held no list,
+   or the number of the error. */
+const because = (env, why) => {
+  if (env.meter) env.meter.why = why;
+};
 export async function ask(env, system, user, { max = 1500, tries = MODELS, effort = 'low' } = {}) {
   for (const m of tries) {
     try {
@@ -35,9 +40,13 @@ export async function ask(env, system, user, { max = 1500, tries = MODELS, effor
           .join('') ??
         '';
       const j = typeof t === 'object' ? t : json(t);
+      because(env, j ? '' : 'no list');
       if (j) return j;
     } catch (e) {
-      if (/4006|allocation|neurons/i.test(String(e?.message))) return null;
+      const t = String(e?.message),
+        out = /4006|allocation|neurons/i.test(t);
+      because(env, out ? 'allowance' : t === 'slow' ? t : t.match(/\d{4}/)?.[0] || 'error');
+      if (out) return null;
     }
   }
   return null;

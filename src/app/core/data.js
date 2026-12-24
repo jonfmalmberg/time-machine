@@ -218,17 +218,17 @@ export async function library(every) {
       throw e;
     },
   ));
-  if (every && L.total > L.n)
-    await (restP ||= load('lib2.json').then(
-      async k => {
-        if (k) await rows(L, k);
-        size.value = L.n;
-      },
-      () => {
-        restP = null;
-      },
-    ));
+  if (every && L.total > L.n) await (restP ||= rest(L).catch(() => (restP = null)));
   return L;
+}
+/* The files that follow, one after the other: what has arrived can be looked through already. */
+async function rest(L) {
+  while (L.parts > L.got) {
+    const k = await load(`lib${L.got + 1}.json`);
+    if (k) await rows(L, k);
+    L.got++;
+    size.value = L.n;
+  }
 }
 export async function dig(q, signal) {
   const r = await fetch('/api/find?q=' + encodeURIComponent(q), { signal });
@@ -258,12 +258,12 @@ function chunk(L, n) {
   );
 }
 function shelf(j) {
-  const an = j.artist.split('\n'),
-    alat = j.alias.split('\n'),
-    also = j.also.split('\n'),
-    aid = j.aid.split(' ');
+  const P = { n: 0, id: [], name: [], alias: [], cc: [], count: [], top: [], song: [], at: new Map() };
   const L = {
     n: 0,
+    got: 1, // files that have arrived, of `parts`
+    parts: j.parts,
+    hayA: [],
     ids: [],
     title: [],
     by: [],
@@ -278,18 +278,8 @@ function shelf(j) {
     ccs: j.ccs,
     word: '',
     words: j.words,
-    artists: {
-      n: an.length,
-      id: aid,
-      name: an,
-      alias: alat,
-      cc: j.acc,
-      count: j.acount,
-      top: j.atop,
-      song: new Int32Array(an.length).fill(-1),
-    },
+    artists: P,
   };
-  L.hayA = an.map((t, i) => [t, alat[i], also[i]].filter(Boolean).map(fold).join(' '));
   L.row = i => {
     const m = L.med[i],
       met = songs.get(L.ids[i]),
@@ -298,8 +288,8 @@ function shelf(j) {
         keep({
           id: L.ids[i],
           title: L.title[i],
-          artist: L.by[i].map(k => an[k]).join(', '),
-          aids: L.by[i].map(k => aid[k]),
+          artist: L.by[i].map(k => P.name[k]).join(', '),
+          aids: L.by[i].map(k => P.id[k]),
           year: L.year[i],
           genres: L.gen[i].map(k => j.genres[k]).filter(g => g[0] !== '~'),
           tags: L.gen[i].map(k => j.genres[k]),
@@ -330,8 +320,23 @@ function shelf(j) {
   };
   return L;
 }
-/* Adds songs a few thousand at a time, so the page stays smooth while the rest of the library arrives. */
+/* Adds artists and songs a few thousand at a time, so the page stays smooth while the rest of the library arrives. */
 async function rows(L, j) {
+  const P = L.artists,
+    [name, alias, also] = [j.artist, j.alias, j.also].map(x => x.split('\n')),
+    aid = j.aid ? j.aid.split(' ') : [];
+  for (let i = 0; i < aid.length; i++) {
+    if (i && i % 6000 === 0) await new Promise(r => setTimeout(r));
+    L.hayA.push([name[i], alias[i], also[i]].filter(Boolean).map(fold).join(' '));
+    P.at.set(aid[i], P.id.length);
+    P.id.push(aid[i]);
+    P.name.push(name[i]);
+    P.alias.push(alias[i]);
+    P.cc.push(j.acc[i]);
+    P.count.push(j.acount[i]);
+    P.top.push(j.atop[i]);
+    P.song.push(-1);
+  }
   const ids = j.id.split(' '),
     title = j.title.split('\n'),
     rom = j.rom.split('\n'),
@@ -341,7 +346,7 @@ async function rows(L, j) {
     L.hayT[at0 + i] = fold(title[i]) + (rom[i] ? ' ' + rom[i] : '');
     L.at.set(ids[i], at0 + i);
     const a = j.by[i][0];
-    if (a != null && L.artists.song[a] < 0) L.artists.song[a] = at0 + i;
+    if (a != null && P.song[a] < 0) P.song[a] = at0 + i;
   }
   for (const [k, v] of [
     ['ids', ids],
@@ -355,6 +360,7 @@ async function rows(L, j) {
     L[k] = at0 ? L[k].concat(v) : v;
   L.word += j.word;
   L.n = at0 + ids.length;
+  P.n = P.id.length;
 }
 /* A row from the library index may have no sound address yet; the song's own file has. */
 export async function fill(s) {
@@ -433,7 +439,7 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = [
         s,
         t === all
           ? rank(fold(s.title)) * 30 + s.pop
-          : whole(fold(s.artist)) || s.aids.some(a => named.has(L.artists.id.indexOf(a)))
+          : whole(fold(s.artist)) || s.aids.some(a => named.has(L.artists.at.get(a)))
             ? 74 + s.pop * 0.7
             : (t | m) === all && m !== all
               ? 60 + s.pop
@@ -441,16 +447,29 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = [
       ]);
     }
   S.sort((a, b) => b[1] - a[1]);
+  const far = new Map(); // artists of songs from the server, whom the page does not hold yet
+  for (const s of more) {
+    const N = s.aids.length > 1 ? s.artist.split(', ') : [s.artist];
+    if (N.length === s.aids.length)
+      s.aids.forEach((id, k) => {
+        if (L.artists.at.has(id) || mask(fold(N[k])) !== all) return;
+        const a = far.get(id) || { id, name: N[k], cc: k ? '' : s.cc, n: 0, pic: -1, art: s.art };
+        far.set(id, { ...a, n: a.n + 1, art: a.art || s.art });
+      });
+  }
   return {
     songs: S.slice(0, ns).map(x => (typeof x[0] === 'number' ? L.row(x[0]) : x[0])),
-    artists: A.slice(0, na).map(([i]) => ({
-      id: L.artists.id[i],
-      name: L.artists.name[i],
-      alias: L.artists.alias[i],
-      cc: L.ccs[L.artists.cc[i]] || '',
-      n: L.artists.count[i],
-      pic: L.artists.song[i],
-      art: more.find(s => s.art && s.aids.includes(L.artists.id[i]))?.art,
-    })),
+    artists: [
+      ...A.slice(0, na).map(([i]) => ({
+        id: L.artists.id[i],
+        name: L.artists.name[i],
+        alias: L.artists.alias[i],
+        cc: L.ccs[L.artists.cc[i]] || '',
+        n: L.artists.count[i],
+        pic: L.artists.song[i],
+        art: more.find(s => s.art && s.aids.includes(L.artists.id[i]))?.art,
+      })),
+      ...far.values(),
+    ].slice(0, na),
   };
 }

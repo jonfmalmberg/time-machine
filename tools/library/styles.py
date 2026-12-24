@@ -100,7 +100,10 @@ MAN = {
     'pop and chart': '',
     'alternative': 'altrock',
     'alternative pop': 'altpop indiepop',
-    'art pop': 'altpop',
+    'art pop': 'artpop',
+    'pub rock': 'pubrock australianpubrock',
+    'alternative rap': 'abstracthiphop',
+    'underground rap': 'abstracthiphop',
     'electronica': 'downtempo',
     'chillout': 'downtempo',
     'chill out': 'downtempo',
@@ -174,7 +177,7 @@ MAN = {
     'rock and indie': 'indierock',
     'psychedelic': 'psych',
     'experimental': '',
-    'instrumental hip hop': 'lofihiphop',
+    'instrumental hip hop': 'instrhiphop',
     'lo fi': 'lofihiphop',
     'celtic': 'celticfolk',
     'soundtrack': '',
@@ -320,13 +323,153 @@ WORLD_LANES = set(
     'rockt metalt punkindie jazzt anglopop ambientt downtempo idmt retrowave noise elecart discot houset technot electrot ukbass festbass rnbt hiphopt popsong angloamfolk countryt westart hymnody bluest jamaican'.split()
 )
 NOT_WORLD = set(
-    'finnishmetal norwegianblackmeta neuedeutscheharte neuedeutschewelle ruspostpunk discopolo popcorn budots israelipsytrance bretonmusic romanianfolk australiancountrya australianpubrock hunnu cajun celticfolk celticdance zarzuela nigerianreggae mento'.split()
+    'finnishmetal norwegianblackmeta neuedeutscheharte neuedeutschewelle ruspostpunk discopolo popcorn budots israelipsytrance bretonmusic romanianfolk australiancountrya australianpubrock hunnu cajun celticfolk celticdance zarzuela nigerianreggae mento danceband countryirish pubrock junkanoo'.split()
 )
 
 
 WIDE = set(
     'pop rock folk jazz blues country dance electronic electronica classical latin soul cool modern classic club marches songs song music dub hard industrial traditional gothic power mountain comedy chart party easy light mainstream urban regional desi greek hebrew turkish'.split()
 )
+
+
+# How a shop files a record as a whole says little about its style when it is one of these.
+VAGUE = {'holiday', 'soundtrack', 'kids', 'comedy', 'world', 'pop', 'gospel'}
+
+
+def drop_odd(media, least=40, share=0.005):
+    """Takes away genres that do not go with how the song is filed as a whole: hip hop for "A Bar Song (Tipsy)", trance for "Glamorous".
+    They come from tags given to an artist who also does something else, or who shares a name with somebody. A genre is odd for a song filed
+    as country when fewer than one in two hundred songs of that genre are filed so. A song whose genres are all odd keeps them, because then
+    it is the filing that is doubtful. Returns how many songs changed."""
+    of, both = collections.Counter(), collections.Counter()
+    for m in media:
+        if m.get('b') and m.get('g'):
+            of.update(m['g'])
+            both.update((m['b'], g) for g in m['g'])
+    n = 0
+    for m in media:
+        if m.get('b') and len(m.get('g', ())) > 1 and m['b'] not in VAGUE:
+            G = [g for g in m['g'] if of[g] < least or both[m['b'], g] >= share * of[g]]
+            if G and len(G) < len(m['g']):
+                m['g'] = G
+                n += 1
+    return n
+
+
+REMIXED = set(
+    'house deephouse hardhouse trance techno jungle bigbeat eurodance ukgarage edm breakcore hardstyle gabber dubstep brostep rave'.split()
+)
+
+
+def remixed(songs, media, shown, least=6, share=0.25):
+    """A single carries its remixes, and the catalogues file it by them: house for "Easy Lover", trance for "Beautiful Day". Such a label goes from
+    a song that a shop does not file as dance music, when fewer than one in four of the artist's songs carry one. `shown` holds the songs
+    that stand for a genre on its page, as (song, genre): those keep it."""
+    who = {k: s['credits'][0]['artist'] for k, s in songs.items() if s['credits']}
+    of, own = collections.Counter(), collections.Counter()
+    for k, m in media.items():
+        if m.get('g'):
+            of[who.get(k)] += 1
+            own[who.get(k)] += bool(REMIXED & set(m['g']) or songs.get(k, {}).get('genre') in REMIXED)
+    n = 0
+    for k, m in media.items():
+        a = who.get(k)
+        if not m.get('g') or m.get('b') in ('dance', 'electronic', None) or of[a] < least or own[a] >= share * of[a]:
+            continue
+        G = [g for g in m['g'] if g not in REMIXED or (k, g) in shown]
+        if len(G) < len(m['g']):
+            m.pop('g')
+            if G:
+                m['g'] = G
+            n += 1
+    return n
+
+
+def afrobeats(songs, media, arts):
+    """Afrobeat is Fela Kuti's music of the 1970s; Afrobeats is what Lagos and Accra have danced to since about 2008. People tag one for the
+    other, and give the first to anything African with horns. Whoever has songs of the second kind has no songs of the first. It stays with
+    artists from Nigeria and its neighbours, unless they play highlife or juju far more often, and with bands from overseas who play little else."""
+    HOME = set('NG GH BJ TG'.split())
+    AFRICA = HOME | set(
+        'CI SN ML CM CD KE UG TZ RW ZA ZM ZW SL LR GM GA CG BF GN AO MZ NE MR BI ET SD CV GW MG ZR'.split()
+    )
+    who = {k: s['credits'][0]['artist'] for k, s in songs.items() if s['credits']}
+    new = collections.Counter(who.get(k) for k, m in media.items() if 'afrobeats' in m.get('g', ()))
+    of, own, other = collections.Counter(), collections.Counter(), collections.Counter()
+    for k, m in media.items():
+        a, G = who.get(k), set(m.get('g', ())) | {songs.get(k, {}).get('genre')}
+        of[a] += len(G - {None}) > 0
+        own[a] += 'afrobeat' in G
+        other[a] += bool(G & {'highlife', 'juju', 'fuji', 'apala', 'griot', 'agbadza'})
+    n = 0
+    for k, m in media.items():
+        G = m.get('g') or []
+        if 'afrobeat' not in G:
+            continue
+        a, y = who.get(k), (songs[k].get('released') or {}).get('year') or 0
+        c = arts.get(a, {}).get('country')
+        if 'afrobeats' in G or new[a] and (y >= 2005 or not y):
+            L = ['afrobeats'] + [g for g in G if g not in ('afrobeat', 'afrobeats')]
+        elif (
+            (c in AFRICA and c not in HOME)
+            or (c in HOME and other[a] > 2 * own[a])
+            or (c not in AFRICA and own[a] < 0.5 * of[a])
+        ):
+            L = [g for g in G if g != 'afrobeat']
+        else:
+            continue
+        m['g'] = L
+        n += 1
+    return n
+
+
+CONCERT = {
+    'gregorian',
+    'medpoly',
+    'renaiss',
+    'baroque',
+    'classical',
+    'romantic',
+    'impression',
+    'modernism',
+    'opera',
+    'zarzuela',
+    'minimal',
+}
+
+
+def concert_only(songs, media):
+    """Takes the genres of the concert hall away from everything else. People tag a love song "romantic", a quiet one "minimal" and a tenor's
+    pop record "opera". Such a genre stays when the record is filed as classical, and for film music and the like only with artists who
+    record classical music as well. Film scores and what came after minimalism are treated the same way, a little less strictly."""
+    of, cl, st = collections.Counter(), collections.Counter(), collections.Counter()
+    who = {k: s['credits'][0]['artist'] for k, s in songs.items()}
+    for k, m in media.items():
+        if k in who and m.get('b'):
+            of[who[k]] += 1
+            cl[who[k]] += m['b'] == 'classical'
+            st[who[k]] += m['b'] in ('classical', 'soundtrack')
+    n = 0
+    for k, m in media.items():
+        b, a = m.get('b'), who.get(k)
+        if not m.get('g') or not b or b == 'classical' or not a or songs[k].get('work'):
+            continue
+        G = [
+            g
+            for g in m['g']
+            if not (g in CONCERT and (b not in ('world', 'soundtrack', 'folk', 'holiday') or cl[a] < 0.25 * of[a]))
+            and not (
+                g in ('postminimal', 'filmscore')
+                and b != 'soundtrack'
+                and (b in ('rock', 'metal', 'rnb', 'dance', 'hiphop') or st[a] < 0.2 * of[a])
+            )
+        ]
+        if len(G) < len(m['g']):
+            n += 1
+            m.pop('g')
+            if G:
+                m['g'] = G
+    return n
 
 
 class Styles:
@@ -339,7 +482,7 @@ class Styles:
             if g['tradition'] in WORLD_LANES
             and i not in NOT_WORLD
             and not re.search(r'hiphop$', i.replace('hiphop', '', 1) and i or '')
-        } | {'hiphop', 'lofihiphop'}
+        } | {'hiphop', 'lofihiphop', 'instrhiphop', 'abstracthiphop', 'christianhiphop', 'freeimprov'}
         self.direct = collections.defaultdict(set)
         self.loose = {}
         for g in L:

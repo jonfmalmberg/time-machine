@@ -30,10 +30,24 @@ for a in arts.values():
     if a.get('mb'):
         by_mb[a['mb']] = a['id']
 of = collections.defaultdict(dict)
+titled = collections.defaultdict(list)
 for s in songs.values():
-    for c in s['credits']:
-        for k in keys(s['title']):
+    for k in keys(s['title']):
+        titled[k].append(s['id'])
+        for c in s['credits']:
             of[c['artist']].setdefault(k, s['id'])
+
+
+def by_title(title, who):
+    """The song of that title by one of the artists a joint name was made of: "Disco Lines & Tinashe" are two artists today."""
+    W = f' {norm(who)} '
+    for k in keys(title):
+        for i in titled.get(k, ()):
+            for c in songs[i]['credits']:
+                for n in names(arts[c['artist']]):
+                    if len(n) > (3 if n.isascii() else 1) and (f' {n} ' in W or len(W) > 6 and W in f' {n} '):
+                        return i
+    return None
 
 
 def now(a):
@@ -56,6 +70,7 @@ for commit in sys.argv[1:] or ['HEAD']:
             continue
         who = [n for c in s['credits'] if c['artist'] in A for n in now(A[c['artist']])]
         to = next((of[w][k] for w in who for k in keys(s['title']) if k in of[w]), None)
+        to = to or by_title(s['title'], ' '.join(A[c['artist']]['name'] for c in s['credits'] if c['artist'] in A))
         if to:
             moved['songs'][s['id']] = to
         else:
@@ -70,7 +85,7 @@ for kind, L in (('songs', songs), ('artists', arts)):  # one that moved twice po
         if k in L or M[k] not in L:
             del M[k]
     moved[kind] = dict(sorted(M.items()))
-json.dump(moved, open(path, 'w'), indent=0)
+json.dump(moved, open(path, 'w', encoding='utf-8'), indent=0)
 print(
     'moved:',
     len(moved['songs']),

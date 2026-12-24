@@ -56,13 +56,14 @@ The files of the library sit under an address that changes when the library does
 | :- | :- |
 | `core.json` | Countries, genres, and how much there is to hear, by year |
 | `c/<country>/<decade>.json` | A place in a decade |
-| `g/<genre>.json` | A genre: where, when, its story, its songs |
+| `g/<genre>.json`, `more/<genre>.json` | A genre: where, when, its story, its songs; and for the agent, less played ones of every decade |
 | `a/`, `s/` | All of an artist's songs; all about a song, with its number at each service |
 | `w/<word>.json` | Songs filed under a plain word where no genre fits (pop, rock, holiday), for the agent |
-| `find.txt`, `find2.txt`, `names.json`, `han.json` | Search |
-| `towns.json`, `tree.json`, `course.json`, `course-china.json`, `waiting.json` | Towns for a life, the family tree, the two courses, the styles that wait for a place |
+| `lib.json`, `lib2.json` and on | All songs and artists in columns, best known first, for the library's lists and for search in the page |
+| `find1.txt` and on, `han.json` | The same as text, for the server's search |
+| `towns.json`, `tree.json`, `course.json`, `course-china.json`, `course-africa.json`, `waiting.json` | Towns for a life, the family tree, the three courses, the styles that wait for a place |
 
-**Why small files and not a database:** files cost nothing to serve however many people come, and are fast everywhere. **What it costs:** the library changes only with a new build, and Cloudflare allows 20,000 files; we use about 6,900.
+**Why small files and not a database:** files cost nothing to serve however many people come, and are fast everywhere. **What it costs:** the library changes only with a new build, and Cloudflare allows 20,000 files; we use about 7,900.
 
 ## The library
 
@@ -70,19 +71,19 @@ Everything is in `data/`, one record per line, and records point at each other b
 
 | Files | Records | Hold |
 | :- | -: | :- |
-| `songs/` | 388,200 | A recording: title, credits, first year, genres |
-| `artists/` | 40,249 | A person or group: name, other names, country, city, years |
-| `media/` | 388,200 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
+| `songs/` | 559,063 | A recording: title, credits, first year, genres |
+| `artists/` | 68,419 | A person or group: name, other names, country, city, years |
+| `media/` | 559,063 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
 | `links/c/` | 383 files | Which song was on which chart: country, year, position, weeks at number one, and the page it was read from |
-| `links/g/` | 539 files | Which songs define a genre |
+| `links/g/` | 658 files | Which songs define a genre |
 | `evidence/` | 11,418 | The pages behind the charts |
-| `genres.json`, `parentage.json`, `presence.json` | 687, 1,377, 5,634 | Genres, what came from what, and where each was heard |
-| `stories.json`, `course.json`, `course_china.json`, `moments.json` | 121, 11 chapters, 9 chapters, 48 | The history: how genres came about, the course as usually told and from China, moments for the globe. Each names what it rests on |
-| `groups.json` | 560 | Styles known by name: 497 wait for their place and year, the others are part of a genre |
+| `genres.json`, `parentage.json`, `presence.json` | 788, 1,591, 5,634 | Genres, what came from what, and where each was heard |
+| `stories.json`, `course.json`, `course_china.json`, `course_africa.json`, `moments.json` | 282, 11 chapters, 9 chapters, 9 chapters, 48 | The history: how genres came about, the course as usually told, from China and from Africa, moments for the globe. Each names what it rests on |
+| `groups.json` | 434 | Styles known by name: 371 wait for their place and year, the others are part of a genre |
 | `countries.json`, `cities.json` | 226, 1,619 | Places |
 | `home.json` | 124 | Artists filed under another country than their catalogue says, because they are known to come from there |
 
-`tests/data.py` checks the rules on every run: every key points at something, no song is there twice, no title is a table's leftovers, no year is impossible, every story and course names its sources. `tests/canon.txt` lists 494 songs that people everywhere would expect, and `tests/canon.mjs` looks each one up.
+`tests/data.py` checks the rules on every run: every key points at something, no song is there twice, no title is a table's leftovers, no year is impossible, every story and course names its sources. No rebuild may lose songs: more than one in a hundred gone since the last commit, without a successor, is a failure. `tests/canon.txt` lists 600 songs that people everywhere would expect, and `tests/canon.mjs` looks each one up.
 
 **Where it comes from.** MusicBrainz gives the artists, the titles and the first year of release; Discogs, Wikidata and the Internet Archive correct the years; Apple and Deezer say which songs of an artist are best known, and give the sound and the sleeve; ListenBrainz and Deezer say how many people listen; Discogs and MusicBrainz know the videos. Scripts join them (`tools/library/`). No model writes a song, a year or a credit.
 
@@ -90,7 +91,7 @@ Three ideas carry the rest:
 
 - **Made there, and on the charts there.** They are different questions. The first list comes from the artist's country and the year of release, ordered by how well known a song is. The second comes from published charts and year lists.
 - **How well known** (0 to 100) mixes plays on Deezer, listeners on ListenBrainz and time on the charts. Outside the West, where ListenBrainz has few listeners, charts and Deezer count for more. It favours what is streamed today, so older music sits lower than it deserves; the page says so.
-- **Neighbours.** Countries that hear much the same music are grouped (`NEAR` in `tools/site_data.py`), so that Chile in 2001, which has no chart on record, can show what the Spanish-speaking world was playing.
+- **Neighbours.** Countries that share a language or the same radio are grouped (`NEAR` in `tools/site_data.py`), so that Chile in 2001, which has no chart on record, can show what the Spanish-speaking world was playing. Where the neighbours sing in another language, as around the Philippines or Hungary, the country stands alone and the world's hits help out.
 
 ## Playlists and the agent
 
@@ -170,7 +171,7 @@ Someone who does not sign in has all of this on their own device instead, and no
 | Test | Proves | Does not prove |
 | :- | :- | :- |
 | `data.py` | The library keeps its own rules | That a year or a country is right |
-| `canon.mjs` | 494 songs that people everywhere would expect are there, or how many are missing | That the rest is well chosen |
+| `canon.mjs` | 600 songs that people everywhere would expect are there, or how many are missing | That the rest is well chosen |
 | `layout.py` | The tree's rows do not cross where they need not | That it is pleasant to read |
 | `unit.mjs` | The engine keeps to the years, the length and the taste asked for | That the playlist is good |
 | `worker.py` | A playlist is made, judged, sent back and changed; outside agents are answered by the standard; links show their titles | That a particular assistant's app behaves |
@@ -181,4 +182,4 @@ Whether a playlist is good is judged by the person it is for. That is what the t
 
 ## Main decisions
 
-They are in [`DECISIONS.md`](DECISIONS.md), newest first, each with its reason. The ones that shaped this version are D71 to D111.
+They are in [`DECISIONS.md`](DECISIONS.md), newest first, each with its reason. The ones that shaped this version are D71 to D116.

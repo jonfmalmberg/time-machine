@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Missing } from './playlists.jsx';
 import { core, country, genre, library, lib, size, tick, searchLib, dig, heat } from '../core/data.js';
-import { fold, flag, NOW, WORDS } from '../../shared/model.js';
+import { fold, flag, NOW, WORDS, OLD, spanName, spanOf } from '../../shared/model.js';
 import {
   Top,
   SongRow,
@@ -376,9 +376,9 @@ function Browse({ c }) {
       </Sec>
       <Sec title="By decade">
         <div class="bgrid dec">
-          {[1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020].map((d, i) => (
+          {[OLD, 1900, 1910, 1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020].map((d, i) => (
             <a key={d} class="bcard sm" href={`/library/songs?d=${d}`} style={{ '--h': HUES[(i + 3) % HUES.length] }}>
-              <b class="num">{d}s</b>
+              <b class="num">{spanName(d)}</b>
             </a>
           ))}
         </div>
@@ -569,9 +569,7 @@ function sieve(L, q) {
     gi = q.g ? L.genres.indexOf(q.g) : -1;
   if (!d && !si && !q.g) return null;
   return i =>
-    (!d || (L.year[i] >= d && L.year[i] < d + 10)) &&
-    (!q.g || L.gen[i].includes(gi)) &&
-    (!si || L.word.charCodeAt(i) === si);
+    (!d || spanOf(L.year[i]) === d) && (!q.g || L.gen[i].includes(gi)) && (!si || L.word.charCodeAt(i) === si);
 }
 /* While the second half of the library is on its way, the number says that there are more. */
 const count = (L, n, w) => (L.n < L.total ? `${n.toLocaleString('en')}+ ${w}s` : plural(n, w));
@@ -580,7 +578,55 @@ function Filters({ q, set, sorts }) {
     cc = q.c || '',
     d = +q.d || 0,
     st = WORDS[q.s] ? q.s : '',
-    menu = (e, L) => openMenu(e.currentTarget, L);
+    menu = (e, L) => openMenu(e.currentTarget, L),
+    [first] = useState(() => [...'cdsg'].filter(k => q[k])); // what the list was opened with stands where it can be seen
+  const picks = {
+    c: (
+      <Pick
+        key="c"
+        label="Country"
+        value={cc && flag(cc) + ' ' + country(cc)?.name}
+        onClear={() => set({ c: '' })}
+        onClick={() => pickCountry(c => set({ c }))}
+      />
+    ),
+    d: (
+      <Pick
+        key="d"
+        label="Decade"
+        value={d ? spanName(d) : ''}
+        onClear={() => set({ d: '' })}
+        onClick={e =>
+          menu(
+            e,
+            [...Array.from({ length: 13 }, (_, i) => 2020 - 10 * i), OLD].map(x => ({
+              label: spanName(x),
+              sel: x === d,
+              on: () => set({ d: String(x) }),
+            })),
+          )
+        }
+      />
+    ),
+    s: (
+      <Pick
+        key="s"
+        label="Style"
+        value={st && WORDS[st]}
+        onClear={() => set({ s: '' })}
+        onClick={() => pickStyle(s => set({ s }))}
+      />
+    ),
+    g: (
+      <Pick
+        key="g"
+        label="Genre"
+        value={q.g && genre(q.g)?.name}
+        onClear={() => set({ g: '' })}
+        onClick={() => pickGenre(g => set({ g }))}
+      />
+    ),
+  };
   return (
     <div class="chips" style="margin-top:12px">
       <span
@@ -601,39 +647,7 @@ function Filters({ q, set, sorts }) {
         <Icon n="sort" />
         {sorts[sort] || sorts.pop}
       </span>
-      <Pick
-        label="Country"
-        value={cc && flag(cc) + ' ' + country(cc)?.name}
-        onClear={() => set({ c: '' })}
-        onClick={() => pickCountry(c => set({ c }))}
-      />
-      <Pick
-        label="Decade"
-        value={d ? d + 's' : ''}
-        onClear={() => set({ d: '' })}
-        onClick={e =>
-          menu(
-            e,
-            [2020, 2010, 2000, 1990, 1980, 1970, 1960, 1950, 1940, 1930, 1920].map(x => ({
-              label: x + 's',
-              sel: x === d,
-              on: () => set({ d: String(x) }),
-            })),
-          )
-        }
-      />
-      <Pick
-        label="Style"
-        value={st && WORDS[st]}
-        onClear={() => set({ s: '' })}
-        onClick={() => pickStyle(s => set({ s }))}
-      />
-      <Pick
-        label="Genre"
-        value={q.g && genre(q.g)?.name}
-        onClear={() => set({ g: '' })}
-        onClick={() => pickGenre(g => set({ g }))}
-      />
+      {[...first, ...'cdsg'].filter((k, i, A) => A.indexOf(k) === i).map(k => picks[k])}
     </div>
   );
 }
@@ -702,7 +716,7 @@ function Songs({ L, q, set, t, wide }) {
           render={i => {
             const s = L.row(ix[i]);
             return (
-              <div key={s.id} style="height:66px;overflow:hidden">
+              <div key={s.id} class="vrow">
                 <SongRow
                   s={s}
                   sub={[s.artist, s.year || null].filter(Boolean).join(' · ')}
@@ -767,12 +781,12 @@ function Artists({ L, q, set, t, wide }) {
           : (a, b) => (L.hayA[a] < L.hayA[b] ? -1 : 1),
     );
     return out;
-  }, [L, M, t, cc, sort]);
+  }, [L, size.value, M, t, cc, sort]);
   return (
     <>
       <Filters q={q} set={set} sorts={ASORT} />
       <p class="cap num" style="margin:14px 0 8px">
-        {M === A ? plural(ix.length, 'artist') : count(L, ix.length, 'artist')}
+        {count(L, ix.length, 'artist')}
       </p>
       <Virtual
         n={ix.length}

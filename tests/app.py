@@ -200,6 +200,15 @@ with sync_playwright() as pw:
         p.url.endswith('/history/china') and p.locator('a[href^="/history/china/"]').count() >= 9,
         (p.url, p.locator('a[href^="/history/china/"]').count()),
     )
+    p.locator('.seg button', has_text='Africa').click()
+    p.wait_for_timeout(1200)
+    p.locator('a[href="/history/africa/3"]').click()
+    p.wait_for_timeout(1500)
+    ok(
+        'and from Africa, with the songs under what they belong to',
+        p.url.endswith('/history/africa/3') and p.locator('.cs .song').count() >= 4,
+        (p.url, p.locator('.cs .song').count()),
+    )
     p.goto(B + '/genre/enka')
     p.get_by_text('Read the story').click()
     p.wait_for_timeout(300)
@@ -315,6 +324,8 @@ with sync_playwright() as pw:
         window.keyboard = (h, top) => { v.height = innerHeight - h; v.offsetTop = top; v.dispatchEvent(new Event('resize')); }; })()"""
     )
     q.goto(room)
+    q.wait_for_selector('.jr')
+    q.wait_for_timeout(600)
     q.locator('[aria-label=More]').first.click()
     q.locator('.menu button', has_text='Add a song').click()
     q.locator('.sheet input').fill('christmas')

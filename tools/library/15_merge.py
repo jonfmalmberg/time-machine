@@ -21,7 +21,7 @@ for k in notes:
 print('notes read as songs', len(notes))
 mb_of = {
     **{a: r['mb'] for a, r in arts.items() if r.get('mb')},
-    **{j['id']: j['mb'] for j in lines('artists_mb.jsonl')},
+    **{j['id']: j['mb'] for j in matched()},
 }
 rec = {j['s']: j.get('mb') for j in lines('songs_mb.jsonl')}
 yr = {j['s']: j.get('y') for j in lines('songs_mb.jsonl')}
@@ -178,9 +178,9 @@ def who(x, new=False):
 
 GUEST = re.compile(r'\s*[\(\[]?\b(?:featuring\s|feat\.\s*|feat\s|ft\.\s*|ft\s|duet with\s|with\s|vs\.?\s)\s*', re.I)
 SURE = re.compile(r'\s*(?:、|；|;|＋|\+)\s*')
-MAYBE = re.compile(r'\s*(?:,|，|/|＆|&|\band\b|\by\b|\bog\b|\boch\b|\bund\b|\bet\b|\s[x×]\s)\s*', re.I)
+MAYBE = re.compile(r'\s*(?:,|，|/|＆|&|\band\b|\by\b|\bog\b|\boch\b|\bund\b|\bet\b|\sו\s|\s[x×]\s)\s*', re.I)
 BAND = re.compile(
-    r'\b(orchest|orquesta|band|boys|girls|ensemble|choir|chorus|group|grupo|conjunto|his|her|friends|family|brothers|sisters|the)\b',
+    r'\b(orchest|orquesta|band|boys|girls|ensemble|choir|chorus|group|grupo|conjunto|his|her|friends|family|brothers|sisters|the|party|troupe|company|singers|players|musicians)\b',
     re.I,
 )
 
@@ -203,7 +203,10 @@ def parts(name, me=None):
             P = [x for x in MAYBE.split(h) if x.strip()]
             k = sum(bool(who(x)) for x in P)
             if len(P) > 1 and (
-                k == len(P) or (k and k >= len(P) / 2 and (CJK.search(h) or (',' in h and not BAND.search(h))))
+                k == len(P)
+                or (k and k >= len(P) / 2 and (CJK.search(h) or (',' in h and not BAND.search(h))))
+                # "Elton John & Alessandro Safina": one is well known, and nobody goes by the two names together
+                or (not BAND.search(h) and any(who(x) in mb_of and n[who(x)] >= 3 for x in P))
             ):
                 out += [(who(x, True), i) for x in P]
             else:

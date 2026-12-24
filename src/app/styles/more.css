@@ -802,7 +802,7 @@
   opacity: 0;
   transition: opacity 0.4s;
 }
-.cpic img.in {
+.cpic img.seen {
   opacity: 1;
 }
 .chc small {

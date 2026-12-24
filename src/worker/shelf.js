@@ -86,8 +86,8 @@ export class Shelf {
   async outside(artist, title, cc) {
     return (await this.outsideAll([{ artist, title, cc }]))[0];
   }
-  /* One long line of text per song, best known first: id, title, artists, year, country, how well known. A search reads it
-     straight through and loads only the songs that are needed. */
+  /* One long line of text per song, best known first: id, title, artists, year, country, how well known, and for the concert hall
+     the other names of the piece. A search reads it straight through and loads only the songs that are needed. */
   text() {
     const get = async (f, n = 0) => {
       try {
@@ -100,7 +100,10 @@ export class Shelf {
         return get(f, n + 1);
       }
     };
-    return keep(this.texts, 'all', 1, () => Promise.all(['find.txt', 'find2.txt'].map(f => get(f))));
+    return keep(this.texts, 'all', 1, async () => {
+      const n = (await this.file('core.json')).finds;
+      return Promise.all(Array.from({ length: n }, (_, i) => get(`find${i + 1}.txt`)));
+    });
   }
   async lines(q, { limit = 20, cc = '', from = 0, to = 0, known = false } = {}) {
     const W = fold(q).split(' ').filter(Boolean);
@@ -116,8 +119,8 @@ export class Shelf {
           z = T.indexOf('\n', i);
         i = z < 0 ? T.length : z; // the next look starts on the next line
         seen++;
-        const [id, t, ar, year, c, pop] = T.slice(a, i).split('\t'),
-          h = ' ' + t.replaceAll('|', ' ') + ' ' + ar + ' ';
+        const [id, t, ar, year, c, pop, also] = T.slice(a, i).split('\t'),
+          h = ' ' + t.replaceAll('|', ' ') + ' ' + ar + (also ? ' ' + also.replaceAll('|', ' ') : '') + ' ';
         let v = 0;
         for (const w of W) {
           const k = h.indexOf(w);
@@ -131,9 +134,9 @@ export class Shelf {
         const y = +year;
         if ((cc && c !== cc) || (from && (!y || y < from)) || (to && (!y || y > to))) continue;
         const forms = t.split('|');
-        v += forms.includes(f) ? 9 : t.startsWith(f) ? 4 : 0;
+        v += forms.includes(f) ? 9 : also?.split('|').includes(f) ? 7 : t.startsWith(f) ? 4 : 0;
         v += ar.split(' / ').includes(f) ? 9 : ar.startsWith(f) ? 5 : 0;
-        out.push({ id, forms, a: ar, y, cc: c, pop: +pop, v: v + +pop / 16 });
+        out.push({ id, forms, a: ar, y, cc: c, pop: +pop, v: v + +pop / 16, also });
       }
     }
     return out.sort(known ? (a, b) => b.pop - a.pop : (a, b) => b.v - a.v).slice(0, limit);
@@ -208,6 +211,8 @@ export class Shelf {
       hit = (await this.lines(fold(by + ' ' + title), { limit: 40 })).find(l => same(l) && his(l));
       for (const f of forms(title).slice(0, 2))
         hit ||= (await this.lines(f, { limit: 400 })).find(l => same(l) && his(l));
+      if (!hit && by)
+        hit = piece((await this.lines(fold(by + ' ' + title), { limit: 200 })).filter(his), forms(title)[0]);
       if (hit) break;
     }
     if (!hit && rest) {
@@ -244,6 +249,29 @@ export class Shelf {
     }
     return hit ? (await this.song(hit.id))?.song || null : null;
   }
+}
+/* A piece of the concert hall has a long name on a record and a short one in a conversation: "Symphony No. 5 in C Minor, Op. 67: I. Allegro
+   con brio", "Requiem Lacrimosa", "Moonlight Sonata". The short name has to stand in the long one or be another name of it. */
+function piece(L, f) {
+  const W = f.split(' ').filter(w => !/^(the|a|in|of|from|and)$/.test(w)),
+    all = h => W.every(w => (' ' + h).includes(' ' + w)),
+    rank = l => {
+      const t = l.forms[0];
+      return has(t, f)
+        ? 4
+        : all(t)
+          ? 3
+          : has(l.also.replaceAll('|', ' | '), f)
+            ? 2
+            : all(t + ' ' + l.also.replaceAll('|', ' '))
+              ? 1
+              : 0;
+    };
+  if (!W.length) return null;
+  const R = L.filter(l => l.also !== undefined)
+    .map(l => [rank(l), l])
+    .filter(r => r[0]);
+  return R.sort((a, b) => b[0] - a[0] || b[1].pop - a[1].pop)[0]?.[1] || null;
 }
 /* Whether a line's song is by the artist someone wrote down: one of several named together, or the name with more or less around it. */
 const has = (a, b) => (' ' + a + ' ').includes(' ' + b + ' '); // as whole words

@@ -1,0 +1,37 @@
+"""Settles the genres again after songs were added: what was decided by hand in data/not_genre.json, the genres of the concert hall, Afrobeat and
+Afrobeats, dance genres that came with a remix, and genres that do not go with how a song is filed. Step 20 does the same for its own songs; this is for the songs that steps 30 to 33 and
+35 bring after it.
+
+python3 34_settle_genres.py --write      without --write it only counts"""
+
+import collections, json, sys
+
+from common import REPO, dump, rows
+from styles import afrobeats, concert_only, drop_odd, remixed
+
+songs = {s['id']: s for s in rows('data/songs/*.json')}
+media = {m['song']: m for m in rows('data/media/*.json')}
+arts = {a['id']: a for a in rows('data/artists/*.json')}
+said = {j['mb']: j for j in json.load(open(f'{REPO}/data/not_genre.json', encoding='utf-8'))['artists']}
+
+n = 0
+for i, s in songs.items():
+    j = said.get(arts.get(s['credits'][0]['artist'], {}).get('mb')) if s['credits'] else None
+    m = media.get(i)
+    if j and m and set(m.get('g', ())) & set(j['not']):
+        m['g'] = [g for g in m['g'] if g not in j['not']] or ([j['genre']] if j.get('genre') else [])
+        if not m['g']:
+            del m['g']
+        n += 1
+print('settled by hand', n)
+print('genres of the concert hall taken from other songs', concert_only(songs, media))
+print('Afrobeat told from Afrobeats', afrobeats(songs, media, arts))
+shown = {(r['song'], r['scope'][2:]) for r in rows('data/links/g/*.json') if r.get('song')}
+print('dance genres that came with a remix', remixed(songs, media, shown))
+print('genres that do not go with the filing taken out', drop_odd(media.values()))
+if '--write' in sys.argv:
+    by = collections.defaultdict(list)
+    for m in media.values():
+        by[m['song'][2]].append(m)
+    for b, L in by.items():
+        dump(f'{REPO}/data/media/{b}.json', sorted(L, key=lambda m: m['song']))

@@ -59,7 +59,7 @@ export function Pic({ src, alt = '', eager }) {
       alt={alt}
       loading={eager ? 'eager' : 'lazy'}
       decoding="async"
-      class={ok ? 'in' : ''}
+      class={ok ? 'seen' : ''}
       onLoad={() => set(true)}
       onError={e => {
         e.currentTarget.style.display = 'none';
@@ -118,10 +118,11 @@ export const Eq = ({ still }) => (
 export function SongRow({ s, list, i, ctx, rank, end, sub, onClick, note }) {
   const now = P.now.value?.id === s.id,
     on = now && P.playing.value,
-    mute = P.silent.value.has(s.id);
+    mute = P.silent.value.has(s.id),
+    parts = s.title.length > 34 && s.title.includes(': '); // "The Nutcracker, Op. 71: Miniature Overture": the end tells it apart
   return (
     <div
-      class={`song${rank ? ' ranked' : ''}${now ? ' now' : ''}${mute ? ' mute' : ''}`}
+      class={`song${rank ? ' ranked' : ''}${now ? ' now' : ''}${mute ? ' mute' : ''}${parts ? ' parts' : ''}`}
       role="button"
       tabIndex={0}
       aria-label={`${s.title}, ${s.artist}. ${on ? 'Pause' : 'Play'}`}
@@ -223,8 +224,8 @@ export function SongMenu({ s, ctx, class: c = 'ib sm' }) {
           s.aids?.[0] && { icon: 'person', label: s.artist.split(',')[0], href: '/artist/' + s.aids[0] },
           s.cc && {
             icon: 'pin',
-            label: `${place(s.cc)}${s.year ? ' in ' + s.year : ''}`,
-            href: `/place/${s.cc}${s.year ? '/' + s.year : ''}`,
+            label: `${place(s.cc)}${s.year >= 1900 ? ' in ' + s.year : ''}`,
+            href: `/place/${s.cc}${s.year >= 1900 ? '/' + s.year : ''}`,
           },
           null,
           { icon: 'ext', label: 'Open in ' + SERVICE[sv], href: L[sv], out: true },

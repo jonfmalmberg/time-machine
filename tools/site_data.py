@@ -24,12 +24,20 @@ REG = {
 # Titles that say Christmas in the languages it is sung in, without the towns and people named Santa, Noel or Natalie.
 XMAS = re.compile(
     r'christmas|\bx-?mas\b|\bno[eë]l\b|navidad|navide|\bnatal\b|\bnatale\b|weihnacht|father christmas|jingle|\bsleigh\b|mistletoe'
-    r'|\bsanta\b(?! (mar|fe|mon|cruz|barb|cl[ao]ra|lucia|lucía|muerte|ana|rosa|teresa|catalina|in|esm|isabel))|rudolph|let it snow'
+    r'|\bsanta (claus|baby)|rudolph|let it snow|mary.?s boy child|ding,? dong,? merrily|wenceslas|we three kings|what child is this'
+    r'|kalikimaka|baby,? it.?s cold outside|stop the cavalry|fairytale of new york|peces en el r[ií]o|tu scendi dalle stelle'
+    r'|vive le vent|petit papa no|dominick the donkey|leise rieselt|ihr kinderlein|kling,? gl[oö]ckchen|o du fr[oö]hliche'
     r'|winter wonderland|silent night|holy night|little town of bethlehem|star of bethlehem|o,? come,? all|o come,? o come|adeste fideles'
     r'|hark!? the|god rest ye|holly jolly|deck the hall|carol of|carols|drummer boy|wonderful time of the year|feliz ano|stille nacht'
     r'|tannenbaum|away in a manger|frosty the|クリスマス|聖誕|圣诞|크리스마스|рождеств|\bjul(en|e|afton|sang|sång|etid)?\b|joulu',
     re.I,
 )
+# Santa alone is the man with the sack in English; where Spanish, Portuguese and Italian are sung she is a saint, or the word is holy.
+SANTA = re.compile(
+    r'\bsanta\b(?! (mar|fe|mon|cruz|barb|clara|carla|caro|lucia|ana|rosa|rita|teresa|cecilia|cata|in|esm|isabel|muerte|espina|yalla))',
+    re.I,
+)
+SAINTS = set('ES MX AR CO CL PE VE CU PR DO EC UY PY BO CR PA GT HN NI SV BR PT IT CV AO MZ'.split())
 
 
 def rows(p):
@@ -53,8 +61,12 @@ NEAR = {
     'pt': ('the Portuguese-speaking world', 'BR PT AO MZ CV GW ST TL'),
     'carib': ('the English-speaking Caribbean', 'JM TT BS BB LC GD VC AG DM KN VI KY BM MS TC GY BZ'),
     'antilles': ('the French-speaking Caribbean', 'HT MQ GP GF'),
-    'enafr': ('English-speaking Africa', 'NG GH GM SL LR KE UG TZ RW BI SS ET ER SO ZM ZW MW ZA NA BW LS SZ MU SC'),
-    'frafr': ('French-speaking Africa', 'SN ML GN CI BF NE TG BJ CM TD CF GA CG CD MG RE KM DJ TF'),
+    'wafr': ('English-speaking West Africa', 'NG GH GM SL LR'),
+    'eafr': ('East Africa', 'KE UG TZ RW BI SS'),
+    'horn': ('the Horn of Africa', 'ET ER SO DJ'),
+    'safr': ('Southern Africa', 'ZA ZM ZW MW NA BW LS SZ'),
+    'frafr': ('French-speaking Africa', 'SN ML GN CI BF NE TG BJ CM TD CF GA CG CD'),
+    'islands': ('the islands of the Indian Ocean', 'MU SC RE MG KM TF'),
     'arab': ('the Arab world', 'MA DZ TN LY EG SD EH PS LB SY JO IQ SA YE OM AE QA BH KW MR'),
     'persia': ('the Persian-speaking world', 'IR AF TJ'),
     'turk': ('Turkey and Azerbaijan', 'TR AZ'),
@@ -65,15 +77,27 @@ NEAR = {
     'dutch': ('the Dutch-speaking world', 'NL CW AW SR'),
     'isles': ('Britain and Ireland', 'GB IE IM JE FK SH'),
     'italy': ('Italy and its neighbours', 'IT SM VA MT'),
-    'yugo': ('the former Yugoslavia', 'RS HR SI BA ME MK XK'),
-    'east': ('Central and Eastern Europe', 'PL CZ SK HU RO BG AL GR CY'),
+    'yugo': ('the former Yugoslavia', 'RS HR SI BA ME MK'),
+    'czsk': ('Czechia and Slovakia', 'CZ SK'),
+    'hellas': ('Greece and Cyprus', 'GR CY'),
+    'albania': ('Albania and Kosovo', 'AL XK'),
     'south': ('South Asia', 'IN PK BD LK NP BT MV'),
     'china': ('the Chinese-speaking world', 'CN TW HK MO SG'),
     'malay': ('Indonesia and Malaysia', 'ID MY BN'),
     'korea': ('Korea', 'KR KP'),
-    'sea': ('Southeast Asia', 'TH LA KH VN MM PH GU MP PW'),
-    'pacific': ('Australia, New Zealand and the Pacific', 'AU NZ PG FJ SB VU NC WS TO PF KI FM MH CK AQ AS NU'),
+    'thai': ('Thailand and Laos', 'TH LA'),
+    'pacific': (
+        'Australia, New Zealand and the Pacific',
+        'AU NZ PG FJ SB VU NC WS TO PF KI FM MH CK AQ AS NU GU MP PW',
+    ),
     'north': ('North America', 'US CA PM'),
+}
+# These share neither a language nor a radio with anyone, so a year without a chart borrows from the whole world alone: a Filipina born in
+# 1955 grew up with the Beatles and with Manila's own bands, not with songs from Thailand.
+NEAR |= {c.lower(): ('', c) for c in 'PL HU RO BG VN KH MM PH'.split()}
+# For what the whole world was hearing, a hit has to have crossed further than from one of these to the next.
+WIDE = {g: 'east' for g in ('pl', 'hu', 'ro', 'bg', 'czsk', 'hellas', 'albania')} | {
+    g: 'sea' for g in ('vn', 'kh', 'mm', 'ph', 'thai')
 }
 _F = str.maketrans(
     {
@@ -171,7 +195,9 @@ def build(out_dir):
     for k, s in songs.items():
         A = [arts[c['artist']] for c in s['credits'] if c['artist'] in arts]
         m = media.get(k, {})
-        y = (s.get('released') or {}).get('year') or 0
+        # a work for the concert hall or the stage belongs to the year it was written, not to that of the recording
+        y = s.get('written') if s.get('work') else (s.get('released') or {}).get('year')
+        y = y or 0
         g = []
         for x in (
             ([s['genre']] if isinstance(s.get('genre'), str) else s.get('genre') or [])
@@ -180,12 +206,13 @@ def build(out_dir):
         ):
             if x in G and x not in g:
                 g.append(x)
-        if (m.get('b') == 'holiday' and k not in NOT_XMAS) or XMAS.search(s['title']):
+        cc = next((a['country'] for a in A if a.get('country') in CS), '')
+        cc_of[k] = cc
+        sung = XMAS.search(s['title']) or (SANTA.search(s['title']) and cc not in SAINTS)
+        if (m.get('b') == 'holiday' or sung) and k not in NOT_XMAS:
             g = g[:2] + ['~holiday']  # a Christmas song whatever its style: no playlist wants it unasked
         elif not g and m.get('b'):
             g = ['~' + m['b']]  # no genre of the tree is known: one plain word instead
-        cc = next((a['country'] for a in A if a.get('country') in CS), '')
-        cc_of[k] = cc
         t = [
             sid(k),
             s['title'],
@@ -322,7 +349,7 @@ def build(out_dir):
             D = dec[y // 10 * 10]
             L = []
             for k, W in NB[g][y].items():
-                spread = len({grp.get(c) for c in W})
+                spread = len({WIDE.get(grp.get(c), grp.get(c)) for c in W})
                 if g == 'world' and (spread < 3 or len(W) < 4):
                     continue
                 L.append(
@@ -382,6 +409,24 @@ def build(out_dir):
             or (len(r['place']) == 2 and r['place'] == G.get(r['genre'], {}).get('origin', {}).get('country'))
         ):
             pres[r['genre']].append((-(r.get('strength') or 0.5), r['place']))
+
+    def deeper(L, have):
+        """More songs of a genre, for a playlist that wants what is less played: the best known of every decade, and of the countries
+        besides the two largest, with at most two by one artist."""
+        dec, by, far, out = collections.Counter(), collections.Counter(), 0, []
+        for k in L:
+            y = T[k][4] if len(T[k]) > 4 else 0
+            a = songs[k]['credits'][0]['artist'] if songs[k]['credits'] else ''
+            if k in have or not y or by[a] >= 2:
+                continue
+            abroad = cc_of[k] not in ('US', 'GB', '')
+            if dec[y // 10] < 40 or (abroad and far < 120):
+                out.append(k)
+                dec[y // 10] += 1
+                by[a] += 1
+                far += abroad
+        return out
+
     crow = []
     stories = jl('stories.json')
     for g in genres:
@@ -394,8 +439,11 @@ def build(out_dir):
                     seen.add(r['song'])
                     key.append(r['song'])
         key.sort(key=lambda k: T[k][4] if len(T[k]) > 4 and T[k][4] else 9999)
-        tp = sorted(top.get(i, []), key=lambda k: (-pop(k), k))[:120]
+        whole = sorted(top.get(i, []), key=lambda k: (-pop(k), k))
+        tp = whole[:120]
         ks = list(dict.fromkeys(key[:80] + tp))
+        if len(whole) > len(tp):
+            files[f'more/{i}.json'] = {'s': [T[k] for k in deeper(whole, set(ks))]}
         D = g.get('definition') or {}
         pl = collections.Counter(cc_of[k] for k in top.get(i, []) if cc_of[k])
         ys = {}
@@ -544,7 +592,9 @@ def build(out_dir):
                 by_word[g].append(T[k])
     for g, L in by_word.items():
         files[f'w/{g[1:]}.json'] = {'s': L}
-    HEAD = 50000  # the first file holds the songs people know; the rest follows in a second one
+    # the first file holds the songs people know and those who made them; the rest follows in others
+    HEAD, PART = 50000, 150000
+    parts = [order[:HEAD], *(order[i : i + PART] for i in range(HEAD, len(order), PART))]
     # the plain word each song is filed under, one letter a song: the word's place in `words`, counted from "A"; "@" is none
     in_word = collections.Counter(media[k]['b'] for k in order if media.get(k, {}).get('b'))
     words = [w for w, _ in in_word.most_common()]
@@ -558,28 +608,36 @@ def build(out_dir):
         'pop': [pop(k) for k in O],
         'cc': [ci.get(cc_of[k], 0) for k in O],
         'word': ''.join(letter.get(media.get(k, {}).get('b'), '@') for k in O),
-        'rom': '\n'.join(one(media.get(k, {}).get('rom')) for k in O),
+        # how it is said in Latin letters, or what a piece of the concert hall is called besides: "Moonlight Sonata"
+        'rom': '\n'.join(
+            one(media.get(k, {}).get('rom') or ' '.join(map(fold, songs[k].get('also', [])[:4]))) for k in O
+        ),
+    }
+    people = lambda A: {
+        'artist': '\n'.join(one(arts[a]['name']) for a in A),
+        'alias': '\n'.join(one(arts[a].get('alias')) for a in A),
+        'also': '\n'.join(one(' '.join(arts[a].get('also') or [])) for a in A),
+        'aid': ' '.join(a[2:] for a in A),
+        'acc': [ci.get(arts[a].get('country'), 0) for a in A],
+        'acount': [len(aks[a]) for a in A],
+        'atop': [max(pop(k) for k in aks[a]) for a in A],
     }
     lib = {
         'total': len(order),
-        'artist': '\n'.join(one(arts[a]['name']) for a in al),
-        'alias': '\n'.join(one(arts[a].get('alias')) for a in al),
-        'also': '\n'.join(one(' '.join(arts[a].get('also') or [])) for a in al),
-        'aid': ' '.join(a[2:] for a in al),
-        'acc': [ci.get(arts[a].get('country'), 0) for a in al],
-        'acount': [len(aks[a]) for a in al],
-        'atop': [max(pop(k) for k in aks[a]) for a in al],
+        'people': len(al),
+        'parts': len(parts),
         'genres': gs,
         'ccs': ccs,
         'han': han,
         'words': words,
-        **cols(order[:HEAD]),
     }
-    if len(order) > HEAD:
-        files['lib2.json'] = cols(order[HEAD:])
-    files['lib.json'] = lib
-    # ---- one line per song, for the server's search: in one file what is written in Latin letters, in another the rest, because
-    #      a text with one Chinese character in it takes twice the room in memory ----
+    met = 0  # artists are in the order of their best known song, so each file brings the next ones
+    for n, O in enumerate(parts, 1):
+        upto = max([met, *(1 + ai[c['artist']] for k in O for c in songs[k]['credits'] if c['artist'] in ai)])
+        files['lib.json' if n == 1 else f'lib{n}.json'] = {**(lib if n == 1 else {}), **people(al[met:upto]), **cols(O)}
+        met = upto
+    # ---- one line per song, for the server's search: what is written in Latin letters apart from the rest, because a text with one
+    #      Chinese character in it takes twice the room in memory; and in files of twelve megabytes, because 25 is the most a file may have ----
     L_ = ([], [])
     names = {  # every name of an artist, apart, so one artist is not taken for another
         a: list(dict.fromkeys(x for x in map(fold, [r['name'], r.get('alias'), *(r.get('also') or [])]) if x))
@@ -596,10 +654,22 @@ def build(out_dir):
                 str(T[k][4] if len(T[k]) > 4 else 0),
                 cc_of[k],
                 str(pop(k)),
+                # only the concert hall has a seventh: the other names of the piece, none for most
+                *(['|'.join(map(fold, songs[k].get('also', [])))] if media.get(k, {}).get('b') == 'classical' else []),
             ]
         )
         L_[not l.isascii()].append(l)
-    files['find.txt'], files['find2.txt'] = ('\n'.join(x) for x in L_)
+    finds = []
+    for L in L_:
+        n = 12e6
+        for l in L:
+            if n + len(l) > 12e6:
+                finds.append([])
+                n = 0
+            finds[-1].append(l)
+            n += len(l.encode()) + 1
+    for i, L in enumerate(finds, 1):
+        files[f'find{i}.txt'] = '\n'.join(L)
     for n in range(0, len(order), 1000):
         files[f'm/{n // 1000}.json'] = [
             [
@@ -644,6 +714,7 @@ def build(out_dir):
     )
     core = {
         'waiting': len(waiting),
+        'finds': len(finds),
         'near': {g: [n, L] for g, (n, L) in NEAR.items()},
         'y0': Y0,
         'now': NOW,
@@ -715,6 +786,7 @@ def build(out_dir):
     }
     files['course.json'] = jl('course.json')
     files['course-china.json'] = jl('course_china.json')
+    files['course-africa.json'] = jl('course_africa.json')
     files['waiting.json'] = waiting
     files['towns.json'] = [
         [c['name'], c['country'], c['lat'], c['lon']] + ([[x[1] for x in c['names']]] if c.get('names') else [])

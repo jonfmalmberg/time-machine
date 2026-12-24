@@ -1,10 +1,30 @@
-"""ListenBrainz listener counts for artists or recordings, 1,000 a request, three at a time, at most 2 requests a second. usage: lbpost.py artist|recording ids.txt out.tsv"""
+"""ListenBrainz listener counts for artists or recordings, 1,000 a request, three at a time, at most 2 requests a second. Resumable.
 
-import sys, json, time, threading, queue, urllib.request, os
+python3 06_popular.py artist                         every artist MusicBrainz credits twenty times or more, to lb_a.tsv
+python3 06_popular.py artist|recording ids out.tsv   a list of one's own"""
 
-from common import Rate
+import collections, sys, json, time, threading, queue, urllib.request, os
 
-kind, src, out = sys.argv[1:4]
+from common import CACHE, DUMP, Rate
+
+kind = sys.argv[1]
+if len(sys.argv) > 3:
+    src, out = sys.argv[2:4]
+else:
+    src, out = (os.path.join(CACHE, f) for f in ('lb_artist_ids.txt', 'lb_a.tsv'))
+    ref, use, asked = {}, collections.Counter(), []
+    for l in open(DUMP + 'artist_credit', encoding='utf-8'):
+        r = l.split('\t', 4)
+        ref[r[0]] = int(r[3])  # so many recordings, tracks and releases bear this credit
+    for l in open(DUMP + 'artist_credit_name', encoding='utf-8'):
+        r = l.split('\t', 3)
+        use[r[2]] += ref.get(r[0], 0)
+    with open(src, 'w') as g:
+        for l in open(os.path.join(CACHE, 'mb_artist_country.tsv'), encoding='utf-8'):
+            i, m, _ = l.split('\t', 2)
+            if use[i] >= 20:
+                g.write(m + '\n')
+    del ref, use
 done = set()
 if os.path.exists(out):
     for l in open(out):

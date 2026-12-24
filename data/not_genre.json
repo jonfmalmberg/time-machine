@@ -1,0 +1,109 @@
+{
+ "note": "Genres that MusicBrainz's tags give an artist and that belong to somebody else of the same name. By hand, with the reason. Step 20 reads it.",
+ "artists": [
+  {
+   "mb": "412ff65d-26bf-4849-ba19-d2a58030fd1a",
+   "name": "Leon Thomas",
+   "not": [
+    "spiritualjazz",
+    "contempjazz",
+    "vocaljazz"
+   ],
+   "genre": "crnb",
+   "why": "born 1993, singer of Mutt; the tags mean the jazz singer Leon Thomas (1937 to 1999)"
+  },
+  {
+   "mb": "38712b4c-0fd4-4c65-8c7a-45676fecc973",
+   "name": "London Symphony Orchestra",
+   "not": [
+    "minimal",
+    "postminimal"
+   ],
+   "genre": "filmscore",
+   "why": "the tag comes from a few recordings of Glass and Reich; it stood on Star Wars"
+  },
+  {
+   "mb": "c5a0a216-c33c-42dc-92b8-4b60236f8dad",
+   "name": "Andrea Bocelli",
+   "not": [
+    "opera"
+   ],
+   "genre": "classicalcrossover",
+   "why": "songs in an operatic voice; the arias he recorded are filed by the work"
+  },
+  {
+   "mb": "fa34b363-79df-434f-a5b8-be4e6898543f",
+   "name": "Ludovico Einaudi",
+   "not": [
+    "opera",
+    "classical"
+   ],
+   "genre": "postminimal",
+   "why": "a pianist of our time"
+  },
+  {
+   "mb": "1239d1bc-cc09-43e0-bcd0-374f60346138",
+   "name": "Kelis",
+   "not": [
+    "afrobeat"
+   ],
+   "genre": "neosoul",
+   "why": "the horns of one album (Food, 2014) gave the tag to all of it"
+  },
+  {
+   "mb": "23b19bc5-813e-4456-bbae-ac3ca118f535",
+   "name": "SAULT",
+   "not": [
+    "afrobeat"
+   ],
+   "genre": "neosoul",
+   "why": "one ingredient of many, and the only tag on their best known songs"
+  },
+  {
+   "mb": "702d2b90-eef0-4354-b2c4-6366eba92b7f",
+   "name": "Femi Kuti",
+   "not": [
+    "juju"
+   ],
+   "genre": "afrobeat",
+   "why": "the son of Fela Kuti plays Afrobeat; juju is King Sunny Adé's music"
+  },
+  {
+   "mb": "23cac0c4-a2ad-43b2-9256-5aa404c8c431",
+   "name": "Seun Kuti & Egypt 80",
+   "not": [
+    "juju"
+   ],
+   "genre": "afrobeat",
+   "why": "Fela Kuti's last band, led by his son"
+  },
+  {
+   "mb": "e6703368-59e7-4f58-ad6b-34d0d3ba1387",
+   "name": "King Sunny Adé and His African Beats",
+   "not": [
+    "afrobeat"
+   ],
+   "genre": "juju",
+   "why": "the name of the band led to the tag; the music is juju"
+  },
+  {
+   "mb": "edd7a2ad-f982-4a9f-9195-6ecaa3044074",
+   "name": "Prince Nico Mbarga & Rocafil Jazz",
+   "not": [
+    "afrobeat"
+   ],
+   "genre": "highlife",
+   "why": "Sweet Mother is highlife"
+  },
+  {
+   "mb": "afe0acea-f6be-418a-b1dd-3ef0e06c3672",
+   "name": "Babatunde Olatunji",
+   "not": [
+    "afrobeat",
+    "apala"
+   ],
+   "genre": "wadrum",
+   "why": "drumming from his Nigerian home, recorded in New York from 1960"
+  }
+ ]
+}

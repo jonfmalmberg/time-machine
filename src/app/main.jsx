@@ -50,6 +50,8 @@ const ROUTES = [
   ['/history', () => <History />, 'How music moved'],
   ['/history/china', () => <History from="china" />, 'Music history, told from China'],
   ['/history/china/:n', p => <Chapter key={'c' + p.n} from="china" {...p} />, 'Music history, told from China'],
+  ['/history/africa', () => <History from="africa" />, 'Music history, told from Africa'],
+  ['/history/africa/:n', p => <Chapter key={'a' + p.n} from="africa" {...p} />, 'Music history, told from Africa'],
   ['/history/:n', p => <Chapter key={p.n} {...p} />, 'How music moved'],
   ['/tree', () => <TreeView />, 'Family tree'],
   ['/smart/:kind', p => <SmartView key={p.kind} {...p} />, 'Your songs'],

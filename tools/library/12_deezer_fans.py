@@ -1,11 +1,31 @@
-"""How many followers an artist has on Deezer: a measure of fame that is less Western than ListenBrainz. usage: deezer_fans.py ids.txt out.tsv"""
+"""How many followers an artist has on Deezer: a measure of fame that is less Western than ListenBrainz. Run after
+step 11. Resumable.
+
+    python3 12_deezer_fans.py                     every artist whose number at Deezer is known, to dz_fans.tsv
+    python3 12_deezer_fans.py ids.txt out.tsv     a list of one's own"""
 
 import sys, json, time, threading, queue, urllib.request, os
 
-src, out = sys.argv[1:3]
+from common import CACHE, chosen, lines
+
+if len(sys.argv) > 2:
+    ids, out = [l.strip() for l in open(sys.argv[1]) if l.strip()], sys.argv[2]
+else:
+    at, told = {}, set()
+    for l in open(os.path.join(CACHE, 'deezer_src2.tsv')):
+        d, m = l.split()
+        at.setdefault(m, d)
+    for f in ('deezer_found.jsonl', 'deezer_pics.jsonl'):
+        for j in lines(f):
+            if j.get('fans'):
+                told.add(j['m'])  # step 11 has counted them
+            if j.get('d'):
+                at.setdefault(j['m'], str(j['d']))
+    ids = [at[x['m']] for x in chosen() if x['m'] in at and x['m'] not in told]
+    out = os.path.join(CACHE, 'dz_fans.tsv')
 done = {l.split('\t')[0] for l in open(out)} if os.path.exists(out) else set()
 Q = queue.Queue()
-[Q.put((l.strip(), 0)) for l in open(src) if l.strip() and l.strip() not in done]
+[Q.put((d, 0)) for d in dict.fromkeys(ids) if d not in done]
 print('to ask', Q.qsize(), flush=True)
 lk = threading.Lock()
 nxt = [time.time()]

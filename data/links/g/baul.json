@@ -2,5 +2,9 @@
 {"song":"s_h6jyyz4d5d","scope":"g:baul","role":"reference"},
 {"song":"s_54negp83zx","scope":"g:baul","role":"near miss","belongs_to":"asianunder","reason":"Baul voice, but set over London studio beats and guitar"},
 {"release":"r_vtjh4kf87y","scope":"g:baul","role":"album"},
-{"release":"r_r52j7a79py","scope":"g:baul","role":"album"}
+{"release":"r_r52j7a79py","scope":"g:baul","role":"album"},
+{"song":"s_pt9cx0n0rz","scope":"g:baul","role":"peak"},
+{"song":"s_25g56rba9j","scope":"g:baul","role":"peak"},
+{"song":"s_w4vxjq6x53","scope":"g:baul","role":"peak"},
+{"song":"s_60z6xhnk28","scope":"g:baul","role":"peak"}
 ]

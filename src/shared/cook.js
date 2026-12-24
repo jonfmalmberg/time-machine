@@ -55,8 +55,8 @@ const RAP =
     'house techno trance edm eurodance deephouse tropical brostep dubstep jungle bigbeat futurebass electro italodisco hardstyle ukgarage frenchhouse hinrg freestyle gabber footwork jerseyclub indietronica ~dance ~electronic';
 const BROAD = {
   jazz: 'jazz swing modjazz bebop gypsyjazz afrocubanjazz fusion nordicjazz capejazz contempjazz vocaljazz smoothjazz acidjazz ~jazz',
-  classical: 'classical baroque romantic impression opera ~classical',
-  'classical music': 'classical baroque romantic impression opera ~classical',
+  classical: 'classical baroque romantic impression opera modernism ~classical',
+  'classical music': 'classical baroque romantic impression opera modernism ~classical',
   latin: 'latinpop salsa son bolero mambo rumba bossa cumbia merengue bachata balada nuevatrova tango ~latin',
   rock: 'rocknroll britbeat softrock folkrock bluesrock hardrock countryrock powerpop psych prog garage glamrock poprock altrock indierock indiepop shoegaze gothrock poppunk emo postrock numetal grunge postpunk britpop rockesp brock jovemguarda russianrock yugoslavrock anatolianpsych turkishrock israelirock polishrock koreanrock chinarock pinoyrock danishrock suomirock australianpubrock zamrock khmerrock groupsounds banglarock iranianrock hunbeat ~rock',
   'classic rock':
@@ -107,7 +107,11 @@ const KNOWN = {
 /* The styles a mood or an occasion asks for when no model is there to think of songs. */
 const MOODS = [
   [XMAS, 'Christmas', []],
-  [/\b(work ?out|gym|running|training|lifting|cycling)\b/i, 'Workout', ['dance music', 'hip hop', 'hard rock']],
+  [
+    /\b(work ?out|gym|running|runs?(?! (?:away|out|over|through|into|long))|jog\w*|training|lifting|cycling|cardio|marathon)\b/i,
+    'Workout',
+    ['dance music', 'hip hop', 'hard rock'],
+  ],
   [/\b(dinner|cooking|kitchen|wine|supper)\b/i, 'At the table', ['bossa nova', 'vocal jazz', 'soul', 'chanson']],
   [/\b(party|dancing|dance|wedding|birthday)\b/i, 'Dancing', ['disco', 'funk', 'house', 'salsa', 'dance-pop']],
   [/\b(road ?trip|driving|drive|highway)\b/i, 'On the road', ['classic rock', 'country', 'soul']],
@@ -162,7 +166,8 @@ export class Kitchen {
         ]),
       );
       c.group = {};
-      for (const g in c.near || {}) for (const i of c.near[g][1].split(' ')) c.group[i] = g;
+      for (const g in c.near || {})
+        if (c.near[g][1].includes(' ')) for (const i of c.near[g][1].split(' ')) c.group[i] = g; // one country alone has no neighbours here
       this.C = c;
     }
     return this.C;
@@ -518,12 +523,21 @@ export class Kitchen {
       const M = MOODS.map(m => [t.search(m[0]), m])
           .filter(m => m[0] >= 0)
           .sort((a, b) => a[0] - b[0]),
-        about = /\b(?:songs?|tracks|music)\s+(?:about|on)\s+(the\s+|a\s+)?(\p{L}{3,20}(?:\s\p{L}{3,20})?)/iu.exec(t);
+        /* one word, or two where the second says more of it: "leaving home", but not "rain for" */
+        about =
+          /\b(?:songs?|tracks|music)\s+(?:about|on)\s+(the\s+|an?\s+)?(\p{L}{3,20}(?:\s(?!(?:for|from|and|with|without|that|when|while|which|but|the|after|before|during|sung|made|not|all|into|only|please)\b)\p{L}{3,20})?)/iu.exec(
+            t,
+          );
       if (about) {
         b.subject = about[2].toLowerCase();
         b.words = b.subject.split(' ').flatMap(w => [w, w.replace(/s$/, '')]);
         b.sections = [{ title: `About ${(about[1] || '').toLowerCase()}${b.subject}` }];
-      } else b.sections = M.slice(0, 3).map(([, m]) => ({ title: m[1], genres: m[2] }));
+      } else {
+        /* "a run in the morning, upbeat" is one thing; "a slow morning that turns into dancing" is two */
+        const steps = /\b(then|turns?|into|until|before|after|ends?|finally|first|starts?)\b/i.test(t),
+          main = M.filter(([, m]) => m[1] !== 'Slow morning' && m[1] !== 'Good mood');
+        b.sections = (steps || !main.length ? M : main).slice(0, 3).map(([, m]) => ({ title: m[1], genres: m[2] }));
+      }
     }
     return b;
   }
@@ -928,6 +942,12 @@ export class Kitchen {
     return [...out.values()];
   }
   async widePool(l, o, n) {
+    /* how many of them a list can take: two by one artist */
+    const fit = L => {
+      const by = new Map();
+      for (const c of L) by.set(c.s.artist, Math.min(2, (by.get(c.s.artist) || 0) + 1));
+      return [...by.values()].reduce((a, b) => a + b, 0);
+    };
     const late = this.late(l, o);
     if (late || this.tasteOf(o).after) await this.youth(o);
     let L = await this.pool(l, o);
@@ -950,7 +970,7 @@ export class Kitchen {
     }
     /* too few: earlier years, never later ones, since nobody danced in 1965 to a song from 1974 */
     for (const w of [2, 5, 9, 14]) {
-      if (L.length >= n * 1.6) break;
+      if (fit(L) >= n * 1.6) break;
       const have = new Set(L.map(c => c.s.id)),
         M = await this.pool({ ...l, from: Math.max(1900, l.from - w) }, o);
       for (const c of M) if (!have.has(c.s.id)) L.push({ ...c, v: c.v - 14 - w });
@@ -962,11 +982,11 @@ export class Kitchen {
       for (const c of await this.pool({ ...l, place: home }, { ...o, mix: 'both' }))
         if (!own.has(c.s.id)) L.push({ ...c, v: c.v - 6, far: 3 });
     }
-    if (L.length < n * 1.2 && o.mix === 'home' && this.C.group?.[l.place]) {
+    if (fit(L) < n * 1.2 && o.mix === 'home' && this.C.group?.[l.place]) {
       const own = new Set(L.map(c => c.s.id));
       for (const c of await this.around(l, o, this.C.group[l.place], own)) L.push({ ...c, v: c.v - 24 });
     }
-    if (L.length < n * 1.2 && !['US', 'GB'].includes(l.place)) {
+    if (fit(L) < n * 1.2 && !['US', 'GB'].includes(l.place)) {
       const have = new Set(L.map(c => c.s.id));
       for (const p of ['US', 'GB'])
         for (const c of await this.pool({ ...l, place: p }, { ...o, mix: 'charts' }))
@@ -1054,14 +1074,17 @@ export class Kitchen {
   }
   async genrePool(id, o) {
     const plain = id[0] === '~',
-      g = await this.file(plain ? `w/${id.slice(1)}.json` : `g/${id}.json`),
+      [g, more] = await Promise.all([
+        this.file(plain ? `w/${id.slice(1)}.json` : `g/${id}.json`),
+        !plain && this.C.gen[id]?.n > 120 ? this.file(`more/${id}.json`) : null, // the less played ones, by decade
+      ]),
       name = plain ? WORDS[id.slice(1)] || '' : this.C.gen[id]?.name;
     if (!g) return [];
     const key = new Set(g.key || []),
       Y = o.years,
       av = o.avoid.map(fold),
       T = this.tasteOf(o);
-    return (g.s || [])
+    return [...(g.s || []), ...(more?.s || [])]
       .map(song)
       .filter(
         s =>

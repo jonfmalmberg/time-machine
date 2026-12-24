@@ -276,6 +276,18 @@ await test('the Spotify text keeps order and count, and splits when it is long',
   assert.equal(lines.length, doc.songs.length);
   assert.ok(lines.every(l => / - /.test(l)));
 });
+await test('what someone is doing counts for more than the hour or the mood, unless one turns into the other', async () => {
+  const S = t => K.read(t).sections.map(x => x.title);
+  assert.deepEqual(S('A run in the morning, 45 minutes, upbeat'), ['Workout']);
+  assert.deepEqual(S('Songs for the drive home on a sunny evening'), ['On the road', 'Summer']);
+  assert.deepEqual(S('A slow Sunday morning that turns into dancing'), ['Slow morning', 'Dancing']);
+  assert.deepEqual(S('Something upbeat'), ['Good mood']);
+});
+await test('a country that shares neither a language nor a radio with another has no neighbours in a list', async () => {
+  assert.equal(K.C.group.PH, undefined);
+  assert.equal(K.C.group.CL, K.C.group.MX);
+  assert.notEqual(K.C.group.NG, K.C.group.ZA);
+});
 await test('a mood, an occasion or a subject is a plan with sections and no life', async () => {
   const o = K.plan({ ...K.read('A rainy Sunday with coffee'), text: 'A rainy Sunday with coffee' });
   assert.equal(o.legs.length, 0);
@@ -312,6 +324,8 @@ await test('a list about a subject holds to it, and goes back in years when ther
   assert.ok(pool.every(p => p.s.tags.includes('~holiday')));
   assert.ok(pool.slice(0, 20).filter(p => p.y >= 2010).length >= 15, 'the newest first, back to ' + from);
   const o = K.plan({ ...K.read('Songs about trains'), text: 'Songs about trains' });
+  assert.equal(K.read('Songs about rain for a grey Sunday').subject, 'rain');
+  assert.equal(K.read('songs about long roads and trucks').subject, 'long roads');
   assert.equal(o.subject, 'trains');
   assert.ok(o.words.includes('train'));
 });
@@ -343,6 +357,7 @@ await test('a title is known by each way it is written', () => {
   assert.equal(bones('Alf Leila Wa Leila'), bones('lf lylh wlylh'));
   assert.ok(alike(sounds('Vuli Ndlela'), sounds('Vulindlela')) === 1);
   assert.ok(alike(sounds('Hello'), sounds('Help')) < 0.84);
+  assert.ok(alike(sounds('Shabe Eshgh'), sounds('Shabeh Eshgh')) === 1);
 });
 await test('a list without a title is named after the request', () => {
   assert.equal(short('Friends over for dinner. Starts quietly, ends with dancing.'), 'Friends over for dinner');

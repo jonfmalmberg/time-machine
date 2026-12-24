@@ -471,7 +471,7 @@ button.li:active {
   opacity: 0;
   transition: opacity 0.35s;
 }
-.art img.in {
+.art img.seen {
   opacity: 1;
 }
 .art svg.sleeve {
@@ -578,6 +578,23 @@ button.li:active {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+.song.parts .tt > span:first-child {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  white-space: normal;
+}
+.vrow {
+  height: 66px;
+  overflow: hidden;
+}
+.vrow > .song {
+  height: 66px;
+  padding: 0;
+}
+.vrow .song.parts .tt {
+  line-height: 1.22;
 }
 .song .ar {
   color: var(--fg-2);
@@ -788,7 +805,7 @@ button.li:active {
   opacity: 0;
   transition: opacity 0.5s;
 }
-.poster .bgart img.in {
+.poster .bgart img.seen {
   opacity: 1;
 }
 .poster::before {
@@ -812,7 +829,7 @@ button.li:active {
   box-shadow: inset 0 0 0 0.5px rgba(255, 255, 255, 0.22);
   pointer-events: none;
 }
-.poster .in {
+.poster > .in {
   position: absolute;
   inset: auto 0 0 0;
   padding: 16px;

@@ -1,10 +1,19 @@
-"""Deezer artists that MusicBrainz has no link for, found by name and proved by a title in common; and album pictures for songs without one.
-usage: deezer_find.py list.json out.jsonl   list: [{"m": mbid, "n": [names], "d": deezer id or null, "k": [title keys]}]. Resumable."""
+"""Deezer artists that MusicBrainz has no link for, found by name and proved by a title in common. Run after steps 8 and 10. Resumable.
+
+python3 11_deezer_find.py                          the chosen artists that have no number at Deezer, to deezer_found.jsonl
+python3 11_deezer_find.py list.json out.jsonl      a list of one's own: [{"m": mbid, "n": [names], "d": Deezer id or null, "k":
+                                                   [title keys]}]. With the id it only fetches the artist's songs"""
 
 import sys, json, time, threading, queue, urllib.request, urllib.parse, os
-from common import key, norm
+from common import CACHE, chosen, key, lines, norm
 
-src, out = sys.argv[1:3]
+if len(sys.argv) > 2:
+    todo, out = json.load(open(sys.argv[1])), sys.argv[2]
+else:
+    has = {l.split()[1] for l in open(os.path.join(CACHE, 'deezer_src2.tsv'))}
+    has |= {j['m'] for f in ('deezer_found.jsonl', 'deezer_pics.jsonl') for j in lines(f)}
+    todo = [{'m': x['m'], 'n': x['a'], 'd': None, 'k': x['k']} for x in chosen() if x['m'] not in has and x['k']]
+    out = os.path.join(CACHE, 'deezer_found.jsonl')
 done = set()
 if os.path.exists(out):
     for l in open(out, encoding='utf-8'):
@@ -13,7 +22,7 @@ if os.path.exists(out):
         except Exception:
             pass
 Q = queue.Queue()
-[Q.put((x, 0)) for x in json.load(open(src)) if x['m'] not in done]
+[Q.put((x, 0)) for x in todo if x['m'] not in done]
 print('to ask', Q.qsize(), flush=True)
 lk = threading.Lock()
 nxt = [time.time()]

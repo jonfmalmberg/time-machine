@@ -6,7 +6,7 @@
 {"id":"indig","name":"Indigenous & overtone song","order":0},
 {"id":"folk","name":"European & American folk","order":6},
 {"id":"pop","name":"Popular song, ballad & idol pop","order":10},
-{"id":"westpop","name":"Western pop since 1980","order":13},
+{"id":"westpop","name":"Western pop","order":13},
 {"id":"jazz","name":"Jazz, home and abroad","order":9},
 {"id":"soul","name":"Blues, gospel, soul & R&B","order":12},
 {"id":"hiphop","name":"Hip hop","order":15},

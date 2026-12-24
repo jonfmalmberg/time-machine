@@ -14,8 +14,8 @@ const S = (v, n) =>
 const MAX = 120;
 
 const FIRST = 'Here is a first version. Listen, and mark what does not fit.',
-  BY_RULE =
-    'My daily allowance for thinking is used up, so this list was made by rule: well known songs that suit it, the oldest first. Mark what does not fit, or ask again tomorrow for a list with more thought in it.';
+  BY_RULE = why =>
+    `${why === 'allowance' ? 'My daily allowance for thinking is used up' : 'I could not think this one through just now'}, so this list was made by rule: well known songs that suit it, the oldest first. Mark what does not fit, or ask again ${why === 'allowance' ? 'tomorrow' : 'in a few minutes'} for a list with more thought in it.`;
 export class Room extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env);
@@ -38,6 +38,8 @@ export class Room extends DurableObject {
     const n = this.ai.meter.n;
     this.ai.meter.n = 0;
     if (n) this.doc.cost = Math.round((this.doc.cost || 0) + n);
+    if (this.ai.meter.why) this.doc.why = this.ai.meter.why;
+    else delete this.doc.why;
   }
   async save(quiet) {
     const d = this.doc;
@@ -235,7 +237,7 @@ export class Room extends DurableObject {
       by: 'house',
       at: Date.now(),
       text: d.songs.length
-        ? o.say || (o.model ? FIRST : BY_RULE)
+        ? o.say || (o.model ? FIRST : BY_RULE(this.ai.meter.why))
         : 'I could not make a list of that. Say what it is for (a dinner, a run), what it should be about, or whose life it follows, with a birth year and the places.',
       rev: 1,
     });

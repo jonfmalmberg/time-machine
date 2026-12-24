@@ -83,6 +83,7 @@ for path, want in (
     ('/genre/bossa', 'Bossa nova'),
     ('/history', 'How music moved'),
     ('/history/china', 'told from China'),
+    ('/history/africa', 'told from Africa'),
     ('/nothing/here', 'World Music Time Machine'),
 ):
     s, t, _ = call(path)

@@ -20,13 +20,13 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 2.1 **The globe.** Sharp at any zoom, with day and night where they are now. Countries glow by how much there is to hear in the year on the dial.
 - [x] 2.2 **A place in a year.** What was made there and what was on the charts there. A year with no chart on record shows what the neighbours and the world were playing, and says so.
 - [x] 2.3 **Every screen has an address.** A link opens the same place, year, genre, song or playlist for anyone, and shows its name and picture in a chat. (The picture is missing in the iPhone's own share menu, for every site: that menu shows none.)
-- [x] 2.4 **Genres.** 687 of them: where and when each began, what it came from, what it led to, and the songs that define it. Another 497 are known by name and wait for a place and a year; Admin, Songs lists them.
+- [x] 2.4 **Genres.** 788 of them: where and when each began, what it came from, what it led to, and the songs that define it. Another 371, small branches of these, are known by name; Admin, Songs lists them.
 - [x] 2.5 **The family tree.** Every genre by region and decade, to wander through.
 - [x] 2.6 **How music moved.** The history of music in eleven short chapters, with 73 songs that play as you read.
 - [x] 2.7 **Search.** Songs, artists, places and genres in one field, in any script and in Latin letters, under the names people use.
 - [x] 2.8 **The library.** All songs, artists, genres and places as lists, filtered by country, years and genre, with a view of what is covered by decade. Long lists fold into groups. A filter can be kept as a smart playlist.
-- [~] 2.9 **A story for more genres.** 121 genres tell how they came about: what led up to them, where, who, and how they spread, each with the articles it rests on. The next ones are those people open most.
-- [x] 2.10 **The course, told from China.** The usual account and one told from Shanghai, Hong Kong, Taipei and Beijing stand side by side, one tap apart. A third could start in Africa.
+- [~] 2.9 **A story for more genres.** 282 genres tell how they came about: what led up to them, where, who, and how they spread, each with the articles it rests on. The next ones are those people open most.
+- [x] 2.10 **The course, told from other places.** The usual account, one from China and one from Africa stand side by side, one tap apart: nine chapters each, resting on named articles, with songs under the paragraph they belong to.
 - [-] 2.11 **The tunnel.** A flight through time with genres as stars. It was handsome and nobody could use it; the globe and the tree do its work.
 
 ## 3. Playlists made with an agent
@@ -53,20 +53,20 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 
 ## 4. The library
 
-- [x] 4.1 **Songs from every country.** 388,200 songs by 40,249 artists from 218 countries and territories, put together by script from open data. The best known songs of every known artist are in it, and 97 in 100 of a list of songs that people everywhere would expect.
+- [x] 4.1 **Songs from every country.** 559,063 songs by 68,419 artists from 219 countries and territories, put together by script from open data. The best known songs of every known artist are in it, and 98 in 100 of a list of songs that people everywhere would expect. Duets stand under everyone who sings, and the concert hall and the opera have 2,270 works with the year each was written.
 - [x] 4.2 **Charts up to now.** Year lists for 53 countries, 1,400 country-years in all, up to December 2026.
-- [x] 4.3 **Sound and pictures.** 97 in a hundred songs have half a minute at a known address and 96 their artwork. The rest are looked up when played, or get a drawn sleeve. 18,947 have a video.
+- [x] 4.3 **Sound and pictures.** 98 in a hundred songs have half a minute at a known address and 97 their artwork. The rest are looked up when played, or get a drawn sleeve. 54,976 have a video.
 - [x] 4.4 **One record for one song.** Spellings, reissues and joint credits are folded together, so a song's charts, plays and hearts meet in one place.
 - [x] 4.5 **Chinese-language music.** Hong Kong from 1977, Taiwan from 1998 and the mainland from 1983 have year lists. The mainland's come from awards and radio juries, so the agent gives them less weight and takes as much from Taiwan and Hong Kong, as people there did.
-- [x] 4.6 **Genres on songs.** 91 songs in a hundred carry a genre of the tree, from what listeners wrote on MusicBrainz, from Discogs and from Apple. Most of the others are filed under a plain word, such as pop or rock.
+- [x] 4.6 **Genres on songs.** 92 songs in a hundred carry a genre of the tree, from what listeners wrote on MusicBrainz, from Discogs and from Apple. Most of the others are filed under a plain word, such as pop or rock.
 - [x] 4.7 **Mistakes can be reported.** From any song's menu, in one tap. They wait in Admin.
 - [ ] 4.8 **Keep it fresh.** Twice a year: read the year's charts again, then run the library scripts. The steps are in `tools/library/README.md`. Next: July 2027.
 - [x] 4.9 **Years of old recordings.** Discogs, Wikidata and the Internet Archive's old records correct the first year where it was that of a reissue. What is left: a few songs that stand a year or two too early, because an album had their name before they came out.
-- [~] 4.10 **The thin countries.** 53 countries and territories have fewer than 60 songs. Most are islands. The ones that matter are countries whose music open data hardly knows.
-- [~] 4.11 **Genres without songs.** 48 genres have a place in the tree and no song tied to them.
+- [x] 4.10 **The thin countries.** For 60 of them the artists were named one by one and looked up. 27 countries and territories still have fewer than 60 songs, most of them islands; open data hardly knows the music of the Central African Republic, Chad, Eswatini, Laos and Timor-Leste.
+- [~] 4.11 **Genres without songs.** There were 48 and there is one, the Vietnamese village theatre chèo. 30 others, most of them ritual or court music, have fewer than five.
 - [-] 4.12 **Research by helpers and synthetic listeners.** Collecting songs a page at a time with helper agents, and scoring lists with models that play a listener. It cost more than it returned; open data by script gave four times the songs in a night, and real verdicts say more than imagined ones.
-- [~] 4.13 **Whole songs for the best known.** 18,947 songs have a video. A script asks YouTube whether each is still there and may be shown elsewhere, and leaves out the others.
-- [ ] 4.14 **The 497 styles that wait.** Each needs its place, its year and its parents from a source before it can stand on the globe and in the tree.
+- [x] 4.13 **Whole songs for the best known.** 54,976 songs have a video. A script asks YouTube whether each is still there and may be shown elsewhere, and leaves out the others.
+- [x] 4.14 **The styles that waited.** 101 of them now have a place, a year and parents, each from a named article: minstrel songs, guaracha, maxixe, spiritual jazz, art pop, instrumental hip hop, Cuban reparto. The other 371 names are small branches of genres that are in the tree.
 
 ## 5. You
 
@@ -89,7 +89,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 
 ## 7. How it is made
 
-- [x] 7.1 **Fast.** The page is about 132 KB of script. The library is 6,900 small files, and a screen loads only what it shows.
+- [x] 7.1 **Fast.** The page is about 132 KB of script. The library is 7,900 small files, and a screen loads only what it shows.
 - [x] 7.2 **Free.** Everything runs on free plans without a payment card, so no bill is possible. When the day's allowance of model time runs out, the agent works by rule until midnight UTC.
 - [x] 7.3 **One command for all checks.** `python3 tests/run.py`: the data, the tree, the engine, the server, every screen in a real browser on a phone and a desktop, and who may read what in the database.
 - [x] 7.4 **People's data stays private.** What someone heard, loved and made can be read by them alone. The usage counts have no names and can be read by the owner alone.

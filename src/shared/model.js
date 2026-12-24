@@ -116,13 +116,18 @@ export function forms(t) {
    "Fayrouz". Only for comparing what is already close; 1 is the same. */
 export const sounds = s =>
   fold(s)
-    .replace(/ /g, '')
-    .replace(/ee|ie|y/g, 'i')
-    .replace(/ou|oo/g, 'u')
-    .replace(/ph/g, 'f')
-    .replace(/([bdgkst])h/g, '$1')
-    .replace(/ck|q|c(?=[aou])/g, 'k')
-    .replace(/w/g, 'v')
+    .split(' ')
+    .map(w =>
+      w
+        .replace(/([aeiou])h$/, '$1') // Shabeh, Shabe
+        .replace(/ee|ie|y/g, 'i')
+        .replace(/ou|oo/g, 'u')
+        .replace(/ph/g, 'f')
+        .replace(/([bdgkst])h/g, '$1')
+        .replace(/ck|q|c(?=[aou])/g, 'k')
+        .replace(/w/g, 'v'),
+    )
+    .join('')
     .replace(/(.)\1+/g, '$1');
 /* The consonants of a word, for titles written in Arabic, Persian or Hebrew letters, where most vowels are not written: "Alf Leila"
    and ألف ليلة are both l-f-l. */
@@ -159,6 +164,10 @@ export const flag = iso =>
     : '';
 /* The library's newest year, set by build.py. It moves on when enough of a new year's songs are in, not on the first of January. */
 export const NOW = typeof __NOW__ === 'number' ? __NOW__ : 2026;
+/* The decades a list can be narrowed to. The centuries before there were records go under one number, OLD. */
+export const OLD = 1,
+  spanOf = y => (y ? (y < 1900 ? OLD : Math.floor(y / 10) * 10) : 0),
+  spanName = d => (+d === OLD ? 'Before 1900' : d + 's');
 /* Which small file a song or an artist is kept in. The same sum as bucket() in tools/site_data.py. */
 export const bucket = id => {
   let h = 0;

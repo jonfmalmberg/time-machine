@@ -92,7 +92,7 @@ export function SongView({ id }) {
         <div class="cap">
           {[
             s.year && (
-              <a key="y" href={s.cc ? `/place/${s.cc}/${s.year}` : null}>
+              <a key="y" href={s.cc && s.year >= 1900 ? `/place/${s.cc}/${s.year}` : null}>
                 {s.year}
               </a>
             ),
@@ -196,6 +196,12 @@ function More({ s }) {
   ) : null;
 }
 
+/* Who else is on it, for the artist's own page. */
+const others = (all, one) =>
+  `, ${all}, `
+    .replace(`, ${one}, `, ', ')
+    .replace(/^, |, $/g, '')
+    .trim();
 export function ArtistView({ id }) {
   const { d, on } = useLoad(() => artistInfo(id), [id]),
     [by, set] = useState('top');
@@ -277,7 +283,7 @@ export function ArtistView({ id }) {
         ctx={ctx}
         cols
         max={40}
-        sub={s => [s.year || null, s.artist !== d.name ? s.artist : null].filter(Boolean).join(' · ') || ' '}
+        sub={s => [s.year || null, others(s.artist, d.name)].filter(Boolean).join(' · ') || ' '}
       />
     </main>
   );
@@ -326,7 +332,8 @@ export function GenreView({ id }) {
     key = (d?.key || []).map(i => by[i]).filter(Boolean),
     pop = (d?.top || []).map(i => by[i]).filter(Boolean),
     L = tab === 'key' && key.length ? key : pop.length ? pop : key,
-    ctx = { kind: 'genre', genre: id, title: g.name, href: '/genre/' + id };
+    ctx = { kind: 'genre', genre: id, title: g.name, href: '/genre/' + id },
+    any = !d || L.length > 0; /* with nothing to play there is no picture and no button */
   const span = `${fmtYear(g.began)} to ${g.ended && g.ended < 2020 ? fmtYear(g.ended) : 'now'}`;
   return (
     <main class="page">
@@ -340,9 +347,11 @@ export function GenreView({ id }) {
         </a>
       </Top>
       <div class="ghero">
-        <div class="gpic">
-          <Mosaic songs={L} r={22} eager wide />
-        </div>
+        {any && (
+          <div class="gpic">
+            <Mosaic songs={L} r={22} eager wide />
+          </div>
+        )}
         <div class="grow">
           <div class="eyebrow">{core.value.fam[g.family]?.name}</div>
           <h1 class="big">{g.name}</h1>
@@ -352,9 +361,11 @@ export function GenreView({ id }) {
               {d.sound}
             </p>
           )}
-          <div style="margin-top:18px;max-width:420px">
-            <PlayPair songs={L} ctx={ctx} />
-          </div>
+          {any && (
+            <div style="margin-top:18px;max-width:420px">
+              <PlayPair songs={L} ctx={ctx} />
+            </div>
+          )}
         </div>
       </div>
       {d?.markers?.length > 0 && (

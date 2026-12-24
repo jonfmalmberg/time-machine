@@ -149,10 +149,11 @@ function Hero() {
 
 const IDEAS = [
   'For my dad, born 1973, Vancouver and Chile',
+  'A dinner that turns into dancing',
   'What my grandmother danced to in Manila in 1965',
-  'A road trip across Brazil, 1970s',
+  'Songs about rain, from anywhere',
   'Tokyo after midnight, 1984',
-  'Every summer hit from when I was a kid in Sweden',
+  'New Christmas songs nobody is tired of yet',
 ];
 function Ask() {
   const [i, set] = useState(0);
@@ -162,9 +163,9 @@ function Ask() {
   }, []);
   return (
     <a class="ask" href="/new">
-      <div class="h2">Make a playlist for someone</div>
+      <div class="h2">Ask for a playlist</div>
       <p class="sub" style="margin-top:3px">
-        Say who they are and where they have lived. Listen, keep what fits, send the rest back.
+        For somebody's life, a mood or an evening. Listen, keep what fits, send the rest back.
       </p>
       <div class="fake">
         <span class="trunc" key={i} style="animation:page-in .5s var(--ease)">

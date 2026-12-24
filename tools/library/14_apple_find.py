@@ -1,8 +1,9 @@
 """Songs and artists that the lists of steps 6 and 7 did not bring, asked for by name in Apple's catalogue, about twenty a minute.
 
     python3 14_apple_find.py songs list.json      [{"s": key, "t": title, "a": [names], "cc": country}]  to apple_songs.jsonl
-    python3 14_apple_find.py artists list.json    [{"m": MusicBrainz id, "a": [names], "cc": country, "k": [title keys]}]
-                                                  to apple_artists2.jsonl and apple_src2.tsv, as step 6 writes them
+    python3 14_apple_find.py artists [list.json]  [{"m": MusicBrainz id, "a": [names], "cc": country, "k": [title keys]}]
+                                                  to apple_artists2.jsonl and apple_src2.tsv, as step 6 writes them. Without a
+                                                  list it goes through all the chosen artists, the best known first
 
 A song counts as found when title and artist both agree; an artist when two of their songs are titles we know them by.
 Both can be stopped and run again: what was asked is not asked twice."""
@@ -162,4 +163,6 @@ def artists(L):
     print('done', len(L), 'found', hit)
 
 
-{'songs': songs, 'artists': artists}[sys.argv[1]](json.load(open(sys.argv[2], encoding='utf-8')))
+{'songs': songs, 'artists': artists}[sys.argv[1]](
+    json.load(open(sys.argv[2], encoding='utf-8')) if len(sys.argv) > 2 else [x for x in chosen() if x['k']]
+)

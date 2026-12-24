@@ -54,11 +54,12 @@ He used the test site on his phone all day and wrote what he met. The rounds are
 - **Why:** Tina Turner was a Swiss singer and Shirley Bassey a Monegasque one.
 
 ### D105. A Christmas song is a style of its own
-- **Choice:** songs that Apple files under Holiday, or whose title says Christmas in one of a dozen languages, carry that mark whatever else they are. No list gets one unasked. Eighteen that Apple files wrongly are named in `data/not_holiday.json`.
+- **Choice:** songs that Apple files under Holiday, or whose title says Christmas in one of a dozen languages, carry that mark whatever else they are. No list gets one unasked. The ones that Apple files wrongly are named in `data/not_holiday.json`.
+- **Santa:** the word means Christmas in English and a saint in Spanish, Portuguese and Italian, so a title with it counts only when the artist is not from where those are spoken.
 
-### D106. The course is told twice
-- **Choice:** beside the usual account there is one told from China, in nine chapters, each naming the articles it rests on. Both are at the same address, one tap apart.
-- **Why:** the usual account runs from the European court to the American studio. Seen from Shanghai the century has another middle.
+### D106. The course is told three times
+- **Choice:** beside the usual account there is one told from China and one told from Africa, in nine chapters each, every chapter naming the articles it rests on. All are at the same address, one tap apart.
+- **Why:** the usual account runs from the European court to the American studio. Seen from Shanghai the century has another middle, and seen from Kinshasa the records from Cuba were music coming home.
 
 ### D107. Files are read by a helper with an allowance of its own
 - **Choice:** the library's files, and the questions to Apple and Deezer, go through `files.js`. Each call to it is a piece of work of its own. Questions of the same moment are put together, one that fails is asked again up to three times, and one that keeps failing is an error in words.
@@ -81,6 +82,82 @@ He used the test site on his phone all day and wrote what he met. The rounds are
 ### D111. A story names what it rests on
 - **Choice:** each genre story lists the Wikipedia articles it was written from, and the page links them.
 - **Why:** 121 stories are more than anyone will check. A reader can.
+
+### D112. Whom the library takes in
+- **Choice:** the most listened to of every country, and whoever has more than 4,000 listeners on ListenBrainz in the West or 1,000 elsewhere (before: 9,000 and 2,500). Film composers, pianists of our time, dance bands and musical comedians are in. Orchestras, choirs, conductors and composers born before 1890 are not, because what they play is known by the work, not by the recording.
+- **Why:** the site's own agent asked for Yiruma, Vulfpeck and Jacob Collier and the library had none of them. The old rule left out everyone filed under "classical" or "composer", Joe Hisaishi among them.
+
+### D113. A song by several belongs to all of them
+- **Choice:** the credit on the record decides (MusicBrainz), in its order, and tells guests from main artists. "Fairytale of New York" is found under Kirsty MacColl too. Whoever sings beside someone we have gets an entry of their own.
+- **And the reverse:** an artist's list at Apple or Deezer also has other people's songs with the artist as a guest. Such a song no longer counts as the artist's own. Lil Wayne's "Mirror" had been taken for Bobby V's and was lost with it.
+
+### D114. Genres of one country, from Wikidata
+- **Choice:** who plays bikutsi, klapa or tecnobrega comes from Wikidata, and from the artists that the genre's own Wikipedia article links to, if they are from where it is at home. It is used for genres of one country or region only.
+- **Why:** no listener tags them, so 48 genres in the tree had no song.
+
+### D115. The library in parts
+- **Choice:** the page gets the 50,000 best known songs with their artists first, and the others in files of 150,000. Search in the page starts with a third less to load. The agent has a second file for each large genre, with less played songs of every decade.
+
+### D116. Completeness is measured from outside
+- **Choice:** besides our own list of expected songs, the library is held against every song that has an article in eight Wikipedias or more (`tools/library/27_famous_songs.py`). What is missing is added by name.
+- **Why:** a list we write ourselves has our own gaps in it.
+
+### D117. A song the world writes about is always in
+- **Choice:** a song with an article in eight Wikipedias or more is taken whatever its listener count, when singer, title and year agree with ours.
+- **Why:** 1,287 of the 1,613 famous songs we lacked had been read and then left out, because their artists have forty better known ones. Pink Floyd's "Echoes" was one.
+
+### D118. What a title says about the recording is not part of the song's name
+- **Choice:** "(single version)", "(2004 remaster)" and "(12″ mix)" are cut from a title. A live take, a remix or an instrumental is another recording and is not taken, unless the words belong to the name.
+- **Why:** the old rule threw out every title with "live" in it, "Live Forever" and "Who Wants to Live Forever" among them, and "Enjoy the Silence" for its silence.
+
+### D119. An artist goes by many names
+- **Choice:** a name that charts write in their own way (瑪丹娜 for Madonna, Mari Amachi for 天地真理) is looked up among the other names MusicBrainz and Wikidata know, and counts as that artist when at least one song agrees (`tools/library/28_other_names.py`). Where MusicBrainz does not say where an artist is from, Wikidata is asked (`29_homes.py`).
+- **Why:** 3,045 artists stood apart from the catalogue, without a country, and some of them were Madonna, Eminem and Britney Spears.
+
+### D120. What gets a place in the tree
+- **Choice:** a style gets a place when an article says where and when it began and what it came from, and when it is an ancestor or a turning point (minstrel songs, guaracha, spiritual jazz) or many of our artists play it (instrumental hip hop: 339 of them). 101 were placed that way on 23 December, each with the page and the words it rests on. A start year that the page does not name is marked as an estimate.
+- **Left:** 371 names, small branches of genres that have a place. They are listed in Admin, Songs.
+- **Why:** tags such as "art pop" and "experimental rock" had nowhere to go, and the stories of samba, son and ragtime lacked a parent.
+
+### D121. Listener counts are not the whole world
+- **Choice:** three sources besides them say who belongs in the library. Singers and bands with an article in twelve Wikipedias or more get twelve songs at least (`31_famous_artists.py`). For 60 countries and 70 genres that stayed thin, artists were named by hand and looked up (`add_artists.py`). Every genre has the songs that show it, chosen by name (`tools/genre_songs.py`).
+- **Why:** ListenBrainz's listeners live in Europe and North America. By their count Farid al-Atrash earned six songs and Layal Abboud none.
+- **What a name in a list may do:** it only says whom to ask for. Title, sound and year come from the catalogue, and an artist is found by number or by name and country together. Lists read like a catalogue and are not one: a few names led to somebody else's songs and were struck after reading what came back.
+- **Settled by hand, with a reason beside each:** `homes.json` (two artists whom no catalogue places right), `not_genre.json` (labels that mean somebody else), `not_holiday.json` (songs that only sound like Christmas), `same_song.json` (one song under two titles).
+
+### D122. A song that exists only from a stage is a song
+- **Choice:** where an artist's best known recording is a live one and no studio take exists, it is taken (`30_live_songs.py`), under its plain title. A live take beside a studio one is still left out (D118).
+- **Why:** sertanejo and pagode are recorded on stage. By the rule against live takes, half of Brazil's hits of the last fifteen years were missing.
+
+### D123. The concert hall, by the work
+- **Choice:** works with an article in ten Wikipedias or more, and pieces anyone would ask for, each with the recording people play most (`32_classics.py`). The composer stands first and the players second. The year shown is the one it was written or first played, and never one after the composer's death.
+- **What it changes:** D112 left composers of old out, because what they play is known by the work. Now the work is what is recorded: `work` is its number at Wikidata and `written` its year.
+- **Found by its short name:** "Moonlight Sonata", "Para Elisa" and "Requiem Lacrimosa" lead to the long title on the record.
+- **What it is not:** a guide to interpretations. There is one recording of each, chosen by how much it is played.
+- **Not known:** the year of about one in eight. They stand without one.
+
+### D124. A label has to go with the rest
+- **Choice:** a genre that hardly ever goes with the way a song is filed as a whole is taken off it, and genres of the concert hall stay with the concert hall (`styles.py`: `drop_odd`, `concert_only`).
+- **Why:** listeners' tags name a mood or a joke as often as a style. "Opera" stood on Savage Garden and "minimalism" on Mariah Carey, and the first songs shown under a genre are the best known ones, so one wrong tag on a famous song spoils its page.
+
+- **23 December, evening:** two more rules of the kind. A single is filed by its remixes, so "Easy Lover" was house and "Beautiful Day" trance: such a label goes from a song that is not filed as dance music, when the artist hardly makes any (`remixed`, 1,228 songs). And Afrobeat had become the word for anything African with horns: it stays with Nigeria and its neighbours, and with bands overseas who play little else (`afrobeats`, 338 songs).
+
+### D125. One song, one entry
+- **Choice:** a song that stands under two titles or two names becomes one (`33_twins.py`): the short name and the full one, a new recording and the one everyone knows, a reading and its own script, a guest's copy and the singer's. What the one that goes had, the one that stays receives. Its old key leads to the new one.
+- **Why:** every catalogue keeps each pressing, spelling and mix apart. About 3,460 songs stood twice, the famous ones most often, because they were issued most: "Sweet Dreams" beside "Sweet Dreams (Are Made of This)".
+- **Left alone:** two that lie more than three years apart, unless one is far better known; they may be two songs. What a rule cannot tell is in `same_song.json`.
+
+### D126. A rebuild may not lose songs
+- **Choice:** `tests/data.py` compares the library with the last commit, and fails when more than one song in a hundred is gone without a successor. `35_put_back.py` brings songs back from any commit, after asking MusicBrainz's tables whether the artist made them.
+- **Why:** the rebuild of 23 December lost 20,451 songs, and no test said so. About a hundred artists had lost their number at Apple, and with it the list of their songs: My Chemical Romance went from 59 songs to 16.
+
+### D127. Neighbours are those who hear the same
+- **Choice:** countries are grouped only where they share a language or a radio. Poland, Hungary, Romania, Bulgaria, Vietnam, Cambodia, Myanmar and the Philippines stand alone. Where such a country has no chart, the world's hits help out, and never the songs next door.
+- **Why:** a life in Manila was given songs from Bangkok and Phnom Penh, which nobody there could sing.
+
+### D128. Wikidata's year gives way by one
+- **Choice:** when Wikidata puts a song exactly one year before MusicBrainz, MusicBrainz's year stands.
+- **Why:** Wikidata often gives the year of recording. "Killer Queen" stood at 1973 and "All Along the Watchtower" at 1967; 381 songs were moved.
 
 ## 23 December 2026: the site rebuilt
 

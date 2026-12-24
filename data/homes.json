@@ -1,0 +1,17 @@
+{
+ "note": "Where an artist is from, when MusicBrainz says something else. By hand, with the reason. Step 20 and add_artists.py read it.",
+ "artists": [
+  {
+   "mb": "7b588d08-10cc-4a11-bca5-12c659e3ac0b",
+   "name": "Tsepo Tshola",
+   "country": "LS",
+   "why": "born in Teyateyaneng, singer of Sankomota; South Africa is where he worked"
+  },
+  {
+   "mb": "dd1494b4-8b2d-4242-a779-ddb01edbfadb",
+   "name": "Nyaruach",
+   "country": "SS",
+   "why": "South Sudanese; the entry is older than the country"
+  }
+ ]
+}

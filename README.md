@@ -2,7 +2,7 @@
 
 Spin the globe, pick a year, and hear it. Ask for a playlist for someone, judge it by ear, and send it back until it is right.
 
-The site holds 388,000 songs by 40,000 artists from 218 countries and territories, with the charts of 53 countries. Songs play in the page. A playlist is made by the agent that comes with the site, or by your own assistant through a connector, and both work on the same list you see.
+The site holds 559,000 songs by 68,000 artists from 219 countries and territories, with the charts of 53 countries. Songs play in the page. A playlist is made by the agent that comes with the site, or by your own assistant through a connector, and both work on the same list you see.
 
 ## Run it on your computer
 

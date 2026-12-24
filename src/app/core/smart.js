@@ -4,7 +4,7 @@ import { computed } from '@preact/signals';
 import { get, loved, put, saved } from './store.js';
 import { log } from './passport.js';
 import { country, genre, core, keep, songInfo } from './data.js';
-import { fold } from '../../shared/model.js';
+import { fold, spanOf } from '../../shared/model.js';
 
 export const KINDS = {
   loved: { title: 'Loved songs', icon: 'heart_fill', tint: '#e0524d', sort: 'new' },
@@ -84,7 +84,7 @@ export function narrow(L, { q = '', c = '', d = 0, f = '', sort = 'new' }) {
     out = L.filter(
       r =>
         (!c || r.c === c) &&
-        (!d || (r.y >= +d && r.y < +d + 10)) &&
+        (!d || spanOf(r.y) === +d) &&
         (!f || r.fam.includes(f)) &&
         W.every(w => (w.length > 2 ? r.hay.includes(w) : (' ' + r.hay).includes(' ' + w))),
     ),

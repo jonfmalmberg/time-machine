@@ -1,8 +1,8 @@
 """The songs that carry each chapter of the course, with one line each. Run after a change: it finds every song in the
-library and writes the stops into data/course.json and data/course_china.json. A song the library does not hold is reported and left
-out."""
+library and writes the stops into data/course.json, data/course_china.json and data/course_africa.json. A song the library does not
+hold is reported and left out."""
 
-import json, glob, os, re, sys
+import bisect, json, os, sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'library'))
 from common import *
@@ -325,6 +325,126 @@ CHINA = [
     ],
 ]
 
+# And told from Africa (data/course_africa.json).
+AFRICA = [
+    [
+        ('Kandia Kouyaté - Doninké', 'A griot of our time. The family name says it.', 0),
+        ('Toumani Diabaté - Kaira', 'One kora and two hands: bass, chords and melody at once.', 1),
+        ('Bassekou Kouyaté - Jama ko', 'The ngoni, small and dry, in a band built round it.', 1),
+        ('Trio Da Kali - Dissa', 'The balafon beside the ngoni and a voice.', 1),
+        (
+            'Salif Keita - Mandjou',
+            'The prince sings in praise of a president, Sékou Touré of Guinea, as a griot would.',
+            2,
+        ),
+    ],
+    [
+        ('Kumasi Trio - Yaa Amponsah Pt. 2', 'London, June 1928. This is the other side of the record.', 0),
+        ('Siti binti Saad - Wewe Paka', 'The voice that brought taarab out of the palace.', 1),
+        ('Bi Kidude - Kijiti', "Zanzibar's queen of taarab, inspired by Siti binti Saad.", 1),
+        (
+            'Tunde King - Oba Oyinbo',
+            'Praise for the King of England, our father. He meant it no more than he had to.',
+            2,
+        ),
+        (
+            'Abdullah Ibrahim - Mannenberg',
+            'Cape Town, 1974. A pianist home from exile lets marabi in again.',
+            2,
+        ),
+    ],
+    [
+        (
+            'Solomon Linda and the Evening Birds - Mbube',
+            'The last line he sings, high above the others, is the tune the world knows.',
+            0,
+        ),
+        ('The Weavers - Wimoweh', 'The word they sang is uyimbube, you are a lion, as it was heard in New York.', 1),
+        ('The Tokens - The Lion Sleeps Tonight', 'Number one in America at Christmas 1961.', 1),
+        ('Bulawayo Sweet Rhythms Band - Skokiaan', 'The original.', 2),
+        ('Ralph Marterie - Skokiaan', 'One of the copies of 1954, by a dance band leader from Chicago.', 2),
+        (
+            'Elias & His Zig-Zag Jive Flutes - Tom Hark',
+            'Pennywhistles from Johannesburg, number two in Britain in 1958.',
+            2,
+        ),
+    ],
+    [
+        (
+            'Trío Matamoros - El Que Siembra Su Maíz',
+            'Three men from Santiago de Cuba. The radio of Léopoldville played them.',
+            0,
+        ),
+        ('Wendo Kolosoy - Marie-Louise', 'Not to be played at midnight.', 0),
+        ("Le Grand Kallé et l'African Jazz - Indépendance Cha Cha", 'Brussels, 1 February 1960.', 1),
+        ("Le Grand Kallé et l'African Jazz - Table ronde", 'The talks themselves, in a song.', 1),
+        (
+            'Franco & TPOK Jazz - On Entre O.K., On Sort K.O.',
+            'You go in OK and come out KO: the band introduces itself.',
+            2,
+        ),
+        (
+            'Franco - Mario',
+            'Nearly thirty years on. A young man lives off an older woman, and the whole city takes sides.',
+            2,
+        ),
+    ],
+    [
+        ('E.T. Mensah - Ghana Freedom', 'Toil of the brave, he sings. 1957.', 0),
+        ('E.T. Mensah - All For You', 'Highlife for the dance floor.', 0),
+        ('Bembeya Jazz National - Armée Guinéenne', 'An orchestra of the state sings of the army of the state.', 1),
+        ('Bembeya Jazz National - Petit Sékou', 'Sékou Diabaté, called Diamond Fingers.', 1),
+        ('Rail Band - Mansa', 'The orchestra of the railway station hotel in Bamako.', 1),
+        ('Mulatu Astatke - Yèkèrmo Sèw', 'An Ethiopian scale and a New York groove.', 2),
+        ('Mahmoud Ahmed - Erè Mèla Mèla', 'Addis Ababa, a year after the emperor fell.', 2),
+        ('Thomas Mapfumo - Hokoyo!', 'Watch out! The radio would not play it, and he went to a prison camp.', 3),
+    ],
+    [
+        ('Fela Kuti - Water No Get Enemy', 'Eleven minutes, and no hurry.', 1),
+        ('Fela Kuti - Zombie', 'About soldiers. The soldiers understood.', 1),
+        ('Tony Allen - Asiko', 'The drummer, on his own.', 1),
+        ('King Sunny Adé - Synchro System', 'Talking drums, guitars in layers, and a steel guitar.', 2),
+        ('Sikiru Ayinde Barrister - Fuji Garbage', 'Voices and drums carry it.', 2),
+        (
+            'Prince Nico Mbarga & Rocafil Jazz - Sweet Mother',
+            'Highlife in pidgin, so that everyone could sing it to theirs.',
+            2,
+        ),
+    ],
+    [
+        ('Manu Dibango - Soul Makossa', 'The other side of a football song from Cameroon. New York found it first.', 0),
+        ('Kanda Bongo Man - Sai', 'Soukous made in Paris: short, fast and meant for dance floors everywhere.', 0),
+        ('Salif Keita - Sina (Soumbouya)', 'From Soro, the record he had moved to Paris to make.', 0),
+        ("Chaba Fadela - N'sel Fik", 'You are mine. One of the songs that carried raï out of Algeria.', 1),
+        ('Khaled - Didi', 'Khaled, of Oran, where raï began.', 1),
+        ('Étoile de Dakar - Thiely', 'Horns from Havana and drums from Dakar in the same song.', 2),
+        ("Youssou N'Dour - 7 Seconds", 'In Wolof, French and English.', 2),
+        ('Cesária Évora - Sodade', 'Longing, in the Creole of the islands.', 2),
+    ],
+    [
+        ('Mahotella Queens - Gazette', 'Mbaqanga: the women in front, and a voice that growls below.', 0),
+        ('Brenda Fassie - Weekend Special', 'Tired of being the girl he sees at the weekend.', 0),
+        ('Brenda Fassie - Black President', 'For a man who was in prison when she was born.', 0),
+        (
+            "Boom Shaka - It's About Time",
+            'Later they put a beat like this under the national anthem, and politicians protested.',
+            1,
+        ),
+        ('TKZee - Shibobo (The Final Countdown)', 'With Benni McCarthy, the footballer, for the World Cup of 1998.', 1),
+        ('Mandoza - Nkalakatha', 'From 2000. The album sold 350,000 copies.', 1),
+    ],
+    [
+        ('2face Idibia - African Queen', 'Lagos, 2004.', 0),
+        ("D'banj - Oliver Twist", 'Afrobeats reaches the British top ten.', 0),
+        ('Wizkid - One Dance', "Drake's song, with Wizkid of Lagos and Kyla of London.", 0),
+        ('Distruction Boyz - Omunye', 'Gqom. Imagine it in a minibus.', 1),
+        ('Babes Wodumo - Wololo', 'Durban, 2016.', 1),
+        ('Kabza De Small - Abalele', 'Amapiano. The bass that sounds like wood is the log drum.', 1),
+        ('Hugh Masekela - Grazing in the Grass', 'Number one in America in 1968.', 2),
+        ('Tyla - Water', 'Fifty-five years later.', 2),
+    ],
+]
+
 
 def main():
     songs = {r['id']: r for r in rows('data/songs/*.json')}
@@ -334,7 +454,17 @@ def main():
     for k, s in songs.items():
         for q in keys(s['title']):
             by.setdefault(q, []).append(k)
-    for name, stops in (('course', STOPS), ('course_china', CHINA)):
+    order = sorted(by)
+
+    def titled(t):
+        """The songs of that title, and those whose title goes on after it."""
+        yield from by.get(t, ())
+        i = bisect.bisect_left(order, t + ' ')
+        while i < len(order) and order[i].startswith(t + ' '):
+            yield from by[order[i]]
+            i += 1
+
+    for name, stops in (('course', STOPS), ('course_china', CHINA), ('course_africa', AFRICA)):
         C = json.load(open(f'{REPO}/data/{name}.json', encoding='utf-8'))
         miss = []
         assert len(C['chapters']) == len(stops), name
@@ -344,7 +474,7 @@ def main():
                 a, t = ref.split(' - ', 1)
                 A = {key(x) for x in a.split(', ')}
                 best = None
-                for k in by.get(key(t), []) + [k for q, L in by.items() if q.startswith(key(t) + ' ') for k in L]:
+                for k in titled(key(t)):
                     N = [key(arts[x['artist']]['name']) for x in songs[k]['credits'] if x['artist'] in arts] + [
                         key(arts[x['artist']].get('alias', '')) for x in songs[k]['credits'] if x['artist'] in arts
                     ]

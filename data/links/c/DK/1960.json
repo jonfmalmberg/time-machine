@@ -16,7 +16,7 @@
 {"song":"s_3swqxxq8vv","scope":"c:DK:1960s","role":"foreign","scene":"radio","confidence":"m"},
 {"song":"s_0hz0kjp64j","scope":"c:DK:1960s","role":"foreign","scene":"rock","confidence":"m"},
 {"song":"s_frzdhd88ev","scope":"c:DK:1960s","role":"foreign","scene":"rock","confidence":"h"},
-{"song":"s_bpdk1g6mmd","scope":"c:DK:1960s","role":"foreign","scene":"pop","confidence":"h"},
+{"song":"s_hzctv0cypx","scope":"c:DK:1960s","role":"foreign","scene":"pop","confidence":"h"},
 {"song":"s_4vzq4t5nxf","scope":"c:DK:1969","role":"foreign","rank":1,"evidence":["e_gfg0yztx6d"],"scene":"","quote":"Don't Pass Me By","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","led_from":"No chart","origin":{"artist":"The Beatles","country":["GB"],"evidence":"e_hdk6mnj89z"}},
 {"song":"s_y92fvntczw","scope":"c:DK:1969","role":"home","rank":2,"evidence":["e_gfg0yztx6d"],"scene":"","quote":"Casatschok","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","led_from":"26 April","origin":{"artist":"Birthe Kjær","country":["DK"],"evidence":"e_93gbcvjbfm"}},
 {"song":"s_7p7dncec7k","scope":"c:DK:1969","role":"foreign","rank":3,"evidence":["e_gfg0yztx6d"],"scene":"","quote":"Get Back","check":{"result":"found","date":"2026-11-24"},"peak":1,"chart":"weekly number ones","led_from":"No chart","origin":{"artist":"The Beatles","country":["GB"],"evidence":"e_hdk6mnj89z"}},

@@ -10,7 +10,7 @@ import { user } from '../core/account.js';
 import { create } from '../core/rooms.js';
 import { pull, pullLoves } from '../core/passport.js';
 import { KINDS, SORT, dropList, facts, keepList, kept, narrow, pullLists, rowsOf } from '../core/smart.js';
-import { flag } from '../../shared/model.js';
+import { flag, spanName, spanOf } from '../../shared/model.js';
 
 const NONE = {
   loved: ['No loved songs yet', 'Tap the heart on any song and it is kept here.'],
@@ -93,7 +93,7 @@ export function SmartView({ kind: id }) {
     go('/smart/' + id + (s ? '?' + s : ''), { quiet: true });
   };
   const plain = Object.fromEntries(['q', 'c', 'd', 'f', 'sort'].filter(k => rule[k]).map(k => [k, String(rule[k])])),
-    name = [rule.c && country(rule.c)?.name, rule.d && rule.d + 's', rule.f && c.fam[rule.f]?.name, rule.q]
+    name = [rule.c && country(rule.c)?.name, rule.d && spanName(rule.d), rule.f && c.fam[rule.f]?.name, rule.q]
       .filter(Boolean)
       .join(', ');
   async function playlist() {
@@ -192,14 +192,18 @@ export function SmartView({ kind: id }) {
         />
         <Pick
           label="Decade"
-          value={rule.d ? rule.d + 's' : ''}
+          value={rule.d ? spanName(rule.d) : ''}
           onClear={() => set({ d: '' })}
           onClick={e =>
             openMenu(
               e.currentTarget,
-              count(all, r => r.y && Math.floor(r.y / 10) * 10)
+              count(all, r => spanOf(r.y))
                 .sort((a, b) => b[0] - a[0])
-                .map(([d, n]) => ({ label: `${d}s · ${n}`, sel: d === +rule.d, on: () => set({ d: String(d) }) })),
+                .map(([d, n]) => ({
+                  label: `${spanName(d)} · ${n}`,
+                  sel: d === +rule.d,
+                  on: () => set({ d: String(d) }),
+                })),
             )
           }
         />
@@ -225,7 +229,7 @@ export function SmartView({ kind: id }) {
           render={i => {
             const r = L[i];
             return (
-              <div key={r.s.id} style="height:66px;overflow:hidden">
+              <div key={r.s.id} class="vrow">
                 <SongRow
                   s={r.s}
                   list={songs}

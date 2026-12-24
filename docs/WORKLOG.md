@@ -13,11 +13,17 @@ The owner asked at 00:06 for the whole roadmap to be finished in one go, with a 
 - 11:26 to 12:55: a playlist from any request, not just a life (D96); order and sections by hand (D97); TuneMyMusic back (D98); long lists fold (D100); artists have the filters songs have; the count of styles that wait is in Admin (D99).
 - 13:00 on: the library built again with Discogs for years, videos and styles (D103), artists filed where they were born (D104), 143 artists who stood twice joined; the history told from China (D106); 121 genre stories, up from 55, each naming its articles.
 
+- 13:54 to 14:43: his agent's report. Forty searches at once are all answered (D107), two J. Cole years, the Oscar Peterson Trio (D108, D109).
+- 14:45 to 23:30: the library made whole. Songs by several belong to all of them (D113); famous songs, famous artists, live-only songs, the concert hall and the thin countries by scripts of their own (D116, D117, D121 to D123); doubles joined (D125); 101 more styles placed (D120); 282 stories; the history told from Africa; videos checked with YouTube.
+
 **Went wrong, and what was learned**
 - The model invented a dozen Christmas songs on the first try. It now sees what the library has on a subject, and only what a catalogue knows is offered.
 - The lead's own tests used up the agent's allowance for the day at 12:35. It is shared by the test site and the live site. CLAUDE.md now says to count the units.
 - The largest library step was killed for want of memory beside a running test server. It now frees what it no longer needs, and nothing else large runs beside it.
 - A list of songs everyone would expect (`tests/canon.txt`) found more faults in an hour than reading lists had in a night.
+
+- The last large rebuild lost 20,451 songs, and it was seen only because a person looked at My Chemical Romance. They are back, and a test now compares every rebuild with the last commit (D126).
+- The site's agent has had no allowance since 12:35, although the day's allowance should have come back at 17:00. The reason is not known. Lists are made by rule until then, so the changes to the agent's own work are tested by rule only.
 
 **Untested**
 - Whole songs from Apple and Spotify as a subscriber: only the owner can hear them.

@@ -1,8 +1,10 @@
 """Where a whole song can be heard: its video at YouTube and its number at Spotify, for songs that have none. The candidates come from
 MusicBrainz (step 22) and Discogs (step 24); YouTube is asked whether a video is still there and may be shown on another site.
-Run after step 20. It can be stopped and started again: what was asked is kept in yt_ok.jsonl.
+Run after step 20.
 
-    python3 25_whole_songs.py ask [songs]     ask YouTube, the best known songs first
+    python3 25_whole_songs.py plan [songs]    which videos to ask about, the best known songs first, to yt_plan.jsonl
+    python3 25_whole_songs.py ask             ask YouTube about them. Takes hours and little memory; it can be stopped and started
+                                              again, since what was asked is kept in yt_ok.jsonl
     python3 25_whole_songs.py write           write what is known into data/media/"""
 
 import collections, os, queue, sys, threading, time, urllib.error, urllib.parse, urllib.request
@@ -10,10 +12,81 @@ from common import *
 
 WHAT = sys.argv[1] if len(sys.argv) > 1 else 'write'
 MOST = int(sys.argv[2]) if len(sys.argv) > 2 else 60000
+DONE = {j['v']: j for j in lines('yt_ok.jsonl')}  # {v, s: 200 or the refusal, t: title, a: channel}
+
+
+def right(title, names, j):
+    """The video is there, may be shown elsewhere, and its title or channel names the song or the artist."""
+    if j.get('s') != 200:
+        return False
+    hay = ' ' + norm(j.get('t', '') + ' ' + j.get('a', '')) + ' '
+    return bool(title and title in hay) or any(n in hay for n in names if len(n) > 2)
+
+
+if WHAT == 'ask':
+    rate, lock = Rate(6), threading.Lock()
+    out = open(os.path.join(CACHE, 'yt_ok.jsonl'), 'a', encoding='utf-8')
+    todo = lines('yt_plan.jsonl')
+    n = collections.Counter()
+    rest = [0.0]  # until when nobody asks
+
+    def ask(v):
+        u = 'https://www.youtube.com/oembed?format=json&url=' + urllib.parse.quote(
+            f'https://www.youtube.com/watch?v={v}', safe=''
+        )
+        for go in range(5):
+            while time.time() < rest[0]:
+                time.sleep(1)
+            rate.wait()
+            try:
+                j = json.load(urllib.request.urlopen(u, timeout=20))
+                return {'v': v, 's': 200, 't': j.get('title', ''), 'a': j.get('author_name', '')}
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 503):
+                    rest[0] = time.time() + int(e.headers.get('Retry-After') or 60)
+                    continue
+                return {'v': v, 's': e.code}
+            except (OSError, ValueError):
+                time.sleep(2 + go * 3)
+        return None
+
+    def work():
+        while True:
+            with lock:
+                x = next(todo, None)
+            if x is None:
+                return
+            for v in x['v']:
+                j = DONE.get(v)
+                if not j:
+                    j = ask(v)
+                    if not j:
+                        break
+                    with lock:
+                        DONE[v] = j
+                        out.write(json.dumps(j, ensure_ascii=False) + '\n')
+                        n['asked'] += 1
+                        if n['asked'] % 1000 == 0:
+                            out.flush()
+                            print(dict(n), round(time.time() - t0), 's', flush=True)
+                if right(x['t'], x['n'], j):
+                    with lock:
+                        n['songs with one'] += 1
+                    break
+            with lock:
+                n['songs'] += 1
+
+    t0 = time.time()
+    T = [threading.Thread(target=work) for _ in range(8)]
+    [t.start() for t in T]
+    [t.join() for t in T]
+    out.close()
+    print('done', dict(n))
+    sys.exit()
+
 songs = {r['id']: r for r in rows('data/songs/*.json')}
 arts = {r['id']: r for r in rows('data/artists/*.json')}
 media = {r['song']: r for r in rows('data/media/*.json')}
-DONE = {j['v']: j for j in lines('yt_ok.jsonl')}  # {v, s: 200 or the refusal, t: title, a: channel}
 
 # how long a song is, by the track Apple plays
 want = {m['ap'] for m in media.values() if m.get('ap')}
@@ -71,87 +144,30 @@ print(
 )
 
 
-def right(k, j):
-    """The video is there, may be shown elsewhere, and its title or channel names the song or the artist."""
-    if j.get('s') != 200:
-        return False
-    hay = ' ' + norm(j.get('t', '') + ' ' + j.get('a', '')) + ' '
-    names = [arts[c['artist']]['name'] for c in songs[k]['credits'] if c['artist'] in arts]
-    names += [arts[c['artist']].get('alias') or '' for c in songs[k]['credits'] if c['artist'] in arts]
-    t = norm(core(songs[k]['title']))
-    return bool(t and t in hay) or any(norm(n) and norm(n) in hay for n in names if len(norm(n)) > 2)
+def told(k):
+    """The title and the names a video of the song should have, as they are compared."""
+    A = [arts[c['artist']] for c in songs[k]['credits'] if c['artist'] in arts]
+    return norm(core(songs[k]['title'])), [norm(x) for a in A for x in (a['name'], a.get('alias')) if x]
 
 
-if WHAT == 'ask':
-    rate, lock = Rate(6), threading.Lock()
-    out = open(os.path.join(CACHE, 'yt_ok.jsonl'), 'a', encoding='utf-8')
-    todo = iter(order[:MOST])
-    n = collections.Counter()
-    rest = [0.0]  # until when nobody asks
-
-    def ask(v):
-        u = 'https://www.youtube.com/oembed?format=json&url=' + urllib.parse.quote(
-            f'https://www.youtube.com/watch?v={v}', safe=''
-        )
-        for go in range(5):
-            while time.time() < rest[0]:
-                time.sleep(1)
-            rate.wait()
-            try:
-                j = json.load(urllib.request.urlopen(u, timeout=20))
-                return {'v': v, 's': 200, 't': j.get('title', ''), 'a': j.get('author_name', '')}
-            except urllib.error.HTTPError as e:
-                if e.code in (429, 503):
-                    rest[0] = time.time() + int(e.headers.get('Retry-After') or 60)
-                    continue
-                return {'v': v, 's': e.code}
-            except (OSError, ValueError):
-                time.sleep(2 + go * 3)
-        return None
-
-    def work():
-        while True:
-            with lock:
-                k = next(todo, None)
-            if k is None:
-                return
-            for _, v in C[k]:
-                j = DONE.get(v)
-                if not j:
-                    j = ask(v)
-                    if not j:
-                        break
-                    with lock:
-                        DONE[v] = j
-                        out.write(json.dumps(j, ensure_ascii=False) + '\n')
-                        n['asked'] += 1
-                        if n['asked'] % 2000 == 0:
-                            out.flush()
-                            print(dict(n), round(time.time() - t0), 's', flush=True)
-                if right(k, j):
-                    with lock:
-                        n['songs with one'] += 1
-                    break
-            with lock:
-                n['songs'] += 1
-
-    t0 = time.time()
-    T = [threading.Thread(target=work) for _ in range(8)]
-    [t.start() for t in T]
-    [t.join() for t in T]
-    out.close()
-    print('done', dict(n))
+if WHAT == 'plan':
+    with open(os.path.join(CACHE, 'yt_plan.jsonl'), 'w', encoding='utf-8') as g:
+        for k in order[:MOST]:
+            # the one we show already is asked about first
+            V = list(dict.fromkeys([*([media[k]['yt']] if media[k].get('yt') else []), *(v for _, v in C[k])]))
+            g.write(json.dumps({'k': k, 'v': V, 't': told(k)[0], 'n': told(k)[1]}, ensure_ascii=False) + '\n')
+    print('planned', min(MOST, len(order)))
 else:
     n = collections.Counter()
     for k, m in media.items():
         if k not in songs:
             continue
         old = DONE.get(m.get('yt'))
-        if old and not right(k, old):
+        if old and not right(*told(k), old):
             del m['yt']  # taken down, or its owner lets nobody else show it
             n['videos gone'] += 1
         if not m.get('yt'):
-            v = next((v for _, v in C.get(k, ()) if v in DONE and right(k, DONE[v])), None)
+            v = next((v for _, v in C.get(k, ()) if v in DONE and right(*told(k), DONE[v])), None)
             if v:
                 m['yt'] = v
                 n['videos'] += 1
