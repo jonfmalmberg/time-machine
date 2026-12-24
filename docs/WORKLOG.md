@@ -29,6 +29,17 @@ He had made playlists with Claude through the connector the evening before and w
 - A song without a preview but with a video is judged by thirty seconds of the video. The first version showed no picture every other time, because two parts of the page set its place; each has its own now.
 - Spotify is gone from the control in Safari: its player plays thirty seconds there, whoever is signed in.
 
+**Built, 08:00 to 14:10: who is missing, the first records, and lists that sound right**
+- 13,900 singers and bands that people at home know were written down by name, for 190 countries. 58 in 100 were missing or had fewer than eight songs, among them the Clancy Brothers, Karády Katalin and La Bolduc. Deezer and Apple gave the songs (D151). For singers hardly anybody plays today, Deezer's list of best known songs is empty although their albums are there; the tool reads the albums then.
+- 1,780 records from before 1926 play whole from the Internet Archive (D152). The photograph of the label is their sleeve. The Archive's dates are sometimes mistyped; whoever was a child then, or a song nobody else recorded until ten years later, is left out.
+- A year for 7,300 songs without one, from Discogs' releases (D153). 15,000 of the rest stand in the time their artist was recording, without a year (D156): the songs of singers of old were on no page of the globe.
+- Doubles where a leader and his band stood as two (D150), and 1,100 songs in English that stood under chanson and the Quebec song, because an artist's tags go to everything he sang.
+- The site's agent was tried against its model again, line by line. At low effort it put ballads on the dance floor; at medium effort it cost twice as much and sometimes gave nothing. So the songs were measured instead (D154): energy and tempo from AcousticBrainz. The agent now chooses by them, the order is worked out by rule, and a list made without the model is one that can be played.
+- A playlist for a mood shows a line over its songs, from calm to lively.
+- Looked at again on a light page: the heart and the menu of the playing screen were dark on dark, and on a computer the small player lay half under the large one.
+- It said "starred tracks" and "the one-third limit" to a listener. What it was told stays with it now, and "nothing older than 2010" is 2010 to today and no longer the year 2010.
+- The release was rehearsed on a database made for it: 012 to 017 apply one after the other on the state the live one is in, and no row changes.
+
 **Untested**
 - The sign-in from a real chat, and a run started at Claude: both need the owner's account.
 - The chat's player inside Claude itself; it was tried in a stand-in for a chat, on a phone and a desktop.

@@ -1297,7 +1297,9 @@ button.li:active {
   transition:
     left 0.5s var(--spring),
     right 0.5s var(--spring),
-    bottom 0.5s var(--spring);
+    bottom 0.5s var(--spring),
+    opacity 0.25s,
+    transform 0.4s var(--ease);
   cursor: pointer;
   overflow: hidden;
 }
@@ -1874,7 +1876,13 @@ button.li:active {
     width: 420px;
     border-radius: 30px;
     box-shadow: var(--shadow-lg);
-    transform: translateX(108%);
+    transform: translateX(calc(100% + 120px)); /* its shadow out of sight, too */
+  }
+  /* beside the large player the small one says nothing new, and half of it would lie under it */
+  .player-open .mini {
+    opacity: 0;
+    transform: translateY(14px);
+    pointer-events: none;
   }
 }
 

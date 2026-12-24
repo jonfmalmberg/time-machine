@@ -156,7 +156,7 @@ const IDEAS = [
   'What my grandmother danced to in Manila in 1965',
   'Songs about rain, from anywhere',
   'Tokyo after midnight, 1984',
-  'New Christmas songs nobody is tired of yet',
+  'A run at 170 steps a minute',
 ];
 function Ask() {
   const [i, set] = useState(0);

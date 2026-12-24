@@ -7,12 +7,13 @@ import { rpc, suggest, tell } from './room.js';
 import { addressed, newId } from './ids.js';
 import { SCOPE, signIn } from './connect.js';
 import { exportText } from '../shared/export.js';
+import { carried, feel, said } from '../shared/flow.js';
 import { WIDGET } from './generated.js';
 const NEW = ['2026-07-28'],
   OLD = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'],
   INFO = { name: 'world-music-time-machine', title: 'World Music Time Machine', version: '2.0.0' },
   UI = 'ui://time-machine/playlist.html';
-const GUIDE = `World Music Time Machine: a library of songs from every country, by the year they were made or heard, with 30-second previews the listener can play in the page.
+const GUIDE = `World Music Time Machine: a library of songs from every country, by the year they were made or heard. The listener plays them in the page: most of them whole, the others for thirty seconds.
 
 Use it to make a playlist. Two kinds are asked for, and they are made differently.
 
@@ -24,9 +25,9 @@ A playlist for a person, following their life:
 
 A playlist for a mood, an occasion or a subject (a dinner, a run, rain, new Christmas songs, one artist's world):
 1. Do not ask for a birth year or places. Decide what the listener should feel, from the first song to the last.
-2. Plan two to five sections in the order they play, each with its own feel, and give them plain titles.
-3. Look with songs_from by genre, without a place, and with search_library, many names in one call. Name songs you know that fit better than what the lists give.
-4. Order them so that each song follows well from the one before: energy rises and falls once or twice, and years need not be in order.
+2. Plan two to five sections in the order they play, each with its own feel, and give them plain titles. Say to yourself what energy each has, from 1 (a lullaby) through 3 (talk over dinner), 5 (a walk in the sun) and 7 (people dance) to 9 (full blast).
+3. Look with songs_from by genre and energy, without a place, and with search_library, many names in one call. Name songs you know that fit better than what the lists give. Most songs show what was measured in the recording: "e7 118" is energy 7 and 118 beats a minute, which a machine sometimes counts double or half; "e~7" is only what is usual for the artist.
+4. Order them so that each song follows well from the one before: energy rises and falls once or twice, and years need not be in order. edit_playlist with "flow" lays every section out by energy and tempo.
 
 For both:
 - At most two songs by one artist, unless the artist is the subject. Give each song a short reason that belongs to this listener or this occasion.
@@ -77,7 +78,7 @@ export const TOOLS = [
     name: 'songs_from',
     title: 'Songs from a place and time',
     description:
-      'List songs of a country (or city) in a year or span of years. list "charts": what people there were hearing, from published charts, imports included. "made_there": songs by artists from that country, best known first. "both" (default) mixes them. Without a place, songs of one genre from anywhere, best known first. Returns id, year, title, artist and what is known about each. This is the main way to find songs, for someone who lived somewhere or for a mood.',
+      'List songs of a country (or city) in a year or span of years. list "charts": what people there were hearing, from published charts, imports included. "made_there": songs by artists from that country, best known first. "both" (default) mixes them. Without a place, songs of one genre from anywhere, best known first. Returns id, year, title, artist, energy and beats a minute where they were measured (e7 118), and what is known about each. This is the main way to find songs, for someone who lived somewhere or for a mood.',
     annotations: RO,
     inputSchema: obj(
       {
@@ -86,6 +87,8 @@ export const TOOLS = [
         to: int('Last year; leave out for a single year'),
         list: str('Which songs of the place', { enum: ['both', 'charts', 'made_there'] }),
         genre: str('Only this genre, by name. Needed without a place'),
+        energy_from: int('Only songs with at least this energy, 1 (a lullaby) to 9 (full blast)'),
+        energy_to: int('Only songs with at most this energy'),
         limit: int('How many, up to 80 (default 40)'),
       },
       [],
@@ -167,6 +170,13 @@ export const TOOLS = [
             songs: { type: 'array', items: str('"Artist - Title" of songs that belong here') },
             from: int('First year'),
             to: int('Last year'),
+            energy: {
+              type: 'array',
+              items: { type: 'number' },
+              minItems: 1,
+              maxItems: 2,
+              description: 'Its energy at the first song and at the last, 1 (a lullaby) to 9 (full blast)',
+            },
             share: int('How large against the other sections, 1 to 5'),
           },
           ['title', 'genres'],
@@ -245,6 +255,11 @@ export const TOOLS = [
             },
             ['title', 'songs'],
           ),
+        },
+        flow: {
+          type: 'boolean',
+          description:
+            'true puts the songs of every chapter in the order that carries best, by the energy and tempo measured in the recordings',
         },
         title: str('New title'),
         agent: str('Your name'),
@@ -335,8 +350,19 @@ export const TOOLS = [
 
 const text = (t, extra = {}) => ({ content: [{ type: 'text', text: t }], ...extra }),
   fail = t => ({ content: [{ type: 'text', text: t }], isError: true });
+const heard = n => (n ? ' | ' + said(n) : '');
 const row = (s, note) =>
-  `${s.id} | ${s.year || '?'} | ${s.title} – ${s.artist}${s.cc ? ` (${s.cc})` : ''}${note ? ' | ' + note : ''}`;
+  `${s.id} | ${s.year || '?'} | ${s.title} – ${s.artist}${s.cc ? ` (${s.cc})` : ''}${heard(s.feel)}${note ? ' | ' + note : ''}`;
+/* Whether a song's energy lies in the span an agent asked for. */
+const lively = a => {
+  const lo = +a.energy_from || 0,
+    hi = +a.energy_to || 0;
+  return s => {
+    if (!lo && !hi) return true;
+    const e = Math.round(feel(s.feel)?.e || 0);
+    return e > 0 && e >= (lo || 1) && e <= (hi || 9);
+  };
+};
 /* The link that opens a playlist with everything in it, and the id the tools take: both end in the maker's key. */
 const link = (origin, id, key) => `${origin}/p/${id}${key ? '#' + key : ''}`,
   whole = (id, key) => id + (key ? '#' + key : '');
@@ -381,7 +407,7 @@ export function describe(d, origin, key) {
     for (const s of d.songs.filter(s => s.ch === c.id)) {
       const k = m[s.id];
       O.push(
-        `${k?.v > 0 ? 'KEPT     ' : k?.v < 0 ? 'REJECTED ' : '         '}${s.id} | ${s.s[4] || '?'} | ${s.s[1]} – ${s.s[2]}${s.note ? ` | ${s.note}` : ''}${k?.note ? ` | LISTENER: "${k.note}"` : ''}`,
+        `${k?.v > 0 ? 'KEPT     ' : k?.v < 0 ? 'REJECTED ' : '         '}${s.id} | ${s.s[4] || '?'} | ${s.s[1]} – ${s.s[2]}${heard(s.s[13])}${s.note ? ` | ${s.note}` : ''}${k?.note ? ` | LISTENER: "${k.note}"` : ''}`,
       );
     }
   }
@@ -463,7 +489,7 @@ export class Tools {
       const one = Math.max(1900, Math.min(NOW, +a.from || 1900)),
         two = a.from && !a.to ? one : Math.max(one, Math.min(NOW, +a.to || NOW)),
         o = K.plan({ genres: [g.id], years: [one, two], length: n, taste: 'known' }),
-        L = (await K.genrePool(g.id, o)).filter(c => c.s.year >= one && c.s.year <= two),
+        L = (await K.genrePool(g.id, o)).filter(c => c.s.year >= one && c.s.year <= two && lively(a)(c.s)),
         P = K.pick(L, n, { cap: 3 });
       return text(
         `${P.length} songs, ${g.name}, from anywhere, ${one === two ? one : one + ' to ' + two}. ${L.length > P.length ? `${L.length} are available; narrow the years or raise the limit for more.` : ''}\n\n${P.map(c => row(c.s, c.why)).join('\n')}`,
@@ -479,7 +505,7 @@ export class Tools {
       taste: 'known',
     });
     let L = await K.pool(o.legs[0], o);
-    if (g) L = L.filter(c => c.s.genres.includes(g.id));
+    L = L.filter(c => (!g || c.s.genres.includes(g.id)) && lively(a)(c.s));
     const P = K.pick(L, n, { cap: 3 });
     const c = K.place(p.iso),
       years = c.years || '',
@@ -652,7 +678,7 @@ export class Tools {
       return fail('Give at least one place that is a country or city, a section, or a genre.');
     const r = o.sections.length ? await this.themed(o) : await K.cook(o);
     return text(
-      `A draft of ${r.picks.length} songs. The engine only knows charts and popularity: replace what does not fit.\n${r.chapters
+      `A draft of ${r.picks.length} songs. The engine goes by charts, popularity and the energy of the recordings: replace what does not fit.\n${r.chapters
         .map(
           c =>
             `\n## ${c.title}\n${r.picks
@@ -684,7 +710,8 @@ export class Tools {
       for (const x of s.songs) own.push(await this.shelf.resolve(x));
       r.chapters.push({ id, title: s.title });
       r.pools[id] = await K.sectionPool(s, o, own);
-      r.picks.push(...K.pick(r.pools[id], N[i], { used, artists, spread: false }).map(p => ({ ...p, ch: id })));
+      const P = K.pick(r.pools[id], N[i], { used, artists, spread: false }).map(p => ({ ...p, ch: id }));
+      r.picks.push(...carried(P, s.energy, x => ({ n: x.s.feel, who: x.s.aids?.[0] || x.s.artist })));
     }
     return r;
   }
@@ -1049,6 +1076,8 @@ export async function mcp(request, shelf, env) {
                         'https://*.mzstatic.com',
                         'https://*.dzcdn.net',
                         'https://audio-ssl.itunes.apple.com',
+                        'https://archive.org',
+                        'https://*.archive.org',
                         origin,
                       ],
                     },

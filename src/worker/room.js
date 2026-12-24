@@ -8,6 +8,7 @@ import { RemoteShelf } from './shelf.js';
 import { plan, chapter, polish, compose, flow, revise, reviseByRule, short, title, line, bump } from './agent.js';
 import { newKey } from './ids.js';
 import { note } from '../shared/cook.js';
+import { carried, fit } from '../shared/flow.js';
 import { fold, song, NOW, WORDS } from '../shared/model.js';
 const S = (v, n) =>
   String(v ?? '')
@@ -18,7 +19,7 @@ const MAX = 120;
 
 const FIRST = 'Here is a first version. Listen, and mark what does not fit.',
   BY_RULE = why =>
-    `${why === 'allowance' ? 'My daily allowance for thinking is used up' : 'I could not think this one through just now'}, so this list was made by rule: well known songs that suit it, the oldest first. Mark what does not fit, or ask again ${why === 'allowance' ? 'tomorrow' : 'in a few minutes'} for a list with more thought in it.`;
+    `${why === 'allowance' ? 'My daily allowance for thinking is used up' : 'I could not think this one through just now'}, so this list was made by rule: well known songs in the styles that suit it, laid out by how lively each recording is. Mark what does not fit, or ask again ${why === 'allowance' ? 'tomorrow' : 'in a few minutes'} for a list with more thought in it.`;
 /* What each may do. A playlist from before 24 December 2026 has no key: whoever has its address counts as its maker, as it was then. */
 const GUEST = 1, // may listen
   FRIEND = 2, // may listen, mark and change
@@ -400,6 +401,7 @@ export class Room extends DurableObject {
       from: 0,
       to: 0,
       feel: s.feel,
+      ...(s.energy ? { energy: s.energy } : {}),
     }));
     await this.save();
     const own = await this.shelf.resolveAll(o.include),
@@ -439,7 +441,8 @@ export class Room extends DurableObject {
     const by = new Map();
     for (const s of got) if (s) by.set(s.artist, (by.get(s.artist) || 0) + 1);
     const cap = Math.max(0, ...by.values()) > 5 ? 99 : 2,
-      c = (await compose(this.ai, K, o, d.chapters, pools, want, cap, { from })) || {
+      asked = new Set(own.filter(Boolean).map(r => r.song.id)),
+      c = (await compose(this.ai, K, o, d.chapters, pools, want, cap, { from, asked })) || {
         out: d.chapters.map(() => []),
         used: new Set(),
         artists: new Map(),
@@ -448,18 +451,26 @@ export class Room extends DurableObject {
     for (const [i, L] of c.out.entries()) {
       const short = want[i] - L.length;
       if (short > 0) {
-        const more = K.offer(pools[i], short, { used: c.used, artists: c.artists, cap });
+        const more = K.offer(pools[i], short, {
+          used: c.used,
+          artists: c.artists,
+          cap,
+          energy: o.subject ? SEC[i].energy : null, // the songs of a subject are one pool for all sections
+        });
         L.push(...(L.length ? more : more.sort((a, b) => a.y - b.y)));
       }
+      c.out[i] = carried(L, SEC[i].energy, x => ({ n: x.s.feel, who: x.s.aids?.[0] || x.s.artist }), {
+        opens: !i && !!c.say,
+        closes: i === SEC.length - 1 && !!c.say,
+      });
     }
     await this.shelf.songs(c.out.flat().map(x => x.s.id));
     const S_ = [];
     for (const [i, L] of c.out.entries())
       for (const x of L) {
-        const asked = own.some(r => r?.song.id === x.s.id);
         S_.push({
           ...line({ ...x, ch: d.chapters[i].id, why: this.kind(x.s) }),
-          ...(asked ? { note: 'Asked for' } : {}),
+          ...(asked.has(x.s.id) ? { note: 'Asked for' } : {}),
           rev: 1,
         });
       }
@@ -470,6 +481,7 @@ export class Room extends DurableObject {
   async order() {
     const d = this.doc;
     if (!d || d.songs.length < 3) return d;
+    await this.fresh();
     await this.ctx.storage.put('job', { k: 'flow', was: d.state, n: 0 });
     d.state = 'ordering';
     await this.save();
@@ -479,7 +491,7 @@ export class Room extends DurableObject {
   async flow(job) {
     await this.shelf.core();
     const d = this.doc,
-      r = await flow(this.ai, this.shelf.kitchen, d);
+      r = this.carry() || (await flow(this.ai, this.shelf.kitchen, d));
     if (r) this.arrange(r.layout);
     d.state = job.was === 'waiting' ? 'waiting' : 'ready';
     d.log.push({
@@ -493,6 +505,24 @@ export class Room extends DurableObject {
     });
     this.spent();
     await this.save();
+  }
+  /* The order by what was measured in the recordings, section by section. Null when too few of the songs were measured. */
+  carry() {
+    const d = this.doc,
+      heard = d.songs.filter(s => s.s[13]).length;
+    if (heard < d.songs.length * 0.6) return null;
+    return {
+      layout: d.chapters.map(c => ({
+        id: c.id,
+        title: c.title,
+        songs: carried(
+          d.songs.filter(s => s.ch === c.id),
+          c.energy || null,
+          s => ({ n: s.s[13], who: s.s[3]?.[0] || s.s[2] }),
+        ).map(s => s.id),
+      })),
+      say: 'The same songs, laid out by how much energy each recording has and how fast it is, so that one leads to the next.',
+    };
   }
   /* The artists they love: the best known songs, leaning to the years when music stayed with them, each in its chapter. */
   async loved(o, C, { used, each } = {}) {
@@ -824,6 +854,10 @@ export class Room extends DurableObject {
         pool.sort((a, b) => b.v - a.v);
       }
       if (!pool.length && c.genre) pool = await K.genrePool(c.genre, oo);
+      if (c.energy || o.pace || o.plays)
+        pool = pool
+          .map(x => ({ ...x, v: x.v + fit(x.s.feel, { energy: c.energy, pace: o.pace, plays: o.plays }) }))
+          .sort((a, b) => b.v - a.v);
       if (less.size)
         pool = pool.map(x => (x.s.genres.some(q => less.has(q)) ? { ...x, v: x.v - 30 } : x)).sort((a, b) => b.v - a.v);
       const got = r.rule
@@ -1198,6 +1232,13 @@ export class Room extends DurableObject {
       if (L.length === d.songs.length) d.songs = L;
     }
     if (e.layout) this.arrange(e.layout);
+    if (e.flow === true) {
+      await this.fresh();
+      const r = this.carry();
+      if (r) this.arrange(r.layout);
+      else
+        said.notes.push('Too few of these songs were measured to lay them out by energy: give the order in "layout".');
+    }
     for (const mv of e.move || []) {
       const i = d.songs.findIndex(s => s.id === mv.id);
       if (i < 0) continue;

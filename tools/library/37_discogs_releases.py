@@ -101,7 +101,9 @@ def record(who, tracks, videos):
 
 
 who, tracks, videos = {}, [], []
-for l in open(os.path.join(CACHE, 'dg_short.txt'), encoding='utf-8', errors='replace'):
+# a second reading of the file, for artists who came later, may stand beside the first
+SHORT = [p for p in (os.path.join(CACHE, x) for x in ('dg_short.txt', 'dg_short2.txt')) if os.path.exists(p)]
+for l in (l for p in SHORT for l in open(p, encoding='utf-8', errors='replace')):
     r = l.rstrip('\n').split('\t')
     if r[0] == 'R':
         if videos:

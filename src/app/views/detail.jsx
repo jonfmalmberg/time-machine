@@ -193,7 +193,14 @@ function Whole({ s, d }) {
             href={o.href}
             out
             title={o.label}
-            sub={o.sub || (P.PLAYERS.includes(o.k) && P.has(o.k, s) && o.sure ? 'Also plays whole on this page' : null)}
+            sub={
+              o.sub ||
+              (o.k === 'archive'
+                ? 'Plays whole on this page'
+                : P.PLAYERS.includes(o.k) && P.has(o.k, s) && o.sure
+                  ? 'Also plays whole on this page'
+                  : null)
+            }
           >
             <i class={'svc ' + o.k} style="order:-1" />
           </Li>
@@ -348,6 +355,7 @@ export function GenreView({ id }) {
     key = (d?.key || []).map(i => by[i]).filter(Boolean),
     pop = (d?.top || []).map(i => by[i]).filter(Boolean),
     L = tab === 'key' && key.length ? key : pop.length ? pop : key,
+    after = L === key ? pop.filter(s => !key.includes(s)) : [], // and then the best known, so that the music goes on
     ctx = { kind: 'genre', genre: id, title: g.name, href: '/genre/' + id },
     any = !d || L.length > 0; /* with nothing to play there is no picture and no button */
   const span = `${fmtYear(g.began)} to ${g.ended && g.ended < 2020 ? fmtYear(g.ended) : 'now'}`;
@@ -379,7 +387,7 @@ export function GenreView({ id }) {
           )}
           {any && (
             <div style="margin-top:18px;max-width:420px">
-              <PlayPair songs={L} ctx={ctx} />
+              <PlayPair songs={L} ctx={ctx} then={after} />
             </div>
           )}
         </div>

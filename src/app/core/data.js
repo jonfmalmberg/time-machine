@@ -301,7 +301,7 @@ function shelf(j) {
           yt: '',
           pop: L.pop[i],
           cc: j.ccs[L.cc[i]] || '',
-          sv: +L.sv[i],
+          sv: parseInt(L.sv[i], 16),
           thin: true,
         });
     if (o.thin) {

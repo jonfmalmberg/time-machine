@@ -6,7 +6,7 @@
 Against a deployed address it also proves the model answers, because the model is not there locally. `accounts` is the address of the
 stand-in for the accounts database that the site was started with (tests/stand/accounts.py); without it those checks are left out."""
 
-import base64, concurrent.futures, hashlib, json, re, sys, time, urllib.error, urllib.parse, urllib.request
+import base64, concurrent.futures, glob, hashlib, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 B = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8787').rstrip('/')
 LOCAL = 'localhost' in B or '127.0.0.1' in B
@@ -427,13 +427,13 @@ t, _ = tool('read_playlist', playlist='zzzzzzzzzzzz')
 ok('no such playlist for an agent', 'No playlist' in t, t)
 # ---- which recording is meant, and where a song goes ----
 A, B1 = (
-    'Don Carlos - Alone',
-    'Don Carlos - Alone (Paradise Version)',
+    'Christina Aguilera - Reflection',
+    'Christina Aguilera - Reflection (2020)',
 )  # one of the few songs that are here in two recordings
 t1, t2 = tool('about', song=A)[0], tool('about', song=B1)[0]
 ok(
     'a recording named in brackets is the one that is taken',
-    'Paradise' in t2 and 'Paradise' not in t1,
+    'Reflection (2020)' in t2 and '(2020)' not in t1 and 'Reflection' in t1,
     (t1[:80], t2[:80]),
 )
 t, r = tool(
@@ -699,6 +699,16 @@ ok(
 )
 if s == 503:
     print('note: neither Apple nor Deezer answered for /api/sound')
+D = glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'dist/d/*/s/*.json'))
+q = next((x['t'] for p in D for x in json.load(open(p, encoding='utf-8')).values() if x.get('ia')), None)
+ok('there are records from before 1926', q, len(D))
+if q:
+    s, r, H = call('/api/sound?' + urllib.parse.urlencode({'t': q[1], 'a': q[2], 'i': q[0]}))
+    ok(
+        'and they play whole, from the Internet Archive',
+        r.get('from') == 'archive' and r['url'].startswith('https://archive.org/download/') and ' ' not in r['url'],
+        (q[:5], r),
+    )
 s, r, H = call('/api/find?q=vulindlela')
 ok(
     'the server searches the whole library, also for a word written together',

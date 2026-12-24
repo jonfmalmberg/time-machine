@@ -1,6 +1,63 @@
 {
  "rounds": [
   {
+   "id": "2026-12-24e",
+   "date": "2026-12-24",
+   "title": "Playlists that sound right, singers people know at home, and the first records",
+   "note": "",
+   "items": [
+    {
+     "id": "feel",
+     "asked": "The agent cooks a starting playlist from user request.",
+     "did": "The site's agent knew songs by title and style only, and put ballads on the dance floor. Now it knows how lively and how fast 356,000 of them are, nine in ten of the well known ones: a machine listened to the recordings, and open data gives its results away. A dinner that turns into dancing starts calm and ends lively. A run at 170 steps a minute gets songs at that beat. Music for studying has no singing. Your own Claude sees the same numbers.",
+     "test": "Ask for an evening or a run of yours, and listen to where one song hands over to the next.",
+     "href": "/new"
+    },
+    {
+     "id": "line",
+     "asked": "I don't see a way to reorder it out of chronological, to maximize vibe over time travel.",
+     "did": "A playlist for a mood shows how it goes: a line over its songs, low where they are calm and high where they are lively. Order for the best flow works at once now, without the model, and the line shows what it did.",
+     "test": "Open a playlist for a mood, then More, Order for the best flow.",
+     "href": "/playlists"
+    },
+    {
+     "id": "known-at-home",
+     "asked": "We want strong and complete song library.",
+     "did": "Fame abroad had decided who was in the library. I wrote down 13,900 singers and bands that people of 190 countries would miss first, and looked for each. Four in ten were missing and two in ten had only a few songs. They have up to twelve each now, 55,000 songs in all. The library holds 616,000 songs by 72,000 artists.",
+     "test": "Open a country you know and tell me who is still missing.",
+     "href": "/place/CL"
+    },
+    {
+     "id": "first-records",
+     "asked": "I can't hear the entire songs.",
+     "did": "1,780 songs from before 1926 play whole, from the Internet Archive, and go on when the phone is locked. Nobody owns these recordings any more. The photograph of the record's label is their picture.",
+     "test": "Play the United States in 1923.",
+     "href": "/place/US/1923"
+    },
+    {
+     "id": "more-years",
+     "asked": "We keep music history aspect and globe.",
+     "did": "7,300 songs that had no year have the one of their first pressing. 15,000 more, whose year nobody wrote down, stand in the years their singer was recording and say so: year not known. Hungary in 1938 had three songs and has sixteen now, Korea in 1965 as well.",
+     "test": "Open Hungary in 1938.",
+     "href": "/place/HU/1938"
+    },
+    {
+     "id": "chanson",
+     "asked": "",
+     "did": "1,100 songs in English stood under chanson and the Quebec song, because their singers also sing in French. They are out. A song that stood once under a leader and once under his band, such as Fire by Jimi Hendrix, is one song now.",
+     "test": "",
+     "href": "/genre/chanson"
+    },
+    {
+     "id": "light",
+     "asked": "",
+     "did": "On a light page the heart and the menu of the playing screen were dark on dark. They are white now. On a computer the small player steps aside while the large one is open, and nothing of the closed one shows at the edge.",
+     "test": "",
+     "href": "/place/US/1923"
+    }
+   ]
+  },
+  {
    "id": "2026-12-24d",
    "date": "2026-12-24",
    "title": "Most songs play whole, and the site opens faster",

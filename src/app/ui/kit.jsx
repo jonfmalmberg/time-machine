@@ -192,6 +192,7 @@ export function SongList({ songs, ctx, ranked, cols, max, end, sub }) {
   );
 }
 export const SERVICE = { apple: 'Apple Music', spotify: 'Spotify', youtube: 'YouTube', deezer: 'Deezer' };
+export const ARCHIVE = 'Internet Archive'; // whole records from before 1926, which play here and nowhere have to be opened
 /* Beside a title: that only half a minute of it will be heard, and, for those who want to see it, which services have it. Each keeps its
    place in the row of three, so nobody has to tell the colours apart. */
 export function Marks({ s }) {
@@ -206,7 +207,13 @@ export function Marks({ s }) {
         <span
           class="svcs"
           role="img"
-          aria-label={on.length ? 'On ' + on.map(k => SERVICE[k]).join(', ') : 'On none of the services'}
+          aria-label={
+            on.length
+              ? 'On ' + on.map(k => SERVICE[k]).join(', ')
+              : P.has('archive', s)
+                ? 'In the ' + ARCHIVE
+                : 'On none of the services'
+          }
         >
           {['youtube', 'spotify', 'apple'].map(k => (
             <i key={k} class={'svc ' + (on.includes(k) ? k : '')} />
@@ -224,6 +231,7 @@ export function doors(s, x, ap) {
     n = ap === '' ? 0 : x?.ap || s.ap,
     sp = x?.sp || s.sp,
     at = ap || `${shopOf()}/${n ? 'song/' + n : 'search?term=' + q}`,
+    ia = x?.ia || s.ia,
     mac = /Mac/.test(navigator.userAgent) && !P.HAND,
     L = {
       apple: [
@@ -238,8 +246,9 @@ export function doors(s, x, ap) {
         },
       ],
       deezer: [{ href: 'https://www.deezer.com/' + (s.dz ? 'track/' + s.dz : 'search/' + q), sure: s.dz }],
+      archive: [ia && { href: 'https://archive.org/details/' + ia.split('/')[0], sure: ia, label: ARCHIVE }],
     };
-  return [...new Set([service.value, ...Object.keys(SERVICE)])].flatMap(k =>
+  return [...new Set([service.value, ...Object.keys(SERVICE), 'archive'])].flatMap(k =>
     L[k].filter(Boolean).map(o => ({
       k,
       ...o,

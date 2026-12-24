@@ -116,7 +116,8 @@ for k, s in list(songs.items()) + list(releases.items()):
         bad('one name twice on a song', k, f'{s.get("title")}: {", ".join(N)}')
 same = collections.defaultdict(list)
 for k, s in songs.items():
-    shape(k, s['title'], 'title')
+    if (s['title'], arts.get(s['credits'][0]['artist'], {}).get('name')) != ('Unknown', 'JJ'):  # it is called that
+        shape(k, s['title'], 'title')
     y = (s.get('released') or {}).get('year')
     if y is not None and not year(y):
         bad('year out of range', k, y)
@@ -134,6 +135,18 @@ for (a, t), L in same.items():
             L[0],
             f'{songs[L[0]]["title"]} ({", ".join(arts[x]["name"] for x in a if x in arts)}) is also {", ".join(L[1:])}',
         )
+# "Fire" of 1967 by Jimi Hendrix is also the one by The Jimi Hendrix Experience: a leader and his band are one performer.
+titled = collections.defaultdict(list)
+for k, s in songs.items():
+    y = (s.get('released') or {}).get('year')
+    if y and len(s['credits']) == 1 and (n := arts.get(s['credits'][0]['artist'])):
+        titled[fold(s['title']), y].append((re.sub(r'^the ', '', fold(n['name'])), k))
+for (t, y), L in titled.items():
+    for i, (n, k) in enumerate(sorted(L, key=lambda x: len(x[0]))):
+        for m, j in sorted(L, key=lambda x: len(x[0]))[i + 1 :]:
+            # "exo" and "exo k": one song in two languages
+            if len(n) > 4 and len(n.split()) > 1 and f' {n} ' in f' {m} ' and n != m:
+                bad('a leader and his band apart', k, f'{songs[k]["title"]}, {y}: {n}; {m}')
 for k, a in arts.items():
     if a['name'] != '!!!':  # a band from Sacramento
         shape(k, a['name'], 'name')
@@ -145,7 +158,7 @@ for k, a in arts.items():
         bad('artist ends before the start', k, a['name'])
 
 # ---- sound, pictures, genres by script ----
-ART = re.compile(r'^(~.+|dz:[0-9a-f]{32}|[^/]+/[0-9a-f]{32}/.+)$')
+ART = re.compile(r'^(~.+|dz:[0-9a-f]{32}|ia:[\w.-]+(/[^/]+)?|[^/]+/[0-9a-f]{32}/.+)$')
 PREV = re.compile(r'^(~.+|\d*/[0-9a-f]{32}/\d+(/.+)?)$')
 # the plain words a song without a genre is filed under, as src/shared/model.js names them
 WORDS = set(
@@ -160,6 +173,7 @@ WORDS = set(
     )
 )
 seen = set()
+said = []
 for p in glob.glob(f'{D}/media/*.json'):
     for m in json.load(open(p, encoding='utf-8')):
         k = m['song']
@@ -176,7 +190,18 @@ for p in glob.glob(f'{D}/media/*.json'):
             bad('song under no word', k, m['b'])
         if any(g not in G for g in m.get('g', [])):
             bad('song in no genre', k, m['g'])
+        if k in songs and {'chanson', 'quebecsong'} & set(m.get('g', ())):
+            said.append(songs[k]['title'])
 
+# chanson and the Quebec song are sung in French: an artist's tags must not bring them to what he sings in English
+english = [
+    t
+    for t in said
+    if re.search(r"\b(?:the|you|my|and|with|don't|i'm)\b", t, re.I)
+    and not re.search(r'\b(?:le|la|les|de|du|et|je)\b', t, re.I)
+]
+if len(english) > len(said) / 50:
+    bad('songs in English filed under chanson', len(english), english[:5])
 # ---- lists: which songs belong to which genre, and to which country and year ----
 near = 0
 for p in glob.glob(f'{D}/links/*/*.json') + glob.glob(f'{D}/links/*/*/*.json'):

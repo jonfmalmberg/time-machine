@@ -6,7 +6,7 @@ import { start, core, country, genre, onMoved } from './core/data.js';
 import { finishSignIn, user, env } from './core/account.js';
 import { pullLoves } from './core/passport.js';
 import { Shell } from './ui/shell.jsx';
-import { now, playing } from './core/player.js';
+import { now, open, playing } from './core/player.js';
 import { findShop, hooks, toast } from './core/store.js';
 import { Listen, NowView } from './views/listen.jsx';
 import { GlobeView } from './views/globe.jsx';
@@ -87,6 +87,7 @@ function App() {
     track('view', { v: hit.pat.split('/')[1] || 'home' });
   }, [hit?.pat]);
   document.documentElement.classList.toggle('has-player', !!now.value);
+  document.documentElement.classList.toggle('player-open', open.value);
   if (!c)
     return (
       <Shell>

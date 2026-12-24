@@ -15,6 +15,28 @@ from common import *
 
 # read by hand: one recording that a catalogue files under one of the two, or another song of the same name that nobody means here
 NOT = {
+    ('Technotronic', 'Move This'),
+    ("Israel Kamakawiwo'ole", 'Somewhere Over the Rainbow / What a Wonderful World'),
+    ('John Williams', 'Across the Stars'),
+    ('Lil Wayne', 'Forever'),
+    ('John Williams', 'Across the Stars (Love Theme) (from “Star Wars: Attack of the Clones”)'),
+    ('Bob Marley', 'Sun Is Shining'),
+    ('Neil Young', 'Lotta Love'),
+    ('Shirley Bassey', 'Kiss Me Honey Honey'),
+    ('Allure', 'All Cried Out'),
+    ('Lionel Richie', 'Easy'),
+    ('Lionel Richie', 'Lady'),
+    ('Lionel Richie', 'Sail On'),
+    ('Mike Doughty', 'Tremendous Brunettes'),
+    ('Freemasons', 'Uninvited'),
+    ('Chico Buarque', 'João e Maria'),
+    ('Lana Del Rey', 'Lust for Life'),
+    ('DJ Sammy', 'Rise Again'),
+    ('Mansun', 'Skin Up Pin Up'),
+    ('Abdullah Ibrahim', 'Bra Joe From Kilimanjaro'),
+    ('Matt Darey', 'Beautiful'),
+    ('K.I.Z', 'Hölle'),
+    ('Afrika Bambaataa', 'Reckless'),
     ('Frank Sinatra', 'All or Nothing at All'),
     ('Artie Shaw and His Orchestra', 'Deep Purple'),
     ('Artie Shaw and His Orchestra', 'All the Things You Are'),
@@ -36,6 +58,9 @@ NOT = {
 WRITERS = {'Andrew Lloyd Webber', 'Stephen Sondheim', 'Lin-Manuel Miranda', 'Pritam'}
 
 
+REMIXES = {'g:tropical', 'g:bloghouse'}  # what shows these genres is the remix, not the song it was made from
+
+
 def kin(x, y):
     """One name is in the other, or they differ in signs only: "Bob Marley" and "Bob Marley & The Wailers"."""
     x, y = norm(x).replace('the ', ''), norm(y).replace('the ', '')
@@ -51,6 +76,49 @@ def fame(rank, users, n):
     return round(max(1, min(99, sum(a * min(100, b) for a, b in P) / w * (0.78 + 0.22 * min(1, w / 0.7))))) if P else 8
 
 
+def by_one_alone(want):
+    """(artist's number, title key) -> [releases, first year, [recordings]] of what one has recorded without anybody else, for titles that
+    step 10 keeps as a joint record: "It's Like That" is by Run-D.M.C. since 1983, and with Jason Nevins since 1997."""
+    mine, by = {a for a, _ in want}, {}
+    credit = collections.defaultdict(set)
+    for l in open(DUMP + 'artist_credit_name', encoding='utf-8'):
+        r = l.split('\t', 3)
+        credit[int(r[0])].add(int(r[2]))
+    by = {c: next(iter(A)) for c, A in credit.items() if len(A) == 1 and A <= mine}
+    del credit
+    rec, gid = {}, {}
+    for l in open(DUMP + 'recording', encoding='utf-8'):
+        r = l.split('\t', 4)
+        a = by.get(int(r[3]))
+        if a and not other_take(r[2]):
+            for k in keys(r[2]):
+                if (a, k) in want:
+                    rec[int(r[0])], gid[int(r[0])] = (a, k), r[1]
+    med, rel, on = (
+        collections.defaultdict(set),
+        collections.defaultdict(set),
+        collections.defaultdict(collections.Counter),
+    )
+    for l in open(DUMP + 'track', encoding='utf-8'):
+        r = l.split('\t', 4)
+        if (n := int(r[2])) in rec:
+            med[int(r[3])].add(rec[n])
+            on[rec[n]][gid[n]] += 1
+    for l in open(DUMP + 'medium', encoding='utf-8'):
+        r = l.split('\t', 2)
+        if (n := int(r[0])) in med:
+            rel[int(r[1])] |= med[n]
+    first = {}
+    for f, c in (('release_country', 2), ('release_unknown_country', 1)):
+        for l in open(DUMP + f, encoding='utf-8'):
+            r = l.rstrip('\n').split('\t')
+            if (n := int(r[0])) in rel and r[c].isdigit() and int(r[c]) >= 1890:
+                for w in rel[n]:
+                    first[w] = min(int(r[c]), first.get(w, 9999))
+    many = collections.Counter(w for W in rel.values() for w in W)
+    return {w: [many[w], y, [g for g, _ in on[w].most_common(3)]] for w, y in first.items()}
+
+
 def missing(songs, arts, charts):
     """[(song, artist, the original's row, the duet's own recording)]"""
     num = {m: v[0] for m, v in json.load(open(os.path.join(CACHE, 'c1_artists.json'))).items()}
@@ -61,13 +129,16 @@ def missing(songs, arts, charts):
         if len(s.get('credits', ())) == 1
         for k in keys(s['title'])
     }
+    under = collections.defaultdict(set)  # title -> who has it alone: his band has it for the leader
+    for a, k in alone:
+        under[k].add(arts[a]['name'])
     want = collections.defaultdict(list)
     for i, s in songs.items():
         C = [c['artist'] for c in s.get('credits', ())][:4]
         for a in C if len(C) > 1 else ():
             for k in keys(s['title']) if a in no else ():
                 want[no[a], k].append((i, a, (a, k) in alone))
-    solo, own = {}, {}
+    solo, own, joint = {}, {}, {}
     for l in open(os.path.join(CACHE, 'c2_titles.jsonl'), encoding='utf-8'):
         if (int(l[1 : l.index(',')]), l.split('"', 2)[1]) in want:
             j = json.loads(l)
@@ -75,9 +146,15 @@ def missing(songs, arts, charts):
             for i, a, had in want[j[0], j[1]]:
                 if len(with_ & {no.get(c['artist']) for c in songs[i]['credits']}) > 1:
                     own.setdefault(i, j)
+                    if not had:
+                        joint[j[0], j[1]] = j[2]
                 elif not with_ and not had and j[4]:
                     if (i, a) not in solo or j[3] > solo[i, a][3]:
                         solo[i, a] = j
+    for w, (n, y, R) in by_one_alone({w for w in joint if any((i, a) not in solo for i, a, _ in want[w])}).items():
+        for i, a, had in want[w]:
+            if not had and (i, a) not in solo:
+                solo[i, a] = [*w, joint[w], n, y, R]
     out = []
     for (i, a), j in solo.items():
         s = songs[i]
@@ -88,6 +165,7 @@ def missing(songs, arts, charts):
             and (j[3] >= 8 or early <= y - 3)
             and (name, s['title']) not in NOT
             and name not in WRITERS
+            and not any(kin(name, n) for k in keys(s['title']) for n in under[k])
             and not any(kin(name, arts[c['artist']]['name']) for c in s['credits'] if c['artist'] != a)
         ):
             out.append((i, a, j, own.get(i)))
@@ -121,14 +199,16 @@ def same(t, u):
 
 def at_deezer(name, t, others):
     """The best known track by this artist alone, and the best known one with one of the others."""
-    n, best, joint, seen = norm(name).replace('the ', ''), None, None, set()
+    flat = lambda x: norm(x).replace('the ', '').replace(' ', '')  # Run-D.M.C. is RUN DMC there
+    n, best, joint, seen = flat(name), None, None, set()
+    others = [o.replace(' ', '') for o in others]
     for q in (f'{name} {t}', f'artist:"{name}" track:"{t}"'):
         for r in sorted(deezer('search', RATE, q=q, limit=25) or [], key=lambda r: -r['rank']):
             if r['id'] in seen or not same(t, r['title']) or (best and joint) or len(seen) > 12:
                 continue
             seen.add(r['id'])
-            who = {norm(c['name']) for c in (deezer(f'track/{r["id"]}', RATE) or {}).get('contributors') or ()}
-            if who and all(w.replace('the ', '') in n or n in w for w in who):
+            who = {flat(c['name']) for c in (deezer(f'track/{r["id"]}', RATE) or {}).get('contributors') or ()}
+            if who and all(w in n or n in w for w in who):
                 best = best or r
             elif any(o in w or w in o for w in who for o in others) and any(n in w or w in n for w in who):
                 joint = joint or r
@@ -145,14 +225,15 @@ def at_apple(name, t, others):
         R = json.load(urllib.request.urlopen(u, timeout=25))['results']
     except (OSError, ValueError):
         return None
-    n = norm(name).replace('the ', '')
+    flat = lambda x: norm(x).replace('the ', '').replace(' ', '')
+    n = flat(name)
     for r in R:
-        w, x = norm(r.get('artistName', '')).replace('the ', ''), r.get('trackName', '')
+        w, x = flat(r.get('artistName', '')), r.get('trackName', '')
         if (
             (w in n or n in w)
             and w
             and same(t, x)
-            and not any(o in w or o in norm(x) for o in others)
+            and not any(o.replace(' ', '') in w or o in norm(x) for o in others)
             and r.get('previewUrl')
         ):
             return r
@@ -251,10 +332,12 @@ def main():
     new, turned = {}, {}
     for i, a, j, own in L:
         s, name, t = songs[i], arts[a]['name'], plain_title(j[2]).replace('’', "'")
-        if key(t) == key(s['title']):
+        if key(t) == key(s['title']) and not other_take(s['title']):
             t = s['title']
         others = [norm(arts[c['artist']]['name']) for c in s['credits'] if c['artist'] != a]
         n = new_id('s', 'alone', a, key(t).replace(' ', ''))
+        if n in songs:
+            continue
         y = min(j[4], early.get((i, a), 9999))
         best, joint = at_deezer(name, re.sub(r'\s*[(\[].*$', '', t) or t, others)
         A = apple.get((norm(name), key(t)), [])
@@ -334,7 +417,7 @@ def main():
             if (x := turned.get(r.get('song'))) and r.get('scope'):
                 kind, *_, y = r['scope'].split(':')
                 y = int(y[:4]) + (9 if y.endswith('s') else 0) if kind == 'c' and y[:4].isdigit() else 0
-                if kind != 'c' or y < x[2] - 1:
+                if kind != 'c' and r['scope'] not in REMIXES or kind == 'c' and y < x[2] - 1:
                     print('  ', r['scope'], r.get('role'), songs[r['song']]['title'], '->', x[1])
                     r['song'] = x[0]
                     hit += 1

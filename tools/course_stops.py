@@ -74,7 +74,7 @@ STOPS = [
             'The piano became the furniture of the middle class, and Chopin its poet.',
         ),
         (
-            "Arthur Collins, Byron Harlan - Alexander's Ragtime Band",
+            "Collins & Harlan - Alexander's Ragtime Band",
             "Irving Berlin's song sold more than a million copies, on paper.",
         ),
         ('Carlos Gardel - Mi Noche Triste', 'Usually called the first sung tango. Before it, tango was for the feet.'),

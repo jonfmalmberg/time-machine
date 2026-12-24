@@ -835,4 +835,42 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 
 ### D149. A duet does not stand for the song sung alone
 - **Found:** the library counted two records as one song when the first name and the title were the same. So One stood under U2 and Mary J. Blige in 2005, The Twist under Chubby Checker and the Fat Boys in 1988, and the originals were missing.
-- **Choice:** where MusicBrainz has a recording by the first artist alone, older and much released, it is a song of its own (`41_originals.py`): 101 were added, and 22 places in charts and lists moved to them. A video or a preview belongs to the one it was played as.
+- **Choice:** where MusicBrainz has a recording by the first artist alone, older and much released, it is a song of its own (`41_originals.py`): 129 were added, and 22 places in charts and lists moved to them. A video or a preview belongs to the one it was played as.
+
+### D150. A leader and his band are one performer
+- **Found:** "Fire" of 1967 stood under Jimi Hendrix and once more under The Jimi Hendrix Experience, and "Hard" by Rihanna once more under Young Jeezy, who is a guest on it. A list showed the same song twice, and a playlist could take both.
+- **Choice:** one entry, under the name more people know it by, with the first of the two years (`33_twins.py`). A song that stood under one of its singers alone belongs to everyone on it.
+- **Left apart:** a remix that was a hit of its own ("Finesse" with Cardi B), a version in another language, and an evening that people know by name (the John Mayer Trio). They are named in the script.
+- **What it costs:** where a band recorded a song twice, only the better known one is left, as with everybody else's songs.
+
+### D151. Singers everybody at home knows are asked for by name
+- **Found:** the library was built from charts, MusicBrainz and what people play today, and all three lean to English and to the last thirty years. Of 13,000 well known singers and bands of 190 countries, written down by name, 58 in 100 were missing or had fewer than eight songs.
+- **Choice:** the names stand in `tools/library/artists_by_name.txt`, and `add_artists.py` asks Deezer and Apple for their best known songs, up to twelve each. The list says only who; every song, year and picture comes from a catalogue.
+- **Whose songs they are:** a name alone is not enough, since many people share one. The artist's number from MusicBrainz or Wikidata decides, or two songs that MusicBrainz knows too, or a long name that nobody else bears.
+- **Years:** for a singer of old, a service gives the year of the compact disc. Such a year is left out, and the song waits for a better one (D153).
+
+### D152. The first records play whole, from the Internet Archive
+- **Choice:** recordings from before 1926 are free of rights in the United States. The Internet Archive holds 69,000 sides of that age. The 1,780 that MusicBrainz knows under the same artist and title came in (`42_first_records.py`), and they play whole in our own player, so on a locked phone too.
+- **Left out:** speeches and sketches, sides whose date cannot be right (the band leader was a child, or nobody else recorded the song until ten years later), whole collections, and songs that mock a people by the names of that time.
+- **Every January:** the records of one more year become free. On 1 January 2027 set `LAST` to 1926 and run the step again.
+
+### D153. A year from Discogs where MusicBrainz has none
+- **Choice:** a song without a year gets the earliest one that Discogs gives for a record of that artist with that title, compilations aside (`43_missing_years.py`). It is not believed when the singer was a child or dead then, or when it lies more than thirty years after the first record.
+
+### D154. How a song feels is measured, not guessed
+- **Found:** the site's agent put ballads on the dance floor, because a title and a style do not say how a record sounds. Asked to think longer, the model needed two to three times the allowance and in one case of two gave no list at all.
+- **Choice:** AcousticBrainz (free data, 2015 to 2022) holds what a machine heard in seven million recordings. 356,000 of our songs are among them, nine in ten of the well known ones. `44_feel.py` makes one number of it, the energy from 1 to 9, and keeps the beats a minute and whether anybody sings.
+- **How sure it is:** 470 well known songs were rated by hand to set the scale. Left out one at a time, four in five are told within a point and a half. Beats a minute are right in three cases of four and double or half in most others. How cheerful a song is could not be told, so nothing is said about it.
+- **Where nobody measured:** the artist's other songs and the style give an estimate, marked as one (`e~4`), which counts for less.
+- **What uses it:** the agent plans each part of a list with an energy, chooses among songs that have it, and the order within a part is worked out by rule (`src/shared/flow.js`): energy follows a line, tempos move in small steps, nobody comes twice in a row. "Order for the best flow" no longer costs any allowance, a list made without the model holds together, and agents that connect see the same numbers.
+- **What shows it:** a line over the songs of a playlist that was made for a mood or an occasion, low where it is calm and high where it is lively (`src/app/ui/rise.jsx`). Pressing for the best flow visibly smooths it. Numbers are not shown to anybody: they would claim more than a machine knows.
+
+### D155. The site's agent thinks briefly, and asks again when nothing answers
+- **Choice:** the model works at its lowest effort. A list of 20 to 24 songs costs 180 to 260 units, so the free allowance makes about 40 a day. At the next higher effort it was 470 to 680.
+- **Hiccups:** the service sometimes refuses both models at once for a few seconds. The agent then waits four seconds and asks once more before it falls back to its rules.
+
+### D156. A song without a year stands where its artist was recording
+- **Found:** 30,000 songs have no year, half of them by the singers of D151: no catalogue dates their records before the compact disc. They were on the artist's page and in the search, and nowhere on the globe. Hungary in 1938 had three songs, although the library holds Karády Katalin.
+- **Choice:** such a song stands in the years its artist was recording in: the bulk of the years his other songs have, or, if none has one, the years between 21 and 45 of a singer and the first twelve of a band (`recording` in `tools/site_data.py`). A page takes them only where fewer than sixteen songs with a year are at hand, puts them after those, and says "year not known" beside each. The site's agent and others that connect get them the same way.
+- **Why those ages:** half of the singers here made half of their songs between 26 and 37, nine in ten between 21 and 49. Half of the bands did within five years of their beginning.
+- **Not done:** no year is written into the library, and where neither an artist's years nor his age are known the song stays off the globe.

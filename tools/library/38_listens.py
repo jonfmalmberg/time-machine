@@ -100,11 +100,51 @@ def plain(t):
         return ''
 
 
+# The same artist by another name or with a word more: "Sir Victor Uwaifo", "Ramblers International Band". Only for songs that nobody has
+# played under the very name, and only where the title is the same.
+SMALL = set(
+    'the a an and or his her their with feat featuring presents of de la le los las les el y e und et as orchestra band orkest orchester orquesta orchestre '
+    'group trio quartet quintet sextet ensemble international chief dr sir mr mrs dj mc ft official topic music'.split()
+)
+NOT_HIM = set(
+    'tribute karaoke cover covers originally style famous made players allstars hits playback instrumental lullaby kids'.split()
+)
+words = lambda x: frozenset(w for w in norm(x).split() if w not in SMALL and len(w) > 1)
+called, holds, rare = collections.defaultdict(set), collections.defaultdict(set), collections.Counter()
+for a, r in arts.items():
+    for x in {r['name'], r.get('alias') or '', *(r.get('also') or ())}:
+        if W := words(x):
+            called[W].add(a)
+            if x == r['name'] and len(W) > 1:
+                for w in W:
+                    holds[w].add((W, a))
+                    rare[w] += 1
+
+
+def near(a):
+    W = words(a)
+    if not W or W & NOT_HIM:
+        return set()
+    if L := called.get(W):
+        return L if len(L) < 6 else set()
+    if len(W) < 2:
+        return set()
+    # ours has every word of it, or it has every word of ours
+    return {
+        b
+        for w in sorted(W, key=lambda w: rare[w])[: len(W)]
+        if 0 < rare[w] < 400
+        for V, b in holds[w]
+        if V < W or W < V
+    }
+
+
 def who(a, memo={}):
-    """The artists of ours a name may mean: the whole of it, or else each of those it lists."""
+    """The artists of ours a name may mean, and whether it is only nearly the name: the whole of it, or else each of those it lists."""
     if a not in memo:
         L = names.get(norm(a))
-        memo[a] = [L] if L else [names[norm(x)] for x in AND.split(a) if norm(x) in names][:4]
+        L = [L] if L else [names[norm(x)] for x in AND.split(a) if norm(x) in names][:4]
+        memo[a] = (L, False) if L else ([L] if (L := near(a)) else [], True)
     return memo[a]
 
 
@@ -119,10 +159,10 @@ for l in open(os.path.join(CACHE, 'lb_videos.tsv'), encoding='utf-8', errors='re
         continue
     n['read'] += 1
     h, v, sec, where, a, t, rec = r
-    W = who(plain(a))
+    W, almost = who(plain(a))
     if not W:
         continue
-    n['by an artist of ours'] += 1
+    n['by nearly an artist of ours' if almost else 'by an artist of ours'] += 1
     t = plain(t)
     k = key(t)
     S = next((L for A in W for b in A if (L := have.get((b, k)))), None)
@@ -130,13 +170,15 @@ for l in open(os.path.join(CACHE, 'lb_videos.tsv'), encoding='utf-8', errors='re
         continue
     if len(W) == 1 and len(S) > 1 and any(s in alone for s in S):
         S = [s for s in S if s in alone]  # one name was played, so it is not the duet
-    n['of ours'] += 1
+    n['of nearly ours' if almost else 'of ours'] += 1
     how = 'O' if other_take(t) or OTHER.search(plain(rec)) or OTHER.search(t) and not OTHER.search(k) else where
-    got[h] = (S, v, int(sec), how)
+    got[h] = (S, v, int(sec), how, almost)
     times[h] = 1
-best = {}
-for h, (S, v, sec, how) in got.items():
+best, sure = {}, {s for S, *_, almost in got.values() if not almost for s in S}
+for h, (S, v, sec, how, almost) in got.items():
     for s in S:
+        if almost and s in sure:
+            continue
         q = best.setdefault((s, v), [0, collections.Counter()])
         q[0] = q[0] or sec
         q[1][how] += times[h]

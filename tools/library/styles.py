@@ -336,6 +336,42 @@ WIDE = set(
 VAGUE = {'holiday', 'soundtrack', 'kids', 'comedy', 'world', 'pop', 'gospel'}
 
 
+# Chanson is sung in French. An artist's tags bring it to everything he sang, "All by Myself" and "These Boots Are Made for Walkin'" included.
+FRENCH = {'chanson', 'quebecsong'}
+ENGLISH = re.compile(
+    r"\b(?:the|you|your|my|and|for|is|are|with|love|loved|don[’'´]t|can[’'´]t|i[’'´]m|i|it[’'´]s|we|this|that|of|to|be|by|when|what|where|how|"
+    r'night|heart|world|will|never|baby|one|time|song|back|down|only|falling|think|twice|taking|chances?|high|deep|mountain|against|fire|new|day|'
+    r'come|life|home|girl|boy|man|woman|good|say|tell|want|need|take|give|let|get|know|feel|dreams?|light|dance|wild|sweet|black|white|rain|sun|'
+    r'summer|eyes|people|street|road|water|river|immortality|ashes|from|must|been)\b',
+    re.I,
+)
+IN_FRENCH = re.compile(
+    r'\b(?:le|la|les|des?|du|une?|et|je|tu|ils?|elles?|nous|vous|mon|ma|mes|ton|ta|que|qui|pour|dans|sur|avec|est|pas|quand|comme|sans|'
+    r"amour|toi|moi|chanson|formidable|bonjour|merci|pardon|destin|dansons|vole|voyage|filles?|heures|paris|chante\w*)\b|\b[ldjcqnstm][’']|[éèêàçùîôœ]",
+    re.I,
+)
+
+
+def in_french(songs, media, arts, shown=()):
+    """Takes chanson and the Quebec song from what is sung in English: by its title, or because most of what the artist sings is. What is
+    left without a style is filed under the pop of its country."""
+    n, L, tongue = 0, {}, collections.defaultdict(collections.Counter)
+    for i, m in media.items():
+        if i in songs and songs[i]['credits'] and FRENCH & set(m.get('g', ())):
+            t = songs[i]['title']
+            L[i] = 'fr' if IN_FRENCH.search(t) else 'en' if ENGLISH.search(t) else ''
+            tongue[songs[i]['credits'][0]['artist']][L[i]] += 1
+    for i, said in L.items():
+        a, m = songs[i]['credits'][0]['artist'], media[i]
+        if said == 'fr' or not said and tongue[a]['en'] <= 2 * tongue[a]['fr']:
+            continue
+        stay = [g for g in m['g'] if g not in FRENCH or (i, g) in shown]
+        if stay != m['g']:
+            m['g'] = stay or (['varietefrancaise'] if arts.get(a, {}).get('country') in ('FR', 'BE') else ['poprock'])
+            n += 1
+    return n
+
+
 def drop_odd(media, least=40, share=0.005):
     """Takes away genres that do not go with how the song is filed as a whole: hip hop for "A Bar Song (Tipsy)", trance for "Glamorous".
     They come from tags given to an artist who also does something else, or who shares a name with somebody. A genre is odd for a song filed

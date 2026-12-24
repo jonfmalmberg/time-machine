@@ -89,7 +89,15 @@
   ["The Cadillacs", "Speedo", 1955, "MusicBrainz, as Speedoo"],
   ["The Beatles", "A Taste of Honey", 1963, "MusicBrainz"],
   ["Dean Martin", "In the Chapel in the Moonlight", 1965, "MusicBrainz"],
-  ["Bruce Springsteen", "Because the Night", 1986, "Apple: the record of 1986 that its sound is from"]
+  ["Bruce Springsteen", "Because the Night", 1986, "Apple: the record of 1986 that its sound is from"],
+  ["Drake", "Forever", 2009, "MusicBrainz"],
+  ["Buddy Guy", "Hoodoo Man Blues", 1965, "MusicBrainz, as Junior Wells’ Chicago Blues Band with Buddy Guy"],
+  ["Junior Wells", "Hoodoo Man Blues", 1965, "MusicBrainz, as Junior Wells’ Chicago Blues Band with Buddy Guy"],
+  ["Glenn Miller", "At Last", 1942, "MusicBrainz, as Glenn Miller and His Orchestra"],
+  ["Bronski Beat", "I Feel Love / Johnny Remember Me", 1985, "Wikipedia: Bronski Beat discography"],
+  ["Kid Cudi", "Day 'n' Nite", 2008, "MusicBrainz"],
+  ["Chico Buarque", "João e Maria", 1977, "MusicBrainz, as Nara Leão"],
+  ["Afrika Bambaataa", "Reckless", 1988, "MusicBrainz"]
  ],
  "stay": [
   ["Don McLean", "Castles in the Air", "first on his album of 1970, sung anew in 1981"],

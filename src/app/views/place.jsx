@@ -39,7 +39,9 @@ export function PlaceBody({ iso, y, setY, sheet }) {
       .slice(0, 8)
       .map(x => x[0]);
   }, [M, C]);
-  const near = M.length && M.filter(s => !s.off && s.year === y).length < Math.min(8, M.length);
+  const near = M.length && M.filter(s => !s.off && s.year === y).length < Math.min(8, M.length),
+    beside = M.some(s => s.off),
+    unknown = M.some(s => !s.year);
   return (
     <>
       <div class="years">
@@ -70,10 +72,17 @@ export function PlaceBody({ iso, y, setY, sheet }) {
           </>
         ) : near ? (
           <>
-            Songs by artists from {inPlace(iso)}. {y} has few on record, so the years on either side are included.
+            Songs by artists from {inPlace(iso)}. {y} has few on record, so{' '}
+            {[beside && 'the years on either side', unknown && 'songs without a year, by artists of that time,']
+              .filter(Boolean)
+              .join(' and ')}{' '}
+            are included.
           </>
         ) : (
-          <>Songs by artists from {inPlace(iso)}, the best known first.</>
+          <>
+            Songs by artists from {inPlace(iso)}, the best known first.
+            {unknown && ' Those without a year are by artists who were recording then.'}
+          </>
         )}
       </p>
       {(on || (lend && !A0)) && !L.length ? (
@@ -94,7 +103,7 @@ export function PlaceBody({ iso, y, setY, sheet }) {
                     [s.artist, s.weeks > 1 ? `${s.weeks} weeks at no. 1` : s.peak === 1 ? 'No. 1' : null]
                       .filter(Boolean)
                       .join(' · ')
-                : s => [s.artist, s.year && s.year !== y ? s.year : null].filter(Boolean).join(' · ')
+                : s => [s.artist, !s.year ? 'year not known' : s.year !== y ? s.year : null].filter(Boolean).join(' · ')
           }
         />
       ) : (

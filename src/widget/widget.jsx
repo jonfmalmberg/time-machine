@@ -233,7 +233,8 @@ async function play(s, L) {
   draw();
   let u = prevUrl(s.prev);
   if (!u) {
-    const f = (await findSound(s)) || (await askServer(s, ORIGIN));
+    /* an old record that the Internet Archive has is known to our server, and it plays whole */
+    const f = (s.sv & 8 ? null : await findSound(s)) || (await askServer(s, ORIGIN));
     u = f?.url || '';
   }
   if (cur !== s) return;
@@ -639,6 +640,12 @@ function View() {
               draw();
               scrollTo(0, 0);
             }}
+            flow={() =>
+              room('flow', {}).then(
+                () => live?.w?.readyState === 1 || setTimeout(() => room().then(take, () => {}), 1500),
+                x => say(x.message),
+              )
+            }
             done={() => {
               editing = false;
               draw();

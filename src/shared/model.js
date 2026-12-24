@@ -12,16 +12,21 @@ export const F = {
   yt: 9,
   pop: 10,
   cc: 11,
-  sv: 12, // who has it, added up: 1 Spotify, 2 Apple Music, 4 YouTube
+  sv: 12, // who has it, added up: 1 Spotify, 2 Apple Music, 4 YouTube, 8 the Internet Archive
 };
 const dash = h => `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
 const tree = h => `${h.slice(0, 2)}/${h.slice(2, 4)}/${h.slice(4, 6)}/${dash(h)}`;
 /* Apple's artwork and 30-second previews live at long addresses made of a folder, a number and a file name. The library
-   stores the parts; these put the address back together. A picture that only Deezer has is kept as dz:number. */
+   stores the parts; these put the address back together. A picture that only Deezer has is kept as dz:number, and the label of an old
+   record, which the Internet Archive photographed, as ia:side or ia:side/picture. The label fills the middle of that photograph. */
 export function artUrl(ref, size = 100) {
   if (!ref) return '';
   if (ref.startsWith('dz:'))
     return `https://cdn-images.dzcdn.net/images/cover/${ref.slice(3)}/${size}x${size}-000000-80-0-0.jpg`;
+  if (ref.startsWith('ia:')) {
+    const [side, file = side + '_itemimage.jpg'] = ref.slice(3).split('/');
+    return `https://iiif.archive.org/image/iiif/3/${side}%2F${encodeURIComponent(file)}/pct:14,14,72,72/${size},/0/default.jpg`;
+  }
   if (ref[0] === '~') return `https://is1-ssl.mzstatic.com/image/thumb/${ref.slice(1)}/${size}x${size}bb.webp`;
   const i = ref.indexOf('/'),
     j = ref.indexOf('/', i + 1);
@@ -71,6 +76,7 @@ export const song = t => ({
   pop: t[10] || 0,
   cc: t[11] || '',
   sv: t[12] ?? (t[9] ? 4 : 0) + (/^ap\d/.test(t[0]) ? 2 : 0), // records from before 24 December 2026 do not say
+  feel: t[13] || 0, // flow.js
 });
 /* Traditional Chinese characters are searched as the simplified ones, so either way of writing a title finds it. The pairs come
    with the library (data/han.json); until they are there, a title is found as it is written. */
@@ -200,7 +206,7 @@ export const bucket = id => {
 };
 
 /* ---- a place in a year ----
-   A decade file holds: s (songs), h (made there: [song, year or 0, score]), f (on the charts there: [song, year, rank, weeks, peak]). */
+   A decade file holds: s (songs), h (made there: [song, year, score], or [song, 0, score, from, to] when nobody knows the year and only when the artist was recording), f (on the charts there: [song, year, rank, weeks, peak]). */
 export function decadeOf(y) {
   return Math.floor(y / 10) * 10;
 }
@@ -209,9 +215,9 @@ export function made(d, year, { near = 2, want = 40 } = {}) {
   const exact = [],
     close = [],
     loose = [];
-  for (const [i, y, sc] of d.h || []) {
+  for (const [i, y, sc, from, to] of d.h || []) {
     if (y === year) exact.push([i, sc, y]);
-    else if (!y) loose.push([i, sc - 25, 0]);
+    else if (!y) (!from || (from <= year && year <= to)) && loose.push([i, sc - 25, 0]);
     else if (Math.abs(y - year) <= near) close.push([i, sc - 18 * Math.abs(y - year), y]);
   }
   const by = (a, b) => b[1] - a[1];

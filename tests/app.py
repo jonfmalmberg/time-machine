@@ -279,6 +279,16 @@ with sync_playwright() as pw:
     p.get_by_text('Read the story').click()
     p.wait_for_timeout(300)
     ok('a story names its sources', p.locator('.story .srcs a[href*="wikipedia.org"]').count() > 0)
+    p.goto(B + '/genre/bossa')
+    p.locator('.ghero .btn.prime').click()
+    p.wait_for_selector('.mini')
+    p.locator('.mini').click()
+    p.wait_for_selector('.np.in')
+    p.locator('.np [aria-label=Queue]').click()
+    a, c = p.locator('.np .queue > *').count(), p.locator('.page .song').count()
+    ok('a genre goes on with its best known songs after the defining ones', a > c > 3, (a, c))
+    p.locator('.np .grab').click()
+    p.wait_for_timeout(600)
     # ---- a playlist: ask, judge, send back ----
     p.goto(B + '/new')
     p.locator('textarea').fill('My dad, born 1973, grew up in Vancouver, worked in Chile in his thirties')
@@ -330,6 +340,51 @@ with sync_playwright() as pw:
         k,
     )
     api.delete(room.replace('/p/', '/api/rooms/'), headers={'X-Key': k})
+    # ---- how a playlist goes: the line over its songs, and the order that flows best ----
+    R = Room(text='A dinner with friends that turns into dancing after the plates are gone', given={'length': 16})
+    for _ in range(60):
+        if R.doc()['state'] == 'ready':
+            break
+        time.sleep(1)
+    q = device('phone')
+    q.goto(R.mine)
+    q.wait_for_selector('.rise')
+    ok(
+        'a line shows how the list goes',
+        q.locator('.rise').get_attribute('aria-label') == 'The list begins calm and ends lively'
+        and q.locator('.rise figcaption span').count() == 2,
+        q.locator('.rise').get_attribute('aria-label'),
+    )
+    steps = lambda L: sum(abs(x - y) for x, y in zip(L, L[1:]))
+    energy = lambda: [s['s'][13] % 100000 // 1000 for s in R.doc()['songs'] if len(s['s']) > 13]
+    d = R.doc()
+    mixed = [[s['id'] for s in d['songs'] if s['ch'] == c['id']] for c in d['chapters']]
+    R.ask(
+        'edit',
+        layout=[
+            {'id': c['id'], 'title': c['title'], 'songs': L[::2] + L[1::2][::-1]} for c, L in zip(d['chapters'], mixed)
+        ],
+    )
+    was = energy()
+    q.wait_for_timeout(1200)
+    line = q.locator('.rise .ln').get_attribute('d')
+    q.locator('[aria-label=More]').first.click()
+    q.locator('.menu button', has_text='Order for the best flow').click()
+    for _ in range(20):
+        q.wait_for_timeout(500)
+        if R.doc()['state'] == 'ready':
+            break
+    q.wait_for_timeout(1500)
+    now = energy()
+    ok(
+        'the best flow makes smaller steps of the same songs',
+        sorted(now) == sorted(was) and steps(now) < steps(was),
+        (was, now),
+    )
+    ok('and the line follows', q.locator('.rise .ln').get_attribute('d') != line)
+    ok('no errors with the line', not q.errs, q.errs)
+    q.context.close()
+    R.gone()
     # ---- a playlist changed by hand: order, sections, songs ----
     for kind in ('phone', 'desk'):
         R = Room(
@@ -970,6 +1025,80 @@ with sync_playwright() as pw:
         q.locator('.whole.big').count() == 0 and 'Africa' in q.locator('.lc h2').inner_text(),
     )
     ok('no errors while judging a video', not q.errs, q.errs)
+    q.context.close()
+    # ---- a record from before 1926 plays whole from the Archive, in our own player ----
+    q = device('phone')
+    f = io.BytesIO()
+    with wave.open(f, 'wb') as w:
+        w.setparams((1, 1, 8000, 0, 'NONE', ''))
+        w.writeframes(bytes([128]) * 8000 * 100)  # a side of a hundred seconds
+
+    def early(r):
+        a = r.fetch()
+        j = a.json()
+        for s in j['s']:
+            s += [0] * (13 - len(s))
+            s[12] = 11  # Spotify, Apple Music, and the Archive
+        r.fulfill(response=a, json=j)
+
+    def side(r):
+        a = r.fetch()
+        j = a.json()
+        for x in j.values():
+            if 't' in x:
+                x['ia'] = '78_a-song_gbia0000001a/A Song & Dance-restored.mp3'
+        r.fulfill(response=a, json=j)
+
+    heard, sound = [], f.getvalue()
+
+    def shellac(r):  # as the Archive does: from any place in the file
+        heard.append(r.request.url)
+        n = int((re.search(r'(\d+)-', r.request.headers.get('range', '')) or [0, 0])[1])
+        r.fulfill(
+            status=206,
+            body=sound[n:],
+            headers={
+                'content-type': 'audio/wav',
+                'accept-ranges': 'bytes',
+                'content-range': f'bytes {n}-{len(sound) - 1}/{len(sound)}',
+            },
+        )
+
+    q.route('**/d/*/c/GB/1980.json', early)
+    q.route('**/d/*/s/*.json', side)
+    q.route('https://archive.org/download/**', shellac)
+    q.goto(B + '/place/GB/1985')
+    q.locator('.song').first.click()
+    q.wait_for_selector('.mini')
+    q.locator('.mini').click()
+    q.wait_for_selector('.np.in')
+    q.wait_for_function("document.querySelector('.np .tm')?.innerText.includes('1:40')", timeout=9000)
+    ok(
+        'a record nobody owns any more plays whole',
+        'Internet Archive' in q.locator('.np .tm').inner_text() and 'restored.mp3' in heard[0] and '&' not in heard[0],
+        (q.locator('.np .tm').inner_text(), heard),
+    )
+    ok(
+        'with its picture, and without a window of a service',
+        q.locator('.np .stage .art').count() == 1 and q.locator('.whole.off').count() == 1,
+    )
+    ok('and says where it is from', 'belongs to everyone' in q.locator('.np .src').inner_text())
+    q.locator('.np .pp').click()
+    q.wait_for_timeout(300)
+    ok('it pauses', q.locator('.np .pp').get_attribute('aria-label') == 'Play')
+    q.locator('.np .pp').click()
+    a = q.locator('.np .ttl b').inner_text()
+    r = q.locator('.np .scrub').bounding_box()
+    q.mouse.click(r['x'] + r['width'] * 0.975, r['y'] + r['height'] / 2)
+    for _ in range(60):
+        if q.locator('.np .ttl b').inner_text() != a:
+            break
+        q.wait_for_timeout(100)
+    ok('and the next one follows', q.locator('.np .ttl b').inner_text() != a and len(set(heard)) >= 1)
+    q.locator('.np .seg button', has_text='Preview').click()
+    q.wait_for_timeout(700)
+    ok('who wants previews gets the preview', 'Preview' in q.locator('.np .tm').inner_text())
+    ok('no errors with old records', not q.errs, q.errs)
     q.context.close()
     # ---- signing in is asked for where there is something to keep, and a no is a no ----
     q = device('phone')

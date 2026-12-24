@@ -30,7 +30,7 @@
 {"song":"s_tym6gdnk9w","scope":"g:twoubadou","role":"reference","evidence":["e_zwm8mnpqks","e_a469mbytwm"],"pass":1},
 {"song":"s_w194hs1q90","scope":"g:twoubadou","role":"reference","evidence":["e_5f8ebnm1v7"],"pass":1},
 {"song":"s_59qx86q56t","scope":"g:twoubadou","role":"near miss","belongs_to":"son","reason":"The Cuban son-pregón itself, played by a Havana dance orchestra with horns; twoubadou takes such songs (Haitiando sings this one in Kreyòl) to a small Haitian guitar combo","evidence":["e_gx65qjjf8w","e_ty3ncjz70j","e_5pbavntr9a"],"pass":1},
-{"song":"s_5tsjsv9tpy","scope":"g:twoubadou","role":"near miss","belongs_to":"kompa","reason":"Nemours Jean-Baptiste's dance-band compas: a steady electric-era dance groove with a larger band, not the acoustic guitar-and-voices serenade","evidence":["e_fgksgjrqm8"],"pass":1},
+{"song":"s_14g0y72pmj","scope":"g:twoubadou","role":"near miss","belongs_to":"kompa","reason":"Nemours Jean-Baptiste's dance-band compas: a steady electric-era dance groove with a larger band, not the acoustic guitar-and-voices serenade","evidence":["e_fgksgjrqm8"],"pass":1},
 {"release":"r_zhdfg8jar6","scope":"g:twoubadou","role":"album","evidence":["e_4ybs7xdzj1"],"pass":1},
 {"release":"r_rmb1da01sv","scope":"g:twoubadou","role":"album","evidence":["e_ggvfkbw597"],"pass":1},
 {"release":"r_qcfmctr0f8","scope":"g:twoubadou","role":"album","evidence":["e_v0s8hce505"],"pass":1},

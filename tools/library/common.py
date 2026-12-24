@@ -166,6 +166,12 @@ def latin(s):
 _han = None
 
 
+def original(s):
+    """One that step 41 added beside a later duet or remix; its year was looked up then, and it is a song of its own."""
+    C = s.get('credits') or ()
+    return len(C) == 1 and s['id'] == new_id('s', 'alone', C[0]['artist'], key(s['title']).replace(' ', ''))
+
+
 def key(t):
     """A title as it is compared: no accents, no 'remastered', and every Chinese character in one form (data/han.json, which the page's
     search uses too)."""
@@ -251,11 +257,11 @@ class Rate:
 
 
 def in_parts(url, hands):
-    """Writes a large file to standard output as it arrives, fetched in pieces of 64 MB, several at once: one connection alone slows down,
-    and one that breaks would mean starting over."""
+    """Writes a large file to standard output as it arrives, fetched in pieces of 32 MB, several at once: one connection alone slows down,
+    and one that breaks would mean starting over. A connection that has become slow is given up for a new one."""
     import concurrent.futures, sys
 
-    part = 1 << 26
+    part = 1 << 25
 
     def piece(i, to=part):
         for go in range(12):
@@ -268,7 +274,11 @@ def in_parts(url, hands):
                     },
                 )
                 with urllib.request.urlopen(q, timeout=60) as r:
-                    b, whole = r.read(), int(r.headers['Content-Range'].split('/')[1])
+                    b, whole, t = b'', int(r.headers['Content-Range'].split('/')[1]), time.time()
+                    while x := r.read(1 << 20):
+                        b += x
+                        if time.time() - t > 15 + len(b) / 4e5 and go < 8:
+                            raise OSError('slow')
                 if len(b) == min(to, whole - i * part):
                     return b, whole
             except OSError:
@@ -283,6 +293,23 @@ def in_parts(url, hands):
             sys.stdout.buffer.write(ahead.popleft().result()[0])
             if i + hands + 1 < n:
                 ahead.append(pool.submit(piece, i + hands + 1))
+
+
+# In the concert hall the composer wrote down how a piece goes, and a loud orchestra is a quiet record.
+FAST = re.compile(
+    r'\b(?:allegro|allegretto|presto|prestissimo|vivace|vivacissimo|con (?:brio|fuoco)|furioso|scherzo|march|marsch|marche|galop|can-?can|overture|ouverture|ouvertüre|dies irae|ride of the valkyries|ritt der walküren|tarantell\w*|polka|hungarian dance|sabre dance|bumble-?bee)\b',
+    re.I,
+)
+SLOW = re.compile(
+    r'\b(?:adagio|adagietto|largo|larghetto|lento|lent|andante|grave|nocturne|berceuse|lullaby|wiegenlied|rêverie|pavane|gymnopédie|elegie|élégie|elegy|aria)\b',
+    re.I,
+)
+
+
+def written(title):
+    """The energy a composer asks for in the title of a movement: 4.8 for an allegro, 1.4 for an adagio, 0 where he says nothing, or both."""
+    f, s = bool(FAST.search(title)), bool(SLOW.search(title))
+    return 4.8 if f and not s else 1.4 if s and not f else 0
 
 
 def dump(path, L):

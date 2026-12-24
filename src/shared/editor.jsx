@@ -29,8 +29,8 @@ const mixed = L => {
   return o;
 };
 
-/* `songs` are the playlist's songs, `edit(change)` sends a change, `add(section)` opens what finds a song, `flow()` asks the agent for an
-   order and may be missing. K: {Icon, Art, menu(element, items), toast(text, [label, undo]), now (key of the song that plays), playing,
+/* `songs` are the playlist's songs, `edit(change)` sends a change, `add(section)` opens what finds a song, `flow()` asks for the order that flows
+   best and may be missing. K: {Icon, Art, menu(element, items), toast(text, [label, undo]), now (key of the song that plays), playing,
    play(song, list)}. */
 export function Editor({ d, songs, edit, done, add, flow, K }) {
   const { Icon, Art } = K,
@@ -204,7 +204,7 @@ export function Editor({ d, songs, edit, done, add, flow, K }) {
               flow && {
                 icon: 'sparkles',
                 label: 'The best flow',
-                sub: 'The agent puts them in an order that builds and settles',
+                sub: 'By energy and tempo, so that one song leads to the next',
                 on: () => {
                   send();
                   flow();

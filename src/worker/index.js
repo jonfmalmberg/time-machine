@@ -186,6 +186,16 @@ async function sound(request, env, ctx, url) {
     dz = /^\d{1,12}$/.test(q('d', 12)) ? q('d', 12) : '',
     home = /^[A-Z]{2}$/.test(request.cf?.country || '') ? request.cf.country : '';
   if (!s.title || !s.artist) return bad('Say which song.');
+  /* a record from before 1926 plays whole, from the Internet Archive */
+  const old =
+    /^[a-z0-9]{10}$/.test(q('i', 10)) &&
+    (await new Shelf(env, ctx.exports.Files).song(q('i', 10)).catch(() => null))?.ia;
+  if (old)
+    return json(
+      { url: 'https://archive.org/download/' + old.split('/').map(encodeURIComponent).join('/'), from: 'archive' },
+      200,
+      { 'Cache-Control': 'public, max-age=86400' },
+    );
   const key = new Request('https://cache.site/sound?' + new URLSearchParams({ ...s, home })),
     hit = await caches.default.match(key);
   if (hit) return hit;

@@ -148,7 +148,13 @@ export async function inStore(s, artist, home = 'us') {
 /* The same question put by our own server, to Apple and then to Deezer. It is one of many that Apple counts together, so Apple often
    tells it to wait. */
 export async function askServer(s, base = '') {
-  const q = new URLSearchParams({ t: s.title, a: s.artist, c: s.cc || '', d: s.dz || '' });
+  const q = new URLSearchParams({
+    t: s.title,
+    a: s.artist,
+    c: s.cc || '',
+    d: s.dz || '',
+    ...(s.sv & 8 ? { i: s.id } : {}),
+  });
   try {
     const r = await fetch(`${base}/api/sound?${q}`);
     if (r.ok) {

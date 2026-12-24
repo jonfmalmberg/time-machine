@@ -89,6 +89,9 @@ OWN_TAKE = {
     ('Devin Townsend Project', 'Hyperdrive'),
     ('Dave Brubeck', 'The Duke'),
     ('Taylor Swift', 'Babe'),
+    ('Styles P', 'Locked Up'),
+    ('Crookers', "Day 'n' Nite"),
+    ('Mickael Carreira', 'Bailando'),
 }
 LANGUAGES = {'EXO-K', 'EXO-M', 'SUPER JUNIOR-M'}  # one song in Korean and in Chinese
 # Who is on it besides is a remixer, a composer or a mistake.
@@ -295,6 +298,7 @@ def main():
         )
 
     # ---- written down by hand in data/same_song.json ----
+    last[0] = True
     for r in json.load(open(REPO + '/data/same_song.json', encoding='utf-8')):
         A_ = {a for a, x in arts.items() if norm(x['name']) == norm(r['artist'])}
         T_ = {key(t).replace(' ', '') for t in (r['title'], *r['also'])}
@@ -304,8 +308,9 @@ def main():
         for x in L[1:]:
             if join(x, L[0], r['title']):
                 told('by hand', x, L[0])
-        if L and not BANDS:
+        if L and r.get('year'):
             songs[L[0]]['released'] = {'year': r['year'], 'source': 'by hand' if r['also'] else 'musicbrainz'}
+    last[0] = False
     # ---- the same title twice under one first artist ----
     for a, T in of.items():
         for k, L in T.items():
@@ -313,13 +318,11 @@ def main():
                 L = sorted(L, key=lambda i: -pop(i))
                 for x in L[1:]:
                     t = SHAPE.match(songs[x]['title'])
-                    if (
-                        songs[x]['credits'] == songs[L[0]]['credits']
-                        or not (year(x) and year(L[0]))
-                        or abs(year(x) - year(L[0])) < 4
-                    ):
+                    last[0] = songs[x]['credits'] == songs[L[0]]['credits']
+                    if last[0] or not (year(x) and year(L[0])) or abs(year(x) - year(L[0])) < 4:
                         if join(x, L[0], other=bool(t and TAKE.search(t[2]))):
                             told('same title', x, L[0])
+    last[0] = False
     # ---- the same makers in another order ----
     same = collections.defaultdict(list)
     for i, s in songs.items():
@@ -510,7 +513,7 @@ def main():
             a, b = songs[y]['title'], songs[x]['title']
             p, q = (norm(plain(v).replace('×', 'x')) for v in (a, b))
             alike = max(fuzz.ratio(v.replace(' ', ''), w.replace(' ', '')) for v, w in ((p, q), (norm(a), norm(b))))
-            one = {c['artist'] for c in songs[x]['credits']} & {c['artist'] for c in songs[y]['credits']}
+            common = {c['artist'] for c in songs[x]['credits']} & {c['artist'] for c in songs[y]['credits']}
             apart = abs(year(x) - year(y)) if year(x) and year(y) else 0
             (_, n1, p1, _), (_, n2, p2, _) = (spelt(WHOLE.sub('', TAIL.sub('', v)).replace('×', 'x')) for v in (a, b))
             n1, n2 = set(n1) - {'2', '4'}, set(n2) - {'2', '4'}  # "4" may be "for"
@@ -527,7 +530,7 @@ def main():
                 and apart <= 5
                 or latin(a) != latin(b)
             )
-            if not other and same and (one or kin(x, y)):
+            if not other and same and (common or kin(x, y)):
                 if join(x, y, other=bool(again) or apart > 5):
                     told('one recording', x, y)
                     if not again and 0 < year(x) < year(y):
@@ -574,7 +577,16 @@ def main():
     # ---- a leader and his band are one performer: "Fire" by Jimi Hendrix and by The Jimi Hendrix Experience ----
     # ---- and a song under one of its two singers is the song of both: "Hard" by Young Jeezy is Rihanna's ----
     last[0] = True
-    W = {a: {w for w in norm(x['name']).split() if w not in SMALL and len(w) > 1} for a, x in arts.items()}
+    bare = {a: norm(re.sub(r"['’]s?(?=\s|$)", '', x['name'])) for a, x in arts.items()}  # Charlie Parker's Ree Boppers
+    W = {a: {w for w in n_.split() if w not in SMALL and len(w) > 1} for a, n_ in bare.items()}
+    inside = lambda X, Y: any(
+        len(bare[a].split()) > 1
+        and f' {bare[a]} ' in f' {bare[b]} '
+        or len(bare[b].split()) > 1
+        and f' {bare[b]} ' in f' {bare[a]} '
+        for a in X
+        for b in Y
+    )
     called = {norm(x['name']) for x in arts.values()}
     pair = {
         a
@@ -608,16 +620,17 @@ def main():
                 shared_ = {v[0] for v in at_(x) & at_(y)}
                 gap = abs(year(x) - year(root(y))) if year(x) and year(root(y)) else None
                 if X_ < Y_ or Y_ < X_:
+                    if original(songs[x]) or original(songs[y]):
+                        continue
                     if gap == 0 or shared_ - {'yt'} and (gap or 0) <= 1:
                         if join(x, y):
                             told('under one of its singers', x, y)
                             both[x] = y
                     continue
-                if X_ & Y_:
-                    continue
+                X_, Y_ = X_ - Y_, Y_ - X_  # the others on it are the same
                 w, v = (set().union(*(W[a] for a in Z)) for Z in (X_, Y_))
                 (lo, _), (hi, B) = sorted(((w, X_), (v, Y_)), key=lambda z: len(z[0]))
-                if not lo or not lo <= hi or len(lo) < 2 and lo != hi:
+                if not lo or not lo <= hi or len(lo) < 2 and lo != hi and not inside(X_, Y_):
                     continue
                 if any(W[a] and not W[a] & lo for a in B):  # somebody else sings along
                     continue
@@ -625,7 +638,12 @@ def main():
                     fits_ = gap == 0 or shared_ and (gap or 0) <= 3
                 else:
                     fits_ = (gap or 0) <= 2
-                if fits_ and join(x, y):
+                full = (
+                    songs[x]['title']
+                    if norm(songs[x]['title']).startswith(norm(songs[y]['title']) + ' with ')
+                    else None
+                )
+                if fits_ and join(x, y, full):
                     told('the leader and his band', x, y)
                     led.add(x)
     last[0] = False

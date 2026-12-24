@@ -405,6 +405,49 @@ def ask():
                 g.flush()
 
 
+# Behind one of these the song is the singer's own, and records that name them too are only the ones that were written down with care.
+BACKING = re.compile(
+    r'\bhis\b|\bher\b|orchest|orquest|orkest|philharm|symphon|sinfon|mariachi|conjunto|\bchoir\b|chorus|singers|cowboys|\bboys\b|\bband\b|'
+    r'wings|crickets|drifters|attractions|t\. rex|\bwar\b',
+    re.I,
+)
+
+
+def joint(ask, seen, ya, chart):
+    """A duet or a remix that has the year in which one of them made the song alone: "Prayer in C" of 2010 is by Lilly Wood and the Prick, and
+    what everybody heard in 2014 is Robin Schulz's. No joint record is near the year, and either a crowd of them begins later, or a few do and
+    Apple says the same. A year that a chart, a list or Wikidata gives stays."""
+    name = {r['id']: r['name'] for r in rows('data/artists/*.json')}
+    songs = {s['id']: s for s in rows('data/songs/*.json') if s['id'] in ask and len(s.get('credits', [])) > 1}
+    for i, s in songs.items():
+        y, t, by, C, _ = ask[i]
+        Y = seen.get(i) or []
+        z, _ = first_of(Y, y + 2)
+        if (
+            len(set(C)) < 2
+            or not z
+            or sum(n for v, n in Y if abs(v - y) <= 1)
+            or by in ('first list', None, 'wikidata', 'by hand')
+            or chart.get(i, z) <= z - 2
+            or any(BACKING.search(name[c['artist']]) for c in s['credits'])
+        ):
+            continue
+        crowd, all_ = sum(n for v, n in Y if z <= v <= z + 2), sum(n for _, n in Y)
+        near = i in ya and abs(ya[i] - z) <= 1
+        if (
+            y >= 1960
+            and crowd >= 5
+            or y >= 1960
+            and z >= 1990
+            and crowd >= 3
+            and (not ya.get(i) or near)
+            or near
+            and z >= y + 3
+            and all_ >= 10
+        ):
+            yield i, y, z, 'together, and the crowd begins later'
+
+
 def main():
     ask, seen = look(), dict(lines('right_seen.jsonl'))
     ya = apple(set(ask))
@@ -418,10 +461,10 @@ def main():
     for m, k, y, _ in lines('old_years.jsonl'):
         if (m, k) in want:
             also[m, k].append(y)
-    out = {}
+    out, own = {}, {s['id'] for s in rows('data/songs/*.json') if original(s)}
 
     def put(i, y, z, w):
-        if i not in out and z != y:
+        if i not in out and z != y and (i not in own or w == 'by hand'):
             out[i] = [i, y, z, w]
 
     for i, (y, t, by, C, W) in ask.items():
@@ -445,6 +488,8 @@ def main():
         y = r['scope'].split(':')[2]
         if y.isdigit():
             chart[r['song']] = min(int(y), chart.get(r['song'], 9999))
+    for r in joint(ask, seen, ya, chart):
+        put(*r)
     for i, c in chart.items():
         y = out[i][2] if i in out else (songs[i].get('released') or {}).get('year')
         if y and c < y:

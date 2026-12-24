@@ -1,7 +1,8 @@
 /* The player. One queue, played in the page.
    Half a minute of a song comes from, in order: Apple, Deezer, a search of both made at that moment, or a piece of its video. Two audio
-   elements take turns so one song can fade into the next. Whole songs come from a service's own player (core/whole.js). Which of the two
-   it is, the listener says (`way` below), and every list can tell beforehand (`plays`). Whatever plays, everything on the site reads and
+   elements take turns so one song can fade into the next. Whole songs come from a service's own player, and the records of the first
+   decades from the Internet Archive (core/whole.js). Which of the two it is, the listener says (`way` below), and every list can tell
+   beforehand (`plays`). Whatever plays, everything on the site reads and
    steers it here. */
 import { signal, computed, batch } from '@preact/signals';
 import { fill, filled, artistInfo, songInfo } from './data.js';
@@ -20,7 +21,9 @@ export const progress = signal(0);
 export const length = signal(30);
 export const context = signal(null); // {title, href, kind, iso, year}: where the queue came from
 export const open = signal(false); // now-playing screen
-export const via = signal(''); // who plays the song that is on: 'youtube', 'spotify', 'apple', or '' for our own preview
+export const via = signal(''); // who plays the song that is on: 'youtube', 'spotify', 'apple', 'archive', or '' for our own preview
+/* The service whose player has to be in sight. The Archive's records are plain sound and need none. */
+export const film = computed(() => (via.value === 'archive' ? '' : via.value));
 export const deaf = computed(() => via.value === 'apple'); // Apple's player takes no orders and does not say what it does
 export const now = computed(() => queue.value[at.value] || null);
 export const silent = signal(new Set()); // songs no service had sound for
@@ -48,7 +51,7 @@ const chosen = () => (way.value === null || WAYS.includes(way.value) ? way.value
 export const how = computed(() => chosen() || 'auto'); // how a list is heard
 export const wayNow = computed(() => chosen() || (context.value?.quick ? 'preview' : 'auto')); // how the queue is heard now
 const member = saved('member', false); // Spotify has played a whole song in this browser, so 'auto' may count on it
-const BIT = { spotify: 1, apple: 2, youtube: 4 };
+const BIT = { spotify: 1, apple: 2, youtube: 4, archive: 8 };
 /* Videos YouTube would not play here, and songs a service turned out not to have. */
 const gone = new Set(get('gone', [])),
   refusals = signal(0);
@@ -61,11 +64,13 @@ export const plays = (s, w = how.value) =>
       ? has(w, s)
         ? w
         : null
-      : has('youtube', s)
-        ? 'youtube'
-        : member.value && PLAYERS.includes('spotify') && has('spotify', s)
-          ? 'spotify'
-          : '';
+      : has('archive', s)
+        ? 'archive'
+        : has('youtube', s)
+          ? 'youtube'
+          : member.value && PLAYERS.includes('spotify') && has('spotify', s)
+            ? 'spotify'
+            : '';
 /* How many songs of a list are heard that way, and how many of them whole. */
 export const count = (songs, w = how.value) => {
   let n = 0,
@@ -88,17 +93,17 @@ for (const a of A) {
   a.preload = 'auto';
   a.playsInline = true;
 }
-/* A phone lets a page play sound only from a tap. The first tap wakes both elements, so songs can follow each other. */
+/* A phone lets a page play sound only from a tap. The first tap wakes every element, so songs can follow each other. */
 function unlock() {
   if (unlocked) return;
   unlocked = true;
-  const o = A[1 - cur];
-  if (!o.src) {
-    o.src = HUSH;
-    o.play()
-      .then(() => o.pause())
-      .catch(() => {});
-  }
+  for (const o of [A[1 - cur], W.voice])
+    if (!o.src) {
+      o.src = HUSH;
+      o.play()
+        .then(() => o.src.startsWith('data:') && o.pause())
+        .catch(() => {});
+    }
 }
 
 const jsonp = url =>
@@ -296,15 +301,18 @@ async function start(i, soft = false, pick = false, so = '') {
       length.value = 30;
     });
   }
-  const url = await source(s);
+  const part = async k => (has(k, s) ? await numberAt(k, s) : '');
+  await fill(s);
+  const old = !s.prev && !s.dz && (await part('archive')); // no preview of it is known, and a piece of the record is at hand
+  const url = old ? '' : await source(s);
   if (my !== token) return;
   if (!url) {
-    const v = has('youtube', s) && (await numberAt('youtube', s));
+    const v = old || (await part('youtube'));
     if (my !== token) return;
-    return v ? whole('youtube', v, s, true) : mute(s, i, soft, pick);
+    return v ? whole(old ? 'archive' : 'youtube', v, s, true) : mute(s, i, soft, pick);
   }
   if (s.art) queue.value = [...L];
-  const old = A[cur],
+  const was = A[cur],
     nx = A[1 - cur];
   fading = 1;
   cur = 1 - cur;
@@ -322,13 +330,13 @@ async function start(i, soft = false, pick = false, so = '') {
       waiting.value = false;
     }
   }
-  if (soft && !old.paused)
-    ramp(old, 0, 1000, () => {
-      old.pause();
+  if (soft && !was.paused)
+    ramp(was, 0, 1000, () => {
+      was.pause();
       fading = 0;
     });
   else {
-    old.pause();
+    was.pause();
     fading = 0;
   }
   meta(s);
@@ -368,6 +376,7 @@ function skip(s, i, w) {
 }
 /* The song's number with a service that plays it whole, or '' when it has none after all. */
 async function numberAt(kind, s) {
+  if (kind === 'archive') return (s.ia ||= (await songInfo(s.id).catch(() => null))?.ia || '');
   if (kind === 'youtube') {
     if (s.thin) await fill(s);
     if (s.yt && !gone.has(s.yt)) return s.yt;
@@ -387,13 +396,15 @@ async function numberAt(kind, s) {
   ));
 }
 let asked = false; // to sign in at Spotify: once a visit
-const PIECE = [40, 30]; // where a video is played in place of a preview: from here, and for so long
+const PIECE = [40, 30]; // where a video or an old record is played in place of a preview: from here, and for so long
 export const piece = signal(false); // it is such a piece that plays
+let sounding = ''; // the number of the song at the service that plays it
 let inside = false; // and it has begun: the player still names the old place for a moment after it was stopped or sent back
 function whole(kind, id, s, part = false) {
   piece.value = part;
   inside = false;
   if (via.value && via.value !== kind) W.pause(via.value);
+  sounding = id;
   for (const a of A) a.pause();
   batch(() => {
     via.value = kind;
@@ -402,6 +413,8 @@ function whole(kind, id, s, part = false) {
   });
   meta(s);
   W.load(kind, id, part ? PIECE[0] : 0);
+  const n = queue.value[after(at.value)];
+  if (n && plays(n, mode()) === 'archive') numberAt('archive', n); // so that it can follow at once, with the phone locked too
 }
 W.listen((kind, what, t, n) => {
   if (kind !== via.value) return;
@@ -437,17 +450,17 @@ W.listen((kind, what, t, n) => {
     batch(() => {
       playing.value = waiting.value = false;
     });
-    return toast('Tap the video to start it');
+    return kind !== 'archive' && toast('Tap the video to start it');
   }
   if (what === 'ended') {
-    if (hold.value && again++ < 1) return whole(kind, now.value.yt, now.value, true);
+    if (hold.value && again++ < 1) return whole(kind, sounding, now.value, true);
     if (!hold.value && after(at.value) >= 0) return next(true);
     return batch(() => {
       playing.value = waiting.value = false;
       progress.value = 0;
     });
   }
-  if (what === 'failed' || (what === 'stuck' && !picked)) {
+  if (what === 'failed' || (what === 'stuck' && (!picked || kind === 'archive'))) {
     const s = now.value;
     if (kind === 'youtube' && what === 'failed') {
       gone.add(s.yt);
@@ -547,13 +560,13 @@ function absent(list, i, ctx) {
     },
   ]);
 }
-export function playShuffled(list, ctx) {
+export function playShuffled(list, ctx, then = []) {
   const L = list.slice();
   for (let i = L.length - 1; i > 0; i--) {
     const j = (Math.random() * (i + 1)) | 0;
     [L[i], L[j]] = [L[j], L[i]];
   }
-  play(L, 0, ctx, true);
+  play([...L, ...then], 0, ctx, true);
 }
 export function toggle() {
   unlock();

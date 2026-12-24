@@ -571,3 +571,53 @@
 .spic .art {
   box-shadow: 0 18px 50px rgba(0, 0, 0, 0.3);
 }
+
+/* ---- how a playlist goes: calm below, lively above ---- */
+.rise {
+  margin: 26px 0 0;
+}
+.rise .box {
+  position: relative;
+  height: 84px;
+}
+.rise svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.rise .ln {
+  fill: none;
+  stroke-width: 2.5px;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.rise .at {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  margin: -7px;
+  border-radius: 50%;
+  background: var(--accent-fill);
+  border: 3px solid var(--bg);
+  box-shadow: 0 0 0 1px var(--glass-line);
+  transition:
+    left 0.6s var(--ease),
+    top 0.6s var(--ease);
+}
+.rise figcaption {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+.rise figcaption span {
+  flex: 1 1 0;
+  min-width: 0;
+  padding-top: 6px;
+  border-top: 1px solid var(--sep);
+  font-size: 12px;
+  color: var(--fg-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

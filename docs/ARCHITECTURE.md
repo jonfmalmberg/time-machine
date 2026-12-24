@@ -27,7 +27,7 @@ The site is a small app that runs in the visitor's browser, and a library of son
 | Part | Where | What it does |
 | :- | :- | :- |
 | The app | `src/app/` | Every screen. `core/` is what it knows (addresses, library, player, account, passport), `ui/` the pieces screens are built from, `views/` one file per screen, `styles/` the look |
-| Shared rules | `src/shared/` | What the app and the Worker must agree on: how a song is packed, how names are compared, the playlist engine (`cook.js`), the editor of a playlist (`editor.jsx`), the export and paste formats |
+| Shared rules | `src/shared/` | What the app and the Worker must agree on: how a song is packed, how names are compared, the playlist engine (`cook.js`), how a song feels and the order that follows from it (`flow.js`), the editor of a playlist (`editor.jsx`), the export and paste formats |
 | The Worker | `src/worker/` | `index.js` the front door, `room.js` one playlist, `agent.js` the site's own agent, `desk.js` search over all titles and `mcp.js` the outside agents, `connect.js` how an assistant signs in, `shelf.js` the library as both read it, `files.js` the helper that opens its files, `outside.js` the question to Apple and Deezer |
 | The player in a chat | `src/widget/` | The same playlist inside Claude or another assistant |
 | The music data | `data/` | Songs, artists, charts, genres and places, one record per line, so a change can be read |
@@ -72,9 +72,9 @@ Everything is in `data/`, one record per line, and records point at each other b
 
 | Files | Records | Hold |
 | :- | -: | :- |
-| `songs/` | 559,475 | A recording: title, credits, first year, genres |
-| `artists/` | 68,373 | A person or group: name, other names, country, city, years |
-| `media/` | 559,475 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
+| `songs/` | 615,740 | A recording: title, credits, first year, genres |
+| `artists/` | 71,962 | A person or group: name, other names, country, city, years |
+| `media/` | 615,740 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
 | `links/c/` | 383 files | Which song was on which chart: country, year, position, weeks at number one, and the page it was read from |
 | `links/g/` | 658 files | Which songs define a genre |
 | `evidence/` | 11,418 | The pages behind the charts |
@@ -86,12 +86,13 @@ Everything is in `data/`, one record per line, and records point at each other b
 
 `tests/data.py` checks the rules on every run: every key points at something, no song is there twice, no title is a table's leftovers, no year is impossible, every story and course names its sources. No rebuild may lose songs: more than one in a hundred gone since the last commit, without a successor, is a failure. `tests/canon.txt` lists 600 songs that people everywhere would expect, and `tests/canon.mjs` looks each one up.
 
-**Where it comes from.** MusicBrainz gives the artists, the titles and the first year of release; Discogs, Wikidata and the Internet Archive correct the years; Apple and Deezer say which songs of an artist are best known, and give the sound and the sleeve; ListenBrainz and Deezer say how many people listen; Discogs and MusicBrainz know the videos. Scripts join them (`tools/library/`). No model writes a song, a year or a credit.
+**Where it comes from.** MusicBrainz gives the artists, the titles and the first year of release; Discogs, Wikidata and the Internet Archive correct the years; Apple and Deezer say which songs of an artist are best known, and give the sound and the sleeve; ListenBrainz and Deezer say how many people listen; Discogs and MusicBrainz know the videos; the Internet Archive has the records from before 1926; AcousticBrainz says how a recording sounds. Which singers to ask for beyond that is partly written by hand, by name only. Scripts join them (`tools/library/`). No model writes a song, a year or a credit.
 
-Three ideas carry the rest:
+Four ideas carry the rest:
 
 - **Made there, and on the charts there.** They are different questions. The first list comes from the artist's country and the year of release, ordered by how well known a song is. The second comes from published charts and year lists.
 - **How well known** (0 to 100) mixes plays on Deezer, listeners on ListenBrainz and time on the charts. Outside the West, where ListenBrainz has few listeners, charts and Deezer count for more. It favours what is streamed today, so older music sits lower than it deserves; the page says so.
+- **How a song feels.** AcousticBrainz let machines listen to seven million recordings until 2022, and gives the results away. From them each song has an energy, from 1 (a lullaby) to 9 (a full dance floor), and its beats a minute (`tools/library/44_feel.py`). They are known for nine in ten of the well known songs; elsewhere the artist's other songs and the style give an estimate, marked as one. Playlists are made with them, and one that follows a mood shows them as a line over its songs, never as numbers.
 - **Neighbours.** Countries that share a language or the same radio are grouped (`NEAR` in `tools/site_data.py`), so that Chile in 2001, which has no chart on record, can show what the Spanish-speaking world was playing. Where the neighbours sing in another language, as around the Philippines or Hungary, the country stands alone and the world's hits help out.
 
 ## Playlists and the agent
@@ -109,14 +110,17 @@ A playlist is a *room*: a small object at Cloudflare that holds the brief, the c
 
 *For a mood, an occasion or a subject.*
 
-1. *Read.* The model plans two to five sections in the order they play, each with its own feel, and names songs it would think of.
+1. *Read.* The model plans two to five sections in the order they play, each with its own feel and an energy from its first song to its last, and names songs it would think of.
 2. *Look up.* Each named song is looked for in the library, then at Deezer. What does not exist is dropped. For a subject such as Christmas or rain, the songs come from what the library has on it.
-3. *Gather.* The engine adds the best of the styles from the library, spread over countries, decades and artists.
-4. *Put together.* The model fills all sections at once from the numbered candidates and orders them so that each song follows well from the one before.
+3. *Gather.* The engine adds the best of the styles from the library, those whose energy suits the section first, spread over countries, decades and artists.
+4. *Choose.* The model fills all sections at once from the numbered candidates. It sees the energy and the tempo of each.
+5. *Put in order.* Ordinary code (`flow.js`) lays the songs of a section along its line of energy, with small steps between tempos and nobody twice in a row. The first and the last song stay where the model put them, unless they do not fit.
 
-*Revise.* When a playlist comes back, the model reads what was kept, what was turned down and why, and says what to look for; the engine finds it. The order the listener made is left alone, unless they ask for the best flow.
+Without the model the words of the request say which styles and what energy are meant, and steps 3 and 5 make the list.
 
-The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance that **the whole site shares**: 10,000 units a day, and a playlist costs 200 to 500. The site counts what it used in the last 24 hours (`budget.js`) and stops short of the limit, because an account that goes over it is locked out for about a day: 7,000 units for the live site, about 20 playlists, and 2,500 for each test site. When they are used up or the model fails, the engine does the whole job by rule and says so.
+*Revise.* When a playlist comes back, the model reads what was kept, what was turned down and why, and says what to look for; the engine finds it. The order the listener made is left alone, unless they ask for the best flow, which is step 5 again.
+
+The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance that **the whole site shares**: 10,000 units a day, and a playlist costs 200 to 500: a theme about 240, a life with many chapters the most. The site counts what it used in the last 24 hours (`budget.js`) and stops short of the limit, because an account that goes over it is locked out for about a day: 7,000 units for the live site, about 20 playlists, and 2,500 for each test site. When they are used up or the model fails, the engine does the whole job by rule and says so.
 
 **How an outside agent works.** `/mcp` speaks the Model Context Protocol, the standard Claude and others use for connectors. It offers thirteen tools: search, songs from a place, time or genre, about a genre or place, a first draft by the engine, start a playlist, read it, wait for the listener's review, edit or put in order, export, keep it in the listener's account, find the listener's playlists, ask for a missing song, and report a problem. It uses none of the site's own allowance: the assistant does the thinking. The agent and the listener work on the same room. An assistant that can show small apps in its chat gets the player as well (`src/widget/`).
 
@@ -144,10 +148,11 @@ The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance tha
 | Deezer | Half a minute, to anyone | No | |
 | YouTube | No | Yes, in YouTube's player, to anyone | Play, pause, next, and it goes on by itself |
 | Spotify | No | In Spotify's own player, for someone signed in, on a computer and not in Safari | The same as YouTube |
+| Internet Archive | Whole songs, recorded before 1926, to anyone | They play in ours | Everything, and they go on when the phone is locked |
 
 There is one player for the whole visit. A service's player is made once and moves between the playing screen and a small window, so music goes on while the page around it changes.
 
-Each song's record says who has it (`sv` in `model.js`: 1 Spotify, 2 Apple Music, 4 YouTube). From that and the listener's choice (`way` in `core/player.js`) one function, `plays`, tells of any song who would play it: a service, our own preview, or nobody. The queue, the counts under a list, the marks beside a title and the control all ask it, so they cannot disagree.
+Each song's record says who has it (`sv` in `model.js`: 1 Spotify, 2 Apple Music, 4 YouTube, 8 the Internet Archive). From that and the listener's choice (`way` in `core/player.js`) one function, `plays`, tells of any song who would play it: a service, our own preview, or nobody. The queue, the counts under a list, the marks beside a title and the control all ask it, so they cannot disagree.
 
 Of a hundred songs, 97 have half a minute at a known address: 83 at Apple, the others at Deezer. For the rest, and when an address has gone stale, the app looks the song up by its number at Apple, and otherwise asks our server (`/api/sound`), which looks in the library and at Deezer. An iPhone cannot use Apple's search, so the app never does. Browsers on phones do not allow sound before the first tap, so the first song always needs one. What was tried, and what each service allows, is in [`research/2026-12-23-playback.md`](research/2026-12-23-playback.md).
 

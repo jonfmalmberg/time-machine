@@ -50,6 +50,7 @@ import {
 import { auto, chatUrl, nameOf, nudge, opens, words } from '../core/assistant.js';
 import { at, go, back } from '../core/router.js';
 import { core, country, lib, tick, place } from '../core/data.js';
+import { Rise } from '../ui/rise.jsx';
 import { artUrl, song, flag } from '../../shared/model.js';
 import { readList } from '../../shared/paste.js';
 import { SearchField, findPlaces, useSearch } from './search.jsx';
@@ -153,7 +154,8 @@ const IDEAS = [
   ['Christmas', 'Christmas songs from the last fifteen years, none of the old ones everybody plays.'],
   ['Rainy Sunday', 'A rainy Sunday morning with coffee and a book. Nothing sad.'],
   ['One night', 'Tokyo after midnight, 1984. City pop.'],
-  ['Workout', 'An hour in the gym: warm up, heavy lifting, cool down. Loud guitars.'],
+  ['A run', 'A run at 170 steps a minute. Starts easy, ends fast.'],
+  ['Studying', 'Music to study by. Nobody singing.'],
   ['Grandmother', 'What my grandmother danced to in Manila around 1965.'],
   ['A road trip', 'A road trip across Brazil in the 1970s. Only Brazilian music.'],
   ['Like this song', 'Songs that feel like Dreams by Fleetwood Mac, from anywhere in the world.'],
@@ -597,6 +599,7 @@ export function RoomView({ id }) {
           </section>
         ))}
       {d.may === MADE && d.state === 'ready' && (d.rev > 1 || kept + out > 0) && <KeepList />}
+      {(!busy || d.state === 'ordering') && <Rise d={d} />}
       {d.chapters.map(c => {
         const C = d.songs.filter(s => s.ch === c.id),
           only = d.chapters.length === 1 && c.title === d.title; // a list without sections has one, called like itself
@@ -857,6 +860,7 @@ function Shared({ d }) {
           )}
         </div>
       </div>
+      <Rise d={d} />
       {d.chapters.map(c => {
         const C = d.songs.filter(s => s.ch === c.id);
         return C.length ? (
@@ -1247,7 +1251,7 @@ export function RoomListen({ id }) {
     if (s) palette(s).then(c => setCol(c || ink(s.id)));
   }, [s?.id, s?.art]);
   /* A song that has no preview but a video plays a piece of it, in the place of the picture. */
-  const film = !!P.via.value && !!s && P.now.value?.id === s.id;
+  const film = !!P.film.value && !!s && P.now.value?.id === s.id;
   useLayoutEffect(() => {
     if (!film) return;
     const lay = () => {
@@ -1414,9 +1418,11 @@ export function RoomListen({ id }) {
               ? ''
               : film
                 ? 'Thirty seconds of the video, from YouTube'
-                : s.from === 'deezer'
-                  ? 'Preview from Deezer'
-                  : 'Preview provided courtesy of iTunes'}
+                : P.via.value === 'archive'
+                  ? 'Thirty seconds of the record, from the Internet Archive'
+                  : s.from === 'deezer'
+                    ? 'Preview from Deezer'
+                    : 'Preview provided courtesy of iTunes'}
           </div>
         </>
       )}

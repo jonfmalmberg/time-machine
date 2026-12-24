@@ -130,6 +130,10 @@ html {
   text-size-adjust: 100%;
   scrollbar-gutter: stable;
 }
+/* the globe is dark in both themes, and so is the strip a scroll bar would stand on beside it */
+html:has(.gv) {
+  background: #08080b;
+}
 body {
   margin: 0;
   background: var(--bg);

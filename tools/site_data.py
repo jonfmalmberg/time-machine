@@ -190,8 +190,8 @@ def build(out_dir):
     # ---- one compact record per song ----
     sid = lambda i: i[2:]
     has = lambda m: (
-        bool(m.get('sp')) + 2 * bool(m.get('ap')) + 4 * bool(m.get('yt'))
-    )  # who has it: 1 Spotify, 2 Apple Music, 4 YouTube
+        bool(m.get('sp')) + 2 * bool(m.get('ap')) + 4 * bool(m.get('yt')) + 8 * bool(m.get('ia'))
+    )  # who has it: 1 Spotify, 2 Apple Music, 4 YouTube, 8 the Internet Archive
     T = {}
     gl = collections.defaultdict(list)
     in_gen = collections.defaultdict(list)
@@ -200,6 +200,27 @@ def build(out_dir):
         gl[g].append(r)
         if r['role'] in ('intro', 'peak', 'reference'):
             in_gen[r['song']].append(g)
+    # ---- how a song feels (tools/library/44_feel.py): what was measured in the recording, or else what is usual for the artist and the style ----
+    his, usual = collections.defaultdict(list), collections.defaultdict(list)
+    style = lambda k: (media.get(k, {}).get('g') or [media.get(k, {}).get('b')])[0]
+    for k, m in media.items():
+        if m.get('energy') and k in songs:
+            usual[style(k)].append(m['energy'])
+            for c in songs[k]['credits'][:1]:
+                his[c['artist']].append(m['energy'])
+    usual = {g: sum(L) / len(L) for g, L in usual.items() if len(L) > 14}
+
+    def feel(k):
+        """67118: energy 6.7, 118 beats a minute; 100000 more: hardly a voice; without beats an estimate (src/shared/flow.js)."""
+        m = media.get(k, {})
+        if m.get('energy'):
+            return round(m['energy'] * 10) * 1000 + m.get('bpm', 0) + 100000 * bool(m.get('wordless'))
+        L = [x for c in songs[k]['credits'][:1] for x in his[c['artist']]]
+        g = usual.get(style(k))
+        if len(L) < 2 and g is None:
+            return 0
+        return round(10 * (sum(L) + 2 * (g or sum(L) / len(L))) / (len(L) + 2)) * 1000
+
     cc_of = {}
     for k, s in songs.items():
         A = [arts[c['artist']] for c in s['credits'] if c['artist'] in arts]
@@ -238,6 +259,7 @@ def build(out_dir):
             m.get('pop', 0),
             cc,
             has(m),
+            feel(k),
         ]
         while t and not t[-1]:
             t.pop()
@@ -283,6 +305,45 @@ def build(out_dir):
             d = y // 10 * 10
             o = H[(c, d)].get((k, y))
             H[(c, d)][(k, y)] = max(o or 0, pop(k) * 0.92 + 2)
+    # ---- a song whose year nobody wrote down stands in the decades its artist was recording in, as one without a year. A page takes it
+    #      where few songs with a year are at hand, and says so ----
+    dated = collections.defaultdict(list)
+    for k, t in T.items():
+        if len(t) > 4 and t[4] and songs[k]['credits']:
+            dated[songs[k]['credits'][0]['artist']].append(t[4])
+
+    def recording(a):
+        """From when to when an artist was recording: the bulk of the years we have, else the years in which most people or bands do; or
+        nothing, if neither his years nor his age are known. Half of all singers here made half of their songs between 26 and 37, nine
+        in ten between 21 and 49; a band most of them within eleven years."""
+        r, Y = arts.get(a, {}), sorted(dated.get(a, ()))
+        b, one = r.get('born') or 0, bool(r.get('person'))
+        n = len(Y) // 6
+        if len(Y) > 2:
+            lo, hi = Y[n], Y[-1 - n]
+        elif Y:
+            lo, hi = Y[0] - 4, Y[-1] + 4
+        elif b:
+            lo, hi = (b + 21, b + 45) if one else (b, b + 12)
+        else:
+            return None
+        if b and one and 0 < len(Y) < 8:  # a few years may all be those of later pressings
+            lo, hi = min(lo, b + 24), max(hi, b + 38)
+        lo, hi = max(lo, b + 15 * one), min(hi, r.get('ended') or NOW, NOW)
+        return (lo, hi) if Y0 <= hi and lo <= hi else None
+
+    maybe = collections.Counter()  # how many of them may be from a year
+    for k, t in T.items():
+        c = cc_of[k]
+        if not c or (len(t) > 4 and t[4]) or songs[k].get('work') or not songs[k]['credits']:
+            continue
+        w = recording(songs[k]['credits'][0]['artist'])
+        if w:
+            lo, hi = max(Y0, w[0]), w[1]
+            for d in range(lo // 10 * 10, hi + 1, 10):
+                H[(c, d)].setdefault((k, 0), (pop(k) * 0.92 + 2, max(lo, d), min(hi, d + 9)))
+            for y in range(lo, hi + 1):
+                maybe[(c, y)] += 1 / (hi - lo + 1)
     files = {}
     n_year = collections.Counter()
     per = collections.Counter()
@@ -298,7 +359,10 @@ def build(out_dir):
             return ix[k]
 
         byy = collections.defaultdict(list)
+        span = {}
         for (k, y), sc in H.get(key, {}).items():
+            if isinstance(sc, tuple):
+                sc, *span[k] = sc
             byy[y].append((sc, k))
         h = []
         for y, L in sorted(byy.items()):
@@ -311,7 +375,7 @@ def build(out_dir):
                 again[a] += 1
             M.sort(key=lambda x: (-x[0], x[1]))
             for sc, k in M[: 70 if y else 60]:
-                h.append([at(k), y, max(1, round(sc))])
+                h.append([at(k), y, max(1, round(sc)), *(span.get(k, ()) if not y else ())])
             if y:
                 n_year[(c, y)] += len(L)
         fy = collections.defaultdict(list)
@@ -397,7 +461,7 @@ def build(out_dir):
     def years(c):
         o = ''
         for y in range(Y0, NOW + 1):
-            n = n_year[(c, y)] + 0.3 * (n_year[(c, y - 1)] + n_year[(c, y + 1)])
+            n = n_year[(c, y)] + 0.3 * (n_year[(c, y - 1)] + n_year[(c, y + 1)]) + maybe[(c, y)]
             o += str(sum(n >= v for v in LV))
         return o.rstrip('0')
 
@@ -413,7 +477,7 @@ def build(out_dir):
             near = [
                 (x[0], x[1], x[2] - (18 * abs(x[1] - y) if x[1] else 25))
                 for x in D['h']
-                if x[1] != y and (not x[1] or abs(x[1] - y) <= 2)
+                if x[1] != y and (abs(x[1] - y) <= 2 if x[1] else len(x) < 5 or x[3] <= y <= x[4])
             ]
             L += sorted(near, key=lambda x: -x[2])[: want - len(L)]
         return [D['s'][x[0]] for x in L[:want]]
@@ -573,7 +637,7 @@ def build(out_dir):
                 best[x[0]] = x
         if best:
             r['in'] = [list(x) for x in sorted(best.values(), key=lambda x: (x[3] or 99, x[2] or 99))[:16]]
-        for a in ('ap', 'sp', 'mb', 'y2'):  # y2: another video, for when the first is gone
+        for a in ('ap', 'sp', 'mb', 'ia', 'y2'):  # y2: another video, for when the first is gone
             if m.get(a):
                 r[a] = m[a]
         if songs[k].get('also') and m.get('b') != 'classical' and not songs[k].get('work'):
@@ -656,7 +720,7 @@ def build(out_dir):
         'pop': [pop(k) for k in O],
         'cc': [ci.get(cc_of[k], 0) for k in O],
         'word': ''.join(letter.get(media.get(k, {}).get('b'), '@') for k in O),
-        'sv': ''.join(str(has(media.get(k, {}))) for k in O),
+        'sv': ''.join(f'{has(media.get(k, {})):x}' for k in O),
         # how it is said in Latin letters, and what it is called besides: "Moonlight Sonata", "Plastic Love"
         'rom': '\n'.join(
             one(' '.join(x for x in [media.get(k, {}).get('rom'), *map(fold, songs[k].get('also', [])[:4])] if x))

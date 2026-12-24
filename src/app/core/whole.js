@@ -1,4 +1,5 @@
-/* Whole songs, in the services' own players, which is the only way they allow. One player of each service is made when it is first wanted
+/* Whole songs. The records of the first decades of recording, which belong to nobody any more, come as plain sound from the Internet
+   Archive and play with the phone locked too. Everything else plays in the services' own players, which is the only way they allow. One player of each service is made when it is first wanted
    and kept for the whole visit, so music goes on while the page around it changes. They are steered through the same few calls, and each
    says what it is doing, so every button on the site shows the truth. Apple's cannot be steered and says nothing: its player obeys only
    the finger on it. The elements they live in are laid out by ui/whole.jsx. */
@@ -61,7 +62,32 @@ const inside = kind => {
 };
 
 /* ---- one maker for each service ---- */
+export const voice = new Audio(); // for the Archive's records; the first tap on the page wakes it (core/player.js)
+voice.playsInline = true;
 const make = {
+  async archive(id, from) {
+    const a = voice,
+      ours = () => !a.src.startsWith('data:');
+    for (const [e, what] of [
+      ['playing', 'playing'],
+      ['waiting', 'waiting'],
+      ['ended', 'ended'],
+      ['error', 'failed'],
+    ])
+      a.addEventListener(e, () => ours() && say('archive', what));
+    a.addEventListener('pause', () => ours() && !a.ended && say('archive', 'paused'));
+    a.addEventListener(
+      'timeupdate',
+      () => ours() && !a.paused && say('archive', 'time', a.currentTime, a.duration || 0),
+    );
+    const go = () => a.play().catch(e => e.name === 'NotAllowedError' && say('archive', 'blocked')),
+      load = (v, t) => {
+        a.src = 'https://archive.org/download/' + v.split('/').map(encodeURIComponent).join('/') + (t ? '#t=' + t : '');
+        if (!hush.archive) go();
+      };
+    load(id, from);
+    return { load, play: go, pause: () => a.pause(), seek: t => (a.currentTime = t) };
+  },
   async youtube(id, from) {
     const YT = await script('youtube');
     return new Promise(ok => {

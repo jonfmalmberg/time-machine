@@ -6,7 +6,7 @@ import { songsOf } from '../core/rooms.js';
 import { toast } from '../core/store.js';
 import { Editor } from '../../shared/editor.jsx';
 
-/* `add(section)` opens the sheet that finds a song, `flow()` asks the agent for an order. */
+/* `add(section)` opens the sheet that finds a song, `flow()` asks for the order that flows best. */
 export const EditRoom = ({ d, L, done, add, flow }) => (
   <Editor
     d={d}

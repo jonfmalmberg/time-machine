@@ -27,18 +27,21 @@ The scripts are numbered in the order they were written. They are run in this or
 | | `25_whole_songs.py ask`, then `write` | YouTube | which videos are still there and may be shown on another site, the best known songs first |
 | | `36_spotify.py ask`, then `write` | ListenBrainz | the number at Spotify of songs that have none |
 | 15 | `27_famous_songs.py 8 missing.json` once more, then `add_songs.py missing.json --write` | Wikidata | how many of those famous songs are here now, and the ones that are not |
-| 16 | `add_artists.py LIST --write` | Deezer, MusicBrainz | artists named by hand for countries and genres that stay thin, with their best known songs. A line of the list is `CC: name; name` or `CC/genre: name; name`, and the songs then carry that genre |
+| 16 | `add_artists.py ask`, then `--write` | MusicBrainz, Wikidata, Deezer, Apple | the singers and bands that people at home know, 13,900 of 190 countries written down by name in `artists_by_name.txt`: whoever is missing or has fewer than eight songs gets the twelve that a service puts first. A line of the list is `CC: name; name` or `CC/genre: name; name`, and the songs then carry that genre; a star marks a singer of old. Another list may be named instead |
 | 17 | `30_live_songs.py --write` | Deezer | songs that exist only from a stage, such as most of Brazil's hits of today |
 | 18 | `31_famous_artists.py ask`, then `--write` | Wikidata, Deezer | singers and bands with an article in twelve Wikipedias or more: at least twelve songs of each |
 | 19 | `32_classics.py --write` | Wikidata, Deezer | works of the concert hall and the opera, each with the year it was written and the recording people play most; the pieces in `classics_by_name.txt` are asked by name |
-| 20 | `33_twins.py ask`, then `--write` | Deezer, our own data | one entry for a song that stands under two titles or two names, and for an artist who stands twice |
+| 20 | `33_twins.py ask`, then `--write` | Deezer, our own data | one entry for a song that stands under two titles or two names, such as a leader's and his band's, and for an artist who stands twice |
 | 21 | `35_put_back.py COMMIT --write` | our own data, MusicBrainz | songs an earlier commit had and the rebuild lost; then 20 once more |
 | 22 | `34_settle_genres.py --write` | our own data | the rules for genres, applied to what steps 16 to 21 brought |
 | 23 | `../genre_songs.py ask`, then `write` | our own data | the songs that show what a genre is |
 | 24 | `39_namesakes.py write` | MusicBrainz, Discogs | songs that hang on another artist of the same name go to the one who made them |
 | 25 | `40_right_years.py fetch`, `ask`, then `write` | MusicBrainz, Discogs, Wikidata, Deezer | years that no witness speaks for: duets, covers, demos, and the dates labels make up |
-| 26 | `41_originals.py`, then `write`, then `sound`; after it 38 `match`, 36 `ask` and `write`, and 25 `write` once more | MusicBrainz, Apple, Deezer | originals that the library only had as a later duet or remix, because both begin with the same name and title: One by U2 stood under Mary J. Blige |
-| 27 | `moved.py`, `../course_stops.py` | our own data | where the songs and artists went that had another key, so that old links and playlists still open; the songs of the three courses |
+| 26 | `41_originals.py write`, then `sound`; after it `40_right_years.py write`, `33_twins.py bands --write`, then 38 `match`, 36 `ask` and `write`, and 25 `write` once more | MusicBrainz, Apple, Deezer | originals that the library only had as a later duet or remix, because both begin with the same name and title: One by U2 stood under Mary J. Blige |
+| 27 | `42_first_records.py ask`, then `--write`, `33_twins.py bands --write` and 25 `write` once more | the Internet Archive, MusicBrainz | songs recorded before 1926, whole: those that both catalogues know. Every January the records of one more year are free |
+| 28 | `43_missing_years.py`, then `write` | Discogs, the Internet Archive | a year for songs that have none |
+| 29 | `44_feel.py want`, `moods.c`, `44_feel.py`, then `write` | AcousticBrainz | how much energy a song has, how fast it is and whether anybody sings, as measured in the recording. Reads 40 GB as they arrive, in an hour; what was read once need not be read again, since AcousticBrainz has ended |
+| 30 | `moved.py`, `../course_stops.py` | our own data | where the songs and artists went that had another key, so that old links and playlists still open; the songs of the three courses |
 
 `styles.py` says which genre of our tree a tag, a label or a country means, and which of twenty plain words a song is filed under when no genre fits. `roman.py` reads a title in Latin letters back into its own script, and `han.py` makes the table that lets Chinese characters old and new be compared. `add_songs.py` adds songs by name, such as the ones accepted in Admin. With `--sure` it takes one Deezer finds under that very name and title even where no other catalogue confirms it. `video_titles.py` tells from a video's title which song it is and whether it is another take. `common.py` holds what they share.
 
@@ -50,10 +53,10 @@ The downloads are large (about 60 GB unpacked) and stay outside the repository: 
 
 **What was settled by hand.** `data/homes.json` holds artists whom no catalogue places right, `not_genre.json` labels that mean somebody else, `not_holiday.json` songs that only sound like Christmas, `same_song.json` one song under two titles, `same_artist.json` one artist under two entries, `same_name.json` whose song it is where two artists share a name, and `right_year.json` years, each with who says so. Each step reads them, so they outlast a rebuild.
 
-**What is added and what is rebuilt.** Records marked `"added": "catalogue"` are dropped and made again when step 12 runs; steps 17 to 26 then have to be run again too. Those marked `"asked"` stay. Two steps that write `data/` never run at the same time. Do not pipe a step's output into `head`: a tool that prints before it writes is stopped before it writes.
+**What is added and what is rebuilt.** Records marked `"added": "catalogue"` are dropped and made again when step 12 runs; steps 17 to 29 then have to be run again too. Those marked `"asked"` stay. Two steps that write `data/` never run at the same time. Do not pipe a step's output into `head`: a tool that prints before it writes is stopped before it writes.
 
 **Whose year is taken.** MusicBrainz first. Wikidata, Discogs, the Internet Archive and Apple correct it where they show it to be a reissue, a demo or somebody else's song; `discogs_year` and `old_year` in `20_integrate.py` hold the rules, and `docs/DECISIONS.md` D103 the reasons.
 
 The services ask to be asked slowly: Apple about twenty questions a minute, Deezer fifty in five seconds, YouTube six a second as we chose it, ListenBrainz and Wikidata as their answers say.
 
-MusicBrainz core data, Wikidata and Discogs' monthly files are public domain (CC0). MusicBrainz tags are CC BY-NC-SA and are used for styles only. Apple's previews and artwork are shown with a link to Apple Music, as its terms ask, and are never stored.
+MusicBrainz core data, ListenBrainz, AcousticBrainz, Wikidata and Discogs' monthly files are public domain (CC0). MusicBrainz tags are CC BY-NC-SA and are used for styles only. Apple's previews and artwork are shown with a link to Apple Music, as its terms ask, and are never stored.

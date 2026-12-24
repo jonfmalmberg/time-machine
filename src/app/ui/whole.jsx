@@ -17,7 +17,7 @@ export const pull = signal(0); // how far a finger has pulled that screen down
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 /* `low`: the bars at the foot have drawn together, so the window may stand lower. */
 export function Whole({ low }) {
-  const kind = P.via.value,
+  const kind = P.film.value,
     spot = card.value || place.value,
     big = !!kind && !!spot && (!!card.value || P.open.value),
     globe = at.value.path.startsWith('/globe'),

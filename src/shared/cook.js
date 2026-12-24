@@ -2,6 +2,7 @@
    It works without any language model; a model, ours or the visitor's own, can choose among the same candidates with more feeling.
    `file(path)` returns a parsed file of the library, or null. */
 import { song, made, charted, decadeOf, fold, setHan, NOW, WORDS } from './model.js';
+import { fit, line as way } from './flow.js';
 
 /* What a playlist has taken: the song, and its title with it, so the same title is not sung twice by two singers. */
 const titles = new WeakMap(),
@@ -104,37 +105,63 @@ const KNOWN = {
   mixed: p => p * 0.55 - Math.max(0, p - 88) * 1.5,
   deep: p => p * 0.3 - Math.max(0, p - 72) * 1.6,
 };
-/* The styles a mood or an occasion asks for when no model is there to think of songs. */
+/* The styles a mood or an occasion asks for when no model is there to think of songs, and its energy at the beginning and the end (flow.js). */
 const MOODS = [
-  [XMAS, 'Christmas', []],
+  [XMAS, 'Christmas', [], [4, 6]],
   [
     /\b(work ?out|gym|running|runs?(?! (?:away|out|over|through|into|long))|jog\w*|training|lifting|cycling|cardio|marathon)\b/i,
     'Workout',
     ['dance music', 'hip hop', 'hard rock'],
+    [6, 9],
   ],
-  [/\b(dinner|cooking|kitchen|wine|supper)\b/i, 'At the table', ['bossa nova', 'vocal jazz', 'soul', 'chanson']],
-  [/\b(party|dancing|dance|wedding|birthday)\b/i, 'Dancing', ['disco', 'funk', 'house', 'salsa', 'dance-pop']],
-  [/\b(road ?trip|driving|drive|highway)\b/i, 'On the road', ['classic rock', 'country', 'soul']],
+  [
+    /\b(dinner|cooking|kitchen|wine|supper)\b/i,
+    'At the table',
+    ['bossa nova', 'vocal jazz', 'soul', 'chanson'],
+    [3, 4],
+  ],
+  [/\b(party|dancing|dance|wedding|birthday)\b/i, 'Dancing', ['disco', 'funk', 'house', 'salsa', 'dance-pop'], [6, 9]],
+  [/\b(road ?trip|driving|drive|highway)\b/i, 'On the road', ['classic rock', 'country', 'soul'], [5, 7]],
   [
     /\b(a?sleep\w*|lullab\w*|calm|quiet|relax\w*|chill\w*|study\w*|focus|reading|meditat\w*)\b/i,
     'Quiet',
     ['ambient', 'classical', 'jazz'],
+    [2, 1],
   ],
-  [/\b(rainy?|sunday|morning|coffee|breakfast)\b/i, 'Slow morning', ['folk', 'jazz', 'soul']],
-  [/\b(sad|heart ?break|cry|break ?up|lonely)\b/i, 'Heartbreak', ['soul', 'country', 'folk']],
-  [/\b(love|romantic|romance|date|slow dance|valentine\w*)\b/i, 'Love songs', ['soul', 'rnb', 'jazz']],
-  [/\b(summer|beach|barbecue|bbq|pool|sunny)\b/i, 'Summer', ['reggae', 'funk', 'bossa nova', 'pop']],
-  [/\b(kids|children|toddlers?|baby)\b/i, 'For children', ["children's songs"]],
-  [/\b(happy|feel.?good|cheer\w*|upbeat|good mood)\b/i, 'Good mood', ['soul', 'funk', 'ska', 'dance-pop']],
-  [/\b(angry|anger|rage|furious|loud)\b/i, 'Loud', ['heavy metal', 'punk', 'grunge']],
-  [/\b(late night|midnight|after dark|at night)\b/i, 'Late', ['trip hop', 'neo-soul', 'synth-pop']],
+  [/\b(rainy?|sunday|morning|coffee|breakfast)\b/i, 'Slow morning', ['folk', 'jazz', 'soul'], [2, 4]],
+  [/\b(sad|heart ?break|cry|break ?up|lonely)\b/i, 'Heartbreak', ['soul', 'country', 'folk'], [3, 2]],
+  [/\b(love|romantic|romance|date|slow dance|valentine\w*)\b/i, 'Love songs', ['soul', 'rnb', 'jazz'], [3, 4]],
+  [/\b(summer|beach|barbecue|bbq|pool|sunny)\b/i, 'Summer', ['reggae', 'funk', 'bossa nova', 'pop'], [5, 7]],
+  [/\b(kids|children|toddlers?|baby)\b/i, 'For children', ["children's songs"], [4, 6]],
+  [/\b(happy|feel.?good|cheer\w*|upbeat|good mood)\b/i, 'Good mood', ['soul', 'funk', 'ska', 'dance-pop'], [6, 8]],
+  [/\b(angry|anger|rage|furious|loud)\b/i, 'Loud', ['heavy metal', 'punk', 'grunge'], [8, 9]],
+  [/\b(late night|midnight|after dark|at night)\b/i, 'Late', ['trip hop', 'neo-soul', 'synth-pop'], [3, 4]],
 ];
 /* Asked for something other than the songs everybody knows. */
 const FRESH =
   /thousand times|hundred times|too (often|many times)|overplayed|not the usual|no(thing| obvious| cliches?)? (obvious|usual|cliche)|hidden gems?|deep cuts?|lesser.known|obscure|underrated|never heard|(haven.?t|have not) heard|discover/i;
+/* A year may open a span or close it: "nothing older than 2010", "since 1990", "1980 or later"; "before 1960", "up to 1975". */
+const NOT = '(?:nothing|none|not|no|never)(?: anything| songs?| music)?',
+  FROM_IT = new RegExp(
+    `(?:${NOT} (?:older|earlier|from before) than|${NOT} before|(?<!${NOT} )(?:newer|later|younger) than|(?<!${NOT} |the day |hours )\\bafter|\\bsince|\\bstarting (?:in|from|with)|\\bpost-?)\\s*$`,
+    'i',
+  ),
+  UP_TO_IT = new RegExp(
+    `(?:${NOT} (?:newer|later|younger) than|${NOT} after|(?<!${NOT} )(?:older|earlier) than|(?<!${NOT} )\\bbefore|\\buntil|\\btill|\\bup to|\\bpre-?)\\s*$`,
+    'i',
+  ),
+  AND_ON = /^\s*(?:(?:and|or) (?:later|after|newer|younger|up|on|onwards?)\b|onwards?\b|on\b(?! )|\+)/i,
+  AND_BACK = /^\s*(?:and|or) (?:earlier|before|older)\b/i;
 /* New songs, and not New York, New Year, new wave or new to me. */
 const RECENT =
   /\b(?:modern|recent|newer|latest|contemporary|current|today['’]?s|new)\s+(?!york|orleans|year|zealand|jersey|england|mexico|delhi|wave|age|jack|romantic|to\b)/i;
+/* Music without singing, and a tempo in beats or steps a minute. */
+const WORDLESS =
+    /\binstrumentals?\b|\b(?:without|no|not? any)(?: any| the)? (?:words|lyrics|singing|vocals?|voices?|singers?)\b|\bnobody (?:sings|singing)\b/i,
+  BEATS = /\b(\d{2,3})(?:\s*(?:to|-|–)\s*(\d{2,3}))?\s*(?:bpm|(?:beats|steps)(?: per| a)? minute|spm)\b/i;
+/* What a song loses because nobody has a sound of it, or only half a minute: of two that fit as well, the one that plays whole goes first. */
+const unheard = s => (s.yt || s.sv & 8 ? 0 : s.prev || s.dz || s.ap ? 3 : 14);
+
 export class Kitchen {
   constructor(file) {
     this.file = file;
@@ -299,6 +326,14 @@ export class Kitchen {
     while ((m = re.exec(String(text || '')))) {
       let s = ' ' + fold(m[1]) + ' ';
       if (/^ (more|too much|enough) of /.test(s)) continue;
+      const last =
+        /^\s*(?:songs? |music |anything )?(?:from )?(?:(?:newer|later|younger) than|after)\s+((?:19|20)\d\d)\b/i.exec(
+          m[1],
+        );
+      if (last) {
+        out.after = +last[1];
+        continue;
+      }
       if (/ (modern|new|recent|current|todays|contemporary|newer) /.test(s))
         out.after = born ? Math.max(1985, Math.min(2000, born + 50)) : 2000;
       for (const w of words)
@@ -360,7 +395,13 @@ export class Kitchen {
         : a;
       if (x[2] && !x[3]) z = a + 9;
       else if (x[4]) z += 9;
-      Y.push([a, Math.max(a, z), x.index]);
+      const was = t.slice(Math.max(0, x.index - 32), x.index),
+        then = t.slice(x.index + x[0].length, x.index + x[0].length + 16);
+      if (!x[3] && (UP_TO_IT.test(was) || AND_BACK.test(then))) {
+        const end = /(?:older|earlier) than|before|pre-?\s*$/i.test(was) ? a - 1 : Math.max(a, z);
+        Y.push([Math.max(1900, end - 29), end, x.index]);
+      } else if (!x[3] && (FROM_IT.test(was) || AND_ON.test(then))) Y.push([a, NOW, x.index, true]);
+      else Y.push([a, Math.max(a, z), x.index]);
     }
     const rs = /\b(?:the\s+)?(?:early |late |mid[- ]?)?['’]?([2-9]0)['’]?s\b/gi;
     while ((x = rs.exec(t))) {
@@ -435,6 +476,8 @@ export class Kitchen {
     }
     Y.sort((a, b) => a[2] - b[2]);
     if (b.legs.length && Y.length) {
+      /* in a life "in Leeds since 1985" says when it began, and the next place or the listener's age when it ended */
+      if (b.born) for (const y of Y) if (y[3]) y[1] = 0;
       if (Y.length === b.legs.length)
         b.legs.forEach((l, i) => {
           l.from = Y[i][0];
@@ -536,7 +579,9 @@ export class Kitchen {
         /* "a run in the morning, upbeat" is one thing; "a slow morning that turns into dancing" is two */
         const steps = /\b(then|turns?|into|until|before|after|ends?|finally|first|starts?)\b/i.test(t),
           main = M.filter(([, m]) => m[1] !== 'Slow morning' && m[1] !== 'Good mood');
-        b.sections = (steps || !main.length ? M : main).slice(0, 3).map(([, m]) => ({ title: m[1], genres: m[2] }));
+        b.sections = (steps || !main.length ? M : main)
+          .slice(0, 3)
+          .map(([, m]) => ({ title: m[1], genres: m[2], energy: m[3] }));
       }
     }
     return b;
@@ -671,6 +716,7 @@ export class Kitchen {
           .replace(/[.\s]+$/, '')
           .slice(0, 90),
         share: Math.max(1, Math.min(9, +s.share || 1)),
+        ...(way(s.energy) ? { energy: way(s.energy) } : {}),
         years: span(s.years) || Y,
         songs: [
           ...new Set(
@@ -725,6 +771,11 @@ export class Kitchen {
       l.to = Math.max(l.from, Math.min(NOW, l.to));
     });
     if (o.sections.length) L = [];
+    /* music without singing, and so many beats a minute: only when the request says so */
+    if (b.plays || WORDLESS.test(o.text)) o.plays = true;
+    const beats = BEATS.exec(o.text) || [],
+      pace = [+(b.pace?.[0] || beats[1] || 0), +(b.pace?.[1] || beats[2] || b.pace?.[0] || beats[1] || 0)];
+    if (pace[0] >= 40 && pace[1] <= 240) o.pace = pace;
     if (!L.length && !o.sections.length && !o.genres.length && (Y || o.born))
       L = [
         {
@@ -835,8 +886,7 @@ export class Kitchen {
       if (s.genres.some(x => o.likes.genres.includes(x))) v += 9;
       if (o.likes.artists.length && s.artist.split(', ').some(a => o.likes.artists.includes(a))) v += 12;
     }
-    if (!s.prev && !s.dz && !s.yt) v -= 14;
-    return v;
+    return v - unheard(s);
   }
   why(s, c, l, born) {
     const the = (this.C.cty[l.place]?.the ? 'the ' : '') + (this.C.cty[l.place]?.name || ''),
@@ -851,9 +901,9 @@ export class Kitchen {
             : c.rank
               ? `On the charts in ${the}, ${c.y}`
               : s.cc === l.place
-                ? `${c.town ? 'From ' + c.town : 'From ' + the}, ${s.year || c.y}`
+                ? `${c.town ? 'From ' + c.town : 'From ' + the}, ${s.year || 'year not known'}`
                 : `Heard in ${the}, ${c.y}`;
-    return born && age >= 4 && age <= 45 ? `${w} · age ${age}` : w;
+    return born && age >= 4 && age <= 45 && (s.year || c.rank) ? `${w} · age ${age}` : w;
   }
   async pool(l, o) {
     const out = new Map(),
@@ -1096,7 +1146,7 @@ export class Kitchen {
       .map(s => ({
         s,
         y: s.year || this.C.gen[id]?.began || 0,
-        v: (key.has(s.id) ? 44 : 8) + s.pop * 0.55 - (!s.prev && !s.dz && !s.yt ? 14 : 0),
+        v: (key.has(s.id) ? 44 : 8) + s.pop * 0.55 - unheard(s),
         why: key.has(s.id)
           ? `A defining ${name} record${s.year ? ', ' + s.year : ''}`
           : `${name}${s.year ? ', ' + s.year : ''}`,
@@ -1115,7 +1165,7 @@ export class Kitchen {
   /* What can go into one section of a list without a life: the songs that were thought of by name, as far as they exist (`found`), then the
      best of its styles. */
   async sectionPool(sec, o, found) {
-    const out = this.sifter(o),
+    const out = this.sifter(o, sec.energy),
       known = KNOWN[o.taste],
       most = Math.floor(30 / o.sections.length), // files: a room may ask for fifty things at a time
       S = [...new Set(sec.genres.flatMap(g => sec.styles[g] || [g]))].slice(0, most);
@@ -1154,7 +1204,7 @@ export class Kitchen {
         out.put(s, 24 + known(s.pop) - (Y && s.year < Y[0] ? Math.min(24, (Y[0] - s.year) * 1.5) : 0));
     return { pool: out.list(), from: Y && from < Y[0] ? from : 0 };
   }
-  sifter(o) {
+  sifter(o, energy) {
     const out = new Map(),
       T = this.tasteOf(o),
       av = o.avoid.map(fold).filter(Boolean);
@@ -1168,19 +1218,27 @@ export class Kitchen {
           (!o.xmas && (XMAS.test(s.title) || s.tags?.includes('~holiday')))
         )
           return;
-        if (!s.prev && !s.dz && !s.yt && !s.ap) v -= 14;
-        out.set(s.id, { s, y: s.year || 0, v, why: '', named: !!how, maybe: how === 'maybe' });
+        out.set(s.id, {
+          s,
+          y: s.year || 0,
+          v: v - unheard(s) + fit(s.feel, { energy, pace: o.pace, plays: o.plays }),
+          why: '',
+          named: !!how,
+          maybe: how === 'maybe',
+        });
       },
       list: () => [...out.values()].sort((a, b) => b.v - a.v),
     };
   }
 
   /* Songs for a mood, from all over: each further one from the same country, decade or style, or by the same artist, counts less. */
-  offer(L, n, { used, artists, cap = 9 } = {}) {
+  offer(L, n, { used, artists, cap = 9, energy } = {}) {
     const out = [],
       seen = new Map(),
       part = Math.max(1, n / 10),
-      rest = L.slice(0, 900).filter(x => !used || !had(used, x.s));
+      rest = L.slice(0, 900)
+        .filter(x => !used || !had(used, x.s))
+        .map(x => (energy ? { ...x, v: x.v + fit(x.s.feel, { energy }) } : x));
     while (out.length < n && rest.length) {
       let b = -1,
         bv = -1e9;
@@ -1384,6 +1442,7 @@ export const line = (c, extra = {}) => ({
     c.s.pop,
     c.s.cc,
     c.s.sv || 0,
+    c.s.feel || 0,
   ],
   ...extra,
 });

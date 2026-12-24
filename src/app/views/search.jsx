@@ -658,7 +658,7 @@ const reach = (L, ix, w) => {
   let n = 0,
     whole = 0;
   for (const i of ix) {
-    const k = P.plays({ sv: +L.sv[i] }, w);
+    const k = P.plays({ sv: parseInt(L.sv[i], 16) }, w);
     n += k !== null;
     whole += !!k;
   }

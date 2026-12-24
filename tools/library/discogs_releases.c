@@ -7,18 +7,21 @@
    artists.txt has one Discogs artist number a line. The lines written:
        R  release           title            A  artist number   name
        T  track title       length           artist numbers with commas, when the track has its own
-       V  video             seconds          title              the second line of the text, when the video came from the record's own label */
+       V  video             seconds          title              the second line of the text, when the video came from the record's own label
+   A second file of artist numbers names those whose songs need a year. For every record of theirs, with videos or without:
+       Y  year              artist number    track title        c when the record is a compilation: its date is not that of the song */
 #define _GNU_SOURCE
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
 #define MOST 40000000
-static unsigned char *want;
+static unsigned char *want, *late;
 static char *buf;
 static long releases, kept, videos;
 
-static int wanted(long i) { return i > 0 && i < MOST && (want[i >> 3] >> (i & 7) & 1); }
+static int in(unsigned char *set, long i) { return set && i > 0 && i < MOST && (set[i >> 3] >> (i & 7) & 1); }
+static int wanted(long i) { return in(want, i); }
 
 /* what stands between a and b in [p, e), or 0 */
 static char *between(char *p, char *e, const char *a, const char *b, char **end) {
@@ -55,11 +58,44 @@ static int artists(char *p, char *e, int list) {
     return any;
 }
 
+/* when the songs of a record came out, for those of its artists who are asked for */
+static void years(char *p, char *e) {
+    char *ae = e, *a = between(p, e, "<artists>", "</artists>", &ae), *ye, *y = between(p, e, "<released>", "</released>", &ye);
+    char *te, *t = between(p, e, "<tracklist>", "</tracklist>", &te);
+    int year = y ? atoi(y) : 0;
+    if (!a || !t || a > t || year < 1890) return;
+    int late_date = !!memmem(ae, t - ae, ">Compilation<", 13);
+    long L[16];
+    int n = 0;
+    for (char *q = a, *x, *z; n < 16 && (x = between(q, ae, "<artist><id>", "</id>", &z)); q = z)
+        if (in(late, atol(x))) L[n++] = atol(x);
+    for (char *q = t; (q = memmem(q, te - q, "<track>", 7));) {
+        q += 7;
+        char *next = memmem(q, te - q, "<track>", 7), *z = next ? next : te, *te2, *title = between(q, z, "<title>", "</title>", &te2);
+        if (!title) continue;
+        char *xe, *x = between(q, z, "<artists>", "</artists>", &xe);
+        long own[16], *who = L;
+        int m = n;
+        if (x) {
+            who = own;
+            m = 0;
+            for (char *c = x, *d, *f; m < 16 && (d = between(c, xe, "<artist><id>", "</id>", &f)); c = f)
+                if (in(late, atol(d))) own[m++] = atol(d);
+        }
+        for (int k = 0; k < m; k++) {
+            printf("Y\t%d\t%ld\t", year, who[k]);
+            put(title, te2);
+            printf(late_date ? "\tc\n" : "\t\n");
+        }
+    }
+}
+
 static void one(char *p, char *e) {
     char *ve, *v = between(p, e, "<videos>", "</videos>", &ve);
     releases++;
+    if (late) years(p, e);
     if (!v) return;
-    char *ae, *a = between(p, e, "<artists>", "</artists>", &ae);
+    char *ae = e, *a = between(p, e, "<artists>", "</artists>", &ae);
     char *te, *t = between(p, e, "<tracklist>", "</tracklist>", &te);
     if (!a || !t || a > t) return;
     int any = artists(a, ae, 0);
@@ -106,12 +142,18 @@ static void one(char *p, char *e) {
     }
 }
 
-int main(int c, char **a) {
-    want = calloc(MOST / 8 + 1, 1);
-    FILE *f = fopen(a[1], "r");
+static unsigned char *numbers(char *name) {
+    unsigned char *set = calloc(MOST / 8 + 1, 1);
+    FILE *f = fopen(name, "r");
     long i;
     while (f && fscanf(f, "%ld", &i) == 1)
-        if (i > 0 && i < MOST) want[i >> 3] |= 1 << (i & 7);
+        if (i > 0 && i < MOST) set[i >> 3] |= 1 << (i & 7);
+    return set;
+}
+
+int main(int c, char **a) {
+    want = numbers(a[1]);
+    late = c > 2 ? numbers(a[2]) : 0;
     size_t cap = 1 << 27, have = 0, got;
     buf = malloc(cap + 1);
     setvbuf(stdout, 0, _IOFBF, 1 << 20);

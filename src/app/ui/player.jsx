@@ -3,7 +3,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { useSignal } from '@preact/signals';
 import * as P from '../core/player.js';
 import { Icon } from './icons.jsx';
-import { Art, SongRow, Spin, SERVICE, SongMenu, doors, ink } from './kit.jsx';
+import { ARCHIVE, Art, SongRow, Spin, SERVICE, SongMenu, doors, ink } from './kit.jsx';
 import { Ways } from './ways.jsx';
 import { place as spot, pull } from './whole.jsx';
 import { artUrl, flag } from '../../shared/model.js';
@@ -158,7 +158,8 @@ export function NowPlaying() {
   }, []);
   if (!s) return null;
   const c = P.context.value,
-    v = P.via.value,
+    v = P.film.value, // whose picture stands in the place of the artwork
+    old = P.via.value === 'archive',
     door = Object.fromEntries(doors(s).map(o => [o.k, o.href])),
     L = s.id in loved.value;
   const drag = {
@@ -190,7 +191,7 @@ export function NowPlaying() {
   };
   return (
     <div
-      class={'np' + (on ? ' in' : '') + (v ? ' whole-' + v : '') + (list.value ? ' listed' : '')}
+      class={'np dark' + (on ? ' in' : '') + (v ? ' whole-' + v : '') + (list.value ? ' listed' : '')}
       ref={box}
       role="dialog"
       aria-label="Now playing"
@@ -306,7 +307,9 @@ export function NowPlaying() {
             </div>
             <div class="tm">
               <span>{mmss(P.progress.value * P.length.value)}</span>
-              <span>{v && !(P.length.value > 0 && P.length.value < 32) ? SERVICE[v] : 'Preview'}</span>
+              <span>
+                {P.via.value && !(P.length.value > 0 && P.length.value < 32) ? SERVICE[v] || ARCHIVE : 'Preview'}
+              </span>
               <span>{P.length.value ? mmss(P.length.value) : '–:––'}</span>
             </div>
           </>
@@ -342,7 +345,14 @@ export function NowPlaying() {
           <Ways songs={P.queue.value} value={P.wayNow.value} short />
         </div>
         <div class="src">
-          {v ? (
+          {old ? (
+            <>
+              {P.piece.value ? 'A piece of a' : 'A'} record of {s.year}, which belongs to everyone now. From the{' '}
+              <a target="_blank" rel="noopener" href={door.archive}>
+                Internet Archive
+              </a>
+            </>
+          ) : v ? (
             P.piece.value && 'A piece of the video, because no service has a preview of it.'
           ) : (
             <>

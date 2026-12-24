@@ -168,15 +168,17 @@ export function Heard({ songs, list, n, of }) {
     </div>
   );
 }
-export function PlayPair({ songs, ctx, list }) {
-  const on = P.listOn(songs) && P.playing.value;
+/* `then`: what goes on playing when the list is over, such as a genre's best known songs after the ones that define it. */
+export function PlayPair({ songs, ctx, list, then = [] }) {
+  const all = then.length ? [...songs, ...then] : songs,
+    on = P.listOn(all) && P.playing.value;
   return (
     <>
       <div class="pair">
         <button
           class="btn prime"
           disabled={!songs?.length || !P.count(songs).n}
-          onClick={() => (P.listOn(songs) ? P.toggle() : P.play(songs, 0, ctx, true))}
+          onClick={() => (P.listOn(all) ? P.toggle() : P.play(all, 0, ctx, true))}
         >
           <Icon n={on ? 'pause' : 'play'} />
           {on ? 'Pause' : 'Play'}
@@ -184,7 +186,7 @@ export function PlayPair({ songs, ctx, list }) {
         <button
           class="btn tint"
           disabled={!songs?.length || !P.count(songs).n}
-          onClick={() => P.playShuffled(songs, ctx)}
+          onClick={() => P.playShuffled(songs, ctx, then)}
         >
           <Icon n="shuffle" />
           Shuffle

@@ -25,7 +25,8 @@ import { Kitchen } from '../src/shared/cook.js';
 import { exportText } from '../src/shared/export.js';
 import { refOfArt } from '../src/shared/apple.js';
 import { readList } from '../src/shared/paste.js';
-import { short } from '../src/worker/agent.js';
+import { plainly, short, title } from '../src/worker/agent.js';
+import { astray, carried, carry, feel, fit, said } from '../src/shared/flow.js';
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))),
   V = readdirSync(ROOT + '/dist/d')[0],
   file = async p => {
@@ -92,6 +93,11 @@ await test('an artwork address survives being taken apart and put back', () => {
   assert.equal(r, 'Music115/60f8a6bce875238df2f8f34a6034e6d2/14UMGIM07615.rgb.jpg');
   assert.equal(artUrl(r, 100), u.replace('bb.jpg', 'bb.webp'));
   assert.equal(artUrl(''), '');
+  assert.equal(
+    artUrl('ia:78_my-man-blues_gbia0465410b', 240),
+    'https://iiif.archive.org/image/iiif/3/78_my-man-blues_gbia0465410b%2F78_my-man-blues_gbia0465410b_itemimage.jpg/pct:14,14,72,72/240,/0/default.jpg',
+  );
+  assert.ok(artUrl('ia:loc-jukebox-17457/a label.jpg').includes('/loc-jukebox-17457%2Fa%20label.jpg/'));
   assert.match(
     prevUrl('211/5a153d97651660022b384fec70a10c32/10077693738786116788'),
     /AudioPreview211\/v4\/5a\/15\/3d\/5a153d97-6516-6002-2b38-4fec70a10c32\/mzaf_10077693738786116788\.plus\.aac\.p\.m4a$/,
@@ -110,6 +116,26 @@ await test('a place in a year: made there, on the charts there', () => {
   const c = charted(d70, 1972);
   assert.ok(c.every((s, i) => !i || s.rank >= c[i - 1].rank));
   assert.equal(made(null, 1972).length, 0);
+});
+await test('a song without a year stands where its artist was recording, after those that have one', async () => {
+  const d = {
+    s: [
+      ['a', 'A', 'X', ['x'], 1938],
+      ['b', 'B', 'Y', ['y']],
+      ['c', 'C', 'Z', ['z']],
+    ],
+    h: [
+      [0, 1938, 20],
+      [1, 0, 40, 1935, 1942],
+      [2, 0, 60, 1944, 1949],
+    ],
+  };
+  const ids = y => made(d, y).map(s => s.id);
+  assert.deepEqual(ids(1938), ['a', 'b']);
+  assert.deepEqual(ids(1948), ['c']);
+  const L = made(await file('c/HU/1930.json'), 1938);
+  assert.ok(L.length >= 12, 'Hungary 1938 has ' + L.length);
+  assert.ok(L.some(s => !s.year) && L.every(s => !s.year || Math.abs(s.year - 1938) <= 2));
 });
 await test('every country with songs has files for the years it claims', async () => {
   const c = await file('core.json');
@@ -394,6 +420,69 @@ await test('a list about a subject holds to it, and goes back in years when ther
   assert.equal(o.subject, 'trains');
   assert.ok(o.words.includes('train'));
 });
+await test('the energy and the tempo of a song are one number, and an estimate is called one', () => {
+  assert.deepEqual(feel(67118), { e: 6.7, bpm: 118, plays: false, sure: true });
+  assert.deepEqual(feel(109085), { e: 0.9, bpm: 85, plays: true, sure: true });
+  assert.equal(said(67118), 'e7 118');
+  assert.equal(said(43000), 'e~4');
+  assert.equal(said(0), '');
+  assert.ok(fit(67118, { energy: [6, 8] }) > 0 && fit(23070, { energy: [6, 8] }) < -25);
+  assert.ok(fit(70085, { pace: [170, 170] }) > 0 && fit(70171, { pace: [170, 170] }) > 0);
+  assert.ok(fit(70120, { pace: [170, 170] }) < 0);
+  assert.ok(astray(21070, [6, 9]) && !astray(21000, [6, 9]) && !astray(52100, [6, 9]) && !astray(21070, null));
+});
+await test('songs are laid along the line of their section, and nobody comes twice in a row', () => {
+  const n = [72120, 31080, 55100, 88128, 41095, 64118, 70121, 48104, 81126, 36084],
+    who = 'aabbccddee',
+    L = n.map((n, i) => ({ n, who: who[i] })),
+    way = (L, w) => carry(L, w).map(i => L[i]),
+    jump = P => P.slice(1).reduce((a, x, i) => a + Math.abs(feel(x.n).e - feel(P[i].n).e), 0) / (P.length - 1),
+    up = way(L, [3, 9]),
+    down = way(L, [9, 3]),
+    hill = way(L, null);
+  assert.deepEqual(
+    [...carry(L, [3, 9])].sort((a, b) => a - b),
+    [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  );
+  assert.ok(feel(up[0].n).e < 4.5 && feel(up.at(-1).n).e > 7.5, 'rises');
+  assert.ok(feel(down[0].n).e > 7.5 && feel(down.at(-1).n).e < 4.5, 'falls');
+  const top = hill.findIndex(x => x.n === 88128);
+  assert.ok(top > 3 && top < 9, 'the liveliest song stands after the middle: ' + top);
+  for (const P of [up, down, hill]) {
+    assert.ok(jump(P) < jump(L) * 0.7, 'smaller steps');
+    for (let i = 1; i < P.length; i++) assert.notEqual(P[i].who, P[i - 1].who);
+  }
+  /* songs nobody measured keep the order they came in */
+  assert.deepEqual(carry([{ n: 0 }, { n: 55100 }, { n: 0 }, { n: 0 }], [3, 9]), [0, 1, 2, 3]);
+});
+await test('without a model the sound of the records chooses: a dinner is calm, a dance floor is not, a run has its pace', async () => {
+  const make = async text => {
+    const o = K.plan({ ...K.read(text), text, length: 24 }),
+      N = K.shares(o),
+      used = new Set(),
+      artists = new Map(),
+      out = [];
+    for (const [i, s] of o.sections.entries())
+      out.push(
+        carried(K.offer(await K.sectionPool(s, o, []), N[i], { used, artists, cap: 2 }), s.energy, x => ({
+          n: x.s.feel,
+          who: x.s.aids?.[0] || x.s.artist,
+        })).map(x => feel(x.s.feel)),
+      );
+    return { o, out };
+  };
+  const mean = L => L.filter(Boolean).reduce((a, f) => a + f.e, 0) / L.filter(Boolean).length,
+    party = (await make('A dinner with friends that turns into dancing after the plates are gone')).out;
+  assert.equal(party.length, 2);
+  assert.ok(mean(party[0]) < 4.6 && mean(party[1]) > 6, party.map(mean).join(' '));
+  assert.ok(party[1][0].e < party[1].at(-1).e, 'the dancing grows');
+  const study = await make('Instrumental music for studying, nobody singing');
+  assert.equal(study.o.plays, true);
+  assert.ok(study.out[0].filter(f => f?.plays).length > 20 && mean(study.out[0]) < 3.5);
+  const run = await make('A run at 170 steps a minute');
+  assert.deepEqual(run.o.pace, [170, 170]);
+  assert.ok(run.out[0].filter(f => [85, 170].some(b => Math.abs((f?.bpm || 0) - b) < 4)).length > 18);
+});
 await test('a return, a region and an old name are read', () => {
   const legs = t => K.plan({ ...K.read(t), text: t }).legs.map(l => `${l.city || l.place} ${l.from}-${l.to}`);
   assert.deepEqual(
@@ -404,6 +493,27 @@ await test('a return, a region and an old name are read', () => {
     'Salvador 1980-2010',
   ]);
   assert.equal(legs('Born in Bombay in 1960, went to Leeds in 1985')[0], 'Mumbai 1960-1985');
+});
+await test('a year can open a span or close it', () => {
+  const years = t => K.read(t).years;
+  for (const [t, y] of [
+    ['New Christmas songs, nothing older than 2010, for baking', [2010, NOW]],
+    ['jazz since 1990', [1990, NOW]],
+    ['Indie from 2005 onwards', [2005, NOW]],
+    ['disco, 1978 or later', [1978, NOW]],
+    ['songs from before 1960', [1930, 1959]],
+    ['Soul up to 1975', [1946, 1975]],
+    ['rock, nothing newer than 1990', [1961, 1990]],
+    ['soul from 1965 to 1972', [1965, 1972]],
+    ['the summer of 1994', [1994, 1994]],
+    ['songs for the day after 2 weddings in 2019', [2019, 2019]],
+  ])
+    assert.deepEqual(years(t), y, t);
+  assert.equal(K.dislikes('rock, nothing newer than 1990').after, 1990);
+  const l = K.plan({ ...K.read('Born in Bombay in 1960, in Leeds since 1985'), text: '' }).legs;
+  assert.deepEqual([l[1].from, l[1].to], [1985, 1992]);
+  const p = K.plan({ ...K.read('Music from Brazil since 1990'), text: '' }).legs[0];
+  assert.deepEqual([p.place, p.from, p.to], ['BR', 1990, NOW]);
 });
 await test('the scene of a town counts for someone who lived there', async () => {
   const o = K.plan({
@@ -423,6 +533,19 @@ await test('a title is known by each way it is written', () => {
   assert.ok(alike(sounds('Vuli Ndlela'), sounds('Vulindlela')) === 1);
   assert.ok(alike(sounds('Hello'), sounds('Help')) < 0.84);
   assert.ok(alike(sounds('Shabe Eshgh'), sounds('Shabeh Eshgh')) === 1);
+});
+await test('what the agent says keeps its instructions to itself', () => {
+  const said = [
+    'I took it as talk until the plates are gone. I kept starred tracks under the limit.',
+    'I could not include any of the *‑marked hits because they would exceed the one‑third limit.',
+    'I arranged them into three eight‑song sections. Tell me if it should start faster',
+  ].map(plainly);
+  assert.deepEqual(said, ['I took it as talk until the plates are gone.', '', 'Tell me if it should start faster.']);
+});
+await test('a list made by rule is named after what it holds', () => {
+  const t = 'Highlife and Afrobeat for a barbecue in the park',
+    o = K.plan({ ...K.read(t), text: t });
+  assert.equal(title(o, K), 'Highlife and Afrobeat');
 });
 await test('a list without a title is named after the request', () => {
   assert.equal(short('Friends over for dinner. Starts quietly, ends with dancing.'), 'Friends over for dinner');
