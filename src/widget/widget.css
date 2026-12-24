@@ -1,3 +1,4 @@
+@import '../shared/editor.css';
 :root {
   color-scheme: light;
   --fg: #1a1712;
@@ -11,6 +12,12 @@
   --yes: #2f9e5b;
   --no: #d8453b;
   --on: #1a1206;
+  --bg: var(--card);
+  --bg-2: #f3f1ea;
+  --accent: var(--acc-t);
+  --accent-fill: var(--acc);
+  --shadow-lg: 0 10px 30px rgba(60, 40, 10, 0.18);
+  --display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, sans-serif;
   font:
     16px/1.35 -apple-system,
     BlinkMacSystemFont,
@@ -32,6 +39,8 @@
   --acc-t: #ffb64a;
   --yes: #3fcf7c;
   --no: #ff6b60;
+  --bg-2: #2a282d;
+  --shadow-lg: 0 10px 34px rgba(0, 0, 0, 0.5);
 }
 * {
   box-sizing: border-box;
@@ -58,19 +67,31 @@ button {
 }
 svg {
   display: block;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2.4;
-  stroke-linecap: round;
-  stroke-linejoin: round;
   width: 18px;
   height: 18px;
+  flex: none;
 }
-#app {
+.card {
+  position: relative;
   background: var(--card);
   border-radius: 20px;
   overflow: hidden;
   border: 0.5px solid var(--sep);
+}
+.card.full {
+  min-height: 100vh;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+.card.full > .hd,
+.card.full > .ch,
+.card.full > .r,
+.card.full > .ft,
+.card.full > .page {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
 }
 .hd {
   display: flex;
@@ -120,8 +141,8 @@ svg {
   flex: none;
 }
 .pl svg {
-  width: 22px;
-  height: 22px;
+  width: 19px;
+  height: 19px;
 }
 .ch {
   padding: 12px 14px 4px;
@@ -146,14 +167,16 @@ svg {
   height: 0.5px;
   background: var(--sep);
 }
-.ar {
-  width: 48px;
-  height: 48px;
+/* the artwork; the letter stands in where there is none */
+.r > button {
+  padding: 0;
+}
+.card .ar {
+  display: block;
   border-radius: 9px;
   overflow: hidden;
   position: relative;
   background: var(--c, var(--fill));
-  padding: 0;
 }
 .ar img {
   width: 100%;
@@ -185,8 +208,8 @@ svg {
   opacity: 1;
 }
 .ar svg {
-  width: 20px;
-  height: 20px;
+  width: 17px;
+  height: 17px;
 }
 .tx {
   min-width: 0;
@@ -312,25 +335,213 @@ svg {
 }
 .ft div {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
 }
-.b {
-  flex: 1 1 150px;
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
   height: 46px;
   border-radius: 23px;
   background: var(--fill);
   font-weight: 600;
   font-size: 15.5px;
   white-space: nowrap;
-  padding: 0 16px;
+  padding: 0 18px;
 }
-.b.p {
+.ft .btn {
+  flex: 1 1 auto;
+}
+.btn.prime {
   background: var(--acc);
   color: var(--on);
 }
-.b[disabled] {
-  opacity: 0.5;
+.btn.small {
+  height: 36px;
+  padding: 0 15px;
+  font-size: 14.5px;
+}
+.btn.wide {
+  width: 100%;
+}
+.btn[disabled] {
+  opacity: 0.45;
+}
+.btn svg {
+  width: 15px;
+  height: 15px;
+}
+/* changing the list by hand (shared/editor.css has the rows) */
+.page {
+  display: block;
+  padding: 14px 16px 18px;
+}
+.top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.top b {
+  font-size: 18px;
+}
+.grow {
+  flex: 1;
+  min-width: 0;
+}
+.trunc {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 15px;
+  border-radius: 18px;
+  background: var(--fill);
+  font-weight: 500;
+  font-size: 15px;
+}
+.big {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+.cap {
+  color: var(--fg-2);
+  font-size: 13.5px;
+}
+.ib {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--fg-2);
+}
+.card .edr .tt {
+  flex: none;
+  font-size: 16px;
+}
+.card .edr .grow > .ar {
+  overflow: hidden;
+  border-radius: 0;
+  background: none;
+}
+.card button.edx,
+.card button.eda,
+.card button.grip {
+  padding: 0;
+}
+.card .edadd {
+  padding: 0;
+}
+.find {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 46px;
+  padding: 0 15px;
+  margin-bottom: 8px;
+  border-radius: 23px;
+  background: var(--fill);
+  color: var(--fg-2);
+}
+.find input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  outline: 0;
+  color: var(--fg);
+  font-size: 16px;
+}
+.find svg {
+  width: 16px;
+  height: 16px;
+}
+.r.add {
+  padding-inline: 0;
+}
+.none {
+  padding: 18px 2px;
+  display: grid;
+  gap: 12px;
+}
+/* a short word lies over the top of what is in view and moves nothing */
+.over {
+  position: sticky;
+  top: calc(var(--it, 0px) + 8px);
+  height: 0;
+  z-index: 8;
+}
+.said {
+  position: absolute;
+  inset: 8px 14px auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 612px;
+  margin-inline: auto;
+  box-shadow: var(--shadow-lg);
+  pointer-events: none;
+  padding: 11px 16px;
+  border-radius: 16px;
+  background: var(--fg);
+  color: var(--card);
+  font-size: 14.5px;
+}
+.said button {
+  pointer-events: auto;
+  color: var(--acc);
+  font-weight: 600;
+  padding: 4px 0;
+}
+:root[data-theme='dark'] .said button {
+  color: #a85a00;
+}
+.veil {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+}
+.menu {
+  position: absolute;
+  z-index: 11;
+  min-width: 230px;
+  padding: 6px;
+  border-radius: 18px;
+  background: var(--bg-2);
+  box-shadow: var(--shadow-lg);
+}
+.menu button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 46px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  text-align: left;
+}
+.menu button:hover {
+  background: var(--fill);
+}
+.menu svg {
+  width: 16px;
+  height: 16px;
+  color: var(--fg-2);
+}
+.menu small {
+  display: block;
+  color: var(--fg-2);
+  font-size: 12.5px;
 }
 .nt {
   color: var(--fg-2);

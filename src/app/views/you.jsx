@@ -13,6 +13,7 @@ import { KINDS, rowsOf } from '../core/smart.js';
 import { get, theme, service, born, isDark, plural, toast } from '../core/store.js';
 import { go } from '../core/router.js';
 import { zoomFor } from './globe.jsx';
+import { Assistant, Connections } from './connect.jsx';
 import { NOW } from '../../shared/model.js';
 
 export function You() {
@@ -115,8 +116,8 @@ export function You() {
         <Li
           icon="bolt"
           tint="#8d6bff"
-          title="Connect your own agent"
-          sub="Claude, or another assistant"
+          title="Your own assistant"
+          sub="Let Claude or another one make your playlists"
           href="/connect"
         />
       </div>
@@ -521,9 +522,11 @@ export function Settings() {
           onClick={() => openSheet(({ close }) => <BornSheet close={close} />)}
         />
       </div>
-      <div class="gh">Agents</div>
+      <div class="gh">Your own assistant</div>
       <div class="group">
-        <Li icon="bolt" tint="#8d6bff" title="Connect your own agent" href="/connect" />
+        <Assistant />
+        <Connections />
+        <Li icon="info" tint="#8e8e93" title="How to connect it" href="/connect" />
       </div>
       <div class="gh">Privacy</div>
       <div class="group">

@@ -1,11 +1,13 @@
 /* A playlist as text to take elsewhere. Used by the page and by the agent's tools.
    The Spotify form was worked out by test on 15 December 2026: naming the exact number, asking for no additions and the
    original versions, and separating songs with "; " gave 68 of 69 and 61 of 61 songs in order. Without the space, nothing. */
-const clean = s =>
-  String(s)
-    .replace(/\s*[\(\[][^)\]]*(?:remaster|version|feat|ft\.|with |edit|mono|stereo)[^)\]]*[\)\]]/gi, '')
-    .replace(/[;\n]/g, ',')
-    .trim();
+import { recordings } from './model.js';
+const ONE = s => String(s).replace(/[;\n]/g, ',').trim(),
+  /* What every issue of a recording may say goes: a remaster, a guest, mono. What tells the recording stays, "(1981 Version)", "(Live)",
+     or another one is taken in its place. */
+  clean = s =>
+    ONE(String(s).replace(/\s*[([]([^)\]]*)[)\]]/g, (all, x) => (LABEL.test(x) && !recordings(all).length ? '' : all))),
+  LABEL = /remaster|version|\bfeat\b|\bft\b|\bwith |edit\b|\bmono\b|\bstereo\b/i;
 export function exportText(d, kind = 'text', limit = 2000) {
   const L = d.songs.filter(s => !(d.marks?.[s.id]?.v < 0));
   if (kind === 'csv')
@@ -33,8 +35,9 @@ export function exportText(d, kind = 'text', limit = 2000) {
         .join('\n')}`,
     ];
   /* Spotify writes a note under every song. Left alone it writes about the order it was given: "stays in its specified second slot". */
-  const head = n =>
-    `Create a playlist called "${clean(d.title).replace(/"/g, "'")}" with exactly these ${n} songs in this exact order. Add none, swap none, reorder none. Use the original studio versions by the named artists, not covers, live or remixed versions. In each song's note write about the music: its sound, its story or its year. Never mention this request, the order or the version. `;
+  const told = L.some(s => recordings(s.s[1]).length),
+    head = n =>
+      `Create a playlist called "${clean(d.title).replace(/"/g, "'")}" with exactly these ${n} songs in this exact order. Add none, swap none, reorder none. Use the original studio versions by the named artists, not covers, live or remixed versions${told ? ', except where a title names its version' : ''}. In each song's note write about the music: its sound, its story or its year. Never mention this request, the order or the version. `;
   const items = L.map(s => `${clean(s.s[2].split(', ').slice(0, 2).join(' and '))} - ${clean(s.s[1])}`),
     out = [];
   let cur = [];

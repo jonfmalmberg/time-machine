@@ -41,7 +41,7 @@ Start with [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for how it works, and 
 
 ## Connect an assistant
 
-The connector's address is the site's own with `/mcp` at the end. It speaks the Model Context Protocol and needs no sign-in. The tools are described in [`src/worker/mcp.js`](src/worker/mcp.js).
+The connector's address is the site's own with `/mcp` at the end. It speaks the Model Context Protocol. It works without an account; signed in, it puts playlists into the person's list and finds the ones they have. The tools are described in [`src/worker/mcp.js`](src/worker/mcp.js).
 
 ## Sources
 

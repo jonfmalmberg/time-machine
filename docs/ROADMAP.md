@@ -35,8 +35,8 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 3.2 **Judge it by ear.** Every song plays where it stands. Keep it or take it out, and say why if you like.
 - [x] 3.3 **Listen through.** One song at a time, full screen, with two buttons.
 - [x] 3.4 **Send it back.** The agent reads the verdicts and the message, replaces what was turned down and answers with a new version. The kept songs stay.
-- [x] 3.5 **Connect your own agent.** Claude, or any assistant that takes connectors, can search the library, start a playlist, wait for your verdicts, change it and export it. The address is on the Connect page.
-- [x] 3.6 **The playlist inside the chat.** Where an assistant can show it, the same player appears in the conversation, with the same buttons.
+- [x] 3.5 **Connect your own agent.** Claude, or any assistant that takes connectors, can search the library, start a playlist, wait for your verdicts, change it and export it. It works without an account; signed in once, it puts every playlist into your list by itself and finds the ones you have.
+- [x] 3.6 **The playlist inside the chat.** Where an assistant can show it, the same player appears in the conversation: play, keep or take out, drag songs and sections, add, rename, and send it back.
 - [x] 3.7 **Songs the library lacks.** An agent or a visitor can ask for one. It waits in Admin for the owner's yes.
 - [x] 3.8 **A life in songs.** Places and years set by pointing and dragging, any town on earth, former names included, then made into a playlist.
 - [x] 3.9 **Take it anywhere.** One song a line for TuneMyMusic, which builds the same list in Spotify, Apple Music or YouTube Music; a text for Spotify's own AI; or a CSV file.
@@ -50,6 +50,11 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 3.17 **Or say what it is for.** A mood, an occasion, a subject or a sound: a dinner that turns into dancing, new Christmas songs, songs about rain. The list gets sections in the order they play, and draws on the whole world.
 - [x] 3.18 **Change it by hand.** Drag songs and sections, add and remove, rename, put in order by year, or ask the agent for the best flow of the songs that are there.
 - [ ] 3.19 **More thinking.** The site's agent has a free allowance of about 20 playlists a day on the live site, and a few on the test site. Your own Claude, connected, is not limited by it. If the site grows, a paid plan at 5 US dollars a month would allow more, at about 11 US cents for every further 30 playlists.
+- [x] 3.20 **Private until you share it.** A playlist opens for its maker alone. Under Share it can be opened to others, to listen or to work on it. They never see what you asked for or what was said.
+- [x] 3.21 **Ask your own assistant from here.** Choose who makes a playlist. The list opens here at once and fills while your assistant works: a chat opens with your request in it, or, once set up, Claude starts by itself.
+- [x] 3.22 **The right recording.** "(1981 Version)" or "(Live)" after a title means that recording. When nobody has it, you are told instead of getting another one.
+- [ ] 3.23 **Straight into the chat.** What you send back should reach the very chat the playlist was made in, by itself. The standard for it exists since this autumn; Claude's apps do not take part yet. Look again in March 2027.
+- [-] 3.24 **Dictation.** The microphone on a phone's keyboard already works in every field.
 
 ## 4. The library
 
@@ -81,7 +86,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 
 - [x] 6.1 **Overview.** Visits, how many played something, how many made a playlist, and where and when they listened, against the period before. Your own visits are left out unless you ask for them.
 - [x] 6.2 **People.** Accounts, when they were last seen, and how much they have heard as a number only.
-- [x] 6.3 **Songs.** Songs asked for, mistakes reported, what listeners kept and turned down, and how complete the library is.
+- [x] 6.3 **Inbox and library.** What agents ran into, songs asked for and mistakes reported wait in one place. Beside it, what listeners kept and turned down, and how complete the library is.
 - [x] 6.4 **Review.** Each round of work, item by item, with your mark and comment.
 - [x] 6.5 **Plan.** This file.
 - [-] 6.6 **Ideas, tester issues and voting.** Three lists for one job. What people ask for arrives as songs, mistakes and verdicts; the plan is here.
@@ -92,7 +97,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 7.1 **Fast.** The page is about 132 KB of script. The library is 7,900 small files, and a screen loads only what it shows.
 - [x] 7.2 **Free.** Everything runs on free plans without a payment card, so no bill is possible. The site counts the model time it uses and stops before the day's allowance does; the agent then works by rule.
 - [x] 7.3 **One command for all checks.** `python3 tests/run.py`: the data, the tree, the engine, the server, every screen in a real browser on a phone and a desktop, and who may read what in the database.
-- [x] 7.4 **People's data stays private.** What someone heard, loved and made can be read by them alone. The usage counts have no names and can be read by the owner alone.
+- [x] 7.4 **People's data stays private.** What someone heard, loved and made can be read by them alone, and a playlist opens for nobody else until it is shared. The usage counts have no names and can be read by the owner alone.
 - [x] 7.5 **Nothing sleeps.** A daily question keeps the accounts databases from being paused for want of use.
 - [ ] 7.6 **What a new version does to an open page.** A page left open while the site changes loads itself again when it next needs a file. Built on 23 December; to be watched at the next release.
 - [x] 7.7 **Three shapes of screen.** A computer, a phone, and a phone on its side, each with a layout of its own.

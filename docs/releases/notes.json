@@ -1,6 +1,70 @@
 {
  "rounds": [
   {
+   "id": "2026-12-24",
+   "date": "2026-12-24",
+   "title": "Your own assistant, private playlists, and editing in the chat",
+   "note": "",
+   "items": [
+    {
+     "id": "account",
+     "asked": "It is confusing how I can edit a playlist in the chat app, but until I open it in a web browser signed in it doesn't add to my account.",
+     "did": "The connector now offers a sign-in. The first time Claude has made a playlist it asks whether you want it in your account; say yes once, and every playlist made or changed in a chat is in your list here by itself. Claude can also find the ones you have, by name. In Settings you see who is connected and can end it.",
+     "test": "In a chat, ask Claude to put a playlist into your account, and sign in when it asks. Then look under Playlists on your phone.",
+     "href": "/settings"
+    },
+    {
+     "id": "private",
+     "asked": "A private and public playlist toggle would be ideal.",
+     "did": "New playlists are private. Under Share you choose: only you, others can listen, or others can work on it. Nobody else ever sees what you asked for or what was said about it, and you can leave out the notes under the songs. Playlists from before today stay open to whoever has the link until you choose.",
+     "test": "Share a playlist to listen, and open the link in a private window.",
+     "href": "/playlists"
+    },
+    {
+     "id": "edit-chat",
+     "asked": "The tool in the chat app does not have the manual edit functionality we just built.",
+     "did": "The player in the chat has it now, the very same: drag songs, add and take out, rename and move sections, put in order by year. It opens on the whole screen for that. When you send the list back there, Claude hears of it in the same chat and knows that you changed it by hand.",
+     "test": "In a chat with a playlist in it, press Edit.",
+     "href": ""
+    },
+    {
+     "id": "ask",
+     "asked": "Can we create a button that opens a new chat with a template instruction filled in?",
+     "did": "Yes. When you ask for a playlist you choose who makes it: this site, or your assistant. The list opens here at once, and a button opens Claude, ChatGPT or Le Chat with your request filled in; you press send there and the songs appear here. A second button copies the message instead. Which assistant it is, and whether its app or the browser opens, is in Settings.",
+     "test": "New playlist, Made by Claude.",
+     "href": "/new"
+    },
+    {
+     "id": "by-itself",
+     "asked": "It would be really useful if messages in the app went direct to the user's agent.",
+     "did": "Claude can now start by itself, without a chat. You set up a task at Claude once, about two minutes, and paste its address and token in Settings. After that a playlist you ask Claude for, and each one you send back, starts a run, and the list fills while you watch. Its runs are listed under the task, not among your chats. Reaching the very chat a playlist was made in has to wait: Claude's apps do not take part in the new standard for that yet. It is in the plan.",
+     "test": "Settings, Start Claude without a chat. The steps are there, with the instructions to copy.",
+     "href": "/settings"
+    },
+    {
+     "id": "recording",
+     "asked": "Adding Gould's Aria “(1981 Version)” by name matched his much faster 1950s take. The text export leaves “(1981 Version)” off.",
+     "did": "A recording named in brackets is the one that is taken: the 1981 Aria, a live version, Taylor's own. When nobody has it, the agent is told so instead of getting another one, and it is shown what each name led to. The export keeps the name of the recording.",
+     "test": "",
+     "href": ""
+    },
+    {
+     "id": "place",
+     "asked": "If one edit removes a song and adds its replacement “after” it, the new song lands at the end of the section.",
+     "did": "The new song stands where the old one stood. If a place cannot be found, the agent is told where the song went.",
+     "test": "",
+     "href": ""
+    },
+    {
+     "id": "problems",
+     "asked": "It may be a good idea to instruct and allow the agent to report these issues direct to the app.",
+     "did": "Agents have a tool for it and are asked to use it. What they report waits in Admin, in a new Inbox, beside the songs asked for and the mistakes reported. I read it at the start of each session and act on what is worth it.",
+     "test": "",
+     "href": "/admin/inbox"
+    }
+   ]
+  },
+  {
    "id": "2026-12-23g",
    "date": "2026-12-23",
    "title": "The right artist, the known song first, and no more lockouts",

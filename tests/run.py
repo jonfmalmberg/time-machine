@@ -27,6 +27,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from serve import runner  # noqa: E402
+from tests.stand.accounts import Accounts, have  # noqa: E402
 
 PY = sys.executable
 
@@ -81,11 +82,20 @@ def main():
 
 
 def served(run):
-    """The checks that need the site running: it is started here on a free port and stopped again."""
+    """The checks that need the site running: it is started here on a free port and stopped again, with an accounts database of its own
+    (tests/stand/accounts.py), so no check writes into a real one."""
     port = free_port()
     address = f'http://localhost:{port}'
+    people = Accounts() if have() else None
+    if not people:
+        print('     no Postgres on this computer: the checks of accounts are left out')
+    database = people.address if people else 'http://127.0.0.1:9'
     site = subprocess.Popen(
-        runner(port), cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True
+        runner(port, (database, 'test')),
+        cwd=ROOT,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+        start_new_session=True,
     )
     try:
         for _ in range(90):
@@ -94,10 +104,13 @@ def served(run):
                 break
             except OSError:
                 time.sleep(1)
-        run('worker', [PY, 'tests/worker.py', address])
-        run('app', [PY, 'tests/app.py', address])
+        more = [database] if people else []
+        run('worker', [PY, 'tests/worker.py', address, *more])
+        run('app', [PY, 'tests/app.py', address, *more])
     finally:
         os.killpg(site.pid, 15)
+        if people:
+            people.stop()
 
 
 if __name__ == '__main__':

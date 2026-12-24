@@ -5,12 +5,14 @@ Read this before changing anything. The owner is Jon (GitHub `jonfmalmberg`).
 **The purpose:** spin the globe, pick a year, and hear it; ask for a playlist for someone, judge it by ear, and send it back until it is right. Work that serves none of the three (exploring by place and time, making a playlist with an agent, understanding where music came from) does not belong.
 
 ## Start here
-1. `docs/vision/`: dated records of what the owner wants and why. Read the newest, `2026-12-23-listen-and-agent.md`. Their text is not rewritten; a change of direction is a new file, and an error gets a dated correction inline.
+1. `docs/vision/`: dated records of what the owner wants and why. Read the two newest: `2026-12-23-listen-and-agent.md` for the purpose, `2026-12-24-whole-songs-and-own-assistant.md` for what he asked since. Their text is not rewritten; a change of direction is a new file, and an error gets a dated correction inline.
 2. `docs/ROADMAP.md`: the plan. Admin, Plan is drawn from it, so keep the form `- [x] 1.2 **Title.** Detail.` (x done, ~ partly, blank to do, - dropped).
 3. `docs/ARCHITECTURE.md`: how it is built, for the owner. Change it in the same commit as the shape it describes.
 4. `docs/DECISIONS.md`: standing choices with their reasons. Add an entry when later work will depend on a choice. If you cannot say why something is as it is, find out or write that it is not known.
 5. `docs/PRINCIPLES.md`: how to judge when no rule covers it.
 6. `docs/WORKLOG.md`: an entry at the end of every session: what was done, what is untested.
+
+Then read what waits in Admin, Inbox, in both databases (`problems`, `reports`, `suggestions` with status `open`): what agents ran into, mistakes, songs asked for. Act on what is worth it and settle each one.
 
 ## Commands
 - `python3 serve.py` runs the site on this computer and rebuilds on every change.
@@ -30,6 +32,8 @@ Read this before changing anything. The owner is Jon (GitHub `jonfmalmberg`).
 - What people stored in the live database is never deleted or rewritten without the owner's explicit yes. Changes there only add.
 - Every table: `revoke all`, row-level security on, and only the grants the site uses. `db/test.sh` proves it.
 - Nobody but the owner can read usage; nobody but the person can read what they heard, loved or made.
+- A playlist opens for whoever holds its key, and for others as far as its maker has shared it. Every way into a room goes through `ask` in `src/worker/room.js`; nothing hands out the key, the request or the conversation to anyone else.
+- A check never writes into the dev or live database: `tests/run.py` starts one of its own (`tests/stand/accounts.py`).
 - Only publishable keys in the repository. Free plans, no payment card.
 - Call them "dev database" and "live database".
 

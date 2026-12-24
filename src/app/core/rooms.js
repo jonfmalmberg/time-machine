@@ -1,21 +1,54 @@
-/* Playlists live in rooms on the server. This keeps one open: the first copy, then every change as it happens. */
+/* Playlists live in rooms on the server. This keeps one open: the first copy, then every change as it happens.
+   Each has a key, which only its maker holds: on this device, and in the maker's account. Without it a playlist opens as far as the maker
+   has shared it (worker/room.js). */
 import { signal } from '@preact/signals';
 import { song } from '../../shared/model.js';
 import { keep } from './data.js';
 import { remember, rooms, toast } from './store.js';
 import { user, sb } from './account.js';
 import { track } from './track.js';
+export const LISTENS = 1,
+  EDITS = 2,
+  MADE = 3; // what `may` in a playlist says
+export const keyOf = id => rooms.value.find(r => r.id === id)?.k || '';
+/* The address that opens everything, for the maker's own use, and the one for others. */
+export const roomUrl = (id, mine) => `${location.origin}/p/${id}${mine && keyOf(id) ? '#' + keyOf(id) : ''}`;
+/* A link from an agent carries the key behind a #. It is put away and taken out of the address, so an address copied from here gives
+   away no more than the maker has shared. */
+export function takeKey(id) {
+  const k = /^#([A-Za-z0-9]{16})$/.exec(location.hash)?.[1];
+  if (!k) return;
+  history.replaceState(history.state, '', location.pathname + location.search);
+  if (k !== keyOf(id)) remember({ id, k });
+}
 const api = async (path, method = 'GET', body) => {
-  const r = await fetch('/api/rooms' + path, {
-    method,
-    headers: body ? { 'Content-Type': 'application/json' } : {},
-    body: body ? JSON.stringify(body) : undefined,
-  });
+  const k = keyOf(path.split('/')[1]),
+    r = await fetch('/api/rooms' + path, {
+      method,
+      headers: { ...(body ? { 'Content-Type': 'application/json' } : {}), ...(k ? { 'X-Key': k } : {}) },
+      body: body ? JSON.stringify(body) : undefined,
+    });
   const j = await r.json().catch(() => ({}));
   if (!r.ok) throw Object.assign(new Error(j.error || 'That did not work. Try again.'), { status: r.status });
   return j;
 };
 export const songsOf = d => d.songs.map(x => keep(song(x.s)));
+/* A line of the account's list of playlists. The key is left out when it is not known here, so the one that is kept there stays. */
+const line = r => ({
+  room: r.id,
+  title: (r.title || 'Playlist').slice(0, 80),
+  for_whom: r.for?.slice(0, 60) || null,
+  art: (r.art || []).slice(0, 4),
+  n: r.n || 0,
+  ...(r.k ? { key: r.k } : {}),
+  updated_at: new Date(r.at || Date.now()).toISOString(),
+});
+const mark = () => user.value.id.slice(0, 8);
+const save = L => {
+  /* rows of one call have the same columns */
+  for (const some of [L.filter(r => r.k), L.filter(r => !r.k)])
+    if (some.length) sb.upsert('playlists', some.map(line), 'user_id,room').catch(() => {});
+};
 const note = d => {
   remember({
     id: d.id,
@@ -29,30 +62,16 @@ const note = d => {
       .slice(0, 4),
     state: d.state,
     rev: d.rev,
+    may: d.may,
+    ...(user.value ? { acc: mark() } : {}),
   });
-  if (user.value)
-    sb.upsert(
-      'playlists',
-      [
-        {
-          room: d.id,
-          title: d.title.slice(0, 80),
-          for_whom: d.for?.slice(0, 60) || null,
-          art: d.songs
-            .map(s => s.s[6])
-            .filter(Boolean)
-            .slice(0, 4),
-          n: d.songs.length,
-          updated_at: new Date().toISOString(),
-        },
-      ],
-      'user_id,room',
-    ).catch(() => {});
+  if (user.value) save([rooms.value[0]]);
 };
 export async function create(req) {
   const r = await api('', 'POST', req);
+  remember({ id: r.id, k: r.key });
   note(r.doc);
-  track('cook', { n: String(req.text || req.title || '').length, k: req.kind || 'ask' });
+  track('cook', { n: String(req.text || req.title || '').length, k: req.agent ? 'own' : req.kind || 'ask' });
   return r;
 }
 export class Live {
@@ -60,6 +79,7 @@ export class Live {
     this.id = id;
     this.doc = signal(null);
     this.gone = signal(false);
+    this.shut = signal(false); // private, and the key is not here
     this.dead = false;
     this.wait = 800;
     this.first();
@@ -70,23 +90,42 @@ export class Live {
       this.set(await api('/' + this.id));
     } catch (e) {
       if (e.status === 404) this.gone.value = true;
+      if (e.status !== 403) return;
+      /* perhaps the account has the key */
+      const k = keyOf(this.id);
+      await pullRooms();
+      if (keyOf(this.id) !== k) this.again();
+      else this.shut.value = true;
     }
+  }
+  /* The same playlist with another key than before. */
+  again() {
+    this.shut.value = false;
+    this.first();
+    this.hello();
+  }
+  hello() {
+    if (this.ws?.readyState === 1) this.ws.send(JSON.stringify({ t: 'hello', k: keyOf(this.id) }));
   }
   set(d) {
     if (this.doc.value && d.v < this.doc.value.v) return;
     this.doc.value = d;
+    this.shut.value = false;
     clearTimeout(this.nt);
     this.nt = setTimeout(() => note(d), 400);
   }
   open() {
     if (this.dead) return;
     try {
-      const w = (this.ws = new WebSocket(location.origin.replace(/^http/, 'ws') + `/api/rooms/${this.id}/live`));
+      const w = (this.ws = new WebSocket(location.origin.replace(/^http/, 'ws') + `/api/rooms/${this.id}/live?hello`));
+      w.onopen = () => this.hello();
       w.onmessage = e => {
         if (e.data === 'pong') return;
         const m = JSON.parse(e.data);
         if (m.t === 'doc') this.set(m.doc);
         else if (m.t === 'gone') this.gone.value = true;
+        else if (m.t === 'shut' && this.doc.value)
+          this.first(); // closed to others just now
         else if (m.t === 'mark' && this.doc.value) {
           const M = { ...this.doc.value.marks };
           m.m ? (M[m.id] = m.m) : delete M[m.id];
@@ -162,35 +201,72 @@ export class Live {
   edit(e) {
     return api(`/${this.id}/edit`, 'POST', e).catch(x => toast(x.message));
   }
-  hand(to) {
-    return api(`/${this.id}/hand`, 'POST', { to }).catch(x => toast(x.message));
+  hand(to, name) {
+    return api(`/${this.id}/hand`, 'POST', { to, name }).catch(x => toast(x.message));
+  }
+  /* Who else may open it: {open: '', 'listen' or 'edit', bare: without the notes}. One from before keys gets its key now. */
+  async share(s) {
+    try {
+      const r = await api(`/${this.id}/share`, 'POST', s);
+      if (r.key && r.key !== keyOf(this.id)) {
+        remember({ id: this.id, k: r.key });
+        if (user.value) save([rooms.value[0]]);
+        this.hello();
+      }
+      track('share', { k: r.open || 'none' });
+      return r;
+    } catch (x) {
+      toast(x.message);
+    }
   }
 }
-export const wipe = async id => {
-  await api('/' + id, 'DELETE');
+const drop = id => {
   rooms.value = rooms.value.filter(r => r.id !== id);
   if (user.value) sb.remove('playlists', `room=eq.${id}`).catch(() => {});
 };
+/* Deleted for everyone, or, by someone who did not make it, only taken off their own list. */
+export const wipe = async (id, mine = true) => {
+  if (mine) await api('/' + id, 'DELETE');
+  drop(id);
+};
 export const editRoom = (id, e) => api(`/${id}/edit`, 'POST', e);
-/* Playlists saved on another device, once signed in. */
-export async function pullRooms() {
-  if (!user.value) return;
-  try {
-    const R = await sb.select(
-        'playlists',
-        'select=room,title,for_whom,art,n,updated_at&order=updated_at.desc&limit=200',
-      ),
-      have = new Set(rooms.value.map(r => r.id));
-    const add = (R || [])
-      .filter(r => !have.has(r.room))
-      .map(r => ({
-        id: r.room,
-        title: r.title,
-        for: r.for_whom || '',
-        art: r.art || [],
-        n: r.n,
-        at: +new Date(r.updated_at),
-      }));
-    if (add.length) rooms.value = [...rooms.value, ...add].sort((a, b) => b.at - a.at);
-  } catch (e) {}
+/* The account's list and this device's become one. What is only here goes to the account; what was in the account and is not there any more
+   was taken off on another device. */
+let pulling = null;
+export function pullRooms() {
+  if (!user.value) return Promise.resolve();
+  pulling ||= (async () => {
+    try {
+      const R = await sb.select(
+          'playlists',
+          'select=room,key,title,for_whom,art,n,updated_at&order=updated_at.desc&limit=500',
+        ),
+        here = new Map(rooms.value.map(r => [r.id, r])),
+        there = new Set((R || []).map(r => r.room)),
+        acc = mark(),
+        news = (R || []).map(r => {
+          const o = here.get(r.room),
+            at = +new Date(r.updated_at);
+          return {
+            ...o,
+            ...(o && o.at >= at
+              ? {}
+              : { id: r.room, title: r.title, for: r.for_whom || '', art: r.art || [], n: r.n, at }),
+            k: r.key || o?.k || '',
+            acc,
+          };
+        }),
+        only = rooms.value.filter(r => !there.has(r.id) && r.acc !== acc && r.title);
+      rooms.value = [...news, ...only.map(r => ({ ...r, acc }))].sort((a, b) => b.at - a.at).slice(0, 500);
+      if (only.length) save(only);
+    } catch (e) {
+    } finally {
+      pulling = null;
+    }
+  })();
+  return pulling;
 }
+/* What an agent made in the meantime is in the list as soon as the page is looked at again. */
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible') pullRooms();
+});

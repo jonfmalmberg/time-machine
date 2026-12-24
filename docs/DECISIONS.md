@@ -2,6 +2,44 @@
 
 The lead's standing choices: what was decided, why, and what is not known. Newest first. An entry is changed by adding a dated line to it, not by rewriting it. Day-to-day events are in [`WORKLOG.md`](WORKLOG.md); this file is for choices that later work depends on, so that any of them can be defended from its reasoning.
 
+## 24 December 2026: the listener's own assistant
+
+The owner made playlists with Claude through the connector and wrote down what got in the way (23 December, 23:38). His words are in `releases/notes.json`, round 2026-12-24.
+
+### D131. Which recording is meant
+- **Choice:** a title may name a recording: "(1981 Version)", "(Live)", "- Acoustic". The library's song is taken when it says the same, else a catalogue is asked for that very recording. When nobody has it, an outside agent is told so, with the id of the one that is here, and nothing is put in. A listener or the site's own agent gets the other recording, and is told. What every issue of one recording may say (a remaster, a guest, mono, "album version") does not count.
+- **Why (owner's agent):** Gould's Aria of 1981, asked for by name, became the one of the 1950s without a word. The text to take elsewhere dropped "(1981 Version)" as well, so the mistake would have been made a second time there.
+- **And:** a song put "after" one that the same edit takes out stands in its place, songs named by an agent are read back to it, and everything is looked up before anything is changed.
+
+### D132. A playlist has a key, and is private until it is shared
+- **Choice:** whoever makes a playlist gets its key, 16 characters nobody can guess. It is kept on the device and in the account, and travels behind the `#` of the link an assistant gives, which no server sees in an address. Without the key a playlist is closed, or open to listen, or open to work on, as the maker has set under Share. What was asked for and what was said is never shown to anyone else.
+- **Why a key and not the account:** it works for people without an account, it lets an assistant in without giving it more than this one playlist, and a link opened in another browser on the same phone still opens (the app on the Home Screen and the browser do not share a sign-in).
+- **Why private at first (owner):** people and their agents write private things into descriptions.
+- **Playlists from before** have no key: whoever has the address can do everything, as when they were made. Their maker can close them under Share, which gives them a key.
+
+### D133. An assistant signs in, once, and only for playlists
+- **Choice:** the connector works without an account. Two of its tools need one, `keep_playlist` and `my_playlists`, and calling them makes the assistant ask its person to sign in. From then on every playlist the assistant starts or changes is in the person's list by itself. The sign-in is a small one of our own (`worker/connect.js`, OAuth 2.1 as the protocol asks for it), and the database keeps only hashes of its keys (`db/016`).
+- **Why our own and not the accounts service's:** that one hands out a key that can do whatever the person can, their e-mail address inside, and in the owner's case the keys to Admin. Ours can find, open and keep playlists and nothing else. It also needs no switch in the dashboard of either project.
+- **Why not sign in at the start:** the playlist comes first. Nobody has to have an account to try it.
+- **How long:** a key lasts a day and is renewed by itself; a connection that is not used for 180 days ends. The person can end it in Settings.
+
+### D134. Asking Claude from the app
+- **Choice:** under "New playlist" the person says who makes it, this site or their own assistant. The playlist exists here from the first moment and waits. Either a new chat opens with the message filled in, or, once a task has been set up at Claude, its run starts by itself, for a new list and each time one is sent back.
+- **Why not events:** the protocol has had a way for a server to push news to an assistant since autumn 2026 ("MCP events"). Claude's apps do not take events from connectors yet; only ChatGPT's work chats and a test version of Claude Code do. When they do, this is the way to reach the very chat a playlist was made in (roadmap 3.23).
+- **The task's address and token** stay on the person's device. A page may not call Claude's address itself, so our server passes the call on; it can reach only that kind of address and writes nothing down.
+- **Not known:** how long a run takes to start. The owner sets his up himself, because the token is shown only to him.
+
+### D135. One editor, in the app and in the chat
+- **Choice:** the list is changed by hand with the same piece of code in both places (`shared/editor.jsx`), given each place's own signs, menus and player. In a chat it asks for the whole screen, because on a phone the chat keeps every upward stroke of the finger for itself.
+- **Why (owner):** what he could do in the app he could not do in the chat.
+
+### D136. Agents say what went wrong
+- **Choice:** a tool `report_problem`, and a line in the guide that asks for it. The reports are in Admin, Inbox, beside songs asked for and mistakes found; the lead reads the open ones at the start of a session and settles them. Addresses of playlists and of people are taken out before anything is stored, and agents are told not to write about the listener.
+- **Why (owner):** his agents found faults nobody else had seen, and he had to carry them over by hand.
+
+### D137. No dictation of our own
+- **Choice (owner):** the keyboard of a phone has a microphone, which works in every field here.
+
 ## 23 December 2026, later the same day: finishing it with the owner
 
 He used the test site on his phone all day and wrote what he met. The rounds are in `releases/notes.json`, his words in the vision file and in Admin, Review.

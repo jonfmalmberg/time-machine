@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """The app in a real browser, on a phone and on a desktop. Needs Python Playwright with Chromium, and the site running.
 
-python3 tests/app.py [address]      default http://localhost:8787"""
+python3 tests/app.py [address] [accounts]      default http://localhost:8787
 
-import io, os, re, sys, time, wave
+`accounts` is the stand-in for the accounts database the site was started with (tests/stand/accounts.py); without it nobody is signed in."""
+
+import io, json, os, re, sys, time, urllib.parse, wave
 from playwright.sync_api import sync_playwright, expect
 
 B = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8787').rstrip('/')
+DB = sys.argv[2] if len(sys.argv) > 2 else ''
+OWNER, MEMBER = ('00000000-0000-0000-0000-00000000000' + x for x in 'ab')
+HERE = os.path.dirname(os.path.abspath(__file__))
 n = bad = 0
 
 
@@ -64,6 +69,7 @@ with sync_playwright() as pw:
             '--enable-unsafe-swiftshader',
             '--ignore-gpu-blocklist',
             '--autoplay-policy=no-user-gesture-required',
+            '--disable-features=LocalNetworkAccessChecks,LocalNetworkAccessChecksWarn',  # the chat below is another address than this one
         ]
     )
 
@@ -86,6 +92,56 @@ with sync_playwright() as pw:
         )
         p.on('pageerror', lambda e: p.errs.append('PAGE ' + str(e)[:400]))
         return p
+
+    def opened(p, address, html):
+        """The page as if it stood at this address."""
+        p.route(address, lambda r: r.fulfill(body=html, content_type='text/html'))
+        p.goto(address)
+
+    def signed_in(p, who):
+        """The page finds this person signed in, and speaks to the stand-in database."""
+
+        def there(r):
+            try:
+                r.fulfill(response=r.fetch(url=re.sub(r'^https://[^/]+', DB, r.request.url)))
+            except Exception:
+                pass
+
+        p.route(re.compile(r'https://\w+\.supabase\.co/'), there)
+        p.add_init_script(
+            "localStorage.setItem('sb-wpuowfaqrkgjqavhavcj-auth-token', JSON.stringify({access_token: 'user:%s', refresh_token: 'r',"
+            " expires_at: 4e9, user: {id: '%s'}}))" % (who, who)
+        )
+        return p
+
+    api = b.new_context(ignore_https_errors=True).request  # asks the site without a page
+
+    class Room:
+        """A playlist made without a page, with the key its maker holds."""
+
+        def __init__(self, **data):
+            r = api.post(B + '/api/rooms', data=data).json()
+            self.id, self.key = r['id'], r['key']
+            self.mine = f'{B}/p/{self.id}#{self.key}'
+            self.link = f'{B}/p/{self.id}'
+            self.h = {'X-Key': self.key}
+
+        def doc(self, h=None):
+            return api.get(f'{B}/api/rooms/{self.id}', headers=self.h if h is None else h).json()
+
+        def ask(self, act, **data):
+            return api.post(f'{B}/api/rooms/{self.id}/{act}', data=data, headers=self.h).json()
+
+        def gone(self):
+            api.delete(f'{B}/api/rooms/{self.id}', headers=self.h)
+
+    def agent(tool, key='', /, **a):
+        r = api.post(
+            B + '/mcp',
+            data={'jsonrpc': '2.0', 'id': 1, 'method': 'tools/call', 'params': {'name': tool, 'arguments': a}},
+            headers={'Authorization': 'Bearer ' + key} if key else {},
+        )
+        return r.json()['result']
 
     # ---- every screen opens, has a heading, fits the width and raises no error ----
     for kind, theme, w in (
@@ -257,29 +313,31 @@ with sync_playwright() as pw:
     p.goto(B + '/playlists')
     p.wait_for_timeout(700)
     ok('it is listed', room.split('/p/')[1] in p.content())
-    p.context.request.delete(room.replace('/p/', '/api/rooms/'))
+    k = p.evaluate("JSON.parse(localStorage.getItem('wmtm.rooms'))[0].k")
+    ok(
+        'its key is on this device, and nobody else can open it',
+        api.get(room.replace('/p/', '/api/rooms/')).status == 403 and len(k) == 16,
+        k,
+    )
+    api.delete(room.replace('/p/', '/api/rooms/'), headers={'X-Key': k})
     # ---- a playlist changed by hand: order, sections, songs ----
     for kind in ('phone', 'desk'):
-        r = p.context.request.post(
-            B + '/api/rooms',
-            data={
-                'kind': 'paste',
-                'title': 'By hand',
-                'chapters': [
-                    {'title': 'First', 'songs': ['A-ha - Take On Me', 'Queen - Radio Ga Ga', 'Toto - Africa']},
-                    {'title': 'Second', 'songs': ['Madonna - La Isla Bonita', 'Prince - Kiss']},
-                ],
-            },
-        ).json()
-        room = f'{B}/p/{r["id"]}'
+        R = Room(
+            kind='paste',
+            title='By hand',
+            chapters=[
+                {'title': 'First', 'songs': ['A-ha - Take On Me', 'Queen - Radio Ga Ga', 'Toto - Africa']},
+                {'title': 'Second', 'songs': ['Madonna - La Isla Bonita', 'Prince - Kiss']},
+            ],
+        )
         q = device(kind)
-        q.goto(room)
+        q.goto(R.mine)
         q.get_by_role('button', name='Edit', exact=True).click()
         q.wait_for_selector('.edr')
         names = lambda: q.evaluate(
             "[...document.querySelectorAll('.ed [data-k]')].filter(n => n.dataset.k[0] !== 'a').map(n => n.querySelector('input')?.value || n.querySelector('.tt').innerText)"
         )
-        doc = lambda: p.context.request.get(f'{B}/api/rooms/{r["id"]}').json()
+        doc = R.doc
         kept = lambda: [
             x
             for c in doc()['chapters']
@@ -323,7 +381,7 @@ with sync_playwright() as pw:
         Object.defineProperty(window, 'visualViewport', {value: v, configurable: true});
         window.keyboard = (h, top) => { v.height = innerHeight - h; v.offsetTop = top; v.dispatchEvent(new Event('resize')); }; })()"""
     )
-    q.goto(room)
+    q.goto(R.mine)
     q.wait_for_selector('.jr')
     q.wait_for_timeout(600)
     q.locator('[aria-label=More]').first.click()
@@ -343,18 +401,239 @@ with sync_playwright() as pw:
         q.evaluate("[...document.querySelectorAll('.menu > *')].every(n => n.tagName === 'HR' || n.innerText.trim())"),
     )
     q.context.close()
-    p.context.request.delete(room.replace('/p/', '/api/rooms/'))
+    R.gone()
+    # ---- private, shared, and private again ----
+    R = Room(kind='paste', title='Ours', songs=['ABBA - Dancing Queen', 'Toto - Africa', 'Nena - 99 Luftballons'])
+    q, v = device('phone'), device('phone')
+    q.goto(R.mine)
+    q.wait_for_selector('.jr')
+    ok('the key leaves the address once it is read', q.url == R.link, q.url)
+    v.goto(R.link)
+    v.wait_for_selector('.empty')
+    ok('a stranger is told it is private', 'This playlist is private' in v.locator('main').inner_text(), v.url)
+    q.locator('[aria-label=Share]').click()
+    ok(
+        'it says so to its maker',
+        q.locator('.sheet [role=radio][aria-checked=true]').inner_text().startswith('Only you'),
+    )
+    q.locator('.sheet [role=radio]', has_text='Others can listen').click()
+    q.wait_for_timeout(700)
+    ok('shared to listen', R.doc()['open'] == 'listen' and q.get_by_role('button', name='Send the link').count() == 1)
+    v.reload()
+    v.wait_for_selector('.song')
+    ok(
+        'then a visitor can play it, and judge nothing',
+        v.locator('.song').count() == 3 and v.locator('.v.yes, .sendbar').count() == 0,
+    )
+    q.locator('.sheet [role=radio]', has_text='Only you').click()
+    v.wait_for_selector('.empty', timeout=9000)
+    ok("closed again it goes from the visitor's screen", 'private' in v.locator('main').inner_text())
+    ok('no errors while sharing', not q.errs and not v.errs, (q.errs, v.errs))
+    v.context.close()
+    q.context.close()
+    R.gone()
+    # ---- made by one's own assistant ----
+    q = device('phone')
+    q.goto(B + '/new')
+    q.locator('.ta').fill('Songs for a long train ride')
+    q.get_by_role('tab', name='Claude').click()
+    q.get_by_role('button', name='Ask Claude').click()
+    q.wait_for_selector('.turn')
+    go = urllib.parse.unquote(q.get_by_role('link', name='Open Claude').get_attribute('href'))
+    whole = re.search(r'/p/(\w{12}#\w{16})', go)
+    ok('a chat opens with the request and the playlist in it', whole and 'long train ride' in go, go)
+    r = agent(
+        'edit_playlist',
+        playlist=whole[1],
+        title='Rails',
+        say='Slow first.',
+        agent='Claude',
+        chapters=[{'title': 'Leaving', 'songs': [{'song': 'Toto - Africa'}, {'song': 'ABBA - Dancing Queen'}]}],
+    )
+    q.wait_for_selector('.jr', timeout=9000)
+    t = q.locator('main').inner_text()
+    ok(
+        'what the assistant writes shows by itself',
+        q.locator('.jr').count() == 2 and 'Rails' in t and 'Slow first' in t,
+        t[:200],
+    )
+    q.locator('.jr .v.no').first.click()
+    q.locator('.sendbar .sayf button').click()
+    q.wait_for_selector('.turn')
+    ok("sent back, it is the assistant's turn again", 'Sent back to Claude' in q.locator('.turn').inner_text())
+    ok('no errors with an assistant', not q.errs, q.errs)
+    q.context.close()
+    # ---- the player inside a chat: judged, changed by hand and sent back there ----
+    for kind in ('phone', 'desk'):
+        R = Room(
+            kind='paste',
+            title='In a chat',
+            chapters=[
+                {'title': 'First', 'songs': ['A-ha - Take On Me', 'Queen - Radio Ga Ga', 'Toto - Africa']},
+                {'title': 'Second', 'songs': ['Madonna - La Isla Bonita', 'Prince - Kiss']},
+            ],
+        )
+        look = api.post(
+            B + '/mcp',
+            data={
+                'jsonrpc': '2.0',
+                'id': 1,
+                'method': 'resources/read',
+                'params': {'uri': 'ui://time-machine/playlist.html'},
+            },
+        ).json()['result']['contents'][0]['text']
+        safe = lambda x: json.dumps(x).replace('</', '<\\/')
+        page = open(HERE + '/stand/chat.html', encoding='utf-8').read()
+        page = page.replace('@RESULT@', safe(agent('read_playlist', playlist=f'{R.id}#{R.key}'))).replace(
+            '@PAGE@', safe(look)
+        )
+        q = device(kind)
+        opened(q, 'http://chat.test/', page)
+        c = q.frame_locator('#f')
+        c.locator('.r').first.wait_for(timeout=9000)
+        ok(f'{kind}: the chat shows the songs', c.locator('.r').count() == 5 and c.locator('.wait').count() == 0)
+        c.locator('[aria-label="Keep Take On Me"]').click()
+        q.wait_for_timeout(700)
+        ok(
+            f'{kind}: a verdict given there is kept',
+            [m['v'] for m in R.doc()['marks'].values()] == [1],
+            R.doc()['marks'],
+        )
+        c.get_by_role('button', name='Edit').click()
+        c.locator('.edr').first.wait_for()
+        q.wait_for_timeout(400)
+        ok(f'{kind}: to change the list it takes the whole screen', q.evaluate('document.body.className') == 'whole')
+        a, z = c.locator('.grip').first.bounding_box(), c.locator('.grip').last.bounding_box()
+        q.mouse.move(a['x'] + 20, a['y'] + 30)
+        q.mouse.down()
+        q.mouse.move(a['x'] + 20, a['y'] + 80, steps=4)
+        q.mouse.move(z['x'] + 20, z['y'] + 45, steps=8)
+        q.wait_for_timeout(150)
+        q.mouse.up()
+        q.wait_for_timeout(1200)
+        ok(
+            f'{kind}: a song is dragged there',
+            R.doc()['songs'][-1]['s'][1] == 'Take On Me',
+            [x['s'][1] for x in R.doc()['songs']],
+        )
+        c.locator('.edh input').first.fill('Renamed')
+        c.locator('.edx').first.click()
+        c.locator('.edadd').first.click()
+        c.locator('.find input').fill('dancing queen')
+        c.locator('.r.add', has_text='ABBA').first.locator('.btn').click()
+        q.wait_for_timeout(900)
+        c.get_by_role('button', name='Done').click()
+        c.get_by_role('button', name='Done').click()
+        q.wait_for_timeout(700)
+        d = R.doc()
+        T = [x['s'][1] for x in d['songs']]
+        ok(
+            f'{kind}: a section is renamed, a song taken out, another put in',
+            d['chapters'][0]['title'] == 'Renamed' and 'Radio Ga Ga' not in T and 'Dancing Queen' in T and len(T) == 5,
+            (d['chapters'], T),
+        )
+        c.locator('textarea').fill('Fewer from the eighties')
+        c.get_by_role('button', name='Send back').click()
+        q.wait_for_timeout(900)
+        said = [m['params']['content'] for m in q.evaluate('log') if m.get('method') == 'ui/message']
+        told = [
+            m['params']['content'][0]['text'] for m in q.evaluate('log') if m.get('method') == 'ui/update-model-context'
+        ]
+        ok(
+            f'{kind}: it is sent back in the chat',
+            said and 'Fewer from the eighties' in json.dumps(said) and R.key not in json.dumps(said),
+            said,
+        )
+        ok(
+            f'{kind}: the agent learns that the list was changed by hand',
+            told and 'by hand' in told[-1] and R.key in told[-1],
+            told,
+        )
+        ok(f'{kind}: no errors in the chat', not q.errs, q.errs)
+        q.context.close()
+        R.gone()
+    # ---- with an account: an assistant is let in, and its playlists are there on every device ----
+    if DB:
+        back = 'https://assistant.example/back'
+        c = api.post(B + '/register', data={'client_name': 'Claude', 'redirect_uris': [back]}).json()
+        ask = {
+            'response_type': 'code',
+            'client_id': c['client_id'],
+            'redirect_uri': back,
+            'code_challenge': 'E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM',
+            'code_challenge_method': 'S256',
+            'state': 'abc',
+        }
+        q = device('phone')
+        q.goto(B + '/authorize?' + urllib.parse.urlencode(ask))
+        q.wait_for_selector('.allow h1')
+        t = q.locator('main').inner_text()
+        ok(
+            'the page says who asks, and wants a sign-in',
+            'Let Claude into' in t and 'assistant.example' in t and 'Sign in' in t,
+            t,
+        )
+        q.context.close()
+        q = signed_in(device('phone'), MEMBER)
+        q.route('https://assistant.example/**', lambda r: r.fulfill(body='back', content_type='text/html'))
+        q.goto(B + '/authorize?' + urllib.parse.urlencode(ask))
+        q.get_by_role('button', name='Allow').click()
+        q.wait_for_url('https://assistant.example/**', timeout=9000)
+        code = urllib.parse.parse_qs(urllib.parse.urlsplit(q.url).query)
+        ok('a yes brings the code back to it', code.get('state') == ['abc'] and len(code['code'][0]) == 44, q.url)
+        k = api.post(
+            B + '/token',
+            form={
+                'grant_type': 'authorization_code',
+                'code': code['code'][0],
+                'client_id': c['client_id'],
+                'redirect_uri': back,
+                'code_verifier': 'dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk',
+            },
+        ).json()
+        t = agent(
+            'start_playlist',
+            k['access_token'],
+            title='Made in a chat',
+            chapters=[{'title': 'One', 'songs': [{'song': 'Toto - Africa'}]}],
+        )['content'][0]['text']
+        q.goto(B + '/playlists')
+        row = q.locator('main').get_by_text('Made in a chat').first
+        row.wait_for(timeout=9000)
+        ok('a playlist made in a chat is in the list by itself', True)
+        row.click()
+        q.wait_for_selector('.jr')
+        ok('and opens there with everything in it', q.locator('.sendbar').count() == 1)
+        q.goto(B + '/settings')
+        q.get_by_text('Claude (assistant.example)').click()
+        q.get_by_role('button', name='End the connection').click()
+        q.wait_for_timeout(900)
+        r = api.post(
+            B + '/token',
+            form={'grant_type': 'refresh_token', 'refresh_token': k['refresh_token'], 'client_id': c['client_id']},
+        )
+        ok('the person ends the connection in Settings', r.status == 400, r.text())
+        ok('no errors with an account', not q.errs, q.errs)
+        q.context.close()
+        q = signed_in(device('phone'), OWNER)
+        agent('report_problem', kind='order', tool='edit_playlist', what='The order was lost when a song was replaced.')
+        q.goto(B + '/admin/inbox')
+        q.get_by_text('The order was lost when a song was replaced.').wait_for(timeout=9000)
+        n0 = q.locator('[aria-label=Settled]').count()
+        q.locator('[aria-label=Settled]').first.click()
+        q.wait_for_timeout(700)
+        ok('the owner settles what an agent reported', q.locator('[aria-label=Settled]').count() == n0 - 1)
+        ok('no errors in the inbox', not q.errs, q.errs)
+        q.context.close()
     # ---- a list that follows no life ----
-    r = p.context.request.post(
-        B + '/api/rooms', data={'text': 'Dinner for eight that ends with dancing', 'given': {'length': 12}}
-    ).json()
+    R = Room(text='Dinner for eight that ends with dancing', given={'length': 12})
     for _ in range(80):
-        d = p.context.request.get(f'{B}/api/rooms/{r["id"]}').json()
+        d = R.doc()
         if d['state'] == 'ready':
             break
         p.wait_for_timeout(1000)
     ok('a mood is enough for a playlist', len(d['songs']) >= 10 and d['chapters'], (d['state'], len(d['songs'])))
-    p.context.request.delete(f'{B}/api/rooms/{r["id"]}')
+    R.gone()
     # ---- long lists are folded, and opened where they stand ----
     q = device('phone')
     q.goto(B + '/library/genres')

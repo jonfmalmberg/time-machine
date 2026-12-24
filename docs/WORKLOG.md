@@ -2,6 +2,23 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-24 (the listener's own assistant; whole songs)
+
+He had made playlists with Claude through the connector the evening before and wrote down what got in the way. His words and what follows from them are in `vision/2026-12-24-whole-songs-and-own-assistant.md`; the choices are D131 to D137.
+
+**Built, 23:45 to 01:10**
+- The three faults his playlist agent had found: which recording a title means, a new song in the place of the one it replaces, the name of a recording in the export.
+- Playlists have a key and are private until shared. The connector signs its person in, and playlists made in a chat are in the account by themselves. Both rest on `db/016`, which the owner allowed on the dev database at 00:33.
+- The editor of the app is also in the chat's player, which was rewritten with the same parts.
+- Asking one's own assistant from the app: a chat opened with the request in it, or a task at Claude that our server starts.
+- Agents report what went wrong (`db/015`); Admin has an Inbox.
+- The checks run against a throwaway accounts database with the real rules in it. They had never touched the live one, but a local copy of the site asked the live address until tonight.
+
+**Untested**
+- The sign-in from a real chat, and a run started at Claude: both need the owner's account.
+- The chat's player inside Claude itself; it was tried in a stand-in for a chat, on a phone and a desktop.
+- The site's own agent with its model: the allowance is still locked (D129), so its lists are made by rule until about noon.
+
 ## 2026-12-23 (the second version)
 
 The owner asked at 00:06 for the whole roadmap to be finished in one go, with a free hand in code and data and a checkpoint in git, and wrote to the lead through the day while using the test site on his phone. His words are in `vision/2026-12-23-listen-and-agent.md` and, item by item, in Admin, Review. The first version is the branch `checkpoint/2026-12-23`; the live site still shows it.

@@ -23,6 +23,7 @@ The scripts are numbered in the order they were written. They are run in this or
 | 12 | `TM_FRESH=1 20_integrate.py` | everything above | writes `data/media/`, new songs, artists, years and styles. Without `TM_FRESH` the songs of the last run stay in |
 | 13 | `29_homes.py`, `16_deezer_songs.py quiet_need.json`, then 12 again | Wikidata, Deezer | where the artists are from who still have no country; sound for classics that no artist's list brought |
 | 14 | `25_whole_songs.py ask`, then `write` | YouTube | which videos are still there and may be shown on another site, the best known songs first |
+| | `36_spotify.py ask`, then `write` | ListenBrainz | the number at Spotify of songs that have none |
 | 15 | `27_famous_songs.py 8 missing.json` once more, then `add_songs.py missing.json --write` | Wikidata | how many of those famous songs are here now, and the ones that are not |
 | 16 | `add_artists.py LIST --write` | Deezer, MusicBrainz | artists named by hand for countries and genres that stay thin, with their best known songs. A line of the list is `CC: name; name` or `CC/genre: name; name`, and the songs then carry that genre |
 | 17 | `30_live_songs.py --write` | Deezer | songs that exist only from a stage, such as most of Brazil's hits of today |

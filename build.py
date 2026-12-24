@@ -36,7 +36,14 @@ def widget():
         check=True,
         capture_output=True,
     ).stdout.decode()
-    js = one('src/widget/widget.js', '--format=iife', '--target=es2022').replace('</script', '<\\/script')
+    js = one(
+        'src/widget/widget.jsx',
+        '--format=iife',
+        '--target=es2022',
+        '--jsx=automatic',
+        '--jsx-import-source=preact',
+        '--loader:.svg=text',
+    ).replace('</script', '<\\/script')
     css = one('src/widget/widget.css')
     return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Playlist</title><style>{css}</style></head><body><div id="app"><p class="wait">Getting the playlist</p></div><script>{js}</script></body></html>'
 

@@ -1,9 +1,11 @@
 /* A room is one playlist: the person it is for, its chapters and songs, what the listener thinks of each, and the
    conversation about it. The agent that comes with the site works here; an agent from outside works on it through /mcp.
-   Whoever has the playlist's address can open it, listen and mark songs. */
+   Whoever holds the playlist's key is its maker. Others who have the address may do what the maker lets them, and never see what was asked
+   or said. */
 import { DurableObject } from 'cloudflare:workers';
 import { RemoteShelf } from './shelf.js';
-import { plan, chapter, polish, compose, flow, revise, reviseByRule, title, line, bump } from './agent.js';
+import { plan, chapter, polish, compose, flow, revise, reviseByRule, short, title, line, bump } from './agent.js';
+import { newKey } from './ids.js';
 import { note } from '../shared/cook.js';
 import { fold, song, NOW, WORDS } from '../shared/model.js';
 const S = (v, n) =>
@@ -16,6 +18,21 @@ const MAX = 120;
 const FIRST = 'Here is a first version. Listen, and mark what does not fit.',
   BY_RULE = why =>
     `${why === 'allowance' ? 'My daily allowance for thinking is used up' : 'I could not think this one through just now'}, so this list was made by rule: well known songs that suit it, the oldest first. Mark what does not fit, or ask again ${why === 'allowance' ? 'tomorrow' : 'in a few minutes'} for a list with more thought in it.`;
+/* What each may do. A playlist from before 24 December 2026 has no key: whoever has its address counts as its maker, as it was then. */
+const GUEST = 1, // may listen
+  FRIEND = 2, // may listen, mark and change
+  MAKER = 3,
+  MAY = {
+    read: GUEST,
+    mark: FRIEND,
+    review: FRIEND,
+    edit: FRIEND,
+    order: FRIEND,
+    waitReview: FRIEND,
+    hand: MAKER,
+    share: MAKER,
+    wipe: MAKER,
+  };
 /* What a list may cost at most, in units of the model's allowance. It is taken before the work starts, and what was not used goes back. */
 const HOLD = 600;
 export class Room extends DurableObject {
@@ -52,36 +69,101 @@ export class Room extends DurableObject {
     if (!quiet) this.tell({ t: 'doc', doc: d });
   }
   tell(m) {
-    const s = JSON.stringify(m);
+    const say = {};
     for (const w of this.ctx.getWebSockets())
       try {
-        w.send(s);
+        const n = this.level(w.deserializeAttachment()?.k);
+        if (m.t === 'mark' && n < FRIEND) continue;
+        say[n] ??= JSON.stringify(m.t !== 'doc' ? m : n ? { t: 'doc', doc: this.view(n) } : { t: 'shut' });
+        w.send(say[n]);
       } catch (e) {}
   }
+  /* An open page: its first word is its key. Pages from before keys say nothing and get what anyone gets. */
   async fetch(request) {
     if (request.headers.get('Upgrade') !== 'websocket')
       return new Response('Expected a live connection', { status: 426 });
     const [a, b] = Object.values(new WebSocketPair());
     this.ctx.acceptWebSocket(b);
-    if (this.doc) b.send(JSON.stringify({ t: 'doc', doc: this.doc }));
+    if (!new URL(request.url).searchParams.has('hello')) this.greet(b, '');
     return new Response(null, { status: 101, webSocket: a });
   }
-  webSocketMessage() {}
+  greet(ws, k) {
+    ws.serializeAttachment({ k: S(k, 16) });
+    if (!this.doc) return;
+    const n = this.level(k);
+    ws.send(JSON.stringify(n ? { t: 'doc', doc: this.view(n) } : { t: 'shut' }));
+  }
+  webSocketMessage(ws, m) {
+    try {
+      m = JSON.parse(m);
+      if (m.t === 'hello') this.greet(ws, m.k);
+    } catch (e) {}
+  }
   webSocketClose(ws, code) {
     try {
       ws.close(code === 1006 ? 1000 : code);
     } catch (e) {}
   }
-  read() {
-    return this.doc;
+  /* ---- the one door for everything from outside: `k` is the key someone holds, `act` one of MAY ---- */
+  async ask(k, act, ...a) {
+    if (!this.doc) return { none: true };
+    const n = this.level(k);
+    if (n < MAY[act]) return { shut: true, sees: n > 0 };
+    const v = act === 'read' ? null : await this[act](...a);
+    return { v: v === null || v === this.doc ? this.view(n) : v?.doc ? { ...v, doc: this.view(n) } : v };
+  }
+  level(k) {
+    const d = this.doc;
+    if (!d) return 0;
+    if (!d.key || k === d.key) return MAKER;
+    return { edit: FRIEND, listen: GUEST }[d.open] || 0;
+  }
+  /* The playlist as one of them may see it. */
+  view(n) {
+    const { key, told, ...d } = this.doc;
+    if (n === MAKER) return { ...d, may: n, kept: !!key };
+    const S = n === FRIEND ? d.songs : d.songs.filter(s => !(d.marks[s.id]?.v < 0));
+    return {
+      id: d.id,
+      v: d.v,
+      title: d.title,
+      for: d.for,
+      agent: d.agent,
+      guest: d.guest,
+      state: n === FRIEND || !d.songs.length ? d.state : 'ready',
+      made: d.made,
+      at: d.at,
+      rev: d.rev,
+      open: d.open,
+      chapters: d.chapters,
+      songs: d.bare ? S.map(({ note, ...s }) => s) : S,
+      marks: n === FRIEND ? d.marks : {},
+      log: [],
+      gone: [],
+      brief: {},
+      may: n,
+      kept: true,
+    };
+  }
+  /* Who else may open it: nobody (''), anyone with the address to 'listen', or to 'edit' too. `bare` leaves the notes under the songs
+     out for them. A playlist from before keys gets one now, and whoever sets this is its maker from here on. */
+  async share({ open, bare } = {}) {
+    const d = this.doc;
+    d.key ||= newKey();
+    if (open !== undefined) d.open = open === 'listen' || open === 'edit' ? open : '';
+    if (bare !== undefined) d.bare = !!bare;
+    await this.save();
+    return { key: d.key, open: d.open || '', bare: !!d.bare };
   }
 
   /* ---- made by the site's own agent ---- */
   async start(id, req) {
-    if (this.doc) return this.doc;
+    if (this.doc) return null;
     const now = Date.now();
     this.doc = {
       id,
+      key: newKey(),
+      open: '',
       v: 0,
       title: S(req.title, 80) || 'New playlist',
       for: S(req.for, 60),
@@ -101,7 +183,37 @@ export class Room extends DurableObject {
     await this.ctx.storage.put('job', { k: 'cook', given: req.given || {}, n: 0 });
     await this.save();
     await this.ctx.storage.setAlarm(Date.now() + 5);
-    return this.doc;
+    return { doc: this.view(MAKER), key: this.doc.key };
+  }
+  /* Asked for here, to be made by the person's own agent: the request waits until that agent reads it and writes the songs. */
+  async blank(id, req) {
+    if (this.doc) return null;
+    const now = Date.now(),
+      text = S(req.text, 1200),
+      { length, taste, likes } = req.given || {};
+    this.doc = {
+      id,
+      key: newKey(),
+      open: '',
+      v: 0,
+      title: short(text) || 'New playlist',
+      for: '',
+      by: S(req.by, 40),
+      agent: 'guest',
+      guest: S(req.agent, 40) || 'Your agent',
+      state: 'asked',
+      made: now,
+      at: now,
+      brief: { text, legs: [], genres: [], length: +length || 30, given: { length, taste, likes } },
+      chapters: [],
+      songs: [],
+      marks: {},
+      log: [{ k: 'ask', text, at: now }],
+      rev: 1,
+      gone: [],
+    };
+    await this.save();
+    return { doc: this.view(MAKER), key: this.doc.key };
   }
   async alarm() {
     const job = await this.ctx.storage.get('job');
@@ -438,15 +550,16 @@ export class Room extends DurableObject {
       R = await this.shelf.resolveAll(W);
     for (const [i, ref] of W.entries()) {
       const s = R[i]?.song;
-      let x = s && {
-        s,
-        y: s.year || 0,
-        why: named(ref)
-          ? s.year
-            ? `Asked for · ${s.year}`
-            : 'Asked for'
-          : await this.fact({ s, y: s.year }, C[0] || {}),
-      };
+      let x = s &&
+        !(R[i].other && named(ref)) && {
+          s,
+          y: s.year || 0,
+          why: named(ref)
+            ? s.year
+              ? `Asked for · ${s.year}`
+              : 'Asked for'
+            : await this.fact({ s, y: s.year }, C[0] || {}),
+        };
       if (!x && named(ref)) {
         const m = String(ref).split(/\s+[-–—]\s+/);
         if (m.length > 1) {
@@ -459,6 +572,7 @@ export class Room extends DurableObject {
             );
           }
         }
+        if (!x && s) x = { s, y: s.year || 0, why: 'Asked for, in another recording' };
       }
       if (!x || out.some(o => o.s.id === x.s.id)) continue;
       const c =
@@ -510,7 +624,7 @@ export class Room extends DurableObject {
   /* ---- the listener ---- */
   async mark(id, m) {
     const d = this.doc;
-    if (!d || !d.songs.some(s => s.id === id)) return null;
+    if (!d || !d.songs.some(s => s.id === id)) return {};
     const o = d.marks[id] || {};
     const n = { v: m.v === undefined ? o.v || 0 : Math.max(-1, Math.min(1, m.v | 0)), at: Date.now() };
     const note = m.note === undefined ? o.note : S(m.note, 300);
@@ -572,14 +686,19 @@ export class Room extends DurableObject {
     return this.doc;
   }
   /* The listener asks the site's agent to take over, or hands the playlist to their own. */
-  async hand(to) {
+  async hand(to, name) {
     const d = this.doc;
     if (!d) return null;
     d.agent = to === 'house' ? 'house' : 'guest';
+    if (name && d.agent === 'guest') d.guest = S(name, 40);
     if (d.agent === 'house' && d.state === 'waiting') {
       const last = [...d.log].reverse().find(l => l.k === 'review');
       d.state = 'working';
       await this.ctx.storage.put('job', { k: 'revise', text: last?.text || '', n: 0 });
+      await this.ctx.storage.setAlarm(Date.now() + 5);
+    } else if (d.agent === 'house' && d.state === 'asked') {
+      d.state = 'reading';
+      await this.ctx.storage.put('job', { k: 'cook', given: d.brief.given || {}, n: 0 });
       await this.ctx.storage.setAlarm(Date.now() + 5);
     }
     await this.save();
@@ -757,11 +876,13 @@ export class Room extends DurableObject {
     const now = Date.now(),
       d = (this.doc = {
         id,
+        key: newKey(),
+        open: '',
         v: 0,
         title: S(req.title, 80) || 'Playlist',
         for: S(req.for, 60),
         by: S(req.by, 40),
-        agent: 'guest',
+        agent: req.agent ? 'guest' : 'house',
         guest: S(req.agent, 40) || 'Your agent',
         state: 'ready',
         made: now,
@@ -774,64 +895,65 @@ export class Room extends DurableObject {
         rev: 1,
         gone: [],
       });
-    const miss = await this.write(req.chapters || [], 1);
+    const said = { miss: [], named: [] };
+    try {
+      await this.shelf.core();
+      for (const c of (req.chapters || []).slice(0, 24)) {
+        const ch = this.section(c);
+        d.chapters.push(ch);
+        this.put(ch, await this.look(c.songs || [], () => ch, !!req.agent), said);
+      }
+    } catch (e) {
+      this.doc = null; // nothing half made stays behind
+      throw e;
+    }
     if (req.about) d.log.push({ k: 'say', by: 'guest', text: S(req.about, 1200), at: now, rev: 1 });
     await this.save();
-    return { doc: d, miss };
+    return { doc: this.view(MAKER), key: d.key, ...said };
   }
-  async write(chapters, rev) {
-    const d = this.doc,
-      miss = [];
-    await this.shelf.core();
-    for (const c of chapters.slice(0, 24)) {
-      const p = c.place ? this.shelf.kitchen.findPlace(c.place) : null,
-        id = 'c' + (d.chapters.reduce((m, x) => Math.max(m, +x.id.slice(1) || 0), 0) + 1),
-        ch = {
-          id,
-          title: S(c.title, 60) || (p ? p.name : 'Songs'),
-          place: p?.iso || '',
-          city: S(p?.city, 40),
-          from: +c.from || 0,
-          to: +c.to || +c.from || 0,
-        };
-      d.chapters.push(ch);
-      miss.push(...(await this.fill(ch, c.songs || [], rev)));
-    }
-    return miss;
+  /* A new section, with a key nobody has. The library's start file has to be there (`shelf.core`). */
+  section(c) {
+    const p = c.place ? this.shelf.kitchen.findPlace(c.place) : null;
+    return {
+      id: 'c' + (this.doc.chapters.reduce((m, x) => Math.max(m, +x.id.slice(1) || 0), 0) + 1),
+      title: S(c.title, 60) || (p ? p.name : 'Songs'),
+      place: p?.iso || '',
+      city: S(p?.city, 40),
+      from: +c.from || 0,
+      to: +c.to || +c.from || 0,
+    };
   }
-  /* `hand`: the listener puts it in, so it is no news to them. */
-  async fill(ch, songs, rev, after, hand) {
-    const d = this.doc,
-      miss = [];
-    await this.shelf.core();
-    let at = after ? d.songs.findIndex(s => s.id === after) + 1 : 0;
-    if (!at) at = d.songs.findLastIndex(s => s.ch === ch.id) + 1;
-    if (!at) {
-      const ci = d.chapters.indexOf(ch);
-      at = d.songs.findLastIndex(s => d.chapters.findIndex(c => c.id === s.ch) < ci) + 1;
-    }
-    const W = songs.slice(0, MAX),
-      ref_ = q => (typeof q === 'string' ? q : q.id || q.song || [q.artist, q.title].filter(Boolean).join(' - ')),
-      R = await this.shelf.resolveAll(W.map(ref_)),
-      cut = r => {
-        const m = String(r).split(/\s+[-–—]\s+/);
-        return m.length > 1 ? { artist: m[0], title: m.slice(1).join(' '), cc: ch.place } : null;
-      },
-      lost = W.map((q, i) => (R[i] ? null : cut(ref_(q)))),
-      L_ = lost.map((x, i) => x && i).filter(i => i !== null && i !== false),
-      Z = await this.shelf.outsideAll(L_.map(i => lost[i])),
-      AP = Object.fromEntries(L_.map((i, k) => [i, Z[k]]));
-    for (const [i, q] of W.entries()) {
-      if (d.songs.length >= MAX) {
-        miss.push('The playlist is full at ' + MAX + ' songs.');
-        break;
-      }
-      const ref = typeof q === 'string' ? q : q.id || q.song || [q.artist, q.title].filter(Boolean).join(' - ');
-      const s = R[i]?.song;
-      let x = s && { s, y: s.year || ch.from, why: '' };
-      if (!x) {
-        const a = AP[i];
-        if (a) x = outside(a, '');
+  /* Songs as someone named them, looked up; nothing is changed yet. `of(i)` is the section song i is meant for. `strict`: an agent named
+     them, and when a title names a recording that nobody has it is told so, and gets no other one in its place. */
+  async look(songs, of, strict) {
+    const W = songs.slice(0, MAX).map(q => ({
+        q: typeof q === 'string' ? {} : q,
+        ref: String(typeof q === 'string' ? q : q.id || q.song || [q.artist, q.title].filter(Boolean).join(' - ')),
+      })),
+      R = await this.shelf.resolveAll(W.map(w => w.ref)),
+      far = W.flatMap(({ ref }, i) => {
+        const m = ref.split(/\s+[-–—]\s+/);
+        return (R[i] && !R[i].other) || m.length < 2
+          ? []
+          : [{ i, artist: m[0], title: m.slice(1).join(' '), cc: of(i).place }];
+      }),
+      Z = await this.shelf.outsideAll(far),
+      A = Object.fromEntries(far.map((f, k) => [f.i, Z[k]]));
+    return Promise.all(
+      W.map(async ({ q, ref }, i) => {
+        const s = R[i]?.song,
+          a = A[i],
+          ch = of(i);
+        if (!a && (!s || (R[i].other && strict)))
+          return {
+            no:
+              ref.slice(0, 120) +
+              (s
+                ? ` (only another recording is here: ${s.id} | ${s.year || '?'} | ${s.title} – ${s.artist}. Add it by that id if it will do)`
+                : a === false
+                  ? ' (no catalogue answered just now, so try it again later)'
+                  : ''),
+          };
         if (a)
           this.suggest(
             [
@@ -844,26 +966,58 @@ export class Room extends DurableObject {
                 ap: a.ap,
               },
             ],
-            d.guest || 'agent',
+            this.doc.guest || 'agent',
           );
-      }
-      if (!x) {
-        miss.push(
-          String(ref).slice(0, 120) +
-            (AP[i] === false ? ' (no catalogue answered just now, so try it again later)' : ''),
-        );
+        const x = a ? outside(a, '') : { s, y: s.year || ch.from, why: '' };
+        return {
+          x,
+          why: x.s.cc || x.y ? await this.fact(x, ch) : '',
+          note: S(q.why, 200),
+          named: ref.replace(/^s_/, '') !== x.s.id,
+          other: !!R[i]?.other && !a,
+        };
+      }),
+    );
+  }
+  /* Puts them into a section: at its end, behind the song `after`, or `first`. `hand`: the listener puts them in, so they are no news.
+     `said` collects what was not found and what was found by name. Answers the keys of what went in. */
+  put(ch, found, said, { after, first, hand } = {}) {
+    const d = this.doc,
+      ids = [],
+      mine = d.songs.findIndex(s => s.ch === ch.id),
+      behind = after ? d.songs.findIndex(s => s.id === after) : -1,
+      ci = d.chapters.indexOf(ch);
+    let at =
+      behind >= 0
+        ? behind + 1
+        : mine < 0
+          ? d.songs.findLastIndex(s => d.chapters.findIndex(c => c.id === s.ch) < ci) + 1 // its section is still empty
+          : first
+            ? mine
+            : d.songs.findLastIndex(s => s.ch === ch.id) + 1;
+    for (const f of found) {
+      if (f.no) {
+        said.miss.push(f.no);
         continue;
       }
-      if (d.songs.some(z => z.id === x.s.id)) continue;
-      const why = x.s.cc || x.y ? await this.fact(x, ch) : '';
+      const here = d.songs.filter(s => !s.out);
+      if (here.length >= MAX) {
+        said.miss.push('The playlist is full at ' + MAX + ' songs.');
+        break;
+      }
+      const id = f.x.s.id;
+      if (here.some(s => s.id === id)) continue;
       d.songs.splice(at++, 0, {
-        ...line({ ...x, ch: ch.id, why }),
-        ...(q.why ? { note: S(q.why, 200) } : {}),
-        rev,
-        ...(rev > 1 && !hand ? { fresh: true } : {}),
+        ...line({ ...f.x, ch: ch.id, why: f.why }),
+        ...(f.note ? { note: f.note } : {}),
+        rev: d.rev,
+        ...(d.rev > 1 && !hand ? { fresh: true } : {}),
       });
+      ids.push(id);
+      if (f.named) said.named.push(id);
+      if (f.other) said.other = (said.other || 0) + 1;
     }
-    return miss;
+    return ids;
   }
   /* What the library itself knows about the song in that place, for the small line under its title. */
   async fact(x, ch) {
@@ -947,8 +1101,28 @@ export class Room extends DurableObject {
   async edit(e, by = 'guest') {
     const d = this.doc;
     if (!d) return null;
-    const miss = [];
-    if (by === 'guest') {
+    const said = { miss: [], named: [], notes: [] },
+      strict = by === 'guest',
+      hand = by === 'listener',
+      out = new Set((e.remove || []).map(x => String(x).replace(/^s_/, ''))),
+      adds = (e.add || []).slice(0, MAX),
+      key = a => String(a.after || '').replace(/^s_/, ''),
+      /* the song that another is to follow, by its key or its name, whether it stays or goes in this same edit */
+      lead = a =>
+        key(a) &&
+        key(a) !== 'start' &&
+        (d.songs.find(s => s.id === key(a)) ||
+          d.songs.find(s => [fold(s.s[1]), fold(`${s.s[2]} - ${s.s[1]}`)].includes(fold(key(a))))),
+      told = a => a.chapter && d.chapters.find(c => c.id === a.chapter || fold(c.title) === fold(a.chapter)),
+      place = a => told(a) || d.chapters.find(c => c.id === lead(a)?.ch) || d.chapters[d.chapters.length - 1];
+    /* Everything is looked up first. A library that does not answer then leaves the playlist as it was. */
+    await this.shelf.core();
+    const parts = (e.chapters || []).slice(0, 24).map(c => ({ c, old: c.id && d.chapters.find(z => z.id === c.id) }));
+    for (const p of parts)
+      p.found = p.c.songs?.length ? await this.look(p.c.songs, () => p.old || this.section(p.c), strict) : [];
+    const found = adds.length ? await this.look(adds, i => place(adds[i]) || {}, strict) : [];
+
+    if (strict) {
       d.rev++;
       d.agent = 'guest';
       if (e.agent) d.guest = S(e.agent, 40);
@@ -956,36 +1130,46 @@ export class Room extends DurableObject {
     }
     if (e.title) d.title = S(e.title, 80);
     if (e.for !== undefined) d.for = S(e.for, 60);
-    const out = new Set((e.remove || []).map(x => String(x).replace(/^s_/, '')));
-    let gone = d.songs.filter(s => out.has(s.id));
-    if (gone.length) {
+    /* A song that goes keeps its place until the new ones have theirs, so one put "after" it stands where it stood. */
+    const gone = d.songs.filter(s => out.has(s.id)),
+      ids = new Set(d.songs.filter(s => !out.has(s.id)).map(s => s.id));
+    for (const s of gone) s.out = true;
+    if (gone.length)
       d.gone = [
         ...(d.gone || []),
         ...gone.map(s => ({ id: s.id, t: s.s[1], a: s.s[2], note: d.marks[s.id]?.note || '', rev: d.rev })),
       ].slice(-200);
-      d.songs = d.songs.filter(s => !out.has(s.id));
-      for (const id of out) delete d.marks[id];
-    }
-    for (const c of e.chapters || []) {
-      const x = c.id && d.chapters.find(z => z.id === c.id);
-      if (x) {
-        if (c.title) x.title = S(c.title, 60);
-        if (c.from) x.from = +c.from;
-        if (c.to) x.to = +c.to;
-        if (c.songs) miss.push(...(await this.fill(x, c.songs, d.rev, '', by === 'listener')));
-      } else miss.push(...(await this.write([c], d.rev)));
-    }
-    const ids = new Set(d.songs.map(s => s.id));
-    for (const a of e.add || []) {
-      const c =
-        d.chapters.find(c => c.id === a.chapter || fold(c.title) === fold(a.chapter || '')) ||
-        d.chapters[d.chapters.length - 1];
-      if (!c) {
-        await this.write([{ title: 'Songs', songs: [a] }], d.rev);
-        continue;
+    for (const s of gone) delete d.marks[s.id];
+    for (const { c, old, found } of parts) {
+      const ch = old || this.section(c);
+      if (!old) d.chapters.push(ch);
+      else {
+        if (c.title) ch.title = S(c.title, 60);
+        if (c.from) ch.from = +c.from;
+        if (c.to) ch.to = +c.to;
       }
-      miss.push(...(await this.fill(c, [a], d.rev, a.after, by === 'listener')));
+      this.put(ch, found, said, { hand });
     }
+    const behind = new Map(); // several songs put after the same one keep the order they are given in
+    for (const [i, a] of adds.entries()) {
+      let c = place(a);
+      if (!c) d.chapters.push((c = this.section({ title: 'Songs' })));
+      const l = lead(a),
+        first = key(a) === 'start',
+        fits = first || (l && l.ch === c.id), // a place in another section is no place in this one
+        mark = first ? 'start ' + c.id : l?.id,
+        [id] = this.put(c, [found[i]], said, { hand, first, after: fits ? behind.get(mark) || l?.id : '' });
+      if (!id) continue;
+      if (fits) behind.set(mark, id);
+      const t = `“${found[i].x.s.title}”`;
+      if (key(a) && !fits)
+        said.notes.push(
+          `${t} stands at the end of “${c.title}”: ${l ? 'the song it was to follow is in another section' : `there is no song ${key(a).slice(0, 80)} here to follow`}.`,
+        );
+      else if (a.chapter && !told(a))
+        said.notes.push(`${t} went into “${c.title}”: there is no section “${S(a.chapter, 60)}”.`);
+    }
+    d.songs = d.songs.filter(s => !s.out);
     if (e.order) {
       const m = new Map(d.songs.map(s => [s.id, s])),
         L = e.order.map(x => m.get(String(x))).filter(Boolean);
@@ -1022,7 +1206,7 @@ export class Room extends DurableObject {
       });
     }
     await this.save();
-    return { doc: d, miss, added: added.map(s => s.id) };
+    return { doc: d, ...said, added: added.map(s => s.id) };
   }
   async wipe() {
     this.tell({ t: 'gone' });
@@ -1032,10 +1216,15 @@ export class Room extends DurableObject {
     return true;
   }
 }
-const rpc = (env, fn, body) =>
+/* A function of the accounts database, asked as a visitor or, with their token, as a person. */
+export const rpc = (env, fn, body, token) =>
   fetch(`${env.DB_URL}/rest/v1/rpc/${fn}`, {
     method: 'POST',
-    headers: { apikey: env.DB_KEY, Authorization: 'Bearer ' + env.DB_KEY, 'Content-Type': 'application/json' },
+    headers: {
+      apikey: env.DB_KEY,
+      Authorization: 'Bearer ' + (token || env.DB_KEY),
+      'Content-Type': 'application/json',
+    },
     body: JSON.stringify(body),
   });
 const outside = (a, why) => ({
@@ -1073,4 +1262,14 @@ export async function suggest(env, L, by, room) {
   if (!rows.length || !env.DB_URL) return 0;
   const r = await rpc(env, 'suggest_songs', { items: rows });
   return r.ok ? +(await r.text()) || rows.length : 0;
+}
+/* A problem an agent ran into, for the owner's list in Admin. */
+export async function tell(env, items) {
+  if (!env.DB_URL) return false;
+  try {
+    const r = await rpc(env, 'report_problem', items);
+    return r.ok && (await r.text()) === 'true';
+  } catch (e) {
+    return false;
+  }
 }

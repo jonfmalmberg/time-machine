@@ -1,4 +1,5 @@
 /* Icons: Framework7 Icons (MIT), drawn in the manner of Apple's symbols. Only the ones named here are shipped. */
+import { drawn } from '../../shared/drawn.jsx';
 import music_house_fill from 'framework7-icons/svg/headphones.svg';
 import globe from 'framework7-icons/svg/globe.svg';
 import playlists from 'framework7-icons/svg/music_note_list.svg';
@@ -21,6 +22,7 @@ import comment from 'framework7-icons/svg/bubble_left_fill.svg';
 import send from 'framework7-icons/svg/arrow_up.svg';
 import share from 'framework7-icons/svg/square_arrow_up.svg';
 import link from 'framework7-icons/svg/link.svg';
+import lock from 'framework7-icons/svg/lock_fill.svg';
 import plus from 'framework7-icons/svg/plus.svg';
 import minus from 'framework7-icons/svg/minus.svg';
 import heart from 'framework7-icons/svg/heart.svg';
@@ -99,6 +101,7 @@ const RAW = {
   send,
   share,
   link,
+  lock,
   plus,
   minus,
   heart,
@@ -148,27 +151,7 @@ const RAW = {
   bulb,
   radio,
 };
-const inner = {};
-export function Icon({ n, class: c, ...rest }) {
-  if (!(n in inner)) {
-    const m = /<svg[^>]*?(?:viewBox="([^"]+)")?[^>]*>([\s\S]*)<\/svg>/.exec(RAW[n] || '');
-    inner[n] = m
-      ? { vb: m[1] || '0 0 56 56', html: m[2].replace(/fill="(?!none)[^"]*"/g, '') }
-      : { vb: '0 0 56 56', html: '' };
-  }
-  const i = inner[n];
-  return (
-    <svg
-      viewBox={i.vb}
-      class={c}
-      fill="currentColor"
-      aria-hidden="true"
-      dangerouslySetInnerHTML={{ __html: i.html }}
-      {...rest}
-    />
-  );
-}
-/* The mark: a globe held by a dial's needle. */
+export const Icon = drawn(RAW);
 /* The mark: sound bars in the shape of a globe, with the year's needle for an axis. */
 export const Mark = p => (
   <svg viewBox="0 0 64 64" aria-hidden="true" {...p}>

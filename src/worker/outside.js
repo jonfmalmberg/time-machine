@@ -1,14 +1,29 @@
 /* Songs that the library does not have: does Apple's catalogue have one, or Deezer's when Apple has no time for us (it answers our
-   server seldom)? null: neither has it. false: neither answered, which says nothing about the song. */
+   server seldom)? null: neither has it. false: neither answered, which says nothing about the song. When the title names a recording,
+   "(1981 Version)", only that one will do: its title or its album has to say so. */
 import { patient } from '../shared/apple.js';
-import { fold } from '../shared/model.js';
+import { fold, forms, recordings, tells, version } from '../shared/model.js';
 export async function outside(artist, title, cc = 'us') {
-  const ft = fold(title),
+  const which = version(title),
+    ft = which.length ? forms(title)[1] || fold(title) : fold(title),
     fa = fold(artist),
+    /* a piece of the concert hall has its number and key in between: "Goldberg Variations, BWV 988: Aria" */
+    W = ft.split(' '),
+    all = t => W.length > 2 && W.every(w => (' ' + t + ' ').includes(' ' + w + ' ')),
     near = (name, by, more) => {
-      const t = fold(name),
+      const t = which.length ? forms(name)[1] || fold(name) : fold(name),
         a = fold(by);
-      let v = t === ft ? 5 : t.startsWith(ft) || ft.startsWith(t) ? 3.5 : t.includes(ft) && ft.length > 3 ? 2 : 0;
+      if (which.length && tells(fold(name + ' ' + more), which) < 0.6) return 0;
+      let v =
+        t === ft
+          ? 5
+          : t.startsWith(ft) || ft.startsWith(t)
+            ? 3.5
+            : all(t)
+              ? 3.4 - Math.min(1, t.split(' ').length / 10)
+              : t.includes(ft) && ft.length > 3
+                ? 2
+                : 0;
       if (!v) return 0;
       v +=
         a === fa
@@ -32,6 +47,11 @@ export async function outside(artist, title, cc = 'us') {
       }
       return b;
     };
+  /* The title as people know it, with the recording said, also where only the album says it. */
+  const named = name => {
+    const t = tidy(name);
+    return which.length && tells(fold(t), which) < 0.6 ? `${t} (${recordings(title)[0]})` : t;
+  };
   let heard = false;
   for (const c of new Set([String(cc || 'us').toLowerCase(), 'us']))
     try {
@@ -44,7 +64,7 @@ export async function outside(artist, title, cc = 'us') {
       if (x)
         return {
           ap: x.trackId,
-          title: tidy(x.trackName),
+          title: named(x.trackName),
           artist: x.artistName,
           year: +String(x.releaseDate || '').slice(0, 4) || 0,
           art: artRef(x.artworkUrl100),
@@ -58,7 +78,7 @@ export async function outside(artist, title, cc = 'us') {
     heard ||= !!data; // its quota error comes with 200 and no data
     if (x) {
       const m = x.md5_image || x.album?.md5_image;
-      return { dz: x.id, title: tidy(x.title), artist: x.artist.name, year: 0, art: m ? 'dz:' + m : '', prev: '' };
+      return { dz: x.id, title: named(x.title), artist: x.artist.name, year: 0, art: m ? 'dz:' + m : '', prev: '' };
     }
   } catch (e) {}
   return heard ? null : false;

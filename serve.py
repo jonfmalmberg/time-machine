@@ -9,7 +9,7 @@ Needs Python 3.10 or later and Node 20 or later. The first run fetches the build
 this computer, and makes them with the rules alone, because the model runs at Cloudflare only.
 Stop with Ctrl+C."""
 
-import os, shutil, subprocess, sys, time
+import json, os, re, shutil, subprocess, sys, time
 import build
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -31,11 +31,21 @@ def stamp():
     return t
 
 
-def runner(port):
+def dev_database():
+    """The address and the publishable key of the dev database, from the settings of the previews (wrangler.jsonc)."""
+    with open(os.path.join(ROOT, 'wrangler.jsonc'), encoding='utf-8') as f:
+        text = re.sub(r'^\s*//.*$', '', f.read(), flags=re.M)
+    v = json.loads(text)['previews']['vars']
+    return v['DB_URL'], v['DB_KEY']
+
+
+def runner(port, database=None):
+    """The command that runs the site here. Without word of a database it is the dev one: the settings' own is the live site's."""
     have = shutil.which('wrangler')
     npx = shutil.which('npx')
     if not have and not npx:
         sys.exit('Node is missing. Install it from https://nodejs.org and run this again.')
+    url, key = database or dev_database()
     return ([have] if have else [npx, '--yes', 'wrangler@4']) + [
         'dev',
         '--local',
@@ -43,6 +53,10 @@ def runner(port):
         str(port),
         '--log-level',
         'warn',
+        '--var',
+        'DB_URL:' + url,
+        '--var',
+        'DB_KEY:' + key,
     ]
 
 

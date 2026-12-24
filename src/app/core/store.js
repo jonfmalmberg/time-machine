@@ -32,7 +32,7 @@ export const service = saved('service', 'apple'); // where "listen in full" goes
 export const year = saved('year', 1985); // the year on the dial, shared by the globe and the places
 export const born = saved('born', 0);
 export const loved = saved('loved', {}); // song id -> {at, t title, a artist, art, g genres, y year, c country, r in the database}
-export const rooms = saved('rooms', []); // playlists opened on this device: {id, title, for, art[], n, at, mine}
+export const rooms = saved('rooms', []); // playlists: {id, title, for, art[], n, at, k its key, may what it lets you do, acc in whose account}
 export const seen = saved('seen', {}); // one-time notices already shown
 
 const mq = matchMedia('(prefers-color-scheme:dark)'),
@@ -107,7 +107,7 @@ export function taste() {
 export function remember(r) {
   const L = rooms.value.filter(x => x.id !== r.id),
     old = rooms.value.find(x => x.id === r.id) || {};
-  rooms.value = [{ ...old, ...r, at: Date.now() }, ...L].slice(0, 200);
+  rooms.value = [{ ...old, ...r, at: Date.now() }, ...L].slice(0, 500);
 }
 export const fmtYear = y => (y < 0 ? `${-y} BCE` : y < 1000 ? `${y} CE` : String(y));
 export const plural = (n, a, b = a + 's') => `${n.toLocaleString('en')} ${n === 1 ? a : b}`;

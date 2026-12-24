@@ -344,6 +344,9 @@
     align-items: end;
     gap: 32px;
   }
+  .ghero:not(:has(.gpic)) {
+    grid-template-columns: 1fr;
+  }
   .ghero .gpic {
     width: 100%;
   }

@@ -102,16 +102,38 @@ export const bare = s => s.replace(/^(the|an?|el|la|los|las|les?|une?|der|die|da
 /* The ways a title may be written down, folded: whole, without what stands in brackets or after a dash, and what stands in brackets
    by itself when that is another name of the song. The same as forms() in tools/site_data.py. */
 const TAIL =
-  /\b(live|remix|mix|version|edit|remaster\w*|feat|ft|with|from|mono|stereo|vivo|directo|acoustic|instrumental)\b/i;
+  /\b(live|remix\w*|mix|version|versi[oó]n|vers[aã]o|versione|edit|remaster\w*|feat|ft|with|from|mono|stereo|vivo|directo|acoustic|ac[uú]stic[oa]|unplugged|instrumental|demo|dub|take \d+|rehearsal|session|sessions|recording|bonus|explicit|album|single|intro|outro|interlude|reprise)(?![\p{L}\d])/iu;
 export function forms(t) {
   const cut = t
       .replace(/\s*[([（【][^)\]）】]*[)\]）】]/g, ' ')
       .replace(/\s[-–—]\s.*$/, '')
       .replace(/\s(feat|ft|featuring)\b.*$/i, ''),
-    inner = [...t.matchAll(/[([（【]([^)\]）】]+)[)\]）】]/g)].map(m => m[1]).filter(x => !TAIL.test(x)),
+    inner = [...t.matchAll(/[([（【]([^)\]）】]+)[)\]）】]/g)]
+      .map(m => m[1])
+      .filter(x => !TAIL.test(x) && !/^[\d\s]*$/.test(x)), // a year is no name
     parts = cut.split(/\s*[~〜～]\s*|\s+\/\s+/).filter(x => x.length > 3); // 真夜中のドア〜Stay With Me
   return [...new Set([t, cut, ...inner, ...(parts.length > 1 ? parts : [])].map(fold).filter(Boolean))];
 }
+/* Which recording a title means, when it says so: "(1981 Version)", "(Live at Wembley)", "- Acoustic". The words that tell it from the
+   others, folded, or none. What every issue of one recording may say does not count: a remaster, a guest, mono, the album's version. */
+const ISSUE =
+    /\bre-?master|\bremixed \d{4}\b|\b\d{4} (?:stereo |mono )?(?:re)?mix\b|\b(?:feat|ft|featuring|mono|stereo|explicit|clean|bonus)\b|\b(?:album|single|original|full|lp|ep|7"?|12"?|radio|studio|main|extended|long|short|standard)(?: (?:length|studio|album|single|radio))? (?:version|edit|mix|cut)\b/i,
+  TAKE =
+    /^(?:live|en vivo|ao vivo|dal vivo|en directo|en direct)\b|\blive (?:at|from|in|on|version|session|recording|\d)|(?<!\b(?:i|we|you|they|to|long|cant|can't|can’t|don't|don’t) )\blive$|\b(?:version|versi[oó]n|vers[aã]o|versione|acoustic|ac[uú]stic[oa]|unplugged|remix|mix|dub|demo|instrumental|orchestral|a ?cappella|re-?recorded|re-?recording|recording|rehearsal|sessions?|take \d+)(?![\p{L}\d])/iu,
+  SMALL = /^(?:version|versione|versao|recording|the|at|from|in|on|of|and|de|en|s)$/;
+export const recordings = t =>
+  [
+    ...[...String(t).matchAll(/[([（【]([^)\]）】]+)[)\]）】]/g)].map(m => m[1]),
+    /\s[-–—]\s+([^-–—]+)$/.exec(t)?.[1],
+  ].filter(x => x && TAKE.test(x) && !ISSUE.test(x));
+export function version(t) {
+  const W = recordings(t).flatMap(x => fold(x).split(' ')),
+    told = [...new Set(W.filter(w => !SMALL.test(w)))];
+  return told.length ? told : W.slice(0, 1);
+}
+/* How much of that a folded title says: 1 all of it, 0 nothing. */
+export const tells = (folded, which) =>
+  which.filter(w => (' ' + folded + ' ').includes(' ' + w + ' ')).length / (which.length || 1);
 /* How a name sounds, roughly, so that two ways of writing it in Latin letters meet: "Awaara Hoon" and "Awara Hun", "Fairuz" and
    "Fayrouz". Only for comparing what is already close; 1 is the same. */
 export const sounds = s =>

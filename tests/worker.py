@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """The Worker, from outside: playlists, the agent connection, shared links. Needs the site running (tests/run.py starts it).
 
-    python3 tests/worker.py [address]      default http://localhost:8787
+    python3 tests/worker.py [address] [accounts]      default http://localhost:8787
 
-Against a deployed address it also proves the model answers, because the model is not there locally."""
+Against a deployed address it also proves the model answers, because the model is not there locally. `accounts` is the address of the
+stand-in for the accounts database that the site was started with (tests/stand/accounts.py); without it those checks are left out."""
 
-import concurrent.futures, json, re, sys, time, urllib.error, urllib.request
+import base64, concurrent.futures, hashlib, json, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 B = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8787').rstrip('/')
 LOCAL = 'localhost' in B or '127.0.0.1' in B
+DB = sys.argv[2] if len(sys.argv) > 2 else ''
+OWNER, MEMBER = ('00000000-0000-0000-0000-00000000000' + x for x in 'ab')
 n = bad = 0
 
 
@@ -20,7 +23,13 @@ def ok(what, yes, got=''):
         print('FAIL', what, '|', str(got)[:500])
 
 
+KEYS = {}  # playlist -> the key its maker holds; sent along by itself
+
+
 def call(path, body=None, h={}, method=None):
+    m = re.match(r'/api/rooms/(\w{12})', path)
+    if m and m[1] in KEYS and 'X-Key' not in h:
+        h = {**h, 'X-Key': KEYS[m[1]]}
     r = urllib.request.Request(
         B + path,
         data=json.dumps(body).encode() if body is not None else None,
@@ -38,9 +47,38 @@ def call(path, body=None, h={}, method=None):
     except urllib.error.HTTPError as e:
         s, t, H = e.code, e.read().decode(), e.headers
     try:
-        return s, json.loads(t), H
+        j = json.loads(t)
     except ValueError:
         return s, t, H
+    if isinstance(j, dict) and j.get('id') and j.get('key'):
+        KEYS[j['id']] = j['key']
+    return s, j, H
+
+
+def call_form(path, a):
+    """As a program asks for its keys: a form, not JSON."""
+    r = urllib.request.Request(
+        B + path, data=urllib.parse.urlencode(a).encode(), headers={'User-Agent': 'wmtm-test/2.0'}
+    )
+    try:
+        x = urllib.request.urlopen(r, timeout=30)
+        return x.status, json.loads(x.read())
+    except urllib.error.HTTPError as e:
+        return e.code, json.loads(e.read())
+
+
+def account(path, who='', body=None, method=None):
+    """Asks the accounts database itself, as a person or as a visitor."""
+    r = urllib.request.Request(
+        DB + '/rest/v1/' + path,
+        data=json.dumps(body).encode() if body is not None else None,
+        method=method,
+        headers={'Content-Type': 'application/json', **({'Authorization': 'Bearer user:' + who} if who else {})},
+    )
+    try:
+        return json.loads(urllib.request.urlopen(r, timeout=20).read() or b'null')
+    except urllib.error.HTTPError as e:
+        return {'status': e.code, **json.loads(e.read() or b'{}')}
 
 
 def rpc(m, p={}, new=True, h={}):
@@ -62,9 +100,16 @@ def rpc(m, p={}, new=True, h={}):
     return call('/mcp', {'jsonrpc': '2.0', 'id': 1, 'method': m, 'params': p}, h)
 
 
-def tool(name, **a):
-    s, r, _ = rpc('tools/call', {'name': name, 'arguments': a})
+def tool(name, _as='', **a):
+    s, r, _ = rpc('tools/call', {'name': name, 'arguments': a}, h={'Authorization': 'Bearer ' + _as} if _as else {})
     return (r['result']['content'][0]['text'], r['result']) if isinstance(r, dict) and 'result' in r else (str(r), {})
+
+
+def made(t):
+    """The playlist an agent has just made: its id, whose key is noted, and the whole id as the agent has it."""
+    m = re.search(r'Playlist id: ((\w{12})#(\w{16}))', t)
+    KEYS[m[2]] = m[3]
+    return m[2], m[1]
 
 
 s, r, _ = call('/api/health')
@@ -247,7 +292,7 @@ s, r, _ = call('/mcp', {'jsonrpc': '2.0', 'method': 'notifications/initialized'}
 ok('a notice needs no answer', s == 202, s)
 s, r, _ = rpc('tools/list', new=False)
 T = {t['name'] for t in r['result']['tools']}
-ok('ten tools', len(T) == 10, T)
+ok('thirteen tools', len(T) == 13, T)
 s, r, _ = rpc('nope')
 ok('unknown method', r['error']['code'] == -32601, r)
 s, r, _ = call(
@@ -342,26 +387,26 @@ t, r = tool(
 )
 ok('an agent makes a playlist', 'with 3 songs' in t and 'Not A Song' in t.split('Not found')[-1], t)
 ok('and the chat can show it', len(r.get('structuredContent', {}).get('playlist', {}).get('songs', [])) == 3)
-P = re.search(r'Playlist id: (\w+)', t)[1]
-t, _ = tool('wait_for_review', playlist=P, seconds=1)
+P, W = made(t)
+t, _ = tool('wait_for_review', playlist=W, seconds=1)
 ok('nothing has come back yet', 'Nothing has come back' in t, t)
 s, d, _ = call('/api/rooms/' + P)
 x = [q['id'] for q in d['songs']]
 call(f'/api/rooms/{P}/mark', {'id': x[0], 'v': -1, 'note': 'too loud'})
 call(f'/api/rooms/{P}/review', {'text': 'More from Chile'})
-t, _ = tool('wait_for_review', playlist=P, seconds=5)
+t, _ = tool('wait_for_review', playlist=W, seconds=5)
 ok('the verdict reaches the agent', 'REJECTED' in t and 'too loud' in t and 'More from Chile' in t, t)
 t, _ = tool(
     'edit_playlist',
-    playlist=P,
+    playlist=W,
     say='One out, one in.',
     remove=[x[0]],
     add=[{'song': 'Los Tres - Déjate caer', 'chapter': 'c2'}],
 )
 ok('the agent edits', 'Version 2 has 3 songs' in t, t)
-t, _ = tool('export_playlist', playlist=P, format='spotify')
+t, _ = tool('export_playlist', playlist=W, format='spotify')
 ok('export', 'El baile de los que sobran' in t, t)
-t, _ = tool('export_playlist', playlist=P)
+t, _ = tool('export_playlist', playlist=W)
 ok(
     'one line for each song, as it is by itself',
     len(t.split('\n')) == 3 and 'Los Prisioneros - El baile de los que sobran' in t.split('\n'),
@@ -369,7 +414,7 @@ ok(
 )
 t, _ = tool(
     'edit_playlist',
-    playlist=P,
+    playlist=W,
     say='Chile first.',
     layout=[
         {'id': 'c2', 'title': 'Antofagasta', 'songs': [q['id'] for q in d['songs'] if q['ch'] == 'c2']},
@@ -380,6 +425,77 @@ s, d, _ = call('/api/rooms/' + P)
 ok('an agent puts it in another order', [c['id'] for c in d['chapters']] == ['c2', 'c1'], d['chapters'])
 t, _ = tool('read_playlist', playlist='zzzzzzzzzzzz')
 ok('no such playlist for an agent', 'No playlist' in t, t)
+# ---- which recording is meant, and where a song goes ----
+A, B1 = (
+    'Don Carlos - Alone',
+    'Don Carlos - Alone (Paradise Version)',
+)  # one of the few songs that are here in two recordings
+t1, t2 = tool('about', song=A)[0], tool('about', song=B1)[0]
+ok(
+    'a recording named in brackets is the one that is taken',
+    'Paradise' in t2 and 'Paradise' not in t1,
+    (t1[:80], t2[:80]),
+)
+t, r = tool(
+    'start_playlist',
+    title='Places',
+    chapters=[
+        {
+            'title': 'One',
+            'songs': [{'song': x} for x in ('ABBA - Dancing Queen', 'Queen - Bohemian Rhapsody', 'Toto - Africa')],
+        },
+        {
+            'title': 'Two',
+            'songs': [{'song': 'Eagles - Hotel California (Live at the Moon 1999)'}, {'song': 'Nena - 99 Luftballons'}],
+        },
+    ],
+)
+ok(
+    'a recording nobody has is not replaced in silence',
+    'only another recording is here' in t or 'Live at the Moon' in t.split('Found by name')[-1],
+    t,
+)
+ok('what a name led to is said', re.search(r'Found by name[^|]*\n\w{10} \| \d{4} \| Dancing Queen – ABBA', t), t)
+Q, W = made(t)
+row = lambda: [(x['ch'], x['s'][1], x['id']) for x in call('/api/rooms/' + Q)[1]['songs']]
+R = row()
+one = [x[2] for x in R if x[0] == 'c1']
+t, _ = tool(
+    'edit_playlist',
+    playlist=W,
+    say='Two out, two in, each in its place.',
+    remove=one[:2],
+    add=[
+        {'song': 'a-ha - Take On Me', 'after': one[0]},
+        {'song': 'Europe - The Final Countdown', 'after': one[1]},
+        {'song': 'Roxette - Listen to Your Heart', 'after': one[1]},
+        {'song': 'Ace of Base - The Sign', 'after': 'nosuchsong', 'chapter': 'Two'},
+        {'song': 'Alphaville - Forever Young', 'after': 'start', 'chapter': 'c2'},
+    ],
+)
+N = [x[1] for x in row()]
+ok(
+    'a song that replaces another stands where that one stood',
+    N[:4] == ['Take On Me', 'The Final Countdown', 'Listen to Your Heart', 'Africa'],
+    N,
+)
+ok('one can be put first in a section', N[4] == 'Forever Young' and N[-1] == 'The Sign', N)
+ok('a place that is not there is said', 'there is no song nosuchsong here to follow' in t, t)
+ok('and all five are counted as new', '5 of them new' in t, t)
+call(f'/api/rooms/{Q}', method='DELETE')
+# ---- an agent tells the owner what went wrong ----
+if DB:
+    t, _ = tool(
+        'report_problem',
+        kind='wrong_song',
+        tool='edit_playlist',
+        what=f'Asked for the live one in {B}/p/AAAAbbbb1234 for someone@example.org and got the studio one.',
+        wanted='The live one',
+    )
+    r = account('problems?select=*', OWNER)
+    ok('a problem reaches the owner', 'Noted' in t and len(r) == 1 and r[0]['by'] == 'Test agent', (t, r))
+    ok('without an address in it', 'AAAA' not in str(r) and 'example.org' not in str(r) and '(playlist)' in str(r), r)
+    ok('and nobody else reads it', account('problems?select=*', MEMBER) == [], account('problems?select=*', MEMBER))
 s, r, _ = rpc('resources/read', {'uri': 'ui://time-machine/playlist.html'})
 c = r['result']['contents'][0]
 ok(
@@ -388,6 +504,190 @@ ok(
     c['text'][:80],
 )
 call(f'/api/rooms/{P}', method='DELETE')
+# ---- who may do what with a playlist ----
+s, r, _ = call('/api/rooms', {'title': 'Private', 'by': 'test', 'songs': ['ABBA - Dancing Queen', 'Toto - Africa']})
+P, K = r['id'], r['key']
+ok('a playlist has a key, which it does not tell', len(K) == 16 and K not in json.dumps(r['doc']), r['doc'].keys())
+none = {'X-Key': ''}
+s, d, _ = call('/api/rooms/' + P, h=none)
+ok('it is private from the start', s == 403 and 'private' in d['error'] and 'songs' not in d, (s, d))
+s, d, _ = call('/api/rooms/' + P, h={'X-Key': 'A' * 16})
+ok('a wrong key is no key', s == 403, s)
+s, t, _ = call('/p/' + P)
+ok(
+    'a shared link says only that',
+    'A private playlist' in t and 'Dancing' not in t,
+    re.findall(r'<title>.*?</title>', t),
+)
+s, d, _ = call(f'/api/rooms/{P}/share', {'open': 'edit'}, h=none)
+ok('nobody else can open it up', s == 403, s)
+a = call('/api/rooms/' + P)[1]['songs'][0]['id']
+call(f'/api/rooms/{P}/mark', {'id': a, 'v': -1, 'note': 'played at the wedding'})
+s, r, _ = call(f'/api/rooms/{P}/share', {'open': 'listen'})
+ok('its maker opens it for listening', r == {'key': K, 'open': 'listen', 'bare': False}, r)
+s, d, _ = call('/api/rooms/' + P, h=none)
+ok(
+    'a visitor hears what is left, and reads no comment',
+    s == 200 and d['may'] == 1 and len(d['songs']) == 1 and d['marks'] == {} and 'wedding' not in json.dumps(d),
+    d,
+)
+for act, body in (
+    ('mark', {'id': a, 'v': 1}),
+    ('edit', {'title': 'x'}),
+    ('review', {'text': 'x'}),
+    ('hand', {'to': 'house'}),
+):
+    s, d, _ = call(f'/api/rooms/{P}/{act}', body, h=none)
+    ok(f'a listener cannot {act}', s == 403, (s, d))
+ok('nor delete it', call('/api/rooms/' + P, h=none, method='DELETE')[0] == 403)
+call(f'/api/rooms/{P}/share', {'open': 'edit'})
+s, d, _ = call(f'/api/rooms/{P}/mark', {'id': a, 'v': 1}, h=none)
+ok('someone who may work on it marks a song', s == 200 and d['v'] == 1, d)
+s, d, _ = call('/api/rooms/' + P, h=none)
+ok('and sees no request and no message', d['may'] == 2 and d['log'] == [] and d['brief'] == {}, d)
+ok('but cannot delete it', call('/api/rooms/' + P, h=none, method='DELETE')[0] == 403)
+t, _ = tool('read_playlist', playlist=P)
+ok('an agent without the key sees it as a visitor does', 'as a visitor does' in t, t)
+call(f'/api/rooms/{P}/share', {'open': ''})
+t, _ = tool('read_playlist', playlist=P)
+ok('closed again, an agent is told to ask for the whole link', 'This playlist is private' in t and '#' in t, t)
+t, _ = tool('read_playlist', playlist=f'{B}/p/{P}#{K}')
+ok('and with that link it is let in', 'Dancing Queen' in t or 'Africa' in t, t)
+call(f'/api/rooms/{P}', method='DELETE')
+# ---- asked for on the site, made by the person's own agent ----
+s, r, _ = call(
+    '/api/rooms',
+    {'text': 'Songs for a long train ride', 'agent': 'Claude', 'by': 'test', 'given': {'length': 12, 'taste': 'deep'}},
+)
+P, W = r['id'], r['id'] + '#' + r['key']
+ok('it waits for that agent', r['doc']['state'] == 'asked' and r['doc']['songs'] == [], r['doc'])
+t, _ = tool('read_playlist', playlist=W)
+ok('which reads there what is wanted', 'long train ride' in t and 'About 12 songs' in t and 'still empty' in t, t)
+t, _ = tool(
+    'edit_playlist',
+    playlist=W,
+    title='Rails',
+    say='Slow first.',
+    chapters=[
+        {'title': 'Leaving', 'songs': [{'song': 'Toto - Africa'}]},
+        {'title': 'Arriving', 'songs': [{'song': 'ABBA - Dancing Queen'}]},
+    ],
+)
+s, d, _ = call('/api/rooms/' + P)
+ok('and writes the songs into it', d['state'] == 'ready' and d['title'] == 'Rails' and len(d['songs']) == 2, d)
+call(f'/api/rooms/{P}', method='DELETE')
+s, r, _ = call('/api/helper', {'url': 'https://example.com/fire', 'token': 'sk-ant-' + 'x' * 30, 'text': 'x'})
+ok('only a task at Claude can be started from here', s == 400 and 'trig_' in r['error'], (s, r))
+# ---- an agent is let into an account ----
+s, m, _ = call('/.well-known/oauth-protected-resource/mcp')
+ok('it is said where to sign in', m['resource'].endswith('/mcp') and m['authorization_servers'], m)
+s, m, _ = call('/.well-known/oauth-authorization-server')
+ok('and how', m['code_challenge_methods_supported'] == ['S256'] and m['client_id_metadata_document_supported'], m)
+ok('nothing else is claimed', call('/.well-known/openid-configuration')[0] == 404)
+s, r, H = rpc('tools/call', {'name': 'my_playlists', 'arguments': {}})
+ok(
+    'a tool that needs an account refuses in the way that starts the sign-in',
+    s == 401 and 'resource_metadata="' in (H.get('WWW-Authenticate') or ''),
+    (s, H.get('WWW-Authenticate')),
+)
+s, r, _ = rpc('tools/call', {'name': 'my_playlists', 'arguments': {}}, h={'User-Agent': 'openai-mcp/1.0.0 (ChatGPT)'})
+ok('ChatGPT gets the same inside an answer', s == 200 and 'mcp/www_authenticate' in r['result']['_meta'], r)
+back = 'https://assistant.example/back'
+s, c, _ = call('/register', {'client_name': 'An assistant', 'redirect_uris': [back, 'http://localhost/callback']})
+ok('a program registers', s == 201 and c['client_id'].startswith('c.'), c)
+ok(
+    'but not with an address that runs something',
+    call('/register', {'redirect_uris': ['javascript:alert(1)']})[0] == 400,
+)
+verifier = 'v' * 50
+proof = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).decode().rstrip('=')
+q = {
+    'response_type': 'code',
+    'client_id': c['client_id'],
+    'redirect_uri': back,
+    'code_challenge': proof,
+    'code_challenge_method': 'S256',
+    'state': 'xyz',
+    'resource': B + '/mcp',
+}
+s, r, _ = call('/api/authorize?' + urllib.parse.urlencode(q))
+ok('the page learns who asks', r == {'name': 'An assistant', 'host': 'assistant.example', 'here': False}, r)
+s, r, _ = call('/api/authorize?' + urllib.parse.urlencode({**q, 'redirect_uri': 'https://evil.example/back'}))
+ok('an address the program did not name is refused', s == 400, (s, r))
+s, r, _ = call('/api/authorize?' + urllib.parse.urlencode({**q, 'redirect_uri': 'http://localhost:51234/callback'}))
+ok("on a person's own computer the port may change", s == 200 and r['here'], (s, r))
+if not LOCAL or DB:
+    s, r, _ = call('/api/authorize', q)
+    ok('without a person nobody is let in', s == 502, (s, r))
+form = lambda **a: call_form('/token', a)
+s, r = form(grant_type='authorization_code', code='x' * 44, client_id=c['client_id'], code_verifier=verifier)
+if not LOCAL or DB:
+    ok('a code nobody gave is refused', s == 400 and r['error'] == 'invalid_grant', (s, r))
+if DB:
+    s, r, _ = call('/api/authorize', q, h={'Authorization': 'Bearer user:' + MEMBER})
+    u = urllib.parse.urlsplit(r['to'])
+    g = dict(urllib.parse.parse_qsl(u.query))
+    ok('the person says yes', r['to'].startswith(back) and g['state'] == 'xyz' and g['iss'] == B, r)
+    s, k = form(
+        grant_type='authorization_code',
+        code=g['code'],
+        client_id=c['client_id'],
+        redirect_uri=back,
+        code_verifier=verifier,
+    )
+    ok('and the program gets its keys', s == 200 and k['token_type'] == 'Bearer' and k['refresh_token'], (s, k))
+    s, r = form(
+        grant_type='authorization_code',
+        code=g['code'],
+        client_id=c['client_id'],
+        redirect_uri=back,
+        code_verifier=verifier,
+    )
+    ok('once', s == 400, (s, r))
+    T1 = k['access_token']
+    t, _ = tool('my_playlists', T1)
+    ok('it reaches an account with nothing in it', 'no playlists in their account' in t, t)
+    t, _ = tool(
+        'start_playlist',
+        T1,
+        title='From a chat',
+        chapters=[{'title': 'One', 'songs': [{'song': 'ABBA - Dancing Queen'}]}],
+    )
+    P, W = made(t)
+    ok('a playlist made in a chat is in the account', "in Member's account" in t, t)
+    r = account('playlists?select=room,key,title,n', MEMBER)
+    ok('with its key', r == [{'room': P, 'key': KEYS[P], 'title': 'From a chat', 'n': 1}], r)
+    t, _ = tool('my_playlists', T1, find='from A')
+    ok('and is found by its name', W in t, t)
+    t, _ = tool('read_playlist', T1, playlist=P)
+    ok('the bare id is enough for an agent of this person', 'Dancing Queen' in t, t)
+    t, _ = tool('start_playlist', title="Nobody's", chapters=[{'title': 'One', 'songs': [{'song': 'Toto - Africa'}]}])
+    P2, W2 = made(t)
+    ok(
+        "without a sign-in it is in nobody's account, and the agent is told",
+        "nobody's account" in t and 'keep_playlist' in t,
+        t,
+    )
+    t, _ = tool('keep_playlist', T1, playlist=W2)
+    ok(
+        'it can be put there afterwards',
+        "in Member's account" in t and len(account('playlists?select=room', MEMBER)) == 2,
+        t,
+    )
+    s, k2 = form(grant_type='refresh_token', refresh_token=k['refresh_token'], client_id=c['client_id'])
+    ok('the keys are renewed', s == 200 and k2['access_token'] != T1, (s, k2))
+    t, _ = tool('my_playlists', k2['access_token'])
+    ok('and the new ones work', 'From a chat' in t, t)
+    r = account('connections?select=name,live', MEMBER)
+    ok('the person sees who is connected', r == [{'name': 'An assistant (assistant.example)', 'live': True}], r)
+    call_form('/revoke', {'token': k2['refresh_token']})
+    ok('the program can end it', account('connections?select=name', MEMBER) == [])
+    s, r = form(grant_type='refresh_token', refresh_token=k2['refresh_token'], client_id=c['client_id'])
+    ok('then nothing can be renewed', s == 400 and r['error'] == 'invalid_grant', (s, r))
+    s, r, H = rpc('tools/list', h={'Authorization': 'Bearer ' + 'n' * 44})
+    ok('a key that is no good is refused whatever is asked', s == 401, s)
+    for x in (P, P2):
+        call(f'/api/rooms/{x}', method='DELETE')
 # ---- a phone cannot ask Apple itself, so the site does ----
 s, r, _ = call('/api/sound?t=&a=x')
 ok('a sound for no song is refused in words', s == 400 and 'song' in r['error'], r)

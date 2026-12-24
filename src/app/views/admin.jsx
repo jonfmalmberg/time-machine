@@ -28,7 +28,8 @@ import { SearchField } from './search.jsx';
 const TABS = [
   ['overview', 'Overview'],
   ['people', 'People'],
-  ['songs', 'Songs'],
+  ['inbox', 'Inbox'],
+  ['library', 'Library'],
   ['review', 'Review'],
   ['plan', 'Plan'],
 ];
@@ -74,9 +75,14 @@ export function Admin({ tab = 'overview' }) {
           and press Restore.
         </p>
       )}
-      {{ overview: <Overview />, people: <People />, songs: <Songs />, review: <Review />, plan: <Plan /> }[tab] || (
-        <Overview />
-      )}
+      {{
+        overview: <Overview />,
+        people: <People />,
+        inbox: <Inbox />,
+        library: <Library />,
+        review: <Review />,
+        plan: <Plan />,
+      }[tab] || <Overview />}
     </main>
   );
 }
@@ -483,17 +489,21 @@ function People() {
   );
 }
 
-function Songs() {
+/* Everything that waits for the owner: what agents ran into, songs somebody wants, mistakes somebody found. */
+const Inbox = () => (
+  <>
+    <Problems />
+    <Wishes />
+    <Reports />
+  </>
+);
+function Wishes() {
   const [st, setSt] = useState('open'),
     { d, e } = useLoad(
       () => sb.select('suggestions', `select=*&status=eq.${st}&order=n.desc,last_at.desc&limit=200`),
       [st],
     ),
-    [gone, setGone] = useState({}),
-    s = core.value.stats,
-    C = core.value,
-    thin = useMemo(() => C.countries.filter(r => r[5] < 60).sort((a, b) => a[5] - b[5]), []),
-    noG = C.genres.filter(g => g[10] < 5);
+    [gone, setGone] = useState({});
   async function settle(r, status) {
     setGone(g => ({ ...g, [r.id]: 1 }));
     try {
@@ -506,100 +516,101 @@ function Songs() {
   }
   const L = (d || []).filter(r => !gone[r.id]);
   return (
-    <>
-      <Sec title="Asked for" style="margin-top:22px">
-        <div style="max-width:360px;margin-bottom:12px">
-          <Seg
-            label="Which"
-            value={st}
-            onChange={setSt}
-            options={[
-              ['open', 'New'],
-              ['added', 'Accepted'],
-              ['declined', 'Declined'],
-            ]}
-          />
-        </div>
-        {e ? (
-          <div class="card cap">{e.message}</div>
-        ) : !d ? (
-          <Skeleton n={3} />
-        ) : L.length ? (
-          <div class="group">
-            {L.map(r => (
-              <div key={r.id} class="li" style="align-items:flex-start">
-                <span class="grow">
-                  <span class="t" style="display:block">
-                    {r.title}
-                    {r.n > 1 && (
-                      <span class="badge" style="margin-left:7px">
-                        {r.n}×
-                      </span>
-                    )}
-                  </span>
-                  <span class="sub" style="display:block">
-                    {r.artist}
-                    {r.year ? `, ${r.year}` : ''}
-                    {r.place ? ` ${flag(r.place)}` : ''}
-                  </span>
-                  {r.why && (
-                    <span class="cap" style="display:block;margin-top:3px">
-                      {r.why}
+    <Sec title="Songs asked for">
+      <div style="max-width:360px;margin-bottom:12px">
+        <Seg
+          label="Which"
+          value={st}
+          onChange={setSt}
+          options={[
+            ['open', 'New'],
+            ['added', 'Accepted'],
+            ['declined', 'Declined'],
+          ]}
+        />
+      </div>
+      {e ? (
+        <div class="card cap">{e.message}</div>
+      ) : !d ? (
+        <Skeleton n={3} />
+      ) : L.length ? (
+        <div class="group">
+          {L.map(r => (
+            <div key={r.id} class="li" style="align-items:flex-start">
+              <span class="grow">
+                <span class="t" style="display:block">
+                  {r.title}
+                  {r.n > 1 && (
+                    <span class="badge" style="margin-left:7px">
+                      {r.n}×
                     </span>
                   )}
-                  <span class="tiny" style="display:block;margin-top:3px">
-                    {r.by}, {ago(+new Date(r.last_at))}
-                    {r.apple ? (
-                      <>
-                        {' '}
-                        ·{' '}
-                        <a
-                          style="color:var(--accent)"
-                          target="_blank"
-                          rel="noopener"
-                          href={'https://music.apple.com/song/' + r.apple}
-                        >
-                          Hear it
-                        </a>
-                      </>
-                    ) : (
-                      ' · not found in Apple Music'
-                    )}
+                </span>
+                <span class="sub" style="display:block">
+                  {r.artist}
+                  {r.year ? `, ${r.year}` : ''}
+                  {r.place ? ` ${flag(r.place)}` : ''}
+                </span>
+                {r.why && (
+                  <span class="cap" style="display:block;margin-top:3px">
+                    {r.why}
                   </span>
-                </span>
-                <span class="jv" style="padding-top:4px">
-                  {st !== 'declined' && (
-                    <button
-                      class="v no"
-                      aria-label="Decline"
-                      onClick={() => settle(r, st === 'open' ? 'declined' : 'open')}
-                    >
-                      <Icon n={st === 'open' ? 'x' : 'undo'} />
-                    </button>
+                )}
+                <span class="tiny" style="display:block;margin-top:3px">
+                  {r.by}, {ago(+new Date(r.last_at))}
+                  {r.apple ? (
+                    <>
+                      {' '}
+                      ·{' '}
+                      <a
+                        style="color:var(--accent)"
+                        target="_blank"
+                        rel="noopener"
+                        href={'https://music.apple.com/song/' + r.apple}
+                      >
+                        Hear it
+                      </a>
+                    </>
+                  ) : (
+                    ' · not found in Apple Music'
                   )}
-                  {st !== 'added' && (
-                    <button
-                      class="v yes"
-                      aria-label="Accept"
-                      onClick={() => settle(r, st === 'open' ? 'added' : 'open')}
-                    >
-                      <Icon n={st === 'open' ? 'check' : 'undo'} />
-                    </button>
-                  )}
                 </span>
-              </div>
-            ))}
-          </div>
-        ) : (
-          <div class="card cap">
-            {st === 'open'
-              ? 'Nothing waiting. Agents and visitors add songs here when the library lacks one.'
-              : 'None.'}
-          </div>
-        )}
-        <p class="gf">Accepted songs go in with the next library build.</p>
-      </Sec>
-      <Reports />
+              </span>
+              <span class="jv" style="padding-top:4px">
+                {st !== 'declined' && (
+                  <button
+                    class="v no"
+                    aria-label="Decline"
+                    onClick={() => settle(r, st === 'open' ? 'declined' : 'open')}
+                  >
+                    <Icon n={st === 'open' ? 'x' : 'undo'} />
+                  </button>
+                )}
+                {st !== 'added' && (
+                  <button class="v yes" aria-label="Accept" onClick={() => settle(r, st === 'open' ? 'added' : 'open')}>
+                    <Icon n={st === 'open' ? 'check' : 'undo'} />
+                  </button>
+                )}
+              </span>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div class="card cap">
+          {st === 'open' ? 'Nothing waiting. Agents and visitors add songs here when the library lacks one.' : 'None.'}
+        </div>
+      )}
+      <p class="gf">Accepted songs go in with the next library build.</p>
+    </Sec>
+  );
+}
+function Library() {
+  const s = core.value.stats,
+    C = core.value,
+    thin = useMemo(() => C.countries.filter(r => r[5] < 60).sort((a, b) => a[5] - b[5]), []),
+    noG = C.genres.filter(g => g[10] < 5);
+  return (
+    <>
       <Verdicts />
       <Sec title="The library">
         <div class="stats">
@@ -722,6 +733,90 @@ function WaitingSheet({ close }) {
       })}
       {L && !R.length && <Empty icon="filter" title="No style by that name" />}
     </Sheet>
+  );
+}
+
+/* What agents say went wrong while they worked with the tools at /mcp. */
+const TROUBLE = {
+  wrong_song: 'Another song than asked for',
+  missing: 'Something is missing',
+  order: 'The order was lost',
+  error: 'It failed',
+  confusing: 'Not clear how it works',
+  other: 'Something else',
+};
+function Problems() {
+  const { d, e } = useLoad(
+      () => sb.select('problems', 'select=*&status=eq.open&order=n.desc,last_at.desc&limit=100'),
+      [],
+    ),
+    [gone, setGone] = useState({});
+  async function settle(r, status) {
+    setGone(g => ({ ...g, [r.id]: 1 }));
+    try {
+      await sb.update('problems', 'id=eq.' + r.id, { status });
+      toast(status === 'fixed' ? 'Marked as settled' : 'Set aside');
+    } catch (x) {
+      toast(x.message);
+      setGone(g => ({ ...g, [r.id]: 0 }));
+    }
+  }
+  const L = (d || []).filter(r => !gone[r.id]);
+  return (
+    <Sec title="Problems agents ran into" style="margin-top:22px">
+      {e ? (
+        <div class="card cap">{e.message}</div>
+      ) : !d ? (
+        <Skeleton n={2} />
+      ) : L.length ? (
+        <div class="group">
+          {L.map(r => (
+            <div key={r.id} class="li" style="align-items:flex-start">
+              <span class="grow" style="min-width:0">
+                <span class="t" style="display:block">
+                  {TROUBLE[r.kind]}
+                  {r.n > 1 && (
+                    <span class="badge" style="margin-left:7px">
+                      {r.n}×
+                    </span>
+                  )}
+                </span>
+                <span class="sub" style="display:block;margin-top:2px;overflow-wrap:anywhere">
+                  {r.what}
+                </span>
+                {r.wanted && (
+                  <span class="cap" style="display:block;margin-top:3px;overflow-wrap:anywhere">
+                    Expected: {r.wanted}
+                  </span>
+                )}
+                <span class="tiny" style="display:block;margin-top:3px">
+                  {[r.by, r.tool, ago(+new Date(r.last_at))].filter(Boolean).join(', ')}
+                  {r.song && (
+                    <>
+                      {' '}
+                      ·{' '}
+                      <a style="color:var(--accent)" href={'/song/' + r.song}>
+                        The song
+                      </a>
+                    </>
+                  )}
+                </span>
+              </span>
+              <span class="jv" style="padding-top:4px">
+                <button class="v no" aria-label="Set aside" onClick={() => settle(r, 'declined')}>
+                  <Icon n="x" />
+                </button>
+                <button class="v yes" aria-label="Settled" onClick={() => settle(r, 'fixed')}>
+                  <Icon n="check" />
+                </button>
+              </span>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div class="card cap">None open. Agents are asked to say when a tool gives them something wrong.</div>
+      )}
+    </Sec>
   );
 }
 

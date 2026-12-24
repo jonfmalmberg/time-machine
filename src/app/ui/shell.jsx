@@ -69,6 +69,14 @@ export function Shell({ children }) {
   useEffect(() => {
     slim.value = false;
   }, [p]);
+  /* where an assistant is let in there is one thing to decide, and nothing else to go to */
+  if (p === '/authorize')
+    return (
+      <>
+        <div class="shell alone">{children}</div>
+        <ToastHost />
+      </>
+    );
   return (
     <>
       <nav class="side" aria-label="Main">
@@ -111,12 +119,15 @@ export function Shell({ children }) {
             Loved songs
           </a>
         )}
-        {rooms.value.slice(0, 8).map(r => (
-          <a key={r.id} class={'nav' + (p === '/p/' + r.id ? ' on' : '')} href={'/p/' + r.id}>
-            <Icon n="playlists" style="color:var(--fg-3)" />
-            <span class="trunc">{r.title}</span>
-          </a>
-        ))}
+        {rooms.value
+          .filter(r => r.title)
+          .slice(0, 8)
+          .map(r => (
+            <a key={r.id} class={'nav' + (p === '/p/' + r.id ? ' on' : '')} href={'/p/' + r.id}>
+              <Icon n="playlists" style="color:var(--fg-3)" />
+              <span class="trunc">{r.title}</span>
+            </a>
+          ))}
         <div class="me">
           {isOwner.value && (
             <a class={'nav' + (p.startsWith('/admin') ? ' on' : '')} href="/admin">

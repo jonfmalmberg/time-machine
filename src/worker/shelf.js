@@ -1,7 +1,7 @@
 /* The library as the Worker reads it: the same small files the page uses, kept in memory while this object is awake. */
 import { DATA } from './generated.js';
 import { Kitchen } from '../shared/cook.js';
-import { fold, song, bare, forms, sounds, bones, alike } from '../shared/model.js';
+import { fold, song, bare, forms, version, tells, sounds, bones, alike } from '../shared/model.js';
 const PART = 40, // files one call to files.js reads: a call may open fifty addresses
   ABROAD = 5; // songs one call looks for elsewhere, each of which may take nine questions
 /* Askers of the same moment share one question of at most `size` things. A question that fails is asked again, and one that keeps
@@ -186,7 +186,8 @@ export class Shelf {
     return who ? L.filter(l => l.a.split(' / ').includes(who)).sort(best) : [];
   }
   /* "Artist - Title" or a song id, to one song of the library, or null. The title has to be the same in one of its forms, or nearly
-     so among the songs of that artist; a wrong song is worse than none. */
+     so among the songs of that artist; a wrong song is worse than none. A title may name a recording, "(1981 Version)": that one is
+     taken, and when only another recording is here the song says so in `other`. */
   async resolve(ref) {
     if (ref && typeof ref === 'object') ref = ref.id || [ref.artist, ref.title].filter(Boolean).join(' - ');
     ref = String(ref || '').trim();
@@ -201,16 +202,26 @@ export class Shelf {
             [m[0], rest],
             [rest, m[0]],
           ]
-        : [['', ref]];
+        : [['', ref]],
+      which = version(rest || ref);
     let hit = null;
     for (const [by, title] of ways) {
       const T = forms(title).map(bare),
+        year = +(/[([](1[89]\d\d|20\d\d)[)\]]\s*$/.exec(title)?.[1] || 0),
         same = l => l.forms.some(x => T.includes(bare(x))),
-        his = by ? madeBy(by) : () => true;
+        his = by ? madeBy(by) : () => true,
+        /* of several recordings: the one named, else the one that is only the song, and nearest the year when one is given */
+        rank = l =>
+          (which.length ? 4 * tells(l.forms[0], which) : T.includes(bare(l.forms[0])) ? 2 : 0) +
+          (year && l.y && Math.abs(l.y - year) < 2 ? 1 : 0),
+        best = L => L.filter(l => same(l) && his(l)).reduce((a, l) => (a && rank(a) >= rank(l) ? a : l), null);
       if (!T.length) continue;
-      hit = (await this.lines(fold(by + ' ' + title), { limit: 40 })).find(l => same(l) && his(l));
+      hit = best(await this.lines(fold(by + ' ' + title), { limit: 40 }));
       for (const f of forms(title).slice(0, 2))
-        hit ||= (await this.lines(f, { limit: 400 })).find(l => same(l) && his(l));
+        if (!hit || (which.length && rank(hit) < 4)) {
+          const h = best(await this.lines(f, { limit: 400 }));
+          if (h && (!hit || rank(h) > rank(hit))) hit = h;
+        }
       if (!hit && by)
         hit = piece((await this.lines(fold(by + ' ' + title), { limit: 200 })).filter(his), forms(title)[0]);
       if (hit) break;
@@ -247,7 +258,9 @@ export class Shelf {
         if (L.length === 1) hit = L[0];
       }
     }
-    return hit ? (await this.song(hit.id))?.song || null : null;
+    const s = hit && (await this.song(hit.id))?.song;
+    if (s && which.length && tells(fold(s.title), which) < 0.6) s.other = which.join(' ');
+    return s || null;
   }
 }
 /* A piece of the concert hall has a long name on a record and a short one in a conversation: "Symphony No. 5 in C Minor, Op. 67: I. Allegro

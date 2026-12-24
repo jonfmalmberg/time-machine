@@ -302,123 +302,6 @@
   color: var(--fg-2);
   font-weight: 400;
 }
-/* a playlist changed by hand */
-.edname {
-  width: 100%;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: inherit;
-  outline-offset: 6px;
-}
-.editing .top .chip svg {
-  width: 14px;
-  height: 14px;
-}
-.edh {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 26px 0 4px;
-}
-.edh input {
-  flex: 1;
-  min-width: 0;
-  height: 40px;
-  padding: 0 12px;
-  margin-left: -12px;
-  border: 0;
-  border-radius: 12px;
-  background: none;
-  color: inherit;
-  font: 700 21px/1 var(--display);
-  letter-spacing: -0.02em;
-}
-.edh input:focus {
-  background: var(--fill);
-}
-.edr {
-  position: relative;
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  height: 60px;
-  background: var(--bg);
-  -webkit-user-select: none;
-  user-select: none;
-}
-.edr .tt,
-.edr .ar {
-  display: block;
-}
-.edr .tt {
-  font-weight: 600;
-}
-.edr .tt.on {
-  color: var(--accent);
-}
-.edr .ar {
-  color: var(--fg-2);
-  font-size: 14px;
-}
-.edx {
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 60px;
-  margin: 0 -8px 0 -10px;
-  color: #fff;
-}
-.edx svg {
-  width: 22px;
-  height: 22px;
-  padding: 5px;
-  border-radius: 11px;
-  background: var(--no);
-}
-.eda {
-  flex: none;
-}
-.grip {
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 60px;
-  margin-right: -12px;
-  color: var(--fg-3);
-  touch-action: none;
-  cursor: grab;
-}
-.grip svg {
-  width: 20px;
-  height: 20px;
-}
-.edadd {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  width: 100%;
-  height: 48px;
-  color: var(--accent);
-  font-weight: 600;
-  background: var(--bg);
-}
-.edadd svg {
-  width: 15px;
-  height: 15px;
-  margin: 0 4px 0 2px;
-}
-.ed.moving [data-k] {
-  transition: transform 0.2s ease-out;
-}
-.ed.moving .held,
-.edr.held {
-  z-index: 3;
-  border-radius: 14px;
-  background: var(--bg-2);
-  box-shadow: var(--shadow-lg);
-  transition: none;
-}
 .sendbar {
   margin-top: 32px;
   padding: 18px 18px 16px;
@@ -483,6 +366,39 @@
   max-height: 190px;
   overflow: auto;
   color: var(--fg-2);
+}
+/* the turn of the person's own assistant */
+.turn {
+  margin: 22px 0 8px;
+  padding: 18px 18px 16px;
+  border-radius: 26px;
+  background: linear-gradient(140deg, color-mix(in srgb, var(--accent-fill) 15%, var(--bg-2)), var(--bg-2) 65%);
+}
+.turn .sub {
+  margin: 4px 0 14px;
+  max-width: 56ch;
+}
+.turn .pair {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 460px;
+}
+.turn .pair .btn {
+  flex: 1 1 auto;
+}
+.turn .pair:empty {
+  display: none;
+}
+.turn .cap {
+  margin-top: 12px;
+}
+:root:not([data-theme='dark']) .turn {
+  box-shadow: 0 0 0 0.5px var(--glass-line);
+}
+.nt2 {
+  display: block;
+  color: var(--fg-2);
+  white-space: normal;
 }
 /* listening through */
 .lt {
@@ -1271,6 +1187,28 @@
   color: var(--accent);
   font: 700 14px/1 var(--round);
   flex: none;
+}
+/* where an assistant is let in */
+.allow {
+  text-align: center;
+  padding-top: calc(var(--safe-t) + 9vh);
+}
+.allow .pic {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 18px;
+  border-radius: 24px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.allow .pic svg {
+  width: 32px;
+  height: 32px;
+}
+.allow .sub b {
+  color: var(--fg);
 }
 /* a life */
 .inl {

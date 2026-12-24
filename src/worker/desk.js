@@ -4,12 +4,13 @@ import { fits, tally } from './budget.js';
 import { DurableObject } from 'cloudflare:workers';
 import { Shelf } from './shelf.js';
 import { mcp } from './mcp.js';
-import { suggest } from './room.js';
+import { rpc, suggest } from './room.js';
 export class Desk extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env);
     this.shelf = new Shelf(env, ctx.exports.Files);
     this.hits = new Map();
+    this.people = new Map(); // key of a connected agent -> {at, who}
   }
   /* A plain limit per caller, so one visitor cannot use up the day for everyone. */
   allow(key, max, ms) {
@@ -46,9 +47,29 @@ export class Desk extends DurableObject {
           { jsonrpc: '2.0', id: null, error: { code: -32000, message: 'Too many calls. Wait a few minutes.' } },
           { status: 429, headers: { 'Access-Control-Allow-Origin': '*' } },
         );
-      return mcp(request, this.shelf, { ...pick(this.env), SITE: request.headers.get('X-Site') });
+      return mcp(request, this.shelf, {
+        ...pick(this.env),
+        SITE: request.headers.get('X-Site'),
+        who: k => this.person(k),
+      });
     }
     return new Response('Not found', { status: 404 });
+  }
+  /* The person an agent's key belongs to: {handle}, null when the key is no good or no good any more, undefined when the accounts database
+     does not answer. What it said is believed for two minutes. */
+  async person(k) {
+    const o = this.people.get(k);
+    if (o && Date.now() - o.at < 12e4) return o.who;
+    try {
+      const r = await rpc(this.env, 'connect_who', { access: k });
+      if (!r.ok) return undefined;
+      const who = await r.json();
+      if (this.people.size > 2000) this.people.clear();
+      this.people.set(k, { at: Date.now(), who });
+      return who;
+    } catch (e) {
+      return undefined;
+    }
   }
   /* What the page asks when a search goes deeper than the songs it holds. */
   async find(q) {
@@ -60,8 +81,9 @@ export class Desk extends DurableObject {
     await this.shelf.core();
     return Promise.all(
       refs.slice(0, 24).map(async r => {
-        const s = await this.shelf.resolve(r);
-        return s ? this.shelf.song(s.id) : null;
+        const s = await this.shelf.resolve(r),
+          x = s && (await this.shelf.song(s.id));
+        return x && s.other ? { ...x, other: s.other } : x; // `other`: not the recording that was named
       }),
     );
   }
@@ -84,7 +106,7 @@ export class Desk extends DurableObject {
     await this.shelf.core();
     for (const s of items.slice(0, 5)) {
       const h = await this.shelf.resolve(`${s.artist} - ${s.title}`);
-      if (h) return { have: h.id };
+      if (h && !h.other) return { have: h.id };
       const x = await this.shelf.outside(s.artist, s.title, s.place);
       L.push({ ...s, ap: x?.ap, year: s.year || x?.year });
     }

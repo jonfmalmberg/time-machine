@@ -1,10 +1,11 @@
-/* The Worker. It answers five things and leaves every other file to Cloudflare's static hosting:
+/* The Worker. It answers six things and leaves every other file to Cloudflare's static hosting:
    the page itself (so a shared link shows what it links to), /api/rooms (playlists), /api/now (today's charts), /api/sound (a song's
-   half minute, for phones that cannot ask Apple) and /mcp (outside agents). */
+   half minute, for phones that cannot ask Apple), /mcp (outside agents) and the addresses with which an agent signs in (connect.js). */
 import { DATA } from './generated.js'; // first: it also sets the library's newest year
 import { Room } from './room.js';
 import { Desk } from './desk.js';
-import { newId } from './mcp.js';
+import { newId } from './ids.js';
+import { CONNECT, connect } from './connect.js';
 import { Files } from './files.js';
 import { artRef } from './outside.js';
 import { artUrl, bucket } from '../shared/model.js';
@@ -29,29 +30,38 @@ const who = async r => {
     .join('');
 };
 const ID = /^[A-Za-z0-9]{12}$/;
-/* Playlists can also be read and marked from the player inside a chat, which runs at another address. There is no sign-in on
-   these routes and nothing private behind them: the playlist's own address is the key. */
+/* Playlists can also be opened from the player inside a chat, which runs at another address. There is no sign-in on these routes: a
+   playlist's key says what may be done with it (room.js). */
 const open = r => {
   if (r.status === 101) return r;
   const o = new Response(r.body, r);
   o.headers.set('Access-Control-Allow-Origin', '*');
   o.headers.set('Access-Control-Allow-Methods', 'GET, POST, DELETE, OPTIONS');
-  o.headers.set('Access-Control-Allow-Headers', 'Content-Type');
+  o.headers.set('Access-Control-Allow-Headers', 'Content-Type, X-Key');
   o.headers.set('Access-Control-Max-Age', '86400');
   return o;
 };
 
+/* What a page may ask of a playlist: the act in room.js, and what goes along. */
+const ACTS = {
+  mark: b => [String(b.id), b],
+  review: b => [b.text, b.by],
+  edit: b => [b, 'listener'],
+  flow: () => [],
+  hand: b => [b.to, b.name],
+  share: b => [b],
+};
 async function rooms(request, env, url) {
   const [, , , id, act] = url.pathname.split('/'),
     body = async () => {
       const t = await request.text();
       if (t.length > 40000) throw new Error('too long');
       return t ? JSON.parse(t) : {};
-    };
+    },
+    few = async k => !env.LIMIT || (await env.LIMIT.limit({ key: k + (await who(request)) })).success;
   if (!id) {
     if (request.method !== 'POST') return bad('Not found', 404);
-    if (env.LIMIT && !(await env.LIMIT.limit({ key: 'new' + (await who(request)) })).success)
-      return bad('That is a lot of playlists in one minute. Wait a moment.', 429);
+    if (!(await few('new'))) return bad('That is a lot of playlists in one minute. Wait a moment.', 429);
     const b = await body(),
       n = newId(),
       room = env.ROOMS.get(env.ROOMS.idFromName(n));
@@ -61,47 +71,78 @@ async function rooms(request, env, url) {
         agent: '',
         chapters: b.chapters || [{ title: b.title || 'Songs', songs: b.songs }],
       });
-      await room.hand('house');
-      return json({ id: n, doc: { ...r.doc, agent: 'house' }, miss: r.miss });
+      return json({ id: n, key: r.key, doc: r.doc, miss: r.miss, other: r.other || 0 });
     }
     if (!String(b.text || '').trim()) return bad('Say what it should be.');
-    return json({ id: n, doc: await room.start(n, b) });
+    return json({ id: n, ...(await (b.agent ? room.blank(n, b) : room.start(n, b))) });
   }
   if (!ID.test(id)) return bad('Not found', 404);
-  const room = env.ROOMS.get(env.ROOMS.idFromName(id));
+  const room = env.ROOMS.get(env.ROOMS.idFromName(id)),
+    key = request.headers.get('X-Key') || '',
+    ask = async (what, ...a) => {
+      const r = await room.ask(key, what, ...a);
+      return r.none
+        ? bad('No such playlist', 404)
+        : r.shut
+          ? json({ error: r.sees ? 'Only its maker can do that.' : 'This playlist is private.', shut: true }, 403)
+          : r.v;
+    };
   if (act === 'live') return room.fetch(request);
   if (request.method === 'GET' && !act) {
-    const d = await room.read();
-    return d ? json(d) : bad('No such playlist', 404);
+    const d = await ask('read');
+    return d instanceof Response ? d : json(d);
   }
   if (request.method === 'DELETE' && !act) {
-    await room.wipe();
-    return json({ ok: true });
+    const d = await ask('wipe');
+    return d instanceof Response ? d : json({ ok: true });
   }
-  if (request.method !== 'POST') return bad('Not found', 404);
+  if (request.method !== 'POST' || !Object.hasOwn(ACTS, act || '')) return bad('Not found', 404);
   const b = await body();
-  if (act === 'mark') return json((await room.mark(String(b.id), b)) || {});
-  if (act === 'review') {
-    if (env.LIMIT && !(await env.LIMIT.limit({ key: 'rev' + (await who(request)) })).success)
-      return bad('One moment, then send again.', 429);
-    const d = await room.review(b.text, b.by);
-    return d ? json({ ok: true, state: d.state }) : bad('No such playlist', 404);
-  }
-  if (act === 'edit') {
-    const r = await room.edit(b, 'listener');
-    return r ? json({ ok: true, miss: r.miss, added: r.added }) : bad('No such playlist', 404);
-  }
-  if (act === 'flow') {
-    if (env.LIMIT && !(await env.LIMIT.limit({ key: 'rev' + (await who(request)) })).success)
-      return bad('One moment, then try again.', 429);
-    const d = await room.order();
-    return d ? json({ ok: true, state: d.state }) : bad('No such playlist', 404);
-  }
-  if (act === 'hand') {
-    const d = await room.hand(b.to);
-    return d ? json({ ok: true }) : bad('No such playlist', 404);
-  }
-  return bad('Not found', 404);
+  if ((act === 'review' || act === 'flow') && !(await few('rev'))) return bad('One moment, then try again.', 429);
+  const v = await ask(act === 'flow' ? 'order' : act, ...ACTS[act](b));
+  if (v instanceof Response) return v;
+  if (act === 'mark' || act === 'share') return json(v || {});
+  if (act === 'edit') return json({ ok: true, miss: v.miss, added: v.added, other: v.other || 0 });
+  return json({ ok: true, state: v.state });
+}
+
+/* Starts a run of the person's own task at Claude (docs: platform.claude.com, "Trigger a routine through the API"). A page may not call that
+   address itself, so it is passed on from here. The address is built from the task's number alone, so nothing else can be reached this
+   way, and neither the token nor the words are kept or written down. */
+async function helper(request, env) {
+  if (env.LIMIT && !(await env.LIMIT.limit({ key: 'help' + (await who(request)) })).success)
+    return bad('One moment, then try again.', 429);
+  const b = await request.json().catch(() => ({})),
+    task = /\btrig_[A-Za-z0-9]{10,60}\b/.exec(String(b.url || ''))?.[0],
+    token = /^sk-ant-[\w-]{20,300}$/.exec(String(b.token || '').trim())?.[0];
+  if (!task) return bad('That is not the address of a task. It has “trig_” in it.');
+  if (!token) return bad('That is not a token of a task. It begins with “sk-ant-”.');
+  const r = await fetch(`https://api.anthropic.com/v1/claude_code/routines/${task}/fire`, {
+      method: 'POST',
+      headers: {
+        Authorization: 'Bearer ' + token,
+        'anthropic-version': '2023-06-01',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ text: String(b.text || '').slice(0, 8000) }),
+      signal: AbortSignal.timeout(20000),
+    }).catch(() => null),
+    j = await r?.json().catch(() => ({}));
+  if (r?.ok)
+    return json({
+      ok: true,
+      url: /^https:\/\/claude\.ai\//.test(j.claude_code_session_url || '') ? j.claude_code_session_url : '',
+    });
+  return bad(
+    {
+      400: 'Claude would not start: the task may be paused.',
+      401: 'Claude did not accept the token. Make a new one and paste it in Settings.',
+      403: 'Your plan at Claude does not allow this.',
+      404: 'Claude knows no such task.',
+      429: 'Claude has started too many runs this hour. Try again later.',
+    }[r?.status] || 'Claude does not answer just now. Try again.',
+    502,
+  );
 }
 
 /* Today's most played songs in a country, from Apple's public feed, kept for three hours. */
@@ -195,11 +236,12 @@ async function about(path, env) {
     };
   if (a === 'p' || a === 'listen') {
     if (!ID.test(b || '')) return null;
-    const d = await env.ROOMS.get(env.ROOMS.idFromName(b)).read();
+    const { v: d, shut } = await env.ROOMS.get(env.ROOMS.idFromName(b)).ask('', 'read');
+    if (shut) return { t: 'A private playlist', d: 'It opens for the person who made it.' };
     return d
       ? {
           t: d.title,
-          d: `${d.songs.length} songs${d.for ? ` for ${d.for}` : ''}. Listen, keep what fits, send the rest back.`,
+          d: `${d.songs.length} songs${d.for ? ` for ${d.for}` : ''}. Listen, and see where they come from.`,
           art: d.songs.find(s => s.s[6])?.s[6],
         }
       : null;
@@ -245,6 +287,7 @@ async function about(path, env) {
             : { t: 'How music moved', d: 'Eleven short chapters, with the songs playing as you read.' },
       tree: { t: 'The family tree of music', d: 'Every genre, what it came from and what it led to.' },
       connect: { t: 'Connect your own agent', d: 'Let Claude or another assistant make playlists here with you.' },
+      authorize: { t: 'Connect an assistant', d: 'Let your assistant put playlists into your account.' },
       life: { t: 'A life in songs', d: 'Say where you lived and when, and hear it.' },
     }[a] || null
   );
@@ -281,7 +324,15 @@ async function page(request, env, url) {
     headers: {
       ...Object.fromEntries(out.headers),
       'Cache-Control': 'no-cache',
-      ...(/^\/(p|listen|admin|you)\b/.test(url.pathname) ? { 'X-Robots-Tag': 'noindex' } : {}),
+      ...(/^\/(p|listen|admin|you|authorize)\b/.test(url.pathname) ? { 'X-Robots-Tag': 'noindex' } : {}),
+      /* nobody may put the page where a person says yes inside a page of their own */
+      ...(url.pathname === '/authorize'
+        ? {
+            'X-Frame-Options': 'DENY',
+            'Content-Security-Policy': "frame-ancestors 'none'",
+            'Referrer-Policy': 'no-referrer',
+          }
+        : {}),
     },
   });
 }
@@ -297,13 +348,15 @@ export default {
         r.headers.set('X-Site', url.origin);
         return env.DESKS.get(env.DESKS.idFromName('desk')).fetch(r);
       }
+      if (CONNECT.test(p)) return await connect(request, env, url);
       if (p.startsWith('/api/rooms'))
         return open(
           request.method === 'OPTIONS' ? new Response(null, { status: 204 }) : await rooms(request, env, url),
         );
+      if (p === '/api/helper' && request.method === 'POST') return await helper(request, env);
       if (p.startsWith('/api/now/')) return await now(p.slice(9), ctx);
       if (p === '/api/sound') return open(await sound(request, env, ctx, url));
-      if (p === '/api/find') return await find(request, env, ctx, url);
+      if (p === '/api/find') return open(await find(request, env, ctx, url)); // the chat's player asks too
       if (p === '/api/missing' && request.method === 'POST') {
         if (env.LIMIT && !(await env.LIMIT.limit({ key: 'miss' + (await who(request)) })).success)
           return bad('One moment, then try again.', 429);

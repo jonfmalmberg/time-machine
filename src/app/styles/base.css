@@ -221,6 +221,9 @@ img {
 .shell {
   padding-left: var(--side);
 }
+.shell.alone {
+  padding-left: 0; /* the page on which an assistant asks to be let in has no bars */
+}
 .page {
   max-width: 1120px;
   margin: 0 auto;

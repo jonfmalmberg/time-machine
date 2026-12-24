@@ -15,6 +15,7 @@ import {
   flag,
   decadeOf,
   forms,
+  version,
   bones,
   sounds,
   alike,
@@ -288,6 +289,42 @@ await test('the Spotify text keeps order and count, and splits when it is long',
   const lines = exportText(doc, 'lines')[0].split('\n');
   assert.equal(lines.length, doc.songs.length);
   assert.ok(lines.every(l => / - /.test(l)));
+});
+await test('a title says which recording it is, and the text to take elsewhere keeps that', () => {
+  const v = t => version(t).join(' ');
+  assert.equal(v('Goldberg Variations: Aria (1981 Version)'), '1981');
+  assert.equal(v('Layla - Acoustic; Live at MTV Unplugged'), 'acoustic live mtv unplugged');
+  assert.equal(v('Shake It Off (Taylor’s Version)'), 'taylors');
+  for (const t of [
+    'Hotel California - 2013 Remaster',
+    'Rain (Remastered Version)',
+    'One More Time (Radio Edit)',
+    'Dreams (Album Version)',
+    'Here Comes the Sun - 2019 Mix',
+    'Under Pressure (1981)',
+    'Without You (I Can’t Live)',
+    'Live and Let Die',
+  ])
+    assert.equal(v(t), '', t);
+  assert.deepEqual(forms('Yesterday (Demo)'), ['yesterday demo', 'yesterday']); // or every demo of theirs had the same name
+  const s = (id, t, a) => ({ id, ch: 'c1', s: [id, t, a, [], 1981] }),
+    d = {
+      title: 'T',
+      chapters: [{ id: 'c1', title: 'One' }],
+      marks: {},
+      songs: [
+        s('a', 'Goldberg Variations: Aria (1981 Version)', 'Glenn Gould'),
+        s('b', 'Rain (Remastered 2009)', 'The Beatles'),
+        s('c', 'Fix You - Live', 'Coldplay'),
+      ],
+    };
+  assert.equal(
+    exportText(d, 'lines')[0],
+    'Glenn Gould - Goldberg Variations: Aria (1981 Version)\nThe Beatles - Rain\nColdplay - Fix You - Live',
+  );
+  assert.match(exportText(d, 'spotify')[0], /except where a title names its version/);
+  d.songs = [d.songs[1]];
+  assert.doesNotMatch(exportText(d, 'spotify')[0], /except where/);
 });
 await test('what someone is doing counts for more than the hour or the mood, unless one turns into the other', async () => {
   const S = t => K.read(t).sections.map(x => x.title);

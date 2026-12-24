@@ -2,7 +2,7 @@
 
 A high-level account for the owner: enough to judge whether the shape suits the goal, and to ask the next question. It is updated in the same change as any work that alters the shape (principle 26). Where something is not known, it says so.
 
-Last checked against the code: 23 December 2026. The site was rebuilt that night; the first version is in the git branch `checkpoint/2026-12-23`.
+Last checked against the code: 24 December 2026. The site was rebuilt that night; the first version is in the git branch `checkpoint/2026-12-23`.
 
 ## The shape in one paragraph
 
@@ -27,8 +27,8 @@ The site is a small app that runs in the visitor's browser, and a library of son
 | Part | Where | What it does |
 | :- | :- | :- |
 | The app | `src/app/` | Every screen. `core/` is what it knows (addresses, library, player, account, passport), `ui/` the pieces screens are built from, `views/` one file per screen, `styles/` the look |
-| Shared rules | `src/shared/` | What the app and the Worker must agree on: how a song is packed, how names are compared, the playlist engine (`cook.js`), the export and paste formats |
-| The Worker | `src/worker/` | `index.js` the front door, `room.js` one playlist, `agent.js` the site's own agent, `desk.js` search over all titles and `mcp.js` the outside agents, `shelf.js` the library as both read it, `files.js` the helper that opens its files, `outside.js` the question to Apple and Deezer |
+| Shared rules | `src/shared/` | What the app and the Worker must agree on: how a song is packed, how names are compared, the playlist engine (`cook.js`), the editor of a playlist (`editor.jsx`), the export and paste formats |
+| The Worker | `src/worker/` | `index.js` the front door, `room.js` one playlist, `agent.js` the site's own agent, `desk.js` search over all titles and `mcp.js` the outside agents, `connect.js` how an assistant signs in, `shelf.js` the library as both read it, `files.js` the helper that opens its files, `outside.js` the question to Apple and Deezer |
 | The player in a chat | `src/widget/` | The same playlist inside Claude or another assistant |
 | The music data | `data/` | Songs, artists, charts, genres and places, one record per line, so a change can be read |
 | The build | `build.py`, `tools/site_data.py` | Turns `data/` into the small files, joins the app with esbuild, copies pictures and fonts. About a minute |
@@ -95,7 +95,7 @@ Three ideas carry the rest:
 
 ## Playlists and the agent
 
-A playlist is a *room*: a small object at Cloudflare that holds the brief, the chapters, the songs, the verdicts and the conversation, and tells everyone who has it open when something changes. Whoever has the address can open it. There is no other lock, as with a shared document set to "anyone with the link".
+A playlist is a *room*: a small object at Cloudflare that holds the brief, the chapters, the songs, the verdicts and the conversation, and tells everyone who has it open when something changes. Its maker holds a key: on the device, in the account, and behind the `#` of the link an assistant gives. Others who have the address may listen, or work on it, or nothing at all, as the maker has set, and the room never sends them the request or the conversation (`ask` and `view` in `room.js`; D132).
 
 **How the site's own agent works.** A language model is good at reading a request and at judging, and bad at remembering facts. So it never writes a song into a list: every title, artist and year comes from the library or from a service's catalogue. A request is one of two kinds.
 
@@ -117,7 +117,17 @@ A playlist is a *room*: a small object at Cloudflare that holds the brief, the c
 
 The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance that **the whole site shares**: 10,000 units a day, and a playlist costs 200 to 500. The site counts what it used in the last 24 hours (`budget.js`) and stops short of the limit, because an account that goes over it is locked out for about a day: 7,000 units for the live site, about 20 playlists, and 2,500 for each test site. When they are used up or the model fails, the engine does the whole job by rule and says so.
 
-**How an outside agent works.** `/mcp` speaks the Model Context Protocol, the standard Claude and others use for connectors. It offers ten tools: search, songs from a place, time or genre, about a genre or place, a first draft by the engine, start a playlist, read it, wait for the listener's review, edit or put in order, export, and ask for a missing song. It uses none of the site's own allowance: the assistant does the thinking. The agent and the listener work on the same room. An assistant that can show small apps in its chat gets the player as well (`src/widget/`).
+**How an outside agent works.** `/mcp` speaks the Model Context Protocol, the standard Claude and others use for connectors. It offers thirteen tools: search, songs from a place, time or genre, about a genre or place, a first draft by the engine, start a playlist, read it, wait for the listener's review, edit or put in order, export, keep it in the listener's account, find the listener's playlists, ask for a missing song, and report a problem. It uses none of the site's own allowance: the assistant does the thinking. The agent and the listener work on the same room. An assistant that can show small apps in its chat gets the player as well (`src/widget/`).
+
+**Three ways a person and their assistant meet.**
+
+| Where it begins | What happens | How the assistant hears of a playlist sent back |
+| :- | :- | :- |
+| In a chat | The assistant starts the playlist and gives the link; the player appears in the chat. Signed in once, it is in the person's list here by itself | In the same chat: from the player's button, or because the assistant waits for it |
+| Here, with a chat | The playlist exists at once and waits. A new chat opens with the message filled in | The page offers the same again |
+| Here, without a chat | A task kept at Claude is started by our server, and writes into the waiting playlist | The next run starts by itself |
+
+**Signing in an assistant.** The connector asks for nothing until a tool needs the person's own list. Then the call is refused in the way the standard sets out, the assistant opens our page `/authorize`, the person says yes, and the assistant gets a key for playlists only. The page is served so that no other site can show it inside its own (D133).
 
 **Changing a list by hand.** Under Edit the listener drags songs and sections, adds and removes them, renames a section or puts everything in order by year. The page sends the whole list as it should stand, and the room checks it.
 
@@ -146,7 +156,8 @@ Of a hundred songs, 97 have half a minute at a known address: 83 at Apple, the o
 | `plays`, `loves`, `playlists`, `smart_lists` | What a signed-in person heard, gave a heart, and made | The person alone. The owner sees counts |
 | `trips` | Playlists asked for with the first version | The person; never written to any more |
 | `events`, `anon_events` | An action and a place, song or screen, for a visit; no name, no address | The owner, as totals |
-| `suggestions`, `reports`, `verdicts` | Songs asked for, mistakes reported, how songs fared | The owner |
+| `connections`, `connection_keys` | Which assistant may reach someone's playlists, and hashes of its keys | The person sees and ends their own; nobody reads the hashes |
+| `suggestions`, `reports`, `problems`, `verdicts` | Songs asked for, mistakes found, what agents ran into, how songs fared | The owner |
 
 The access rules live in the database itself, so a mistake in the page cannot open what they close. `db/test.sh` tries every rule as a visitor, a member, another member and the owner. The keys in the source are the public kind and can do only what the rules allow.
 
@@ -174,12 +185,14 @@ Someone who does not sign in has all of this on their own device instead, and no
 | `canon.mjs` | 600 songs that people everywhere would expect are there, or how many are missing | That the rest is well chosen |
 | `layout.py` | The tree's rows do not cross where they need not | That it is pleasant to read |
 | `unit.mjs` | The engine keeps to the years, the length and the taste asked for | That the playlist is good |
-| `worker.py` | A playlist is made, judged, sent back and changed; outside agents are answered by the standard; links show their titles | That a particular assistant's app behaves |
-| `app.py` | Every screen opens on a phone and a desktop, fits the width, raises no error; songs play one after another | How it feels |
+| `worker.py` | A playlist is made, judged, sent back and changed; nobody opens one that is closed to them; outside agents are answered by the standard and signed in by it; links show their titles | That a particular assistant's app behaves |
+| `app.py` | Every screen opens on a phone and a desktop, fits the width, raises no error; songs play one after another; a list is changed by hand in the app and in a stand-in for a chat | How it feels |
 | `db/test.sh` | Nobody reads or writes what they should not | |
+
+The checks run against a throwaway accounts database with the real rules in it (`tests/stand/accounts.py`), so none of them writes into the dev or the live one.
 
 Whether a playlist is good is judged by the person it is for. That is what the two buttons are for.
 
 ## Main decisions
 
-They are in [`DECISIONS.md`](DECISIONS.md), newest first, each with its reason. The ones that shaped this version are D71 to D116.
+They are in [`DECISIONS.md`](DECISIONS.md), newest first, each with its reason. The ones that shaped this version are D71 to D137.

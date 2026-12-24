@@ -19,13 +19,14 @@ import { TreeView } from './views/tree.jsx';
 import { You, Stamps, Trips, Settings, About } from './views/you.jsx';
 import { SmartView } from './views/smart.jsx';
 import { Life } from './views/life.jsx';
-import { Connect } from './views/connect.jsx';
+import { Allow, Connect } from './views/connect.jsx';
 import { Admin } from './views/admin.jsx';
 import { track } from './core/track.js';
 import './styles/base.css';
 import './styles/kit.css';
 import './styles/views.css';
 import './styles/more.css';
+import '../shared/editor.css';
 import './styles/flat.css';
 
 const ROUTES = [
@@ -59,7 +60,8 @@ const ROUTES = [
   ['/you/stamps', () => <Stamps />, 'Stamps'],
   ['/you/trips', () => <Trips />, 'Trips'],
   ['/settings', () => <Settings />, 'Settings'],
-  ['/connect', () => <Connect />, 'Connect an agent'],
+  ['/connect', () => <Connect />, 'Your own assistant'],
+  ['/authorize', () => <Allow />, 'Connect an assistant'],
   ['/about', () => <About />, 'About'],
   ['/admin/:tab?', p => <Admin {...p} />, 'Admin'],
 ];

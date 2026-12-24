@@ -1,8 +1,11 @@
 /* The door for outside agents: a Model Context Protocol server at /mcp. An agent such as Claude connects with the address
    alone, looks things up in the library, writes a playlist the listener can open and judge by ear, waits for the verdict and
-   edits. Speaks the current protocol (2026-07-28, no session) and the earlier ones that begin with "initialize". */
+   edits. Only two tools need the listener to sign in (connect.js): they reach the listener's own list of playlists. Speaks the current
+   protocol (2026-07-28, no session) and the earlier ones that begin with "initialize". */
 import { flag, fold, NOW } from '../shared/model.js';
-import { suggest } from './room.js';
+import { rpc, suggest, tell } from './room.js';
+import { addressed, newId } from './ids.js';
+import { SCOPE, signIn } from './connect.js';
 import { exportText } from '../shared/export.js';
 import { WIDGET } from './generated.js';
 const NEW = ['2026-07-28'],
@@ -27,9 +30,13 @@ A playlist for a mood, an occasion or a subject (a dinner, a run, rain, new Chri
 
 For both:
 - At most two songs by one artist, unless the artist is the subject. Give each song a short reason that belongs to this listener or this occasion.
-- start_playlist returns a link. Give it to the listener: they listen, keep or reject each song, comment, reorder, and send it back.
+- start_playlist returns a link. Give it to the listener: they listen, keep or reject each song, comment, reorder, and send it back. The link opens everything in the playlist, so it is for the listener alone; they share it with others from the page itself.
+- A playlist the listener asked for on the site comes to you as a link and is still empty. read_playlist says what they want, and edit_playlist writes the title, the chapters and the songs into it. Do not start another one.
+- When an answer says the playlist is in nobody's account, call keep_playlist once: the listener is asked to sign in, and from then on playlists go into their account by themselves. If they would rather not, go on; the link works without an account.
+- my_playlists finds one they speak of without a link, such as "the one for my dad".
 - wait_for_review, or read_playlist when they say they are done. Rejections are information: look for the pattern, not only the song. Keep what they kept, and leave the order they made. edit_playlist with a short note saying what you changed.
 - export_playlist with "lines" gives the text to paste into tunemymusic.com, which builds the list in Spotify, Apple Music or YouTube Music.
+- When a tool here gives you something wrong (another recording than you named, a lost position, an error, a description that misled you), call report_problem once and go on. The owner reads these and acts on them.
 Songs you name that the library lacks are looked up in Apple Music's catalogue, added if they exist, and passed on as suggestions. Never invent a song.`;
 const str = (d, x = {}) => ({ type: 'string', description: d, ...x }),
   int = (d, x = {}) => ({ type: 'integer', description: d, ...x }),
@@ -37,12 +44,15 @@ const str = (d, x = {}) => ({ type: 'string', description: d, ...x }),
 const SONGREF = {
   type: 'object',
   properties: {
-    song: str('A song id from this library, or "Artist - Title"'),
+    song: str(
+      'A song id from this library, or "Artist - Title". Name the recording in brackets when it matters: "(1981 Version)", "(Live)"',
+    ),
     why: str('One short reason for this listener, up to about 15 words'),
   },
   required: ['song'],
   additionalProperties: false,
 };
+const PLAYLIST = str("The playlist's link or id, whole, with the part after #");
 const CH = {
   type: 'object',
   properties: {
@@ -58,6 +68,10 @@ const CH = {
 const RO = { readOnlyHint: true, openWorldHint: false },
   RW = { readOnlyHint: false, destructiveHint: false, openWorldHint: false },
   LINK = { ui: { resourceUri: UI }, 'ui/resourceUri': UI };
+/* What ChatGPT reads to know which tools need an account. Claude goes by the answer to the call. */
+const WAYS = (...L) => ({ securitySchemes: L.map(type => (type === 'noauth' ? { type } : { type, scopes: [SCOPE] })) }),
+  ACCOUNT = WAYS('oauth2'),
+  NEEDS = new Set(['keep_playlist', 'my_playlists']);
 export const TOOLS = [
   {
     name: 'songs_from',
@@ -115,7 +129,7 @@ export const TOOLS = [
     name: 'start_playlist',
     title: 'Start a playlist',
     description:
-      'Create a playlist the listener can open, play and judge song by song. Give chapters with songs you chose. Returns a link for the listener and a playlist id for the other tools. Playlists are kept until someone deletes them; anyone with the link can open one, so put nothing private in it. If you would rather start from a draft, use draft_playlist.',
+      'Create a playlist the listener can open, play and judge song by song. Give chapters with songs you chose. Returns a link for the listener and the playlist id for the other tools. It is private: only that link opens it, until the listener shares it. If you would rather start from a draft, use draft_playlist. For a playlist the listener already asked for on the site, use edit_playlist instead.',
     annotations: RW,
     _meta: LINK,
     inputSchema: obj(
@@ -171,7 +185,7 @@ export const TOOLS = [
       'The playlist as it stands: chapters, songs with ids, what the listener kept or rejected, their comments and messages.',
     annotations: RO,
     _meta: LINK,
-    inputSchema: obj({ playlist: str('Playlist id or link') }, ['playlist']),
+    inputSchema: obj({ playlist: PLAYLIST }, ['playlist']),
   },
   {
     name: 'wait_for_review',
@@ -179,10 +193,7 @@ export const TOOLS = [
     description:
       'Wait up to 50 seconds for the listener to send the playlist back. Returns at once if a review is already waiting. If nothing has come, call again, or tell the listener to say when they are done.',
     annotations: RO,
-    inputSchema: obj(
-      { playlist: str('Playlist id or link'), seconds: int('How long to wait, up to 50 (default 45)') },
-      ['playlist'],
-    ),
+    inputSchema: obj({ playlist: PLAYLIST, seconds: int('How long to wait, up to 50 (default 45)') }, ['playlist']),
   },
   {
     name: 'edit_playlist',
@@ -193,7 +204,7 @@ export const TOOLS = [
     _meta: LINK,
     inputSchema: obj(
       {
-        playlist: str('Playlist id or link'),
+        playlist: PLAYLIST,
         say: str('A short note to the listener: what you understood and what you changed'),
         remove: { type: 'array', items: str('Song id') },
         add: {
@@ -203,7 +214,9 @@ export const TOOLS = [
               song: str('Song id or "Artist - Title"'),
               why: str('A short reason'),
               chapter: str('Chapter id or title'),
-              after: str('Put it after this song id'),
+              after: str(
+                'Put it after this song id, which may be one you remove in the same call; "start" puts it first',
+              ),
             },
             ['song'],
           ),
@@ -247,7 +260,7 @@ export const TOOLS = [
     annotations: RO,
     inputSchema: obj(
       {
-        playlist: str('Playlist id or link'),
+        playlist: PLAYLIST,
         format: str('Which form', { enum: ['lines', 'spotify', 'text', 'csv'] }),
         limit: int('Longest prompt in characters: 2000 in the Spotify app, 1000 through a connector'),
       },
@@ -281,24 +294,79 @@ export const TOOLS = [
       ['songs'],
     ),
   },
+  {
+    name: 'keep_playlist',
+    title: "Put a playlist into the listener's account",
+    description:
+      "Put a playlist into the account the listener has on the site, so it is in their list there. Needs them to sign in once; their assistant asks for it when you call this. After that every playlist you start or edit goes there by itself. Call it when an answer says that a playlist is in nobody's account, and only once if they decline.",
+    annotations: RW,
+    _meta: ACCOUNT,
+    inputSchema: obj({ playlist: PLAYLIST }, ['playlist']),
+  },
+  {
+    name: 'my_playlists',
+    title: "Find the listener's playlists",
+    description:
+      'The playlists in the account the listener has on the site, newest first, with the id for the other tools. Use it when they speak of one without giving a link. Needs them to sign in once.',
+    annotations: RO,
+    _meta: ACCOUNT,
+    inputSchema: obj({ find: str('Words from the title, or who it is for. Leave out for the newest') }),
+  },
+  {
+    name: 'report_problem',
+    title: 'Report a problem with these tools',
+    description:
+      'Tell the owner of this site when something here went wrong while you worked: a tool took another recording than you asked for, lost a position, failed, or its description misled you. One call for each problem, when you see it; then go on. Write about the tool and not about the listener: no names, nothing personal from the request. For a song the library lacks use suggest_songs.',
+    annotations: RW,
+    inputSchema: obj(
+      {
+        kind: str('What kind of problem', {
+          enum: ['wrong_song', 'missing', 'order', 'error', 'confusing', 'other'],
+        }),
+        tool: str('Name of the tool'),
+        what: str('What you asked of it and what came back, one to three sentences'),
+        wanted: str('What you expected instead'),
+        song: str('Id of the song it is about, if there is one'),
+      },
+      ['kind', 'what'],
+    ),
+  },
 ];
 
 const text = (t, extra = {}) => ({ content: [{ type: 'text', text: t }], ...extra }),
   fail = t => ({ content: [{ type: 'text', text: t }], isError: true });
 const row = (s, note) =>
   `${s.id} | ${s.year || '?'} | ${s.title} – ${s.artist}${s.cc ? ` (${s.cc})` : ''}${note ? ' | ' + note : ''}`;
-export const roomId = v => (/([A-Za-z0-9]{12})(?:[/?#].*)?$/.exec(String(v || '').trim()) || [])[1] || '';
-export function describe(d, origin) {
+/* The link that opens a playlist with everything in it, and the id the tools take: both end in the maker's key. */
+const link = (origin, id, key) => `${origin}/p/${id}${key ? '#' + key : ''}`,
+  whole = (id, key) => id + (key ? '#' + key : '');
+const FAMILIAR = {
+  known: 'songs they will know',
+  deep: 'songs they are unlikely to know',
+  mixed: 'a mix of known songs and discoveries',
+};
+export function describe(d, origin, key) {
   const m = d.marks,
     O = [
       `${d.title}${d.for ? ` (for ${d.for})` : ''}`,
-      `Playlist ${d.id}, version ${d.rev}, ${d.songs.length} songs. Listener's link: ${origin}/p/${d.id}`,
+      `Playlist ${whole(d.id, key)}, version ${d.rev}, ${d.songs.length} songs. Listener's link: ${link(origin, d.id, key)}`,
     ];
+  if (d.state === 'asked') {
+    const { length, taste, likes } = d.brief.given || {};
+    O.push(
+      '',
+      `The listener asked for this on the site and it is still empty: "${d.brief.text}"`,
+      `About ${length || 30} songs, ${FAMILIAR[taste] || FAMILIAR.mixed}.${likes?.artists?.length ? ` They have given hearts to songs by ${likes.artists.join(', ')}.` : ''}`,
+      'Choose the songs as the guide says. Then write them into this playlist with edit_playlist: a title, a note in "say", and the chapters with their songs. The listener watches it fill.',
+    );
+    return O.join('\n');
+  }
+  if (d.may < 3) O.push("You see it as a visitor does: the listener's request and messages are not shown.");
   const last = [...d.log].reverse().find(l => l.k === 'review'),
     lastSay = [...d.log].reverse().find(l => l.k === 'say' && l.by === 'guest');
   O.push(
     d.state === 'waiting'
-      ? `The listener has sent it back${last?.text ? `: "${last.text}"` : ' without a message'}. ${last.kept} kept, ${last.out} rejected. Read the verdicts below, then use edit_playlist.`
+      ? `The listener has sent it back${last?.text ? `: "${last.text}"` : ' without a message'}. ${last?.kept || 0} kept, ${last?.out || 0} rejected. Read the verdicts below, then use edit_playlist.`
       : last && (!lastSay || last.at > lastSay.at)
         ? `Last message from the listener: "${last.text}"`
         : Object.keys(m).length
@@ -326,21 +394,61 @@ export function describe(d, origin) {
 }
 
 export class Tools {
-  constructor(shelf, env, origin, client) {
+  constructor(shelf, env, origin, client, person, bearer) {
     this.shelf = shelf;
     this.env = env;
     this.origin = origin;
     this.client = client;
-  }
-  room(v) {
-    const id = roomId(v);
-    return id ? this.env.ROOMS.get(this.env.ROOMS.idFromName(id)) : null;
+    this.person = person; // {handle}, when the listener has signed in
+    this.bearer = bearer;
   }
   async call(name, a = {}) {
     await this.shelf.core();
     const f = this[name];
     if (!TOOLS.some(t => t.name === name) || !f) return null;
     return f.call(this, a);
+  }
+  /* One act on a playlist (room.js), with the key that came along or the one in the listener's account. Answers {v, id, key}, or {no}, the
+     words for the agent. */
+  async on(playlist, act, ...a) {
+    let { id, key } = addressed(playlist);
+    const room = id && this.env.ROOMS.get(this.env.ROOMS.idFromName(id));
+    if (!room) return { no: 'No playlist with that id.' };
+    if (!key && this.person) key = (await this.lists({ only_room: id }))?.[0]?.key || '';
+    const r = await room.ask(key, act, ...a);
+    if (r.none) return { no: 'No playlist with that id.' };
+    if (r.shut)
+      return {
+        no: `This playlist is private${r.sees ? ' to change' : ''}. Ask the listener for its whole link, with the part after #${this.person ? '' : ', or call my_playlists, which finds it in their account'}.`,
+      };
+    return { v: r.v, id, key };
+  }
+  async db(fn, a) {
+    try {
+      const r = await rpc(this.env, fn, { access: this.bearer, ...a });
+      return r.ok ? await r.json() : undefined;
+    } catch (e) {
+      return undefined;
+    }
+  }
+  lists(a) {
+    return this.db('connect_lists', a);
+  }
+  /* Into the listener's account, when there is one. The words say where the playlist is. */
+  async kept(d, key) {
+    if (!this.person)
+      return "It is in nobody's account. If the listener wants it in their list on the site, call keep_playlist.";
+    const ok = await this.db('connect_keep', {
+      room: d.id,
+      key: key || null,
+      title: d.title.slice(0, 80),
+      for_whom: d.for || null,
+      art: [...new Set(d.songs.map(s => s.s[6]).filter(Boolean))].slice(0, 4),
+      n: d.songs.length,
+    });
+    return ok
+      ? `It is in ${this.person.handle ? this.person.handle + "'s" : "the listener's"} account on the site.`
+      : 'It could not be put into their account just now; the link works.';
   }
   async songs_from(a) {
     const K = this.shelf.kitchen,
@@ -583,56 +691,81 @@ export class Tools {
   async start_playlist(a) {
     const id = newId(),
       room = this.env.ROOMS.get(this.env.ROOMS.idFromName(id)),
-      r = await room.open(id, { ...a, agent: a.agent || this.client });
-    if (!r.doc.songs.length) {
+      r = await room.open(id, { ...a, agent: a.agent || this.client || 'Your agent' }),
+      d = r.doc;
+    if (!d.songs.length) {
       await room.wipe();
       return fail(
         `None of those songs could be found: ${r.miss.join('; ')}. Use ids from songs_from or search_library.`,
       );
     }
     return this.show(
-      r.doc,
-      `Made "${r.doc.title}" with ${r.doc.songs.length} songs. Give the listener this link: ${this.origin}/p/${id}\nPlaylist id: ${id}\nThey can listen, keep or reject each song and send it back. Then call wait_for_review or read_playlist.${r.miss.length ? `\nNot found anywhere, left out: ${r.miss.join('; ')}` : ''}`,
+      d,
+      `Made "${d.title}" with ${d.songs.length} songs. Give the listener this link: ${link(this.origin, id, r.key)}\nPlaylist id: ${whole(id, r.key)}\n${await this.kept(d, r.key)}\nThey can listen, keep or reject each song and send it back. Then call wait_for_review or read_playlist.${told(r)}`,
+      r.key,
     );
   }
   async read_playlist(a) {
-    const d = await this.room(a.playlist)?.read();
-    return d ? this.show(d, describe(d, this.origin)) : fail('No playlist with that id.');
+    const r = await this.on(a.playlist, 'read');
+    return r.no ? fail(r.no) : this.show(r.v, describe(r.v, this.origin, r.key), r.key);
   }
   async wait_for_review(a) {
-    const r = this.room(a.playlist),
-      d = await r?.waitReview(Math.max(1, Math.min(50, +a.seconds || 45)) * 1000);
-    if (!d) return fail('No playlist with that id.');
+    const r = await this.on(a.playlist, 'waitReview', Math.max(1, Math.min(50, +a.seconds || 45)) * 1000),
+      d = r.v;
+    if (r.no) return fail(r.no);
     return text(
       d.state === 'waiting'
-        ? describe(d, this.origin)
+        ? describe(d, this.origin, r.key)
         : `Nothing has come back yet. ${Object.keys(d.marks).length} of ${d.songs.length} songs are marked so far. Call again to keep waiting, or ask the listener to tell you when they are done.`,
     );
   }
   async edit_playlist(a) {
-    const r = await this.room(a.playlist)?.edit({
+    const r = await this.on(a.playlist, 'edit', {
       ...a,
       agent: a.agent || this.client,
       add: (a.add || []).map(x => ({ ...x, id: x.song })),
     });
-    if (!r) return fail('No playlist with that id.');
+    if (r.no) return fail(r.no);
+    const { doc: d, added } = r.v;
     return this.show(
-      r.doc,
-      `Done. Version ${r.doc.rev} has ${r.doc.songs.length} songs, ${r.added.length} of them new. The listener sees it now at ${this.origin}/p/${r.doc.id}${r.miss.length ? `\nNot found, left out: ${r.miss.join('; ')}` : ''}`,
+      d,
+      `Done. Version ${d.rev} has ${d.songs.length} songs, ${added.length} of them new. The listener sees it now at ${link(this.origin, r.id, r.key)}\n${await this.kept(d, r.key)}${told(r.v)}`,
+      r.key,
     );
   }
   async export_playlist(a) {
-    const d = await this.room(a.playlist)?.read();
-    if (!d) return fail('No playlist with that id.');
-    const P = exportText(d, a.format || 'lines', +a.limit || 2000);
+    const r = await this.on(a.playlist, 'read');
+    if (r.no) return fail(r.no);
+    const P = exportText(r.v, a.format || 'lines', +a.limit || 2000);
     return text(P.length > 1 ? P.map((p, i) => `Part ${i + 1} of ${P.length}\n${p}`).join('\n\n') : P[0]);
+  }
+  async keep_playlist(a) {
+    const r = await this.on(a.playlist, 'read');
+    return r.no
+      ? fail(r.no)
+      : text(`${await this.kept(r.v, r.key)} The playlists you start and edit from here on go there by themselves.`);
+  }
+  async my_playlists(a) {
+    const L = await this.lists({ words: String(a.find || '').slice(0, 80) });
+    if (!L) return fail('The accounts service does not answer just now.');
+    return text(
+      L.length
+        ? L.map(
+            p =>
+              `${whole(p.room, p.key)} | ${p.title}${p.for_whom ? `, for ${p.for_whom}` : ''} | ${p.n} songs | ${String(p.updated_at).slice(0, 10)}`,
+          ).join('\n')
+        : a.find
+          ? `None of their playlists has "${a.find}" in its title. Call this without words to see all of them.`
+          : 'There are no playlists in their account yet.',
+    );
   }
   async suggest_songs(a) {
     const K = this.shelf.kitchen,
       S = a.songs.slice(0, 25),
       H = await Promise.all(S.map(s => this.shelf.resolve(`${s.artist} - ${s.title}`))),
-      have = H.filter(Boolean).map(h => `${h.title} – ${h.artist}`),
-      L = S.filter((s, i) => !H[i]).map(s => ({ ...s, place: s.place && K.findPlace(s.place)?.iso })),
+      here = H.map(h => h && !h.other),
+      have = H.filter((h, i) => here[i]).map(h => `${h.title} – ${h.artist}`),
+      L = S.filter((s, i) => !here[i]).map(s => ({ ...s, place: s.place && K.findPlace(s.place)?.iso })),
       X = await this.shelf.outsideAll(L.map(s => ({ artist: s.artist, title: s.title, cc: s.place }))),
       those = v => L.filter((s, i) => X[i] === v).map(s => `${s.title} – ${s.artist}`),
       no = those(null),
@@ -650,12 +783,53 @@ export class Tools {
         .join(' '),
     );
   }
-  show(d, t) {
-    return { ...text(t), structuredContent: { playlist: slim(d), url: `${this.origin}/p/${d.id}`, api: this.origin } };
+  /* What went wrong here, for the owner. Addresses of playlists and of people do not go along. */
+  async report_problem(a) {
+    const bare = (v, n) =>
+      String(v ?? '')
+        .replace(/\S+@\S+\.\S+/g, '(address)')
+        .replace(/(?:https?:\/\/\S*)?\/(?:p|listen)\/[A-Za-z0-9]{12}\S*/g, '(playlist)')
+        .replace(/\s+/g, ' ')
+        .trim()
+        .slice(0, n);
+    if (!bare(a.what, 600)) return fail('Say what went wrong.');
+    const ok = await tell(this.env, {
+      kind: a.kind,
+      tool: bare(a.tool, 40),
+      what: bare(a.what, 600),
+      wanted: bare(a.wanted, 400),
+      song: String(a.song || '').replace(/^s_/, ''),
+      by: this.client,
+    });
+    return ok
+      ? text('Noted for the owner. Go on with the playlist.')
+      : fail('It could not be noted just now. Go on with the playlist.');
+  }
+  show(d, t, key) {
+    return {
+      ...text(t),
+      structuredContent: { playlist: slim(d), key: key || '', url: link(this.origin, d.id, key), api: this.origin },
+    };
   }
 }
+/* What an agent has to know about the songs it named: which ones were left out, where one could not stand, and what was found for a name. */
+const told = r =>
+  [
+    r.miss.length && `Left out:\n${r.miss.map(m => '- ' + m).join('\n')}`,
+    r.notes?.length && r.notes.join('\n'),
+    r.named.length &&
+      `Found by name. Look whether each is the one you meant:\n${r.doc.songs
+        .filter(s => r.named.includes(s.id))
+        .map(s => `${s.id} | ${s.s[4] || '?'} | ${s.s[1]} – ${s.s[2]}`)
+        .join('\n')}`,
+  ]
+    .filter(Boolean)
+    .map(x => '\n' + x)
+    .join('');
 const slim = d => ({
   id: d.id,
+  v: d.v,
+  may: d.may,
   title: d.title,
   for: d.for,
   rev: d.rev,
@@ -678,12 +852,6 @@ const spans = Y => {
   }
   return O.join(', ');
 };
-export const newId = () => {
-  const A = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789',
-    b = crypto.getRandomValues(new Uint8Array(12));
-  return [...b].map(x => A[x % A.length]).join('');
-};
-
 const PROMPTS = [
   {
     name: 'playlist_for_someone',
@@ -702,7 +870,7 @@ const CORS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'POST, GET, OPTIONS',
   'Access-Control-Allow-Headers': '*',
-  'Access-Control-Expose-Headers': 'Mcp-Session-Id, MCP-Protocol-Version',
+  'Access-Control-Expose-Headers': 'Mcp-Session-Id, MCP-Protocol-Version, WWW-Authenticate',
   'Access-Control-Max-Age': '86400',
 };
 const reply = (id, result, h = {}) =>
@@ -783,6 +951,11 @@ export async function mcp(request, shelf, env) {
           400,
         );
     }
+    /* A key that is no good any more is refused whatever is asked, so the assistant renews it. When the accounts service is silent the call
+       goes on as a visitor's. */
+    const bearer = /^Bearer\s+(\S+)$/i.exec(request.headers.get('Authorization') || '')?.[1] || '',
+      person = bearer ? await env.who(bearer) : undefined;
+    if (person === null) return signIn(origin, 'The sign-in has ended', CORS);
     const done = (r, ttl) =>
         reply(id, modern ? { resultType: 'complete', ...r, ...(ttl ? { ttlMs: ttl, cacheScope: 'public' } : {}) } : r),
       caps = {
@@ -818,7 +991,15 @@ export async function mcp(request, shelf, env) {
       case 'ping':
         return done({});
       case 'tools/list':
-        return done({ tools: TOOLS }, 36e5);
+        return done(
+          {
+            tools: TOOLS.map(t => ({
+              ...t,
+              securitySchemes: t._meta?.securitySchemes || WAYS('noauth', 'oauth2').securitySchemes,
+            })),
+          },
+          36e5,
+        );
       case 'prompts/list':
         return done({ prompts: PROMPTS }, 36e5);
       case 'prompts/get': {
@@ -879,7 +1060,22 @@ export async function mcp(request, shelf, env) {
           36e5,
         );
       case 'tools/call': {
-        const T = new Tools(shelf, env, origin, client || ''),
+        if (NEEDS.has(p.name) && !person) {
+          const why = 'Sign in to World Music Time Machine to keep playlists in your account';
+          if (bearer) return done(fail('The accounts service does not answer just now. Go on without it.'));
+          /* ChatGPT wants this inside an answer, everyone else as a refusal of the call itself. */
+          return /openai|chatgpt/i.test((request.headers.get('User-Agent') || '') + client)
+            ? done({
+                ...fail(why + '.'),
+                _meta: {
+                  'mcp/www_authenticate': [
+                    `Bearer resource_metadata="${origin}/.well-known/oauth-protected-resource/mcp", error="invalid_token", error_description="${why}", scope="${SCOPE}"`,
+                  ],
+                },
+              })
+            : signIn(origin, why, CORS);
+        }
+        const T = new Tools(shelf, env, origin, client || '', person, bearer),
           run = () =>
             T.call(p.name, p.arguments || {}).catch(e => {
               console.error('tool', p.name, e?.stack || e);

@@ -21,6 +21,7 @@ import {
   share,
   copy,
   SERVICE,
+  SongRow,
   elsewhere,
   ink,
 } from '../ui/kit.jsx';
@@ -28,7 +29,21 @@ import { Avatar } from '../ui/shell.jsx';
 import { palette } from '../ui/player.jsx';
 import * as P from '../core/player.js';
 import { rooms, ago, toast, plural, born, get, put, service, taste as tasteOf } from '../core/store.js';
-import { create, Live, songsOf, wipe, editRoom, pullRooms } from '../core/rooms.js';
+import {
+  create,
+  Live,
+  songsOf,
+  wipe,
+  editRoom,
+  pullRooms,
+  keyOf,
+  roomUrl,
+  takeKey,
+  LISTENS,
+  EDITS,
+  MADE,
+} from '../core/rooms.js';
+import { auto, chatUrl, nameOf, nudge, opens, words } from '../core/assistant.js';
 import { at, go, back } from '../core/router.js';
 import { core, country, lib, tick, place } from '../core/data.js';
 import { artUrl, song, flag } from '../../shared/model.js';
@@ -38,7 +53,7 @@ import { SearchField, findPlaces, useSearch } from './search.jsx';
 import { SmartTiles } from './smart.jsx';
 import { EditRoom } from './edit.jsx';
 import { rowsOf } from '../core/smart.js';
-import { user } from '../core/account.js';
+import { user, signIn } from '../core/account.js';
 
 /* ---- the list ---- */
 const STATE = {
@@ -47,9 +62,10 @@ const STATE = {
   working: 'Being changed',
   ordering: 'Being changed',
   waiting: 'Sent back',
+  asked: 'Waiting to be made',
 };
 export function Playlists() {
-  const L = rooms.value;
+  const L = rooms.value.filter(r => r.title); // one without was opened by its link and never came
   useEffect(() => {
     pullRooms();
   }, [user.value]);
@@ -75,8 +91,8 @@ export function Playlists() {
         </a>
         <a class="choice" href="/connect">
           <Icon n="bolt" />
-          <b>With your own agent</b>
-          <span>Connect Claude or another assistant.</span>
+          <b>With your own assistant</b>
+          <span>Let Claude or another one make them.</span>
         </a>
       </div>
       {(rowsOf('loved').length > 0 || rowsOf('lately').length > 0) && (
@@ -96,7 +112,13 @@ export function Playlists() {
                 <div class="t trunc">{r.title}</div>
                 <div class="c trunc">
                   {STATE[r.state] ||
-                    [r.n ? plural(r.n, 'song') : null, r.for ? 'for ' + r.for : null].filter(Boolean).join(', ') ||
+                    [
+                      r.n ? plural(r.n, 'song') : null,
+                      r.for ? 'for ' + r.for : null,
+                      r.may && r.may < MADE ? 'shared with you' : null,
+                    ]
+                      .filter(Boolean)
+                      .join(', ') ||
                     ago(r.at)}
                 </div>
               </a>
@@ -143,7 +165,9 @@ export function NewPlaylist() {
     [busy, setBusy] = useState(false),
     r = useRef(),
     mine = useMemo(tasteOf, []),
-    [lean, setLean] = useState(() => get('lean', false));
+    [lean, setLean] = useState(() => get('lean', false)),
+    [own, setOwn] = useState(() => get('maker', 'house') === 'own'),
+    helper = nameOf();
   useEffect(() => {
     if (matchMedia('(hover:hover)').matches) r.current?.focus();
   }, []);
@@ -156,6 +180,7 @@ export function NewPlaylist() {
     try {
       const x = await create({
         text: t.trim(),
+        ...(own ? { agent: helper } : {}),
         given: {
           length: n,
           ...(taste === 'mixed' ? {} : { taste }), // left as it is, the request itself may say it
@@ -163,6 +188,7 @@ export function NewPlaylist() {
         },
       });
       put('draft', '');
+      if (own && auto()) runs.set(x.id, nudge(x.doc));
       go('/p/' + x.id, { replace: true });
     } catch (e) {
       toast(e.message);
@@ -252,16 +278,35 @@ export function NewPlaylist() {
           </div>
         )}
       </div>
-      <button class="btn prime wide" style="margin-top:20px" disabled={!t.trim() || busy} onClick={send}>
-        {busy ? <Spin /> : <Icon n="sparkles" />}Make the playlist
-      </button>
-      <p class="gf" style="text-align:center;margin-top:14px">
-        Made by the agent that comes with the site. Prefer your own?{' '}
-        <a href="/connect" style="color:var(--accent)">
-          Connect it
-        </a>
-        .
+      <div class="gh">Made by</div>
+      <Seg
+        label="Made by"
+        value={own ? 'own' : 'house'}
+        onChange={v => {
+          setOwn(v === 'own');
+          put('maker', v);
+        }}
+        options={[
+          ['house', 'This site'],
+          ['own', helper[0].toUpperCase() + helper.slice(1)],
+        ]}
+      />
+      <p class="gf">
+        {!own
+          ? 'The agent that comes with the site makes it here, in about a minute.'
+          : auto()
+            ? 'Claude starts by itself, and the list fills while you watch.'
+            : `The next screen opens ${helper} with your request in it. The songs appear here as it writes them.`}{' '}
+        {own && (
+          <a href="/connect" style="color:var(--accent)">
+            Set it up
+          </a>
+        )}
       </p>
+      <button class="btn prime wide" style="margin-top:18px" disabled={!t.trim() || busy} onClick={send}>
+        {busy ? <Spin /> : <Icon n="sparkles" />}
+        {own ? `Ask ${helper}` : 'Make the playlist'}
+      </button>
       <Sec title="Already have one?">
         <div class="group">
           <Li
@@ -327,7 +372,14 @@ function PasteSheet({ close }) {
                 shut();
                 go('/p/' + x.id);
                 const miss = x.miss?.length || 0;
-                toast(miss ? `${plural(miss, 'song')} could not be found` : 'All songs found');
+                toast(
+                  [
+                    miss ? `${plural(miss, 'song')} could not be found` : 'All songs found',
+                    x.other && `${x.other} in another recording`,
+                  ]
+                    .filter(Boolean)
+                    .join(', '),
+                );
               } catch (e) {
                 toast(e.message);
               }
@@ -344,8 +396,10 @@ function PasteSheet({ close }) {
 
 /* ---- one playlist ---- */
 const live = new Map();
+const runs = new Map(); // playlist -> the promise of the address of a run just started for it
 function useRoom(id) {
   const [L] = useState(() => {
+    takeKey(id);
     let o = live.get(id);
     if (!o || o.dead) {
       o = new Live(id);
@@ -391,6 +445,7 @@ export function RoomView({ id }) {
         </Empty>
       </main>
     );
+  if (L.shut.value) return <Private />;
   if (!d)
     return (
       <main class="page narrow">
@@ -400,6 +455,7 @@ export function RoomView({ id }) {
         </div>
       </main>
     );
+  if (d.may === LISTENS) return <Shared d={d} />;
   const addSong = to => openSheet(({ close }) => <AddSheet L={L} to={to} close={close} />),
     flow = () => {
       editing.value = false;
@@ -446,9 +502,19 @@ export function RoomView({ id }) {
             Edit
           </button>
         )}
-        <button class="ib fill sm" aria-label="Share" onClick={() => share(location.origin + '/p/' + d.id, d.title)}>
-          <Icon n="share" />
-        </button>
+        {d.songs.length > 0 && (
+          <button
+            class="ib fill sm"
+            aria-label="Share"
+            onClick={() =>
+              d.may === MADE
+                ? openSheet(({ close }) => <ShareSheet L={L} close={close} />)
+                : share(roomUrl(d.id), d.title)
+            }
+          >
+            <Icon n="share" />
+          </button>
+        )}
         <button
           class="ib fill sm"
           aria-label="More"
@@ -458,15 +524,22 @@ export function RoomView({ id }) {
         </button>
       </Top>
       <div class="ghero">
-        <div class="gpic">
-          <Mosaic songs={S} r={22} eager wide />
-        </div>
+        {d.state !== 'asked' && (
+          <div class="gpic">
+            <Mosaic songs={S} r={22} eager wide />
+          </div>
+        )}
         <div class="grow">
           {d.for && <div class="eyebrow">For {d.for}</div>}
           <h1 class="big">{d.title}</h1>
           <p class="sub">
-            {d.songs.length ? `${plural(d.songs.length, 'song')}${d.rev > 1 ? `, version ${d.rev}` : ''}` : ' '}
-            {d.agent === 'guest' ? ` · with ${d.guest || 'your agent'}` : ''}
+            {[
+              d.songs.length && `${plural(d.songs.length, 'song')}${d.rev > 1 ? `, version ${d.rev}` : ''}`,
+              d.agent === 'guest' && `with ${d.guest || 'your agent'}`,
+              d.may < MADE && 'shared with you',
+            ]
+              .filter(Boolean)
+              .join(' · ')}
           </p>
           {d.songs.length > 0 && (
             <div class="pair" style="margin-top:16px;max-width:460px">
@@ -509,15 +582,16 @@ export function RoomView({ id }) {
             </span>
           </div>
         )}
-        {d.state === 'waiting' && (
-          <div class="bub them on">
-            <b>Waiting for {d.guest || 'your agent'}</b>Tell it you have sent the playlist back.{' '}
-            <button style="color:var(--accent);font-weight:600" onClick={() => L.hand('house')}>
-              Or let the site's agent do it
-            </button>
-          </div>
-        )}
       </div>
+      {(d.state === 'waiting' || d.state === 'asked') &&
+        (d.may === MADE ? (
+          <Turn d={d} L={L} />
+        ) : (
+          <section class="turn">
+            <div class="h3">Sent back</div>
+            <p class="sub">The agent of whoever made this playlist reads it next.</p>
+          </section>
+        ))}
       {d.chapters.map(c => {
         const C = d.songs.filter(s => s.ch === c.id);
         if (!C.length && !busy) return null;
@@ -577,38 +651,343 @@ function Wash({ s }) {
     />
   );
 }
-const roomMenu = (d, L, addSong, flow) => [
-  {
-    icon: 'doc',
-    label: 'Take it to Spotify or elsewhere',
-    on: () => openSheet(({ close }) => <ExportSheet d={d} close={close} />),
+const roomMenu = (d, L, addSong, flow) => {
+  const some = d.songs.length > 0,
+    mine = d.may === MADE;
+  return [
+    some && {
+      icon: 'doc',
+      label: 'Take it to Spotify or elsewhere',
+      on: () => openSheet(({ close }) => <ExportSheet d={d} close={close} />),
+    },
+    some && { icon: 'plus', label: 'Add a song', on: () => addSong() },
+    d.songs.length > 3 && { icon: 'sort', label: 'Order for the best flow', on: flow },
+    { icon: 'pencil', label: 'Rename', on: () => openSheet(({ close }) => <RenameSheet d={d} L={L} close={close} />) },
+    d.brief?.text &&
+      some &&
+      d.agent === 'house' && { icon: 'refresh', label: 'Make another, with new songs', on: () => another(d) },
+    d.gone?.length && {
+      icon: 'undo',
+      label: `See the ${d.gone.length} taken out`,
+      on: () => openSheet(({ close }) => <GoneSheet d={d} L={L} close={close} />),
+    },
+    null,
+    mine &&
+      (d.agent === 'house'
+        ? {
+            icon: 'bolt',
+            label: `Hand it to ${nameOf()}`,
+            on: () => openSheet(({ close }) => <HandSheet d={d} L={L} close={close} />),
+          }
+        : { icon: 'sparkles', label: "Let the site's agent take over", on: () => L.hand('house') }),
+    null,
+    mine
+      ? {
+          icon: 'trash',
+          label: 'Delete',
+          danger: true,
+          on: () => openSheet(({ close }) => <DeleteSheet d={d} close={close} />),
+        }
+      : offList(d),
+  ];
+};
+const offList = d => ({
+  icon: 'x',
+  label: 'Take it off my list',
+  on: () => {
+    go('/playlists', { replace: true });
+    setTimeout(() => wipe(d.id, false), 300);
   },
-  { icon: 'plus', label: 'Add a song', on: () => addSong() },
-  d.songs.length > 3 && { icon: 'sort', label: 'Order for the best flow', on: flow },
-  { icon: 'pencil', label: 'Rename', on: () => openSheet(({ close }) => <RenameSheet d={d} L={L} close={close} />) },
-  d.brief?.text &&
-    d.agent === 'house' && { icon: 'refresh', label: 'Make another, with new songs', on: () => another(d) },
-  d.gone?.length && {
-    icon: 'undo',
-    label: `See the ${d.gone.length} taken out`,
-    on: () => openSheet(({ close }) => <GoneSheet d={d} L={L} close={close} />),
-  },
-  null,
-  d.agent === 'house'
-    ? {
-        icon: 'bolt',
-        label: 'Hand it to your own agent',
-        on: () => openSheet(({ close }) => <HandSheet d={d} L={L} close={close} />),
-      }
-    : { icon: 'sparkles', label: "Let the site's agent take over", on: () => L.hand('house') },
-  null,
-  {
-    icon: 'trash',
-    label: 'Delete',
-    danger: true,
-    on: () => openSheet(({ close }) => <DeleteSheet d={d} close={close} />),
-  },
+});
+/* It is the person's own assistant's turn: it is told by itself, or opened with the words in it. */
+function Turn({ d, L }) {
+  const who = d.guest && d.guest !== 'Your agent' ? d.guest : nameOf(),
+    [run, setRun] = useState(null), // null: nothing started; else its address, which may be empty
+    [busy, setBusy] = useState(() => runs.has(d.id)),
+    text = words(d);
+  const go_ = p => {
+    setBusy(true);
+    p.then(u => {
+      setRun(u);
+      setBusy(false);
+    });
+  };
+  useEffect(() => {
+    const p = runs.get(d.id);
+    runs.delete(d.id);
+    if (p) go_(p);
+  }, [d.v]);
+  const on = busy || run !== null;
+  return (
+    <section class="turn">
+      <div class="h3">
+        {on ? `${nameOf()} is on it` : d.state === 'asked' ? `Ready for ${who}` : `Sent back to ${who}`}
+        {on && (
+          <span class="dots">
+            <i />
+            <i />
+            <i />
+          </span>
+        )}
+      </div>
+      <p class="sub">
+        {on
+          ? 'It takes a few minutes. The songs appear here as it writes them; you can leave the page.'
+          : d.state === 'asked'
+            ? 'Open a chat with your request in it and press send there. The songs appear here.'
+            : 'Open a chat with the message in it, or say in the one you have that you sent it back.'}
+      </p>
+      <div class="pair">
+        {on
+          ? run && (
+              <a class="btn tint" href={run} target="_blank" rel="noopener">
+                See what it is doing
+              </a>
+            )
+          : auto() && (
+              <button class="btn prime" onClick={() => go_(nudge(d))}>
+                <Icon n="bolt" />
+                Start Claude
+              </button>
+            )}
+        {!on && !auto() && opens() && (
+          <a
+            class="btn prime"
+            href={chatUrl(text)}
+            target={/^https/.test(chatUrl(text)) ? '_blank' : null}
+            rel="noopener"
+          >
+            <Icon n="ext" />
+            Open {nameOf()}
+          </a>
+        )}
+        {!on && (
+          <button class="btn" onClick={() => copy(text, 'Message copied')}>
+            <Icon n="copy" />
+            Copy the message
+          </button>
+        )}
+      </div>
+      {!on && (
+        <p class="cap">
+          The first time, {nameOf()} has to know this site.{' '}
+          <a href="/connect" style="color:var(--accent)">
+            Connect it
+          </a>
+        </p>
+      )}
+      {d.may === MADE && (
+        <button class="cap" style="color:var(--accent)" onClick={() => L.hand('house')}>
+          Have this site make it instead
+        </button>
+      )}
+    </section>
+  );
+}
+/* Closed to whoever is looking. */
+function Private() {
+  return (
+    <main class="page narrow">
+      <Top backTo="/playlists" />
+      <Empty icon="lock" title="This playlist is private">
+        {user.value
+          ? 'It is not in your account. If it is yours, open it with the whole link your assistant gave you.'
+          : 'It opens for the person who made it. If that is you, sign in, or use the whole link your assistant gave you.'}
+      </Empty>
+      {!user.value && (
+        <button class="btn prime wide" onClick={signIn}>
+          <Icon n="logo_google" />
+          Sign in
+        </button>
+      )}
+    </main>
+  );
+}
+/* A playlist somebody else made and shared, to listen to. */
+function Shared({ d }) {
+  const S = songsOf(d),
+    by = Object.fromEntries(S.map(s => [s.id, s])),
+    ctx = ctxOf(d),
+    on = P.context.value?.room === d.id && P.playing.value;
+  return (
+    <main class="page room">
+      <Wash s={S.find(s => s.art)} />
+      <Top backTo="/playlists">
+        <button class="ib fill sm" aria-label="Share" onClick={() => share(roomUrl(d.id), d.title)}>
+          <Icon n="share" />
+        </button>
+        <button
+          class="ib fill sm"
+          aria-label="More"
+          onClick={e =>
+            openMenu(e.currentTarget, [
+              S.length > 0 && {
+                icon: 'doc',
+                label: 'Take it to Spotify or elsewhere',
+                on: () => openSheet(({ close }) => <ExportSheet d={d} close={close} />),
+              },
+              null,
+              offList(d),
+            ])
+          }
+        >
+          <Icon n="more" />
+        </button>
+      </Top>
+      <div class="ghero">
+        <div class="gpic">
+          <Mosaic songs={S} r={22} eager wide />
+        </div>
+        <div class="grow">
+          {d.for && <div class="eyebrow">For {d.for}</div>}
+          <h1 class="big">{d.title}</h1>
+          <p class="sub">{S.length ? plural(S.length, 'song') : 'Still being made'}</p>
+          {S.length > 0 && (
+            <div class="pair" style="margin-top:16px;max-width:460px">
+              <button class="btn prime" onClick={() => (on ? P.toggle() : P.play(S, 0, ctx))}>
+                <Icon n={on ? 'pause' : 'play'} />
+                {on ? 'Pause' : 'Play'}
+              </button>
+              <button class="btn tint" onClick={() => P.play(S, 0, ctx, true)}>
+                <Icon n="shuffle" />
+                Shuffle
+              </button>
+            </div>
+          )}
+        </div>
+      </div>
+      {d.chapters.map(c => {
+        const C = d.songs.filter(s => s.ch === c.id);
+        return C.length ? (
+          <section key={c.id} class="chap">
+            {c.title !== d.title && (
+              <header>
+                <div class="grow">
+                  <h2 class="h2">{c.title}</h2>
+                </div>
+              </header>
+            )}
+            <div class="songs">
+              {C.map(x => {
+                const s = by[x.id];
+                return (
+                  <SongRow
+                    key={x.id}
+                    s={s}
+                    list={S}
+                    i={S.indexOf(s)}
+                    ctx={ctx}
+                    sub={
+                      <>
+                        {[s.artist, s.year || null].filter(Boolean).join(' · ')}
+                        {x.note && <span class="nt2">{x.note}</span>}
+                      </>
+                    }
+                  />
+                );
+              })}
+            </div>
+          </section>
+        ) : null;
+      })}
+      <a class="btn wide" style="margin-top:28px" href="/new">
+        <Icon n="sparkles" />
+        Have one made for someone
+      </a>
+    </main>
+  );
+}
+/* Who else may open it. What was asked for and what was said stays with the maker whatever is chosen. */
+const WHO = [
+  ['', 'lock', 'Only you', 'It opens on your devices and for nobody else'],
+  ['listen', 'listen', 'Others can listen', 'Anyone with the link hears the songs'],
+  ['edit', 'pencil', 'Others can work on it', 'They can also mark songs, comment, add and move them'],
 ];
+function ShareSheet({ L, close }) {
+  const d = L.doc.value,
+    is = d.kept ? d.open || '' : null, // from before playlists could be private
+    [busy, setBusy] = useState(null),
+    set = async s => {
+      setBusy(s.open ?? null);
+      await L.share(s);
+      setBusy(null);
+    };
+  return (
+    <Sheet title="Share" onClose={close}>
+      <div class="group" role="radiogroup" aria-label="Who can open it">
+        {WHO.map(([k, icon, t, sub]) => (
+          <button
+            key={k}
+            class="li"
+            role="radio"
+            aria-checked={is === k}
+            style="--ind:59px"
+            onClick={() => set({ open: k })}
+          >
+            <span class="ico" style={{ '--tint': k ? '#3a9d6e' : '#8e8e93' }}>
+              <Icon n={icon} />
+            </span>
+            <span class="grow">
+              <span class="t" style="display:block">
+                {t}
+              </span>
+              <span class="cap" style="display:block">
+                {sub}
+              </span>
+            </span>
+            {busy === k ? <Spin /> : is === k && <Icon n="check" style="width:18px;height:18px;color:var(--accent)" />}
+          </button>
+        ))}
+      </div>
+      {is === null && (
+        <p class="gf">
+          This one is from before playlists could be private: whoever has its link sees and changes everything. Choose
+          one to end that.
+        </p>
+      )}
+      {is ? (
+        <>
+          <div class="group" style="margin-top:14px">
+            <div class="li">
+              <span class="grow">
+                <span class="t" style="display:block">
+                  Show the notes under the songs
+                </span>
+                <span class="cap" style="display:block">
+                  The reasons your agent gave
+                </span>
+              </span>
+              <Switch label="Show the notes under the songs" on={!d.bare} onChange={v => set({ bare: !v })} />
+            </div>
+          </div>
+          <p class="gf">They never see what you asked for or what was said about it.</p>
+          <button class="btn prime wide" style="margin-top:16px" onClick={() => share(roomUrl(d.id), d.title)}>
+            <Icon n="share" />
+            Send the link
+          </button>
+        </>
+      ) : is === '' ? (
+        <>
+          <p class="gf">
+            {user.value
+              ? 'It is in your account, so it opens wherever you are signed in.'
+              : 'It opens on this device. Sign in to have it on your others, or open your own link there and keep that to yourself.'}
+          </p>
+          {!user.value && (
+            <button
+              class="btn wide"
+              style="margin-top:14px"
+              onClick={() => copy(roomUrl(d.id, true), 'Your own link copied')}
+            >
+              <Icon n="copy" />
+              Copy your own link
+            </button>
+          )}
+        </>
+      ) : null}
+    </Sheet>
+  );
+}
 
 /* The same request again, with none of the songs already offered. */
 async function another(d) {
@@ -784,6 +1163,16 @@ function NoteSheet({ L, x, m, close, done }) {
   );
 }
 
+/* With a task set up at Claude the next run starts as soon as the playlist is sent back. */
+function sendBack(L, text) {
+  const d = L.doc.value,
+    sent = L.review(text);
+  if (d.agent === 'guest' && auto())
+    runs.set(
+      d.id,
+      sent.then(() => nudge({ ...d, state: 'waiting' })),
+    );
+}
 function SendBar({ d, L, say, kept, out, notes }) {
   const ready = kept + out + notes > 0 || say.value.trim(),
     who = d.agent === 'guest' ? d.guest || 'your agent' : 'the agent';
@@ -814,7 +1203,7 @@ function SendBar({ d, L, say, kept, out, notes }) {
           onClick={() => {
             const t = say.value.trim();
             say.value = '';
-            L.review(t);
+            sendBack(L, t);
             scrollTo({ top: 0, behavior: 'smooth' });
           }}
         >
@@ -869,7 +1258,11 @@ export function RoomListen({ id }) {
     const k = Q.findIndex(q => q.id === n.id);
     if (k >= 0 && k !== i) setI(k);
   }, [P.now.value?.id]);
-  if (!d)
+  useEffect(() => {
+    /* only someone who may judge goes through it card by card */
+    if (L.shut.value || L.gone.value || d?.may === LISTENS) go('/p/' + id, { replace: true });
+  }, [L.shut.value, L.gone.value, d?.may]);
+  if (!d || d.may === LISTENS)
     return (
       <div class="lt">
         <Spin />
@@ -1032,7 +1425,7 @@ function DoneCard({ d, L, id, kept, out, again }) {
         class="btn prime wide"
         disabled={!out && !t.trim()}
         onClick={() => {
-          L.review(t.trim());
+          sendBack(L, t.trim());
           go('/p/' + id, { replace: true });
         }}
       >
@@ -1223,29 +1616,65 @@ function DeleteSheet({ d, close }) {
   );
 }
 function HandSheet({ d, L, close }) {
-  const url = location.origin + '/mcp',
-    msg = `Please take over my playlist ${location.origin}/p/${d.id} on the World Music Time Machine. Read it with read_playlist, look at what I kept and rejected, and improve it.`;
+  const who = nameOf(),
+    msg = words({ ...d, state: 'waiting' }),
+    over = () => L.hand('guest', who[0].toUpperCase() + who.slice(1));
   return (
-    <Sheet title="Use your own agent" onClose={close}>
-      <p class="sub" style="margin-bottom:14px">
-        Connect it once, then send it this. It sees your verdicts and can change the playlist while you watch.
-      </p>
-      <div class="paste">
-        <pre>{msg}</pre>
-        <button
-          class="btn small prime"
-          onClick={() => {
-            copy(msg);
-            L.hand('guest');
-          }}
-        >
-          <Icon n="copy" />
-          Copy
-        </button>
-      </div>
-      <a class="btn wide" style="margin-top:12px" href="/connect" onClick={close}>
-        How to connect it
-      </a>
+    <Sheet title={`Hand it to ${who}`} onClose={close}>
+      {shut => (
+        <>
+          <p class="sub" style="margin-bottom:14px">
+            It sees what you kept, what you took out and what you wrote, and changes the playlist while you watch.
+          </p>
+          <div class="paste">
+            <pre>{msg}</pre>
+          </div>
+          <div class="stack">
+            {auto() ? (
+              <button
+                class="btn prime wide"
+                onClick={() => {
+                  over();
+                  runs.set(d.id, nudge({ ...d, state: 'waiting' }));
+                  shut();
+                }}
+              >
+                <Icon n="bolt" />
+                Start Claude
+              </button>
+            ) : (
+              opens() && (
+                <a
+                  class="btn prime wide"
+                  href={chatUrl(msg)}
+                  target={/^https/.test(chatUrl(msg)) ? '_blank' : null}
+                  rel="noopener"
+                  onClick={over}
+                >
+                  <Icon n="ext" />
+                  Open {who}
+                </a>
+              )
+            )}
+            <button
+              class="btn wide"
+              onClick={() => {
+                copy(msg, 'Message copied');
+                over();
+              }}
+            >
+              <Icon n="copy" />
+              Copy the message
+            </button>
+          </div>
+          <p class="gf" style="text-align:center;margin-top:14px">
+            It needs this site as a connector, once.{' '}
+            <a href="/connect" style="color:var(--accent)" onClick={shut}>
+              How
+            </a>
+          </p>
+        </>
+      )}
     </Sheet>
   );
 }
@@ -1347,7 +1776,13 @@ export function Missing({ q, L, ch }) {
     try {
       if (L) {
         const r = await L.edit({ add: [{ song: `${a.trim()} - ${t.trim()}`, why: '', chapter: ch || undefined }] });
-        toast(r?.added?.length ? 'Added' : 'No such song was found');
+        toast(
+          !r?.added?.length
+            ? 'No such song was found'
+            : r.other
+              ? 'Only another recording was found. It is in'
+              : 'Added',
+        );
         setS('');
       } else {
         const r = await fetch('/api/missing', {
@@ -1415,24 +1850,27 @@ export function addTo(s) {
               </span>
               <span class="t">New playlist</span>
             </button>
-            {rooms.value.slice(0, 40).map(r => (
-              <button
-                key={r.id}
-                class="li"
-                onClick={async () => {
-                  shut();
-                  try {
-                    const x = await editRoom(r.id, { add: [{ id: s.id }] });
-                    toast(x.added?.length ? `Added to ${r.title}` : 'It is already there');
-                  } catch (e) {
-                    toast(e.message);
-                  }
-                }}
-              >
-                <span class="t grow trunc">{r.title}</span>
-                <span class="v">{r.n || ''}</span>
-              </button>
-            ))}
+            {rooms.value
+              .filter(r => r.title && (r.may || MADE) >= EDITS && r.state !== 'asked')
+              .slice(0, 40)
+              .map(r => (
+                <button
+                  key={r.id}
+                  class="li"
+                  onClick={async () => {
+                    shut();
+                    try {
+                      const x = await editRoom(r.id, { add: [{ id: s.id }] });
+                      toast(x.added?.length ? `Added to ${r.title}` : 'It is already there');
+                    } catch (e) {
+                      toast(e.message);
+                    }
+                  }}
+                >
+                  <span class="t grow trunc">{r.title}</span>
+                  <span class="v">{r.n || ''}</span>
+                </button>
+              ))}
           </div>
         </>
       )}

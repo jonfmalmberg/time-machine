@@ -135,7 +135,9 @@ def fold(s):
 
 
 TAIL = re.compile(
-    r'\b(live|remix|mix|version|edit|remaster\w*|feat|ft|with|from|mono|stereo|vivo|directo|acoustic|instrumental)\b',
+    r'\b(live|remix\w*|mix|version|versi[oó]n|vers[aã]o|versione|edit|remaster\w*|feat|ft|with|from|mono|stereo|vivo|directo'
+    r'|acoustic|ac[uú]stic[oa]|unplugged|instrumental|demo|dub|take \d+|rehearsal|session|sessions|recording|bonus|explicit'
+    r'|album|single|intro|outro|interlude|reprise)(?![^\W_])',
     re.I,
 )
 
@@ -145,7 +147,11 @@ def forms(t):
     cut = re.sub(r'\s*[(\[（【][^)\]）】]*[)\]）】]', ' ', t)
     cut = re.sub(r'\s[-–—]\s.*$', '', cut)
     cut = re.sub(r'\s(feat|ft|featuring)\b.*$', '', cut, flags=re.I)
-    inner = [x for x in re.findall(r'[(\[（【]([^)\]）】]+)[)\]）】]', t) if not TAIL.search(x)]
+    inner = [
+        x
+        for x in re.findall(r'[(\[（【]([^)\]）】]+)[)\]）】]', t)
+        if not TAIL.search(x) and not re.fullmatch(r'[\d\s]*', x)
+    ]  # a year is no name
     parts = [x for x in re.split(r'\s*[~〜～]\s*|\s+/\s+', cut) if len(x) > 3]
     return list(dict.fromkeys(x for x in map(fold, [t, cut, *inner, *(parts if len(parts) > 1 else [])]) if x))
 

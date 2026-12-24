@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- A chat, as far as the playlist's player in it can tell: it answers what the player asks (MCP Apps), can show it on the whole screen, and
+     writes down every message. @RESULT@ is what the tool answered, @PAGE@ the player's page. -->
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<style>
+  body { margin: 0; font: 16px/1.4 system-ui; }
+  main { max-width: 720px; margin: 0 auto; padding: 16px 14px; }
+  iframe { display: block; width: 100%; height: 120px; border: 0; }
+  .whole iframe { position: fixed; inset: 0; z-index: 5; width: 100vw; height: 100vh; }
+</style>
+<main>
+  <p>Here is the playlist.</p>
+  <iframe id="f" sandbox="allow-scripts allow-forms allow-same-origin"></iframe>
+</main>
+<script>
+  const f = document.getElementById('f'),
+    log = (window.log = []),
+    modes = ['inline', 'fullscreen'];
+  let mode = 'inline';
+  const context = () => ({ theme: 'light', displayMode: mode, availableDisplayModes: modes, safeAreaInsets: { top: mode === 'inline' ? 0 : 44, right: 0, bottom: 0, left: 0 } }),
+    send = m => f.contentWindow.postMessage({ jsonrpc: '2.0', ...m }, '*');
+  addEventListener('message', e => {
+    if (e.source !== f.contentWindow) return;
+    const m = e.data;
+    log.push(m);
+    if (m.method === 'ui/initialize') send({ id: m.id, result: { protocolVersion: '2026-01-26', hostCapabilities: {}, hostInfo: { name: 'chat', version: '1' }, hostContext: context() } });
+    else if (m.method === 'ui/notifications/initialized') send({ method: 'ui/notifications/tool-result', params: @RESULT@ });
+    else if (m.method === 'ui/notifications/size-changed') { if (mode === 'inline') f.style.height = m.params.height + 'px'; }
+    else if (m.method === 'ui/request-display-mode') {
+      mode = m.params.mode;
+      document.body.className = mode === 'fullscreen' ? 'whole' : '';
+      if (mode === 'fullscreen') f.style.height = '';
+      send({ id: m.id, result: { mode } });
+      send({ method: 'ui/notifications/host-context-changed', params: context() });
+    } else if (m.id != null) send({ id: m.id, result: {} });
+  });
+  f.srcdoc = @PAGE@;
+</script>
