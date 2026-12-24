@@ -14,6 +14,13 @@
      "href": "/new"
     },
     {
+     "id": "whole-world",
+     "asked": "A playlist from any request.",
+     "did": "Asked for a dinner, the agent named British and American hits for 20 of 24 songs. Where a request leaves it open, about half of a list now comes from the rest of the world. If you name a place, a style, an artist or a language, it keeps to that.",
+     "test": "Ask for friends over for dinner, and look at the countries.",
+     "href": "/new"
+    },
+    {
      "id": "genres",
      "asked": "",
      "did": "2,400 songs by R&B and pop singers stood under hip hop, among them All of Me by John Legend and Un-Break My Heart by Toni Braxton, because Discogs keeps R&B on that shelf. And 75 originals had the genre of a later remix: Forever Young by Alphaville was EDM. All are put right.",
@@ -26,6 +33,13 @@
      "did": "128 recordings stood twice, once under each singer, such as Seven Spanish Angels under Willie Nelson and under Ray Charles. Each is one song by both now.",
      "test": "",
      "href": "/search?q=seven%20spanish%20angels"
+    },
+    {
+     "id": "the",
+     "asked": "",
+     "did": "Someone who loves the Carpenters got none of their songs, because the library writes Carpenters without a The, and the agent said they were in. Names are found either way now, also by agents that connect, and the site's agent says whom the library does not have.",
+     "test": "",
+     "href": "/search?q=the%20carpenters"
     }
    ]
   },

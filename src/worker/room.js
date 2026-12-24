@@ -374,13 +374,16 @@ export class Room extends DurableObject {
       await show();
     }
     this.spent();
+    const none = []; // the words to the listener were written before the songs were looked for
+    for (const a of o.artists.slice(0, 8)) if (!(await this.shelf.byArtist(a)).length) none.push(a);
     d.state = 'ready';
     d.log.push({
       k: 'say',
       by: 'house',
       at: Date.now(),
       text: d.songs.length
-        ? o.say || (o.model ? FIRST : BY_RULE(this.ai.meter.why))
+        ? (o.say || (o.model ? FIRST : BY_RULE(this.ai.meter.why))) +
+          (none.length ? ` The library has nothing by ${none.join(' or ')}.` : '')
         : 'I could not make a list of that. Say what it is for (a dinner, a run), what it should be about, or whose life it follows, with a birth year and the places.',
       rev: 1,
     });

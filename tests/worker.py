@@ -146,7 +146,11 @@ s, r, _ = call('/api/rooms', {'text': ''})
 ok('an empty request is refused in words', s == 400 and 'should be' in r['error'], r)
 s, r, H = call(
     '/api/rooms',
-    {'text': 'For my aunt, born 1958 in Lagos, moved to London in 1984', 'by': 'test', 'given': {'length': 20}},
+    {
+        'text': 'For my aunt, born 1958 in Lagos, moved to London in 1984. She loves the Carpenters and Zzqx Qqxz.',
+        'by': 'test',
+        'given': {'length': 20},
+    },
 )
 ok('a playlist starts', s == 200 and len(r['id']) == 12, r)
 ok('open to the player in a chat', H.get('Access-Control-Allow-Origin') == '*')
@@ -160,6 +164,8 @@ ok('it is made', d['state'] == 'ready' and 17 <= len(d['songs']) <= 23, (d['stat
 ok('in both places', {'NG', 'GB'} <= {c['place'] for c in d['chapters']}, d['chapters'])
 ok('no song twice', len({x['id'] for x in d['songs']}) == len(d['songs']))
 ok('she was understood', d['brief'].get('born') == 1958, d['brief'])
+ok('the band she loves is in it', any('Carpenters' in x['s'][2] for x in d['songs']), [x['s'][2] for x in d['songs']])
+ok('and it says whom the library does not have', 'nothing by Zzqx Qqxz' in d['log'][-1]['text'], d['log'][-1])
 if not LOCAL:
     ok('the model read it, not the rules', d['brief'].get('model') is True, d['log'][-1])
 a, b = d['songs'][0]['id'], d['songs'][1]['id']
@@ -314,6 +320,14 @@ ok('a place that is not one', 'No country' in t, t)
 for q in ('teresa teng', 'dancing queen abba', 'plastic love'):
     t, _ = tool('search_library', query=q)
     ok('search ' + q, ' | ' in t, t)
+t, _ = tool(
+    'search_library', queries=['The Pixies - Where Is My Mind?', 'The Eurythmics - Sweet Dreams', 'the carpenters']
+)
+ok(
+    'a "The" that the band does not have is no hindrance',
+    all(x in t for x in ('– Pixies', '– Eurythmics', 'Close to You – Carpenters')) and 'not in the library' not in t,
+    t,
+)
 names = """The Weeknd;Miles Davis;ABBA;Fairuz;Umm Kulthum;Teresa Teng;Jay Chou;Bob Marley;Fela Kuti;Miriam Makeba;Youssou N'Dour
 Cesária Évora;Caetano Veloso;Elis Regina;Victor Jara;Violeta Parra;Mercedes Sosa;Celia Cruz;Rubén Blades;Juan Gabriel;Shakira
 Édith Piaf;Jacques Brel;Amália Rodrigues;Paco de Lucía;Kraftwerk;Nena;Goran Bregović;Vladimir Vysotsky;Sezen Aksu;Googoosh

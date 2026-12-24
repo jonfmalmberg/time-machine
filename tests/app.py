@@ -242,6 +242,10 @@ with sync_playwright() as pw:
     p.wait_for_timeout(3500)
     t = p.locator('main').inner_text()
     ok('search finds an artist in another script', 'Teresa Teng' in t and re.search('[\u4e00-\u9fff]', t), t[:300])
+    p.locator('input').first.fill('the pixies')
+    p.wait_for_timeout(1500)
+    t = p.locator('main').inner_text()
+    ok('and a band whose name has no "The"', 'Where Is My Mind?' in t[:600] and 'Pixies' in t[:200], t[:400])
     p.locator('input').first.fill('zzzqqqxxyy')
     p.wait_for_timeout(1500)
     ok(

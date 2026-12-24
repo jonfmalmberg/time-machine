@@ -222,6 +222,11 @@ await test('taste and family are read without a model', () => {
   const b = K.read('For my dad, born 1973 in Vancouver to Swedish parents. He loves Clapton, Tiësto and Maná.');
   assert.deepEqual(b.artists, ['Clapton', 'Tiësto', 'Maná']);
   assert.equal(b.roots[0]?.place, 'SE');
+  assert.deepEqual(K.read('Born in 1955 in Manila. She loves ABBA, the Carpenters and 50 Cent.').artists, [
+    'ABBA',
+    'the Carpenters',
+    '50 Cent',
+  ]);
 });
 await test('a list for 1965 has nothing newer than 1965', async () => {
   for (const mix of ['home', 'both']) {
@@ -611,7 +616,7 @@ await test('what the agent says keeps its instructions to itself', () => {
     'I took it as talk until the plates are gone. I kept starred tracks under the limit.',
     'I could not include any of the *‑marked hits because they would exceed the one‑third limit.',
     'I arranged them into three eight‑song sections. Tell me if it should start faster',
-    'I used ten relaxed tracks that keep the talk easy, then switched to fourteen upbeat numbers.',
+    'I used ten relaxed tracks that keep the talk easy, then switched to fourteen upbeat numbers. I built a 24‑song list.',
   ].map(plainly);
   assert.deepEqual(said, [
     'I took it as talk until the plates are gone.',

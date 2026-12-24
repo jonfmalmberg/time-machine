@@ -888,3 +888,12 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **Why:** the videos come from what people played and linked to. About one in twenty is gone, may not be shown elsewhere or is another song, and 240,000 songs have none. Only YouTube knows, and its official interface answers 10,000 questions a day for free.
 - **Choice:** the key belongs to the owner and is a secret of the repository on GitHub. Only the job `.github/workflows/videos.yml` can use it; the lead never sees it. The job runs `45_videos.py ask` and leaves the answers under the tag `videos-said`, from where they are read here.
 - **Every month:** YouTube lets nobody keep its answers for more than 30 days without asking again. Once the job's file is on `main`, it runs once a day and asks again about whatever is older than 25 days.
+
+### D160. A list draws on the whole world where the request leaves it open
+- **Found:** for a dinner that turns into dancing the model named British and American hits for 20 of 24 songs, although it is told what this site is. Its instructions alone did not change that.
+- **Choice:** where a request names no place, style, artist or language, each part of the list is also offered well known songs of styles from everywhere that suit its energy (`WORLD` in `src/shared/cook.js`), and `compose` in `src/worker/agent.js` holds the shares: at most 55 of 100 songs from the United States and Britain (70 for someone who wants what they know), and at most 40 of 100 that everybody knows (10 for someone who wants to discover).
+- **Seen:** the next list for the same request had songs from ten countries, and a dance floor of disco, rumba, salsa and Turkish funk.
+
+### D161. A name is found with its "The" or without it
+- **Found:** a listener asked for the Carpenters. The library writes Carpenters, so the search found nobody, and the agent still said that it had put them in.
+- **Choice:** "the" counts for the order of what is found and is never required, in the page's search, for the site's agent and for others that connect. And the agent says by name whom the library does not have.

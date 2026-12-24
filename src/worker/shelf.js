@@ -109,7 +109,8 @@ export class Shelf {
     const W = fold(q).split(' ').filter(Boolean);
     if (!W.length) return [];
     const f = W.join(' '),
-      key = [...W].sort((a, b) => b.length - a.length)[0],
+      need = W.some(w => w !== 'the') ? W.filter(w => w !== 'the') : W, // "the carpenters" are Carpenters, "the pixies" Pixies
+      key = [...need].sort((a, b) => b.length - a.length)[0],
       out = [];
     for (const T of await this.text()) {
       let i = 0,
@@ -122,7 +123,7 @@ export class Shelf {
         const [id, t, ar, year, c, pop, also] = T.slice(a, i).split('\t'),
           h = ' ' + t.replaceAll('|', ' ') + ' ' + ar + (also ? ' ' + also.replaceAll('|', ' ') : '') + ' ';
         let v = 0;
-        for (const w of W) {
+        for (const w of need) {
           const k = h.indexOf(w);
           if (k < 0) {
             v = -1;
@@ -170,12 +171,12 @@ export class Shelf {
   /* An artist by name: the lines of the one meant, not of everyone with that word in the name. In a line the artists and their
      other names stand apart with " / ". */
   async byArtist(name, o = {}) {
-    const f = fold(name),
-      bare = n => n.replace(/^the /, '');
+    const bare = n => n.replace(/^the /, ''),
+      f = bare(fold(name));
     if (!f) return [];
     const L = (await this.lines(name, { limit: 500, ...o })).filter(l => (' ' + l.a + ' ').includes(' ' + f + ' ')),
       best = (a, b) => b.pop - a.pop,
-      own = L.filter(l => l.a.split(' / ').some(n => bare(n) === bare(f)));
+      own = L.filter(l => l.a.split(' / ').some(n => bare(n) === f));
     if (own.length) return own.sort(best);
     const N = new Map();
     for (const l of L)

@@ -427,7 +427,10 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = [
   const L = lib.value,
     f = fold(q);
   if (!L || !f) return { songs: [], artists: [] };
-  const words = f.split(' ').slice(0, 8),
+  const typed = f.split(' ').slice(0, 8),
+    rest = typed.filter(w => w !== 'the'), // "the carpenters" are Carpenters, "the pixies" Pixies
+    words = rest.length ? rest : typed,
+    b = rest.length ? f.replace(/^the /, '') : f,
     W = words.length,
     all = (1 << W) - 1,
     has = (h, w) => {
@@ -440,7 +443,14 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = [
       for (let k = 0; k < W; k++) if (has(h, words[k])) m |= 1 << k;
       return m;
     },
-    rank = h => (h === f ? 4 : h.startsWith(f) ? 3 : (' ' + h).includes(' ' + f) ? 2 : 1),
+    rank = h =>
+      h === f || h === b || h === 'the ' + b
+        ? 4
+        : h.startsWith(f) || h.startsWith(b)
+          ? 3
+          : (' ' + h).includes(' ' + b)
+            ? 2
+            : 1,
     /* A title that is just what was typed counts for much, and how well known the song is counts for more: "moonlight sonata" is
        Beethoven's before it is anybody's who took the name. */
     close = h => [0, 14, 28, 40, 62][rank(h)];
@@ -452,7 +462,7 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = [
   }
   A.sort((a, b) => b[1] - a[1]);
   const near = new Set(A.slice(0, 40).map(x => x[0])),
-    whole = h => (' ' + h + ' ').includes(' ' + f + ' '), // the artist's name itself, not a word here and a word there
+    whole = h => (' ' + h + ' ').includes(' ' + b + ' '), // the artist's name itself, not a word here and a word there
     named = new Set(A.filter(x => whole(L.hayA[x[0]])).map(x => x[0])),
     S = [];
   for (let i = 0; i < L.n; i++) {

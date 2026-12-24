@@ -104,11 +104,13 @@ export async function plan(env, K, text, given = {}) {
   const S = (j?.sections || []).map(s => s.years).filter(y => y?.[0]);
   if (j && !j.years && S.length && S.length === j.sections.length)
     b.years = [Math.min(...S.map(y => +y[0])), Math.max(...S.map(y => +(y[1] || y[0])))];
+  /* "U2" is named when it stands there as it is, "The Beatles" when "Beatles" does */
   const T = ' ' + fold(text) + ' ',
     named = x =>
+      T.includes(' ' + fold(x) + ' ') ||
       fold(x)
         .split(' ')
-        .some(w => w.length > 2 && T.includes(' ' + w));
+        .some(w => w.length > 2 && w !== 'the' && w !== 'and' && T.includes(' ' + w));
   b.include = (b.include || []).filter(x =>
     String(x)
       .split(/\s+[-–—]\s+/)
@@ -279,7 +281,7 @@ export async function polish(env, K, o, chapters, songs, pools, { used, artists,
 
 /* What it says to whoever asked, without the rules it was given: marks, limits and sections are nobody's business but ours. */
 const RULES =
-  /[*★]|\bstar(?:red|s)?\b|\bmarked\b|\blimits?\b|one[- ‑]third|\bsections?\b|\b(?:same|per|one|each) artist|\brepeat|\bduplicat|\bexactly\b|\b(?:\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|twenty|thirty|forty|fifty)(?:[ -]\w+){0,3} (?:songs|tracks|numbers|tunes|titles|records)\b/i;
+  /[*★]|\bstar(?:red|s)?\b|\bmarked\b|\blimits?\b|one[- ‑]third|\bsections?\b|\b(?:same|per|one|each) artist|\brepeat|\bduplicat|\bexactly\b|\b\d+\W?songs?\b|\b(?:\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|twenty|thirty|forty|fifty)(?:[ -]\w+){0,3} (?:songs|tracks|numbers|tunes|titles|records)\b/i;
 export const plainly = t =>
   (String(t || '').match(/[^.!?]+(?:[.!?]+|$)/g) || [])
     .map(x => x.trim())

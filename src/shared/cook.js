@@ -588,7 +588,7 @@ export class Kitchen {
     while ((x = love.exec(t)))
       for (const a of x[1].split(/\s*,\s*(?:and\s+)?|\s+and\s+|\s*&\s*/))
         if (
-          /^\p{Lu}/u.test(a.trim()) &&
+          /^(?:the )?(?:\d+ )?\p{Lu}/u.test(a.trim()) &&
           a.trim().split(/\s+/).length <= 5 &&
           !/\b(music|styles?|songs?|genres?|classical|jazz|latin)\b/i.test(a)
         )
