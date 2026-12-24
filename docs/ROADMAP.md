@@ -49,11 +49,11 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [-] 3.16 **Journeys by formula.** The traveller and discovery routes. Spin does the second better, and asking the agent does the first.
 - [x] 3.17 **Or say what it is for.** A mood, an occasion, a subject or a sound: a dinner that turns into dancing, new Christmas songs, songs about rain. The list gets sections in the order they play, and draws on the whole world.
 - [x] 3.18 **Change it by hand.** Drag songs and sections, add and remove, rename, put in order by year, or ask the agent for the best flow of the songs that are there.
-- [ ] 3.19 **More thinking.** The site's agent has a free allowance of about 30 playlists a day, and testing uses it too. Your own Claude, connected, is not limited by it. If the site grows, a paid plan at 5 US dollars a month would allow more, at about 11 US cents for every further 30 playlists.
+- [ ] 3.19 **More thinking.** The site's agent has a free allowance of about 20 playlists a day on the live site, and a few on the test site. Your own Claude, connected, is not limited by it. If the site grows, a paid plan at 5 US dollars a month would allow more, at about 11 US cents for every further 30 playlists.
 
 ## 4. The library
 
-- [x] 4.1 **Songs from every country.** 559,063 songs by 68,419 artists from 219 countries and territories, put together by script from open data. The best known songs of every known artist are in it, and 98 in 100 of a list of songs that people everywhere would expect. Duets stand under everyone who sings, and the concert hall and the opera have 2,270 works with the year each was written.
+- [x] 4.1 **Songs from every country.** 559,475 songs by 68,373 artists from 219 countries and territories, put together by script from open data. The best known songs of every known artist are in it, and 98 in 100 of a list of songs that people everywhere would expect. Duets stand under everyone who sings, and the concert hall and the opera have 2,270 works with the year each was written.
 - [x] 4.2 **Charts up to now.** Year lists for 53 countries, 1,400 country-years in all, up to December 2026.
 - [x] 4.3 **Sound and pictures.** 98 in a hundred songs have half a minute at a known address and 97 their artwork. The rest are looked up when played, or get a drawn sleeve. 54,976 have a video.
 - [x] 4.4 **One record for one song.** Spellings, reissues and joint credits are folded together, so a song's charts, plays and hearts meet in one place.
@@ -63,7 +63,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [ ] 4.8 **Keep it fresh.** Twice a year: read the year's charts again, then run the library scripts. The steps are in `tools/library/README.md`. Next: July 2027.
 - [x] 4.9 **Years of old recordings.** Discogs, Wikidata and the Internet Archive's old records correct the first year where it was that of a reissue. What is left: a few songs that stand a year or two too early, because an album had their name before they came out.
 - [x] 4.10 **The thin countries.** For 60 of them the artists were named one by one and looked up. 27 countries and territories still have fewer than 60 songs, most of them islands; open data hardly knows the music of the Central African Republic, Chad, Eswatini, Laos and Timor-Leste.
-- [~] 4.11 **Genres without songs.** There were 48 and there is one, the Vietnamese village theatre chèo. 30 others, most of them ritual or court music, have fewer than five.
+- [x] 4.11 **Genres without songs.** There were 48. Every genre has songs now; the ones with hardly any are ritual and court music.
 - [-] 4.12 **Research by helpers and synthetic listeners.** Collecting songs a page at a time with helper agents, and scoring lists with models that play a listener. It cost more than it returned; open data by script gave four times the songs in a night, and real verdicts say more than imagined ones.
 - [x] 4.13 **Whole songs for the best known.** 54,976 songs have a video. A script asks YouTube whether each is still there and may be shown elsewhere, and leaves out the others.
 - [x] 4.14 **The styles that waited.** 101 of them now have a place, a year and parents, each from a named article: minstrel songs, guaracha, maxixe, spiritual jazz, art pop, instrumental hip hop, Cuban reparto. The other 371 names are small branches of genres that are in the tree.
@@ -90,7 +90,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 ## 7. How it is made
 
 - [x] 7.1 **Fast.** The page is about 132 KB of script. The library is 7,900 small files, and a screen loads only what it shows.
-- [x] 7.2 **Free.** Everything runs on free plans without a payment card, so no bill is possible. When the day's allowance of model time runs out, the agent works by rule until midnight UTC.
+- [x] 7.2 **Free.** Everything runs on free plans without a payment card, so no bill is possible. The site counts the model time it uses and stops before the day's allowance does; the agent then works by rule.
 - [x] 7.3 **One command for all checks.** `python3 tests/run.py`: the data, the tree, the engine, the server, every screen in a real browser on a phone and a desktop, and who may read what in the database.
 - [x] 7.4 **People's data stays private.** What someone heard, loved and made can be read by them alone. The usage counts have no names and can be read by the owner alone.
 - [x] 7.5 **Nothing sleeps.** A daily question keeps the accounts databases from being paused for want of use.

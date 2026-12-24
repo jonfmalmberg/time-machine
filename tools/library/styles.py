@@ -356,6 +356,39 @@ def drop_odd(media, least=40, share=0.005):
     return n
 
 
+# Known for one song in such a style, and for other things besides.
+NOT_ONLY = {'龚琳娜', 'Kutumba', 'Vilayat Khan', 'Theodora'}
+
+
+def only_style(songs, media, arts, thin=40):
+    """In a genre with few songs, an artist all of whose labelled songs are of it plays nothing else: the songs nobody labelled get it too.
+    Lists made by hand name one song of Matoub Lounès as Kabyle song, and the other nineteen are no less so."""
+    label = lambda k: {g for g in (*media.get(k, {}).get('g', ()), songs[k].get('genre')) if g}
+    size, seen, plays, bare = (
+        collections.Counter(),
+        collections.Counter(),
+        collections.defaultdict(collections.Counter),
+        collections.defaultdict(list),
+    )
+    for k, s in songs.items():
+        if s['credits'] and k in media:
+            a, G = s['credits'][0]['artist'], label(k)
+            size.update(G)
+            plays[a].update(G)
+            if G:
+                seen[a] += 1
+            else:
+                bare[a].append(k)
+    n = 0
+    for a, L in bare.items():
+        G = [g for g, c in plays[a].items() if c == seen[a] and size[g] < thin]
+        if G and arts[a]['name'] not in NOT_ONLY:
+            for k in L:
+                media[k]['g'] = [min(G, key=lambda g: size[g])]
+                n += 1
+    return n
+
+
 REMIXED = set(
     'house deephouse hardhouse trance techno jungle bigbeat eurodance ukgarage edm breakcore hardstyle gabber dubstep brostep rave'.split()
 )

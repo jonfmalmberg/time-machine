@@ -46,7 +46,7 @@ Read this before changing anything. The owner is Jon (GitHub `jonfmalmberg`).
 
 ## The agent
 - The model never writes a song into a list. For a life it picks from candidates the engine found; for a theme it may also propose songs, and only what a catalogue has is offered (`docs/DECISIONS.md` D82, D96). Change the engine first and the prompt second.
-- After a change to `src/shared/cook.js` or `src/worker/agent.js`, make at least four playlists on the test site, for lives and for themes, and read every line. Each costs 200 to 500 of the 10,000 units a day that the whole site shares with its visitors, so count them.
+- After a change to `src/shared/cook.js` or `src/worker/agent.js`, make at least four playlists on the test site, for lives and for themes, and read every line. Each costs 200 to 500 units, and a test site stops at 2,500 in 24 hours (`docs/DECISIONS.md` D129), so count them.
 
 ## Working with the owner
 - Write to him as to a manager: the outcome, what needs his decision, what is blocked. Few words. Open questions in one numbered list.

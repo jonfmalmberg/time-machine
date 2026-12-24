@@ -146,6 +146,12 @@ He used the test site on his phone all day and wrote what he met. The rounds are
 - **Choice:** a song that stands under two titles or two names becomes one (`33_twins.py`): the short name and the full one, a new recording and the one everyone knows, a reading and its own script, a guest's copy and the singer's. What the one that goes had, the one that stays receives. Its old key leads to the new one.
 - **Why:** every catalogue keeps each pressing, spelling and mix apart. About 3,460 songs stood twice, the famous ones most often, because they were issued most: "Sweet Dreams" beside "Sweet Dreams (Are Made of This)".
 - **Left alone:** two that lie more than three years apart, unless one is far better known; they may be two songs. What a rule cannot tell is in `same_song.json`.
+- **23 December, night:** two songs with one number at Deezer are one recording, and belong to everyone Deezer names on it. That joined 640 more, "Boulevard of Broken Dreams" and "Flashdance" among them. 103 artists who stood twice became one (`same_artist.json`): the band and its singer, two spellings, a former name.
+
+### D130. Two artists of one name
+- **Choice:** where two artists share a name, the number a recording has at Deezer says whose it is, if MusicBrainz lists the title under that one too, or if the year of the song lies outside the life of the one who has it. What neither settles is written down by hand (`same_name.json`).
+- **Why:** songs found by name went to whoever came first. "Mercy" stood under another Duffy, "Some Nights" under a Finnish Fun, and "Bad Habit" under the saxophonist Steve Lacy, who died in 2004. 73 songs went to their owners.
+- **What Deezer alone does not decide:** it mixes namesakes too. By its word "End Credits" would have gone to the Plan B of Puerto Rico.
 
 ### D126. A rebuild may not lose songs
 - **Choice:** `tests/data.py` compares the library with the last commit, and fails when more than one song in a hundred is gone without a successor. `35_put_back.py` brings songs back from any commit, after asking MusicBrainz's tables whether the artist made them.
@@ -158,6 +164,11 @@ He used the test site on his phone all day and wrote what he met. The rounds are
 ### D128. Wikidata's year gives way by one
 - **Choice:** when Wikidata puts a song exactly one year before MusicBrainz, MusicBrainz's year stands.
 - **Why:** Wikidata often gives the year of recording. "Killer Queen" stood at 1973 and "All Along the Watchtower" at 1967; 381 songs were moved.
+
+### D129. The site stops before the allowance does
+- **Choice:** the units of model time are counted over the last 24 hours, 600 are held for a list before it starts, and what it did not use goes back. The live site may use 7,000 in 24 hours and each test site 2,500, of the account's 10,000. After that lists are made by rule.
+- **Why:** on 23 December testing went over the 10,000 at 12:35. The provider's pages say the allowance returns at 00:00 UTC, and the account's own page showed 0 used after it, yet every question was refused all evening. Many others report the same since the summer; the one who timed it was let in again about 24 hours after the last use.
+- **Not known:** whether the lock runs from the first use or the last. Staying under the limit makes it no matter.
 
 ## 23 December 2026: the site rebuilt
 

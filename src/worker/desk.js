@@ -1,5 +1,6 @@
 /* The desk answers outside agents and searches. It keeps the library in memory between calls, which a plain Worker on the
    free plan has no processor time for. */
+import { fits, tally } from './budget.js';
 import { DurableObject } from 'cloudflare:workers';
 import { Shelf } from './shelf.js';
 import { mcp } from './mcp.js';
@@ -23,6 +24,18 @@ export class Desk extends DurableObject {
   }
   may(key, max, ms) {
     return this.allow(key, max, ms);
+  }
+  /* The model's units of the last 24 hours: n more are written down, and what they come to is the answer. */
+  async book(n = 0) {
+    const { L, sum } = tally(await this.ctx.storage.get('units'), Math.floor(Date.now() / 36e5), n);
+    if (n) await this.ctx.storage.put('units', L);
+    return sum;
+  }
+  /* Holds n units for a list about to be made, if the day still has them. */
+  async take(n) {
+    if (!fits(await this.book(), n, this.env.AI_DAY)) return false;
+    await this.book(n);
+    return true;
   }
   async fetch(request) {
     const url = new URL(request.url),

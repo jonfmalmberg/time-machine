@@ -1,6 +1,49 @@
 {
  "rounds": [
   {
+   "id": "2026-12-23g",
+   "date": "2026-12-23",
+   "title": "The right artist, the known song first, and no more lockouts",
+   "note": "",
+   "items": [
+    {
+     "id": "budget",
+     "asked": "The usage page shows nothing used today, and still the agent does not answer.",
+     "did": "The site now counts the model time it uses and stops shortly before the daily limit. An account that goes over it is locked out for about a day, which is why the agent has made lists by rule since midday. The live site gets most of the allowance and the test site a small part.",
+     "test": "",
+     "href": ""
+    },
+    {
+     "id": "names",
+     "asked": "",
+     "did": "Songs went to the right one of two artists with the same name: Mercy had stood under another Duffy, Some Nights under a Finnish band called Fun, Bad Habit under a saxophonist who died in 2004. 73 songs moved, and 103 artists who stood twice are one, such as Nena the band and Nena the singer.",
+     "test": "Tell me when a song shows the wrong country or the wrong face.",
+     "href": "/search?q=bad%20habit"
+    },
+    {
+     "id": "known",
+     "asked": "",
+     "did": "In a search the song everybody knows comes before an obscure one of exactly that title. Moonlight Sonata brings Beethoven first, and Plastic Love finds the song under its Japanese title.",
+     "test": "",
+     "href": "/search?q=moonlight%20sonata"
+    },
+    {
+     "id": "twice",
+     "asked": "",
+     "did": "640 more doubles are joined, among them Boulevard of Broken Dreams and Flashdance, after asking which entries lead to the same recording.",
+     "test": "",
+     "href": ""
+    },
+    {
+     "id": "thin",
+     "asked": "",
+     "did": "The thinnest genres got 1,060 songs by the people known for them: benga from Kenya, Kurdish song, liscio, Hungarian magyar nóta, Sikh kirtan, pipe bands, Tahitian choirs, and chèo, the last genre that had none.",
+     "test": "",
+     "href": "/genre/benga"
+    }
+   ]
+  },
+  {
    "id": "2026-12-23f",
    "date": "2026-12-23",
    "title": "A complete library, each song once, and history told from Africa",

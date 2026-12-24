@@ -1,6 +1,6 @@
 [
 {"song":"s_mpnn0qr4m7","scope":"c:CL:2020s","role":"home","scene":"dance","confidence":"m"},
-{"song":"s_2849v0avr9","scope":"c:CL:2020s","role":"home","scene":"pop","confidence":"m"},
+{"song":"s_wagt44kr75","scope":"c:CL:2020s","role":"home","scene":"pop","confidence":"m"},
 {"song":"s_jtbhw7zj9v","scope":"c:CL:2020s","role":"home","scene":"dance","confidence":"m"},
 {"song":"s_40crm9yamg","scope":"c:CL:2020s","role":"home","scene":"dance","confidence":"m"},
 {"song":"s_he26rt96t6","scope":"c:CL:2020s","role":"home","scene":"pop","confidence":"h"},
@@ -104,7 +104,7 @@
 {"song":"s_53r367ytc5","scope":"c:CL:2025","role":"home","rank":4,"evidence":["e_hf231c7cwk"],"scene":"urbano"},
 {"song":"s_tsy24agsab","scope":"c:CL:2025","role":"foreign","rank":5,"evidence":["e_hf231c7cwk"],"scene":"pop"},
 {"song":"s_mxc5qqhmr1","scope":"c:CL:2025","role":"home","rank":6,"evidence":["e_ejdf1tt1ds"],"scene":"urbano"},
-{"song":"s_s9xpvmdx4s","scope":"c:CL:2025","role":"home","rank":7,"evidence":["e_ejdf1tt1ds"],"scene":"urbano"},
+{"song":"s_y3ewzg58n2","scope":"c:CL:2025","role":"home","rank":7,"evidence":["e_ejdf1tt1ds"],"scene":"urbano"},
 {"song":"s_10nb4yawx4","scope":"c:CL:2025","role":"home","rank":8,"evidence":["e_ykssza1w7c"],"scene":"pop"},
 {"song":"s_46xyg0n9kk","scope":"c:CL:2025","role":"home","rank":9,"evidence":["e_ykssza1w7c"],"scene":"rock/classic"},
 {"song":"s_evyzwb2x8j","scope":"c:CL:2026","role":"home","rank":1,"evidence":["e_d7fsdmsrht"],"scene":"urbano"},

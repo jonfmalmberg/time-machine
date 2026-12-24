@@ -75,6 +75,7 @@ export function SongView({ id }) {
           <Art s={s} fluid r={20} px={640} eager />
         </div>
         <h1 class="h1">{s.title}</h1>
+        {d.aka && <div class="cap">Also called {d.aka}</div>}
         <div class="sub" style="font-size:19px">
           {s.artist.split(', ').map((a, i) => (
             <span key={i}>

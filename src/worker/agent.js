@@ -12,6 +12,10 @@ const because = (env, why) => {
   if (env.meter) env.meter.why = why;
 };
 export async function ask(env, system, user, { max = 1500, tries = MODELS, effort = 'low' } = {}) {
+  if (env.meter?.shut) {
+    because(env, 'allowance');
+    return null;
+  }
   for (const m of tries) {
     try {
       const r = await Promise.race([

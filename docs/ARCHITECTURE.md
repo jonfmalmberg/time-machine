@@ -71,9 +71,9 @@ Everything is in `data/`, one record per line, and records point at each other b
 
 | Files | Records | Hold |
 | :- | -: | :- |
-| `songs/` | 559,063 | A recording: title, credits, first year, genres |
-| `artists/` | 68,419 | A person or group: name, other names, country, city, years |
-| `media/` | 559,063 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
+| `songs/` | 559,475 | A recording: title, credits, first year, genres |
+| `artists/` | 68,373 | A person or group: name, other names, country, city, years |
+| `media/` | 559,475 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
 | `links/c/` | 383 files | Which song was on which chart: country, year, position, weeks at number one, and the page it was read from |
 | `links/g/` | 658 files | Which songs define a genre |
 | `evidence/` | 11,418 | The pages behind the charts |
@@ -115,7 +115,7 @@ A playlist is a *room*: a small object at Cloudflare that holds the brief, the c
 
 *Revise.* When a playlist comes back, the model reads what was kept, what was turned down and why, and says what to look for; the engine finds it. The order the listener made is left alone, unless they ask for the best flow.
 
-The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance that **the whole site shares**: 10,000 units a day, and a playlist costs 200 to 500, so about 30 playlists. When it is used up or the model fails, the engine does the whole job by rule and says so.
+The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance that **the whole site shares**: 10,000 units a day, and a playlist costs 200 to 500. The site counts what it used in the last 24 hours (`budget.js`) and stops short of the limit, because an account that goes over it is locked out for about a day: 7,000 units for the live site, about 20 playlists, and 2,500 for each test site. When they are used up or the model fails, the engine does the whole job by rule and says so.
 
 **How an outside agent works.** `/mcp` speaks the Model Context Protocol, the standard Claude and others use for connectors. It offers ten tools: search, songs from a place, time or genre, about a genre or place, a first draft by the engine, start a playlist, read it, wait for the listener's review, edit or put in order, export, and ask for a missing song. It uses none of the site's own allowance: the assistant does the thinking. The agent and the listener work on the same room. An assistant that can show small apps in its chat gets the player as well (`src/widget/`).
 
@@ -160,7 +160,7 @@ Someone who does not sign in has all of this on their own device instead, and no
 | :- | :- | :- |
 | Page openings and playlist actions | 100,000 a day | New visits fail until midnight UTC. Files that are already loaded keep working |
 | Library files, pictures, script | None | |
-| Model time | 10,000 units a day for the test site and the live site together, about 30 playlists | The agent works by rule until midnight UTC, and says so |
+| Model time | 10,000 units a day for the test site and the live site together. We stop at 7,000 and 2,500 | The agent works by rule until the units of 24 hours before are free again, and says so. Going over the 10,000 would lock every copy out for about 24 hours |
 | Files and outside questions in one piece of work | 50, for everything a Desk is answering at that moment | A helper (`files.js`) opens them, up to 40 a call, and each of its calls has 50 of its own. A question that fails is asked again, and is never reported as "not found" |
 | Builds | 3,000 minutes a month; one takes about two | No new version until the month ends |
 | The accounts databases | 500 MB each; the live one holds 12 MB | Signing in fails; the rest works |

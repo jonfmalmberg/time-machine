@@ -1,4 +1,5 @@
 /* The parts that need no browser: names, addresses, charts, the playlist engine, the export text. node tests/unit.mjs */
+import { fits, tally } from '../src/worker/budget.js';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -219,6 +220,18 @@ await test('a place no one knows gives nothing, not a crash', async () => {
 await test('old years still give songs', async () => {
   const r = await cook({ legs: [{ place: 'US', from: 1925, to: 1932 }], length: 12 });
   assert.ok(r.picks.length >= 10, r.picks.length + ' songs');
+});
+await test('the model stops before the allowance does', () => {
+  let b = tally(null, 100, 600);
+  assert.equal(b.sum, 600);
+  b = tally(b.L, 100, -350); // what a list did not use goes back
+  assert.deepEqual(b.L, [[100, 250]]);
+  b = tally(b.L, 110, 2000);
+  assert.equal(b.sum, 2250);
+  assert.ok(fits(b.sum, 250, 2500) && !fits(b.sum, 251, 2500) && !fits(0, 1));
+  assert.equal(tally(b.L, 124).sum, 2250);
+  assert.equal(tally(b.L, 125).sum, 2000);
+  assert.equal(tally(b.L, 140).sum, 0);
 });
 await test('a pasted playlist is read, however it was written', () => {
   const one = (t, title, artist) => assert.deepEqual(readList(t)[0], { title, artist }, t);

@@ -111,5 +111,62 @@
   "also": [
    "Hawai`i 78"
   ]
+ },
+ {
+  "artist": "Pink Floyd",
+  "title": "Shine On You Crazy Diamond, Pts. 1–5",
+  "year": 1975,
+  "also": [
+   "Shine On You Crazy Diamond, Parts I–V",
+   "Shine On You Crazy Diamond"
+  ]
+ },
+ {
+  "artist": "Louis Armstrong",
+  "title": "When the Saints Go Marching In",
+  "year": 1938,
+  "also": [],
+  "why": "MusicBrainz, for the entry with his orchestra"
+ },
+ {
+  "artist": "Lata Mangeshkar",
+  "title": "Lag Ja Gale Se Phir",
+  "year": 1964,
+  "also": [
+   "Lag Ja Gale"
+  ],
+  "why": "MusicBrainz, for the shorter title"
+ },
+ {
+  "artist": "Princess",
+  "title": "Say I'm Your Number One",
+  "year": 1985,
+  "also": [
+   "Say I'm Your No. 1"
+  ]
+ },
+ {
+  "artist": "(G)I-DLE",
+  "title": "화(火花)",
+  "year": 2021,
+  "also": [
+   "HWAA(火花)"
+  ]
+ },
+ {
+  "artist": "OPM",
+  "title": "Heaven Is a Halfpipe",
+  "year": 2000,
+  "also": [
+   "Heaven is a Halfpipe (If I Die)"
+  ]
+ },
+ {
+  "artist": "Destiny’s Child",
+  "title": "No, No, No",
+  "year": 1997,
+  "also": [
+   "No, No, No, Part 2"
+  ]
  }
 ]

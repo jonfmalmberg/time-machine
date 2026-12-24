@@ -400,7 +400,10 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = [
       for (let k = 0; k < W; k++) if (has(h, words[k])) m |= 1 << k;
       return m;
     },
-    rank = h => (h === f ? 4 : h.startsWith(f) ? 3 : (' ' + h).includes(' ' + f) ? 2 : 1);
+    rank = h => (h === f ? 4 : h.startsWith(f) ? 3 : (' ' + h).includes(' ' + f) ? 2 : 1),
+    /* A title that is just what was typed counts for much, and how well known the song is counts for more: "moonlight sonata" is
+       Beethoven's before it is anybody's who took the name. */
+    close = h => [0, 14, 28, 40, 62][rank(h)];
   const am = new Uint8Array(L.artists.n),
     A = [];
   for (let i = 0; i < L.artists.n; i++) {
@@ -418,7 +421,7 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = [
     const t = mask(L.hayT[i]);
     const v =
       t === all
-        ? rank(L.hayT[i]) * 30 + L.pop[i]
+        ? close(L.hayT[i]) + L.pop[i]
         : (t | m) !== all
           ? 0
           : L.by[i].some(a => named.has(a))
@@ -438,7 +441,7 @@ export function searchLib(q, { songs: ns = 30, artists: na = 12 } = {}, more = [
       S.push([
         s,
         t === all
-          ? rank(fold(s.title)) * 30 + s.pop
+          ? close(fold(s.title)) + s.pop
           : whole(fold(s.artist)) || s.aids.some(a => named.has(L.artists.at.get(a)))
             ? 74 + s.pop * 0.7
             : (t | m) === all && m !== all

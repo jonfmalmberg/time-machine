@@ -61,7 +61,14 @@ APART = {
     'Hey (Nah Neh Nah)',
     'Low',
     'Liquid Air',
+    'Rei do gado',
 }
+# A recording at Deezer that is not the one its title makes one think of: this "Bring the Noise" is the remix of 2007, by both.
+NOT_ITS = {69170898: 'Public Enemy'}
+WHOLE = re.compile(
+    r',?\s*[(\[]?\b(?:pts?|parts?)\.?\s*(?:1|i)\s*(?:&|and|[-–])\s*(?:2|ii)\b[)\]]?', re.I
+)  # both sides of one record
+TAIL = re.compile(r"\s*['’]?\b(?:(?:19|20)\d\d|\d\d)\s*$")
 OWN = set(
     'JP KR KP CN TW HK MO RU UA BY KZ KG UZ TJ MN BG RS MK GR CY IL IR AF IQ SY LB JO PS EG SA YE KW QA BH AE OM MA DZ TN LY SD TH LA KH MM GE AM IN PK BD LK NP'.split()
 )
@@ -198,7 +205,8 @@ def main():
         two = set().union(*shared.values())
         return ask({number(i) for i, s in songs.items() if any(c['artist'] in two for c in s['credits'])} | twice)
     kept = json.load(open(TRACKS, encoding='utf-8')) if os.path.exists(TRACKS) else {}
-    print('artists who stood twice', len(one_artist(songs, arts, M, kept, number)))
+    one = one_artist(songs, arts, M, kept, number)
+    print('artists who stood twice', len(one))
     pop = lambda i: media.get(i, {}).get('pop', 0)
     year = lambda i: (songs[i].get('released') or {}).get('year') or 0
     to, title, take = {}, {}, set()
@@ -266,6 +274,16 @@ def main():
                     ):
                         if join(x, L[0], other=bool(t and TAKE.search(t[2]))):
                             told('same title', x, L[0])
+    # ---- the same makers in another order ----
+    same = collections.defaultdict(list)
+    for i, s in songs.items():
+        if i not in to and len(s['credits']) > 1 and not s.get('work'):
+            same[frozenset(c['artist'] for c in s['credits']), key(s['title'])].append(i)
+    for L in same.values():
+        L.sort(key=lambda i: -pop(i))
+        for x in L[1:]:
+            if join(x, L[0]):
+                told('same makers', x, L[0])
     # ---- a song that came in under a guest although its own artist has it ----
     by = collections.defaultdict(list)
     for i, s in songs.items():
@@ -316,69 +334,76 @@ def main():
                 )
                 if same and join(i, j):
                     told('under a namesake', i, j)
-    # ---- one number at Deezer is one recording: everyone named on it made it ----
-    names = lambda a: {norm(x) for x in (arts[a]['name'], arts[a].get('alias'), *(arts[a].get('also') or ())) if x}
-    plain = lambda t: re.sub(r"\s*['’]?\b(?:(?:19|20)\d\d|\d\d)\s*$", '', re.sub(r'\s*[(\[][^)\]]*[)\]]\s*$', '', t))
-    X = collections.defaultdict(list)
-    for i in songs:
-        if number(i) in twice and i not in to and songs[i]['credits']:
-            X[number(i)].append(i)
-    not_his = []
-    for z, L in X.items():
-        r = kept.get(str(z)) or {}
-        on = {norm(c[1]) for c in r.get('c') or ()} | {norm(r.get('a') or '')} - {''}
-        made = lambda i: any(names(c['artist']) & on for c in songs[i]['credits'])
-        fits = lambda i: max(
-            fuzz.ratio(a.replace(' ', ''), b.replace(' ', ''))
-            for a in keys(songs[i]['title'])
-            for b in (key(r.get('t') or ''), key(plain(r.get('t') or '')))
+    # ---- a song under the wrong one of two artists of one name: "Some Nights" by Fun of Finland ----
+    short = {a['mb'][:8]: i for i, a in arts.items() if a.get('mb')}
+    his = collections.defaultdict(list)  # all of an artist's songs, those as a guest too
+    for i, s in songs.items():
+        if i not in to:
+            for c in s['credits']:
+                his[c['artist']].append(i)
+    maybe = []
+    hand = json.load(open(REPO + '/data/same_name.json', encoding='utf-8'))
+    stay = {(key(tt), short.get(x)) for tt, x in hand['stay']}
+    for tt, x, y in hand['songs']:
+        maybe += [
+            (i, short.get(x), short.get(y), 'by hand')
+            for i in his.get(short.get(x), ())
+            if key(songs[i]['title']) == key(tt)
+        ]
+    for x, L in shared.items():
+        L = [a for a in L if a in arts]
+        mine = {a: collections.Counter(no for i in his[a] for no in who(i, x)) for a in L}
+        for no in set().union(*mine.values()) if mine else ():
+            a, *rest = sorted(L, key=lambda a: -mine[a][no])
+            if mine[a][no] >= 3 and all(3 * mine[b][no] <= mine[a][no] for b in rest):
+                maybe += [(i, b, a, '') for b in rest for i in his[b] if who(i, x) == {no}]
+    numbers = {m: v[0] for m, v in json.load(open(os.path.join(CACHE, 'c1_artists.json'), encoding='utf-8')).items()}
+    need = {numbers.get(arts[a].get('mb')) for _, b, a, _ in maybe if a and b for a in (a, b)}
+    listed = set()
+    for l in open(os.path.join(CACHE, 'c2_titles.jsonl'), encoding='utf-8'):
+        no = int(l[1 : l.index(',')])
+        if no in need:
+            listed.add((no, json.loads(l)[1]))
+
+    def lived(a, i):
+        """The year of the song lies in the artist's time."""
+        y, r = year(i), arts[a]
+        return not y or not (
+            r.get('born') and y < r['born'] + (8 if r.get('person') else -1) or r.get('ended') and y > r['ended'] + 4
         )
-        L.sort(key=lambda i: (-made(i), -(pop(i) + (fits(i) >= 88) * 8)))
-        y = L[0]
-        for x in L[1:]:
-            if root(x) == root(y):
-                continue
-            a, b = songs[y]['title'], songs[x]['title']
-            p, q = norm(a), norm(b)
-            alike = fuzz.ratio(p.replace(' ', ''), q.replace(' ', ''))
-            one = {c['artist'] for c in songs[x]['credits']} & {c['artist'] for c in songs[y]['credits']}
-            near = not (year(x) and year(y)) or abs(year(x) - year(y)) <= 3
-            (_, n1, p1, _), (_, n2, p2, _) = spelt(a), spelt(b)
-            other = b in APART or a in APART or p1 and p2 and p1 != p2
-            other = other or n1 != n2 and {len(v) for v in n1 + n2} <= {1, 2} and not re.search(r'\d\d\b', b + a)
-            again = re.search(
-                r"['’]?\b(?:(?:19|20)\d\d|\d\d)$|\bver\b|\bversion\b|\bremix|\bremixes\b|reloaded|revisited|instrumental",
-                b,
-                re.I,
+
+    for i, a, b, why in maybe:
+        if not a or not b or i in to or not any(c['artist'] == a for c in songs[i]['credits']):
+            continue
+        k = key(songs[i]['title'])
+        if (k, a) in stay:
+            continue
+        at_a, at_b = ((numbers.get(arts[z].get('mb')), k) in listed for z in (a, b))
+        few = len(his[a]) <= 6
+        if why or lived(b, i) and (at_b and not at_a or not lived(a, i) or few and at_a and at_b):
+            j = next((j for j in his[b] if j != i and j not in to and key(songs[j]['title']) == k), None)
+            n["the other one's song"] += 1
+            ex["the other one's song"].append(
+                (
+                    pop(i),
+                    arts[a]['name'],
+                    arts[a].get('country'),
+                    songs[i]['title'],
+                    year(i),
+                    arts[b]['name'],
+                    arts[b].get('country'),
+                    why,
+                )
             )
-            same = (
-                alike >= 88
-                or (p.startswith(q) or q.startswith(p) or alike >= 62)
-                and near
-                or latin(a) != latin(b)
-                or bool(again)
-                and (p.startswith(norm(plain(b))) or norm(plain(b)).startswith(p))
-            )
-            if other or not same:
-                not_his.append(x)
-                told('has a number that is not its own', x, y)
-            elif one:
-                if join(x, y, other=bool(again) or not near):
-                    told('one recording', x, y)
-            elif made(x) and made(y) and alike >= 80:
-                have = {c['artist'] for c in songs[y]['credits']}
-                rank = [norm(c[1]) for c in r.get('c') or ()]
-                if join(x, y):
-                    told('made together', x, y)
-                    C = songs[y]['credits'] + [c for c in songs[x]['credits'] if c['artist'] not in have]
-                    at = lambda c: min((rank.index(v) for v in names(c['artist']) if v in rank), default=99)
-                    songs[y]['credits'] = sorted(C, key=at)
+            if j:
+                join(i, j)
             else:
-                not_his.append(x)
-                told('has a number that is not its own', x, y)
-    for x in not_his:
-        media[x].pop('dz', None)
-    # ---- the band's record under the name of one of its members: "Sweet Dreams" by Annie Lennox, of the same year ----
+                for c in songs[i]['credits']:
+                    if c['artist'] == a:
+                        c['artist'] = b
+                his[b].append(i)
+                of[songs[i]['credits'][0]['artist']][k].append(i)
+    # ---- who is in which band ----
     nr, band = {}, collections.defaultdict(set)
     for l in open(os.path.join(CACHE, 'mb_artist_country.tsv'), encoding='utf-8'):
         r = l.split('\t', 2)
@@ -393,6 +418,99 @@ def main():
         r = l.split('\t', 4)
         if r[1] in member and (a := here.get(nr.get(r[2]))) and (b := here.get(nr.get(r[3]))):
             band[a].add(b)
+    # ---- one number at Deezer is one recording: everyone named on it made it ----
+    names = lambda a: {norm(x) for x in (arts[a]['name'], arts[a].get('alias'), *(arts[a].get('also') or ())) if x}
+    for i, s in songs.items():
+        if s['credits'] and arts[s['credits'][0]['artist']]['name'] == NOT_ITS.get(number(i)):
+            media[i].pop('dz')
+
+    def plain(t):
+        t = re.sub(r'\s[-–]\s.*$', '', WHOLE.sub('', t))
+        return TAIL.sub('', re.sub(r'\s*[(\[][^)\]]*[)\]]\s*$', '', t)) or t
+
+    def kin(x, y):
+        """One is the other, or plays in it, or leads it: "Dion" and "Dion & the Belmonts"."""
+        for a in (c['artist'] for c in songs[x]['credits']):
+            for b in (c['artist'] for c in songs[y]['credits']):
+                if b in band[a] or a in band[b] or names(a) & names(b):
+                    return True
+                m, n = norm(arts[a]['name']), norm(arts[b]['name'])
+                if len(m) > 3 and len(n) > 3 and (f' {m} ' in f' {n} ' or f' {n} ' in f' {m} '):
+                    return True
+        return False
+
+    X = collections.defaultdict(list)
+    for i in songs:
+        if number(i) in twice and i not in to and songs[i]['credits']:
+            X[number(i)].append(i)
+    not_his, first = [], {}
+    for z, L in X.items():
+        r = kept.get(str(z)) or {}
+        on = {norm(c[1]) for c in r.get('c') or ()} | {norm(r.get('a') or '')} - {''}
+        made = lambda i: any(names(c['artist']) & on for c in songs[i]['credits'])
+        group = lambda i: any(
+            c['artist'] in band[d['artist']] for j in L for d in songs[j]['credits'] for c in songs[i]['credits']
+        )
+        fits = lambda i: max(
+            fuzz.ratio(a.replace(' ', ''), b.replace(' ', ''))
+            for a in keys(songs[i]['title'])
+            for b in (key(r.get('t') or ''), key(plain(r.get('t') or '')))
+        )
+        L.sort(key=lambda i: (-made(i), -(pop(i) + (fits(i) >= 88) * 8), not group(i)))
+        y = L[0]
+        for x in L[1:]:
+            if root(x) == root(y):
+                continue
+            a, b = songs[y]['title'], songs[x]['title']
+            p, q = (norm(plain(v).replace('×', 'x')) for v in (a, b))
+            alike = max(fuzz.ratio(v.replace(' ', ''), w.replace(' ', '')) for v, w in ((p, q), (norm(a), norm(b))))
+            one = {c['artist'] for c in songs[x]['credits']} & {c['artist'] for c in songs[y]['credits']}
+            apart = abs(year(x) - year(y)) if year(x) and year(y) else 0
+            (_, n1, p1, _), (_, n2, p2, _) = (spelt(WHOLE.sub('', TAIL.sub('', v)).replace('×', 'x')) for v in (a, b))
+            n1, n2 = set(n1) - {'2', '4'}, set(n2) - {'2', '4'}  # "4" may be "for"
+            sequel = lambda v: bool(re.search(r'\b(?:II+|[2-9])$', WHOLE.sub('', v)))
+            other = {a, b} & APART or p1 and p2 and p1 != p2 or n1 != n2 or sequel(a) != sequel(b)
+            again = TAIL.search(b) or re.search(r'\bver\b|\bversion\b|\bremix|reloaded|revisited|instrumental', b, re.I)
+            begins = p.startswith(q) or q.startswith(p)
+            same = (
+                p == q
+                or alike >= 88
+                or alike >= 80
+                and min(len(p), len(q)) > 7
+                or (begins or alike >= 62)
+                and apart <= 5
+                or latin(a) != latin(b)
+            )
+            if not other and same and (one or kin(x, y)):
+                if join(x, y, other=bool(again) or apart > 5):
+                    told('one recording', x, y)
+                    if not again and 0 < year(x) < year(y):
+                        first[y] = songs[x]['released']
+                    home = arts[songs[y]['credits'][0]['artist']].get('country') in OWN
+                    if (
+                        home
+                        and latin(a)
+                        and not latin(b)
+                        or p == norm(b) != norm(a)
+                        and TAIL.search(re.sub(r'[()\[\]]', '', a))
+                    ):
+                        title[y] = b
+            elif not other and same and made(x) and made(y) and apart <= 3:
+                have = {c['artist'] for c in songs[y]['credits']}
+                rank = [norm(c[1]) for c in r.get('c') or ()]
+                if join(x, y):
+                    told('made together', x, y)
+                    C = songs[y]['credits'] + [c for c in songs[x]['credits'] if c['artist'] not in have]
+                    at = lambda c: min((rank.index(v) for v in names(c['artist']) if v in rank), default=99)
+                    songs[y]['credits'] = sorted(C, key=at)
+            else:
+                not_his.append(x)
+                told('has a number that is not its own', x, y)
+    for x in not_his:
+        media[x].pop('dz', None)
+    for y, r in first.items():
+        songs[root(y)]['released'] = r
+    # ---- the band's record under the name of one of its members: "Sweet Dreams" by Annie Lennox, of the same year ----
     for i, s in songs.items():
         if i in to or len(s['credits']) != 1 or s['credits'][0]['artist'] not in band:
             continue
@@ -527,6 +645,13 @@ def main():
         m['pop'] = max(m.get('pop', 0), o.get('pop', 0))
     for i, t in title.items():
         songs[root(i)]['title'] = t
+    # ---- a title that reads differently is kept as another name, so that the search still finds the song by it ----
+    for x in to:
+        r = songs[root(x)]
+        a, b = r['title'], songs[x]['title']
+        p, q = norm(plain(a)), norm(plain(b))
+        if not r.get('work') and (latin(a) != latin(b) or not (p in q or q in p or fuzz.ratio(p, q) >= 75)):
+            r['also'] = list(dict.fromkeys([*r.get('also', []), b]))[:4]
     if not WRITE:
         return
     for x in to:
@@ -566,13 +691,25 @@ def main():
         if ch:
             follow += ch
             dump(f, list(O.values()))
+    if one:
+        p = REPO + '/data/releases.json'
+        R = json.load(open(p, encoding='utf-8'))
+        for r in R:
+            r['credits'] = [
+                {**c, 'artist': one.get(c['artist'], c['artist'])} if isinstance(c, dict) else one.get(c, c)
+                for c in r['credits']
+            ]
+        dump(p, R)
     for f in glob.glob(REPO + '/data/course*.json'):
         t = open(f, encoding='utf-8').read()
         u = re.sub(r'"id": ?"([0-9a-z]{10})"', lambda m: m[0].replace(m[1], root('s_' + m[1])[2:]), t)
         if u != t:
             open(f, 'w', encoding='utf-8').write(u)
     out = set()
-    for c in ('main', 'e6c3e21', '2a10ef8', '31a7dc4', 'd7df0b2'):  # everything that was ever published
+    published = subprocess.run(
+        ['git', 'rev-list', '-n', '25', 'dev', '--', 'data/songs'], cwd=REPO, capture_output=True, text=True
+    ).stdout.split()
+    for c in ('main', *published):
         r = subprocess.run(
             ['git', 'grep', '-h', '-o', '"id": *"s_[0-9a-z]*"', c, '--', 'data/songs'],
             cwd=REPO,

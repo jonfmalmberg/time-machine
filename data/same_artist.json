@@ -86,6 +86,11 @@
   {"keep": ["SsingSsing", "c63d30c7-b689-4b73-b4d7-e7759b699d9b"], "gone": [["씽씽", ""]]},
   {"keep": ["Cat Stevens", "e2345fdf-2be7-47c5-a6dd-be64353ad134"], "gone": [["Yusuf Islam", "bf27c046-38b4-4b0f-ad65-358ed588cddf"]], "why": "his name since 1978"},
   {"keep": ["Glenn Miller and His Orchestra", "9b87c1f6-23ae-469b-b710-ea5da2d3f848"], "gone": [["Glenn Miller Orchestra", "ce8cacb6-c917-41f5-b403-8fb601c89e70"]], "why": "the band under his own lead and after him"},
-  {"keep": ["Kalomira", "db70727e-6968-446f-96df-1dd3fc5e71d4"], "gone": [["Καλομοίρα", ""]], "why": ""}
+  {"keep": ["Kalomira", "db70727e-6968-446f-96df-1dd3fc5e71d4"], "gone": [["Καλομοίρα", ""]], "why": ""},
+  {"keep": ["Kodaline", "74aab3b7-93a5-473c-a729-f975234c58b6"], "gone": [["21 Demands", "88560493-cb32-41df-922c-5a9633803b24"]], "why": "their name until 2012"},
+  {"keep": ["1910 Fruitgum Company", ""], "gone": [["1910 Fruitgum Co.", "69d0a377-e815-43a7-a8bb-f74ca4ead721"]]},
+  {"keep": ["DJ Manian", "92cfe3ec-a75a-4fb2-9741-753e68900a3c"], "gone": [["Manian", "92cfe3ec-a75a-4fb2-9741-753e68900a3c"]]},
+  {"keep": ["Baddiel, Skinner & The Lightning Seeds", ""], "gone": [["Baddiel & Skinner & The Lightning Seeds", ""]]},
+  {"keep": ["The Rascals", "219ce30a-0f3a-468c-9a13-55ee358ac0f0"], "gone": [["Young Rascals", ""]], "why": "their name on the first records"}
  ]
 }

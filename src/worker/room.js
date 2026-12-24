@@ -16,6 +16,8 @@ const MAX = 120;
 const FIRST = 'Here is a first version. Listen, and mark what does not fit.',
   BY_RULE = why =>
     `${why === 'allowance' ? 'My daily allowance for thinking is used up' : 'I could not think this one through just now'}, so this list was made by rule: well known songs that suit it, the oldest first. Mark what does not fit, or ask again ${why === 'allowance' ? 'tomorrow' : 'in a few minutes'} for a list with more thought in it.`;
+/* What a list may cost at most, in units of the model's allowance. It is taken before the work starts, and what was not used goes back. */
+const HOLD = 600;
 export class Room extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env);
@@ -37,6 +39,7 @@ export class Room extends DurableObject {
   spent() {
     const n = this.ai.meter.n;
     this.ai.meter.n = 0;
+    this.used += n;
     if (n) this.doc.cost = Math.round((this.doc.cost || 0) + n);
     if (this.ai.meter.why) this.doc.why = this.ai.meter.why;
     else delete this.doc.why;
@@ -115,6 +118,10 @@ export class Room extends DurableObject {
       return;
     }
     await this.ctx.storage.put('job', job);
+    const desk = this.env.DESKS.get(this.env.DESKS.idFromName('desk')),
+      held = await desk.take(HOLD).catch(() => true);
+    this.ai.meter.shut = !held;
+    this.used = 0;
     try {
       if (job.k === 'cook') await this.cook(job);
       else if (job.k === 'flow') await this.flow(job);
@@ -123,6 +130,8 @@ export class Room extends DurableObject {
     } catch (e) {
       console.error('room', job.k, e?.stack || e);
       await this.ctx.storage.setAlarm(Date.now() + 1500);
+    } finally {
+      if (held) await desk.book(this.used + this.ai.meter.n - HOLD).catch(() => {});
     }
   }
   async cook(job) {

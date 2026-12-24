@@ -1,0 +1,27 @@
+{
+ "note": "Songs that stood under the wrong one of two artists with one name, where no catalogue settles it. [title, whose it was, whose it is], artists by their first eight signs at MusicBrainz. Under stay are those a rule would move wrongly. By hand, after Deezer had named the other one; 33_twins.py reads it.",
+ "songs": [
+  ["How Deep Is Your Love", "3ea50b79", "bac7f942"],
+  ["Tonto", "aa114151", "31445b1e"],
+  ["Last Christmas", "2901b58e", "57c8e0c3"],
+  ["KALAKAL", "8b20fb00", "1b4b3173"],
+  ["NUMBER ONE", "53f76113", "09ee0095"],
+  ["RAZONES", "fab6c2bc", "ebca1d88"],
+  ["MMM", "6d7a57ba", "9be3204f"],
+  ["Five Day Bender", "23dcff56", "aa043c18"],
+  ["Je vous trouve un charme fou (En duo avec Gaëtan Roussel)", "09fc39de", "b8faccf9"],
+  ["Superstar", "09fc39de", "b8faccf9"],
+  ["Kriminal (Prod. by Roberto Ferrante)", "819e4775", "376f53bf"],
+  ["Tu Me Quieres (Prod. by Higashi x Roberto Ferrante)", "819e4775", "376f53bf"],
+  ["Nicht verdient", "106e8865", "6da018b5"],
+  ["All I Want", "19a04994", "5098186e"],
+  ["Should've Been Me", "e77c1703", "b1cfbd77"],
+  ["Yeah Yeah", "d161f97e", "8003cec5"],
+  ["T.I.N.A.", "4ddb8322", "d08b68b3"],
+  ["I'm Still in Love with You", "68be8273", "d2461c0a"]
+ ],
+ "stay": [
+  ["Ibiza", "777cf761"],
+  ["Hooked on a Feeling", "71f23212"]
+ ]
+}

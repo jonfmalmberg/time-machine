@@ -23,7 +23,7 @@ The owner asked at 00:06 for the whole roadmap to be finished in one go, with a 
 - A list of songs everyone would expect (`tests/canon.txt`) found more faults in an hour than reading lists had in a night.
 
 - The last large rebuild lost 20,451 songs, and it was seen only because a person looked at My Chemical Romance. They are back, and a test now compares every rebuild with the last commit (D126).
-- The site's agent has had no allowance since 12:35, although the day's allowance should have come back at 17:00. The reason is not known. Lists are made by rule until then, so the changes to the agent's own work are tested by rule only.
+- The site's agent has had no allowance since 12:35, although it should have come back at 17:00. It is a fault at the provider that many report: whoever goes over the limit stays locked out for about 24 hours. The site now counts its own use and stops short of the limit (D129). Until the lock ends, lists are made by rule, so the changes to the agent's own work are tested by rule only.
 
 **Untested**
 - Whole songs from Apple and Spotify as a subscriber: only the owner can hear them.

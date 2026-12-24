@@ -1,6 +1,6 @@
 // Cloudflare settings. build.py writes dist/, which Cloudflare serves as static files: free and unlimited. The Worker
 // (src/worker/index.js) answers the page addresses, /api and /mcp. Free plan, no card on file, so no bill is possible:
-// past 100,000 Worker requests, or the day's allowance of model time, calls fail until midnight UTC.
+// past 100,000 Worker requests calls fail until midnight UTC. Model time has a limit of its own, AI_DAY below.
 {
   "name": "time-machine",
   "compatibility_date": "2026-11-01",
@@ -21,9 +21,11 @@
   "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }, { "name": "DESKS", "class_name": "Desk" }] },
   "ai": { "binding": "AI" },
   "ratelimits": [{ "name": "LIMIT", "namespace_id": "4101", "simple": { "limit": 12, "period": 60 } }],
+  // AI_DAY: how many units of model time this copy may use in 24 hours (desk.js). The account has 10,000 for all of its copies together,
+  // and going over them locks every copy out for about a day, so the two numbers stay well below that.
   // The accounts database this copy writes to: the live project here, the dev project for every branch preview below.
   // Both keys are publishable ones; db/*.sql decides what they can reach.
-  "vars": { "DB_URL": "https://gbexturopkketdzeopdf.supabase.co", "DB_KEY": "sb_publishable_rHZ5oxuln5GwfI1GktnHsw_ttp0e1-r" },
+  "vars": { "DB_URL": "https://gbexturopkketdzeopdf.supabase.co", "DB_KEY": "sb_publishable_rHZ5oxuln5GwfI1GktnHsw_ttp0e1-r", "AI_DAY": 7000 },
   "triggers": { "crons": ["17 9 * * *"] },
   "observability": { "enabled": true },
   // Branch previews take nothing from the settings above, so the bindings are named again. Each preview has its own rooms.
@@ -31,6 +33,6 @@
     "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }, { "name": "DESKS", "class_name": "Desk" }] },
     "ai": { "binding": "AI" },
     "ratelimits": [{ "name": "LIMIT", "namespace_id": "4102", "simple": { "limit": 12, "period": 60 } }],
-    "vars": { "DB_URL": "https://wpuowfaqrkgjqavhavcj.supabase.co", "DB_KEY": "sb_publishable_SnXygi9HXus_5GjIel4eWw_SxMS6aiI" }
+    "vars": { "DB_URL": "https://wpuowfaqrkgjqavhavcj.supabase.co", "DB_KEY": "sb_publishable_SnXygi9HXus_5GjIel4eWw_SxMS6aiI", "AI_DAY": 2500 }
   }
 }

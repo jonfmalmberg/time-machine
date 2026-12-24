@@ -532,6 +532,10 @@ def build(out_dir):
         for a in ('ap', 'sp', 'mb'):
             if m.get(a):
                 r[a] = m[a]
+        if songs[k].get('also') and m.get('b') != 'classical' and not songs[k].get('work'):
+            r['aka'] = songs[k]['also'][
+                0
+            ]  # the title most people outside its country know: プラスティック・ラブ is Plastic Love
         if srcs.get(k):
             r['src'] = [[short(u), u.replace('?action=raw', '')] for u in list(srcs[k])[:3]]
         B[bucket(sid(k))][sid(k)] = r
@@ -608,9 +612,10 @@ def build(out_dir):
         'pop': [pop(k) for k in O],
         'cc': [ci.get(cc_of[k], 0) for k in O],
         'word': ''.join(letter.get(media.get(k, {}).get('b'), '@') for k in O),
-        # how it is said in Latin letters, or what a piece of the concert hall is called besides: "Moonlight Sonata"
+        # how it is said in Latin letters, and what it is called besides: "Moonlight Sonata", "Plastic Love"
         'rom': '\n'.join(
-            one(media.get(k, {}).get('rom') or ' '.join(map(fold, songs[k].get('also', [])[:4]))) for k in O
+            one(' '.join(x for x in [media.get(k, {}).get('rom'), *map(fold, songs[k].get('also', [])[:4])] if x))
+            for k in O
         ),
     }
     people = lambda A: {
@@ -644,7 +649,9 @@ def build(out_dir):
         for a, r in arts.items()
     }
     for k in order:
-        t = '|'.join(dict.fromkeys(forms(songs[k]['title']) + [x for x in [media.get(k, {}).get('rom')] if x]))
+        hall = media.get(k, {}).get('b') == 'classical'
+        more = [] if hall else [f for x in songs[k].get('also', []) for f in forms(x)]
+        t = '|'.join(dict.fromkeys(forms(songs[k]['title']) + [x for x in [media.get(k, {}).get('rom')] if x] + more))
         who = ' / '.join(dict.fromkeys(n for c in songs[k]['credits'] for n in names.get(c['artist'], ())))
         l = '\t'.join(
             [
@@ -655,7 +662,7 @@ def build(out_dir):
                 cc_of[k],
                 str(pop(k)),
                 # only the concert hall has a seventh: the other names of the piece, none for most
-                *(['|'.join(map(fold, songs[k].get('also', [])))] if media.get(k, {}).get('b') == 'classical' else []),
+                *(['|'.join(map(fold, songs[k].get('also', [])))] if hall else []),
             ]
         )
         L_[not l.isascii()].append(l)
