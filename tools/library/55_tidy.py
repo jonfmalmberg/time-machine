@@ -4,6 +4,7 @@
     python3 55_tidy.py --write
 
 - names and titles without stray spaces;
+- a year that MusicBrainz has only under another spelling, and none that lies long after the singer's death: that is a reissue's;
 - a country that is no more, or is none (the Soviet Union, East Germany, "Europe"), becomes the one it is now where that is certain, by rule
   or by name, and otherwise the artist has none;
 - "Various Artists", "Traditional" and the like are nobody: they are not credited beside somebody who is;
@@ -45,6 +46,37 @@ NONE = re.compile(r'unknown|untitled track|track \d+', re.I)
 YEAR = re.compile(r'^(.+?)\s*\[(1[89]\d\d|20\d\d)\]\s*(?:\((.+)\))?$')
 
 
+ARTICLE = re.compile(
+    r'^(?:the|a|an|la|el|los|las|le|les|l|der|die|das|den|det|de|het|o|os|as|un|una|une|il|lo|gli|i) (?=.)'
+)
+
+
+def elsewhere(songs, arts):
+    """{song: an earlier year that MusicBrainz has for it under another spelling}: "Hate Breeders" of 1987 is "Hatebreeders" of 1982, and "Miracle of Love"
+    "The Miracle of Love" of 1986. Only what stood on five records or more; for a song without a year, three."""
+    ours, num = {a['mb']: a['id'] for a in arts.values() if a.get('mb')}, {}
+    for l in open(DUMP + 'artist', encoding='utf-8'):
+        r = l.split('\t', 2)
+        if r[1] in ours:
+            num[int(r[0])] = ours[r[1]]
+    bare = lambda k: ARTICLE.sub('', k).replace(' ', '')
+    want = collections.defaultdict(list)
+    for k, s in songs.items():
+        if s['credits'] and not s.get('work'):
+            want[(s['credits'][0]['artist'], bare(key(s['title'])))].append(k)
+    out = {}
+    for l in open(os.path.join(CACHE, 'c2_titles.jsonl'), encoding='utf-8'):
+        no, k, _, n, y = json.loads(l)[:5]
+        a = num.get(no)
+        if not a or not y or n < 3 or re.search(r'(?:^| )\w \w(?: |$)', k):
+            continue
+        for i in want.get((a, bare(k)), ()):
+            t, has = key(songs[i]['title']), (songs[i].get('released') or {}).get('year')
+            if t != k and not re.search(r'(?:^| )\w \w(?: |$)', t) and (n > 4 and y < has - 1 if has else True):
+                out[i] = min(y, out.get(i, 9999))
+    return out
+
+
 def main():
     songs = {r['id']: r for r in rows('data/songs/*.json')}
     arts = {r['id']: r for r in rows('data/artists/*.json')}
@@ -63,6 +95,19 @@ def main():
             a.pop('country')
             if to:
                 a['country'] = to
+    for k, y in elsewhere(songs, arts).items():
+        songs[k]['released'] = {'year': y, 'source': 'musicbrainz'}
+        n['years under another spelling'] += 1
+    hand = {(r[0], key(r[1])) for r in json.load(open(REPO + '/data/right_year.json', encoding='utf-8'))['years']}
+    for s in songs.values():
+        # a year more than fifteen after somebody's death is that of a reissue; a band may come back, but not one of the fifties on a disc of 1998
+        y, a = (s.get('released') or {}).get('year'), arts[s['credits'][0]['artist']] if s['credits'] else {}
+        end = a.get('ended')
+        if not y or not end or s.get('work') or y <= end + 15 or (a['name'], key(s['title'])) in hand:
+            continue
+        if a.get('person') or end < 1990 and y < 2013:
+            del s['released']
+            n['years of a reissue'] += 1
     nobody = {i for i, a in arts.items() if a['name'].lower() in NOBODY}
     for k, s in songs.items():
         t = space(s['title'])

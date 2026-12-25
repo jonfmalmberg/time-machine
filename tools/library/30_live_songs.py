@@ -122,7 +122,7 @@ def main():
 
     with cf.ThreadPoolExecutor(8) as ex:
         list(ex.map(ask, F.values()))
-    json.dump(KEPT, open(AT, 'w', encoding='utf-8'), ensure_ascii=False)
+    keep_json(AT, KEPT)
     out = []
     for (a, k), x in F.items():
         d = KEPT.get(str(x['dz']), {}) if x['dz'] else {}

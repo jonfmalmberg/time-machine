@@ -426,7 +426,7 @@ def main():
     arts = {r['id']: r for r in rows('data/artists/*.json')}
     media = {r['song']: r for r in rows('data/media/*.json')}
     mine = lambda k, x: (
-        k == new_id('s', 'work', x.get('work'), norm(x['title']))
+        (x.get('work') and k == new_id('s', 'work', x['work'], norm(x['title'])))
         or k == new_id('s', 'piece', x['credits'][0]['artist'], norm(x['title']))
     )
     for k in [
@@ -481,7 +481,7 @@ def main():
                 KEPT[f'#{i}'] = [[c['name'] for c in d.get('contributors', [])], d.get('isrc')]
 
         list(ex.map(more, picked))
-    json.dump(KEPT, open(AT, 'w', encoding='utf-8'), ensure_ascii=False)
+    keep_json(AT, KEPT)
     print(
         len(NAMED),
         'pieces asked by name;',

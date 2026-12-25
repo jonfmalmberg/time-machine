@@ -1521,6 +1521,29 @@ await test('a quiet list has nothing loud in it', async () => {
   for (const t of ['Start quiet and end with a party', 'Soft rock of the seventies', 'A calm dinner, then dancing'])
     assert.equal(plan(t).hush, undefined, t);
 });
+await test('a subject is found in the languages songs are sung in, and where it is asked for', async () => {
+  const make = async t => {
+    const o = K.plan({ kind: 'theme', length: 24, taste: 'known', ...K.read(t), text: t }),
+      { pool } = await K.subjectPool(o, [], []);
+    return {
+      o,
+      L: K.offer(pool, 24, { used: new Set(), artists: new Map(), cap: 2, own: pool.own, quota: pool.quota }).map(
+        x => x.s,
+      ),
+    };
+  };
+  const rain = await make('Songs about rain from Brazil');
+  assert.deepEqual([rain.o.subject, rain.o.only], ['rain', ['BR']]);
+  assert.ok(rain.L.filter(s => s.cc === 'BR' && /chuva|chove/i.test(s.title)).length > 9);
+  const sea = await make('Songs about the sea for my father, who sailed out of Bergen. Some in Norwegian');
+  assert.equal(sea.o.only.length, 0);
+  assert.ok(sea.L.filter(s => s.cc === 'NO').length > 4 && new Set(sea.L.map(s => s.cc)).size > 7);
+  assert.ok(
+    sea.L.some(s => /\b(?:hav|havet|sjø\w*|sjømann)\b/i.test(s.title)),
+    sea.L.map(s => s.title).join('; '),
+  );
+  assert.equal((await make('Songs about my father')).o.subject, 'father');
+});
 await test('a list about one kind of music stays with it', async () => {
   for (const [t, g] of [
     ['A summer evening with forró, for people who have never heard it', 'baiao'],

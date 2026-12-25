@@ -1117,3 +1117,46 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **The lists first, since they were tried on 8,200 artists whose genre is known.** They name the same one for 72 in 100 and one beside it for 15. Where they name another they are often right: Vicky Leandros sang schlager, whatever her tags say. That found 40 artists who stood under a genre only because its article links to them, Kumar Sanu under songs of Nazrul and Haris Džinović under Yugoslav new wave; they are put right by hand in `not_genre.json`, each with the reason.
 - **What was worked out so is marked** (`g_by: artist` in `data/media/`) and never counts as a witness for the next.
 - No genre before it began, and none for songs of Christmas and works of the concert hall.
+
+### D200. A song with an article where it comes from belongs into the library
+25 December. Measured against the charts and against people's lists at Deezer the library looked full, and it was not: of 26,000 songs with an article of their own in the Japanese Wikipedia it had one in six. Few people in Japan use Deezer or ListenBrainz, so nothing had said so. `57_home_articles.py` asks Wikidata which songs have an article in each of 84 languages by a singer from where that language is spoken, and brings in those that Apple or Deezer has.
+- **The title is the article's, in its own script,** and the names it has in Latin letters stand beside it, so that Plastic Love finds プラスティック・ラブ.
+- **The year is Wikidata's,** which for a song with an article is that of its first release.
+- **Apple's shop of the country itself is asked for the sound,** a singer at a time and not a song at a time, because it answers twenty questions a minute.
+- English is left out: its articles are read by step 48.
+
+### D201. What people play today comes in too
+25 December. Apple publishes the hundred songs most played in each of 170 countries. Of 7,500 songs on those lists 3,400 were here. `58_most_played.py` adds the others when their singer is from the country whose list it is, or when three countries have them. For Bhutan, Tonga or Gabon it is the only list there is of what is loved now, and in China it is mostly songs of twenty years ago.
+- It is run whenever the library is refreshed (4.8), so that "up to date" does not wait for the charts of a year.
+- Recitations of the Quran and noise to fall asleep by are left out: they are no songs, and nobody wants them in a list of songs.
+
+### D202. The order of an artist's songs rests on eight witnesses
+25 December. Songs came in by many ways, and each way counted by its own measure how well known they are. In Asia and the Arab world that went wrong: 十年 stood twenty-second among the songs of Eason Chan, and Al Atlal sixty-fifth among those of Umm Kulthum. `59_best_known.py` asks for every artist alike: the order there was, Apple's in his own country, people's own lists, the charts, plays, on how many records a song is, listeners, and how many others sing it.
+- **Only the order within an artist changes.** The numbers stay what they were and go to other songs of his, so nobody becomes more famous by it.
+- Measured on the songs of `tests/canon.txt`: of 502, 213 stood first among their singer's songs before and 252 after it, and 418 instead of 378 among the first five.
+
+### D203. A list about one kind of music stays with it
+25 December. A list spreads over countries, decades and styles, so that it does not sound the same all evening. For "a summer evening with forró" that worked against the listener: every further song of forró counted as one too many, and in came a milonga and a children's song. Among the styles that were asked for a list now spreads evenly, and it leaves them only when they have nothing more to give.
+
+### D204. Whoever asks for a song we do not have is told what comes closest
+25 December, reported by an assistant that was looking for Corelli's Christmas Concerto. A name that is not found gets up to three songs beside it: by the same artist or composer, with words in common. An assistant then takes one by its key or says that there is none. For "Bach, Sinfonia from the Christmas Oratorio" the first of them is the Shepherds' Music, which is that piece. Nothing is put into a list by likeness alone; that would be a wrong song.
+
+### D205. A hymn is known by its name, and a song for Christmas by the lists it stands in
+25 December. "Worship songs and old hymns for Christmas morning" brought pop songs, because a shop files "O Come, All Ye Faithful" under whoever sings it. `60_hymns.py` reads the names of twelve thousand hymns and carols from Wikidata, in every language they have there, and 2,000 lists that people name after Christmas in forty languages.
+- **A list says more than a shelf.** "Stop the Cavalry" and the songs of Danish television's Advent series are for Christmas because hundreds of people play them then; no catalogue said so. A song that people put into other lists as well is none: "It Must Have Been Love" was written for Christmas and belongs to all the year.
+- What such a song is matters both ways: it comes when somebody asks for Christmas, and it stays out of every other list.
+- Twenty-eight that stand in these lists and are no songs for Christmas ("We Are the World") are named in `data/not_holiday.json`, by hand.
+- 3,200 songs that at least four people had in such a list and we had not came in with it, "White Christmas" by Frank Sinatra among them.
+
+### D206. A subject has its word in every language
+25 December. Songs about something were found by Wikipedia's categories and by English words in the title, so a list about rain was American and English, and "songs about rain from Brazil" had none from Brazil. `tools/library/subjects.txt` names 36 subjects in 31 languages, and the library is cut so that a song counts for a subject when its title has the word for it in the language of the singer's country.
+- **A word counts only at home:** "more" is the sea in Croatia. Words that mean two things there are left out: "vår" is spring in Swedish, and also "our".
+- The wider theme helps out only where a subject has few songs of its own. A list about trains needs no song about cars.
+- A place beside a subject says where the songs come from only when the request says "from": the father who sailed out of Bergen does not make it a Norwegian list.
+
+### D207. "Some" and "quiet" are kept to
+25 December, found by asking for quiet songs about the sea, some in Norwegian: one list had none in Norwegian, and Black Sabbath at the end.
+- **"Some in", "half in", "mostly in" and "in Spanish and English" ask for a part.** So many are offered to the model, marked with the language, and what it leaves out is put in afterwards. "Songs in Norwegian" still means all of them.
+- **A list that is to be quiet has nothing loud in it.** What was measured in the recording decides. It does not hold where the request says that it gets livelier later.
+- What somebody does not want says nothing about the years they do want: "no modern pop" is not a wish for new songs.
+

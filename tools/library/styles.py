@@ -763,6 +763,23 @@ CONCERT = {
 }
 
 
+GOSPEL_AT = {'BR': 'braziliangospel', **dict.fromkeys('ZA ZW LS BW SZ ZM MW MZ NA'.split(), 'afgospel')}
+
+
+def gospel_at_home(songs, media, arts, shown=()):
+    """Brazil and the south of Africa have a gospel of their own, and the shops file it as gospel. Whoever asks for gospel or worship in English does
+    not mean that one, and whoever asks for Brazilian gospel should find it."""
+    n = 0
+    for i, s in songs.items():
+        m = media.get(i)
+        own = GOSPEL_AT.get(arts.get(s['credits'][0]['artist'], {}).get('country')) if s['credits'] else None
+        G = m.get('g', []) if m else []
+        if own and {'gospel', 'contemporarychrist'} & set(G) and not any((i, g) in shown for g in G):
+            m['g'] = list(dict.fromkeys(own if g in ('gospel', 'contemporarychrist') else g for g in G))
+            n += 1
+    return n
+
+
 def concert_only(songs, media):
     """Takes the genres of the concert hall away from everything else. People tag a love song "romantic", a quiet one "minimal" and a tenor's
     pop record "opera". Such a genre stays when the record is filed as classical, and for film music and the like only with artists who

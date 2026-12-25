@@ -17,6 +17,7 @@ published before. Run after step 32."""
 import collections, concurrent.futures, glob, json, os, re, subprocess, sys
 from common import *
 from rapidfuzz import fuzz
+from roman import bones, bones_of, plain, script
 
 WRITE = '--write' in sys.argv
 BANDS = 'bands' in sys.argv
@@ -276,6 +277,22 @@ def one_artist(songs, arts, moved, tracks, number):
     return to
 
 
+VOWELLESS = set('EG LB SY IQ JO PS SA AE KW BH QA OM YE LY TN DZ MA SD IR AF IL MR'.split())
+PRESS = re.compile(r'\s*[(\[]?\b(?:remasteris\w*|remaster\w*|version|original|digital|(?:19|20)\d\d)[)\]]?\s*$', re.I)
+PIECE = re.compile(
+    r'\d|\b(?:[IVX]+|pt|part|vol|no|live)\b|improvis|ta[kq]s[ie]+m|tak?s[ie]m|avaz|m[ao]ww?a+l|تقسيم|تقاسيم|موال|آواز'
+)
+
+
+def as_heard(t):
+    """A Latin spelling of an Arabic, Persian or Hebrew title with the differences between spellings taken out: El Atlal, Al Atlaal."""
+    t = re.sub(r'\b(?:al|el|il|l)\b[\s-]*', '', t, flags=re.I).lower()
+    t = plain(t.replace('ou', 'u').replace('oo', 'u').replace('ee', 'i'))
+    for a, b in (('e', 'a'), ('o', 'u'), ('y', 'i'), ('q', 'k'), ('dj', 'j'), ('g', 'j')):
+        t = t.replace(a, b)
+    return re.sub(r'(.)\1+', r'\1', t)
+
+
 def main():
     songs = {s['id']: s for s in rows('data/songs/*.json')}
     media = {m['song']: m for m in rows('data/media/*.json')}
@@ -360,6 +377,38 @@ def main():
                     if last[0] or not (year(x) and year(L[0])) or abs(year(x) - year(L[0])) < 4:
                         if join(x, L[0], other=bool(t and TAKE.search(t[2]))):
                             told('same title', x, L[0])
+    last[0] = False
+    # ---- the same title in Arabic, Persian or Hebrew letters and in Latin ones, which everybody writes in his own way: انت عمري, Enta Omri, Anta Oumri ----
+    last[0] = True
+    for a, T in of.items():
+        if arts[a].get('country') not in VOWELLESS and script(arts[a]['name']) not in ('ar', 'he'):
+            continue
+        F = collections.defaultdict(list)
+        for i in (i for L in T.values() for i in L if i not in to):
+            for h in {x for t in (songs[i]['title'], *(songs[i].get('also') or ())) for x in halves(t)}:
+                if PIECE.search(h):
+                    continue
+                h = PRESS.sub('', h)
+                if latin(h):
+                    f = as_heard(h)
+                    F['l' + f].append((i, f))
+                    F['b' + bones(h).replace('j', 'g')].append((i, f))
+                else:
+                    F['b' + bones_of(h)].append((i, ''))
+        for k, L in F.items():
+            L = sorted({(-pop(i), i, f) for i, f in L})
+            for _, x, f in L[1:]:
+                _, y, g = L[0]
+                late = max(year(x), year(y)) > (arts[a].get('ended') or 9999)
+                if x == y or len(k) < 5 or year(x) and year(y) and abs(year(x) - year(y)) > 4 and not late:
+                    continue
+                # the title in its own letters stays, and none with "remastered" behind it
+                name = min(
+                    (title.get(y, songs[y]['title']), songs[x]['title']),
+                    key=lambda t: (latin(t), bool(PRESS.search(t))),
+                )
+                if (k[0] == 'l' or not (f and g) or fuzz.ratio(f, g) >= 62) and join(x, y, name):
+                    told('in two scripts', x, y)
     last[0] = False
     # ---- the same makers in another order ----
     same = collections.defaultdict(list)

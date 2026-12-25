@@ -390,6 +390,9 @@ const HEARS = Object.fromEntries(
     .map(x => x.trim().split(':')),
 );
 
+/* "Songs about trains": one word, or two where the second says more of it, as in "leaving home", but not in "rain for". */
+const ABOUT =
+  /\b(?:songs?|tracks|music)\s+(?:about|on)\s+((?:the|an?|my|our|your|his|her|their)\s+)?(\p{L}{3,20}(?:\s(?!(?:for|from|and|with|without|that|when|while|which|but|the|after|before|during|sung|made|not|all|into|only|please)\b)\p{L}{3,20})?)/iu;
 /* Words of a request, and the theme that Wikipedia's categories about such things were gathered under (tools/library/themes.txt). */
 const MEANS = [
   [/\b(?:lonel\w*|alone|solitude|homesick\w*|missing (?:home|some\w+))\b/, 'lonely'],
@@ -986,6 +989,18 @@ export class Kitchen {
       }
     }
     b.legs = b.legs.filter(l => l.from || !b.roots.some(r => r.place === l.place) || b.legs.length === 1);
+    /* "Songs about the sea for my father, who sailed out of Bergen": a place beside a subject says where the songs come from only when it is
+       said so, "from Brazil" */
+    const about = !b.born && ABOUT.exec(t);
+    if (about && b.legs.length) {
+      const from = P.filter(
+        p =>
+          / (?:songs?|music|hits|\p{L}+) from (?:the )?$/u.test(f.slice(0, p[0] + 1)) &&
+          !/ (?:who|whose|is|was|came|comes) (?:\p{L}+ )?from (?:the )?$/u.test(f.slice(0, p[0] + 1)),
+      );
+      if (from.length) b.only = [...new Set(from.map(p => p[1]))];
+      b.legs = [];
+    }
     /* "Jazz for a dinner", "Bollywood dance hits": what it is for says how lively, and the styles are the ones named. Where it names two
        moments, a style goes to the one it stands nearest to, and "then" lies far between them. */
     /* "Italian songs for a dinner" is an occasion and says where its music comes from; "Lagos in 1972" is a place and a time. */
@@ -1018,20 +1033,20 @@ export class Kitchen {
     /* "old hymns for Christmas morning", "jazz for Christmas": songs for Christmas, in those styles */
     if (!b.legs.length && !b.born && !b.artists.length && b.genres.length && !b.sections && XMAS.test(t))
       b.sections = [{ title: 'Christmas', genres: b.genres }];
-    if (!b.legs.length && !b.only && !b.born && !b.genres.length && !b.artists.length) {
+    if (!b.legs.length && (about || !b.only) && !b.born && (about || !b.genres.length) && !b.artists.length) {
       /* the moods it names, in its own order: "dinner that turns into dancing" */
       const M = MOODS.map(m => [t.search(m[0]), m])
-          .filter(m => m[0] >= 0)
-          .sort((a, b) => a[0] - b[0]),
-        /* one word, or two where the second says more of it: "leaving home", but not "rain for" */
-        about =
-          /\b(?:songs?|tracks|music)\s+(?:about|on)\s+(the\s+|an?\s+)?(\p{L}{3,20}(?:\s(?!(?:for|from|and|with|without|that|when|while|which|but|the|after|before|during|sung|made|not|all|into|only|please)\b)\p{L}{3,20})?)/iu.exec(
-            t,
-          );
+        .filter(m => m[0] >= 0)
+        .sort((a, b) => a[0] - b[0]);
       if (about) {
         b.subject = about[2].toLowerCase();
         b.words = b.subject.split(' ').flatMap(w => [w, w.replace(/s$/, '')]);
-        b.sections = [{ title: `About ${(about[1] || '').toLowerCase()}${b.subject}` }];
+        b.sections = [
+          {
+            title: `About ${(about[1] || '').toLowerCase()}${b.subject}`,
+            ...(b.genres.length ? { genres: b.genres } : {}),
+          },
+        ];
       } else {
         /* "a run in the morning, upbeat" is one thing; "a slow morning that turns into dancing" is two */
         const steps = /\b(then|turns?|into|until|before|after|ends?|finally|first|starts?)\b/i.test(t),
@@ -1201,8 +1216,10 @@ export class Kitchen {
             .slice(0, 4);
     /* "songs in Spanish" are Mexico's as well as Spain's */
     const [tongue, word, part] = (b.kind !== 'life' && !o.born && tongueOf(o.text)) || [];
-    if (part && tongue !== 'en') o.partly = { tongue, part, name: cap(word), cc: this.nation(word)?.iso || '' };
-    else if (tongue && tongue !== 'en') {
+    if (part && tongue !== 'en') {
+      o.partly = { tongue, part, name: cap(word), cc: this.nation(word)?.iso || '' };
+      if (o.only.length === 1 && o.only[0] === o.partly.cc) o.only = []; // the others come from elsewhere
+    } else if (tongue && tongue !== 'en') {
       const n = this.nation(word)?.iso;
       o.tongue = tongue;
       o.only = o.only.filter(c => c !== n);
@@ -1812,7 +1829,10 @@ export class Kitchen {
   async speaks({ partly: p }) {
     const best = await this.sungIn(p.tongue),
       ids = new Set(best.map(s => s.id));
-    return { best, quota: { is: s => ids.has(s.id) || (s.own === 1 && s.cc === p.cc), part: p.part } };
+    return {
+      best,
+      quota: { is: s => s.said === p.tongue || ids.has(s.id) || (s.own === 1 && s.cc === p.cc), part: p.part },
+    };
   }
   /* The songs that Wikipedia files under a subject: `sure` those about it by name ("trains", "New York City"), `near` those of the theme it
      belongs to. */
@@ -1824,18 +1844,26 @@ export class Kitchen {
       theme = MEANS.find(m => m[0].test(f))?.[1],
       get = async n => (n ? ((await this.file(`t/${n}.json`))?.s || []).map(song) : []),
       sure = await get(hit?.[0]),
-      ids = new Set(sure.map(s => s.id));
-    return { sure, near: (await get(theme)).filter(s => !ids.has(s.id)) };
+      ids = new Set(sure.map(s => s.id)),
+      /* and those that name it in another language: "chuva", "雨" */
+      asked = String(subject || '').toLowerCase(),
+      named = (T['@'] || []).find(([, r]) => new RegExp(r).test(asked))?.[0],
+      N = named && (await this.file(`t/in-${named}.json`)),
+      abroad = (N?.s || []).map((s, i) => ({ ...song(s), said: N.l[i] })).filter(s => !ids.has(s.id));
+    for (const s of abroad) ids.add(s.id);
+    return { sure, abroad, near: (await get(theme)).filter(s => !ids.has(s.id)) };
   }
   /* What can go into a list about a subject: every song the library has on it. Songs of the years asked for come first; when there are few
      of them, the nearest years help out, and `from` says how far back the list had to go. */
   async subjectPool(o, found, lines) {
     const out = this.sifter(o),
       known = KNOWN[o.taste],
-      filed = o.xmas ? { sure: [], near: [] } : await this.filed(o.subject),
-      told = new Set([...filed.sure, ...filed.near].map(s => s.id)),
+      filed = o.xmas ? { sure: [], near: [], abroad: [] } : await this.filed(o.subject),
+      /* those of the wider theme only where there are few on the subject itself: a list about trains needs no song about cars */
+      wide = filed.sure.length + filed.abroad.length + lines.length < 5 * o.length ? filed.near : [],
+      told = new Set([...filed.sure, ...filed.abroad, ...wide].map(s => s.id)),
       xmas = o.xmas ? ((await this.file('w/holiday.json'))?.s || []).map(song) : [],
-      A = [...xmas, ...filed.sure, ...lines, ...filed.near],
+      A = [...xmas, ...filed.sure, ...filed.abroad, ...lines, ...wide],
       Y = o.years,
       need = o.length * 2.4;
     let from = Y?.[0] || 0;
@@ -1850,10 +1878,13 @@ export class Kitchen {
       near = new Set(filed.near.map(s => s.id)),
       /* the styles that were asked for beside it */
       own = new Set(o.sections.flatMap(s => Object.values(s.styles || {}).flat())),
-      styled = s => (!own.size || !s.tags ? 0 : s.tags.some(t => own.has(t)) ? 14 : -10);
+      styled = s => (!own.size || !s.tags ? 0 : s.tags.some(t => own.has(t)) ? 14 : -10),
+      /* and the countries they should come from: the others only where there are too few */
+      away = s => (o.only?.length && !o.only.includes(s.cc) ? 60 : 0);
     found.forEach(
       (s, i) =>
-        s && out.put(s, 74 - i * 0.4 - (within(s, Y) ? 0 : 40) - (says(s) ? 0 : 25), says(s) ? 'named' : 'maybe'),
+        s &&
+        out.put(s, 74 - i * 0.4 - (within(s, Y) ? 0 : 40) - (says(s) ? 0 : 25) - away(s), says(s) ? 'named' : 'maybe'),
     );
     for (const s of A)
       if (!Y || (s.year >= from && s.year <= Y[1] + 1))
@@ -1862,6 +1893,7 @@ export class Kitchen {
           (sure.has(s.id) ? 32 : near.has(s.id) ? 16 : 24) +
             known(s.pop) +
             styled(s) -
+            away(s) -
             (Y && s.year < Y[0] ? Math.min(24, (Y[0] - s.year) * 1.5) : 0),
         );
     /* where some should be in a language and too few of these are about it, others in it that suit the mood help out */

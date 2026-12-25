@@ -264,7 +264,8 @@ ok(
 )
 ok(
     'and the rest leans to it',
-    len(folk(d['songs'])) - len(yes) > len(folk(T['without']['songs'])) - 1,
+    (len(folk(d['songs'])) - len(yes)) / (len(d['songs']) - len(yes))
+    > len(folk(T['without']['songs'])) / len(T['without']['songs']),
     (len(folk(d['songs'])), len(yes), len(folk(T['without']['songs']))),
 )
 ok('the agent says so', 'by ear' in d['log'][-1]['text'], d['log'][-1])

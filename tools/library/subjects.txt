@@ -1,0 +1,223 @@
+# What titles call the things people ask for songs about, in the languages songs here are sung in: "songs about rain from Brazil" finds chuva.
+# First each language and where it is spoken; a word counts only for songs from there, because "more" is the sea in Croatia and nothing of the
+# kind in Canada. Then the subjects: a name, how a request may call it, and the words. Two words that belong together are joined by _.
+
+@es ES MX AR CO CL PE VE EC GT CU BO DO HN PY SV NI CR PA UY PR
+@pt BR PT AO MZ CV
+@fr FR BE CH CA HT MQ GP RE LU MC CI SN CM MU
+@it IT SM CH
+@de DE AT CH
+@nl NL BE SR
+@sv SE FI AX
+@no NO
+@da DK
+@fi FI
+@is IS
+@pl PL
+@cs CZ SK
+@hu HU
+@ro RO MD
+@ru RU UA BY KZ
+@uk UA
+@sh RS HR BA ME MK SI
+@bg BG MK
+@el GR CY
+@tr TR CY AZ
+@ar EG LB SY IQ JO PS SA AE KW BH QA OM YE LY TN DZ MA SD
+@he IL
+@fa IR AF TJ
+@hi IN PK
+@ja JP
+@zh CN TW HK MO SG MY
+@ko KR KP
+@id ID MY SG BN
+@tl PH
+@vi VN
+@sw KE TZ UG CD
+
+sea | \b(?:sea|seas|seaside|oceans?|sailors?|sailing|waves?|beach(?:es)?)\b
+    es mar océano marinero ola olas playa | pt mar oceano marinheiro onda ondas praia | fr mer océan marin marins vague vagues plage
+    it mare marinaio onda onde spiaggia | de meer seemann wellen strand nordsee meere ozean | nl zee strand golven
+    sv hav havet sjön sjöman vågor stranden vågen | no hav havet sjøen sjømann bølgene fjorden | da hav havet sømand stranden bølgerne
+    fi meri meren merellä merimies aallot | is haf hafið sjómaður | pl morze morza morzu marynarz fale | cs moře námořník | hu tenger tengeren
+    ro marea marinar valuri | ru море моря морю моряк волна волны | uk море моря | sh more mora moru mornar valovi море | bg море морето
+    el θάλασσα θάλασσες πέλαγος κύμα | tr deniz denizde denizler dalga | ar بحر البحر الموج | he ים הים גלים | fa دریا | hi sagar samundar | ja 海 波 渚
+    zh 大海 海浪 海边 海洋 听海 看海 海阔天空 大海啊 | ko 바다 파도 | id laut lautan pantai ombak | tl dagat | vi biển_nhớ bãi_biển | sw bahari
+rain | \b(?:rain\w*|storms?|showers?)\b
+    es lluvia llueve lloviendo tormenta | pt chuva chuvas chove | fr pluie pleut orage | it pioggia piove temporale | de regen regnet gewitter
+    nl regen regent | sv regn regnet regnar | no regn regnet | da regn regnen regnvejr | fi sade sateen sataa | is rigning | pl deszcz deszczu
+    cs déšť dešti prší | hu eső esőben | ro ploaie ploaia ploua | ru дождь дожди дождя дождик | uk дощ дощі | sh kiša kiše kiši киша | bg дъжд
+    el βροχή βρέχει | tr yağmur yağmurlar | ar مطر المطر الشتا | he גשם הגשם | fa باران | hi barsaat barish sawan | ja 雨 | zh 雨 | ko 비 빗속 소나기 비가
+    id hujan | tl ulan | vi cơn_mưa trời_mưa | sw mvua
+snow | \b(?:snow\w*|ice|frost)\b
+    es nieve | pt neve | fr neige | it neve | de schnee schneeflocke schneit | nl sneeuw | sv snö snön snöar | no snø snøen | da sne sneen sner
+    fi lumi lunta | is snjór | pl śnieg śniegu | cs sníh sněží | hu hó | ro zapada ninge | ru снег снега снегопад снежинка | uk сніг
+    sh sneg snijeg снег | bg сняг | el χιόνι χιόνια | tr kar | he שלג | fa برف | ja 雪 | zh 雪 | ko 첫눈 눈꽃 눈의 | vi tuyết_rơi
+sun | \b(?:sun|suns|sunshine|sunny|sunrise|sunset)\b
+    es sol amanecer | pt sol | fr soleil | it sole | de sonne sonnenschein | nl zon | sv sol solen solsken | no sol solen solskinn
+    da sol solen solskin | fi aurinko auringon | is sól sólin | pl słońce słońca | cs slunce | hu napfény napsütés | ro soare soarele
+    ru солнце солнца солнышко | uk сонце | sh sunce sunca сунце | bg слънце | el ήλιος ήλιε ήλιο | tr güneş | ar شمس الشمس | he שמש השמש | fa خورشید
+    hi suraj | ja 太陽 | zh 太阳 太陽 | ko 태양 | id matahari mentari | tl araw | sw jua
+moon | \b(?:moon\w*)\b
+    es luna | pt lua luar | fr lune | it luna | de mond | nl maan | sv måne månen | no måne månen | da måne månen | fi kuu kuutamo | is tunglið
+    pl księżyc | cs měsíc | hu hold holdfény | ro luna | ru луна луны | uk місяць | sh mesec mjesec mesečina месец | bg луна | el φεγγάρι σελήνη
+    tr mehtap dolunay ayışığı | ar قمر القمر | he ירח | fa ماه مهتاب | hi chand chanda | ja 月の 月夜 満月 月光 月が 月に 三日月 | zh 月亮 月光 明月 月夜 圆月 | ko 달빛 달 보름달
+    id bulan purnama | tl buwan | vi ánh_trăng
+stars | \b(?:stars?|starry|sky|skies)\b
+    es estrella estrellas cielo | pt estrela estrelas céu | fr étoile étoiles ciel | it stella stelle cielo | de stern sterne himmel
+    nl ster sterren hemel | sv stjärna stjärnor himlen himmel | no stjerne stjerner himmel himmelen | da stjerne stjerner himmel
+    fi tähti tähdet taivas | is stjarna | pl gwiazda gwiazdy niebo | cs hvězda hvězdy nebe | hu csillag csillagok | ro stea stele
+    ru звезда звёзды звезды небо | uk зірка небо | sh zvezda zvijezda zvezde zvijezde nebo | bg звезда | el αστέρι αστέρια ουρανός
+    tr yıldız yıldızlar | ar نجوم السماء | he כוכב כוכבים שמיים | fa ستاره | hi tare sitare | ja 星 空 | zh 星星 天空 星空 流星 星光 | ko 별 별빛 하늘 | id bintang
+    tl bituin | vi ngôi_sao
+night | \b(?:nights?|midnight|evenings?)\b
+    es noche noches | pt noite noites | fr nuit nuits soir | it notte notti sera | de nacht nächte abend | nl nacht avond | sv natt natten kväll
+    no natt natten kveld | da nat natten aften | fi yö yöllä yön | is nótt | pl noc nocy | cs noc noci | hu éjszaka éj | ro noapte noaptea
+    ru ночь ночи ночью вечер | uk ніч | sh noć noći noc ноћ | bg нощ | el νύχτα νύχτες βράδυ | tr gece geceler | ar ليل ليلة الليل | he לילה הלילה
+    fa شب | hi raat raatein | ja 夜 | zh 夜 夜晚 | ko 밤 오늘밤 | id malam | tl gabi | vi đêm_nay đêm_đông | sw usiku
+river | \b(?:rivers?|streams?|creek)\b
+    es río | pt rio | fr rivière fleuve | it fiume | de fluss donau rhein | nl rivier | sv floden älven | no elva elven | da floden åen
+    fi joki virta | pl rzeka wisła | cs řeka | hu folyó duna | ro dunăre dunarea | ru река реченька волга | uk ріка дніпро | sh reka rijeka dunav река
+    bg река | el ποτάμι | tr nehir ırmak | ar نهر النيل | he נהר | hi nadiya ganga | ja 川 河 | zh 长江 黄河 小河 大河 河边 | ko 한강 강물 | id sungai | vi dòng_sông
+mountains | \b(?:mountains?|hills?|alps)\b
+    es montaña montañas cerro sierra | pt montanha serra | fr montagne montagnes | it montagna montagne | de berge alpen gipfel | nl berg bergen
+    sv berg berget fjäll | no fjell fjellet | da bjerg | fi vuori tunturi | is fjöll | pl góry góra góral | cs hory hora | hu hegyek | ro muntii
+    ru горы гора | uk гори карпати | sh planina planine gora планина | bg планина | el βουνό βουνά | tr dağ dağlar | ar جبل الجبل | he הר ההר | fa کوه
+    ja 山 | zh 高山 青山 大山 雪山 | ko 아리랑 | id gunung
+wind | \b(?:winds?|breeze)\b
+    es viento vientos | pt vento | fr vent | it vento | de wind | nl wind | sv vinden vind | no vind vinden | da vind vinden | fi tuuli tuulen
+    is vindur | pl wiatr wiatry | cs vítr | hu szél | ro vântul vantul | ru ветер ветры | uk вітер | sh vetar vjetar ветар | bg вятър
+    el άνεμος αέρας | tr rüzgar rüzgâr | ar ريح | he רוח | fa باد | hi hawa | ja 風 | zh 晚风 大风 起风 风中 春风 | ko 바람 | id angin | tl hangin
+winter | \bwinter\w*\b
+    es invierno | pt inverno | fr hiver | it inverno | de winter | nl winter | sv vinter vintern | no vinter vinteren | da vinter vinteren
+    fi talvi talven | is vetur | pl zima zimy | cs zima zimy | hu tél | ro iarna | ru зима зимы зимний | uk зима | sh zima zime зима | bg зима
+    el χειμώνας | tr kış | ar شتاء | he חורף | fa زمستان | ja 冬 | zh 冬天 冬季 寒冬 | ko 겨울 | vi mùa_đông
+spring | \bspring(?:time)?\b
+    es primavera | pt primavera | fr printemps | it primavera | de frühling | nl lente voorjaar | sv våren | no våren | da foråret forår
+    fi kevät kevään | is vor vorið | pl wiosna wiosny | cs jaro | hu tavasz | ro primavara | ru весна весны | uk весна | sh proleće proljeće пролеће
+    bg пролет | el άνοιξη | tr bahar ilkbahar | ar ربيع الربيع | he אביב | fa بهار | hi basant bahar | ja 春 桜 さくら | zh 春天 春 春风 | ko 벚꽃 봄 봄날
+    vi mùa_xuân
+summer | \bsummer\w*\b
+    es verano | pt verão | fr été | it estate | de sommer | nl zomer | sv sommar sommaren | no sommer sommeren | da sommer sommeren | fi kesä kesän
+    is sumar | pl lato lata | cs léto | hu nyár | ro vara | ru лето лета | uk літо | sh leto ljeto лето | bg лято | el καλοκαίρι καλοκαίρια
+    tr yaza yazın | ar صيف الصيف | he קיץ | fa تابستان | ja 夏 | zh 夏天 夏日 夏夜 盛夏 | ko 여름 | vi mùa_hè
+autumn | \b(?:autumn\w*|october|november)\b
+    es otoño | pt outono | fr automne | it autunno | de herbst | nl herfst | sv hösten höst | no høst høsten | da efterår efteråret | fi syksy syksyn
+    is haust | pl jesień jesienny | cs podzim | hu ősz | ro toamna | ru осень осени осенний | uk осінь | sh jesen јесен | bg есен | el φθινόπωρο
+    tr sonbahar hazan | ar خريف | he סתיו | fa پاییز | ja 秋 | zh 秋天 秋风 秋 | ko 가을 | vi mùa_thu
+flowers | \b(?:flowers?|roses?|garden\w*|blossoms?)\b
+    es flor flores rosa rosas jardín | pt flor flores rosa rosas | fr fleur fleurs rose roses | it fiore fiori rosa rose | de blume blumen rose rosen
+    nl bloem bloemen rozen | sv blomma blommor rosor rosen | no blomst blomster roser | da blomst blomster roser | fi kukka kukat ruusu ruusut
+    is blóm | pl kwiat kwiaty róża | cs květ květy růže | hu virág virágok rózsa | ro floare flori trandafir | ru цветы цветок роза розы
+    uk квіти квітка | sh cveće cvijeće cvet cvijet ruža ruže цвеће | bg цвете цветя роза | el λουλούδι λουλούδια τριαντάφυλλο
+    tr çiçek gül güller çiçekler | ar ورد الورد زهرة وردة | he פרח פרחים | fa گل | hi phool | ja 花 | zh 花 玫瑰 | ko 장미 꽃 꽃잎 | id bunga mawar
+    tl bulaklak | vi bông_hoa hoa_hồng | sw maua
+birds | \b(?:birds?|swallows?|doves?|nightingales?)\b
+    es pájaro pájaros paloma golondrina golondrinas | pt pássaro pássaros passarinho pomba | fr oiseau oiseaux hirondelle
+    it uccello uccelli rondine colomba | de vogel vögel schwalbe taube | nl vogel vogels | sv fågel fåglar fågeln | no fugl fugler fuglen
+    da fugl fugle | fi lintu linnut | is fugl | pl ptak ptaki | cs pták ptáci | hu madár madarak | ro pasare pasarea | ru птица птицы птичка журавли
+    uk птах птахи журавлі | sh ptica ptice птица | bg птица | el πουλί πουλιά χελιδόνι | tr kuş kuşlar turna | ar طير طيور حمام | he ציפור ציפורים
+    fa پرنده | hi panchhi koyal | ja 鳥 | zh 鸟 小鸟 | ko 새들 | id burung | tl ibon | vi cánh_chim
+trains | \b(?:trains?|railway\w*|railroad\w*|stations?)\b
+    es tren trenes estación ferrocarril | pt trem comboio | fr train trains gare | it treno treni stazione | de zug züge bahnhof eisenbahn
+    nl trein station | sv tåg tåget tågen stationen | no tog toget togene | da tog toget | fi juna junat asema | pl pociąg pociągi | cs vlak vlaky
+    hu vonat | ro tren trenul gara | ru поезд поезда вокзал паровоз | uk поїзд потяг | sh voz vlak vozovi воз | bg влак | el τρένο τρένα | tr tren
+    ar قطر قطار | he רכבת | fa قطار | hi gaadi | ja 汽車 電車 列車 駅 | zh 火车 火車 | ko 기차 열차 | id kereta stasiun | vi chuyến_tàu
+road | \b(?:roads?|highways?|driving|travel\w*|journeys?|going away)\b
+    es camino carretera viaje | pt estrada caminho viagem | fr route chemin voyage | it strada viaggio | de straße reise straßen unterwegs
+    nl reis onderweg | sv vägen väg resa resan | no veien vei reise | da vejen vej rejse | fi tie matka tiellä | is vegur | pl droga drogi podróż
+    cs cesta cesty | hu utazás | ro drumul drumuri | ru дорога дороги путь | uk дорога | sh put putovanje drum cesta пут | bg път
+    el δρόμος δρόμοι ταξίδι | tr yol yollar yolcu | ar طريق الطريق سفر | he דרך הדרך | fa راه سفر جاده | hi safar raaste | ja 道 旅 | zh 路 旅行 | ko 여행 길
+    id jalan | vi con_đường | sw safari njia
+ships | \b(?:ships?|boats?|ferr(?:y|ies)|harbou?rs?|ports?)\b
+    es barco barca puerto velero | pt barco navio porto | fr bateau bateaux navire | it barca nave porto | de schiff schiffe hafen boot
+    nl schip boot haven | sv båt båten skepp hamn | no båt båten skip skuta havn | da skib båd havn | fi laiva vene satama | is bátur
+    pl statek okręt | cs loď | hu hajó | ro corabie barca | ru корабль корабли пароход лодка | uk корабель човен | sh brod brodovi barka luka
+    bg кораб | el καράβι καράβια βάρκα λιμάνι | tr gemi gemiler vapur | ar مركب سفينة | he סירה ספינה | fa کشتی | hi naiya | ja 船 港 | zh 船 小船 | ko 항구
+    id kapal perahu | tl bangka | vi con_thuyền
+islands | \bislands?\b
+    es isla islas | pt ilha ilhas | fr île îles | it isola isole | de insel inseln | nl eiland | sv öar öland | no øya | da øen | fi saari saaren
+    pl wyspa wyspy | cs ostrov | hu sziget | ro insula | ru остров острова | sh otok otoci ostrvo | el νησί νησιά | tr ada | ar جزيرة | he אי | ja 島
+    zh 小岛 海岛 | ko 섬 | id pulau | vi hòn_đảo
+home | \b(?:home|homeland|homesick\w*|going home|coming home)\b
+    es casa hogar tierra regreso | pt casa terra saudade | fr maison retour | it casa terra paese | de heimat zuhause heim | nl thuis huis
+    sv hem hemma hembygd | no hjem hjemme | da hjem hjemme | fi koti kotiin kotimaa | is heim heima | pl dom domu | cs domov domů | hu haza otthon
+    ro acasa casa | ru дом дома домой родина | uk дім додому | sh kuća kući dom doma кућа | bg дом | el σπίτι πατρίδα | tr ev memleket gurbet
+    ar بيت وطني بلدي بلادي | he בית הבית | fa خانه وطن | hi ghar watan | ja 故郷 ふるさと 帰り 帰る | zh 故乡 回家 家乡 想家 老家 | ko 고향 | id rumah pulang kampung
+    tl bahay | vi quê_hương quê_nhà | sw nyumbani
+mother | \b(?:mothers?|m[ou]ms?|mommy|mama)\b
+    es madre mamá madrecita | pt mãe | fr mère maman | it mamma madre | de mutter mama | nl moeder mama | sv mamma mammas | no mamma mammas | da mors
+    fi äiti äidin | is mamma móðir | pl mama matka mamo | cs máma maminka matka | hu anyám anya | ro mama | ru мама мать маме | uk мама мати
+    sh majka mama majko мајка | bg майка мама | el μάνα μητέρα μαμά | tr anne annem ana anam | ar أمي | he אמא | fa مادر | hi maa | ja 母 お母さん
+    zh 妈妈 母亲 媽媽 | ko 엄마 어머니 | id ibu bunda | tl nanay ina | vi lòng_mẹ mẹ_yêu
+father | \b(?:fathers?|dads?|daddy|papa)\b
+    es padre papá | pt pai | fr père papa | it padre papà | de vater papa | nl vader papa | sv pappa fars | no pappa fars | da fars | fi isä isän
+    is pabbi faðir | pl tata ojciec | cs táta | hu apám apa | ro tata | ru папа отец отцу | uk тато | sh otac tata oče отац | bg татко
+    el πατέρας πατέρα μπαμπά | tr baba babam | ar أبي بابا | he אבא | fa پدر بابا | hi papa baba | ja 父 お父さん | zh 爸爸 父亲 父親 | ko 아버지 아빠 | id ayah bapak
+    tl tatay | vi cha_già tình_cha
+friends | \bfriend\w*\b
+    es amigo amigos amiga amistad | pt amigo amigos amiga amizade | fr ami amis amie copains | it amico amici amica | de freund freunde freundschaft
+    nl vriend vrienden | sv vän vänner | no venn venner | da venner vennen | fi ystävä ystävät | is vinur | pl przyjaciel przyjaciele
+    cs přítel přátelé kamarádi | hu barát barátom | ro prieten prieteni | ru друг друзья друга | uk друг друзі
+    sh prijatelj prijatelji prijatelju drugovi | bg приятел приятели | el φίλος φίλοι φίλε | tr arkadaş dost dostum | ar صاحبي أصحاب صديقي
+    he חבר חברים | fa رفیق | hi dost yaar dosti | ja 友達 友 ともだち | zh 朋友 | ko 친구 | id sahabat teman kawan | tl kaibigan | vi bạn_bè tình_bạn | sw rafiki
+work | \b(?:work\w*|jobs?|labou?r|miners?|factor(?:y|ies))\b
+    es trabajo trabajar minero obrero | pt trabalho trabalhador operário | fr travail travailler mineur usine | it lavoro lavorare operaio fabbrica
+    de arbeit bergmann steiger | nl werk werken mijn | sv jobbet arbete arbetar | no arbeid jobb | da arbejde | fi työ töihin | pl praca robotnik
+    cs práce horník | hu munka | ro munca | ru работа рабочий шахтёр | sh rad posao rudar | el δουλειά εργάτης | tr iş madenci | ja 仕事 | zh 工作 | ko 노동
+    id kerja | vi lao_động | sw kazi
+money | \b(?:money|rich|poor|poverty|cash)\b
+    es dinero plata | pt dinheiro | fr argent fric | it soldi denaro | de geld | nl geld | sv pengar | no penger
+    da penge | fi raha rahaa | is peningar | pl pieniądze | cs peníze | hu pénz | ro bani banii | ru деньги денег | uk гроші | sh pare novac паре
+    bg пари | el λεφτά χρήμα | tr para | ar فلوس | he כסף | fa پول | hi paisa | ja お金 | zh 钱 有钱 | ko 돈 | id uang duit | tl pera | vi tiền_bạc
+    sw pesa
+war | \b(?:wars?|soldiers?|army|battles?)\b
+    es guerra soldado | pt guerra soldado | fr guerre soldat soldats | it guerra soldato | de krieg soldat soldaten | nl oorlog soldaat
+    sv krig kriget soldat | no krig krigen soldat | da krig krigen soldat | fi sota sotilas | is stríð | pl wojna wojny żołnierz | cs válka voják
+    hu háború katona | ro razboi soldat | ru война войны солдат | uk війна солдат | sh rat rata vojnik рат | bg война войник | el πόλεμος στρατιώτης
+    tr savaş asker | ar حرب الحرب جندي | he מלחמה חייל | fa جنگ سرباز | ja 戦争 兵隊 | zh 战争 戰爭 军人 士兵 当兵 | ko 전쟁 병사 | id perang
+    vi chiến_tranh người_lính | sw vita
+peace | \bpeace\b
+    es paz | pt paz | fr paix | it pace | de frieden | nl vrede | sv fred | no fred | da fred | fi rauha rauhaa | is friður | pl pokój | cs mír
+    hu béke | ro pace pacea | sh mir мир | bg мир | el ειρήνη | tr barış | ar سلام السلام | he שלום | fa صلح | hi shanti aman | ja 平和 | zh 和平 | ko 평화
+    id damai | tl kapayapaan | vi hòa_bình | sw amani
+freedom | \b(?:freedom|free|liberty|liberation|independence)\b
+    es libertad libre | pt liberdade livre | fr liberté libre | it libertà libero | de freiheit frei | nl vrijheid vrij | sv frihet fri
+    no frihet fri | da frihed fri | fi vapaus vapaa | is frelsi | pl wolność wolny | cs svoboda | hu szabadság | ro libertate | ru свобода свободы
+    uk свобода воля | sh sloboda slobode слобода | bg свобода | el ελευθερία | tr özgürlük | ar حرية الحرية | he חופש חירות | fa آزادی | hi azadi
+    ja 自由 | zh 自由 | ko 자유 | id merdeka bebas | tl kalayaan laya | vi tự_do | sw uhuru
+death | \b(?:death|dying|dead|grief|mourning|funerals?)\b
+    es muerte muerto | pt morte | fr mort mourir | it morte | de tod | nl dood | sv döden död | no døden død | da døden død | fi kuolema | is dauði
+    pl śmierć | cs smrt | hu halál | ro moartea moarte | ru смерть | uk смерть | sh smrt смрт | bg смърт | el θάνατος χάρος | tr ölüm | ar الموت
+    he מוות | fa مرگ | ja 死 | zh 死 | ko 죽음
+dreams | \bdream\w*\b
+    es sueño sueños | pt sonho sonhos | fr rêve rêves | it sogno sogni | de traum träume | nl droom dromen | sv dröm drömmar drömmen | no drøm drømmer
+    da drøm drømme | fi uni unelma unelmat | is draumur | pl sen marzenie | cs sen | hu álom álmok | ro vis visul | ru сон мечта мечты | uk сон мрія
+    sh san snovi sanjam сан | bg сън мечта | el όνειρο όνειρα | tr rüya hayal | ar حلم أحلام | he חלום חלומות | fa رویا | hi sapna sapne khwab | ja 夢
+    zh 梦 夢 | ko 꿈 | id mimpi impian | tl pangarap | vi giấc_mơ ước_mơ | sw ndoto
+goodbye | \b(?:goodbyes?|farewell\w*|leaving|parting)\b
+    es adiós despedida | pt adeus despedida | fr adieu départ | it addio | de abschied | nl afscheid vaarwel | sv farväl adjö | no farvel | da farvel
+    fi hyvästi hyvästit | is bless kveðja | pl żegnaj pożegnanie | cs sbohem | hu búcsú viszlát | ro adio | ru прощай прощание | uk прощай
+    sh zbogom збогом | bg сбогом | el αντίο | tr elveda hoşçakal ayrılık | ar وداع وداعا | he שלום להתראות | fa خداحافظ | hi alvida | ja さよなら さようなら 別れ
+    zh 再见 再見 告别 | ko 안녕 이별 | id selamat_tinggal perpisahan | tl paalam | vi tạm_biệt | sw kwaheri
+wine | \b(?:wine|drink\w*|beer|alcohol|whisk\w+|bars?)\b
+    es vino borracho cerveza cantina tequila | pt vinho cerveja bebida | fr vin boire bière | it vino | de wein bier trinken | nl wijn bier
+    sv vin öl vinet | no vin øl | da vin øl | fi viini viinaa olut | is vín | pl wino wina piwo | cs víno pivo | hu bor | ro vin vinul | ru вино водка
+    uk вино горілка | sh vino vina rakija вино | bg вино ракия | el κρασί κρασιά ούζο | tr şarap rakı meyhane | ar خمر | he יין | fa شراب
+    hi sharab daru | ja 酒 お酒 | zh 酒 | ko 소주 술 | id anggur | tl alak | vi chén_rượu | sw pombe
+city | \b(?:cit(?:y|ies)|towns?|streets?)\b
+    es ciudad calle calles | pt cidade rua ruas | fr ville rue rues | it città | de stadt straßen großstadt | nl stad straat | sv stan staden gatan
+    no byen gata | da byen gaden | fi kaupunki kadut | is borgin | pl miasto miasta ulica | cs město ulice | hu város utca | ro oras orasul strada
+    ru город города улица | uk місто | sh grad gradu ulica град | bg град | el πόλη δρόμοι | tr şehir sokak | ar مدينة شارع | he עיר העיר רחוב
+    fa شهر | hi shehar | ja 街 町 | zh 城市 街头 上海 北京 | ko 도시 거리 서울 | id kota | vi thành_phố sài_gòn hà_nội | sw mji
+children | \b(?:child\w*|kids?|bab(?:y|ies)|lullab\w*)\b
+    es niños nana arrullo | pt criança crianças ninar | fr enfant enfants berceuse | it bambini ninna | de kinder wiegenlied | nl kinderen slaapliedje
+    sv barn barnen vaggvisa | no barn barna voggesang | da barn barnet | fi lapsi lapset kehtolaulu | is barn | pl dziecko dzieci kołysanka
+    cs dítě děti | hu gyermek gyerek | ro copil copii | ru дети ребёнок колыбельная | uk діти колискова | sh dete dijete deca djeca дете
+    bg дете деца | el παιδί παιδιά νανούρισμα | tr çocuk çocuklar ninni | ar طفل أطفال | he ילד ילדים | fa کودک | hi bachpan lori | ja 子供 子守唄 子守歌
+    zh 孩子 摇篮曲 | ko 아이 자장가 | id anak | tl anak bata | vi em_bé | sw mtoto
+horses | \b(?:horses?|riders?|cowboys?)\b
+    es caballo caballos jinete | pt cavalo cavalos vaqueiro | fr cheval chevaux | it cavallo cavalli | de pferd pferde reiter | nl paard
+    sv häst hästen hästar | no hest hesten | da hest | fi hevonen | is hestur | pl koń konie | cs kůň koně | hu ló lovam | ro cal calul
+    ru конь кони лошадь | uk кінь коні | sh konj konji коњ | bg кон | el άλογο άλογα | tr atlar atım | ar حصان | he סוס | fa اسب | ja 馬車 白馬
+    zh 骏马 白马 马儿 赛马 | ko 말 | id kuda

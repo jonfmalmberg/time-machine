@@ -160,6 +160,59 @@ def forms(t):
     return list(dict.fromkeys(x for x in map(fold, [t, cut, *inner, *(parts if len(parts) > 1 else [])]) if x))
 
 
+class Named:
+    """What a title is about, by the word it has for it in the language of the singer's country (tools/library/subjects.txt)."""
+
+    ENDING = re.compile('(?:가|는|를|을|이|은|에|의|와|과|도|로|처럼|에서|속에|속에서|속으로)$')
+    ELSE = re.compile('上海|北海道|东海|南海|珠海|青海')  # the sea is in these names, and the songs are not about it
+
+    def __init__(self):
+        lands, self.asked = {}, []
+        self.W = collections.defaultdict(
+            lambda: ({}, {}, {})
+        )  # country -> words, words in Korean, and what stands without spaces around it
+        for l in open('tools/library/subjects.txt', encoding='utf-8'):
+            l = l.rstrip('\n')
+            if l[:1] == '@':
+                c, *lands[l[1:].split()[0]] = l[1:].split()
+            elif l[:1] == ' ':
+                for x in l.split('|'):
+                    c, *words = x.split()
+                    for w in {fold(w.replace('_', ' ')) for w in words} - {''}:
+                        kind = (
+                            2 if ' ' in w or '\u3040' <= w[0] <= '\u9fff' else 1 if '\uac00' <= w[0] <= '\ud7af' else 0
+                        )
+                        for cc in lands[c]:
+                            self.W[cc][kind].setdefault(w, []).append((self.asked[-1][0], c))
+            elif l and l[0] != '#':
+                self.asked.append(l.split(' | ', 1))
+
+    def of(self, title, cc):
+        """{subject: the language its word is in}"""
+        if cc not in self.W:
+            return {}
+        one, korean, bare = self.W[cc]
+        out = {}
+        for f in forms(title):
+            T = f.split()
+            for x in T:
+                for k in one.get(x, ()):
+                    out.setdefault(*k)
+                for n in range(1, len(x)) if korean else ():
+                    if x[:n] in korean and self.ENDING.match(x[n:]):
+                        for k in korean[x[:n]]:
+                            out.setdefault(*k)
+                for k in korean.get(x, ()):
+                    out.setdefault(*k)
+            if bare:
+                g = f' {self.ELSE.sub("", f)} '
+                for w, S in bare.items():
+                    if (f' {w} ' if w.isascii() or ' ' in w else w) in g:
+                        for k in S:
+                            out.setdefault(*k)
+        return out
+
+
 def bucket(i):
     h = 0
     for c in i:
@@ -1014,7 +1067,24 @@ def build(out_dir):
             files[f't/{names_[t][0]}.json'] = {'s': [T[k] for k in L[:400]]}
     for t, L in ab.items():
         files[f't/{t}.json'] = {'s': [T[order[i]] for i in L[:900]]}
-    files['t/index.json'] = names_
+    # and the songs whose title names something people ask for songs about, in the language of where they come from: Wikipedia's categories
+    # know mostly English ones. Of a country no more than forty for each.
+    names = Named()
+    held, of_ = collections.defaultdict(list), collections.Counter()
+    for k in order:
+        cc = cc_of[k]
+        if (
+            cc in names.W
+            and media.get(k, {}).get('lang') != 'en'
+            and media.get(k, {}).get('b') not in ('classical', 'holiday')
+        ):
+            for t, l in names.of(songs[k]['title'], cc).items():
+                of_[t, cc] += 1
+                if of_[t, cc] <= 40 and len(held[t]) < 1200:
+                    held[t].append((k, l))
+    for t, L in held.items():
+        files[f't/in-{t}.json'] = {'s': [T[k] for k, _ in L], 'l': [l for _, l in L]}
+    files['t/index.json'] = names_ | {'@': [x for x in names.asked if x[0] in held]}
     # songs about a country, or about a town or a state in it, which is named beside the song
     sung_of = collections.defaultdict(list)
     for k in order:

@@ -334,6 +334,13 @@ def written(title):
     return 4.8 if f and not s else 1.4 if s and not f else 0
 
 
+def keep_json(path, answers):
+    """Writes what was asked beside the old file and then in its place, so that a step stopped half way leaves the old one whole."""
+    with open(path + '.new', 'w', encoding='utf-8') as f:
+        json.dump(answers, f, ensure_ascii=False)
+    os.replace(path + '.new', path)
+
+
 def dump(path, L):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w', encoding='utf-8') as g:

@@ -631,16 +631,19 @@ export class Tools {
       const his = a.made_by && (await K.madeBy(a.made_by)),
         said = tongue && (await K.sungIn(tongue)),
         about = a.about && (await K.filed(a.about)),
-        only = [his, about && said].filter(Boolean).map(L => new Set(L.map(s => s.id))),
+        ids = L => L && new Set(L.map(s => s.id)),
+        theirs = ids(his),
+        sung = ids(about && said),
         from = +a.from || 0,
         to = +a.to || +a.from || 9999,
         fits = s =>
-          only.every(x => x.has(s.id)) &&
+          (!theirs || theirs.has(s.id)) &&
+          (!sung || sung.has(s.id) || s.said === tongue) &&
           (!from || (s.year >= from && s.year <= to)) &&
           (!p || s.cc === p.iso) &&
           (!g || s.genres.includes(g.id)) &&
           lively(a)(s),
-        L = (about ? about.sure : said || his).filter(fits),
+        L = (about ? [...about.sure, ...about.abroad] : said || his).filter(fits),
         near = about ? about.near.filter(fits) : [],
         by = new Map(),
         P = [...L, ...near].filter(s => by.set(s.aids[0], (by.get(s.aids[0]) || 0) + 1).get(s.aids[0]) < 4).slice(0, n);

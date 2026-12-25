@@ -12,12 +12,14 @@ asked_deezer.json and asked_apple.json, so a second run asks nothing again.
 list.json: [{"artist": "E.T. Mensah", "title": "Ghana Freedom", "year": 1957, "place": "GH", "apple": 201599702}, ...]
 Only artist and title are needed. `year` is the year first released: without it the song takes Apple's, which for old
 recordings is that of a later pressing; 0 says that it is not known. `store` is the country whose Apple store has it, when that is not
-the artist's own. `alias` is another name of a new artist, and `who` the ids of our artists, where the list knows them; `spelled` says that the title is
-written there as it should be. A song the library already has is left alone."""
+the artist's own. `alias` is another name of a new artist, `names` others the artist goes by, and `who` the ids of our artists, where the list knows
+them; `spelled` says that the title is written there as it should be, and `found` is Deezer's answer where the list comes from there.
+A song the library already has is left alone."""
 
-import os, sys, time, urllib.parse, urllib.request, collections
+import collections, concurrent.futures, os, sys, time, urllib.parse, urllib.request
 from common import *
 from rapidfuzz import fuzz
+from styles import Styles
 
 L = json.load(open(sys.argv[1], encoding='utf-8'))
 WRITE = '--write' in sys.argv
@@ -52,10 +54,11 @@ RATE = Rate(8)
 
 
 def fits(title, artist, x):
-    """The catalogue means the same song."""
+    """The catalogue means the same song, by the singer's name or another he goes by."""
+    who = max(fuzz.token_set_ratio(key(artist), key(n)) for n in (x['artist'], *x.get('names', ())))
     return (
         max((fuzz.ratio(a, key(x['title'])) for a in keys(title)), default=0) >= 88
-        and fuzz.token_set_ratio(norm(artist), norm(x['artist'])) >= 85
+        and who >= 85
         and not other_take(title)
     )
 
@@ -79,19 +82,25 @@ def find(x):
 
 def find_deezer(x):
     """What Deezer has under that name: {id, title, artist, cover, rank}."""
+    if x.get('found'):
+        return x['found']
     k = f'{x["artist"]}|{x["title"]}'
     if k not in DZ:
         try:
-            DZ[k] = [
-                {
-                    'id': r['id'],
-                    't': r['title'],
-                    'a': r['artist']['name'],
-                    'm': r['album'].get('md5_image'),
-                    'r': r['rank'],
-                }
-                for r in deezer('search', RATE, q=k.replace('|', ' ')[:180], limit=12) or []
-            ]
+            DZ[k] = []
+            for n in [x['artist'], *x.get('names', ())][:3]:
+                DZ[k] += [
+                    {
+                        'id': r['id'],
+                        't': r['title'],
+                        'a': r['artist']['name'],
+                        'm': r['album'].get('md5_image'),
+                        'r': r['rank'],
+                    }
+                    for r in deezer('search', RATE, q=f'{n} {x["title"]}'[:180], limit=12) or []
+                ]
+                if any(fits(r['t'], r['a'], x) for r in DZ[k]):
+                    break
         except OSError as e:
             print(e, k, flush=True)
             return None
@@ -107,7 +116,7 @@ def keep():
     os.makedirs(CACHE, exist_ok=True)
     for p, D in ((KEPT_AT, KEPT), (DZ_AT, DZ)):
         with open(p + '.new', 'w', encoding='utf-8') as f:
-            json.dump(D, f, ensure_ascii=False)
+            json.dump(D.copy(), f, ensure_ascii=False)
         os.replace(p + '.new', p)
 
 
@@ -151,13 +160,20 @@ def look(x):
     return best[1] if best[0] >= 165 else None
 
 
-add = 0
+add, ST = 0, Styles(REPO, rows('data/presence.json'))
 if SURE:
     F = []
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:  # Deezer is asked beforehand, eight at a time
+        for i, _ in enumerate(pool.map(find_deezer, L)):
+            if i % 1000 == 999:
+                keep()
+                print(i + 1, 'asked at Deezer', time.strftime('%H:%M'), flush=True)
     for i, x in enumerate(L):
         r, d = find(x), find_deezer(x)
         if r or d:
-            a, t = (d['a'], d['t']) if d else (r['artistName'], r['trackName'])
+            # Apple writes everybody into one line; the first of them is who the list asks for
+            main = r and (x['artist'] if key(x['artist']) in key(r['artistName']) else r['artistName'])
+            a, t = (d['a'], d['t']) if d else (main, r['trackName'])
             t = re.sub(r'\s*[(\[]?\b(?:feat|ft|featuring)\b\.?\s.*$', '', t, flags=re.I) or t
             t = (
                 re.sub(
@@ -174,9 +190,20 @@ if SURE:
     keep()
     print('not there:', [f'{x["artist"]} - {x["title"]}' for x in L if not find(x) and not find_deezer(x)])
     if WRITE:
-        Y1, WHO = known([(x['artist'], key(x['title'])) for x in F])
+        # MusicBrainz writes a singer's name in his own letters, a service often in Latin ones
+        all_ = lambda x: list(
+            dict.fromkeys(
+                [
+                    x['artist'],
+                    *(arts[a]['name'] for a in x.get('who', ()) if a in arts),
+                    *x['asked'].get('names', ())[:3],
+                ]
+            )
+        )
+        Y1, WHO = known([(n, key(x['title'])) for x in F for n in all_(x)])
         for x in F:
-            x['year'] = Y1.get((norm(x['artist']), key(x['title']))) or x.get('year', 0)
+            Y = [y for n in all_(x) if (y := Y1.get((norm(n), key(x['title']))))]
+            x['year'] = min(Y) if Y else x.get('year', 0)
             x['mb'], x['place'] = WHO.get(norm(x['artist']), ('', x.get('place') if x.get('home') else ''))
     L = F
 for x in L:
@@ -225,6 +252,10 @@ for x in L:
         m.update({'dz': d['id'], 'pop': max(8, min(60, (d['r'] - 50000) // 10000))})
         if d.get('m'):
             m.setdefault('art', 'dz:' + d['m'])
+    if r and r.get('primaryGenreName'):  # how Apple files it, which says too whether it is one for Christmas
+        g = ST.fine([], [], arts[(on or [a])[0]].get('country', ''), y or 0, r['primaryGenreName'])
+        b = ST.broad([], [], r['primaryGenreName'])
+        m |= ({'g': g} if g and b != 'holiday' else {}) | ({'b': b} if b else {})
     media[sid] = m
     print('added  ' if r or d else 'no sound', x['artist'], '-', x['title'], y or '?')
 keep()

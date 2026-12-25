@@ -19,6 +19,8 @@ WRITE = '--write' in sys.argv
 AT = os.path.join(CACHE, 'asked_famous.json')
 WHO = os.path.join(CACHE, 'wd_artists.json')  # [item, MusicBrainz artist, articles, [Deezer numbers], English name]
 LEAST = 12
+# Known for the hatred they preach or for murder, not for music: Skrewdriver, Prussian Blue, Absurd, Graveland, Nokturnal Mortum, Charles Manson.
+NOBODY = {'Q913786', 'Q1063706', 'Q327310', 'Q942165', 'Q161725', 'Q485508'}
 
 
 def each(articles):
@@ -119,6 +121,8 @@ def main():
     )
     todo = []
     for q, M, art, ds, label in X:
+        if q in NOBODY:
+            continue
         a = next((mine[m] for m in M if m in mine), None)
         ds = list(dict.fromkeys(ds + [d for m in M for d in number.get(m, [])]))
         if ds and (not a or n[a] < (each(art) * 5) // 6):
@@ -153,8 +157,8 @@ def main():
         for i, _ in enumerate(ex.map(top, todo)):
             if i % 1000 == 0:
                 print(i, 'asked', flush=True)
-                json.dump(dict(KEPT), open(AT, 'w', encoding='utf-8'), ensure_ascii=False)
-    json.dump(KEPT, open(AT, 'w', encoding='utf-8'), ensure_ascii=False)
+                keep_json(AT, dict(KEPT))
+    keep_json(AT, KEPT)
     info = {}
     W = {m for x in todo for m in x[1]}
     for l in open(os.path.join(CACHE, 'mb_artist_country.tsv'), encoding='utf-8'):
@@ -234,10 +238,10 @@ def main():
 
     with cf.ThreadPoolExecutor(8) as ex:
         for i, _ in enumerate(ex.map(date, ask_)):
-            if i % 3000 == 0:
+            if i % 1000 == 0:
                 print(i, 'dated', flush=True)
-                json.dump(dict(KEPT), open(AT, 'w', encoding='utf-8'), ensure_ascii=False)
-    json.dump(KEPT, open(AT, 'w', encoding='utf-8'), ensure_ascii=False)
+                keep_json(AT, dict(KEPT))
+    keep_json(AT, KEPT)
     # what MusicBrainz's people call these artists
     num = {info[m][0]: m for x in F for m in x[1] if m in info}
     tag = {}

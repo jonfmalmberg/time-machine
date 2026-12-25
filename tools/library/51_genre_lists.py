@@ -17,6 +17,8 @@ from common import *
 L = importlib.import_module('50_lists')
 AT = os.path.join(CACHE, 'lists', 'g')
 EACH, MOST = 60, 24
+# the tree has hymns under the music of the church in Europe; the lists of them are full of gospel
+BESIDE = {'hymns': {'gospel', 'southerngospel', 'contemporarychrist', 'spirituals'}}
 G = {g['id']: g for g in json.load(open(os.path.join(REPO, 'data/genres.json'), encoding='utf-8'))}
 
 
@@ -73,7 +75,7 @@ def kin():
     side = collections.defaultdict(set)
     for g, p in main.items():
         side[p].add(g)
-    return {g: {g} | up[g] | down[g] | side[main.get(g)] for g in G}
+    return {g: {g} | up[g] | down[g] | side[main.get(g)] | BESIDE.get(g, set()) for g in G}
 
 
 def styles(S):

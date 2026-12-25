@@ -12,6 +12,7 @@ from styles import (
     concert_only,
     drop_odd,
     games_and_films,
+    gospel_at_home,
     in_french,
     not_rap,
     of_their_artist,
@@ -44,6 +45,7 @@ print('genres of the concert hall taken from other songs', concert_only(songs, m
 print('Afrobeat told from Afrobeats', afrobeats(songs, media, arts))
 shown = {(r['song'], r['scope'][2:]) for r in rows('data/links/g/*.json') if r.get('song')}
 print('dance genres that came with a remix', remixed(songs, media, shown))
+print('gospel put where it is from', gospel_at_home(songs, media, arts, shown))
 print('genres that do not go with the filing taken out', drop_odd(media.values()))
 print('chanson taken from songs in English', in_french(songs, media, arts, shown))
 print('hip hop taken from singers who are no rappers', not_rap(songs, media, arts, DUMP, shown))
