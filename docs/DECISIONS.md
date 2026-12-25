@@ -995,3 +995,15 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **Two halves:** the database knows that a person has a device with a number, the object knows the address behind the number. A friend's page never sees either: it says "I have written to Bea", and the Worker asks the database with the writer's own sign-in.
 - **Not too often:** a message is told of once, six seconds after it was sent, and not at all when it was read by then.
 - **Asked for once,** after somebody has written and waits for an answer, and otherwise under Friends. Signing out takes it off the device.
+- **Seen:** Apple and Google take the site's signature. Asked to reach a device that does not exist, they say so, and with a false signature they refuse. That a real phone rings is still to be tried.
+
+### D180. An assistant is the DJ on top of the house, not in its place
+- **Choice:** three tools. `open_room` plans the parts, names the songs of the first hour and what is said before them; `read_room` tells what people typed and voted, and can wait for it; `host_room` does what a DJ does. The room goes on with its own part all the while: it fills the list up, gives wishes a place, follows the votes and skips what nobody wants.
+- **Why:** an assistant acts only while it answers in its chat. It can wait 45 seconds at a time and ask again, but sooner or later the chat stops, and an evening must not stop with it. How long Claude or ChatGPT stay is up to them.
+- **It costs the site nothing:** the evening is planned by rule from the parts the assistant gives. Lines that the rules cannot read go to the site's model as in every room, and the assistant may put its own answer over it.
+- **Whose words:** what the assistant says stands under its name, what the house says does not. An assistant that only looks at a room is not shown as its DJ. The key is the host's link, so the host decides who gets it.
+- **Found while trying it:** a line under a wish may promise a song that cannot be played whole; such a line is held back and the assistant is told. And a Swedish family got a film score at dinner, because its composer is Swedish: scores, symphonies, metal and the like now come only where somebody asked for them.
+
+### D181. What an assistant is told first has to fit in 4,096 letters
+- **Found** in a session of Claude that had this connector: the guide ended in the middle of a sentence, after exactly 4,096 letters. The live site's was just short enough, the test site's was not.
+- **Choice:** the guide says what matters for all tools together, and each tool's own description says the rest, in at most 1,024 letters. `tests/worker.py` measures both.

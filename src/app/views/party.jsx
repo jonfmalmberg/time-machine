@@ -26,6 +26,7 @@ import { palette } from '../ui/player.jsx';
 import { card as spot } from '../ui/whole.jsx';
 import * as P from '../core/player.js';
 import { base, here, inviteUrl, myName, openRoom, parties, party } from '../core/party.js';
+import { chatUrl, djHere, djWords, nameOf, opens } from '../core/assistant.js';
 import { friends, send } from '../core/friends.js';
 import { core, dig, keep } from '../core/data.js';
 import { back, go } from '../core/router.js';
@@ -37,6 +38,9 @@ const clock = ms => new Date(ms).toLocaleTimeString([], { hour: 'numeric', minut
   mmss = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`,
   small = t => t.replace(/^./, c => c.toLowerCase()),
   SONG = 225; // seconds, until a player has said how long a song is
+
+/* The way to a chat with these words in it. */
+const away = text => ({ href: chatUrl(text), out: /^https/.test(chatUrl(text)) });
 
 /* ---- opening one ---- */
 export const guests = signal([]); // friends who get an invitation as soon as the room is open
@@ -193,6 +197,21 @@ export function NewParty() {
         {busy ? <Spin /> : <Icon n="people" />}
         Open the room
       </button>
+      {opens() && !from && !who.length && (
+        <div class="group" style="margin-top:12px">
+          <Li
+            icon="bolt"
+            tint="#8d6bff"
+            title={`${nameOf()} as the DJ`}
+            sub={
+              t.trim()
+                ? 'Opens a chat with this in it. Your own assistant opens the room'
+                : 'First say what the occasion is'
+            }
+            {...(t.trim() ? away(djWords(t.trim(), h)) : {})}
+          />
+        </div>
+      )}
       <p class="gf">
         The songs play whole, from YouTube. One device can play for the whole room, or each person listens on their own,
         in step.
@@ -538,6 +557,13 @@ function menu(el, L, me) {
       sub: h.voice ? 'Only music from now on' : 'A few words between the songs',
       on: () => L.send({ t: 'voice', on: !h.voice }),
     },
+    host &&
+      opens() && {
+        icon: 'bolt',
+        label: `${nameOf()} as the DJ`,
+        sub: h.dj ? 'Opens another chat about this room' : 'Your own assistant, in a chat',
+        ...away(djHere(h.title, inviteUrl(L.id, true))),
+      },
     host && {
       icon: 'clock',
       label: 'An hour longer',
@@ -681,7 +707,7 @@ function Stage({ L, s }) {
           <span class="ov dj">
             <small>
               <Icon n="host" />
-              The DJ
+              {n.from || 'The DJ'}
             </small>
             <span class={n.say.length > 220 ? 'long' : ''}>{n.say}</span>
           </span>
@@ -956,6 +982,16 @@ function Asks({ L }) {
           <p key={a.i} class="qt">
             {a.say}
           </p>
+        ) : a.by ? (
+          <div key={a.i} class={'msg ag' + (A[i - 1]?.by && !A[i - 1].quiet ? ' same' : '')}>
+            <span class={'face' + (A[i - 1]?.by && !A[i - 1].quiet ? ' no' : '')}>
+              <Icon n="host" />
+            </span>
+            <div class="mb">
+              {!(A[i - 1]?.by && !A[i - 1].quiet) && <b>{a.by}</b>}
+              <div class="bub them">{a.say}</div>
+            </div>
+          </div>
         ) : a.say ? (
           <div key={a.i} class="msg dj">
             <Mark class="face" />
@@ -1265,6 +1301,19 @@ function People({ L, close }) {
       )}
       <div class="gh">{plural(L.people.value.length, 'person', 'people')} here</div>
       <div class="group">
+        {L.head.value.dj && (
+          <div class="li" style="--ind:59px">
+            <span class="ico" style="--tint:#8d6bff;border-radius:50%">
+              <Icon n="host" />
+            </span>
+            <span class="grow">
+              <span class="t">{L.head.value.dj}</span>
+              <span class="cap" style="display:block">
+                The DJ
+              </span>
+            </span>
+          </div>
+        )}
         {L.people.value.map(p => (
           <div class="li" key={p.i} style="--ind:59px">
             <Face p={p} size={30} />

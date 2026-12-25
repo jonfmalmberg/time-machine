@@ -96,6 +96,21 @@ const used = d => {
   return U;
 };
 export const past = x => ({ id: x.s[0], name: name(x.s) });
+/* Whether a song was played, was taken out or is coming. */
+export const known = (d, s) => {
+  const U = used(d);
+  return U.has(s[0]) || U.has(name(s));
+};
+/* Puts a song at a place of the list, 0 is next. The votes it gets later move it from there. */
+export function insert(d, s, by, at) {
+  const L = d.next,
+    key = x => x.k - gain(x, d),
+    x = { q: ++d.count, s, by, votes: {}, k: 0 },
+    k = !L.length ? 0 : at >= L.length ? key(L.at(-1)) + 1 : at < 1 ? key(L[0]) - 1 : (key(L[at - 1]) + key(L[at])) / 2;
+  x.k = k + gain(x, d);
+  L.splice(at, 0, x);
+  return x;
+}
 /* Brings the list up to date: what nobody wants goes, requests get their places, the DJ fills up what is left, and votes move songs. The first
    song stands. `pools[i]` holds candidates for each part of the evening, `pools.base` a playlist that is played from its beginning, and
    `pools.spices` what the evening should taste of besides: {k its name, every: in each part one song in so many, L: candidates for each
@@ -121,18 +136,8 @@ export function replan(d, pools, left = SONG, chance = Math.random) {
       if (first) d.next = [first, ...rest];
     },
     put = (s, by, at) => {
-      const L = d.next,
-        x = { q: ++d.count, s, by, votes: {}, k: 0 },
-        k = !L.length
-          ? 0
-          : at >= L.length
-            ? key(L.at(-1)) + 1
-            : at < 1
-              ? key(L[0]) - 1
-              : (key(L[at - 1]) + key(L[at])) / 2;
-      x.k = k + gain(x, d);
+      insert(d, s, by, at);
       U.add(s[0]).add(name(s));
-      L.splice(at, 0, x);
     },
     asked = x => d.asks.find(b => b.i === x?.by);
   order();

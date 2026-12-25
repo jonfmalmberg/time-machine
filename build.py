@@ -32,7 +32,7 @@ def data_stamp():
 # Files that are large and seldom change lie on branches of their own, and this is the commit of each: `voice`, the natural voice, which a
 # device keeps; and `told`, the recorded chapters, apart from it, so that a new recording does not send anybody the voice again.
 VOICE = '0e7adbb3c9ac11bf88d81be7a5fd1962fa36abf3'
-TOLD = '40b3490eedd0a8ffce79d2fb6a57622b6171d451'
+TOLD = '4e535de28a37d3b8ade0cb0967480f0462686996'
 HOME = 'https://github.com/jonfmalmberg/time-machine'
 
 

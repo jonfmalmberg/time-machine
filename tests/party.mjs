@@ -324,6 +324,163 @@ await wait(200);
 ok('a guest does not silence the DJ', dj.head.voice === 1);
 dj.send({ t: 'voice', on: false });
 ok('the host does', await until(() => !dj.head.voice));
+/* ---- somebody's own assistant as the DJ, through the connector ---- */
+const tool = async (name, a) => {
+    const r = await fetch(B + '/mcp', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name, arguments: a } }),
+    });
+    return (await r.json()).result;
+  },
+  says = async (name, a) => (await tool(name, a)).content[0].text;
+const opened = await says('open_room', {
+    title: 'New Year at home',
+    occasion: 'New Year with the family, from 8 to 80. Dinner first, then we dance.',
+    hours: 4,
+    parts: [
+      { title: 'Dinner', energy_from: 3, energy_to: 4, minutes: 80 },
+      { title: 'Everybody dances', energy_from: 6, energy_to: 8, minutes: 160 },
+    ],
+    songs: [
+      { song: 'ABBA - Waterloo', talk: 'Good evening. We begin in Brighton.' },
+      { song: 'Toto - Africa' },
+      { song: 'Nobody - Does Not Exist At All' },
+      { song: 'Bob Marley - Could You Be Loved', talk: 'From here on it is allowed to move.' },
+    ],
+    welcome: 'I am Robot. Ask me for anything.',
+    agent: 'Robot',
+  }),
+  [, rid, rkey] = /\/room\/(\w{12})#(\w{16})/.exec(opened) || [],
+  link = `${B}/room/${rid}#${rkey}`;
+ok('an assistant opens a room and gets both links', !!rkey && opened.includes(`/room/${rid}\n`), opened);
+ok('and is told what is not there', /Does Not Exist At All: not in the library/.test(opened), opened);
+const boss = await come({ id: rid }, 'Jon', { key: rkey }),
+  eva2 = await come({ id: rid }, 'Eva');
+await until(() => boss.head?.state === 'open', 20000);
+ok(
+  'its songs come first, in its order',
+  boss.next
+    .slice(0, 3)
+    .map(x => x.s[1])
+    .join() === 'Waterloo,Africa,Could You Be Loved',
+  boss.next.map(x => x.s[1]),
+);
+ok('and the room’s own after them', boss.next.length === 8);
+ok(
+  'the parts are the ones it planned',
+  boss.head.arc.map(x => x.title).join() === 'Dinner,Everybody dances',
+  boss.head.arc,
+);
+ok(
+  'people see who the DJ is',
+  eva2.head.dj === 'Robot' && eva2.asks.some(a => a.say === 'I am Robot. Ask me for anything.' && a.by === 'Robot'),
+);
+ok(
+  'what it says is said',
+  await until(() => boss.next[0].say === 'Good evening. We begin in Brighton.', 9000),
+  boss.next[0],
+);
+const no = await tool('read_room', { room: `${B}/room/${rid}` });
+ok('the link of a guest does not make a DJ', no.isError && /Only the host/.test(no.content[0].text), no);
+const see = await says('read_room', { room: link });
+ok('it sees who is there', /Here: Jon \(host\), Eva/.test(see) && /No device plays/.test(see), see);
+const t0 = Date.now(),
+  news = says('read_room', { room: link, wait: true });
+await wait(1200);
+const wish = await eva2.ask('something for my grandmother, she is from Manila');
+const heard = await news;
+ok(
+  'it waits, and hears what somebody types at once',
+  heard.includes('she is from Manila') && Date.now() - t0 < 12000,
+  heard,
+);
+const did = await says('host_room', {
+  room: link,
+  add: [{ song: 'Freddie Aguilar - Anak', talk: 'For Eva’s grandmother.', wish: wish.i, place: 2 }],
+  answer: [{ wish: wish.i, text: 'She will know this one' }],
+  tell: 'Manila it is.',
+  remove: [9999],
+});
+ok(
+  'it answers with a song of its own',
+  await until(() => boss.next[1]?.s[1] === 'Anak' && boss.next[1].who === 'Eva'),
+  boss.next,
+);
+ok(
+  'and with words',
+  eva2.of(wish.i).note === 'She will know this one' && eva2.asks.some(a => a.say === 'Manila it is.'),
+  eva2.of(wish.i),
+);
+ok('it is told what could not be done', /no #9999/.test(did), did);
+const smalltalk = await eva2.ask('what a lovely evening'),
+  promise = await says('host_room', {
+    room: link,
+    add: [{ song: 'Nobody - Does Not Exist At All', wish: wish.i }],
+    answer: [
+      { wish: smalltalk.i, text: 'Yours too' },
+      { wish: wish.i, text: 'Another one is coming' },
+    ],
+  });
+ok('it answers what was only talk', await until(() => eva2.of(smalltalk.i).note === 'Yours too'), eva2.of(smalltalk.i));
+ok(
+  'and does not promise a song that is not coming',
+  /its song is not coming/.test(promise) && eva2.of(wish.i).note === 'She will know this one',
+  promise,
+);
+ok('and keeps its name', eva2.head.dj === 'Robot', eva2.head.dj);
+const af = boss.next.find(x => x.s[1] === 'Africa').q;
+await says('host_room', {
+  room: link,
+  move: [{ number: af, place: 1 }],
+  talk: [{ number: af, text: 'Rain, for once.' }],
+});
+ok(
+  'it moves a song',
+  await until(() => boss.next[0].q === af),
+  boss.next.map(x => x.s[1]),
+);
+boss.send({ t: 'plays', on: true });
+await until(() => boss.now?.at);
+ok(
+  'and speaks before it',
+  await until(() => boss.now?.say === 'Rain, for once.' || boss.next[0]?.say === 'Rain, for once.'),
+  boss.now,
+);
+await says('host_room', { room: link, skip: true, hours: 5 });
+ok(
+  'it goes on and makes the evening longer',
+  await until(() => boss.head.minutes === 300 && boss.now.q !== af),
+  boss.head,
+);
+boss.send({ t: 'voice', on: false });
+await until(() => !boss.head.voice);
+const seen = await says('host_room', {
+  room: link,
+  talk: [{ number: boss.next[0].q, text: 'This one is for reading.' }],
+});
+await says('host_room', { room: link, skip: true });
+ok(
+  'where nobody speaks, its words are there to read',
+  /switched off/.test(seen) && (await until(() => boss.asks.some(a => a.say === 'This one is for reading.'))),
+  seen,
+);
+ok(
+  'the room goes on without it',
+  boss.next.length === 8 && new Set(boss.next.map(x => x.s[0])).size === 8,
+  boss.next.map(x => x.s[1]),
+);
+const meal = await open({ text: 'Jazz for a dinner', minutes: 120 }),
+  ann = await come(meal, 'Ann', { key: meal.key });
+await until(() => ann.head?.state === 'open', 20000);
+const glance = await says('read_room', { room: `${B}/room/${meal.id}#${meal.key}` });
+ok(
+  'an assistant that only looks is not the DJ',
+  /The occasion: Jazz for a dinner/.test(glance) && !ann.head.dj,
+  glance,
+);
+await says('host_room', { room: `${B}/room/${meal.id}#${meal.key}`, tell: 'Good evening.', agent: 'Robot' });
+ok('one that says something is', await until(() => ann.head.dj === 'Robot'), ann.head);
 /* ---- with a model that reads the evening ---- */
 if (MODEL) {
   const M = await open({ text: 'Christmas Eve at my mother’s (robot)', minutes: 120 }),

@@ -1,6 +1,35 @@
 {
  "rounds": [
   {
+   "id": "2026-12-25b",
+   "date": "2026-12-25",
+   "title": "Your own Claude as the DJ of a room",
+   "note": "",
+   "items": [
+    {
+     "id": "agent",
+     "asked": "You can listen together like you were in the same place and you had there a hired AI DJ. I think my Claude agent is more than good enough to make a good vibe.",
+     "did": "Under Listen together, say what the evening is and tap \"Claude as the DJ\". A chat opens with it. Claude opens the room, plans its parts, chooses the songs of the first hour, writes what it likes to say between them and gives you the link. It reads what people type, answers with a song or a line, and its name stands over its words. In a room that is open already the same is in the menu. When the chat stops, the room goes on by itself.",
+     "test": "Let Claude open a room and ask for something from another phone. How long does it stay with you? I could play the assistant myself, but not try a real chat.",
+     "href": "/room/new"
+    },
+    {
+     "id": "home",
+     "asked": "The DJ updates upcoming songs to fit the venue, event context and the event's audience.",
+     "did": "Songs from the countries people come from no longer bring film scores or symphonies to a dinner. The music of The Mandalorian had come up for a Swedish family, because its composer is Swedish.",
+     "test": "Open a room for your own family. Which song does not belong?",
+     "href": "/room/new"
+    },
+    {
+     "id": "voices",
+     "asked": "Natural language storytelling or historical information, like a radio host would.",
+     "did": "The history is told in all four voices now, so you hear it in the one you have chosen.",
+     "test": "Tap your picture, choose George under \"The host’s voice\", and listen to the first chapter.",
+     "href": "/you"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25a",
    "date": "2026-12-25",
    "title": "Friends, a page of your own, and the history told aloud",

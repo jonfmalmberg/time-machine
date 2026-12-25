@@ -267,6 +267,8 @@ const WORLD = [
   TONGUE =
     /\b(english|spanish|french|german|italian|portuguese|arabic|hindi|punjabi|mandarin|cantonese|chinese|japanese|korean|russian|ukrainian|polish|turkish|greek|hebrew|persian|dutch|swedish|danish|norwegian|finnish|latin|african|asian|caribbean|nordic|balkan|american|british|irish|scottish|western)\b/i;
 export const dances = s => (s.tags || []).slice(0, 2).some(g => DANCE.has(g));
+/* Film scores, symphonies, metal: only where somebody asked for them (`own`). */
+export const alone = (s, own = []) => (s.tags || []).slice(0, 2).some(g => ALONE.has(g) && !own.includes(g));
 const WANTED =
   /,?\s+(?:and\s+|but\s+)?(?:more|add|include|give|but|please|(?:i|he|she|they|we)\s+(?:do(?:es)?\s+)?(?:likes?|loves?|wants?|needs?|enjoys?|prefers?))\b/i;
 /* Names of styles, or halves of their double names, that mean something else in a request: a string quartet, somebody from Baltimore. */

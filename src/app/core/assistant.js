@@ -33,6 +33,13 @@ export const words = d =>
 /* A host for a playlist that is there already. */
 export const hostWords = d =>
   `Please be the host of my playlist “${d.title}”, like on the radio: ${link(d.id)}\n\nRead it with the World Music Time Machine connector (read_playlist), then write what is said before some of the songs and sections with edit_playlist ("talk"). Leave the songs as they are.`;
+/* The DJ of a listening room: of one that it opens itself, or of one that is open. `url` is the host's. */
+const STAY =
+  'Then stay with the room for as long as you can: read_room with wait shows what people ask for, and with host_room you answer them, put in better songs and speak between the songs.';
+export const djWords = (text, hours) =>
+  `Please open a listening room for me with the World Music Time Machine connector (open_room), and be its DJ.\n\nThe occasion: ${text}\nIt lasts about ${hours} hours.\n\nGive me the link for the host first. ${STAY}`;
+export const djHere = (title, url) =>
+  `Please be the DJ of my listening room “${title}”: ${url}\n\nLook at it with the World Music Time Machine connector (read_room), then say hello with host_room and put in the songs you would play. ${STAY}`;
 /* The address that opens a new chat with these words. */
 export const chatUrl = text => {
   const a = ASSISTANTS[assistant.value],

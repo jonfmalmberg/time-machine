@@ -22,6 +22,7 @@ import shutil
 import socket
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.request
 
@@ -96,8 +97,11 @@ def served(run):
     database = people.address if people else 'http://127.0.0.1:9'
     model = Model()
     push = Push()
+    state = (
+        tempfile.mkdtemp()
+    )  # a site that has never run: nothing is left of the last time, also not what the model has cost
     site = subprocess.Popen(
-        runner(port, (database, 'test'), model.address, push.address),
+        runner(port, (database, 'test'), model.address, push.address, state),
         cwd=ROOT,
         stdout=subprocess.DEVNULL,
         stderr=subprocess.DEVNULL,
@@ -116,6 +120,7 @@ def served(run):
         run('app', [PY, 'tests/app.py', address, *more, *([push.address] if people else [])])
     finally:
         os.killpg(site.pid, 15)
+        shutil.rmtree(state, ignore_errors=True)
         model.stop()
         push.stop()
         if people:

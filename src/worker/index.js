@@ -135,7 +135,7 @@ async function party(request, env, url) {
     const t = await request.text();
     if (t.length > 4000) return bad('That is too long.');
     const n = newId();
-    return json(await env.PARTIES.get(env.PARTIES.idFromName(n)).start(n, t ? JSON.parse(t) : {}));
+    return json(await env.PARTIES.get(env.PARTIES.idFromName(n)).start(n, { ...(t ? JSON.parse(t) : {}), dj: null }));
   }
   if (!ID.test(id)) return bad('Not found', 404);
   const p = env.PARTIES.get(env.PARTIES.idFromName(id));

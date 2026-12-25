@@ -13,9 +13,15 @@ One entry per working session, newest first: what was done, what was decided and
 **Built, 00:05 to 01:00**
 - A notification when a friend writes (D179, `db/019` in the dev database). A stand-in for the push services shows the whole way: asked for, sent, sealed, opened, shown, tapped, and not sent to somebody who is reading. The browser that runs the other checks shows no notifications, so this one runs in the full Chromium.
 
-**Checks:** all of them pass: 59 unit, 186 of the Worker, 85 of a room, 886 in the browser, 275 of the accounts' rules.
+**Built, 00:35 to 01:30**
+- Somebody's own assistant as the DJ of a room (D180): three more tools for the connector, a row on the page for a new room and one in a host's menu. I played the assistant myself, through the tools, and read their answers.
+- The push services were asked with the site's real signature, from a trial site: Apple and Google take it.
+- The guide for assistants was too long since the evening before: Claude cuts it after 4,096 letters, so the lines on exports and on reporting a problem were lost on the test site (D181). It is shorter now, and a check watches it.
+- The other three voices have told the history too. The four recordings of each piece are about as long as each other, so none was cut short.
 
-**Not tried:** friends on two real phones; the keyboard of a real iPhone in a conversation (it is fitted the same way as in a listening room).
+**Checks:** all of them pass: 59 unit, 188 of the Worker, 108 of a room, 891 in the browser, 275 of the accounts' rules.
+
+**Not tried:** friends on two real phones; the keyboard of a real iPhone in a conversation (it is fitted the same way as in a listening room); a real Claude or ChatGPT that stays with a room for an evening.
 
 ## 2026-12-24 (the listener's own assistant; whole songs)
 

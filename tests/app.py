@@ -1243,14 +1243,14 @@ with sync_playwright() as pw:
         q.context.close()
     # Spotify's player gives thirty seconds whenever the browser is Safari, so there it is no way to hear whole songs
     ways = {}
-    for name, agent in (('Safari', SAFARI), ('Chrome', None)):
-        q = device('desk', agent=agent)
+    for name, browser in (('Safari', SAFARI), ('Chrome', None)):
+        q = device('desk', agent=browser)
         q.goto(B + '/genre/bossa')
         q.wait_for_selector('.heard')
         q.locator('.heard button').first.click()
         q.wait_for_selector('.sheet.in')
         ways[name] = [x.split('\n')[0] for x in q.locator('.sheet .seg button').all_inner_texts()]
-        if agent:
+        if browser:
             ok('and Safari says why', 'In Safari, Spotify' in q.locator('.sheet').inner_text())
         q.context.close()
     ok(
@@ -1629,6 +1629,37 @@ with sync_playwright() as pw:
     a, c = q.locator('.rm-stage .pic').bounding_box(), q.locator('.whole').bounding_box()
     ok('the big screen shows the video and the code', abs(a['x'] - c['x']) < 2 and c['width'] > 600, (a, c))
     ok('no errors on the big screen', not q.errs, q.errs)
+    q.context.close()
+    # ---- somebody's own assistant as the DJ of a room ----
+    q = with_film('phone', 'dark', 360)
+    q.goto(B + '/room/new')
+    q.locator('.chip', has_text='Dinner').click()
+    w = urllib.parse.unquote(q.locator('a.li', has_text='Claude as the DJ').get_attribute('href') or '')
+    ok('a chat opens that says what the evening is', 'open_room' in w and 'Dinner for eight' in w, w)
+    j = agent(
+        'open_room',
+        title='Dinner',
+        occasion='Dinner for eight',
+        songs=[{'song': 'ABBA - Waterloo', 'talk': 'We begin in Brighton.'}],
+        welcome='I play tonight.',
+        agent='Robot',
+    )['content'][0]['text']
+    q.goto(re.search(r'http\S+/room/\w{12}#\w{16}', j)[0])
+    q.locator('.door input').fill('Jon')
+    q.locator('.door .btn.prime').click()
+    q.wait_for_selector('.rm-stage.none .btn', timeout=25000)
+    q.locator('.rm-stage.none .btn').click()
+    soon(
+        q,
+        'the room shows whose words they are',
+        lambda: 'Robot' in q.locator('.ov.dj').inner_text() and 'Brighton' in q.locator('.ov.dj').inner_text(),
+    )
+    q.locator('[role=tab]', has_text='Requests').click()
+    ok('also in the conversation', q.locator('.msg.ag').first.inner_text().split('\n')[0] == 'Robot')
+    q.locator('.rm-bar .ib').last.click()
+    w = q.locator('.menu a', has_text='Claude as the DJ').get_attribute('href')
+    ok('and the host may call another', 'read_room' in urllib.parse.unquote(w or ''), w)
+    ok('no errors with an assistant', not q.errs, q.errs)
     q.context.close()
     # ---- friends: a link, a conversation with a song in it, a page of one's own, and an end to it ----
     if DB:

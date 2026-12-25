@@ -6,6 +6,8 @@ import { flag, fold, NOW } from '../shared/model.js';
 import { rpc, suggest, tell } from './room.js';
 import { addressed, newId } from './ids.js';
 import { SCOPE, signIn } from './connect.js';
+import { PLAYS } from './evening.js';
+import { line } from '../shared/cook.js';
 import { exportText } from '../shared/export.js';
 import { carried, feel, said } from '../shared/flow.js';
 import { WIDGET } from './generated.js';
@@ -13,33 +15,33 @@ const NEW = ['2026-07-28'],
   OLD = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'],
   INFO = { name: 'world-music-time-machine', title: 'World Music Time Machine', version: '2.0.0' },
   UI = 'ui://time-machine/playlist.html';
+/* What every assistant is told first. Claude hands it on up to 4,096 letters and cuts the rest. */
 const GUIDE = `World Music Time Machine: a library of songs from every country, by the year they were made or heard. The listener plays them in the page: most of them whole, the others for thirty seconds.
 
-Use it to make a playlist. Two kinds are asked for, and they are made differently.
-
-A playlist for a person, following their life:
-1. Find out who it is for: birth year, and each place they lived with the years. Ask one short question if the birth year or the places are missing; do not interview.
+A playlist for a person follows their life:
+1. Find out who it is for: birth year, and each place they lived with the years. Ask one short question if these are missing; do not interview.
 2. Look with songs_from for each place and span of years. "charts" is what people there were hearing, imports included; "made_there" is music by artists from there. A real memory is a mix of both.
-3. Songs heard between about 10 and 22 stay with people most. Weight the list there, and by how long they lived in each place. Chart position alone is a poor guide: prefer what people of that place and age still remember.
+3. Songs heard between about 10 and 22 stay with people most. Weight the list there, and by how long they lived in each place. What people of that place and age still remember counts more than a chart position.
 4. Put it in the order the life was lived, in chapters. One song that would make them laugh for every hour or two.
 
-A playlist for a mood, an occasion or a subject (a dinner, a run, rain, new Christmas songs, one artist's world):
+A playlist for a mood, an occasion or a subject:
 1. Do not ask for a birth year or places. Decide what the listener should feel, from the first song to the last.
-2. Plan two to five sections in the order they play, each with its own feel, and give them plain titles. Say to yourself what energy each has, from 1 (a lullaby) through 3 (talk over dinner), 5 (a walk in the sun) and 7 (people dance) to 9 (full blast).
-3. Look with songs_from by genre and energy, without a place, and with search_library, many names in one call. Name songs you know that fit better than what the lists give. Most songs show what was measured in the recording: "e7 118" is energy 7 and 118 beats a minute, which a machine sometimes counts double or half; "e~7" is only what is usual for the artist.
-4. Order them so that each song follows well from the one before: energy rises and falls once or twice, and years need not be in order. edit_playlist with "flow" lays every section out by energy and tempo.
+2. Plan two to five sections in the order they play, with plain titles, each with its energy: 1 a lullaby, 3 talk over dinner, 5 a walk in the sun, 7 people dance, 9 full blast.
+3. Look with songs_from by genre and energy, without a place, and with search_library, many names in one call. Songs you know may fit better than what the lists give. "e7 118" was measured in the recording: energy 7, 118 beats a minute, sometimes counted double or half. "e~7" is only what is usual for the artist.
+4. Each song should follow well from the one before. edit_playlist with "flow" lays every section out by energy and tempo.
 
 For both:
 - At most two songs by one artist, unless the artist is the subject. Give each song a short reason that belongs to this listener or this occasion.
-- start_playlist returns a link. Give it to the listener: they listen, keep or reject each song, comment, reorder, and send it back. The link opens everything in the playlist, so it is for the listener alone; they share it with others from the page itself.
-- A playlist the listener asked for on the site comes to you as a link and is still empty. read_playlist says what they want, and edit_playlist writes the title, the chapters and the songs into it. Do not start another one.
-- When an answer says the playlist is in nobody's account, call keep_playlist once: the listener is asked to sign in, and from then on playlists go into their account by themselves. If they would rather not, go on; the link works without an account.
-- my_playlists finds one they speak of without a link, such as "the one for my dad".
-- wait_for_review, or read_playlist when they say they are done. Rejections are information: look for the pattern, not only the song. Keep what they kept, and leave the order they made. edit_playlist with a short note saying what you changed.
-- A host, when the listener wants one (narration, a radio show, stories between the songs): write what he says into "talk", for every chapter and for about every third or fourth song. The page reads it aloud before that song. One to three sentences of spoken language each: where the song comes from, what it has to do with this listener or with the song before it, what to listen for. Be the host you would like to hear; keep to what you are fairly sure of, and leave lyrics to the singer. No lists, emoji or brackets. edit_playlist adds it to a playlist that is there already.
-- export_playlist with "lines" gives the text to paste into tunemymusic.com, which builds the list in Spotify, Apple Music or YouTube Music.
-- When a tool here gives you something wrong (another recording than you named, a lost position, an error, a description that misled you), call report_problem once and go on. The owner reads these and acts on them.
-Songs you name that the library lacks are looked up in Apple Music's catalogue, added if they exist, and passed on as suggestions. Never invent a song.`;
+- start_playlist returns a link for the listener alone: they listen, keep or reject each song, comment, reorder, and send it back.
+- A playlist asked for on the site comes to you as a link and is still empty: read_playlist says what they want, and edit_playlist writes into it. Do not start another one.
+- When an answer says the playlist is in nobody's account, call keep_playlist once. If they would rather not sign in, go on.
+- wait_for_review, or read_playlist when they say they are done. Rejections are information: look for the pattern, not only the song. Keep what they kept and the order they made, and say in a short note what you changed.
+- A host, when the listener wants one (narration, a radio show): write "talk" for every chapter and for every third or fourth song, one to three spoken sentences: where the song comes from, what it has to do with this listener, what to listen for. Keep to what you are fairly sure of, and leave lyrics to the singer.
+
+A listening room, when several people listen together: open_room makes you its DJ. Give the host's link to the listener. Then stay for as long as you can: read_room with wait, and host_room to answer wishes, follow the votes and speak before a song. When you stop, the room goes on by itself.
+
+my_playlists finds one they speak of without a link. export_playlist with "lines" gives the text for tunemymusic.com, which builds the list in Spotify, Apple Music or YouTube Music. When a tool here gives you something wrong, call report_problem once and go on.
+Songs the library lacks are looked up in Apple Music's catalogue and added if they exist. Never invent a song.`;
 const str = (d, x = {}) => ({ type: 'string', description: d, ...x }),
   int = (d, x = {}) => ({ type: 'integer', description: d, ...x }),
   obj = (p, r = []) => ({ type: 'object', properties: p, required: r, additionalProperties: false });
@@ -69,6 +71,8 @@ const CH = {
   required: ['title', 'songs'],
   additionalProperties: false,
 };
+const ROOM = str("The room's link for the host, whole, with the part after #"),
+  SAYS = 'to be read aloud: one to three sentences of spoken language, no lists, emoji or brackets';
 const RO = { readOnlyHint: true, openWorldHint: false },
   RW = { readOnlyHint: false, destructiveHint: false, openWorldHint: false },
   LINK = { ui: { resourceUri: UI }, 'ui/resourceUri': UI };
@@ -278,6 +282,108 @@ export const TOOLS = [
         agent: str('Your name'),
       },
       ['playlist', 'say'],
+    ),
+  },
+  {
+    name: 'open_room',
+    title: 'Open a listening room and be its DJ',
+    description:
+      'Open a room where several people listen together, at one table or in several cities. They come in by a link or a code, without an account, ask for songs and vote on what is coming, and you are the DJ. Give the occasion, the parts of the evening, and the songs it begins with in the order they play: 12 to 20 are the first hour. Only songs that can be played whole are used; the answer names the others. The room goes on by itself when you are silent: it fills the list, gives wishes a place and skips what the room does not want. Returns a link for the host and one for the guests. Then call read_room with wait, and host_room.',
+    annotations: RW,
+    inputSchema: obj(
+      {
+        title: str('A few words. The invitation shows it'),
+        occasion: str(
+          'What it is, where, who is there and how old, and what happens when: "New Year at my parents\' house near Vancouver, from 8 to 80. Dinner first, we dance from ten."',
+        ),
+        hours: { type: 'number', description: 'How long, 1 to 12 (default 3)' },
+        parts: {
+          type: 'array',
+          description: 'Two to five parts in their order. Left out, they are worked out from the occasion',
+          items: obj(
+            {
+              title: str('A few plain words, said when it begins'),
+              energy_from: int('Its energy at the beginning, 1 (a lullaby) to 9 (full blast)'),
+              energy_to: int('And at the end'),
+              minutes: int('How long it lasts'),
+              genres: { type: 'array', items: str('Genre name, for when your own songs have run out') },
+            },
+            ['title', 'energy_from', 'energy_to'],
+          ),
+        },
+        songs: {
+          type: 'array',
+          description: 'What you play, in this order. Wishes come in between',
+          items: obj({ song: str('Song id or "Artist - Title"'), talk: str('What you say before it, ' + SAYS) }, [
+            'song',
+          ]),
+        },
+        welcome: str('Your first line in the chat of the room, one or two sentences'),
+        agent: str('Your name as the DJ'),
+      },
+      ['title', 'occasion'],
+    ),
+  },
+  {
+    name: 'read_room',
+    title: 'See what happens in a room',
+    description:
+      'What is on, what is coming with its votes, who is there, and what people have typed since you last looked, with what the room has made of it. With wait it answers as soon as somebody types a line or comes in, or another song begins, and otherwise after 45 seconds: call it again to stay with the evening. For as long as you do, you are the DJ who listens.',
+    annotations: RO,
+    inputSchema: obj(
+      {
+        room: ROOM,
+        wait: { type: 'boolean', description: 'Wait for something new' },
+        all: { type: 'boolean', description: 'The last twenty lines, also those you have seen' },
+      },
+      ['room'],
+    ),
+  },
+  {
+    name: 'host_room',
+    title: 'Be the DJ of a room',
+    description:
+      'Everything a DJ does: put songs into the list, answer a wish with a better song than the room has found or with words, move or take out what is coming, say something before a song or in the chat, lengthen the evening or end it. People see it at once. Songs without a place come after your other songs. Leave alone what people have asked for and voted for, unless it would spoil the evening for the others.',
+    annotations: RW,
+    inputSchema: obj(
+      {
+        room: ROOM,
+        add: {
+          type: 'array',
+          items: obj(
+            {
+              song: str('Song id or "Artist - Title"'),
+              talk: str('What you say before it, ' + SAYS),
+              place: int('1 is next, 2 the one after it. Left out: after your other songs'),
+              wish: str('The number of the wish it answers, such as a17'),
+            },
+            ['song'],
+          ),
+        },
+        remove: { type: 'array', items: int('Number of a coming song') },
+        move: {
+          type: 'array',
+          items: obj({ number: int('Number of a coming song'), place: int('1 is next') }, ['number', 'place']),
+        },
+        talk: {
+          type: 'array',
+          description: 'What you say before songs that are there already',
+          items: obj({ number: int('Number of a coming song'), text: str('Words ' + SAYS) }, ['number', 'text']),
+        },
+        answer: {
+          type: 'array',
+          description: 'A short line under a wish, for everybody to read',
+          items: obj({ wish: str('Its number'), text: str('Up to 200 letters') }, ['wish', 'text']),
+        },
+        tell: str('A line from you in the chat of the room'),
+        title: str('Another title'),
+        hours: { type: 'number', description: 'How long the whole evening is to be, from its beginning' },
+        pause: { type: 'boolean', description: 'true stops the music, false lets it go on' },
+        skip: { type: 'boolean', description: 'Go on to the next song now' },
+        end: { type: 'boolean', description: 'End the evening. The songs can be kept as a playlist' },
+        agent: str('Your name as the DJ'),
+      },
+      ['room'],
     ),
   },
   {
@@ -776,6 +882,93 @@ export class Tools {
       r.key,
     );
   }
+  /* ---- a listening room ---- */
+  /* Songs by id or name, for a room, which plays only whole ones: {s: record} or {no: why not}. */
+  whole(L) {
+    return Promise.all(
+      L.map(async x => {
+        const r = await this.shelf.resolve(x.song),
+          s = r && !r.other && (await this.shelf.song(r.id))?.song;
+        return !s
+          ? { no: `${x.song}: not in the library` }
+          : !(s.sv & PLAYS)
+            ? { no: `${s.title} – ${s.artist}: cannot be played whole in a room` }
+            : { s: line({ s }).s, x };
+      }),
+    );
+  }
+  async inRoom(room, act, a) {
+    const { id, key } = addressed(room);
+    if (!id) return { no: 'That is not the link of a room.' };
+    const r = await this.env.PARTIES.get(this.env.PARTIES.idFromName(id)).agent(key, act, { ...a, by: this.client });
+    return r.none
+      ? { no: 'There is no such room. A room is deleted a month after the last visit.' }
+      : r.shut
+        ? {
+            no: 'Only the host\'s link lets you be the DJ: the whole link, with the part after #. The host finds it in the room under "Invite", "A second device as host".',
+          }
+        : { v: r.v, id, key };
+  }
+  async open_room(a) {
+    const n = newId(),
+      e = x => Math.max(1, Math.min(9, +x || 5)),
+      W = await this.whole((a.songs || []).slice(0, 80)),
+      good = W.filter(w => w.s),
+      p = this.env.PARTIES.get(this.env.PARTIES.idFromName(n)),
+      r = await p.start(n, {
+        title: a.title,
+        text: a.occasion,
+        minutes: (+a.hours || 3) * 60,
+        voice: true,
+        dj: {
+          name: String(a.agent || this.client || 'An agent').slice(0, 30),
+          welcome: String(a.welcome || '').slice(0, 400),
+          songs: good.map(w => w.s[0]),
+          parts: (a.parts || []).slice(0, 5).map(p => ({
+            title: String(p.title).slice(0, 40),
+            energy: [e(p.energy_from), e(p.energy_to)],
+            share: Math.max(5, Math.min(720, +p.minutes || 40)),
+            genres: (p.genres || []).slice(0, 8).map(String),
+          })),
+          words: Object.fromEntries(good.filter(w => w.x.talk).map(w => [w.s[0], String(w.x.talk).slice(0, 600)])),
+        },
+      });
+    return text(
+      `The room is open, and you are its DJ.\nFor the host, who opens it, taps "Play here" and can pause and skip: ${this.origin}/room/${n}#${r.key}\nFor the guests, or let them scan the code in the room: ${this.origin}/room/${n}\nGive the listener the first link and tell them what to do with it. Keep it for read_room and host_room.${
+        W.length > good.length
+          ? `\n\nLeft out:\n${W.filter(w => w.no)
+              .map(w => '- ' + w.no)
+              .join('\n')}`
+          : ''
+      }`,
+    );
+  }
+  async read_room(a) {
+    const r = await this.inRoom(a.room, a.wait ? 'wait' : 'read', { all: a.all });
+    return r.no ? fail(r.no) : text(scene(r.v));
+  }
+  async host_room(a) {
+    const W = await this.whole((a.add || []).slice(0, 60)),
+      /* a line that promises a song which is not coming is not put under the wish */
+      lost = new Set(W.map((w, i) => w.no && a.add[i].wish).filter(Boolean)),
+      r = await this.inRoom(a.room, 'host', {
+        ...a,
+        answer: (a.answer || []).filter(x => !lost.has(x.wish)),
+        name: a.agent,
+        add: W.map(
+          (w, i) => w.s && { s: w.s, say: a.add[i].talk, place: +a.add[i].place || 0, wish: a.add[i].wish },
+        ).filter(Boolean),
+      });
+    if (r.no) return fail(r.no);
+    const no = [
+      ...W.filter(w => w.no).map(w => w.no),
+      ...(a.answer || []).filter(x => lost.has(x.wish)).map(x => `Your line under ${x.wish}: its song is not coming`),
+      ...r.v.said,
+    ];
+    return text(
+      `${r.v.early ? 'The room is still being planned. Try again in a few seconds.' : 'Done.'}${no.length ? `\nNot done:\n${no.map(x => '- ' + x).join('\n')}` : ''}\n\n${scene(r.v)}`,
+    );
+  }
   async export_playlist(a) {
     const r = await this.on(a.playlist, 'read');
     if (r.no) return fail(r.no);
@@ -869,6 +1062,55 @@ const told = r =>
     .filter(Boolean)
     .map(x => '\n' + x)
     .join('');
+/* A room in words. */
+const song = s => `${s[1]} – ${s[2]}${s[4] ? ', ' + s[4] : ''}`,
+  votes = n =>
+    ['love', 'yes', 'no', 'hate']
+      .filter(k => n[k])
+      .map(k => `${n[k]} ${k}`)
+      .join(', '),
+  scene = v => {
+    const P = v.parts[v.part],
+      L = [
+        `“${v.title}”${v.state === 'over' ? ' is over.' : v.state === 'thinking' ? ' is being planned.' : ''} ${v.spent} of ${v.minutes} minutes played.${
+          P
+            ? ` Now: ${P.title}, energy ${v.energy}, until minute ${P.to}.${v.parts[v.part + 1] ? ` Then: ${v.parts[v.part + 1].title}.` : ''}`
+            : ''
+        }`,
+        v.about && `The occasion: ${v.about}`,
+        v.people.length ? `Here: ${v.people.join(', ')}.` : 'Nobody is in the room yet.',
+        v.plays ? '' : 'No device plays the music yet: somebody has to tap "Play here".',
+        v.voice
+          ? ''
+          : 'Nobody speaks between the songs here, the host has it switched off: your "talk" is only shown in the chat.',
+        v.now
+          ? `On: ${song(v.now.s)}${v.now.by ? `, for ${v.now.by}` : ''}. ${v.now.still ? 'It stands still.' : `${Math.floor(v.now.left / 60)}:${String(v.now.left % 60).padStart(2, '0')} left.`}${votes(v.now.n) ? ` ${votes(v.now.n)}.` : ''}`
+          : '',
+        v.next.length &&
+          `\nComing, with their numbers:\n${v.next
+            .map(x =>
+              [
+                `#${x.q}`,
+                song(x.s),
+                x.by ? `for ${x.by}` : x.own ? 'yours' : 'chosen by the room',
+                votes(x.n),
+                x.say && 'you speak before it',
+              ]
+                .filter(Boolean)
+                .join(' | '),
+            )
+            .join('\n')}${v.more ? `\n${v.more} more of your songs come after these.` : ''}`,
+        v.lines.length
+          ? `\nWhat people have typed:\n${v.lines
+              .map(
+                a =>
+                  `${a.i} | ${a.name}: ${a.text}${a.chat ? ' | talk' : ` | ${a.note}${a.s ? `: ${a.s[1]} – ${a.s[2]}` : ''}`}`,
+              )
+              .join('\n')}`
+          : '\nNobody has typed anything new.',
+      ];
+    return L.filter(Boolean).join('\n');
+  };
 const slim = d => ({
   id: d.id,
   v: d.v,
@@ -915,6 +1157,14 @@ const PROMPTS = [
     title: 'A playlist for a mood or an occasion',
     description: 'Make a playlist for a dinner, a run, a season or a subject, then improve it with the listener.',
     arguments: [{ name: 'what', description: 'What it is for, and how it should feel', required: true }],
+  },
+  {
+    name: 'listening_room',
+    title: 'A listening room with you as the DJ',
+    description: 'Open a room where several people listen together, and be its DJ for the evening.',
+    arguments: [
+      { name: 'what', description: 'The occasion: who is there, where, and what happens when', required: true },
+    ],
   },
 ];
 const CORS = {
@@ -1136,7 +1386,10 @@ export async function mcp(request, shelf, env) {
                 'The library did not answer just now. That says nothing about whether a song is there. Ask again in a moment.',
               );
             });
-        if (p.name === 'wait_for_review' && /event-stream/.test(request.headers.get('Accept') || '')) {
+        if (
+          ['wait_for_review', 'read_room'].includes(p.name) &&
+          /event-stream/.test(request.headers.get('Accept') || '')
+        ) {
           const ts = new TransformStream(),
             w = ts.writable.getWriter(),
             enc = new TextEncoder(),

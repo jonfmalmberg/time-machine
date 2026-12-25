@@ -462,6 +462,20 @@
   background: none;
   color: var(--fg);
 }
+.msg.ag .face {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #8d6bff;
+  color: #fff;
+}
+.msg.ag .face svg {
+  width: 16px;
+  height: 16px;
+}
 .msg .mb {
   min-width: 0;
   max-width: 84%;

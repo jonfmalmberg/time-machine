@@ -81,6 +81,23 @@ export function homes(K, text) {
   return [...out.values()];
 }
 /* The moments it names, or an ordinary evening that begins quietly and ends so. */
+/* Styles for a part of which only the energy is known. */
+const STYLES = e =>
+    e < 5
+      ? ['soul', 'vocal jazz', 'folk rock', 'soft rock']
+      : e < 6
+        ? ['soul', 'classic rock', 'pop', 'disco']
+        : ['disco', 'funk', 'dance-pop', 'europop', 'rock and roll', 'soul'],
+  middle = e => (e[0] + e[1]) / 2;
+/* The parts as somebody's own agent has planned them. */
+const byParts = P => ({
+  sections: P.map(p => ({
+    title: p.title,
+    energy: p.energy,
+    share: p.share,
+    genres: p.genres?.length ? p.genres : STYLES(middle(p.energy)),
+  })),
+});
 function byRule(K, text) {
   const b = K.read(text),
     L0 = MOMENTS.map(m => [text.search(m[0]), m])
@@ -90,15 +107,8 @@ function byRule(K, text) {
     /* "drinks, dinner and a dance", but "jazz for a dinner" says what it should sound like, and "a quiet evening" how it should be */
     own = (b.sections || []).filter(s => (s.genres?.length || s.energy) && s.title !== 'Christmas'),
     even = ['Quiet', 'Slow morning', 'Late', 'Heartbreak'],
-    G = e =>
-      b.genres.length
-        ? b.genres
-        : e < 5
-          ? ['soul', 'vocal jazz', 'folk rock', 'soft rock']
-          : e < 6
-            ? ['soul', 'classic rock', 'pop', 'disco']
-            : ['disco', 'funk', 'dance-pop', 'europop', 'rock and roll', 'soul'],
-    mid = e => (e[0] + e[1]) / 2,
+    G = e => (b.genres.length ? b.genres : STYLES(e)),
+    mid = middle,
     asked = homes(K, text)
       .filter(h => h.music)
       .map(h => h.iso);
@@ -150,8 +160,8 @@ const how = (T, h) => {
           : T[0];
   return `${s}: ${h}`;
 };
-export async function evening(env, K, text, minutes, base = []) {
-  const rule = base.length && !text ? byList(base) : byRule(K, text || ''),
+export async function evening(env, K, text, minutes, base = [], parts = null) {
+  const rule = parts?.length ? byParts(parts) : base.length && !text ? byList(base) : byRule(K, text || ''),
     j =
       text &&
       (await ask(

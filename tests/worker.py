@@ -374,11 +374,14 @@ s, r, _ = rpc(
     new=False,
 )
 ok('initialize', r['result']['protocolVersion'] == '2025-06-18', r)
+ok('Claude hands the whole guide on: it cuts after 4,096 letters', len(r['result']['instructions']) <= 4096)
 s, r, _ = call('/mcp', {'jsonrpc': '2.0', 'method': 'notifications/initialized'})
 ok('a notice needs no answer', s == 202, s)
 s, r, _ = rpc('tools/list', new=False)
 T = {t['name'] for t in r['result']['tools']}
-ok('thirteen tools', len(T) == 13, T)
+ok('sixteen tools', len(T) == 16, T)
+long = {t['name']: len(t['description']) for t in r['result']['tools'] if len(t['description']) > 1024}
+ok('no tool needs more than a paragraph', not long, long)
 s, r, _ = rpc('nope')
 ok('unknown method', r['error']['code'] == -32601, r)
 s, r, _ = call(

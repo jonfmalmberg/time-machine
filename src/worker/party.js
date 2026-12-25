@@ -10,7 +10,7 @@ import { answer, evening, PLAYS } from './evening.js';
 import { newKey } from './ids.js';
 import { intro } from '../shared/host.js';
 import * as DJ from '../shared/dj.js';
-import { line as row, XMAS } from '../shared/cook.js';
+import { alone, line as row, XMAS } from '../shared/cook.js';
 import { fold, song } from '../shared/model.js';
 
 const S = (v, n) =>
@@ -105,6 +105,9 @@ export class Party extends DurableObject {
       here: 1,
       count: 0,
       voice: !!req.voice, // the DJ says a few words between the songs, on the devices that play
+      /* the listener's own assistant, when it is the DJ (`agent` below): {name, songs it begins with, parts it has planned, welcome} */
+      dj: req.dj ? { ...req.dj, words: undefined } : null,
+      words: req.dj?.words || {}, // what it says before songs that are still to come: {song: text}
       due: { think: now },
     };
     await this.keep();
@@ -181,8 +184,10 @@ export class Party extends DurableObject {
     const d = this.d,
       K = this.shelf.kitchen;
     await this.shelf.core();
-    const base = d.from ? (await this.shelf.songs(d.from.songs)).filter(Boolean).map(r => r.song) : [],
-      p = await this.think(ai => evening(ai, K, d.about, d.minutes, base));
+    const ids = d.dj?.songs?.length ? d.dj.songs : d.from?.songs || [],
+      base = ids.length ? (await this.shelf.songs(ids)).filter(Boolean).map(r => r.song) : [],
+      plan = ai => evening(ai, K, d.about, d.minutes, base, d.dj?.parts),
+      p = d.dj?.songs ? await plan({ meter: { shut: true } }) : await this.think(plan);
     d.plan = p.o;
     if (p.title && d.title === UNNAMED) d.title = S(p.title, 60);
     d.arc = DJ.arc(p.o.sections, d.minutes);
@@ -198,7 +203,8 @@ export class Party extends DurableObject {
     d.spices = p.spices; // Christmas, or the countries people come from: what the evening should taste of
     await this.list();
     d.state = 'open';
-    if (p.say) this.say(p.say);
+    if (d.dj?.welcome) this.say(d.dj.welcome, false, d.dj.name);
+    else if (p.say) this.say(p.say);
     if (d.voice) d.due.say = Date.now();
     this.tell(this.whole());
   }
@@ -217,7 +223,10 @@ export class Party extends DurableObject {
     this.pools.spices ||= (d.spices || []).map(p => ({ ...p, L: {} }));
     for (const p of this.pools.spices)
       if (p.about) p.L[i] = p.any ||= fits(await this.about(p.about, p.land));
-      else p.L[i] = fits(await K.sectionPool({ ...sec, genres: [], songs: [] }, { ...d.plan, only: [p.land] }, []));
+      else {
+        const L = await K.sectionPool({ ...sec, genres: [], songs: [] }, { ...d.plan, only: [p.land] }, []);
+        p.L[i] = fits(L.filter(x => !alone(x.s, sec.genres)));
+      }
   }
   /* Songs about something, such as Christmas, from everywhere or from one country. */
   async about(what, land) {
@@ -257,11 +266,14 @@ export class Party extends DurableObject {
     if (!d.voice || !x || d.ready?.q === x.q) return;
     await this.shelf.core();
     const m = DJ.moment(d.arc, d.spent + (d.now ? (d.now.dur || DJ.SONG) / 60 : 0)).i,
-      g = (x.s[5] || []).find(g => K.C.gen[g]),
-      t = intro(d, x, K.C, {
-        part: d.part !== undefined && m !== d.part ? d.arc[m].title : '',
-        hook: g && (await this.shelf.file(`g/${g}.json`).catch(() => null))?.hook,
-      });
+      own = d.words?.[x.s[0]],
+      g = !own && (x.s[5] || []).find(g => K.C.gen[g]),
+      t =
+        own ||
+        intro(d, x, K.C, {
+          part: d.part !== undefined && m !== d.part ? d.arc[m].title : '',
+          hook: g && (await this.shelf.file(`g/${g}.json`).catch(() => null))?.hook,
+        });
     if (t) d.ready = { q: x.q, t, g, sec: t.length / SAID };
   }
   left() {
@@ -277,6 +289,7 @@ export class Party extends DurableObject {
   async on(mute) {
     const d = this.d,
       was = d.now;
+    if (d.words?.[d.next[0]?.s[0]] && d.ready?.q !== d.next[0].q) await this.prepare(); // the agent's own words are not left out
     if (was) d.spent += Math.max(0, Math.min(this.pos(), was.dur || 600)) / 60;
     const part = DJ.moment(d.arc, d.spent).i,
       said = d.ready?.q === d.next[0]?.q && d.ready,
@@ -293,17 +306,21 @@ export class Party extends DurableObject {
     delete d.due.say;
     delete d.due.end;
     d.quiet = said ? 0 : (d.quiet ?? 9) + 1;
+    const own = n && d.words?.[n.s[0]];
     if (n && said) {
       n.say = said.t;
-      this.say(said.t);
+      if (own) n.from = d.dj?.name;
+      this.say(said.t, false, own && d.dj?.name);
       if (said.g) d.told = [...(d.told || []), said.g].slice(-60);
-    }
+    } else if (own) this.say(own, false, d.dj?.name); // nobody speaks here, so it is there to read
+    if (own) delete d.words[n.s[0]];
     if (n) {
       n.part = d.arc[part]?.title;
       if (this.speakers()) this.clock();
       else n.at = n.pos = 0;
     }
     await this.list();
+    this.wake();
     return ['now', 'next', 'asks', 'head'];
   }
   /* When the song that is on will be over. Until a player has said how long it is, the room only makes sure that it does not hang. */
@@ -326,6 +343,164 @@ export class Party extends DurableObject {
     if (!n || n.at) return;
     n.at = Date.now() - (n.pos || 0) * 1000 + LEAD;
     this.clock();
+  }
+
+  /* ---- an agent as the DJ: the listener's own assistant, which comes through the connector (worker/mcp.js) with the host's key. The
+     house goes on doing its part, so the evening does not hang on whether the agent answers: it fills the list, gives wishes their places
+     and skips what the room does not want. What the agent does goes on top of that. ---- */
+  async agent(key, act, a = {}) {
+    const d = this.d;
+    if (!d) return { none: true };
+    if (key !== d.key) return { shut: true };
+    d.seen = Date.now();
+    d.ear ||= {}; // what it has been told already
+    if (act === 'wait' && !this.news()) {
+      let t;
+      await Promise.race([
+        new Promise(ok => (this.waits ||= new Set()).add(ok)),
+        new Promise(ok => (t = setTimeout(ok, Math.min(50000, a.ms || 45000)))),
+      ]);
+      clearTimeout(t);
+    }
+    const said = act === 'host' && d.plan ? await this.host(a) : [];
+    if (act === 'host') {
+      await this.keep();
+      this.tell(this.parts('head', 'now', 'next', 'asks'));
+    }
+    return { v: { ...this.sight(a.all), said, ...(act === 'host' && !d.plan ? { early: true } : {}) } };
+  }
+  /* What an agent waits for: a line somebody has typed, somebody who came in, another song. */
+  news() {
+    const d = this.d,
+      a = d.asks.findLast(a => a.kind !== 'say' && a.kind !== 'reading');
+    return (
+      (a && +a.i.slice(1) > (d.ear.heard || 0)) ||
+      (d.ear.on || 0) !== (d.now?.q || 0) ||
+      this.present().size > (d.ear.here || 0)
+    );
+  }
+  wake() {
+    for (const ok of this.waits || []) ok();
+    this.waits?.clear();
+  }
+  /* add [{s, say, place, wish}], remove [number], move [{number, place}], talk [{number, text}], answer [{wish, text}], tell, title,
+     hours, pause, skip, end. Places count from 1, which is next. Answers with what could not be done, in words. */
+  async host(a) {
+    const d = this.d,
+      no = [],
+      at = n => d.next.findIndex(x => x.q === +n);
+    d.dj ||= { name: S(a.by, 30) || 'An agent' }; // who only looks is not the DJ
+    if (a.name) d.dj.name = S(a.name, 30);
+    if (a.title) d.title = S(a.title, 60);
+    for (const n of a.remove || []) {
+      const i = at(n);
+      if (i < 0) no.push(`There is no #${n} among the coming songs.`);
+      else {
+        const [x] = d.next.splice(i, 1),
+          w = d.asks.find(w => w.i === x.by);
+        d.gone.push(DJ.past(x));
+        if (w?.kind === 'song') w.out = true;
+      }
+    }
+    for (const x of a.add || []) {
+      const w = x.wish && d.asks.find(w => w.i === x.wish && w.votes);
+      if (x.wish && !w) no.push(`There is no wish ${x.wish}.`);
+      /* the house has answered this wish with another song: this one takes its place */
+      const i = w ? d.next.findIndex(y => y.by === w.i) : -1;
+      if (i >= 0) d.next.splice(i, 1);
+      if (DJ.known(d, x.s)) {
+        no.push(`“${x.s[1]}” by ${x.s[2]} was played already or is coming.`);
+        continue;
+      }
+      if (w) {
+        Object.assign(w, { kind: 'song', got: 1, none: false, out: false, later: '' });
+        delete w.L;
+      }
+      if (w || x.place) {
+        DJ.insert(d, x.s, w?.i || '', Math.min(d.next.length, x.place ? x.place - 1 : i >= 0 ? i : 1)).base = true; // chosen for its place
+      } else d.next = d.next.filter((y, i) => !i || y.by || y.base || total(y) > 0); // before what the house would have played
+      if (!w) d.base.push(x.s); // after the agent's other songs; and one that has to give way to wishes comes back from there
+      if (x.say) d.words[x.s[0]] = S(x.say, 600);
+    }
+    for (const m of a.move || []) {
+      const i = at(m.number);
+      if (i < 0) no.push(`There is no #${m.number} among the coming songs.`);
+      else {
+        const [x] = d.next.splice(i, 1),
+          y = DJ.insert(d, x.s, x.by, Math.max(0, Math.min(d.next.length, (+m.place || 1) - 1)));
+        Object.assign(y, { ...x, k: y.k, base: true });
+      }
+    }
+    for (const t of a.talk || []) {
+      const x = d.next.find(x => x.q === +t.number);
+      if (!x) no.push(`There is no #${t.number} among the coming songs.`);
+      else {
+        d.words[x.s[0]] = S(t.text, 600);
+        if (d.ready?.q === x.q) delete d.ready;
+      }
+    }
+    for (const w of a.answer || []) {
+      const x = d.asks.find(x => x.i === w.wish && x.votes);
+      if (x) Object.assign(x, { word: S(w.text, 200), kind: x.kind === 'chat' ? 'none' : x.kind });
+      else no.push(`There is no wish ${w.wish}.`);
+    }
+    if (a.tell) this.say(a.tell, false, d.dj.name);
+    if (a.hours) await ACTS.longer.call(this, null, { by: Math.round(a.hours * 60) - d.minutes });
+    if (a.pause !== undefined) await ACTS.pause.call(this, null, { on: a.pause });
+    if (a.skip) await this.on();
+    if (a.end) await ACTS.end.call(this);
+    else await this.list();
+    if (d.voice && !d.ready && d.next[0] && (!d.now || this.left() < 70)) d.due.say = Date.now() + 300;
+    return no;
+  }
+  /* The room as its agent sees it. What people typed is told once, or the last twenty lines with `all`. */
+  sight(all) {
+    const d = this.d,
+      n = DJ.moment(d.arc.length ? d.arc : DJ.arc(DJ.EVENING, d.minutes), d.spent),
+      by = new Map(Object.values(d.seats).map(p => [p.i, p.n])),
+      here = this.present(),
+      item = x => ({
+        q: x.q,
+        s: x.s.slice(0, 5),
+        by: x.by ? by.get(d.asks.find(a => a.i === x.by)?.who) || '' : '',
+        own: !!x.base && !x.by,
+        n: DJ.count(DJ.said(x, d)),
+        say: d.words?.[x.s[0]] || '',
+      }),
+      L = d.asks.filter(a => a.kind !== 'say' && a.kind !== 'reading'),
+      heard = d.ear?.heard || 0,
+      out = {
+        id: d.id,
+        title: d.title,
+        state: d.state,
+        about: all || !d.ear?.told ? d.about : '',
+        minutes: d.minutes,
+        spent: Math.round(d.spent),
+        parts: d.arc.map(p => ({ title: p.title, energy: p.energy, from: Math.round(p.from), to: Math.round(p.to) })),
+        part: n.i,
+        energy: Math.round(n.e * 10) / 10,
+        voice: !!d.voice,
+        people: Object.values(d.seats)
+          .filter(p => !p.out && here.has(p.i))
+          .map(p => p.n + (p.host ? ' (host)' : '')),
+        plays: this.speakers(),
+        now: d.now && { ...item(d.now), left: Math.round(this.left()), still: !d.now.at },
+        next: d.next.map(item),
+        more: d.base.filter(s => !DJ.known(d, s)).length,
+        lines: (all ? L.slice(-20) : L.filter(a => +a.i.slice(1) > heard)).map(a => {
+          const f = a.kind === 'chat' ? {} : this.fate(a);
+          return {
+            i: a.i,
+            name: by.get(a.who) || '',
+            text: a.text,
+            chat: a.kind === 'chat',
+            note: f.note || '',
+            s: f.s?.slice(0, 3),
+          };
+        }),
+      };
+    d.ear = { heard: Math.max(heard, ...L.map(a => +a.i.slice(1))), on: d.now?.q || 0, here: here.size, told: 1 };
+    return out;
   }
 
   /* ---- who is here ---- */
@@ -399,6 +574,7 @@ export class Party extends DurableObject {
       d.here = Math.max(1, this.present().size);
       await this.keep();
       this.tell(this.parts('people'), ws);
+      this.wake();
     }
     ws.send(JSON.stringify({ ...this.whole(), me: this.mine(k) }));
   }
@@ -421,13 +597,14 @@ export class Party extends DurableObject {
 
   /* ---- what is told ---- */
   /* A line from the DJ. A quiet one is about the running of the evening and stands small. */
-  say(text, quiet) {
+  say(text, quiet, by) {
     this.d.asks.push({
       i: 'a' + ++this.d.count,
       kind: 'say',
-      text: S(text, 400),
+      text: S(text, 600),
       at: Date.now(),
       ...(quiet ? { quiet } : {}),
+      ...(by ? { by } : {}), // the agent who said it, where it was not the house
     });
   }
   tell(m, but) {
@@ -455,6 +632,7 @@ export class Party extends DurableObject {
           ...(n.love || n.yes || n.no || n.hate ? { n } : {}),
           ...(x.by ? { by: x.by, who: who?.n || '', c: who?.c || 0 } : {}),
           ...(x.say || d.ready?.q === x.q ? { say: x.say || d.ready.t } : {}),
+          ...(x.from ? { from: x.from } : {}),
         };
       },
       of = {
@@ -469,6 +647,7 @@ export class Party extends DurableObject {
             played: d.done.length,
             ...(d.from ? { from: d.from.title } : {}),
             ...(d.voice ? { voice: 1 } : {}),
+            ...(d.dj ? { dj: d.dj.name } : {}),
           },
         }),
         people: () => {
@@ -504,7 +683,7 @@ export class Party extends DurableObject {
         asks: () => ({
           asks: d.asks.slice(-80).map(a =>
             a.kind === 'say'
-              ? { i: a.i, say: a.text, at: a.at, ...(a.quiet ? { quiet: 1 } : {}) }
+              ? { i: a.i, say: a.text, at: a.at, ...(a.quiet ? { quiet: 1 } : {}), ...(a.by ? { by: a.by } : {}) }
               : {
                   i: a.i,
                   who: a.who,
@@ -527,6 +706,7 @@ export class Party extends DurableObject {
   }
   /* What became of a request, in few words, and the song that answers it. */
   fate(a) {
+    if (a.word) return { ...this.fate({ ...a, word: '' }), note: a.word }; // the agent has answered it in its own words
     const d = this.d;
     if (a.kind === 'reading') return { note: '…' };
     if (a.kind === 'lift') return { note: a.way > 0 ? 'Livelier songs are coming' : 'Calmer songs are coming' };
@@ -622,6 +802,7 @@ const ACTS = {
     }
     if (a.L) DJ.turn(d, a);
     await this.list();
+    this.wake();
     return ['asks', 'next', 'head'];
   },
   async up(me, m) {
@@ -745,7 +926,9 @@ const ACTS = {
       t = S(m.text, 800);
     if (!t || fold(t) === fold(d.about)) return;
     if ([UNNAMED, called(d.about)].includes(d.title)) d.title = called(t) || UNNAMED;
-    Object.assign(d, { about: t, tries: 0, from: null, base: [] });
+    Object.assign(d, { about: t, tries: 0, from: null, base: [], words: {} });
+    if (d.dj) d.dj = { name: d.dj.name }; // what it had planned was for another evening
+    if (d.ear) d.ear.told = 0;
     d.due.think = Date.now();
     d.next = d.next.filter((x, i) => !i || x.by || total(x) > 0);
     this.pools = {};

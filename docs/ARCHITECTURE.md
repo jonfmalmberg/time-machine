@@ -125,7 +125,7 @@ Without the model the words of the request say which styles and what energy are 
 
 The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance that **the whole site shares**: 10,000 units a day, and a playlist costs 200 to 500: a theme about 240, a life with many chapters the most. The site counts what it used in the last 24 hours (`budget.js`) and stops short of the limit, because an account that goes over it is locked out for about a day: 7,000 units for the live site, about 20 playlists, and 2,500 for each test site. When they are used up or the model fails, the engine does the whole job by rule and says so.
 
-**How an outside agent works.** `/mcp` speaks the Model Context Protocol, the standard Claude and others use for connectors. It offers thirteen tools: search, songs from a place, time or genre, about a genre or place, a first draft by the engine, start a playlist, read it, wait for the listener's review, edit or put in order, export, keep it in the listener's account, find the listener's playlists, ask for a missing song, and report a problem. It uses none of the site's own allowance: the assistant does the thinking. The agent and the listener work on the same room. An assistant that can show small apps in its chat gets the player as well (`src/widget/`).
+**How an outside agent works.** `/mcp` speaks the Model Context Protocol, the standard Claude and others use for connectors. It offers sixteen tools. Thirteen are for the library and playlists: search, songs from a place, time or genre, about a genre or place, a first draft by the engine, start a playlist, read it, wait for the listener's review, edit or put in order, export, keep it in the listener's account, find the listener's playlists, ask for a missing song, and report a problem. Three are for a listening room. It uses none of the site's own allowance: the assistant does the thinking. The agent and the listener work on the same room. An assistant that can show small apps in its chat gets the player as well (`src/widget/`).
 
 **Three ways a person and their assistant meet.**
 
@@ -154,6 +154,8 @@ A listening room is an object of its own, like a playlist (`party.js`). People r
 5. *The time.* The room says which song is on and since when. Devices that play compare their clock with the room's and follow it (`src/app/core/party.js`), so the same second is heard everywhere to within about a second.
 
 6. *The words.* When the DJ may speak, the room writes a sentence or two before the next song (`src/shared/host.js`), while the song before is still on, and lets the next song begin when it is said.
+
+**An assistant as the DJ.** With the host's link somebody's own assistant can open a room (`open_room`), see what happens in it (`read_room`, which can wait for news) and act in it (`host_room`). Its songs come first and in its order, its words are said before them, and it may answer a wish with a better song or a line. The six steps above go on underneath, so the evening does not depend on it (D180).
 
 A room sleeps between messages, and is deleted a month after the last visit.
 

@@ -113,4 +113,4 @@ export class Desk extends DurableObject {
     return { ok: (await suggest(this.env, L, who || 'visitor')) > 0 };
   }
 }
-const pick = e => ({ ROOMS: e.ROOMS, ASSETS: e.ASSETS, DB_URL: e.DB_URL, DB_KEY: e.DB_KEY });
+const pick = e => ({ ROOMS: e.ROOMS, PARTIES: e.PARTIES, ASSETS: e.ASSETS, DB_URL: e.DB_URL, DB_KEY: e.DB_KEY });
