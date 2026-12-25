@@ -13,14 +13,12 @@ import { create } from '../core/rooms.js';
 import { go } from '../core/router.js';
 const draft = saved('life', { who: '', born: 0, legs: [], n: 40 });
 const HUE = ['#f59a1b', '#4d8fe0', '#3bb273', '#c65fd6', '#e0605a', '#22a6a1', '#d7a31a', '#8a78e6'];
-export function Life({ step }) {
-  const d = draft.value,
-    set = x => {
-      draft.value = { ...draft.value, ...x };
-    },
-    born = d.born || myBorn.value || 1985,
-    end = Math.min(NOW, Math.max(...d.legs.map(l => l.to), born + 20)),
-    [busy, setBusy] = useState(false);
+export const bornOf = d => d.born || myBorn.value || 1985;
+export const legsOf = d => d.legs.map(l => ({ place: l.iso, city: l.city || '', from: l.from, to: l.to }));
+/* When somebody was born and where they lived, with which every list for a life begins. `d`: {born, legs}, changed through `set`; what is
+   given inside stands above the year. */
+export function Lived({ d, set, children }) {
+  const born = bornOf(d);
   const add = p => {
     const L = d.legs.map(l => ({ ...l })),
       last = L[L.length - 1];
@@ -40,54 +38,10 @@ export function Life({ step }) {
     Object.assign(L[i], x);
     set({ legs: L });
   };
-  async function make(ear) {
-    setBusy(true);
-    const legs = d.legs.map(l => ({ place: l.iso, city: l.city || '', from: l.from, to: l.to })),
-      who = d.who.trim();
-    try {
-      const r = await create({
-        kind: 'life',
-        for: who,
-        text: `A life in songs${who ? ' for ' + who : ''}. Born ${born}. ${d.legs.map(l => `${l.city ? l.city + ', ' : ''}${place(l.iso)} from ${l.from} to ${l.to}`).join('; ')}.`,
-        given: { born, legs, length: d.n, mix: 'both', ...(who ? { for: who } : {}), ...(ear ? { ear } : {}) },
-      });
-      forgetEar();
-      go('/p/' + r.id, { replace: true });
-    } catch (e) {
-      toast(e.message);
-      setBusy(false);
-    }
-  }
-  if (step === 'ear' && d.legs.length)
-    return (
-      <Ear
-        life={{
-          who: d.who,
-          born,
-          legs: d.legs.map(l => ({ place: l.iso, city: l.city || '', from: l.from, to: l.to })),
-        }}
-        done={make}
-        busy={busy}
-      />
-    );
   return (
-    <main class="page narrow">
-      <Top backTo="/playlists" />
-      <h1 class="big">A life in songs</h1>
-      <p class="lead" style="margin:6px 0 18px">
-        Where they lived, and when. The list follows it in order.
-      </p>
+    <>
       <div class="group">
-        <label class="li">
-          <span class="t">Whose life</span>
-          <input
-            class="inl grow"
-            placeholder="Mine"
-            value={d.who}
-            maxLength={60}
-            onInput={e => set({ who: e.currentTarget.value })}
-          />
-        </label>
+        {children}
         <button
           class="li"
           onClick={() =>
@@ -98,11 +52,9 @@ export function Life({ step }) {
                 from={1915}
                 to={2020}
                 on={y => {
-                  const k = y - born,
-                    L = d.legs.map(l => ({ ...l }));
+                  const L = d.legs.map(l => ({ ...l }));
                   if (L.length && L[0].from === born) L[0].from = Math.min(y, L[0].to);
                   set({ born: y, legs: L });
-                  void k;
                 }}
                 close={close}
               />
@@ -146,7 +98,10 @@ export function Life({ step }) {
             </button>
           </div>
         ))}
-        <button class="li" onClick={() => openSheet(({ close }) => <PlaceSheet on={add} close={close} />)}>
+        <button
+          class="li"
+          onClick={() => openSheet(({ close }) => <PlaceSheet on={add} near={d.legs.map(l => l.iso)} close={close} />)}
+        >
           <span class="ico" style={{ '--tint': '#f59a1b' }}>
             <Icon n="plus" />
           </span>
@@ -155,6 +110,55 @@ export function Life({ step }) {
           </span>
         </button>
       </div>
+    </>
+  );
+}
+export function Life({ step }) {
+  const d = draft.value,
+    set = x => {
+      draft.value = { ...draft.value, ...x };
+    },
+    born = bornOf(d),
+    [busy, setBusy] = useState(false);
+  async function make(ear) {
+    setBusy(true);
+    const legs = legsOf(d),
+      who = d.who.trim();
+    try {
+      const r = await create({
+        kind: 'life',
+        for: who,
+        text: `A life in songs${who ? ' for ' + who : ''}. Born ${born}. ${d.legs.map(l => `${l.city ? l.city + ', ' : ''}${place(l.iso)} from ${l.from} to ${l.to}`).join('; ')}.`,
+        given: { born, legs, length: d.n, mix: 'both', ...(who ? { for: who } : {}), ...(ear ? { ear } : {}) },
+      });
+      forgetEar();
+      go('/p/' + r.id, { replace: true });
+    } catch (e) {
+      toast(e.message);
+      setBusy(false);
+    }
+  }
+  if (step === 'ear' && d.legs.length)
+    return <Ear life={{ who: d.who, born, legs: legsOf(d) }} done={make} busy={busy} />;
+  return (
+    <main class="page narrow">
+      <Top backTo="/playlists" />
+      <h1 class="big">A life in songs</h1>
+      <p class="lead" style="margin:6px 0 18px">
+        Where they lived, and when. The list follows it in order.
+      </p>
+      <Lived d={d} set={set}>
+        <label class="li">
+          <span class="t">Whose life</span>
+          <input
+            class="inl grow"
+            placeholder="Mine"
+            value={d.who}
+            maxLength={60}
+            onInput={e => set({ who: e.currentTarget.value })}
+          />
+        </label>
+      </Lived>
       <div class="gh">Length</div>
       <Seg
         label="Length"
@@ -341,7 +345,7 @@ function SpanSheet({ leg, born, on, close }) {
   );
 }
 /* Any city on the map, by any name it has had; a town that is not on the map keeps its name and takes the country's songs. */
-export function PlaceSheet({ on, close }) {
+export function PlaceSheet({ on, near: was = [], close }) {
   const [q, set] = useState(''),
     f = fold(q),
     c = core.value,
@@ -361,7 +365,7 @@ export function PlaceSheet({ on, close }) {
       }
       return [...A, ...B].slice(0, 30);
     }, [f, towns]),
-    last = draft.value.legs.map(l => l.iso),
+    last = [...was],
     near =
       !L.length && f && towns
         ? [

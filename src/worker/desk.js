@@ -135,7 +135,27 @@ export class Desk extends DurableObject {
       L.forEach(x => not.add(x.s.id));
       if (L.length > 2) stages.push({ ...c, songs: out(L) });
     }
+    if (b.among?.length) await this.mixIn(b, stages, not, o);
     return { stages };
+  }
+  /* A playlist by several people (shared/both.js): into every stage go up to two songs that the others said yes to, if they were known there too,
+     so that what two have in common can come to light. They stand anywhere among the rest. */
+  async mixIn(b, stages, not, o) {
+    const R = await this.shelf.songs(b.among.slice(0, 200).map(x => String(x[0]))),
+      F = R.map((r, i) => r && { s: r.song, t: r.t, y: +b.among[i][1] || r.song.year }).filter(
+        x => x && !not.has(x.s.id),
+      );
+    for (const c of stages) {
+      const here = new Set((await this.shelf.kitchen.widePool(c, o, 12)).map(x => x.s.id)),
+        far = x => Math.max(0, c.from - x.y),
+        L = F.filter(
+          x => !not.has(x.s.id) && x.y <= c.to && (x.s.year || 0) <= c.to && (here.has(x.s.id) || x.s.pop >= 78),
+        ).sort((u, v) => far(u) - far(v) || here.has(v.s.id) - here.has(u.s.id) || v.s.pop - u.s.pop);
+      for (const x of L.slice(0, 2)) {
+        not.add(x.s.id);
+        c.songs.splice(Math.floor(Math.random() * (c.songs.length + 1)), 0, { s: row(x).s, y: Math.max(x.y, c.from) });
+      }
+    }
   }
   async titled(words) {
     await this.shelf.core();

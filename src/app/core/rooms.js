@@ -4,7 +4,7 @@
 import { signal } from '@preact/signals';
 import { song } from '../../shared/model.js';
 import { keep } from './data.js';
-import { remember, rooms, toast } from './store.js';
+import { get, remember, rooms, toast } from './store.js';
 import { user, sb } from './account.js';
 import { track } from './track.js';
 import { hosting } from './host.js';
@@ -152,6 +152,9 @@ export async function create(req) {
 /* A playlist as it stands, once; and the same made again from what somebody said by ear: {yes, no}, each [[song, year]]. */
 export const readRoom = id => api('/' + id);
 export const byEar = (id, ear) => api(`/${id}/ear`, 'POST', ear);
+/* One that several people make (views/both.jsx): the songs somebody is asked about, and what they said of them. */
+export const roundOf = (id, b) => api(`/${id}/round`, 'POST', b);
+export const takePart = (id, b) => api(`/${id}/enter`, 'POST', b);
 export class Live {
   constructor(id) {
     this.id = id;
@@ -236,10 +239,12 @@ export class Live {
       this.ws?.close();
     } catch (e) {}
   }
+  /* In a list that several people made, a yes or no says whose it is. */
   mark(id, m) {
     const d = this.doc.value,
-      o = d.marks[id] || {},
-      n = { ...o, ...m },
+      o = d.marks[id] || {};
+    if (d.with) m = { ...m, by: get('name', '') };
+    const n = { ...o, ...m },
       M = { ...d.marks };
     if (!n.v && !n.note) delete M[id];
     else M[id] = n;
@@ -278,6 +283,11 @@ export class Live {
   }
   edit(e) {
     return api(`/${this.id}/edit`, 'POST', e).catch(x => toast(x.message));
+  }
+  /* Everybody is in: the list is made of what they said. */
+  together() {
+    track('both', { n: this.doc.value.with.length, same: this.doc.value.same });
+    return api(`/${this.id}/together`, 'POST', {}).catch(x => toast(x.message));
   }
   /* The site's own host writes what is said between the songs, or, with `off`, nobody does. */
   host(off = false) {

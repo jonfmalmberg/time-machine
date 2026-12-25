@@ -2,6 +2,14 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-25, afternoon (together)
+
+At 11:14 he asked what we think of accounts of our own at the streaming services, with ready playlists that open with one touch. Yes for lists that are the same for everybody, no for personal ones; it is roadmap 8.7 and waits for a channel that belongs to the project.
+
+**Built, 10:40 to 11:40**
+- "Make one together" (D196): each says on their own phone which songs were theirs, and one list is made of that, without the model. The one thing from his message of the morning that had no page.
+- The first page of Playlists has six doors. Whoever has made a list sees them small on a phone, so that the lists stand at the top; pasting a playlist moved there from the foot of "Ask for one".
+
 ## 2026-12-25, noon (Apple Music, prepared)
 
 **Built, 09:47 to 10:15**

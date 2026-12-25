@@ -327,6 +327,8 @@ def put(S, l, cc, H, gone, line, of):
                 if c['artist'] in S.named.get(S.name(t[3]), ()):
                     S.votes[t[2]][c['artist']] += 1
             continue
+        if t[0] <= 0:  # a file somebody uploaded, with whatever title they gave it
+            continue
         named = S.said.get(t[6], ('', ()))[0]
         if not named and not script(t[1]) and S.asian(t, cc):
             continue
@@ -476,7 +478,8 @@ def fetch():
 def add(S, W, gone, line, makers, write, fits=None, land=None, label='lists'):
     """Adds the songs that are not here, with everybody on them as MusicBrainz or Deezer names them. The year is the first that MusicBrainz
     has; where it knows none, that in the recording's code, which is the year the recording was entered under it, but only if the singer is
-    of our time: a recording from 1965 got its code when it was put on sale again. Others have no year, and step 28 looks for it.
+    of our time: a recording from 1965 got its code when it was put on sale again. A year long after the death of somebody on it is that of a
+    reissue. Others have no year, and step 28 looks for it.
     fits(artist, of) says whether our artist of that name may be meant in lists of a country or genre, and land(name, number, of) where a
     new one is from."""
     T = json.load(open(os.path.join(CACHE, 'deezer_tracks.json'), encoding='utf-8'))
@@ -508,8 +511,9 @@ def add(S, W, gone, line, makers, write, fits=None, land=None, label='lists'):
             C.insert(0, (t[2], '', t[3], ''))
         m = FEAT.search(t[1])
         for n in PEOPLE.split(m[1]) if m and len(C) == 1 else ():
+            n = re.sub(r'\s*[(\[][^)\]]*$', '', n).strip()  # "feat. Amsterdam Klezmer Band (Single Edit"
             if len(n) > 1:
-                C.append((0, '', n.strip(), ''))
+                C.append((0, '', n, ''))
         return C
 
     fits = fits or (lambda a, cc: near(S.arts[a].get('country') or cc, cc))
@@ -517,10 +521,14 @@ def add(S, W, gone, line, makers, write, fits=None, land=None, label='lists'):
     asked = [(q, cc, people(q)[:6]) for q, cc in W]
     Y1, WHO = known([(C[0][2], key(line[q][2])) for q, _, C in asked])
     B, ids = {}, {m for m, _ in WHO.values()} | {p[1] for _, _, C in asked for p in C if p[1]}
+    ids |= {a['mb'] for a in S.arts.values() if a.get('mb')}
+    over = {}  # when they died or parted
     for l in open(os.path.join(CACHE, 'mb_artist_country.tsv'), encoding='utf-8'):
         r = (l.rstrip('\n').split('\t') + [''] * 4)[:8]
         if r[1] in ids:
             B[r[1]] = (int(r[4]) if r[4].isdigit() else 0, r[6] == '1')
+            if r[5].isdigit():
+                over[r[1]] = int(r[5])
     n = collections.Counter()
 
     def person(p, cc, lead):
@@ -578,6 +586,10 @@ def add(S, W, gone, line, makers, write, fits=None, land=None, label='lists'):
             n['here after all'] += 1
             continue
         y, by = Y1.get((norm(C[0][2]), key(line[q][2])), 0), 'musicbrainz'
+        ends = [over[m] for a in A if (m := S.arts[a].get('mb')) in over]
+        if y and ends and y > min(ends) + 15:  # it knows only a reissue: Frans Halsema died in 1984
+            y = 0
+            n['only a late reissue'] += 1
         if not y and CODE.match(t[6]):
             code = year_in(t[6])
             a = S.arts[A[0]]
@@ -624,7 +636,7 @@ def add(S, W, gone, line, makers, write, fits=None, land=None, label='lists'):
 def years(S, write):
     """Years that the codes of the recordings show to be wrong, or that were not known. Some companies number their codes as they like, so a
     company's codes count only if they rarely name a year before the first MusicBrainz has, and one of two or three years earlier is no
-    proof: many a recording waited that long for its release."""
+    proof: many a recording waited that long for its release. A code from after somebody's death was given to an old recording."""
     many, early = collections.Counter(), collections.Counter()
     year = lambda k: (S.songs[k].get('released') or {}).get('year') or 0
     for k, C in S.codes.items():
@@ -646,7 +658,7 @@ def years(S, write):
         few = sorted({(year_in(c), c[:5]) for c in C if many[c[:5]] < 5})
         if len({p for _, p in few}) > 1:  # two companies that hardly occur, and agree that it is as old as this
             good = sorted([*good, few[1][0]])
-        good = [z for z in good if z >= least and z >= 1925]
+        good = [z for z in good if least <= z <= (a.get('ended') or NOW) + 3 and z >= 1925]
         if not good:
             continue
         z = good[0]

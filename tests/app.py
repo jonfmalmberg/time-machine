@@ -985,6 +985,71 @@ with sync_playwright() as pw:
     )
     ok('no errors in the round by ear', not q.errs, q.errs)
     q.context.close()
+
+    # ---- a playlist made by two, each on a phone of their own ----
+    def says(who, town, hearts):
+        who.locator('.group input.inl').fill(hearts[0])
+        who.locator('button', has_text='Add the first place').click()
+        who.locator('.sheet input').fill(town)
+        who.locator('.sheet .li', has_text=town).first.click()
+        who.wait_for_selector('.lline')
+        who.locator('.btn.prime.wide').click()
+        who.wait_for_selector('.ears .jr')
+        for _ in range(who.locator('.ear-at i').count()):
+            for i in hearts[1]:
+                who.locator('.ears .jr').nth(i).locator('.v.yes').click()
+            who.locator('.ear-foot .btn').click()
+            who.wait_for_timeout(350)
+        who.wait_for_url('**/p/*')
+
+    j, a = device('phone'), device('phone', 'dark', 360)
+    j.goto(B + '/playlists')
+    j.locator('.choice', has_text='Make one together').click()
+    j.wait_for_selector('.group input.inl')
+    ok('without a name and a place there is no next step', j.locator('.btn.prime.wide').is_disabled())
+    says(j, 'Vancouver', ('Jon', (0, 3)))
+    j.wait_for_selector('.face.add')
+    ok(
+        'who starts it sees that they are in, and sends the link',
+        'Jon' in j.locator('.group').inner_text() and 'Send the link' in j.locator('.btn.prime').inner_text(),
+        j.locator('main').inner_text(),
+    )
+    a.goto(j.url)
+    a.wait_for_url('**/both/*')
+    a.wait_for_selector('h1.big')
+    ok('the other is asked by name', a.locator('h1').inner_text().startswith('Jon wants'), a.locator('h1').inner_text())
+    says(a, 'Santiago', ('Ana', (0, 1, 2, 3, 4, 5, 6, 7)))
+    a.wait_for_selector('.btn.prime')
+    j.wait_for_function("document.querySelector('.group').innerText.includes('Ana')", timeout=9000)
+    ok('the first one sees them come in', 'Make the playlist' in j.locator('.btn.prime').inner_text())
+    a.locator('.btn.prime', has_text='Make the playlist').click()
+    for g in (a, j):
+        g.wait_for_selector('.jr', timeout=30000)
+        g.wait_for_timeout(500)
+    ok(
+        'both have the list, by their names',
+        j.locator('h1').inner_text() == a.locator('h1').inner_text() == 'Jon and Ana'
+        and j.locator('.jr').count() == a.locator('.jr').count() > 20,
+        (j.locator('h1').inner_text(), a.locator('h1').inner_text(), a.locator('.jr').count()),
+    )
+    t = a.locator('main').inner_text()
+    ok('a line says whose a song was', 'Jon: Vancouver' in t and 'Ana: Santiago' in t, t[:500])
+    a.locator('.jr .v.no').nth(6).click()
+    j.wait_for_selector('.jr .v.no.on', timeout=9000)
+    t = j.locator('.jr:has(.v.no.on)').inner_text()
+    ok('what one says of it the other sees, and whose it is', 'Ana' in t.split('\n')[-1] or '\nAna' in t, t)
+    a.goto(B + '/playlists')
+    a.wait_for_selector('.tile')
+    ok(
+        'it is kept with their playlists, under small doors',
+        'Jon and Ana' in a.locator('.tile').first.inner_text()
+        and a.locator('.choice').first.bounding_box()['height'] < 90
+        and a.evaluate('document.documentElement.scrollWidth <= innerWidth'),
+        a.locator('.tile').first.inner_text(),
+    )
+    ok('no errors while two make a list', not j.errs + a.errs, j.errs + a.errs)
+    j.context.close()
+    a.context.close()
     # ---- an artist in their time and place ----
     q = device('phone', 'light', 360)
 

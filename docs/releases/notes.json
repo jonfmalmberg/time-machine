@@ -1,6 +1,28 @@
 {
  "rounds": [
   {
+   "id": "2026-12-25g",
+   "date": "2026-12-25",
+   "title": "Together",
+   "note": "",
+   "items": [
+    {
+     "id": "both",
+     "asked": "Building a custom playlist for yourself or together.",
+     "did": "Make one together: each of you says on your own phone which songs were yours, and some of the other's are among them, unmarked. One list is made of that. It begins with what you have in common, then your years run side by side with a line that says whose a song was, and at the end are a few that nobody named and that go with something of both. For two people or up to eight.",
+     "test": "Make one with your brother or your mother. Is what you have in common a surprise? Do the last five suit both of you?",
+     "href": "/both"
+    },
+    {
+     "id": "doors",
+     "asked": "",
+     "did": "The ways to begin a list are six small doors at the top of Playlists, once you have made one. Your own lists stand right below them. Pasting a playlist from another service is one of the six; it was at the foot of another page.",
+     "test": "Open Playlists on your phone. Do you find everything, and faster?",
+     "href": "/playlists"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25f",
    "date": "2026-12-25",
    "title": "The people",

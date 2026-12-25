@@ -130,21 +130,23 @@ def count(only=()):
     return S, style, have, makers, gone, line
 
 
-def homes():
-    """{an artist's number at Deezer: the country in whose lists he stands most}, for those no catalogue knows."""
+def homes(S):
+    """{an artist's number at Deezer: the country in whose lists he stands most}, for those no catalogue knows. Only lists that are about a
+    country's music count: "Maldives" is also what people call the songs for their holiday. Who stands in the lists of several countries
+    alike is from none that we could name."""
     by, many = collections.defaultdict(lambda: collections.defaultdict(set)), {}
     for f in sorted(os.listdir(L.AT)):
         if f.endswith('.json'):
-            F = json.load(open(os.path.join(L.AT, f), encoding='utf-8'))
+            F = L.told(f[:2], S)
             many[f[:2]] = max(20, len({l['u'] for l in F}))
             for l in F:
                 for t in l['t']:
                     by[t[2]][f[:2]].add(l['u'])
     out = {}
     for n, C in by.items():
-        c = max(C, key=lambda c: (len(C[c]) / many[c], c))
-        if len(C[c]) > 1:
-            out[n] = c
+        T = sorted(((len(C[c]) / many[c], c) for c in C if len(C[c]) > 1), reverse=True)
+        if T and (len(T) == 1 or T[0][0] >= 1.5 * T[1][0]):
+            out[n] = T[0][1]
     return out
 
 
@@ -180,7 +182,7 @@ if __name__ == '__main__':
     if 'who' in sys.argv:
         L.who(W, line, S)
     elif 'add' in sys.argv:
-        beside, his, home = kin(), collections.defaultdict(set), homes()
+        beside, his, home = kin(), collections.defaultdict(set), homes(S)
         for k, s in S.songs.items():
             for c in s['credits']:
                 his[c['artist']] |= style.get(k) or set()

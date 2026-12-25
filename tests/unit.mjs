@@ -1468,4 +1468,74 @@ await test('a message to a phone is sealed as the standard asks, signed by the s
     assert.ok(!KNOWN.test(x), x);
 });
 
+await test('a playlist by two: what they share, their years side by side, and what goes with both', async () => {
+  const { both, sections, shared, turns } = await import('../src/shared/both.js'),
+    E = await import('../src/shared/ear.js'),
+    asked = new Set();
+  const person = async (name, born, legs, likes) => {
+    const o = K.plan({ kind: 'life', born, legs, length: 40, taste: 'known' }),
+      Q = [];
+    for (const c of E.stages(K, o))
+      for (const x of E.ask(K, await K.widePool(c, o, 12), E.EACH, { not: new Set(Q.map(x => x.s.id)) })) Q.push(x);
+    const yes = Q.filter((x, i) => likes(x.s, i)).map(({ s, y }) => ({ s, y })),
+      no = Q.filter((x, i) => !likes(x.s, i) && i % 5 === 0).map(({ s, y }) => ({ s, y }));
+    for (const x of [...yes, ...no]) asked.add(x.s.id);
+    const ear = L => L.map(x => ({ ...x.s, y: x.y }));
+    o.ear = { yes: ear(yes), no: ear(no) };
+    return { name, born, legs: o.legs, o, yes, no };
+  };
+  const A = await person(
+      'Ana',
+      1993,
+      [
+        { place: 'CL', city: 'Santiago', from: 1993, to: 2016 },
+        { place: 'SE', city: 'Stockholm', from: 2016, to: 2026 },
+      ],
+      (s, i) => i % 3 < 1,
+    ),
+    J = await person('Jon', 1995, [{ place: 'CA', city: 'Vancouver', from: 1995, to: 2026 }], (s, i) => i % 3 === 1),
+    same = J.yes[0];
+  A.yes = [...A.yes.filter(x => x.s.id !== same.s.id), { s: same.s, y: same.y }];
+  assert.deepEqual(
+    shared([A, J]).same.map(x => x.s.id),
+    [...new Set(A.yes.map(x => x.s.id))].filter(i => J.yes.some(x => x.s.id === i)),
+  );
+  const r = await both(K, [A, J]),
+    ids = r.songs.map(x => x.s.id),
+    at = new Map(r.songs.map(x => [x.s.id, x]));
+  assert.equal(r.title, 'Ana and Jon');
+  assert.equal(new Set(ids).size, ids.length);
+  assert.ok(ids.length >= 26 && ids.length <= 36, String(ids.length));
+  assert.equal(r.chapters[0].title, 'In common');
+  assert.ok(at.get(same.s.id).kept && /Ana: .*Jon: |Jon: .*Ana: /.test(at.get(same.s.id).note));
+  const of = n => r.songs.filter(x => x.note.startsWith(n + ': ') && !x.kept).length;
+  assert.ok(Math.abs(of('Ana') - of('Jon')) <= 3, `${of('Ana')} and ${of('Jon')}`);
+  assert.ok(![...A.no, ...J.no].some(x => ids.includes(x.s.id) && !r.songs.find(z => z.s.id === x.s.id).kept));
+  const end = r.songs.filter(x => x.ch === r.chapters.at(-1).id);
+  assert.equal(r.chapters.at(-1).title, 'Nobody named these');
+  assert.ok(
+    end.length > 2 && end.every(x => !asked.has(x.s.id) && /Ana's .* and Jon's /.test(x.note)),
+    end.map(x => x.note).join(),
+  );
+  assert.ok(new Set(end.map(x => x.note)).size === end.length, 'each hangs on other songs');
+  for (const c of r.chapters.slice(1, -1)) {
+    const Y = r.songs.filter(x => x.ch === c.id).map(x => x.y);
+    assert.ok(Math.min(...Y) === +c.title.slice(0, 4) && Math.max(...Y) === +c.title.slice(-4), c.title + ' ' + Y);
+  }
+  assert.ok(
+    r.chapters.some(c => /Ana in Stockholm, Jon in Vancouver/.test(c.feel)),
+    r.chapters.map(c => c.feel).join(' | '),
+  );
+  /* a cut lies where somebody moved, and nobody has three in a row while the other has one from that time */
+  const p = { legs: [{ from: 1980 }, { from: 1991 }] },
+    q = { legs: [{ from: 1980 }] },
+    S = [1981, 1982, 1984, 1986, 1990, 1991, 1992, 1994, 1996, 1997].map((y, i) => ({ y, p: i % 2 ? p : q }));
+  assert.deepEqual(
+    sections(S, [p, q]).map(L => L[0].y),
+    [1981, 1991],
+  );
+  const t = turns([p, p, p, q].map((p, i) => ({ p, y: 1990 + i })));
+  assert.ok(t[2].p === q);
+});
+
 console.log(n + ' unit checks passed');

@@ -298,6 +298,96 @@ ok('it keeps its name, and says why', d['title'] == 'Mine to name' and 'By ear' 
 ok('what was said is told in short', [x[:2] for x in d['brief']['ear']['yes']] == yes, d['brief'].get('ear'))
 t = tool('read_playlist', playlist=f'{P}#{KEYS[P]}')[0]
 ok('and to an agent in words', 'Theirs, with the year they heard it' in t and 'KEPT' in t, t[:600])
+# ---- a playlist that two people make, each on a device of their own ----
+JON = {
+    'me': 'jon-secret-1',
+    'name': 'Jon',
+    'born': 1995,
+    'legs': [{'place': 'CA', 'city': 'Vancouver', 'from': 1995, 'to': 2026}],
+}
+ANA = {
+    'me': 'ana-secret-1',
+    'name': 'Ana',
+    'born': 1993,
+    'legs': [{'place': 'CL', 'city': 'Santiago', 'from': 1993, 'to': 2026}],
+}
+NOBODY = {'X-Key': ''}  # whoever only has the link
+s, r, _ = call('/api/ear', {k: JON[k] for k in ('born', 'legs')})
+Q = [x for c in r['stages'] for x in c['songs']]
+mine = {'yes': [[x['s'][0], x['y']] for x in Q[::3]], 'no': [[x['s'][0], x['y']] for x in Q[1::6]]}
+s, r, _ = call('/api/rooms', {'kind': 'both', **JON, 'ear': mine})
+P, seen = r['id'], json.dumps(r['doc'])
+ok(
+    'one of them starts a list',
+    s == 200 and r['doc']['state'] == 'gather' and r['doc']['with'] == [{'name': 'Jon', 'n': len(mine['yes'])}],
+    r,
+)
+ok(
+    'and says neither which songs nor when they were born',
+    '1995' not in seen and JON['me'] not in seen and Q[0]['s'][0] not in seen,
+    seen,
+)
+s, r, _ = call('/api/rooms', {'kind': 'both', 'name': 'Jon'})
+ok('nobody starts one without a place', s == 400 and 'lived' in r['error'], r)
+s, d, _ = call('/api/rooms/' + P, h=NOBODY)
+ok('whoever has the link may take part', s == 200 and d['may'] == 2 and d['state'] == 'gather', (s, d))
+call(f'/api/rooms/{P}/together', {})
+ok('one alone gets no list', call('/api/rooms/' + P)[1]['state'] == 'gather')
+call(f'/api/rooms/{P}/edit', {'add': [{'song': 'ABBA - Waterloo'}]})
+ok('and nothing is put into it before', not call('/api/rooms/' + P)[1]['songs'])
+t = tool('read_playlist', playlist=f'{P}#{KEYS[P]}')[0]
+ok('an agent is told to wait', 'making this one together' in t and '1995' not in t, t)
+s, r, _ = call(f'/api/rooms/{P}/round', {k: ANA[k] for k in ('me', 'born', 'legs')}, h=NOBODY)
+R = [x for c in r['stages'] for x in c['songs']]
+theirs = {i for i, _ in mine['yes']}
+ok(
+    "the other is asked about some of the first one's songs, unmarked",
+    2 <= sum(x['s'][0] in theirs for x in R) <= 2 * len(r['stages']) and all(set(x) == {'s', 'y'} for x in R),
+    [x['s'][1] for x in R if x['s'][0] in theirs],
+)
+ok('in years in which the songs were there', all((x['s'][4] or 0) <= x['y'] for x in R if x['s'][0] in theirs))
+also = [x for x in R if x['s'][0] in theirs][:2]
+hers = {'yes': [[x['s'][0], x['y']] for x in [*also, *[x for x in R if x['s'][0] not in theirs][::3]]], 'no': []}
+call(f'/api/rooms/{P}/enter', {**ANA, 'ear': hers}, h=NOBODY)
+call(f'/api/rooms/{P}/enter', {**ANA, 'name': 'Anna', 'ear': hers}, h=NOBODY)
+s, d, _ = call('/api/rooms/' + P)
+ok('whoever goes through theirs again is in once', [p['name'] for p in d['with']] == ['Jon', 'Anna'], d['with'])
+ok('and all see how much they have in common', d['same'] == len(also), (d['same'], len(also)))
+call(f'/api/rooms/{P}/together', {}, h=NOBODY)
+for _ in range(60):
+    s, d, _ = call('/api/rooms/' + P)
+    if d['state'] == 'ready':
+        break
+    time.sleep(0.5)
+at, seen = {x['id']: x for x in d['songs']}, json.dumps(d)
+ok(
+    'the list is made',
+    d['state'] == 'ready' and d['title'] == 'Jon and Anna' and 24 <= len(at) <= 38,
+    (d['state'], d['title'], len(at)),
+)
+ok(
+    'it begins with what both chose, and that is kept',
+    d['chapters'][0]['title'] == 'In common' and all(d['marks'].get(x['s'][0], {}).get('v') == 1 for x in also),
+    d['marks'],
+)
+ok(
+    'a line says whose a song was',
+    sum('Jon: Vancouver' in x['note'] for x in at.values()) > 5
+    and sum('Anna: Santiago' in x['note'] for x in at.values()) > 5,
+)
+ok('it cost nothing of the allowance', not d.get('cost'), d.get('cost'))
+ok('when they were born is not kept', 'secret-1' not in seen and not re.search(r'"(born|two)"', seen), seen[:400])
+s, r, _ = call('/api/rooms/' + P, h=NOBODY)
+ok(
+    'the others read what was said, and may work on it',
+    r['may'] == 2 and 'both of you' in r['log'][-1]['text'],
+    r['log'],
+)
+X = next(i for i in at if i not in d['marks'])
+call(f'/api/rooms/{P}/mark', {'id': X, 'v': -1, 'by': 'Anna'}, h=NOBODY)
+ok('a no says whose it is', call('/api/rooms/' + P)[1]['marks'][X].get('by') == 'Anna')
+call(f'/api/rooms/{P}/enter', {**ANA, 'me': 'too-late-now', 'name': 'Zoe', 'ear': hers}, h=NOBODY)
+ok('nobody comes in afterwards', 'Zoe' not in json.dumps(call('/api/rooms/' + P)[1]))
 call(f'/api/rooms/{P}', method='DELETE')
 # ---- a list that follows no life, and one put in order by hand ----
 s, r, _ = call('/api/rooms', {'text': 'A rainy Sunday morning with coffee', 'by': 'test', 'given': {'length': 14}})

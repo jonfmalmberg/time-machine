@@ -8,7 +8,7 @@ import * as P from '../core/player.js';
 import { keep, lib, library, place, tick } from '../core/data.js';
 import { played, years } from '../core/past.js';
 import { byEar, readRoom } from '../core/rooms.js';
-import { go } from '../core/router.js';
+import { at, go } from '../core/router.js';
 import { saved, toast } from '../core/store.js';
 import { track } from '../core/track.js';
 import { song } from '../../shared/model.js';
@@ -24,8 +24,8 @@ const post = async body => {
 };
 const asked = L => L.map(x => ({ id: x.s[0], y: x.y, s: keep(song(x.s)) }));
 /* The stages as the site knows them. Where the listener's own history has enough songs, those stand there instead. */
-async function begin(life) {
-  const { stages } = await post({ born: life.born, legs: life.legs }),
+async function begin(life, ask = post) {
+  const { stages } = await ask({ born: life.born, legs: life.legs }),
     S = stages.map(c => ({ ...c, songs: asked(c.songs) }));
   if (life.who.trim() || !years.value.length) return S;
   await library(true);
@@ -43,8 +43,9 @@ async function begin(life) {
   }
   return S;
 }
-/* `life`: {who, born, legs: [{place, city, from, to}]}; `done(ear)` makes the playlist from {yes, no}, each [[song, year]]. */
-export function Ear({ life, done, busy, from = '/life' }) {
+/* `life`: {who, born, legs: [{place, city, from, to}]}; `done(ear)` makes the playlist from {yes, no}, each [[song, year]]. In a list that
+   several people make `ask` brings the stages, and `end` is what the last button says. */
+export function Ear({ life, done, busy, from = '/life', ask, end }) {
   const of = JSON.stringify([life.born, life.legs]),
     [S, setS] = useState(null), // the stages, each with its songs
     [wait, setWait] = useState(false),
@@ -55,7 +56,7 @@ export function Ear({ life, done, busy, from = '/life' }) {
     whose = who ? (who.length > 14 ? 'theirs' : `${who}'s`) : 'yours'; // "my grandmother Rosa" is said once
   useEffect(() => {
     let on = true;
-    begin(life)
+    begin(life, ask || undefined)
       .then(L => on && setS(L))
       .catch(e => on && (toast(e.message), setS([])));
     return () => {
@@ -115,9 +116,9 @@ export function Ear({ life, done, busy, from = '/life' }) {
   return (
     <main class="page narrow ear" ref={top}>
       <Top onBack={() => (i ? step(i - 1) : go(from, { replace: true }))}>
-        {!last && (
+        {!last && (count > 0 || !end) && (
           <button class="btn small" disabled={busy} onClick={finish}>
-            {count ? 'Make it now' : 'Skip this'}
+            {end || (count ? 'Make it now' : 'Skip this')}
           </button>
         )}
       </Top>
@@ -136,7 +137,7 @@ export function Ear({ life, done, busy, from = '/life' }) {
       </p>
       <div class="group ears">
         {rows.map((x, k) => (
-          <Row key={x.id} s={x.s} n={x.n} v={says(x)} play={() => P.play(L, k, CTX)} mark={v => mark(x, v)} />
+          <Row key={x.id} s={x.s} n={x.n} v={says(x)} play={() => P.play(L, k, ctx())} mark={v => mark(x, v)} />
         ))}
       </div>
       {mine.length > 0 && (
@@ -152,14 +153,14 @@ export function Ear({ life, done, busy, from = '/life' }) {
       </p>
       <div class="ear-foot">
         <button class="btn prime wide" disabled={busy} onClick={() => (last ? finish() : step(i + 1))}>
-          {busy ? <Spin /> : last && <Icon n="sparkles" />}
-          {last ? 'Make the playlist' : `Next: ${S[i + 1].city || place(S[i + 1].place)}, ${S[i + 1].from}`}
+          {busy ? <Spin /> : last && !end && <Icon n="sparkles" />}
+          {last ? end || 'Make the playlist' : `Next: ${S[i + 1].city || place(S[i + 1].place)}, ${S[i + 1].from}`}
         </button>
       </div>
     </main>
   );
 }
-const CTX = { kind: 'ear', title: 'Which were yours?', href: '/life/ear', quick: true };
+const ctx = () => ({ kind: 'ear', title: 'Which were yours?', href: at.value.path, quick: true });
 /* The same for a playlist that was made from a few written words: its agent has read the years and the places out of them, and the list is made
    again in its place. */
 export function EarOf({ id }) {

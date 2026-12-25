@@ -1,6 +1,7 @@
 """How complete the library is in artists, asked of a list nobody of us wrote: singers, players and bands that have an article in twelve
-Wikipedias or more (Wikidata, CC0). Whoever is missing, or has fewer than ten songs, gets the songs people play most at Deezer. It makes up
-for the lists of listeners the earlier steps rest on, which are Western: Farid al-Atrash had six songs and Layal Abboud none.
+Wikipedias or more (Wikidata, CC0). Whoever is missing, or has fewer songs than their fame lets one expect, gets the songs people play most
+at Deezer: twelve for somebody in twelve Wikipedias, twenty in twenty-five, thirty-six in forty. It makes up for the lists of listeners the
+earlier steps rest on, which are Western: Farid al-Atrash had six songs, Cho Yong-pil thirteen, and Layal Abboud none.
 
     python3 31_famous_artists.py ask        who they are, by Wikidata, to wd_artists.json
     python3 31_famous_artists.py            says what it would add; answers of Deezer are kept in asked_famous.json
@@ -17,7 +18,14 @@ from styles import Styles
 WRITE = '--write' in sys.argv
 AT = os.path.join(CACHE, 'asked_famous.json')
 WHO = os.path.join(CACHE, 'wd_artists.json')  # [item, MusicBrainz artist, articles, [Deezer numbers], English name]
-EACH, LEAST = 12, 12
+LEAST = 12
+
+
+def each(articles):
+    """How many songs somebody should have who has an article in so many Wikipedias."""
+    return 36 if articles >= 40 else 20 if articles >= 25 else 12
+
+
 # A piece of the concert hall is known by its composer and comes with step 32, not under the name of whoever conducts it.
 PIECE = re.compile(
     r'\bOp\.? ?(?:posth|\d)|\b(?:BWV|HWV|RV|KV|K\.|Hob|Sz\.|FP|TrV|TRV|WWV|D\.|S\.|WoO|BuxWV|TWV|SV|L\.) ?\d|\bAct(?:e|o)? (?:[IVX]+|\d)|: [IVX]+[a-z]?\. '
@@ -113,16 +121,18 @@ def main():
     for q, M, art, ds, label in X:
         a = next((mine[m] for m in M if m in mine), None)
         ds = list(dict.fromkeys(ds + [d for m in M for d in number.get(m, [])]))
-        if ds and (not a or n[a] < 10):
+        if ds and (not a or n[a] < (each(art) * 5) // 6):
             todo.append((q, M, art, ds, label, a))
     todo.sort(key=lambda x: -x[2])
     print(len(todo), 'to look at', flush=True)
 
     def top(x):
+        long = each(x[2]) > 12
         for d in x[3][:3]:
-            if d not in KEPT:
+            k = d + '+' if long else d
+            if k not in KEPT:
                 try:
-                    KEPT[d] = [
+                    KEPT[k] = [
                         [
                             r['id'],
                             r['title'],
@@ -133,7 +143,7 @@ def main():
                             r['rank'],
                             [c['name'] for c in r.get('contributors', [])],
                         ]
-                        for r in deezer(f'artist/{d}/top', RATE, limit=40) or []
+                        for r in deezer(f'artist/{d}/top', RATE, limit=80 if long else 40) or []
                         if r.get('readable', True) and r.get('preview')
                     ]
                 except OSError:
@@ -153,7 +163,9 @@ def main():
             info[r[1]] = r
     F = []
     for q, M, art, ds, label, a in todo:
-        T = max((KEPT.get(d, []) for d in ds[:3]), key=lambda T: max((t[6] or 0 for t in T), default=0))
+        T = max(
+            (KEPT.get(d + '+') or KEPT.get(d, []) for d in ds[:3]), key=lambda T: max((t[6] or 0 for t in T), default=0)
+        )
         best = max((t[6] or 0 for t in T), default=0)
         if not a and best < (120000 if art >= 40 else 180000 if art >= 25 else 280000):
             continue  # an actor who once sang, a politician with a spoken record
@@ -178,7 +190,7 @@ def main():
                 continue
             seen.add(k)
             L.append((title, k, t))
-            if len(L) + (n[a] if a else 0) >= EACH:
+            if len(L) + (n[a] if a else 0) >= each(art):
                 break
         if L and (a or len(L) >= 3):
             F.append((q, M, art, label, a, names, L))

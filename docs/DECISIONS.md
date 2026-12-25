@@ -1089,3 +1089,13 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **It stays free in every plan.** Apple's rules for apps (App Review Guidelines, 4.5.2) forbid asking money for access to Apple Music, directly or indirectly.
 - **On a Home Screen** a second window knows nothing of the first, so there Apple's page takes the place of ours and gives the listener back with the answer behind the address. Apple's script reads it, and it is taken out of the address at once.
 - **What was tried** is the script Apple served that day (3.2646.0), with a made-up shop and sounds of our own behind it: songs follow each other, a song put in between is played, and two quick taps play the second. That is how it was found that it drops a second order to play within a quarter of a second. The stand-in for the checks (`tests/stand/musickit.js`) does the same now. Signing in, and a song as Apple sends it, need the key.
+
+### D196. One list for several people is made of what each said was theirs
+25 December. "Building a custom playlist for yourself or together", the owner wrote, and only the first was there: others could be let into a finished list, but it was one person's list. Now each of them goes through the round by ear (D192) on a phone of their own, and the list is worked out from their answers (`src/shared/both.js`, `src/app/views/both.jsx`).
+- **Some of the songs one is asked about are those the others said yes to,** up to two in a stage, if they were known there too, and nobody is told which. That is how two people find out what they share without being asked to be polite.
+- **Until the list is made nobody sees more of the others than their name, how many songs they have, and how many were chosen twice.** The link lets somebody take part, not look.
+- **In three parts:** what more than one of them chose, or songs by an artist they share; the years side by side, as many songs from one as from the other, with a line under each that says whose it was, where and when; and five that nobody named, each of which goes with something of everybody's. The third part has to suit the one it suits least.
+- **What one of them turned down is not in it,** even when another chose it, unless both parts agree afterwards: it is a list to hear together.
+- **Without the model.** What was said by ear is better evidence than what a model would guess, the list is there in a second, and it costs nothing of the day's allowance.
+- **When they were born and where they lived is deleted when the list is there.** The places and years of the songs stay, since they are what the list tells, and the page says so before anybody answers.
+- Up to eight. After that the songs of one are lost among the others', and a listening room is the better place.

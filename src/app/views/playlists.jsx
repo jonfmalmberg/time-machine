@@ -65,6 +65,7 @@ import { readList } from '../../shared/paste.js';
 import { SearchField, findPlaces, useSearch } from './search.jsx';
 import { SmartTiles } from './smart.jsx';
 import { EditRoom } from './edit.jsx';
+import { Gather } from './both.jsx';
 import { rowsOf } from '../core/smart.js';
 import { user, signIn } from '../core/account.js';
 
@@ -76,6 +77,7 @@ const STATE = {
   ordering: 'Being changed',
   waiting: 'Sent back',
   asked: 'Waiting to be made',
+  gather: 'Waiting for the others',
 };
 export function Playlists() {
   const L = rooms.value.filter(r => r.title); // one without was opened by its link and never came
@@ -91,7 +93,7 @@ export function Playlists() {
       <h1 class="big" style="margin-bottom:16px">
         Playlists
       </h1>
-      <div class="choices">
+      <div class={'choices' + (L.length ? ' brief' : '')}>
         <a class="choice" href="/new">
           <Icon n="sparkles" />
           <b>Ask for one</b>
@@ -102,16 +104,26 @@ export function Playlists() {
           <b>A life in songs</b>
           <span>The places, the years, and which songs were theirs.</span>
         </a>
-        <a class="choice" href="/connect">
-          <Icon n="bolt" />
-          <b>With your own assistant</b>
-          <span>Let Claude or another one make them.</span>
+        <a class="choice" href="/both">
+          <Icon n="both" />
+          <b>Make one together</b>
+          <span>Each of you says which songs were yours. One list is made of that.</span>
         </a>
         <a class="choice" href="/room/new">
           <Icon n="people" />
           <b>Listen together</b>
           <span>A room with a DJ. Everybody asks and votes.</span>
         </a>
+        <a class="choice" href="/connect">
+          <Icon n="bolt" />
+          <b>Your assistant</b>
+          <span>Let Claude or another one make them.</span>
+        </a>
+        <button class="choice" onClick={() => openSheet(({ close }) => <PasteSheet close={close} />)}>
+          <Icon n="doc" />
+          <b>Paste one</b>
+          <span>From any service. Judge it here, and have it improved.</span>
+        </button>
       </div>
       <Rooms />
       {(rowsOf('loved').length > 0 || rowsOf('lately').length > 0) && (
@@ -347,18 +359,6 @@ export function NewPlaylist() {
         {busy ? <Spin /> : <Icon n="sparkles" />}
         {own ? `Ask ${helper}` : 'Make the playlist'}
       </button>
-      <Sec title="Already have one?">
-        <div class="group">
-          <Li
-            icon="doc"
-            tint="#3f72b5"
-            title="Paste a playlist"
-            sub="From any service. Judge it here, and let the agent improve it"
-            onClick={() => openSheet(({ close }) => <PasteSheet close={close} />)}
-            chev
-          />
-        </div>
-      </Sec>
     </main>
   );
 }
@@ -506,6 +506,7 @@ export function RoomView({ id }) {
         </div>
       </main>
     );
+  if (d.state === 'gather') return <Gather d={d} L={L} />;
   if (d.may === LISTENS) return <Shared d={d} />;
   const addSong = to => openSheet(({ close }) => <AddSheet L={L} to={to} close={close} />),
     flow = () => {
@@ -587,7 +588,7 @@ export function RoomView({ id }) {
             {[
               d.songs.length && `${plural(d.songs.length, 'song')}${d.rev > 1 ? `, version ${d.rev}` : ''}`,
               d.agent === 'guest' && `with ${d.guest || 'your agent'}`,
-              d.may < MADE && 'shared with you',
+              d.with ? 'made together' : d.may < MADE && 'shared with you',
             ]
               .filter(Boolean)
               .join(' · ')}
@@ -1144,6 +1145,7 @@ function JudgeRow({ x, s, m, L, list, i, ctx }) {
     now = P.now.value?.id === s.id,
     on = now && P.playing.value,
     v = m?.v || 0,
+    other = m?.by && m.by !== get('name', '') ? m.by : '', // in a list by several people, one of the others said it
     set = k => {
       lastKept.value = v !== k && k > 0 ? s.id : '';
       L.mark(s.id, { v: v === k ? 0 : k });
@@ -1183,12 +1185,19 @@ function JudgeRow({ x, s, m, L, list, i, ctx }) {
         {m?.note && (
           <span class="nt">
             <Icon n="comment" />
+            {other && other + ': '}
             {m.note}
+          </span>
+        )}
+        {other && v !== 0 && !m.note && (
+          <span class="nt">
+            <Icon n={v < 0 ? 'x' : 'check'} />
+            {other}
           </span>
         )}
         {mute && <span class="wy">No service has sound for this one</span>}
       </button>
-      {(v < 0 || (v > 0 && lastKept.value === s.id)) && !m?.note && (
+      {(v < 0 || (v > 0 && lastKept.value === s.id)) && !m?.note && !other && (
         <button class="sayw" onClick={() => noteSheet(L, x, m)}>
           {v < 0 ? 'Say why' : 'Add a comment'}
         </button>

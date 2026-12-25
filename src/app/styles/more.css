@@ -43,6 +43,44 @@
   font-size: 14px;
   line-height: 1.35;
 }
+button.choice {
+  text-align: left;
+  font: inherit;
+  color: inherit;
+}
+/* Whoever has made one knows what the doors are: on a phone they shrink, and the playlists stand at the top. */
+@media (max-width: 699px) {
+  .choices.brief {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .brief .choice {
+    grid-template-columns: 36px 1fr;
+    column-gap: 11px;
+    min-height: 64px;
+    padding: 10px 12px;
+    border-radius: 20px;
+  }
+  .brief .choice svg {
+    grid-row: 1;
+    width: 36px;
+    height: 36px;
+    padding: 9px;
+    border-radius: 11px;
+  }
+  .brief .choice b {
+    font-size: 15.5px;
+    line-height: 1.2;
+  }
+  .brief .choice span {
+    display: none;
+  }
+}
+@media (min-width: 1100px) {
+  .choices {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 .talk {
   display: grid;
   gap: 8px;

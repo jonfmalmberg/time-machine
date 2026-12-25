@@ -25,6 +25,7 @@ import { You, Stamps, Trips, Settings, About } from './views/you.jsx';
 import { Past } from './views/years.jsx';
 import { Style } from './views/style.jsx';
 import { EarOf } from './views/ear.jsx';
+import { Both } from './views/both.jsx';
 import { SmartView } from './views/smart.jsx';
 import { Friends, JoinView, PageEdit, PersonView, TalkView } from './views/friends.jsx';
 import { Life } from './views/life.jsx';
@@ -69,6 +70,9 @@ const ROUTES = [
   ['/room/:id', p => <PartyView key={p.id} {...p} />, 'Listening room'],
   ['/guess/:on?', p => <Guess {...p} />, 'Guess the music'],
   ['/life/ear/:id', p => <EarOf {...p} />, 'Which songs were yours'],
+  ['/both', () => <Both />, 'Make one together'],
+  ['/both/ear', () => <Both step="ear" />, 'Which songs were yours'],
+  ['/both/:id/:step?', p => <Both key={p.id} {...p} />, 'Make one together'],
   ['/life/:step?', p => <Life {...p} />, 'A life in songs'],
   ['/history', () => <History />, 'How music moved'],
   ['/history/china', () => <History from="china" />, 'Music history, told from China'],

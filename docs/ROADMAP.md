@@ -119,6 +119,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [ ] 8.3 **The notice about January.** You said on 15 December that the accounts database will be paused for good because of plan changes. Both databases answer today. If the notice stands, send what it says: everything but signing in works without them, and the accounts can move.
 - [ ] 8.4 **An address of its own.** A domain costs about 10 US dollars a year and would take your name out of the address people share.
 - [~] 8.5 **Whole songs from Apple in our own player.** It is built and waits for your key from Apple's developer programme, at 99 US dollars a year. Whoever subscribes to Apple Music connects it once in Settings. From then on lists play whole without a video, one song after another, and they go on with the phone locked. Until the site is built with the key nothing of it is to be seen. Apple's own script has been tried with sounds of ours; signing in and a real song could not be tried yet.
+- [ ] 8.7 **Ready lists on YouTube and Apple Music.** Genres, countries and "Loved at home" as playlists under the site's own name: one tap opens them there, and whoever searches there finds the site. About a hundred to begin with. YouTube waits for a channel that belongs to the project, Apple Music for the key of 8.5. Spotify would be an ordinary account, filled by hand, since its rules leave out sites with an agent or a quiz.
 - [x] 8.6 **A free key for YouTube.** Done on 24 December. A job on GitHub asks YouTube which videos still play and looks for songs that have none. It runs every day by itself, because YouTube lets nobody keep its answers for more than 30 days.
 
 ## 9. Together
@@ -180,7 +181,8 @@ What came of the owner's answer to the business plan ([`vision/2026-12-25-people
 - [x] 13.5 **The first round by ear.** For each stage of a life eight songs that everybody there knew and that differ as much as possible. You say which ones were yours and which were not, ask for more like those, and the list grows from them.
 - [x] 13.6 **Artists in their time and place.** Where they came from, when, with whom, which songs were heard where: 57,000 artists. And who they were, a few sentences with their source, for 173 whom everybody has heard of: on one page by place or by time, on the page of each country, and as something to tell after a song in the game.
 - [x] 13.7 **Your style, to share.** What you love, as one picture to send: the country and the decade your music lives in, its covers, years, sounds and flags. Made on the device from hearts, what was played here and the listening history.
-- [ ] 13.8 **An evening that pays for itself.** Joining stays free, and whoever hosts pays a little. Only when people host evenings without being asked.
+- [x] 13.8 **A playlist by two, or by more.** Each says on their own phone which songs were theirs, and some of the other's are among them, unmarked. One list is made of that: what you have in common, your years side by side with a line that says whose a song was, and five nobody named that go with something of both.
+- [ ] 13.9 **An evening that pays for itself.** Joining stays free, and whoever hosts pays a little. Only when people host evenings without being asked.
 
 ## Where the first plan went
 

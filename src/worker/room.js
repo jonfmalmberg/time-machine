@@ -25,6 +25,7 @@ import { newKey } from './ids.js';
 import { script, seal } from '../shared/host.js';
 import { dances, note } from '../shared/cook.js';
 import { carried, fit } from '../shared/flow.js';
+import { MOST, both, names } from '../shared/both.js';
 import { fold, song, NOW, WORDS } from '../shared/model.js';
 const S = (v, n) =>
   String(v ?? '')
@@ -53,6 +54,9 @@ const GUEST = 1, // may listen
     waitReview: FRIEND,
     hand: MAKER,
     ear: MAKER,
+    round: FRIEND,
+    enter: FRIEND,
+    together: FRIEND,
     share: MAKER,
     wipe: MAKER,
   };
@@ -149,6 +153,9 @@ export class Room extends DurableObject {
     if (!this.doc) return { none: true };
     const n = this.level(k);
     if (n < MAY[act]) return { shut: true, sees: n > 0 };
+    /* there is nothing to judge or to change yet while several people say which songs were theirs */
+    if (this.doc.state === 'gather' && !['read', 'round', 'enter', 'together', 'share', 'wipe'].includes(act))
+      return { v: { miss: [], added: 0, doc: this.view(n) } };
     if (act === 'read') await this.fresh();
     const v = act === 'read' ? null : await this[act](...a);
     return { v: v === null || v === this.doc ? this.view(n) : v?.doc ? { ...v, doc: this.view(n) } : v };
@@ -161,7 +168,20 @@ export class Room extends DurableObject {
   }
   /* The playlist as one of them may see it. */
   view(n) {
-    const { key, told, lib, ...d } = this.doc;
+    const { key, told, lib, two, ...d } = this.doc;
+    /* While several people say which songs were theirs, nobody sees more of the others than their name, how many songs they have, and how many
+       of all songs were chosen twice. */
+    if (d.state === 'gather') {
+      const by = new Map();
+      for (const p of two) for (const [id] of p.yes) by.set(id, (by.get(id) || 0) + 1);
+      return {
+        ...d,
+        may: n,
+        kept: true,
+        with: two.map(p => ({ name: p.name, n: p.yes.length })),
+        same: [...by.values()].filter(x => x > 1).length,
+      };
+    }
     if (n === MAKER) {
       /* what was said by ear goes along in short, for another list that begins with it */
       const E = d.brief.ear,
@@ -190,7 +210,8 @@ export class Room extends DurableObject {
       chapters: d.bare ? d.chapters.map(still) : d.chapters,
       songs: d.bare ? S.map(still) : S,
       marks: n === FRIEND ? d.marks : {},
-      log: [],
+      log: d.with && n === FRIEND ? d.log : [], // of one made together everybody reads what was said
+      with: d.with,
       gone: [],
       brief: {},
       may: n,
@@ -270,9 +291,143 @@ export class Room extends DurableObject {
     await this.save();
     return { doc: this.view(MAKER), key: this.doc.key };
   }
+  /* ---- made by several people (shared/both.js) ----
+     The first of them starts it. Whoever has the address takes part: they say when they were born and where they lived, go through the songs of
+     their own years, and are in. When all are, one of them has the list made. It takes nothing from the model's allowance. */
+  person({ me, name, born, legs, ear }) {
+    const of = L =>
+      (Array.isArray(L) ? L : [])
+        .slice(0, 90)
+        .map(x => [S(x?.[0], 12), Math.max(1900, Math.min(NOW, +x?.[1] || 0))])
+        .filter(x => x[0]);
+    return {
+      id: S(me, 24),
+      name: S(name, 24) || 'Somebody',
+      born: +born || 0,
+      legs: (Array.isArray(legs) ? legs : []).slice(0, 12).map(l => ({
+        place: S(l?.place, 2),
+        city: S(l?.city, 60),
+        from: +l?.from || 0,
+        to: +l?.to || 0,
+      })),
+      yes: of(ear?.yes),
+      no: of(ear?.no),
+    };
+  }
+  async gather(id, req) {
+    if (this.doc) return null;
+    const now = Date.now(),
+      p = this.person(req);
+    this.doc = {
+      id,
+      key: newKey(),
+      open: 'edit',
+      lib: DATA,
+      v: 0,
+      title: `A playlist with ${p.name}`,
+      for: '',
+      by: S(req.by, 40),
+      agent: 'house',
+      state: 'gather',
+      made: now,
+      at: now,
+      brief: { text: '', legs: [], genres: [], length: 0 },
+      two: [p],
+      chapters: [],
+      songs: [],
+      marks: {},
+      log: [],
+      rev: 1,
+      gone: [],
+    };
+    await this.save();
+    return { doc: this.view(MAKER), key: this.doc.key };
+  }
+  /* The songs one of them is asked about. Among those of their own years are some that the others said yes to; which ones, nobody is told. */
+  async round({ me, born, legs } = {}) {
+    const d = this.doc;
+    return this.env.DESKS.get(this.env.DESKS.idFromName('desk')).ear({
+      born: +born || 0,
+      legs,
+      among: (d.two || []).filter(p => p.id !== S(me, 24)).flatMap(p => p.yes),
+    });
+  }
+  async enter(req = {}) {
+    const d = this.doc;
+    if (d.state !== 'gather') return d;
+    const p = this.person(req),
+      i = d.two.findIndex(x => x.id === p.id);
+    if (!p.id || !p.legs.length || (i < 0 && d.two.length >= MOST)) return d;
+    if (i < 0) d.two.push(p);
+    else d.two[i] = p;
+    d.two.forEach((x, k) => {
+      if (d.two.findIndex(y => y.name === x.name) < k) x.name = `${x.name} ${k + 1}`; // two Annas
+    });
+    await this.save();
+    return d;
+  }
+  async together() {
+    const d = this.doc;
+    if (d.state !== 'gather' || d.two.length < 2) return d;
+    d.state = 'choosing';
+    await this.ctx.storage.put('job', { k: 'both', n: 0 });
+    await this.save();
+    await this.ctx.storage.setAlarm(Date.now() + 5);
+    return d;
+  }
+  async ofBoth() {
+    const K = this.shelf.kitchen,
+      d = this.doc,
+      P = [];
+    await this.shelf.core();
+    for (const p of d.two) {
+      const o = K.plan({ kind: 'life', born: p.born, legs: p.legs, length: 40, taste: 'known' }),
+        yes = await this.heard({ yes: p.yes, no: p.no }, o);
+      if (o.legs.length)
+        P.push({
+          name: p.name,
+          born: p.born,
+          legs: o.legs,
+          o,
+          yes,
+          no: (o.ear?.no || []).map(x => ({ s: x, y: x.y })),
+        });
+    }
+    if (P.length < 2) throw new Error('nobody to make it for');
+    for (const p of P) p.o.ear ||= { yes: [], no: [] };
+    const r = await both(K, P);
+    d.title = r.title;
+    d.with = P.map(p => p.name);
+    delete d.two; // when they were born and where they lived is not needed any more
+    d.chapters = r.chapters;
+    d.songs = r.songs.map(x => ({ ...line(x), why: '', note: x.note, rev: 1 }));
+    for (const x of r.songs) if (x.kept) d.marks[x.s.id] = { v: 1, at: Date.now() };
+    d.brief = {
+      text: `A playlist for ${names(d.with)}, from the songs each of them said were theirs. The line under a song says whose it was.`,
+      legs: [],
+      genres: [],
+      length: d.songs.length,
+    };
+    d.state = 'ready';
+    d.log.push({ k: 'say', by: 'house', at: Date.now(), text: r.say, rev: d.rev });
+    await this.save();
+  }
   async alarm() {
     const job = await this.ctx.storage.get('job');
     if (!job || !this.doc) return;
+    if (job.k === 'both') {
+      await this.ctx.storage.put('job', { ...job, n: job.n + 1 });
+      try {
+        await this.ofBoth();
+      } catch (e) {
+        console.error('room', job.k, e?.stack || e);
+        if (job.n < 2) return this.ctx.storage.setAlarm(Date.now() + 1500);
+        this.doc.state = 'gather'; // they can ask for it again
+        await this.save();
+      }
+      await this.ctx.storage.delete('job');
+      return;
+    }
     if (++job.n > 3) {
       await this.ctx.storage.delete('job');
       this.doc.state = 'ready';
@@ -846,6 +1001,7 @@ export class Room extends DurableObject {
     const n = { v: m.v === undefined ? o.v || 0 : Math.max(-1, Math.min(1, m.v | 0)), at: Date.now() };
     const note = m.note === undefined ? o.note : S(m.note, 300);
     if (note) n.note = note;
+    if (d.with && m.by) n.by = S(m.by, 24);
     if (!n.v && !n.note) delete d.marks[id];
     else d.marks[id] = n;
     d.at = Date.now();

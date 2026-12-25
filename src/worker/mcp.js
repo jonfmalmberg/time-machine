@@ -499,6 +499,12 @@ export function describe(d, origin, key) {
       `${d.title}${d.for ? ` (for ${d.for})` : ''}`,
       `Playlist ${whole(d.id, key)}, version ${d.rev}, ${d.songs.length} songs. Listener's link: ${link(origin, d.id, key)}`,
     ];
+  if (d.state === 'gather')
+    return [
+      ...O,
+      '',
+      `Several people are making this one together, and each is still saying on their own phone which songs were theirs: ${d.with.map(p => `${p.name}, ${p.n} songs`).join('; ')}. It is made when all of them are in. Leave it alone until then.`,
+    ].join('\n');
   if (d.state === 'asked') {
     const { length, taste, likes } = d.brief.given || {};
     O.push(

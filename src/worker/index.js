@@ -13,6 +13,7 @@ import { Shelf } from './shelf.js';
 import { artRef } from './outside.js';
 import { artUrl, bucket } from '../shared/model.js';
 import { appleSearch, names, ofDeezer, pickDeezer } from '../shared/apple.js';
+import { names as people } from '../shared/both.js';
 export { Room, Party, Desk, Bells, Files };
 const DB = {
   live: ['https://gbexturopkketdzeopdf.supabase.co', 'sb_publishable_rHZ5oxuln5GwfI1GktnHsw_ttp0e1-r'],
@@ -55,6 +56,9 @@ const ACTS = {
   host: b => [b],
   share: b => [b],
   ear: b => [b],
+  round: b => [b],
+  enter: b => [b],
+  together: () => [],
 };
 async function rooms(request, env, url) {
   const [, , , id, act, what] = url.pathname.split('/'),
@@ -77,6 +81,10 @@ async function rooms(request, env, url) {
         chapters: b.chapters || [{ title: b.title || 'Songs', songs: b.songs }],
       });
       return json({ id: n, key: r.key, doc: r.doc, miss: r.miss, other: r.other || 0 });
+    }
+    if (b.kind === 'both') {
+      if (!Array.isArray(b.legs) || !b.legs.length) return bad('Say first where you lived, and when.');
+      return json({ id: n, ...(await room.gather(n, b)) });
     }
     if (!String(b.text || '').trim()) return bad('Say what it should be.');
     return json({ id: n, ...(await (b.agent ? room.blank(n, b) : room.start(n, b))) });
@@ -118,9 +126,12 @@ async function rooms(request, env, url) {
   if (request.method !== 'POST' || !Object.hasOwn(ACTS, act || '')) return bad('Not found', 404);
   const b = await body();
   if ((act === 'review' || act === 'flow') && !(await few('rev'))) return bad('One moment, then try again.', 429);
+  if (act === 'round' && !(await few('ear'))) return bad('One moment, then try again.', 429);
+  if ((act === 'round' || act === 'enter') && (!Array.isArray(b.legs) || !b.legs.length))
+    return bad('Say first where you lived, and when.');
   const v = await ask(act === 'flow' ? 'order' : act, ...ACTS[act](b));
   if (v instanceof Response) return v;
-  if (act === 'mark' || act === 'share') return json(v || {});
+  if (act === 'mark' || act === 'share' || act === 'round') return json(v || {});
   if (act === 'edit') return json({ ok: true, miss: v.miss, added: v.added, other: v.other || 0 });
   return json({ ok: true, state: v.state });
 }
@@ -361,6 +372,11 @@ async function about(path, env) {
     if (!ID.test(b || '')) return null;
     const { v: d, shut } = await env.ROOMS.get(env.ROOMS.idFromName(b)).ask('', 'read');
     if (shut) return { t: 'A private playlist', d: 'It opens for the person who made it.' };
+    if (d?.state === 'gather')
+      return {
+        t: `${people(d.with.map(p => p.name))} ${d.with.length > 1 ? 'want' : 'wants'} to make a playlist with you`,
+        d: 'Each of you says which songs were yours. One list is made of that.',
+      };
     return d
       ? {
           t: d.title,
