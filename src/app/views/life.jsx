@@ -1,17 +1,19 @@
 /* A life in songs: the places someone lived, laid along one line of years. Add places in order, drag the joins. */
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Icon } from '../ui/icons.jsx';
-import { Top, Flag, Seg, Sheet, openSheet, Spin, useLoad } from '../ui/kit.jsx';
+import { Top, Flag, Li, Seg, Sheet, openSheet, useLoad } from '../ui/kit.jsx';
 import { Dial } from '../ui/dial.jsx';
+import { Ear, forgetEar } from './ear.jsx';
 import { SearchField } from './search.jsx';
 import { core, country, place, load } from '../core/data.js';
+import { spanOf, years } from '../core/past.js';
 import { flag, fold, NOW } from '../../shared/model.js';
 import { saved, toast, born as myBorn } from '../core/store.js';
 import { create } from '../core/rooms.js';
 import { go } from '../core/router.js';
 const draft = saved('life', { who: '', born: 0, legs: [], n: 40 });
 const HUE = ['#f59a1b', '#4d8fe0', '#3bb273', '#c65fd6', '#e0605a', '#22a6a1', '#d7a31a', '#8a78e6'];
-export function Life() {
+export function Life({ step }) {
   const d = draft.value,
     set = x => {
       draft.value = { ...draft.value, ...x };
@@ -38,7 +40,7 @@ export function Life() {
     Object.assign(L[i], x);
     set({ legs: L });
   };
-  async function make() {
+  async function make(ear) {
     setBusy(true);
     const legs = d.legs.map(l => ({ place: l.iso, city: l.city || '', from: l.from, to: l.to })),
       who = d.who.trim();
@@ -47,14 +49,27 @@ export function Life() {
         kind: 'life',
         for: who,
         text: `A life in songs${who ? ' for ' + who : ''}. Born ${born}. ${d.legs.map(l => `${l.city ? l.city + ', ' : ''}${place(l.iso)} from ${l.from} to ${l.to}`).join('; ')}.`,
-        given: { born, legs, length: d.n, mix: 'both', ...(who ? { for: who } : {}) },
+        given: { born, legs, length: d.n, mix: 'both', ...(who ? { for: who } : {}), ...(ear ? { ear } : {}) },
       });
-      go('/p/' + r.id);
+      forgetEar();
+      go('/p/' + r.id, { replace: true });
     } catch (e) {
       toast(e.message);
       setBusy(false);
     }
   }
+  if (step === 'ear' && d.legs.length)
+    return (
+      <Ear
+        life={{
+          who: d.who,
+          born,
+          legs: d.legs.map(l => ({ place: l.iso, city: l.city || '', from: l.from, to: l.to })),
+        }}
+        done={make}
+        busy={busy}
+      />
+    );
   return (
     <main class="page narrow">
       <Top backTo="/playlists" />
@@ -152,9 +167,36 @@ export function Life() {
           ['80', '80'],
         ]}
       />
-      <button class="btn prime wide" style="margin-top:24px" disabled={!d.legs.length || busy} onClick={make}>
-        {busy ? <Spin /> : <Icon n="sparkles" />}Make it
+      <button
+        class="btn prime wide"
+        style="margin-top:24px"
+        disabled={!d.legs.length || busy}
+        onClick={() => {
+          set({ born });
+          go('/life/ear');
+        }}
+      >
+        Next: which songs were {d.who.trim() ? `${d.who.trim()}'s` : 'yours'}
       </button>
+      <p class="gf">
+        A few songs from each stage, known to everybody who was there. The list grows from the ones that were really{' '}
+        {d.who.trim() ? 'theirs' : 'yours'}.
+      </p>
+      {!d.who.trim() && (
+        <div class="group" style="margin-top:22px">
+          <Li
+            icon="clock"
+            tint="#c2702a"
+            title="What you played"
+            sub={
+              years.value.length
+                ? `${spanOf()}. Your own songs stand in those years`
+                : 'With the file from Spotify or Apple Music your own songs stand in those years'
+            }
+            href="/you/years"
+          />
+        </div>
+      )}
     </main>
   );
 }

@@ -2,6 +2,7 @@
    It works without any language model; a model, ours or the visitor's own, can choose among the same candidates with more feeling.
    `file(path)` returns a parsed file of the library, or null. */
 import { song, made, charted, decadeOf, fold, setHan, bucket, NOW, WORDS } from './model.js';
+import { lean } from './ear.js';
 import { fit, line as way } from './flow.js';
 
 /* What a playlist has taken: the song, and its title with it, so the same title is not sung twice by two singers. */
@@ -514,7 +515,10 @@ export class Kitchen {
   }
   decade(iso, d) {
     const k = iso + d;
-    if (!this.D.has(k)) this.D.set(k, this.file(`c/${iso}/${d}.json`));
+    if (!this.D.has(k)) {
+      if (this.D.size > 90) this.D.delete(this.D.keys().next().value); // the Worker has little memory
+      this.D.set(k, this.file(`c/${iso}/${d}.json`));
+    }
     return this.D.get(k);
   }
   place(iso) {
@@ -1376,6 +1380,7 @@ export class Kitchen {
       if (s.genres.some(x => o.likes.genres.includes(x))) v += 9;
       if (o.likes.artists.length && s.artist.split(', ').some(a => o.likes.artists.includes(a))) v += 12;
     }
+    if (o.ear) v += lean(o.ear, s, y, this.C); // what they said was theirs, and what was not
     return v - unheard(s);
   }
   why(s, c, l, born) {

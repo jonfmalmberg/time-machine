@@ -21,6 +21,9 @@ import { Guess } from './views/guess.jsx';
 import { History, Chapter } from './views/history.jsx';
 import { TreeView } from './views/tree.jsx';
 import { You, Stamps, Trips, Settings, About } from './views/you.jsx';
+import { Past } from './views/years.jsx';
+import { Style } from './views/style.jsx';
+import { EarOf } from './views/ear.jsx';
 import { SmartView } from './views/smart.jsx';
 import { Friends, JoinView, PageEdit, PersonView, TalkView } from './views/friends.jsx';
 import { Life } from './views/life.jsx';
@@ -35,6 +38,7 @@ import './styles/more.css';
 import './styles/party.css';
 import './styles/friends.css';
 import './styles/guess.css';
+import './styles/times.css';
 import './styles/mood.css';
 import '../shared/editor.css';
 import './styles/flat.css';
@@ -63,7 +67,8 @@ const ROUTES = [
   ['/room/new', () => <NewParty />, 'Listen together'],
   ['/room/:id', p => <PartyView key={p.id} {...p} />, 'Listening room'],
   ['/guess/:on?', p => <Guess {...p} />, 'Guess the music'],
-  ['/life', () => <Life />, 'Life soundtrack'],
+  ['/life/ear/:id', p => <EarOf {...p} />, 'Which songs were yours'],
+  ['/life/:step?', p => <Life {...p} />, 'A life in songs'],
   ['/history', () => <History />, 'How music moved'],
   ['/history/china', () => <History from="china" />, 'Music history, told from China'],
   ['/history/china/:n', p => <Chapter key={'c' + p.n} from="china" {...p} />, 'Music history, told from China'],
@@ -75,6 +80,8 @@ const ROUTES = [
   ['/you', () => <You />, 'You'],
   ['/you/stamps', () => <Stamps />, 'Stamps'],
   ['/you/trips', () => <Trips />, 'Trips'],
+  ['/you/years', () => <Past />, 'What you played'],
+  ['/you/style', () => <Style />, 'Your style'],
   ['/you/page', () => <PageEdit />, 'Your page'],
   ['/friends', () => <Friends />, 'Friends'],
   ['/friends/:name', p => <TalkView key={p.name} {...p} />, p => p.name],

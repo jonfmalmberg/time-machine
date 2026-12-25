@@ -51,7 +51,11 @@ def step(name, cmd):
         flush=True,
     )
     if r.returncode:
-        print('     ' + '\n     '.join(lines[-25:]))
+        # what failed, the line a check broke off at, and the end
+        where = [
+            l for i, l in enumerate(lines[:-25]) if l.startswith('FAIL') or '/tests/' in l or '/tests/' in lines[i - 1]
+        ]
+        print('     ' + '\n     '.join(where[:40] + lines[-25:]))
     return r.returncode == 0
 
 

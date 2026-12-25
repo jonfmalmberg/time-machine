@@ -545,6 +545,113 @@ await test('the game: what is told of a song is a sentence', async () => {
   for (const t of T) assert.match(t, /^[\p{Lu}\d].*\.$/u);
   assert.deepEqual(Q.tells(s, { C }), []);
 });
+await test('the round by ear: songs that differ, from every stage of a life', async () => {
+  const E = await import('../src/shared/ear.js'),
+    C = await K.core(),
+    o = K.plan({
+      kind: 'life',
+      born: 1945,
+      legs: [
+        { place: 'CL', from: 1945, to: 1973 },
+        { place: 'SE', from: 1973, to: 2020 },
+      ],
+      length: 40,
+      taste: 'known',
+    }),
+    S = E.stages(K, o);
+  assert.ok(S.length >= 4 && S.length <= 7, S.length);
+  assert.ok(S[0].from >= 1949 && S.at(-1).to === 2020);
+  for (const c of S.slice(0, 4)) {
+    const L = E.ask(K, await K.widePool(c, o, 12), E.EACH);
+    assert.equal(L.length, E.EACH);
+    assert.equal(new Set(L.map(x => x.s.artist)).size, E.EACH);
+    assert.ok(new Set(L.map(x => x.s.tags[0])).size >= 6, L.map(x => x.s.tags[0]).join());
+  }
+});
+await test('what was theirs leans the list, the nearer in life the more', async () => {
+  const E = await import('../src/shared/ear.js'),
+    C = await K.core(),
+    leg = { place: 'CL', from: 1964, to: 1973 },
+    o = K.plan({ kind: 'life', born: 1945, legs: [leg], length: 40 }),
+    is = g => x => x.s.genres.some(t => C.gen[t]?.family === g || t === g),
+    A = await K.widePool(leg, o, 12),
+    folk = A.filter(is('nuevacancion')).slice(0, 3),
+    beat = A.filter(x => ['GB', 'US'].includes(x.s.cc)).slice(0, 3),
+    pack = x => ({ ...x.s, y: x.y });
+  assert.ok(folk.length === 3 && beat.length === 3);
+  const n = L => L.slice(0, 40).filter(is('nuevacancion')).length,
+    abroad = L => L.slice(0, 40).filter(x => ['GB', 'US'].includes(x.s.cc)).length,
+    B = await K.widePool(leg, { ...o, ear: { yes: folk.map(pack), no: beat.map(pack) } }, 12),
+    D = await K.widePool(leg, { ...o, ear: { yes: beat.map(pack), no: folk.map(pack) } }, 12);
+  assert.ok(n(B) > n(A) && n(A) > n(D), `${n(B)}, ${n(A)}, ${n(D)}`);
+  assert.ok(abroad(D) > abroad(A) && abroad(A) > abroad(B), `${abroad(D)}, ${abroad(A)}, ${abroad(B)}`);
+  const s = folk[0].s,
+    ear = { yes: [pack(folk[1])], no: [] };
+  assert.ok(E.lean(ear, s, folk[1].y, C) > E.lean(ear, s, folk[1].y + 40, C));
+  assert.equal(E.lean({ yes: [], no: [] }, s, 1970, C), 0);
+});
+await test('listening histories: what each service writes is read', async () => {
+  const { Plays, readerOf } = await import('../src/shared/plays.js'),
+    P = new Plays();
+  assert.ok(
+    P.read(
+      'my/Streaming_History_Audio_2015-2016_0.json',
+      JSON.stringify([
+        {
+          ts: '2015-03-01T10:00:00Z',
+          ms_played: 200000,
+          master_metadata_track_name: 'Karma Police',
+          master_metadata_album_artist_name: 'Radiohead',
+        },
+        {
+          ts: '2015-03-02T10:00:00Z',
+          ms_played: 200000,
+          master_metadata_track_name: 'Karma Police',
+          master_metadata_album_artist_name: 'Radiohead',
+        },
+        {
+          ts: '2015-03-01T10:04:00Z',
+          ms_played: 2000,
+          master_metadata_track_name: 'Skipped',
+          master_metadata_album_artist_name: 'X',
+        },
+        { ts: '2016-03-01T10:04:00Z', ms_played: 222000, master_metadata_track_name: null, episode_name: 'A podcast' },
+      ]),
+    ),
+  );
+  assert.ok(
+    P.read(
+      'StreamingHistory_music_0.json',
+      '[{"endTime":"2023-01-05 12:34","artistName":"Drake","trackName":"One Dance","msPlayed":100000}]',
+    ),
+  );
+  assert.ok(
+    P.read(
+      'Apple Music Activity/Apple Music - Play History Daily Tracks.csv',
+      '\ufeffCountry,Date Played,Play Duration Milliseconds,Play Count,Track Description\r\nCanada,20190504,400000,2,"Simon & Garfunkel - Mrs. Robinson - From ""The Graduate"""\r\nCanada,20190505,1000,0,Nobody - Skipped\r\n',
+    ),
+  );
+  assert.ok(
+    P.read(
+      'history/watch-history.json',
+      '[{"header":"YouTube Music","title":"Watched Gracias a la vida","subtitles":[{"name":"Mercedes Sosa - Topic"}],"time":"2020-02-02T01:02:03Z"},{"header":"YouTube","title":"Watched a cat","subtitles":[{"name":"Cats"}],"time":"2020-02-02T01:02:03Z"}]',
+    ),
+  );
+  assert.ok(
+    P.read(
+      'listens/2012/3.jsonl',
+      '{"listened_at":1331000000,"track_metadata":{"artist_name":"Beyond","track_name":"光輝歲月"}}\n',
+    ),
+  );
+  assert.ok(P.read('scrobbles.csv', 'Muse,The Resistance,Uprising,"01 Feb 2011 10:00"\n'));
+  assert.equal(readerOf('MyData/Payments.json'), undefined);
+  assert.equal(readerOf('Apple Music Play Activity.csv'), undefined); // it does not say who sings
+  const S = P.sum();
+  assert.deepEqual(S.years[2015], { n: 2, top: [['Radiohead', 'Karma Police', 2]] });
+  assert.deepEqual(S.years[2019].top, [['Simon & Garfunkel', 'Mrs. Robinson - From "The Graduate"', 2]]);
+  assert.deepEqual(Object.keys(S.years), ['2011', '2012', '2015', '2019', '2020', '2023']);
+  assert.equal(S.from.length, 5);
+});
 await test('the Spotify text keeps order and count, and splits when it is long', async () => {
   const r = await cook({ legs: [{ place: 'GB', from: 1977, to: 1999 }], length: 60 }),
     doc = {

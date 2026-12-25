@@ -1,0 +1,160 @@
+/* an artist in their time and place (ui/times.jsx) */
+.times {
+  padding: 18px 18px 16px;
+}
+/* The covers stand side by side in the order they came out, and a thread leads from each to its year on the line. */
+.tm-on {
+  display: flex;
+}
+.tm-on button {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  transition: transform 0.35s var(--spring);
+}
+.tm-on button:active {
+  transform: scale(0.94);
+}
+.tm-on .num {
+  font-size: 12px;
+  line-height: 1;
+  color: var(--fg-2);
+}
+.tm-fan {
+  display: block;
+  width: 100%;
+  height: 26px;
+  margin-top: 5px;
+  overflow: visible;
+}
+.tm-fan path {
+  fill: none;
+  stroke: var(--accent-fill);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.tm-line {
+  height: 5px;
+  border-radius: 3px;
+  background: var(--fill-2);
+  overflow: hidden;
+}
+.tm-line i {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #ffc661, #ee7a12);
+}
+.tm-ends {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 9px;
+  font-size: 13.5px;
+  line-height: 1.35;
+  color: var(--fg-2);
+}
+.tm-ends span {
+  max-width: 52%;
+}
+.tm-ends span:last-child {
+  text-align: right;
+}
+.tm-ends b {
+  display: block;
+  font-weight: 600;
+  color: var(--fg);
+}
+.tm-bars {
+  display: grid;
+  gap: 5px;
+  margin-top: 16px;
+}
+.tm-bars > * {
+  position: relative;
+  display: block;
+  height: 26px;
+}
+.tm-bars i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--x);
+  width: var(--w);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--hue) 34%, transparent);
+  box-shadow: inset 3px 0 0 var(--hue);
+}
+.tm-bars b {
+  position: absolute;
+  top: 0;
+  left: calc(var(--x) + 10px);
+  max-width: calc(100% - var(--x) - 10px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font: 600 13.5px/26px var(--ui);
+}
+/* one that begins late has its name at its end, or it would have no room */
+.tm-bars .end b {
+  left: auto;
+  right: calc(100% - var(--x) - var(--w) + 8px);
+  max-width: calc(var(--x) + var(--w) - 8px);
+}
+.tm-people {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 8px;
+}
+.tm-who {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 8px 12px 8px 8px;
+  border-radius: 20px;
+  background: var(--bg-2);
+}
+.tm-who > span:last-child {
+  min-width: 0;
+}
+.tm-who b,
+.tm-who small {
+  display: block;
+}
+.tm-who b {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.tm-who small {
+  font-size: 13px;
+  color: var(--fg-2);
+}
+.tm-at {
+  display: grid;
+  gap: 1px;
+  padding: 14px;
+  border-radius: 20px;
+  background: var(--bg-2);
+  font-size: 13.5px;
+  line-height: 1.35;
+  color: var(--fg-2);
+}
+.tm-at .flag {
+  font-size: 28px;
+  line-height: 1.15;
+}
+.tm-at b {
+  margin-top: 4px;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--fg);
+}
+.tm-at .one {
+  font-weight: 600;
+  color: var(--accent);
+}

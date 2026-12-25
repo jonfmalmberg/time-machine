@@ -197,6 +197,18 @@ const loves = (o, K) =>
   o.likes && (o.likes.artists.length || o.likes.genres.length)
     ? `\nThe listener loves: ${[...o.likes.artists.slice(0, 8), ...o.likes.genres.map(g => K.C.gen[g]?.name)].filter(Boolean).join(', ')}. Lean that way where the list allows it.`
     : '';
+/* What they said when the songs of that time were played to them: worth more than any brief. */
+const ears = (o, c) => {
+  if (!o.ear || !c.from) return '';
+  const near = L =>
+      L.filter(x => x.y >= c.from - 8 && x.y <= c.to + 8)
+        .map(x => x.t)
+        .slice(0, 9)
+        .join('; '),
+    yes = near(o.ear.yes),
+    no = near(o.ear.no);
+  return `${yes ? `\nBy their own ear, these were theirs then: ${yes}. Choose what goes with those.` : ''}${no ? `\nThese they knew but were not theirs: ${no}. Stay away from their like.` : ''}`;
+};
 /* One chapter: the model picks from the best candidates; the engine fills whatever it leaves out. */
 export async function chapter(env, K, o, c, pool, { used, artists, cap = 2, n = c.n, extra = '' } = {}) {
   const free = pool.filter(x => !had(used, x.s) && (artists.get(x.s.aids[0] || x.s.artist) || 0) < cap),
@@ -206,7 +218,7 @@ export async function chapter(env, K, o, c, pool, { used, artists, cap = 2, n = 
     const j = await ask(
       env,
       CHOOSE,
-      `Brief: ${o.text}${o.born ? `\nBorn ${o.born}.` : ''}${o.taste !== 'mixed' ? `\nTaste: ${o.taste}.` : ''}${loves(o, K)}\nChapter: ${c.title}${c.from ? `, ${c.from} to ${c.to}` : ''}${c.note || c.feel ? ` (${c.note || c.feel})` : ''}. Pick ${n}.${dont(o)}${K.late(c, o) ? '\n' + LATE : ''}${JURY[c.place] ? '\n' + JURY[c.place] : ''}${extra ? '\n' + extra : ''}\n\n${L.map((x, i) => `${i + 1}. ${x.s.title} – ${x.s.artist} (${x.why})`).join('\n')}`,
+      `Brief: ${o.text}${o.born ? `\nBorn ${o.born}.` : ''}${o.taste !== 'mixed' ? `\nTaste: ${o.taste}.` : ''}${loves(o, K)}\nChapter: ${c.title}${c.from ? `, ${c.from} to ${c.to}` : ''}${c.note || c.feel ? ` (${c.note || c.feel})` : ''}. Pick ${n}.${dont(o)}${ears(o, c)}${K.late(c, o) ? '\n' + LATE : ''}${JURY[c.place] ? '\n' + JURY[c.place] : ''}${extra ? '\n' + extra : ''}\n\n${L.map((x, i) => `${i + 1}. ${x.s.title} – ${x.s.artist} (${x.why})`).join('\n')}`,
       { max: 1200 + n * 30 },
     );
     if (j) {

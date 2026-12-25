@@ -522,6 +522,12 @@ export function describe(d, origin, key) {
           ? 'The listener has marked some songs but has not sent it back yet.'
           : 'The listener has not marked anything yet.',
   );
+  if (d.brief.ear) {
+    const L = E => E.map(([, y, t]) => `${t} (${y})`).join('; ') || 'none';
+    O.push(
+      `Before the list was made, songs from each stage of the life were played to them. Theirs, with the year they heard it: ${L(d.brief.ear.yes)}. Known, but not theirs: ${L(d.brief.ear.no)}.`,
+    );
+  }
   for (const c of d.chapters) {
     O.push(
       '',

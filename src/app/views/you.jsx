@@ -12,6 +12,7 @@ import * as P from '../core/player.js';
 import { DotsSwitch, wayName, waysSheet } from '../ui/ways.jsx';
 import { stats, forget, pull, pullLoves, pullTrips, trips } from '../core/passport.js';
 import { KINDS, rowsOf } from '../core/smart.js';
+import { spanOf, years } from '../core/past.js';
 import { get, theme, service, born, isDark, plural, toast } from '../core/store.js';
 import { go } from '../core/router.js';
 import { zoomFor } from './globe.jsx';
@@ -118,6 +119,20 @@ export function You() {
         {trip > 0 && (
           <Li icon="journey" tint="#4f6b8a" title="Trips from the first version" value={trip} href="/you/trips" />
         )}
+        <Li
+          icon="sparkles"
+          tint="#b0447d"
+          title="Your style"
+          sub="Where and when your music lives, as a picture to share"
+          href="/you/style"
+        />
+        <Li
+          icon="clock"
+          tint="#c2702a"
+          title="What you played"
+          sub={years.value.length ? spanOf() : 'Your years, from the file your music service keeps'}
+          href="/you/years"
+        />
         <Li
           icon="bolt"
           tint="#8d6bff"

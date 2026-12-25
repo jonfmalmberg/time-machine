@@ -1057,3 +1057,25 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **Only years with a witness:** a chart of that time or an article on the song. `tools/site_data.py` writes 1,500 well known songs and the favourites of 85 countries into `guess.json`. Songs from somebody's youth come from the playlist engine, those whose year agrees with the chart they stood in.
 - **What is told afterwards** is put together by rule from the library: charts, the singer's age and town, writers, the place a song is about, how its style began. No model writes it, so nothing is made up and a game costs nothing.
 - **Before the answer is out** the room tells what song it is only to the devices that play it.
+
+### D192. Before a list for a life is made, the person is asked by ear
+25 December. The owner had lists made for himself and for his grandmother. The songs were from the right years, places and styles, and they "didn't feel like her or something she would choose or historically chose". Years, places and styles say what somebody could have heard. Only the person knows what was theirs, and most people cannot name it when asked, but know it at once when they see or hear it. So the page for a life asks before it makes anything (`src/shared/ear.js`, `/api/ear`, `src/app/views/ear.jsx`).
+- **Seven stages at most.** A new one begins with every move, and in one place at twelve, eighteen, twenty-five and thirty-eight, because the songs that stay are mostly from between ten and twenty-five.
+- **Eight songs a stage, each known to those who were there, and as unlike each other as possible** in style, language, country and energy. A yes to one of eight songs that differ says more than a yes to one of eight that are alike.
+- **Home, neighbours and the world have the shares they have in a list.** Asked by fame alone, somebody from Taipei or Lagos would have been asked about eight hits from America.
+- **A yes puts the song into the list and pulls its like up, a no pushes its like down,** the more so the nearer in life (a width of about nine years), since taste changes. What is left open counts for nothing. At most six tenths of a list are songs that were tapped, so there is something left to be surprised by.
+- **It is asked in one go and can be left at any point.** Nothing has to be answered.
+- The rules lean the engine, not only the model's prompt, so a list made by rule has it too.
+
+### D193. A listening history is read on the device and stays there
+25 December. What somebody played year by year is the best evidence of what was theirs, and the services hand it out when they are asked: Spotify the whole life of an account, Apple Music every day (`src/shared/plays.js` knows the formats, `src/app/core/past.js` opens the zip). It is also among the most private things a music site could be given, with times and places in it. So the file is opened in the browser, its songs are looked for in the copy of the library that the device has, and only the most played songs of each year are kept, on the device. The site learns the songs of a playlist when somebody makes one from them, and nothing before that.
+- No sign-in to Spotify for it: that would give the last weeks and three lists of favourites, not the years, and needs Spotify's permission for a site with an agent.
+- In the round by ear (D192) the songs somebody really played stand in the years their history covers, with a heart on them already. Years without it are asked about as for anybody.
+
+### D194. An artist's page tells their time and place from records, not from a text
+25 December. The owner wants the artists to become "more like a wiki". For 57,000 of them MusicBrainz knows days and towns of birth and death, who was in a band from when to when, and who is whose child or pupil, and it gives that away freely (`tools/library/52_artist_facts.py`, `data/people/`). A line shows it faster than a paragraph: from the first day to the last, the best known songs on it in their years, the bands under it (`src/app/ui/times.jsx`).
+- **Of a family only those are named who make music themselves and are in the library.** The others are nobody's business.
+- **A quarter gives way to its city:** John Lennon died in New York, not in "Upper West Side".
+- **The countries on whose charts an artist was** come from the charts themselves, with how many songs and the best place.
+- A text is written only for artists of whom there is something surprising to tell, by the lead, with its source.
+

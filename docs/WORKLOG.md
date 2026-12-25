@@ -2,6 +2,20 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-25, later in the morning (the first round by ear)
+
+**Built, 07:00 to 08:00**
+- Before a list for a life is made, its page plays eight songs from every stage and asks which of them were theirs (D192). For somebody born in Chile in 1945 who says yes to Violeta Parra, Los Jaivas and Inti-Illimani and no to Elvis and the Beatles, the list has eleven of the songs that were tapped, the rest goes with them, and no more hits from abroad than a radio would have brought.
+- What was asked at first was the world's best known songs everywhere. Somebody born in Taipei in 1970 got one Taiwanese song in eight, somebody from Lagos none. The songs now have the shares of home, neighbours and world that a list has: 橄欖樹, 童年 and 恰似你的溫柔 beside Stevie Wonder.
+- "What you played" (D193): the file from Spotify, Apple Music, YouTube Music, ListenBrainz or Last.fm, opened on the device, with the songs of each year, a playlist of all of them, and those songs in the round by ear.
+- A list that was made from a few written words offers the round by ear too, and is made again in its place. An outside assistant reads what was said.
+- An artist's page shows them in their time and place (D194): a line from birth to death with the best known songs on it, their bands or who was in the band and when, their family as far as it makes music, and the countries on whose charts they were.
+- "Your style": one picture of where and when somebody's music lives, to send or to keep. The country it names is not the one with the most songs, which would be America for nearly everybody, but the one that stands out most against the whole library.
+- A timer in the playlist page had the name of something else, so a playlist opened again within three seconds of leaving it could stop following changes.
+- The game on a big screen: a code that can be read across the room, the end of a game in large, two columns before it starts. "Ask for a playlist" is wide again on the first page of a computer.
+
+**Not tried:** the round by ear with the model on the test site, because its allowance is used up until the afternoon; the list is made by rule until then. No real file from Spotify or Apple has been read yet, only ones made after their published formats.
+
 ## 2026-12-25, morning (Spotify off, the game)
 
 He read the business plan and wrote back at 05:56. His words and what follows from them are in `vision/2026-12-25-people-first.md`; the present for CA$19 is dropped, and what brings people together comes first.

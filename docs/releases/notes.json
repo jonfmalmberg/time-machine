@@ -1,6 +1,49 @@
 {
  "rounds": [
   {
+   "id": "2026-12-25e",
+   "date": "2026-12-25",
+   "title": "Which songs were yours",
+   "note": "",
+   "items": [
+    {
+     "id": "ear",
+     "asked": "It's not enough to know someone's current listening preference, because listening preference can change throughout life. For grandma, she may have known a lot of the songs but they didn't feel like her.",
+     "did": "A life in songs now asks before it makes the list. From each stage it plays eight songs that people there knew and that differ from each other: at home, from the neighbours, from the world. You tap the heart for the ones that were really yours and the cross for the others, and can ask for more like those. The songs you tapped are in the list, and the rest is chosen to go with them, year by year. A list made from a few written words offers the same, and is made again in its place.",
+     "test": "Make one for your grandma with her beside you: Playlists, then A life in songs. Does it feel like her now?",
+     "href": "/life"
+    },
+    {
+     "id": "past",
+     "asked": "I also know that listening history is important. I had to tell the agent what I listened to at each stage of life.",
+     "did": "What you played: the file that Spotify, Apple Music, YouTube Music, ListenBrainz or Last.fm gives you, opened on your device and sent nowhere. Each year shows its songs, all years become a playlist with one tap, and in A life in songs the songs you really played stand in the years the file covers.",
+     "test": "Ask Spotify for the extended streaming history today, it can take some days. When the file is there, open it in Your passport, What you played. Are the songs of 2015 the ones you remember?",
+     "href": "/you/years"
+    },
+    {
+     "id": "artists",
+     "asked": "The information of time and place, which we could also research and write on famous artists so it becomes more like a wiki.",
+     "did": "An artist's page shows them in their time: a line from the first day to the last, with the best known songs on it in their years, and under it their bands, or who was in the band and when. Then their family, as far as it makes music too, and every country on whose charts they were. Short stories about the best known come next.",
+     "test": "Open the artists you know most about, your dad's for instance. Is a year, a town or a member wrong?",
+     "href": "/library/artists"
+    },
+    {
+     "id": "style",
+     "asked": "Sharing your style.",
+     "did": "Your style: one picture that says in which country and decade your music lives, with your covers, a bar for every decade, your sounds and flags. It is made on your device from your hearts, what you played here and your listening history, and nobody sees it unless you send it.",
+     "test": "Open Your passport, Your style. Is it you? Send it to somebody.",
+     "href": "/you/style"
+    },
+    {
+     "id": "screen",
+     "asked": "Events with interactive music.",
+     "did": "The game fits a big screen: a code that can be read across the room, large answers and a large end.",
+     "test": "In a room on a computer, tap the three dots, then Big screen.",
+     "href": "/guess"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25d",
    "date": "2026-12-25",
    "title": "Guess the music",

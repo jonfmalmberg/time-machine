@@ -5,6 +5,8 @@ import { DurableObject } from 'cloudflare:workers';
 import { Shelf } from './shelf.js';
 import { mcp } from './mcp.js';
 import { rpc, suggest } from './room.js';
+import * as Ear from '../shared/ear.js';
+import { line as row } from '../shared/cook.js';
 export class Desk extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env);
@@ -92,6 +94,47 @@ export class Desk extends DurableObject {
     return this.shelf.byArtist(name, o);
   }
   /* Well known songs that have one of these words in the title, for a list about a subject. */
+  /* The first round by ear (shared/ear.js): the stages of a life, each with songs to say yes or no to; or, for one `stage`, more songs around the
+     ones that were theirs. `yes` and `no` are [[song, year]], `seen` the songs that were shown. */
+  async ear(b) {
+    const K = this.shelf.kitchen;
+    await this.shelf.core();
+    const o = K.plan({ kind: 'life', born: b.born, legs: b.legs, length: 40, taste: 'known' });
+    if (!o.legs?.length) return { stages: [] };
+    const S = Ear.stages(K, o),
+      out = L => L.map(x => ({ s: row(x).s, y: x.y })),
+      /* after their thirties, and for those who came from elsewhere, what was heard around them stands beside what they brought along */
+      pool = async c => {
+        const A = await K.widePool(c, o, 12);
+        if (c.from - o.born < 34 && c.place === o.legs[0].place) return A;
+        const B = await K.pool({ place: c.place, city: c.city, from: c.from, to: c.to }, { ...o, born: 0 }),
+          L = [],
+          had = new Set();
+        for (let i = 0; i < Math.max(A.length, B.length) && L.length < 400; i++)
+          for (const x of [A[i], B[i]]) if (x && !had.has(x.s.id)) (had.add(x.s.id), L.push(x));
+        return L;
+      };
+    if (b.stage) {
+      const c = S.find(c => c.id === b.stage),
+        heard = async L =>
+          (await this.shelf.songs((L || []).slice(0, 60).map(x => String(x[0]))))
+            .map((r, i) => r && { ...r.song, y: +L[i][1] || r.song.year })
+            .filter(Boolean);
+      if (!c) return { songs: [] };
+      const near = L => L.filter(x => x.y >= c.from - 12 && x.y <= c.to + 12),
+        yes = near(await heard(b.yes)),
+        no = near(await heard(b.no));
+      return { songs: out(Ear.ask(K, await pool(c), Ear.MORE, { yes, no, not: new Set(b.seen || []) })) };
+    }
+    const not = new Set(),
+      stages = [];
+    for (const c of S) {
+      const L = Ear.ask(K, await pool(c), Ear.EACH, { not });
+      L.forEach(x => not.add(x.s.id));
+      if (L.length > 2) stages.push({ ...c, songs: out(L) });
+    }
+    return { stages };
+  }
   async titled(words) {
     await this.shelf.core();
     const L = new Map();

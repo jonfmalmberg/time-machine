@@ -149,6 +149,9 @@ export async function create(req) {
   track('cook', { n: String(req.text || req.title || '').length, k: req.agent ? 'own' : req.kind || 'ask' });
   return r;
 }
+/* A playlist as it stands, once; and the same made again from what somebody said by ear: {yes, no}, each [[song, year]]. */
+export const readRoom = id => api('/' + id);
+export const byEar = (id, ear) => api(`/${id}/ear`, 'POST', ear);
 export class Live {
   constructor(id) {
     this.id = id;

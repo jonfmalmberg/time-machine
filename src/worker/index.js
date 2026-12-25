@@ -54,6 +54,7 @@ const ACTS = {
   hand: b => [b.to, b.name],
   host: b => [b],
   share: b => [b],
+  ear: b => [b],
 };
 async function rooms(request, env, url) {
   const [, , , id, act, what] = url.pathname.split('/'),
@@ -122,6 +123,17 @@ async function rooms(request, env, url) {
   if (act === 'mark' || act === 'share') return json(v || {});
   if (act === 'edit') return json({ ok: true, miss: v.miss, added: v.added, other: v.other || 0 });
   return json({ ok: true, state: v.state });
+}
+
+/* The first round by ear (shared/ear.js), before a playlist for a life is made. */
+async function ear(request, env) {
+  if (env.LIMIT && !(await env.LIMIT.limit({ key: 'ear' + (await who(request)) })).success)
+    return bad('One moment, then try again.', 429);
+  const t = await request.text();
+  if (t.length > 20000) return bad('That is too long.');
+  const b = JSON.parse(t);
+  if (!Array.isArray(b.legs) || !b.legs.length) return bad('Say first where they lived, and when.');
+  return json(await env.DESKS.get(env.DESKS.idFromName('desk')).ear(b));
 }
 
 /* Listening rooms (party.js): opened here, and looked at by whoever has the address before they come in. Everything else goes over the live
@@ -492,6 +504,7 @@ export default {
       if (p.startsWith('/api/party')) return await party(request, env, url);
       if (p === '/api/helper' && request.method === 'POST') return await helper(request, env);
       if (p.startsWith('/api/now/')) return await now(p.slice(9), env, ctx);
+      if (p === '/api/ear' && request.method === 'POST') return await ear(request, env);
       if (p === '/api/sound') return open(await sound(request, env, ctx, url));
       if (p === '/api/songs' && request.method === 'POST') return await records(request, env, ctx);
       if (p === '/api/find') return open(await find(request, env, ctx, url)); // the chat's player asks too

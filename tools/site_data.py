@@ -814,6 +814,31 @@ def build(out_dir):
         for c in s['credits']:
             if c['artist'] in arts:
                 aks[c['artist']].append(k)
+    ppl = {r['artist']: r for r in rows('data/people/*.json')}  # tools/library/52_artist_facts.py
+
+    def time_and_place(a, L):
+        """What an artist's page tells of a life beside the songs: `bo` and `di`, the day and the town of birth and death (or of a band's beginning
+        and its end); `mem` and `ban`, who was in the band, and in which bands; `kin`; and `on`, the countries on whose charts the songs
+        were: [country, how many songs, the best place, the first year, the last]."""
+        r = ppl.get(a, {})
+        who = lambda P: [[n, b[2:] if b in aks else '', y, z] for n, b, y, z in P]
+        on = {}
+        for k in L:
+            for c, y, rank, peak, _ in where.get(k, ()):
+                if rank or peak:
+                    o = on.setdefault(c, [set(), 999, y, y])
+                    o[0].add(k)
+                    o[1] = min(o[1], peak or rank)
+                    o[2], o[3] = min(o[2], y), max(o[3], y)
+        return {
+            'bo': [r.get('born', ''), r.get('in', '')] if 'born' in r or 'in' in r else None,
+            'di': [r.get('died', ''), r.get('at', '')] if 'died' in r or 'at' in r else None,
+            'mem': who(r.get('members', ())),
+            'ban': who(r.get('bands', ())),
+            'kin': [[w, b[2:], arts[b]['name'], g] for w, b, g in r.get('kin', ()) if b in aks],
+            'on': [[c, len(o[0]), *o[1:]] for c, o in sorted(on.items(), key=lambda x: (-len(x[1][0]), x[1][1], x[0]))],
+        }
+
     for a, L in aks.items():
         A = arts[a]
         L.sort(key=lambda k: (-pop(k), k))
@@ -827,6 +852,7 @@ def build(out_dir):
             'person': A.get('person'),
             'ap': A.get('apple'),
             's': [T[k] for k in L[:120]],
+            **time_and_place(a, L),
         }
         AB[bucket(a[2:])][a[2:]] = {x: y for x, y in r.items() if y}
     # a key that was published once stays good (tools/library/moved.py)

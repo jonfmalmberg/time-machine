@@ -6,7 +6,7 @@ python3 tests/app.py [address] [accounts [push]]      default http://localhost:8
 `accounts` is the stand-in for the accounts database the site was started with (tests/stand/accounts.py); without it nobody is signed in.
 `push` is the stand-in for the services that bring a notification to a phone (tests/stand/push.py)."""
 
-import base64, io, json, os, re, sys, time, urllib.parse, wave
+import base64, io, json, os, re, sys, time, urllib.parse, wave, zipfile
 from playwright.sync_api import sync_playwright, expect
 
 B = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8787').rstrip('/')
@@ -921,6 +921,213 @@ with sync_playwright() as pw:
     p.wait_for_timeout(600)
     t = p.locator('main').inner_text()
     ok('both places are on the line', 'Antofagasta' in t and 'Port Coquitlam' in t, t[:300])
+    # ---- the round by ear, before the playlist is made ----
+    q = device('phone')
+    q.goto(B + '/life')
+    q.locator('button', has_text='Add the first place').click()
+    q.locator('.sheet input').fill('Santiago')
+    q.locator('.sheet .li', has_text='Santiago').first.click()
+    q.wait_for_selector('.lline')
+    q.locator('.btn.prime.wide').click()
+    q.wait_for_selector('.ears .jr')
+    ok('a stage of the life with eight songs', q.locator('.ears .jr').count() == 8)
+    ok(
+        'one button at the foot, and no tabs',
+        q.locator('.tabs').count() == 0 and q.locator('.ear-foot .btn').bounding_box()['y'] > 700,
+    )
+    names = q.locator('.ears .tt').all_inner_texts()
+    for i, w in ((0, 'yes'), (2, 'yes'), (1, 'no')):
+        q.locator('.ears .jr').nth(i).locator('.v.' + w).click()
+    q.locator('.btn', has_text='More like those').click()
+    q.wait_for_function("document.querySelectorAll('.ears .jr').length > 8", timeout=15000)
+    q.reload()
+    q.wait_for_selector('.ears .jr')
+    ok(
+        'what was said is still there when the page is opened again',
+        q.locator('.ears .v.yes.on').count() == 2 and q.locator('.ears .jr').count() > 8,
+    )
+    q.locator('.ears .jart').first.click()
+    q.wait_for_selector('.ears .jr.now', timeout=9000)
+    h = q.locator('h1').inner_text()
+    q.locator('.ear-foot .btn').click()
+    q.wait_for_function('h => document.querySelector("h1").innerText !== h', arg=h)
+    ok('the next stage has other songs', not set(names) & set(q.locator('.ears .tt').all_inner_texts()))
+    q.locator('.top .btn', has_text='Make it now').click()
+    q.wait_for_url('**/p/*')
+    q.wait_for_selector('.jr .v.yes.on', timeout=40000)
+    L = q.locator('.jr:has(.v.yes.on) .tt').all_inner_texts()
+    ok(
+        'the songs that were theirs are in the playlist, and kept',
+        len(L) == 2 and all(any(x in y for y in L) for x in (names[0], names[2])),
+        (names[:3], L),
+    )
+    ok('and the other one is not', not any(names[1] in x for x in q.locator('.jr .tt').all_inner_texts()))
+    # the same for a list that was made from a few written words: it is made again in its place
+    r = q.context.request.post(
+        B + '/api/rooms',
+        data={'text': 'For Rosa, born 1945 in Santiago, moved to Stockholm in 1973', 'given': {'length': 20}},
+    ).json()
+    q.goto(f'{B}/p/{r["id"]}#{r["key"]}')
+    q.locator('.li', has_text="Which songs were really Rosa's?").click()
+    q.wait_for_selector('.ears .jr')
+    ok('it is asked for Rosa', 'Rosa was 4 to 11' in q.locator('.lead').inner_text(), q.locator('.lead').inner_text())
+    name = q.locator('.ears .tt').first.inner_text()
+    q.locator('.ears .v.yes').first.click()
+    q.locator('.top .btn', has_text='Make it now').click()
+    q.wait_for_url('**/p/*')
+    q.wait_for_selector('.jr .v.yes.on', timeout=40000)
+    ok(
+        'the list is made again around what was hers',
+        'version 2' in q.locator('.ghero').inner_text()
+        and name in q.locator('.jr:has(.v.yes.on) .tt').first.inner_text()
+        and q.locator('.li', has_text='Which songs were really').count() == 0,
+        q.locator('.ghero').inner_text(),
+    )
+    ok('no errors in the round by ear', not q.errs, q.errs)
+    q.context.close()
+    # ---- an artist in their time and place ----
+    q = device('phone', 'light', 360)
+
+    def who(n, t):
+        L = q.context.request.get(B + '/api/find?q=' + urllib.parse.quote(f'{n} {t}')).json()['songs']
+        return next(s[3][s[2].split(', ').index(n)] for s in L if n in s[2].split(', '))
+
+    q.goto(B + '/artist/' + who('John Lennon', 'Imagine'))
+    q.wait_for_selector('.times')
+    t = q.locator('.times').inner_text()
+    ok('a life from its first day to its last', '9 October 1940' in t and 'Died in New York, at 40' in t, t)
+    Y = [int(x) for x in q.locator('.tm-on .num').all_inner_texts()]
+    ok(
+        'the best known songs stand on it in their years',
+        3 <= len(Y) == q.locator('.tm-fan path').count() <= 6 and Y == sorted(Y) and Y[0] >= 1969,
+        Y,
+    )
+    ok(
+        'his family makes music too',
+        'Son' in q.locator('.tm-people').inner_text(),
+        q.locator('.tm-people').inner_text(),
+    )
+    q.locator('.tm-on button').first.click()
+    q.wait_for_selector('.mini')
+    ok(
+        'a cover on the line plays its song',
+        'Lennon' in q.locator('.mini').inner_text(),
+        q.locator('.mini').inner_text(),
+    )
+    q.locator('.tm-bars a', has_text='The Beatles').click()
+    q.wait_for_function("document.querySelector('h1')?.innerText === 'The Beatles'")
+    q.wait_for_selector('.tm-bars')
+    t = q.locator('.tm-bars').inner_text()
+    ok('who was in the band', all(x in t for x in ('Paul McCartney', 'Ringo Starr', 'George Harrison')), t)
+    ok(
+        'and on whose charts they were',
+        q.locator('.tm-at').count() > 12 and 'Number one' in q.locator('.tm-at').first.inner_text(),
+        q.locator('.tm-at').all_inner_texts()[:3],
+    )
+    ok('it fits a small phone', q.evaluate('document.documentElement.scrollWidth - innerWidth') <= 0)
+    ok("no errors on an artist's page", not q.errs, q.errs)
+    q.context.close()
+    # ---- what somebody played before, out of the file of their music service ----
+    LIKED = [
+        ('Queen', 'Bohemian Rhapsody', 9),
+        ('ABBA', 'Dancing Queen', 7),
+        ('Michael Jackson', 'Billie Jean', 6),
+        ('The Beatles', 'Hey Jude', 5),
+        ('a-ha', 'Take On Me', 4),
+        ('Adele', 'Rolling in the Deep', 3),
+        ('Zzyzx Quartet', 'Nobody Has This One', 2),
+    ]
+    box = io.BytesIO()
+    with zipfile.ZipFile(box, 'w', zipfile.ZIP_DEFLATED) as z:
+        for y in (2014, 2016):
+            z.writestr(
+                f'Spotify Extended Streaming History/Streaming_History_Audio_{y}_0.json',
+                json.dumps(
+                    [
+                        {
+                            'ts': f'{y}-03-0{i % 9 + 1}T10:00:00Z',
+                            'ms_played': 200000,
+                            'master_metadata_track_name': t,
+                            'master_metadata_album_artist_name': a,
+                        }
+                        for a, t, n in (LIKED if y == 2014 else LIKED[2:])
+                        for i in range(n)
+                    ]
+                ),
+            )
+        z.writestr('ReadMeFirst.pdf', b'%PDF')
+    q = device('phone')
+    sent = []
+    q.on('request', lambda r: sent.append(r.url + ' ' + (r.post_data or '')))
+    q.goto(B + '/you/years')
+    q.locator('.fold .li', has_text='Apple Music').click()
+    ok('each service says how to get the file', q.locator('.past-how li').count() == 3)
+    q.locator('input[type=file]').set_input_files(
+        {'name': 'cats.json', 'mimeType': 'application/json', 'buffer': b'{"cats": 3}'}
+    )
+    q.wait_for_selector('.toast')
+    ok('a file without a history is refused in words', 'No listening history' in q.locator('.toast').inner_text())
+    q.locator('input[type=file]').set_input_files(
+        {'name': 'my_spotify_data.zip', 'mimeType': 'application/zip', 'buffer': box.getvalue()}
+    )
+    q.wait_for_selector('.past-bars', timeout=60000)
+    q.wait_for_selector('.songs .song', timeout=60000)
+    t = q.locator('main').inner_text()
+    ok(
+        'the years it covers',
+        q.locator('.past-bars button:not(:disabled)').count() == 2 and '56 songs played' in t,
+        t[:200],
+    )
+    ok(
+        'the song played most stands first, and only what the library has',
+        'Bohemian Rhapsody' in q.locator('.song').first.inner_text() and q.locator('.song').count() == 6,
+        q.locator('.song').all_inner_texts(),
+    )
+    ok('nothing of it was sent', not any('Rhapsody' in x or 'Zzyzx' in x for x in sent), [x[:200] for x in sent][-9:])
+    q.evaluate(
+        """localStorage.setItem('wmtm.life', JSON.stringify({ who: '', born: 1997, n: 25, legs: [{ iso: 'SE', city: 'Stockholm', from: 1997, to: 2026 }] }))"""
+    )
+    q.goto(B + '/life/ear')
+    q.wait_for_selector('.ears .jr', timeout=60000)
+    ok('years it does not cover are asked about', q.locator('.ears .v.yes.on').count() == 0)
+    q.locator('.ear-foot .btn').click()
+    q.wait_for_selector('.ears .v.yes.on')
+    ok(
+        'in the years it covers their own songs stand there',
+        q.locator('.ears .jr').count() == 6 == q.locator('.ears .v.yes.on').count()
+        and 'Bohemian Rhapsody' in q.locator('.ears .jr').first.inner_text(),
+        q.locator('.ears .jt').all_inner_texts(),
+    )
+    q.goto(B + '/you/style')
+    q.wait_for_selector('.empty')
+    ok('with six songs no style is claimed', 'Not enough yet' in q.locator('main').inner_text())
+    q.evaluate(
+        """async () => {
+          const v = '/d/' + (await (await fetch('/api/health')).json()).data, o = {};
+          for (const f of ['c/CL/1970.json', 'c/SE/1970.json'])
+            for (const t of (await (await fetch(v + '/' + f)).json()).s.filter(t => t[4]).slice(0, f.includes('CL') ? 14 : 5))
+              o[t[0]] = { t: t[1], a: t[2], art: t[6], y: t[4], c: t[11], g: [], at: Date.now() };
+          localStorage.setItem('wmtm.loved', JSON.stringify(o));
+        }"""
+    )
+    q.goto(B + '/you/style')
+    q.wait_for_selector('.style-pic canvas.on', timeout=60000)
+    t = q.locator('canvas').get_attribute('aria-label')
+    ok('hearts for Chilean songs of the seventies say so', 'Chile, the 1970s' in t, t)
+    ok(
+        'the picture is drawn',
+        q.evaluate("document.querySelector('.style-pic canvas').toDataURL('image/png').length") > 90000,
+    )
+    with q.expect_download() as d:
+        q.locator('.btn', has_text='Save').click()
+    ok('and can be kept', d.value.suggested_filename == 'my-music.png')
+    q.goto(B + '/you/years')
+    q.wait_for_selector('.past-bars')
+    q.locator('.li', has_text='Forget what I played').click()
+    q.wait_for_selector('.fold')
+    ok('and it can be forgotten', q.evaluate("localStorage.getItem('wmtm.past')") in (None, 'null'))
+    ok('no errors with a history', not q.errs, q.errs)
+    q.context.close()
     # ---- an iPhone gets no answer from Apple's search, so the page asks our own server ----
     asked = []
     q = b.new_context(
@@ -1569,7 +1776,7 @@ with sync_playwright() as pw:
     ok('its host is in at once', p.locator('.rm-stage.none .btn').inner_text().strip() == 'Play here')
     ok('songs are coming', p.locator('.rm-scroll .rq').count() == 8)
     p.locator('.rm-stage.none .btn').click()
-    p.wait_for_selector('.whole.big[data-by=youtube]', timeout=15000)
+    p.wait_for_selector('.whole.big[data-by=youtube]', timeout=40000)
     p.wait_for_timeout(1200)
     a, c = p.locator('.rm-stage .pic').bounding_box(), p.locator('.whole').bounding_box()
     ok(
@@ -1627,7 +1834,7 @@ with sync_playwright() as pw:
     f.wait_for_selector('.rm.door')
     f.locator('.door input').fill('Ken')
     f.locator('.door .btn.tint').click()
-    f.wait_for_selector('.whole.big[data-by=youtube]', timeout=15000)
+    f.wait_for_selector('.whole.big[data-by=youtube]', timeout=40000)
     f.wait_for_timeout(3000)
     T = [x.evaluate('window.yt.now.t') for x in (p, f)]
     ok('two devices play in step, though one has a wrong clock', abs(T[0] - T[1]) < 1.2, T)
@@ -1698,7 +1905,7 @@ with sync_playwright() as pw:
     q.locator('.btn.prime.wide').click()
     q.wait_for_selector('.rm-stage.none .btn', timeout=25000)
     q.locator('.rm-stage.none .btn').click()
-    q.wait_for_selector('.whole.big[data-by=youtube]', timeout=15000)
+    q.wait_for_selector('.whole.big[data-by=youtube]', timeout=40000)
     q.locator('.rm-more .btn', has_text='Big screen').click()
     q.wait_for_selector('.rm-tv .qr')
     q.wait_for_timeout(900)
@@ -1724,7 +1931,7 @@ with sync_playwright() as pw:
     p.wait_for_selector('.ask.today')
     p.locator('.ask.today .btn').click()
     p.wait_for_selector('.gm-opts button', timeout=15000)
-    p.wait_for_selector('.whole.big[data-by=youtube]', timeout=15000)
+    p.wait_for_selector('.whole.big[data-by=youtube]', timeout=40000)
     p.wait_for_timeout(700)
     v, w = p.locator('.gm-top .pic').bounding_box(), p.locator('.whole').bounding_box()
     ok("today's ten: the video stands in its place", abs(v['y'] - w['y']) < 2 and w['height'] >= 200, (v, w))

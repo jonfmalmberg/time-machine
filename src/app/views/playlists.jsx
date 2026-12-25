@@ -100,7 +100,7 @@ export function Playlists() {
         <a class="choice" href="/life">
           <Icon n="journey" />
           <b>A life in songs</b>
-          <span>Set the places and years, one after another.</span>
+          <span>The places, the years, and which songs were theirs.</span>
         </a>
         <a class="choice" href="/connect">
           <Icon n="bolt" />
@@ -446,13 +446,13 @@ function useRoom(id) {
       live.set(id, o);
     }
     o.users = (o.users || 0) + 1;
-    clearTimeout(o.shut);
+    clearTimeout(o.leaves);
     return o;
   });
   useEffect(
     () => () => {
       L.users--;
-      L.shut = setTimeout(() => {
+      L.leaves = setTimeout(() => {
         if (!L.users) {
           L.close();
           live.delete(id);
@@ -636,6 +636,24 @@ export function RoomView({ id }) {
           </div>
         )}
       </div>
+      {d.may === MADE &&
+        d.state === 'ready' &&
+        d.agent === 'house' &&
+        d.rev === 1 &&
+        kept + out === 0 &&
+        !d.brief.ear &&
+        d.brief.born > 0 &&
+        d.brief.legs?.length > 0 && (
+          <div class="group" style="margin:16px 0 6px">
+            <Li
+              icon="heart_fill"
+              tint="#d0485a"
+              title={`Which songs were really ${d.for ? `${d.for}'s` : 'yours'}?`}
+              sub="A few from each stage, yes or no. Then the list is made again from those."
+              href={'/life/ear/' + d.id}
+            />
+          </div>
+        )}
       {(d.state === 'waiting' || d.state === 'asked') &&
         (d.may === MADE ? (
           <Turn d={d} L={L} />
@@ -1106,6 +1124,7 @@ async function another(d) {
           ...new Set([...(d.brief.skip || []), ...d.songs.map(s => s.id), ...(d.gone || []).map(g => g.id)]),
         ].slice(-400),
         ...(d.brief.likes ? { likes: d.brief.likes } : {}),
+        ...(d.brief.ear ? { ear: d.brief.ear } : {}),
       },
     });
     go('/p/' + x.id);

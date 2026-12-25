@@ -166,7 +166,7 @@ Nothing here is charged for before 10.1 is reached. Prices and reasons are in th
 ## 12. Accounts worth linking
 
 - [ ] 12.1 **Discord.** Signing in, for people who already listen together there.
-- [ ] 12.2 **What somebody has listened to.** The listener's own file from Spotify, Apple Music or Last.fm, read on their device: see 13.4.
+- [x] 12.2 **What somebody has listened to.** The listener's own file from Spotify, Apple Music or Last.fm, read on their device: see 13.4.
 - [ ] 12.3 **Apple.** Signing in with it comes with the iPhone app, and so does the listener's own library.
 
 ## 13. People and their music
@@ -176,10 +176,10 @@ What came of the owner's answer to the business plan ([`vision/2026-12-25-people
 - [x] 13.1 **No player from Spotify.** Its rules allow it neither beside an agent nor beside other services. One line switches it on again. Songs still open in Spotify, and lists still go there.
 - [x] 13.2 **Guess the music, alone.** A song plays: where is it from, and when did it come out? Ten a day, the same for everybody, with a result to share, and as many more as one likes. Afterwards the song says what it is, and a thing or two about it.
 - [x] 13.3 **Guess the music, together.** In a listening room, as a game of its own or in the middle of an evening. One device plays, everybody answers on their own phone. The songs come from the years when the people in the room were young, from what everybody knows, or from all over the world. Who is closest gets the most points, not who is fastest.
-- [ ] 13.4 **What you listened to.** The file that Spotify, Apple Music or Last.fm gives you, read on your device: the songs of each year of your life, for a playlist to begin with.
-- [ ] 13.5 **The first round by ear.** For each stage of a life a few songs that everybody there knew and that differ as much as possible. You tap the ones that were yours, and the list grows from those.
-- [ ] 13.6 **Artists in their time and place.** Where they came from, when, with whom, which songs were heard where, and a story with its sources for those everybody knows.
-- [ ] 13.7 **Your style, to share.** What you love, as a picture: the years, the places, the sounds.
+- [x] 13.4 **What you listened to.** The file that Spotify, Apple Music, YouTube Music, ListenBrainz or Last.fm gives you, read on your device and sent nowhere: the songs of each of your years, a playlist of them, and a life in songs that begins with them.
+- [x] 13.5 **The first round by ear.** For each stage of a life eight songs that everybody there knew and that differ as much as possible. You say which ones were yours and which were not, ask for more like those, and the list grows from them.
+- [~] 13.6 **Artists in their time and place.** Where they came from, when, with whom, which songs were heard where: done for 57,000 artists. A story with its sources for those everybody knows: to come.
+- [x] 13.7 **Your style, to share.** What you love, as one picture to send: the country and the decade your music lives in, its covers, years, sounds and flags. Made on the device from hearts, what was played here and the listening history.
 - [ ] 13.8 **An evening that pays for itself.** Joining stays free, and whoever hosts pays a little. Only when people host evenings without being asked.
 
 ## Where the first plan went

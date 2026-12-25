@@ -52,6 +52,7 @@ const GUEST = 1, // may listen
     host: FRIEND,
     waitReview: FRIEND,
     hand: MAKER,
+    ear: MAKER,
     share: MAKER,
     wipe: MAKER,
   };
@@ -161,7 +162,17 @@ export class Room extends DurableObject {
   /* The playlist as one of them may see it. */
   view(n) {
     const { key, told, lib, ...d } = this.doc;
-    if (n === MAKER) return { ...d, may: n, kept: !!key };
+    if (n === MAKER) {
+      /* what was said by ear goes along in short, for another list that begins with it */
+      const E = d.brief.ear,
+        short = L => L.map(x => [x.id, x.y, x.t]);
+      return {
+        ...d,
+        ...(E ? { brief: { ...d.brief, ear: { yes: short(E.yes), no: short(E.no) } } } : {}),
+        may: n,
+        kept: !!key,
+      };
+    }
     const S = n === FRIEND ? d.songs : d.songs.filter(s => !(d.marks[s.id]?.v < 0)),
       still = ({ note, talk, rec, ...x }) => x; // without what was written for the one it was made for
     return {
@@ -294,9 +305,10 @@ export class Room extends DurableObject {
     const K = this.shelf.kitchen,
       d = this.doc;
     await this.shelf.core();
-    const o = await plan(this.ai, K, d.brief.text, job.given);
+    const o = job.same ? { ...d.brief, say: '' } : await plan(this.ai, K, d.brief.text, job.given),
+      mine = await this.heard(job.given?.ear, o);
     d.brief = o;
-    d.title = o.title || title(o, K);
+    if (!job.same) d.title = o.title || title(o, K);
     if (o.for) d.for = o.for;
     d.chapters = [];
     d.songs = [];
@@ -337,8 +349,15 @@ export class Room extends DurableObject {
       const C = K.chapters(o);
       d.chapters = C.map(c => ({ id: c.id, title: c.title, place: c.place, city: c.city, from: c.from, to: c.to }));
       await this.save();
-      /* first what was asked for by name, the artists they love, and the music of the family's own country */
-      const fix = [];
+      /* first the songs that were theirs by their own ear, what was asked for by name, the artists they love, and the music of the family's own
+         country */
+      const fix = [],
+        own = new Set();
+      for (const x of spread(mine, C, Math.round(o.length * 0.6))) {
+        count(x);
+        fix.push(x);
+        own.add(x.s.id);
+      }
       for (const x of [
         ...(await this.asked(o.include, C)),
         ...(await this.loved(o, C, { used })),
@@ -393,6 +412,7 @@ export class Room extends DurableObject {
         { used, artists, cap, fixed },
       ).catch(() => null);
       if (all) for (const c of C) got[c.id] = all.filter(x => x.ch === c.id);
+      for (const s of d.songs) if (own.has(s.id)) d.marks[s.id] = { v: 1, at: Date.now() };
       await show();
     }
     this.spent();
@@ -404,10 +424,13 @@ export class Room extends DurableObject {
       by: 'house',
       at: Date.now(),
       text: d.songs.length
-        ? (o.say || (o.model ? FIRST : BY_RULE(this.ai.meter.why))) +
+        ? (mine.length
+            ? `${mine.length === 1 ? 'One song was' : `${mine.length} songs were`} ${d.for ? `${d.for}'s` : 'yours'} by ear, and the rest is chosen to go with ${mine.length === 1 ? 'it' : 'those'}. `
+            : '') +
+          (o.say || (o.model ? FIRST : BY_RULE(this.ai.meter.why))) +
           (none.length ? ` The library has nothing by ${none.join(' or ')}.` : '')
         : 'I could not make a list of that. Say what it is for (a dinner, a run), what it should be about, or whose life it follows, with a birth year and the places.',
-      rev: 1,
+      rev: d.rev,
     });
     await this.speak();
     await this.save();
@@ -615,6 +638,33 @@ export class Room extends DurableObject {
         });
     }
     return out;
+  }
+  /* The first round by ear: {yes, no}, each [[song, year]]. What the engine needs of them goes into the plan (`o.ear`); the ones that were theirs
+     come back, to stand in the list. */
+  async heard(E, o) {
+    if (!E?.yes?.length && !E?.no?.length) return [];
+    const of = async L =>
+        (await this.shelf.songs((L || []).slice(0, 80).map(x => String(x?.[0]))))
+          .map((r, i) => r && { s: r.song, y: +L[i][1] || r.song.year })
+          .filter(Boolean),
+      pack = ({ s, y }) => ({
+        id: s.id,
+        y,
+        t: `${s.title} – ${s.artist}`,
+        tags: s.tags,
+        genres: s.genres,
+        cc: s.cc,
+        feel: s.feel,
+        aids: s.aids,
+      }),
+      [yes, no] = [await of(E.yes), await of(E.no)];
+    o.ear = { yes: yes.map(pack), no: no.map(pack) };
+    return yes
+      .filter(x => !o.skip.includes(x.s.id))
+      .map(x => ({
+        ...x,
+        why: `Chosen by ear, ${x.y}${o.born && x.y - o.born > 3 ? ` · age ${x.y - o.born}` : ''}`,
+      }));
   }
   /* Songs the person named. Ones the library does not hold are looked up in Apple's catalogue.
      mine: the listener's own words, when it was the model that put the list together. What they did not name is taken only from the
@@ -865,6 +915,25 @@ export class Room extends DurableObject {
       await this.ctx.storage.setAlarm(Date.now() + 5);
     }
     await this.save();
+    return d;
+  }
+  /* Its maker has said by ear which songs were theirs (shared/ear.js): the list is made again from those, in its place. */
+  async ear({ yes = [], no = [] } = {}) {
+    const d = this.doc;
+    if (d.agent !== 'house' || d.state !== 'ready' || !d.brief.legs?.length || !(yes.length + no.length)) return d;
+    const whose = d.for ? `${d.for}'s` : 'mine';
+    d.log.push({
+      k: 'ask',
+      text: `By ear: ${yes.length || 'none'} of the songs you played ${yes.length === 1 ? 'was' : 'were'} ${whose}${no.length ? `, ${no.length} ${no.length === 1 ? 'was' : 'were'} not` : ''}.`,
+      at: Date.now(),
+    });
+    d.rev++;
+    d.marks = {};
+    d.gone = [];
+    d.state = 'choosing';
+    await this.ctx.storage.put('job', { k: 'cook', same: true, given: { ear: { yes, no } }, n: 0 });
+    await this.save();
+    await this.ctx.storage.setAlarm(Date.now() + 5);
     return d;
   }
   async revise(job) {
@@ -1525,6 +1594,17 @@ export class Room extends DurableObject {
     return true;
   }
 }
+/* The songs somebody said were theirs, each in the chapter of its year; of too many, as many of each chapter as it can take. */
+const spread = (L, C, most) => {
+  const far = (c, y) => Math.max(c.from - y, y - c.to, 0),
+    A = L.map(x => ({ ...x, ch: C.reduce((a, c) => (far(c, x.y) < far(a, x.y) ? c : a), C[0]).id }));
+  if (A.length <= most) return A;
+  const by = C.map(c => A.filter(x => x.ch === c.id)),
+    out = [];
+  for (let i = 0; out.length < most && by.some(B => B[i]); i++)
+    for (const B of by) if (B[i] && out.length < most) out.push(B[i]);
+  return out;
+};
 /* A function of the accounts database, asked as a visitor or, with their token, as a person. */
 export const rpc = (env, fn, body, token) =>
   fetch(`${env.DB_URL}/rest/v1/rpc/${fn}`, {

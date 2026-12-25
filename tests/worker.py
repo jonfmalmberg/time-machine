@@ -28,7 +28,7 @@ def ok(what, yes, got=''):
 KEYS = {}  # playlist -> the key its maker holds; sent along by itself
 
 
-def call(path, body=None, h={}, method=None):
+def call(path, body=None, h={}, method=None, again=8):
     m = re.match(r'/api/rooms/(\w{12})', path)
     if m and m[1] in KEYS and 'X-Key' not in h:
         h = {**h, 'X-Key': KEYS[m[1]]}
@@ -52,6 +52,11 @@ def call(path, body=None, h={}, method=None):
         j = json.loads(t)
     except ValueError:
         return s, t, H
+    if (
+        s == 429 and path == '/api/rooms' and again
+    ):  # twelve new playlists a minute are allowed, and these checks make more
+        time.sleep(8)
+        return call(path, body, h, method, again - 1)
     if isinstance(j, dict) and j.get('id') and j.get('key'):
         KEYS[j['id']] = j['key']
     return s, j, H
@@ -200,6 +205,100 @@ had = I + [g['id'] for g in d['gone']]
 s, r, _ = call(f'/api/rooms/{P}', method='DELETE')
 s, r, _ = call('/api/rooms/' + P)
 ok('deleted means gone', s == 404, s)
+# ---- the first round by ear ----
+LIFE = {
+    'born': 1945,
+    'legs': [
+        {'place': 'CL', 'city': 'Santiago', 'from': 1945, 'to': 1973},
+        {'place': 'SE', 'city': 'Stockholm', 'from': 1973, 'to': 1995},
+    ],
+}
+folk = lambda L: [x for x in L if any('nuevacancion' in g for g in x['s'][5])]
+s, r, _ = call('/api/ear', LIFE)
+S = r.get('stages', [])
+Q = [x for c in S for x in c['songs']]
+ok(
+    'every stage of a life has songs to ask about',
+    s == 200 and 4 <= len(S) <= 7 and all(len(c['songs']) == 8 for c in S) and S[0]['from'] == 1949,
+    [(c['from'], c['to'], len(c['songs'])) for c in S],
+)
+ok('and none is asked about twice', len({x['s'][0] for x in Q}) == len(Q))
+yes = [[x['s'][0], x['y']] for x in folk(Q)]
+no = [[x['s'][0], x['y']] for x in Q if x['s'][11] in ('US', 'GB')]
+c = next(c for c in S if c['from'] == 1963)  # they were eighteen
+s, r, _ = call('/api/ear', {**LIFE, 'stage': c['id'], 'yes': yes, 'no': no, 'seen': [x['s'][0] for x in Q]})
+M = r.get('songs', [])
+ok('more songs come from around the ones that were theirs', len(M) == 6 and len(folk(M)) >= 3, [x['s'][:6] for x in M])
+ok('and none that was shown before', not {x['s'][0] for x in M} & {x['s'][0] for x in Q}, M)
+s, r, _ = call('/api/ear', {'born': 1945})
+ok('without a place there is nothing to ask', s == 400 and 'lived' in r['error'], r)
+T = {}
+for k, ear in (('with', {'yes': yes, 'no': no}), ('without', None)):
+    s, r, _ = call(
+        '/api/rooms',
+        {'text': 'A life in songs.', 'by': 'test', 'given': {**LIFE, 'length': 30, **({'ear': ear} if ear else {})}},
+    )
+    for _ in range(110):
+        s, d, _ = call('/api/rooms/' + r['id'])
+        if d['state'] == 'ready':
+            break
+        time.sleep(1)
+    T[k] = d
+    call(f'/api/rooms/{r["id"]}', method='DELETE')
+d = T['with']
+at = {x['id']: x for x in d['songs']}
+ok(
+    'what was theirs by ear is in the list, and kept',
+    len(yes) > 2 and all(i in at and d['marks'].get(i, {}).get('v') == 1 for i, _ in yes),
+    [i for i, _ in yes if i not in at],
+)
+ok('what was not theirs is not', not any(i in at for i, _ in no), [i for i, _ in no if i in at])
+ok(
+    'each in the chapter of its year',
+    all(
+        c['from'] - 1 <= y <= c['to'] + 1
+        for i, y in yes
+        for c in d['chapters']
+        if i in at and c['id'] == at[i]['ch'] and c['from']
+    ),
+)
+ok(
+    'and the rest leans to it',
+    len(folk(d['songs'])) - len(yes) > len(folk(T['without']['songs'])) - 1,
+    (len(folk(d['songs'])), len(yes), len(folk(T['without']['songs']))),
+)
+ok('the agent says so', 'by ear' in d['log'][-1]['text'], d['log'][-1])
+# the same for a list that was made from a few words: it is made again in its place
+s, r, _ = call('/api/rooms', {'text': 'For Rosa, born 1945 in Santiago, moved to Stockholm in 1973', 'by': 'test'})
+P = r['id']
+
+
+def when_ready(p, rev=1):
+    for _ in range(110):
+        d = call('/api/rooms/' + p)[1]
+        if d['state'] == 'ready' and d['rev'] >= rev:
+            return d
+        time.sleep(1)
+    return d
+
+
+d = when_ready(P)
+call(f'/api/rooms/{P}/edit', {'title': 'Mine to name'})
+s, r, _ = call(f'/api/rooms/{P}/ear', {'yes': yes, 'no': no}, h={'X-Key': 'x' * 16})
+ok('nobody but its maker answers for a list', s == 403, (s, r))
+call(f'/api/rooms/{P}/ear', {'yes': yes, 'no': no})
+d = when_ready(P, 2)
+at = {x['id'] for x in d['songs']}
+ok(
+    'a list made from words is made again from what was said by ear',
+    d['rev'] == 2 and all(i in at for i, _ in yes) and not any(i in at for i, _ in no) and len(at) >= 20,
+    (d['rev'], len(at), [i for i, _ in yes if i not in at], [i for i, _ in no if i in at]),
+)
+ok('it keeps its name, and says why', d['title'] == 'Mine to name' and 'By ear' in d['log'][-2]['text'], d['log'][-2:])
+ok('what was said is told in short', [x[:2] for x in d['brief']['ear']['yes']] == yes, d['brief'].get('ear'))
+t = tool('read_playlist', playlist=f'{P}#{KEYS[P]}')[0]
+ok('and to an agent in words', 'Theirs, with the year they heard it' in t and 'KEPT' in t, t[:600])
+call(f'/api/rooms/{P}', method='DELETE')
 # ---- a list that follows no life, and one put in order by hand ----
 s, r, _ = call('/api/rooms', {'text': 'A rainy Sunday morning with coffee', 'by': 'test', 'given': {'length': 14}})
 P = r['id']

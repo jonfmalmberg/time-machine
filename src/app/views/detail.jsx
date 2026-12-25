@@ -35,6 +35,7 @@ import {
 } from '../ui/kit.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { PlayPair } from '../ui/ways.jsx';
+import { Around, Charted, Times } from '../ui/times.jsx';
 import { Sound, Written } from '../ui/mood.jsx';
 import { feel, unlike } from '../../shared/flow.js';
 import { love, loved, fmtYear, service, plural } from '../core/store.js';
@@ -404,7 +405,8 @@ export function ArtistView({ id }) {
             ))}
         </div>
       )}
-      <div style="margin:22px 0 8px;max-width:360px">
+      <Times d={d} ctx={ctx} />
+      <div style="margin:30px 0 8px;max-width:360px">
         <Seg
           label="Order"
           value={by}
@@ -416,12 +418,15 @@ export function ArtistView({ id }) {
         />
       </div>
       <SongList
+        key={by}
         songs={L}
         ctx={ctx}
         cols
-        max={40}
+        max={by === 'top' && L.length > 16 ? 12 : 40}
         sub={s => [s.year || null, others(s.artist, d.name)].filter(Boolean).join(' · ') || ' '}
       />
+      <Around d={d} />
+      <Charted d={d} />
     </main>
   );
 }

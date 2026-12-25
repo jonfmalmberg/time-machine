@@ -340,6 +340,165 @@
   width: 17px;
   height: 17px;
 }
+/* the round by ear (views/ear.jsx): one stage of a life on a page, and what comes next stays at the foot */
+.page.ear {
+  padding-bottom: 0;
+}
+.ears {
+  padding: 2px 14px;
+}
+.ears .jr {
+  grid-template-columns: 56px minmax(0, 1fr) auto;
+}
+/* a long name gives way, the year stays */
+.ears .ar {
+  display: flex;
+  min-width: 0;
+  white-space: pre;
+}
+.ears .ar .num {
+  flex: none;
+}
+.ear-at {
+  display: flex;
+  gap: 5px;
+  margin: 2px 0 16px;
+}
+.ear-at i {
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--fill-2);
+  transition: background 0.4s;
+}
+.ear-at .on {
+  background: var(--accent-fill);
+}
+.ear-foot {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  margin: 0 -16px;
+  padding: 26px 16px max(16px, var(--safe-b));
+  background: linear-gradient(transparent, var(--bg) 26px);
+}
+/* what somebody played, year by year (views/years.jsx) */
+.past-how {
+  padding: 2px 16px 18px;
+}
+.past-how .steps {
+  margin: 12px 0 16px;
+}
+.past-read {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding: 40px 22px;
+  text-align: center;
+}
+.past-read .spin {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 8px;
+}
+.past-read b {
+  max-width: 100%;
+}
+.past-bars {
+  display: flex;
+  gap: clamp(2px, 0.8vw, 8px);
+  height: 190px;
+  padding: 16px 14px 8px;
+}
+.past-bars button {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+}
+.past-bars b {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  max-width: 46px;
+}
+.past-bars i {
+  width: 100%;
+  min-height: 3px;
+  border-radius: 6px 6px 3px 3px;
+  background: var(--fill-2);
+  transition: background 0.25s;
+}
+.past-bars span {
+  font-size: 11.5px;
+  line-height: 1;
+  color: var(--fg-3);
+}
+.past-bars .on i {
+  background: var(--accent-fill);
+}
+.past-bars .on span {
+  color: var(--fg);
+  font-weight: 700;
+}
+.past-y {
+  margin: 24px 0 10px;
+}
+/* somebody's style as a picture (views/style.jsx) */
+.style-pic {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  max-width: 520px;
+  margin: 4px auto 0;
+  aspect-ratio: 4/5;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #0c0b0d;
+  box-shadow: var(--shadow-lg);
+}
+.style-pic canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+.style-pic canvas.on {
+  opacity: 1;
+}
+.style-cc {
+  gap: 12px;
+}
+.style-cc .t {
+  width: 42%;
+}
+.style-cc i {
+  display: block;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--accent-fill);
+}
+.style-cc .v {
+  min-width: 42px;
+  text-align: right;
+}
+.times {
+  font-size: 14px;
+  color: var(--fg-2);
+}
+.past-y .h2 {
+  font: 700 34px/1.1 var(--round);
+  letter-spacing: -0.03em;
+}
 @media (hover: none) {
   .jart .ov.hov {
     opacity: 0;

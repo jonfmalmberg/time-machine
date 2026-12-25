@@ -172,7 +172,7 @@ export const points = (q, v) =>
         : 0;
 
 /* ---- what there is to tell ---- */
-const and = L => (L.length < 2 ? L.join('') : `${L.slice(0, -1).join(', ')} and ${L.at(-1)}`),
+export const and = L => (L.length < 2 ? L.join('') : `${L.slice(0, -1).join(', ')} and ${L.at(-1)}`),
   HARD =
     /\b(?:kill|tortur|murder|massacr|suicide|died|dead|death|rape|slave|genocid|overdos|aids|hiv|hang|execut|lynch)/i;
 /* A few sentences about a song, out of the library: its charts, how loved it is at home, how old its singer was, who wrote it, what it is
@@ -203,7 +203,7 @@ export function tells(s, { rec, by, hook, style = '', C }, most = 3) {
     const [n, m] = W.find(x => x[1] > 14) || [];
     out.push(
       W.length === 1 && n
-        ? `${n} wrote it, and ${m - 1} other songs in this library.`
+        ? `${n} wrote it, and at least ${m - 1} other songs.`
         : `Written by ${and(W.map(x => x[0]))}.`,
     );
   }

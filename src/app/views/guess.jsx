@@ -438,91 +438,106 @@ function Lobby({ L, G }) {
     loud = here.some(p => p.plays),
     set = m => act(L, 'set', m),
     young = here.filter(p => ready.has(p.i)).length;
+  /* A guest has come in already and is asked for the years first; a host lets people in first. The big screen answers nothing. */
+  const invite = (
+    <>
+      <div class="gm-inv">
+        <Code text={url} />
+        <div>
+          <b>Point a camera at it</b>
+          <span class="sub">Type a name, and you are in. No account.</span>
+          <button class="btn small" onClick={() => share(url, 'Guess the music')}>
+            <Icon n="share" />
+            Send the link
+          </button>
+        </div>
+      </div>
+      <div class="gh">{plural(here.length, 'person', 'people')} here</div>
+      <div class="gm-who">
+        {here.map(p => (
+          <span key={p.i} class={ready.has(p.i) ? 'on' : ''}>
+            <Face p={p} size={34} />
+            <span class="trunc">{p.n}</span>
+            {ready.has(p.i) && <Flag iso={ready.get(p.i)} />}
+          </span>
+        ))}
+      </div>
+    </>
+  );
+  const years = (G.of === 'ours' || !host) && !tv.value && (
+    <>
+      <div class="gh">When were you young?</div>
+      <Young L={L} />
+      <p class="gf">
+        Then some of the songs come from your youth, and the others learn how old you were. Leave it if you would rather
+        not say.
+      </p>
+    </>
+  );
   return (
     <div class="gm lobby">
       <div class="gm-mid">
-        <div class="hd">
-          <h2>Guess the music</h2>
-          <p class="sub">
-            One device plays a song and everybody answers on their own. Who comes closest gets the most points, not who
-            is fastest.
-          </p>
-        </div>
-        <div class="gm-inv">
-          <Code text={url} />
-          <div>
-            <b>Point a camera at it</b>
-            <span class="sub">Type a name, and you are in. No account.</span>
-            <button class="btn small" onClick={() => share(url, 'Guess the music')}>
-              <Icon n="share" />
-              Send the link
-            </button>
-          </div>
-        </div>
-        {(G.of === 'ours' || !host) && (
-          <>
-            <div class="gh">When were you young?</div>
-            <Young L={L} />
-            <p class="gf">
-              Then some of the songs come from your youth, and the others learn how old you were. Leave it if you would
-              rather not say.
+        <div class="gm-part">
+          <div class="hd">
+            <h2>Guess the music</h2>
+            <p class="sub">
+              One device plays a song and everybody answers on their own. Who comes closest gets the most points, not
+              who is fastest.
             </p>
-          </>
-        )}
-        {host && (
-          <>
-            <div class="gh">Songs</div>
-            <div class="group" role="radiogroup" aria-label="Which songs">
-              {Object.entries(Q.WHOSE).map(([k, t]) => (
-                <button key={k} class="li" role="radio" aria-checked={G.of === k} onClick={() => set({ of: k })}>
-                  <span class="grow">
-                    <span class="t" style="display:block">
-                      {t}
+          </div>
+          {host ? invite : years}
+        </div>
+        <div class="gm-part">
+          {host ? (
+            <>
+              {years}
+              <div class="gh">Songs</div>
+              <div class="group" role="radiogroup" aria-label="Which songs">
+                {Object.entries(Q.WHOSE).map(([k, t]) => (
+                  <button key={k} class="li" role="radio" aria-checked={G.of === k} onClick={() => set({ of: k })}>
+                    <span class="grow">
+                      <span class="t" style="display:block">
+                        {t}
+                      </span>
+                      <span class="cap" style="display:block">
+                        {SAY[k]}
+                      </span>
                     </span>
-                    <span class="cap" style="display:block">
-                      {SAY[k]}
+                    {G.of === k && <Icon n="check" class="tick" />}
+                  </button>
+                ))}
+              </div>
+              <div class="group">
+                <div class="li">
+                  <span class="grow t">How many</span>
+                  <span style="width:168px">
+                    <Seg
+                      label="How many songs"
+                      value={G.n}
+                      onChange={n => set({ n })}
+                      options={[5, 10, 20].map(n => [n, n])}
+                    />
+                  </span>
+                </div>
+                {!tv.value && (
+                  <div class="li">
+                    <span class="grow">
+                      <span class="t" style="display:block">
+                        I only run it
+                      </span>
+                      <span class="cap" style="display:block">
+                        Then it also asks who sings and what the song is called. The video gives that away, so nobody
+                        else may see this screen.
+                      </span>
                     </span>
-                  </span>
-                  {G.of === k && <Icon n="check" class="tick" />}
-                </button>
-              ))}
-            </div>
-            <div class="group" style="margin-top:12px">
-              <div class="li">
-                <span class="grow t">How many</span>
-                <span style="width:168px">
-                  <Seg
-                    label="How many songs"
-                    value={G.n}
-                    onChange={n => set({ n })}
-                    options={[5, 10, 20].map(n => [n, n])}
-                  />
-                </span>
+                    <Switch label="I only run it" on={!!G.runs} onChange={on => set({ runs: on })} />
+                  </div>
+                )}
               </div>
-              <div class="li">
-                <span class="grow">
-                  <span class="t" style="display:block">
-                    I only run it
-                  </span>
-                  <span class="cap" style="display:block">
-                    Then it also asks who sings and what the song is called. The video gives that away, so nobody else
-                    may see this screen.
-                  </span>
-                </span>
-                <Switch label="I only run it" on={!!G.runs} onChange={on => set({ runs: on })} />
-              </div>
-            </div>
-          </>
-        )}
-        <div class="gh">{plural(here.length, 'person', 'people')} here</div>
-        <div class="gm-who">
-          {here.map(p => (
-            <span key={p.i} class={ready.has(p.i) ? 'on' : ''}>
-              <Face p={p} size={34} />
-              <span class="trunc">{p.n}</span>
-              {ready.has(p.i) && <Flag iso={ready.get(p.i)} />}
-            </span>
-          ))}
+            </>
+          ) : (
+            invite
+          )}
         </div>
       </div>
       <div class="gm-foot">
@@ -563,54 +578,58 @@ function Over({ L, G }) {
   return (
     <div class="gm lobby">
       <div class="gm-mid">
-        <div class="gm-pod" data-n={top.length}>
-          {top.map(([i, pts, n, c], k) => (
-            <span key={i} class={'n' + (G.table.findIndex(r => r[1] === pts) + 1)} style={{ order: [2, 1, 3][k] }}>
-              <Face p={{ n, c }} size={k ? 48 : 64} />
-              <b class="trunc">{n}</b>
-              <i>
-                <em class="num">{pts}</em>
-              </i>
-            </span>
-          ))}
+        <div class="gm-part">
+          <div class="gm-pod" data-n={top.length}>
+            {top.map(([i, pts, n, c], k) => (
+              <span key={i} class={'n' + (G.table.findIndex(r => r[1] === pts) + 1)} style={{ order: [2, 1, 3][k] }}>
+                <Face p={{ n, c }} size={k ? 48 : 64} />
+                <b class="trunc">{n}</b>
+                <i>
+                  <em class="num">{pts}</em>
+                </i>
+              </span>
+            ))}
+          </div>
+          {G.table.length > 3 && <Standing G={G} me={me} />}
         </div>
-        {G.table.length > 3 && <Standing G={G} me={me} />}
-        <div class="gh">The songs</div>
-        <div class="gm-songs">
-          {G.songs.map(x => {
-            const s = keep(song(x.s));
-            return (
-              <button key={s.id} class="rq" onClick={e => songMenu(e.currentTarget, s)}>
-                <Art s={s} size={48} />
-                <span class="tx">
-                  <span class="tt trunc">{s.title}</span>
-                  <span class="ar trunc">
-                    {[s.artist, s.year, x.for && `for ${x.for}`].filter(Boolean).join(' · ')}
+        <div class="gm-part">
+          <div class="gh">The songs</div>
+          <div class="gm-songs">
+            {G.songs.map(x => {
+              const s = keep(song(x.s));
+              return (
+                <button key={s.id} class="rq" onClick={e => songMenu(e.currentTarget, s)}>
+                  <Art s={s} size={48} />
+                  <span class="tx">
+                    <span class="tt trunc">{s.title}</span>
+                    <span class="ar trunc">
+                      {[s.artist, s.year, x.for && `for ${x.for}`].filter(Boolean).join(' · ')}
+                    </span>
                   </span>
-                </span>
-              </button>
-            );
-          })}
+                </button>
+              );
+            })}
+          </div>
+          {G.songs.length > 0 && (
+            <button
+              class="btn wide"
+              disabled={busy}
+              onClick={async () => {
+                setBusy(true);
+                try {
+                  const id = await L.keep();
+                  toast('Kept as a playlist', ['Open', () => go('/p/' + id)]);
+                } catch (e) {
+                  toast(e.message);
+                }
+                setBusy(false);
+              }}
+            >
+              {busy ? <Spin /> : <Icon n="playlists" />}
+              Keep the songs as a playlist
+            </button>
+          )}
         </div>
-        {G.songs.length > 0 && (
-          <button
-            class="btn wide"
-            disabled={busy}
-            onClick={async () => {
-              setBusy(true);
-              try {
-                const id = await L.keep();
-                toast('Kept as a playlist', ['Open', () => go('/p/' + id)]);
-              } catch (e) {
-                toast(e.message);
-              }
-              setBusy(false);
-            }}
-          >
-            {busy ? <Spin /> : <Icon n="playlists" />}
-            Keep the songs as a playlist
-          </button>
-        )}
       </div>
       {host && (
         <div class="gm-foot">

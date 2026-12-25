@@ -5,6 +5,8 @@ import { fold, song } from './model.js';
 
 const cap = t => t.replace(/^./, c => c.toUpperCase()),
   and = L => (L.length < 3 ? L.join(' and ') : L.slice(0, 2).join(', ') + ' and others'),
+  /* "A birthday party at home" within a sentence; "The Life So Far" is a name and stays as it is */
+  within = t => t.replace(/^(?:A|An|The|My|Our)(?= [\p{Ll}\d])/u, x => x.toLowerCase()),
   /* a title as one says it: without what stands in brackets or behind a dash for the shops */
   spoken = t =>
     t
@@ -135,7 +137,7 @@ export function script(d, C, hooks = {}, wiki = {}) {
     const ch = d.chapters.find(c => c.id === s.ch),
       gap = was?.year && x.year ? x.year - was.year : 0,
       T = [];
-    if (i === 0) T.push(`This is ${d.title}${/[.!?]$/.test(d.title) ? '' : '.'}`);
+    if (i === 0) T.push(`This is ${within(d.title)}${/[.!?]$/.test(d.title) ? '' : '.'}`);
     if (head && ch?.title && ch.title !== d.title) {
       T.push(opening(ch, town));
       town = ch.city || ch.title;
@@ -167,7 +169,9 @@ export function intro(d, x, C, { part = '', hook = '', wiki = null } = {}) {
   if (!first && !part && !(who && quiet >= 1) && quiet < 3) return '';
   if (first)
     T.push(
-      d.title && d.title !== 'Listening room' ? `Welcome. This is ${d.title.replace(/[.!?]*$/, '')}.` : 'Welcome.',
+      d.title && d.title !== 'Listening room'
+        ? `Welcome. This is ${within(d.title).replace(/[.!?]*$/, '')}.`
+        : 'Welcome.',
     );
   else if (part) T.push(part.replace(/[.!?]*$/, '.'));
   if (who)
