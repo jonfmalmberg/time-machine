@@ -4,6 +4,8 @@ import { batch, signal } from '@preact/signals';
 import { song } from '../../shared/model.js';
 import { keep } from './data.js';
 import * as H from './host.js';
+import * as V from './voice.js';
+import { names } from '../../shared/host.js';
 import * as P from './player.js';
 import { remember, saved, toast } from './store.js';
 import { track } from './track.js';
@@ -60,6 +62,8 @@ export function party(id) {
   }
   return open.get(id);
 }
+/* A recording that is not there yet is not waited for: the room's clock goes on. */
+const soon = p => Promise.race([p, new Promise((ok, no) => setTimeout(no, 300, new Error('late')))]);
 class Party {
   constructor(id) {
     this.id = id;
@@ -170,6 +174,7 @@ class Party {
     if (m.clock && this.best > 1e8) this.off = m.clock - Date.now();
     if (m.head) noteRoom({ id: this.id, title: m.head.title, over: m.head.state === 'over' });
     if (m.t === 'all' && this.plays) this.send({ t: 'plays', on: true }); // the connection was new, the music was not
+    this.utter();
     if ('now' in m) this.steer();
   }
   join(name) {
@@ -256,6 +261,19 @@ class Party {
     this.tick ||= setInterval(() => this.steer(), 250);
     this.steer();
   }
+  /* What the DJ says before the next song is known a minute before. A device with a natural voice makes it then, and tells the room how
+     long it is. */
+  utter() {
+    const n = this.now.value,
+      x = n?.say && this.pos() < 0 ? n : this.next.value[0];
+    if (!x?.say || this.words?.q === x.q || !V.able() || !(this.plays || (this.me.value?.host && !n))) return;
+    const p = V.make(x.say, names(x.s)).then(r => {
+      this.send({ t: 'said', q: x.q, sec: r.sec });
+      return r.b;
+    });
+    p.catch(() => {});
+    this.words = { q: x.q, p };
+  }
   quit(tell, kept) {
     if (!this.plays) return;
     here.value = '';
@@ -295,7 +313,7 @@ class Party {
       if (n.say && this.said !== n.q && pos < -2) {
         this.said = n.q;
         P.quiet();
-        H.say([{ text: n.say }]);
+        H.say([{ text: n.say, sound: this.words?.q === n.q ? () => soon(this.words.p) : null }]);
       }
       if (pos < -1.3) return;
       this.song = n.q;

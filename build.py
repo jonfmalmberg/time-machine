@@ -4,7 +4,8 @@
 1. the page's script and styles, joined and shrunk by esbuild (src/app)
 2. the music data, cut into small files (tools/site_data.py)
 3. pictures, fonts and the globe's textures (src/static)
-4. src/worker/generated.js, which tells the Worker which data version it belongs to"""
+4. src/worker/generated.js, which tells the Worker which data version it belongs to
+5. the natural voice (tools/voice), from a branch of its own"""
 
 import glob, hashlib, json, os, re, shutil, subprocess, sys, time
 
@@ -26,6 +27,38 @@ def data_stamp():
         s = os.stat(f)
         h.update(f'{f}{s.st_size}{s.st_mtime_ns}'.encode())
     return h.hexdigest()
+
+
+# The files of the natural voice are large and seldom change, so they lie on the branch `voice`: this commit of it.
+VOICE = '0e7adbb3c9ac11bf88d81be7a5fd1962fa36abf3'
+HOME = 'https://github.com/jonfmalmberg/time-machine'
+
+
+def voice():
+    """The address of those files in the site, or '' when they cannot be had: then the page offers the device's own voice alone."""
+    kept = os.path.join(ROOT, '.cache', 'voice-' + VOICE[:8])
+    at = os.path.join('voice', VOICE[:8])
+    if not os.path.isdir(kept):
+        new = kept + '.new'
+        shutil.rmtree(new, ignore_errors=True)
+        git = lambda *a: subprocess.run(['git', '-C', new, *a], check=True, timeout=300, capture_output=True)
+        try:
+            os.makedirs(new)
+            git('init', '-q')
+            git('fetch', '-q', '--depth', '1', HOME, VOICE)
+            git('checkout', '-q', 'FETCH_HEAD')
+            shutil.rmtree(os.path.join(new, '.git'))
+            os.rename(new, kept)
+        except (subprocess.SubprocessError, OSError) as e:
+            print('the natural voice is left out:', getattr(e, 'stderr', b'') or e)
+            return ''
+    if not os.path.isdir(os.path.join(DIST, at)):
+        shutil.rmtree(os.path.join(DIST, 'voice'), ignore_errors=True)
+        try:
+            shutil.copytree(kept, os.path.join(DIST, at), copy_function=os.link)
+        except OSError:
+            shutil.copytree(kept, os.path.join(DIST, at), dirs_exist_ok=True)
+    return f'/{at}/'
 
 
 def widget():
@@ -104,6 +137,19 @@ def build(dev=False):
     shutil.rmtree(a, ignore_errors=True)
     sh(
         'node_modules/.bin/esbuild',
+        'src/app/voice/speak.js',
+        '--bundle',
+        '--format=esm',
+        '--target=es2022',
+        '--minify',
+        '--legal-comments=none',
+        '--outdir=dist/a',
+        '--entry-names=[name]-[hash]',
+        '--log-level=warning',
+    )
+    speak = os.path.basename(glob.glob(os.path.join(a, 'speak-*.js'))[0])
+    sh(
+        'node_modules/.bin/esbuild',
         'src/app/main.jsx',
         '--bundle',
         '--format=esm',
@@ -114,6 +160,8 @@ def build(dev=False):
         '--external:/a/*',
         f'--define:__DATA__="{ver}"',
         f'--define:__NOW__={now}',
+        f'--define:__VOICE__="{voice()}"',
+        f'--define:__SPEAK__="/a/{speak}"',
         '--outdir=dist/a',
         '--entry-names=[name]-[hash]',
         '--log-level=warning',

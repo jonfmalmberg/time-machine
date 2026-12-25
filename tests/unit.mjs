@@ -1,4 +1,6 @@
 /* The parts that need no browser: names, addresses, charts, the playlist engine, the export text. node tests/unit.mjs */
+import * as host from '../src/shared/host.js';
+import { plain, split, tongue } from '../src/app/voice/words.js';
 import { fits, tally } from '../src/worker/budget.js';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -1000,6 +1002,80 @@ await test('an evening is read by rule: what happens in it, for whom, on what da
   assert.equal(italian.spices.length, 0);
   const plain = await read('House party');
   assert.deepEqual(plain.spices, []);
+});
+
+await test('the host says what the library knows, and passes over what he cannot read', () => {
+  const S = [
+      ['a', 'El canto del cuculí', 'Quilapayún', '', 1967, ['nueva'], '', '', 0, '', 60, 'CL'],
+      ['b', 'Hey Jude - Remastered 2015', 'The Beatles', '', 1968, ['rock'], '', '', 0, '', 90, 'GB'],
+      ['c', '上を向いて歩こう', '坂本九', '', 1961, ['pop'], '', '', 0, '', 70, 'JP'],
+      ['d', '七里香', 'Jay Chou', '', 2004, ['pop'], '', '', 0, '', 70, 'TW'],
+    ],
+    C = {
+      cty: {
+        CL: { name: 'Chile' },
+        GB: { name: 'United Kingdom', the: 1 },
+        JP: { name: 'Japan' },
+        TW: { name: 'Taiwan' },
+      },
+      gen: {
+        nueva: { name: 'Nueva canción', began: 1960 },
+        rock: { name: 'Rock', began: 1955 },
+        pop: { name: 'Pop', began: 1950 },
+      },
+    },
+    d = {
+      title: 'Four songs',
+      chapters: [{ id: 'x', title: 'Four songs' }],
+      songs: S.map(s => ({ id: s[0], ch: 'x', s, why: '' })),
+    },
+    hooks = {
+      nueva: 'Violeta Parra collected three thousand songs. After the coup a singer was killed. New songs followed.',
+    },
+    W = host.script(d, C, hooks);
+  assert.equal(W[0].id, 'a');
+  assert.match(
+    W[0].text,
+    /^This is Four songs\. Here is El canto del cuculí, by Quilapayún from Chile, 1967\. The style is Nueva canción\./,
+  );
+  assert.ok(!/killed/.test(W[0].text) && /New songs followed/.test(W[0].text), W[0].text);
+  for (let i = 0; i < 4; i++) {
+    assert.ok(!/Remaster/.test(host.line(host.facts(S[1], C), i)));
+    const [ja, tw] = [S[2], S[3]].map(s => host.line(host.facts(s, C), i));
+    assert.match(ja, /song/i);
+    assert.match(tw, /Jay Chou/);
+    assert.ok(!/[^\x00-\x7f]/.test(ja + tw), ja + tw);
+  }
+  assert.notEqual(host.seal('one'), host.seal('two'));
+});
+await test('the natural voice reads years as people say them, and names as they are said at home', () => {
+  assert.equal(plain('In 1905, 1967, 2005, 2017 and the 1950s'), 'In 19 oh 5, 19 67, 2005, 20 17 and the 19 50s');
+  assert.equal(plain('1900 – ABBA & AC/DC, 200,000 copies'), '19 hundred — Abba and AC DC, 200000 copies');
+  assert.equal(plain('Rico J. Puno, E. T. Mensah and B.B. King. Then'), 'Rico J Puno, E T Mensah and B B King. Then');
+  const en = new Set(['yes', 'sir', 'i', 'can', 'boogie', 'hot', 'butter', 'the']);
+  assert.equal(tongue('Yes Sir, I Can Boogie', 'ES', en), '');
+  assert.equal(tongue('Quilapayún', 'CL', en), 'es-419');
+  assert.equal(tongue('Julen är här', 'SE', en), 'sv');
+  assert.equal(tongue('La vie en rose', 'US', en), '');
+  assert.equal(tongue('Ne me quitte pas, je t’aime', 'BE', en), 'fr');
+  assert.deepEqual(
+    split(
+      'A banana for Ana, by Los Panchos.',
+      [
+        { t: 'Ana', cc: 'PT' },
+        { t: 'Los Panchos', cc: 'MX' },
+      ],
+      'en-us',
+      en,
+    ),
+    [
+      { t: 'A banana for ', l: 'en-us' },
+      { t: 'Ana', l: 'pt' },
+      { t: ', by ', l: 'en-us' },
+      { t: 'Los Panchos', l: 'es-419' },
+      { t: '.', l: 'en-us' },
+    ],
+  );
 });
 
 console.log(n + ' unit checks passed');

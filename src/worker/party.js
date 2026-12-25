@@ -248,7 +248,8 @@ export class Party extends DurableObject {
       if (a.L && !d.next.some(x => x.by === a.i))
         if (a.none || a.out || (a.got && a.kind === 'song') || Date.now() - a.at > 72e5) delete a.L;
   }
-  /* What the DJ says before the next song is written while the last half minute of this one plays. It is of use for that one song only. */
+  /* What the DJ says before the next song is written in the last minute of this one, so that a device has the time to record it. It is of use
+     for that one song only. */
   async prepare() {
     const d = this.d,
       x = d.next[0],
@@ -279,7 +280,11 @@ export class Party extends DurableObject {
     if (was) d.spent += Math.max(0, Math.min(this.pos(), was.dur || 600)) / 60;
     const part = DJ.moment(d.arc, d.spent).i,
       said = d.ready?.q === d.next[0]?.q && d.ready,
-      n = DJ.step(d, Date.now() + (said ? said.sec * 1000 : 0) + LEAD);
+      /* as long as the devices that made a recording say, or as the others are thought to take */
+      sec =
+        said &&
+        Math.max(...Object.values(said.by || {}), Object.keys(said.by || {}).length < this.speakers() ? said.sec : 0),
+      n = DJ.step(d, Date.now() + (said ? sec * 1000 : 0) + LEAD);
     if (was) Object.assign(d.done.at(-1), { part: was.part, ...(mute ? { mute: true } : {}) });
     if (d.done.length > 400) d.done = d.done.slice(-400);
     if (d.part !== undefined && part !== d.part) this.say(`Now: ${d.arc[part].title}`, true);
@@ -305,7 +310,7 @@ export class Party extends DurableObject {
   clock() {
     const n = this.d.now;
     if (n?.at) this.d.due.end = n.at + (n.dur ? n.dur * 1000 + 400 : 9e5);
-    if (n?.at && n.dur && this.d.voice) this.d.due.say = Math.max(Date.now() + 500, n.at + n.dur * 1000 - 3e4);
+    if (n?.at && n.dur && this.d.voice) this.d.due.say = Math.max(Date.now() + 500, n.at + n.dur * 1000 - 7e4);
   }
   halt() {
     const n = this.d.now;
@@ -652,6 +657,13 @@ const ACTS = {
       if (d.now && !d.now.at && !d.held) this.go();
     } else if (!this.speakers()) this.halt();
     return ['people', 'now'];
+  },
+  /* this device has recorded the words before the next song: so long are they */
+  async said(me, m, ws, a) {
+    const r = this.d.ready;
+    if (r?.q !== m.q || !(m.sec > 0.5 && m.sec < 90)) return;
+    (r.by ||= {})[a.k] = +m.sec;
+    await this.keep();
   },
   async len(me, m, ws, a) {
     const n = this.d.now,

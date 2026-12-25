@@ -2,6 +2,8 @@
    to write them, and the sheet that says who writes them. */
 import { useEffect, useRef, useState } from 'preact/hooks';
 import * as H from '../core/host.js';
+import * as V from '../core/voice.js';
+import * as P from '../core/player.js';
 import { chatUrl, hostWords, nameOf, opens } from '../core/assistant.js';
 import { Icon } from './icons.jsx';
 import { Li, Sheet, Spin, Switch, openSheet } from './kit.jsx';
@@ -156,6 +158,84 @@ function HostSheet({ L, close }) {
         )}
       </div>
       <p class="gf">Write or change the words before any song yourself, in its menu.</p>
+      {on && <VoicePick d={d} />}
     </Sheet>
+  );
+}
+
+export const voiceSheet = () =>
+  openSheet(({ close }) => (
+    <Sheet title="The host’s voice" onClose={close}>
+      <p class="sub" style="margin:-4px 0 0">
+        Whoever speaks between the songs, in a playlist or in a room.
+      </p>
+      <VoicePick />
+    </Sheet>
+  ));
+/* Whose voice it is. The natural ones are made on this device, which needs their files once. `d`: the playlist whose words are recorded in it. */
+const SAMPLE =
+  'Good evening. This is how I sound between the songs. From Stockholm, 1977: Thank You for the Music, by ABBA.';
+export function VoicePick({ d }) {
+  const v = V.mine(),
+    st = V.state.value,
+    here = st === 'ready' || V.kept(),
+    [plays, set] = useState(null),
+    W = d ? [...d.chapters, ...d.songs].filter(o => o.talk) : [],
+    done = W.filter(o => o.rec === v).length;
+  useEffect(() => H.hush, []);
+  const hear = k => {
+    if (plays === k) return H.hush();
+    P.pause();
+    V.who.value = k;
+    set(k);
+    H.say([
+      { text: SAMPLE, sound: k ? () => fetch(V.sample(k)).then(r => (r.ok ? r.blob() : Promise.reject())) : null },
+    ]).then(() => set(p => (p === k ? null : p)));
+  };
+  if (!V.VOICES.length) return null;
+  return (
+    <>
+      <div class="gh">Voice</div>
+      <div class="group">
+        {[['', 'This device', 'Its own voice, there at once'], ...V.VOICES].map(([k, t, s]) => (
+          <Li
+            key={k}
+            icon={k ? 'host' : 'phone'}
+            tint={k ? '#7a5cc0' : '#4d8a63'}
+            title={t}
+            sub={s}
+            onClick={() => hear(k)}
+            chev={false}
+          >
+            {plays === k ? <Icon n="stop" class="chosen" /> : v === k && <Icon n="check" class="chosen" />}
+          </Li>
+        ))}
+      </div>
+      {v && !here && (
+        <button class="btn prime wide load" disabled={st === 'coming'} onClick={V.open}>
+          {st === 'coming' && <i style={{ '--p': V.got.value }} />}
+          <span>
+            {st === 'coming'
+              ? `Getting it: ${Math.round(V.got.value * 100)}%`
+              : st === 'failed'
+                ? 'Try again'
+                : `Get this voice, ${V.SIZE} MB once`}
+          </span>
+        </button>
+      )}
+      <p class="gf">
+        {st === 'failed'
+          ? 'It did not work on this device. Until it does, its own voice speaks.'
+          : !v
+            ? 'Tap a voice to hear it. The last four sound natural.'
+            : !here
+              ? 'A natural voice is made on your own device, without any cost. Until its files are here, the device’s own voice speaks.'
+              : W.length > done
+                ? `The words are being recorded: ${done} of ${W.length}. You can go on listening.`
+                : W.length
+                  ? 'All words are recorded. Whoever you share the playlist with hears this voice too.'
+                  : 'It is here and ready.'}
+      </p>
+    </>
   );
 }

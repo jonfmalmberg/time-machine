@@ -294,12 +294,13 @@ const T = await open({ text: 'Dinner with friends, then dancing', minutes: 90, v
   dj = await come(T, 'Jon', { key: T.key }),
   ida = await come(T, 'Ida');
 ok('the opening words are ready before anything plays', await until(() => dj.next?.[0]?.say, 25000), dj.next?.[0]);
+dj.send({ t: 'said', q: dj.next[0].q, sec: 4.5 });
+await wait(200);
 dj.send({ t: 'plays', on: true });
 await until(() => dj.now?.at);
 ok('it opens the evening', /^Welcome\. This is Dinner with friends/.test(dj.now.say), dj.now);
-const lead = (dj.now.at - dj.clock) / 1000,
-  said = dj.now.say.length / 12.5;
-ok('the song waits until that is said, and no longer', lead > said && lead < said + 2.8, [lead, said]);
+const lead = () => (dj.now.at - dj.clock) / 1000;
+ok('the song waits as long as the device says that this takes', lead() > 4.5 && lead() < 7.3, lead());
 ok('who only votes can read it', await until(() => ida.asks.some(a => a.say === dj.now.say)), ida.asks);
 await ida.ask('Dancing Queen by ABBA');
 await ida.ask('something by Bob Marley');
@@ -316,6 +317,8 @@ dj.send({ t: 'len', q: dj.now.q, sec: 21 });
 ok('before a song that was asked for', await until(() => dj.next[0].say, 9000), dj.next[0]);
 dj.send({ t: 'skip' });
 ok('it says for whom it is', await until(() => /\bIda\b/.test(dj.now?.say)), dj.now);
+const about = dj.now.say.length / 12.5;
+ok('and otherwise as long as it is thought to take', lead() > about && lead() < about + 2.8, [lead(), about]);
 ida.send({ t: 'voice', on: false });
 await wait(200);
 ok('a guest does not silence the DJ', dj.head.voice === 1);

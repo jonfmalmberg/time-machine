@@ -685,12 +685,55 @@ ok(
     e['songs'][:2],
 )
 ok('writing words adds no line to the conversation', len(e['log']) == len(d['log']), e['log'][-1])
+
+
+def recording(who, words, body=None, key=''):
+    """Hands in a recording of the words before a song, or, without one, asks for it: (status, what came)."""
+    h = {
+        'X-Key': key,
+        'User-Agent': 'wmtm-test/2.0',
+        'Content-Type': 'audio/mpeg',
+        'X-Voice': who,
+        'X-Seal': seal(words),
+    }
+    r = urllib.request.Request(f'{B}/api/rooms/{P}/voice/{e["songs"][1]["id"]}', data=body, headers=h)
+    try:
+        x = urllib.request.urlopen(r, timeout=30)
+        return x.status, x.read()
+    except urllib.error.HTTPError as x:
+        return x.code, x.read()
+
+
+def seal(t):  # as in src/shared/host.js
+    a = 2166136261
+    for c in t:
+        a = (a ^ ord(c)) * 16777619 & 0xFFFFFFFF
+    s = ''
+    while a:
+        a, d = divmod(a, 36)
+        s = '0123456789abcdefghijklmnopqrstuvwxyz'[d] + s
+    return s
+
+
+SOUND, WORDS = b'\xff\xf3' * 900, 'We danced to this one in the kitchen.'
+ok('nothing is recorded at first', recording('', '', key=K)[0] == 404)
+ok('a recording of other words is not taken', b'false' in recording('af_heart', 'Other words.', SOUND, K)[1])
+ok('nor one from somebody without the key', recording('af_heart', WORDS, SOUND)[0] == 403)
+ok('one of these words is', b'true' in recording('af_heart', WORDS, SOUND, K)[1])
+ok('and comes back as it was', recording('', '', key=K) == (200, SOUND))
+ok('the playlist says in whose voice', call('/api/rooms/' + P)[1]['songs'][1].get('rec') == 'af_heart')
 call(f'/api/rooms/{P}/share', {'open': 'listen', 'bare': True})
 g = call('/api/rooms/' + P, h=none)[1]
 ok('shared without the notes, it is shared without the words', 'kitchen.' not in json.dumps(g), g['songs'][1])
 call(f'/api/rooms/{P}/share', {'bare': False})
 g = call('/api/rooms/' + P, h=none)[1]
 ok('otherwise others hear them too', g['songs'][1]['talk'].endswith('kitchen.') and 'host' not in g, g['songs'][1])
+ok('and the recording', recording('', '') == (200, SOUND))
+call(f'/api/rooms/{P}/edit', {'talk': [{'id': e['songs'][1]['id'], 'text': 'Other words now.'}]})
+ok(
+    'with other words the old recording is gone',
+    recording('', '')[0] == 404 and 'rec' not in call('/api/rooms/' + P)[1]['songs'][1],
+)
 s, r, _ = call(f'/api/rooms/{P}/host', {'off': True}, h=none)
 ok('a listener cannot send the host away', s == 403, s)
 call(f'/api/rooms/{P}/host', {'off': True})

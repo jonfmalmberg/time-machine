@@ -22,7 +22,7 @@ import {
   called,
 } from './agent.js';
 import { newKey } from './ids.js';
-import { script } from '../shared/host.js';
+import { script, seal } from '../shared/host.js';
 import { dances, note } from '../shared/cook.js';
 import { carried, fit } from '../shared/flow.js';
 import { fold, song, NOW, WORDS } from '../shared/model.js';
@@ -47,6 +47,8 @@ const GUEST = 1, // may listen
     review: FRIEND,
     edit: FRIEND,
     order: FRIEND,
+    voice: GUEST,
+    record: FRIEND,
     host: FRIEND,
     waitReview: FRIEND,
     hand: MAKER,
@@ -161,7 +163,7 @@ export class Room extends DurableObject {
     const { key, told, lib, ...d } = this.doc;
     if (n === MAKER) return { ...d, may: n, kept: !!key };
     const S = n === FRIEND ? d.songs : d.songs.filter(s => !(d.marks[s.id]?.v < 0)),
-      still = ({ note, talk, ...x }) => x; // without what was written for the one it was made for
+      still = ({ note, talk, rec, ...x }) => x; // without what was written for the one it was made for
     return {
       id: d.id,
       v: d.v,
@@ -1374,6 +1376,7 @@ export class Room extends DurableObject {
         ...gone.map(s => ({ id: s.id, t: s.s[1], a: s.s[2], note: d.marks[s.id]?.note || '', rev: d.rev })),
       ].slice(-200);
     for (const s of gone) delete d.marks[s.id];
+    if (gone.some(s => s.rec)) await this.ctx.storage.delete(gone.map(s => 'voice:' + s.id).slice(0, 128));
     for (const { c, old, found } of parts) {
       const ch = old || this.section(c);
       if (!old) d.chapters.push(ch);
@@ -1466,13 +1469,15 @@ export class Room extends DurableObject {
   /* What the host says before a song or a section; no words, and nothing is said. */
   words(x, text) {
     const w = S(text, x.s ? TALK : TALK * 1.5);
+    if (w !== x.talk) delete x.rec;
     if (w) x.talk = w;
     else delete x.talk;
   }
   /* The site's own host, with what the library knows; or `off`, and nobody speaks any more. */
   async host({ off } = {}) {
     const d = this.doc;
-    for (const x of [...d.chapters, ...d.songs]) delete x.talk;
+    if (off) for (const x of [...d.chapters, ...d.songs]) this.words(x, '');
+    else for (const c of d.chapters) this.words(c, '');
     d.host = off ? '' : 'house';
     await this.speak();
     await this.save();
@@ -1489,6 +1494,24 @@ export class Room extends DurableObject {
       F = await Promise.all(G.map(g => this.shelf.file(`g/${g}.json`).catch(() => null))),
       T = new Map(script(d, K.C, Object.fromEntries(G.map((g, i) => [g, F[i]?.hook]))).map(w => [w.id, w.text]));
     for (const s of d.songs) this.words(s, T.get(s.id));
+  }
+  /* The same words as sound, made on the device of somebody who may work on the playlist (app/core/voice.js), for everyone who hears it. `m`
+     is the seal of the words that were read: those of a moment ago are of no use. */
+  async record(id, { v, m }, b) {
+    const x = this.said(id);
+    if (!x || seal(x.talk) !== m || !/^[ab][fm]_[a-z]{2,12}$/.test(v)) return {};
+    await this.ctx.storage.put('voice:' + id, { m, b });
+    x.rec = v;
+    await this.save();
+    return { ok: true };
+  }
+  async voice(id) {
+    const x = this.said(id),
+      had = x?.rec && (await this.ctx.storage.get('voice:' + id));
+    return had?.m === seal(x?.talk) ? { sound: had.b } : {};
+  }
+  said(id) {
+    return [...this.doc.songs, ...this.doc.chapters].find(x => x.id === id && x.talk);
   }
   async wipe() {
     this.tell({ t: 'gone' });

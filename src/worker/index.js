@@ -55,7 +55,7 @@ const ACTS = {
   share: b => [b],
 };
 async function rooms(request, env, url) {
-  const [, , , id, act] = url.pathname.split('/'),
+  const [, , , id, act, what] = url.pathname.split('/'),
     body = async () => {
       const t = await request.text();
       if (t.length > 60000) throw new Error('too long');
@@ -94,6 +94,20 @@ async function rooms(request, env, url) {
   if (request.method === 'GET' && !act) {
     const d = await ask('read');
     return d instanceof Response ? d : json(d);
+  }
+  if (act === 'voice' && request.method === 'GET') {
+    const v = await ask('voice', String(what || '').slice(0, 14));
+    if (v instanceof Response) return v;
+    return v.sound
+      ? new Response(v.sound, { headers: { 'Content-Type': 'audio/mpeg', 'Cache-Control': 'private, max-age=86400' } })
+      : bad('Nothing is recorded there', 404);
+  }
+  if (act === 'voice' && request.method === 'POST') {
+    const b = new Uint8Array(await request.arrayBuffer());
+    if (b.length > 6e5 || b.length < 200) return bad('That is no recording.');
+    const h = k => request.headers.get(k) || '',
+      v = await ask('record', String(what || '').slice(0, 14), { v: h('X-Voice'), m: h('X-Seal') }, b);
+    return v instanceof Response ? v : json({ ok: !!v.ok });
   }
   if (request.method === 'DELETE' && !act) {
     const d = await ask('wipe');

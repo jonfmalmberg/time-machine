@@ -16,8 +16,8 @@
     {
      "id": "voice",
      "asked": "Voice samples work.",
-     "did": "For now your device reads the words, in the best English voice it has. The free voice the site was to have was withdrawn by its maker in November. A natural voice that costs nothing would have to be made on your own device; that is tried next.",
-     "test": "Is the voice of your phone bearable for a whole playlist?",
+     "did": "Five voices, to hear and choose from in the same place (and in Settings): the one your device has, and four natural ones. The natural ones are made on your own device and cost nothing. They need 112 MB once; after that the words of your playlists are recorded while you listen or look, and whoever you share a playlist with hears the recording without fetching anything. Names are said as in the country they come from: Spanish for Quilapayún, Swedish for Tommy Körberg. The free voice from the provider, which I had planned with, was withdrawn in November. I checked the natural ones with a program that writes down what it hears; on a real iPhone I could not.",
+     "test": "Tap all five voices, choose one, fetch it on Wi-Fi, and let it host a playlist. How long does it take until all words are recorded? Does the phone get hot?",
      "href": "/playlists"
     },
     {
@@ -30,7 +30,7 @@
     {
      "id": "dj",
      "asked": "The agent generates this with the playlist or for the room.",
-     "did": "In a listening room the DJ can speak too: a welcome, for whom a song is, a new part of the evening, and now and then where a song comes from. All devices that play say it together. It is on for new rooms, and off in those that are open already; a host changes that in the room's menu.",
+     "did": "In a listening room the DJ can speak too: a welcome, for whom a song is, a new part of the evening, and now and then where a song comes from. Every device that plays says it, in the voice chosen there, and the song waits until the slowest is done. It is on for new rooms, and off in those that are open already; a host changes that in the room's menu.",
      "test": "Open a room, ask for a song under your name, and wait for it.",
      "href": "/room/new"
     },

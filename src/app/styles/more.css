@@ -201,6 +201,25 @@
 .hosted span {
   flex: 1;
 }
+.btn.load {
+  position: relative;
+  overflow: hidden;
+  margin-top: 14px;
+}
+.btn.load:disabled {
+  opacity: 1;
+}
+.btn.load i {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.16);
+  transform-origin: right;
+  transform: scaleX(calc(1 - var(--p)));
+  transition: transform 0.4s linear;
+}
+.btn.load span {
+  position: relative;
+}
 .li .chosen {
   width: 17px;
   height: 17px;

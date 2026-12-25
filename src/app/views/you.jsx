@@ -4,6 +4,8 @@ import { Icon } from '../ui/icons.jsx';
 import { Sec, Li, Seg, Flag, Empty, Sheet, openSheet, openMenu, SERVICE, ServiceMenu, Top, Spin } from '../ui/kit.jsx';
 import { Globe, countryGrid } from '../ui/globe.js';
 import { Dial } from '../ui/dial.jsx';
+import * as V from '../core/voice.js';
+import { voiceSheet } from '../ui/host.jsx';
 import { core, country, place, genre } from '../core/data.js';
 import { user, profile, isOwner, signIn, signOut, setHandle, busy, initials, env, dbDown } from '../core/account.js';
 import * as P from '../core/player.js';
@@ -499,6 +501,15 @@ export function Settings() {
       <div class="gh">Listening</div>
       <div class="group">
         <Li icon="play" tint="#3a9d6e" title="How songs play" value={wayName()} onClick={() => waysSheet({})} />
+        {V.VOICES.length > 0 && (
+          <Li
+            icon="host"
+            tint="#7a5cc0"
+            title="The host’s voice"
+            value={V.VOICES.find(v => v[0] === V.mine())?.[1] || 'This device'}
+            onClick={voiceSheet}
+          />
+        )}
         <DotsSwitch icon="list" tint="#7b5cd6" />
         <Li
           icon="note"
@@ -654,8 +665,17 @@ export function About() {
         <div class="stack sub" style="font-size:16px">
           <p>
             Previews and artwork are streamed from Apple Music, provided courtesy of iTunes, or from Deezer. Whole songs
-            play in YouTube's, Apple Music's or Spotify's own player. Nothing is stored here.
+            play in YouTube's, Apple Music's or Spotify's own player, and records from before 1926 come from the{' '}
+            <A h="https://archive.org">Internet Archive</A>. None of them is stored here.
           </p>
+          {V.VOICES.length > 0 && (
+            <p>
+              The natural voices of the host are made on your own device with{' '}
+              <A h="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro</A> (Apache 2.0),{' '}
+              <A h="https://github.com/espeak-ng/espeak-ng">eSpeak NG</A> (GPL 3) and{' '}
+              <A h="https://onnxruntime.ai">ONNX Runtime</A> (MIT).
+            </p>
+          )}
           <p>The Earth is NASA's Blue Marble and Black Marble. Borders are from Natural Earth.</p>
         </div>
       </Sec>
@@ -663,8 +683,12 @@ export function About() {
         <div class="stack sub" style="font-size:16px">
           <p>
             Which screens are used and which places and songs are played, without a name or an address, to see what
-            works. Signed in, your passport and the list of your playlists are kept with your account. A playlist can be
-            opened by anyone who has its link.
+            works. Signed in, your passport and the list of your playlists are kept with your account. A playlist opens
+            for nobody else until you share it.
+          </p>
+          <p>
+            A listening room keeps the names people typed, what they asked for and what was played, for a month after
+            the last visit. How somebody voted is told to nobody.
           </p>
         </div>
       </Sec>

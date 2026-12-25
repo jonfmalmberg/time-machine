@@ -11,12 +11,17 @@ const cap = t => t.replace(/^./, c => c.toUpperCase()),
       .replace(/\s*[([].*?[)\]]/g, '')
       .replace(/\s+[-–—]\s+.*\b(?:remaster\w*|version|mix|edit|live)\b.*$/i, '')
       .trim() || t;
-const LINES = [
-  x => `${x.from ? `From ${x.from}${x.year ? `, ${x.year}` : ''}` : x.year || 'Next'}: ${x.who}, with ${x.name}.`,
-  x => `Here is ${x.name}, by ${x.who}${x.from ? ` from ${x.from}` : ''}${x.year ? `, ${x.year}` : ''}.`,
-  x => `Next, ${x.who}${x.from ? ` from ${x.from}` : ''}, and ${x.name}${x.year ? `, made in ${x.year}` : ''}.`,
-  x => `${x.year ? `${x.year}. ` : ''}${x.name}, by ${x.who}${x.from ? `, from ${x.from}` : ''}.`,
-];
+/* Latin letters can be read by an English voice; a name in others is left on the screen. */
+const latin = t => /\p{Script=Latin}/u.test(t),
+  by = x => [x.who, x.from && `from ${x.from}`].filter(Boolean).join(' '),
+  LINES = [
+    x =>
+      `${x.from ? `From ${x.from}${x.year ? `, ${x.year}` : ''}` : x.year || 'Next'}: ${x.who}${x.name && `, with ${x.name}`}.`,
+    x => `Here is ${x.name && `${x.name}, by `}${by(x)}${x.year ? `, ${x.year}` : ''}.`,
+    x =>
+      `Next, ${by(x)}${x.name ? `, and ${x.name}${x.year ? `, made in ${x.year}` : ''}` : x.year ? `, with a song of ${x.year}` : ''}.`,
+    x => `${x.year ? `${x.year}. ` : ''}${x.name && `${x.name}, by `}${x.who}${x.from ? `, from ${x.from}` : ''}.`,
+  ];
 const FIRST = 1; // the one that suits a beginning
 /* "No. 1 in Sweden for 3 weeks, 1977" as a sentence. */
 const chart = (why, year) => {
@@ -54,14 +59,22 @@ export const facts = (row, C) => {
     c = C.cty[s.cc];
   return {
     id: s.id,
-    name: spoken(s.title),
-    who: and(s.artist.split(/,\s*/)),
+    name: latin(s.title) ? spoken(s.title) : '',
+    who: and(s.artist.split(/,\s*/).filter(latin)) || 'a song',
     from: c ? (c.the ? 'the ' : '') + c.name : '',
     cc: s.cc,
     year: s.year || 0,
     genre: s.genres?.[0],
   };
 };
+/* The names in a line, and the country they are said as in. */
+export const names = row => {
+  const s = song(row);
+  return [spoken(s.title), ...s.artist.split(/,\s*/)].filter(latin).map(t => ({ t, cc: s.cc }));
+};
+/* A short sign for some words, to tell whether they are still the same. */
+export const seal = t =>
+  [...String(t || '')].reduce((a, c) => Math.imul(a ^ c.codePointAt(0), 16777619) >>> 0, 2166136261).toString(36);
 export const line = (x, i = 0) => cap(LINES[i % LINES.length](x));
 /* Which of the sentences a song gets hangs on the song, so that a change somewhere else in the list leaves the others, and what was
    recorded of them, as they are. */

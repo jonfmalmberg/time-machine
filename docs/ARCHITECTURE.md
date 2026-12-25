@@ -30,6 +30,7 @@ The site is a small app that runs in the visitor's browser, and a library of son
 | The app | `src/app/` | Every screen. `core/` is what it knows (addresses, library, player, account, passport), `ui/` the pieces screens are built from, `views/` one file per screen, `styles/` the look |
 | Shared rules | `src/shared/` | What the app and the Worker must agree on: how a song is packed, how names are compared, the playlist engine (`cook.js`), how a song feels and the order that follows from it (`flow.js`), the judgement of a room's DJ (`dj.js`), the editor of a playlist (`editor.jsx`), the export and paste formats |
 | The Worker | `src/worker/` | `index.js` the front door, `room.js` one playlist, `agent.js` the site's own agent, `party.js` one listening room, `evening.js` what its DJ understands, `desk.js` search over all titles and `mcp.js` the outside agents, `connect.js` how an assistant signs in, `shelf.js` the library as both read it, `files.js` the helper that opens its files, `outside.js` the question to Apple and Deezer |
+| The natural voice | `src/app/voice/`, `tools/voice/`, the branch `voice` | Lets the listener's own device speak between the songs: the thread that does it, and where its large files come from |
 | The player in a chat | `src/widget/` | The same playlist inside Claude or another assistant |
 | The music data | `data/` | Songs, artists, charts, genres and places, one record per line, so a change can be read |
 | The build | `build.py`, `tools/site_data.py` | Turns `data/` into the small files, joins the app with esbuild, copies pictures and fonts. About a minute |
@@ -158,7 +159,13 @@ A room sleeps between messages, and is deleted a month after the last visit.
 
 ## The host
 
-What is said before a song is a line of text kept with that song in the playlist. Three write it: the site by rule, from the library (`src/shared/host.js`); a person's assistant, through the connector; or the person, from the song's menu. The page says it before the song in the voice of the device and shows it meanwhile (`src/app/core/host.js`, `src/app/ui/host.jsx`).
+What is said before a song is a line of text kept with that song in the playlist. Three write it: the site by rule, from the library (`src/shared/host.js`); a person's assistant, through the connector; or the person, from the song's menu. The page says it before the song and shows it meanwhile (`src/app/core/host.js`, `src/app/ui/host.jsx`), in one of three ways:
+
+| Voice | Who makes it | When it is heard |
+| :- | :- | :- |
+| A recording | Somebody who works on the playlist, on their own device. It is kept with the playlist | Whenever there is one |
+| A natural voice, made here | This device (`src/app/voice/speak.js`), once its 112 MB have been fetched | In one's own playlists, which it records on the way, and in a room |
+| The device's own | The browser | Otherwise |
 
 ## Sound
 
@@ -224,4 +231,4 @@ Whether a playlist is good is judged by the person it is for. That is what the t
 
 ## Main decisions
 
-They are in [`DECISIONS.md`](DECISIONS.md), newest first, each with its reason. The ones that shaped this version are D71 to D174.
+They are in [`DECISIONS.md`](DECISIONS.md), newest first, each with its reason. The ones that shaped this version are D71 to D175.

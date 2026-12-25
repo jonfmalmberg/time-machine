@@ -31,7 +31,8 @@ import { palette } from '../ui/player.jsx';
 import { KeepList } from '../ui/keep.jsx';
 import { take } from '../ui/take.jsx';
 import { Heard, PlayPair } from '../ui/ways.jsx';
-import { HostSwitch, Said, hostSheet, sayBefore } from '../ui/host.jsx';
+import { HostSwitch, Said, hostSheet, sayBefore, spoken } from '../ui/host.jsx';
+import * as V from '../core/voice.js';
 import { card as spot } from '../ui/whole.jsx';
 import { base } from '../core/party.js';
 import { Rooms } from './party.jsx';
@@ -42,6 +43,7 @@ import {
   Live,
   songsOf,
   wordsIn,
+  record,
   wipe,
   editRoom,
   pullRooms,
@@ -477,7 +479,12 @@ export function RoomView({ id }) {
   const L = useRoom(id),
     d = L.doc.value,
     say = useSignal(''),
-    editing = useSignal(false);
+    editing = useSignal(false),
+    tell = d?.state === 'ready' && d.may >= EDITS && spoken(d) && V.able();
+  /* with a natural voice on this device the host's words are recorded while one looks at the playlist */
+  useEffect(() => {
+    if (tell) record(id, () => live.get(id)?.doc.value);
+  }, [tell, d?.v, V.who.value]);
   if (L.gone.value)
     return (
       <main class="page narrow">

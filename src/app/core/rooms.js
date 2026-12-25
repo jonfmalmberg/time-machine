@@ -8,6 +8,8 @@ import { remember, rooms, toast } from './store.js';
 import { user, sb } from './account.js';
 import { track } from './track.js';
 import { hosting } from './host.js';
+import * as V from './voice.js';
+import { names as namesIn, seal } from '../../shared/host.js';
 export const LISTENS = 1,
   EDITS = 2,
   MADE = 3; // what `may` in a playlist says
@@ -33,14 +35,77 @@ const api = async (path, method = 'GET', body) => {
   if (!r.ok) throw Object.assign(new Error(j.error || 'That did not work. Try again.'), { status: r.status });
   return j;
 };
-/* What the host says in a playlist, before each song that has words, or whose section has: [{text}]. `live()` is the playlist as it stands
-   at that moment. */
+/* ---- the host's words ---- */
+/* How they are heard: as somebody who works on the playlist has recorded them, for everybody; or in a natural voice made here; or, without a
+   sound, in the device's own voice. Who may work on it hands in what was made here, and makes it anew in the voice they have chosen. */
+const names = d => d.songs.flatMap(x => namesIn(x.s)),
+  may = d => d.may >= EDITS,
+  own = (d, o) => V.able() && (!o.rec || (may(d) && o.rec !== V.mine()));
+const sound = (d, o) => {
+  if (own(d, o)) return () => spell(d, o);
+  if (!o.rec) return null;
+  const k = `${d.id}/${o.id}/${o.rec}/${o.talk}`;
+  return () => {
+    if (!heard.has(k)) {
+      const p = fetch(`/api/rooms/${d.id}/voice/${o.id}`, { headers: { 'X-Key': keyOf(d.id) } }).then(r =>
+        r.ok ? r.blob() : Promise.reject(new Error('no voice')),
+      );
+      p.catch(() => heard.delete(k));
+      heard.set(k, p);
+    }
+    return heard.get(k);
+  };
+};
+const heard = new Map(),
+  given = new Set();
+async function spell(d, o) {
+  const v = V.mine(),
+    { b } = await V.make(o.talk, names(d)),
+    k = `${d.id}/${o.id}/${v}/${seal(o.talk)}`;
+  if (may(d) && !given.has(k)) {
+    given.add(k);
+    fetch(`/api/rooms/${d.id}/voice/${o.id}`, {
+      method: 'POST',
+      headers: { 'X-Key': keyOf(d.id), 'X-Voice': v, 'X-Seal': seal(o.talk), 'Content-Type': 'audio/mpeg' },
+      body: b,
+    }).catch(() => given.delete(k));
+  }
+  return b;
+}
+/* All of a playlist's words, one after the other, so that whoever gets it hears them. `on()` is the playlist as it stands, or null when it is
+   no longer looked at. */
+let busy = '';
+export async function record(id, on) {
+  if (busy === id) return;
+  busy = id;
+  try {
+    for (;;) {
+      const d = on(),
+        o =
+          d &&
+          V.able() &&
+          may(d) &&
+          [...d.chapters, ...d.songs].find(
+            o => o.talk && own(d, o) && !given.has(`${d.id}/${o.id}/${V.mine()}/${seal(o.talk)}`),
+          );
+      if (!o) break;
+      await spell(d, o);
+    }
+  } catch (e) {
+  } finally {
+    busy = '';
+  }
+}
+/* What the host says in a playlist, before each song that has words, or whose section has: [{text, sound}]. `live()` is the playlist as it
+   stands at that moment. */
 export const wordsIn = live => s => {
   const d = hosting.value && live();
   if (!d) return [];
   const x = d.songs.find(x => x.id === s.id),
     first = x && d.songs.find(y => y.ch === x.ch && !(d.marks[y.id]?.v < 0));
-  return [first === x && d.chapters.find(c => c.id === x?.ch), x].filter(o => o?.talk).map(o => ({ text: o.talk }));
+  return [first === x && d.chapters.find(c => c.id === x?.ch), x]
+    .filter(o => o?.talk)
+    .map(o => ({ text: o.talk, sound: sound(d, o) }));
 };
 export const songsOf = d => d.songs.map(x => keep(song(x.s)));
 /* A line of the account's list of playlists. The key is left out when it is not known here, so the one that is kept there stays. */

@@ -1364,9 +1364,42 @@ with sync_playwright() as pw:
     q.locator('.hosted [role=switch]').click()
     q.wait_for_timeout(200)
     ok('until it is wanted again', q.locator('.said').count() > 3)
+    # a natural voice: chosen by ear, fetched, and then every word is recorded for whoever gets the playlist
+    room = q.evaluate('location.pathname').split('/')[-1]
+    natural = lambda r: r.fulfill(
+        body=open(os.path.join(HERE, 'stand', 'speak.js'), encoding='utf-8').read(), content_type='text/javascript'
+    )
+    q.context.route(re.compile(r'/a/speak-\w+\.js'), natural)
     q.locator('.room [aria-label=More]').first.click()
     q.locator('.menu [role=menuitem]', has_text='A host between the songs').click()
     q.wait_for_selector('.sheet .li')
+    if q.locator('.sheet .li', has_text='Emma').count():
+        q.locator('.sheet .li', has_text='Emma').click()
+        q.wait_for_selector('.sheet .load')
+        ok(
+            'before a natural voice is fetched it says how large it is',
+            'MB once' in q.locator('.sheet .load').inner_text(),
+        )
+        q.locator('.sheet .load').click()
+        q.wait_for_selector('.sheet .gf:has-text("All words are recorded")', timeout=20000)
+        g = b.new_context(ignore_https_errors=True, user_agent=IPHONE).new_page()
+        key = q.evaluate("id => JSON.parse(localStorage.getItem('wmtm.rooms')).find(r => r.id === id).k", room)
+        g.request.post(f'{B}/api/rooms/{room}/share', data={'open': 'listen'}, headers={'X-Key': key})
+        came = []
+        g.on(
+            'response', lambda r: came.append((r.status, r.headers.get('content-type'))) if '/voice/' in r.url else None
+        )
+        g.goto(f'{B}/p/{room}')
+        g.wait_for_selector('.said')
+        g.get_by_role('button', name='Play').first.click()
+        g.wait_for_timeout(900)
+        ok('whoever gets the playlist hears the recording', came and came[0] == (200, 'audio/mpeg'), came)
+        g.context.close()
+        q.locator('.sheet .li', has_text='This device').click()
+        q.wait_for_timeout(300)
+        ok('back to the voice of the device', q.locator('.sheet .load').count() == 0)
+    else:
+        print('note: the site was built without the natural voice')
     q.locator('.sheet .li', has_text='Nobody').click()
     q.wait_for_selector('.said', state='detached', timeout=8000)
     ok('it can be sent away for good', q.locator('.hosted').count() == 0)
