@@ -49,6 +49,8 @@ The scripts are numbered in the order they were written. They are run in this or
 | 33 | `49_tempo.py`, then `write` | the two above | tempos that the machine counted double |
 | | `50_lists.py ask`, `codes`, `who`, `add --write` | Deezer, MusicBrainz | the songs that people put into lists of their own country's music, "svenska klassiker" or "música chilena", and that were not here; `lists_by_name.txt` holds the names of such lists |
 | | `51_genre_lists.py ask`, `codes`, `who`, `add --write` | Deezer, MusicBrainz | the same for lists named after a genre, "shoegaze" or "forró"; `genre_lists_by_name.txt` holds the names a genre goes by besides its own. After both, steps 20, 22 and 28 once more, `50_lists.py years --write` for years that the codes of the recordings show to be wrong, and step 14 for the new songs |
+| | `56_their_genre.py --write`, then step 22 | the lists of `51_genre_lists.py`, MusicBrainz, Discogs | a genre for songs nobody labelled: what their artist plays, by the lists people have him in, by his other songs, by listeners' tags |
+| | `55_tidy.py --write` | our own data | stray spaces, countries that are no more, "Various Artists" beside a singer, entries whose title says that nobody knew it |
 | 34 | `moved.py`, `../course_stops.py` | our own data | where the songs and artists went that had another key, so that old links and playlists still open; the songs of the three courses |
 | 35 | `50_lists.py write`, `51_genre_lists.py write` | Deezer | in how many of its country's lists a song stands, `data/lists/`, and in how many of a genre's, `data/genre_lists/`. Last of all, since they name songs by their keys |
 | 36 | `52_artist_facts.py write` | MusicBrainz dump | days and towns of birth and death, who was in a band and when, and who of our artists is whose child, wife or pupil, `data/people/` |
@@ -63,7 +65,7 @@ The downloads are large (about 60 GB unpacked) and stay outside the repository: 
 
 **Whose country is taken.** MusicBrainz's, except for the artists in `data/home.json`: those listed under `born` get the country they were born in, those under `is` the one written there. A band named after a person takes that person's country.
 
-**What was settled by hand.** `data/homes.json` holds artists whom no catalogue places right, `not_genre.json` labels that mean somebody else, `not_holiday.json` songs that only sound like Christmas, `same_song.json` one song under two titles, `same_artist.json` one artist under two entries, `same_name.json` whose song it is where two artists share a name, and `right_year.json` years, each with who says so. Each step reads them, so they outlast a rebuild.
+**What was settled by hand.** `data/homes.json` holds artists whom no catalogue places right, `not_genre.json` labels that belong to somebody else, `not_holiday.json` songs that only sound like Christmas, `same_song.json` one song under two titles, `same_artist.json` one artist under two entries, `same_name.json` whose song it is where two artists share a name, and `right_year.json` years, each with who says so. Each step reads them, so they outlast a rebuild.
 
 **What is added and what is rebuilt.** Records marked `"added": "catalogue"` are dropped and made again when step 12 runs; steps 17 to 33 then have to be run again too. Those marked `"asked"` stay. Two steps that write `data/` never run at the same time. Do not pipe a step's output into `head`: a tool that prints before it writes is stopped before it writes.
 

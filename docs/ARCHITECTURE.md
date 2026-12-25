@@ -68,7 +68,7 @@ The files of the library sit under an address that changes when the library does
 | `find1.txt` and on, `han.json` | The same as text, for the server's search |
 | `towns.json`, `tree.json`, `course.json`, `course-china.json`, `course-africa.json`, `waiting.json` | Towns for a life, the family tree, the three courses, the styles that wait for a place |
 
-**Why small files and not a database:** files cost nothing to serve however many people come, and are fast everywhere. **What it costs:** the library changes only with a new build, and Cloudflare allows 20,000 files; we use about 8,000.
+**Why small files and not a database:** files cost nothing to serve however many people come, and are fast everywhere. **What it costs:** the library changes only with a new build, and Cloudflare allows 20,000 files; we use about 11,300.
 
 ## The library
 
@@ -76,17 +76,18 @@ Everything is in `data/`, one record per line, and records point at each other b
 
 | Files | Records | Hold |
 | :- | -: | :- |
-| `songs/` | 615,612 | A recording: title, credits, first year, genres |
-| `artists/` | 71,960 | A person or group: name, other names, country, city, years |
-| `media/` | 615,612 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
-| `lists/` | 47,345 | How many of the lists that people make of a country's music hold a song: a file for each country |
-| `wiki/` | 53,500 | Facts out of a song's article on Wikipedia: its page, who wrote and who produced it, its key and tempo, what it is about |
+| `songs/` | 733,742 | A recording: title, credits, first year, genres |
+| `artists/` | 111,894 | A person or group: name, other names, country, city, years |
+| `media/` | 733,742 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
+| `lists/`, `genre_lists/` | 98,356, 130,500 | How many of the lists that people make of a country's music, or of a genre, hold a song |
+| `beside.json` | 46,378 | Whom people put into the same lists as an artist |
+| `wiki/` | 71,027 | Facts out of a song's article on Wikipedia: its page, who wrote and who produced it, its key and tempo, what it is about |
 | `links/c/` | 383 files | Which song was on which chart: country, year, position, weeks at number one, and the page it was read from |
 | `links/g/` | 658 files | Which songs define a genre |
 | `evidence/` | 11,418 | The pages behind the charts |
 | `genres.json`, `parentage.json`, `presence.json` | 788, 1,591, 5,634 | Genres, what came from what, and where each was heard |
-| `stories.json`, `course.json`, `course_china.json`, `course_africa.json`, `moments.json` | 372, 11 chapters, 9 chapters, 9 chapters, 48 | The history: how genres came about, the course as usually told, from China and from Africa, moments for the globe. Each names what it rests on |
-| `people/` | 57,000 | Artists' lives: days and towns, who was in a band and when, who is whose child or pupil |
+| `stories.json`, `course.json`, `course_china.json`, `course_africa.json`, `moments.json` | 475, 11 chapters, 9 chapters, 9 chapters, 48 | The history: how genres came about, the course as usually told, from China and from Africa, moments for the globe. Each names what it rests on |
+| `people/` | 62,944 | Artists' lives: days and towns, who was in a band and when, who is whose child or pupil |
 | `artist_stories.json` | 173 | Who the best known artists were, a few sentences each, with the article they rest on |
 | `groups.json` | 434 | Styles known by name: 371 wait for their place and year, the others are part of a genre |
 | `countries.json`, `cities.json` | 226, 1,619 | Places |

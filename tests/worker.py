@@ -541,7 +541,13 @@ if MODEL:
     ok('songs it thought of are in when they exist', any('Good Times' in x['s'][1] for x in Z), names(Z))
     ok('and not where they do not fit', not any('More Than Words' in x['s'][1] for x in Z), names(Z))
     ok('nobody hears its instructions', 'section' not in d['log'][-1]['text'], d['log'][-1])
-    I = [x['id'] for x in d['songs']]
+    # a list is made in the order that flows best, so it is turned round first
+    back = [
+        {'id': c['id'], 'title': c['title'], 'songs': [x['id'] for x in d['songs'] if x['ch'] == c['id']][::-1]}
+        for c in d['chapters']
+    ]
+    call(f'/api/rooms/{P}/edit', {'layout': back})
+    I = [k for c in back for k in c['songs']]
     call(f'/api/rooms/{P}/flow', {})
     time.sleep(1)
     d = settled(P)

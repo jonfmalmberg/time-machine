@@ -111,8 +111,11 @@ NOT = re.compile(
 )
 
 
+REAL = {'n/A', '</c0de>'}  # two songs that are called so
+
+
 def shape(k, t, what):
-    if not t or NOT.search(t) or not any(c.isalnum() for c in t):
+    if not t or NOT.search(t) and t not in REAL or not any(c.isalnum() for c in t):
         bad(f'{what} that is not one', k, repr(t))
     if t != t.strip() or '  ' in t:
         bad(f'stray space in a {what}', k, repr(t))

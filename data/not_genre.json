@@ -1,5 +1,5 @@
 {
- "note": "Genres that MusicBrainz's tags give an artist and that belong to somebody else of the same name. By hand, with the reason. Step 20 reads it.",
+ "note": "Genres that an artist was given and does not play: MusicBrainz's tags mean somebody else of the same name, or the genre's article on Wikipedia only links to them. By hand, with the reason. Steps 20 and 34 read it.",
  "artists": [
   {
    "mb": "412ff65d-26bf-4849-ba19-d2a58030fd1a",
@@ -104,6 +104,348 @@
    ],
    "genre": "wadrum",
    "why": "drumming from his Nigerian home, recorded in New York from 1960"
+  },
+  {
+   "mb": "49d67664-6962-4f69-adc4-f52208c78dd2",
+   "name": "Rich Brian",
+   "not": [
+    "qasidahmodern"
+   ],
+   "genre": "hiphop",
+   "why": "a rapper; the link came from a list of Indonesian musicians under the article"
+  },
+  {
+   "mb": "8aeabd02-d239-4d45-9f00-3929c63ab737",
+   "name": "Mocca",
+   "not": [
+    "qasidahmodern"
+   ],
+   "genre": "popindo",
+   "why": "a band from Bandung that plays swing and pop; people's lists have it under Indonesian pop"
+  },
+  {
+   "mb": "f08fd716-8047-4fb2-a25a-d06caa896f48",
+   "name": "Stephanie Poetri",
+   "not": [
+    "qasidahmodern"
+   ],
+   "genre": "indiepop",
+   "why": "a singer of pop in English; people's lists have her under indie pop"
+  },
+  {
+   "mb": "1660ce38-035f-498d-bdfc-5b5a2afc7ee4",
+   "name": "Isyana Sarasvati",
+   "not": [
+    "qasidahmodern"
+   ],
+   "genre": "popindo",
+   "why": "a pop singer; fourteen people have her in their lists, most under Indonesian pop"
+  },
+  {
+   "mb": "647c5209-1ae2-410f-b5d6-3bffa7662537",
+   "name": "Fiersa Besari",
+   "not": [
+    "qasidahmodern"
+   ],
+   "genre": "popindo",
+   "why": "a songwriter from Bandung; nine of ten people have him under Indonesian pop"
+  },
+  {
+   "mb": "9293fc79-e77c-4ee6-a092-61df10ca47ea",
+   "name": "Sarah Connor",
+   "not": [
+    "ostrock"
+   ],
+   "genre": "crnb",
+   "why": "born in Delmenhorst in 1980, a singer of pop and R&B"
+  },
+  {
+   "mb": "6a0f0a74-8689-4bf6-aa8e-6a954ac5f0cb",
+   "name": "MIA.",
+   "not": [
+    "ostrock"
+   ],
+   "why": "a band of the 2000s from Berlin; Ostrock is that of the GDR"
+  },
+  {
+   "mb": "dfae58d5-6b0e-4a4d-8d85-4f51b7e9e2fa",
+   "name": "No Angels",
+   "not": [
+    "ostrock"
+   ],
+   "genre": "teenpop",
+   "why": "a girl group of 2000"
+  },
+  {
+   "mb": "3954ea37-d90c-49d6-8b3a-240bf4d48e51",
+   "name": "Monrose",
+   "not": [
+    "ostrock"
+   ],
+   "genre": "teenpop",
+   "why": "a girl group of 2006"
+  },
+  {
+   "mb": "52f2c49e-43c4-4716-bf4a-0eac1c651d3a",
+   "name": "Die Sterne",
+   "not": [
+    "ostrock"
+   ],
+   "genre": "indierock",
+   "why": "a band of the 1990s from Hamburg"
+  },
+  {
+   "mb": "ed46f02c-0801-40f1-872c-5259ce334476",
+   "name": "Klee",
+   "not": [
+    "ostrock"
+   ],
+   "genre": "indiepop",
+   "why": "a band of the 2000s from Cologne"
+  },
+  {
+   "mb": "fd09d776-ddfd-4558-afe7-814420d704ed",
+   "name": "Karlheinz Stockhausen",
+   "not": [
+    "ostrock"
+   ],
+   "why": "a composer from Cologne"
+  },
+  {
+   "mb": "fb00ab7f-7c5b-4474-baa3-f6227fa52f48",
+   "name": "Haris Džinović",
+   "not": [
+    "yugoslavnewwave"
+   ],
+   "genre": "novokomp",
+   "why": "fifteen people have him in lists of newly composed folk, nobody in one of new wave"
+  },
+  {
+   "mb": "73711180-483a-4ecf-88bc-360bc4c86b1b",
+   "name": "Muharem Serbezovski",
+   "not": [
+    "yugoslavnewwave"
+   ],
+   "genre": "novokomp",
+   "why": "a folk singer from Skopje; people's lists have him under newly composed folk and sevdah"
+  },
+  {
+   "mb": "52c9cb6e-1a05-484c-b73e-10d6424da805",
+   "name": "Beba Selimović",
+   "not": [
+    "yugoslavnewwave"
+   ],
+   "genre": "sevdah",
+   "why": "a singer of sevdalinka"
+  },
+  {
+   "mb": "9c0b9539-5e6c-4bb0-9e45-9cd9019cc192",
+   "name": "Himzo Polovina",
+   "not": [
+    "yugoslavnewwave"
+   ],
+   "genre": "sevdah",
+   "why": "a singer of sevdalinka"
+  },
+  {
+   "mb": "4374b893-91ed-446f-91f6-87b3b6f4d458",
+   "name": "Šemsa Suljaković",
+   "not": [
+    "yugoslavnewwave"
+   ],
+   "genre": "novokomp",
+   "why": "sang newly composed folk with Južni vetar"
+  },
+  {
+   "mb": "e528713f-e966-4524-b9b7-38ff54bab8f1",
+   "name": "Sergej Ćetković",
+   "not": [
+    "yugoslavnewwave"
+   ],
+   "genre": "yugopop",
+   "why": "a pop singer who began in the 1990s"
+  },
+  {
+   "mb": "abb91078-f7db-41f2-8f07-7f37bb739143",
+   "name": "Jorge Drexler",
+   "not": [
+    "candombe"
+   ],
+   "genre": "singersong",
+   "why": "a songwriter; candombe is in some of his songs and not in all"
+  },
+  {
+   "mb": "9c58542d-d049-4f3b-a6e1-ff75d87472eb",
+   "name": "Kumar Sanu",
+   "not": [
+    "nazrulgeeti"
+   ],
+   "genre": "filmi",
+   "why": "a playback singer; 16 people have him in lists of film songs"
+  },
+  {
+   "mb": "51801ca0-5ffe-4dcf-b27e-09bd8baedcbc",
+   "name": "Sachin Dev Burman",
+   "not": [
+    "nazrulgeeti"
+   ],
+   "genre": "filmi",
+   "why": "a composer of film songs"
+  },
+  {
+   "mb": "ae5e0bef-78d8-4438-9ba2-8adfa8819aed",
+   "name": "Winky D",
+   "not": [
+    "sungura"
+   ],
+   "genre": "dancehall",
+   "why": "the shops file him under reggae; at home it is called Zimdancehall"
+  },
+  {
+   "mb": "416bdff4-3128-409b-92bd-a83322ecac20",
+   "name": "Roy & Royce",
+   "not": [
+    "sungura"
+   ],
+   "why": "the article on sungura only links to them"
+  },
+  {
+   "mb": "566fb0fe-cf3a-48d1-a4ea-e9e6aaf7236e",
+   "name": "Oliver Mtukudzi",
+   "not": [
+    "sungura"
+   ],
+   "genre": "chimurenga",
+   "why": "his own style has no place on the tree; listeners at MusicBrainz say chimurenga"
+  },
+  {
+   "mb": "c4ce79b8-8a46-4fd7-ba92-c4bfff13c537",
+   "name": "Chiwoniso",
+   "not": [
+    "sungura"
+   ],
+   "genre": "mbira",
+   "why": "played the mbira; so MusicBrainz and people's lists"
+  },
+  {
+   "mb": "9a4d5b32-a34a-4aec-b781-865b4fb56026",
+   "name": "Dumisani Maraire",
+   "not": [
+    "sungura"
+   ],
+   "genre": "mbira",
+   "why": "a master of the mbira; so people's lists"
+  },
+  {
+   "mb": "0f1c8746-3fe8-4021-b24a-bbbc1cc81542",
+   "name": "Ephat Mujuru",
+   "not": [
+    "sungura"
+   ],
+   "genre": "mbira",
+   "why": "a master of the mbira; so people's lists"
+  },
+  {
+   "mb": "4c3ca691-10cd-45f3-9dd1-8eaa6aeea604",
+   "name": "Forward Kwenda",
+   "not": [
+    "sungura"
+   ],
+   "genre": "mbira",
+   "why": "a master of the mbira; so people's lists"
+  },
+  {
+   "mb": "65744963-191a-44ef-a3c7-b693a808a158",
+   "name": "George Gershwin",
+   "not": [
+    "klezmer"
+   ],
+   "genre": "tinpan",
+   "why": "a composer of Tin Pan Alley and Broadway"
+  },
+  {
+   "mb": "0d8117e6-f3f6-4a2d-aaa1-2c4d02b4af49",
+   "name": "Aygün Kazımova",
+   "not": [
+    "meykhana"
+   ],
+   "why": "a pop singer"
+  },
+  {
+   "mb": "7b7147d3-83a3-4c98-9ebf-bac6ccbb19fb",
+   "name": "Fidel Nadal",
+   "not": [
+    "villera"
+   ],
+   "genre": "reggae",
+   "why": "a singer of reggae"
+  },
+  {
+   "mb": "70365513-39d7-47e3-b898-1f70f607b1fe",
+   "name": "Irakere",
+   "not": [
+    "songo"
+   ],
+   "genre": "afrocubanjazz",
+   "why": "a jazz band from Havana; people's lists have it under Afro-Cuban jazz"
+  },
+  {
+   "mb": "aedc309e-86d5-43cf-b01f-6fcb2c180f3a",
+   "name": "SpeXial",
+   "not": [
+    "hokkienpop"
+   ],
+   "why": "a boy band that sings in Mandarin"
+  },
+  {
+   "mb": "31eae014-34c7-4ec9-a8e9-d6ea5cc3bd1e",
+   "name": "李千娜",
+   "not": [
+    "hokkienpop"
+   ],
+   "why": "sings mostly in Mandarin"
+  },
+  {
+   "mb": "4b0f0c8b-d661-4d1e-96e0-eed0f68ef495",
+   "name": "Lisa Batiashvili",
+   "not": [
+    "georgianpolyphonic"
+   ],
+   "why": "a violinist"
+  },
+  {
+   "mb": "fe36a9f2-ae0f-4e0e-804b-abcc8760c4af",
+   "name": "Ranidu Lankage",
+   "not": [
+    "baila"
+   ],
+   "why": "a singer of Sinhala pop and hip hop"
+  },
+  {
+   "mb": "efd61a05-7d07-4ded-a58c-39849e7e56ee",
+   "name": "Segun Adewale",
+   "not": [
+    "waka"
+   ],
+   "genre": "juju",
+   "why": "a juju singer"
+  },
+  {
+   "mb": "1f8b057d-71d2-4105-8d65-89c841c0e4b3",
+   "name": "Manno Charlemagne",
+   "not": [
+    "rara"
+   ],
+   "why": "a singer of political songs with a guitar"
+  },
+  {
+   "mb": "df18d04b-609a-40d2-9f26-ef9c98544cdb",
+   "name": "Sandhya Mukherjee",
+   "not": [
+    "nazrulgeeti"
+   ],
+   "genre": "bengalisong",
+   "why": "known for modern Bengali songs and those of films"
   }
  ]
 }

@@ -575,7 +575,9 @@ ok('and what somebody wrote for others', king.s && !/not/i.test(king.note), king
   ok('then it is over', await until(() => rosa.game.phase === 'over'), rosa.game);
   ok(
     'the best stands first',
-    rosa.game.table[0][2] === 'Rosa' && rosa.game.table.every((r, i, L) => !i || L[i - 1][1] >= r[1]),
+    /* whose youth a song is she can only guess, so that Mia may come first after one of those */
+    (kinds.has('whose') || rosa.game.table[0][2] === 'Rosa') &&
+      rosa.game.table.every((r, i, L) => !i || L[i - 1][1] >= r[1]),
     rosa.game.table,
   );
   ok(

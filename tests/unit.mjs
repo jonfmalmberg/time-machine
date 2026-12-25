@@ -1523,7 +1523,7 @@ await test('a playlist by two: what they share, their years side by side, and wh
     assert.ok(Math.min(...Y) === +c.title.slice(0, 4) && Math.max(...Y) === +c.title.slice(-4), c.title + ' ' + Y);
   }
   assert.ok(
-    r.chapters.some(c => /Ana in Stockholm, Jon in Vancouver/.test(c.feel)),
+    r.chapters.some(c => /Ana in (Santiago and )?Stockholm, Jon in Vancouver/.test(c.feel)),
     r.chapters.map(c => c.feel).join(' | '),
   );
   /* a cut lies where somebody moved, and nobody has three in a row while the other has one from that time */

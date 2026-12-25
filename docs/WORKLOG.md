@@ -2,6 +2,18 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-25, afternoon (a larger library)
+
+**Built, 11:50 to 13:40**
+- 118,000 more songs and 40,000 more artists, out of the lists that people make of their own country's music and of a genre (D188, D198): 733,742 songs by 111,894 artists. Measured against four lists of songs that I had written down from memory as those one would look for: of 425 from Sweden 77 are missing (97 before), of 331 worship songs 128 (197), of 609 from Chile 199 (212), of 948 in Chinese 369 (385). Chile and the Chinese-speaking countries gain least, because few people there use Deezer.
+- A genre for songs that nobody had labelled, from what their artist plays (D199). 89 songs in 100 have one now; without it the new songs would have brought it down to 76. 40 artists who stood under the wrong one are put right by hand.
+- Who stands beside whom (D197), on artists' pages and in the round by ear.
+- Stories of 103 more genres, 475 in all, each out of the articles it names.
+- Tidied: stray spaces in names, countries that are no more, "Various Artists" beside a singer (`55_tidy.py`).
+- The last part of a list for two never names the same two songs twice.
+
+**Untested:** nobody has read the 103 stories against their articles but me. The search with 25 megabytes more in memory was tried here and on the test site, with forty questions at once.
+
 ## 2026-12-25, afternoon (together)
 
 At 11:14 he asked what we think of accounts of our own at the streaming services, with ready playlists that open with one touch. Yes for lists that are the same for everybody, no for personal ones; it is roadmap 8.7 and waits for a channel that belongs to the project.

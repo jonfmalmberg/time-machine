@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { Icon } from '../ui/icons.jsx';
 import { Empty, Face, share, Skeleton, Spin, Top, useLoad } from '../ui/kit.jsx';
-import { Ear, forgetEar } from './ear.jsx';
+import { Ear, restEar } from './ear.jsx';
 import { Lived, bornOf, legsOf } from './life.jsx';
 import { listItem, sendTo } from './friends.jsx';
 import * as F from '../core/friends.js';
@@ -56,7 +56,7 @@ export function Both({ id = '', step }) {
       const to = id || (await create({ kind: 'both', ...b })).id;
       if (id) await takePart(id, b);
       inside.value = { ...inside.value, [to]: me };
-      forgetEar();
+      restEar();
       go('/p/' + to, { replace: true });
     } catch (x) {
       toast(x.message);

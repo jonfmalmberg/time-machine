@@ -197,6 +197,8 @@ export function EarOf({ id }) {
   );
 }
 export const forgetEar = () => (said.value = { of: '', at: 0, v: {}, more: {} });
+/* What somebody said of the songs of their own years holds for the next list with somebody else, too: only the place on the way is reset. */
+export const restEar = () => (said.value = { ...said.value, at: 0 });
 function Row({ s, n, v, play, mark }) {
   const now = P.now.value?.id === s.id,
     on = now && P.playing.value,

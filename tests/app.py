@@ -872,7 +872,7 @@ with sync_playwright() as pw:
     u.goto(B + '/loved')
     u.wait_for_selector('.song')
     every = u.locator('.song').count()
-    ok('one song from every country', every > 100 and 'Sommartider' in u.locator('main').inner_text(), every)
+    ok('one song from every country', every > 150 and 'Sweden' in u.locator('main').inner_text(), every)
     u.locator('[aria-label="More that is loved in Sweden"]').click()
     u.wait_for_url('**/loved/SE')
     u.wait_for_selector('.song')
@@ -1046,6 +1046,14 @@ with sync_playwright() as pw:
         and a.locator('.choice').first.bounding_box()['height'] < 90
         and a.evaluate('document.documentElement.scrollWidth <= innerWidth'),
         a.locator('.tile').first.inner_text(),
+    )
+    a.goto(B + '/both')
+    a.locator('.btn.prime.wide').click()
+    a.wait_for_selector('.ears .v.yes.on')
+    ok(
+        'for the next list with somebody the hearts are there already, from the first stage on',
+        a.locator('.ears .v.yes.on').count() >= 6 and 'Santiago' in a.locator('h1').inner_text(),
+        (a.locator('.ears .v.yes.on').count(), a.locator('h1').inner_text()),
     )
     ok('no errors while two make a list', not j.errs + a.errs, j.errs + a.errs)
     j.context.close()

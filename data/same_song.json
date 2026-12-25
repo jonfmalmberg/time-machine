@@ -184,5 +184,32 @@
    "Draj, Khâfif & Khatm"
   ],
   "why": "two spellings of one suite; nobody gives a year"
+ },
+ {
+  "artist": "杉山清貴&オメガトライブ (Kiyotaka Sugiyama & Omega Tribe)",
+  "title": "君は1000%",
+  "year": 1986,
+  "also": [
+   "Kimi wa 1000%"
+  ],
+  "why": "a title and how it is read"
+ },
+ {
+  "artist": "رامي عياش",
+  "title": "Qesset Hob (Oriental Version)",
+  "year": 2005,
+  "also": [
+   "Qesset Hob-Oriental Version"
+  ],
+  "why": "a hyphen for a bracket"
+ },
+ {
+  "artist": "Jamoa Jam",
+  "title": "Masi (Samoa Jamoa Version)",
+  "year": 2008,
+  "also": [
+   "Masi Samoa Jamoa Version"
+  ],
+  "why": "the bracket was lost"
  }
 ]

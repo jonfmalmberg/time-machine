@@ -263,13 +263,17 @@ export async function between(K, P, { used, artists, n }) {
       .sort((a, b) => b.v - a.v),
     out = [],
     who = new Map(artists),
-    less = new Map();
+    less = new Map(),
+    pairs = new Set();
   /* each speaks for other songs than the one before it, so that not all of them hang on the one hit both know */
   for (const x of W) {
     if (out.length === n) break;
     if (who.get(main(x.s)) || had(used, x.s)) continue;
     const like = P.map(p => nearest(p.yes, x.s, C, less));
     if (like.some(l => !l)) continue;
+    const pair = like.map(l => l.s.id).join();
+    if (pairs.has(pair)) continue; // the same two songs would say the same thing again
+    pairs.add(pair);
     who.set(main(x.s), 1);
     note(used, x.s);
     for (const l of like) less.set(l.s.id, (less.get(l.s.id) || 0) + 1);

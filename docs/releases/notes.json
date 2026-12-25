@@ -1,6 +1,35 @@
 {
  "rounds": [
   {
+   "id": "2026-12-25h",
+   "date": "2026-12-25",
+   "title": "More songs, and who belongs together",
+   "note": "",
+   "items": [
+    {
+     "id": "more-songs",
+     "asked": "We want our song data up to date. We want strong and complete song library.",
+     "did": "118,000 more songs, 734,000 in all, by 112,000 artists. They come from the lists that people make of their own country's music and of a genre they love, for 191 countries and 556 genres, so they are what is loved there and not only what was in a chart. 56 in 100 play whole and nearly all others for half a minute. Songs that nobody had filed under a genre now have the one their artist plays. China, Chile and the songs of churches gained least of what I looked for; they are next.",
+     "test": "Look for songs from home that were missing before, and open a genre you know well, such as rock and roll or forró. What is still not there?",
+     "href": "/library"
+    },
+    {
+     "id": "beside",
+     "asked": "They didn't feel like her or something she would choose, even if it's the same genres, same years, same country.",
+     "did": "The site now knows which artists people put into the same playlists. An artist's page shows them, and after a yes the round by ear brings more of those: whoever says yes to Los Jaivas is asked about Congreso, and not about everybody who sang in Chile in 1975.",
+     "test": "Open an artist you love and look at Often in the same playlists. Then try the round by ear again and tap More like those.",
+     "href": "/life"
+    },
+    {
+     "id": "genre-stories",
+     "asked": "The information of time and place, which we could also research and write on.",
+     "did": "103 more genres tell how they came about, 475 in all: from tarab, the mbira and the music of Tsugaru to nueva ola, western swing, the Finnish tango and witch house.",
+     "test": "Read a few you know something about, such as nueva ola, western swing or tarab. Is anything wrong, or told in a way that you would not tell it?",
+     "href": "/tree"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25g",
    "date": "2026-12-25",
    "title": "Together",

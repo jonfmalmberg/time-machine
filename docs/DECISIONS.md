@@ -1099,3 +1099,21 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **Without the model.** What was said by ear is better evidence than what a model would guess, the list is there in a second, and it costs nothing of the day's allowance.
 - **When they were born and where they lived is deleted when the list is there.** The places and years of the songs stay, since they are what the list tells, and the page says so before anybody answers.
 - Up to eight. After that the songs of one are lost among the others', and a listening room is the better place.
+
+### D197. Who people put into the same playlists says who belongs together
+25 December. Style, year and country do not know that whoever loves Los Jaivas loves Congreso. The lists that people name after their country's music or after a genre (D188) do: `tools/library/53_beside.py` counts how often two artists stand in one, against how often they would by chance, and keeps the eight nearest of each (`data/beside.json`).
+- On an artist's page they are "Often in the same playlists". The words say what it is: not who influenced whom, and not who sounds alike.
+- In the round by ear, and in a list for several people, a neighbour counts almost as much as another song by the same artist.
+- Leaning to those who use Deezer, as D188 says of all these lists.
+
+### D198. Songs come from people's lists of a genre, too
+25 December. The charts and the best known artists of a country leave out what never was in a chart: gwoka, forró pé de serra, dubstep of the first years. `51_genre_lists.py` reads up to 160 lists for each genre that people made under its name, and a song that enough of them have and that was not here comes in, with the genre those lists are of.
+- **Its year** is the first MusicBrainz knows, or for an artist of our time the year in the recording's code. A year more than fifteen after somebody on it had died is that of a reissue and is not taken. Where nothing is known the page says so.
+- **Where a new artist is from** says MusicBrainz. Where it knows nothing, lists about a country's own music may say it, and no others: people call the songs of a holiday "Maldives", and a third of the unknown artists were from there for an hour.
+- **A file that somebody uploaded into their own list is no source,** whatever its title says.
+
+### D199. A song nobody labelled has the genre its artist plays
+25 December. The songs of D188 and D198 brought no genre with them: of 100 songs only 76 had one, and those without it were on no genre's page and in no list for an evening. `56_their_genre.py` asks four witnesses about the artist, in this order: the lists that people name after a genre, his other songs, what listeners wrote beside his name, and two lists when nothing else is known.
+- **The lists first, since they were tried on 8,200 artists whose genre is known.** They name the same one for 72 in 100 and one beside it for 15. Where they name another they are often right: Vicky Leandros sang schlager, whatever her tags say. That found 40 artists who stood under a genre only because its article links to them, Kumar Sanu under songs of Nazrul and Haris Džinović under Yugoslav new wave; they are put right by hand in `not_genre.json`, each with the reason.
+- **What was worked out so is marked** (`g_by: artist` in `data/media/`) and never counts as a witness for the next.
+- No genre before it began, and none for songs of Christmas and works of the concert hall.

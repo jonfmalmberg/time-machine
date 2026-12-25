@@ -1,7 +1,7 @@
 [
 {"song":"s_2tx5ezde8h","scope":"g:malaypop","role":"intro"},
 {"song":"s_jnb38wm6n4","scope":"g:malaypop","role":"intro"},
-{"song":"s_9bva3ccykv","scope":"g:malaypop","role":"intro"},
+{"song":"s_a6dqkxzfk6","scope":"g:malaypop","role":"intro"},
 {"song":"s_hgse4s8e2n","scope":"g:malaypop","role":"peak"},
 {"song":"s_8mpkt7zarg","scope":"g:malaypop","role":"peak"},
 {"song":"s_kz9zshqf2g","scope":"g:malaypop","role":"peak"},
@@ -16,6 +16,6 @@
 {"song":"s_hgse4s8e2n","scope":"g:malaypop","role":"reference"},
 {"song":"s_2tx5ezde8h","scope":"g:malaypop","role":"reference"},
 {"song":"s_jnb38wm6n4","scope":"g:malaypop","role":"reference"},
-{"song":"s_9bva3ccykv","scope":"g:malaypop","role":"reference"},
+{"song":"s_a6dqkxzfk6","scope":"g:malaypop","role":"reference"},
 {"song":"s_5r1vpqjjg2","scope":"g:malaypop","role":"near miss","released":1975,"belongs_to":"dangdut","reason":"Indonesian dangdut: tabla-like drums and Hindustani-style melody"}
 ]
