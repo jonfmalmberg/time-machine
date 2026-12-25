@@ -641,7 +641,7 @@ export function About() {
         <div class="stack sub" style="font-size:16px">
           <p>
             Previews and artwork are streamed from Apple Music, provided courtesy of iTunes, or from Deezer. Whole songs
-            play in YouTube's, Apple Music's or Spotify's own player, and records from before 1926 come from the{' '}
+            play in YouTube's or Apple Music's own player, and records from before 1926 come from the{' '}
             <A h="https://archive.org">Internet Archive</A>. None of them is stored here.
           </p>
           {V.VOICES.length > 0 && (

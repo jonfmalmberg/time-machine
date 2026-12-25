@@ -485,6 +485,161 @@ const es = await ann.ask('something in Spanish'),
   king = await ann.ask('songs written by Carole King');
 ok('it knows what is sung in Spanish', es.s && !/not/i.test(es.note), es);
 ok('and what somebody wrote for others', king.s && !/not/i.test(king.note), king);
+/* ---- "Guess the music" ---- */
+{
+  const R = await open({ title: 'Guess the music', minutes: 120, voice: false, game: { of: 'ours', n: 5 } }),
+    jon = await come(R, 'Jon', { key: R.key }),
+    rosa = await come(R, 'Rosa'),
+    mia = await come(R, 'Mia'),
+    play = (p, x, m) => p.send({ t: 'game', do: x, ...m });
+  ok('a room opened for the game waits for people', jon.game?.phase === 'lobby' && jon.game.n === 5, jon.game);
+  ok('and plays nothing yet', jon.now === null);
+  jon.send({ t: 'plays', on: true });
+  await wait(300);
+  ok('a device that is ready to play starts no evening', jon.now === null && jon.game.phase === 'lobby', jon.now);
+  rosa.send({ t: 'young', born: 1943, home: 'CL' });
+  jon.send({ t: 'young', born: 1997, home: 'CA' });
+  mia.send({ t: 'young', born: 1980, home: 'SE' });
+  ok('people say when and where they were young', await until(() => jon.game.ready?.length === 3), jon.game);
+  ok('the others are not told the year', !rosa.heard.some(x => /"born":(?:1997|1980)/.test(x)));
+  rosa.send({ t: 'young', born: 3, home: 'Chile' });
+  play(rosa, 'start');
+  await wait(300);
+  ok(
+    'a guest cannot start it, and nonsense changes nothing',
+    jon.game.phase === 'lobby' && jon.game.ready.length === 3,
+  );
+  play(jon, 'start');
+  ok('the host can', await until(() => jon.game.phase === 'ask', 20000), jon.game);
+  const seen = [],
+    kinds = new Set();
+  for (let i = 1; i <= 5; i++) {
+    await until(() => rosa.game.phase === 'ask' && rosa.game.i === i && jon.now?.s, 20000);
+    const g = rosa.game,
+      s = jon.now.s;
+    kinds.add(g.kind);
+    seen.push(s[0]);
+    if (i === 1) {
+      ok('the device that plays knows the song', /^\w{6,}$/.test(s[0]) && (s[12] & 12) > 0, s);
+      ok('and plays it from somewhere in the middle', Date.now() - jon.now.at > 25000, jon.now);
+      ok('nobody else is told what it is', !rosa.now.s && !rosa.heard.some(x => x.includes(s[0])), rosa.now);
+    }
+    ok(`${i}: only what a video does not say is asked`, ['when', 'where', 'whose'].includes(g.kind), g.kind);
+    if (g.kind !== 'when')
+      ok(`${i}: up to four different answers`, new Set(g.opts).size === g.opts.length && g.opts.length > 1, g.opts);
+    const right =
+      g.kind === 'when'
+        ? s[4]
+        : g.kind === 'where'
+          ? g.opts.indexOf(s[11])
+          : null; /* whose youth it is: the room knows */
+    rosa.send({ t: 'guess', v: right ?? 0 });
+    await until(() => rosa.me.guess !== undefined);
+    ok(`${i}: one sees who has answered, not what`, await until(() => jon.game.in?.length === 1 && !jon.game.all));
+    mia.send({ t: 'guess', v: g.kind === 'when' ? s[4] - 3 : ((right ?? 0) + 1) % g.opts.length });
+    if (i === 2) play(jon, 'next');
+    else jon.send({ t: 'guess', v: g.kind === 'when' ? 1920 : 0 });
+    ok(`${i}: when all have answered it comes out`, await until(() => rosa.game.phase === 'show', 6000), rosa.game);
+    const e = rosa.game;
+    ok(`${i}: the song, and who said what`, e.s?.[0] === s[0] && e.all[rosa.me.i] === (right ?? 0), e);
+    if (right !== null) {
+      ok(`${i}: a hundred for the right answer`, e.right === right && e.gain[rosa.me.i] === 100, e);
+      ok(`${i}: less beside it`, e.gain[mia.me.i] === (g.kind === 'when' ? 76 : 0), e.gain);
+    }
+    ok(
+      `${i}: there is something to tell`,
+      Array.isArray(e.told) && e.told.every(t => t.length > 12 && !/undefined|NaN/.test(t)),
+      e.told,
+    );
+    if (i === 1) {
+      play(jon, 'hold', { on: true });
+      ok('the host can let the answer stand', await until(() => rosa.game.held === 1));
+      play(jon, 'hold', { on: false });
+    }
+    if (i === 3) {
+      const old = rosa.game.s[0];
+      play(jon, 'next');
+      await until(() => jon.game.phase === 'ask' && jon.now?.s && jon.now.s[0] !== old, 9000);
+      const x = jon.now;
+      jon.send({ t: 'none', q: x.q });
+      ok(
+        'a song that does not play is replaced, and does not count',
+        (await until(() => jon.now?.s && jon.now.q !== x.q, 9000)) && jon.game.i === 4,
+        jon.game,
+      );
+    } else if (i < 5) play(jon, 'next');
+  }
+  ok('no song comes twice', new Set(seen).size === 5, seen);
+  ok('more than one question is asked', kinds.size > 1, [...kinds]);
+  play(jon, 'next');
+  ok('then it is over', await until(() => rosa.game.phase === 'over'), rosa.game);
+  ok(
+    'the best stands first',
+    rosa.game.table[0][2] === 'Rosa' && rosa.game.table.every((r, i, L) => !i || L[i - 1][1] >= r[1]),
+    rosa.game.table,
+  );
+  ok(
+    'all its songs stand there, and whose they were',
+    rosa.game.songs.length === 5 && rosa.game.songs.some(x => x.for),
+    rosa.game.songs,
+  );
+  let kept = null;
+  for (let i = 0; i < 12 && !kept?.doc; i++) {
+    if (i) await wait(5000); // twelve new things a minute, and the checks before have made some
+    [, kept] = await api(`/api/party/${R.id}/keep`, {});
+  }
+  ok('they can be kept as a playlist', kept?.doc?.songs.length === 5, kept?.doc?.songs?.length);
+  play(jon, 'lobby');
+  await until(() => jon.game.phase === 'lobby');
+  play(jon, 'set', { of: 'world', runs: true, n: 5 });
+  ok('the host may only run it', await until(() => jon.game.runs === jon.me.i && jon.game.of === 'world'));
+  play(jon, 'start');
+  await until(() => rosa.game.phase === 'ask', 20000);
+  const asked = new Set();
+  for (let i = 0; i < 5 && rosa.game.phase !== 'over'; i++) {
+    asked.add(rosa.game.kind);
+    ok('who runs it is not in the table', !rosa.game.table.some(r => r[0] === jon.me.i), rosa.game.table);
+    if (rosa.game.opts) ok('the answers differ', new Set(rosa.game.opts).size === 4, rosa.game.opts);
+    ok('no song of before comes again', !seen.includes(jon.now.s[0]));
+    const k = rosa.game.i;
+    play(jon, 'next');
+    await until(() => rosa.game.phase === 'show');
+    play(jon, 'next');
+    await until(() => rosa.game.phase === 'over' || (rosa.game.phase === 'ask' && rosa.game.i > k), 9000);
+  }
+  ok('then it also asks who sings and what it is called', asked.has('who') && asked.has('what'), [...asked]);
+  jon.send({ t: 'plays', on: false });
+  play(jon, 'lobby');
+  await until(() => jon.game.phase === 'lobby');
+  play(jon, 'start');
+  ok('without a device that plays it waits for one', await until(() => jon.game.phase === 'wait', 9000), jon.game);
+  jon.send({ t: 'plays', on: true });
+  ok('and goes on when there is one', await until(() => jon.game.phase === 'ask', 9000), jon.game);
+  await until(() => jon.head.state === 'open', 9000);
+  play(jon, 'stop');
+  ok('afterwards the DJ plays', await until(() => !jon.game && jon.now?.s && rosa.now?.s, 9000), jon.now);
+  ok('from the beginning of a song', jon.now.at > Date.now() - 2000 && jon.next.length > 5, jon.now?.at);
+  jon.send({ t: 'past' });
+  ok(
+    'the songs of the game stand among those that were played',
+    (await until(() => jon.past?.length >= 5)) && jon.past.some(x => x.part === 'Guess the music'),
+    jon.past?.length,
+  );
+  /* in the middle of an evening */
+  const on = jon.now.s[0];
+  play(jon, 'lobby');
+  ok(
+    'while people get ready the music goes on',
+    (await until(() => jon.game?.phase === 'lobby')) && jon.now?.s[0] === on,
+  );
+  play(jon, 'start');
+  await until(() => jon.game.phase === 'ask', 9000);
+  play(jon, 'stop');
+  ok('and the song that was on comes again', await until(() => !jon.game && jon.now?.s?.[0] === on, 9000), [
+    on,
+    jon.now?.s?.[0],
+  ]);
+}
 /* ---- with a model that reads the evening ---- */
 if (MODEL) {
   const M = await open({ text: 'Christmas Eve at my mother’s (robot)', minutes: 120 }),

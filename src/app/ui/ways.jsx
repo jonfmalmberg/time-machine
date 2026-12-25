@@ -90,11 +90,12 @@ function WaysSheet({ songs, list, close }) {
           )}
           {P.HAND ? (
             <p class="gf">
-              On a phone, Spotify and Apple Music play whole songs only in their own apps. A video stops when the phone
-              is locked, and previews go on.
+              On a phone, Apple Music plays whole songs only in its own app. A video stops when the phone is locked, and
+              previews go on.
             </p>
           ) : (
-            P.SAFARI && (
+            P.SAFARI &&
+            P.SWITCH.spotify && (
               <p class="gf">
                 In Safari, Spotify gives this page only thirty seconds of a song. In Chrome, Edge and Firefox it plays
                 whole.

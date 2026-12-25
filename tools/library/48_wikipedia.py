@@ -461,6 +461,7 @@ def missing(songs, arts, media, called):
                             {
                                 'artist': arts[a]['name'],
                                 'title': t,
+                                'spelled': True,
                                 'who': [a, *(x for x in on if x != a)][:5],
                                 **({'year': int(y[0])} if y else {}),
                             },

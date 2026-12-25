@@ -23,7 +23,8 @@ import {
   useKeyboard,
 } from '../ui/kit.jsx';
 import { palette } from '../ui/player.jsx';
-import { card as spot } from '../ui/whole.jsx';
+import { useSpot } from '../ui/whole.jsx';
+import { Game } from './guess.jsx';
 import * as P from '../core/player.js';
 import { base, here, inviteUrl, myName, openRoom, parties, party } from '../core/party.js';
 import { chatUrl, djHere, djWords, nameOf, opens } from '../core/assistant.js';
@@ -265,7 +266,7 @@ function useWash(s) {
   }, [s?.id]);
   return c ? { '--a': c[0], '--b': c[1] } : null;
 }
-const songOf = x => x && keep(song(x.s));
+const songOf = x => x?.s && keep(song(x.s));
 
 /* The door: who are you, and where does the music play? The tap that answers it is also what lets a browser make sound. */
 function Door({ L }) {
@@ -329,7 +330,7 @@ function Door({ L }) {
   );
 }
 
-const tv = signal(false); // the big screen
+export const tv = signal(false); // the big screen
 function Room({ L }) {
   const [tab, setTab] = useState('next'),
     [seenAsks, setSeen] = useState(0),
@@ -353,15 +354,22 @@ function Room({ L }) {
   return (
     <div
       class={
-        'rm' + (L.plays ? ' loud' : '') + (tv.value ? ' tv dark' : '') + (both ? ' both' : '') + (over ? ' over' : '')
+        'rm' +
+        (L.game.value ? ' game' : '') +
+        (L.plays ? ' loud' : '') +
+        (tv.value ? ' tv dark' : '') +
+        (both ? ' both' : '') +
+        (over ? ' over' : '')
       }
       style={wash}
       ref={box}
     >
       <div class="rm-wash" />
       <Bar L={L} />
-      <Stage L={L} s={s} />
-      {tv.value ? (
+      {!L.game.value && <Stage L={L} s={s} />}
+      {L.game.value ? (
+        <Game L={L} s={s} />
+      ) : tv.value ? (
         <Screen L={L} />
       ) : (
         <>
@@ -436,22 +444,29 @@ function Bar({ L }) {
     p = partNow(L),
     n = L.now.value;
   L.beat.value; // the minute hand
-  const line =
-    L.state.value === 'away'
-      ? 'No connection. Trying again'
-      : h.state === 'over'
-        ? 'The evening is over'
-        : h.state === 'thinking'
-          ? 'The DJ is planning the evening'
-          : p &&
-            (n?.at
-              ? p.next
-                ? `${p.a.title} until about ${clock(Date.now() + p.left * 6e4)}`
-                : p.a.title
-              : h.arc
-                  .map(a => small(a.title))
-                  .join(', then ')
-                  .replace(/^./, c => c.toUpperCase()));
+  const g = L.game.value,
+    line =
+      L.state.value === 'away'
+        ? 'No connection. Trying again'
+        : g
+          ? g.phase === 'ask' || g.phase === 'show'
+            ? `Song ${g.i} of ${g.n}`
+            : g.phase === 'over'
+              ? 'That was the game'
+              : 'Getting ready'
+          : h.state === 'over'
+            ? 'The evening is over'
+            : h.state === 'thinking'
+              ? 'The DJ is planning the evening'
+              : p &&
+                (n?.at
+                  ? p.next
+                    ? `${p.a.title} until about ${clock(Date.now() + p.left * 6e4)}`
+                    : p.a.title
+                  : h.arc
+                      .map(a => small(a.title))
+                      .join(', then ')
+                      .replace(/^./, c => c.toUpperCase()));
   return (
     <header class="rm-bar">
       <button class="ib fill sm bk" aria-label="Back" onClick={() => back('/playlists')}>
@@ -541,22 +556,37 @@ function menu(el, L, me) {
       icon: 'film',
       label: tv.value ? 'Leave the big screen' : 'Big screen',
       sub: tv.value ? null : 'With the code that lets people in',
-      on: () => screen(!tv.value),
+      on: () => screen(!tv.value, L),
     },
     null,
     host &&
-      n && {
+      n &&
+      !L.game.value && {
         icon: n.held ? 'play' : 'pause',
         label: n.held ? 'Go on' : 'Pause for everybody',
         on: () => L.send({ t: 'pause', on: !n.held }),
       },
-    host && n && { icon: 'next', label: 'Next song', on: () => L.send({ t: 'skip' }) },
+    host && n && !L.game.value && { icon: 'next', label: 'Next song', on: () => L.send({ t: 'skip' }) },
     host && {
       icon: 'host',
       label: h.voice ? 'The DJ keeps quiet' : 'Let the DJ speak',
       sub: h.voice ? 'Only music from now on' : 'A few words between the songs',
       on: () => L.send({ t: 'voice', on: !h.voice }),
     },
+    host &&
+      !L.game.value && {
+        icon: 'dice',
+        label: 'Guess the music',
+        sub: 'A game in between. The evening waits',
+        on: () => L.send({ t: 'game', do: 'lobby' }),
+      },
+    host &&
+      L.game.value && {
+        icon: 'x',
+        label: 'End the game',
+        sub: 'The evening goes on',
+        on: () => L.send({ t: 'game', do: 'stop' }),
+      },
     host &&
       opens() && {
         icon: 'bolt',
@@ -617,8 +647,9 @@ function menu(el, L, me) {
     },
   ]);
 }
-const screen = on => {
+const screen = (on, L) => {
   tv.value = on;
+  L?.send({ t: 'watch', on });
   if (on) document.documentElement.requestFullscreen?.().catch(() => {});
   else if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
 };
@@ -629,39 +660,12 @@ function Stage({ L, s }) {
   const h = L.head.value,
     n = L.now.value,
     me = L.me.value,
-    hole = useRef(),
     film = L.plays && P.film.value === 'youtube' && P.now.value?.id === s?.id,
+    hole = useSpot(film),
     lost = L.lost.value && L.lost.value === n?.q,
     stands = L.plays && L.stalled.value > 0,
     again = !L.plays && L.row.loud && h.state === 'open',
     saying = (L.beat.value, L.plays && n?.say && n.at && L.pos() < -0.5);
-  /* the service's player lies in the place the page keeps free for it */
-  useLayoutEffect(() => {
-    if (!film) return;
-    const lay = () => {
-      const r = hole.current?.getBoundingClientRect(),
-        o = spot.peek();
-      if (
-        r &&
-        (!o || ['x', 'y', 'w', 'h'].some((k, i) => Math.abs(o[k] - [r.left, r.top, r.width, r.height][i]) > 0.5))
-      )
-        spot.value = { x: r.left, y: r.top, w: r.width, h: r.height, flat: true };
-    };
-    lay();
-    const o = new ResizeObserver(lay);
-    o.observe(hole.current);
-    o.observe(document.documentElement);
-    const t = setInterval(lay, 400); // the title above it may take a second line
-    addEventListener('resize', lay);
-    window.visualViewport?.addEventListener('resize', lay);
-    return () => {
-      o.disconnect();
-      clearInterval(t);
-      removeEventListener('resize', lay);
-      window.visualViewport?.removeEventListener('resize', lay);
-      spot.value = null;
-    };
-  }, [film]);
   if (h.state === 'over')
     return (
       <div class="rm-stage end">
@@ -750,7 +754,7 @@ function Stage({ L, s }) {
               </button>
             </>
           )}
-          <button class="btn small" onClick={() => screen(true)}>
+          <button class="btn small" onClick={() => screen(true, L)}>
             <Icon n="film" />
             Big screen
           </button>
@@ -856,7 +860,7 @@ function Votes({ L, x, big }) {
 /* ---- what is coming ---- */
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 /* Songs that change places travel there, so that one sees what a vote does. */
-function useTravel(ref, keys) {
+export function useTravel(ref, keys) {
   const was = useRef(new Map());
   useLayoutEffect(() => {
     const now = new Map();
@@ -1427,7 +1431,7 @@ function Screen({ L }) {
     A = L.asks.value.filter(a => a.text && !a.chat).slice(-3);
   return (
     <section class="rm-tv">
-      <button class="ib fill sm out" aria-label="Leave the big screen" onClick={() => screen(false)}>
+      <button class="ib fill sm out" aria-label="Leave the big screen" onClick={() => screen(false, L)}>
         <Icon n="x" />
       </button>
       <div class="inv">

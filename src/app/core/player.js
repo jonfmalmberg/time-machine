@@ -46,7 +46,12 @@ export const hold = signal(false); // while songs are judged one by one, a silen
 const ua = navigator.userAgent;
 export const HAND = /iP(hone|ad|od)|Android/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1);
 export const SAFARI = /Safari\//.test(ua) && !/Chrom|Android|CriOS|FxiOS|Edg|OPR/.test(ua);
-export const PLAYERS = HAND ? ['youtube'] : SAFARI ? ['youtube', 'apple'] : ['youtube', 'spotify', 'apple'];
+/* The owner's switch for each player. Spotify wants its player neither beside an agent nor beside another service's songs, and in nothing that
+   earns, so it is off since 25 December 2026. Opening a song or a list in Spotify is not playback, and stays (docs/DECISIONS.md D190). */
+export const SWITCH = { youtube: true, apple: true, spotify: false };
+export const PLAYERS = (HAND ? ['youtube'] : SAFARI ? ['youtube', 'apple'] : ['youtube', 'spotify', 'apple']).filter(
+  k => SWITCH[k],
+);
 export const WAYS = ['auto', ...PLAYERS, 'preview'];
 const old = get('full', null); // the setting of 23 December: '' or a service, with previews for what it lacked
 if (old !== null) {
@@ -296,6 +301,14 @@ export function playAt(s, sec) {
 /* The player at its full size: its own screen, or the page of the room it plays for. */
 export const show = () => (led.value ? go(led.value.href) : (open.value = true));
 export const rest = () => via.value && W.pause(via.value);
+/* Nothing is on any more, and its video goes. */
+export const clear = () => {
+  rest();
+  batch(() => {
+    via.value = '';
+    waiting.value = playing.value = false;
+  });
+};
 /* The song before is over, and somebody speaks before the next one. */
 export const quiet = () => {
   rest();

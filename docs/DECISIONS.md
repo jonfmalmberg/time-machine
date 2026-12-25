@@ -1044,3 +1044,16 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 ### D189. A neighbour's song counts where it is understood
 - **Found:** a list for a Swedish woman had three songs in Finnish that no Swede would know, because a year without charts borrows from the neighbours.
 - **Choice:** `HEARS` in `src/shared/cook.js` says whose songs cross which border: Norwegian and Danish ones reach Sweden, Tanzanian ones Kenya, Russian ones Estonia and not the other way round. Songs in English cross everywhere. Where neighbours share a language, as in South America or the Arab world, all of them count as before.
+
+### D190. Spotify's player is switched off
+- **The owner's decision** of 25 December 2026: Spotify's rules allow its player neither in an app with an agent nor beside another service's songs, and in nothing that earns.
+- **Choice:** one line in `src/app/core/player.js` (`SWITCH`) says which services' players the site offers. The code for Spotify's stays, because he asked for a switch and not for its removal; it is not covered by a check while it is off (the last version that checked it is commit 08736a1).
+- **Stays:** opening a song in Spotify, the dot that says Spotify has it, and the text for its own AI. None of them plays anything here.
+
+### D191. The game asks what the video does not give away
+- **What may be heard:** Apple forbids its previews in games, so a game plays whole songs from YouTube, whose player has to stay in sight and shows the title. Records of before 1926 come from the Internet Archive as sound alone.
+- **So the questions are** when a song came out, where it is from, and whose youth it belongs to. Who sings and what it is called are asked only when the one whose device plays runs the game and does not guess.
+- **No points for speed.** The youngest would win every time, and connections differ. A year counts for less the further off it is.
+- **Only years with a witness:** a chart of that time or an article on the song. `tools/site_data.py` writes 1,500 well known songs and the favourites of 85 countries into `guess.json`. Songs from somebody's youth come from the playlist engine, those whose year agrees with the chart they stood in.
+- **What is told afterwards** is put together by rule from the library: charts, the singer's age and town, writers, the place a song is about, how its style began. No model writes it, so nothing is made up and a game costs nothing.
+- **Before the answer is out** the room tells what song it is only to the devices that play it.

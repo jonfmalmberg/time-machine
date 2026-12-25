@@ -1,0 +1,307 @@
+# How people name their lists of a genre, besides its own names in data/genres.json. 51_genre_lists.py looks for lists of these names.
+soul: motown; soul classics; classic soul; northern soul; 60s soul; southern soul
+rocknroll: rock and roll; rock n roll; rock'n'roll; 50s rock and roll; rockabilly; rock & roll
+contemporarychrist: worship; praise and worship; christian; christian music; worship songs; hillsong; worship music; christian worship; praise
+gospel: gospel; black gospel; gospel classics; gospel music; gospel choir
+blues: delta blues; classic blues; old blues; pre war blues; acoustic blues
+rnb: rhythm and blues; rhythm & blues; 50s r&b; jump blues
+country: old time country; old time music; early country; country classics 40s; hank williams
+honkytonk: honky tonk; honky tonk country; 50s country
+nashvillesound: nashville sound; 60s country; classic country women
+metal: heavy metal; nwobhm; heavy metal classics; classic metal; 80s metal
+thrash: thrash metal; thrash; death metal; black metal; extreme metal
+punk: punk rock; punk; 77 punk; uk punk; punk classics; hardcore punk
+postpunk: post punk; post-punk; cold wave; coldwave
+hiphop: old school hip hop; old school rap; 80s hip hop; early hip hop; old skool hip hop
+boombap: boom bap; golden age hip hop; 90s hip hop; east coast hip hop; east coast rap
+gangsta: gangsta rap; west coast rap; west coast hip hop; g funk; west coast
+southern: dirty south; southern rap; southern hip hop; texas rap; atlanta rap
+conscious: conscious rap; conscious hip hop; lyrical hip hop
+crnb: new jack swing; new jack swing classics; 80s r&b
+hiphopsoul: 90s r&b; 90s rnb; hip hop soul; 90's r&b; 90s r and b
+y2krnb: 2000s r&b; 2000s rnb; 00s r&b; early 2000s r&b; y2k r&b
+altrnb: alternative r&b; alt r&b; pbr&b; dark r&b
+poprap: 2000s hip hop; 2000s rap; club bangers 2000s; 2000s hip hop hits; pop rap
+melodic: melodic rap; auto tune rap
+moderntrap: trap; trap music; trap rap; atlanta trap
+trap: old trap; 2000s trap; early trap; trap classics
+drill: chicago drill; chiraq
+ukdrill: uk drill; ny drill; brooklyn drill; drill; bronx drill
+soundcloud: soundcloud rap; soundcloud
+rage: rage rap; rage music; rage beats
+phonk: phonk; drift phonk; brazilian phonk; gym phonk
+screw: chopped and screwed; chopped & screwed; screw
+psych: psychedelic rock; psychedelic; 60s psychedelic; acid rock; psychedelic 60s
+prog: prog rock; progressive rock; prog; classic prog
+softrock: soft rock; yacht rock; soft rock 70s; aor; 70s soft rock
+hardrock: hard rock; hard rock classics; classic hard rock; 70s hard rock
+countryrock: southern rock; country rock; southern rock classics
+folkrev: singer songwriter; folk; 60s folk; folk music; american folk; folk revival
+folkrock: folk rock; 60s folk rock; british folk rock
+celticfolk: traditional folk; english folk; british folk; scottish folk
+celticdance: irish traditional; irish trad; celtic; scottish traditional; ceilidh; celtic music; irish jigs
+synthpop: new wave; synth pop; synthpop; 80s new wave; 80s synthpop
+dancepop: dance pop; 80s dance pop; 2000s dance pop; pop dance
+electropop: electropop; electro pop; 2010s pop; 2010s electropop
+teenpop: boy bands; teen pop; 90s boy bands; 2000s pop; y2k pop; 90s pop
+poprock: pop rock; 80s pop rock; 90s pop rock; adult contemporary; 2000s pop rock
+europop: europop; eurovision; euro pop; 70s europop
+eurodance: eurodance; 90s eurodance; 90s dance; dance 90; euro dance
+disco: disco; disco classics; 70s disco; disco music; studio 54
+funk: funk; funk classics; 70s funk; funk music; p funk
+house: house classics; classic house; chicago house; old school house; 90s house
+techno: techno; detroit techno; techno classics; 90s techno
+trance: trance; trance classics; classic trance; vocal trance; uplifting trance
+jungle: jungle; drum and bass; dnb; drum & bass; jungle dnb; old school jungle; liquid dnb
+rave: rave; old school rave; 90s rave; breakbeat; oldskool rave
+edm: edm; big room; festival edm; edm bangers; electro house
+brostep: brostep; dubstep; riddim dubstep
+dubstep: uk dubstep; deep dubstep; dubstep classics; old dubstep
+deephouse: deep house; deep house classics
+ukhouse: uk house; piano house
+afrohouse: afro house; afro tech; afrohouse
+electro: electro; electro funk; breakdance; electro 80s
+idm: idm; intelligent dance music; warp records; braindance
+ambient: ambient; ambient music; dark ambient
+downtempo: downtempo; chillout; chill out; lounge; cafe del mar; buddha bar
+lofihiphop: lofi; lo-fi; lofi hip hop; lofi beats; chillhop
+newage: new age; new age music; relaxation; enya
+grunge: grunge; 90s grunge; seattle grunge; post grunge
+altrock: alternative rock; alternative; 90s alternative; alt rock; alternative 90s
+indierock: indie rock; indie; 2000s indie; indie rock 2000s; indie sleaze
+numetal: nu metal; numetal; alternative metal; 2000s metal
+metalcore: metalcore; deathcore; melodic metalcore
+emo: emo; 2000s emo; midwest emo; post hardcore
+gothrock: goth; gothic rock; darkwave; gothic; batcave; dark wave
+symphonicmetal: symphonic metal; power metal; gothic metal
+shoegaze: shoegaze; dream pop; dreampop
+glamrock: glam rock; 70s glam; glam rock 70s
+glammetal: hair metal; glam metal; 80s hair metal; hair bands; sunset strip
+garage: garage rock; 60s garage; garage punk; proto punk; nuggets
+britbeat: british invasion; merseybeat; mod; 60s beat; british beat; mods
+surfmusic: surf rock; surf; surf music; surf guitar; 60s surf
+doowop: doo wop; doowop; doo-wop; doo wop classics; 50s doo wop
+brillbuilding: girl groups; 60s girl groups; brill building
+bubblegumpop: bubblegum pop; bubblegum; 60s bubblegum
+sunshinepop: sunshine pop; baroque pop; chamber pop; 60s sunshine pop
+tinpan: great american songbook; american songbook; crooners; tin pan alley; rat pack; jazz standards; traditional pop
+swing: swing; big band; swing music; big band swing; swing era; lindy hop
+jazz: dixieland; new orleans jazz; early jazz; 20s jazz; hot jazz; traditional jazz; trad jazz
+bebop: bebop; be bop; charlie parker
+modjazz: cool jazz; hard bop; modal jazz; blue note; jazz classics; miles davis; west coast jazz
+vocaljazz: vocal jazz; jazz vocals; female jazz vocalists; jazz singers
+contempjazz: modern jazz; contemporary jazz; new jazz; uk jazz
+fusion: jazz fusion; fusion; jazz rock; jazz funk
+freejazz: free jazz; avant garde jazz; avant-garde jazz
+ragtime: ragtime; scott joplin; ragtime piano
+boogiewoogie: boogie woogie; stride piano; boogie-woogie
+chicagoblues: chicago blues; electric blues; blues classics
+bluesrock: blues rock; blues-rock; modern blues
+altcountry: alt country; americana; alt-country; alternative country
+brocountry: bro country; country 2010s; country party; modern country
+neotrad: 90s country; 80s country; neotraditional country; 90s country classics
+countrypop: country pop; pop country; 2000s country
+outlaw: outlaw country; outlaws; red dirt; texas country
+westernswing: western swing; cowboy songs; bob wills; western
+bluegrass: bluegrass; bluegrass classics; bluegrass gospel; newgrass
+filmscore: film scores; film score; movie soundtracks; soundtracks; hans zimmer; film music; john williams; movie scores
+musical: musicals; broadway; musical theatre; show tunes; musical theater; broadway hits
+vgm: video game music; game music; vgm; nintendo; video game soundtracks; zelda
+opera: opera; opera arias; opera classics; puccini; verdi; arias
+classical: classical; mozart; haydn; classical era; beethoven
+romantic: romantic; chopin; romantic era; romantic piano; tchaikovsky; brahms
+baroque: baroque; bach; vivaldi; baroque music; handel
+impression: impressionism; debussy; ravel; satie
+modernism: 20th century classical; stravinsky; modern classical; bartok
+renaiss: renaissance music; renaissance; early music; madrigals
+gregorian: gregorian chant; gregorian; chant gregorien; gregorian chants
+minimal: minimalism; philip glass; steve reich; minimalist
+postminimal: neoclassical; modern classical piano; neo classical; ludovico einaudi; neoclassical piano
+hymns: hymns; traditional hymns; old hymns; hymns of faith; classic hymns; christian hymns
+spirituals: spirituals; negro spirituals; african american spirituals; work songs
+childrenspop: kids songs; nursery rhymes; children's songs; kids; childrens songs; comptines
+easylistening: easy listening; lounge music; orchestral pop; instrumental easy listening; elevator music
+exotica: exotica; tiki; martin denny; les baxter
+reggae: roots reggae; reggae; reggae classics; dub; dub reggae; roots; bob marley
+dancehall: dancehall; dancehall classics; 90s dancehall; old school dancehall
+ska: ska; jamaican ska; ska classics; skatalites
+twotone: two tone; 2 tone; 2tone; 2-tone ska; ska revival
+reggaeton: reggaeton; reggaeton viejo; reggaeton old school; reggaeton clasico; reggaeton antiguo
+latinpop: pop latino; latin pop; pop en español; pop latino 90s
+balada: baladas; baladas romanticas; baladas en español; baladas viejitas; baladas de oro; baladas romanticas en español
+rockesp: rock en español; rock en espanol; rock latino; rock en tu idioma
+nuevaola: nueva ola; nuevaoleros; nueva ola 60s
+salsa: salsa; salsa clasica; salsa dura; fania; salsa brava; salsa romantica
+son: son cubano; buena vista social club; son
+bolero: boleros; bolero; boleros de oro; trios; boleros clasicos
+mambo: mambo; cha cha cha; perez prado; cha cha; chachacha
+cumbia: cumbia; cumbias colombianas; cumbias; cumbia clasica; lucho bermudez
+mariachi: rancheras; mariachi; ranchera; rancheras clasicas; musica ranchera
+norteno: norteñas; norteño; norteña; norteño sax; norteño banda
+banda: banda sinaloense; banda; banda romantica; bandas mx
+corrido: corridos; corridos clasicos; corridos viejitos; corridos perrones
+tejano: tejano; tejano classics; selena; tex mex; tejano music
+tango: tango; tangos; tango argentino; carlos gardel; tango clasico
+nuevotango: piazzolla; nuevo tango; astor piazzolla
+argfolk: folklore argentino; chacareras; zambas; folklore; peña
+andean: andina; musica andina; huaynos; andean; huayno
+valscriollo: musica criolla; valses criollos; valses peruanos; criolla
+bossa: bossa nova; bossanova; bossa; bossa nova classics; tom jobim
+mpb: mpb; mpb classicos; tropicalia; mpb anos 70; mpb antigas
+samba: samba; samba raiz; samba de raiz; samba enredo; partido alto
+sertanejo: sertanejo; sertanejo raiz; sertanejo universitario; modao; sertanejo antigo
+baiao: forro; baiao; luiz gonzaga; forro pe de serra; xote
+axe: axe; axe music; axe anos 90; samba reggae; axé
+funkcarioca: funk; baile funk; funk carioca; funk rj; funk brasil
+brock: rock nacional anos 80; rock brasil 80; rock nacional; rock brasileiro anos 80
+braziliangospel: gospel nacional; louvores; louvor; adoracao; gospel brasileiro; hinos
+flamenco: flamenco; flamenco guitar; cante jondo; camaron; flamenco puro
+rumbaflam: rumbas; rumba flamenca; rumba catalana; gipsy kings; rumbitas
+fado: fado; fados; amalia; amalia rodrigues; fado classico
+chanson: chanson française; chanson; brel; brassens; chansons françaises; piaf
+varietefrancaise: variété française; variete francaise; variété française 80; annees 80 francaises
+yeye: yé-yé; yeye; ye-ye; annees 60; yé yé
+frenchhiphop: rap français; rap francais; rap fr; hip hop français; rap français 90
+frenchhouse: french house; french touch; daft punk; filter house
+canzone: musica leggera; canzoni italiane; musica italiana anni 60; sanremo; anni 60 italiani
+cantautori: cantautori; cantautori italiani; de andre; cantautorato; battisti
+napoletana: canzoni napoletane; napoletane; canzone napoletana classica; napoli
+schlager: schlager; schlager klassiker; deutsche schlager; schlager 70er; discofox
+volkstumlichemusik: volksmusik; volkstümliche musik; blasmusik; volksmusik hits
+neuedeutschewelle: ndw; neue deutsche welle; ndw hits
+laiko: laika; laiko; λαϊκά; λαικα; zeibekika; ζεϊμπέκικα
+entekhno: entexna; έντεχνο; entehno; έντεχνα; theodorakis
+rebetiko: rebetika; rebetiko; ρεμπέτικα; rempetika; ρεμπέτικο
+dimotiko: dimotika; δημοτικά; paradosiaka; παραδοσιακά; nisiotika
+turbofolk: turbo folk; turbofolk; narodna; chalga; narodnjaci; чалга
+novokomp: narodna muzika; narodne; stare narodne; novokomponovana; izvorne
+yugoslavrock: yu rock; ex yu rock; ex yu; bijelo dugme
+sevdah: sevdah; sevdalinke; sevdalinka; starogradske pesme
+balkanfolk: bulgarian folk; balkan folk; bulgarian choir; bulgarian voices
+romabrass: balkan brass; goran bregovic; fanfare ciocarlia; trubaci; balkan beats
+klezmer: klezmer; yiddish; klezmer music
+estrada: советская эстрада; советские песни; soviet pop; песни ссср; советские хиты
+russianrock: русский рок; russian rock; русский рок классика
+russianchanson: шансон; русский шансон; блатные песни
+bard: бардовские песни; барды; авторская песня; высоцкий; окуджава
+russromance: романсы; русские романсы; russian romances
+russfolk: русские народные песни; народные песни; russian folk; калинка
+arabesk: arabesk; damar; arabesk şarkılar; müslüm gürses; orhan gencebay
+turkfolk: türküler; türkü; halk müziği; türk halk müziği; aşık veysel
+turkpop: türkçe pop; 90lar türkçe pop; turkish pop; turkce pop
+ottoman: türk sanat müziği; tsm; sanat müziği; zeki müren
+anatolianpsych: anadolu rock; anatolian rock; turkish psychedelic; anadolu pop; barış manço
+persian: موسیقی سنتی; persian traditional; شجریان; persian classical; shajarian
+iranpop: persian pop; persian classics; googoosh; ahang ghadimi; persian old; خاطره انگیز
+tarab: طرب; tarab; om kalthoum; umm kulthum; ام كلثوم; عبد الحليم حافظ
+shaabi: شعبي; shaabi; egyptian shaabi; حكيم
+mahraganat: مهرجانات; mahraganat; مهرجان
+arabpop: arabic pop; arab pop; amr diab; arabic hits; اغاني عربية
+dabke: dabke; دبكة; دبكات; dabkeh
+khaleeji: خليجي; khaleeji; خليجيات; محمد عبده; عبدالمجيد عبدالله
+rai: raï; rai; rai love; cheb khaled; راي; rai mix
+algchaabi: chaabi algerien; chaabi algerois; dahmane el harrachi; el anka
+morchaabi: chaabi marocain; chaabi maroc; شعبي مغربي; aita
+mizrahimusic: מזרחית; mizrahi; מוזיקה מזרחית; זוהר ארגוב
+hebrewsong: שירי ארץ ישראל; ארץ ישראל; hebrew folk; israeli folk
+afrobeat: afrobeat; fela kuti; fela; afrobeat classics
+afrobeats: afrobeats; afro beats; naija; afropop; afrobeats 2020
+highlife: highlife; ghana highlife; igbo highlife; high life
+rumbacongo: rumba congolaise; soukous; franco; zaire; rumba congolais
+ndombolo: ndombolo; koffi olomide; congo dance; seben
+desertblues: desert blues; tuareg; tinariwen; touareg; blues touareg
+griot: kora; mande; griots; kora music; toumani diabate
+mbalax: mbalax; youssou ndour; senegal mbalax
+makossa: makossa; makossa retro; manu dibango
+ethiojazz: ethio jazz; ethiopiques; mulatu astatke; ethiojazz
+ethiopop: ethiopian music; tilahun gessesse; amharic music; ethiopian oldies
+mbaqanga: mbaqanga; mahotella queens; township jive; soweto
+maskandi: maskandi; maskanda; maskandi hits
+amapiano: amapiano; amapiano 2023; piano; amapiano hits
+kwaito: kwaito; old school kwaito; kwaito classics
+afgospel: south african gospel; mzansi gospel; sa gospel; gospel south africa; zcc
+bubblegum: bubblegum; brenda fassie; 80s south african; disco soul mzansi
+chimurenga: chimurenga; thomas mapfumo; mapfumo
+mbira: mbira; mbira music; zimbabwe mbira
+filmi: old hindi songs; bollywood classics; old bollywood; lata mangeshkar; purane gaane; bollywood 70s
+hindustani: hindustani classical; indian classical; raga; ragas; sitar; ravi shankar
+carnatic: carnatic; carnatic music; carnatic classical; ms subbulakshmi
+ghazal: ghazals; ghazal; jagjit singh; mehdi hassan; urdu ghazals
+qawwali: qawwali; nusrat fateh ali khan; qawwalis; qawali; sabri brothers
+bhajan: bhajan; bhajans; krishna bhajan; kirtan; mantra
+punjabipop: punjabi; punjabi songs; punjabi hits; punjabi rap; sidhu moose wala
+bhangra: uk bhangra; bhangra; old school bhangra; bhangra 90s
+bhangra2: punjabi folk; bhangra; old punjabi; tumbi
+tamilfilm: tamil; ilaiyaraaja; tamil hits; tamil songs; tamil melody
+indianpop: indipop; indian pop; 90s indipop; hindi pop
+sinhalafilmsong: sinhala old songs; sinhala films; old sinhala
+nepalisong: old nepali songs; narayan gopal; nepali classics
+enka: enka; 演歌; 演歌 名曲
+kayokyoku: 歌謡曲; 昭和歌謡; kayokyoku; showa kayo; 昭和 名曲
+citypop: city pop; japanese city pop; シティポップ; citypop
+jpop: jpop; j-pop; j pop; jpop 90s; jpop 2000s; 邦楽
+anison: anison; anime openings; anime; anime songs; アニソン; anime op
+visualkei: visual kei; vkei; x japan; ヴィジュアル系
+minyo: 民謡; minyo; japanese traditional; shamisen; japanese folk
+trot: 트로트; trot; 트롯; 미스터트롯
+koreanballad: 발라드; korean ballads; korean ballad; k-ballad; 가요 발라드
+kpop: kpop; k-pop; kpop girl groups; kpop boy groups; kpop 2nd gen; 3rd gen kpop
+koreanhiphop: khiphop; k-hiphop; korean hip hop; korean rap; k-rap; 국힙
+cantopop: cantopop; 粤语; 粵語; 廣東歌; 粤语歌; 粤语经典; canto pop
+shidaiqu: mandopop; 华语; 國語; 华语流行; 国语歌; 中文歌; 老上海; 周璇
+campusfolksong: 校園民歌; 民歌; 民歌時代
+hokkienpop: 台語; 台语歌; 台語歌; taiwanese songs; 江蕙; 闽南语
+chinarock: 摇滚; chinese rock; 中国摇滚; 崔健; 北京摇滚
+redsong: 红歌; 紅歌; 革命歌曲
+opm: opm; opm classics; opm hits; opm 90s; opm love songs
+pinoyrock: pinoy rock; opm rock; eraserheads; opm band
+kundiman: kundiman; harana; filipino classics
+dangdut: dangdut; rhoma irama; dangdut lawas; dangdut klasik
+popindo: pop indonesia; lagu indonesia; tembang kenangan; indo pop; pop lawas
+kroncong: keroncong; kroncong; keroncong asli
+malaysianrock: rock kapak; rock melayu; slow rock malaysia; jiwang; lagu jiwang
+malaypop: lagu melayu; p ramlee; pop yeh yeh; melayu lama; lagu melayu lama
+lukthung: ลูกทุ่ง; luk thung; พุ่มพวง; ลูกทุ่งเก่า
+morlam: หมอลำ; molam; mor lam; thai molam; morlam
+string: เพลงไทยสากล; สตริง; t-pop; thai pop; bird thongchai
+phlengphueachiwit: เพลงเพื่อชีวิต; carabao; คาราบาว; เพื่อชีวิต
+nhacvang: nhạc vàng; nhac vang; bolero; nhạc xưa; nhạc trữ tình; bolero trữ tình
+nhactre: nhạc trẻ; nhac tre; vpop; nhạc trẻ 9x; vpop 2000s
+nhaco: nhạc đỏ; nhạc cách mạng; nhac do
+khmerrock: sinn sisamouth; cambodian rocks; khmer oldies; ros sereysothea; cambodian rock
+hawaiian: hawaiian; hawaiian music; slack key; hawaii; ukulele; israel kamakawiwoole
+pacreggae: island reggae; pacific reggae; polynesian reggae; reggae maori; hawaiian reggae
+polynesian: tahiti; tamure; polynesian; polynesian music; ori tahiti
+aboriginal: aboriginal; didgeridoo; yothu yindi; indigenous australian; aboriginal music
+plains: native american; pow wow; powwow; native american music; native american flute
+australianpubrock: aussie pub rock; aussie rock; oz rock; cold chisel; pub rock
+calypso: calypso; calypso classics; mighty sparrow; lord kitchener; harry belafonte
+soca: soca; soca classics; soca hits; power soca; groovy soca
+zouk: zouk; zouk love; kassav; zouk retro; zouk nostalgie
+kompa: kompa; konpa; compas; kompa love; tabou combo
+merengue: merengue; merengues; merengue clasico; merengue tipico; johnny ventura
+bachata: bachata; bachatas; bachata clasica; romeo santos; aventura
+vallenato: vallenato; vallenatos; vallenatos viejos; vallenatos romanticos; vallenato clasico
+barbershop: barbershop; barbershop quartet; a cappella barbershop
+cajun: cajun; cajun music; cajun and zydeco; louisiana cajun
+zydeco: zydeco; clifton chenier; zydeco music
+christianhiphop: christian rap; christian hip hop; chh; lecrae; gospel rap
+nasheed: nasheed; nasheeds; anasheed; نشيد; اناشيد; islamic songs
+singersong: singer songwriter; acoustic; singer-songwriter; acoustic covers; indie acoustic
+quebecsong: chanson québécoise; musique québécoise; quebecois; felix leclerc; chansons québécoises
+kleinkunst: kleinkunst; luisterliedjes; boudewijn de groot; nederlandse kleinkunst
+levenslied: levenslied; hollandse hits; andre hazes; nederlandstalig; smartlappen
+dansband: dansband; dansbandsmusik; svenska dansband; vikingarna; dansbandshits
+svvisa: svenska visor; visor; cornelis vreeswijk; evert taube; svensk visa
+iskelma: iskelmä; iskelmät; finnhits; tango suomi; suomalainen tango
+suomirock: suomirock; suomi rock; suomirokki; kotimainen rock
+dansktop: dansktop; danske evergreens; giro 413; dansk top
+polishrock: polski rock; polski rock lat 80; polski rock klasyka; lady pank; perfect
+discopolo: disco polo; disco polo hity; biesiada; wesele
+hunbeat: magyar rock; magyar beat; omega; illés; magyar rock klasszikus
+magyarnota: magyar nóta; magyar nóták; cigányzene; nóta
+romanianrock: rock romanesc; rock românesc; phoenix; iris; holograf
+manele: manele; manele vechi; florin salam; manele 2023
+muzicausoara: muzica usoara; muzica usoara romaneasca; muzica veche romaneasca; margareta paslaru
+romfolk: muzica populara; muzica populara romaneasca; maria tanase; populara
+tanchaz: táncház; magyar népzene; népzene

@@ -976,7 +976,6 @@ with sync_playwright() as pw:
             r.fulfill(response=a, json=j)
 
         q.route('https://www.youtube.com/iframe_api', lambda r: r.fulfill(**js('youtube.js')))
-        q.route('https://open.spotify.com/embed/iframe-api/v1', lambda r: r.fulfill(**js('spotify.js')))
         q.route('**/d/*/c/GB/1980.json', place)
         q.route('**/d/*/s/*.json', file)
         q.route(re.compile(r'\.m4a'), lambda r: r.fulfill(body=hush(4), content_type='audio/wav'))
@@ -1007,7 +1006,7 @@ with sync_playwright() as pw:
 
         q.locator('.mini').click()
         q.wait_for_selector('.np.in')
-        WAYS = ['Auto', 'YouTube', 'Preview'] if kind != 'desk' else ['Auto', 'YouTube', 'Spotify', 'Apple', 'Preview']
+        WAYS = ['Auto', 'YouTube', 'Preview'] if kind != 'desk' else ['Auto', 'YouTube', 'Apple', 'Preview']
         said = [re.sub(r'\d+', '', x).strip() for x in q.locator('.np .seg button').all_inner_texts()]
         ok(f'{kind}: offered is what plays here', said == WAYS, said)
         songs_until(lambda v: v.startswith('video'))
@@ -1086,28 +1085,12 @@ with sync_playwright() as pw:
             ok(f'{kind}: no errors with whole songs', not q.errs, q.errs)
             q.context.close()
             continue
-        # Spotify, and Apple's player, which nobody can steer
-        q.goto(B + '/song/4dzkbe7vmb')
-        q.locator('.btn.prime', has_text='Play').first.click()
-        q.locator('.mini').click()
-        q.wait_for_selector('.np.in')
-        q.locator('.np .seg button', has_text='Spotify').click()
-        until('Spotify plays', lambda: by() == 'spotify' and button() == 'Pause')
-        q.locator('.np .pp').click()
-        until('and pauses', lambda: button() == 'Play')
+        # Apple's player, which nobody can steer
         q.goto(B + '/place/GB/1985')
         q.wait_for_function(
             "document.querySelectorAll('main .song').length > 30"
         )  # the year's own, not those further down
-        q.locator('.song').first.click()  # Spotify is remembered from here on
-        a = on()
-        for _ in range(8):
-            if by() == 'spotify':
-                break
-            q.locator('.mini [aria-label=Next]').click()
-            q.wait_for_timeout(600)
-        a = on()
-        until('Spotify hands over to the next song', lambda: on() != a, 9000)
+        q.locator('.song').first.click()
         q.locator('.mini').click()
         q.wait_for_selector('.np.in')
         q.locator('.np .seg button', has_text='Apple').click()
@@ -1336,7 +1319,7 @@ with sync_playwright() as pw:
         R.gone()
         ok(f'{kind}: no errors on the way out', not q.errs, q.errs)
         q.context.close()
-    # Spotify's player gives thirty seconds whenever the browser is Safari, so there it is no way to hear whole songs
+    # Spotify's player is switched off (D190); songs still open in Spotify
     ways = {}
     for name, browser in (('Safari', SAFARI), ('Chrome', None)):
         q = device('desk', agent=browser)
@@ -1345,12 +1328,10 @@ with sync_playwright() as pw:
         q.locator('.heard button').first.click()
         q.wait_for_selector('.sheet.in')
         ways[name] = [x.split('\n')[0] for x in q.locator('.sheet .seg button').all_inner_texts()]
-        if browser:
-            ok('and Safari says why', 'In Safari, Spotify' in q.locator('.sheet').inner_text())
         q.context.close()
     ok(
-        'Spotify is offered where it plays whole songs, and not in Safari',
-        'Spotify' in ways['Chrome'] and 'Spotify' not in ways['Safari'] and 'Apple Music' in ways['Safari'],
+        "a computer offers YouTube's and Apple's player, and nobody Spotify's",
+        all('Spotify' not in w and 'Apple Music' in w and 'YouTube' in w for w in ways.values()),
         ways,
     )
     # ---- a queue of one's own: what is added comes next, in the order it was added, and the list goes on after it ----
@@ -1724,6 +1705,117 @@ with sync_playwright() as pw:
     a, c = q.locator('.rm-stage .pic').bounding_box(), q.locator('.whole').bounding_box()
     ok('the big screen shows the video and the code', abs(a['x'] - c['x']) < 2 and c['width'] > 600, (a, c))
     ok('no errors on the big screen', not q.errs, q.errs)
+    q.context.close()
+
+    # ---- "Guess the music": alone, and in a room with a guest on a small phone ----
+    def turn_to(x, dx):
+        """The dial, moved by a finger."""
+        r = x.locator('.gm-when .dial').bounding_box()
+        mx, my = r['x'] + r['width'] / 2, r['y'] + 40
+        x.mouse.move(mx, my)
+        x.mouse.down()
+        x.mouse.move(mx + dx, my, steps=6)
+        x.mouse.up()
+        x.wait_for_timeout(1100)
+
+    p = with_film('phone', 'light', 360)
+    p.goto(B + '/')
+    p.locator('a.ask.play').click()
+    p.wait_for_selector('.ask.today')
+    p.locator('.ask.today .btn').click()
+    p.wait_for_selector('.gm-opts button', timeout=15000)
+    p.wait_for_selector('.whole.big[data-by=youtube]', timeout=15000)
+    p.wait_for_timeout(700)
+    v, w = p.locator('.gm-top .pic').bounding_box(), p.locator('.whole').bounding_box()
+    ok("today's ten: the video stands in its place", abs(v['y'] - w['y']) < 2 and w['height'] >= 200, (v, w))
+    ok('nothing says what it is', p.locator('.gm-told').count() == 0 and p.locator('.gm-opts button').count() == 4)
+    first = p.evaluate('window.yt.id || window.yt.videoId || ""')
+    p.locator('.gm-opts button').first.click()
+    p.wait_for_timeout(300)
+    ok('the right country is shown', p.locator('.gm-opts .right').count() == 1)
+    p.wait_for_selector('.gm-when')
+    turn_to(p, 60)
+    y = p.locator('.gm-when > b').inner_text()
+    ok('the dial says a year, and the button the same', y in p.locator('.gm-when .btn').inner_text() and y != '1980', y)
+    p.locator('.gm-when .btn').click()
+    p.wait_for_selector('.gm-told p', timeout=9000)
+    ok('then it says what it is', len(p.locator('.gm-told .t').inner_text()) > 0)
+    ok('and the year stands on the line', re.fullmatch(r'\d{4}', p.locator('.gm-line em').inner_text().strip()))
+    for _ in range(9):
+        p.locator('.gm-foot .btn').click()
+        p.locator('.gm-opts button:not(:disabled)').first.click()
+        p.wait_for_selector('.gm-when')
+        p.locator('.gm-when .btn').click()
+        p.wait_for_selector('.gm-told')
+    p.locator('.gm-foot .btn').click()
+    p.wait_for_selector('.gm-end')
+    points = p.locator('.gm-end > b').inner_text()
+    ok('ten songs, and the points', p.locator('.gm-songs .rq').count() == 10 and points.isdigit(), points)
+    ok('the music stops', p.locator('.whole.big').count() == 0 and p.locator('.whole.small').count() == 0)
+    ok('it fits a small phone', p.evaluate('document.documentElement.scrollWidth - innerWidth') <= 0)
+    p.locator('.gm-foot .btn').first.click()
+    p.wait_for_selector('.ask.today')
+    ok("today's ten are played once a day", points + ' of 2000' in p.locator('.ask.today').inner_text())
+    # the same ten for somebody else
+    q = with_film('phone')
+    q.goto(B + '/guess')
+    q.locator('.ask.today .btn').click()
+    q.wait_for_selector('.gm-opts button', timeout=15000)
+    q.wait_for_timeout(900)
+    ok('and are the same for everybody', q.evaluate('window.yt.id || window.yt.videoId || ""') == first, first)
+    ok('no errors in the game alone', not p.errs and not q.errs, (p.errs, q.errs))
+    q.context.close()
+    p.locator('input.inl').fill('Jon')
+    p.locator('.btn', has_text='Open a room').click()
+    p.wait_for_selector('.gm.lobby')
+    link = p.evaluate('location.pathname')
+    q = with_film('phone', 'dark', 360)
+    q.goto(B + link)
+    q.wait_for_selector('.rm.door')
+    q.locator('.door input').fill('Rosa')
+    q.locator('.door .btn.prime').click()
+    q.wait_for_selector('.gm.lobby')
+    q.locator('.gm .li', has_text='Born').click()
+    q.wait_for_selector('.sheet.in .dial')
+    q.locator('.sheet .btn.prime').click()
+    q.wait_for_timeout(600)
+    q.locator('.gm .li', has_text='Grew up in').click()
+    q.wait_for_selector('.sheet.in input')
+    q.locator('.sheet input').fill('Chile')
+    q.locator('.sheet .group .li', has_text='Chile').first.click()
+    p.wait_for_selector('.gm-who .on', timeout=6000)
+    ok('the host sees that a guest is ready', 'Rosa' in p.locator('.gm-who .on').inner_text())
+    ok('but not when she was born', '1980' not in p.locator('.gm').inner_text())
+    ok('a guest cannot start the game', q.locator('.gm-foot .btn').count() == 0)
+    p.locator('.gm-foot .btn.prime').click()
+    p.wait_for_selector('.gm-mid h2', timeout=20000)
+    q.wait_for_function("document.querySelector('.gm-ring .gm-bars')", timeout=20000)
+    ok('the guest hears it from the other phone', q.locator('.whole.big').count() == 0)
+    for i in range(3):
+        for x in (p, q):
+            x.wait_for_selector('.gm:not(.show) .gm-opts button, .gm:not(.show) .gm-when', timeout=15000)
+            x.wait_for_timeout(400)
+            if x.locator('.gm-when').count():
+                turn_to(x, 40)
+                x.locator('.gm-when .btn').click()
+            else:
+                x.locator('.gm-opts button').first.click()
+        q.wait_for_selector('.gm.show', timeout=9000)
+        p.wait_for_selector('.gm.show', timeout=9000)
+        ok(
+            f'{i + 1}: both see the same answer',
+            p.locator('.gm-told .t').inner_text() == q.locator('.gm-told .t').inner_text(),
+        )
+        ok(f'{i + 1}: and the points of both', q.locator('.gm-rank li').count() == 2)
+        if i < 2:
+            p.locator('.gm-foot .btn.prime').click()
+    ok('the game fits a small phone', q.evaluate('document.documentElement.scrollWidth - innerWidth') <= 0)
+    p.locator('.rm-bar [aria-label=More]').click()
+    p.locator('.menu button', has_text='End the game').click()
+    p.wait_for_selector('.rm-stage .t', timeout=15000)
+    ok('afterwards the DJ plays', q.locator('.rm-stage').count() == 1)
+    ok('no errors in the game', not p.errs and not q.errs, (p.errs, q.errs))
+    p.context.close()
     q.context.close()
     # ---- somebody's own assistant as the DJ of a room ----
     q = with_film('phone', 'dark', 360)

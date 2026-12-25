@@ -2,6 +2,19 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-25, morning (Spotify off, the game)
+
+He read the business plan and wrote back at 05:56. His words and what follows from them are in `vision/2026-12-25-people-first.md`; the present for CA$19 is dropped, and what brings people together comes first.
+
+**Built, 06:00 to 07:15**
+- Spotify's player is switched off (D190).
+- "Guess the music" (D191): ten songs a day alone, and a game in a listening room in which everybody answers on their own phone. The songs can come from the years when the people in the room were young. I played it with three browsers side by side, on a phone, a small phone and a desktop, light and dark.
+- A year limit read from the clock while a Worker starts is 1970 there, so every guess after 1970 was turned away; it comes from the build now.
+
+**Beside it, in the library:** 17,000 songs with an article of their own and 46,000 that people keep in lists of their country's music are added on this computer; they come with one of the next pushes, once doubles and years are gone through.
+
+**Not tried:** the game on a real iPhone. The first song may need a tap on the video there, as in a listening room.
+
 ## 2026-12-25, night (what a song is like, what a country loves)
 
 **Built, 01:30 to 05:00**

@@ -1,6 +1,42 @@
 {
  "rounds": [
   {
+   "id": "2026-12-25d",
+   "date": "2026-12-25",
+   "title": "Guess the music",
+   "note": "",
+   "items": [
+    {
+     "id": "game",
+     "asked": "A trivia mode like 'guess the music' with cool information or random facts about each track.",
+     "did": "In a listening room, everybody on their own phone. One device plays a song, and the others say when it came out, where it is from or whose youth it belongs to. Then the song says what it is, who was how old, and a thing or two about it: its charts, its writers, how its style began. Songs come from the years when each of you was young, from what everybody knows, or from all over the world. Nobody gets points for being fast.",
+     "test": "Open a room and let the family scan the code. Ask each of them when and where they were young, then start. Does the talk begin when a song comes from somebody's youth?",
+     "href": "/guess"
+    },
+    {
+     "id": "ten",
+     "asked": "Trivia mode, and sharing.",
+     "did": "Alone there are ten songs a day, the same ten for everybody: first the country, then the year on the dial. The result can be sent without giving the songs away. Ten more are always there.",
+     "test": "Play today's ten. Was a song in it whose year or country is wrong?",
+     "href": "/guess"
+    },
+    {
+     "id": "evening",
+     "asked": "Events with interactive music.",
+     "did": "A host can start the game in the middle of an evening too, from the room's menu. The DJ waits, and goes on afterwards with the song that was on. The songs of the game can be kept as a playlist.",
+     "test": "In a room, tap the three dots, then Guess the music.",
+     "href": "/room/new"
+    },
+    {
+     "id": "spotify",
+     "asked": "We can add switch and disable Spotify site wide for playback.",
+     "did": "Spotify's player is off everywhere. A song still opens in Spotify, and a playlist can still be taken there. One line turns the player on again, should its rules change.",
+     "test": "On a computer, open How to listen: Auto, YouTube, Apple Music, Preview.",
+     "href": "/playlists"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25c",
    "date": "2026-12-25",
    "title": "What a country loves, and what a song is like",

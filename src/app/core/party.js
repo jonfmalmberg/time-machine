@@ -22,10 +22,10 @@ const noteRoom = r => {
 };
 export const base = signal(null); // a playlist the next room is to begin with: {title, songs: [ids]}
 export const forget = id => (parties.value = parties.value.filter(x => x.id !== id));
-export async function openRoom({ title, text, minutes, voice, from }) {
+export async function openRoom({ title, text, minutes, voice, from, game }) {
   const r = await fetch('/api/party', {
       method: 'POST',
-      body: JSON.stringify({ title, text, minutes, voice, ...(from ? { from } : {}) }),
+      body: JSON.stringify({ title, text, minutes, voice, ...(from ? { from } : {}), ...(game ? { game } : {}) }),
     }),
     j = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(j.error || 'That did not work. Try again.');
@@ -74,6 +74,7 @@ class Party {
     this.next = signal([]);
     this.asks = signal([]);
     this.past = signal(null);
+    this.game = signal(null); // "Guess the music", while it is on (worker/game.js)
     this.me = signal(null);
     this.beat = signal(0); // moves four times a second while somebody looks
     this.lost = signal(''); // the song that would not play here
@@ -168,7 +169,7 @@ class Party {
       return this.quit();
     }
     batch(() => {
-      for (const k of ['head', 'people', 'now', 'next', 'asks', 'me', 'past']) if (k in m) this[k].value = m[k];
+      for (const k of ['head', 'people', 'now', 'next', 'asks', 'me', 'past', 'game']) if (k in m) this[k].value = m[k];
       if (m.t === 'all') this.state.value = m.me ? 'in' : 'name';
     });
     if (m.clock && this.best > 1e8) this.off = m.clock - Date.now();
@@ -301,6 +302,8 @@ class Party {
     if (!this.plays) return;
     const n = this.now.value,
       t = Date.now();
+    if (n?.at && !n.s) return; // it comes as soon as the room knows that this device plays
+    if (!n && this.game.value) return void (P.via.value && P.clear());
     if (!n || !n.at) {
       if (P.playing.value || P.waiting.value) {
         this.easy = true;

@@ -299,7 +299,7 @@ function SpanSheet({ leg, born, on, close }) {
   );
 }
 /* Any city on the map, by any name it has had; a town that is not on the map keeps its name and takes the country's songs. */
-function PlaceSheet({ on, close }) {
+export function PlaceSheet({ on, close }) {
   const [q, set] = useState(''),
     f = fold(q),
     c = core.value,

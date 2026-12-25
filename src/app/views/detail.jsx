@@ -542,6 +542,11 @@ export function GenreView({ id }) {
         ) : (
           <Empty title="No songs yet">This genre is on the map, but no songs have been tied to it.</Empty>
         )}
+        {d?.lists > 0 && L === pop && (
+          <p class="gf" style="margin:14px 0 0">
+            The order comes from {d.lists} lists that people made of this music.
+          </p>
+        )}
       </Sec>
       {(g.parents.length > 0 || g.kids.length > 0) && (
         <Sec title="Family" href={'/tree?g=' + id} more="See the tree">

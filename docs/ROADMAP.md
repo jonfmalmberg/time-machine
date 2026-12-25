@@ -17,7 +17,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 1.9 **Choose how it plays.** Auto, a single service, or previews. Every list says beforehand how many of its songs play whole, songs that will only be a preview are marked, and a service that lacks a song passes it over instead of swapping it.
 - [x] 1.10 **Open in… on every list.** A genre, a chapter of the history, a place, an artist, your loved songs: YouTube takes the list directly, Apple Music and Spotify through TuneMyMusic.
 - [x] 1.11 **Who has each song.** Three small dots beside a title, for those who switch them on.
-- [ ] 1.12 **Your own Spotify, in our player.** Spotify lets a small app play whole songs in its own player for at most five named Premium members. It would serve you and four others. Spotify says it works on an iPhone too; some developers report trouble there. It needs an app registered in your name, about ten minutes.
+- [-] 1.12 **Your own Spotify, in our player.** Spotify's player is switched off (13.1), and its rules exclude an app with an agent.
 - [x] 1.13 **Recordings nobody owns any more.** In the United States records from before 1926 are free. 1,780 of them play whole in our own player, with the phone locked too, from the Internet Archive, and the photograph of the record's label is their sleeve. On 1 January the records of 1926 join them: one step to run.
 
 ## 2. Explore
@@ -143,8 +143,8 @@ Nothing here is charged for before 10.1 is reached. Prices and reasons are in th
 
 - [ ] 10.1 **Ten who come back.** Ten people outside the family use the app in a second week without being asked. Everything below waits for it.
 - [ ] 10.2 **Styles that may be used for anything.** Artists, titles, years, countries and measurements come from sources that allow any use. The tags most styles rest on allow none that earns money, so the styles are worked out again from free sources, or the tags are licensed.
-- [ ] 10.3 **Spotify's player.** Its rules of December 2026 exclude apps with an agent and apps that also play from other services. The owner decides whether its player leaves the page; songs would still open in Spotify and lists would still go there.
-- [ ] 10.4 **A life in songs, as a present.** Chapters, the story of each song, spoken introductions, a map of the life to print and a page to listen on, made with a strong model and paid for once.
+- [x] 10.3 **Spotify's player.** Switched off on 25 December, as the owner decided: see 13.1.
+- [-] 10.4 **A life in songs, as a present.** Two real lists showed that one made without the person does not feel like them, and with an assistant of one's own a list costs nothing. The owner turned it down on 25 December.
 - [ ] 10.5 **A better model for the page's own agent.** The same eight requests on two models, read song by song. It needs an account with a card and a limit.
 - [ ] 10.6 **An iPhone app.** Whole songs with the phone locked, for those with Apple Music, and a message when a friend opens a room. The page runs inside it, so there is one app to keep and not two.
 - [ ] 10.7 **A subscription.** The strong model, larger and longer rooms and the natural voice, for those who listen every week.
@@ -166,8 +166,21 @@ Nothing here is charged for before 10.1 is reached. Prices and reasons are in th
 ## 12. Accounts worth linking
 
 - [ ] 12.1 **Discord.** Signing in, for people who already listen together there.
-- [ ] 12.2 **What somebody has listened to.** ListenBrainz and Last.fm know years of it. With leave to read it, a playlist begins with what somebody really plays.
+- [ ] 12.2 **What somebody has listened to.** The listener's own file from Spotify, Apple Music or Last.fm, read on their device: see 13.4.
 - [ ] 12.3 **Apple.** Signing in with it comes with the iPhone app, and so does the listener's own library.
+
+## 13. People and their music
+
+What came of the owner's answer to the business plan ([`vision/2026-12-25-people-first.md`](vision/2026-12-25-people-first.md)): the value is in the evening with others, and in lists that begin with somebody's own ear.
+
+- [x] 13.1 **No player from Spotify.** Its rules allow it neither beside an agent nor beside other services. One line switches it on again. Songs still open in Spotify, and lists still go there.
+- [x] 13.2 **Guess the music, alone.** A song plays: where is it from, and when did it come out? Ten a day, the same for everybody, with a result to share, and as many more as one likes. Afterwards the song says what it is, and a thing or two about it.
+- [x] 13.3 **Guess the music, together.** In a listening room, as a game of its own or in the middle of an evening. One device plays, everybody answers on their own phone. The songs come from the years when the people in the room were young, from what everybody knows, or from all over the world. Who is closest gets the most points, not who is fastest.
+- [ ] 13.4 **What you listened to.** The file that Spotify, Apple Music or Last.fm gives you, read on your device: the songs of each year of your life, for a playlist to begin with.
+- [ ] 13.5 **The first round by ear.** For each stage of a life a few songs that everybody there knew and that differ as much as possible. You tap the ones that were yours, and the list grows from those.
+- [ ] 13.6 **Artists in their time and place.** Where they came from, when, with whom, which songs were heard where, and a story with its sources for those everybody knows.
+- [ ] 13.7 **Your style, to share.** What you love, as a picture: the years, the places, the sounds.
+- [ ] 13.8 **An evening that pays for itself.** Joining stays free, and whoever hosts pays a little. Only when people host evenings without being asked.
 
 ## Where the first plan went
 

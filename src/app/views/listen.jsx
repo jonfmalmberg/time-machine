@@ -208,6 +208,25 @@ function Together() {
   );
 }
 
+/* The game: a song is heard, and one says where and when it is from. */
+const Game = () => (
+  <a class="ask play" href="/guess">
+    <div class="h2">Guess the music</div>
+    <p class="sub" style="margin-top:3px">
+      You hear a song. Where is it from, and when did it come out? Ten new ones every day, or a game with the whole
+      room.
+    </p>
+    <div class="crowd" aria-hidden="true">
+      {['pin', 'clock'].map((n, i) => (
+        <i key={n} class={'face f' + [4, 1][i]}>
+          <Icon n={n} />
+        </i>
+      ))}
+      <span class="btn small prime">Play</span>
+    </div>
+  </a>
+);
+
 export function MomentCard({ m }) {
   const o = country(m.c);
   return (
@@ -383,6 +402,7 @@ export function Listen() {
         <div class="asks">
           <Ask />
           <Together />
+          <Game />
         </div>
       </div>
       {mine.length > 0 && (

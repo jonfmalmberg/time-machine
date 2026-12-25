@@ -14,6 +14,38 @@ export const place = signal(null); // the free place in the now-playing screen: 
 export const card = signal(null); // the picture of a song that is judged, which its video takes: {x, y, w, h}
 export const pull = signal(0); // how far a finger has pulled that screen down
 
+/* A page that keeps a place free for the service's player: the ref goes on the element whose place it takes while `on`. */
+export function useSpot(on) {
+  const hole = useRef();
+  useLayoutEffect(() => {
+    if (!on) return;
+    const lay = () => {
+      const r = hole.current?.getBoundingClientRect(),
+        o = card.peek();
+      if (
+        r &&
+        (!o || ['x', 'y', 'w', 'h'].some((k, i) => Math.abs(o[k] - [r.left, r.top, r.width, r.height][i]) > 0.5))
+      )
+        card.value = { x: r.left, y: r.top, w: r.width, h: r.height, flat: true };
+    };
+    lay();
+    const o = new ResizeObserver(lay);
+    if (hole.current) o.observe(hole.current);
+    o.observe(document.documentElement);
+    const t = setInterval(lay, 400); // the title above it may take a second line
+    addEventListener('resize', lay);
+    window.visualViewport?.addEventListener('resize', lay);
+    return () => {
+      o.disconnect();
+      clearInterval(t);
+      removeEventListener('resize', lay);
+      window.visualViewport?.removeEventListener('resize', lay);
+      card.value = null;
+    };
+  }, [on]);
+  return hole;
+}
+
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 /* `low`: the bars at the foot have drawn together, so the window may stand lower. */
 export function Whole({ low }) {

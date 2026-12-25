@@ -467,6 +467,84 @@ await test('taste leans the choice, and songs already offered stay out', async (
     had = new Set(a.picks.map(p => p.s.id));
   assert.ok(c.picks.length >= 28 && c.picks.every(p => !had.has(p.s.id)));
 });
+await test('the game: every question has one right answer among others that differ', async () => {
+  const Q = await import('../src/shared/quiz.js'),
+    F = await file('guess.json'),
+    C = await K.core(),
+    L = [...F.known, ...F.world],
+    chance = Q.dice('a word');
+  assert.ok(F.known.length > 900 && F.world.length > 250, `${F.known.length} and ${F.world.length}`);
+  for (const s of L) assert.ok(Q.fits(s), s[1]);
+  assert.ok(new Set(F.world.map(s => s[11])).size > 50);
+  for (const s of L.filter((_, i) => i % 7 === 0))
+    for (const kind of ['when', 'where', 'who', 'what', 'whose']) {
+      const q = Q.question({ s, for: 'p1' }, kind, { pool: L, people: ['p1', 'p2', 'p3'], C, chance });
+      if (kind === 'when') {
+        assert.equal(q.right, s[4]);
+        assert.equal(Q.points(q, s[4]), 100);
+        assert.ok(Q.points(q, s[4] - 2) > Q.points(q, s[4] + 5));
+        assert.equal(Q.points(q, undefined), 0);
+        continue;
+      }
+      assert.equal(new Set(q.opts).size, kind === 'whose' ? 3 : 4, `${kind} ${s[1]}: ${q.opts}`);
+      const own = { where: s[11], who: Q.singer(s), what: Q.spoken(s[1]), whose: 'p1' }[kind];
+      assert.equal(q.opts[q.right], own);
+      assert.equal(Q.points(q, q.right), 100);
+      assert.equal(Q.points(q, (q.right + 1) % q.opts.length), 0);
+    }
+  /* the same word gives the same songs, another one others, and nobody sings twice */
+  const list = w =>
+    Q.draw(
+      F.known.map(s => ({ s })),
+      12,
+      { chance: Q.dice(w) },
+    ).map(x => x.s[0]);
+  assert.deepEqual(list('2026-12-25'), list('2026-12-25'));
+  assert.notDeepEqual(list('2026-12-25'), list('2026-12-26'));
+  const A = Q.draw(
+    F.known.map(s => ({ s })),
+    40,
+    { chance },
+  );
+  assert.equal(new Set(A.map(x => x.s[3][0])).size, 40);
+  assert.ok(new Set(A.map(x => (x.s[4] / 10) | 0)).size > 5);
+});
+await test('the game: what is told of a song is a sentence', async () => {
+  const Q = await import('../src/shared/quiz.js'),
+    C = await K.core();
+  const s = ['x', 'Fernando', 'ABBA', ['a'], 1976, ['europop'], '', '', 0, 'v', 80, 'SE', 4];
+  const T = Q.tells(
+    s,
+    {
+      rec: {
+        in: [
+          ['GB', 1976, 1, 1, 4],
+          ['AU', 1976, 1, 1, 14],
+          ['DE', 1976, 1, 1, 7],
+          ['MX', 1976, 1, 1, 3],
+        ],
+        kept: [40, 116],
+        w: {
+          by: [
+            ['Benny Andersson', 90],
+            ['Stig Anderson', 30],
+          ],
+          at: [['MX', '']],
+        },
+      },
+      by: { name: 'ABBA', city: 'Stockholm' },
+      hook: 'In April 1974 four Swedes in satin won a song contest in Brighton with a song about Napoleon. More.',
+      style: 'Europop',
+      C,
+    },
+    9,
+  );
+  assert.equal(T[0], 'Number one in the United Kingdom, Australia, Germany and elsewhere.');
+  assert.ok(T.includes('ABBA are from Stockholm.') && T.includes('It is about Mexico.'), T.join(' '));
+  assert.ok(T.at(-1).startsWith('The style is Europop. In April 1974'), T.at(-1));
+  for (const t of T) assert.match(t, /^[\p{Lu}\d].*\.$/u);
+  assert.deepEqual(Q.tells(s, { C }), []);
+});
 await test('the Spotify text keeps order and count, and splits when it is long', async () => {
   const r = await cook({ legs: [{ place: 'GB', from: 1977, to: 1999 }], length: 60 }),
     doc = {

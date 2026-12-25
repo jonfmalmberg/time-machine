@@ -1637,6 +1637,8 @@ export class Kitchen {
       Y = o.years,
       av = o.avoid.map(fold),
       T = this.tasteOf(o);
+    /* how much the people who love the genre agree on a song counts as much as how often it is played */
+    const fit = Object.fromEntries((g.fit || []).map((f, i) => [g.s[i][0], f]));
     return [...(g.s || []), ...(more?.s || [])]
       .map(song)
       .filter(
@@ -1650,7 +1652,7 @@ export class Kitchen {
       .map(s => ({
         s,
         y: s.year || this.C.gen[id]?.began || 0,
-        v: (key.has(s.id) ? 44 : 8) + s.pop * 0.55 - unheard(s),
+        v: (key.has(s.id) ? 44 : 8) + (g.fit ? s.pop * 0.3 + (fit[s.id] || 0) * 0.3 : s.pop * 0.55) - unheard(s),
         why: key.has(s.id)
           ? `A defining ${name} record${s.year ? ', ' + s.year : ''}`
           : `${name}${s.year ? ', ' + s.year : ''}`,

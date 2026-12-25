@@ -12,8 +12,8 @@ asked_deezer.json and asked_apple.json, so a second run asks nothing again.
 list.json: [{"artist": "E.T. Mensah", "title": "Ghana Freedom", "year": 1957, "place": "GH", "apple": 201599702}, ...]
 Only artist and title are needed. `year` is the year first released: without it the song takes Apple's, which for old
 recordings is that of a later pressing; 0 says that it is not known. `store` is the country whose Apple store has it, when that is not
-the artist's own. `alias` is another name of a new artist, and `who` the ids of our artists, where the list knows them. A song the library
-already has is left alone."""
+the artist's own. `alias` is another name of a new artist, and `who` the ids of our artists, where the list knows them; `spelled` says that the title is
+written there as it should be. A song the library already has is left alone."""
 
 import os, sys, time, urllib.parse, urllib.request, collections
 from common import *
@@ -54,7 +54,7 @@ RATE = Rate(8)
 def fits(title, artist, x):
     """The catalogue means the same song."""
     return (
-        max(fuzz.ratio(a, key(x['title'])) for a in keys(title)) >= 88
+        max((fuzz.ratio(a, key(x['title'])) for a in keys(title)), default=0) >= 88
         and fuzz.token_set_ratio(norm(artist), norm(x['artist'])) >= 85
         and not other_take(title)
     )
@@ -159,7 +159,15 @@ if SURE:
         if r or d:
             a, t = (d['a'], d['t']) if d else (r['artistName'], r['trackName'])
             t = re.sub(r'\s*[(\[]?\b(?:feat|ft|featuring)\b\.?\s.*$', '', t, flags=re.I) or t
-            F.append({**x, 'artist': a, 'title': plain_title(t), 'asked': x})
+            t = (
+                re.sub(
+                    r'\s*\((?:album|explicit|clean|edited|main|lp|single)\b[^()]*\)$', '', plain_title(t), flags=re.I
+                )
+                or t
+            )
+            if x.get('spelled') and key(x['title']) == key(t) and not re.search(r'[(\[/\xa0]', x['title']):
+                t = x['title']
+            F.append({**x, 'artist': a, 'title': t, 'asked': x})
         if i % 50 == 49:
             keep()
             print(i + 1, 'looked up', len(F), 'there', flush=True)

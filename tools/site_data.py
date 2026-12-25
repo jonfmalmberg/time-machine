@@ -207,6 +207,20 @@ def build(out_dir):
         gl[g].append(r)
         if r['role'] in ('intro', 'peak', 'reference'):
             in_gen[r['song']].append(g)
+    # ---- what people put into lists they name after a genre (tools/library/51_genre_lists.py): how many of them hold a song. One that stands
+    #      in every tenth list is of the genre, whatever a shop files it under ----
+    filed, readers = collections.defaultdict(dict), {}
+    for r in rows('data/genre_lists/*.json'):
+        if 'genre' in r:
+            readers[r['genre']] = r['makers']
+        elif r['song'] in songs:
+            filed[r['of']][r['song']] = r['in']
+    meant = collections.defaultdict(list)
+    for g, H in filed.items():
+        for k, n in H.items():
+            if n >= 3 and n >= 0.1 * readers[g]:
+                meant[k].append((n / readers[g], g))
+    meant = {k: [g for _, g in sorted(L, reverse=True)] for k, L in meant.items()}
     # ---- how a song feels (tools/library/44_feel.py): what was measured in the recording, or else what is usual for the artist and the style ----
     his, usual = collections.defaultdict(list), collections.defaultdict(list)
     style = lambda k: (media.get(k, {}).get('g') or [media.get(k, {}).get('b')])[0]
@@ -250,6 +264,8 @@ def build(out_dir):
         for x in (
             ([s['genre']] if isinstance(s.get('genre'), str) else s.get('genre') or [])
             + in_gen.get(k, [])
+            + [x for x in meant.get(k, []) if x in m.get('g', [])]
+            + meant.get(k, [])
             + m.get('g', [])
         ):
             if x in G and x not in g:
@@ -571,6 +587,14 @@ def build(out_dir):
                 far += abroad
         return out
 
+    def agreed(g):
+        """From 0 to 100, how much those who love a genre agree on each of its songs. A hundred is what the tenth of its songs reaches."""
+        H = filed.get(g, {})
+        if readers.get(g, 0) < 8:
+            return {}
+        most = max(4, *sorted(H.values(), reverse=True)[9:10], 0)
+        return {k: min(100, round(100 * math.log1p(n) / math.log1p(most))) for k, n in H.items()}
+
     crow = []
     stories = jl('stories.json')
     for g in genres:
@@ -583,7 +607,8 @@ def build(out_dir):
                     seen.add(r['song'])
                     key.append(r['song'])
         key.sort(key=lambda k: T[k][4] if len(T[k]) > 4 and T[k][4] else 9999)
-        whole = sorted(top.get(i, []), key=lambda k: (-pop(k), k))
+        fit = agreed(i)
+        whole = sorted(top.get(i, []), key=lambda k: (-(0.4 * pop(k) + 0.6 * fit.get(k, 0) if fit else pop(k)), k))
         tp = whole[:120]
         ks = list(dict.fromkeys(key[:80] + tp))
         if len(whole) > len(tp):
@@ -606,6 +631,8 @@ def build(out_dir):
             's': [T[k] for k in ks],
             'key': [sid(k) for k in key[:80]],
             'top': [sid(k) for k in tp],
+            'lists': readers[i] if fit else 0,
+            'fit': [fit.get(k, 0) for k in ks] if fit else [],
             'sound': D.get('sound', ''),
             'markers': D.get('markers') or [],
             'note': g.get('note', ''),
@@ -695,6 +722,39 @@ def build(out_dir):
         if len(L) >= 8:
             files[f'o/{c}.json'] = {'n': read[c], 's': [T[k] for k in L[:100]], 'in': [kept[k] for k in L[:100]]}
     files['loved.json'] = sorted(firsts, key=lambda x: (-x[2] / max(x[1], 20), x[0]))
+
+    # ---- "Guess the music" (src/shared/quiz.js): songs that play whole on this site and whose year has a witness, a chart of that time or an
+    #      article on the song. The best known of every decade, and what every country loves of its own ----
+    def certain(k):
+        y = T[k][4] if len(T[k]) > 4 else 0
+        return (
+            1900 <= y
+            and has(media.get(k, {})) & 12
+            and '~holiday' not in T[k][5]
+            and not songs[k].get('work')
+            and media[k].get('b') != 'classical'
+            and not re.search(
+                r'\b(?:19|20)\d\d\b|fuck|shit|bitch|nigg|pussy|whore|slut|\b(?:sex|dick|cock)\b',
+                songs[k]['title'],
+                re.I,
+            )
+            and (
+                any(x[2] and y - 1 <= x[1] <= y + 2 for x in where.get(k, []))
+                or (k in wiki and songs[k]['released'].get('source') in ('musicbrainz', 'wikidata'))
+            )
+        )
+
+    G_ = collections.defaultdict(list)
+    for k in sorted((k for k in T if pop(k) >= 40), key=lambda k: (-pop(k), k)):
+        d = T[k][4] // 10 if len(T[k]) > 4 else 0
+        if len(G_[d]) < (190 if 195 <= d < 202 else 90 if d == 202 else 45) and certain(k):
+            G_[d].append(k)
+    files['guess.json'] = {
+        'known': [T[k] for L in G_.values() for k in L],
+        'world': [
+            T[k] for c, L in sorted(fav.items()) if read[c] >= 10 for k in [k for k in L[:100] if certain(k)][:8]
+        ],
+    }
     # ---- songs and artists, in buckets ----
     B = collections.defaultdict(dict)
     AB = collections.defaultdict(dict)

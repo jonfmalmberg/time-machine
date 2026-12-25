@@ -7,6 +7,7 @@ Chile or Latvia.
     python3 50_lists.py                   says which songs come first in every country, and which are not here
     python3 50_lists.py who               asks who is on the songs that are not here
     python3 50_lists.py add [--write]     adds them
+    python3 50_lists.py years [--write]   corrects years by the codes of the recordings, and finds some that were not known
     python3 50_lists.py write             writes data/lists/: how many lists of a country's music hold a song. The last thing to run
 
 A list from Athens has its titles in Greek or in Latin letters, and one from Hong Kong may have them translated: 青花瓷 is "Blue and White
@@ -201,6 +202,7 @@ class Shelf:
         self.votes = collections.defaultdict(
             collections.Counter
         )  # an artist's number at Deezer -> who made the songs we know under it
+        self.codes = collections.defaultdict(set)  # song -> the codes (ISRC) its recordings bear
         at = os.path.join(CACHE, 'lists_codes.json')
         self.said = (
             json.load(open(at, encoding='utf-8')) if os.path.exists(at) else {}
@@ -299,9 +301,45 @@ def told(cc, S):
 
 
 LIVE = importlib.import_module('30_live_songs')
+CODE = re.compile(r'^[A-Z]{2}\w{3}\d{7}$')
+
+
+def year_in(code):
+    """The year in which a recording was entered under its code. Records from before 1986 often got that of their making."""
+    y = int(code[5:7])
+    return y + (2000 if y <= NOW % 100 else 1900)
+
+
 NONE = re.compile(
     r'karaoke|tribute|made famous|originally performed|lullaby|ringtone|workout|various artists|^various$', re.I
 )
+
+
+def put(S, l, cc, H, gone, line, of):
+    """Files the songs of one list: those that are here under H, the others under gone, for the country or the genre the list is of."""
+    for t, k in zip(l['t'], l['k']):
+        if k:
+            if CODE.match(t[6]):
+                S.codes[k].add(t[6])
+            if H is not None:
+                H[k].add(l['u'])
+            for c in S.songs[k]['credits']:
+                if c['artist'] in S.named.get(S.name(t[3]), ()):
+                    S.votes[t[2]][c['artist']] += 1
+            continue
+        named = S.said.get(t[6], ('', ()))[0]
+        if not named and not script(t[1]) and S.asian(t, cc):
+            continue
+        x = named or t[1]
+        stage = bool(LIVE.STAGE.search(x))
+        title = LIVE.STAGE.sub('', x).strip() if stage else x
+        if not title or other_take(title) or NONE.search(f'{t[1]} {t[3]}') or title.count(' / ') or not keys(title):
+            continue
+        q = S.name(t[3]), forms(title)[0][-1]
+        gone[q][of].add(l['u'])
+        # of several entries of one song the one from a studio, that can be heard, and that is played most
+        if q not in line or (not stage, t[7], t[4]) > line[q][0]:
+            line[q] = (not stage, t[7], t[4]), t, title
 
 
 def count():
@@ -322,45 +360,19 @@ def count():
             own = {id(l): l['u'] for l in L}
         home[cc] = set(own.values())
         for l in L:
-            for t, k in zip(l['t'], l['k']):
-                if k:
-                    if id(l) in own:
-                        H[k].add(l['u'])
-                    for c in S.songs[k]['credits']:
-                        if c['artist'] in S.named.get(S.name(t[3]), ()):
-                            S.votes[t[2]][c['artist']] += 1
-                    continue
-                named = S.said.get(t[6], ('', ()))[0]
-                if not named and not script(t[1]) and S.asian(t, cc):
-                    continue
-                x = named or t[1]
-                stage = bool(LIVE.STAGE.search(x))
-                title = LIVE.STAGE.sub('', x).strip() if stage else x
-                if (
-                    not title
-                    or other_take(title)
-                    or NONE.search(f'{t[1]} {t[3]}')
-                    or title.count(' / ')
-                    or not keys(title)
-                ):
-                    continue
-                q = S.name(t[3]), forms(title)[0][-1]
-                gone[q][cc].add(l['u'])
-                # of several entries of one song the one from a studio, that can be heard, and that is played most
-                if q not in line or (not stage, t[7], t[4]) > line[q][0]:
-                    line[q] = (not stage, t[7], t[4]), t, title
+            put(S, l, cc, H if id(l) in own else None, gone, line, cc)
         have[cc] = H
         print(cc, end=' ', flush=True)
     print()
     return S, have, home, makers, gone, line
 
 
-def codes(S):
+def codes(S, at=AT):
     """What MusicBrainz knows of the recordings that were not recognised, by their code: title, and who made it."""
     want = set()
-    for f in sorted(os.listdir(AT)):
-        for l in json.load(open(os.path.join(AT, f), encoding='utf-8')) if f.endswith('.json') else ():
-            want |= {t[6] for t in l['t'] if t[6] and not S.song(t)}
+    for f in sorted(os.listdir(at)):
+        for l in json.load(open(os.path.join(at, f), encoding='utf-8')) if f.endswith('.json') else ():
+            want |= {t[6] for t in l['t'] if t[6] and t[6] not in S.said and not S.song(t)}
     rec, credit, out = {}, {}, {}
     for l in open(DUMP + 'isrc', encoding='utf-8'):
         r = l.split('\t', 3)
@@ -389,7 +401,7 @@ def codes(S):
         for c, (t, k) in out.items()
     }
     with open(os.path.join(CACHE, 'lists_codes.json'), 'w', encoding='utf-8') as f:
-        json.dump(say, f, ensure_ascii=False, separators=(',', ':'))
+        json.dump({**S.said, **say}, f, ensure_ascii=False, separators=(',', ':'))
     print(len(say), 'told')
 
 
@@ -455,19 +467,23 @@ def who(W, line, S):
                 print(n, time.strftime('%H:%M'), flush=True)
 
 
-def add(S, W, gone, line, makers, write):
+def add(S, W, gone, line, makers, write, fits=None, land=None, label='lists'):
     """Adds the songs that are not here, with everybody on them as MusicBrainz or Deezer names them. The year is the first that MusicBrainz
     has; where it knows none, that in the recording's code, which is the year the recording was entered under it, but only if the singer is
-    of our time: a recording from 1965 got its code when it was put on sale again. Others have no year, and step 28 looks for it."""
+    of our time: a recording from 1965 got its code when it was put on sale again. Others have no year, and step 28 looks for it.
+    fits(artist, of) says whether our artist of that name may be meant in lists of a country or genre, and land(name, number, of) where a
+    new one is from."""
     T = json.load(open(os.path.join(CACHE, 'deezer_tracks.json'), encoding='utf-8'))
     first, songs_of = collections.defaultdict(lambda: 9999), collections.Counter()
     for s in S.songs.values():
         for c in s['credits']:
             first[c['artist']] = min(first[c['artist']], (s.get('released') or {}).get('year') or 9999)
             songs_of[c['artist']] += 1
+    guessed = set()  # numbers we go by because songs of that name were ours
     for n, V in S.votes.items():
         if n and n not in S.number:
             S.number[n] = V.most_common(1)[0][0]
+            guessed.add(n)
     has_number = set(S.number.values())
     # where an artist nobody knows is from: the country in whose lists he stands most
     stands = collections.defaultdict(collections.Counter)
@@ -490,6 +506,8 @@ def add(S, W, gone, line, makers, write):
                 C.append((0, '', n.strip(), ''))
         return C
 
+    fits = fits or (lambda a, cc: near(S.arts[a].get('country') or cc, cc))
+    land = land or (lambda name, num, cc: (stands[S.name(name)].most_common(1) or [(cc, 0)])[0][0])
     asked = [(q, cc, people(q)[:6]) for q, cc in W]
     Y1, WHO = known([(C[0][2], key(line[q][2])) for q, _, C in asked])
     B, ids = {}, {m for m, _ in WHO.values()} | {p[1] for _, _, C in asked for p in C if p[1]}
@@ -503,17 +521,18 @@ def add(S, W, gone, line, makers, write):
         """Our artist, or a new one. Two who bear one name are told apart by their numbers, else by their countries."""
         num, mb, name, home = p
         a = S.by_mb.get(mb) or S.number.get(num)
-        if a:
+        # one word may be two people whom the service keeps under one number: Zulu of Lima is not Zulu of Mauritius
+        if a and (mb or num not in guessed or ' ' in name.strip() or songs_of[a] > 7 or fits(a, cc)):
             return a
         A = [a for a in S.named.get(S.name(name), ()) if a in S.arts]
         if not mb and lead:
             mb, home = WHO.get(norm(name), ('', ''))
             a = S.by_mb.get(mb)
-            if a and near(home or cc, cc):
+            if a and fits(a, cc):
                 return a
             if a:  # MusicBrainz knows the title from a namesake elsewhere, or he is loved here as well
                 mb, home = '', ''
-        here = [a for a in A if near(S.arts[a].get('country') or cc, cc) and not (mb and S.arts[a].get('mb'))]
+        here = [a for a in A if fits(a, cc) and not (mb and S.arts[a].get('mb'))]
         # a full name means one person wherever he is from; Kiko from Lomé is not Kiko from Paris
         here = here or [
             a for a in A if not mb and ' ' in name.strip() and len(name) > 9 and not (num and a in has_number)
@@ -524,15 +543,22 @@ def add(S, W, gone, line, makers, write):
             a = new_id('a', 'name', norm(name))
             if a in S.arts:
                 a = new_id('a', 'name', norm(name), cc)
-            place = home or (stands[S.name(name)].most_common(1) or [(cc, 0)])[0][0]
+            place = home or land(name, num, cc)
             if a not in S.arts:
                 n['artists'] += 1
-            S.arts[a] = {'id': a, 'name': name, **({'mb': mb} if mb else {}), 'country': place, 'added': 'lists'}
+            S.arts[a] = {
+                'id': a,
+                'name': name,
+                **({'mb': mb} if mb else {}),
+                **({'country': place} if place else {}),
+                'added': label,
+            }
             S.named[S.name(name)].add(a)
             if mb:
                 S.by_mb[mb] = a
         if num:
             S.number[num] = a
+            guessed.discard(num)
             has_number.add(a)
         return a
 
@@ -546,9 +572,8 @@ def add(S, W, gone, line, makers, write):
             n['here after all'] += 1
             continue
         y, by = Y1.get((norm(C[0][2]), key(line[q][2])), 0), 'musicbrainz'
-        if not y and re.match(r'^[A-Z]{2}\w{3}\d{7}$', t[6]):
-            code = int(t[6][5:7])
-            code += 2000 if code <= NOW % 100 else 1900
+        if not y and CODE.match(t[6]):
+            code = year_in(t[6])
             a = S.arts[A[0]]
             born, one = B.get(a.get('mb'), (a.get('born') or 0, a.get('person')))
             ours = first[A[0]]
@@ -572,7 +597,7 @@ def add(S, W, gone, line, makers, write):
         n['songs'] += 1
         n[by if y else 'without a year'] += 1
         shown[cc] += 1
-        if shown[cc] in (1, 40):
+        if shown[cc] in (1, 40, 200):
             print(
                 '  ',
                 cc,
@@ -588,6 +613,52 @@ def add(S, W, gone, line, makers, write):
         save('songs', S.songs, 'id')
         save('artists', S.arts, 'id')
         save('media', S.media, 'song')
+
+
+def years(S, write):
+    """Years that the codes of the recordings show to be wrong, or that were not known. Some companies number their codes as they like, so a
+    company's codes count only if they rarely name a year before the first MusicBrainz has, and one of two or three years earlier is no
+    proof: many a recording waited that long for its release."""
+    many, early = collections.Counter(), collections.Counter()
+    year = lambda k: (S.songs[k].get('released') or {}).get('year') or 0
+    for k, C in S.codes.items():
+        if year(k) >= 1995 and S.songs[k]['released'].get('source') == 'musicbrainz':
+            for c in C:
+                many[c[:5]] += 1
+                early[c[:5]] += year_in(c) < year(k) - 1
+    first = collections.defaultdict(lambda: 9999)
+    for k, s in S.songs.items():
+        for c in s['credits']:
+            first[c['artist']] = min(first[c['artist']], year(k) or 9999)
+    n, shown = collections.Counter(), []
+    for k, C in S.codes.items():
+        if S.songs[k].get('work') or not S.songs[k]['credits']:
+            continue
+        a, y = S.arts[S.songs[k]['credits'][0]['artist']], year(k)
+        least = (a.get('born') or 0) + (15 if a.get('person') else -1)
+        good = sorted(year_in(c) for c in C if many[c[:5]] >= 5 and early[c[:5]] <= 0.12 * many[c[:5]])
+        few = sorted({(year_in(c), c[:5]) for c in C if many[c[:5]] < 5})
+        if len({p for _, p in few}) > 1:  # two companies that hardly occur, and agree that it is as old as this
+            good = sorted([*good, few[1][0]])
+        good = [z for z in good if z >= least and z >= 1925]
+        if not good:
+            continue
+        z = good[0]
+        now = first[a['id']] in range(1995, 9999) or (a.get('born') or 0) >= (1972 if a.get('person') else 1990)
+        # what MusicBrainz dates before 1995 stood on a record of its own time
+        if y and z <= y - 4 and (y >= 1995 or S.songs[k]['released'].get('source') != 'musicbrainz'):
+            n['earlier'] += 1
+        elif not y and (z < 2000 or now):
+            n['new'] += 1
+        else:
+            continue
+        shown.append((len(C), k, y, z))
+        S.songs[k]['released'] = {'year': z, 'source': 'isrc'}
+    for _, k, y, z in sorted(shown, reverse=True)[:60]:
+        print('  ', S.songs[k]['title'], '–', S.arts[S.songs[k]['credits'][0]['artist']]['name'], y or '?', '->', z)
+    print(dict(n))
+    if write:
+        save('songs', S.songs, 'id')
 
 
 def save(d, recs, f):
@@ -627,6 +698,9 @@ if __name__ == '__main__' and 'ask' not in sys.argv:
         sys.exit()
     if 'add' in sys.argv:
         add(S, W, gone, line, makers, '--write' in sys.argv)
+        sys.exit()
+    if 'years' in sys.argv:
+        years(S, '--write' in sys.argv)
         sys.exit()
     if 'write' in sys.argv:
         write(S, have, home)

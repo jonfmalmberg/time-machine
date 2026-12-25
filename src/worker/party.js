@@ -2,7 +2,7 @@
    Whoever has the address may come in, with a name and without an account. The one who opened it holds its key and can do a little more.
    Each device says whether it plays the songs or is only a remote. The room keeps the time: it knows which song is on and since when, and
    the devices that play follow it. What the DJ understands is in evening.js, what it makes of votes and requests in
-   shared/dj.js. */
+   shared/dj.js, and the game that can be played in between in game.js. */
 import { DurableObject } from 'cloudflare:workers';
 import { RemoteShelf } from './shelf.js';
 import { elsewhere } from './agent.js';
@@ -10,8 +10,9 @@ import { answer, evening, PLAYS } from './evening.js';
 import { newKey } from './ids.js';
 import { intro } from '../shared/host.js';
 import * as DJ from '../shared/dj.js';
+import * as G from './game.js';
 import { alone, line as row, XMAS } from '../shared/cook.js';
-import { fold, song } from '../shared/model.js';
+import { fold, NOW, song } from '../shared/model.js';
 
 const S = (v, n) =>
     String(v ?? '')
@@ -26,7 +27,8 @@ const S = (v, n) =>
   STAY = 30 * 864e5, // and is cleared away so long after the last visit
   HOLD = 260, // units of the model's allowance set aside while it thinks
   SAID = 12.5, // letters a second, as a device reads them to people
-  UNNAMED = 'Listening room';
+  UNNAMED = 'Listening room',
+  GAME = 'Guess the music';
 const total = a => Object.values(a.votes || {}).reduce((s, v) => s + v, 0);
 /* "Family evening at my mother's. Eleven people, …" is called by its first words until somebody calls it something else. */
 const called = text => {
@@ -109,7 +111,10 @@ export class Party extends DurableObject {
       dj: req.dj ? { ...req.dj, words: undefined } : null,
       words: req.dj?.words || {}, // what it says before songs that are still to come: {song: text}
       due: { think: now },
+      game: null, // "Guess the music" (game.js)
+      plain: !!req.game, // opened for the game: the evening after it is planned by rule
     };
+    if (req.game) G.lobby(this, { i: '' }, req.game);
     await this.keep();
     return { id, key: this.d.key };
   }
@@ -122,6 +127,7 @@ export class Party extends DurableObject {
   async songs() {
     const d = this.d;
     if (!d) return null;
+    if (d.game?.log.length) return { title: GAME, chapters: [{ title: GAME, songs: d.game.log.map(x => x.s[0]) }] };
     const L = [...d.done.filter(x => !x.mute), ...(d.now ? [{ s: d.now.s, part: d.now.part }] : [])],
       parts = [];
     for (const x of L) {
@@ -161,6 +167,11 @@ export class Party extends DurableObject {
         if (d.due.think) d.due.think = Date.now() + 2000;
       }
     }
+    if (past('game')) {
+      await G.step(this);
+      await this.keep();
+      this.tell(this.parts('game', 'now', 'next', 'head'));
+    }
     if (past('rest')) {
       delete d.due.rest;
       if (!this.speakers()) this.halt();
@@ -187,7 +198,7 @@ export class Party extends DurableObject {
     const ids = d.dj?.songs?.length ? d.dj.songs : d.from?.songs || [],
       base = ids.length ? (await this.shelf.songs(ids)).filter(Boolean).map(r => r.song) : [],
       plan = ai => evening(ai, K, d.about, d.minutes, base, d.dj?.parts),
-      p = d.dj?.songs ? await plan({ meter: { shut: true } }) : await this.think(plan);
+      p = d.dj?.songs || d.plain ? await plan({ meter: { shut: true } }) : await this.think(plan);
     d.plan = p.o;
     if (p.title && d.title === UNNAMED) d.title = S(p.title, 60);
     d.arc = DJ.arc(p.o.sections, d.minutes);
@@ -327,6 +338,7 @@ export class Party extends DurableObject {
   /* When the song that is on will be over. Until a player has said how long it is, the room only makes sure that it does not hang. */
   clock() {
     const n = this.d.now;
+    if (n?.game) return; // the game has a clock of its own
     if (n?.at) this.d.due.end = n.at + (n.dur ? n.dur * 1000 + 400 : 9e5);
     if (n?.at && n.dur && this.d.voice) this.d.due.say = Math.max(Date.now() + 500, n.at + n.dur * 1000 - 7e4);
   }
@@ -448,7 +460,7 @@ export class Party extends DurableObject {
     if (a.tell) this.say(a.tell, false, d.dj.name);
     if (a.hours) await ACTS.longer.call(this, null, { by: Math.round(a.hours * 60) - d.minutes });
     if (a.pause !== undefined) await ACTS.pause.call(this, null, { on: a.pause });
-    if (a.skip) await this.on();
+    if (a.skip) await (d.game?.q ? G.push(this) : this.on());
     if (a.end) await ACTS.end.call(this);
     else await this.list();
     if (d.voice && !d.ready && d.next[0] && (!d.now || this.left() < 70)) d.due.say = Date.now() + 300;
@@ -577,7 +589,8 @@ export class Party extends DurableObject {
       this.tell(this.parts('people'), ws);
       this.wake();
     }
-    ws.send(JSON.stringify({ ...this.whole(), me: this.mine(k) }));
+    const w = this.whole();
+    ws.send(JSON.stringify({ ...w, now: G.veil(d, w.now), me: this.mine(k) }));
   }
   async webSocketClose(ws, code) {
     const a = ws.deserializeAttachment() || {};
@@ -610,15 +623,23 @@ export class Party extends DurableObject {
   }
   tell(m, but) {
     const T = JSON.stringify(m),
-      own = m.next || m.asks || m.now !== undefined;
+      own = m.next || m.asks || m.now !== undefined || m.game !== undefined;
     for (const [w, a] of this.sockets())
       if (w !== but)
         try {
-          w.send(own ? JSON.stringify({ ...m, me: this.mine(a.k) }) : T);
+          w.send(
+            own
+              ? JSON.stringify({
+                  ...m,
+                  ...(m.now && !a.plays ? { now: G.veil(this.d, m.now) } : {}),
+                  me: this.mine(a.k),
+                })
+              : T,
+          );
         } catch (e) {}
   }
   whole() {
-    return { ...this.parts('head', 'people', 'now', 'next', 'asks'), t: 'all' };
+    return { ...this.parts('head', 'people', 'now', 'next', 'asks', 'game'), t: 'all' };
   }
   /* The room as everybody sees it. How somebody voted is told to nobody else. */
   parts(...which) {
@@ -681,6 +702,7 @@ export class Party extends DurableObject {
           clock: Date.now(),
         }),
         next: () => ({ next: d.next.map(item) }),
+        game: () => ({ game: G.sight(this) }),
         asks: () => ({
           asks: d.asks.slice(-80).map(a =>
             a.kind === 'say'
@@ -741,12 +763,20 @@ export class Party extends DurableObject {
       if (mine) v[x.q] = mine;
     }
     for (const a of d.asks) if (a.votes?.[me.i]) v[a.i] = a.votes[me.i];
-    return { i: me.i, n: me.n, c: me.c, v, ...(me.host ? { host: 1, about: d.about } : {}) };
+    return {
+      i: me.i,
+      n: me.n,
+      c: me.c,
+      v,
+      ...(me.host ? { host: 1, about: d.about } : {}),
+      ...(me.born ? { born: me.born, home: me.home } : {}),
+      ...(d.game?.got?.[me.i] !== undefined ? { guess: d.game.got[me.i] } : {}),
+    };
   }
 }
 
 /* ---- what somebody in the room can do; the answer says which parts of it have changed ---- */
-const HOST = new Set(['pause', 'skip', 'drop', 'out', 'about', 'longer', 'end', 'title', 'voice']);
+const HOST = new Set(['pause', 'skip', 'drop', 'out', 'about', 'longer', 'end', 'title', 'voice', 'game']);
 const same = (a, b) => a[0] === b[0] || DJ.past({ s: a }).name === DJ.past({ s: b }).name;
 const ACTS = {
   /* a request: a song, an artist or a style chosen from the library, or words */
@@ -817,7 +847,7 @@ const ACTS = {
   async vote(me, m) {
     const d = this.d,
       x = [d.now, ...d.next].find(x => x?.q === m.q);
-    if (!x) return;
+    if (!x || x.game) return;
     x.votes[me.i] = [-2, -1, 1, 2].includes(m.v) ? m.v : 0;
     if (x === d.now) {
       if (d.here > 1 && DJ.unwanted(DJ.said(x, d), d.here) && this.pos() > 5) {
@@ -835,7 +865,11 @@ const ACTS = {
     ws.serializeAttachment({ ...a, plays: !!m.on });
     if (m.on) {
       delete d.due.rest;
-      if (!d.now && d.state === 'open') return ['people', ...(await this.on())];
+      if (d.game?.phase === 'wait') {
+        await G.push(this);
+        return ['people', 'game', 'now'];
+      }
+      if (!d.now && d.state === 'open' && !d.game) return ['people', ...(await this.on())];
       if (d.now && !d.now.at && !d.held) this.go();
     } else if (!this.speakers()) this.halt();
     return ['people', 'now'];
@@ -857,16 +891,20 @@ const ACTS = {
   },
   over(me, m, ws, a) {
     const n = this.d.now;
-    if (!a.plays || n?.q !== m.q || !n.at || (n.dur && this.pos() < n.dur - 6) || this.pos() < 15) return;
+    if (!a.plays || n?.q !== m.q || n.game || !n.at || (n.dur && this.pos() < n.dur - 6) || this.pos() < 15) return;
     return this.on();
   },
   /* It cannot be played on this device. When that is so on every device that plays, the next song comes. */
-  none(me, m, ws, a) {
+  async none(me, m, ws, a) {
     const d = this.d,
       n = d.now;
     if (!a.plays || n?.q !== m.q) return;
     (n.none ||= {})[a.k] = 1;
     if (this.sockets().some(([, b]) => b.plays && !n.none[b.k])) return;
+    if (n.game) {
+      await G.skip(this);
+      return ['game', 'now'];
+    }
     const ask = d.asks.find(x => x.i === n.by);
     if (ask) ask.fail = true;
     n.votes = {};
@@ -889,8 +927,36 @@ const ACTS = {
     else if (this.speakers()) this.go();
     return ['now'];
   },
-  skip() {
-    return this.on();
+  async skip() {
+    if (!this.d.game?.q) return this.on();
+    await G.push(this);
+    return ['game', 'now'];
+  },
+  /* ---- "Guess the music" ---- */
+  async game(me, m) {
+    if (this.d.state === 'over') return;
+    if (m.do === 'lobby') G.lobby(this, me, m);
+    else if (m.do === 'set') G.set(this, me, m);
+    else if (m.do === 'start') G.begin(this);
+    else if (m.do === 'next') await G.push(this);
+    else if (m.do === 'hold') G.hold(this, m.on);
+    else if (m.do === 'stop') await G.stop(this);
+    return ['game', 'now', 'next', 'head'];
+  },
+  guess(me, m) {
+    return G.answer(this, me, m.v) && ['game'];
+  },
+  /* a device that only shows the room to everybody, such as the big screen: nobody waits for its answer */
+  watch(me, m) {
+    me.watch = !!m.on;
+    return ['game'];
+  },
+  /* When and where somebody was young: the songs of the game come from there. The others learn how old they were when a song came out. */
+  young(me, m) {
+    const y = Math.round(+m.born);
+    if (!(y >= 1900 && y <= NOW - 4) || !/^[A-Z]{2}$/.test(m.home || '')) return;
+    Object.assign(me, { born: y, home: m.home });
+    return ['game'];
   },
   async drop(me, m) {
     const d = this.d,
@@ -959,6 +1025,11 @@ const ACTS = {
   },
   async end() {
     const d = this.d;
+    if (d.game) {
+      G.file(this);
+      d.game = null;
+      delete d.due.game;
+    }
     d.state = 'over';
     if (d.now) {
       this.halt();
