@@ -94,6 +94,13 @@ const BROAD = {
   soundtracks: 'filmscore musical ~soundtrack',
   'children s songs': 'childrenspop doyo ~kids',
   indie: 'indierock indiepop shoegaze indiefolk altrock postpunk',
+  arabic: 'arabpop tarab lebsong shaabi khaleeji rai arabclass dabke',
+  african:
+    'highlife afrobeat afrobeats rumbacongo mbalax mandepop mbaqanga desertblues juju morna chimurenga amapiano benga makossa',
+  caribbean: 'calypso reggae soca zouk kompa son merengue biguine salsa',
+  'south american': 'cumbia tango bossa samba mpb vallenato chicha andean argfolk nuevacancion baiao joropo chamame',
+  'south america': 'cumbia tango bossa samba mpb vallenato chicha andean argfolk nuevacancion baiao joropo chamame',
+  balkan: 'romabrass turbofolk sevdah novokomp balkanfolk manele',
 };
 const XMAS =
   /christmas|x-?mas|\bno[eë]l\b|navidad|\bnatal\b|natale|weihnacht|santa (claus|baby)|jingle|sleigh|mistletoe|rudolph|let it snow|winter wonderland|silent night|drummer boy|wonderful time of the year|feliz ano|クリスマス|聖誕|圣诞|크리스마스|\bjul(en|e)?\b/i;
@@ -177,6 +184,17 @@ const WORLD = [
   TONGUE =
     /\b(english|spanish|french|german|italian|portuguese|arabic|hindi|punjabi|mandarin|cantonese|chinese|japanese|korean|russian|ukrainian|polish|turkish|greek|hebrew|persian|dutch|swedish|danish|norwegian|finnish|latin|african|asian|caribbean|nordic|balkan|american|british|irish|scottish|western)\b/i;
 export const dances = s => (s.tags || []).slice(0, 2).some(g => DANCE.has(g));
+const WANTED =
+  /,?\s+(?:and\s+|but\s+)?(?:more|add|include|give|but|please|(?:i|he|she|they|we)\s+(?:do(?:es)?\s+)?(?:likes?|loves?|wants?|needs?|enjoys?|prefers?))\b/i;
+/* Names of styles, or halves of their double names, that mean something else in a request: a string quartet, somebody from Baltimore. */
+const DULL =
+  'dance,marches,cool,rhythm,roll,drum,bass,guitar,power,gothic,abstract,conscious,irish,kazakh,arabic,balkan,juke,stride,via,noh,chopped,screwed,uk,ottoman,chorales,court music,praise music,the call to prayer,golden age,work songs,classical song,folk choirs,the song movement,regional pop,army troupe song,model opera,club rap,mood music,music hall,string,baltimore,new music,brass bands'.split(
+    ',',
+  );
+const TENS = ['twenties', 'thirties', 'forties', 'fifties', 'sixties', 'seventies', 'eighties', 'nineties'],
+  SOUNDS =
+    /^(songs?|music|hits?|ballads?|tunes?|classics|records|singers?|artists?|bands?|pop|rock|rap|hip-hop|jazz|folk|disco|soul)$/i,
+  DECADES = new RegExp(`\\b((?:19|20)\\d0)['’]?s\\b|(?<!\\d)['’]?([2-9]0)['’]?s\\b|\\b(${TENS.join('|')})\\b`, 'gi');
 /* Asked for something other than the songs everybody knows. */
 const FRESH =
   /thousand times|hundred times|too (often|many times)|overplayed|not the usual|no(thing| obvious| cliches?)? (obvious|usual|cliche)|hidden gems?|deep cuts?|lesser.known|obscure|underrated|never heard|(haven.?t|have not) heard|discover/i;
@@ -349,31 +367,55 @@ export class Kitchen {
         }
       : null;
   }
+  /* The words by which a request may name a style: the wide ones, the names of the tree, and either half of a double name, such as "Soul and
+     Motown". The longest come first, so that "soft rock" is not taken for rock. */
+  words() {
+    if (!this.WO) {
+      const G = Object.values(this.C.gen).filter(g => g.n > 5),
+        plain = g => g.name.replace(/\s*\([^)]*\)/g, ''),
+        W = new Set([...Object.keys(BROAD), ...G.flatMap(g => [fold(g.name), fold(plain(g))])]);
+      for (const g of G) {
+        const P = plain(g).split(/\s+and\s+|,\s*|\s*\/\s*/);
+        if (P.length > 1) for (const p of P.map(fold)) if (this.findGenre(p)?.id === g.id) W.add(p);
+      }
+      this.WO = [...W].filter(w => w.length > 2 && !DULL.includes(w)).sort((a, b) => b.length - a.length);
+    }
+    return this.WO;
+  }
   /* What someone does not want, in their own words: "not a fan of modern pop or hip hop" is two styles and a year. */
   dislikes(text, born) {
-    const out = { genres: [], names: [], after: 0 },
+    const out = { genres: [], names: [], after: 0, not: [], at: [] },
       re =
         /(?:\bno\b|\bnot\b|n[’']t\b|\bnever\b|\bwithout\b|\bless\b|\bfewer\b|\bhates?\b|\bdislikes?\b|\bavoid\b|\b(?:tired|sick) of\b|\bnothing\b|\brather than\b|\binstead of\b)([^.;!?\n]{2,140})/gi,
-      words = [
-        ...Object.keys(BROAD),
-        ...Object.values(this.C.gen)
-          .filter(g => g.n > 5)
-          .map(g => fold(g.name)),
-      ]
-        .filter(w => w.length > 2)
-        .sort((a, b) => b.length - a.length);
+      words = this.words();
     let m;
     while ((m = re.exec(String(text || '')))) {
-      let s = ' ' + fold(m[1]) + ' ';
-      if (/^ (more|too much|enough) of /.test(s)) continue;
+      /* "no more ballads" is no ballads; "less rap, more soul" is less rap */
+      const said = m[1].replace(/^\s+more\s+(?!than\b|of\b)/i, ' ').split(WANTED)[0];
+      let s = ' ' + fold(said) + ' ';
+      if (/^ (more|too much|enough) (of|than) /.test(s)) continue;
+      const from = m.index + m[0].length - m[1].length;
+      out.at.push([from, from + (said.length < m[1].length ? m[1].indexOf(said) + said.length : m[1].length)]);
       const last =
         /^\s*(?:songs? |music |anything )?(?:from )?(?:(?:newer|later|younger) than|after)\s+((?:19|20)\d\d)\b/i.exec(
-          m[1],
+          said,
         );
       if (last) {
         out.after = +last[1];
         continue;
       }
+      /* years they do not want: "nothing from the eighties". "80s pop" shuts out the years and leaves pop, "90s eurodance" the other way round */
+      if (!/\b(?:older|earlier|newer|later|younger|before|after|until|since)\b/i.test(said))
+        for (const x of said.matchAll(DECADES)) {
+          const next = fold(said.slice(x.index + x[0].length)).split(' ')[0];
+          if (BROAD[next]) s = s.replace(' ' + next + ' ', ' . ');
+          else if (words.includes(next)) continue;
+          const a = x[1] ? +x[1] : x[2] ? 1900 + +x[2] : 1920 + 10 * TENS.indexOf(x[3].toLowerCase());
+          if (!out.not.some(q => q[0] === a)) {
+            out.not.push([a, a + 9]);
+            out.names.push(`the ${a}s`);
+          }
+        }
       if (/ (modern|new|recent|current|todays|contemporary|newer) /.test(s))
         out.after = born ? Math.max(1985, Math.min(2000, born + 50)) : 2000;
       for (const w of words)
@@ -404,6 +446,7 @@ export class Kitchen {
       G = [...a.genres, ...b.genres, ...said.flatMap(w => this.findStyle(w)?.all || [])].filter(g => !liked.has(g)),
       Y = [a.after, b.after, +more.after || 0].filter(y => y > 1900);
     o.dislikes = {
+      not: [...(a.not || []), ...b.not].slice(-8),
       genres: [...new Set(G)].slice(0, 80),
       names: [...new Set([...a.names, ...b.names, ...said])].slice(0, 8),
       after: Y.length ? Math.min(...Y) : 0,
@@ -421,6 +464,8 @@ export class Kitchen {
         t,
       );
     if (who) b.for = who[1].trim();
+    const no = this.dislikes(t, b.born),
+      off = i => no.at.some(q => i >= q[0] && i < q[1]); // inside what they do not want
     const Y = [],
       ry =
         /\b((?:18|19|20)\d\d)(s)?(?:\s*(?:to|until|till|-|–|through)\s*((?:18|19|20)?\d\d|now|today|present)(s)?)?/gi;
@@ -441,12 +486,18 @@ export class Kitchen {
         const end = /(?:older|earlier) than|before|pre-?\s*$/i.test(was) ? a - 1 : Math.max(a, z);
         Y.push([Math.max(1900, end - 29), end, x.index]);
       } else if (!x[3] && (FROM_IT.test(was) || AND_ON.test(then))) Y.push([a, NOW, x.index, true]);
-      else Y.push([a, Math.max(a, z), x.index]);
+      else if (!off(x.index)) Y.push([a, Math.max(a, z), x.index]);
     }
     const rs = /\b(?:the\s+)?(?:early |late |mid[- ]?)?['’]?([2-9]0)['’]?s\b/gi;
     while ((x = rs.exec(t))) {
       const a = 1900 + +x[1];
-      if (!Y.some(y => Math.abs(y[2] - x.index) < 5)) Y.push([a, a + 9, x.index]);
+      if (!Y.some(y => Math.abs(y[2] - x.index) < 5) && !off(x.index)) Y.push([a, a + 9, x.index]);
+    }
+    /* "the seventies", and not "in her seventies" */
+    const rw = new RegExp(`(?<!\\b(?:my|your|his|her|our|their)\\s+)\\b(${TENS.join('|')})\\b`, 'gi');
+    while ((x = rw.exec(t))) {
+      const a = 1920 + 10 * TENS.indexOf(x[1].toLowerCase());
+      if (!Y.some(y => Math.abs(y[2] - x.index) < 12) && !off(x.index)) Y.push([a, a + 9, x.index]);
     }
     const lately =
       /\b(?:last|past) (\d{1,2}|two|three|four|five|six|seven|eight|nine|ten|fifteen|twenty|thirty) years\b/i.exec(t);
@@ -494,6 +545,9 @@ export class Kitchen {
     for (const [n, i, c] of names) {
       const at = f.indexOf(' ' + n + ' ');
       if (at < 0 || taken.some(q => at < q[1] && at + n.length > q[0])) continue;
+      if (/ (?:no|nothing|not|none|without|less|fewer|never)(?: \w+){0,2} from(?: the)? $/.test(f.slice(0, at + 1)))
+        continue;
+      if (n === 'america' && / (?:latin|south|central|north) $/.test(f.slice(0, at + 1))) continue;
       taken.push([at, at + n.length]);
       P.push([at, i, c, at + n.length]);
     }
@@ -513,6 +567,18 @@ export class Kitchen {
       if (b.legs.some(l => l.place === p[1] && (l.city || '') === p[2])) continue;
       b.legs.push({ place: p[1], ...(p[2] ? { city: p[2] } : {}) });
       at.push(p[0]);
+    }
+    /* "Filipino love songs", "French music": a country named by its people */
+    if (!b.legs.length && !b.born) {
+      const w = t.match(/\p{L}[\p{L}'’-]*/gu) || [],
+        kind = (i, k) => this.words().includes(fold(w.slice(i, i + k).join(' ')));
+      w.forEach((x, i) => {
+        if (/^(no|not|less|fewer|without|nothing|never|latin|south|central|north)$/i.test(w[i - 1]) || kind(i, 2))
+          return; // "French house" is a style
+        if (!w.slice(i + 1, i + 4).some(y => SOUNDS.test(y)) && !kind(i + 1, 1) && !kind(i + 1, 2)) return;
+        const p = x.length > 3 && !/^english$/i.test(x) && this.nation(x);
+        if (p && !b.legs.some(l => l.place === p.iso)) b.legs.push({ place: p.iso });
+      });
     }
     Y.sort((a, b) => a[2] - b[2]);
     if (b.legs.length && Y.length) {
@@ -560,17 +626,9 @@ export class Kitchen {
       });
     }
     {
-      const no = this.dislikes(t, b.born);
-      let rest = f;
-      const words = [
-        ...Object.keys(BROAD),
-        ...Object.values(this.C.gen)
-          .filter(g => g.n > 5)
-          .map(g => fold(g.name)),
-      ]
-        .filter(w => w.length > 2)
-        .sort((x, y) => y.length - x.length);
-      for (const w of words)
+      let rest = f.replace(/ (african|afro) american /g, ' . ');
+      if (!/ romantic (era|period|age|composers?|symphon\w+|piano) /.test(f)) rest = rest.replace(/ romantic /g, ' . '); // songs for two
+      for (const w of this.words())
         if (rest.includes(' ' + w + ' ')) {
           rest = rest.replaceAll(' ' + w + ' ', ' . ');
           if (!no.names.includes(w) && b.genres.length < 5) b.genres.push(w);
@@ -669,6 +727,9 @@ export class Kitchen {
         indian: 'IN',
       };
     if (M[f]) return { iso: M[f] };
+    /* words that begin like a country and name none: "romantic" is not Romanian, "Arabic" not only Saudi */
+    if (/^(romantic|arabic|arabian|african|asian|christian|republican|democratic|germanic|united)$/.test(f))
+      return null;
     if (f.length < 5 || !/(an|ian|ese|ish|ic|i)$/.test(f)) return null;
     const r = this.C.countries.find(r =>
       fold(r[1])
@@ -735,6 +796,7 @@ export class Kitchen {
         ]),
       ].slice(0, 8),
       after: +no.after > 1900 ? +no.after : D0.after,
+      not: D0.not,
     };
     o.xmas = XMAS.test(o.text) || /holiday|carol/i.test(o.text);
     const span = y => (y && y.length && +y[0] > 1800 ? [+y[0], +(y[1] || y[0])].sort((p, q) => p - q) : null),
@@ -857,6 +919,7 @@ export class Kitchen {
         ),
         no: new Set(o.dislikes?.genres || []),
         after: o.dislikes?.after || 0,
+        shut: y => !!y && !!o.dislikes?.not?.some(q => y >= q[0] && y <= q[1]),
         old: null,
       });
     return this.TT.get(o);
@@ -928,6 +991,7 @@ export class Kitchen {
   suit(v, s, y, o) {
     const T = this.tasteOf(o);
     if (s.tags.some(x => T.no.has(x)) || (!o.xmas && (XMAS.test(s.title) || s.tags.includes('~holiday')))) return -999;
+    if (T.shut(s.year || y)) return -999;
     const own = s.tags.some(x => T.yes.has(x));
     if (T.after && y > T.after && !own && !s.aids.some(a => T.old?.has(a))) return -999;
     if (T.yes.size) v += o.born ? (own ? 16 : -3) : own ? 30 : -26;
@@ -1192,6 +1256,7 @@ export class Kitchen {
       .filter(
         s =>
           !s.tags.some(x => T.no.has(x)) &&
+          !T.shut(s.year) &&
           (o.xmas || !XMAS.test(s.title)) &&
           (!Y || !s.year || (s.year >= Y[0] - 2 && s.year <= Y[1] + 2)) &&
           !av.some(a => a && fold(s.title + ' ' + s.artist).includes(a)),
@@ -1284,6 +1349,7 @@ export class Kitchen {
           !s ||
           out.has(s.id) ||
           s.tags?.some(x => T.no.has(x) && !(o.xmas && x === '~holiday')) ||
+          T.shut(s.year) ||
           av.some(a => fold(s.title + ' ' + s.artist).includes(a)) ||
           (!o.xmas && (XMAS.test(s.title) || s.tags?.includes('~holiday')))
         )

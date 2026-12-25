@@ -25,7 +25,7 @@ import { dances, Kitchen } from '../src/shared/cook.js';
 import { exportText } from '../src/shared/export.js';
 import { refOfArt } from '../src/shared/apple.js';
 import { readList } from '../src/shared/paste.js';
-import { compose, plainly, short, title } from '../src/worker/agent.js';
+import { called, compose, plainly, short, title, wishes } from '../src/worker/agent.js';
 import { astray, carried, carry, feel, fit, said } from '../src/shared/flow.js';
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))),
   V = readdirSync(ROOT + '/dist/d')[0],
@@ -217,6 +217,64 @@ await test('coming home is called that', () => {
     C.join(' | '),
   );
   assert.equal(new Set(C).size, C.length);
+});
+await test('what a request does not want is not what it asks for', () => {
+  const years = t => K.read(t).years,
+    not = t => K.dislikes(t).not;
+  assert.equal(years('A run, nothing from the eighties'), undefined);
+  assert.deepEqual(not('A run, nothing from the eighties'), [[1980, 1989]]);
+  assert.deepEqual(years('no 90s eurodance, more from the sixties'), [1960, 1969]);
+  assert.deepEqual(K.read('less rap, more soul').genres, ['soul']);
+  assert.deepEqual(K.dislikes('less rap, more soul').names, ['rap']);
+  assert.deepEqual(K.read('Party music, nothing from America').legs, []);
+  assert.deepEqual(K.read('Filipino love songs from the seventies').legs, [{ place: 'PH', from: 1970, to: 1979 }]);
+  assert.deepEqual(K.read('a lullaby for someone in her seventies').years, undefined);
+  assert.deepEqual(K.read('romantic songs for a date').genres, []);
+  assert.deepEqual(K.read('soft rock and Motown for a long drive').genres, ['soft rock', 'motown']);
+  assert.deepEqual(K.read('a string quartet').genres, []);
+  assert.deepEqual(K.read('More from Latin America'), {
+    ...K.read('More from Latin America'),
+    legs: [],
+    genres: ['latin'],
+  });
+});
+await test('a review says what it wants more of', () => {
+  const w = t => wishes(K, t).map(x => [x.place, x.from, x.to, x.genres.join(' '), x.n]);
+  assert.deepEqual(w('More Filipino love songs from the seventies please, and where are the Carpenters?'), [
+    ['PH', 1970, 1979, '', 3],
+  ]);
+  assert.deepEqual(w('Two more songs from Chile'), [['CL', 0, 0, '', 2]]);
+  assert.deepEqual(w('More highlife, less disco'), [['', 0, 0, 'highlife', 3]]);
+  assert.deepEqual(w('More Ghanaian highlife please'), [['GH', 0, 0, 'highlife', 3]]);
+  assert.deepEqual(w('Add French and Italian songs from the sixties'), [
+    ['FR', 1960, 1969, '', 2],
+    ['IT', 1960, 1969, '', 2],
+  ]);
+  assert.deepEqual(
+    w('It needs more Cuban son and Brazilian samba').map(x => x.slice(0, 1) + '|' + x[3]),
+    ['|cuban son', 'BR|samba'],
+  );
+  for (const t of [
+    'no more ballads',
+    "I don't want any more rap",
+    'I want nothing from the eighties',
+    'More songs like Hotel California',
+  ])
+    assert.deepEqual(w(t), [], t);
+});
+await test('a review calls somebody by name', () => {
+  const c = t => called(K, t);
+  assert.deepEqual(c('More Filipino love songs please, and where are the Carpenters?'), ['the Carpenters']);
+  assert.deepEqual(c('more Fela Kuti and less disco'), ['Fela Kuti']);
+  assert.deepEqual(c('Add Bella Ciao'), ['Bella Ciao']);
+  for (const t of [
+    'No more ABBA',
+    'More from Brazil',
+    'more Motown',
+    'more Latin American music',
+    'More upbeat. Thanks',
+  ])
+    assert.deepEqual(c(t), [], t);
 });
 await test('taste and family are read without a model', () => {
   const b = K.read('For my dad, born 1973 in Vancouver to Swedish parents. He loves Clapton, Tiësto and Maná.');

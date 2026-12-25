@@ -174,13 +174,21 @@ s, r, _ = call(f'/api/rooms/{P}/mark', {'id': b, 'v': -1, 'note': 'too slow'})
 ok('a verdict is kept', r.get('v') == -1 and r.get('note') == 'too slow', r)
 s, r, _ = call(f'/api/rooms/{P}/mark', {'id': 'nope', 'v': 1})
 ok('a verdict on no song does nothing', r == {}, r)
-call(f'/api/rooms/{P}/review', {'text': 'More highlife please'})
+call(f'/api/rooms/{P}/review', {'text': 'More Ghanaian highlife please, nothing from the nineties, and where is ABBA?'})
 for _ in range(110):
     s, d, _ = call('/api/rooms/' + P)
     if d['state'] == 'ready' and d['rev'] > 1:
         break
     time.sleep(1)
 I = [x['id'] for x in d['songs']]
+new = [x for x in d['songs'] if x.get('fresh')]
+ok(
+    'what the message asks for more of comes in',
+    sum(x['s'][11] == 'GH' and any('highlife' in g for g in x['s'][5]) for x in new) >= 3,
+    [(x['s'][1], x['s'][2], x['s'][4], x['s'][5], x['s'][11]) for x in new],
+)
+ok('and whom it calls by name', sum('ABBA' in x['s'][2] for x in new) == 2, [x['s'][2] for x in new])
+ok('and nothing new from the years it does not want', not any(1990 <= x['s'][4] <= 1999 for x in new), new)
 ok(
     'sent back and changed',
     d['rev'] == 2 and a in I and b not in I and any(x.get('fresh') for x in d['songs']),

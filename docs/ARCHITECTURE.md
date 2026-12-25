@@ -73,9 +73,9 @@ Everything is in `data/`, one record per line, and records point at each other b
 
 | Files | Records | Hold |
 | :- | -: | :- |
-| `songs/` | 615,740 | A recording: title, credits, first year, genres |
-| `artists/` | 71,962 | A person or group: name, other names, country, city, years |
-| `media/` | 615,740 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
+| `songs/` | 615,612 | A recording: title, credits, first year, genres |
+| `artists/` | 71,960 | A person or group: name, other names, country, city, years |
+| `media/` | 615,612 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
 | `links/c/` | 383 files | Which song was on which chart: country, year, position, weeks at number one, and the page it was read from |
 | `links/g/` | 658 files | Which songs define a genre |
 | `evidence/` | 11,418 | The pages behind the charts |

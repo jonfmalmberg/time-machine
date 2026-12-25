@@ -20,7 +20,9 @@ jobs:
       - uses: actions/checkout@v5
       - name: What was said before
         run: |
-          git fetch -q --depth 1 origin refs/tags/videos-said:refs/tags/videos-said && git show videos-said:said.tsv.gz > said.tsv.gz || rm -f said.tsv.gz
+          mkdir said
+          git fetch -q --depth 1 origin refs/tags/videos-said:refs/tags/videos-said && git archive videos-said | tar -x -C said || true
+          if [ -f said/said.tsv.gz ]; then zcat said/said.tsv.gz | grep -P '^v\t' | gzip -n > said/20811.tsv.gz; rm said/said.tsv.gz; fi
       - name: Ask YouTube
         env:
           YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
@@ -35,6 +37,6 @@ jobs:
           GIT_COMMITTER_NAME: videos
           GIT_COMMITTER_EMAIL: videos@users.noreply.github.com
         run: |
-          test -s said.tsv.gz || exit 0
-          tree=$(printf '100644 blob %s\tsaid.tsv.gz\n' "$(git hash-object -w said.tsv.gz)" | git mktree)
+          test -n "$(ls said)" || exit 0
+          tree=$(for f in said/*.tsv.gz; do printf '100644 blob %s\t%s\n' "$(git hash-object -w "$f")" "${f#said/}"; done | git mktree)
           git push -q -f origin "$(git commit-tree "$tree" -m 'What YouTube said about the videos'):refs/tags/videos-said"

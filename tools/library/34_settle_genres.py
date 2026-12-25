@@ -6,8 +6,20 @@ python3 34_settle_genres.py --write      without --write it only counts"""
 
 import collections, json, sys
 
-from common import DUMP, REPO, dump, original, rows
-from styles import afrobeats, concert_only, drop_odd, in_french, not_rap, of_their_artist, only_style, remixed
+from common import CACHE, DUMP, REPO, dump, original, rows
+from styles import (
+    afrobeats,
+    concert_only,
+    drop_odd,
+    games_and_films,
+    in_french,
+    not_rap,
+    of_their_artist,
+    only_style,
+    out_of_place,
+    remixed,
+    rnb_of_its_time,
+)
 
 songs = {s['id']: s for s in rows('data/songs/*.json')}
 media = {m['song']: m for m in rows('data/media/*.json')}
@@ -35,6 +47,9 @@ print('dance genres that came with a remix', remixed(songs, media, shown))
 print('genres that do not go with the filing taken out', drop_odd(media.values()))
 print('chanson taken from songs in English', in_french(songs, media, arts, shown))
 print('hip hop taken from singers who are no rappers', not_rap(songs, media, arts, DUMP, shown))
+print('R&B put where its year is', rnb_of_its_time(songs, media, arts, DUMP, f'{CACHE}/dg_styles.tsv', shown))
+print('beat and Afropop out of their place', out_of_place(songs, media, arts, shown))
+print('game music that is something else', games_and_films(songs, media, arts, DUMP, shown))
 print('songs that take the only style of their artist', only_style(songs, media, arts))
 if '--write' in sys.argv:
     by = collections.defaultdict(list)

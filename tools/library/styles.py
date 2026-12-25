@@ -94,7 +94,7 @@ MAN = {
     'mandopop': 'shidaiqu',
     'c pop': 'shidaiqu',
     'folk rock': 'folkrock',
-    'classic rock': 'britbeat hardrock',
+    'classic rock': 'hardrock',
     'indie': 'indierock',
     'indie rock': 'indierock',
     'pop and chart': '',
@@ -415,6 +415,184 @@ def not_rap(songs, media, arts, dump, shown=()):
                 if not media[i]['g']:
                     del media[i]['g']
                 n += 1
+    return n
+
+
+RNB = {'crnb': 'new jack swing', 'hiphopsoul': '', 'y2krnb': '', 'altrnb': 'alternative r&b'}
+
+
+def rnb_of_its_time(songs, media, arts, dump, discogs, shown=()):
+    """Listeners have one word for forty years of music, contemporary R&B, and the tree has a branch for each stretch of it. A song stood on
+    several: "Hello" by Lionel Richie (1984) under new jack swing, "All of Me" (2013) under Y2K R&B. Now each stands where its year puts it.
+    New jack swing and alternative R&B also need somebody who says so, of the recording or of its singer: MusicBrainz' listeners, one for every
+    four who call him anything else, or Discogs (`discogs`: artist, styles). A slow song before 1992 is quiet storm. For R&B of the 2010s and
+    since that nobody calls alternative the tree has no branch: it is filed as R&B."""
+    tag = {r[1]: r[0] for r in (l.split('\t', 2) for l in open(dump + 'tag', encoding='utf-8'))}
+    number = {tag[t]: g for g, t in RNB.items() if t}
+    said = collections.defaultdict(set)
+    for name in ('artist', 'recording'):
+        has, most = collections.defaultdict(dict), collections.Counter()
+        for l in open(dump + name + '_tag', encoding='utf-8'):
+            r = l.split('\t', 3)
+            if int(r[2]) > 0:
+                if r[1] in number:
+                    has[r[0]][number[r[1]]] = int(r[2])
+                most[r[0]] = max(most[r[0]], int(r[2]))
+        for l in open(dump + name, encoding='utf-8'):
+            r = l.split('\t', 2)
+            for g, w in has.get(r[0], {}).items():
+                if 4 * w >= most[r[0]]:
+                    said[r[1]].add(g)
+    for l in open(discogs, encoding='utf-8'):
+        a, s = l.rstrip('\n').split('\t')
+        n = {k: int(v) for k, v in (x.rsplit(':', 1) for x in s.split('|'))}
+        if n.get('New Jack Swing', 0) >= 0.1 * sum(n.values()):
+            said[a].add('crnb')
+    n = 0
+    for i, m in media.items():
+        G = m.get('g') or []
+        y = (songs[i].get('released') or {}).get('year') if i in songs else 0
+        if not y or not RNB.keys() & set(G) or any((i, g) in shown for g in RNB):
+            continue
+        e = m.get('energy')
+        his = said[m.get('mb')].union(*(said[arts.get(c['artist'], {}).get('mb')] for c in songs[i]['credits'][:3]))
+        fits = {
+            'crnb': 'crnb' in his and 1986 <= y <= 1997 and (e or 5) >= 4.6,
+            'hiphopsoul': 1990 <= y <= 2003,
+            'y2krnb': 1997 <= y <= 2010,
+            'altrnb': 'altrnb' in his and y >= 2009,
+        }
+        rest = [g for g in G if g not in RNB]
+        new = [g for g in G if fits.get(g, True)]
+        if not RNB.keys() & set(new):
+            slow = (e or 5) < 5.2 or e < 6.4 and {'contempjazz', 'smoothjazz', 'sophistipop', 'softrock'} & set(rest)
+            to = (
+                'quietstorm'
+                if 1974 <= y < 1992 and slow
+                else 'boogie'
+                if 1979 <= y < 1989 and not rest and (e or 0) >= 6.4 and m.get('b') in ('rnb', 'dance')
+                else ''
+                if y < 1990
+                else 'hiphopsoul'
+                if 1990 <= y < 1998
+                else 'y2krnb'
+                if 1998 <= y <= 2010
+                else ''
+            )
+            if to and to not in new:
+                new.insert(min(next(k for k, g in enumerate(G) if g in RNB), len(new)), to)
+        if new != G:
+            n += 1
+            m['g'] = new
+            if not new:
+                del m['g']
+                if m.get('b') in (None, 'pop', 'hiphop'):
+                    m['b'] = 'rnb'
+    return n
+
+
+def out_of_place(songs, media, arts, shown=()):
+    """Names that shops and listeners use more widely than the tree does. "Classic rock" stood for British beat, and with it "Oye Como Va" and
+    Lou Reed: beat is the music of the sixties, and in North America it has other names. "Afropop" is South African here, and Mory Kanté is
+    from Guinea. Boogie is the dance music after disco here, and not the boogie of rock bands."""
+    n = 0
+    for i, m in media.items():
+        G = m.get('g') or []
+        if i not in songs or not {'britbeat', 'safropop', 'boogie'} & set(G):
+            continue
+        y = (songs[i].get('released') or {}).get('year') or 0
+        cc = arts.get(songs[i]['credits'][0]['artist'], {}).get('country')
+        new = list(G)
+        if (
+            'britbeat' in G
+            and (i, 'britbeat') not in shown
+            and (cc in ('US', 'CA', None) or y and not 1958 <= y <= 1969)
+        ):
+            new.remove('britbeat')
+            if not new:
+                e, b = m.get('energy') or 5, m.get('b')
+                new = [
+                    'soul'
+                    if b == 'rnb' and 1959 <= y <= 1978
+                    else 'rocknroll'
+                    if 0 < y < 1965
+                    else 'softrock'
+                    if y >= 1966 and e < 5
+                    else 'poprock'
+                ]
+        if (
+            'boogie' in G
+            and (i, 'boogie') not in shown
+            and m.get('b') not in ('rnb', 'dance', 'electronic', 'hiphop', None)
+        ):
+            if not {'disco', 'funk', 'soul', 'electro', 'nudisco'} & set(G):
+                new.remove('boogie')
+        if (
+            'safropop' in G
+            and (i, 'safropop') not in shown
+            and cc not in ('ZA', 'ZW', 'BW', 'LS', 'SZ', 'NA', 'MZ', 'ZM', 'MW')
+        ):
+            new = [
+                'mandepop' if g == 'safropop' else g
+                for g in new
+                if g != 'safropop' or cc in ('GN', 'ML', 'SN', 'BF', 'GM', 'CI')
+            ]
+        if new != G:
+            n += 1
+            m['g'] = list(dict.fromkeys(new))
+            if not new:
+                del m['g']
+    return n
+
+
+GAME = re.compile(
+    r'video ?game|\bvgm\b|\bgam(?:e|ing)\b|chip ?(?:tune|music|style)|\bbit ?(?:pop|core|punk)|8.?bit|final fantasy|nintendo',
+    re.I,
+)
+FILM = re.compile(r'\bfilm|\bscores?\b|cinematic|stage & screen|movie|\btv\b', re.I)
+
+
+def games_and_films(songs, media, arts, dump, shown=()):
+    """Game music is what is written for games, and what sounds like their old machines. A composer whom MusicBrainz' listeners know for films
+    goes to film scores ("Married Life", "The Avengers"), and a pop song that was once heard in a game is no game music."""
+    mine = collections.defaultdict(list)
+    for i, m in media.items():
+        if 'vgm' in m.get('g', ()) and i in songs and (i, 'vgm') not in shown:
+            mine[songs[i]['credits'][0]['artist']].append(i)
+    number = {arts[a]['mb']: a for a in mine if arts.get(a, {}).get('mb')}
+    who = {}
+    for l in open(dump + 'artist', encoding='utf-8'):
+        r = l.split('\t', 2)
+        if r[1] in number:
+            who[r[0]] = number[r[1]]
+    tag = {r[0]: r[1] for r in (l.split('\t', 2) for l in open(dump + 'tag', encoding='utf-8'))}
+    T = collections.defaultdict(dict)
+    for l in open(dump + 'artist_tag', encoding='utf-8'):
+        r = l.split('\t', 3)
+        if r[0] in who and int(r[2]) > 0:
+            T[who[r[0]]][tag[r[1]]] = int(r[2])
+    n = 0
+    for a, L in mine.items():
+        most = max(T[a].values(), default=0)
+        game = [w for t, w in T[a].items() if GAME.search(t)]
+        film = max((w for t, w in T[a].items() if FILM.search(t) and not GAME.search(t)), default=0)
+        g = max(game, default=0)
+        for i in L:
+            m = media[i]
+            rest = [x for x in m['g'] if x != 'vgm']
+            if m.get('b') == 'soundtrack' and film and film >= g and arts[a].get('country') != 'JP':
+                new = rest if 'filmscore' in rest else [*rest, 'filmscore']
+            elif g and 5 * g >= most:
+                new = m['g'] if g == most or not rest or m.get('b') == 'soundtrack' else [*rest, 'vgm']
+            elif m.get('b') == 'soundtrack' and not rest:
+                new = m['g']  # nobody says anything of its composer: whoever called the song game music knew it
+            else:
+                new = rest
+            if new != m['g']:
+                n += 1
+                m['g'] = new
+                if not new:
+                    del m['g']
     return n
 
 

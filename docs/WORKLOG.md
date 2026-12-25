@@ -40,11 +40,19 @@ He had made playlists with Claude through the connector the evening before and w
 - It said "starred tracks" and "the one-third limit" to a listener. What it was told stays with it now, and "nothing older than 2010" is 2010 to today and no longer the year 2010.
 - The release was rehearsed on a database made for it: 012 to 017 apply one after the other on the state the live one is in, and no row changes.
 
+**Built, 14:20 to 17:30: the agent's ear for the world, and YouTube asked itself**
+- Lists for a theme were read line by line on the test site. The dance floor had loud rock on it (D157), and four songs in five were British or American hits (D160). An aunt from Manila who loves the Carpenters got none of their songs, because the library writes them without a The (D161).
+- R&B out of hip hop, originals with their own genres, one recording once (D158).
+- The owner made a key for YouTube at 15:02, and three minutes later the job ran: 431,000 videos asked about in five minutes (D159). One in nine was no good. 355,000 songs have one that was seen to play.
+- A review sent back to the site's agent brought nothing it had asked for. Wishes are read by rule and looked for first now (D162).
+- Four styles that had become shelves for something else: new jack swing, Y2K R&B, British beat, game music (D163). Energies for 8,000 more songs from the second reading of AcousticBrainz.
+- YouTube's own pages for artists' records cannot be read through its interface, only searched, a hundred times a day. The job was written anew for that: searches for whoever lacks most, and the uploads of the 59,000 other channels our videos come from. It goes on after midnight in California.
+
 **Untested**
 - The sign-in from a real chat, and a run started at Claude: both need the owner's account.
 - The chat's player inside Claude itself; it was tried in a stand-in for a chat, on a phone and a desktop.
 - `music://` links into the Mac's Music app, YouTube's address for a whole list, and the first tap on a video on an iPhone.
-- The site's own agent with its model: the allowance is still locked (D129), so its lists are made by rule until about noon.
+- The new way of a review with the model on more than one list: the day's allowance of the test site was used up (D129).
 
 ## 2026-12-23 (the second version)
 

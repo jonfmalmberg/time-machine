@@ -5,7 +5,21 @@
 import { DurableObject } from 'cloudflare:workers';
 import { DATA } from './generated.js';
 import { RemoteShelf } from './shelf.js';
-import { plan, chapter, polish, compose, flow, revise, reviseByRule, short, title, line, bump } from './agent.js';
+import {
+  plan,
+  chapter,
+  polish,
+  compose,
+  flow,
+  revise,
+  reviseByRule,
+  wishes,
+  short,
+  title,
+  line,
+  bump,
+  called,
+} from './agent.js';
 import { newKey } from './ids.js';
 import { dances, note } from '../shared/cook.js';
 import { carried, fit } from '../shared/flow.js';
@@ -638,6 +652,88 @@ export class Room extends DurableObject {
     }
     return out;
   }
+  /* What a part of a list that follows no life may take in the place of a song that went: songs about its subject, or of its styles and its
+     energy, as when the list was made. Null for a life. */
+  async partOf(c, o, st) {
+    const K = this.shelf.kitchen,
+      sec = o.sections?.[+/^c(\d+)$/.exec(c.id)?.[1] - 1];
+    if (o.legs?.length || !(o.subject || sec)) return null;
+    const L = o.subject
+      ? (await K.subjectPool(o, [], await this.shelf.titled(o.words))).pool
+      : await K.sectionPool(st ? { ...sec, ...st } : sec, o, []);
+    return L.map(x => ({ ...x, why: this.kind(x.s) }));
+  }
+  /* Songs of the kind a message asks for, and nothing else: made in the country it names, in the years and the styles it names. They go where
+     such songs were heard, or into the part it speaks of, or where most was rejected. */
+  async wished(w, o, { used, artists, gone, text, rule }) {
+    const K = this.shelf.kitchen,
+      C = this.doc.chapters,
+      st = K.styled(w.genres),
+      D = C.filter(c => c.from),
+      years = w.from ? [w.from, w.to] : D.length ? [D[0].from, Math.max(...D.map(c => c.to))] : o.years,
+      shared = c => (c.from ? Math.min(c.to, w.to || c.to) - Math.max(c.from, w.from || c.from) + 1 : 0),
+      lost = c => gone.filter(s => s.ch === c.id).length,
+      spot = /\b(?:first|opening|beginning|start)\b/i.test(text)
+        ? C[0]
+        : /\b(?:last|closing|end|finish)\b/i.test(text)
+          ? C[C.length - 1]
+          : null,
+      c = D.length
+        ? [...D].sort((a, b) => (b.place === w.place) - (a.place === w.place) || shared(b) - shared(a))[0]
+        : spot || [...C].sort((a, b) => lost(b) - lost(a))[0];
+    if (!c) return [];
+    const S = st && [...new Set(Object.values(st.styles).flat())],
+      lived = new Set((o.legs || []).map(l => l.place));
+    let pool = [];
+    if (o.subject)
+      /* more jazz in a list for Christmas is Christmas jazz */
+      pool = (await this.partOf(c, o)).filter(
+        x =>
+          (!w.place || x.s.cc === w.place) &&
+          (!S || x.s.tags.some(t => S.includes(t))) &&
+          (!w.from || (x.s.year >= w.from && x.s.year <= w.to)),
+      );
+    else if (S) {
+      const have = new Set();
+      for (const x of S.slice(0, 14))
+        for (const p of await K.genrePool(x, { ...o, ...st, years }))
+          if (!have.has(p.s.id) && (!w.place || p.s.cc === w.place)) {
+            have.add(p.s.id);
+            pool.push(lived.has(p.s.cc) ? { ...p, v: p.v + 30 } : p); // tango for somebody from Buenos Aires is from there first
+          }
+    }
+    if (!o.subject && (w.place || !S)) {
+      const from = w.from || c.from || 1900,
+        to = w.to || c.to || NOW,
+        leg = { place: w.place || c.place, from, to };
+      for (const wide of [0, 6])
+        if (leg.place && pool.length < w.n * 3) {
+          const have = new Set(pool.map(x => x.s.id)),
+            L = await K.pool(
+              { ...leg, from: Math.max(1900, from - wide), to: Math.min(NOW, to + wide) },
+              { ...o, mix: w.place ? 'home' : o.mix },
+            );
+          pool.push(...L.filter(x => !have.has(x.s.id) && (!w.place || x.s.cc === w.place)));
+        }
+    }
+    if (c.energy)
+      pool = pool.map(x => ({ ...x, v: x.v + fit(x.s.feel, { energy: c.energy, pace: o.pace, plays: o.plays }) }));
+    pool.sort((a, b) => b.v - a.v);
+    const got = rule
+      ? K.pick(pool, w.n, { used, artists, cap: 2 })
+      : await chapter(this.ai, K, o, c, pool, {
+          used,
+          artists,
+          n: w.n,
+          extra: `They ask for this, in their words: "${w.said}". Take only songs that are that. Their whole message: ${text}`,
+        });
+    return got.map(x => {
+      const y = x.y || x.s.year,
+        far = z => Math.max(z.from - y, y - z.to, 0),
+        home = c.from && y ? D.reduce((a, z) => (far(z) < far(a) ? z : a), c) : c; // the chapter of its years, or the one nearest to them
+      return { ...x, ch: home.id };
+    });
+  }
   /* How songs fare is worth more than any chart: each verdict is counted once, by song and place, without a name or a comment. */
   async learn() {
     const d = this.doc;
@@ -801,13 +897,28 @@ export class Room extends DurableObject {
         artists.set(by(x.s), (artists.get(by(x.s)) || 0) + 1);
         add.push({ ...x, ch: home(x, c) });
       };
-    const less = new Set(r.less || []);
+    const less = new Set(r.less || []),
+      want = wishes(K, job.text),
+      /* What they ask for by name or by kind comes first. After it as many as went, and a few more where they ask for more of something else;
+         where nothing went, what the model proposes, unless it is what was asked for and is in already. */
+      open = (p, st) =>
+        /\b\d{1,3} (?:more|songs?|tracks?|minutes|hours)\b|\bto \d{1,3}\b|\blonger\b|\bmore songs\b/i.test(job.text)
+          ? 40
+          : gone.length
+            ? gone.length + (!want.length && /\b(?:more|add|include)\b/i.test(job.text) ? 4 : 0) - add.length
+            : want.some(w => (w.place ? w.place === p?.iso : st && w.genres.some(g => K.findStyle(g)?.id in st.styles)))
+              ? 0
+              : 6;
     o.avoid = avoid;
     K.refuse(o, job.text, r.dislikes || {});
+    for (const w of want) add.push(...(await this.wished(w, o, { used, artists, gone, text: job.text, rule: r.rule })));
     for (const f of (r.find || []).slice(0, 8)) {
-      const c = this.placed(d.chapters.find(c => c.id === f.chapter) || d.chapters[0] || {});
+      const c0 = d.chapters.find(c => c.id === f.chapter) || d.chapters[0] || {},
+        c = this.placed(c0);
       if (!c.id) continue;
       let n = Math.max(0, Math.min(20, +f.n || 0));
+      const p = f.place && (K.findPlace(f.place) || K.nation(f.place)),
+        st = K.styled(f.genres);
       /* what the listener names goes in; what the model thinks of, as many as are needed */
       const named = s => mine.includes(' ' + fold(s.title) + ' '),
         inc = await this.asked([...(f.songs || [])], [c], c.id, job.text);
@@ -836,19 +947,25 @@ export class Room extends DurableObject {
           n--;
         }
       }
+      n = Math.min(n, open(p, st));
       if (n <= 0) continue;
-      const p = f.place && K.findPlace(f.place),
-        leg = {
-          ...c,
-          place: p?.iso || c.place,
-          from: Math.max(1900, +f.from || c.from),
-          to: Math.min(NOW, +f.to || c.to),
-        },
-        st = K.styled(f.genres);
+      const leg = {
+        ...c,
+        place: p?.iso || c.place,
+        from: Math.max(1900, +f.from || c.from || o.years?.[0] || 1900),
+        to: Math.min(NOW, +f.to || c.to || o.years?.[1] || NOW),
+      };
       if (leg.to < leg.from) leg.to = leg.from;
       const oo = { ...o, avoid, ...(st || (o.legs?.length ? {} : { genres: [], styles: {}, named: {} })) };
-      let pool = leg.place ? await K.widePool(leg, oo, n) : [];
-      if (st) {
+      const part = await this.partOf(c0, { ...o, avoid }, st);
+      let pool = part || (leg.place ? await K.widePool(leg, oo, n) : []);
+      if (part) {
+        const y = s => !s.year || ((!+f.from || s.year >= +f.from - 1) && (!+f.to || s.year <= +f.to + 1));
+        for (const test of [x => y(x.s), x => !p || x.s.cc === p.iso]) {
+          const some = pool.filter(test);
+          if (some.length >= n) pool = some;
+        }
+      } else if (st) {
         const have = new Set(pool.map(x => x.s.id));
         for (const x of [...new Set(Object.values(st.styles).flat())].filter(x => x[0] !== '~').slice(0, 14))
           for (const p of await K.genrePool(x, { ...oo, years: [leg.from - 3, leg.to + 3] }))
@@ -859,7 +976,7 @@ export class Room extends DurableObject {
         pool.sort((a, b) => b.v - a.v);
       }
       if (!pool.length && c.genre) pool = await K.genrePool(c.genre, oo);
-      if (c.energy || c.dance || o.pace || o.plays)
+      if (!part && (c.energy || c.dance || o.pace || o.plays))
         pool = pool
           .map(x => ({
             ...x,
@@ -872,7 +989,10 @@ export class Room extends DurableObject {
       if (less.size)
         pool = pool.map(x => (x.s.genres.some(q => less.has(q)) ? { ...x, v: x.v - 30 } : x)).sort((a, b) => b.v - a.v);
       const got = r.rule
-        ? K.pick(pool, n, { used, artists, cap: 2 }).map(x => ({ ...x, ch: c.id }))
+        ? (part
+            ? K.offer(pool, n, { used, artists, cap: 2, energy: o.subject && c.energy })
+            : K.pick(pool, n, { used, artists, cap: 2 })
+          ).map(x => ({ ...x, ch: c.id }))
         : await chapter(this.ai, K, oo, { ...c, title: c.title }, pool, {
             used,
             artists,
@@ -880,6 +1000,21 @@ export class Room extends DurableObject {
             extra: `These replace songs the listener rejected. Their message: ${job.text || '(none)'}`,
           });
       add.push(...got.map(x => ({ ...x, ch: home(x, c) })));
+    }
+    /* whoever was called by name and is not in yet: two of their songs, or the song of that name */
+    for (const name of called(K, job.text)) {
+      const f = fold(name).replace(/^the /, '');
+      if (add.some(x => fold(x.s.artist + ' ' + x.s.title).includes(f))) continue;
+      const L = await this.loved({ ...o, artists: [name] }, d.chapters, { used, each: 2 }),
+        by = L.length ? L : await this.asked([name], d.chapters, '', job.text);
+      for (const x of by) {
+        const c = d.chapters.some(c => c.from)
+          ? d.chapters.find(c => c.id === x.ch)
+          : d.chapters.reduce((a, c) =>
+              fit(x.s.feel, { energy: c.energy }) > fit(x.s.feel, { energy: a.energy }) ? c : a,
+            );
+        take({ ...x, why: x.s.year ? `Asked for · ${x.s.year}` : 'Asked for' }, c || d.chapters[0]);
+      }
     }
     d.rev++;
     for (const id of Object.keys(d.marks)) if (lose.has(id)) delete d.marks[id];
@@ -917,11 +1052,12 @@ export class Room extends DurableObject {
     d.state = 'ready';
     this.spent();
     const n = add.length,
+      first = [...add].sort((a, b) => /^Asked for/.test(b.why) - /^Asked for/.test(a.why)), // what was called by name is named first
       no = [...(o.dislikes?.names || []), o.dislikes?.after ? `new pop after ${o.dislikes.after}` : ''].filter(Boolean),
       list = L => (L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1]),
       did =
         n || gone.length
-          ? `${gone.length ? `${gone.length} out` : 'Nothing out'}. ${n ? `In: ${list(add.slice(0, 5).map(x => `“${x.s.title}” by ${x.s.artist.split(',')[0]}`))}${n > 5 ? `, and ${n - 5} more` : ''}.` : 'I found nothing to put in their place.'}`
+          ? `${gone.length ? `${gone.length} out` : 'Nothing out'}. ${n ? `In: ${list(first.slice(0, 5).map(x => `“${x.s.title}” by ${x.s.artist.split(',')[0]}`))}${n > 5 ? `, and ${n - 5} more` : ''}.` : 'I found nothing to put in their place.'}`
           : 'I found nothing better for that. Name an artist, a genre or a year and I will look there.',
       words = r.say ? `${S(r.say, 260)} ${did}` : `${did}${no.length ? ` I am leaving out ${list(no)}.` : ''}`;
     d.log.push({

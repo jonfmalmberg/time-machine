@@ -1,6 +1,35 @@
 {
  "rounds": [
   {
+   "id": "2026-12-24g",
+   "date": "2026-12-24",
+   "title": "Videos that play, and a review that gets what it asks for",
+   "note": "",
+   "items": [
+    {
+     "id": "videos",
+     "asked": "I can help with the YouTube key now.",
+     "did": "With your key, YouTube was asked about all 375,000 videos in the library. One in nine was no good: most of those play in hardly any country, others are gone or are another song. High Hopes by Pink Floyd, for one, played Keep Talking. 20,500 songs have a better video now, and 8,800 more that did not play in Canada or the United States have one that does. 20,000 have none for the moment. After midnight the job starts looking for songs without one, those that a page shows first.",
+     "test": "Play a few songs you know, set to YouTube.",
+     "href": "/place/CA/1994"
+    },
+    {
+     "id": "wishes",
+     "asked": "The listener judges the playlist and sends it back.",
+     "did": "I sent a list for an aunt from Manila back with \"More Filipino love songs from the seventies please\". The agent said it had understood, and put in seven American songs. What a review asks for more of (a country, a style, years) is now looked for first, by rule, and the model only chooses among what was found. \"Nothing from the eighties\" is kept too, and \"Where is ABBA?\" brings two songs by ABBA.",
+     "test": "Open one of your playlists, write under it what you want more of, and send it back.",
+     "href": "/playlists"
+    },
+    {
+     "id": "styles",
+     "asked": "",
+     "did": "8,000 songs stood under a style that was too narrow or too late for them: Hello by Lionel Richie under new jack swing, All of Me by John Legend under Y2K R&B, Oye Como Va under British beat, film scores under video game music. They are where they belong.",
+     "test": "",
+     "href": "/genre/crnb"
+    }
+   ]
+  },
+  {
    "id": "2026-12-24f",
    "date": "2026-12-24",
    "title": "What people dance to, and genres put right",

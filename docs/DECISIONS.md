@@ -885,8 +885,11 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **And:** one track at Apple or Deezer, or one recording at MusicBrainz, that stood under two singers in the same year is one song by both (128, such as Seven Spanish Angels).
 
 ### D159. YouTube is asked officially, by a job on GitHub
-- **Why:** the videos come from what people played and linked to. About one in twenty is gone, may not be shown elsewhere or is another song, and 240,000 songs have none. Only YouTube knows, and its official interface answers 10,000 questions a day for free.
-- **Choice:** the key belongs to the owner and is a secret of the repository on GitHub. Only the job `.github/workflows/videos.yml` can use it; the lead never sees it. The job runs `45_videos.py ask` and leaves the answers under the tag `videos-said`, from where they are read here.
+- **Why:** the videos come from what people played and linked to. Some are gone, may not be shown elsewhere or are another song, and 240,000 songs have none. Only YouTube knows, and its official interface answers 10,000 questions a day for free.
+- **Choice:** the key belongs to the owner and is a secret of the repository on GitHub. Only the job `.github/workflows/videos.yml` can use it; the lead never sees it. The job runs `45_videos.py ask` and leaves the answers under the tag `videos-said`, a file for each day, from where they are read here.
+- **What the first day said (24 December):** of 375,000 videos, one in nine was no good: 30,000 play in hardly any country, 8,400 are gone, 1,100 play only on YouTube itself or for adults, and 1,000 are another song, a cover or a whole album. 20,500 songs got their second choice, 20,000 lost their video. For 8,800 more, whose video did not play in Canada or the United States, one that does comes first now.
+- **Which video stands first:** one that plays in Canada, the United States and most other places, then the recording that the song is, before a concert or a lyric video. The second is one for the countries where the first does not play.
+- **Where missing ones are looked for:** YouTube's own page for an artist's records can only be searched, a hundred times a day, fifty songs each time. The uploads of record companies, archives and artists can be read, fifty titles a question. The job reads where the page before brought most.
 - **Every month:** YouTube lets nobody keep its answers for more than 30 days without asking again. Once the job's file is on `main`, it runs once a day and asks again about whatever is older than 25 days.
 
 ### D160. A list draws on the whole world where the request leaves it open
@@ -897,3 +900,13 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 ### D161. A name is found with its "The" or without it
 - **Found:** a listener asked for the Carpenters. The library writes Carpenters, so the search found nobody, and the agent still said that it had put them in.
 - **Choice:** "the" counts for the order of what is found and is never required, in the page's search, for the site's agent and for others that connect. And the agent says by name whom the library does not have.
+
+### D162. What a review asks for is looked for by rule, before anything the model thinks of
+- **Found:** a list for an aunt from Manila was sent back with "More Filipino love songs from the seventies please". The agent answered that it had understood, and put in seven songs, none of them Filipino. Without the model it was worse: "nothing from the eighties" brought songs from the eighties.
+- **Choice:** `wishes` in `src/worker/agent.js` reads a country, a style or years out of "more …", "add …" and the like, and `wished` in `src/worker/room.js` looks for exactly that. The model only chooses among what is found. `called` does the same for names ("Where is ABBA?", "add Bella Ciao"), for whatever the model has not put in itself. The others make up the number of those that were rejected.
+- **What is not wanted:** decades count now as styles did, in a request and in a review, with the model and without it. Countries named by their people ("French songs"), decades in words and either half of a style's double name ("soft rock", "Motown") are read by rule too.
+- **In the place of a rejected song** comes one like those the part was made of: about the subject, or of its styles and its energy. Before, a Christmas list was filled up with any well known American song.
+
+### D163. A style's name in the tree is often narrower than what people mean by it
+- **Found:** listeners say "contemporary R&B" for forty years of music, and the tree's branches for it are new jack swing, 90s R&B, Y2K R&B and alternative R&B. "Hello" by Lionel Richie (1984) stood under new jack swing, "All of Me" (2013) under Y2K R&B. In the same way "classic rock" had become British beat ("Oye Como Va", Lou Reed), and what Michael Giacchino wrote for films was game music.
+- **Choice:** the year decides about R&B, and for new jack swing and alternative R&B somebody must have said it, of the recording or of the singer (5,500 songs). R&B of today that nobody calls alternative has no branch and is filed as R&B. British beat is music of the sixties from outside North America (1,600 songs). Game music is what listeners at MusicBrainz know its composer for (750 songs). All three are in `styles.py` and run with step 34.
