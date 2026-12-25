@@ -93,6 +93,10 @@ export class Desk extends DurableObject {
     await this.shelf.core();
     return this.shelf.byArtist(name, o);
   }
+  async near(ref, n) {
+    await this.shelf.core();
+    return this.shelf.near(ref, n);
+  }
   /* Well known songs that have one of these words in the title, for a list about a subject. */
   /* The first round by ear (shared/ear.js): the stages of a life, each with songs to say yes or no to; or, for one `stage`, more songs around the
      ones that were theirs. `yes` and `no` are [[song, year]], `seen` the songs that were shown. */

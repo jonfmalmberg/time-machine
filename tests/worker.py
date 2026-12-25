@@ -626,6 +626,18 @@ ok(
 )
 t, _ = tool('search_library', query='zzz qqq xxx')
 ok('nothing found is said only when that is so', 'Nothing found' in t, t)
+t, _ = tool(
+    'search_library',
+    queries=['Schubert Trout Quintet fourth movement', 'ABBA - The dancing queens of summer', 'zzz qqq xxx'],
+)
+ok(
+    'a name nobody has gets the nearest ones there are',
+    t.count('The nearest:') == 2
+    and 'Franz Schubert' in t
+    and '– ABBA' in t
+    and t.endswith('# zzz qqq xxx\nnot in the library'),
+    t,
+)
 t, _ = tool('about', genre='fado')
 ok('about fado', 'Portugal' in t or 'Lisbon' in t, t)
 t, _ = tool('about', place='Kenya')

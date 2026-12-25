@@ -684,15 +684,25 @@ export class Tools {
         R = await Promise.all(
           Q.map(q => (q ? this.search({ ...a, query: q, limit: Math.min(15, +a.limit || 4) }) : [])),
         );
-      return text(Q.map((q, i) => `# ${q}\n${R[i].join('\n') || 'not in the library'}`).join('\n\n'));
+      const near = await Promise.all(Q.map((q, i) => (q && !R[i].length ? this.near(q) : [])));
+      return text(
+        Q.map(
+          (q, i) =>
+            `# ${q}\n${R[i].join('\n') || 'not in the library' + (near[i].length ? '. The nearest:\n' + near[i].join('\n') : '')}`,
+        ).join('\n\n'),
+      );
     }
     if (!String(a.query || '').trim()) return fail('Say what to look for, in query or queries.');
     const O = await this.search(a);
     return text(
       O.length
         ? O.join('\n')
-        : `Nothing found for "${a.query}". You can still use a song by writing "Artist - Title" in start_playlist or edit_playlist: it is checked in Apple Music's catalogue.`,
+        : `Nothing found for "${a.query}".${(N => (N.length ? ' The nearest:\n' + N.join('\n') + '\n' : ''))(await this.near(a.query))} You can still use a song by writing "Artist - Title" in start_playlist or edit_playlist: it is checked in Apple Music's catalogue.`,
     );
+  }
+  /* What comes closest to a name nobody has. */
+  async near(q) {
+    return (await this.shelf.near(q).catch(() => [])).map(r => row(r.song));
   }
   async search(a) {
     const K = this.shelf.kitchen,

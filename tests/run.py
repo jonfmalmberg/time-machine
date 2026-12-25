@@ -64,6 +64,9 @@ ALL = ('data', 'layout', 'build', 'unit', 'canon', 'worker', 'room', 'app', 'db'
 
 def main():
     args = sys.argv[1:]
+    if set(args) - {*ALL, 'quick'}:
+        print(__doc__)
+        return 2
     want = [x for x in ALL if x in args] or [x for x in ALL if 'quick' not in args or x not in ('app', 'db')]
     if {'unit', 'canon', 'worker', 'room', 'app'} & set(want) and 'build' not in want:
         want.append('build')

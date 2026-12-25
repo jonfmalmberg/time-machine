@@ -262,6 +262,8 @@ await test('what a request does not want is not what it asks for', () => {
   assert.deepEqual(K.read('romantic songs for a date').genres, []);
   assert.deepEqual(K.read('soft rock and Motown for a long drive').genres, ['soft rock', 'motown']);
   assert.deepEqual(K.read('a string quartet').genres, []);
+  assert.equal(K.read('Old hymns for my mom. She does not like modern pop.').years, undefined);
+  assert.deepEqual(K.read('Modern jazz for a dinner, no old swing').years, [NOW - 10, NOW]);
   assert.deepEqual(K.read('More from Latin America'), {
     ...K.read('More from Latin America'),
     legs: [],
@@ -823,6 +825,16 @@ await test('a list about a subject holds to it, and goes back in years when ther
 await test('songs in a language and songs about something are found without a model', async () => {
   assert.deepEqual(tongueOf('songs in French'), ['fr', 'french']);
   assert.deepEqual(tongueOf('Swedish-language pop'), ['sv', 'swedish']);
+  assert.deepEqual(tongueOf('Some songs in French for a dinner'), ['fr', 'french']);
+  for (const [t, part] of [
+    ['Songs about the sea for a ferry ride. Quiet ones, some in Norwegian.', 0.3],
+    ['Quiet songs for the evening with a few songs in Welsh', 0.2],
+    ['Soul for a road trip, half of it in Spanish', 0.5],
+    ['Party music, mostly in Spanish', 0.75],
+    ['Pop in Spanish and English for a kitchen', 0.5],
+    ['Love songs in English and in Arabic', 0.5],
+  ])
+    assert.equal(tongueOf(t)?.[2], part, t);
   for (const t of ['a dinner in Italian restaurants', 'nothing in German please', 'my mother speaks Swedish'])
     assert.equal(tongueOf(t), null, t);
   const ask = async text => {
@@ -1466,6 +1478,58 @@ await test('a message to a phone is sealed as the standard asks, signed by the s
     'https://xfcm.googleapis.com/x',
   ])
     assert.ok(!KNOWN.test(x), x);
+});
+
+await test('hymns for Christmas morning are for Christmas, and hymns', async () => {
+  const t = 'Worship songs and old hymns for Christmas morning with my mom. She does not like modern pop.',
+    o = K.plan({ kind: 'theme', length: 24, taste: 'known', ...K.read(t), text: t }),
+    { pool } = await K.subjectPool(o, [], []),
+    L = K.offer(pool, 24, { used: new Set(), artists: new Map(), cap: 2, own: pool.own }),
+    sacred = L.filter(x =>
+      ['hymns', 'gospel', 'contemporarychrist', 'southerngospel', 'spirituals'].some(g => x.s.tags.includes(g)),
+    );
+  assert.equal(o.subject, 'Christmas');
+  assert.ok(L.every(x => x.s.tags.includes('~holiday')) && sacred.length > 15, `${sacred.length} of ${L.length}`);
+  assert.ok(L.filter(x => x.s.year > 2000).length < 8, L.map(x => x.s.title + ' ' + x.s.year).join('; '));
+});
+await test('some in a language means a part of them', async () => {
+  for (const [t, l, lo, hi] of [
+    ['Songs about the sea for a ferry ride with my father. Quiet ones, some in Norwegian.', 'NO', 5, 9],
+    ['Soul and funk for a dinner, half of them in Spanish', '', 8, 14],
+  ]) {
+    const o = K.plan({ kind: 'theme', length: 20, taste: 'known', ...K.read(t), legs: [], text: t }),
+      pool = o.subject ? (await K.subjectPool(o, [], [])).pool : await K.sectionPool(o.sections[0], o, []),
+      L = K.offer(pool, 20, { used: new Set(), artists: new Map(), cap: 2, own: pool.own, quota: pool.quota }),
+      n = L.filter(x => pool.quota.is(x.s)).length;
+    assert.ok(n >= lo && n <= hi, `${t}: ${n} of ${L.length}`);
+    if (l) assert.ok(L.some(x => x.s.cc === l));
+  }
+});
+await test('a quiet list has nothing loud in it', async () => {
+  const plan = t => K.plan({ kind: 'theme', length: 24, taste: 'known', ...K.read(t), legs: [], text: t });
+  const make = async t => {
+    const o = plan(t),
+      pool = o.subject ? (await K.subjectPool(o, [], [])).pool : await K.sectionPool(o.sections[0], o, []);
+    return { o, L: K.offer(pool, 24, { used: new Set(), artists: new Map(), cap: 2, own: pool.own }).map(x => x.s) };
+  };
+  const { o, L } = await make('Songs about the sea, quiet ones, for my father'),
+    e = L.filter(s => s.feel && s.feel % 1000).map(s => Math.floor((s.feel % 1e5) / 1000) / 10);
+  assert.ok(o.hush && L.length === 24 && e.length > 8 && Math.max(...e) < 5, L.length + ': ' + e.join(' '));
+  assert.ok(plan('Something to fall asleep to').hush <= 3);
+  for (const t of ['Start quiet and end with a party', 'Soft rock of the seventies', 'A calm dinner, then dancing'])
+    assert.equal(plan(t).hush, undefined, t);
+});
+await test('a list about one kind of music stays with it', async () => {
+  for (const [t, g] of [
+    ['A summer evening with forró, for people who have never heard it', 'baiao'],
+    ['Fado for a quiet night', 'fado'],
+  ]) {
+    const o = K.plan({ kind: 'theme', length: 24, taste: 'known', ...K.read(t), text: t }),
+      P = await K.sectionPool(o.sections[0], o, []),
+      L = K.offer(P, 24, { used: new Set(), artists: new Map(), cap: 2, energy: o.sections[0].energy, own: P.own });
+    const first = L.filter(x => x.s.genres[0] === g).length;
+    assert.ok(L.length === 24 && first >= 22, `${t}: ${first} of ${L.length}`);
+  }
 });
 
 await test('a playlist by two: what they share, their years side by side, and what goes with both', async () => {

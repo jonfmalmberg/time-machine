@@ -174,6 +174,26 @@ export class Shelf {
     if (!L.length) L = await this.loose(q, o.limit || 20);
     return (await this.songs(L.map(x => x.id))).filter(Boolean);
   }
+  /* What comes closest to a name that was not found, for whoever asked to choose from: songs by that artist or composer that share words with
+     the title, "Concerto Grosso Op. 6 No. 8 (Pastorale)", and without such an artist the songs that have most of its words. */
+  async near(ref, n = 3) {
+    const [by, ...more] = String(ref || '').split(/\s+[-–—]\s+/),
+      W = [...new Set(fold(more.join(' ') || by).split(' '))].filter(w => w.length > 2 && !LITTLE.test(w)),
+      shared = (l, who) =>
+        W.filter(w => l.forms.some(f => (' ' + f).includes(' ' + w)) || (who && (' ' + l.a).includes(' ' + w))).length,
+      best = (L, least, who) =>
+        L.map(l => ({ l, k: shared(l, who) }))
+          .filter(x => x.k >= least)
+          .sort((a, b) => b.k - a.k || b.l.pop - a.l.pop);
+    if (!W.length) return [];
+    let L = more.length ? best(await this.byArtist(by), Math.max(1, W.length * 0.3)) : [];
+    /* no artist is named, or none that we know: songs with any two of its longer words, the singer's name among them */
+    const long = [...W].sort((a, b) => b.length - a.length).slice(0, 4);
+    for (let i = 0; i < long.length && !L.length; i++)
+      for (let j = i + 1; j < long.length && !L.length; j++)
+        L = best(await this.lines(long[i] + ' ' + long[j], { limit: 40 }), Math.max(2, W.length * 0.5), true);
+    return (await this.songs(L.slice(0, n).map(x => x.l.id))).filter(Boolean);
+  }
   /* An artist by name: the lines of the one meant, not of everyone with that word in the name. In a line the artists and their
      other names stand apart with " / ". With `star`, as people talk: "Marley" is Bob Marley, though somebody unknown is called just that. */
   async byArtist(name, o = {}) {
@@ -297,6 +317,9 @@ function piece(L, f) {
   return R.sort((a, b) => b[0] - a[0] || b[1].pop - a[1].pop)[0]?.[1] || null;
 }
 /* Whether a line's song is by the artist someone wrote down: one of several named together, or the name with more or less around it. */
+/* Words that say nothing about which piece is meant. */
+const LITTLE =
+  /^(?:the|and|from|for|with|major|minor|flat|sharp|dur|moll|nos?|op|opus|arr|der|die|das|les|des|del|una|und)$/;
 const has = (a, b) => (' ' + a + ' ').includes(' ' + b + ' '); // as whole words
 const sorted = s => s.split(' ').sort().join(' ');
 function madeBy(by) {
@@ -342,6 +365,9 @@ export class RemoteShelf extends Shelf {
   }
   byArtist(name, o) {
     return this.desk.byArtist(name, o);
+  }
+  async near(ref, n) {
+    return (await this.desk.near(ref, n)).map(r => this.got(r));
   }
   /* Songs that have one of these words in the title. */
   async titled(words) {

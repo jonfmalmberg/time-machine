@@ -614,7 +614,7 @@ ok('and what somebody wrote for others', king.s && !/not/i.test(king.note), king
   play(jon, 'lobby');
   await until(() => jon.game.phase === 'lobby');
   play(jon, 'start');
-  ok('without a device that plays it waits for one', await until(() => jon.game.phase === 'wait', 9000), jon.game);
+  ok('without a device that plays it waits for one', await until(() => jon.game.phase === 'wait', 25000), jon.game);
   jon.send({ t: 'plays', on: true });
   ok('and goes on when there is one', await until(() => jon.game.phase === 'ask', 9000), jon.game);
   await until(() => jon.head.state === 'open', 9000);

@@ -663,6 +663,8 @@ export class Room extends DurableObject {
           energy: o.subject ? SEC[i].energy : null, // the songs of a subject are one pool for all sections
           have: L,
           fair: !o.open && !o.subject,
+          own: pools[i].own,
+          quota: pools[i].quota,
         });
         L.push(...(L.length ? more : more.sort((a, b) => a.y - b.y)));
       }
@@ -1407,7 +1409,8 @@ export class Room extends DurableObject {
         const s = R[i]?.song,
           a = A[i],
           ch = of(i);
-        if (!a && (!s || (R[i].other && strict)))
+        if (!a && (!s || (R[i].other && strict))) {
+          const near = s || !strict ? [] : (await this.shelf.near(ref).catch(() => [])).map(r => r.song);
           return {
             no:
               ref.slice(0, 120) +
@@ -1415,8 +1418,11 @@ export class Room extends DurableObject {
                 ? ` (only another recording is here: ${s.id} | ${s.year || '?'} | ${s.title} – ${s.artist}. Add it by that id if it will do)`
                 : a === false
                   ? ' (no catalogue answered just now, so try it again later)'
-                  : ''),
+                  : near.length
+                    ? `. Nearest here: ${near.map(x => `${x.id} | ${x.year || '?'} | ${x.title} – ${x.artist}`).join('; ')}. Add one by its id if it is what you mean`
+                    : ''),
           };
+        }
         if (a)
           this.suggest(
             [

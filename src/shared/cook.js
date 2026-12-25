@@ -3,7 +3,7 @@
    `file(path)` returns a parsed file of the library, or null. */
 import { song, made, charted, decadeOf, fold, setHan, bucket, NOW, WORDS } from './model.js';
 import { lean } from './ear.js';
-import { fit, line as way } from './flow.js';
+import { feel, fit, line as way } from './flow.js';
 
 /* What a playlist has taken: the song, and its title with it, so the same title is not sung twice by two singers. */
 const titles = new WeakMap();
@@ -89,8 +89,8 @@ const BROAD = {
   pop: 'poprock dancepop teenpop electropop europop synthpop edmpop altpop ~pop',
   'modern pop': 'dancepop teenpop electropop edmpop altpop hyperpop',
   alternative: 'altrock indierock grunge postpunk shoegaze',
-  gospel: 'gospel southerngospel contemporarychrist afgospel braziliangospel ~gospel',
-  worship: 'contemporarychrist gospel braziliangospel ~gospel',
+  gospel: 'gospel southerngospel contemporarychrist ~gospel',
+  worship: 'contemporarychrist gospel hymns southerngospel ~gospel',
   'film music': 'filmscore musical ~soundtrack',
   soundtracks: 'filmscore musical ~soundtrack',
   'childrens songs': 'childrenspop doyo ~kids',
@@ -228,6 +228,11 @@ const MOODS = [
   [/\b(angry|anger|rage|furious|loud)\b/i, 'Loud', ['heavy metal', 'punk', 'grunge'], [8, 9]],
   [/\b(late night|midnight|after dark|at night)\b/i, 'Late', ['trip hop', 'neo-soul', 'synth-pop'], [3, 4]],
 ];
+/* Louder than a quiet list may be. An estimate counts only when it is far off. */
+export const loud = (n, hush) => {
+  const f = hush && feel(n);
+  return !!f && f.e > hush + (f.sure ? 0.4 : 1.6);
+};
 /* What people dance to. A song can be loud and fast and still clear the floor, so a part of a list that is for dancing takes its songs from
    these styles. */
 const DANCE = new Set(
@@ -329,13 +334,42 @@ const TONGUES = {
     `\\b(?:in|sing\\w*) (${Object.values(TONGUES).join('|')})(?! (?:restaurant|cafe|café|class|school|style|town|village|bar|pub|film|movie))\\b|\\b(${Object.values(TONGUES).join('|')})(?:[ -]language|[ -]speaking (?:world|countries|artists|singers)| lyrics| words)\\b`,
     'i',
   );
-/* The language a request wants the songs to be in: [its code, the word that says so]. */
+/* "Quiet ones", and nothing that says it should get louder: then no song of the list may be loud. */
+const HUSH = /\b(?:quiet|calm|gentle|soft|mellow|peaceful|hushed|soothing|softly|quietly)\b/i,
+  ASLEEP = /\b(?:a?sleep\w*|lullab\w*|bedtime|nap)\b/i,
+  LOUDER =
+    /\b(?:loud\w*|danc\w*|part(?:y|ies)|build\w*|upbeat|energetic|fast\w*|wild|then|later|start\w*|begin\w*|until|ris(?:e|es|ing)|end(?:s|ing)?|bang\w*|soft rock|quiet storm|not (?:too |so )?\w*)\b/i;
+/* "Songs about the sea, some in Norwegian" wants a part of them in it. "Some songs in Norwegian" alone wants them all so, and a part only
+   where other songs were spoken of before. */
+const PARTLY = [
+  [/\b(?:a few|a couple|one or two|two or three|an? occasional|now and then|here and there)$/i, 0.2],
+  [/\b(?:some|several|part|a part|a third|partly|sometimes|maybe|perhaps|also)$/i, 0.3],
+  [/\b(?:half|fifty[- ]fifty)$/i, 0.5],
+  [/\b(?:most|mostly|mainly|chiefly|largely|preferably|the majority)$/i, 0.75],
+];
+const partly = (before, after) => {
+  const bare = before.replace(/\s+$/, '').replace(/\s+(?:sung|written|ones)$/i, ''),
+    of = bare.replace(/\s+of (?:it|them|these|those|the (?:songs|music|list|playlist))$/i, ''),
+    songs = of.replace(/\s+(?:songs?|tracks?|numbers?|music|ones?|things?)$/i, ''),
+    said = songs === of || /\b(?:songs?|music|playlist|list|mix|hits|tracks?|ballads|tunes)\b/i.test(songs);
+  return (
+    (said && PARTLY.find(p => p[0].test(songs))?.[1]) ||
+    (/^\s*(?:,|and|or|&|\/|\+|as well as)\s*(?:in )?english\b/i.test(after) ||
+    /\benglish\s*(?:,|and|or|&|\/|\+|as well as)\s*$/i.test(before)
+      ? 0.5
+      : 0)
+  );
+};
+/* The language a request wants the songs to be in: [its code, the word that says so], and how large a part of them, if not all. */
 export const tongueOf = text => {
-  const m = SUNG.exec(String(text || '')),
-    w = m && (m[1] || m[2]).toLowerCase();
-  return w && !/\b(?:not|no|nothing|without|never)\b[^.,;]{0,24}$/i.test(text.slice(0, m.index))
-    ? [Object.keys(TONGUES).find(k => TONGUES[k].split('|').includes(w)), w]
-    : null;
+  const t = String(text || ''),
+    M = [...t.matchAll(new RegExp(SUNG.source, 'gi'))],
+    m = M.find(m => !/^english$/i.test(m[1] || m[2])) || M[0], // "in English and in Arabic" is about Arabic
+    w = m && (m[1] || m[2]).toLowerCase(),
+    before = m && t.slice(0, m.index);
+  if (!w || /\b(?:not|no|nothing|without|never)\b[^.,;]{0,24}$/i.test(before)) return null;
+  const part = partly(before, t.slice(m.index + m[0].length));
+  return [Object.keys(TONGUES).find(k => TONGUES[k].split('|').includes(w)), w, ...(part ? [part] : [])];
 };
 /* "songs written by Carole King": the name. */
 const MAKER =
@@ -920,7 +954,9 @@ export class Kitchen {
     const len = /\b(\d{1,3})\s*(?:songs|tracks)\b/i.exec(t);
     if (len) b.length = +len[1];
     if (FRESH.test(t)) b.taste = 'deep';
-    if (!b.years && !b.born && RECENT.test(t)) b.years = [NOW - 10, NOW];
+    /* "no modern pop" does not ask for what is new */
+    const wanted = no.at.reduce((s, [a, z]) => s.slice(0, a) + ' '.repeat(z - a) + s.slice(z), t);
+    if (!b.years && !b.born && RECENT.test(wanted)) b.years = [NOW - 10, NOW];
     if (!b.years && !b.legs.length && !b.born && /\boldies\b/i.test(t)) b.years = [1950, 1972];
     const love =
       /\b(?:loves?|likes?|adores?|fans? of|listens? to|listened to|favou?rites?(?: (?:are|is|were|was))?|grew up on|crazy about)\s+([^.;!?\n]{3,160})/gi;
@@ -979,6 +1015,9 @@ export class Kitchen {
         b.legs = [];
       }
     }
+    /* "old hymns for Christmas morning", "jazz for Christmas": songs for Christmas, in those styles */
+    if (!b.legs.length && !b.born && !b.artists.length && b.genres.length && !b.sections && XMAS.test(t))
+      b.sections = [{ title: 'Christmas', genres: b.genres }];
     if (!b.legs.length && !b.only && !b.born && !b.genres.length && !b.artists.length) {
       /* the moods it names, in its own order: "dinner that turns into dancing" */
       const M = MOODS.map(m => [t.search(m[0]), m])
@@ -1161,8 +1200,9 @@ export class Kitchen {
             .filter((x, i, L) => x && L.indexOf(x) === i)
             .slice(0, 4);
     /* "songs in Spanish" are Mexico's as well as Spain's */
-    const [tongue, word] = (b.kind !== 'life' && !o.born && tongueOf(o.text)) || [];
-    if (tongue && tongue !== 'en') {
+    const [tongue, word, part] = (b.kind !== 'life' && !o.born && tongueOf(o.text)) || [];
+    if (part && tongue !== 'en') o.partly = { tongue, part, name: cap(word), cc: this.nation(word)?.iso || '' };
+    else if (tongue && tongue !== 'en') {
       const n = this.nation(word)?.iso;
       o.tongue = tongue;
       o.only = o.only.filter(c => c !== n);
@@ -1196,6 +1236,10 @@ export class Kitchen {
         ...(this.styled((s.genres || []).slice(0, 5)) || { genres: [], styles: {}, named: {} }),
       }))
       .filter(s => s.songs.length || s.genres.length || o.subject || o.only.length || o.tongue || o.maker);
+    if (b.kind !== 'life' && !o.born && !LOUDER.test(o.text) && (HUSH.test(o.text) || ASLEEP.test(o.text))) {
+      o.hush = ASLEEP.test(o.text) ? 3 : 4.4;
+      for (const s of o.sections) if (s.energy) s.energy = s.energy.map(e => Math.min(e, o.hush - 0.4));
+    }
     for (const s of o.sections)
       if (
         !o.subject &&
@@ -1677,6 +1721,14 @@ export class Kitchen {
      best of its styles. */
   async sectionPool(sec, o, found) {
     const out = this.sifter(o, sec.energy, sec.dance),
+      also_ = o.partly && (await this.speaks(o)),
+      /* with the styles that were asked for, which `offer` stays with, and which songs are in the language some should be in */
+      list = () => {
+        for (const s of also_?.best || [])
+          if (within(s, sec.years))
+            out.put(s, 4 + known(s.pop) + (own.length ? (s.genres.some(g => own.includes(g)) ? 8 : -8) : 0));
+        return Object.assign(out.list(), { own }, also_ && { quota: also_.quota });
+      },
       known = KNOWN[o.taste],
       most = Math.floor(30 / o.sections.length), // files: a room may ask for fifty things at a time
       own = [...new Set(sec.genres.flatMap(g => sec.styles[g] || [g]))],
@@ -1711,7 +1763,7 @@ export class Kitchen {
       for (const s of said)
         if (from(s) && within(s, sec.years))
           out.put(s, 10 + known(s.pop) + (own.length ? (s.genres.some(g => own.includes(g)) ? 8 : -18) : 0));
-      return out.list();
+      return list();
     }
     if (o.only?.length) {
       const [a, z] = sec.years || [1950, NOW],
@@ -1745,7 +1797,7 @@ export class Kitchen {
     for (const L of await Promise.all(S.map(g => this.genrePool(g, { ...o, years: sec.years, genres: sec.genres }))))
       for (const c of L)
         if (from(c.s)) out.put(c.s, 6 + known(c.s.pop) + sure(c.s) + tongue(c.s) - (sec.years && !c.s.year ? 22 : 0));
-    return out.list();
+    return list();
   }
   /* The songs somebody wrote or produced. */
   async madeBy(name) {
@@ -1755,6 +1807,12 @@ export class Kitchen {
   /* The best known songs in a language. */
   async sungIn(tongue) {
     return ((await this.file(`l/${tongue}.json`))?.s || []).map(song);
+  }
+  /* Where a part of the songs should be in a language: the best known in it, and how `offer` tells them. */
+  async speaks({ partly: p }) {
+    const best = await this.sungIn(p.tongue),
+      ids = new Set(best.map(s => s.id));
+    return { best, quota: { is: s => ids.has(s.id) || (s.own === 1 && s.cc === p.cc), part: p.part } };
   }
   /* The songs that Wikipedia files under a subject: `sure` those about it by name ("trains", "New York City"), `near` those of the theme it
      belongs to. */
@@ -1789,7 +1847,10 @@ export class Kitchen {
     const says = s =>
         (o.xmas && s.tags?.includes('~holiday')) || told.has(s.id) || o.words.some(w => fold(s.title).includes(w)),
       sure = new Set(filed.sure.map(s => s.id)),
-      near = new Set(filed.near.map(s => s.id));
+      near = new Set(filed.near.map(s => s.id)),
+      /* the styles that were asked for beside it */
+      own = new Set(o.sections.flatMap(s => Object.values(s.styles || {}).flat())),
+      styled = s => (!own.size || !s.tags ? 0 : s.tags.some(t => own.has(t)) ? 14 : -10);
     found.forEach(
       (s, i) =>
         s && out.put(s, 74 - i * 0.4 - (within(s, Y) ? 0 : 40) - (says(s) ? 0 : 25), says(s) ? 'named' : 'maybe'),
@@ -1799,10 +1860,18 @@ export class Kitchen {
         out.put(
           s,
           (sure.has(s.id) ? 32 : near.has(s.id) ? 16 : 24) +
-            known(s.pop) -
+            known(s.pop) +
+            styled(s) -
             (Y && s.year < Y[0] ? Math.min(24, (Y[0] - s.year) * 1.5) : 0),
         );
-    return { pool: out.list(), from: Y && from < Y[0] ? from : 0 };
+    /* where some should be in a language and too few of these are about it, others in it that suit the mood help out */
+    const said = o.partly && (await this.speaks(o));
+    if (said && A.filter(s => said.quota.is(s)).length < 2 * o.length * o.partly.part)
+      for (const s of said.best) if (within(s, Y)) out.put(s, 2 + known(s.pop) + styled(s), 'maybe');
+    return {
+      pool: Object.assign(out.list(), { own: [...own] }, said && { quota: said.quota }),
+      from: Y && from < Y[0] ? from : 0,
+    };
   }
   sifter(o, energy, dance) {
     const out = new Map(),
@@ -1822,7 +1891,12 @@ export class Kitchen {
         out.set(s.id, {
           s,
           y: s.year || 0,
-          v: v - unheard(s) + fit(s.feel, { energy, pace: o.pace, plays: o.plays }) - (dance && !dances(s) ? 30 : 0),
+          v:
+            v -
+            unheard(s) +
+            fit(s.feel, { energy, pace: o.pace, plays: o.plays }) -
+            (dance && !dances(s) ? 30 : 0) -
+            (loud(s.feel, o.hush) ? 45 : 0),
           why: '',
           named: !!how,
           maybe: how === 'maybe',
@@ -1834,8 +1908,8 @@ export class Kitchen {
 
   /* Songs for a mood, from all over: each further one from the same country, decade or style, or by the same artist, counts less. `have`
      is what stands there already. With `fair` a country has as large a part as among the best of what there is: a list of country songs
-     needs none from Finland. */
-  offer(L, n, { used, artists, cap = 9, energy, have = [], fair } = {}) {
+     needs none from Finland. `quota` says of which songs there must be a part: "some in Norwegian". */
+  offer(L, n, { used, artists, cap = 9, energy, have = [], fair, own = [], quota } = {}) {
     const out = [],
       seen = new Map(),
       home = new Map(),
@@ -1844,25 +1918,39 @@ export class Kitchen {
         for (const w of kinds(s)) seen.set(w, (seen.get(w) || 0) + 1);
       },
       part = Math.max(1, n / 10),
+      /* a list spreads over kinds of music, but over those that were asked for: twenty songs of forró are not one kind too often */
+      asked = own.filter(g => L.some(x => x.s.genres[0] === g)),
+      kind = g => {
+        const k = x => seen.get('g' + x) || 0;
+        return asked.length ? (asked.includes(g) ? k(g) - Math.min(...asked.map(k)) : k(g) + 3 * part) : k(g);
+      },
       rest = L.slice(0, 900)
         .filter(x => !used || !had(used, x.s))
         .map(x => (energy ? { ...x, v: x.v + fit(x.s.feel, { energy }) } : x));
     for (const x of have) count(x.s);
-    if (fair) {
+    if (fair || asked.length) {
       const top = [...rest].sort((a, b) => b.v - a.v).slice(0, Math.max(40, 4 * n));
       for (const x of top) home.set(x.s.cc, (home.get(x.s.cc) || 0) + (n + have.length) / top.length);
     }
+    let told = quota ? have.filter(x => quota.is(x.s)).length : 0;
     while (out.length < n && rest.length) {
+      const due =
+        quota &&
+        told < Math.round((out.length + have.length + 1) * quota.part) &&
+        rest.some(
+          x => quota.is(x.s) && (!used || (!had(used, x.s) && (artists.get(x.s.aids[0] || x.s.artist) || 0) < cap)),
+        );
       let b = -1,
         bv = -1e9;
       for (let i = 0; i < rest.length; i++) {
+        if (due && !quota.is(rest[i].s)) continue;
         const s = rest[i].s,
           k = x => seen.get(x) || 0,
           v =
             rest[i].v -
             (7 * Math.max(0, k('c' + s.cc) - (home.get(s.cc) || 0)) +
               4 * k('d' + ((s.year / 10) | 0)) +
-              4 * k('g' + s.genres[0])) /
+              4 * kind(s.genres[0])) /
               part -
             30 * k('a' + (s.aids[0] || s.artist));
         if (v > bv) {
@@ -1879,6 +1967,7 @@ export class Kitchen {
         artists.set(a, (artists.get(a) || 0) + 1);
       }
       out.push(x);
+      if (quota?.is(s)) told++;
       count(s);
     }
     return out;

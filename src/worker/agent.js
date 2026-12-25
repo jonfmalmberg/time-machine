@@ -1,7 +1,7 @@
 /* The agent that comes with the site. It reads the request, chooses among songs the library offers, and answers a review.
    It runs on Cloudflare's free daily allowance of model time; when that is used up, or the model fails, the playlist engine
    does the whole job by rule and says so in plain words. It never invents a song: it only picks numbers from a list. */
-import { bump, dances, had, line, note } from '../shared/cook.js';
+import { bump, dances, had, line, loud, note } from '../shared/cook.js';
 import { astray, feel, said } from '../shared/flow.js';
 import { fold } from '../shared/model.js';
 export const MODELS = ['@cf/openai/gpt-oss-120b', '@cf/openai/gpt-oss-20b'];
@@ -326,16 +326,19 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
   const N = [],
     seen = new Set(),
     all = want.reduce((a, b) => a + b, 0),
+    quota = pools[0]?.quota,
+    due = quota ? Math.max(2, Math.round(all * quota.part)) : 0,
     /* what has no business in a section: another energy than it asks for, or nothing to dance to where people dance */
     fits = (i, x) =>
-      asked.has(x.s.id) || !(astray(x.s.feel, chapters[i].energy) || (chapters[i].dance && !dances(x.s))),
+      asked.has(x.s.id) ||
+      !(astray(x.s.feel, chapters[i].energy) || loud(x.s.feel, o.hush) || (chapters[i].dance && !dances(x.s))),
     row = x => {
       if (seen.has(x.s.id)) return '';
       seen.add(x.s.id);
       N.push(x);
       const about = [x.s.year || '', K.C.gen[x.s.genres?.[0]]?.name, K.C.cty[x.s.cc]?.name].filter(Boolean).join(', '),
         heard = x.s.feel ? ` ${said(x.s.feel)}${o.plays && feel(x.s.feel).plays ? ' no voice' : ''}` : '';
-      return `${N.length}. ${x.s.title} – ${x.s.artist}${about ? ` (${about})` : ''}${heard}${x.s.pop >= 86 ? ' *' : ''}${x.maybe ? ' ?' : ''}`;
+      return `${N.length}. ${x.s.title} – ${x.s.artist}${about ? ` (${about})` : ''}${heard}${x.s.pop >= 86 ? ' *' : ''}${quota?.is(x.s) ? ` [${o.partly.name}]` : ''}${x.maybe ? ' ?' : ''}`;
     },
     /* what the model thought of and what the library offers, in turns, so neither hides the other */
     mix = (all, a, b, i) => {
@@ -345,6 +348,7 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
         L = K.offer(
           pool.filter(x => !x.named && !seen.has(x.s.id)),
           Math.ceil(b),
+          { own: all.own, quota: quota && { is: quota.is, part: Math.max(0.35, quota.part) } },
         ),
         out = [];
       for (let i = 0; i < Math.max(M.length, L.length); i++) out.push(M[i], L[i]);
@@ -355,7 +359,10 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
     text = o.subject
       ? `${chapters.map(head).join('\n')}\n\nEvery song must be about this: ${o.subject}. Leave out songs that only share a word with it. A song marked ? does not say it in the title: take it only if you are sure that its words are about it.${from ? ` The years asked for have few of them, so the list goes back to ${from}: prefer the newest, and say so.` : ''}\nSongs for any section:\n${mix(pools[0], all * 1.2, Math.min(110, all * 1.9 + 6))}`
       : chapters.map((c, i) => head(c, i) + '\n' + mix(pools[i], want[i] * 1.4 + 1, want[i] * 1.3 + 3, i)).join('\n\n');
-  const j = await ask(env, SET, `Request: ${o.text}\n${KNOWN[o.taste]}${loves(o, K)}${dont(o)}\n\n${text}`, {
+  const some = due
+    ? `\n${due} of the songs, spread over the list, are to be in ${o.partly.name}: they are marked [${o.partly.name}].${o.subject ? ' If too few of those are about it, take the ones among them that suit the mood.' : ''}`
+    : '';
+  const j = await ask(env, SET, `Request: ${o.text}\n${KNOWN[o.taste]}${loves(o, K)}${dont(o)}${some}\n\n${text}`, {
     max: 1800 + 24 * all,
   });
   if (!j?.sections?.length) return null;
@@ -383,6 +390,22 @@ export async function compose(env, K, o, chapters, pools, want, cap, { from = 0,
       out[i].push(x);
     }
   }
+  /* too few in the language that some should be in: the least of the others make room for them */
+  let miss = due && due - out.flat().filter(x => quota.is(x.s)).length;
+  if (due && miss > due * 0.3)
+    for (const i of chapters.map((_, i) => i).sort((a, b) => out[b].length - out[a].length)) {
+      const k = Math.min(miss, Math.ceil((due * out[i].length) / all));
+      for (const x of K.offer(
+        pools[i].filter(x => quota.is(x.s) && fits(i, x)),
+        k,
+        { used, artists, cap },
+      )) {
+        const y = out[i].filter(z => !quota.is(z.s) && !asked.has(z.s.id)).sort((a, b) => a.v - b.v)[0];
+        if (!y) break;
+        out[i].splice(out[i].indexOf(y), 1, x);
+        miss--;
+      }
+    }
   return { out, used, artists, say: plainly(j.say) };
 }
 /* The same songs in a better order. In a list that follows a life every song stays in its section. */
