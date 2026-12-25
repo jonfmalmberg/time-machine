@@ -640,6 +640,7 @@
 .door .mk {
   width: 84px;
   height: 84px;
+  margin-left: -13px; /* its first bar stands where the words begin */
 }
 .door .sub {
   margin-top: 6px;

@@ -187,8 +187,7 @@ export class Party extends DurableObject {
         .map(r => row({ s: r.song }).s),
     );
     d.base = base.filter(s => s.sv & PLAYS).map(s => row({ s }).s);
-    d.flavour = p.flavour;
-    d.all = p.all; // nothing but songs of that flavour
+    d.spices = p.spices; // Christmas, or the countries people come from: what the evening should taste of
     await this.list();
     d.state = 'open';
     if (p.say) this.say(p.say);
@@ -206,12 +205,18 @@ export class Party extends DurableObject {
     if (!sec || this.pools[i]) return;
     await this.shelf.core();
     this.pools[i] = fits(await K.sectionPool(sec, d.plan, (d.named[i] || []).map(song)));
-    if (d.flavour && !this.pools.extra) {
-      const o = { ...d.plan, subject: d.flavour, xmas: /christmas/i.test(d.flavour), length: 60 },
-        r = await K.subjectPool(o, [], await this.shelf.titled(o.words || []));
-      this.pools.extra = fits(r.pool);
-      this.pools.every = d.all ? 1 : 4;
-    }
+    this.pools.spices ||= (d.spices || []).map(p => ({ ...p, L: {} }));
+    for (const p of this.pools.spices)
+      if (p.about) p.L[i] = p.any ||= fits(await this.about(p.about, p.land));
+      else p.L[i] = fits(await K.sectionPool({ ...sec, genres: [], songs: [] }, { ...d.plan, only: [p.land] }, []));
+  }
+  /* Songs about something, such as Christmas, from everywhere or from one country. */
+  async about(what, land) {
+    const o = { ...this.d.plan, subject: what, xmas: /christmas/i.test(what), length: 60 },
+      { pool } = await (this.pools.abouts ||= this.shelf
+        .titled(o.words || [])
+        .then(L => this.shelf.kitchen.subjectPool(o, [], L)));
+    return land ? pool.filter(x => x.s.cc === land) : pool;
   }
   /* Everything that is coming, brought up to date. */
   async list() {
@@ -547,7 +552,10 @@ const ACTS = {
     if (a.kind === 'less') {
       for (const k of [...(a.genres || []).map(g => 'g' + g), ...(a.artists || []).map(x => 'a' + x)])
         d.taste[k] = Math.max(-24, (d.taste[k] || 0) - 12);
-      if (a.flavour) ((d.flavour = ''), (this.pools.extra = null));
+      if (a.flavour) {
+        d.spices = (d.spices || []).filter(p => !p.about);
+        if (this.pools.spices) this.pools.spices = this.pools.spices.filter(p => !p.about);
+      }
       /* what the DJ himself had in mind of it goes at once */
       const fed = x =>
         (a.genres || []).includes((x.s[5] || [])[0]) ||

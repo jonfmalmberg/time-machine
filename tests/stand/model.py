@@ -72,6 +72,7 @@ EVENING = {
     ],
     'flavour': 'Christmas',
     'words': ['christmas', 'navidad'],
+    'from': ['Sweden', 'Nowhere'],
     'only': [],
     'say': 'Quiet over dinner, then everybody dances. Ask for what you want to hear!',
 }

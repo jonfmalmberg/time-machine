@@ -97,8 +97,9 @@ const used = d => {
 };
 export const past = x => ({ id: x.s[0], name: name(x.s) });
 /* Brings the list up to date: what nobody wants goes, requests get their places, the DJ fills up what is left, and votes move songs. The first
-   song stands. `pools[i]` holds candidates for each part of the evening, `pools.extra` those of its flavour, `pools.base` a playlist that
-   is played from its beginning. Returns what went. */
+   song stands. `pools[i]` holds candidates for each part of the evening, `pools.base` a playlist that is played from its beginning, and
+   `pools.spices` what the evening should taste of besides: {k its name, every: in each part one song in so many, L: candidates for each
+   part}. Returns what went. */
 export function replan(d, pools, left = SONG, chance = Math.random) {
   const went = [];
   d.next = d.next.filter(x => {
@@ -184,10 +185,11 @@ export function replan(d, pools, left = SONG, chance = Math.random) {
   }
   while (d.next.length < AHEAD) {
     const b = pools.base?.find(s => !U.has(s[0]) && !U.has(name(s))),
-      x = b || own(d, pools, P[d.next.length], U, chance);
+      x = b ? { s: b } : own(d, pools, P[d.next.length], U, chance);
     if (!x) break;
-    put(x, '', d.next.length);
+    put(x.s, '', d.next.length);
     if (b) d.next.at(-1).base = true;
+    if (x.f) d.next.at(-1).f = x.f;
   }
   order();
   /* nobody sings twice in a row, except where a playlist has it so */
@@ -202,33 +204,46 @@ export function replan(d, pools, left = SONG, chance = Math.random) {
     }
   return went;
 }
+/* Which flavour is due. Christmas songs, or songs from where the people come from, are to turn up all evening long at an even distance, however
+   many wishes come in between: the one that is furthest behind comes next. */
+function due(d, spices, i) {
+  const mine = [...d.done.slice(-40), d.now, ...d.next].filter(x => x && !x.by && !x.base).slice(-11);
+  let best = null;
+  for (const p of spices || []) {
+    const behind = (mine.length + 1) / (p.every[i] || p.every[0]) - mine.filter(x => x.f === p.k).length,
+      opens = !mine.length && p.about; // the first song says what day it is
+    if (p.L[i]?.length && (opens || behind >= 0.5) && (!best || behind > best.behind)) best = { p, behind };
+  }
+  return best?.p;
+}
 /* The DJ's own next song: one that suits the moment, that the room has shown it likes, and that is not more of the same. */
 function own(d, pools, at, U, chance) {
   const last = [d.now, ...d.next].filter(Boolean),
-    mine = [...last, ...d.done.slice(-6)].filter(x => !x.by).length,
-    spice = pools.extra?.length && (pools.every === 1 || mine % (pools.every || 4) === 1),
-    L = spice ? pools.extra : pools[at.i] || Object.values(pools).find(Array.isArray) || [],
+    p = due(d, pools.spices, at.i),
     recent = last.slice(-3),
     sung = new Map();
   for (const x of [...d.done.slice(-14), ...last]) sung.set(x.a || who(x.s || []), 1);
-  const F = recent.map(x => (x.s[5] || []).filter(g => g[0] !== '~')[0]);
-  let best = null;
-  for (const x of L.slice(0, 500)) {
-    const s = x.t;
-    if (U.has(s[0]) || U.has(name(s)) || sung.has(who(s))) continue;
-    const g = (s[5] || []).filter(g => g[0] !== '~'),
-      v =
-        x.v +
-        (spice ? 0 : 2 * fit(s[13], { energy: [at.e - 0.3, at.e + 0.3] })) +
-        (d.taste['g' + g[0]] || 0) +
-        (d.taste['a' + who(s)] || 0) -
-        5 * F.filter(f => f && f === g[0]).length -
-        2 * recent.filter(r => r.s[11] === s[11]).length -
-        2 * recent.filter(r => (((r.s[4] || 0) / 10) | 0) === ((s[4] / 10) | 0)).length +
-        9 * chance();
-    if (!best || v > best.v) best = { v, s };
-  }
-  return best?.s;
+  const F = recent.map(x => (x.s[5] || []).filter(g => g[0] !== '~')[0]),
+    best = (L, p) => {
+      let b = null;
+      for (const x of L.slice(0, 500)) {
+        const s = x.t;
+        if (U.has(s[0]) || U.has(name(s)) || sung.has(who(s))) continue;
+        const g = (s[5] || []).filter(g => g[0] !== '~'),
+          v =
+            x.v +
+            (p ? 1.4 : 2) * fit(s[13], { energy: [at.e - 0.3, at.e + 0.3] }) +
+            (d.taste['g' + g[0]] || 0) +
+            (d.taste['a' + who(s)] || 0) -
+            5 * F.filter(f => f && f === g[0]).length -
+            2 * recent.filter(r => r.s[11] === s[11]).length -
+            2 * recent.filter(r => (((r.s[4] || 0) / 10) | 0) === ((s[4] / 10) | 0)).length +
+            9 * chance();
+        if (!b || v > b.v) b = { v, s };
+      }
+      return b && { s: b.s, f: p?.k };
+    };
+  return (p && best(p.L[at.i], p)) || best(pools[at.i] || Object.values(pools).find(Array.isArray) || []);
 }
 /* Whether a song is one that people dance to, for a word under it. */
 export const floor = s => dances({ tags: s[5] });
@@ -237,7 +252,16 @@ export function step(d, now) {
   if (d.now) {
     const votes = said(d.now, d);
     learn(d.taste, d.now.s, votes, d.here);
-    d.done.push({ ...past(d.now), s: d.now.s, a: who(d.now.s), by: d.now.by, at: d.now.at, n: count(votes) });
+    d.done.push({
+      ...past(d.now),
+      s: d.now.s,
+      a: who(d.now.s),
+      by: d.now.by,
+      f: d.now.f,
+      base: d.now.base,
+      at: d.now.at,
+      n: count(votes),
+    });
   }
   d.now = d.next.shift() || null;
   if (d.now) {

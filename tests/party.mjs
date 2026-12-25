@@ -21,16 +21,31 @@ const ok = (what, yes, got = '') => {
     const r = await fetch(B + path, body === undefined ? {} : { method: 'POST', body: JSON.stringify(body) });
     return [r.status, await r.json().catch(() => null)];
   },
-  open = body => api('/api/party', body).then(r => r[1]);
+  /* One address may open twelve rooms or playlists a minute, and the checks before this one have opened some. */
+  open = async body => {
+    for (let i = 0; ; i++) {
+      const [status, r] = await api('/api/party', body);
+      if (status !== 429 || i > 12) return r;
+      await wait(5000);
+    }
+  };
 const all = [];
 class One {
   constructor(room, name, more = {}) {
     this.name = name;
     this.k = (name + 'AAAAAAAAAAAAAAAA').slice(0, 16);
     this.heard = [];
-    this.ws = new WebSocket(B.replace(/^http/, 'ws') + `/api/party/${room.id}/live`);
-    this.ws.onopen = () => this.send({ t: 'hello', k: this.k, name, ...more });
-    this.ws.onmessage = e => {
+    this.room = room;
+    this.more = more;
+    this.knock(5);
+    all.push(this);
+  }
+  /* The page tries again when a connection does not come about, and so does this. */
+  knock(tries) {
+    const w = (this.ws = new WebSocket(B.replace(/^http/, 'ws') + `/api/party/${this.room.id}/live`));
+    w.onopen = () => this.send({ t: 'hello', k: this.k, name: this.name, ...this.more });
+    w.onerror = () => tries && !this.in && setTimeout(() => this.knock(tries - 1), 200);
+    w.onmessage = e => {
       const m = JSON.parse(e.data);
       this.heard.push(e.data);
       if (m.t === 'gone' || m.t === 'out') this.shut = m.t;
@@ -38,7 +53,6 @@ class One {
       Object.assign(this, { ...m, t: undefined });
       if (m.t === 'all') this.in = true;
     };
-    all.push(this);
   }
   send(m) {
     this.ws.send(JSON.stringify(m));
@@ -289,9 +303,14 @@ if (MODEL) {
     x => /christmas|navidad|santa|noel|jingle|snow|holy|night/i.test(x.s[1]) || x.s[5].includes('~holiday'),
   ).length;
   ok(
-    'some songs are of the day, and not all of them',
-    xmas > 0 && xmas < 5,
+    'about half of the songs are of the day, and not all of them',
+    xmas > 2 && xmas < 7,
     a.next.map(x => x.s[1]),
+  );
+  ok(
+    'some are from where the people come from',
+    a.next.some(x => x.s[11] === 'SE'),
+    a.next.map(x => x.s[11]),
   );
   ok(
     'what it says is said without cheering',

@@ -16,7 +16,7 @@
     {
      "id": "dj",
      "asked": "The DJ updates upcoming songs to fit the venue, event context and the event's audience requests.",
-     "did": "The DJ plans the evening from what you say of it and draws it as a line, for example from dinner to dancing. Everybody's first wish comes before anybody's second. A wild song asked for at dinner is kept for the dancing, unless others want it now. A song that half the room is against is taken out. It understands lines such as \"something Swedish\", \"less loud please\" or \"no more disco\", and answers each with what became of it.",
+     "did": "The DJ plans the evening from what you say of it and draws it as a line, for example from dinner to dancing. Tell it who is there and what day it is: Christmas Eve with a Swedish and Canadian family gets a Christmas song at every second place over dinner, some of them Swedish, and songs from both countries all evening. Everybody's first wish comes before anybody's second. A wild song asked for at dinner is kept for the dancing, unless others want it now. A song that half the room is against is taken out. It understands lines such as \"something Swedish\", \"less loud please\" or \"no more disco\", and answers each with what became of it.",
      "test": "Ask for ten different things, the way your family would type them, and see whether the answers make sense.",
      "href": "/room/new"
     },

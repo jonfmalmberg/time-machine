@@ -1326,6 +1326,20 @@ with sync_playwright() as pw:
         'and the small player leads back into the room',
         f.evaluate('location.pathname') == link and f.locator('.whole.big').count() == 1,
     )
+    # a phone that slept: its connection still stands, and leads nowhere
+    q.evaluate("""() => {
+        const send = WebSocket.prototype.send;
+        let dead;
+        WebSocket.prototype.send = function (x) {
+            if (!dead) (dead = this).onmessage = null;
+            if (this !== dead) send.call(this, x);
+        };
+        document.dispatchEvent(new Event('visibilitychange'));
+    }""")
+    q.wait_for_timeout(4500)
+    q.locator('.rm-line input').fill('Africa by Toto')
+    q.keyboard.press('Enter')
+    soon(p, 'a phone that slept finds its way back', lambda: 'Africa by Toto' in p.locator('.chat').inner_text())
     q.locator('.pile').click()
     q.wait_for_selector('.sheet.in .qr')
     ok(

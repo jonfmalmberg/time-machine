@@ -156,13 +156,30 @@ const OTHERWISE = new Set(
   /* The country they drive through, the house the party is in, the baby they rock to sleep. */
   THINGS = [
     / (?:(?:the|this|that|my|our|his|her|their|your|another|every|any|which|what|home|foreign|whole|big|small|new) (?:old )?|(?:cross|wine) )country (?!music |songs? |rock |pop |blues |soul |gospel |and western |hits? |ballads? |singers? |stars? )/g,
-    / (?:(?:the|my|our|his|her|their|your|full|open|opera|coffee|tea|beach|tree) house|house (?:party|parties|warming|guests?|work|keeping)) (?!music |songs? |tracks? |classics )/g,
+    / (?:(?:the|my|our|his|her|their|your|full|open|opera|coffee|tea|beach|tree|lake|summer|farm) house|house (?:party|parties|warming|guests?|work|keeping)) (?!music |songs? |tracks? |classics )/g,
+    / (?:parents|grandparents|folks|family|moms?|mums?|mothers?|dads?|fathers?|grandma\w*|grandpa\w*|grannys?|nanas?|aunts?|aunties|uncles?|cousins?|sisters?|brothers?|sons?|daughters?|friends?|neighbou?rs?|boyfriends?|girlfriends?|partners?|wifes?|husbands?|in laws?|boss\w*) (?:s )?house (?!music |songs? |tracks? |classics )/g,
     / (?:my|your|his|her|our|their|the|poor|old|lost) soul (?!music |songs? |classics |singers? |hits? |records? |ballads? |legends? )/g,
     / rock (?:the|my|her|his|our|a|him|them|climbing|bottom|garden) /g,
     / (?:my|our) pop | pop (?:by|in|up|over|quiz) /g,
     / (?:winter|monday|sunday|baby|holiday|january|night) blues /g,
     / jazz (?:up|hands) /g,
   ];
+/* Parts of countries that people say they come from. */
+const REGIONS = Object.entries({
+  IN: 'punjab,kerala,gujarat,bengal,tamil nadu,rajasthan,kashmir',
+  IT: 'sicily,sardinia,tuscany,calabria,puglia',
+  ES: 'andalusia,catalonia,galicia,basque country',
+  FR: 'brittany,normandy,corsica,provence',
+  DE: 'bavaria,saxony',
+  GR: 'crete',
+  CA: 'ontario,alberta,saskatchewan,manitoba,newfoundland,nova scotia,cape breton,new brunswick',
+  US: 'texas,louisiana,appalachia,new england',
+  CN: 'guangdong,sichuan,yunnan,fujian,hunan,xinjiang,inner mongolia',
+  JP: 'okinawa,hokkaido',
+  MX: 'yucatan,jalisco,sinaloa',
+  BR: 'minas gerais,pernambuco',
+  ID: 'sumatra,sulawesi',
+}).flatMap(([iso, names]) => names.split(',').map(n => [n, iso]));
 export const XMAS =
   /christmas|x-?mas|\bno[eë]l\b|navidad|\bnatal\b|natale|weihnacht|santa (claus|baby)|jingle|sleigh|mistletoe|rudolph|let it snow|winter wonderland|silent night|drummer boy|wonderful time of the year|feliz ano|クリスマス|聖誕|圣诞|크리스마스|\bjul(en|e)?\b/i;
 const cap = s => (s ? s[0].toUpperCase() + s.slice(1) : s),
@@ -417,12 +434,16 @@ export class Kitchen {
       hawaii: 'US',
       bali: 'ID',
       scandinavia: 'SE',
+      ...Object.fromEntries(REGIONS),
     };
     if (alias[f])
       return {
         iso: alias[f],
         name: c.cty[alias[f]].name,
-        local: /british|bc|quebec|california|texas|hawaii|england|scotland|wales|bali/.test(f) ? q.trim() : '',
+        local:
+          /british|bc|quebec|california|hawaii|england|scotland|wales|bali/.test(f) || REGIONS.some(r => r[0] === f)
+            ? q.trim()
+            : '',
       };
     for (const r of c.countries) if (fold(r[1]) === f) return { iso: r[0], name: r[1] };
     for (const r of c.towns)
@@ -660,6 +681,7 @@ export class Kitchen {
         ['quebec', 'CA'],
         ['california', 'US'],
         ['hawaii', 'US'],
+        ...REGIONS,
       ])
         names.push([n, i, '']);
       names.sort((a, b) => b[0].length - a[0].length);
@@ -780,12 +802,21 @@ export class Kitchen {
           !/\b(music|styles?|songs?|genres?|classical|jazz|latin)\b/i.test(a)
         )
           b.artists.push(a.trim());
+    /* "her Swedish and Canadian family", "his father came from Punjab", "my mom is Chilean" */
     const fam =
-      /\b(\p{L}+)\s+(?:immigrant\s+)?(?:parents|family|mother|father|grandparents|roots)\b|\b(?:parents|family|mother|father|grandparents)\s+(?:came |come |were |are |is |was )?from\s+(\p{Lu}\p{L}+)/gu;
+        /\b(\p{L}+)\s+(?:immigrant\s+)?(?:parents|family|mother|father|m[ou]m|dad|grand\w+|roots|descent|heritage)\b|\b(?:parents|family|mother|father|m[ou]m|dad|grand\w+|wife|husband)(?:'s (?:side|family))?\s+(?:(?:is|was|are|were|came|come|comes)\s+)?(?:originally\s+)?(?:from\s+(?:the\s+)?(\p{Lu}[\p{L}-]+(?:\s\p{Lu}[\p{L}-]+)?)|(\p{L}{4,}))/gu,
+      root = (p, note) =>
+        p && !b.roots.some(r => r.place === p.iso) && b.roots.push({ place: p.iso, note: note.trim() });
     b.roots = [];
     while ((x = fam.exec(t))) {
-      const p = x[2] ? this.findPlace(x[2]) : this.nation(x[1]);
-      if (p) b.roots.push({ place: p.iso, note: x[0].trim() });
+      if (x[2]) root(this.findPlace(x[2]) || this.findPlace(x[2].split(' ')[0]), x[0]);
+      else {
+        const and = /(\p{L}+)(?:\s+and\s+|\s*[-–/]\s*|\s+)$/u.exec(t.slice(0, x.index)),
+          p = this.nation(x[1] || x[3]);
+        if (!p && x[1]) fam.lastIndex = x.index + x[1].length; // "her mom is Swedish": once more, from "mom"
+        if (p && x[1] && and && this.nation(and[1])) root(this.nation(and[1]), and[1]);
+        root(p, x[0]);
+      }
     }
     b.legs = b.legs.filter(l => l.from || !b.roots.some(r => r.place === l.place) || b.legs.length === 1);
     /* "Jazz for a dinner", "Bollywood dance hits": what it is for says how lively, and the styles are the ones named. Where it names two
@@ -883,6 +914,16 @@ export class Kitchen {
         congolese: 'CD',
         guinean: 'GN',
         indian: 'IN',
+        punjabi: 'IN',
+        tamil: 'IN',
+        gujarati: 'IN',
+        bengali: 'BD',
+        quebecois: 'CA',
+        catalan: 'ES',
+        basque: 'ES',
+        hawaiian: 'US',
+        burmese: 'MM',
+        khmer: 'KH',
       };
     if (M[f]) return { iso: M[f] };
     /* words that begin like a country and name none: "romantic" is not Romanian, "Arabic" not only Saudi */

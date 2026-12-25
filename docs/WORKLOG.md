@@ -58,6 +58,11 @@ He had made playlists with Claude through the connector the evening before and w
 - The room: its rules (`dj.js`), what it understands (`evening.js`), the object that keeps the time (`party.js`), and its screens on a phone, a phone on its side, a desktop and a television (D167 to D169). Ninety lines that people might type were read one by one with the songs they bring.
 - What was asked by name, "(1981 Version)", could bring the recording of 1955 when an album holds both. The title decides now.
 
+**Built, 20:05 to 20:50: the room on the test site, and what the first look at it showed**
+- The room went to the test site at 20:04. Opened from outside with a real occasion, it showed three faults that no check had: the mark at the door was one black line (it borrowed its colours from the hidden bar), the DJ had forgotten where the family comes from, and Christmas ended after the first eight songs. All three are mended (D171), and 14 occasions were read song by song on this computer.
+- A connection that leads nowhere, such as a phone's after a sleep, is noticed within seconds and made anew. The page itself had always tried again when a connection did not come about; now it also notices one that stands and carries nothing.
+- Families from two countries are read in playlists too ("her mom is Swedish and her dad came from Newfoundland"), and fifty regions such as Punjab, Sicily and Nova Scotia.
+
 **Untested**
 - A listening room with real people, with YouTube's own player on two phones, and with an advertisement in between. The checks use a stand-in for the player.
 - The sign-in from a real chat, and a run started at Claude: both need the owner's account.

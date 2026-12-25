@@ -9,20 +9,104 @@ import { fold, forms, song } from '../shared/model.js';
 
 /* ---- the evening ---- */
 const HOST = `You are the DJ of a private evening. The host tells you about it: who is there, where, what happens when. Plan the music. Reply with one JSON object and nothing else:
-{"title":"2 to 5 words, as the host would call the evening","sections":[{"title":"1 to 3 plain words for this part (Dinner, Everybody dances, Last songs)","feel":"how it should feel, up to 8 words","energy":[at its beginning, at its end],"share":1 to 5,"genres":["plain genre names"],"songs":["Artist - Title"]}],"flavour":"a subject that some of the songs should be about, only if the day has one (Christmas), else empty","words":["words that titles about it have, in the languages it is sung in"],"only":["countries, only when all music must come from there"],"dislikes":{"genres":["plain names of styles nobody wants, only if said"],"after":year or null},"taste":"known, mixed or deep","say":"one or two short sentences to the people in the room"}
+{"title":"2 to 5 words, as the host would call the evening","sections":[{"title":"1 to 3 plain words for this part (Dinner, Everybody dances, Last songs)","feel":"how it should feel, up to 8 words","energy":[at its beginning, at its end],"share":1 to 5,"genres":["plain genre names"],"songs":["Artist - Title"]}],"flavour":"a subject that some of the songs should be about, only if the day has one (Christmas), else empty","words":["words that titles about it have, in the languages it is sung in"],"from":["countries, in English, that the people or the evening have to do with: where a family comes from, where it takes place"],"only":["countries, only when all music must come from there"],"dislikes":{"genres":["plain names of styles nobody wants, only if said"],"after":year or null},"taste":"known, mixed or deep","say":"one or two short sentences to the people in the room"}
 Plan two to five parts in the order they happen, one only if the whole evening is the same. "energy" goes from 1 (a lullaby) through 3 (talk over dinner), 5 (a walk in the sun) and 7 (people dance) to 9 (full blast), and carries on from one part to the next. "share" says how much of the evening a part takes.
-The people count more than your taste. With grandparents and children in the room choose what all of them know and nothing with crude words. If people come from somewhere, some music from there belongs into every part. Under "songs" name eight real, released songs for each part that you are sure of, in the original version, two by one artist at most.
+The people count more than your taste. With grandparents and children in the room choose what all of them know and nothing with crude words. If people come from somewhere, some music from there belongs into every part, in its own language too. Under "songs" name eight real, released songs for each part that you are sure of, in the original version, two by one artist at most.
 "say" speaks to everybody in the room, in plain words: how you read the evening, and that they can ask for songs. No praise, no exclamation marks, no lists of songs.`;
-/* By rule: the moments it names, or an ordinary evening that begins quietly and ends so. */
+/* By rule. What happens in an evening, in the words people use for it, how lively it is and how much of the evening it takes. */
+const MOMENTS = [
+    [
+      /\b(?:arriv\w+|guests? (?:come|arrive)|welcom\w+|cocktails?|ap[eé]ro|aperitif|drinks first)\b/i,
+      'Arriving',
+      [3.4, 4.6],
+      1,
+    ],
+    [
+      /\b(?:dinner|supper|meal|feast|eat(?:ing)?|lunch|brunch|turkey|julbord|fondue|raclette|potluck)\b/i,
+      'Dinner',
+      [3, 4],
+      3,
+    ],
+    [
+      /\b(?:barbecue|bbq|picnic|garden party|pool(?: party)?|beach|patio|on the deck|campfire)\b/i,
+      'Outside',
+      [4.4, 6],
+      3,
+    ],
+    [/\b(?:presents?|gifts?|unwrap\w*|julklappar)\b/i, 'Presents', [4, 5.2], 2],
+    [/\b(?:dessert|coffee|cake|fika|by the fire(?:place)?)\b/i, 'Coffee', [3.4, 3.8], 1],
+    [/\b(?:games?|cards|sing(?:ing)?[ -]?along|karaoke)\b/i, 'Games', [5, 6], 2],
+    [/\b(?:danc(?:e|es|ing)|party)\b/i, 'Dancing', [6, 7.6], 3],
+    [/\b(?:midnight|countdown|new year(?!'?s eve))\b/i, 'Midnight', [6.6, 7.6], 1],
+    [/\b(?:last songs?|wind(?:ing)? down|goodbyes?|calm(?:er)? at the end)\b/i, 'Last songs', [4.6, 3], 1],
+  ],
+  DAY =
+    /\b(?:christmas|x-?mas) (?:eve|day|dinner|party|lunch|brunch|morning|night|with|at)\b|\b(?:julafton|juldagen|nochebuena|heiligabend|heilig abend|r[eé]veillon|wigilia|boxing day|holiday (?:party|dinner))\b/i,
+  FAMILY =
+    /\b(?:famil\w+|parents|m[ou]m\w*|dad\w*|grand\w+|kids?|child(?:ren)?|nieces?|nephews?|toddlers?|baby|office|colleagues|co-?workers|church|from \d+ to \d\d+)\b/i,
+  SOUND = '(?:songs?|music|hits|classics|tunes|tracks|oldies|playlist)',
+  NIGHT = '(?:night|evening|dinner|party|lunch|brunch|fiesta|feast|barbecue|bbq|wedding|theme)';
+/* The countries an evening has to do with: where the people come from, where it takes place. `music` where it was songs from there that were
+   asked for, `night` where the whole evening is held in its name ("an Italian dinner"). */
+export function homes(K, text) {
+  K.read(''); // makes its list of places
+  const f = ' ' + fold(text) + ' ',
+    W = String(text || '').match(/[\p{L}\p{M}]+(?:['’-][\p{L}\p{M}]+)*/gu) || [],
+    tall = new Set(W.filter(w => /^\p{Lu}/u.test(w)).map(w => fold(w))),
+    taken = [],
+    out = new Map(),
+    add = (iso, w, folk) => {
+      const o = out.get(iso) || { iso, music: false, night: false };
+      if (folk) {
+        o.music ||= new RegExp(` ${w} (?:\\w+ ){0,2}${SOUND} `).test(f);
+        o.night ||= new RegExp(` ${w} (?:\\w+ )?${NIGHT} `).test(f);
+      } else o.music ||= new RegExp(` ${SOUND} (?:\\w+ )?(?:from|of) (?:the )?${w} `).test(f);
+      out.set(iso, o);
+    };
+  for (const [n, iso, town] of K.PL) {
+    const at = f.indexOf(' ' + n + ' ');
+    if (at < 0 || taken.some(q => at < q[1] && at + n.length > q[0])) continue;
+    if (town && !tall.has(n.split(' ')[0])) continue; // "a nice evening" is not in Nice
+    if (/ (?:no|not|nothing|without)(?: \w+){0,2} $/.test(f.slice(0, at + 1))) continue;
+    taken.push([at, at + n.length]);
+    add(iso, n);
+  }
+  W.forEach((w, i) => {
+    const p = w.length > 3 && K.nation(w);
+    if (!p || /^(?:no|not|without)$/i.test(W[i - 1])) return;
+    if (W[i + 1] && K.words().includes(fold(`${w} ${W[i + 1]}`))) return; // "French house" is a style
+    if (/^(?:polish|spanish|english)$/.test(w) && /^(?:the|speaking|teacher)$/i.test(W[i + 1])) return;
+    add(p.iso, fold(w), true);
+  });
+  return [...out.values()];
+}
+/* The moments it names, or an ordinary evening that begins quietly and ends so. */
 function byRule(K, text) {
   const b = K.read(text),
-    xmas = b.sections?.some(s => s.title === 'Christmas'),
+    L0 = MOMENTS.map(m => [text.search(m[0]), m])
+      .filter(m => m[0] >= 0)
+      .sort((a, b) => a[0] - b[0])
+      .slice(0, 5),
+    /* "drinks, dinner and a dance", but "jazz for a dinner" says what it should sound like, and "a quiet evening" how it should be */
     own = (b.sections || []).filter(s => (s.genres?.length || s.energy) && s.title !== 'Christmas'),
-    G = b.genres.length ? b.genres : ['soul', 'classic rock', 'disco', 'pop'],
     even = ['Quiet', 'Slow morning', 'Late', 'Heartbreak'],
-    only = b.only || (b.legs.length && !b.born ? b.legs.map(l => l.place) : []);
-  let L = own.map(s => ({ ...s, genres: s.genres?.length ? s.genres : only.length ? [] : G }));
-  if (!L.length) L = EVENING.map(s => ({ ...s, genres: only.length && !b.genres.length ? [] : G }));
+    G = e =>
+      b.genres.length
+        ? b.genres
+        : e < 5
+          ? ['soul', 'vocal jazz', 'folk rock', 'soft rock']
+          : e < 6
+            ? ['soul', 'classic rock', 'pop', 'disco']
+            : ['disco', 'funk', 'dance-pop', 'europop', 'rock and roll', 'soul'],
+    mid = e => (e[0] + e[1]) / 2,
+    asked = homes(K, text)
+      .filter(h => h.music)
+      .map(h => h.iso);
+  let L =
+    L0.length && !b.genres.length && !own.some(s => even.includes(s.title))
+      ? L0.map(([, [, title, energy, share]]) => ({ title, energy, share, genres: G(mid(energy)) }))
+      : own.map(s => ({ ...s, genres: s.genres?.length ? s.genres : G(mid(s.energy)) }));
+  if (!L.length) L = EVENING.map(s => ({ ...s, genres: G(mid(s.energy)) }));
   else if (L.length === 1 && !even.includes(L[0].title)) {
     const [a, z] = L[0].energy;
     L = [
@@ -31,7 +115,15 @@ function byRule(K, text) {
       { ...L[0], title: 'Last songs', energy: [Math.max(3, a), Math.max(2.5, a - 1.6)], share: 1 },
     ];
   }
-  return { ...b, legs: [], only, sections: L, flavour: xmas ? 'Christmas' : '', genres: [] };
+  if (asked.length && !b.genres.length) L = L.map(s => ({ ...s, genres: [] }));
+  return {
+    ...b,
+    legs: [],
+    only: asked,
+    sections: L,
+    flavour: XMAS.test(text) || DAY.test(text) ? 'Christmas' : '',
+    genres: [],
+  };
 }
 /* From a playlist it begins with: when that is over, more of the same follows. */
 function byList(base) {
@@ -45,8 +137,19 @@ function byList(base) {
   };
 }
 const small = t => t.replace(/^./, c => c.toLowerCase()),
-  list = L => (L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and then ' + L.at(-1)),
   hours = m => (m < 75 ? 'about an hour' : `about ${Math.round(m / 60)} hours`);
+/* The evening in one sentence. One that names a single moment begins quietly and ends so. */
+const how = (T, h) => {
+  const s =
+    T[0] === 'Arriving' && T[1] === 'In full swing'
+      ? 'It begins quietly, gets livelier and ends calmly'
+      : T[0] === 'To begin with'
+        ? `Quiet at first, then ${small(T[1])}, and calm at the end`
+        : T.length > 1
+          ? `First ${T.map(small).join(', then ')}`
+          : T[0];
+  return `${s}: ${h}`;
+};
 export async function evening(env, K, text, minutes, base = []) {
   const rule = base.length && !text ? byList(base) : byRule(K, text || ''),
     j =
@@ -68,19 +171,52 @@ export async function evening(env, K, text, minutes, base = []) {
     .slice(0, 10);
   o.xmas = false;
   o.subject = '';
+  const all = /\b(?:christmas|xmas|holiday) (?:songs?|music|carols)\b/i.test(text || ''),
+    at = homes(K, text || ''),
+    from = [
+      ...new Set([
+        ...at.map(h => h.iso),
+        ...(Array.isArray(good?.from) ? good.from : [])
+          .map(n => (K.findPlace(n) || K.nation(String(n)))?.iso)
+          .filter(Boolean),
+      ]),
+    ]
+      .filter(c => !(o.only || []).includes(c))
+      .slice(0, 4),
+    calm = o.sections.map(s => !s.energy || s.energy[0] + s.energy[1] < 10.4),
+    day = DAY.test(text || ''),
+    n = from.length,
+    spices = [];
+  /* Christmas is half of a Christmas dinner and a quarter of the dancing after it, and a third of that comes from where the people come from */
+  if (flavour) {
+    const every = calm.map(c => (all ? 1 : day ? (c ? 2 : 4) : 3));
+    spices.push({ k: flavour, about: flavour, every: every.map(e => (n ? e * 1.5 : e)) });
+    for (const c of from)
+      spices.push({ k: `${flavour} ${c}`, about: flavour, land: c, every: every.map(e => e * 3 * n) });
+  }
+  if (!all)
+    for (const c of from) spices.push({ k: c, land: c, every: calm.map(() => n * (at.some(h => h.night) ? 2 : 4)) });
+  /* children and grandparents are there: nothing that needs the words turned down */
+  if (FAMILY.test(text || '') && !/\b(?:hip[ -]?hop|rap|trap|drill|r ?(?:&|n|and) ?b)\b/i.test(text))
+    K.refuse(o, '', { genres: ['hip hop', 'trap', 'drill', 'alternative R&B'] });
   return {
     o,
-    flavour,
+    spices,
     title: good ? String(good.title || '').slice(0, 60) : '',
-    all: /\b(?:christmas|xmas|holiday) (?:songs?|music|carols)\b/i.test(text || ''),
     say: good
       ? plainly(good.say)
       : base.length && !text
         ? 'The playlist plays from the beginning. What you ask for comes in between.'
-        : `${o.sections.length > 1 ? 'First ' : ''}${list(o.sections.map(s => small(s.title)))}, ${hours(minutes)}. Ask for what you want to hear.`.replace(
-            /^./,
-            c => c.toUpperCase(),
-          ),
+        : [
+            how(
+              o.sections.map(s => s.title),
+              hours(minutes),
+            ),
+            from.length && `Some songs from ${from.map(c => K.C.cty[c].name).join(' and ')} come in between`,
+            'Ask for what you want to hear',
+          ]
+            .filter(Boolean)
+            .join('. ') + '.',
   };
 }
 

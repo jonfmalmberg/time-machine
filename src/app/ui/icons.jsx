@@ -1,4 +1,5 @@
 /* Icons: Framework7 Icons (MIT), drawn in the manner of Apple's symbols. Only the ones named here are shipped. */
+import { useId } from 'preact/hooks';
 import { drawn } from '../../shared/drawn.jsx';
 import music_house_fill from 'framework7-icons/svg/headphones.svg';
 import globe from 'framework7-icons/svg/globe.svg';
@@ -174,19 +175,23 @@ const RAW = {
   radio,
 };
 export const Icon = drawn(RAW);
-/* The mark: sound bars in the shape of a globe, with the year's needle for an axis. */
-export const Mark = p => (
-  <svg viewBox="0 0 64 64" aria-hidden="true" {...p}>
-    <defs>
-      <linearGradient id="mk" x1="0" y1="8" x2="0" y2="56" gradientUnits="userSpaceOnUse">
-        <stop offset="0" stop-color="#ffc661" />
-        <stop offset="1" stop-color="#ee7a12" />
-      </linearGradient>
-    </defs>
-    {[-3, -2, -1, 1, 2, 3].map(k => {
-      const h = Math.sqrt(21.5 ** 2 - (k * 6.35) ** 2);
-      return <rect key={k} x={29.7 + k * 6.35} y={32 - h} width="4.6" height={2 * h} rx="2.3" fill="url(#mk)" />;
-    })}
-    <rect x="29.7" y="4.3" width="4.6" height="55.4" rx="2.3" fill="currentColor" />
-  </svg>
-);
+/* The mark: sound bars in the shape of a globe, with the year's needle for an axis. Each copy has a gradient of its own: one that is
+   borrowed from a hidden copy, such as the bar's on a phone, is not drawn. */
+export const Mark = p => {
+  const id = useId();
+  return (
+    <svg viewBox="0 0 64 64" aria-hidden="true" {...p}>
+      <defs>
+        <linearGradient id={id} x1="0" y1="8" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#ffc661" />
+          <stop offset="1" stop-color="#ee7a12" />
+        </linearGradient>
+      </defs>
+      {[-3, -2, -1, 1, 2, 3].map(k => {
+        const h = Math.sqrt(21.5 ** 2 - (k * 6.35) ** 2);
+        return <rect key={k} x={29.7 + k * 6.35} y={32 - h} width="4.6" height={2 * h} rx="2.3" fill={`url(#${id})`} />;
+      })}
+      <rect x="29.7" y="4.3" width="4.6" height="55.4" rx="2.3" fill="currentColor" />
+    </svg>
+  );
+};

@@ -77,6 +77,7 @@ class Party {
     this.best = 1e9;
     this.lag = 0.35; // seconds the player takes to get to a place
     this.wait = 700;
+    this.last = 0; // when the room was last heard
     this.views = 0;
     if (!this.row.k) noteRoom({ id, k: secret() });
     this.connect();
@@ -88,27 +89,46 @@ class Party {
   connect() {
     if (this.dead) return;
     const w = (this.ws = new WebSocket(location.origin.replace(/^http/, 'ws') + `/api/party/${this.id}/live`));
+    this.met = false; // whether the room has answered on this connection
     w.onopen = () => {
       this.wait = 700;
       this.hello();
+      setTimeout(() => this.ws === w && !this.met && w.readyState === 1 && this.hello(), 2500);
       this.best = 1e9;
       this.set();
       clearInterval(this.pulse);
       let n = 0;
       /* a sign of life costs the room nothing; the exact time only those need who play */
-      this.pulse = setInterval(
-        () => (++n % 6 || !this.plays ? w.readyState === 1 && w.send('ping') : this.askTime()),
-        20000,
-      );
+      this.pulse = setInterval(() => {
+        if (++n % 6 === 0 && this.plays) this.askTime();
+        this.sure();
+      }, 20000);
     };
-    w.onmessage = e => e.data !== 'pong' && this.hear(JSON.parse(e.data));
-    w.onclose = () => {
-      clearInterval(this.pulse);
-      if (this.dead || ['gone', 'out', 'full'].includes(this.state.value)) return;
-      if (this.state.value === 'in') this.state.value = 'away';
-      setTimeout(() => this.connect(), this.wait);
-      this.wait = Math.min(15000, this.wait * 1.7);
+    w.onmessage = e => {
+      this.last = Date.now();
+      if (e.data !== 'pong') this.hear(JSON.parse(e.data));
     };
+    w.onclose = () => this.fell();
+  }
+  fell() {
+    clearInterval(this.pulse);
+    if (this.dead || ['gone', 'out', 'full'].includes(this.state.value)) return;
+    if (this.state.value === 'in') this.state.value = 'away';
+    setTimeout(() => this.connect(), this.wait);
+    this.wait = Math.min(15000, this.wait * 1.7);
+  }
+  /* A phone that slept keeps a connection that leads nowhere. One that does not answer is given up for a new one. */
+  sure(ms = 6000) {
+    const w = this.ws,
+      t = Date.now();
+    if (w?.readyState !== 1) return;
+    w.send('ping');
+    setTimeout(() => {
+      if (this.ws !== w || this.last >= t || this.dead) return;
+      w.onclose = null;
+      w.close();
+      this.fell();
+    }, ms);
   }
   send(m) {
     if (this.ws?.readyState === 1) this.ws.send(JSON.stringify(m));
@@ -127,6 +147,7 @@ class Party {
     if (this.ws?.readyState === 1) this.ws.send(JSON.stringify({ t: 'time', a: Date.now() }));
   }
   hear(m) {
+    if (m.t !== 'time') this.met = true;
     if (m.t === 'time') {
       const way = Date.now() - m.a;
       this.best *= 1.05; // an old measurement counts a little less each time
@@ -340,7 +361,9 @@ export const inviteUrl = (id, mine) => {
 };
 /* Back from another app: the phone has stopped the video, and it may go on. */
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState !== 'visible' || !here.value) return;
+  if (document.visibilityState !== 'visible') return;
+  for (const p of open.values()) p.sure(2500);
+  if (!here.value) return;
   const p = open.get(here.value);
   navigator.wakeLock?.request('screen').then(
     l => (p.lock = l),

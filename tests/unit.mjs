@@ -28,6 +28,7 @@ import { readList } from '../src/shared/paste.js';
 import { called, compose, plainly, short, title, wishes } from '../src/worker/agent.js';
 import { astray, carried, carry, feel, fit, said } from '../src/shared/flow.js';
 import * as DJ from '../src/shared/dj.js';
+import { evening as evening0, homes } from '../src/worker/evening.js';
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))),
   V = readdirSync(ROOT + '/dist/d')[0],
   file = async p => {
@@ -936,6 +937,69 @@ await test('a playlist to begin with is played in its order', () => {
     base.map(s => s[0]),
   );
   assert.equal(d.next.length, DJ.AHEAD);
+});
+
+await test('Christmas, and the countries people come from, turn up all evening long', () => {
+  const d = evening(),
+    of = (from, cc) => {
+      const L = Array.from({ length: 60 }, (_, i) => ({ v: 40, t: record(tune(from + i, { e: 5 })) }));
+      for (const x of L) x.t[11] = cc;
+      return { 0: L, 1: L };
+    },
+    spices = [
+      { k: 'Christmas', about: 'Christmas', every: [2, 4], L: of(1000, 'GB') },
+      { k: 'SE', land: 'SE', every: [6, 6], L: of(2000, 'SE') },
+    ],
+    share = (L, k) => L.filter(x => x.f === k).length / L.length;
+  for (let i = 0; i < 48; i++) {
+    if (i === 20) wish(d, 'Mia', [tune('w', { e: 3.5 })]);
+    DJ.replan(d, { ...POOLS, spices }, 200, () => 0.5);
+    DJ.step(d, 1);
+    d.spent += 3.75;
+  }
+  assert.equal(d.done[0].f, 'Christmas', 'the first song says what day it is');
+  const [a, z] = [d.done.slice(0, 20), d.done.slice(28)];
+  assert.ok(Math.abs(share(a, 'Christmas') - 0.5) < 0.12, 'half of the dinner: ' + share(a, 'Christmas'));
+  assert.ok(Math.abs(share(z, 'Christmas') - 0.25) < 0.12, 'a quarter of the dancing: ' + share(z, 'Christmas'));
+  assert.ok(Math.abs(share(d.done, 'SE') - 0.17) < 0.07, 'one in six from Sweden: ' + share(d.done, 'SE'));
+});
+await test('an evening knows where its people come from', () => {
+  const at = t =>
+    homes(K, t)
+      .map(h => h.iso + (h.music ? ' music' : '') + (h.night ? ' night' : ''))
+      .sort();
+  assert.deepEqual(at('Christmas Eve, Swedish and Canadian family'), ['CA', 'SE']);
+  assert.deepEqual(at('my mom is Swedish and my dad is from Chile'), ['CL', 'SE']);
+  assert.deepEqual(at('An Italian dinner for six'), ['IT night']);
+  assert.deepEqual(at('Italian songs for a dinner'), ['IT music']);
+  assert.deepEqual(at('Music from Brazil on the beach'), ['BR music']);
+  assert.deepEqual(at('French house until late'), []);
+  assert.deepEqual(at('A nice evening, nothing Swedish please').includes('FR'), false);
+});
+await test('an evening is read by rule: what happens in it, for whom, on what day', async () => {
+  const read = text => evening0({ meter: { shut: true, n: 0 } }, K, text, 180),
+    xmas = await read(
+      "Christmas Eve at my parents' house: dinner first, then presents, and some dancing. Swedish family.",
+    );
+  assert.deepEqual(
+    xmas.o.sections.map(s => s.title),
+    ['Dinner', 'Presents', 'Dancing'],
+  );
+  assert.deepEqual(
+    xmas.spices.map(p => p.k),
+    ['Christmas', 'Christmas SE', 'SE'],
+  );
+  assert.ok(!xmas.o.sections.some(s => s.genres.includes('house')), 'the house of the parents is no style');
+  assert.ok(xmas.o.dislikes.genres.includes('hiphop'), 'nothing that needs the words turned down');
+  assert.match(xmas.say, /^First dinner, then presents, then dancing: about 3 hours\. Some songs from Sweden/);
+  const wedding = await read('A wedding, she is from Brazil and he is from Ireland. Dinner, then we dance.');
+  assert.deepEqual(wedding.o.only || [], [], 'not only music from there');
+  assert.equal(wedding.spices.length, 2);
+  const italian = await read('Italian songs for a dinner');
+  assert.deepEqual(italian.o.only, ['IT']);
+  assert.equal(italian.spices.length, 0);
+  const plain = await read('House party');
+  assert.deepEqual(plain.spices, []);
 });
 
 console.log(n + ' unit checks passed');
