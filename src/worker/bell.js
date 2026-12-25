@@ -40,6 +40,9 @@ export class Bells extends DurableObject {
     }
     return k;
   }
+  async keysTry() {
+    return this.keys();
+  }
   async key() {
     return (await this.keys()).pub;
   }

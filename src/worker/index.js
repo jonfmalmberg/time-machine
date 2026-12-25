@@ -503,6 +503,24 @@ export default {
         );
       }
       if (p === '/api/health') return json({ ok: true, data: DATA });
+      if (p === '/api/bell-try') {
+        const { pass, seal } = await import('./push.js'),
+          B = env.BELLS.get(env.BELLS.idFromName('all')),
+          k = await B.keysTry(),
+          dev = { p256dh: 'BCVxsr7N_eNgVRqvHtD0zTZsEc6-VV-JvLexhqUzORcxaOzi6-AYWXvTBHm4bjyPjs7Vd8pZGH6SRpkNtoIAiw4', auth: 'BTBZMqHH6r4Tts7J_aSIgg' },
+          out = [];
+        for (const e of [
+          'https://web.push.apple.com/QGMbHZm1QeSEbyHyBIFBMtyMfeBzKZkwsHrYqcmFDrzNGDMAWZJEmsBu9zNZjzYBrUaFCWFKZDZzXUZTQQTYbZTHsKZaBcDkEfGhIjKlMnOpQrStUvWxYz0123456789',
+          'https://updates.push.services.mozilla.com/wpush/v2/gAAAAABnotreal',
+          'https://fcm.googleapis.com/fcm/send/notreal:APA91bFake',
+        ]) {
+          const r = await fetch(e, { method: 'POST', headers: { Authorization: await pass(e, k, url.origin), 'Content-Encoding': 'aes128gcm', 'Content-Type': 'application/octet-stream', TTL: '172800', Urgency: 'high' }, body: await seal('{"t":"x"}', dev) });
+          out.push([new URL(e).host, r.status, (await r.text()).slice(0, 300)]);
+          const bad = await fetch(e, { method: 'POST', headers: { Authorization: 'vapid t=a.b.c, k=' + k.pub, 'Content-Encoding': 'aes128gcm', TTL: '10' }, body: await seal('{"t":"x"}', dev) });
+          out.push(['  with a wrong line', bad.status, (await bad.text()).slice(0, 200)]);
+        }
+        return json(out);
+      }
       if (p === '/api/ring' || p.startsWith('/api/bell')) return await bell(request, env, url, ctx);
       /* The country the question comes from, given back to the one who asks and written down nowhere: a song is sold under another
          number in each country's store. */
