@@ -989,3 +989,9 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 
 ### D178. A conversation asks for what is new; it is not told
 - **Choice:** the page asks every four seconds while a conversation is open, and once a minute otherwise. A live line would need a library or an object at Cloudflare for every pair of friends, for a gain of two seconds.
+
+### D179. A notification says what a friend wrote, and nobody on the way can read it
+- **Choice:** Web Push, the standard way for a page to reach a phone, without a library and without a service of our own in between. The site makes its signing key for itself on the first day and keeps it in one object (`Bells`), so no secret stands in the repository or in anybody's hands. Messages are sealed for the device (RFC 8291); the check opens one with the standard's own example.
+- **Two halves:** the database knows that a person has a device with a number, the object knows the address behind the number. A friend's page never sees either: it says "I have written to Bea", and the Worker asks the database with the writer's own sign-in.
+- **Not too often:** a message is told of once, six seconds after it was sent, and not at all when it was read by then.
+- **Asked for once,** after somebody has written and waits for an answer, and otherwise under Friends. Signing out takes it off the device.

@@ -2,7 +2,7 @@
    The keys here are publishable ones: what they can reach is decided by the access rules in db/*.sql.
    The live address uses the live project; every other address uses the dev project. */
 import { signal, computed } from '@preact/signals';
-import { get, put, toast } from './store.js';
+import { hooks, toast } from './store.js';
 const LIVE = 'time-machine.jon-f-malmberg.workers.dev';
 const P = {
   live: { url: 'https://gbexturopkketdzeopdf.supabase.co', key: 'sb_publishable_rHZ5oxuln5GwfI1GktnHsw_ttp0e1-r' },
@@ -176,6 +176,7 @@ export async function finishSignIn() {
   return after;
 }
 export async function signOut() {
+  await Promise.race([hooks.leaving?.(), new Promise(ok => setTimeout(ok, 1500))]);
   const t = session.value?.access_token;
   store(null);
   profile.value = null;

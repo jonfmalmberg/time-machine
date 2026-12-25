@@ -10,7 +10,10 @@ One entry per working session, newest first: what was done, what was decided and
 - Friends, conversations and pages (D177, D178). `db/018` is in the dev database; `db/test.sh` tries it with 75 checks of its own. The live database has not got it: it has to be run there before the next release, because the list of playlists asks for a column it adds.
 - A mistake of the evening before: the switch "The DJ speaks" on the page for a new room was not handed to the room, so new rooms stayed silent until a host switched it on in the menu. The check only covered a room opened without the page. It covers the page now.
 
-**Checks:** all of them pass: 58 unit, 186 of the Worker, 85 of a room, 873 in the browser, 263 of the accounts' rules.
+**Built, 00:05 to 01:00**
+- A notification when a friend writes (D179, `db/019` in the dev database). A stand-in for the push services shows the whole way: asked for, sent, sealed, opened, shown, tapped, and not sent to somebody who is reading. The browser that runs the other checks shows no notifications, so this one runs in the full Chromium.
+
+**Checks:** all of them pass: 59 unit, 186 of the Worker, 85 of a room, 886 in the browser, 275 of the accounts' rules.
 
 **Not tried:** friends on two real phones; the keyboard of a real iPhone in a conversation (it is fitted the same way as in a listening room).
 

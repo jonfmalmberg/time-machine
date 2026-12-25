@@ -14,6 +14,13 @@
      "href": "/friends"
     },
     {
+     "id": "bell",
+     "asked": "You can send messages to accounts of friends.",
+     "did": "A notification when a friend writes, if you switch it on: the site asks once, after you have sent something, and the switch is under Friends. It says who wrote and what, and a tap opens the conversation. Whoever has the conversation open is not disturbed. On your iPhone it works in the app on the Home Screen. I could try all of it but the last step, Apple bringing it to a real phone.",
+     "test": "Switch it on, close the app, and let somebody write to you. How long does it take?",
+     "href": "/friends"
+    },
+    {
      "id": "hears",
      "asked": "See what your friends are listening to.",
      "did": "It is off until somebody switches it on, on their page, and only friends see it. Then the song stands under their name, \"Play it too\" plays it here, and \"Listen together\" opens a room and sends the invitation.",

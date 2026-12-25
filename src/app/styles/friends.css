@@ -403,6 +403,19 @@
 .tk.typing .mini {
   display: none;
 }
+.tk-ask {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 4px 12px 8px;
+  font-size: 15px;
+}
+.tk-ask > svg {
+  width: 17px;
+  height: 17px;
+  color: var(--accent);
+  flex: none;
+}
 .tk-say {
   display: flex;
   align-items: flex-end;

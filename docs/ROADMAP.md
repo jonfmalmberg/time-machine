@@ -133,7 +133,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 9.9 **What friends are listening to.** Shown only by those who switch it on, to friends alone. One tap plays the same song, another opens a room for the two.
 - [x] 9.10 **A natural voice.** Four of them, chosen by ear. They are made on the device of whoever makes the playlist, which fetches 112 MB once, and the recordings stay with the playlist for everybody else. Names are said as in the country they come from.
 - [x] 9.11 **The history, told aloud.** Every chapter can be listened to: each paragraph is spoken before the songs that belong to it, and marked on the page meanwhile. The recordings were made once, with the full voice.
-- [ ] 9.12 **A sign on the phone when a friend writes.** A notification, for those who switch it on. On an iPhone it needs the app on the Home Screen.
+- [x] 9.12 **A notification when a friend writes.** For those who switch it on, on each device by itself. It says who has written and what, a tap opens the conversation, and whoever is reading it already is not told. On an iPhone it needs the app on the Home Screen.
 - [ ] 9.13 **Leaving.** One button that deletes the account and everything kept with it.
 
 ## 10. From a project to something that earns

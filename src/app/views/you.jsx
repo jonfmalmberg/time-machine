@@ -659,7 +659,8 @@ export function About() {
           <p>
             Your page, and the song you heard last, are seen by those you open them to and nobody else. Messages between
             friends are kept until whoever wrote them takes them back. The site shows them to the two of you, and one
-            that is reported to whoever runs it.
+            that is reported to whoever runs it. A notification passes through the service of your browser’s maker,
+            sealed so that only your device can read it.
           </p>
         </div>
       </Sec>

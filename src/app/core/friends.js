@@ -1,7 +1,7 @@
 /* People who know each other: what they send one another, and what each of them shows. Everything goes through the functions of
    db/018_friends.sql, which decide who may see what; no table can be read from here. */
 import { computed, effect, signal } from '@preact/signals';
-import { profile, sb, user } from './account.js';
+import { bearer, profile, sb, user } from './account.js';
 import { rooms, hooks } from './store.js';
 import { shareable } from './rooms.js';
 import { songOf } from './smart.js';
@@ -105,6 +105,15 @@ export const songIn = x => songOf(x.song || x.id, { t: x.title, a: x.artist || '
 export async function send(name, words, item = null) {
   const m = await sb.rpc('send', { name, words, item });
   track('friend', { k: item?.k || 'words' });
+  /* a sign on the friend's phone, if they want one and are not reading already (worker/bell.js) */
+  bearer().then(t =>
+    fetch('/api/ring', {
+      method: 'POST',
+      keepalive: true,
+      headers: { Authorization: 'Bearer ' + t },
+      body: JSON.stringify({ to: name }),
+    }).catch(() => {}),
+  );
   return m;
 }
 

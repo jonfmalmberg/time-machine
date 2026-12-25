@@ -400,6 +400,25 @@ L3=$(one "$(as authenticated $O 'select public.friend_link()')")
 check "nor with a link"                         "does not work" "$(as authenticated $B "select public.friend_take('$L3')")"
 check "until the block is lifted"               "Olga" "$(as authenticated $O "select public.block('Bea', false)" >/dev/null; as authenticated $B "select public.friend_take('$L3')")"
 check "nobody calls the inner ones"             "permission denied" "$(as authenticated $O "select public.who_is('Bea', null)")"
+# --- 019_bells.sql ---
+$P -f "$HERE/019_bells.sql"
+BE=aaaabbbbccccddddeeeeffff
+check "a visitor sets no bell"                  "permission denied" "$(as anon '' "select public.bell_set('$BE', true)")"
+as authenticated $O "select public.bell_set('$BE', true)" >/dev/null
+check "a device tells of one person's messages" "$B" "$(as authenticated $B "select public.bell_set('$BE', true)" >/dev/null; $P -At -c "select string_agg(user_id::text, ',') from public.bells where bell = '$BE'")"
+check "a number that is none is refused"        "violates check" "$(as authenticated $B "select public.bell_set('short', true)")"
+$P -c "delete from public.messages" >/dev/null
+check "nothing written, nobody is told"         "[]" "[$(one "$(as authenticated $O "select public.ring('Bea')")")]"
+as authenticated $O "select public.send('Bea', 'Are you there?', null)" >/dev/null
+check "a stranger rings nobody"                 "not friends" "$(as authenticated $K "select public.ring('Bea')")"
+check "who has written may have it told"        '"words" : "Are you there?"' "$(R=$(as authenticated $O "select public.ring('Bea')"); echo "$R" > "$D/ring"; echo "$R")"
+check "to the devices of the friend"            "$BE" "$(cat "$D/ring")"
+check "once for each message"                   "[]" "[$(one "$(as authenticated $O "select public.ring('Bea')")")]"
+as authenticated $O "select public.send('Bea', 'Hello?', null)" >/dev/null; as authenticated $B "select public.talk('Olga')" >/dev/null
+check "and not when it was read already"        "[]" "[$(one "$(as authenticated $O "select public.ring('Bea')")")]"
+check "nobody reads the devices"                "permission denied" "$(as authenticated $B 'select count(*) from public.bells')"
+check "at most ten of them"                     "10" "$(for i in $(seq 10 24); do as authenticated $B "select public.bell_set('aaaabbbbccccddddeeeeff$i', true)" >/dev/null; done; $P -At -c "select count(*) from public.bells where user_id = '$B'")"
+check "switched off, it is gone"                "9" "$(as authenticated $B "select public.bell_set('aaaabbbbccccddddeeeeff24', false)" >/dev/null; $P -At -c "select count(*) from public.bells where user_id = '$B'")"
 check "somebody who leaves takes it all along"  "0 0" "$($P -c "delete from auth.users where id = '$O'"; echo $($P -At -c "select count(*) from public.messages" -c "select count(*) from public.friends"))"
 $P -c "insert into auth.users (id) select gen_random_uuid() from generate_series(1,997)"
 check "sign-ups refused at the cap"             "user cap" "$($P -c "insert into auth.users (id) values (gen_random_uuid())" 2>&1 | tr '\n' ' ')"

@@ -16,10 +16,12 @@
   "exports": {
     "Room": { "type": "durable-object", "storage": "sqlite" },
     "Party": { "type": "durable-object", "storage": "sqlite" },
-    "Desk": { "type": "durable-object", "storage": "sqlite" }
+    "Desk": { "type": "durable-object", "storage": "sqlite" },
+    "Bells": { "type": "durable-object", "storage": "sqlite" }
   },
-  // Room: one playlist. Party: one listening room. Desk: the library kept in memory for agents and searches.
-  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }, { "name": "PARTIES", "class_name": "Party" }, { "name": "DESKS", "class_name": "Desk" }] },
+  // Room: one playlist. Party: one listening room. Desk: the library kept in memory for agents and searches. Bells: the devices that want a sign when a
+  // friend has written.
+  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }, { "name": "PARTIES", "class_name": "Party" }, { "name": "DESKS", "class_name": "Desk" }, { "name": "BELLS", "class_name": "Bells" }] },
   "ai": { "binding": "AI" },
   "ratelimits": [{ "name": "LIMIT", "namespace_id": "4101", "simple": { "limit": 12, "period": 60 } }],
   // AI_DAY: how many units of model time this copy may use in 24 hours (desk.js). The account has 10,000 for all of its copies together,
@@ -31,7 +33,7 @@
   "observability": { "enabled": true },
   // Branch previews take nothing from the settings above, so the bindings are named again. Each preview has its own rooms.
   "previews": {
-    "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }, { "name": "PARTIES", "class_name": "Party" }, { "name": "DESKS", "class_name": "Desk" }] },
+    "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }, { "name": "PARTIES", "class_name": "Party" }, { "name": "DESKS", "class_name": "Desk" }, { "name": "BELLS", "class_name": "Bells" }] },
     "ai": { "binding": "AI" },
     "ratelimits": [{ "name": "LIMIT", "namespace_id": "4102", "simple": { "limit": 12, "period": 60 } }],
     "vars": { "DB_URL": "https://wpuowfaqrkgjqavhavcj.supabase.co", "DB_KEY": "sb_publishable_SnXygi9HXus_5GjIel4eWw_SxMS6aiI", "AI_DAY": 2500 }

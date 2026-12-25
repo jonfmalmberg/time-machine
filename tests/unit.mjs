@@ -2,9 +2,11 @@
 import * as host from '../src/shared/host.js';
 import { plain, split, tongue } from '../src/app/voice/words.js';
 import { bare, told } from '../src/shared/tell.js';
+import { KNOWN, pass, seal } from '../src/worker/push.js';
 import { fits, tally } from '../src/worker/budget.js';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
+import { createDecipheriv, createECDH, createPublicKey, hkdfSync, randomBytes, verify } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -1098,6 +1100,72 @@ await test('a chapter is told aloud whole: every paragraph once, in order, befor
     }
   }
   assert.ok(k > 100);
+});
+
+/* What a browser does with a push message, written after the standard and not after our own code. */
+const unseal = (body, priv, pub, auth) => {
+  const b = Buffer.from(body),
+    e = createECDH('prime256v1'),
+    ours = b.subarray(21, 21 + b[20]),
+    x = b.subarray(21 + b[20]),
+    h = (secret, salt, info, n) => Buffer.from(hkdfSync('sha256', secret, salt, info, n));
+  e.setPrivateKey(priv);
+  const first = h(e.computeSecret(ours), auth, Buffer.concat([Buffer.from('WebPush: info\0'), pub, ours]), 32),
+    d = createDecipheriv(
+      'aes-128-gcm',
+      h(first, b.subarray(0, 16), 'Content-Encoding: aes128gcm\0', 16),
+      h(first, b.subarray(0, 16), 'Content-Encoding: nonce\0', 12),
+    );
+  d.setAuthTag(x.subarray(-16));
+  const p = Buffer.concat([d.update(x.subarray(0, -16)), d.final()]);
+  assert.equal(p.at(-1), 2);
+  return p.subarray(0, -1).toString();
+};
+await test('a message to a phone is sealed as the standard asks, signed by the site, and goes to the known services only', async () => {
+  const u = t => Buffer.from(t, 'base64url');
+  // the example of RFC 8291, which shows that `unseal` is right
+  assert.equal(
+    unseal(
+      u(
+        'DGv6ra1nlYgDCS1FRnbzlwAAEABBBP4z9KsN6nGRTbVYI_c7VJSPQTBtkgcy27mlmlMoZIIgDll6e3vCYLocInmYWAmS6TlzAC8wEqKK6PBru3jl7A_yl95bQpu6cVPTpK4Mqgkf1CXztLVBSt2Ks3oZwbuwXPXLWyouBWLVWGNWQexSgSxsj_Qulcy4a-fN',
+      ),
+      u('q1dXpw3UpT5VOmu_cf_v6ih07Aems3njxI-JWgLcM94'),
+      u('BCVxsr7N_eNgVRqvHtD0zTZsEc6-VV-JvLexhqUzORcxaOzi6-AYWXvTBHm4bjyPjs7Vd8pZGH6SRpkNtoIAiw4'),
+      u('BTBZMqHH6r4Tts7J_aSIgg'),
+    ),
+    'When I grow up, I want to be a watermelon',
+  );
+  const e = createECDH('prime256v1'),
+    auth = randomBytes(16),
+    text = JSON.stringify({ t: 'Olga', b: 'Do you know this one? Já, Å, 音楽' });
+  e.generateKeys();
+  const sealed = await seal(text, { p256dh: e.getPublicKey('base64url'), auth: auth.toString('base64url') });
+  assert.equal(unseal(sealed, e.getPrivateKey(), e.getPublicKey(), auth), text);
+  const k = await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign', 'verify']),
+    priv = await crypto.subtle.exportKey('jwk', k.privateKey),
+    pub = Buffer.from(await crypto.subtle.exportKey('raw', k.publicKey)).toString('base64url'),
+    m = /^vapid t=([^.]+)\.([^.]+)\.([^,]+), k=(.+)$/.exec(
+      await pass('https://web.push.apple.com/abc', { priv, pub }, 'https://a.example', 1e12),
+    ),
+    says = JSON.parse(u(m[2])),
+    key = createPublicKey({ key: { kty: 'EC', crv: 'P-256', x: priv.x, y: priv.y }, format: 'jwk' });
+  assert.equal(m[4], pub);
+  assert.deepEqual(says, { aud: 'https://web.push.apple.com', exp: 1e9 + 43200, sub: 'https://a.example' });
+  assert.ok(verify('sha256', Buffer.from(m[1] + '.' + m[2]), { key, dsaEncoding: 'ieee-p1363' }, u(m[3])));
+  for (const x of [
+    'https://web.push.apple.com/x',
+    'https://fcm.googleapis.com/fcm/send/x',
+    'https://updates.push.services.mozilla.com/wpush/v2/x',
+    'https://wns2-by3p.notify.windows.com/w/?token=x',
+  ])
+    assert.ok(KNOWN.test(x), x);
+  for (const x of [
+    'http://web.push.apple.com/x',
+    'https://evil.com/https://fcm.googleapis.com/',
+    'https://fcm.googleapis.com.evil.com/x',
+    'https://xfcm.googleapis.com/x',
+  ])
+    assert.ok(!KNOWN.test(x), x);
 });
 
 console.log(n + ' unit checks passed');

@@ -27,11 +27,12 @@ import { SearchField, useSearch } from './search.jsx';
 import { Code, guests } from './party.jsx';
 import { busy, profile, setHandle, signIn, user } from '../core/account.js';
 import { complete, tick } from '../core/data.js';
+import * as B from '../core/bell.js';
 import * as F from '../core/friends.js';
 import * as P from '../core/player.js';
 import { go } from '../core/router.js';
 import { MADE, pullRooms, shareable } from '../core/rooms.js';
-import { ago, copy, plural, rooms, share, toast } from '../core/store.js';
+import { ago, copy, plural, rooms, seen, share, toast } from '../core/store.js';
 
 /* What is missing before somebody can have friends: an account, or a name the others know them by. */
 const lacks = () => (!user.value ? 'account' : !profile.value ? 'wait' : profile.value.handle ? '' : 'name');
@@ -105,6 +106,56 @@ function Go({ at, on, children, icon = 'plus', class: c = 'btn prime' }) {
       {busy.value ? <Spin /> : <Icon n={w === 'account' ? 'logo_google' : icon} />}
       {w === 'account' ? 'Sign in' : children}
     </button>
+  );
+}
+
+/* ---- a notification when a friend has written ---- */
+const ringOn = () =>
+  B.ringOn().then(
+    ok => ok && toast('This device will tell you'),
+    () => toast('That did not work. Try again.'),
+  );
+function BellRow() {
+  if (!B.can && !B.HOME) return null;
+  const no = B.refused();
+  return (
+    <Li
+      icon="bell"
+      tint="#e0524d"
+      title="Tell me when a friend writes"
+      sub={
+        B.HOME
+          ? 'On an iPhone, put this app on the Home Screen first'
+          : no
+            ? 'This browser was told not to allow it. Its settings can change that'
+            : 'A notification on this device'
+      }
+    >
+      {B.can &&
+        !no &&
+        (B.busy.value ? (
+          <Spin />
+        ) : (
+          <Switch label="Tell me when a friend writes" on={B.on()} onChange={v => (v ? ringOn() : B.ringOff())} />
+        ))}
+    </Li>
+  );
+}
+/* Asked once, where it is of use: after somebody has written and waits for an answer. */
+function AskBell({ T, who }) {
+  if (!B.can || B.on() || B.refused() || seen.value.bell || !T.list.value?.some(m => m.mine)) return null;
+  const done = () => (seen.value = { ...seen.value, bell: 1 });
+  return (
+    <div class="tk-ask">
+      <Icon n="bell" />
+      <span class="grow">Be told when {who} answers?</span>
+      <button class="btn small prime" onClick={() => ringOn().then(done)}>
+        Yes
+      </button>
+      <button class="ib sm" aria-label="No" onClick={done}>
+        <Icon n="x" />
+      </button>
+    </div>
   );
 }
 
@@ -228,6 +279,7 @@ export function Friends() {
         <>
           <div class="group" style="margin-top:34px">
             <Li icon="person" tint="#f59a1b" title="Your page" sub={SEEN[F.page.value.seen]} href="/you/page" />
+            <BellRow />
           </div>
           {A.blocked.length > 0 && (
             <>
@@ -622,6 +674,7 @@ export function TalkView({ name }) {
         <>
           <Lines T={T} who={who} />
           <div class="tk-foot">
+            {T && <AskBell T={T} who={who} />}
             {P.now.value && <Mini />}
             {T && <Say T={T} who={who} />}
           </div>

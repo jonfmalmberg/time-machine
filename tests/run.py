@@ -30,6 +30,7 @@ sys.path.insert(0, ROOT)
 from serve import runner  # noqa: E402
 from tests.stand.accounts import Accounts, have  # noqa: E402
 from tests.stand.model import Model  # noqa: E402
+from tests.stand.push import Push  # noqa: E402
 
 PY = sys.executable
 
@@ -85,7 +86,8 @@ def main():
 
 def served(run):
     """The checks that need the site running: it is started here on a free port and stopped again, with an accounts database of its own
-    (tests/stand/accounts.py), so no check writes into a real one, and something that answers in the model's place (tests/stand/model.py)."""
+    (tests/stand/accounts.py), so no check writes into a real one, and something that answers in the place of the model and of the push services
+    (tests/stand/model.py, tests/stand/push.py)."""
     port = free_port()
     address = f'http://localhost:{port}'
     people = Accounts() if have() else None
@@ -93,8 +95,9 @@ def served(run):
         print('     no Postgres on this computer: the checks of accounts are left out')
     database = people.address if people else 'http://127.0.0.1:9'
     model = Model()
+    push = Push()
     site = subprocess.Popen(
-        runner(port, (database, 'test'), model.address),
+        runner(port, (database, 'test'), model.address, push.address),
         cwd=ROOT,
         stdout=subprocess.DEVNULL,
         stderr=subprocess.DEVNULL,
@@ -110,10 +113,11 @@ def served(run):
         more = [database] if people else []
         run('worker', [PY, 'tests/worker.py', address, database if people else '', 'model'])
         run('room', ['node', 'tests/party.mjs', address, 'model'])
-        run('app', [PY, 'tests/app.py', address, *more])
+        run('app', [PY, 'tests/app.py', address, *more, *([push.address] if people else [])])
     finally:
         os.killpg(site.pid, 15)
         model.stop()
+        push.stop()
         if people:
             people.stop()
 

@@ -87,7 +87,8 @@ export function toast(t, act) {
     act ? 5000 : 2600,
   );
 }
-/* What else happens: when a heart changes, `love` (core/passport.js) and `loved` (main.jsx); when a song was heard, `heard` (core/friends.js). */
+/* What else happens: when a heart changes, `love` (core/passport.js) and `loved` (main.jsx); when a song was heard, `heard` (core/friends.js); before somebody signs out, `leaving`
+   (core/bell.js). */
 export const hooks = {};
 export function love(s) {
   const L = { ...loved.value },

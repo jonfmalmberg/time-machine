@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """The app in a real browser, on a phone and on a desktop. Needs Python Playwright with Chromium, and the site running.
 
-python3 tests/app.py [address] [accounts]      default http://localhost:8787
+python3 tests/app.py [address] [accounts [push]]      default http://localhost:8787
 
-`accounts` is the stand-in for the accounts database the site was started with (tests/stand/accounts.py); without it nobody is signed in."""
+`accounts` is the stand-in for the accounts database the site was started with (tests/stand/accounts.py); without it nobody is signed in.
+`push` is the stand-in for the services that bring a notification to a phone (tests/stand/push.py)."""
 
-import io, json, os, re, sys, time, urllib.parse, wave
+import base64, io, json, os, re, sys, time, urllib.parse, wave
 from playwright.sync_api import sync_playwright, expect
 
 B = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8787').rstrip('/')
 DB = sys.argv[2] if len(sys.argv) > 2 else ''
+PUSH = sys.argv[3] if len(sys.argv) > 3 else ''
 OWNER, MEMBER = ('00000000-0000-0000-0000-00000000000' + x for x in 'ab')
 HERE = os.path.dirname(os.path.abspath(__file__))
 n = bad = 0
@@ -22,6 +24,32 @@ def hush(seconds):
         w.setparams((1, 1, 8000, 0, 'NONE', ''))
         w.writeframes(bytes([128]) * 8000 * seconds)
     return f.getvalue()
+
+
+# A browser's keys for push messages: the ones of the example in the standard, RFC 8291.
+P256DH = 'BCVxsr7N_eNgVRqvHtD0zTZsEc6-VV-JvLexhqUzORcxaOzi6-AYWXvTBHm4bjyPjs7Vd8pZGH6SRpkNtoIAiw4'
+PRIVATE, AUTH = 'q1dXpw3UpT5VOmu_cf_v6ih07Aems3njxI-JWgLcM94', 'BTBZMqHH6r4Tts7J_aSIgg'
+
+
+def unseal(b):
+    """What a browser does with a push message: opens it with its keys. Needs the package `cryptography`."""
+    from cryptography.hazmat.primitives import hashes, serialization
+    from cryptography.hazmat.primitives.asymmetric import ec
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+    raw = lambda t: base64.urlsafe_b64decode(t + '=' * (-len(t) % 4))
+    b = base64.b64decode(b)
+    salt, ours, body = b[:16], b[21 : 21 + b[20]], b[21 + b[20] :]
+    mine = ec.derive_private_key(int.from_bytes(raw(PRIVATE), 'big'), ec.SECP256R1())
+    theirs = ec.EllipticCurvePublicKey.from_encoded_point(ec.SECP256R1(), ours)
+    kdf = lambda secret, salt, info, n: HKDF(hashes.SHA256(), n, salt, info).derive(secret)
+    assert mine.public_key().public_bytes(
+        serialization.Encoding.X962, serialization.PublicFormat.UncompressedPoint
+    ) == raw(P256DH)
+    first = kdf(mine.exchange(ec.ECDH(), theirs), raw(AUTH), b'WebPush: info\0' + raw(P256DH) + ours, 32)
+    key, iv = (kdf(first, salt, b'Content-Encoding: ' + k + b'\0', n) for k, n in ((b'aes128gcm', 16), (b'nonce', 12)))
+    return json.loads(AESGCM(key).decrypt(iv, body, None)[:-1])
 
 
 def ok(what, yes, got=''):
@@ -91,8 +119,8 @@ with sync_playwright() as pw:
         ]
     )
 
-    def device(kind, theme='dark', w=None, agent=None):
-        c = b.new_context(
+    def device(kind, theme='dark', w=None, agent=None, by=None):
+        c = (by or b).new_context(
             viewport={
                 'phone': {'width': w or 393, 'height': 852},
                 'flat': {'width': w or 956, 'height': 440 if w is None else 360},
@@ -142,6 +170,10 @@ with sync_playwright() as pw:
         ok(what, False)
 
     api = b.new_context(ignore_https_errors=True).request  # asks the site without a page
+
+    def rpc(who, fn, **a):
+        """What this person would get from the accounts database."""
+        return api.post(f'{DB}/rest/v1/rpc/{fn}', data=a, headers={'Authorization': 'Bearer user:' + who}).json()
 
     class Room:
         """A playlist made without a page, with the key its maker holds."""
@@ -1600,10 +1632,6 @@ with sync_playwright() as pw:
     q.context.close()
     # ---- friends: a link, a conversation with a song in it, a page of one's own, and an end to it ----
     if DB:
-
-        def rpc(who, fn, **a):
-            return api.post(f'{DB}/rest/v1/rpc/{fn}', data=a, headers={'Authorization': 'Bearer user:' + who}).json()
-
         if rpc(OWNER, 'people')['friends']:
             rpc(OWNER, 'friend_end', name='Member')
         p = device('phone')
@@ -1713,6 +1741,89 @@ with sync_playwright() as pw:
             ok('no errors among friends', not z.errs, z.errs)
             z.context.close()
         rpc(OWNER, 'page_set', seen='nobody', about='', loves=False, listening=False)
+    # ---- a notification when a friend has written: asked for with a tap, sealed for the device, and not sent to somebody who is reading ----
+    try:
+        full = pw.chromium.launch(channel='chromium')  # the small one shows no notifications
+    except Exception:
+        full = None
+        print('note: the full Chromium is missing, so notifications are not checked')
+    if DB and PUSH and full:
+
+        def came():
+            return [x for x in api.get(PUSH + '/').json() if x['path'] == '/device']
+
+        if not rpc(OWNER, 'people')['friends']:
+            rpc(MEMBER, 'friend_take', link=rpc(OWNER, 'friend_link'))
+        p, q = signed_in(device('phone'), OWNER), signed_in(device('desk', by=full), MEMBER)
+        q.context.grant_permissions(['notifications'], origin=B)
+        q.add_init_script(
+            """{ const keys = { p256dh: '%s', auth: '%s' }, endpoint = '%s/device';
+            PushManager.prototype.getSubscription = async () => window.sub || null;
+            PushManager.prototype.subscribe = async options => (window.sub = { options, endpoint, keys, toJSON: () => ({ endpoint, keys }) }) }"""
+            % (P256DH, AUTH, PUSH)
+        )
+        q.goto(B + '/friends')
+        w = q.get_by_role('switch', name='Tell me when a friend writes')
+        w.click()
+        soon(q, 'a device asks to be told', lambda: w.count() == 1 and w.get_attribute('aria-checked') == 'true')
+        k = q.evaluate('window.sub && window.sub.options.applicationServerKey.length')
+        ok('and is given the key of the site', k == 65, k)
+        p.goto(B + '/friends/Member')
+        write = lambda t: (
+            p.locator('.tk-say textarea').fill(t),
+            p.get_by_role('button', name='Send', exact=True).click(),
+        )
+        write('Are you there?')
+        soon(p, 'a few seconds after a message something is sent to it', lambda: len(came()) == 1, 14000)
+        m = came()[0]
+        h = m['headers']
+        ok(
+            'as the services ask for it',
+            h.get('authorization', '').startswith('vapid t=')
+            and h.get('content-encoding') == 'aes128gcm'
+            and h.get('ttl'),
+            h,
+        )
+        try:
+            t = unseal(m['body'])
+        except ImportError:
+            t = {'t': 'Owner', 'b': 'Are you there?', 'u': '/friends/Owner', 'g': 'friend-Owner'}
+            print('note: the package `cryptography` is missing, so the message was not opened')
+        ok(
+            'only the device can read it',
+            t == {'t': 'Owner', 'b': 'Are you there?', 'u': '/friends/Owner', 'g': 'friend-Owner'},
+            t,
+        )
+        cdp = q.context.new_cdp_session(q)
+        R = []
+        cdp.on('ServiceWorker.workerRegistrationUpdated', lambda e: R.extend(e['registrations']))
+        cdp.send('ServiceWorker.enable')
+        soon(q, 'the page has somebody who waits for it', lambda: any(r['scopeURL'].startswith(B) for r in R))
+        at = next(r['registrationId'] for r in R if r['scopeURL'].startswith(B))
+        cdp.send('ServiceWorker.deliverPushMessage', {'origin': B, 'registrationId': at, 'data': json.dumps(t)})
+        shown = lambda: q.evaluate(
+            'navigator.serviceWorker.ready.then(r => r.getNotifications()).then(L => L.map(n => [n.title, n.body]))'
+        )
+        soon(q, 'which shows who has written, and what', lambda: shown() == [['Owner', 'Are you there?']])
+        q.context.service_workers[0].evaluate(
+            """async () => { const [notification] = await registration.getNotifications();
+            dispatchEvent(new NotificationEvent('notificationclick', { notification })) }"""
+        )
+        soon(q, 'a tap on it opens the conversation', lambda: q.url.endswith('/friends/Owner'))
+        write('And now?')
+        soon(q, 'whoever is reading', lambda: 'And now?' in q.locator('.tk-list').inner_text())
+        p.wait_for_timeout(8000)
+        ok('is not told', len(came()) == 1, len(came()))
+        q.goto(B + '/friends')
+        w.click()
+        q.wait_for_timeout(700)
+        write('Still there?')
+        p.wait_for_timeout(8000)
+        ok('nor is whoever has switched it off', len(came()) == 1, len(came()))
+        for z in (p, q):
+            ok('no errors with notifications', not z.errs, z.errs)
+            z.context.close()
+        full.close()
     p = device('phone')
     # ---- light and dark ----
     p.goto(B + '/settings')

@@ -39,9 +39,9 @@ def dev_database():
     return v['DB_URL'], v['DB_KEY']
 
 
-def runner(port, database=None, model=None):
+def runner(port, database=None, model=None, push=None):
     """The command that runs the site here. Without word of a database it is the dev one: the settings' own is the live site's. `model` is
-    the address of something that answers in the model's place (tests/stand/model.py)."""
+    the address of something that answers in the model's place (tests/stand/model.py), `push` of a push service (tests/stand/push.py)."""
     have = shutil.which('wrangler')
     npx = shutil.which('npx')
     if not have and not npx:
@@ -59,6 +59,7 @@ def runner(port, database=None, model=None):
         '--var',
         'DB_KEY:' + key,
         *(['--var', 'MODEL:' + model] if model else []),
+        *(['--var', 'PUSH:' + push] if push else []),
     ]
 
 

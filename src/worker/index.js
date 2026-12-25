@@ -1,18 +1,19 @@
-/* The Worker. It answers seven things and leaves every other file to Cloudflare's static hosting:
+/* The Worker. It answers eight things and leaves every other file to Cloudflare's static hosting:
    the page itself (so a shared link shows what it links to), /api/rooms (playlists), /api/party (listening rooms), /api/now (today's charts), /api/sound (a song's
-   half minute, for phones that cannot ask Apple), /mcp (outside agents) and the addresses with which an agent signs in (connect.js). */
+   half minute, for phones that cannot ask Apple), /api/bell and /api/ring (a sign on a friend's phone), /mcp (outside agents) and the addresses with which an agent signs in (connect.js). */
 import { DATA } from './generated.js'; // first: it also sets the library's newest year
-import { Room } from './room.js';
+import { Room, rpc } from './room.js';
 import { Party } from './party.js';
 import { Desk } from './desk.js';
 import { newId } from './ids.js';
+import { Bells, tell } from './bell.js';
 import { CONNECT, connect } from './connect.js';
 import { Files } from './files.js';
 import { Shelf } from './shelf.js';
 import { artRef } from './outside.js';
 import { artUrl, bucket } from '../shared/model.js';
 import { appleSearch, names, ofDeezer, pickDeezer } from '../shared/apple.js';
-export { Room, Party, Desk, Files };
+export { Room, Party, Desk, Bells, Files };
 const DB = {
   live: ['https://gbexturopkketdzeopdf.supabase.co', 'sb_publishable_rHZ5oxuln5GwfI1GktnHsw_ttp0e1-r'],
   dev: ['https://wpuowfaqrkgjqavhavcj.supabase.co', 'sb_publishable_SnXygi9HXus_5GjIel4eWw_SxMS6aiI'],
@@ -197,6 +198,39 @@ async function helper(request, env) {
 
 /* Today's most played songs in a country, from Apple's public feed, kept for three hours. A song that the library has comes with its record
    (`t`), and so with its video, its year and its page. */
+/* The sign on a friend's phone (bell.js). /api/bell gives the site's key and takes the address of a device that wants to be told; /api/ring
+   is asked right after somebody has written. A friend who has the conversation open has read it a few seconds later, and is not told. */
+async function bell(request, env, url, ctx) {
+  const B = env.BELLS.get(env.BELLS.idFromName('all')),
+    id = url.pathname.split('/')[3] || '',
+    few = async k => !env.LIMIT || (await env.LIMIT.limit({ key: k + (await who(request)) })).success;
+  if (url.pathname === '/api/ring' && request.method === 'POST') {
+    const token = /^Bearer (\S+)$/.exec(request.headers.get('Authorization') || '')?.[1],
+      { to } = await request.json();
+    if (!token || !to) return bad('Sign in first.', 401);
+    if (await few('ring'))
+      ctx.waitUntil(
+        (async () => {
+          await new Promise(ok => setTimeout(ok, 6000));
+          const r = await rpc(env, 'ring', { name: String(to).slice(0, 24) }, token),
+            m = r.ok && (await r.json());
+          if (m?.bells?.length) await B.ring(m.bells, tell(m), url.origin);
+        })().catch(e => console.warn('ring', e.message)),
+      );
+    return json({ ok: true });
+  }
+  if (request.method === 'GET' && !id) return json({ key: await B.key() });
+  if (request.method === 'POST' && !id) {
+    if (!(await few('bell'))) return bad('One moment, then try again.', 429);
+    const n = await B.add(await request.json());
+    return n ? json({ id: n }) : bad('This browser gave an address that is not known here.');
+  }
+  if (request.method === 'DELETE' && /^[A-Za-z0-9]{24}$/.test(id)) {
+    await B.drop(id);
+    return json({ ok: true });
+  }
+  return bad('Not found', 404);
+}
 async function now(cc, env, ctx) {
   cc = cc.toLowerCase();
   if (!/^[a-z]{2}$/.test(cc)) return bad('Not found', 404);
@@ -469,6 +503,7 @@ export default {
         );
       }
       if (p === '/api/health') return json({ ok: true, data: DATA });
+      if (p === '/api/ring' || p.startsWith('/api/bell')) return await bell(request, env, url, ctx);
       /* The country the question comes from, given back to the one who asks and written down nowhere: a song is sold under another
          number in each country's store. */
       if (p === '/api/where')

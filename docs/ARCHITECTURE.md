@@ -29,7 +29,7 @@ The site is a small app that runs in the visitor's browser, and a library of son
 | :- | :- | :- |
 | The app | `src/app/` | Every screen. `core/` is what it knows (addresses, library, player, account, passport), `ui/` the pieces screens are built from, `views/` one file per screen, `styles/` the look |
 | Shared rules | `src/shared/` | What the app and the Worker must agree on: how a song is packed, how names are compared, the playlist engine (`cook.js`), how a song feels and the order that follows from it (`flow.js`), the judgement of a room's DJ (`dj.js`), the editor of a playlist (`editor.jsx`), the export and paste formats |
-| The Worker | `src/worker/` | `index.js` the front door, `room.js` one playlist, `agent.js` the site's own agent, `party.js` one listening room, `evening.js` what its DJ understands, `desk.js` search over all titles and `mcp.js` the outside agents, `connect.js` how an assistant signs in, `shelf.js` the library as both read it, `files.js` the helper that opens its files, `outside.js` the question to Apple and Deezer |
+| The Worker | `src/worker/` | `index.js` the front door, `room.js` one playlist, `agent.js` the site's own agent, `party.js` one listening room, `evening.js` what its DJ understands, `desk.js` search over all titles and `mcp.js` the outside agents, `connect.js` how an assistant signs in, `bell.js` the notification when a friend writes, `shelf.js` the library as both read it, `files.js` the helper that opens its files, `outside.js` the question to Apple and Deezer |
 | The natural voice | `src/app/voice/`, `tools/voice/`, the branches `voice` and `told` | Lets the listener's own device speak between the songs: the thread that does it, and where its large files come from; and the recorded chapters of the history |
 | The player in a chat | `src/widget/` | The same playlist inside Claude or another assistant |
 | The music data | `data/` | Songs, artists, charts, genres and places, one record per line, so a change can be read |
@@ -175,7 +175,8 @@ Friends, messages and pages live in the accounts database and nowhere else. The 
 1. *Becoming friends.* A link holds 16 signs, works once and for two weeks. Whoever opens it says yes, and both are friends. A page that is not closed can also be asked.
 2. *Messages.* Words, or a song, a playlist or a room with words. A conversation that is open asks every four seconds whether something is new, less often when nothing comes; the rest of the site asks once a minute while it is looked at (`src/app/core/friends.js`).
 3. *A page.* What it shows is worked out when it is asked for, by what its maker has switched on and who asks. A playlist put on a page is opened for listening at the same time.
-4. *What is heard.* The last song only, written down only for those who have switched it on, and gone as soon as they switch it off.
+4. *A notification.* Six seconds after a message the Worker asks the database whether it was read. If not, it sends a sign to the friend's devices through the push services of Apple, Google, Mozilla or Microsoft, sealed so that only the device can read it (`src/worker/bell.js`, `push.js`, `src/static/sw.js`). The addresses of the devices stay in one object at Cloudflare and the names in the database; neither knows the other's half.
+5. *What is heard.* The last song only, written down only for those who have switched it on, and gone as soon as they switch it off.
 
 ## Sound
 
@@ -203,6 +204,7 @@ Of a hundred songs, 97 have half a minute at a known address: 83 at Apple, the o
 | `events`, `anon_events` | An action and a place, song or screen, for a visit, and how many times its device has been here; no name, no address | The owner, as totals |
 | `pages`, `listening` | What somebody shows of themselves, and the song they heard last | Whoever the person has opened it for, through a function |
 | `friends`, `friend_codes`, `blocks`, `messages` | Who knows whom, and what they wrote to each other | The two of them, through a function. Not the owner |
+| `bells` | Numbers of the devices that want a notification | Nobody. Whoever writes to a friend has them rung |
 | `flags` | Somebody, or a message, that was reported | The owner |
 | `connections`, `connection_keys` | Which assistant may reach someone's playlists, and hashes of its keys | The person sees and ends their own; nobody reads the hashes |
 | `suggestions`, `reports`, `problems`, `verdicts` | Songs asked for, mistakes found, what agents ran into, how songs fared | The owner |
@@ -238,7 +240,7 @@ Someone who does not sign in has all of this on their own device instead. The ap
 | `app.py` | Every screen opens on a phone and a desktop, fits the width, raises no error; songs play one after another; a list is changed by hand in the app and in a stand-in for a chat; three devices share a room and two of them play in step; a host speaks before a song, is stopped, passed over and sent away; two people become friends, write to each other and part | How it feels, and how the voice sounds |
 | `db/test.sh` | Nobody reads or writes what they should not | |
 
-The checks run against a throwaway accounts database with the real rules in it (`tests/stand/accounts.py`), so none of them writes into the dev or the live one. In the model's place something answers that always gives the same lists, with a model's mistakes in them (`tests/stand/model.py`).
+The checks run against a throwaway accounts database with the real rules in it (`tests/stand/accounts.py`), so none of them writes into the dev or the live one. In the model's place something answers that always gives the same lists, with a model's mistakes in them (`tests/stand/model.py`), and in the place of the push services one that shows what it was given (`tests/stand/push.py`).
 
 Whether a playlist is good is judged by the person it is for. That is what the two buttons are for.
 

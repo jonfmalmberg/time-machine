@@ -87,6 +87,7 @@ import sound from 'framework7-icons/svg/speaker_2_fill.svg';
 import mute from 'framework7-icons/svg/speaker_slash_fill.svg';
 import qr from 'framework7-icons/svg/qrcode.svg';
 import invite from 'framework7-icons/svg/person_badge_plus_fill.svg';
+import bell from 'framework7-icons/svg/bell_fill.svg';
 import rise from 'framework7-icons/svg/arrowtriangle_up_fill.svg';
 import fall from 'framework7-icons/svg/arrowtriangle_down_fill.svg';
 
@@ -107,6 +108,7 @@ const RAW = {
   mute,
   qr,
   invite,
+  bell,
   rise,
   fall,
   search,
