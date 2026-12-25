@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """The Worker, from outside: playlists, the agent connection, shared links. Needs the site running (tests/run.py starts it).
 
-    python3 tests/worker.py [address] [accounts]      default http://localhost:8787
+    python3 tests/worker.py [address] [accounts] [model]      default http://localhost:8787
 
 Against a deployed address it also proves the model answers, because the model is not there locally. `accounts` is the address of the
-stand-in for the accounts database that the site was started with (tests/stand/accounts.py); without it those checks are left out."""
+stand-in for the accounts database that the site was started with (tests/stand/accounts.py), and `model` says that it was started with one
+for the model (tests/stand/model.py); without them those checks are left out."""
 
 import base64, concurrent.futures, glob, hashlib, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 B = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8787').rstrip('/')
 LOCAL = 'localhost' in B or '127.0.0.1' in B
 DB = sys.argv[2] if len(sys.argv) > 2 else ''
+MODEL = len(sys.argv) > 3
 OWNER, MEMBER = ('00000000-0000-0000-0000-00000000000' + x for x in 'ab')
 n = bad = 0
 
@@ -291,6 +293,76 @@ ok(
     (d['rev'], d['log'][-1]),
 )
 call(f'/api/rooms/{P}', method='DELETE')
+# ---- the same with a model that answers as models do, mistakes included ----
+
+
+def settled(p, rev=1):
+    for _ in range(110):
+        d = call('/api/rooms/' + p)[1]
+        if d['state'] == 'ready' and d['rev'] >= rev:
+            return d
+        time.sleep(1)
+    return d
+
+
+def names(L):
+    return [(x['s'][1], x['s'][2], x['s'][4], x.get('why')) for x in L]
+
+
+if MODEL:
+    P = call(
+        '/api/rooms',
+        {
+            'text': 'For my aunt, born 1955 in Manila, moved to Toronto in 1979. (robot)',
+            'by': 't',
+            'given': {'length': 24},
+        },
+    )[1]['id']
+    d = settled(P)
+    L = d['songs']
+    ok('a life read by the model', d['brief'].get('model') is True and 21 <= len(L) <= 27, (d['brief'], len(L)))
+    ok('its words are said', 'I took Toronto to be home' in d['log'][-1]['text'], d['log'][-1])
+    ok('no song twice, whatever it picked', len({x['id'] for x in L}) == len(L))
+    ok('what it cost is kept', d.get('cost', 0) > 50, d.get('cost'))
+    out = [x['id'] for x in L[:3]]
+    for i in out:
+        call(f'/api/rooms/{P}/mark', {'id': i, 'v': -1})
+    call(
+        f'/api/rooms/{P}/review',
+        {
+            'text': 'More Filipino love songs from the seventies please, and where are the Eraserheads? Nothing more from the eighties.'
+        },
+    )
+    d = settled(P, 2)
+    new = [x for x in d['songs'] if x.get('fresh')]
+    home = [x for x in new if x['s'][11] == 'PH' and 1969 <= x['s'][4] <= 1980]
+    band = [x for x in new if 'Eraserheads' in x['s'][2]]
+    ok('a review gets what it asks for', len(home) >= 3 and len(band) == 2, names(new))
+    ok('and little else', len(new) - len(home) - len(band) <= 3, names(new))
+    ok('none of it from the years it does not want', not any(1980 <= x['s'][4] <= 1989 for x in new), names(new))
+    ok('what was rejected is gone', not {*out} & {x['id'] for x in d['songs']})
+    ok('and it says so', d['log'][-1]['text'].startswith('You want more Filipino love songs. 3 out.'), d['log'][-1])
+    call(f'/api/rooms/{P}', method='DELETE')
+    P = call(
+        '/api/rooms', {'text': 'Friends over for dinner, then dancing (robot)', 'by': 't', 'given': {'length': 20}}
+    )[1]['id']
+    d = settled(P)
+    A, Z = ([x for x in d['songs'] if x['ch'] == c['id']] for c in d['chapters'])
+    ok('an occasion planned by the model', [len(A), len(Z)] == [10, 10], (len(A), len(Z), d['chapters']))
+    ok('songs it thought of are in when they exist', any('Good Times' in x['s'][1] for x in Z), names(Z))
+    ok('and not where they do not fit', not any('More Than Words' in x['s'][1] for x in Z), names(Z))
+    ok('nobody hears its instructions', 'section' not in d['log'][-1]['text'], d['log'][-1])
+    I = [x['id'] for x in d['songs']]
+    call(f'/api/rooms/{P}/flow', {})
+    time.sleep(1)
+    d = settled(P)
+    ok(
+        'it puts them in another order and loses none',
+        sorted(x['id'] for x in d['songs']) == sorted(I),
+        len(d['songs']),
+    )
+    ok('which is the one it gave', [x['id'] for x in d['songs']] != I, d['log'][-1])
+    call(f'/api/rooms/{P}', method='DELETE')
 s, r, _ = call('/api/rooms/aaaaaaaaaaaa')
 ok('no such playlist', s == 404, s)
 # ---- the agent connection, new protocol and old ----

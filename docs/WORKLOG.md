@@ -40,12 +40,13 @@ He had made playlists with Claude through the connector the evening before and w
 - It said "starred tracks" and "the one-third limit" to a listener. What it was told stays with it now, and "nothing older than 2010" is 2010 to today and no longer the year 2010.
 - The release was rehearsed on a database made for it: 012 to 017 apply one after the other on the state the live one is in, and no row changes.
 
-**Built, 14:20 to 17:30: the agent's ear for the world, and YouTube asked itself**
+**Built, 14:20 to 18:00: the agent's ear for the world, and YouTube asked itself**
 - Lists for a theme were read line by line on the test site. The dance floor had loud rock on it (D157), and four songs in five were British or American hits (D160). An aunt from Manila who loves the Carpenters got none of their songs, because the library writes them without a The (D161).
 - R&B out of hip hop, originals with their own genres, one recording once (D158).
 - The owner made a key for YouTube at 15:02, and three minutes later the job ran: 431,000 videos asked about in five minutes (D159). One in nine was no good. 355,000 songs have one that was seen to play.
 - A review sent back to the site's agent brought nothing it had asked for. Wishes are read by rule and looked for first now (D162).
 - Four styles that had become shelves for something else: new jack swing, Y2K R&B, British beat, game music (D163). Energies for 8,000 more songs from the second reading of AcousticBrainz.
+- One review with the model on the test site brought what was asked for, and also three songs from around the eighties that "nothing more from the eighties" had asked for by mistake. Read as a no now. 75 names people use for styles, from "drum and bass" to "oldies", are understood by rule. The checks have a stand-in for the model (D164).
 - YouTube's own pages for artists' records cannot be read through its interface, only searched, a hundred times a day. The job was written anew for that: searches for whoever lacks most, and the uploads of the 59,000 other channels our videos come from. It goes on after midnight in California.
 
 **Untested**

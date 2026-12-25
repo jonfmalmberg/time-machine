@@ -610,7 +610,7 @@ def build(out_dir):
                 g['tier'],
                 round(best * 0.6 + 8 * (g.get('judgements') or {}).get('fame', 1)),
                 '',
-                ' '.join(al)[:160],
+                '|'.join(al),
             ]
         )
     # ---- songs and artists, in buckets ----

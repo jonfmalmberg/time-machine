@@ -10,6 +10,7 @@ import {
   chapter,
   polish,
   compose,
+  elsewhere,
   flow,
   revise,
   reviseByRule,
@@ -67,7 +68,7 @@ export class Room extends DurableObject {
   }
   /* The model, with a meter: what each playlist cost is kept with it. */
   get ai() {
-    return (this._a ||= { AI: this.env.AI, meter: { n: 0 } });
+    return (this._a ||= { AI: this.env.MODEL ? elsewhere(this.env.MODEL) : this.env.AI, meter: { n: 0 } });
   }
   spent() {
     const n = this.ai.meter.n;
@@ -563,7 +564,7 @@ export class Room extends DurableObject {
           v:
             l.pop * 0.7 +
             (o.born && l.y ? 40 * bump(l.y - o.born) : 0) -
-            (l.y && a0 && (l.y < a0 - 3 || l.y > z0 + 1) ? 25 : 0),
+            (a0 && (!l.y || l.y < a0 - 3 || l.y > z0 + 1) ? 25 : 0),
         })).sort((a, b) => b.v - a.v),
         P = [];
       for (const q of V) {
@@ -860,29 +861,46 @@ export class Room extends DurableObject {
     const K = this.shelf.kitchen,
       d = this.doc;
     await this.shelf.core();
-    const o = d.brief;
-    const before = d.songs.length,
-      r = (await revise(this.ai, K, d, job.text)) || reviseByRule(K, d, job.text),
-      avoid = [...(o.avoid || []), ...(r.avoid || []).map(x => S(x, 80))].slice(-40);
-    const lose = new Set([
-        ...d.songs.filter(s => d.marks[s.id]?.v < 0).map(s => s.id),
-        ...(r.remove || []).map(String),
+    const o = d.brief,
+      add = [],
+      lose = new Set(d.songs.filter(s => d.marks[s.id]?.v < 0).map(s => s.id)),
+      used = new Set([...d.songs, ...(d.gone || [])].map(s => s.id)),
+      artists = new Map(),
+      count = (s, n) => {
+        const a = s.s[3]?.[0] || s.s[2];
+        artists.set(a, (artists.get(a) || 0) + n);
+      };
+    for (const s of d.songs)
+      if (!lose.has(s.id)) {
+        note(used, song(s.s));
+        count(s, 1);
+      }
+    /* What they ask for by kind is looked for while the model reads the rest, so that the listener waits once. */
+    const want = wishes(K, job.text),
+      rejected = d.songs.filter(s => lose.has(s.id)),
+      rule = !this.ai.AI || this.ai.meter.shut;
+    K.refuse(o, job.text);
+    const [read] = await Promise.all([
+        revise(this.ai, K, d, job.text),
+        (async () => {
+          for (const w of want)
+            add.push(...(await this.wished(w, o, { used, artists, gone: rejected, text: job.text, rule })));
+        })(),
       ]),
-      kept = d.songs.filter(s => !lose.has(s.id));
-    const gone = d.songs.filter(s => lose.has(s.id));
+      r = read || reviseByRule(K, d, job.text),
+      avoid = [...(o.avoid || []), ...(r.avoid || []).map(x => S(x, 80))].slice(-40);
+    for (const s of d.songs)
+      if (!lose.has(s.id) && (r.remove || []).map(String).includes(s.id)) {
+        lose.add(s.id);
+        count(s, -1);
+      }
+    const kept = d.songs.filter(s => !lose.has(s.id)),
+      gone = d.songs.filter(s => lose.has(s.id));
     d.gone = [
       ...(d.gone || []),
       ...gone.map(s => ({ id: s.id, t: s.s[1], a: s.s[2], note: d.marks[s.id]?.note || '', rev: d.rev })),
     ].slice(-200);
-    const used = new Set([...kept.map(s => s.id), ...d.gone.map(g => g.id)]),
-      artists = new Map();
-    for (const s of kept) {
-      note(used, song(s.s));
-      const a = s.s[3]?.[0] || s.s[2];
-      artists.set(a, (artists.get(a) || 0) + 1);
-    }
-    const add = [],
-      mine = ' ' + fold(job.text) + ' ',
+    const mine = ' ' + fold(job.text) + ' ',
       by = s => s.aids?.[0] || s.artist.split(',')[0],
       /* two songs by one artist, unless the listener asked for that artist */
       full = s => (artists.get(by(s)) || 0) >= 2 && !mine.includes(' ' + fold(s.artist.split(',')[0]) + ' '),
@@ -898,11 +916,13 @@ export class Room extends DurableObject {
         add.push({ ...x, ch: home(x, c) });
       };
     const less = new Set(r.less || []),
-      want = wishes(K, job.text),
+      longer = /\b\d{1,3} (?:more|songs?|tracks?|minutes|hours)\b|\bto \d{1,3}\b|\blonger\b|\bmore songs\b/i.test(
+        job.text,
+      ),
       /* What they ask for by name or by kind comes first. After it as many as went, and a few more where they ask for more of something else;
          where nothing went, what the model proposes, unless it is what was asked for and is in already. */
       open = (p, st) =>
-        /\b\d{1,3} (?:more|songs?|tracks?|minutes|hours)\b|\bto \d{1,3}\b|\blonger\b|\bmore songs\b/i.test(job.text)
+        longer
           ? 40
           : gone.length
             ? gone.length + (!want.length && /\b(?:more|add|include)\b/i.test(job.text) ? 4 : 0) - add.length
@@ -911,7 +931,7 @@ export class Room extends DurableObject {
               : 6;
     o.avoid = avoid;
     K.refuse(o, job.text, r.dislikes || {});
-    for (const w of want) add.push(...(await this.wished(w, o, { used, artists, gone, text: job.text, rule: r.rule })));
+    let own = longer ? 40 : gone.length || (want.length ? 2 : 6); // songs the model may name that nobody asked for by name
     for (const f of (r.find || []).slice(0, 8)) {
       const c0 = d.chapters.find(c => c.id === f.chapter) || d.chapters[0] || {},
         c = this.placed(c0);
@@ -923,7 +943,7 @@ export class Room extends DurableObject {
       const named = s => mine.includes(' ' + fold(s.title) + ' '),
         inc = await this.asked([...(f.songs || [])], [c], c.id, job.text);
       for (const x of inc)
-        if (!used.has(x.s.id) && add.length < 40 && !full(x.s) && (n > 0 || named(x.s))) {
+        if (!used.has(x.s.id) && add.length < 40 && !full(x.s) && (named(x.s) || (n > 0 && own-- > 0))) {
           take(x, c);
           n--;
         }
@@ -938,11 +958,10 @@ export class Room extends DurableObject {
             .slice(0, Math.min(2, n)),
           L = (await Promise.all(Q.map(l => this.shelf.song(l.id)))).filter(Boolean).map(r => r.song);
         for (const s of L) {
-          if (full(s)) continue;
+          const asked = mine.includes(' ' + fold(a).replace(/^the /, '') + ' ');
+          if (full(s) || !(asked || own-- > 0)) continue;
           const x = { s, y: s.year };
-          x.why = mine.includes(' ' + fold(a) + ' ')
-            ? `Asked for · ${s.year || s.artist.split(',')[0]}`
-            : await this.fact(x, c);
+          x.why = asked ? `Asked for · ${s.year || s.artist.split(',')[0]}` : await this.fact(x, c);
           take(x, c);
           n--;
         }
@@ -1013,7 +1032,7 @@ export class Room extends DurableObject {
           : d.chapters.reduce((a, c) =>
               fit(x.s.feel, { energy: c.energy }) > fit(x.s.feel, { energy: a.energy }) ? c : a,
             );
-        take({ ...x, why: x.s.year ? `Asked for · ${x.s.year}` : 'Asked for' }, c || d.chapters[0]);
+        take({ ...x, note: '', why: x.s.year ? `Asked for · ${x.s.year}` : 'Asked for' }, c || d.chapters[0]);
       }
     }
     d.rev++;
@@ -1069,7 +1088,6 @@ export class Room extends DurableObject {
       add: add.map(x => x.s.id),
       out: gone.length,
     });
-    void before;
     await this.save();
   }
 

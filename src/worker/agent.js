@@ -7,6 +7,14 @@ import { fold } from '../shared/model.js';
 const MODELS = ['@cf/openai/gpt-oss-120b', '@cf/openai/gpt-oss-20b'];
 /* What a word costs, in the units the daily allowance is counted in (10,000 a day): read, written. */
 const COST = { '@cf/openai/gpt-oss-120b': [0.031818, 0.068182], '@cf/openai/gpt-oss-20b': [0.018182, 0.027273] };
+/* A model at an address of its own instead of the provider's: the stand-in that the checks start (tests/stand/model.py). */
+export const elsewhere = url => ({
+  async run(model, q) {
+    const r = await fetch(url, { method: 'POST', body: JSON.stringify({ model, ...q }) });
+    if (!r.ok) throw new Error(await r.text());
+    return r.json();
+  },
+});
 /* Why the model gave nothing, for the room's record and its words: the allowance is used up, it was too slow, its answer held no list,
    or the number of the error. */
 const because = (env, why) => {
@@ -405,7 +413,7 @@ export async function flow(env, K, doc) {
 }
 
 const REVISE = `You are improving a playlist after its listener judged it. You get the brief, the chapters, what was kept, what was rejected with their comments, and their message. Work out what to change. Reply with one JSON object and nothing else:
-{"say":"one short sentence to the listener: what you understood. The changes themselves are listed after it, so do not name them","remove":["song id, only songs they asked to lose beyond the ones they rejected"],"avoid":["artist names they do not want"],"dislikes":{"genres":["plain names of the styles they do not want, such as hip hop or modern pop"],"after":the year after which new songs stop suiting them, or null},"find":[{"chapter":"chapter id","n":how many,"place":"country or empty","from":year or null,"to":year or null,"genres":["plain names"],"artists":["names they asked for or clearly imply"],"songs":["Artist - Title they asked for"]}],"rename":{"chapter id":"new title, only if they asked"}}
+{"say":"one short sentence to the listener: what you understood from this message and these marks. The changes themselves are listed after it, so do not name them, and do not repeat what was known before","remove":["song id, only songs they asked to lose beyond the ones they rejected"],"avoid":["artist names they do not want"],"dislikes":{"genres":["plain names of the styles they do not want, such as hip hop or modern pop"],"after":the year after which new songs stop suiting them, or null},"find":[{"chapter":"chapter id","n":how many,"place":"country or empty","from":year or null,"to":year or null,"genres":["plain names"],"artists":["names they asked for or clearly imply"],"songs":["Artist - Title they asked for"]}],"rename":{"chapter id":"new title, only if they asked"}}
 Rules. Kept songs stay. Replace every rejected song, so the numbers under "find" add up to the rejected songs unless they asked for more or fewer. Read the pattern, not only the words: three rejected ballads mean fewer ballads, and rejections that are all recent chart songs mean "after" is a year before the oldest of them. What they say they do not like must not come back in any form: look in the styles they do like instead, and name those under "genres". If a comment corrects a date or a place, change the years you search. Every wish is an entry of its own under "find": the songs of an artist they miss in one, a country, a time or a style in another. A playlist about a mood, an occasion or a subject has sections without years: for it name real, released songs under "songs", twice as many as are needed, the best fits first; each is looked up, and what does not exist is dropped. Write "say" plainly: no praise, no exclamation marks, no promises.`;
 export async function revise(env, K, doc, text) {
   const o = doc.brief,
@@ -425,10 +433,26 @@ export async function revise(env, K, doc, text) {
    give something else, so these are looked for by rule, before anything it thinks of. */
 const NUMBER = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'],
   WISH =
-    /(?:\b(\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|a couple|a few)(?: or \w+)?\s+)?(?<!\b(?:no|not|any|once|never)\s|n['’]t\s)\b(?:more|add|include|put in|needs?|wants?|missing|would (?:like|love)|i['’]?d (?:like|love))\b(?! than\b| or less\b)\s+([^.;:!?\n]{3,120})/gi;
+    /(?:\b(\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|a couple|a few)(?: or \w+)?\s+)?\b(?:more|not enough|too few|too little|add|include|put in|needs?|wants?|missing|would (?:like|love)|i['’]?d (?:like|love))\b(?! than\b| or less\b)\s+([^.;:!?\n]{3,120})/gi,
+  /* Whom or what a message calls by name: "Where is ABBA?", "more Fela Kuti", "add Bella Ciao". */
+  CALLED =
+    /\b(?:[Ww]here(?:['’]s| is| are)|[Mm]ore|[Nn]ot enough|[Tt]oo few|[Aa]dd|[Ii]nclude|[Mm]issing|[Nn]eeds?|[Ww]ants?|[Ss]ome|(?:[Ss]ome|[Aa]ny)thing(?= (?:by|from)\b))\s+(?:(?:some|a few|a|any|more|of|songs?|something|anything|by|from)\s+)*((?:[Tt]he\s+)?(?:\p{Lu}|\d+\s?\p{Lu})[\p{L}\d'’.$-]*(?:\s+(?:(?:and|of|the|de|la|el|y|&|og|und)\s+)?(?:\p{Lu}|\d)[\p{L}\d'’.$-]*)*)/gu,
+  /* A clause that says no asks for nothing: "nothing more from the eighties", "I don't want any more Elvis". */
+  NO =
+    /\b(?:no|not(?! enough)|nothing|none|never|once|without|less|fewer|enough(?<!not enough)|too much|too many|hates?|dislikes?|drop|remove|skip|cut|delete)\b|n['’]t\b/i,
+  clause = (t, i) =>
+    t
+      .slice(0, i)
+      .split(/[.;:!?,\n]|\b(?:but|and)\b/i)
+      .pop();
 export function wishes(K, text) {
-  const out = [];
-  for (const m of String(text || '').matchAll(WISH)) {
+  const out = [],
+    t = String(text || ''),
+    re = new RegExp(WISH.source, WISH.flags);
+  for (let m; (m = re.exec(t));) {
+    const at = m.index + m[0].length - m[2].length; // where what they ask for begins
+    re.lastIndex = at;
+    if (NO.test(clause(t, m.index))) continue;
     const said = m[2]
       .split(
         /,?\s(?:but|instead of|rather than|because|since|so that)\s|,?\s(?:and\s+)?(?=(?:where|why|what|when|less|fewer|no|not|nothing|without)\b)/i,
@@ -436,6 +460,7 @@ export function wishes(K, text) {
       .trim();
     if (/^(?:no|not|nothing|none|never|less|fewer|without|any more)\b|n['’]t\b|\blike\b/i.test(said) || said.length < 3)
       continue;
+    re.lastIndex = at + said.length;
     /* "Cuban son and Brazilian samba" are two wishes, "French and Italian songs from the sixties" are two countries in one */
     const each = said
         .split(/\s*,\s*(?:and\s+)?|\s+and\s+|\s*&\s*/i)
@@ -462,14 +487,15 @@ export function wishes(K, text) {
   }
   return out.slice(0, 4);
 }
-/* Whom or what a message calls by name: "Where is ABBA?", "more Fela Kuti", "add Bella Ciao". Countries and styles are wishes of the other kind. */
-const CALLED =
-  /(?<!\b(?:[Nn]o|[Nn]ot|any|[Ll]ess|[Ff]ewer|[Ww]ithout|[Ee]nough|much)\s(?:more\s)?|n['’]t\s)\b(?:[Ww]here(?:['’]s| is| are)|[Mm]ore|[Aa]dd|[Ii]nclude|[Mm]issing|[Nn]eeds?|[Ww]ants?|[Ss]ome|[Bb]y)\s+(?:(?:some|a few|a|any|more|of|songs?|something|anything|by|from)\s+)*((?:[Tt]he\s+)?(?:\p{Lu}|\d+\s?\p{Lu})[\p{L}\d'’.$-]*(?:\s+(?:(?:and|of|the|de|la|el|y|&|og|und)\s+)?(?:\p{Lu}|\d)[\p{L}\d'’.$-]*)*)/gu;
+/* The names a message calls. Countries and styles are wishes of the other kind. */
 export function called(K, text) {
-  const out = [];
-  for (const [, x] of String(text || '').matchAll(CALLED)) {
-    const n = x.replace(/[.'’-]+$/, ''),
-      f = fold(n);
+  const out = [],
+    t = String(text || '');
+  for (const m of t.matchAll(CALLED)) {
+    const n = m[1].replace(/[.'’-]+$/, ''),
+      f = fold(n),
+      rest = t.slice(m.index + m[0].length).split(/[.;:!?,\n]|\b(?:but|and)\b/i)[0];
+    if (NO.test(clause(t, m.index)) || NO.test(rest)) continue;
     if (
       f.length > 1 &&
       !K.findPlace(n) &&

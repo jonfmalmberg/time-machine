@@ -1,0 +1,126 @@
+"""A stand-in for the model, so that what the site does with an answer is checked without spending the day's allowance.
+
+It answers requests that carry the word (robot), always the same way and with the mistakes a model makes: a song that does not exist, a
+number twice, more songs than were asked for. To every other request it says that the allowance is used up, and the site works by rule."""
+
+import http.server
+import json
+import re
+import threading
+
+PLANS = {
+    'aunt': {
+        'kind': 'life',
+        'for': 'my aunt',
+        'born': 1955,
+        'legs': [
+            {'place': 'Philippines', 'city': 'Manila', 'from': 1955, 'to': 1979},
+            {'place': 'Canada', 'city': 'Toronto', 'from': 1979, 'to': 1995},
+        ],
+        'taste': 'mixed',
+        'mix': 'both',
+        'say': 'I took Toronto to be home from 1979.',
+    },
+    'dinner': {
+        'kind': 'theme',
+        'title': 'Friends over for dinner',
+        'sections': [
+            {
+                'title': 'At the table',
+                'feel': 'warm, under the talk',
+                'energy': [3, 4],
+                'share': 1,
+                'genres': ['bossa nova', 'soul'],
+                'songs': [
+                    'Astrud Gilberto - The Girl From Ipanema',
+                    'Nobody Real - Not A Song Xyz',
+                    'Sade - Smooth Operator',
+                ],
+            },
+            {
+                'title': 'Dancing',
+                'feel': 'lively',
+                'energy': [6, 8],
+                'share': 1,
+                'genres': ['disco', 'salsa'],
+                'songs': ['Chic - Good Times', 'Celia Cruz - Quimbara', 'Extreme - More Than Words'],
+            },
+        ],
+        'say': 'I took it as talk first and dancing after.',
+    },
+}
+# what a real model proposed for a review that asked for something else
+OWN = [
+    'Henry Mancini - Moon River',
+    'Madonna - Vogue',
+    'Michael Jackson - Black or White',
+    "Rod Stewart - Da Ya Think I'm Sexy?",
+    'Queen - Bohemian Rhapsody',
+    'Toto - Africa',
+]
+
+
+def rows(text):
+    """The numbered songs under each section."""
+    out = []
+    for line in text.splitlines():
+        if m := re.match(r'(c\w+) "', line):
+            takes = re.search(r'Takes (\d+)\.', line)
+            out.append((m[1], int(takes[1]) if takes else 0, []))
+        elif out and (m := re.match(r'(\d+)\. ', line)):
+            out[-1][2].append(int(m[1]))
+    return out
+
+
+def answer(system, user):
+    if '(robot)' not in user:
+        return None
+    if system.startswith('You plan playlists'):
+        return next(p for w, p in PLANS.items() if w in user)
+    if system.startswith('You choose songs'):
+        n = int(re.search(r'Pick (\d+)\.', user)[1])
+        return {'picks': [{'n': 1}, {'n': 1}, {'n': 999}, *({'n': i} for i in range(2, n + 4))]}
+    if system.startswith('You are the editor'):
+        return {'swaps': [{'out': 2, 'in': 'A1'}, {'out': 999, 'in': 'Z9'}]}
+    if system.startswith('You finish a playlist'):
+        S = [{'id': i, 'songs': [*L[: n + 3], L[0], 999]} for i, n, L in rows(user) if L]
+        return {'sections': S, 'say': 'I took it as talk first and dancing after. Exactly 12 songs per section.'}
+    if system.startswith('You put the songs'):
+        return {
+            'sections': [{'id': i, 'songs': L[::-1][:-1]} for i, _, L in rows(user)],
+            'say': 'It begins at the end.',
+        }
+    if system.startswith('You are improving'):
+        first = re.search(r'Chapters: (\w+)', user)[1]
+        return {
+            'say': 'You want more Filipino love songs.',
+            'find': [{'chapter': first, 'n': 8, 'place': '', 'genres': ['pop'], 'artists': ['Madonna'], 'songs': OWN}],
+        }
+    return None
+
+
+class Model:
+    def __init__(self):
+        class H(http.server.BaseHTTPRequestHandler):
+            def do_POST(self):
+                q = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
+                a = answer(*(m['content'] for m in q['messages']))
+                body = (
+                    json.dumps({'response': json.dumps(a), 'usage': {'prompt_tokens': 1000, 'completion_tokens': 300}})
+                    if a
+                    else 'the daily allocation is used up'
+                ).encode()
+                self.send_response(200 if a else 429)
+                self.send_header('Content-Length', str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+
+            def log_message(self, *a):
+                pass
+
+        self.server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), H)
+        self.address = f'http://127.0.0.1:{self.server.server_port}'
+        threading.Thread(target=self.server.serve_forever, daemon=True).start()
+
+    def stop(self):
+        self.server.shutdown()

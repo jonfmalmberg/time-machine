@@ -198,7 +198,7 @@ Someone who does not sign in has all of this on their own device instead. The ap
 | `app.py` | Every screen opens on a phone and a desktop, fits the width, raises no error; songs play one after another; a list is changed by hand in the app and in a stand-in for a chat | How it feels |
 | `db/test.sh` | Nobody reads or writes what they should not | |
 
-The checks run against a throwaway accounts database with the real rules in it (`tests/stand/accounts.py`), so none of them writes into the dev or the live one.
+The checks run against a throwaway accounts database with the real rules in it (`tests/stand/accounts.py`), so none of them writes into the dev or the live one. In the model's place something answers that always gives the same lists, with a model's mistakes in them (`tests/stand/model.py`).
 
 Whether a playlist is good is judged by the person it is for. That is what the two buttons are for.
 

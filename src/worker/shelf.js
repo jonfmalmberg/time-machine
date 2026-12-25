@@ -231,7 +231,9 @@ export class Shelf {
       /* known by its composer, or by a singer we do not name: only when one song alone has that title */
       const f = forms(rest).pop(),
         long = /[a-z]/.test(f) ? f.length > 9 && f.includes(' ') : f.length > 3,
-        L = long ? (await this.lines(f, { limit: 60 })).filter(l => l.forms.includes(f)) : [];
+        /* its name, not the words in brackets behind another: "My One and Only" is not "Lily (My One and Only)" */
+        whole = l => l.forms.includes(f) && (l.forms.indexOf(f) < 2 || !/[a-z]/.test(l.forms[0])),
+        L = long ? (await this.lines(f, { limit: 60 })).filter(whole) : [];
       if (new Set(L.map(l => l.a)).size === 1) hit = L[0];
     }
     if (!hit && !rest) hit = (await this.lines(ref, { limit: 5 })).find(l => l.forms[0].startsWith(fold(ref)));

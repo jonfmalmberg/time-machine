@@ -258,17 +258,56 @@ await test('a review says what it wants more of', () => {
     'no more ballads',
     "I don't want any more rap",
     'I want nothing from the eighties',
+    'Nothing more from the eighties',
     'More songs like Hotel California',
   ])
     assert.deepEqual(w(t), [], t);
+  assert.deepEqual(w('Nothing more from Brazil but more Cuban son'), [['', 0, 0, 'cuban son', 3]]);
+  assert.deepEqual(w('Nothing more by ABBA, not enough drum and bass'), [['', 0, 0, 'drum and bass', 3]]);
+  assert.deepEqual(K.dislikes('not enough drum and bass').names, []);
+});
+await test('a style is known by the names people use', () => {
+  const g = t => K.styled(K.read(t).genres)?.genres || [];
+  for (const [t, id] of [
+    ['dnb for the gym', 'jungle'],
+    ['Lo-fi beats to study to', 'lofihiphop'],
+    ['kpop for my niece', 'kpop'],
+    ['Boleros for my mother', 'bolero'],
+    ['Bollywood dance hits', 'filmi'],
+    ['Rockabilly for a garage sale', 'rocknroll'],
+    ['Big band for my grandmother', 'swing'],
+    ['Show tunes to sing along', 'musical'],
+    ['Hair metal for karaoke', 'glammetal'],
+  ])
+    assert.equal(g(t)[0], id, t);
+  for (const t of [
+    'High energy songs for a run in March',
+    'A house party for thirty people',
+    'A drive through the country at night',
+    'Songs from many countries for a dinner',
+    'Something to rock my baby to sleep',
+    'Good for the soul',
+    'Music to chill out to',
+    'Love songs for a first date',
+    'Songs with a good bassline',
+  ])
+    assert.deepEqual(g(t), [], t);
+  /* and by a longer phrase, which is how the model names it */
+  assert.deepEqual(K.styled(['OPM love songs', '70s soft rock']).genres, ['opm', 'softrock']);
+  assert.equal(K.styled(['love songs']), null);
+  assert.equal(K.read('Oldies for a road trip').years[1], 1972);
 });
 await test('a review calls somebody by name', () => {
   const c = t => called(K, t);
   assert.deepEqual(c('More Filipino love songs please, and where are the Carpenters?'), ['the Carpenters']);
   assert.deepEqual(c('more Fela Kuti and less disco'), ['Fela Kuti']);
   assert.deepEqual(c('Add Bella Ciao'), ['Bella Ciao']);
+  assert.deepEqual(c('Not enough ABBA'), ['ABBA']);
   for (const t of [
     'No more ABBA',
+    'Nothing more by ABBA',
+    'Some Beatles songs are not for her',
+    'I love the songs by ABBA',
     'More from Brazil',
     'more Motown',
     'more Latin American music',

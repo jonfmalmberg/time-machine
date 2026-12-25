@@ -92,7 +92,7 @@ const BROAD = {
   worship: 'contemporarychrist gospel braziliangospel ~gospel',
   'film music': 'filmscore musical ~soundtrack',
   soundtracks: 'filmscore musical ~soundtrack',
-  'children s songs': 'childrenspop doyo ~kids',
+  'childrens songs': 'childrenspop doyo ~kids',
   indie: 'indierock indiepop shoegaze indiefolk altrock postpunk',
   arabic: 'arabpop tarab lebsong shaabi khaleeji rai arabclass dabke',
   african:
@@ -102,6 +102,67 @@ const BROAD = {
   'south america': 'cumbia tango bossa samba mpb vallenato chicha andean argfolk nuevacancion baiao joropo chamame',
   balkan: 'romabrass turbofolk sevdah novokomp balkanfolk manele',
 };
+/* What people call a style when the tree has another name for it, or several. */
+for (const [names, ids] of [
+  ['oldies|golden oldies', 'rocknroll doowop rnb britbeat surfmusic brillbuilding soul tinpan'],
+  ['dnb|d n b|drum n bass', 'jungle'],
+  ['lo fi|lofi|lo fi beats|lofi beats', 'lofihiphop'],
+  ['dubstep', 'dubstep brostep'],
+  ['drill', 'drill ukdrill'],
+  ['rumba', 'rumba rumbacongo rumbaflam'],
+  ['cajun', 'cajun zydeco'],
+  ['bollywood', 'filmi'],
+  ['show tunes|show tune|showtunes|musicals|broadway|musical theater', 'musical'],
+  ['film scores|film score|movie scores', 'filmscore ~soundtrack'],
+  ['crooners|crooner', 'tinpan vocaljazz'],
+  ['torch songs|torch song', 'vocaljazz tinpan chanson'],
+  ['lounge|lounge music', 'easylistening exotica bossa vocaljazz downtempo'],
+  ['electronica', BROAD.electronic],
+  ['boy bands|boy band|boybands', 'teenpop'],
+  ['raga|ragas|indian classical|indian classical music', 'hindustani carnatic'],
+  ['celtic|celtic music', 'celticfolk celticdance bretonmusic pipeband'],
+  ['sea shanties|sea shanty|shanties|shanty', 'celticfolk'],
+  [
+    'nursery rhymes|nursery rhyme|childrens music|kids songs|songs for kids|songs for children',
+    BROAD['childrens songs'],
+  ],
+  ['protest songs|protest song|protest music', 'folkrev nuevacancion intervencao conscious'],
+  ['hymns|hymn', 'hymns spirituals gospel southerngospel'],
+  ['corridos|corrido', 'corrido tumbados'],
+  ['rancheras|ranchera', 'mariachi'],
+  ['waltzes', 'waltz'],
+  ['hair metal', 'glammetal'],
+  ['prog rock|prog', 'prog'],
+  ['rock n roll', 'rocknroll'],
+  ['baile funk|funk carioca', 'funkcarioca'],
+  ['latin jazz', 'afrocubanjazz'],
+  ['fusion', 'fusion jfusion'],
+  ['cha cha', 'mambo'],
+  ['country pop', 'countrypop'],
+])
+  for (const n of names.split('|')) BROAD[n] = ids;
+/* Other names in the tree that mean something else in a request, or too much. */
+const OTHERWISE = new Set(
+    `new beat,high energy,full on,jump up,go go,hard bass,chill out,beat music,autonomic,baggy,bandari,bassline,barbershop,belair,bounce,danza,footwork,
+    futurism,glitch,halftime,lowercase,march,outrun,punto,stride,expressionism,crossover,dance band,concert band,country soul,tape music,
+    process music,modern creative,deep funk,alternative`.split(/,\s*/),
+  ),
+  /* Words that say how a song is, not what: "love songs" are not the love songs of Zouk. */
+  HOW =
+    /^(?:love|ballads?|sad|happy|slow|fast|upbeat|good|great|fun|romantic|quiet|loud|famous|popular|new|modern|christmas|carols?|instrumentals?)$/,
+  /* A name that also stands with an s: boleros, ghazals. */
+  MANY =
+    /^(?:bolero|ghazal|polka|tango|samba|fado|cumbia|milonga|mazurka|mambo|bachata|merengue|qawwali|bhajan|foxtrot|madrigal|singer songwriter|girl group|work song|copla|habanera|ragtime song)$/,
+  /* The country they drive through, the house the party is in, the baby they rock to sleep. */
+  THINGS = [
+    / (?:(?:the|this|that|my|our|his|her|their|your|another|every|any|which|what|home|foreign|whole|big|small|new) (?:old )?|(?:cross|wine) )country (?!music |songs? |rock |pop |blues |soul |gospel |and western |hits? |ballads? |singers? |stars? )/g,
+    / (?:(?:the|my|our|his|her|their|your|full|open|opera|coffee|tea|beach|tree) house|house (?:party|parties|warming|guests?|work|keeping)) (?!music |songs? |tracks? |classics )/g,
+    / (?:my|your|his|her|our|their|the|poor|old|lost) soul (?!music |songs? |classics |singers? |hits? |records? |ballads? |legends? )/g,
+    / rock (?:the|my|her|his|our|a|him|them|climbing|bottom|garden) /g,
+    / (?:my|our) pop | pop (?:by|in|up|over|quiz) /g,
+    / (?:winter|monday|sunday|baby|holiday|january|night) blues /g,
+    / jazz (?:up|hands) /g,
+  ];
 const XMAS =
   /christmas|x-?mas|\bno[eë]l\b|navidad|\bnatal\b|natale|weihnacht|santa (claus|baby)|jingle|sleigh|mistletoe|rudolph|let it snow|winter wonderland|silent night|drummer boy|wonderful time of the year|feliz ano|クリスマス|聖誕|圣诞|크리스마스|\bjul(en|e)?\b/i;
 const cap = s => (s ? s[0].toUpperCase() + s.slice(1) : s),
@@ -220,6 +281,51 @@ const WORDLESS =
 /* What a song loses because nobody has a sound of it, or only half a minute: of two that fit as well, the one that plays whole goes first. */
 const unheard = s => (s.yt || s.sv & 8 ? 0 : s.prev || s.dz || s.ap ? 3 : 14);
 
+/* The other names of a style, folded. */
+const others = g =>
+  (g.also ||= String(g.alias || '')
+    .split('|')
+    .map(fold)
+    .filter(Boolean));
+/* The names of the tree, folded once and searched as one text: a request asks for hundreds of words. */
+class Names {
+  constructor(G) {
+    this.name = new Map();
+    this.also = new Map();
+    this.had = new Map();
+    const row = (g, L) => L.map(x => ` ${x} \t${g.id}\n`).join('');
+    for (const g of [...G].sort((a, b) => b.n - a.n)) {
+      const f = fold(g.name);
+      if (!this.name.has(f)) this.name.set(f, g);
+      for (const a of others(g)) if (!this.also.has(a)) this.also.set(a, g);
+    }
+    this.G = Object.fromEntries(G.map(g => [g.id, g]));
+    this.A = G.map(g => row(g, [fold(g.name)])).join('');
+    this.B = G.map(g => row(g, others(g))).join('');
+  }
+  /* the one with most songs of those in whose names the words stand */
+  best(T, w) {
+    let g = null;
+    for (let i = T.indexOf(w); i >= 0; i = T.indexOf(w, i + 1)) {
+      const a = T.indexOf('\t', i) + 1,
+        x = this.G[T.slice(a, T.indexOf('\n', a))];
+      if (!g || x.n > g.n) g = x;
+    }
+    return g;
+  }
+  find(f) {
+    if (!this.had.has(f))
+      this.had.set(
+        f,
+        this.name.get(f) ||
+          this.best(this.A, ' ' + f + ' ') ||
+          this.also.get(f) ||
+          (f.length > 4 && this.best(this.B, f.includes(' ') ? ' ' + f + ' ' : ' ' + f + ' \t')) ||
+          null,
+      );
+    return this.had.get(f);
+  }
+}
 export class Kitchen {
   constructor(file) {
     this.file = file;
@@ -328,14 +434,9 @@ export class Kitchen {
   findGenre(q) {
     const f = fold(q);
     if (!f) return null;
-    const G = Object.values(this.C.gen);
-    return (
-      this.C.gen[q] ||
-      G.find(g => fold(g.name) === f) ||
-      G.filter(g => (' ' + fold(g.name) + ' ').includes(' ' + f + ' ')).sort((a, b) => b.n - a.n)[0] ||
-      G.filter(g => (' ' + fold(g.alias) + ' ').includes(' ' + f + ' ')).sort((a, b) => b.n - a.n)[0] ||
-      null
-    );
+    if (this.C.gen[q]) return this.C.gen[q];
+    const N = (this.NA ||= new Names(Object.values(this.C.gen)));
+    return N.find(f);
   }
   /* A word for a style, as everything it covers: "jazz" is swing and bebop too, "rap" is all of hip hop. */
   findStyle(q) {
@@ -343,12 +444,13 @@ export class Kitchen {
         .replace(/\b(music|style|styles|songs?|tracks?|stuff|the|some|any|old|classic)\b/g, ' ')
         .replace(/\s+/g, ' ')
         .trim(),
-      k = [fold(q), f].find(x => BROAD[x]);
+      one = f.replace(/(?<=\w{3}[^s])s$/, ''),
+      k = [fold(q), f, one].find(x => BROAD[x]);
     if (k) {
       const all = BROAD[k].split(' ').filter(i => i[0] === '~' || this.C.gen[i]);
       return { id: all[0], name: k.replace(/^./, c => c.toUpperCase()), all };
     }
-    const g = this.findGenre(f) || this.findGenre(q);
+    const g = !HOW.test(f) && (this.findGenre(f) || (one !== f && this.findGenre(one)) || this.findGenre(q));
     if (!g) return null;
     /* "house" is deep house and French house too, but "funk" is not the funk of Rio */
     const kin = Object.values(this.C.gen).filter(
@@ -358,7 +460,7 @@ export class Kitchen {
   }
   /* Styles in plain words, in the form a plan keeps them. */
   styled(words) {
-    const S = (words || []).map(w => this.findStyle(w)).filter(Boolean);
+    const S = (words || []).map(w => this.findStyle(w) || this.within(w)).filter(Boolean);
     return S.length
       ? {
           genres: [...new Set(S.map(s => s.id))],
@@ -367,17 +469,31 @@ export class Kitchen {
         }
       : null;
   }
-  /* The words by which a request may name a style: the wide ones, the names of the tree, and either half of a double name, such as "Soul and
-     Motown". The longest come first, so that "soft rock" is not taken for rock. */
+  /* "OPM love songs", "classic Motown soul": the style inside a longer phrase. */
+  within(q) {
+    const t = ' ' + fold(q) + ' ',
+      w = this.words().find(w => t.includes(' ' + w + ' '));
+    return w ? this.findStyle(w) : null;
+  }
+  /* The words by which a request may name a style: the wide ones, the names of the tree with their other names, and the parts of a double
+     name, such as "Soul and Motown". The longest come first, so that "soft rock" is not taken for rock. */
   words() {
     if (!this.WO) {
       const G = Object.values(this.C.gen).filter(g => g.n > 5),
         plain = g => g.name.replace(/\s*\([^)]*\)/g, ''),
         W = new Set([...Object.keys(BROAD), ...G.flatMap(g => [fold(g.name), fold(plain(g))])]);
       for (const g of G) {
-        const P = plain(g).split(/\s+and\s+|,\s*|\s*\/\s*/);
-        if (P.length > 1) for (const p of P.map(fold)) if (this.findGenre(p)?.id === g.id) W.add(p);
+        const P = plain(g).split(/\s+and\s+|,\s*|\s*\/\s*/),
+          its = p => p && this.findGenre(p)?.id === g.id;
+        if (P.length > 1)
+          for (const p of [...P, ...P.slice(1).map((x, i) => P[i] + ' and ' + x)].map(fold)) if (its(p)) W.add(p);
+        for (const p of P) if (p.includes('-') && fold(p.replace(/-/g, '')) === g.id) W.add(g.id); // K-pop and kpop
+        /* "Greek pop" is a country and a style already */
+        for (const a of others(g))
+          if (a.includes(' ') ? !this.nation(a.split(' ')[0]) : a.length > 4 || a === 'goth')
+            if (!OTHERWISE.has(a) && its(a)) W.add(a);
       }
+      for (const w of [...W]) if (MANY.test(w)) W.add(w + 's');
       this.WO = [...W].filter(w => w.length > 2 && !DULL.includes(w)).sort((a, b) => b.length - a.length);
     }
     return this.WO;
@@ -386,7 +502,7 @@ export class Kitchen {
   dislikes(text, born) {
     const out = { genres: [], names: [], after: 0, not: [], at: [] },
       re =
-        /(?:\bno\b|\bnot\b|n[’']t\b|\bnever\b|\bwithout\b|\bless\b|\bfewer\b|\bhates?\b|\bdislikes?\b|\bavoid\b|\b(?:tired|sick) of\b|\bnothing\b|\brather than\b|\binstead of\b)([^.;!?\n]{2,140})/gi,
+        /(?:\bno\b|\bnot\b(?! (?:enough|only|just)\b)|n[’']t\b|\bnever\b|\bwithout\b|\bless\b|\bfewer\b|\bhates?\b|\bdislikes?\b|\bavoid\b|\b(?:tired|sick) of\b|\bnothing\b|\brather than\b|\binstead of\b)([^.;!?\n]{2,140})/gi,
       words = this.words();
     let m;
     while ((m = re.exec(String(text || '')))) {
@@ -521,28 +637,30 @@ export class Kitchen {
       Y.push([NOW - n, NOW, lately.index]);
     }
     const P = [],
-      f = ' ' + fold(t) + ' ',
-      names = [];
-    for (const r of this.C.countries) names.push([fold(r[1]), r[0], '']);
-    for (const r of this.C.towns)
-      for (const n of [r[0], ...(r[4] || [])]) if (n.length > 3) names.push([fold(n), r[1], r[0]]);
-    for (const [n, i] of [
-      ['usa', 'US'],
-      ['america', 'US'],
-      ['england', 'GB'],
-      ['scotland', 'GB'],
-      ['uk', 'GB'],
-      ['korea', 'KR'],
-      ['holland', 'NL'],
-      ['british columbia', 'CA'],
-      ['quebec', 'CA'],
-      ['california', 'US'],
-      ['hawaii', 'US'],
-    ])
-      names.push([n, i, '']);
-    names.sort((a, b) => b[0].length - a[0].length);
+      f = ' ' + fold(t) + ' ';
+    if (!this.PL) {
+      const names = (this.PL = []);
+      for (const r of this.C.countries) names.push([fold(r[1]), r[0], '']);
+      for (const r of this.C.towns)
+        for (const n of [r[0], ...(r[4] || [])]) if (n.length > 3) names.push([fold(n), r[1], r[0]]);
+      for (const [n, i] of [
+        ['usa', 'US'],
+        ['america', 'US'],
+        ['england', 'GB'],
+        ['scotland', 'GB'],
+        ['uk', 'GB'],
+        ['korea', 'KR'],
+        ['holland', 'NL'],
+        ['british columbia', 'CA'],
+        ['quebec', 'CA'],
+        ['california', 'US'],
+        ['hawaii', 'US'],
+      ])
+        names.push([n, i, '']);
+      names.sort((a, b) => b[0].length - a[0].length);
+    }
     const taken = [];
-    for (const [n, i, c] of names) {
+    for (const [n, i, c] of this.PL) {
       const at = f.indexOf(' ' + n + ' ');
       if (at < 0 || taken.some(q => at < q[1] && at + n.length > q[0])) continue;
       if (/ (?:no|nothing|not|none|without|less|fewer|never)(?: \w+){0,2} from(?: the)? $/.test(f.slice(0, at + 1)))
@@ -628,6 +746,7 @@ export class Kitchen {
     {
       let rest = f.replace(/ (african|afro) american /g, ' . ');
       if (!/ romantic (era|period|age|composers?|symphon\w+|piano) /.test(f)) rest = rest.replace(/ romantic /g, ' . '); // songs for two
+      for (const x of THINGS) rest = rest.replace(x, ' . ');
       for (const w of this.words())
         if (rest.includes(' ' + w + ' ')) {
           rest = rest.replaceAll(' ' + w + ' ', ' . ');
@@ -640,6 +759,7 @@ export class Kitchen {
     if (len) b.length = +len[1];
     if (FRESH.test(t)) b.taste = 'deep';
     if (!b.years && !b.born && RECENT.test(t)) b.years = [NOW - 10, NOW];
+    if (!b.years && !b.legs.length && !b.born && /\boldies\b/i.test(t)) b.years = [1950, 1972];
     const love =
       /\b(?:loves?|likes?|adores?|fans? of|listens? to|listened to|favou?rites?(?: (?:are|is|were|was))?|grew up on|crazy about)\s+([^.;!?\n]{3,160})/gi;
     b.artists = [];
