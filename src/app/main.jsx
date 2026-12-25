@@ -14,6 +14,7 @@ import { PlaceView } from './views/place.jsx';
 import { SongView, ArtistView, GenreView } from './views/detail.jsx';
 import { SearchView, LibraryView } from './views/search.jsx';
 import { Playlists, NewPlaylist, RoomView, RoomListen } from './views/playlists.jsx';
+import { NewParty, PartyView } from './views/party.jsx';
 import { History, Chapter } from './views/history.jsx';
 import { TreeView } from './views/tree.jsx';
 import { You, Stamps, Trips, Settings, About } from './views/you.jsx';
@@ -27,6 +28,7 @@ import './styles/base.css';
 import './styles/kit.css';
 import './styles/views.css';
 import './styles/more.css';
+import './styles/party.css';
 import '../shared/editor.css';
 import './styles/flat.css';
 
@@ -48,6 +50,8 @@ const ROUTES = [
   ['/new', () => <NewPlaylist />, 'New playlist'],
   ['/p/:id', p => <RoomView key={p.id} {...p} />, 'Playlist'],
   ['/listen/:id', p => <RoomListen key={p.id} {...p} />, 'Listen through'],
+  ['/room/new', () => <NewParty />, 'Listen together'],
+  ['/room/:id', p => <PartyView key={p.id} {...p} />, 'Listening room'],
   ['/life', () => <Life />, 'Life soundtrack'],
   ['/history', () => <History />, 'How music moved'],
   ['/history/china', () => <History from="china" />, 'Music history, told from China'],

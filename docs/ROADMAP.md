@@ -1,6 +1,6 @@
 # Roadmap
 
-What the World Music Time Machine does, what is still to do, and what was dropped and why. This file is the plan: Admin, Plan on the site is drawn from it. The purpose behind it is in [`vision/2026-12-23-listen-and-agent.md`](vision/2026-12-23-listen-and-agent.md): **spin the globe, pick a year, and hear it; ask for a playlist for someone, judge it by ear, and send it back until it is right.**
+What the World Music Time Machine does, what is still to do, and what was dropped and why. This file is the plan: Admin, Plan on the site is drawn from it. The purpose behind it is in [`vision/2026-12-23-listen-and-agent.md`](vision/2026-12-23-listen-and-agent.md), and what came to it on the evening of the release in [`vision/2026-12-24-together.md`](vision/2026-12-24-together.md): **spin the globe, pick a year, and hear it; ask for a playlist for someone, judge it by ear, and send it back until it is right.**
 
 How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. The plan of the first version, with its 11 milestones, is in the git branch `checkpoint/2026-12-23`; the table at the end says where each of its items went.
 
@@ -108,7 +108,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 7.3 **One command for all checks.** `python3 tests/run.py`: the data, the tree, the engine, the server, every screen in a real browser on a phone and a desktop, and who may read what in the database.
 - [x] 7.4 **People's data stays private.** What someone heard, loved and made can be read by them alone, and a playlist opens for nobody else until it is shared. The usage counts have no names and can be read by the owner alone.
 - [x] 7.5 **Nothing sleeps.** A daily question keeps the accounts databases from being paused for want of use.
-- [ ] 7.6 **What a new version does to an open page.** A page left open while the site changes loads itself again when it next needs a file. Built on 23 December; to be watched at the next release.
+- [x] 7.6 **What a new version does to an open page.** A page left open while the site changes loads itself again when it next needs a file.
 - [x] 7.7 **Three shapes of screen.** A computer, a phone, and a phone on its side, each with a layout of its own.
 
 ## 8. Waiting on the owner
@@ -118,7 +118,19 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [ ] 8.3 **The notice about January.** You said on 15 December that the accounts database will be paused for good because of plan changes. Both databases answer today. If the notice stands, send what it says: everything but signing in works without them, and the accounts can move.
 - [ ] 8.4 **An address of its own.** A domain costs about 10 US dollars a year and would take your name out of the address people share.
 - [ ] 8.5 **Whole songs from Apple in our own player.** Apple's embedded player takes no orders from a page and does not say when a song has ended, so a list cannot go on by itself, as you found. Apple allows a site to play whole songs to subscribers through its developer programme, at 99 US dollars a year. Spotify allows the same for Premium subscribers, but gives a small app five users (1.12).
-- [x] 8.6 **A free key for YouTube.** Done on 24 December. A job on GitHub asks YouTube which videos still play and looks for songs that have none. It runs every day by itself once the new version is live, because YouTube lets nobody keep its answers for more than 30 days.
+- [x] 8.6 **A free key for YouTube.** Done on 24 December. A job on GitHub asks YouTube which videos still play and looks for songs that have none. It runs every day by itself, because YouTube lets nobody keep its answers for more than 30 days.
+
+## 9. Together
+
+- [x] 9.1 **Listening rooms.** People come in by a link or a code, with a name and without an account. They ask the DJ for a song, an artist, a style or a mood, and vote on each other's wishes and on every song that is coming: yes or no with one tap, love or hate with the next. One device plays for a whole room, or everybody listens on their own, in step to within a second. On a television it shows the code, what is on and what comes next.
+- [x] 9.2 **A DJ that listens to all of them.** It reads the occasion and draws the evening as a line, from the talk over dinner to the dancing. Everybody's first wish comes before anybody's second. A wild song asked for at dinner waits for the dancing, unless others want it now. A song that half the room does not want is not played.
+- [x] 9.3 **What stays.** An evening is kept as a playlist by whoever wants it, and any playlist can be the beginning of an evening.
+- [ ] 9.4 **A host between the songs.** What a radio host would say before a song: where it comes from, who asked for it, what it has to do with the last one. Your own agent writes it as freely as a person would; the site's small model keeps to what the library knows. With a natural voice, chosen by ear from samples.
+- [ ] 9.5 **Your own agent as the DJ.** Claude or ChatGPT opens a room, plans the evening, answers wishes and speaks between songs.
+- [ ] 9.6 **A queue of your own.** Songs added while something plays come next, in the order they were added, and stand apart from the list that goes on after them.
+- [ ] 9.7 **A profile.** A name, the playlists and loved songs somebody wants to show. Everything is off until it is switched on.
+- [ ] 9.8 **Friends.** Added by a link and accepted by both. A song or a playlist sent with a few words, and messages. Blocking and reporting from the first day.
+- [ ] 9.9 **What friends are listening to.** Shown only by those who switch it on, with a way to listen along.
 
 ## Where the first plan went
 

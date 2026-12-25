@@ -1,6 +1,56 @@
 {
  "rounds": [
   {
+   "id": "2026-12-24h",
+   "date": "2026-12-24",
+   "title": "Listen together: a room with a DJ",
+   "note": "",
+   "items": [
+    {
+     "id": "room",
+     "asked": "I want 'listening rooms' experience where you can jam with other people.",
+     "did": "Open a room and say what the occasion is. People come in by a link or by pointing a camera at the code, type a name, and are in: no account. Everybody can ask for a song, an artist, a style or a mood, and vote for or against each other's wishes. The songs that are coming can be voted on too, once for yes or no, twice for love or hate, and they move while you watch.",
+     "test": "Open a room on your phone, play the music there, and let somebody else come in with theirs.",
+     "href": "/room/new"
+    },
+    {
+     "id": "dj",
+     "asked": "The DJ updates upcoming songs to fit the venue, event context and the event's audience requests.",
+     "did": "The DJ plans the evening from what you say of it and draws it as a line, for example from dinner to dancing. Everybody's first wish comes before anybody's second. A wild song asked for at dinner is kept for the dancing, unless others want it now. A song that half the room is against is taken out. It understands lines such as \"something Swedish\", \"less loud please\" or \"no more disco\", and answers each with what became of it.",
+     "test": "Ask for ten different things, the way your family would type them, and see whether the answers make sense.",
+     "href": "/room/new"
+    },
+    {
+     "id": "step",
+     "asked": "Your friend in Tokyo and you can listen together like you were in the same place.",
+     "did": "Each device either plays or is only a remote. Those that play hear the same song at the same moment, to within a second, even if their clocks are wrong. The songs are whole, from YouTube. I could only check this with a stand-in for YouTube's player. An advertisement can hold somebody up; the room brings them back afterwards. An iPhone that plays has to stay unlocked; the page keeps its screen on.",
+     "test": "Two phones in one room, both playing. How far apart are they after ten minutes?",
+     "href": "/room/new"
+    },
+    {
+     "id": "screen",
+     "asked": "At a family evening other people can log in to the app and comment what they want to hear.",
+     "did": "On a computer or a television, Big screen shows the video, the code to scan, the next songs and the last wishes.",
+     "test": "",
+     "href": "/room/new"
+    },
+    {
+     "id": "keep",
+     "asked": "",
+     "did": "When the evening is over, or before, anybody can keep what was played as a playlist. And a playlist can begin an evening: Listen to it together, in its menu. Any song on the site can be sent to the DJ from its own menu while you are in a room.",
+     "test": "",
+     "href": "/playlists"
+    },
+    {
+     "id": "occasion",
+     "asked": "The agent cooks a starting playlist from user request.",
+     "did": "\"Jazz for a dinner\" is jazz now, as quiet as a dinner wants it, and \"Italian songs for a dinner\" are all Italian. Before, one of the two was forgotten.",
+     "test": "Ask for Italian songs for a dinner.",
+     "href": "/new"
+    }
+   ]
+  },
+  {
    "id": "2026-12-24g",
    "date": "2026-12-24",
    "title": "Videos that play, and a review that gets what it asks for",

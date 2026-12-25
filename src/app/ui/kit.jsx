@@ -8,6 +8,7 @@ import { back, came } from '../core/router.js';
 import { complete, place, genre, songInfo, tick } from '../core/data.js';
 import { inStore } from '../../shared/apple.js';
 import * as P from '../core/player.js';
+import { askIn, lately } from '../core/party.js';
 import { toastMsg, toast, love, loved, copy, dots, share, service, shopOf } from '../core/store.js';
 
 /* ---- artwork, with a drawn sleeve where there is none ---- */
@@ -266,8 +267,11 @@ export async function whereabouts(s) {
 /* The same menu for a song wherever it stands. `first` and `last` are what a place adds of its own, each a group. */
 export function songMenu(el, s, { first = [], last = [] } = {}) {
   const ours = !/^(ap|dz)\d+$/.test(s.id),
-    on = !!loved.value[s.id];
+    on = !!loved.value[s.id],
+    room = ours && lately();
   openMenu(el, [
+    room && { icon: 'people', label: 'Ask the DJ for it', sub: room.title, on: () => askIn(room, s) },
+    room && null,
     ...first,
     null,
     { icon: on ? 'heart_fill' : 'heart', label: on ? 'Remove from loved' : 'Love', on: () => love(s) },

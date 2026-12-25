@@ -67,6 +67,7 @@ PAGES = [
     '/connect',
     '/about',
     '/admin',
+    '/room/new',
     '/no/such/page',
 ]
 with sync_playwright() as pw:
@@ -1209,6 +1210,157 @@ with sync_playwright() as pw:
         'Spotify' in ways['Chrome'] and 'Spotify' not in ways['Safari'] and 'Apple Music' in ways['Safari'],
         ways,
     )
+    # ---- a listening room: a host whose phone plays, a guest who votes, a friend far away whose own phone plays along ----
+    film = js('youtube.js')
+    film['body'] = film['body'].replace('length: 6', 'length: 90')
+
+    def with_film(kind, *more):
+        x = device(kind, *more)
+        x.route('https://www.youtube.com/iframe_api', lambda r: r.fulfill(**film))
+        return x
+
+    def soon(x, what, yes, wait=9000):
+        for _ in range(wait // 150):
+            if yes():
+                return ok(what, True)
+            x.wait_for_timeout(150)
+        ok(what, False)
+
+    p = with_film('phone', 'light', 393)  # noqa: PLW2901
+    p.goto(B + '/room/new')
+    p.locator('.chip', has_text='Family evening').click()
+    ok('a room needs a name for its host', p.locator('.btn.prime.wide').is_disabled())
+    p.locator('.inl').fill('Jon')
+    p.locator('.btn.prime.wide').click()
+    p.wait_for_selector('.rm .votes', timeout=25000)
+    link = p.evaluate('location.pathname')
+    ok('the room opens', re.fullmatch(r'/room/\w{12}', link), link)
+    ok('its host is in at once', p.locator('.rm-stage.none .btn').inner_text().strip() == 'Play here')
+    ok('songs are coming', p.locator('.rm-scroll .rq').count() == 8)
+    p.locator('.rm-stage.none .btn').click()
+    p.wait_for_selector('.whole.big[data-by=youtube]', timeout=15000)
+    p.wait_for_timeout(1200)
+    a, c = p.locator('.rm-stage .pic').bounding_box(), p.locator('.whole').bounding_box()
+    ok(
+        'the video stands where the room keeps a place for it, and large enough',
+        abs(a['y'] - c['y']) < 2 and abs(a['width'] - c['width']) < 2 and c['height'] >= 200,
+        (a, c),
+    )
+    q = with_film('phone', 'dark', 360)
+    q.goto(B + link)
+    q.wait_for_selector('.rm.door')
+    ok(
+        'a guest is asked who they are',
+        q.locator('.door .btn.prime').is_disabled() and 'Family evening' in q.locator('.door h1').inner_text(),
+    )
+    q.locator('.door input').fill('Mia')
+    q.locator('.door .btn.prime').click()
+    q.wait_for_selector('.rm-list')
+    q.wait_for_timeout(700)
+    ok('and sees what is on', q.locator('.rm-stage .t').inner_text() == p.locator('.rm-stage .t').inner_text())
+    ok(
+        'the guest plays nothing',
+        q.locator('.whole.big').count() == 0 and q.evaluate('typeof window.yt') == 'undefined',
+    )
+    ok('the room fits a small phone', q.evaluate('document.documentElement.scrollWidth - innerWidth') <= 0)
+    row = q.locator('.rm-scroll .rq').nth(5)
+    title = row.locator('.tt').inner_text()
+    row.locator('.votes button').last.click()
+    row = q.locator('.rm-scroll .rq', has_text=title)
+    row.locator('.votes button').last.click()
+    q.wait_for_timeout(900)
+    ok(
+        'one tap for yes, the next for love',
+        q.locator('.rm-scroll .rq', has_text=title).locator('.votes .much').count() == 1,
+    )
+    ok(
+        'the host sees the vote',
+        p.locator('.rm-scroll .rq', has_text=title).locator('.votes em').all_inner_texts() == ['1'],
+    )
+    q.locator('.rm-line input').fill('stand by me')
+    q.wait_for_selector('.offers button', timeout=9000)
+    offer = q.locator('.offers button', has_text='Ben E. King').first
+    ok('songs are offered while typing', offer.count() == 1, q.locator('.offers').inner_text())
+    offer.click()
+    q.wait_for_selector('.msg.own .fate .nt', timeout=9000)
+    ok('the wish is answered', re.search(r'Next|Comes|Kept|Waits', q.locator('.msg.own .fate .nt').inner_text()))
+    p.locator('[role=tab]', has_text='Requests').click()
+    p.wait_for_timeout(500)
+    ok(
+        'and the host reads it',
+        'Mia' in p.locator('.chat').inner_text() and 'Stand by Me' in p.locator('.chat').inner_text(),
+    )
+    f = with_film('phone')
+    f.add_init_script('(() => { const D = Date.now; Date.now = () => D() - 4000; })()')  # a clock that is wrong
+    f.goto(B + link)
+    f.wait_for_selector('.rm.door')
+    f.locator('.door input').fill('Ken')
+    f.locator('.door .btn.tint').click()
+    f.wait_for_selector('.whole.big[data-by=youtube]', timeout=15000)
+    f.wait_for_timeout(3000)
+    T = [x.evaluate('window.yt.now.t') for x in (p, f)]
+    ok('two devices play in step, though one has a wrong clock', abs(T[0] - T[1]) < 1.2, T)
+    f.evaluate('window.yt.now.t += 20')
+    f.wait_for_timeout(6500)
+    T = [x.evaluate('window.yt.now.t') for x in (p, f)]
+    ok('one that ran ahead comes back', abs(T[0] - T[1]) < 1.6, T)
+    was = q.locator('.rm-stage .t').inner_text()
+    p.locator('.rm-bar .ib').last.click()
+    p.locator('.menu [role=menuitem]', has_text='Next song').click()
+    soon(q, 'the next song', lambda: q.locator('.rm-stage .t').inner_text() != was)
+    p.wait_for_timeout(3500)
+    ok(
+        'both go on to it',
+        p.evaluate('window.yt.now.id') == f.evaluate('window.yt.now.id') and p.evaluate('window.yt.now.t') < 8,
+    )
+    f.locator('.rm-stage .a a').first.click()
+    f.wait_for_selector('main h1')
+    f.wait_for_timeout(900)
+    ok(
+        'it plays on while one looks at other pages',
+        f.locator('.whole.small').count() == 1 and f.locator('.mini').count() == 1,
+    )
+    f.locator('.mini').click()
+    f.wait_for_timeout(900)
+    ok(
+        'and the small player leads back into the room',
+        f.evaluate('location.pathname') == link and f.locator('.whole.big').count() == 1,
+    )
+    q.locator('.pile').click()
+    q.wait_for_selector('.sheet.in .qr')
+    ok(
+        'the code and who is here',
+        q.locator('.sheet .face').count() == 3 and 'Plays the music' in q.locator('.sheet').inner_text(),
+    )
+    q.keyboard.press('Escape')
+    p.locator('.rm-bar .ib').last.click()
+    p.locator('.menu [role=menuitem]', has_text='End the evening').click()
+    p.locator('.sheet .btn.prime').click()
+    q.wait_for_selector('.rm-stage.end', timeout=9000)
+    q.locator('.rm-stage.end .btn').click()
+    q.wait_for_selector('.toast.in button', timeout=9000)
+    q.locator('.toast.in button').click()
+    q.wait_for_selector('.jr', timeout=9000)
+    ok('what was played is a playlist now', 'Family evening' in q.locator('main').inner_text())
+    for x, who in ((p, 'the host'), (q, 'the guest'), (f, 'the friend')):
+        ok(f'no errors in the room for {who}', not x.errs, x.errs)
+        x.context.close()
+    q = with_film('desk')
+    q.goto(B + '/room/new')
+    q.locator('.chip', has_text='A party').click()
+    q.locator('.inl').fill('Jon')
+    q.locator('.btn.prime.wide').click()
+    q.wait_for_selector('.rm-stage.none .btn', timeout=25000)
+    q.locator('.rm-stage.none .btn').click()
+    q.wait_for_selector('.whole.big[data-by=youtube]', timeout=15000)
+    q.locator('.rm-more .btn', has_text='Big screen').click()
+    q.wait_for_selector('.rm-tv .qr')
+    q.wait_for_timeout(900)
+    a, c = q.locator('.rm-stage .pic').bounding_box(), q.locator('.whole').bounding_box()
+    ok('the big screen shows the video and the code', abs(a['x'] - c['x']) < 2 and c['width'] > 600, (a, c))
+    ok('no errors on the big screen', not q.errs, q.errs)
+    q.context.close()
+    p = device('phone')
     # ---- light and dark ----
     p.goto(B + '/settings')
     p.locator('.seg button', has_text='Light').click()

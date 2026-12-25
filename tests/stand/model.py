@@ -49,6 +49,32 @@ PLANS = {
         'say': 'I took it as talk first and dancing after.',
     },
 }
+# an evening for a listening room, with a part of a flavour and a song that does not exist
+EVENING = {
+    'title': 'Christmas with the family',
+    'sections': [
+        {
+            'title': 'Dinner',
+            'feel': 'warm, under the talk',
+            'energy': [2.5, 4],
+            'share': 2,
+            'genres': ['vocal jazz', 'soul'],
+            'songs': ['Etta James - At Last', 'Nobody Real - Not A Song Xyz', "Bill Withers - Ain't No Sunshine"],
+        },
+        {
+            'title': 'Everybody dances',
+            'feel': 'lively',
+            'energy': [6, 8],
+            'share': 1,
+            'genres': ['disco', 'funk'],
+            'songs': ['Chic - Good Times', 'ABBA - Dancing Queen'],
+        },
+    ],
+    'flavour': 'Christmas',
+    'words': ['christmas', 'navidad'],
+    'only': [],
+    'say': 'Quiet over dinner, then everybody dances. Ask for what you want to hear!',
+}
 # what a real model proposed for a review that asked for something else
 OWN = [
     'Henry Mancini - Moon River',
@@ -75,6 +101,12 @@ def rows(text):
 def answer(system, user):
     if '(robot)' not in user:
         return None
+    if system.startswith('You are the DJ of a private evening. The host'):
+        return EVENING
+    if system.startswith('You are the DJ of a private evening. Somebody'):
+        if 'Titanic' in user:
+            return {'songs': ['Nobody Real - Not A Song Xyz', 'Celine Dion - My Heart Will Go On']}
+        return {'chat': True}
     if system.startswith('You plan playlists'):
         return next(p for w, p in PLANS.items() if w in user)
     if system.startswith('You choose songs'):

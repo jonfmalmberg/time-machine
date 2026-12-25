@@ -169,7 +169,7 @@ export class Shelf {
     return (await this.songs(L.map(x => x.id))).filter(Boolean);
   }
   /* An artist by name: the lines of the one meant, not of everyone with that word in the name. In a line the artists and their
-     other names stand apart with " / ". */
+     other names stand apart with " / ". With `star`, as people talk: "Marley" is Bob Marley, though somebody unknown is called just that. */
   async byArtist(name, o = {}) {
     const bare = n => n.replace(/^the /, ''),
       f = bare(fold(name));
@@ -177,13 +177,14 @@ export class Shelf {
     const L = (await this.lines(name, { limit: 500, ...o })).filter(l => (' ' + l.a + ' ').includes(' ' + f + ' ')),
       best = (a, b) => b.pop - a.pop,
       own = L.filter(l => l.a.split(' / ').some(n => bare(n) === f));
-    if (own.length) return own.sort(best);
+    if (own.length && !o.star) return own.sort(best);
     const N = new Map();
     for (const l of L)
       for (const n of l.a.split(' / '))
         if ((' ' + n + ' ').includes(' ' + f + ' '))
           N.set(n, (N.get(n) || 0) + l.pop + (n.startsWith(f + ' ') ? 40 : 0));
-    const who = [...N].sort((a, b) => b[1] - a[1])[0]?.[0];
+    const [who, sum] = [...N].filter(n => bare(n[0]) !== f).sort((a, b) => b[1] - a[1])[0] || [];
+    if (own.length && !(sum > 6 * own.reduce((a, l) => a + l.pop, 0))) return own.sort(best);
     return who ? L.filter(l => l.a.split(' / ').includes(who)).sort(best) : [];
   }
   /* "Artist - Title" or a song id, to one song of the library, or null. The title has to be the same in one of its forms, or nearly

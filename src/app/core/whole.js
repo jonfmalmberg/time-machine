@@ -23,6 +23,7 @@ const say = (kind, what, ...rest) => {
 };
 const rooms = {}, // service -> the element its player lives in
   players = {}, // service -> promise of the player
+  clocks = {}, // service -> what tells the second it is at, for those that say it at once
   want = {}, // service -> the song asked for last
   hush = {}; // service -> it was told to be quiet while still being made
 export const room = (kind, el) => {
@@ -85,6 +86,7 @@ const make = {
         a.src = 'https://archive.org/download/' + v.split('/').map(encodeURIComponent).join('/') + (t ? '#t=' + t : '');
         if (!hush.archive) go();
       };
+    clocks.archive = () => a.currentTime;
     load(id, from);
     return { load, play: go, pause: () => a.pause(), seek: t => (a.currentTime = t) };
   },
@@ -106,13 +108,15 @@ const make = {
         host: 'https://www.youtube-nocookie.com',
         playerVars: { autoplay: 1, playsinline: 1, rel: 0, start: from },
         events: {
-          onReady: () =>
+          onReady: () => {
+            clocks.youtube = () => p.getCurrentTime?.();
             ok({
               load: (v, t) => p.loadVideoById(v, t),
               play: () => p.playVideo(),
               pause: () => p.pauseVideo(),
               seek: t => p.seekTo(t, true),
-            }),
+            });
+          },
           onStateChange: e => {
             const what = { 0: 'ended', 1: 'playing', 2: 'paused', 3: 'waiting' }[e.data];
             if (what) told(what);
@@ -212,3 +216,4 @@ export function pause(kind) {
   tell(kind, 'pause');
 }
 export const seek = (kind, t) => tell(kind, 'seek', t);
+export const second = kind => clocks[kind]?.();

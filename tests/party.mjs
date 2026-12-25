@@ -1,0 +1,315 @@
+/* A listening room, from outside: people come in over the live connection, ask, vote and play. Needs the site running (tests/run.py starts
+      it).   node tests/party.mjs [address] [model]        default http://localhost:8787
+   `model` says that the site was started with the stand-in for the model (tests/stand/model.py). */
+const B = (process.argv[2] || 'http://localhost:8787').replace(/\/$/, ''),
+  MODEL = !!process.argv[3];
+let n = 0,
+  bad = 0;
+const ok = (what, yes, got = '') => {
+    n++;
+    if (!yes) {
+      bad++;
+      console.log('FAIL', what, '|', JSON.stringify(got)?.slice(0, 400));
+    }
+  },
+  wait = ms => new Promise(r => setTimeout(r, ms)),
+  until = async (f, ms = 9000) => {
+    for (const t = Date.now(); Date.now() - t < ms; await wait(25)) if (f()) return true;
+    return false;
+  },
+  api = async (path, body) => {
+    const r = await fetch(B + path, body === undefined ? {} : { method: 'POST', body: JSON.stringify(body) });
+    return [r.status, await r.json().catch(() => null)];
+  },
+  open = body => api('/api/party', body).then(r => r[1]);
+const all = [];
+class One {
+  constructor(room, name, more = {}) {
+    this.name = name;
+    this.k = (name + 'AAAAAAAAAAAAAAAA').slice(0, 16);
+    this.heard = [];
+    this.ws = new WebSocket(B.replace(/^http/, 'ws') + `/api/party/${room.id}/live`);
+    this.ws.onopen = () => this.send({ t: 'hello', k: this.k, name, ...more });
+    this.ws.onmessage = e => {
+      const m = JSON.parse(e.data);
+      this.heard.push(e.data);
+      if (m.t === 'gone' || m.t === 'out') this.shut = m.t;
+      if (m.t === 'time') this.time = m;
+      Object.assign(this, { ...m, t: undefined });
+      if (m.t === 'all') this.in = true;
+    };
+    all.push(this);
+  }
+  send(m) {
+    this.ws.send(JSON.stringify(m));
+  }
+  /* what became of a line typed to the DJ */
+  async ask(text, ref = {}) {
+    const had = new Set((this.asks || []).map(a => a.i));
+    this.send({ t: 'ask', text, ...ref });
+    let a;
+    await until(
+      () => (a = this.asks?.find(a => !had.has(a.i) && a.who === this.me.i && a.text === text)) && a.note !== '…',
+    );
+    return a || {};
+  }
+  of(id) {
+    return this.asks.find(a => a.i === id);
+  }
+}
+const come = async (room, name, more) => {
+  const p = new One(room, name, more);
+  await until(() => p.in || p.shut);
+  return p;
+};
+
+/* ---- opened ---- */
+const R = await open({
+  text: "Family evening at my mother's. From 8 to 80 years old. Dinner first, later we dance.",
+  minutes: 180,
+});
+ok('a room is opened', /^\w{12}$/.test(R?.id) && /^\w{16}$/.test(R?.key), R);
+const jon = await come(R, 'Jon', { key: R.key });
+ok('its host is told so', jon.me?.host === 1 && jon.me.about?.startsWith('Family evening'), jon.me);
+ok('the evening gets planned', await until(() => jon.head?.state === 'open', 20000), jon.head);
+ok('it is called by its first words', jon.head.title === "Family evening at my mother's", jon.head.title);
+ok(
+  'dinner comes before the dancing',
+  jon.head.arc.length === 2 && jon.head.arc[0].e[1] < jon.head.arc[1].e[0],
+  jon.head.arc,
+);
+ok('eight songs are coming', jon.next?.length === 8, jon.next?.length);
+ok(
+  'all of them can be played whole',
+  jon.next.every(x => x.s[12] & 12),
+);
+ok('eight different artists', new Set(jon.next.map(x => x.s[2])).size === 8);
+ok('nothing is on before a device plays', jon.now === null);
+ok(
+  'the DJ has said how it understood the evening',
+  jon.asks.some(a => a.say?.length > 20),
+  jon.asks,
+);
+
+/* ---- who comes in ---- */
+const shy = await come(R, '');
+ok('without a name one sees what is on, and is nobody yet', shy.head?.title && !shy.me && jon.people.length === 1, [
+  shy.me,
+  jon.people,
+]);
+shy.send({ t: 'ask', text: 'Dancing Queen' });
+await wait(200);
+ok('and cannot ask', !jon.asks.some(a => a.text));
+const mia = await come(R, 'Mia'),
+  opa = await come(R, 'Opa'),
+  lena = await come(R, 'Lena');
+ok('guests are no hosts', !mia.me.host && !mia.me.about, mia.me);
+ok(
+  'everybody sees who is here',
+  (await until(() => jon.people.length === 4)) && jon.people.find(p => p.host)?.n === 'Jon',
+  jon.people,
+);
+const strange = await come(R, 'Eve', { key: 'x'.repeat(16) });
+ok('a wrong key makes nobody a host', !strange.me.host);
+strange.ws.close();
+
+/* ---- asking ---- */
+const queen = await mia.ask('something by Frank Sinatra');
+ok('an artist: a song of his gets a place', /Sinatra/.test(queen.s?.[2]) && /Next|Comes/.test(queen.note), queen);
+ok('the wish counts as a vote for it', queen.up === 1 && mia.me.v[queen.i] === 1, queen);
+const it = jon.next.find(x => x.by === queen.i);
+ok('the list says who asked', it?.who === 'Mia' && it.n?.yes === 1, it);
+const dance = await mia.ask('Dancing Queen');
+ok('a song for dancing waits for the dancing', /Kept for/.test(dance.note), dance);
+const hotel = await opa.ask('hotel california eagles');
+ok('a song by its name and its band', hotel.s?.[1] === 'Hotel California', hotel);
+const again = await lena.ask('Hotel California by the Eagles');
+ok(
+  'asked for twice, it is one song with two voices',
+  jon.next.filter(x => x.s[1] === 'Hotel California').length === 1 &&
+    jon.next.find(x => x.s[1] === 'Hotel California').n.yes === 2,
+  again,
+);
+const talk = await opa.ask('what a lovely evening');
+ok('talk is talk', talk.chat === 1, talk);
+const none = await opa.ask('Zzyzx Qwerty by Nobody');
+ok('what the library lacks is said to be missing', /Not in the library/.test(none.note) || none.s, none);
+const [hit] = (await api('/api/find?q=' + encodeURIComponent('stand by me ben e king')))[1].songs;
+const picked = await lena.ask('Stand by Me by Ben E. King', { song: hit[0] });
+ok('a song chosen while typing is that very song', picked.s?.[0] === hit[0] || /Kept|Waits/.test(picked.note), picked);
+const before = jon.next.map(x => x.s[0]).join();
+const calm = await opa.ask('less loud please');
+ok('calmer is no style', /Calmer/.test(calm.note), calm);
+const less = await opa.ask('no more chanson');
+ok('they have heard enough of something', /Less of that/.test(less.note), less);
+ok('and the DJ takes his own ones of it back', !jon.next.slice(1).some(x => !x.by && x.s[5]?.[0] === 'chanson'), [
+  before,
+  jon.next.map(x => x.s[5]?.[0]),
+]);
+
+/* ---- voting ---- */
+const first = jon.next[0].q,
+  low = jon.next.at(-1),
+  was = jon.next.length - 1;
+for (const p of [mia, opa, lena]) p.send({ t: 'vote', q: low.q, v: 2 });
+await until(() => jon.next.find(x => x.q === low.q)?.n?.love === 3);
+ok('love moves a song up', jon.next.findIndex(x => x.q === low.q) < was, [was, jon.next.findIndex(x => x.q === low.q)]);
+ok('the very next song stands', jon.next[0].q === first);
+const poor = jon.next.findLast(x => !x.by && x.q !== low.q);
+mia.send({ t: 'vote', q: poor.q, v: -1 });
+await until(() => jon.next.find(x => x.q === poor.q)?.n?.no === 1);
+ok(
+  'one no is not enough',
+  jon.next.some(x => x.q === poor.q),
+);
+opa.send({ t: 'vote', q: poor.q, v: -2 });
+ok('half the room is', await until(() => !jon.next.some(x => x.q === poor.q)));
+ok('and it is said', await until(() => jon.asks.some(a => a.quiet && a.say.includes(poor.s[1]))));
+ok('the list is full again', jon.next.length === 8);
+ok(
+  'nobody is told how another voted',
+  !('v' in (lena.next[0] || {})) && lena.me.v[low.q] === 2 && !(low.q in jon.me.v),
+  jon.me.v,
+);
+opa.send({ t: 'up', id: queen.i, v: 1 });
+ok('a request is voted on as well', await until(() => jon.of(queen.i)?.up === 2));
+opa.send({ t: 'up', id: queen.i, v: 0 });
+ok('and the vote taken back', await until(() => jon.of(queen.i)?.up === 1));
+
+/* ---- playing ---- */
+jon.send({ t: 'plays', on: true });
+ok('the first device that plays starts the music', (await until(() => jon.now?.at)) && jon.now.q === first, jon.now);
+ok('and everybody sees which one it is', mia.people.find(p => p.plays)?.n === 'Jon', mia.people);
+ok(
+  'it starts in a moment, by the clock of the room',
+  jon.now.at - jon.clock > 500 && jon.now.at - jon.clock < 4000,
+  jon.now.at - jon.clock,
+);
+jon.send({ t: 'time', a: 7 });
+ok(
+  'the room tells its time',
+  (await until(() => jon.time)) && jon.time.a === 7 && Math.abs(jon.time.b - Date.now()) < 5000,
+  jon.time,
+);
+jon.send({ t: 'len', q: jon.now.q, sec: 200 });
+ok('the device says how long the song is', await until(() => mia.now?.dur === 200), mia.now);
+mia.send({ t: 'len', q: mia.now.q, sec: 30 });
+mia.send({ t: 'skip' });
+mia.send({ t: 'pause', on: true });
+await wait(300);
+ok('a guest who only votes changes none of it', jon.now.q === first && jon.now.dur === 200 && jon.now.at > 0, jon.now);
+jon.send({ t: 'pause', on: true });
+ok('the host pauses for everybody', (await until(() => mia.now?.held)) && mia.now.at === 0, mia.now);
+jon.send({ t: 'pause', on: false });
+ok('and goes on', await until(() => mia.now?.at > 0 && !mia.now.held));
+const second = jon.next[0].q;
+jon.send({ t: 'skip' });
+ok('the next song comes', (await until(() => jon.now?.q === second)) && jon.next.length === 8, jon.now);
+const third = jon.next[0].q;
+jon.send({ t: 'none', q: second });
+ok('one that no device can play is passed over', await until(() => jon.now?.q === third));
+const drop = jon.next[3];
+mia.send({ t: 'drop', q: drop.q });
+await wait(200);
+ok(
+  'a guest takes nothing off the list',
+  jon.next.some(x => x.q === drop.q),
+);
+jon.send({ t: 'drop', q: drop.q });
+ok('the host does', await until(() => !jon.next.some(x => x.q === drop.q)));
+jon.send({ t: 'longer', by: 60 });
+ok('an hour longer', (await until(() => mia.head?.minutes === 240)) && mia.head.arc.at(-1).to === 240, mia.head);
+jon.send({ t: 'title', title: 'At grandmother’s' });
+ok('another name', await until(() => mia.head.title === 'At grandmother’s'));
+jon.send({ t: 'plays', on: false });
+ok('when nobody plays the clock stops', await until(() => mia.now?.at === 0), mia.now);
+jon.send({ t: 'plays', on: true });
+await until(() => mia.now?.at > 0);
+
+/* ---- what stays ---- */
+mia.send({ t: 'past' });
+ok('what was played', (await until(() => mia.past)) && mia.past.length >= 2, mia.past?.length);
+const [s, k] = await api(`/api/party/${R.id}/keep`, {});
+ok(
+  'the evening is kept as a playlist of one’s own',
+  s === 200 && /^\w{16}$/.test(k.key) && k.doc.songs.length >= 2 && k.doc.title === 'At grandmother’s',
+  k,
+);
+ok('without the one that would not play', !k.doc.songs.some(x => x.id === jon.past?.find(p => p.q === second)?.s[0]));
+const page = await (await fetch(B + '/room/' + R.id)).text();
+ok('a shared link says what it leads to', /At grandmother’s/.test(page) && /ask the DJ/i.test(page));
+
+/* ---- shown out ---- */
+jon.send({ t: 'out', p: lena.me.i });
+ok('the host shows somebody out', await until(() => lena.shut === 'out'));
+ok('and their wishes go with them', await until(() => !jon.asks.some(a => a.name === 'Lena')));
+const back = await come(R, 'Lena');
+ok('who does not come back in', back.shut === 'out');
+/* ---- the end ---- */
+const secrets = [R.key, ...all.filter(p => p !== mia).map(p => p.k)];
+ok('nobody was ever told the key or the secret of another', !mia.heard.some(t => secrets.some(x => t.includes(x))));
+mia.send({ t: 'end' });
+await wait(200);
+ok('a guest cannot end it', jon.head.state === 'open');
+jon.send({ t: 'end' });
+ok(
+  'the host can',
+  (await until(() => mia.head?.state === 'over')) && mia.now === null && mia.next.length === 0,
+  mia.head,
+);
+ok('after that nobody asks for more', !(await Promise.race([mia.ask('jazz'), wait(500)]))?.note);
+
+/* ---- one that begins with a playlist ---- */
+const L = k.doc.songs.map(x => x.id),
+  Q = await open({ from: { title: 'Begin here', songs: L } }),
+  one = await come(Q, 'Jon', { key: Q.key });
+await until(() => one.head?.state === 'open', 20000);
+ok(
+  'a room begins with a playlist, in its order',
+  one.head.title === 'Begin here' &&
+    one.next
+      .slice(0, L.length)
+      .map(x => x.s[0])
+      .join() === L.join(),
+  one.next?.map(x => x.s[1]),
+);
+ok('and goes on with more like it', one.next.length === 8);
+/* ---- with a model that reads the evening ---- */
+if (MODEL) {
+  const M = await open({ text: 'Christmas Eve at my mother’s (robot)', minutes: 120 }),
+    a = await come(M, 'Jon', { key: M.key });
+  await until(() => a.head?.state === 'open', 20000);
+  ok(
+    'the parts are the model’s',
+    a.head.arc.map(x => x.title).join() === 'Dinner,Everybody dances' && a.head.arc[0].to === 80,
+    a.head.arc,
+  );
+  ok('the name is the host’s own words', a.head.title.startsWith('Christmas Eve at my mother'), a.head.title);
+  const xmas = a.next.filter(
+    x => /christmas|navidad|santa|noel|jingle|snow|holy|night/i.test(x.s[1]) || x.s[5].includes('~holiday'),
+  ).length;
+  ok(
+    'some songs are of the day, and not all of them',
+    xmas > 0 && xmas < 5,
+    a.next.map(x => x.s[1]),
+  );
+  ok(
+    'what it says is said without cheering',
+    a.asks.some(x => x.say?.startsWith('Quiet over dinner')),
+    a.asks,
+  );
+  const t = await a.ask('that song from Titanic');
+  ok('a line that no rule can read', /Titanic|My Heart Will Go On/.test(t.s?.[1]) || /Waits|Kept/.test(t.note), t);
+  const h = await a.ask('how was your day, grandma');
+  ok('talk the model takes for talk', h.chat === 1, h);
+}
+/* ---- where nothing is ---- */
+const [c404] = await api('/api/party/' + 'A'.repeat(12));
+ok('a room that does not exist', c404 === 404);
+const nowhere = await come({ id: 'A'.repeat(12) }, 'Jon');
+ok('and its door', nowhere.shut === 'gone');
+ok('too much text is turned away', (await api('/api/party', { text: 'x'.repeat(5000) }))[0] === 400);
+
+for (const p of all) p.ws.close();
+console.log(bad ? `${bad} of ${n} room checks failed` : `${n} room checks passed`);
+process.exit(bad ? 1 : 0);

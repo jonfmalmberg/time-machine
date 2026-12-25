@@ -15,15 +15,7 @@ export function Mini() {
   if (!s) return null;
   const on = P.playing.value;
   return (
-    <div
-      class="mini glass"
-      onClick={() => {
-        P.open.value = true;
-      }}
-      role="group"
-      aria-label="Player"
-      style={{ '--p': P.progress.value }}
-    >
+    <div class="mini glass" onClick={P.show} role="group" aria-label="Player" style={{ '--p': P.progress.value }}>
       <Art s={s} size={44} />
       <div class="tx">
         <b class="trunc">{s.title}</b>
@@ -41,17 +33,19 @@ export function Mini() {
           {P.waiting.value ? <Spin /> : <Icon n={on ? 'pause' : 'play'} />}
         </button>
       )}
-      <button
-        class="ib"
-        style="width:38px"
-        aria-label="Next"
-        onClick={e => {
-          e.stopPropagation();
-          P.next();
-        }}
-      >
-        <Icon n="next" />
-      </button>
+      {(!P.led.value || P.led.value.next) && (
+        <button
+          class="ib"
+          style="width:38px"
+          aria-label="Next"
+          onClick={e => {
+            e.stopPropagation();
+            P.next();
+          }}
+        >
+          <Icon n="next" />
+        </button>
+      )}
       {!P.deaf.value && (
         <span class="bar">
           <i />
@@ -156,7 +150,7 @@ export function NowPlaying() {
     addEventListener('keydown', k);
     return () => removeEventListener('keydown', k);
   }, []);
-  if (!s) return null;
+  if (!s || P.led.value) return null; // a room has a page of its own
   const c = P.context.value,
     v = P.film.value, // whose picture stands in the place of the artwork
     old = P.via.value === 'archive',

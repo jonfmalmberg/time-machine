@@ -74,6 +74,17 @@ import radio from 'framework7-icons/svg/antenna_radiowaves_left_right.svg';
 import expand from 'framework7-icons/svg/arrow_up_left_arrow_down_right.svg';
 import grip from 'framework7-icons/svg/line_horizontal_3.svg';
 import downward from 'framework7-icons/svg/arrow_down.svg';
+import thumb from 'framework7-icons/svg/hand_thumbsup.svg';
+import thumb_fill from 'framework7-icons/svg/hand_thumbsup_fill.svg';
+import nope from 'framework7-icons/svg/hand_thumbsdown.svg';
+import nope_fill from 'framework7-icons/svg/hand_thumbsdown_fill.svg';
+import ban from 'framework7-icons/svg/xmark_circle_fill.svg';
+import sound from 'framework7-icons/svg/speaker_2_fill.svg';
+import mute from 'framework7-icons/svg/speaker_slash_fill.svg';
+import qr from 'framework7-icons/svg/qrcode.svg';
+import invite from 'framework7-icons/svg/person_badge_plus_fill.svg';
+import rise from 'framework7-icons/svg/arrowtriangle_up_fill.svg';
+import fall from 'framework7-icons/svg/arrowtriangle_down_fill.svg';
 
 const RAW = {
   listen: music_house_fill,
@@ -83,6 +94,17 @@ const RAW = {
   expand,
   grip,
   downward,
+  thumb,
+  thumb_fill,
+  nope,
+  nope_fill,
+  ban,
+  sound,
+  mute,
+  qr,
+  invite,
+  rise,
+  fall,
   search,
   play,
   pause,

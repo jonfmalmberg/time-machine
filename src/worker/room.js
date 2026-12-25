@@ -476,6 +476,7 @@ export class Room extends DurableObject {
           cap,
           energy: o.subject ? SEC[i].energy : null, // the songs of a subject are one pool for all sections
           have: L,
+          fair: !o.open && !o.subject,
         });
         L.push(...(L.length ? more : more.sort((a, b) => a.y - b.y)));
       }
@@ -1009,7 +1010,7 @@ export class Room extends DurableObject {
         pool = pool.map(x => (x.s.genres.some(q => less.has(q)) ? { ...x, v: x.v - 30 } : x)).sort((a, b) => b.v - a.v);
       const got = r.rule
         ? (part
-            ? K.offer(pool, n, { used, artists, cap: 2, energy: o.subject && c.energy })
+            ? K.offer(pool, n, { used, artists, cap: 2, energy: o.subject && c.energy, fair: !o.open && !o.subject })
             : K.pick(pool, n, { used, artists, cap: 2 })
           ).map(x => ({ ...x, ch: c.id }))
         : await chapter(this.ai, K, oo, { ...c, title: c.title }, pool, {

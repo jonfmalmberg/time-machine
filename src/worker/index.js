@@ -1,8 +1,9 @@
-/* The Worker. It answers six things and leaves every other file to Cloudflare's static hosting:
-   the page itself (so a shared link shows what it links to), /api/rooms (playlists), /api/now (today's charts), /api/sound (a song's
+/* The Worker. It answers seven things and leaves every other file to Cloudflare's static hosting:
+   the page itself (so a shared link shows what it links to), /api/rooms (playlists), /api/party (listening rooms), /api/now (today's charts), /api/sound (a song's
    half minute, for phones that cannot ask Apple), /mcp (outside agents) and the addresses with which an agent signs in (connect.js). */
 import { DATA } from './generated.js'; // first: it also sets the library's newest year
 import { Room } from './room.js';
+import { Party } from './party.js';
 import { Desk } from './desk.js';
 import { newId } from './ids.js';
 import { CONNECT, connect } from './connect.js';
@@ -11,7 +12,7 @@ import { Shelf } from './shelf.js';
 import { artRef } from './outside.js';
 import { artUrl, bucket } from '../shared/model.js';
 import { appleSearch, names, ofDeezer, pickDeezer } from '../shared/apple.js';
-export { Room, Desk, Files };
+export { Room, Party, Desk, Files };
 const DB = {
   live: ['https://gbexturopkketdzeopdf.supabase.co', 'sb_publishable_rHZ5oxuln5GwfI1GktnHsw_ttp0e1-r'],
   dev: ['https://wpuowfaqrkgjqavhavcj.supabase.co', 'sb_publishable_SnXygi9HXus_5GjIel4eWw_SxMS6aiI'],
@@ -105,6 +106,39 @@ async function rooms(request, env, url) {
   if (act === 'mark' || act === 'share') return json(v || {});
   if (act === 'edit') return json({ ok: true, miss: v.miss, added: v.added, other: v.other || 0 });
   return json({ ok: true, state: v.state });
+}
+
+/* Listening rooms (party.js): opened here, and looked at by whoever has the address before they come in. Everything else goes over the live
+   connection. */
+async function party(request, env, url) {
+  const [, , , id, act] = url.pathname.split('/'),
+    few = async k => !env.LIMIT || (await env.LIMIT.limit({ key: k + (await who(request)) })).success;
+  if (!id) {
+    if (request.method !== 'POST') return bad('Not found', 404);
+    if (!(await few('new'))) return bad('That is a lot of rooms in one minute. Wait a moment.', 429);
+    const t = await request.text();
+    if (t.length > 4000) return bad('That is too long.');
+    const n = newId();
+    return json(await env.PARTIES.get(env.PARTIES.idFromName(n)).start(n, t ? JSON.parse(t) : {}));
+  }
+  if (!ID.test(id)) return bad('Not found', 404);
+  const p = env.PARTIES.get(env.PARTIES.idFromName(id));
+  if (act === 'live') return p.fetch(request);
+  if (request.method === 'GET' && !act) {
+    const d = await p.look();
+    return d ? json(d) : bad('No such room', 404);
+  }
+  /* the evening as a playlist, for whoever asks: each gets one of their own */
+  if (request.method === 'POST' && act === 'keep') {
+    if (!(await few('new'))) return bad('One moment, then try again.', 429);
+    const d = await p.songs();
+    if (!d) return bad('No such room', 404);
+    if (!d.chapters.length) return bad('Nothing has been played yet.');
+    const n = newId(),
+      r = await env.ROOMS.get(env.ROOMS.idFromName(n)).open(n, { ...d, agent: '' });
+    return json({ id: n, key: r.key, doc: r.doc });
+  }
+  return bad('Not found', 404);
 }
 
 /* Starts a run of the person's own task at Claude (docs: platform.claude.com, "Trigger a routine through the API"). A page may not call that
@@ -274,6 +308,19 @@ async function about(path, env) {
         }
       : null;
   }
+  if (a === 'room' && ID.test(b || '')) {
+    const d = await env.PARTIES.get(env.PARTIES.idFromName(b)).look();
+    return d
+      ? {
+          t: d.title,
+          d:
+            d.state === 'over'
+              ? 'This evening is over.'
+              : 'Come in, ask the DJ for songs, and vote on what comes next.',
+          art: d.now?.[6],
+        }
+      : null;
+  }
   if (a === 'song' && b) {
     const x = await entry('s', b);
     return x
@@ -381,6 +428,7 @@ export default {
         return open(
           request.method === 'OPTIONS' ? new Response(null, { status: 204 }) : await rooms(request, env, url),
         );
+      if (p.startsWith('/api/party')) return await party(request, env, url);
       if (p === '/api/helper' && request.method === 'POST') return await helper(request, env);
       if (p.startsWith('/api/now/')) return await now(p.slice(9), env, ctx);
       if (p === '/api/sound') return open(await sound(request, env, ctx, url));

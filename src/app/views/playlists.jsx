@@ -31,6 +31,8 @@ import { KeepList } from '../ui/keep.jsx';
 import { take } from '../ui/take.jsx';
 import { Heard, PlayPair } from '../ui/ways.jsx';
 import { card as spot } from '../ui/whole.jsx';
+import { base } from '../core/party.js';
+import { Rooms } from './party.jsx';
 import * as P from '../core/player.js';
 import { rooms, ago, toast, plural, born, get, put, taste as tasteOf } from '../core/store.js';
 import {
@@ -98,7 +100,13 @@ export function Playlists() {
           <b>With your own assistant</b>
           <span>Let Claude or another one make them.</span>
         </a>
+        <a class="choice" href="/room/new">
+          <Icon n="people" />
+          <b>Listen together</b>
+          <span>A room with a DJ. Everybody asks and votes.</span>
+        </a>
       </div>
+      <Rooms />
       {(rowsOf('loved').length > 0 || rowsOf('lately').length > 0) && (
         <Sec title="Your songs">
           <div class="rail" style={{ '--w': '148px' }}>
@@ -670,6 +678,14 @@ const roomMenu = (d, L, addSong, flow) => {
       icon: 'ext',
       label: 'Open in…',
       on: () => take(d),
+    },
+    some && {
+      icon: 'people',
+      label: 'Listen to it together',
+      on: () => {
+        base.value = { title: d.title, songs: d.songs.map(s => s.id) };
+        go('/room/new');
+      },
     },
     some && { icon: 'plus', label: 'Add a song', on: () => addSong() },
     d.songs.length > 3 && { icon: 'sort', label: 'Order for the best flow', on: flow },

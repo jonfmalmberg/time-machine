@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Every check, one after another.
 
-    python3 tests/run.py               all of them, about four minutes
+    python3 tests/run.py               all of them, about ten minutes
     python3 tests/run.py quick         without the browser and the database, about one minute
     python3 tests/run.py data canon    only the ones named
 
@@ -13,6 +13,7 @@ It builds the site, starts it on this computer on a free port, and stops it agai
     unit     names, addresses, charts, the playlist engine, the export text  Node
     canon    the songs everyone would expect are in the library              Node
     worker   playlists, the agent connection, shared links, from outside     the running site
+    room     a listening room with several people in it                       Node and the running site
     app      every screen in a real browser, phone and desktop               Python Playwright with Chromium
     db       who may read and write what in the accounts database            a local Postgres server"""
 
@@ -52,13 +53,13 @@ def step(name, cmd):
     return r.returncode == 0
 
 
-ALL = ('data', 'layout', 'build', 'unit', 'canon', 'worker', 'app', 'db')
+ALL = ('data', 'layout', 'build', 'unit', 'canon', 'worker', 'room', 'app', 'db')
 
 
 def main():
     args = sys.argv[1:]
     want = [x for x in ALL if x in args] or [x for x in ALL if 'quick' not in args or x not in ('app', 'db')]
-    if {'unit', 'canon', 'worker', 'app'} & set(want) and 'build' not in want:
+    if {'unit', 'canon', 'worker', 'room', 'app'} & set(want) and 'build' not in want:
         want.append('build')
     good = []
     run = lambda name, cmd: name in want and good.append(step(name, cmd))
@@ -68,7 +69,7 @@ def main():
     if 'build' not in want or good[-1]:
         run('unit', ['node', 'tests/unit.mjs'])
         run('canon', ['node', 'tests/canon.mjs'])
-        if {'worker', 'app'} & set(want):
+        if {'worker', 'room', 'app'} & set(want):
             served(run)
     if 'db' in want:
         if shutil.which('psql') or os.path.isdir('/usr/lib/postgresql'):
@@ -108,6 +109,7 @@ def served(run):
                 time.sleep(1)
         more = [database] if people else []
         run('worker', [PY, 'tests/worker.py', address, database if people else '', 'model'])
+        run('room', ['node', 'tests/party.mjs', address, 'model'])
         run('app', [PY, 'tests/app.py', address, *more])
     finally:
         os.killpg(site.pid, 15)

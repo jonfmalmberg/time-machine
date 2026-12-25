@@ -21,7 +21,7 @@ const tabOf = p =>
     ? '/'
     : p.startsWith('/globe')
       ? '/globe'
-      : /^\/(playlists|p\/|new|life|smart)/.test(p)
+      : /^\/(playlists|p\/|new|life|smart|room)/.test(p)
         ? '/playlists'
         : /^\/(history|tree|genre)/.test(p)
           ? '/history'
@@ -53,7 +53,7 @@ export const Avatar = () => (
 export function Shell({ children }) {
   const p = at.value.path,
     tab = tabOf(p),
-    bare = p.startsWith('/listen/');
+    bare = p.startsWith('/listen/') || /^\/room\/(?!new$)/.test(p);
   /* Scrolling down makes room: the tabs shrink to one button and the player moves in beside it. A page that is pulled past its end and
      springs back has not been scrolled up. */
   useEffect(() => {

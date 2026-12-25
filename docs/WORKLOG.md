@@ -49,7 +49,17 @@ He had made playlists with Claude through the connector the evening before and w
 - One review with the model on the test site brought what was asked for, and also three songs from around the eighties that "nothing more from the eighties" had asked for by mistake. Read as a no now. 75 names people use for styles, from "drum and bass" to "oldies", are understood by rule. The checks have a stand-in for the model (D164).
 - YouTube's own pages for artists' records cannot be read through its interface, only searched, a hundred times a day. The job was written anew for that: searches for whoever lacks most, and the uploads of the 59,000 other channels our videos come from. It goes on after midnight in California.
 
+**The release, 18:30 to 18:50**
+- The owner approved it. `db/012` to `db/017` went into the live database one by one with no row changed, `main` moved, and the live site was looked at from outside on a phone and a desktop (D166). All old issues are closed. Later in the evening his four playlists were made again on the live site and entered in his account.
+
+**Built, 18:00 to 20:15: occasions, and listening rooms**
+- "Jazz for a dinner" and "Italian songs for a dinner" are understood (D165).
+- At 18:41 he described listening rooms with a DJ, at 18:49 profiles, a queue and a host between the songs. His words and what follows from them are in `vision/2026-12-24-together.md`.
+- The room: its rules (`dj.js`), what it understands (`evening.js`), the object that keeps the time (`party.js`), and its screens on a phone, a phone on its side, a desktop and a television (D167 to D169). Ninety lines that people might type were read one by one with the songs they bring.
+- What was asked by name, "(1981 Version)", could bring the recording of 1955 when an album holds both. The title decides now.
+
 **Untested**
+- A listening room with real people, with YouTube's own player on two phones, and with an advertisement in between. The checks use a stand-in for the player.
 - The sign-in from a real chat, and a run started at Claude: both need the owner's account.
 - The chat's player inside Claude itself; it was tried in a stand-in for a chat, on a phone and a desktop.
 - `music://` links into the Mac's Music app, YouTube's address for a whole list, and the first tap on a video on an iPhone.

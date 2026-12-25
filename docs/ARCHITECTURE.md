@@ -6,7 +6,7 @@ Last checked against the code: 24 December 2026. The site was rebuilt that night
 
 ## The shape in one paragraph
 
-The site is a small app that runs in the visitor's browser, and a library of songs cut into about seven thousand small files that the app fetches as it needs them. Both are plain files that Cloudflare serves for nothing. A small program at Cloudflare, called the Worker, does what files cannot: it keeps playlists and lets an agent work on them, it answers outside agents such as Claude, it finds sound for the songs a phone cannot look up, and it gives each shared link its own title and picture. A separate database at Supabase holds only what belongs to people: accounts, what they heard, their hearts, and the usage counts. The songs themselves are never stored or served by us; the sound comes from Apple, Deezer, YouTube or Spotify.
+The site is a small app that runs in the visitor's browser, and a library of songs cut into about seven thousand small files that the app fetches as it needs them. Both are plain files that Cloudflare serves for nothing. A small program at Cloudflare, called the Worker, does what files cannot: it keeps playlists and lets an agent work on them, it keeps listening rooms and their time, it answers outside agents such as Claude, it finds sound for the songs a phone cannot look up, and it gives each shared link its own title and picture. A separate database at Supabase holds only what belongs to people: accounts, what they heard, their hearts, and the usage counts. The songs themselves are never stored or served by us; the sound comes from Apple, Deezer, YouTube or Spotify.
 
 ```
  visitor's browser                         Cloudflare                          elsewhere
@@ -15,6 +15,7 @@ The site is a small app that runs in the visitor's browser, and a library of son
  │ globe, lists, player │            ├─────────────────────────┤
  │                      │ live line  │ Worker (src/worker)     │  model   ┌───────────────┐
  │ a playlist           │ ◀────────▶ │  Room: one playlist     │ ───────▶ │ gpt-oss-120b  │ (at Cloudflare)
+ │ a listening room     │ ◀────────▶ │  Party: one evening     │          │               │
  │                      │            │  Desk: library, agents  │ ◀─────── │ Claude, others│
  │                      │            └─────────────────────────┘   /mcp   └───────────────┘
  │ sound and pictures   │ ◀──────────────────────────────────────────────  Apple, Deezer, YouTube, Spotify
@@ -27,8 +28,8 @@ The site is a small app that runs in the visitor's browser, and a library of son
 | Part | Where | What it does |
 | :- | :- | :- |
 | The app | `src/app/` | Every screen. `core/` is what it knows (addresses, library, player, account, passport), `ui/` the pieces screens are built from, `views/` one file per screen, `styles/` the look |
-| Shared rules | `src/shared/` | What the app and the Worker must agree on: how a song is packed, how names are compared, the playlist engine (`cook.js`), how a song feels and the order that follows from it (`flow.js`), the editor of a playlist (`editor.jsx`), the export and paste formats |
-| The Worker | `src/worker/` | `index.js` the front door, `room.js` one playlist, `agent.js` the site's own agent, `desk.js` search over all titles and `mcp.js` the outside agents, `connect.js` how an assistant signs in, `shelf.js` the library as both read it, `files.js` the helper that opens its files, `outside.js` the question to Apple and Deezer |
+| Shared rules | `src/shared/` | What the app and the Worker must agree on: how a song is packed, how names are compared, the playlist engine (`cook.js`), how a song feels and the order that follows from it (`flow.js`), the judgement of a room's DJ (`dj.js`), the editor of a playlist (`editor.jsx`), the export and paste formats |
+| The Worker | `src/worker/` | `index.js` the front door, `room.js` one playlist, `agent.js` the site's own agent, `party.js` one listening room, `evening.js` what its DJ understands, `desk.js` search over all titles and `mcp.js` the outside agents, `connect.js` how an assistant signs in, `shelf.js` the library as both read it, `files.js` the helper that opens its files, `outside.js` the question to Apple and Deezer |
 | The player in a chat | `src/widget/` | The same playlist inside Claude or another assistant |
 | The music data | `data/` | Songs, artists, charts, genres and places, one record per line, so a change can be read |
 | The build | `build.py`, `tools/site_data.py` | Turns `data/` into the small files, joins the app with esbuild, copies pictures and fonts. About a minute |
@@ -141,6 +142,18 @@ The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance tha
 
 **What it learns.** When a playlist is sent back, each verdict is counted by song and place, without a name, a playlist or a comment. Admin shows the totals. Nothing uses them yet (roadmap 3.14).
 
+## Listening rooms
+
+A listening room is an object of its own, like a playlist (`party.js`). People reach it by its address and speak to it over a live line: they come in with a name, ask, vote, and say whether their device plays. It answers each change with the part of the room that changed, and tells everybody how many voted and nobody how.
+
+1. *The evening.* The host's words go to the model once, which plans two to five parts, each with an energy at its beginning and its end. Without the model the moments named in the words give the parts.
+2. *Candidates.* For each part the engine that makes playlists (`cook.js`) gives 500 songs that can be played whole in a page.
+3. *The list.* Eight songs are always ready. Wishes get their places by whose turn it is, how many want them, and how well they suit the moment. The DJ fills the rest: near the line of the evening, not the same artist, style, decade or country again and again, and more of what people liked.
+4. *Wishes.* `evening.js` reads a line in this order: something chosen from the library while typing; less of something; livelier or calmer; a title with a name; a style, a country, years; a kind of song ("something slow"); a title or a name alone. What is left goes to the model, or is talk.
+5. *The time.* The room says which song is on and since when. Devices that play compare their clock with the room's and follow it (`src/app/core/party.js`), so the same second is heard everywhere to within about a second.
+
+A room sleeps between messages, and is deleted a month after the last visit.
+
 ## Sound
 
 | Service | In our player | Whole songs in the page | What our buttons can do with it |
@@ -194,8 +207,9 @@ Someone who does not sign in has all of this on their own device instead. The ap
 | `canon.mjs` | 600 songs that people everywhere would expect are there, or how many are missing | That the rest is well chosen |
 | `layout.py` | The tree's rows do not cross where they need not | That it is pleasant to read |
 | `unit.mjs` | The engine keeps to the years, the length and the taste asked for | That the playlist is good |
+| `party.mjs` | A room is opened, people come in, ask, vote and are shown out; the list, the time and the end are the same for all; nobody learns another's vote or secret | That the DJ has good taste |
 | `worker.py` | A playlist is made, judged, sent back and changed; nobody opens one that is closed to them; outside agents are answered by the standard and signed in by it; links show their titles | That a particular assistant's app behaves |
-| `app.py` | Every screen opens on a phone and a desktop, fits the width, raises no error; songs play one after another; a list is changed by hand in the app and in a stand-in for a chat | How it feels |
+| `app.py` | Every screen opens on a phone and a desktop, fits the width, raises no error; songs play one after another; a list is changed by hand in the app and in a stand-in for a chat; three devices share a room and two of them play in step | How it feels |
 | `db/test.sh` | Nobody reads or writes what they should not | |
 
 The checks run against a throwaway accounts database with the real rules in it (`tests/stand/accounts.py`), so none of them writes into the dev or the live one. In the model's place something answers that always gives the same lists, with a model's mistakes in them (`tests/stand/model.py`).
@@ -204,4 +218,4 @@ Whether a playlist is good is judged by the person it is for. That is what the t
 
 ## Main decisions
 
-They are in [`DECISIONS.md`](DECISIONS.md), newest first, each with its reason. The ones that shaped this version are D71 to D137.
+They are in [`DECISIONS.md`](DECISIONS.md), newest first, each with its reason. The ones that shaped this version are D71 to D170.

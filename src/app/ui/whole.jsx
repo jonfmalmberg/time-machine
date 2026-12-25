@@ -86,7 +86,13 @@ export function Whole({ low }) {
   };
   return (
     <div
-      class={'whole ' + (now || 'off') + (globe ? ' over-globe' : '') + (low ? ' low' : '')}
+      class={
+        'whole ' +
+        (now || 'off') +
+        (globe ? ' over-globe' : '') +
+        (low ? ' low' : '') +
+        (big && spot.flat ? ' flat' : '')
+      }
       data-by={kind}
       ref={win}
       role="region"
@@ -106,12 +112,7 @@ export function Whole({ low }) {
       }
     >
       <div class="wh-bar" {...drag}>
-        <button
-          aria-label="Open the player"
-          onClick={() => {
-            P.open.value = true;
-          }}
-        >
+        <button aria-label="Open the player" onClick={P.show}>
           <Icon n="expand" />
         </button>
         <i />

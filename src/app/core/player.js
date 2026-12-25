@@ -12,6 +12,7 @@ import * as W from './whole.js';
 import { get, put, saved, shopOf, toast } from './store.js';
 import { heard } from './passport.js';
 import { track } from './track.js';
+import { go } from './router.js';
 
 export const queue = signal([]); // songs
 export const at = signal(-1);
@@ -253,9 +254,50 @@ function ramp(a, to, ms, done) {
 }
 let picked = false, // the song on now was chosen by hand, not reached by playing on
   only = ''; // the way the song on now was asked for, when that is another than the listener's own
+/* ---- in a listening room (core/party.js) ----
+   The room says what plays, and from which second. The player carries it out, says when a song is over or will not play here, and has no
+   queue of its own for as long. {title, href, over(), none(), length(seconds), paused(), toggle(), next} */
+export const led = signal(null);
+let from = 0; // the second at which the next song begins
+export function follow(room) {
+  unlock();
+  stop();
+  batch(() => {
+    led.value = room;
+    queue.value = [];
+    at.value = -1;
+    context.value = { title: room.title, href: room.href, kind: 'room' };
+  });
+}
+export function unfollow() {
+  if (!led.value) return;
+  stop();
+  batch(() => {
+    led.value = null;
+    queue.value = [];
+    at.value = -1;
+    context.value = null;
+  });
+}
+export function playAt(s, sec) {
+  from = Math.max(0, sec);
+  queue.value = [s];
+  start(0, false, true);
+}
+/* The player at its full size: its own screen, or the page of the room it plays for. */
+export const show = () => (led.value ? go(led.value.href) : (open.value = true));
+export const rest = () => via.value && W.pause(via.value);
+export const resume = sec => {
+  W.seek(via.value, sec);
+  W.play(via.value);
+};
+/* Where the song is, asked of the player at this very moment. */
+export const second = () => W.second(via.value);
+export const jumpTo = sec => W.seek(via.value, sec);
+
 /* How the queue is heard at this moment. While songs are judged one after another the previews do it: a minute a song, and nothing in
    front of the card. */
-const mode = () => (hold.value ? 'preview' : chosen() || 'preview');
+const mode = () => (led.value ? 'auto' : hold.value ? 'preview' : chosen() || 'preview');
 /* The next song that is heard that way, or -1. */
 const after = i => queue.value.findIndex((s, k) => k > i && plays(s, mode()) !== null);
 const SAID = { youtube: 'YouTube', spotify: 'Spotify', apple: 'Apple Music' };
@@ -293,6 +335,10 @@ async function start(i, soft = false, pick = false, so = '') {
   }
   if (my !== token) return;
   if (kind) return whole(kind, id, s);
+  if (led.value) {
+    playing.value = waiting.value = false;
+    return led.value.none(s); // half a minute of it would leave this device out of step with the others
+  }
   if (kind === null) return skip(s, i, w);
   if (via.value) {
     W.pause(via.value);
@@ -412,7 +458,8 @@ function whole(kind, id, s, part = false) {
     if (kind === 'apple') playing.value = waiting.value = false;
   });
   meta(s);
-  W.load(kind, id, part ? PIECE[0] : 0);
+  W.load(kind, id, part ? PIECE[0] : from);
+  from = 0;
   const n = queue.value[after(at.value)];
   if (n && plays(n, mode()) === 'archive') numberAt('archive', n); // so that it can follow at once, with the phone locked too
 }
@@ -429,6 +476,7 @@ W.listen((kind, what, t, n) => {
     }
   }
   if (what === 'time') {
+    if (n) led.value?.length(n);
     if (n)
       batch(() => {
         length.value = n;
@@ -453,6 +501,10 @@ W.listen((kind, what, t, n) => {
     return kind !== 'archive' && toast('Tap the video to start it');
   }
   if (what === 'ended') {
+    if (led.value) {
+      playing.value = waiting.value = false;
+      return led.value.over(now.value);
+    }
     if (hold.value && again++ < 1) return whole(kind, sounding, now.value, true);
     if (!hold.value && after(at.value) >= 0) return next(true);
     return batch(() => {
@@ -473,6 +525,7 @@ W.listen((kind, what, t, n) => {
     playing.value = what === 'playing' || what === 'waiting';
     waiting.value = what === 'waiting';
   });
+  if (what === 'paused') led.value?.paused();
 });
 /* How songs are heard from now on, beginning with the one that is on, or the next one that can be heard that way. */
 export function setWay(w) {
@@ -528,6 +581,7 @@ if ('mediaSession' in navigator)
 export function play(list, i = 0, ctx = null, all = false) {
   unlock();
   if (!list?.length) return;
+  led.value?.leave(); // whoever plays something else has left the room's music
   if (way.value === null && !ctx?.quick) way.value = 'auto';
   if (all)
     i = Math.max(
@@ -572,6 +626,7 @@ export function toggle() {
   unlock();
   const s = now.value;
   if (!s) return;
+  if (led.value) return led.value.toggle();
   if (deaf.value) {
     open.value = true; // only the button in Apple's own player can start or stop it
     return;
@@ -593,11 +648,13 @@ export function toggle() {
   } else start(at.value, false, true, only);
 }
 export function next(soft = false) {
+  if (led.value) return led.value.next?.();
   const k = after(at.value);
   if (k >= 0) start(k, soft);
   else if (!soft && after(-1) >= 0) start(after(-1));
 }
 export function prev() {
+  if (led.value) return;
   const k = queue.value.findLastIndex((s, k) => k < at.value && plays(s, mode()) !== null);
   if (progress.value * length.value > 4 || k < 0) seek(0);
   else start(k);
@@ -609,6 +666,7 @@ export function jump(i) {
   else start(i, false, true);
 }
 export function seek(f) {
+  if (led.value) return; // the room keeps the time
   if (via.value) {
     W.seek(via.value, f * length.value + (piece.value ? PIECE[0] : 0));
     if (!deaf.value) progress.value = f;
@@ -624,6 +682,7 @@ export function pause() {
   if (playing.value) toggle();
 }
 export function enqueue(s) {
+  if (led.value) return led.value.ask(s);
   if (!now.value) return play([s], 0, null);
   const L = queue.value.slice();
   L.splice(at.value + 1, 0, s);

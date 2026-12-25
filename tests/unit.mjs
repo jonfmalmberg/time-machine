@@ -27,6 +27,7 @@ import { refOfArt } from '../src/shared/apple.js';
 import { readList } from '../src/shared/paste.js';
 import { called, compose, plainly, short, title, wishes } from '../src/worker/agent.js';
 import { astray, carried, carry, feel, fit, said } from '../src/shared/flow.js';
+import * as DJ from '../src/shared/dj.js';
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))),
   V = readdirSync(ROOT + '/dist/d')[0],
   file = async p => {
@@ -227,7 +228,7 @@ await test('what a request does not want is not what it asks for', () => {
   assert.deepEqual(K.read('less rap, more soul').genres, ['soul']);
   assert.deepEqual(K.dislikes('less rap, more soul').names, ['rap']);
   assert.deepEqual(K.read('Party music, nothing from America').legs, []);
-  assert.deepEqual(K.read('Filipino love songs from the seventies').legs, [{ place: 'PH', from: 1970, to: 1979 }]);
+  assert.deepEqual(K.read('Filipino music from the seventies').legs, [{ place: 'PH', from: 1970, to: 1979 }]);
   assert.deepEqual(K.read('a lullaby for someone in her seventies').years, undefined);
   assert.deepEqual(K.read('romantic songs for a date').genres, []);
   assert.deepEqual(K.read('soft rock and Motown for a long drive').genres, ['soft rock', 'motown']);
@@ -296,6 +297,41 @@ await test('a style is known by the names people use', () => {
   assert.deepEqual(K.styled(['OPM love songs', '70s soft rock']).genres, ['opm', 'softrock']);
   assert.equal(K.styled(['love songs']), null);
   assert.equal(K.read('Oldies for a road trip').years[1], 1972);
+});
+await test('an occasion shapes a list of the styles that were named', () => {
+  const p = t => (K.read(t).sections || []).map(s => [s.title, s.genres.join('+'), s.energy[0] < s.energy[1]]);
+  assert.deepEqual(p('Oldies for a road trip'), [['On the road', 'oldies', true]]);
+  assert.deepEqual(p('Lo-fi beats to study to'), [['Quiet', 'lo fi beats', false]]);
+  assert.deepEqual(p('Jazz dinner that turns into disco dancing'), [
+    ['At the table', 'jazz', true],
+    ['Dancing', 'disco', true],
+  ]);
+  assert.deepEqual(
+    p('Heavy metal for the gym, then ambient to come down and sleep').map(x => x[1]),
+    ['heavy metal', 'ambient'],
+  );
+  /* "Italian songs for a dinner" is an occasion too, and says where every song comes from; a place with its years is a place */
+  assert.deepEqual(K.read('Italian songs for a dinner').only, ['IT']);
+  assert.deepEqual(K.read('French songs of the sixties for a rainy Sunday').years, [1960, 1969]);
+  assert.equal(K.read('Songs from Lagos in 1972 for a party').only, undefined);
+  assert.equal(K.read('For my dad from Chile, for a dinner').only, undefined);
+  /* no occasion, or one that is in the name of the style: the years give the order */
+  for (const t of ['Big band for my grandmother', 'dance pop', 'I love jazz and soul']) assert.deepEqual(p(t), [], t);
+});
+await test('a country has as large a part in a list as in what the list is made from', async () => {
+  const make = async (text, open) => {
+    const o = K.plan(K.read(text));
+    o.length = 20;
+    const [s] = o.sections;
+    return K.offer(await K.sectionPool(s, o, []), 20, { used: new Set(), artists: new Map(), cap: 2, fair: !open });
+  };
+  const us = L => L.filter(x => x.s.cc === 'US').length;
+  assert.ok(us(await make('Sad country songs')) > 13, 'country songs are mostly American');
+  assert.ok(us(await make('Friends over for dinner', true)) < 9, 'a dinner is not');
+  assert.ok(
+    (await make('Brazilian music for a dance party')).every(x => x.s.cc === 'BR' && dances(x.s)),
+    'and Brazilian music is from Brazil, and people dance to it',
+  );
 });
 await test('a review calls somebody by name', () => {
   const c = t => called(K, t);
@@ -740,6 +776,166 @@ await test('a list without a title is named after the request', () => {
   assert.equal(short('songs about rain'), 'Songs about rain');
   assert.equal(short('Something for cooking'), 'Cooking');
   assert.equal(short('圣诞歌曲'), '圣诞歌曲');
+});
+
+/* ---- the DJ of a listening room ---- */
+const tune = (i, more = {}) => ({
+    id: 's' + i,
+    title: 'Song ' + i,
+    artist: 'Artist ' + i,
+    e: 4,
+    g: 'soul',
+    pop: 60,
+    ...more,
+  }),
+  record = o => [
+    o.id,
+    o.title,
+    o.artist,
+    [o.aid || 'x' + o.artist],
+    1980,
+    [o.g],
+    '',
+    '',
+    0,
+    'yt',
+    o.pop,
+    'US',
+    4,
+    Math.round(o.e * 10) * 1000 + 110,
+  ],
+  evening = (more = {}) => ({
+    arc: DJ.arc(
+      [
+        { title: 'Dinner', energy: [3, 4], share: 1 },
+        { title: 'Dancing', energy: [7, 8], share: 1 },
+      ],
+      180,
+    ),
+    spent: 0,
+    lift: 0,
+    round: 0,
+    now: null,
+    next: [],
+    done: [],
+    gone: [],
+    asks: [],
+    taste: {},
+    here: 6,
+    count: 0,
+    ...more,
+  }),
+  POOLS = {
+    0: Array.from({ length: 60 }, (_, i) => ({ v: 50 - i / 10, t: record(tune(i, { e: 3.5 })) })),
+    1: Array.from({ length: 60 }, (_, i) => ({ v: 50 - i / 10, t: record(tune(100 + i, { e: 7.5, g: 'disco' })) })),
+  };
+let asked = 0;
+const wish = (d, who, L, more = {}) => {
+    const a = {
+      i: 'a' + ++asked,
+      who,
+      kind: 'song',
+      at: asked,
+      n: d.done.length,
+      votes: { [who]: 1 },
+      L: L.map(record),
+      ...more,
+    };
+    d.asks.push(a);
+    DJ.turn(d, a);
+    return a;
+  },
+  plan = d => DJ.replan(d, POOLS, 200, () => 0.5),
+  places = d => d.next.map(x => x.by);
+await test('an evening goes over from one part to the next, and does not jump', () => {
+  const { arc } = evening(),
+    e = m => DJ.moment(arc, m).e;
+  assert.ok(e(0) > 2.9 && e(0) < 3.3);
+  assert.ok(e(88) > 4.2 && e(88) < 7, 'on its way: ' + e(88));
+  assert.ok(Math.max(...Array.from({ length: 60 }, (_, i) => e(60 + i) - e(59 + i))) < 1, 'no step of more than one');
+  assert.equal(DJ.moment(arc, 500).i, 1);
+  assert.ok(DJ.moment(arc, 10, 2).e > e(10) + 1.9);
+});
+await test('everybody gets a turn before anybody gets a second one', () => {
+  const d = evening();
+  plan(d);
+  const [a, b, c] = [1, 2, 3].map(i => wish(d, 'Mia', [tune(200 + i)]));
+  plan(d);
+  const o = wish(d, 'Opa', [tune(210)]);
+  plan(d);
+  assert.deepEqual([a.round, b.round, c.round, o.round], [0, 1, 2, 0]);
+  const at = x => places(d).indexOf(x.i);
+  assert.ok(at(a) > 0 && at(a) < at(o), 'who asked first comes first');
+  assert.ok(at(o) < at(b) || at(b) < 0, 'and one’s second wish after somebody’s first: ' + places(d));
+  assert.equal(d.next.length, DJ.AHEAD);
+});
+await test('a vote moves a song a few places, and never the next one', () => {
+  const d = evening();
+  plan(d);
+  const [first, ...rest] = d.next.map(x => x.q),
+    last = d.next.at(-1);
+  last.votes = { a: 2, b: 2, c: 2 };
+  plan(d);
+  assert.equal(d.next[0].q, first);
+  const at = d.next.findIndex(x => x.q === last.q);
+  assert.ok(at >= DJ.AHEAD - 5 && at < DJ.AHEAD - 1, 'it moved to ' + at);
+  assert.equal(rest.length, DJ.AHEAD - 1);
+});
+await test('what half the room does not want is not played, unless as many love it', () => {
+  assert.ok(!DJ.unwanted({ a: -1 }, 4));
+  assert.ok(DJ.unwanted({ a: -1, b: -1 }, 4));
+  assert.ok(!DJ.unwanted({ a: -1, b: -1, c: 2 }, 4));
+  assert.ok(DJ.unwanted({ a: -2, b: -1, c: 1 }, 4));
+  const d = evening({ here: 4 });
+  plan(d);
+  const out = d.next[4],
+    s = out.s[0];
+  out.votes = { a: -1, b: -2 };
+  assert.deepEqual(
+    plan(d).map(x => x.q),
+    [out.q],
+  );
+  assert.ok(!d.next.some(x => x.s[0] === s));
+  assert.ok(d.taste['g' + out.s[5][0]] < 0, 'and the DJ has learned something');
+});
+await test('a wish that does not fit the moment waits for one that it fits', () => {
+  const d = evening();
+  plan(d);
+  const a = wish(d, 'Mia', [tune(300, { e: 8.4 })]);
+  plan(d);
+  assert.equal(a.later, 'Dancing');
+  assert.ok(!places(d).includes(a.i));
+  d.asks[0].votes = { Mia: 1, Opa: 1, Leo: 1 };
+  plan(d);
+  assert.ok(places(d).includes(a.i), 'unless others want it now');
+  const e = evening({ spent: 92 }),
+    b = wish(e, 'Mia', [tune(300, { e: 8.4 })]);
+  plan(e);
+  assert.ok(places(e).includes(b.i));
+});
+await test('no song comes twice, and nobody sings twice in a row', () => {
+  const d = evening(),
+    abba = Array.from({ length: 9 }, (_, i) => tune(400 + i, { artist: 'ABBA' }));
+  wish(d, 'Mia', abba, { kind: 'artist', votes: { Mia: 1, Opa: 1, Leo: 1, Ana: 1 } });
+  for (let i = 0; i < 40; i++) {
+    plan(d);
+    d.spent += 3.75;
+    DJ.step(d, 1);
+  }
+  const S = d.done.map(x => x.id);
+  assert.equal(new Set(S).size, S.length);
+  assert.ok(!d.done.some((x, i) => i && x.a === d.done[i - 1].a));
+  assert.ok(d.done.filter(x => x.a === 'xABBA').length <= 3);
+});
+await test('a playlist to begin with is played in its order', () => {
+  const d = evening(),
+    base = Array.from({ length: 5 }, (_, i) => record(tune(500 + i, { artist: 'Same' })));
+  DJ.replan(d, { ...POOLS, base }, 200, () => 0.5);
+  assert.deepEqual(
+    d.next.slice(0, 5).map(x => x.s[0]),
+    base.map(s => s[0]),
+  );
+  assert.equal(d.next.length, DJ.AHEAD);
 });
 
 console.log(n + ' unit checks passed');

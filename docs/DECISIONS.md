@@ -916,3 +916,33 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 ### D164. What the site does with a model's answer is checked against a stand-in
 - **Why:** a list costs 200 to 500 units of a small daily allowance, so faults in the way the site used an answer were found one at a time, on the test site, hours apart.
 - **Choice:** `tests/stand/model.py` answers in the model's place, always the same way and with a model's mistakes: a song that does not exist, a number twice, more songs than were asked for. The site takes an address for a model of one's own (`MODEL`), which only the checks set. What the stand-in cannot show is whether the model's taste is any good: for that, lists are still made and read on the test site.
+
+### D165. An occasion says how lively, a style says what, a country says where from
+- **Found:** "Jazz for a dinner" made a list of jazz without any thought of the dinner, and "Italian songs for a dinner" a list in which three songs of 24 were Italian.
+- **Choice:** where a request names both, the occasion gives the energy of each part and the styles named are the ones it is made of; two moments with a "then" between them are two parts. A country named by its people, or "only music from …", means that every song comes from there (`only` in `src/shared/cook.js`). Where no country was named, each country gets as large a part as it has among the best candidates.
+
+### D166. The release of 24 December
+- **What:** the owner approved the second version at 18:30. `main` moved to 882256d, and `db/012` to `db/017` were applied to the live database one after the other. Before and after, the number and the contents of all rows were the same: 3 people, 38 trips, 1,468 events.
+- **The old issues on GitHub:** all 72 are closed, each with a line on what became of it and a link to the plan.
+- **His playlists:** on his word (19:03) the four he had made on the test site were made again on the live one, through what the site offers to anybody, and entered in his account there. Songs, order, reasons, marks and comments came along. The conversations did not.
+
+### D167. A listening room is one object that keeps the time
+- **Choice:** a room is an object of its own at Cloudflare (`src/worker/party.js`), beside those for playlists. It holds the evening, the list, the wishes and the votes, and it alone says which song is on and since when. A device that plays asks the room for its time a few times, takes the answer that was quickest there and back, and moves its player only when that is more than a second off. Two devices, one with a clock wrong by four seconds, stay within half a second in the checks.
+- **Only YouTube and the Internet Archive.** A page may start, stop and move whole songs only there. Spotify forbids playing its songs in step for several people, and Apple's player takes no orders from a page.
+- **Asleep between messages.** The object is only awake while something happens, so an evening costs a small part of the free allowance.
+- **What it cannot do:** advertisements reach people without Premium at different moments. Whoever had one is moved back into step after it.
+
+### D168. The DJ works by rule; the model reads what rules cannot
+- **Why:** a room has a hundred small decisions an hour, and each has to be made at once. The model costs up to 100 units and several seconds a time, and an evening would use up the day's allowance.
+- **Choice:** the model reads the occasion once, and those lines that the rules in `src/worker/evening.js` cannot read. Everything else is `src/shared/dj.js`: the evening is a line of energy; a wish goes where it suits that line, the sooner the more people want it; everybody's first wish comes before anybody's second; a vote moves a song by a place or so, and the very next song stands, so that the list can still be read; what half the room is against goes, unless those who want it are as many. Songs people liked teach the DJ their styles for the rest of the evening.
+- **Seen:** ninety typical lines ("something Swedish", "ymca", "less loud please", "Bon Jovi living on a prayer") are answered in about a tenth of a second.
+
+### D169. Whoever has the link is in, and the key makes a host
+- **Choice:** a room has no accounts. The address lets people in, a name is enough, and each device makes up a secret of its own, by which it is known when it comes back. The one who opened the room holds its key, can pause, skip, change the evening and show somebody out. How somebody voted is told to nobody else, not to the host either: only the counts.
+- **Why:** at a family evening nobody signs up to ask for a song.
+- **Cleared away:** a room is deleted a month after the last visit.
+
+### D170. A person's own agent hosts as freely as a person would
+- **The owner's decision, 24 December, 19:03:** what somebody's own Claude or ChatGPT writes to be said between songs goes in as written. It is told once to keep to what it is fairly sure of, and nothing is checked against the library. A human host makes mistakes too, and nobody's safety hangs on it.
+- **The site's own model is another matter.** It is small, and invents history where it does not know any. What it says comes from what the library holds on the song.
+

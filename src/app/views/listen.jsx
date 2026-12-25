@@ -14,6 +14,7 @@ import * as P from '../core/player.js';
 import { go } from '../core/router.js';
 import { track } from '../core/track.js';
 import { log } from '../core/passport.js';
+import { lately } from '../core/party.js';
 import { heatArray, listFor, playPlace, surprise, zoomFor, placeCtx } from './globe.jsx';
 
 const spot = signal(null); // {iso, year, songs}: what the front globe is turned to
@@ -177,6 +178,29 @@ function Ask() {
         <i>
           <Icon n="send" />
         </i>
+      </div>
+    </a>
+  );
+}
+
+/* The way into a room with a DJ, or back into the one somebody is in. */
+function Together() {
+  const r = lately();
+  return (
+    <a class="ask with" href={r ? '/room/' + r.id : '/room/new'}>
+      <div class="h2 trunc">{r ? r.title : 'Listen together'}</div>
+      <p class="sub" style="margin-top:3px">
+        {r
+          ? 'Your listening room. The DJ takes requests.'
+          : 'A room with a DJ, at one table or in several cities. Everybody asks for songs and votes on what comes next.'}
+      </p>
+      <div class="crowd" aria-hidden="true">
+        {['heart_fill', 'thumb_fill', 'comment', 'note'].map((n, i) => (
+          <i key={n} class={'face f' + [3, 1, 4, 0][i]}>
+            <Icon n={n} />
+          </i>
+        ))}
+        <span class="btn small prime">{r ? 'Go in' : 'Open a room'}</span>
       </div>
     </a>
   );
@@ -353,7 +377,10 @@ export function Listen() {
       <Hero />
       <div style="margin-top:26px">
         <KeepAll />
-        <Ask />
+        <div class="asks">
+          <Ask />
+          <Together />
+        </div>
       </div>
       {mine.length > 0 && (
         <Sec title="Your playlists" href="/playlists">

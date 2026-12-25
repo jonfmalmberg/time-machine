@@ -14,6 +14,8 @@ export async function outside(artist, title, cc = 'us') {
       const t = which.length ? forms(name)[1] || fold(name) : fold(name),
         a = fold(by);
       if (which.length && tells(fold(name + ' ' + more), which) < 0.6) return 0;
+      /* an album of both says "1955 & 1981"; the title then says which of the two this one is */
+      if (which.length && version(name).length && tells(version(name).join(' '), which) < 0.6) return 0;
       let v =
         t === ft
           ? 5
