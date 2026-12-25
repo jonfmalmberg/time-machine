@@ -19,28 +19,27 @@ import {
   openMenu,
   openSheet,
   songMenu,
+  Face,
+  useKeyboard,
 } from '../ui/kit.jsx';
 import { palette } from '../ui/player.jsx';
 import { card as spot } from '../ui/whole.jsx';
 import * as P from '../core/player.js';
 import { base, here, inviteUrl, myName, openRoom, parties, party } from '../core/party.js';
+import { friends, send } from '../core/friends.js';
 import { core, dig, keep } from '../core/data.js';
 import { back, go } from '../core/router.js';
 import { copy, get, plural, put, share, shape, toast } from '../core/store.js';
+import { profile } from '../core/account.js';
 import { flag, fold, song } from '../../shared/model.js';
 
 const clock = ms => new Date(ms).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }),
   mmss = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`,
-  first = n => [...String(n || '?').trim()][0]?.toUpperCase() || '?',
   small = t => t.replace(/^./, c => c.toLowerCase()),
   SONG = 225; // seconds, until a player has said how long a song is
-const Face = ({ p, size = 28 }) => (
-  <span class={'face f' + (p.c || 0)} style={{ '--s': size + 'px' }} aria-hidden="true">
-    {first(p.n)}
-  </span>
-);
 
 /* ---- opening one ---- */
+export const guests = signal([]); // friends who get an invitation as soon as the room is open
 const IDEAS = [
   ['Family evening', "Family evening at my mother's. From 8 to 80 years old. Dinner first, later we dance."],
   ['Friends far away', 'Two old friends in two cities, catching up. Whatever we feel like, nothing too loud.'],
@@ -49,23 +48,29 @@ const IDEAS = [
   ['On the road', 'A long drive with four people. Songs to sing along to.'],
   ['Christmas Eve', 'Christmas Eve with the family. Some Christmas songs, and good music for the rest.'],
 ];
+const invite = (name, id, title) =>
+  send(name, '', { k: 'room', id, title: title.slice(0, 60) }).catch(e => toast(e.message));
 export function NewParty() {
   const [t, set] = useState(() => get('evening', '')),
     [h, setH] = useState(3),
-    [n, setN] = useState(myName.value),
+    [n, setN] = useState(myName.value || profile.value?.handle || ''),
+    [who] = useState(guests.value), // friends this room is opened for
     [talks, setTalks] = useState(() => get('dj', true)),
     [busy, setBusy] = useState(false),
-    from = base.value;
+    from = base.value,
+    able = n.trim() && (t.trim() || from || who.length);
   useEffect(() => {
     put('evening', t);
   }, [t]);
+  useEffect(() => () => (guests.value = []), []); // left without opening it: nobody is invited
   async function open() {
-    if (busy || !n.trim() || (!t.trim() && !from)) return;
+    if (busy || !able) return;
     setBusy(true);
     try {
       myName.value = n.trim();
       const id = await openRoom({
-        text: t.trim(),
+        ...(who.length ? { title: `${n.trim()} and ${who.join(', ')}` } : {}),
+        text: t.trim() || (who.length ? 'Friends listening together. Whatever they feel like.' : ''),
         minutes: h * 60,
         voice: talks,
         from: from && { title: from.title, songs: from.songs },
@@ -73,6 +78,8 @@ export function NewParty() {
       base.value = null;
       put('evening', '');
       party(id);
+      for (const f of guests.value) invite(f, id, from?.title || t.trim());
+      guests.value = [];
       go('/room/' + id, { replace: true });
     } catch (e) {
       toast(e.message);
@@ -87,6 +94,23 @@ export function NewParty() {
         A room with a DJ. People come in by a link or a code, without an account. They ask for songs and vote on what
         comes next, and the DJ plays for all of them.
       </p>
+      {guests.value.length > 0 && (
+        <div class="group" style="margin-bottom:14px">
+          {guests.value.map(f => (
+            <div key={f} class="li">
+              <Face n={f} size={30} />
+              <span class="grow t trunc">{f} gets an invitation</span>
+              <button
+                class="ib sm fill"
+                aria-label={`Not to ${f}`}
+                onClick={() => (guests.value = guests.value.filter(x => x !== f))}
+              >
+                <Icon n="x" />
+              </button>
+            </div>
+          ))}
+        </div>
+      )}
       {from && (
         <div class="group" style="margin-bottom:14px">
           <Li
@@ -107,7 +131,7 @@ export function NewParty() {
         value={t}
         maxLength={800}
         placeholder={
-          from
+          from || who.length
             ? 'What is the occasion? This can stay empty.'
             : 'What is the occasion? Who is there, and what happens when?'
         }
@@ -165,12 +189,7 @@ export function NewParty() {
           />
         </label>
       </div>
-      <button
-        class="btn prime wide"
-        style="margin-top:22px"
-        disabled={busy || !n.trim() || (!t.trim() && !from)}
-        onClick={open}
-      >
+      <button class="btn prime wide" style="margin-top:22px" disabled={busy || !able} onClick={open}>
         {busy ? <Spin /> : <Icon n="people" />}
         Open the room
       </button>
@@ -377,31 +396,6 @@ const useWide = px => {
   }, []);
   return on;
 };
-/* The keyboard of a phone lies over the page and does not tell the layout, so the room keeps to what is left of the screen. */
-function useKeyboard(box) {
-  useEffect(() => {
-    const v = window.visualViewport;
-    if (!v) return;
-    const fit = () => {
-      const el = box.current,
-        up = document.documentElement.clientHeight - v.height > 80;
-      if (!el) return;
-      el.classList.toggle('typing', up);
-      el.style.top = up ? v.offsetTop + 'px' : '';
-      el.style.height = up ? v.height + 'px' : '';
-    };
-    v.addEventListener('resize', fit);
-    v.addEventListener('scroll', fit);
-    fit();
-    document.documentElement.style.overflow = 'hidden';
-    return () => {
-      v.removeEventListener('resize', fit);
-      v.removeEventListener('scroll', fit);
-      document.documentElement.style.overflow = '';
-    };
-  }, []);
-}
-
 /* ---- the bar at the top ---- */
 /* What part of the evening it is, and until when: from the minutes of music played, so a pause moves it. */
 function partNow(L) {
@@ -1218,6 +1212,7 @@ export function Code({ text }) {
 }
 function People({ L, close }) {
   const [host, setHost] = useState(false),
+    [sent, setSent] = useState([]),
     me = L.me.value,
     url = inviteUrl(L.id, host);
   return (
@@ -1245,6 +1240,29 @@ function People({ L, close }) {
           </button>
         )}
       </div>
+      {friends.value.length > 0 && (
+        <>
+          <div class="gh">Friends</div>
+          <div class="group">
+            {friends.value.map(f => (
+              <div key={f.name} class="li" style="--ind:59px">
+                <Face n={f.name} size={30} />
+                <span class="grow t trunc">{f.name}</span>
+                <button
+                  class="btn small"
+                  disabled={sent.includes(f.name)}
+                  onClick={() => {
+                    setSent([...sent, f.name]);
+                    invite(f.name, L.id, L.head.value.title);
+                  }}
+                >
+                  {sent.includes(f.name) ? 'Invited' : 'Invite'}
+                </button>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
       <div class="gh">{plural(L.people.value.length, 'person', 'people')} here</div>
       <div class="group">
         {L.people.value.map(p => (

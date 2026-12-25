@@ -30,7 +30,7 @@ The site is a small app that runs in the visitor's browser, and a library of son
 | The app | `src/app/` | Every screen. `core/` is what it knows (addresses, library, player, account, passport), `ui/` the pieces screens are built from, `views/` one file per screen, `styles/` the look |
 | Shared rules | `src/shared/` | What the app and the Worker must agree on: how a song is packed, how names are compared, the playlist engine (`cook.js`), how a song feels and the order that follows from it (`flow.js`), the judgement of a room's DJ (`dj.js`), the editor of a playlist (`editor.jsx`), the export and paste formats |
 | The Worker | `src/worker/` | `index.js` the front door, `room.js` one playlist, `agent.js` the site's own agent, `party.js` one listening room, `evening.js` what its DJ understands, `desk.js` search over all titles and `mcp.js` the outside agents, `connect.js` how an assistant signs in, `shelf.js` the library as both read it, `files.js` the helper that opens its files, `outside.js` the question to Apple and Deezer |
-| The natural voice | `src/app/voice/`, `tools/voice/`, the branch `voice` | Lets the listener's own device speak between the songs: the thread that does it, and where its large files come from |
+| The natural voice | `src/app/voice/`, `tools/voice/`, the branches `voice` and `told` | Lets the listener's own device speak between the songs: the thread that does it, and where its large files come from; and the recorded chapters of the history |
 | The player in a chat | `src/widget/` | The same playlist inside Claude or another assistant |
 | The music data | `data/` | Songs, artists, charts, genres and places, one record per line, so a change can be read |
 | The build | `build.py`, `tools/site_data.py` | Turns `data/` into the small files, joins the app with esbuild, copies pictures and fonts. About a minute |
@@ -164,8 +164,18 @@ What is said before a song is a line of text kept with that song in the playlist
 | Voice | Who makes it | When it is heard |
 | :- | :- | :- |
 | A recording | Somebody who works on the playlist, on their own device. It is kept with the playlist | Whenever there is one |
+| A recording made once | The chapters of the history, by `tools/voice/tell.py` with the whole model. They lie on the branch `told` | When a chapter is listened to |
 | A natural voice, made here | This device (`src/app/voice/speak.js`), once its 112 MB have been fetched | In one's own playlists, which it records on the way, and in a room |
 | The device's own | The browser | Otherwise |
+
+## Friends
+
+Friends, messages and pages live in the accounts database and nowhere else. The page never reads those tables: it calls about fifteen functions (`db/018_friends.sql`), and each of them first looks who is asking. People are known to each other by the name they chose, never by an identifier.
+
+1. *Becoming friends.* A link holds 16 signs, works once and for two weeks. Whoever opens it says yes, and both are friends. A page that is not closed can also be asked.
+2. *Messages.* Words, or a song, a playlist or a room with words. A conversation that is open asks every four seconds whether something is new, less often when nothing comes; the rest of the site asks once a minute while it is looked at (`src/app/core/friends.js`).
+3. *A page.* What it shows is worked out when it is asked for, by what its maker has switched on and who asks. A playlist put on a page is opened for listening at the same time.
+4. *What is heard.* The last song only, written down only for those who have switched it on, and gone as soon as they switch it off.
 
 ## Sound
 
@@ -191,6 +201,9 @@ Of a hundred songs, 97 have half a minute at a known address: 83 at Apple, the o
 | `plays`, `loves`, `playlists`, `smart_lists` | What a signed-in person heard, gave a heart, and made | The person alone. The owner sees counts |
 | `trips` | Playlists asked for with the first version | The person; never written to any more |
 | `events`, `anon_events` | An action and a place, song or screen, for a visit, and how many times its device has been here; no name, no address | The owner, as totals |
+| `pages`, `listening` | What somebody shows of themselves, and the song they heard last | Whoever the person has opened it for, through a function |
+| `friends`, `friend_codes`, `blocks`, `messages` | Who knows whom, and what they wrote to each other | The two of them, through a function. Not the owner |
+| `flags` | Somebody, or a message, that was reported | The owner |
 | `connections`, `connection_keys` | Which assistant may reach someone's playlists, and hashes of its keys | The person sees and ends their own; nobody reads the hashes |
 | `suggestions`, `reports`, `problems`, `verdicts` | Songs asked for, mistakes found, what agents ran into, how songs fared | The owner |
 
@@ -222,7 +235,7 @@ Someone who does not sign in has all of this on their own device instead. The ap
 | `unit.mjs` | The engine keeps to the years, the length and the taste asked for | That the playlist is good |
 | `party.mjs` | A room is opened, people come in, ask, vote and are shown out; the list, the time and the end are the same for all; nobody learns another's vote or secret | That the DJ has good taste |
 | `worker.py` | A playlist is made, judged, sent back and changed; nobody opens one that is closed to them; outside agents are answered by the standard and signed in by it; links show their titles | That a particular assistant's app behaves |
-| `app.py` | Every screen opens on a phone and a desktop, fits the width, raises no error; songs play one after another; a list is changed by hand in the app and in a stand-in for a chat; three devices share a room and two of them play in step; a host speaks before a song, is stopped, passed over and sent away | How it feels, and how the voice sounds |
+| `app.py` | Every screen opens on a phone and a desktop, fits the width, raises no error; songs play one after another; a list is changed by hand in the app and in a stand-in for a chat; three devices share a room and two of them play in step; a host speaks before a song, is stopped, passed over and sent away; two people become friends, write to each other and part | How it feels, and how the voice sounds |
 | `db/test.sh` | Nobody reads or writes what they should not | |
 
 The checks run against a throwaway accounts database with the real rules in it (`tests/stand/accounts.py`), so none of them writes into the dev or the live one. In the model's place something answers that always gives the same lists, with a model's mistakes in them (`tests/stand/model.py`).

@@ -7,7 +7,8 @@ import { Mini, NowPlaying } from './player.jsx';
 import { Whole } from './whole.jsx';
 import { SheetHost, MenuHost, ToastHost, Mosaic } from './kit.jsx';
 import { user, profile, isOwner, initials } from '../core/account.js';
-import { get, loved, rooms } from '../core/store.js';
+import { friends, fresh } from '../core/friends.js';
+import { get, loved, plural, rooms } from '../core/store.js';
 import * as P from '../core/player.js';
 
 const TABS = [
@@ -44,8 +45,9 @@ export const Avatar = () => (
         <Icon n="chart" />
       </a>
     )}
-    <a class="avatar" href="/you" aria-label="You">
+    <a class="avatar" href="/you" aria-label={'You' + (fresh.value ? `, ${plural(fresh.value, 'new message')}` : '')}>
       {profile.value?.handle ? initials() : <Icon n="person" />}
+      {fresh.value > 0 && <em class="num">{fresh.value}</em>}
     </a>
   </>
 );
@@ -53,7 +55,7 @@ export const Avatar = () => (
 export function Shell({ children }) {
   const p = at.value.path,
     tab = tabOf(p),
-    bare = p.startsWith('/listen/') || /^\/room\/(?!new$)/.test(p);
+    bare = /^\/(listen|friends)\/|^\/room\/(?!new$)/.test(p);
   /* Scrolling down makes room: the tabs shrink to one button and the player moves in beside it. A page that is pulled past its end and
      springs back has not been scrolled up. */
   useEffect(() => {
@@ -140,6 +142,13 @@ export function Shell({ children }) {
             </a>
           ))}
         <div class="me">
+          {(friends.value.length > 0 || fresh.value > 0) && (
+            <a class={'nav' + (/^\/(friends|u\/)/.test(p) ? ' on' : '')} href="/friends">
+              <Icon n="people" />
+              Friends
+              {fresh.value > 0 && <em class="cnt num">{fresh.value}</em>}
+            </a>
+          )}
           {isOwner.value && (
             <a class={'nav' + (p.startsWith('/admin') ? ' on' : '')} href="/admin">
               <Icon n="chart" />

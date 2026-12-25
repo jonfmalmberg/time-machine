@@ -1,6 +1,49 @@
 {
  "rounds": [
   {
+   "id": "2026-12-25a",
+   "date": "2026-12-25",
+   "title": "Friends, a page of your own, and the history told aloud",
+   "note": "",
+   "items": [
+    {
+     "id": "friends",
+     "asked": "You can send messages to accounts of friends, share things you really like with your network.",
+     "did": "Tap your picture, then \"Add a friend\": a code to scan or a link to send. It works once. Whoever opens it says yes, and you can write to each other. \"Send to a friend\" is in the menu of every song and playlist, with a few words if you like. What came in is on the front page and in a number on your picture. A message can be taken back; in the menu of a conversation you can block and report.",
+     "test": "Add somebody from your family with their own phone and send each other a song. Does the line you write in stay above the keyboard?",
+     "href": "/friends"
+    },
+    {
+     "id": "hears",
+     "asked": "See what your friends are listening to.",
+     "did": "It is off until somebody switches it on, on their page, and only friends see it. Then the song stands under their name, \"Play it too\" plays it here, and \"Listen together\" opens a room and sends the invitation.",
+     "test": "Switch it on under Your page and look at yourself from another account.",
+     "href": "/you/page"
+    },
+    {
+     "id": "page",
+     "asked": "Each user has a profile and can list things like public playlists to show the music they love.",
+     "did": "Your page has your name, a line about you, the playlists you choose and, if you like, the songs you love. It is open to nobody, to friends or to anyone, and starts closed. A playlist you put on it can be listened to by whoever sees the page; what you asked for stays with you.",
+     "test": "Open your page to anyone and send the link to somebody without an account.",
+     "href": "/you/page"
+    },
+    {
+     "id": "told",
+     "asked": "Natural language storytelling or historical information, like a radio host would.",
+     "did": "The three histories of music can be listened to. \"Listen\" on a chapter reads each paragraph before the songs that belong to it and marks it on the page. It is recorded, so it starts at once and nothing has to be fetched. I had a program write down two of the 127 pieces, without a mistake; the rest nobody has heard yet.",
+     "test": "Listen to one chapter from beginning to end. Which names are said wrong?",
+     "href": "/history/5"
+    },
+    {
+     "id": "dj",
+     "asked": "The agent generates this for the room.",
+     "did": "Corrected: a room you opened stayed silent although \"The DJ speaks\" was on. The page did not pass it on. New rooms speak now; in one that is open already, switch it on in the menu.",
+     "test": "Open a new room and wait for the welcome.",
+     "href": "/room/new"
+    }
+   ]
+  },
+  {
    "id": "2026-12-24i",
    "date": "2026-12-24",
    "title": "A host between the songs, and a queue",

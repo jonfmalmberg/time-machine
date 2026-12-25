@@ -7,7 +7,7 @@ import { Dial } from '../ui/dial.jsx';
 import * as V from '../core/voice.js';
 import { voiceSheet } from '../ui/host.jsx';
 import { core, country, place, genre } from '../core/data.js';
-import { user, profile, isOwner, signIn, signOut, setHandle, busy, initials, env, dbDown } from '../core/account.js';
+import { user, profile, isOwner, signIn, signOut, busy, initials, env, dbDown } from '../core/account.js';
 import * as P from '../core/player.js';
 import { DotsSwitch, wayName, waysSheet } from '../ui/ways.jsx';
 import { stats, forget, pull, pullLoves, pullTrips, trips } from '../core/passport.js';
@@ -16,6 +16,8 @@ import { get, theme, service, born, isDark, plural, toast } from '../core/store.
 import { go } from '../core/router.js';
 import { zoomFor } from './globe.jsx';
 import { Assistant, Connections } from './connect.jsx';
+import { FriendsRail, nameSheet } from './friends.jsx';
+import { page } from '../core/friends.js';
 import { NOW } from '../../shared/model.js';
 
 export function You() {
@@ -52,7 +54,7 @@ export function You() {
               p?.handle ? (
                 `Travelling since ${new Date(p.joined || Date.now()).toLocaleDateString('en', { month: 'long', year: 'numeric' })}`
               ) : (
-                <button style="color:var(--accent);font-weight:600" onClick={handleSheet}>
+                <button style="color:var(--accent);font-weight:600" onClick={() => nameSheet()}>
                   Choose a name
                 </button>
               )
@@ -73,6 +75,7 @@ export function You() {
         ))}
         <Way href="/you/stamps" title="Stamps" icon="ticket" tint="#b8761c" n={S.places.length} />
       </div>
+      <FriendsRail />
       {S.places.length ? (
         <>
           <World S={S} />
@@ -402,51 +405,6 @@ export function Stamp({ o }) {
   );
 }
 
-const handleSheet = () => openSheet(({ close }) => <HandleSheet close={close} />);
-function HandleSheet({ close }) {
-  const [t, set] = useState(profile.value?.handle || ''),
-    ok = /^[A-Za-z0-9_]{3,24}$/.test(t),
-    [b, setB] = useState(false);
-  return (
-    <Sheet title="Your name here" onClose={close}>
-      {shut => (
-        <>
-          <label class="field">
-            <input
-              value={t}
-              maxLength={24}
-              autocapitalize="off"
-              spellcheck={false}
-              aria-label="Name"
-              placeholder="Letters, digits and _"
-              onInput={e => set(e.currentTarget.value.trim())}
-            />
-          </label>
-          <p class="gf">3 to 24 letters, digits or underscores. It is the only name other people see.</p>
-          <button
-            class="btn prime wide"
-            style="margin-top:16px"
-            disabled={!ok || b}
-            onClick={async () => {
-              setB(true);
-              try {
-                await setHandle(t);
-                shut();
-                toast('Saved');
-              } catch (e) {
-                toast(/duplicate|unique/i.test(e.message) ? 'That name is taken' : e.message);
-              }
-              setB(false);
-            }}
-          >
-            Save
-          </button>
-        </>
-      )}
-    </Sheet>
-  );
-}
-
 export function Settings() {
   const u = user.value,
     b = born.value;
@@ -464,8 +422,16 @@ export function Settings() {
               tint="#f59a1b"
               title={profile.value?.handle || 'No name yet'}
               sub="Signed in with Google"
-              onClick={handleSheet}
+              onClick={() => nameSheet()}
               chev
+            />
+            <Li
+              icon="people"
+              tint="#3a9d6e"
+              title="Your page"
+              sub="Playlists and songs you show to others"
+              value={{ nobody: 'Closed', friends: 'Friends', anyone: 'Anyone' }[page.value.seen]}
+              href="/you/page"
             />
             <Li icon="out" tint="#8e8e93" title="Sign out" onClick={signOut} />
           </>
@@ -689,6 +655,11 @@ export function About() {
           <p>
             A listening room keeps the names people typed, what they asked for and what was played, for a month after
             the last visit. How somebody voted is told to nobody.
+          </p>
+          <p>
+            Your page, and the song you heard last, are seen by those you open them to and nobody else. Messages between
+            friends are kept until whoever wrote them takes them back. The site shows them to the two of you, and one
+            that is reported to whoever runs it.
           </p>
         </div>
       </Sec>

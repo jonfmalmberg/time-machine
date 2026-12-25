@@ -23,7 +23,9 @@ export const playing = signal(false);
 export const waiting = signal(false);
 export const progress = signal(0);
 export const length = signal(30);
-export const context = signal(null); // {title, href, kind, iso, year, words}: where the queue came from; words(song) is what a host says before it
+export const context = signal(null); // {title, href, kind, iso, year, words, tells}: where the queue came from; words(song) is what is said before it
+/* Who speaks before a song: the DJ of a room, a chapter of the history (`tells`, its title), or a playlist's host. */
+export const teller = computed(() => (led.value ? 'The DJ' : context.value?.tells || 'The host'));
 export const open = signal(false); // now-playing screen
 export const listed = signal(false); // and it shows what is coming
 export const via = signal(''); // who plays the song that is on: 'youtube', 'spotify', 'apple', 'archive', or '' for our own preview
@@ -654,7 +656,8 @@ export function play(list, i = 0, ctx = null, all = false) {
       list.findIndex((s, k) => k >= i && plays(s, mode()) !== null),
     );
   else if (plays(list[i], mode()) === null) return absent(list, i, ctx);
-  if (now.value?.id === list[i].id && root.length === list.length && list.every((s, k) => root[k] === s.id)) {
+  const same = now.value?.id === list[i].id && root.length === list.length && list.every((s, k) => root[k] === s.id);
+  if (same && !context.value?.words === !ctx?.words) {
     toggle();
     return;
   }
@@ -668,6 +671,7 @@ function begin(list, i, ctx) {
   const W = queue.value.slice(at.value + 1, at.value + 1 + added.value);
   root = list.map(s => s.id);
   guest = false;
+  spoke = '';
   batch(() => {
     queue.value = [...list.slice(0, i + 1), ...W, ...list.slice(i + 1)];
     at.value = i;

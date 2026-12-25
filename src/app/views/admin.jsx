@@ -545,6 +545,7 @@ function People() {
 /* Everything that waits for the owner: what agents ran into, songs somebody wants, mistakes somebody found. */
 const Inbox = () => (
   <>
+    <Flags />
     <Problems />
     <Wishes />
     <Reports />
@@ -789,6 +790,78 @@ function WaitingSheet({ close }) {
   );
 }
 
+/* People and messages somebody reported. A message stands here only because the one who got it has handed it on. */
+function Flags() {
+  const { d } = useLoad(async () => {
+      const R = await sb.select('flags', 'select=*&status=eq.open&order=at.desc&limit=100');
+      if (!R?.length) return [];
+      const N = await sb.select(
+          'profiles',
+          `select=id,handle,status&id=in.(${[...new Set(R.flatMap(r => [r.about, r.by_id]).filter(Boolean))].join(',')})`,
+        ),
+        by = new Map((N || []).map(p => [p.id, p]));
+      return R.map(r => ({ ...r, who: by.get(r.about), from: by.get(r.by_id) }));
+    }, []),
+    [gone, setGone] = useState({}),
+    L = (d || []).filter(r => !gone[r.id]);
+  if (!L.length) return null;
+  async function settle(r, shut) {
+    try {
+      if (shut) await sb.rpc('admin_set_profile', { target: r.about, new_role: 'beta', new_status: 'suspended' });
+      await sb.update('flags', 'id=eq.' + r.id, { status: 'settled' });
+      setGone(g => ({ ...g, [r.id]: 1 }));
+      toast(shut ? `${r.who?.handle} is shut out` : 'Settled');
+    } catch (x) {
+      toast(x.message);
+    }
+  }
+  return (
+    <Sec title="People reported" style="margin-top:22px">
+      <div class="group">
+        {L.map(r => (
+          <div key={r.id} class="li" style="align-items:flex-start">
+            <span class="grow" style="min-width:0;overflow-wrap:anywhere">
+              <span class="t" style="display:block">
+                {r.who?.handle || 'Somebody without a name'}
+              </span>
+              {r.words && (
+                <span class="sub" style="display:block;margin-top:2px">
+                  Wrote: {r.words}
+                </span>
+              )}
+              {r.note && (
+                <span class="cap" style="display:block;margin-top:3px">
+                  {r.note}
+                </span>
+              )}
+              <span class="tiny" style="display:block;margin-top:3px">
+                {[r.from && `Reported by ${r.from.handle}`, ago(+new Date(r.at))].filter(Boolean).join(', ')}
+              </span>
+            </span>
+            <button
+              class="ib sm"
+              aria-label={`What to do about ${r.who?.handle}`}
+              onClick={e =>
+                openMenu(e.currentTarget, [
+                  { icon: 'check', label: 'Settled', on: () => settle(r) },
+                  r.who?.status !== 'suspended' && {
+                    icon: 'lock',
+                    label: `Shut ${r.who?.handle} out`,
+                    sub: 'No friends, no messages, no page',
+                    danger: true,
+                    on: () => settle(r, true),
+                  },
+                ])
+              }
+            >
+              <Icon n="more" />
+            </button>
+          </div>
+        ))}
+      </div>
+    </Sec>
+  );
+}
 /* What agents say went wrong while they worked with the tools at /mcp. */
 const TROUBLE = {
   wrong_song: 'Another song than asked for',

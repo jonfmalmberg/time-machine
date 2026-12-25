@@ -128,10 +128,13 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 9.4 **A host between the songs.** A few words before some of the songs, like on the radio. The site's own host says the song, the year, the country, a first place in the charts and how the style began, all out of the library. Your own assistant writes what it likes, and so can you, before any song. In a listening room the DJ welcomes people, says for whom a song is, and announces a new part of the evening. It is spoken, in the device's own voice or a natural one (9.10), and stands on the screen meanwhile.
 - [ ] 9.5 **Your own agent as the DJ.** Claude or ChatGPT opens a room, plans the evening, answers wishes and speaks between songs.
 - [x] 9.6 **A queue of your own.** Songs added while something plays come next, in the order they were added, and stand apart from the list that goes on after them. They can be moved and taken out.
-- [ ] 9.7 **A profile.** A name, the playlists and loved songs somebody wants to show. Everything is off until it is switched on.
-- [ ] 9.8 **Friends.** Added by a link and accepted by both. A song or a playlist sent with a few words, and messages. Blocking and reporting from the first day.
-- [ ] 9.9 **What friends are listening to.** Shown only by those who switch it on, with a way to listen along.
+- [x] 9.7 **A page of one's own.** A name, a line about oneself, the playlists and loved songs somebody wants to show, open to nobody, to friends or to anyone. Everything is off until it is switched on.
+- [x] 9.8 **Friends.** Added by a link or a code that works once, and accepted by both. A song, a playlist or an invitation to a room goes to a friend with a few words, from any song's menu, and they write to each other. A message can be taken back. Blocking and reporting are there from the first day.
+- [x] 9.9 **What friends are listening to.** Shown only by those who switch it on, to friends alone. One tap plays the same song, another opens a room for the two.
 - [x] 9.10 **A natural voice.** Four of them, chosen by ear. They are made on the device of whoever makes the playlist, which fetches 112 MB once, and the recordings stay with the playlist for everybody else. Names are said as in the country they come from.
+- [x] 9.11 **The history, told aloud.** Every chapter can be listened to: each paragraph is spoken before the songs that belong to it, and marked on the page meanwhile. The recordings were made once, with the full voice.
+- [ ] 9.12 **A sign on the phone when a friend writes.** A notification, for those who switch it on. On an iPhone it needs the app on the Home Screen.
+- [ ] 9.13 **Leaving.** One button that deletes the account and everything kept with it.
 
 ## 10. From a project to something that earns
 

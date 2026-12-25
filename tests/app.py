@@ -134,6 +134,13 @@ with sync_playwright() as pw:
         )
         return p
 
+    def soon(x, what, yes, wait=9000):
+        for _ in range(wait // 150):
+            if yes():
+                return ok(what, True)
+            x.wait_for_timeout(150)
+        ok(what, False)
+
     api = b.new_context(ignore_https_errors=True).request  # asks the site without a page
 
     class Room:
@@ -1405,6 +1412,34 @@ with sync_playwright() as pw:
     ok('it can be sent away for good', q.locator('.hosted').count() == 0)
     ok('no errors with a host', not q.errs, q.errs)
     q.context.close()
+    # ---- a chapter of the history is told aloud, its paragraphs each before their songs ----
+    q = device('phone')
+    q.route(re.compile(r'\.m4a|dzcdn'), lambda r: r.fulfill(body=hush(30), content_type='audio/wav'))
+    q.route(re.compile(r'/told/'), lambda r: r.fulfill(body=hush(3), content_type='audio/wav'))
+    q.add_init_script("localStorage.setItem('wmtm.way', JSON.stringify('preview'))")
+    q.goto(B + '/history/9')
+    q.wait_for_selector('.cs .song')
+    q.get_by_role('button', name='Listen', exact=True).click()
+    soon(q, 'a chapter begins with its name', lambda: q.locator('.mini .tx span').inner_text().startswith('Chapter 9.'))
+    name = q.locator('h1').first.inner_text()
+    ok('the small player says which chapter speaks', q.locator('.mini .tx b').inner_text() == name)
+    soon(q, 'the paragraph that is read is marked', lambda: q.locator('.cp.says').count() == 1)
+    ok('and it is the first', q.locator('.cp').first.evaluate("e => e.classList.contains('says')"))
+    first = q.locator('.cs .song .tt span').first.inner_text()
+    soon(q, 'then its first song plays', lambda: q.locator('.mini .tx b').inner_text() == first)
+    ok('and nothing is marked any more', q.locator('.cp.says').count() == 0)
+    q.locator('.mini').click()
+    for _ in range(12):
+        if q.locator('.np .saying').count():
+            break
+        q.locator('.np .ctl button[aria-label=Next]').click()
+        q.wait_for_timeout(350)
+    ok('further on the next paragraph is told', q.locator('.np .saying small').inner_text().strip() == name)
+    q.get_by_role('button', name='Only the songs').last.click()
+    q.wait_for_timeout(500)
+    ok('and can be left out', q.locator('.np .saying').count() == 0)
+    ok('no errors in a chapter', not q.errs, q.errs)
+    q.context.close()
     # ---- a listening room: a host whose phone plays, a guest who votes, a friend far away whose own phone plays along ----
     film = js('youtube.js')
     film['body'] = film['body'].replace('length: 6', 'length: 90')
@@ -1413,13 +1448,6 @@ with sync_playwright() as pw:
         x = device(kind, *more)
         x.route('https://www.youtube.com/iframe_api', lambda r: r.fulfill(**film))
         return x
-
-    def soon(x, what, yes, wait=9000):
-        for _ in range(wait // 150):
-            if yes():
-                return ok(what, True)
-            x.wait_for_timeout(150)
-        ok(what, False)
 
     p = with_film('phone', 'light', 393)  # noqa: PLW2901
     p.goto(B + '/room/new')
@@ -1501,6 +1529,7 @@ with sync_playwright() as pw:
     ok('one that ran ahead comes back', abs(T[0] - T[1]) < 1.6, T)
     was = q.locator('.rm-stage .t').inner_text()
     p.locator('.rm-bar .ib').last.click()
+    ok('the DJ speaks, as the switch said', p.locator('.menu').get_by_text('The DJ keeps quiet').count() == 1)
     p.locator('.menu [role=menuitem]', has_text='Next song').click()
     soon(q, 'the next song', lambda: q.locator('.rm-stage .t').inner_text() != was)
     p.wait_for_timeout(3500)
@@ -1569,6 +1598,121 @@ with sync_playwright() as pw:
     ok('the big screen shows the video and the code', abs(a['x'] - c['x']) < 2 and c['width'] > 600, (a, c))
     ok('no errors on the big screen', not q.errs, q.errs)
     q.context.close()
+    # ---- friends: a link, a conversation with a song in it, a page of one's own, and an end to it ----
+    if DB:
+
+        def rpc(who, fn, **a):
+            return api.post(f'{DB}/rest/v1/rpc/{fn}', data=a, headers={'Authorization': 'Bearer user:' + who}).json()
+
+        if rpc(OWNER, 'people')['friends']:
+            rpc(OWNER, 'friend_end', name='Member')
+        p = device('phone')
+        p.goto(B + '/friends')
+        p.wait_for_selector('.nobody')
+        ok('friends need an account', p.locator('.nobody .btn').inner_text().strip() == 'Sign in')
+        p.context.close()
+        p, q = signed_in(device('phone'), OWNER), signed_in(device('phone', 'light', 360), MEMBER)
+        film = js('youtube.js')
+        film['body'] = film['body'].replace('length: 6', 'length: 90')
+        for x in (p, q):
+            x.route('https://www.youtube.com/iframe_api', lambda r: r.fulfill(**film))
+        p.goto(B + '/you')
+        p.get_by_role('button', name='Add a friend').click()
+        p.wait_for_selector('.sheet svg.qr')
+        ok('a friend is added by a code or a link', p.locator('.sheet .pair .btn:not([disabled])').count() == 2)
+        code = rpc(OWNER, 'friend_link')
+        q.goto(f'{B}/friend/{code}')
+        q.get_by_role('button', name='Yes').click()
+        q.wait_for_url('**/friends/Owner', timeout=9000)
+        soon(
+            q,
+            'whoever has the link says yes, and the conversation opens',
+            lambda: q.locator('.tk-say textarea').count() == 1,
+        )
+        x = device('phone')
+        x.goto(f'{B}/friend/{code}')
+        x.wait_for_selector('.door1 h1')
+        ok('the link worked once', 'does not work any more' in x.locator('.door1 h1').inner_text())
+        x.context.close()
+        q.locator('.tk-say textarea').fill('Do you know this one?')
+        q.get_by_role('button', name='Send', exact=True).click()
+        q.get_by_role('button', name='Send a song or something else').click()
+        q.get_by_role('menuitem', name='A song').click()
+        q.locator('.sheet input').fill('water no get enemy')
+        q.wait_for_selector('.sheet .song .btn', timeout=15000)
+        title = q.locator('.sheet .song .tt').first.inner_text()
+        q.locator('.sheet .song .btn').first.click()
+        soon(q, 'words and a song are sent', lambda: q.locator('.tk-m.me:not(.going)').count() == 2)
+        ok('the conversation fits a small phone', q.evaluate('document.documentElement.scrollWidth - innerWidth') <= 0)
+        p.goto(B + '/')
+        p.wait_for_selector('.news a', timeout=9000)
+        ok('the front page says that something has come', title in p.locator('.news').inner_text())
+        ok('and so does the sign for oneself', p.locator('.avatar em').first.inner_text() == '2')
+        p.locator('.news a').first.click()
+        p.wait_for_selector('.tk-m.them .mcard')
+        ok(
+            'there it stands, the words and the song',
+            p.locator('.tk-m.them .bub').inner_text() == 'Do you know this one?'
+            and title in p.locator('.mcard').inner_text(),
+        )
+        p.locator('.mcard .song').click()
+        soon(p, 'a tap plays it', lambda: p.locator('.tk .mini').count() == 1 and p.locator('.mcard .now').count() == 1)
+        soon(q, 'and whoever sent it sees that it was read', lambda: 'read' in q.locator('.tk-list').inner_text())
+        p.locator('.tk-say textarea').fill('Fela!')
+        p.get_by_role('button', name='Send', exact=True).click()
+        soon(q, 'an answer comes by itself', lambda: q.locator('.tk-m.them').count() == 1)
+        p.locator('.bub.me').click()
+        p.get_by_role('button', name='Take it back').click()
+        soon(q, 'and is gone when it is taken back', lambda: q.locator('.tk-m.them').count() == 0)
+        # a page
+        x = signed_in(device('phone'), MEMBER)
+        x.goto(B + '/u/Owner')
+        x.wait_for_selector('.empty')
+        ok('a page is closed until it is opened', 'only for friends' in x.locator('.empty').inner_text().lower(), x.url)
+        p.goto(B + '/you/page')
+        p.get_by_role('radio', name='Anyone').click()
+        p.locator('textarea').fill('Highlife and rain')
+        p.locator('h1').click()
+        w = p.get_by_role('switch', name='What you are listening to')
+        if w.get_attribute('aria-checked') != 'true':
+            w.click()
+        p.wait_for_timeout(700)
+        y = device('desk')
+        y.route(
+            re.compile(r'https://\w+\.supabase\.co/'),
+            lambda r: r.fulfill(response=r.fetch(url=re.sub(r'^https://[^/]+', DB, r.request.url))),
+        )
+        y.goto(B + '/u/owner')
+        y.wait_for_selector('.pers')
+        ok('then anybody reads it', 'Highlife and rain' in y.locator('.pers').inner_text())
+        ok('but not what is being heard', y.locator('.pers .eq').count() == 0)
+        y.context.close()
+        p.goto(B + '/search?q=joni%20mitchell%20river')
+        title = p.locator('.song .tt').first.inner_text().split('\n')[0]
+        p.locator('.song').first.click()
+        p.wait_for_timeout(9500)
+        x.goto(B + '/friends')
+        x.wait_for_selector('.fr')
+        ok('a friend sees what is on', title in x.locator('.fr').inner_text(), x.locator('.fr').inner_text())
+        x.locator('.fr').click()
+        x.get_by_role('button', name='Play it too').click()
+        soon(x, 'and plays it too', lambda: title in x.locator('.tk .mini').inner_text())
+        # an end to it
+        x.get_by_role('button', name='More', exact=True).click()
+        x.get_by_role('menuitem', name='Report Owner').click()
+        x.locator('.sheet textarea').fill('For the checks')
+        x.locator('.sheet .btn.prime').click()
+        x.wait_for_url('**/friends', timeout=9000)
+        ok('whoever is reported and blocked is gone from the list', x.locator('.fr').count() == 0)
+        soon(x, 'and can be let back in', lambda: x.get_by_role('button', name='Unblock').count() == 1)
+        x.get_by_role('button', name='Unblock').click()
+        p.goto(B + '/friends/Member')
+        p.wait_for_selector('.tk .empty')
+        ok('the other one is no friend any more', 'not among your friends' in p.locator('.tk .empty').inner_text())
+        for z in (p, q, x):
+            ok('no errors among friends', not z.errs, z.errs)
+            z.context.close()
+        rpc(OWNER, 'page_set', seen='nobody', about='', loves=False, listening=False)
     p = device('phone')
     # ---- light and dark ----
     p.goto(B + '/settings')

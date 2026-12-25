@@ -5,7 +5,7 @@
 2. the music data, cut into small files (tools/site_data.py)
 3. pictures, fonts and the globe's textures (src/static)
 4. src/worker/generated.js, which tells the Worker which data version it belongs to
-5. the natural voice (tools/voice), from a branch of its own"""
+5. the natural voice, and the chapters of the history that were recorded with it (tools/voice), each from a branch of its own"""
 
 import glob, hashlib, json, os, re, shutil, subprocess, sys, time
 
@@ -29,15 +29,18 @@ def data_stamp():
     return h.hexdigest()
 
 
-# The files of the natural voice are large and seldom change, so they lie on the branch `voice`: this commit of it.
+# Files that are large and seldom change lie on branches of their own, and this is the commit of each: `voice`, the natural voice, which a
+# device keeps; and `told`, the recorded chapters, apart from it, so that a new recording does not send anybody the voice again.
 VOICE = '0e7adbb3c9ac11bf88d81be7a5fd1962fa36abf3'
+TOLD = '40b3490eedd0a8ffce79d2fb6a57622b6171d451'
 HOME = 'https://github.com/jonfmalmberg/time-machine'
 
 
-def voice():
-    """The address of those files in the site, or '' when they cannot be had: then the page offers the device's own voice alone."""
-    kept = os.path.join(ROOT, '.cache', 'voice-' + VOICE[:8])
-    at = os.path.join('voice', VOICE[:8])
+def brought(name, commit):
+    """The address in the site of files that stand on a branch of their own, as they were in that commit, or '' when they cannot be had:
+    then the page does without."""
+    kept = os.path.join(ROOT, '.cache', f'{name}-{commit[:8]}')
+    at = os.path.join(name, commit[:8])
     if not os.path.isdir(kept):
         new = kept + '.new'
         shutil.rmtree(new, ignore_errors=True)
@@ -45,15 +48,15 @@ def voice():
         try:
             os.makedirs(new)
             git('init', '-q')
-            git('fetch', '-q', '--depth', '1', HOME, VOICE)
+            git('fetch', '-q', '--depth', '1', HOME, commit)
             git('checkout', '-q', 'FETCH_HEAD')
             shutil.rmtree(os.path.join(new, '.git'))
             os.rename(new, kept)
         except (subprocess.SubprocessError, OSError) as e:
-            print('the natural voice is left out:', getattr(e, 'stderr', b'') or e)
+            print(f'the files of the branch {name} are left out:', getattr(e, 'stderr', b'') or e)
             return ''
     if not os.path.isdir(os.path.join(DIST, at)):
-        shutil.rmtree(os.path.join(DIST, 'voice'), ignore_errors=True)
+        shutil.rmtree(os.path.join(DIST, name), ignore_errors=True)
         try:
             shutil.copytree(kept, os.path.join(DIST, at), copy_function=os.link)
         except OSError:
@@ -160,7 +163,8 @@ def build(dev=False):
         '--external:/a/*',
         f'--define:__DATA__="{ver}"',
         f'--define:__NOW__={now}',
-        f'--define:__VOICE__="{voice()}"',
+        f'--define:__VOICE__="{brought("voice", VOICE)}"',
+        f'--define:__TOLD__="{brought("told", TOLD)}"',
         f'--define:__SPEAK__="/a/{speak}"',
         '--outdir=dist/a',
         '--entry-names=[name]-[hash]',

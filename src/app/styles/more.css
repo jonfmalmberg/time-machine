@@ -905,6 +905,21 @@
   text-wrap: pretty;
   hanging-punctuation: first;
 }
+/* the paragraph that is being read aloud */
+.cp.says {
+  position: relative;
+}
+.cp.says::before {
+  content: '';
+  position: absolute;
+  left: -13px;
+  top: 7px;
+  bottom: 7px;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--accent-fill);
+  animation: page-in 0.4s var(--ease) both;
+}
 .gl {
   color: var(--accent);
   text-decoration: underline;

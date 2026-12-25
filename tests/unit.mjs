@@ -1,6 +1,7 @@
 /* The parts that need no browser: names, addresses, charts, the playlist engine, the export text. node tests/unit.mjs */
 import * as host from '../src/shared/host.js';
 import { plain, split, tongue } from '../src/app/voice/words.js';
+import { bare, told } from '../src/shared/tell.js';
 import { fits, tally } from '../src/worker/budget.js';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -1049,7 +1050,10 @@ await test('the host says what the library knows, and passes over what he cannot
   assert.notEqual(host.seal('one'), host.seal('two'));
 });
 await test('the natural voice reads years as people say them, and names as they are said at home', () => {
-  assert.equal(plain('In 1905, 1967, 2005, 2017 and the 1950s'), 'In 19 oh 5, 19 67, 2005, 20 17 and the 19 50s');
+  assert.equal(
+    plain('In 1905, 1967, 2005, 2017 and the 1950s'),
+    'In 19 oh 5, 19 67, two thousand 5, 20 17 and the 19 fifties',
+  );
   assert.equal(plain('1900 – ABBA & AC/DC, 200,000 copies'), '19 hundred — Abba and AC DC, 200000 copies');
   assert.equal(plain('Rico J. Puno, E. T. Mensah and B.B. King. Then'), 'Rico J Puno, E T Mensah and B B King. Then');
   const en = new Set(['yes', 'sir', 'i', 'can', 'boogie', 'hot', 'butter', 'the']);
@@ -1076,6 +1080,24 @@ await test('the natural voice reads years as people say them, and names as they 
       { t: '.', l: 'en-us' },
     ],
   );
+});
+
+await test('a chapter is told aloud whole: every paragraph once, in order, before a song of its own, and music at the end', async () => {
+  let k = 0;
+  for (const f of ['course.json', 'course-china.json', 'course-africa.json']) {
+    const d = await file(f);
+    for (const [i, c] of d.chapters.entries()) {
+      const S = [...c.stops].sort((a, b) => (a.p || 0) - (b.p || 0)),
+        T = told(c, i + 1, S),
+        order = S.flatMap(s => T[s.id] || []);
+      assert.equal(order[0], `Chapter ${i + 1}. ${c.title}. ${c.q}`);
+      assert.deepEqual(order.slice(1), c.p.map(bare), c.title);
+      assert.ok(T[S[0].id].length >= 2, c.title);
+      assert.ok(!order.some(x => /\[\[|\]\]/.test(x)), c.title);
+      k += order.length;
+    }
+  }
+  assert.ok(k > 100);
 });
 
 console.log(n + ' unit checks passed');

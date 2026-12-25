@@ -70,7 +70,9 @@ export const facts = (row, C) => {
 /* The names in a line, and the country they are said as in. */
 export const names = row => {
   const s = song(row);
-  return [spoken(s.title), ...s.artist.split(/,\s*/)].filter(latin).map(t => ({ t, cc: s.cc }));
+  return [{ t: spoken(s.title) }, ...s.artist.split(/,\s*/).map(t => ({ t, p: 1 }))]
+    .filter(n => latin(n.t))
+    .map(n => ({ ...n, cc: s.cc }));
 };
 /* A short sign for some words, to tell whether they are still the same. */
 export const seal = t =>

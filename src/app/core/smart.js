@@ -19,7 +19,8 @@ export const SORT = {
   old: 'Year, earliest first',
 };
 
-const songOf = (id, x) =>
+/* A song that only a list knows, until the library has said the rest. */
+export const songOf = (id, x) =>
   keep({
     id,
     title: x.t,

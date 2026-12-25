@@ -310,6 +310,11 @@ export const wipe = async (id, mine = true) => {
   drop(id);
 };
 export const editRoom = (id, e) => api(`/${id}/edit`, 'POST', e);
+/* Opens a playlist for whoever gets it, to listen to, unless it is open already. */
+export async function shareable(id) {
+  const d = await api('/' + id);
+  if (d.may === MADE && d.kept && !d.open) await api(`/${id}/share`, 'POST', { open: 'listen' });
+}
 /* The account's list and this device's become one. What is only here goes to the account; what was in the account and is not there any more
    was taken off on another device. */
 let pulling = null;
@@ -319,7 +324,7 @@ export function pullRooms() {
     try {
       const R = await sb.select(
           'playlists',
-          'select=room,key,title,for_whom,art,n,updated_at&order=updated_at.desc&limit=500',
+          'select=room,key,title,for_whom,art,n,shown,updated_at&order=updated_at.desc&limit=500',
         ),
         here = new Map(rooms.value.map(r => [r.id, r])),
         there = new Set((R || []).map(r => r.room)),
@@ -333,6 +338,7 @@ export function pullRooms() {
               ? {}
               : { id: r.room, title: r.title, for: r.for_whom || '', art: r.art || [], n: r.n, at }),
             k: r.key || o?.k || '',
+            shown: r.shown,
             acc,
           };
         }),

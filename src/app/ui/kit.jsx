@@ -9,6 +9,7 @@ import { complete, place, genre, songInfo, tick } from '../core/data.js';
 import { inStore } from '../../shared/apple.js';
 import * as P from '../core/player.js';
 import { askIn, lately } from '../core/party.js';
+import { friends, songItem } from '../core/friends.js';
 import { toastMsg, toast, love, loved, copy, dots, share, service, shopOf } from '../core/store.js';
 
 /* ---- artwork, with a drawn sleeve where there is none ---- */
@@ -108,6 +109,15 @@ export function Mosaic({ songs = [], r, eager, wide }) {
   );
 }
 
+/* A person: the first letter of the name, on a colour that is always the same one. `c` where a room has given one. */
+const tone = n => [...String(n || '').toLowerCase()].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 5) % 8;
+export const Face = ({ p, n = p.n, c = p?.c || 0, size = 28, children }) => (
+  <span class={'face f' + (p ? c : tone(n))} style={{ '--s': size + 'px' }} aria-hidden="true">
+    {[...String(n || '?').trim()][0]?.toUpperCase() || '?'}
+    {children}
+  </span>
+);
+
 /* ---- song rows ---- */
 export const Eq = ({ still }) => (
   <span class={'eq' + (still ? ' still' : '')} aria-hidden="true">
@@ -117,7 +127,7 @@ export const Eq = ({ still }) => (
     <i />
   </span>
 );
-export function SongRow({ s, list, i, ctx, rank, end, sub, onClick, note }) {
+export function SongRow({ s, list, i, ctx, rank, end, sub, onClick, note, last }) {
   const now = P.now.value?.id === s.id,
     on = now && P.playing.value,
     mute = P.silent.value.has(s.id) || P.plays(s) === null,
@@ -160,7 +170,7 @@ export function SongRow({ s, list, i, ctx, rank, end, sub, onClick, note }) {
       </span>
       <span class="end" onClick={e => e.stopPropagation()}>
         {end}
-        <SongMenu s={s} />
+        <SongMenu s={s} last={last} />
       </span>
     </div>
   );
@@ -295,6 +305,11 @@ export function songMenu(el, s, { first = [], last = [] } = {}) {
         whereabouts(s).then(([x, ap]) => renew(rows(x, ap)));
       },
     },
+    friends.value.length > 0 && {
+      icon: 'comment',
+      label: 'Send to a friend',
+      on: () => import('../views/friends.jsx').then(m => m.sendTo(songItem(s))),
+    },
     ours && {
       icon: 'share',
       label: 'Share',
@@ -309,8 +324,8 @@ export function songMenu(el, s, { first = [], last = [] } = {}) {
     ...last,
   ]);
 }
-export const SongMenu = ({ s, class: c = 'ib sm' }) => (
-  <button class={c} aria-label={'More for ' + s.title} onClick={e => songMenu(e.currentTarget, s)}>
+export const SongMenu = ({ s, class: c = 'ib sm', last }) => (
+  <button class={c} aria-label={'More for ' + s.title} onClick={e => songMenu(e.currentTarget, s, { last })}>
     <Icon n="more" />
   </button>
 );
@@ -900,6 +915,31 @@ export const ServiceMenu = e =>
     })),
   );
 export { copy, share };
+/* The keyboard of a phone lies over the page and does not tell the layout, so a screen that is full height keeps to
+   what is left. */
+export function useKeyboard(box) {
+  useEffect(() => {
+    const v = window.visualViewport;
+    if (!v) return;
+    const fit = () => {
+      const el = box.current,
+        up = document.documentElement.clientHeight - v.height > 80;
+      if (!el) return;
+      el.classList.toggle('typing', up);
+      el.style.top = up ? v.offsetTop + 'px' : '';
+      el.style.height = up ? v.height + 'px' : '';
+    };
+    v.addEventListener('resize', fit);
+    v.addEventListener('scroll', fit);
+    fit();
+    document.documentElement.style.overflow = 'hidden';
+    return () => {
+      v.removeEventListener('resize', fit);
+      v.removeEventListener('scroll', fit);
+      document.documentElement.style.overflow = '';
+    };
+  }, []);
+}
 /* A section that waits until it is nearly on screen before it asks for its data. */
 /* Whether something has come near the screen, or in a row that is moved sideways near the part of it one sees: until then it loads
    nothing. */

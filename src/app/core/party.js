@@ -22,14 +22,14 @@ const noteRoom = r => {
 };
 export const base = signal(null); // a playlist the next room is to begin with: {title, songs: [ids]}
 export const forget = id => (parties.value = parties.value.filter(x => x.id !== id));
-export async function openRoom({ text, minutes, from }) {
+export async function openRoom({ title, text, minutes, voice, from }) {
   const r = await fetch('/api/party', {
       method: 'POST',
-      body: JSON.stringify({ text, minutes, ...(from ? { from } : {}) }),
+      body: JSON.stringify({ title, text, minutes, voice, ...(from ? { from } : {}) }),
     }),
     j = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(j.error || 'That did not work. Try again.');
-  noteRoom({ id: j.id, key: j.key, k: secret(), in: true, title: from?.title || 'Listening room' });
+  noteRoom({ id: j.id, key: j.key, k: secret(), in: true, title: title || from?.title || 'Listening room' });
   track('room', { k: 'open' });
   return j.id;
 }

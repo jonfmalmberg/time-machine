@@ -2,111 +2,13 @@
    Words become the signs of their sounds (eSpeak NG, which knows how fifty languages are read), and those become speech (Kokoro, a small
    open model). Nothing leaves the device. The files are put together by tools/voice/pack.py. */
 import { Mp3Encoder } from '@breezystack/lamejs';
-import { split } from './words.js';
+import { breaths, read } from './words.js';
 const HZ = 24000,
-  MOST = 380, // signs in one breath; the model takes 510
   GAP = 0.16; // seconds between two breaths
 let base, ort, talker, model, vocab, english;
 const styles = {};
 
-/* ---- words to sounds ---- */
-/* What the voice was taught to read for the double sounds of English (after Kokoro's own reader, misaki). */
-const DOUBLE = { aɪ: 'I', aʊ: 'W', dʒ: 'ʤ', eɪ: 'A', tʃ: 'ʧ', ɔɪ: 'Y', oʊ: 'O', əʊ: 'Q' },
-  /* sounds it has no sign for, and the nearest one that it has */
-  NEAR = {
-    ʉ: 'u',
-    ɵ: 'ø',
-    ɧ: 'ʃ',
-    ʀ: 'ʁ',
-    ɭ: 'l',
-    ɴ: 'ŋ',
-    ʍ: 'w',
-    ɱ: 'm',
-    ħ: 'h',
-    ʕ: '',
-    ɬ: 'l',
-    ɮ: 'l',
-    ɫ: 'l',
-    ɘ: 'ə',
-    ɞ: 'ɜ',
-    ɶ: 'œ',
-    ʏ: 'y',
-    ɦ: 'h',
-    ɺ: 'ɾ',
-    ɢ: 'ɡ',
-    g: 'ɡ',
-  };
-function sign(p, l) {
-  p = p.replace(/-/g, '');
-  const two = DOUBLE[p.slice(0, 2)];
-  if (two) return two + (p.length > 2 ? sign(p.slice(2), l) : ''); // "fire" has three
-  if (/^en/.test(l)) {
-    if (p === 'ɚ') return 'əɹ';
-    if (p === 'ɜː') return l === 'en' ? 'ɜː' : 'ɜɹ';
-    if (p === 'əl') return 'ᵊl';
-    if (p === 'iə' && l === 'en') return 'ɪə';
-    p = p.replace('ɐ', 'ə').replace('r', 'ɹ').replace('x', 'k');
-    if (l !== 'en') p = p.replace('ː', '');
-  }
-  return p;
-}
-/* One stretch of words in one language. */
-function sounds(text, l) {
-  if (talker.set_voice(l) !== 0) talker.set_voice((l = 'en-us'));
-  return (talker.synthesize_ipa(text).ipa || '')
-    .replace(/\([a-z-]+\)/g, '') // where it changes into another language by itself
-    .trim()
-    .split(/\s+/)
-    .map(w =>
-      w
-        .split('_')
-        .map(p => {
-          const s = /^[ˈˌ]?/.exec(p)[0];
-          return s + sign(p.slice(s.length), l);
-        })
-        .join('')
-        .replace(/./gu, c => NEAR[c] ?? c),
-    )
-    .join(' ');
-}
-const MARKS = /(\s*[;:,.!?…"()—]+\s*)/;
-function read(text, names, l) {
-  return split(text, names, l, english)
-    .flatMap(x =>
-      x.t
-        .split(MARKS)
-        .filter(Boolean)
-        .map(p => {
-          if (MARKS.test(p)) return p.replace(/\s+/g, ' ');
-          return (/^\s/.test(p) ? ' ' : '') + sounds(p, x.l) + (/\s$/.test(p) ? ' ' : '');
-        }),
-    )
-    .join('')
-    .replace(/ +/g, ' ')
-    .trim();
-}
-
 /* ---- sounds to speech ---- */
-const count = s => [...s].filter(c => vocab[c] !== undefined).length;
-/* Whole sentences together, as many as fit in one breath. */
-function breaths(s) {
-  const out = [];
-  let b = '';
-  for (const x of s.match(/[^.!?…]+[.!?…"]*\s*/g) || [s]) {
-    if (b && count(b + x) > MOST) {
-      out.push(b);
-      b = '';
-    }
-    b += x;
-    while (count(b) > MOST) {
-      const cut = b.lastIndexOf(' ', b.length / 2 + 40) + 1 || Math.floor(b.length / 2); // one sentence that is too long
-      out.push(b.slice(0, cut));
-      b = b.slice(cut);
-    }
-  }
-  if (b.trim()) out.push(b);
-  return out;
-}
 async function say(s, who) {
   const ids = [...s].map(c => vocab[c]).filter(x => x !== undefined),
     V = (styles[who] ||= new Float32Array(await file(who + '.bin'))),
@@ -125,7 +27,7 @@ async function say(s, who) {
   return a.slice(Math.max(0, i - 0.02 * HZ), Math.min(a.length, j + 0.08 * HZ));
 }
 async function talk(q) {
-  const s = read(q.text, q.names || [], /^b/.test(q.who) ? 'en' : 'en-us'),
+  const s = read(talker, q.text, q.names || [], /^b/.test(q.who) ? 'en' : 'en-us', english),
     E = new Mp3Encoder(1, HZ, 48),
     B = [];
   let n = 0;
@@ -135,7 +37,7 @@ async function talk(q) {
     n += a.length;
     B.push(E.encodeBuffer(x));
   };
-  for (const b of breaths(s)) {
+  for (const b of breaths(s, vocab)) {
     put(await say(b, q.who));
     put(new Float32Array(GAP * HZ));
   }

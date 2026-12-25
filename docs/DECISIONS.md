@@ -977,3 +977,15 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **Where the files are:** on the branch `voice` of this repository, put together by `tools/voice/pack.py`; `build.py` fetches one fixed commit of it. Without it the site is built all the same and offers the device's voice alone. eSpeak NG is under the GPL, which asks that its source can be had: the branch and the page About say where.
 - **Considered:** recording on GitHub's machines, which their terms do not allow for such a use; and the provider's voices with a payment card, at about 7 cents a playlist, which stays possible.
 
+### D176. The history is told in recordings made once
+- **Choice:** the text of the chapters is ours and seldom changes, so it was recorded once, with the whole model and with sounds set by hand for the names the rules miss (`tools/voice/tell.mjs`). Everybody hears it at once, on any phone, without fetching a voice. A paragraph is told before the first song that belongs to it (`src/shared/tell.js`), and what comes after the last songs before the last of them, so that a chapter ends with music.
+- **Where:** on the branch `told`, apart from the voice itself, so that a new recording does not send anybody the voice again. A file is named after its text: a paragraph that is changed has no recording until `tell.py` has run, and the device reads it in the meantime.
+
+### D177. Friends know each other by a link, and nothing is shown that was not switched on
+- **Choice:** there is no search for people. A link or a code that works once makes two people friends; somebody who has opened a page can be asked as well. A page starts closed, and so does the song somebody hears. Blocking tells the other one nothing: no page, no name, no friendship. A report hands a message to the owner only because the one who received it does so.
+- **Why a link:** friends far apart already write to each other somewhere, and a link goes there. A search by name would let strangers try names.
+- **Why functions and not rules on the tables:** what may be seen depends on both sides (a friendship, a block, a page's setting). In one place it can be read and tried; `db/test.sh` does so as two friends, a stranger, the owner and a visitor.
+- **What the owner sees:** counts, as before, and what was reported. Whoever keeps a database can always open it; the site shows messages to nobody but the two, and the page About says so.
+
+### D178. A conversation asks for what is new; it is not told
+- **Choice:** the page asks every four seconds while a conversation is open, and once a minute otherwise. A live line would need a library or an object at Cloudflare for every pair of friends, for a gain of two seconds.

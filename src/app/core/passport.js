@@ -13,6 +13,7 @@ export function heard(s, ctx) {
   const r = { s: s.id, t: s.title, a: s.artist, art: s.art || '', p, y, at: Date.now() };
   log.value = [r, ...L].slice(0, 3000);
   put('heard', log.value);
+  hooks.heard?.(s);
   pending.push(r);
   pending = pending.slice(-500);
   put('heardq', pending);

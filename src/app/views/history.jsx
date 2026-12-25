@@ -3,10 +3,13 @@
 import { load, core, genre, songInfo } from '../core/data.js';
 import { artUrl } from '../../shared/model.js';
 import { Top, Sec, SongRow, useLoad, Skeleton, Pic, Seg, Sources } from '../ui/kit.jsx';
-import { PlayPair } from '../ui/ways.jsx';
+import { Heard } from '../ui/ways.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { Avatar } from '../ui/shell.jsx';
 import * as P from '../core/player.js';
+import * as H from '../core/host.js';
+import { told as recorded } from '../core/voice.js';
+import { bare, told, under } from '../../shared/tell.js';
 import { get, put } from '../core/store.js';
 import { go } from '../core/router.js';
 import { useEffect } from 'preact/hooks';
@@ -17,7 +20,7 @@ const COURSES = {
     file: 'course.json',
     at: '/history/',
     key: i => i,
-    lead: 'Eleven chapters, a few minutes each, with the songs playing as you read.',
+    lead: 'Eleven chapters, a few minutes each. Read them with the songs playing, or listen: each is told aloud, with every song in its place.',
   },
   china: {
     name: 'China',
@@ -201,10 +204,18 @@ export function Chapter({ n, from = 'world' }) {
   const ctx = { kind: 'course', title: c.title, href: K.at + n },
     hero = S?.find(s => s.art),
     nx = d.chapters[i + 1],
-    pv = d.chapters[i - 1];
-  /* songs sit under the paragraph they belong to, or are spread over all of them where none is named */
-  const per = S ? Math.ceil(S.length / c.p.length) : 0,
-    under = k => (S ? (S.some(s => s.p != null) ? S.filter(s => s.p === k) : S.slice(k * per, (k + 1) * per)) : []);
+    pv = d.chapters[i - 1],
+    U = S ? under(c, S) : [],
+    T = S ? told(c, n, S) : {},
+    aloud = {
+      ...ctx,
+      tells: c.title,
+      words: s => (T[s.id] || []).map(text => ({ text, sound: recorded && (() => recorded(text)) })),
+    },
+    mine = S && P.listOn(S),
+    tells = mine && !!P.context.value?.tells,
+    says = tells && H.talk.value?.text,
+    play = (on, x) => (on ? P.toggle() : P.play(S, 0, x, true));
   return (
     <main class="page narrow read">
       <div class="ahead">{hero && <img src={artUrl(hero.art, 600)} alt="" />}</div>
@@ -216,15 +227,25 @@ export function Chapter({ n, from = 'world' }) {
       <p class="cq serif">{c.q}</p>
       {S && (
         <div style="max-width:380px;margin:20px 0 8px">
-          <PlayPair songs={S} ctx={ctx} />
+          <div class="pair">
+            <button class="btn prime" disabled={!P.count(S).n} onClick={() => play(tells, aloud)}>
+              <Icon n={tells && P.playing.value ? 'pause' : 'listen'} />
+              {tells && P.playing.value ? 'Pause' : 'Listen'}
+            </button>
+            <button class="btn tint" disabled={!P.count(S).n} onClick={() => play(mine && !tells, ctx)}>
+              <Icon n={mine && !tells && P.playing.value ? 'pause' : 'note'} />
+              Only the songs
+            </button>
+          </div>
+          <Heard songs={S} list={{ title: c.title, songs: S }} />
         </div>
       )}
       {c.p.map((p, k) => (
         <div key={k}>
-          <p class="cp serif">{text(p)}</p>
-          {under(k).length > 0 && (
+          <p class={'cp serif' + (says === bare(p) ? ' says' : '')}>{text(p)}</p>
+          {U[k]?.length > 0 && (
             <div class="cs">
-              {under(k).map(s => (
+              {U[k].map(s => (
                 <SongRow
                   key={s.id}
                   s={s}

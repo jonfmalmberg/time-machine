@@ -3,6 +3,7 @@
 import { signal } from '@preact/signals';
 import { saved } from './store.js';
 import { track } from './track.js';
+import { seal } from '../../shared/host.js';
 
 const AT = __VOICE__; // where the files are, or '' in a site that was built without them
 export const VOICES = AT
@@ -86,3 +87,14 @@ export function make(text, names = [], voice = mine()) {
 }
 /* Whether it can speak now, or in a moment. */
 export const able = () => !!mine() && state.value !== 'failed' && (state.value === 'ready' || kept());
+/* A piece of the history, recorded once (tools/voice/tell.py), in the voice that was chosen or in the first of them. */
+const TOLD = __TOLD__;
+export const told = TOLD
+  ? async text => {
+      for (const v of new Set([mine() || 'af_heart', 'af_heart'])) {
+        const r = await fetch(`${TOLD}${v}/${seal(text)}.mp3`);
+        if (r.ok) return r.blob();
+      }
+      throw new Error('not recorded');
+    }
+  : null;

@@ -29,7 +29,7 @@ export function Saying() {
     <div ref={r} class={'saying' + (t.length > 420 ? ' long' : t.length > 200 ? ' mid' : '')}>
       <small>
         <Icon n="host" />
-        The host
+        {P.teller.value}
       </small>
       <p>{t}</p>
     </div>

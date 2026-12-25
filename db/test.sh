@@ -316,6 +316,91 @@ check "how songs were heard"                    '"k":"preview","n":1' "$(as auth
 check "which videos were refused"               'dead0000001' "$(as authenticated $A 'select public.admin_more(30)')"
 check "nobody else counts"                      "Owner only" "$(as authenticated $B 'select public.admin_more(30)')"
 check "nor a visitor"                           "permission denied" "$(as anon '' 'select public.admin_more(30)')"
+# --- 018_friends.sql ---  O and B are two people, A is the owner, K is a stranger
+$P -f "$HERE/018_friends.sql"
+K=00000000-0000-0000-0000-00000000000f
+$P -c "insert into auth.users (id) values ('$K')" -c "update public.profiles set handle = 'Olga' where id = '$O'" -c "update public.profiles set handle = 'Bea' where id = '$B'" -c "update public.profiles set status = 'active' where id in ('$B', '$O', '$K')"
+PO='authenticated $O'; one() { tr -d ' ' <<<"$1"; }
+check "without a name there are no friends"     "Choose a name" "$(as authenticated $K 'select public.friend_link()')"
+$P -c "update public.profiles set handle = 'Kurt' where id = '$K'"
+check "a visitor makes no link"                 "permission denied" "$(as anon '' 'select public.friend_link()')"
+L1=$(one "$(as authenticated $O 'select public.friend_link()')")
+check "a link has 16 signs"                     "16" "${#L1}"
+check "whoever has it sees whose it is"         '"name" : "Olga"' "$(as anon '' "select public.friend_peek('$L1')")"
+check "an invented one says nothing"            "[]" "[$(one "$(as anon '' "select public.friend_peek('0000000000000000')")")]"
+check "nobody is friends with themselves"       "does not work" "$(as authenticated $O "select public.friend_take('$L1')")"
+check "a visitor takes no link"                 "permission denied" "$(as anon '' "select public.friend_take('$L1')")"
+check "the other one says yes"                  "Olga" "$(as authenticated $B "select public.friend_take('$L1')")"
+check "a link works once"                       "does not work" "$(as authenticated $K "select public.friend_take('$L1')")"
+check "both have a friend"                      '"name" : "Bea"' "$(as authenticated $O 'select public.people()')"
+check "really both"                             '"name" : "Olga"' "$(as authenticated $B 'select public.people()')"
+check "a stranger has none"                     '"friends" : []' "$(as authenticated $K 'select public.people()')"
+L2=$(one "$(as authenticated $O 'select public.friend_link()')"); $P -c "update public.friend_codes set at = now() - interval '15 days' where code = '$L2'"
+check "an old link is dead"                     "does not work" "$(as authenticated $K "select public.friend_take('$L2')")"
+# messages
+S1="select public.send('Bea', 'Listen to this', '{\"k\":\"song\",\"id\":\"abc1234567\",\"title\":\"Zombie\",\"artist\":\"Fela Kuti\",\"evil\":\"x\"}')"
+check "a friend sends a song with a few words"  '"title": "Zombie"' "$(as authenticated $O "$S1")"
+check "nothing else travels along"              "0" "$($P -At -c "select count(*) from public.messages where item::text like '%evil%'")"
+check "it waits for the other one"              '"new" : 1' "$(as authenticated $B 'select public.people()')"
+check "who reads it"                            '"words" : "Listen to this"' "$(as authenticated $B "select public.talk('Olga')")"
+check "then it is no longer new"                '"new" : 0' "$(as authenticated $B 'select public.people()')"
+check "and the sender sees that it was read"    '"seen" : true' "$(as authenticated $O "select public.talk('Bea')")"
+check "a stranger sends nothing"                "not friends" "$(as authenticated $K "${S1/Bea/Olga}")"
+check "and reads nothing"                       "not friends" "$(as authenticated $K "select public.talk('Olga')")"
+check "the owner reads nothing either"          "not friends" "$(as authenticated $A "select public.talk('Olga')" | sed 's/Choose a name first/not friends/')"
+check "nobody reads the table"                  "permission denied permission denied" "$(as authenticated $O 'select count(*) from public.messages' | grep -o 'permission denied') $(as authenticated $A 'select count(*) from public.messages' | grep -o 'permission denied')"
+check "an empty message is none"                "violates check" "$(as authenticated $O "select public.send('Bea', '  ', null)")"
+check "a strange thing is left out"             "violates check" "$(as authenticated $O "select public.send('Bea', '', '{\"k\":\"virus\",\"id\":\"x\"}')")"
+M=$($P -At -c "select max(id) from public.messages")
+check "the other one cannot take it back"       "1" "$(as authenticated $B "select public.unsend($M)" >/dev/null; $P -At -c "select count(*) from public.messages where id = $M")"
+check "not more than twenty a minute"           "lot of messages" "$(for i in $(seq 21); do as authenticated $O "select public.send('Bea', 'x', null)"; done)"
+check "the sender can"                          "0" "$(as authenticated $O "select public.unsend($M)" >/dev/null; $P -At -c "select count(*) from public.messages where id = $M")"
+# pages
+check "at first nobody has a page"              "[]" "[$(one "$(as authenticated $K "select public.page_of('Olga')")")]"
+check "nor for a visitor"                       "[]" "[$(one "$(as anon '' "select public.page_of('Olga')")")]"
+check "a friend sees the name and no more"      '"open" : false' "$(as authenticated $B "select public.page_of('Olga')")"
+as authenticated $O "insert into public.loves (user_id, song, title, artist) values ('$O', 'abc1234567', 'Song', 'Artist') on conflict do nothing" >/dev/null
+as authenticated $O "update public.playlists set shown = true, title = 'For Fred' where room = 'AAAAbbbb1234'" >/dev/null
+as authenticated $O "select public.page_set('friends', 'Highlife and rain', true, false)" >/dev/null
+check "open for friends: a friend sees it"      '"about" : "Highlife and rain"' "$(as authenticated $B "select public.page_of('olga')")"
+check "with the playlists that are shown"       '"title" : "For Fred"' "$(as authenticated $B "select public.page_of('Olga')")"
+check "not the others"                          "0" "$(as authenticated $B "select public.page_of('Olga')" | grep -c 'From a chat')"
+check "nor for whom one is"                     "0" "$(as authenticated $B "select public.page_of('Olga')" | grep -c 'for_whom')"
+check "and the songs she loves"                 '"song" : "abc1234567"' "$(as authenticated $B "select public.page_of('Olga')")"
+check "which friends are told of"               '"name" : "Olga", "song" : "abc1234567"' "$(as authenticated $B 'select public.people()')"
+check "a stranger sees that it is closed"       '"open" : false' "$(as authenticated $K "select public.page_of('Olga')")"
+check "and nothing on it"                       "0" "$(as authenticated $K "select public.page_of('Olga')" | grep -c 'Highlife\|For Fred\|abc1234567')"
+as authenticated $O "select public.page_set('anyone', 'Highlife and rain', false, false)" >/dev/null
+check "open for anyone: a visitor sees it"      "Highlife and rain" "$(as anon '' "select public.page_of('Olga')")"
+check "without the songs, switched off"         '"loves" : null' "$(as anon '' "select public.page_of('Olga')")"
+check "a page never tells a key"                "0" "$(as authenticated $B "select public.page_of('Olga')" | grep -c '$O')"
+# hearing
+check "nothing is written down unasked"         "0" "$(as authenticated $O "select public.hears('abc1234567', 'Song', 'Artist', null)" >/dev/null; $P -At -c 'select count(*) from public.listening')"
+as authenticated $O "select public.page_set('anyone', '', false, true)" >/dev/null; as authenticated $O "select public.hears('abc1234567', 'Song', 'Artist', null)" >/dev/null
+check "switched on, a friend sees the song"     '"now" : {"song" : "abc1234567"' "$(as authenticated $B 'select public.people()')"
+check "a visitor of the page does not"          '"now" : null' "$(as anon '' "select public.page_of('Olga')")"
+check "switched off, it is gone"                "0" "$(as authenticated $O "select public.page_set('anyone', '', false, false)" >/dev/null; $P -At -c 'select count(*) from public.listening')"
+# asking, saying no, blocking, reporting
+check "a stranger asks"                         "asked" "$(as authenticated $K "select public.friend_ask('Olga')")"
+check "who has no page cannot be asked"         "Nobody by that name" "$(as authenticated $K "select public.friend_ask('Bea')")"
+check "asking is not being friends"             "not friends" "$(as authenticated $K "select public.talk('Olga')")"
+check "the one who asked cannot say yes"        '"asks" : ["Kurt"]' "$(as authenticated $K "select public.friend_answer('Olga', true)" >/dev/null; as authenticated $O 'select public.people()')"
+check "the other can"                           "Kurt" "$(as authenticated $O "select public.friend_answer('Kurt', true)" >/dev/null; as authenticated $O "select public.talk('Kurt')")"
+check "or ends it"                              "not friends" "$(as authenticated $O "select public.friend_end('Kurt')" >/dev/null; as authenticated $K "select public.talk('Olga')")"
+as authenticated $B "select public.send('Olga', 'Something rude', null)" >/dev/null; M=$($P -At -c "select max(id) from public.messages")
+as authenticated $O "select public.flag('Bea', $M, 'She does not stop')" >/dev/null
+check "the owner reads what was reported"       "Something rude|She does not stop" "$(as authenticated $A "select words || '|' || note from public.flags")"
+check "nobody else does"                        "0" "$(as authenticated $O 'select count(*) from public.flags')"
+check "nor invents words for somebody"          "|invented" "$(as authenticated $K "select public.flag('Bea', $M, 'invented')" >/dev/null; as authenticated $A "select words || '|' || note from public.flags order by id desc limit 1")"
+as authenticated $O "select public.block('Bea', true)" >/dev/null
+check "whoever is blocked is no friend"         "not friends" "$(as authenticated $B "select public.send('Olga', 'x', null)")"
+check "finds no page"                           "[]" "[$(one "$(as authenticated $B "select public.page_of('Olga')")")]"
+check "and cannot ask again"                    "Nobody by that name" "$(as authenticated $B "select public.friend_ask('Olga')")"
+L3=$(one "$(as authenticated $O 'select public.friend_link()')")
+check "nor with a link"                         "does not work" "$(as authenticated $B "select public.friend_take('$L3')")"
+check "until the block is lifted"               "Olga" "$(as authenticated $O "select public.block('Bea', false)" >/dev/null; as authenticated $B "select public.friend_take('$L3')")"
+check "nobody calls the inner ones"             "permission denied" "$(as authenticated $O "select public.who_is('Bea', null)")"
+check "somebody who leaves takes it all along"  "0 0" "$($P -c "delete from auth.users where id = '$O'"; echo $($P -At -c "select count(*) from public.messages" -c "select count(*) from public.friends"))"
 $P -c "insert into auth.users (id) select gen_random_uuid() from generate_series(1,997)"
 check "sign-ups refused at the cap"             "user cap" "$($P -c "insert into auth.users (id) values (gen_random_uuid())" 2>&1 | tr '\n' ' ')"
 check "cap holds at 1000 profiles"              "1000" "$($P -At -c "select count(*) from public.profiles")"

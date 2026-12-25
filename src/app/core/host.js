@@ -8,6 +8,14 @@ export const hosting = saved('host', true); // whether the listener wants to hea
 export const talk = signal(null); // {text, still}: what is being said, and whether it was stopped for a moment; null when nobody speaks
 export const V = new Audio();
 V.preload = 'auto';
+/* How far a recording is, in seconds: {t, d}. Nothing while the device reads, which does not say. */
+export const far = signal(null);
+V.addEventListener('timeupdate', () => {
+  far.value = talk.value && V.duration > 0 && V.duration < 1e4 ? { t: V.currentTime, d: V.duration } : null;
+});
+export const seek = p => {
+  if (far.value) V.currentTime = p * far.value.d;
+};
 
 const S = window.speechSynthesis,
   PHONE = matchMedia('(pointer:coarse)').matches;
@@ -39,6 +47,7 @@ export async function say(L) {
     stop = new Promise(ok => (cut = ok));
   for (const x of L) {
     if (!x.sound && document.hidden && PHONE) continue; // a locked phone lets no page speak, and would never go on to the song
+    far.value = null;
     talk.value = { text: x.text, still: false };
     const b = x.sound ? await Promise.race([x.sound().catch(() => null), pause(9000), stop]) : null;
     if (turn !== my) return;
@@ -78,6 +87,7 @@ export function hush() {
   cut();
   cut = null;
   talk.value = null;
+  far.value = null;
   V.pause();
   S?.cancel();
 }

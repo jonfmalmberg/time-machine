@@ -12,15 +12,24 @@ import { carry, land } from '../../shared/carry.js';
 import { place, genre } from '../core/data.js';
 import { love, loved, shape } from '../core/store.js';
 
+/* How far what is heard now has gone, and how long it is, in seconds: the song, or the words before it. */
+const run = () => {
+  if (!H.talk.value) return [P.progress.value * P.length.value, P.length.value];
+  return H.far.value ? [H.far.value.t, H.far.value.d] : [0, 0];
+};
+const part = () => {
+  const [t, d] = run();
+  return d ? t / d : 0;
+};
 export function Mini() {
   const s = P.now.value;
   if (!s) return null;
   const on = P.playing.value;
   return (
-    <div class="mini glass" onClick={P.show} role="group" aria-label="Player" style={{ '--p': P.progress.value }}>
+    <div class="mini glass" onClick={P.show} role="group" aria-label="Player" style={{ '--p': part() }}>
       <Art s={s} size={44} />
       <div class="tx">
-        <b class="trunc">{H.talk.value ? (P.led.value ? 'The DJ' : 'The host') : s.title}</b>
+        <b class="trunc">{H.talk.value ? P.teller.value : s.title}</b>
         <span class="trunc">{H.talk.value?.text || s.artist}</span>
       </div>
       {!P.deaf.value && (
@@ -265,7 +274,7 @@ export function NowPlaying() {
   };
   const scrub = e => {
     const r = e.currentTarget.getBoundingClientRect();
-    P.seek(Math.max(0, Math.min(0.98, (e.clientX - r.left) / r.width)));
+    (H.talk.value ? H.seek : P.seek)(Math.max(0, Math.min(0.98, (e.clientX - r.left) / r.width)));
   };
   return (
     <div
@@ -373,20 +382,22 @@ export function NowPlaying() {
                 if (e.buttons) scrub(e);
               }}
             >
-              <span class="tr" style={{ '--p': P.progress.value }}>
+              <span class="tr" style={{ '--p': part() }}>
                 <i />
               </span>
             </div>
             <div class="tm">
-              <span>{mmss(P.progress.value * P.length.value)}</span>
+              <span>{mmss(run()[0])}</span>
               <span>
                 {H.talk.value
-                  ? 'The host'
+                  ? c?.tells
+                    ? 'The story'
+                    : 'The host'
                   : P.via.value && !(P.length.value > 0 && P.length.value < 32)
                     ? SERVICE[v] || ARCHIVE
                     : 'Preview'}
               </span>
-              <span>{P.length.value && !H.talk.value ? mmss(P.length.value) : '–:––'}</span>
+              <span>{run()[1] ? mmss(run()[1]) : '–:––'}</span>
             </div>
           </>
         )}
@@ -424,11 +435,12 @@ export function NowPlaying() {
           {H.talk.value ? (
             <button
               onClick={() => {
-                H.hosting.value = false;
+                if (c?.tells) P.context.value = { ...c, words: null, tells: '' };
+                else H.hosting.value = false;
                 H.hush();
               }}
             >
-              Go on without a host
+              {c?.tells ? 'Only the songs' : 'Go on without a host'}
             </button>
           ) : old ? (
             <>

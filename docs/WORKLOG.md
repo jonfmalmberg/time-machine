@@ -2,6 +2,18 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-24, late evening (the history told aloud, friends)
+
+**Built, 22:55 to 00:40**
+- Every chapter of the history can be listened to (D176): 127 pieces, 33 minutes in all. A speech recogniser wrote down the first two without a mistake; the others were not listened to by anybody. Names from China, Japan, West Africa and Brazil have sounds set by hand.
+- Names are read more carefully by the natural voice: a whole sentence is worked out with a stand-in for each name, and the name put in afterwards in the language of its country.
+- Friends, conversations and pages (D177, D178). `db/018` is in the dev database; `db/test.sh` tries it with 75 checks of its own. The live database has not got it: it has to be run there before the next release, because the list of playlists asks for a column it adds.
+- A mistake of the evening before: the switch "The DJ speaks" on the page for a new room was not handed to the room, so new rooms stayed silent until a host switched it on in the menu. The check only covered a room opened without the page. It covers the page now.
+
+**Checks:** all of them pass: 58 unit, 186 of the Worker, 85 of a room, 873 in the browser, 263 of the accounts' rules.
+
+**Not tried:** friends on two real phones; the keyboard of a real iPhone in a conversation (it is fitted the same way as in a listening room).
+
 ## 2026-12-24 (the listener's own assistant; whole songs)
 
 He had made playlists with Claude through the connector the evening before and wrote down what got in the way. His words and what follows from them are in `vision/2026-12-24-whole-songs-and-own-assistant.md`; the choices are D131 to D137.

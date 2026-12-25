@@ -58,6 +58,8 @@ import { auto, chatUrl, nameOf, nudge, opens, words } from '../core/assistant.js
 import { at, go, back } from '../core/router.js';
 import { core, country, lib, tick, place } from '../core/data.js';
 import { Rise } from '../ui/rise.jsx';
+import * as F from '../core/friends.js';
+import { listItem, sendTo } from './friends.jsx';
 import { artUrl, song, flag } from '../../shared/model.js';
 import { readList } from '../../shared/paste.js';
 import { SearchField, findPlaces, useSearch } from './search.jsx';
@@ -898,6 +900,11 @@ function Shared({ d }) {
                 on: () => take(d),
               },
               S.length > 0 && toQueue(S),
+              F.friends.value.length > 0 && {
+                icon: 'comment',
+                label: 'Send to a friend',
+                on: () => sendTo(listItem({ id: d.id, title: d.title, art: [S.find(s => s.art)?.art] })),
+              },
               null,
               offList(d),
             ])
@@ -976,12 +983,20 @@ const WHO = [
 function ShareSheet({ L, close }) {
   const d = L.doc.value,
     is = d.kept ? d.open || '' : null, // from before playlists could be private
+    mine = rooms.value.find(r => r.id === d.id),
     [busy, setBusy] = useState(null),
     set = async s => {
       setBusy(s.open ?? null);
       await L.share(s);
+      if (s.open === '' && mine?.shown) F.showList(d.id, false).catch(() => {});
       setBusy(null);
-    };
+    },
+    friend = F.friends.value.length > 0 && (
+      <button class="btn wide" style="margin-top:10px" onClick={() => sendTo(listItem(mine))}>
+        <Icon n="comment" />
+        Send to a friend
+      </button>
+    );
   return (
     <Sheet title="Share" onClose={close}>
       <div class="group" role="radiogroup" aria-label="Who can open it">
@@ -1029,12 +1044,30 @@ function ShareSheet({ L, close }) {
               </span>
               <Switch label="Show the notes under the songs" on={!d.bare} onChange={v => set({ bare: !v })} />
             </div>
+            {F.page.value.seen !== 'nobody' && (
+              <div class="li">
+                <span class="grow">
+                  <span class="t" style="display:block">
+                    Show it on your page
+                  </span>
+                  <span class="cap" style="display:block">
+                    {F.page.value.seen === 'friends' ? 'Friends find it there' : 'Anyone finds it there'}
+                  </span>
+                </span>
+                <Switch
+                  label="Show it on your page"
+                  on={mine?.shown}
+                  onChange={v => F.showList(d.id, v).catch(e => toast(e.message))}
+                />
+              </div>
+            )}
           </div>
           <p class="gf">They never see what you asked for or what was said about it.</p>
           <button class="btn prime wide" style="margin-top:16px" onClick={() => share(roomUrl(d.id), d.title)}>
             <Icon n="share" />
             Send the link
           </button>
+          {friend}
         </>
       ) : is === '' ? (
         <>
@@ -1053,6 +1086,7 @@ function ShareSheet({ L, close }) {
               Copy your own link
             </button>
           )}
+          {friend}
         </>
       ) : null}
     </Sheet>

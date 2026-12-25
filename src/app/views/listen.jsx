@@ -15,6 +15,7 @@ import { go } from '../core/router.js';
 import { track } from '../core/track.js';
 import { log } from '../core/passport.js';
 import { lately } from '../core/party.js';
+import { FromFriends } from './friends.jsx';
 import { heatArray, listFor, playPlace, surprise, zoomFor, placeCtx } from './globe.jsx';
 
 const spot = signal(null); // {iso, year, songs}: what the front globe is turned to
@@ -376,6 +377,7 @@ export function Listen() {
     <main class="page" style="padding-top:0">
       <Hero />
       <div style="margin-top:26px">
+        <FromFriends />
         <KeepAll />
         <div class="asks">
           <Ask />

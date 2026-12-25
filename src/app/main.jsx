@@ -5,6 +5,7 @@ import { at, match, oldLink, go } from './core/router.js';
 import { start, core, country, genre, onMoved } from './core/data.js';
 import { finishSignIn, user, env } from './core/account.js';
 import { pullLoves } from './core/passport.js';
+import { look } from './core/friends.js';
 import { Shell } from './ui/shell.jsx';
 import { now, open, playing } from './core/player.js';
 import { findShop, hooks, toast } from './core/store.js';
@@ -19,6 +20,7 @@ import { History, Chapter } from './views/history.jsx';
 import { TreeView } from './views/tree.jsx';
 import { You, Stamps, Trips, Settings, About } from './views/you.jsx';
 import { SmartView } from './views/smart.jsx';
+import { Friends, JoinView, PageEdit, PersonView, TalkView } from './views/friends.jsx';
 import { Life } from './views/life.jsx';
 import { Allow, Connect } from './views/connect.jsx';
 import { Admin } from './views/admin.jsx';
@@ -29,6 +31,7 @@ import './styles/kit.css';
 import './styles/views.css';
 import './styles/more.css';
 import './styles/party.css';
+import './styles/friends.css';
 import '../shared/editor.css';
 import './styles/flat.css';
 
@@ -64,6 +67,11 @@ const ROUTES = [
   ['/you', () => <You />, 'You'],
   ['/you/stamps', () => <Stamps />, 'Stamps'],
   ['/you/trips', () => <Trips />, 'Trips'],
+  ['/you/page', () => <PageEdit />, 'Your page'],
+  ['/friends', () => <Friends />, 'Friends'],
+  ['/friends/:name', p => <TalkView key={p.name} {...p} />, p => p.name],
+  ['/friend/:code', p => <JoinView key={p.code} {...p} />, 'Be friends'],
+  ['/u/:name', p => <PersonView key={p.name} {...p} />, p => p.name],
   ['/settings', () => <Settings />, 'Settings'],
   ['/connect', () => <Connect />, 'Your own assistant'],
   ['/authorize', () => <Allow />, 'Connect an assistant'],
@@ -137,7 +145,10 @@ onMoved.fn = () => {
   }
   document.getElementById('boot')?.remove();
   render(<App />, document.getElementById('app'));
-  if (user.value) setTimeout(pullLoves, 2500);
+  if (user.value) {
+    look();
+    setTimeout(pullLoves, 2500);
+  }
   setTimeout(findShop, 6000);
   /* Cloudflare Web Analytics, without cookies, on the live address only. The token is a public one. */
   if (env === 'live') {
