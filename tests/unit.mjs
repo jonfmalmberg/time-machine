@@ -1062,12 +1062,14 @@ await test('what the agent says keeps its instructions to itself', () => {
     'I could not include any of the *‑marked hits because they would exceed the one‑third limit.',
     'I arranged them into three eight‑song sections. Tell me if it should start faster',
     'I used ten relaxed tracks that keep the talk easy, then switched to fourteen upbeat numbers. I built a 24‑song list.',
+    'I built a mixed‑taste list of sea‑themed music, balancing folk with pop. Let me know if you need more. Most of it is quiet.',
   ].map(plainly);
   assert.deepEqual(said, [
     'I took it as talk until the plates are gone.',
     '',
     'Tell me if it should start faster.',
     '',
+    'Most of it is quiet.',
   ]);
 });
 await test('a list made by rule is named after what it holds', () => {

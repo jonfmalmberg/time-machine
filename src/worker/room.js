@@ -6,20 +6,21 @@ import { DurableObject } from 'cloudflare:workers';
 import { DATA } from './generated.js';
 import { RemoteShelf } from './shelf.js';
 import {
-  plan,
+  bump,
+  called,
   chapter,
-  polish,
   compose,
   elsewhere,
   flow,
+  line,
+  plainly,
+  plan,
+  polish,
   revise,
   reviseByRule,
-  wishes,
   short,
   title,
-  line,
-  bump,
-  called,
+  wishes,
 } from './agent.js';
 import { newKey } from './ids.js';
 import { script, seal } from '../shared/host.js';
@@ -582,7 +583,7 @@ export class Room extends DurableObject {
         ? (mine.length
             ? `${mine.length === 1 ? 'One song was' : `${mine.length} songs were`} ${d.for ? `${d.for}'s` : 'yours'} by ear, and the rest is chosen to go with ${mine.length === 1 ? 'it' : 'those'}. `
             : '') +
-          (o.say || (o.model ? FIRST : BY_RULE(this.ai.meter.why))) +
+          (plainly(o.say) || (o.model ? FIRST : BY_RULE(this.ai.meter.why))) +
           (none.length ? ` The library has nothing by ${none.join(' or ')}.` : '')
         : 'I could not make a list of that. Say what it is for (a dinner, a run), what it should be about, or whose life it follows, with a birth year and the places.',
       rev: d.rev,
