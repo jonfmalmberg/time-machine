@@ -648,6 +648,83 @@ ok('closed again, an agent is told to ask for the whole link', 'This playlist is
 t, _ = tool('read_playlist', playlist=f'{B}/p/{P}#{K}')
 ok('and with that link it is let in', 'Dancing Queen' in t or 'Africa' in t, t)
 call(f'/api/rooms/{P}', method='DELETE')
+
+
+# ---- a host between the songs ----
+def sound(path, key=''):
+    """(status, kind, bytes) of a recording."""
+    r = urllib.request.Request(B + path, headers={'X-Key': key, 'User-Agent': 'wmtm-test/2.0'})
+    try:
+        x = urllib.request.urlopen(r, timeout=60)
+        return x.status, x.headers['Content-Type'], len(x.read())
+    except urllib.error.HTTPError as e:
+        return e.code, e.headers['Content-Type'], len(e.read())
+
+
+s, r, _ = call(
+    '/api/rooms',
+    {
+        'text': 'My dad, born 1960 in Santiago, moved to Vancouver in 1985',
+        'by': 'test',
+        'given': {'length': 16, 'host': True},
+    },
+)
+P, K = r['id'], r['key']
+for _ in range(110):
+    d = call('/api/rooms/' + P)[1]
+    if d['state'] == 'ready':
+        break
+    time.sleep(1)
+W = [(i, x['talk']) for i, x in enumerate(d['songs']) if x.get('talk')]
+ok('the host speaks before the first song', W and W[0][0] == 0 and W[0][1].startswith('This is ' + d['title']), W[:1])
+ok('and before some of the others', 3 < len(W) < len(d['songs']) * 0.7, (len(W), len(d['songs'])))
+ok('what it says names the song', all(d['songs'][i]['s'][2].split(',')[0].split(' ')[0] in w for i, w in W), W)
+ok('nothing that is hard to hear', not re.search(r'kill|tortur|murder|suicid|dead\b', ' '.join(w for _, w in W)), W)
+v = f'/api/rooms/{P}/voice/{d["songs"][0]["id"]}'
+s, k, m = sound(v, K)
+ok('it can be heard', (s, k) == (200, 'audio/mpeg') and m > 2000 if MODEL else s == 404, (s, k, m))
+ok('by nobody who may not hear the playlist', sound(v)[0] == 403, sound(v))
+mute = next(x['id'] for x in d['songs'] if not x.get('talk'))
+ok('where nothing is said there is no sound', sound(f'/api/rooms/{P}/voice/{mute}', K)[0] == 404)
+call(
+    f'/api/rooms/{P}/edit',
+    {'layout': [{**{k: c[k] for k in ('id', 'title')}, 'songs': []} for c in d['chapters'][::-1]]},
+)
+d = call('/api/rooms/' + P)[1]
+ok('in another order it says other things', d['songs'][0].get('talk', '').startswith('This is '), d['songs'][0])
+call(f'/api/rooms/{P}/edit', {'talk': [{'id': d['songs'][1]['id'], 'text': 'We danced to this one in the kitchen.'}]})
+call(f'/api/rooms/{P}/edit', {'title': 'Kitchen songs'})
+e = call('/api/rooms/' + P)[1]
+ok(
+    'what somebody writes stays, and so does the rest',
+    e['songs'][1]['talk'] == 'We danced to this one in the kitchen.' and e['songs'][0]['talk'] == d['songs'][0]['talk'],
+    e['songs'][:2],
+)
+ok('writing words adds no line to the conversation', len(e['log']) == len(d['log']), e['log'][-1])
+call(f'/api/rooms/{P}/share', {'open': 'listen', 'bare': True})
+g = call('/api/rooms/' + P, h=none)[1]
+ok('shared without the notes, it is shared without the words', 'kitchen.' not in json.dumps(g), g['songs'][1])
+call(f'/api/rooms/{P}/share', {'bare': False})
+g = call('/api/rooms/' + P, h=none)[1]
+ok('otherwise others hear them too', g['songs'][1]['talk'].endswith('kitchen.') and 'host' not in g, g['songs'][1])
+s, r, _ = call(f'/api/rooms/{P}/host', {'off': True}, h=none)
+ok('a listener cannot send the host away', s == 403, s)
+call(f'/api/rooms/{P}/host', {'off': True})
+ok('its maker can', not any(x.get('talk') for x in call('/api/rooms/' + P)[1]['songs']))
+call(f'/api/rooms/{P}/host', {})
+ok('and call it back', call('/api/rooms/' + P)[1]['songs'][0].get('talk', '').startswith('This is Kitchen songs.'))
+t, _ = tool(
+    'edit_playlist',
+    playlist=f'{P}#{K}',
+    talk=[{'id': d['songs'][0]['id'], 'text': 'Good evening. ' + 'silence ' * 90}, {'id': 'zzzzzzzzzz', 'text': 'x'}],
+)
+d = call('/api/rooms/' + P)[1]
+x = next(x for x in d['songs'] if x['id'] == d['songs'][0]['id'])
+ok('an agent writes what it likes, and is told what went nowhere', 'zzzzzzzzzz' in t, t)
+ok('at most so much', x['talk'].startswith('Good evening.') and len(x['talk']) == 600, len(x['talk']))
+ok('without a voice the page is told', sound(f'/api/rooms/{P}/voice/{x["id"]}', K)[0] == 404)
+ok('and an agent reads what is said', 'HOST: "Good evening.' in tool('read_playlist', playlist=f'{P}#{K}')[0])
+call(f'/api/rooms/{P}', method='DELETE')
 # ---- asked for on the site, made by the person's own agent ----
 s, r, _ = call(
     '/api/rooms',

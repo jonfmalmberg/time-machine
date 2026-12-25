@@ -5,7 +5,7 @@ Read this before changing anything. The owner is Jon (GitHub `jonfmalmberg`).
 **The purpose:** spin the globe, pick a year, and hear it; ask for a playlist for someone, judge it by ear, and send it back until it is right. Work that serves none of the three (exploring by place and time, making a playlist with an agent, understanding where music came from) does not belong.
 
 ## Start here
-1. `docs/vision/`: dated records of what the owner wants and why. Read `2026-12-23-listen-and-agent.md` for the purpose, and `2026-12-24-whole-songs-and-own-assistant.md` and `2026-12-24-together.md` for what he asked since. Their text is not rewritten; a change of direction is a new file, and an error gets a dated correction inline.
+1. `docs/vision/`: dated records of what the owner wants and why. Read `2026-12-23-listen-and-agent.md` for the purpose, and `2026-12-24-whole-songs-and-own-assistant.md`, `2026-12-24-together.md` and `2026-12-24-earning.md` for what he asked since. Their text is not rewritten; a change of direction is a new file, and an error gets a dated correction inline.
 2. `docs/ROADMAP.md`: the plan. Admin, Plan is drawn from it, so keep the form `- [x] 1.2 **Title.** Detail.` (x done, ~ partly, blank to do, - dropped).
 3. `docs/ARCHITECTURE.md`: how it is built, for the owner. Change it in the same commit as the shape it describes.
 4. `docs/DECISIONS.md`: standing choices with their reasons. Add an entry when later work will depend on a choice. If you cannot say why something is as it is, find out or write that it is not known.

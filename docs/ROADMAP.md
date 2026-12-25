@@ -125,12 +125,42 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 9.1 **Listening rooms.** People come in by a link or a code, with a name and without an account. They ask the DJ for a song, an artist, a style or a mood, and vote on each other's wishes and on every song that is coming: yes or no with one tap, love or hate with the next. One device plays for a whole room, or everybody listens on their own, in step to within a second. On a television it shows the code, what is on and what comes next.
 - [x] 9.2 **A DJ that listens to all of them.** It reads the occasion and draws the evening as a line, from the talk over dinner to the dancing. Everybody's first wish comes before anybody's second. A wild song asked for at dinner waits for the dancing, unless others want it now. A song that half the room does not want is not played.
 - [x] 9.3 **What stays.** An evening is kept as a playlist by whoever wants it, and any playlist can be the beginning of an evening.
-- [ ] 9.4 **A host between the songs.** What a radio host would say before a song: where it comes from, who asked for it, what it has to do with the last one. Your own agent writes it as freely as a person would; the site's small model keeps to what the library knows. With a natural voice, chosen by ear from samples.
+- [x] 9.4 **A host between the songs.** A few words before some of the songs, like on the radio. The site's own host says the song, the year, the country, a first place in the charts and how the style began, all out of the library. Your own assistant writes what it likes, and so can you, before any song. In a listening room the DJ welcomes people, says for whom a song is, and announces a new part of the evening. It is heard in the site's voice or the device's, and read on the screen meanwhile.
 - [ ] 9.5 **Your own agent as the DJ.** Claude or ChatGPT opens a room, plans the evening, answers wishes and speaks between songs.
-- [ ] 9.6 **A queue of your own.** Songs added while something plays come next, in the order they were added, and stand apart from the list that goes on after them.
+- [x] 9.6 **A queue of your own.** Songs added while something plays come next, in the order they were added, and stand apart from the list that goes on after them. They can be moved and taken out.
 - [ ] 9.7 **A profile.** A name, the playlists and loved songs somebody wants to show. Everything is off until it is switched on.
 - [ ] 9.8 **Friends.** Added by a link and accepted by both. A song or a playlist sent with a few words, and messages. Blocking and reporting from the first day.
 - [ ] 9.9 **What friends are listening to.** Shown only by those who switch it on, with a way to listen along.
+- [ ] 9.10 **A better voice.** The site's free voice is plain. The chapters of the history get a natural one, because they are recorded once. For playlists it costs about 7 cents each and needs a payment card.
+
+## 10. From a project to something that earns
+
+Nothing here is charged for before 10.1 is reached. Prices and reasons are in the owner's document "What the Time Machine could earn".
+
+- [ ] 10.1 **Ten who come back.** Ten people outside the family use the app in a second week without being asked. Everything below waits for it.
+- [ ] 10.2 **Styles that may be used for anything.** Artists, titles, years, countries and measurements come from sources that allow any use. The tags most styles rest on allow none that earns money, so the styles are worked out again from free sources, or the tags are licensed.
+- [ ] 10.3 **Spotify's player.** Its rules of December 2026 exclude apps with an agent and apps that also play from other services. The owner decides whether its player leaves the page; songs would still open in Spotify and lists would still go there.
+- [ ] 10.4 **A life in songs, as a present.** Chapters, the story of each song, spoken introductions, a map of the life to print and a page to listen on, made with a strong model and paid for once.
+- [ ] 10.5 **A better model for the page's own agent.** The same eight requests on two models, read song by song. It needs an account with a card and a limit.
+- [ ] 10.6 **An iPhone app.** Whole songs with the phone locked, for those with Apple Music, and a message when a friend opens a room. The page runs inside it, so there is one app to keep and not two.
+- [ ] 10.7 **A subscription.** The strong model, larger and longer rooms and the natural voice, for those who listen every week.
+- [ ] 10.8 **Care homes.** A playlist for each resident from their birth year and places, and group hours with a DJ. First three conversations with people who run activities in one.
+- [-] 10.9 **A stream of its own.** Only if rooms are full every evening. Rooms need songs on request, which no radio licence covers and no supplier has cleared with the labels.
+
+## 11. What a song is like
+
+- [ ] 11.1 **The key.** The measurements that gave energy and tempo also hold the key. Tested on 50,000 classical recordings whose title names it, 71 in 100 are right, counting old instruments that sound a semitone lower.
+- [ ] 11.2 **What a song is about.** One to three themes for the best known songs, such as heartbreak, coming home or winter, told by a language model without any lyrics, marked as an estimate, and tested on 200 songs by hand first.
+- [ ] 11.3 **Filters for the mood.** How lively, how fast, which key, sung or not, and later the theme, in the list of songs and for agents.
+- [ ] 11.4 **An order that sounds well.** Songs follow each other by energy and tempo now. With the key, neighbours also fit in harmony.
+- [ ] 11.5 **One song into the next.** Spotify forbids it, and YouTube forbids altering a video's sound. It is possible in an iPhone app with Apple's own player, and with records nobody owns any more.
+- [ ] 11.6 **Songs nobody has measured.** The measurements ended in 2022. A program of our own could go on with key and tempo, once it is settled what it may listen to.
+
+## 12. Accounts worth linking
+
+- [ ] 12.1 **Discord.** Signing in, for people who already listen together there.
+- [ ] 12.2 **What somebody has listened to.** ListenBrainz and Last.fm know years of it. With leave to read it, a playlist begins with what somebody really plays.
+- [ ] 12.3 **Apple.** Signing in with it comes with the iPhone app, and so does the listener's own library.
 
 ## Where the first plan went
 

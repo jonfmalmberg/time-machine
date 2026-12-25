@@ -63,8 +63,13 @@ He had made playlists with Claude through the connector the evening before and w
 - A connection that leads nowhere, such as a phone's after a sleep, is noticed within seconds and made anew. The page itself had always tried again when a connection did not come about; now it also notices one that stands and carries nothing.
 - Families from two countries are read in playlists too ("her mom is Swedish and her dad came from Newfoundland"), and fifty regions such as Punjab, Sicily and Nova Scotia.
 
+**Built, 20:50 to 22:45: a queue, and a host between the songs**
+- The business plan he asked for at 19:28 is a document of its own; what follows from it is in the roadmap, sections 10 to 12, and his words are in `vision/2026-12-24-earning.md`.
+- The queue (D172), the host in playlists (D173) and the DJ who speaks in a room (D174). Four lists were read with their host's words, and the screens looked at on two phones, a phone on its side, a desktop and a television.
+
 **Untested**
 - A listening room with real people, with YouTube's own player on two phones, and with an advertisement in between. The checks use a stand-in for the player.
+- How the host's voice sounds, and how it says names from other languages: the checks hear a tone. The device's voice, on any real device.
 - The sign-in from a real chat, and a run started at Claude: both need the owner's account.
 - The chat's player inside Claude itself; it was tried in a stand-in for a chat, on a phone and a desktop.
 - `music://` links into the Mac's Music app, YouTube's address for a whole list, and the first tap on a video on an iPhone.

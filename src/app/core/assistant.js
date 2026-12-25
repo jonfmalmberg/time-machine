@@ -30,6 +30,9 @@ export const words = d =>
   d.state === 'asked'
     ? `Please make a playlist for me with the World Music Time Machine connector. I asked for it on the site, and it is waiting there, empty: ${link(d.id)}\n\nRead it with read_playlist, choose the songs, and write them into that same playlist with edit_playlist.\n\nWhat I want: ${d.brief?.text || ''}`
     : `I have listened to my playlist “${d.title}” and sent it back: ${link(d.id)}\n\nPlease read it with the World Music Time Machine connector (read_playlist), look at what I kept, what I took out and what I wrote, and improve it with edit_playlist.`;
+/* A host for a playlist that is there already. */
+export const hostWords = d =>
+  `Please be the host of my playlist “${d.title}”, like on the radio: ${link(d.id)}\n\nRead it with the World Music Time Machine connector (read_playlist), then write what is said before some of the songs and sections with edit_playlist ("talk"). Leave the songs as they are.`;
 /* The address that opens a new chat with these words. */
 export const chatUrl = text => {
   const a = ASSISTANTS[assistant.value],

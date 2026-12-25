@@ -36,6 +36,7 @@ For both:
 - When an answer says the playlist is in nobody's account, call keep_playlist once: the listener is asked to sign in, and from then on playlists go into their account by themselves. If they would rather not, go on; the link works without an account.
 - my_playlists finds one they speak of without a link, such as "the one for my dad".
 - wait_for_review, or read_playlist when they say they are done. Rejections are information: look for the pattern, not only the song. Keep what they kept, and leave the order they made. edit_playlist with a short note saying what you changed.
+- A host, when the listener wants one (narration, a radio show, stories between the songs): write what he says into "talk", for every chapter and for about every third or fourth song. The page reads it aloud before that song. One to three sentences of spoken language each: where the song comes from, what it has to do with this listener or with the song before it, what to listen for. Be the host you would like to hear; keep to what you are fairly sure of, and leave lyrics to the singer. No lists, emoji or brackets. edit_playlist adds it to a playlist that is there already.
 - export_playlist with "lines" gives the text to paste into tunemymusic.com, which builds the list in Spotify, Apple Music or YouTube Music.
 - When a tool here gives you something wrong (another recording than you named, a lost position, an error, a description that misled you), call report_problem once and go on. The owner reads these and acts on them.
 Songs you name that the library lacks are looked up in Apple Music's catalogue, added if they exist, and passed on as suggestions. Never invent a song.`;
@@ -49,6 +50,7 @@ const SONGREF = {
       'A song id from this library, or "Artist - Title". Name the recording in brackets when it matters: "(1981 Version)", "(Live)"',
     ),
     why: str('One short reason for this listener, up to about 15 words'),
+    talk: str('Only with a host: what he says before this song, one to three sentences to be read aloud'),
   },
   required: ['song'],
   additionalProperties: false,
@@ -61,6 +63,7 @@ const CH = {
     place: str('Country or city'),
     from: int('First year'),
     to: int('Last year'),
+    talk: str('Only with a host: what he says before the first song of this chapter'),
     songs: { type: 'array', items: SONGREF },
   },
   required: ['title', 'songs'],
@@ -223,6 +226,7 @@ export const TOOLS = [
             {
               song: str('Song id or "Artist - Title"'),
               why: str('A short reason'),
+              talk: str('What the host says before it'),
               chapter: str('Chapter id or title'),
               after: str(
                 'Put it after this song id, which may be one you remove in the same call; "start" puts it first',
@@ -240,8 +244,17 @@ export const TOOLS = [
             place: str('Country or city'),
             from: int('First year'),
             to: int('Last year'),
+            talk: str('What the host says before it'),
             songs: { type: 'array', items: SONGREF },
           }),
+        },
+        talk: {
+          type: 'array',
+          description: 'What the host says before songs and chapters that are there already. Empty words take it away.',
+          items: obj({ id: str('Song id or chapter id'), text: str('One to three sentences, to be read aloud') }, [
+            'id',
+            'text',
+          ]),
         },
         layout: {
           type: 'array',
@@ -384,8 +397,9 @@ export function describe(d, origin, key) {
       `The listener asked for this on the site and it is still empty: "${d.brief.text}"`,
       `About ${length || 30} songs, ${FAMILIAR[taste] || FAMILIAR.mixed}.${likes?.artists?.length ? ` They have given hearts to songs by ${likes.artists.join(', ')}.` : ''}`,
       'Choose the songs as the guide says. Then write them into this playlist with edit_playlist: a title, a note in "say", and the chapters with their songs. The listener watches it fill.',
+      d.brief.given?.host && 'They want a host between the songs: write "talk" as the guide says.',
     );
-    return O.join('\n');
+    return O.filter(x => typeof x === 'string').join('\n');
   }
   if (d.may < 3) O.push("You see it as a visitor does: the listener's request and messages are not shown.");
   const last = [...d.log].reverse().find(l => l.k === 'review'),
@@ -404,10 +418,12 @@ export function describe(d, origin, key) {
       '',
       `## ${c.id}: ${c.title}${c.place ? ` [${c.place}${c.from ? ` ${c.from}${c.to && c.to !== c.from ? '-' + c.to : ''}` : ''}]` : ''}`,
     );
+    if (c.talk) O.push(`          HOST: "${c.talk}"`);
     for (const s of d.songs.filter(s => s.ch === c.id)) {
       const k = m[s.id];
       O.push(
         `${k?.v > 0 ? 'KEPT     ' : k?.v < 0 ? 'REJECTED ' : '         '}${s.id} | ${s.s[4] || '?'} | ${s.s[1]} – ${s.s[2]}${heard(s.s[13])}${s.note ? ` | ${s.note}` : ''}${k?.note ? ` | LISTENER: "${k.note}"` : ''}`,
+        ...(s.talk ? [`          HOST: "${s.talk}"`] : []),
       );
     }
   }
@@ -861,8 +877,16 @@ const slim = d => ({
   for: d.for,
   rev: d.rev,
   state: d.state,
-  chapters: d.chapters.map(c => ({ id: c.id, title: c.title })),
-  songs: d.songs.map(s => ({ id: s.id, ch: s.ch, why: s.why, note: s.note, fresh: s.fresh, s: s.s.slice(0, 8) })),
+  chapters: d.chapters.map(c => ({ id: c.id, title: c.title, talk: c.talk })),
+  songs: d.songs.map(s => ({
+    id: s.id,
+    ch: s.ch,
+    why: s.why,
+    note: s.note,
+    talk: s.talk,
+    fresh: s.fresh,
+    s: s.s.slice(0, 8),
+  })),
   marks: d.marks,
 });
 const spans = Y => {

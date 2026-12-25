@@ -1,12 +1,14 @@
 /* The small player in the dock, and the now-playing screen. */
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
-import { useSignal } from '@preact/signals';
 import * as P from '../core/player.js';
+import * as H from '../core/host.js';
 import { Icon } from './icons.jsx';
 import { ARCHIVE, Art, SongRow, Spin, SERVICE, SongMenu, doors, ink } from './kit.jsx';
 import { Ways } from './ways.jsx';
+import { Saying } from './host.jsx';
 import { place as spot, pull } from './whole.jsx';
 import { artUrl, flag } from '../../shared/model.js';
+import { carry, land } from '../../shared/carry.js';
 import { place, genre } from '../core/data.js';
 import { love, loved, shape } from '../core/store.js';
 
@@ -18,8 +20,8 @@ export function Mini() {
     <div class="mini glass" onClick={P.show} role="group" aria-label="Player" style={{ '--p': P.progress.value }}>
       <Art s={s} size={44} />
       <div class="tx">
-        <b class="trunc">{s.title}</b>
-        <span class="trunc">{s.artist}</span>
+        <b class="trunc">{H.talk.value ? (P.led.value ? 'The DJ' : 'The host') : s.title}</b>
+        <span class="trunc">{H.talk.value?.text || s.artist}</span>
       </div>
       {!P.deaf.value && (
         <button
@@ -37,13 +39,14 @@ export function Mini() {
         <button
           class="ib"
           style="width:38px"
-          aria-label="Next"
+          aria-label={P.added.value ? `Next, ${P.added.value} in your queue` : 'Next'}
           onClick={e => {
             e.stopPropagation();
             P.next();
           }}
         >
           <Icon n="next" />
+          {P.added.value > 0 && <small class="qn">{P.added.value}</small>}
         </button>
       )}
       {!P.deaf.value && (
@@ -109,11 +112,92 @@ export function palette(s) {
 }
 
 const mmss = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+/* What is coming: the songs the listener has added, which can be moved and taken out, and then what the list goes on with. What has been
+   played stands above, out of sight until one goes back to it. */
+function Coming({ title }) {
+  const pane = useRef(),
+    mine = useRef(),
+    held = useRef(null),
+    L = P.queue.value,
+    a = P.at.value,
+    n = P.added.value;
+  useLayoutEffect(() => {
+    const on = pane.current.querySelector('.song.now');
+    if (on) pane.current.scrollTop = on.offsetTop - pane.current.offsetTop;
+  }, [a, L[a]?.id]);
+  useLayoutEffect(() => {
+    const h = held.current;
+    held.current = null;
+    if (h) land(h.n, h.top, h.rows);
+  }, [L]);
+  const grab = (e, k) => {
+    const rows = [...mine.current.children];
+    carry(e, {
+      rows,
+      i: k,
+      pane: pane.current,
+      drop: (to, top) => {
+        held.current = { n: rows[k], top, rows };
+        P.requeue(k, to);
+      },
+    });
+  };
+  const row = (s, i) => <SongRow key={s.id + i} s={s} onClick={() => P.jump(i)} />;
+  return (
+    <div class="queue" ref={pane}>
+      {L.slice(0, a + 1).map(row)}
+      {n > 0 && (
+        <>
+          <div class="qh">
+            <b>Your queue</b>
+            <button onClick={P.clearQueue}>Clear</button>
+          </div>
+          <div ref={mine}>
+            {L.slice(a + 1, a + 1 + n).map((s, k) => (
+              <div key={s.id + ':' + L.slice(a + 1, a + 1 + k).filter(x => x.id === s.id).length} class="edr">
+                <button class="edx" aria-label={`Take ${s.title} out of the queue`} onClick={() => P.unqueue(k)}>
+                  <Icon n="minus" />
+                </button>
+                <button class="qa" aria-label={'Play ' + s.title} onClick={() => P.jump(a + 1 + k)}>
+                  <Art s={s} size={44} r={9} />
+                  <span class="grow">
+                    <span class="tt trunc">{s.title}</span>
+                    <span class="ar trunc">{[s.artist, s.year].filter(Boolean).join(' · ')}</span>
+                  </span>
+                </button>
+                <button
+                  class="grip"
+                  aria-label={`Move ${s.title}. Use the arrow keys, or drag.`}
+                  onPointerDown={e => grab(e, k)}
+                  onKeyDown={e => {
+                    const d = { ArrowUp: -1, ArrowDown: 1 }[e.key];
+                    if (!d) return;
+                    e.preventDefault();
+                    P.requeue(k, k + d);
+                  }}
+                >
+                  <Icon n="grip" />
+                </button>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+      {L.length > a + 1 + n && (
+        <div class="qh">
+          <b>{!n ? 'Next' : title ? 'Then goes on with' : 'Then'}</b>
+          {title && <span class="trunc">{title}</span>}
+        </div>
+      )}
+      {L.slice(a + 1 + n).map((s, i) => row(s, a + 1 + n + i))}
+    </div>
+  );
+}
 export function NowPlaying() {
   const s = P.now.value,
     on = P.open.value,
     [col, set] = useState(null),
-    list = useSignal(false),
+    list = P.listed,
     box = useRef(),
     hole = useRef(),
     dg = useRef(null);
@@ -211,25 +295,19 @@ export function NowPlaying() {
             P.open.value = false;
           }}
         />
-        {(v || !list.value) && (
+        {(v || !list.value || H.talk.value) && (
           <div class="stage">
             {v ? (
               <div class="hole" ref={hole} />
             ) : (
-              <Art key={s.id} s={s} px={640} eager class={P.playing.value ? '' : 'rest'} />
+              !list.value && (
+                <Art key={s.id} s={s} px={640} eager class={H.talk.value ? 'dim' : P.playing.value ? '' : 'rest'} />
+              )
             )}
+            <Saying />
           </div>
         )}
-        {list.value && (
-          <div class="queue">
-            <div class="h3" style="padding:8px 0 6px">
-              {c?.title || 'Up next'}
-            </div>
-            {P.queue.value.map((q, i) => (
-              <SongRow key={q.id + i} s={q} i={i} rank={i + 1} onClick={() => P.jump(i)} />
-            ))}
-          </div>
-        )}
+        {list.value && <Coming title={c?.title} />}
         <div class="ttl">
           <div class="grow">
             <b>{s.title}</b>
@@ -302,9 +380,13 @@ export function NowPlaying() {
             <div class="tm">
               <span>{mmss(P.progress.value * P.length.value)}</span>
               <span>
-                {P.via.value && !(P.length.value > 0 && P.length.value < 32) ? SERVICE[v] || ARCHIVE : 'Preview'}
+                {H.talk.value
+                  ? 'The host'
+                  : P.via.value && !(P.length.value > 0 && P.length.value < 32)
+                    ? SERVICE[v] || ARCHIVE
+                    : 'Preview'}
               </span>
-              <span>{P.length.value ? mmss(P.length.value) : '–:––'}</span>
+              <span>{P.length.value && !H.talk.value ? mmss(P.length.value) : '–:––'}</span>
             </div>
           </>
         )}
@@ -339,7 +421,16 @@ export function NowPlaying() {
           <Ways songs={P.queue.value} value={P.wayNow.value} short />
         </div>
         <div class="src">
-          {old ? (
+          {H.talk.value ? (
+            <button
+              onClick={() => {
+                H.hosting.value = false;
+                H.hush();
+              }}
+            >
+              Go on without a host
+            </button>
+          ) : old ? (
             <>
               {P.piece.value ? 'A piece of a' : 'A'} record of {s.year}, which belongs to everyone now. From the{' '}
               <a target="_blank" rel="noopener" href={door.archive}>

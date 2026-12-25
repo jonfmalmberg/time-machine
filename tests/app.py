@@ -15,6 +15,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 n = bad = 0
 
 
+def hush(seconds):
+    """So many seconds of nothing, as a sound file: in place of what would come from outside."""
+    f = io.BytesIO()
+    with wave.open(f, 'wb') as w:
+        w.setparams((1, 1, 8000, 0, 'NONE', ''))
+        w.writeframes(bytes([128]) * 8000 * seconds)
+    return f.getvalue()
+
+
 def ok(what, yes, got=''):
     global n, bad
     n += 1
@@ -816,10 +825,6 @@ with sync_playwright() as pw:
     js = lambda name: dict(
         body=open(os.path.join(STAND, name), encoding='utf-8').read(), content_type='text/javascript'
     )
-    f = io.BytesIO()
-    with wave.open(f, 'wb') as w:
-        w.setparams((1, 2, 8000, 0, 'NONE', ''))
-        w.writeframes(bytes(16000 * 4))  # four seconds of nothing, for a preview
     for kind in ('phone', 'flat', 'desk'):
         q = device(kind)
         video = {}
@@ -847,7 +852,7 @@ with sync_playwright() as pw:
         q.route('https://open.spotify.com/embed/iframe-api/v1', lambda r: r.fulfill(**js('spotify.js')))
         q.route('**/d/*/c/GB/1980.json', place)
         q.route('**/d/*/s/*.json', file)
-        q.route(re.compile(r'\.m4a'), lambda r: r.fulfill(body=f.getvalue(), content_type='audio/wav'))
+        q.route(re.compile(r'\.m4a'), lambda r: r.fulfill(body=hush(4), content_type='audio/wav'))
         q.goto(B + '/place/GB/1985')
         q.locator('.song').first.click()
         q.wait_for_selector('.mini')
@@ -1033,10 +1038,6 @@ with sync_playwright() as pw:
     q.context.close()
     # ---- a record from before 1926 plays whole from the Archive, in our own player ----
     q = device('phone')
-    f = io.BytesIO()
-    with wave.open(f, 'wb') as w:
-        w.setparams((1, 1, 8000, 0, 'NONE', ''))
-        w.writeframes(bytes([128]) * 8000 * 100)  # a side of a hundred seconds
 
     def early(r):
         a = r.fetch()
@@ -1054,7 +1055,7 @@ with sync_playwright() as pw:
                 x['ia'] = '78_a-song_gbia0000001a/A Song & Dance-restored.mp3'
         r.fulfill(response=a, json=j)
 
-    heard, sound = [], f.getvalue()
+    heard, sound = [], hush(100)  # a side of a record
 
     def shellac(r):  # as the Archive does: from any place in the file
         heard.append(r.request.url)
@@ -1188,7 +1189,15 @@ with sync_playwright() as pw:
         q.wait_for_timeout(500)
         q.locator('.jm').first.click()
         L = q.locator('.menu [role=menuitem]').all_inner_texts()
-        same = {'Love', 'Play next', 'Add to a playlist', 'About this song', 'Open in…', 'Share', 'Something is wrong'}
+        same = {
+            'Love',
+            'Add to queue',
+            'Add to a playlist',
+            'About this song',
+            'Open in…',
+            'Share',
+            'Something is wrong',
+        }
         ok(f'{kind}: a song has the same menu everywhere', same <= set(L) and same <= set(base), (L, base))
         R.gone()
         ok(f'{kind}: no errors on the way out', not q.errs, q.errs)
@@ -1210,6 +1219,142 @@ with sync_playwright() as pw:
         'Spotify' in ways['Chrome'] and 'Spotify' not in ways['Safari'] and 'Apple Music' in ways['Safari'],
         ways,
     )
+    # ---- a queue of one's own: what is added comes next, in the order it was added, and the list goes on after it ----
+    q = device('phone')
+    q.add_init_script("localStorage.setItem('wmtm.way', JSON.stringify('preview'))")
+    q.goto(B + '/genre/bossa')
+    q.wait_for_selector('.page .song')
+    q.wait_for_timeout(600)
+    N = [q.locator('.page .song .tt > span:first-child').nth(i).inner_text() for i in range(7)]
+
+    def line():
+        """The coming songs as they stand: what is on, what was added, and the first few of what follows."""
+        return q.evaluate("""() => {
+            const n = [...document.querySelector('.np .queue').children], k = n.findIndex(x => x.classList.contains('now')),
+                name = x => x.querySelector('.tt span, .tt').innerText.trim();
+            return [name(n[k]), [...document.querySelectorAll('.np .queue .edr')].map(name),
+                n.slice(k + 1).filter(x => x.classList.contains('song')).slice(0, 3).map(name)];
+        }""")
+
+    q.locator('.page .song').nth(1).click()
+    q.wait_for_selector('.mini')
+    for i in (4, 5, 6):
+        q.locator('.page .song .end .ib').nth(i).scroll_into_view_if_needed()
+        q.wait_for_timeout(400)  # a menu shuts when the page moves
+        q.locator('.page .song .end .ib').nth(i).click()
+        q.locator('.menu [role=menuitem]', has_text='Add to queue').click()
+    ok('the small player says how many wait', q.locator('.mini .qn').inner_text() == '3')
+    q.locator('.toast button', has_text='Show').click()
+    q.wait_for_selector('.np.in .qh')
+    q.wait_for_timeout(500)
+    ok('added songs stand in the order they were added', line() == [N[1], N[4:7], N[2:5]], line())
+    a, c = (q.locator('.np .grip').nth(i).bounding_box() for i in (2, 0))
+    q.mouse.move(a['x'] + 20, a['y'] + 30)
+    q.mouse.down()
+    q.mouse.move(c['x'] + 20, c['y'] + 18, steps=8)
+    q.mouse.up()
+    q.wait_for_timeout(400)
+    ok('one can be moved', line()[1] == [N[6], N[4], N[5]], line())
+    q.locator('.np .edx').nth(1).click()
+    ok('and taken out', line()[1] == [N[6], N[5]], line())
+    q.locator('.np [aria-label=Next]').click()
+    q.wait_for_timeout(900)
+    ok('the first of them plays next', line() == [N[6], [N[5]], N[2:5]], line())
+    q.locator('.np [aria-label=Previous]').click()
+    q.wait_for_timeout(900)
+    ok('one back, and it waits again', line() == [N[1], [N[6], N[5]], N[2:5]], line())
+    for _ in range(3):
+        q.locator('.np [aria-label=Next]').click()
+        q.wait_for_timeout(900)
+    ok('after them the list goes on where it was', line() == [N[2], [], N[3:6]], line())
+    q.locator('.np .grab').click()
+    q.wait_for_timeout(600)
+    ok('no errors in the queue', not q.errs, q.errs)
+    q.context.close()
+    # ---- a host between the songs: heard before a song, stopped, passed over, written by hand and sent away ----
+    q = device('phone')
+    q.route(re.compile(r'\.m4a|dzcdn'), lambda r: r.fulfill(body=hush(30), content_type='audio/wav'))
+    q.add_init_script("localStorage.setItem('wmtm.way', JSON.stringify('preview'))")
+    q.goto(B + '/new')
+    q.locator('.ta').fill('My dad, born 1960 in Santiago, moved to Vancouver in 1985')
+    q.locator('[role=switch][aria-label="A host between the songs"]').click()
+    q.locator('.btn.prime.wide').click()
+    q.wait_for_selector('.jr', timeout=40000)
+    q.wait_for_selector('.said', timeout=40000)
+    q.wait_for_timeout(700)
+    S = q.evaluate("[...document.querySelectorAll('.said span')].map(x => x.textContent)")
+    ok('the words stand before the songs they belong to', len(S) > 3 and S[0].startswith('This is '), S)
+    q.get_by_role('button', name='Just play').click()
+    q.wait_for_timeout(500)
+    ok('the small player says who speaks', q.locator('.mini .tx b').inner_text() == 'The host')
+    q.locator('.mini .tx').click()
+    q.wait_for_selector('.np.in .saying')
+    ok('the words are to be read while they are said', q.locator('.saying p').inner_text() == S[0])
+    q.wait_for_timeout(600)
+    q.locator('.np .pp').click()
+    q.wait_for_timeout(9000)
+    ok('it can be stopped in the middle', q.locator('.saying p').count() == 1)
+    q.locator('.np .pp').click()
+    q.wait_for_selector('.saying', state='detached', timeout=15000)
+    for _ in range(40):
+        if q.locator('.np .tm').inner_text().split()[0] != '0:00':
+            break
+        q.wait_for_timeout(200)
+    ok(
+        'then the song begins',
+        q.locator('.np .tm').inner_text().split()[0] != '0:00',
+        q.locator('.np .tm').inner_text(),
+    )
+    k = q.evaluate(
+        "[...document.querySelectorAll('.room .jr')].findIndex((x, i) => i && x.previousElementSibling?.classList.contains('said'))"
+    )
+    for _ in range(k):
+        q.locator('.np [aria-label=Next]').click()
+        q.wait_for_timeout(700)
+    ok('and before a later one it speaks again', q.locator('.saying p').inner_text() == S[1], (k, S[1]))
+    was = q.locator('.np .ttl b').inner_text()
+    q.locator('.np [aria-label=Next]').click()
+    q.wait_for_timeout(700)
+    ok(
+        'on goes past the words, to the song itself',
+        not q.locator('.saying').count() and q.locator('.np .ttl b').inner_text() == was,
+        q.locator('.np .ttl b').inner_text(),
+    )
+    q.locator('.np .grab').click()
+    q.wait_for_timeout(600)
+    q.locator('.jr .jm').nth(1).scroll_into_view_if_needed()
+    q.wait_for_timeout(400)
+    q.locator('.jr .jm').nth(1).click()
+    q.locator('.menu [role=menuitem]', has_text='host say something').click()
+    q.locator('.sheet .ta').fill('In silence we danced to this one in the kitchen.')
+    q.locator('.sheet .btn.prime').click()
+    q.wait_for_selector('.said:has-text("in the kitchen")', timeout=8000)
+    ok(
+        'words of one’s own stand before that song',
+        q.evaluate("[...document.querySelectorAll('.jr')][1].previousElementSibling.textContent").endswith('kitchen.'),
+    )
+    q.locator('.jr .jart').nth(1).click()
+    q.wait_for_timeout(600)
+    ok('where the site has no voice the device speaks', q.locator('.mini .tx').inner_text().endswith('kitchen.'))
+    for _ in range(80):
+        if q.locator('.mini .tx b').inner_text() != 'The host':
+            break
+        q.wait_for_timeout(200)
+    ok('and the song follows', q.locator('.mini .tx b').inner_text() != 'The host')
+    q.evaluate('scrollTo(0, 0)')
+    q.locator('.hosted [role=switch]').click()
+    ok('who wants no host hears and sees none', q.locator('.said').count() == 0)
+    q.locator('.hosted [role=switch]').click()
+    q.wait_for_timeout(200)
+    ok('until it is wanted again', q.locator('.said').count() > 3)
+    q.locator('.room [aria-label=More]').first.click()
+    q.locator('.menu [role=menuitem]', has_text='A host between the songs').click()
+    q.wait_for_selector('.sheet .li')
+    q.locator('.sheet .li', has_text='Nobody').click()
+    q.wait_for_selector('.said', state='detached', timeout=8000)
+    ok('it can be sent away for good', q.locator('.hosted').count() == 0)
+    ok('no errors with a host', not q.errs, q.errs)
+    q.context.close()
     # ---- a listening room: a host whose phone plays, a guest who votes, a friend far away whose own phone plays along ----
     film = js('youtube.js')
     film['body'] = film['body'].replace('length: 6', 'length: 90')

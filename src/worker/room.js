@@ -22,6 +22,8 @@ import {
   called,
 } from './agent.js';
 import { newKey } from './ids.js';
+import { record } from './voice.js';
+import { script } from '../shared/host.js';
 import { dances, note } from '../shared/cook.js';
 import { carried, fit } from '../shared/flow.js';
 import { fold, song, NOW, WORDS } from '../shared/model.js';
@@ -30,7 +32,8 @@ const S = (v, n) =>
     .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '')
     .trim()
     .slice(0, n);
-const MAX = 120;
+const MAX = 120,
+  TALK = 600; // letters a host may say before a song, and half as many again before a section: about forty seconds
 
 const FIRST = 'Here is a first version. Listen, and mark what does not fit.',
   BY_RULE = why =>
@@ -45,6 +48,8 @@ const GUEST = 1, // may listen
     review: FRIEND,
     edit: FRIEND,
     order: FRIEND,
+    voice: GUEST,
+    host: FRIEND,
     waitReview: FRIEND,
     hand: MAKER,
     share: MAKER,
@@ -157,7 +162,8 @@ export class Room extends DurableObject {
   view(n) {
     const { key, told, lib, ...d } = this.doc;
     if (n === MAKER) return { ...d, may: n, kept: !!key };
-    const S = n === FRIEND ? d.songs : d.songs.filter(s => !(d.marks[s.id]?.v < 0));
+    const S = n === FRIEND ? d.songs : d.songs.filter(s => !(d.marks[s.id]?.v < 0)),
+      still = ({ note, talk, ...x }) => x; // without what was written for the one it was made for
     return {
       id: d.id,
       v: d.v,
@@ -170,8 +176,8 @@ export class Room extends DurableObject {
       at: d.at,
       rev: d.rev,
       open: d.open,
-      chapters: d.chapters,
-      songs: d.bare ? S.map(({ note, ...s }) => s) : S,
+      chapters: d.bare ? d.chapters.map(still) : d.chapters,
+      songs: d.bare ? S.map(still) : S,
       marks: n === FRIEND ? d.marks : {},
       log: [],
       gone: [],
@@ -209,6 +215,7 @@ export class Room extends DurableObject {
       made: now,
       at: now,
       brief: { text: S(req.text, 1200), legs: [], genres: [], length: 30 },
+      host: req.given?.host ? 'house' : '', // who writes what is said between the songs: 'house', this site; 'own', a person or their agent
       chapters: [],
       songs: [],
       marks: {},
@@ -226,7 +233,7 @@ export class Room extends DurableObject {
     if (this.doc) return null;
     const now = Date.now(),
       text = S(req.text, 1200),
-      { length, taste, likes } = req.given || {};
+      { length, taste, likes, host } = req.given || {};
     this.doc = {
       id,
       key: newKey(),
@@ -241,7 +248,7 @@ export class Room extends DurableObject {
       state: 'asked',
       made: now,
       at: now,
-      brief: { text, legs: [], genres: [], length: +length || 30, given: { length, taste, likes } },
+      brief: { text, legs: [], genres: [], length: +length || 30, given: { length, taste, likes, host: !!host } },
       chapters: [],
       songs: [],
       marks: {},
@@ -402,6 +409,7 @@ export class Room extends DurableObject {
         : 'I could not make a list of that. Say what it is for (a dinner, a run), what it should be about, or whose life it follows, with a birth year and the places.',
       rev: 1,
     });
+    await this.speak();
     await this.save();
   }
   /* A list that follows no life. The model thinks of songs, the library and the catalogues say which of them exist, and the model puts the
@@ -525,6 +533,7 @@ export class Room extends DurableObject {
         : 'I could not work on the order just now. Drag the songs yourself under Edit, or ask me again later.',
     });
     this.spent();
+    await this.speak();
     await this.save();
   }
   /* The order by what was measured in the recordings, section by section. Null when too few of the songs were measured. */
@@ -1089,6 +1098,7 @@ export class Room extends DurableObject {
       add: add.map(x => x.s.id),
       out: gone.length,
     });
+    await this.speak();
     await this.save();
   }
 
@@ -1130,6 +1140,7 @@ export class Room extends DurableObject {
       throw e;
     }
     if (req.about) d.log.push({ k: 'say', by: 'guest', text: S(req.about, 1200), at: now, rev: 1 });
+    if ([...d.chapters, ...d.songs].some(x => x.talk)) d.host = 'own';
     await this.save();
     return { doc: this.view(MAKER), key: d.key, ...said };
   }
@@ -1143,6 +1154,7 @@ export class Room extends DurableObject {
       city: S(p?.city, 40),
       from: +c.from || 0,
       to: +c.to || +c.from || 0,
+      ...(c.talk ? { talk: S(c.talk, TALK * 1.5) } : {}),
     };
   }
   /* Songs as someone named them, looked up; nothing is changed yet. `of(i)` is the section song i is meant for. `strict`: an agent named
@@ -1195,6 +1207,7 @@ export class Room extends DurableObject {
           x,
           why: x.s.cc || x.y ? await this.fact(x, ch) : '',
           note: S(q.why, 200),
+          talk: S(q.talk, TALK),
           named: ref.replace(/^s_/, '') !== x.s.id,
           other: !!R[i]?.other && !a,
         };
@@ -1232,6 +1245,7 @@ export class Room extends DurableObject {
       d.songs.splice(at++, 0, {
         ...line({ ...f.x, ch: ch.id, why: f.why }),
         ...(f.note ? { note: f.note } : {}),
+        ...(f.talk ? { talk: f.talk } : {}),
         rev: d.rev,
         ...(d.rev > 1 && !hand ? { fresh: true } : {}),
       });
@@ -1362,6 +1376,7 @@ export class Room extends DurableObject {
         ...gone.map(s => ({ id: s.id, t: s.s[1], a: s.s[2], note: d.marks[s.id]?.note || '', rev: d.rev })),
       ].slice(-200);
     for (const s of gone) delete d.marks[s.id];
+    if (gone.length) await this.ctx.storage.delete(gone.map(s => 'voice:' + s.id).slice(0, 128));
     for (const { c, old, found } of parts) {
       const ch = old || this.section(c);
       if (!old) d.chapters.push(ch);
@@ -1369,6 +1384,7 @@ export class Room extends DurableObject {
         if (c.title) ch.title = S(c.title, 60);
         if (c.from) ch.from = +c.from;
         if (c.to) ch.to = +c.to;
+        if (c.talk !== undefined) this.words(ch, c.talk);
       }
       this.put(ch, found, said, { hand });
     }
@@ -1392,6 +1408,14 @@ export class Room extends DurableObject {
         said.notes.push(`${t} went into “${c.title}”: there is no section “${S(a.chapter, 60)}”.`);
     }
     d.songs = d.songs.filter(s => !s.out);
+    for (const w of (e.talk || []).slice(0, MAX + 40)) {
+      const k = String(w.id || '').replace(/^s_/, ''),
+        x = d.songs.find(s => s.id === k) || d.chapters.find(c => c.id === k);
+      if (x) this.words(x, w.text);
+      else said.notes.push(`Nothing here has the id ${k.slice(0, 40)}, so nothing is said before it.`);
+    }
+    /* words written by hand or by an agent stay as they are: the site's host does not write over them any more */
+    if (e.talk?.length || [...(e.chapters || []), ...adds].some(x => x.talk)) d.host = 'own';
     if (e.order) {
       const m = new Map(d.songs.map(s => [s.id, s])),
         L = e.order.map(x => m.get(String(x))).filter(Boolean);
@@ -1422,13 +1446,18 @@ export class Room extends DurableObject {
       c => c.own || d.songs.some(s => s.ch === c.id) || (e.chapters || []).some(x => x.id === c.id),
     );
     const added = d.songs.filter(s => !ids.has(s.id));
+    await this.speak();
     if (by === 'guest') {
       d.state = 'ready';
       d.log.push({
         k: 'say',
         by: 'guest',
         at: Date.now(),
-        text: S(e.say, 1200) || `${gone.length} out, ${added.length} in.`,
+        text:
+          S(e.say, 1200) ||
+          (e.talk?.length && !gone.length && !added.length
+            ? 'The host has something to say between the songs now.'
+            : `${gone.length} out, ${added.length} in.`),
         rev: d.rev,
         add: added.map(s => s.id),
         out: gone.length,
@@ -1436,6 +1465,45 @@ export class Room extends DurableObject {
     }
     await this.save();
     return { doc: d, ...said, added: added.map(s => s.id) };
+  }
+  /* What the host says before a song or a section; no words, and nothing is said. */
+  words(x, text) {
+    const w = S(text, x.s ? TALK : TALK * 1.5);
+    if (w) x.talk = w;
+    else delete x.talk;
+  }
+  /* The site's own host, with what the library knows; or `off`, and nobody speaks any more. */
+  async host({ off } = {}) {
+    const d = this.doc;
+    for (const x of [...d.chapters, ...d.songs]) delete x.talk;
+    d.host = off ? '' : 'house';
+    await this.speak();
+    await this.save();
+    return d;
+  }
+  /* What the site's host says is written again whenever the songs or their order have changed: "and now thirty years back" has to stay true. */
+  async speak() {
+    const d = this.doc,
+      K = this.shelf.kitchen;
+    if (d.host !== 'house') return;
+    await this.shelf.core();
+    await this.fresh();
+    const G = [...new Set(d.songs.map(s => (s.s[5] || [])[0]).filter(g => K.C.gen[g]))],
+      F = await Promise.all(G.map(g => this.shelf.file(`g/${g}.json`).catch(() => null))),
+      T = new Map(script(d, K.C, Object.fromEntries(G.map((g, i) => [g, F[i]?.hook]))).map(w => [w.id, w.text]));
+    for (const s of d.songs) this.words(s, T.get(s.id));
+  }
+  /* The same as sound. It is recorded the first time somebody hears it and kept until the words change. A minute costs the model's
+     allowance about 19 units, which is a twentieth of a playlist. {sound}, or {none: why not}. */
+  async voice(id) {
+    const d = this.doc,
+      x = d.songs.find(s => s.id === id) || d.chapters.find(c => c.id === id);
+    if (!x?.talk) return { none: 'words' };
+    const had = await this.ctx.storage.get('voice:' + id);
+    if (had?.t === x.talk) return { sound: had.b };
+    const r = await record(this.env, this.ai.AI, x.talk);
+    if (r.sound) await this.ctx.storage.put('voice:' + id, { t: x.talk, b: r.sound });
+    return r;
   }
   async wipe() {
     this.tell({ t: 'gone' });

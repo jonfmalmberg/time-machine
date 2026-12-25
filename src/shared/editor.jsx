@@ -4,6 +4,7 @@
    Every change is kept at once, so "Done" only goes back to the list. The whole order is sent each time (`layout` in worker/room.js),
    which leaves nothing to get out of step when an agent changes the list at the same moment. */
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
+import { carry, land } from './carry.js';
 
 const parts = d =>
   d.chapters.map(c => ({ id: c.id, title: c.title, songs: d.songs.filter(s => s.ch === c.id).map(s => s.id) }));
@@ -60,81 +61,34 @@ export function Editor({ d, songs, edit, done, add, flow, K }) {
   useEffect(() => send, []);
   useEffect(() => setW(w => merge(w, d, gone.current)), [d.v]);
 
-  /* ---- dragging: the row follows the finger, the others make room, and the page moves along near its edges ---- */
   const grab = (e, id) => {
-    e.preventDefault();
-    const at = e.currentTarget,
-      R = [...box.current.querySelectorAll('[data-k]')].map(n => {
-        const r = n.getBoundingClientRect();
-        return { n, k: n.dataset.k, top: r.top + scrollY, h: r.height };
-      }),
-      i0 = R.findIndex(r => r.k === 's:' + id),
-      me = R[i0],
-      y0 = e.clientY + scrollY;
-    let y = e.clientY,
-      to = i0,
-      frame = 0;
-    at.setPointerCapture(e.pointerId);
+    const rows = [...box.current.querySelectorAll('[data-k]')],
+      me = 's:' + id,
+      i = rows.findIndex(n => n.dataset.k === me);
     box.current.classList.add('moving');
-    me.n.classList.add('held');
-    const place = () => {
-      const dy = y + scrollY - y0,
-        mid = me.top + me.h / 2 + dy;
-      me.n.style.transform = `translateY(${dy}px)`;
-      to = i0;
-      R.forEach((r, i) => {
-        if (i === i0 || !i) return; // nothing goes above the first section
-        const past = i < i0 ? mid < r.top + r.h / 2 : mid > r.top + r.h / 2;
-        if (past) to += i < i0 ? -1 : 1;
-        r.n.style.transform = past ? `translateY(${i < i0 ? me.h : -me.h}px)` : '';
-      });
-    };
-    const tick = () => {
-      const foot = innerHeight - 190,
-        v = y < 130 ? (y - 130) / 7 : y > foot ? (y - foot) / 7 : 0;
-      if (v) {
-        scrollBy(0, v);
-        place();
-      }
-      frame = requestAnimationFrame(tick);
-    };
-    const move = m => {
-      y = m.clientY;
-      place();
-    };
-    const drop = () => {
-      cancelAnimationFrame(frame);
-      at.removeEventListener('pointermove', move);
-      at.removeEventListener('pointerup', drop);
-      at.removeEventListener('pointercancel', drop);
-      held.current = { n: me.n, top: me.n.getBoundingClientRect().top, rows: R.map(r => r.n) };
-      const K = R.map(r => r.k).filter(k => k !== me.k),
-        N = [];
-      K.splice(to, 0, me.k);
-      for (const k of K) {
-        if (k[0] === 'c') N.push({ ...W.find(c => c.id === k.slice(2)), songs: [] });
-        else if (k[0] === 's') N[N.length - 1].songs.push(k.slice(2));
-      }
-      keep(N);
-    };
-    at.addEventListener('pointermove', move);
-    at.addEventListener('pointerup', drop);
-    at.addEventListener('pointercancel', drop);
-    frame = requestAnimationFrame(tick);
+    carry(e, {
+      rows,
+      i,
+      first: 1, // nothing goes above the first section
+      drop: (to, top) => {
+        held.current = { n: rows[i], top, rows };
+        const K = rows.map(n => n.dataset.k).filter(k => k !== me),
+          N = [];
+        K.splice(to, 0, me);
+        for (const k of K) {
+          if (k[0] === 'c') N.push({ ...W.find(c => c.id === k.slice(2)), songs: [] });
+          else if (k[0] === 's') N[N.length - 1].songs.push(k.slice(2));
+        }
+        keep(N);
+      },
+    });
   };
   useLayoutEffect(() => {
     const h = held.current;
     if (!h) return;
     held.current = null;
     box.current.classList.remove('moving');
-    for (const n of h.rows) n.style.transform = '';
-    const from = h.top - h.n.getBoundingClientRect().top;
-    h.n
-      .animate([{ transform: `translateY(${from}px)` }, { transform: 'none' }], { duration: 220, easing: 'ease-out' })
-      .finished.then(
-        () => h.n.classList.remove('held'),
-        () => {},
-      );
+    land(h.n, h.top, h.rows);
   }, [W]);
   const step = (id, by_) => {
     /* the same with the arrow keys: past the end of a section it goes into the next */

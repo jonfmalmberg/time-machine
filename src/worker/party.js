@@ -8,6 +8,8 @@ import { RemoteShelf } from './shelf.js';
 import { elsewhere } from './agent.js';
 import { answer, evening, PLAYS } from './evening.js';
 import { newKey } from './ids.js';
+import { record, seconds } from './voice.js';
+import { intro } from '../shared/host.js';
 import * as DJ from '../shared/dj.js';
 import { line as row, XMAS } from '../shared/cook.js';
 import { fold, song } from '../shared/model.js';
@@ -102,6 +104,7 @@ export class Party extends DurableObject {
       taste: {},
       here: 1,
       count: 0,
+      voice: !!req.voice, // the DJ says a few words between the songs, on the devices that play
       due: { think: now },
     };
     await this.keep();
@@ -159,6 +162,11 @@ export class Party extends DurableObject {
       delete d.due.rest;
       if (!this.speakers()) this.halt();
     }
+    if (past('say')) {
+      delete d.due.say;
+      await this.prepare().catch(e => console.error('voice', e?.stack || e));
+      this.tell(this.parts('next'));
+    }
     if (past('end')) {
       delete d.due.end;
       const parts = await this.on();
@@ -191,6 +199,7 @@ export class Party extends DurableObject {
     await this.list();
     d.state = 'open';
     if (p.say) this.say(p.say);
+    if (d.voice) d.due.say = Date.now();
     this.tell(this.whole());
   }
   /* The candidates for a part of the evening. They are not kept with the room: after a pause they are looked up again. */
@@ -233,10 +242,37 @@ export class Party extends DurableObject {
     await this.pool(DJ.moment(d.arc, d.spent + (left + DJ.AHEAD * DJ.SONG) / 60).i);
     this.pools.base = d.base;
     for (const x of DJ.replan(d, this.pools, left)) this.say(`“${x.s[1]}” is out. Half the room said no.`, true);
+    if (d.ready && d.ready.q !== d.next[0]?.q && (!d.now || this.left() > 9)) d.due.say = Date.now() + 1500; // another song is next now
     /* what is settled needs its candidates no longer */
     for (const a of d.asks)
       if (a.L && !d.next.some(x => x.by === a.i))
         if (a.none || a.out || (a.got && a.kind === 'song') || Date.now() - a.at > 72e5) delete a.L;
+  }
+  /* What the DJ says before the next song is written and recorded while the last half minute of this one plays, so that nobody waits for
+     it. It is of use for that one song only. */
+  async prepare() {
+    const d = this.d,
+      x = d.next[0],
+      K = this.shelf.kitchen;
+    if (!d.voice || !x || d.ready?.q === x.q) return;
+    await this.shelf.core();
+    const m = DJ.moment(d.arc, d.spent + (d.now ? (d.now.dur || DJ.SONG) / 60 : 0)).i,
+      g = (x.s[5] || []).find(g => K.C.gen[g]),
+      text = intro(d, x, K.C, {
+        part: d.part !== undefined && m !== d.part ? d.arc[m].title : '',
+        hook: g && (await this.shelf.file(`g/${g}.json`).catch(() => null))?.hook,
+      });
+    if (!text) return;
+    const { sound } = await record(this.env, this.ai.AI, text),
+      sec = sound ? seconds(sound) : 0;
+    if (sound) await this.ctx.storage.put('voice', { q: x.q, b: sound });
+    else await this.ctx.storage.delete('voice');
+    d.ready = { q: x.q, t: text, sec: sec || text.length / 13, g };
+  }
+  /* The recording of the words before a song, for the devices that play. */
+  async voice(q) {
+    const v = await this.ctx.storage.get('voice');
+    return v?.q === +q ? { sound: v.b } : { none: 'silent' };
   }
   left() {
     const n = this.d.now;
@@ -253,12 +289,21 @@ export class Party extends DurableObject {
       was = d.now;
     if (was) d.spent += Math.max(0, Math.min(this.pos(), was.dur || 600)) / 60;
     const part = DJ.moment(d.arc, d.spent).i,
-      n = DJ.step(d, Date.now() + LEAD);
+      said = d.ready?.q === d.next[0]?.q && d.ready,
+      n = DJ.step(d, Date.now() + (said ? said.sec * 1000 : 0) + LEAD);
     if (was) Object.assign(d.done.at(-1), { part: was.part, ...(mute ? { mute: true } : {}) });
     if (d.done.length > 400) d.done = d.done.slice(-400);
     if (d.part !== undefined && part !== d.part) this.say(`Now: ${d.arc[part].title}`, true);
     d.part = part;
+    delete d.ready;
+    delete d.due.say;
     delete d.due.end;
+    d.quiet = said ? 0 : (d.quiet ?? 9) + 1;
+    if (n && said) {
+      n.say = said.t;
+      this.say(said.t);
+      if (said.g) d.told = [...(d.told || []), said.g].slice(-60);
+    }
     if (n) {
       n.part = d.arc[part]?.title;
       if (this.speakers()) this.clock();
@@ -271,6 +316,7 @@ export class Party extends DurableObject {
   clock() {
     const n = this.d.now;
     if (n?.at) this.d.due.end = n.at + (n.dur ? n.dur * 1000 + 400 : 9e5);
+    if (n?.at && n.dur && this.d.voice) this.d.due.say = Math.max(Date.now() + 500, n.at + n.dur * 1000 - 3e4);
   }
   halt() {
     const n = this.d.now;
@@ -278,6 +324,7 @@ export class Party extends DurableObject {
     n.pos = Math.max(0, this.pos());
     n.at = 0;
     delete this.d.due.end;
+    delete this.d.due.say;
     this.tell(this.parts('now'));
   }
   go() {
@@ -413,6 +460,8 @@ export class Party extends DurableObject {
           s: x.s,
           ...(n.love || n.yes || n.no || n.hate ? { n } : {}),
           ...(x.by ? { by: x.by, who: who?.n || '', c: who?.c || 0 } : {}),
+          ...(x.say ? { say: x.say } : {}),
+          ...(d.ready?.q === x.q ? { words: 1 } : {}),
         };
       },
       of = {
@@ -426,6 +475,7 @@ export class Party extends DurableObject {
             spent: Math.round(d.spent * 10) / 10,
             played: d.done.length,
             ...(d.from ? { from: d.from.title } : {}),
+            ...(d.voice ? { voice: 1 } : {}),
           },
         }),
         people: () => {
@@ -522,7 +572,7 @@ export class Party extends DurableObject {
 }
 
 /* ---- what somebody in the room can do; the answer says which parts of it have changed ---- */
-const HOST = new Set(['pause', 'skip', 'drop', 'out', 'about', 'longer', 'end', 'title']);
+const HOST = new Set(['pause', 'skip', 'drop', 'out', 'about', 'longer', 'end', 'title', 'voice']);
 const same = (a, b) => a[0] === b[0] || DJ.past({ s: a }).name === DJ.past({ s: b }).name;
 const ACTS = {
   /* a request: a song, an artist or a style chosen from the library, or words */
@@ -705,6 +755,15 @@ const ACTS = {
   async title(me, m) {
     this.d.title = S(m.title, 60) || this.d.title;
     return ['head'];
+  },
+  async voice(me, m) {
+    const d = this.d;
+    d.voice = !!m.on;
+    delete d.ready;
+    if (!d.voice) delete d.due.say;
+    else if (d.now) this.clock();
+    else d.due.say = Date.now();
+    return ['head', 'next'];
   },
   async longer(me, m) {
     const d = this.d;

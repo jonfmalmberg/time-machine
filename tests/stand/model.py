@@ -1,12 +1,18 @@
 """A stand-in for the model, so that what the site does with an answer is checked without spending the day's allowance.
 
 It answers requests that carry the word (robot), always the same way and with the mistakes a model makes: a song that does not exist, a
-number twice, more songs than were asked for. To every other request it says that the allowance is used up, and the site works by rule."""
+number twice, more songs than were asked for. To every other request it says that the allowance is used up, and the site works by rule.
+What a host is to say it "speaks" as a short tone, and stays silent when the words are about silence."""
 
+import base64
 import http.server
+import io
 import json
+import math
 import re
+import struct
 import threading
+import wave
 
 PLANS = {
     'aunt': {
@@ -87,6 +93,19 @@ OWN = [
 ]
 
 
+def tone(text):
+    """As long as a hundredth of a second for every letter."""
+    b = io.BytesIO()
+    with wave.open(b, 'wb') as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(8000)
+        w.writeframes(
+            b''.join(struct.pack('<h', int(3000 * math.sin(i / 3))) for i in range(max(4000, len(text) * 80)))
+        )
+    return base64.b64encode(b.getvalue()).decode()
+
+
 def rows(text):
     """The numbered songs under each section."""
     out = []
@@ -137,13 +156,19 @@ class Model:
         class H(http.server.BaseHTTPRequestHandler):
             def do_POST(self):
                 q = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
+                if 'prompt' in q:
+                    a = 'silence' not in q['prompt'] and {'audio': tone(q['prompt'])}
+                    return self.say(200 if a else 429, json.dumps(a or 'nothing').encode())
                 a = answer(*(m['content'] for m in q['messages']))
                 body = (
                     json.dumps({'response': json.dumps(a), 'usage': {'prompt_tokens': 1000, 'completion_tokens': 300}})
                     if a
                     else 'the daily allocation is used up'
                 ).encode()
-                self.send_response(200 if a else 429)
+                self.say(200 if a else 429, body)
+
+            def say(self, code, body):
+                self.send_response(code)
                 self.send_header('Content-Length', str(len(body)))
                 self.end_headers()
                 self.wfile.write(body)

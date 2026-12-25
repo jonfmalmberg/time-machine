@@ -3,6 +3,7 @@
 import { batch, signal } from '@preact/signals';
 import { song } from '../../shared/model.js';
 import { keep } from './data.js';
+import * as H from './host.js';
 import * as P from './player.js';
 import { remember, saved, toast } from './store.js';
 import { track } from './track.js';
@@ -169,6 +170,8 @@ class Party {
     if (m.clock && this.best > 1e8) this.off = m.clock - Date.now();
     if (m.head) noteRoom({ id: this.id, title: m.head.title, over: m.head.state === 'over' });
     if (m.t === 'all' && this.plays) this.send({ t: 'plays', on: true }); // the connection was new, the music was not
+    const w = this.plays && this.next.value[0];
+    if (w?.words) this.sound(w.q);
     if ('now' in m) this.steer();
   }
   join(name) {
@@ -255,11 +258,22 @@ class Party {
     this.tick ||= setInterval(() => this.steer(), 250);
     this.steer();
   }
+  /* What the DJ says before a song, fetched as soon as it is ready. */
+  sound(q) {
+    if (this.sounds?.q !== q)
+      this.sounds = {
+        q,
+        b: fetch(`/api/party/${this.id}/voice/${q}`).then(r => (r.ok ? r.blob() : Promise.reject(new Error('silent')))),
+      };
+    this.sounds.b.catch(() => {});
+    return this.sounds.b;
+  }
   quit(tell, kept) {
     if (!this.plays) return;
     here.value = '';
     this.song = '';
     this.stalled.value = 0;
+    H.hush();
     this.lock?.release?.().catch(() => {});
     this.lock = null;
     if (!kept) P.unfollow();
@@ -290,6 +304,11 @@ class Party {
     }
     const pos = this.pos();
     if (this.song !== n.q) {
+      if (n.say && this.said !== n.q && pos < -2) {
+        this.said = n.q;
+        P.quiet();
+        H.say([{ text: n.say, room: true, sound: () => this.sound(n.q) }]);
+      }
       if (pos < -1.3) return;
       this.song = n.q;
       this.stalled.value = 0;

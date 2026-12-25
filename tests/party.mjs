@@ -288,6 +288,42 @@ ok(
   one.next?.map(x => x.s[1]),
 );
 ok('and goes on with more like it', one.next.length === 8);
+/* ---- a DJ who speaks ---- */
+ok('without being asked the DJ keeps quiet', !one.head.voice && !one.next[0].words);
+const T = await open({ text: 'Dinner with friends, then dancing', minutes: 90, voice: true }),
+  dj = await come(T, 'Jon', { key: T.key }),
+  ida = await come(T, 'Ida');
+ok('the opening words are ready before anything plays', await until(() => dj.next?.[0]?.words, 25000), dj.next?.[0]);
+const wav = await fetch(`${B}/api/party/${T.id}/voice/${dj.next[0].q}`),
+  long = (await wav.arrayBuffer()).byteLength;
+ok('and recorded', MODEL ? wav.ok && long > 4000 : wav.status === 404, [wav.status, long]);
+dj.send({ t: 'plays', on: true });
+await until(() => dj.now?.at);
+ok('it opens the evening', /^Welcome\. This is Dinner with friends/.test(dj.now.say), dj.now);
+const lead = (dj.now.at - dj.clock) / 1000,
+  said = MODEL ? (long - 44) / 16000 : dj.now.say.length / 13;
+ok('the song waits until that is said, and no longer', lead > said && lead < said + 2.8, [lead, said]);
+ok('who only votes can read it', await until(() => ida.asks.some(a => a.say === dj.now.say)), ida.asks);
+await ida.ask('Dancing Queen by ABBA');
+await ida.ask('something by Bob Marley');
+let turn = 0,
+  quiet = 0;
+for (; turn < 7 && dj.next[0].who !== 'Ida'; turn++) {
+  const q = dj.next[0].q;
+  dj.send({ t: 'skip' });
+  await until(() => dj.now?.q === q);
+  if (!dj.now.say) quiet++;
+}
+ok('a skipped song leaves no time to say something', quiet === turn && turn > 0, [turn, quiet]);
+dj.send({ t: 'len', q: dj.now.q, sec: 21 });
+ok('before a song that was asked for', await until(() => dj.next[0].words, 9000), dj.next[0]);
+dj.send({ t: 'skip' });
+ok('it says for whom it is', await until(() => /\bIda\b/.test(dj.now?.say)), dj.now);
+ida.send({ t: 'voice', on: false });
+await wait(200);
+ok('a guest does not silence the DJ', dj.head.voice === 1);
+dj.send({ t: 'voice', on: false });
+ok('the host does', await until(() => !dj.head.voice));
 /* ---- with a model that reads the evening ---- */
 if (MODEL) {
   const M = await open({ text: 'Christmas Eve at my mother’s (robot)', minutes: 120 }),

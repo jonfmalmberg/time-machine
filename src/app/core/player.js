@@ -1,4 +1,5 @@
-/* The player. One queue, played in the page.
+/* The player. One queue, played in the page. Songs the listener adds while something plays wait right behind the song that is on, in the
+   order they were added (`added` says how many), and the list goes on after them.
    Half a minute of a song comes from, in order: Apple, Deezer, a search of both made at that moment, or a piece of its video. Two audio
    elements take turns so one song can fade into the next. Whole songs come from a service's own player, and the records of the first
    decades from the Internet Archive (core/whole.js). Which of the two it is, the listener says (`way` below), and every list can tell
@@ -9,6 +10,7 @@ import { fill, filled, artistInfo, songInfo } from './data.js';
 import { artUrl } from '../../shared/model.js';
 import { findSound, askServer, inStore, names, ofDeezer, pickDeezer } from '../../shared/apple.js';
 import * as W from './whole.js';
+import * as H from './host.js';
 import { get, put, saved, shopOf, toast } from './store.js';
 import { heard } from './passport.js';
 import { track } from './track.js';
@@ -16,12 +18,14 @@ import { go } from './router.js';
 
 export const queue = signal([]); // songs
 export const at = signal(-1);
+export const added = signal(0); // how many songs right after the one that is on were added by hand
 export const playing = signal(false);
 export const waiting = signal(false);
 export const progress = signal(0);
 export const length = signal(30);
-export const context = signal(null); // {title, href, kind, iso, year}: where the queue came from
+export const context = signal(null); // {title, href, kind, iso, year, words}: where the queue came from; words(song) is what a host says before it
 export const open = signal(false); // now-playing screen
+export const listed = signal(false); // and it shows what is coming
 export const via = signal(''); // who plays the song that is on: 'youtube', 'spotify', 'apple', 'archive', or '' for our own preview
 /* The service whose player has to be in sight. The Archive's records are plain sound and need none. */
 export const film = computed(() => (via.value === 'archive' ? '' : via.value));
@@ -98,7 +102,7 @@ for (const a of A) {
 function unlock() {
   if (unlocked) return;
   unlocked = true;
-  for (const o of [A[1 - cur], W.voice])
+  for (const o of [A[1 - cur], W.voice, H.V])
     if (!o.src) {
       o.src = HUSH;
       o.play()
@@ -252,7 +256,8 @@ function ramp(a, to, ms, done) {
   };
   requestAnimationFrame(step);
 }
-let picked = false, // the song on now was chosen by hand, not reached by playing on
+let spoke = '', // the song before which the host has spoken
+  picked = false, // the song on now was chosen by hand, not reached by playing on
   only = ''; // the way the song on now was asked for, when that is another than the listener's own
 /* ---- in a listening room (core/party.js) ----
    The room says what plays, and from which second. The player carries it out, says when a song is over or will not play here, and has no
@@ -266,6 +271,7 @@ export function follow(room) {
     led.value = room;
     queue.value = [];
     at.value = -1;
+    added.value = 0;
     context.value = { title: room.title, href: room.href, kind: 'room' };
   });
 }
@@ -287,6 +293,15 @@ export function playAt(s, sec) {
 /* The player at its full size: its own screen, or the page of the room it plays for. */
 export const show = () => (led.value ? go(led.value.href) : (open.value = true));
 export const rest = () => via.value && W.pause(via.value);
+/* The song before is over, and somebody speaks before the next one. */
+export const quiet = () => {
+  rest();
+  batch(() => {
+    via.value = '';
+    waiting.value = false;
+    playing.value = true;
+  });
+};
 export const resume = sec => {
   W.seek(via.value, sec);
   W.play(via.value);
@@ -312,21 +327,62 @@ function mute(s, i, soft, pick) {
   playing.value = false;
   if (!hold.value) toast(`No sound found for “${s.title}”`);
 }
+/* Song `i` is to begin. Songs that were added wait right behind the one that is on: those before `i` have been passed over, and when it
+   stands somewhere else in the list (chosen by hand, or one back) they move along. Answers where it stands then. */
+let guest = false; // the song that is on was one of them
+function behind(i, pick) {
+  const n = added.value,
+    a = at.value;
+  if (i === a) return i;
+  if (i > a && i <= a + n) {
+    added.value = a + n - i;
+    guest = true;
+    return i;
+  }
+  const back = i < a && guest && !pick ? 1 : 0, // one back from an added song: it waits again
+    m = i > a && !pick ? 0 : n + back; // played on past all of them: none can be heard this way, and they are let go
+  guest = false;
+  if (m) {
+    const L = queue.value.slice(),
+      W = L.splice(a + 1 - back, m);
+    if (i > a) i -= m;
+    L.splice(i + 1, 0, ...W);
+    queue.value = L;
+  }
+  added.value = m;
+  return i;
+}
 async function start(i, soft = false, pick = false, so = '') {
+  if (!queue.value[i]) return;
+  i = behind(i, pick);
   const L = queue.value,
     s = L[i];
-  if (!s) return;
   picked = pick;
   only = so;
   again = 0;
   const my = ++token;
+  H.hush();
   batch(() => {
     at.value = i;
     progress.value = 0;
     waiting.value = true;
     playing.value = true;
   });
-  const w = so || mode();
+  const w = so || mode(),
+    words = spoke !== s.id && !led.value && !hold.value && !so && plays(s, w) !== null && context.value?.words?.(s);
+  if (words?.length) {
+    if (via.value) W.pause(via.value);
+    for (const a of A) a.pause();
+    batch(() => {
+      via.value = '';
+      waiting.value = false;
+    });
+    meta(s);
+    await H.say(words);
+    if (my !== token) return;
+    waiting.value = true;
+  }
+  spoke = s.id;
   let kind = plays(s, w),
     id = '';
   while (kind && !(id = await numberAt(kind, s))) {
@@ -357,7 +413,7 @@ async function start(i, soft = false, pick = false, so = '') {
     if (my !== token) return;
     return v ? whole(old ? 'archive' : 'youtube', v, s, true) : mute(s, i, soft, pick);
   }
-  if (s.art) queue.value = [...L];
+  if (s.art) queue.value = [...queue.value];
   const was = A[cur],
     nx = A[1 - cur];
   fading = 1;
@@ -386,6 +442,7 @@ async function start(i, soft = false, pick = false, so = '') {
     fading = 0;
   }
   meta(s);
+  ready();
   const n = L[i + 1];
   if (n)
     source(n)
@@ -400,8 +457,14 @@ async function start(i, soft = false, pick = false, so = '') {
       })
       .catch(() => {});
 }
+/* What the host says before the next song is fetched while this one plays. */
+const ready = () => {
+  const n = !led.value && H.voice.value === 'site' && queue.value[after(at.value)];
+  for (const w of (n && context.value?.words?.(n)) || []) w.sound?.().catch(() => {});
+};
 function stopSound() {
   token++;
+  H.hush();
   for (const a of A) a.pause();
 }
 
@@ -460,6 +523,7 @@ function whole(kind, id, s, part = false) {
   meta(s);
   W.load(kind, id, part ? PIECE[0] : from);
   from = 0;
+  ready();
   const n = queue.value[after(at.value)];
   if (n && plays(n, mode()) === 'archive') numberAt('archive', n); // so that it can follow at once, with the phone locked too
 }
@@ -589,27 +653,32 @@ export function play(list, i = 0, ctx = null, all = false) {
       list.findIndex((s, k) => k >= i && plays(s, mode()) !== null),
     );
   else if (plays(list[i], mode()) === null) return absent(list, i, ctx);
-  const same = queue.value.length === list.length && list.every((s, k) => queue.value[k].id === s.id);
-  if (same && at.value === i && now.value) {
+  if (now.value?.id === list[i].id && root.length === list.length && list.every((s, k) => root[k] === s.id)) {
     toggle();
     return;
   }
-  batch(() => {
-    queue.value = list.slice();
-    context.value = ctx;
-  });
+  begin(list, i, ctx);
   start(i, false, !all);
   track('play', { c: ctx?.kind, p: ctx?.iso, y: ctx?.year, g: ctx?.genre, n: list.length });
+}
+/* Another list takes the place of the one that played. What was added by hand still comes next. */
+let root = []; // the list as it was handed over
+function begin(list, i, ctx) {
+  const W = queue.value.slice(at.value + 1, at.value + 1 + added.value);
+  root = list.map(s => s.id);
+  guest = false;
+  batch(() => {
+    queue.value = [...list.slice(0, i + 1), ...W, ...list.slice(i + 1)];
+    at.value = i;
+    context.value = ctx;
+  });
 }
 /* A song that the chosen service does not have, tapped all the same: what is playing goes on, and the preview is one tap away. */
 function absent(list, i, ctx) {
   toast(`Not on ${SAID[mode()]}`, [
     'Hear the preview',
     () => {
-      batch(() => {
-        queue.value = list.slice();
-        context.value = ctx;
-      });
+      if (list !== queue.value) begin(list, i, ctx);
       start(i, false, true, 'preview');
     },
   ]);
@@ -627,6 +696,11 @@ export function toggle() {
   const s = now.value;
   if (!s) return;
   if (led.value) return led.value.toggle();
+  if (H.talk.value) {
+    H.hold(playing.value);
+    playing.value = !playing.value;
+    return;
+  }
   if (deaf.value) {
     open.value = true; // only the button in Apple's own player can start or stop it
     return;
@@ -649,6 +723,7 @@ export function toggle() {
 }
 export function next(soft = false) {
   if (led.value) return led.value.next?.();
+  if (H.talk.value) return H.hush(); // past the words, to the song itself
   const k = after(at.value);
   if (k >= 0) start(k, soft);
   else if (!soft && after(-1) >= 0) start(after(-1));
@@ -681,13 +756,55 @@ export function seek(f) {
 export function pause() {
   if (playing.value) toggle();
 }
-export function enqueue(s) {
-  if (led.value) return led.value.ask(s);
-  if (!now.value) return play([s], 0, null);
+/* Songs to be heard next, after those that were added before them. */
+export function enqueue(...songs) {
+  if (led.value) return led.value.ask(songs[0]);
+  if (!now.value) return play(songs, 0, null, true);
+  const L = queue.value.slice(),
+    n = added.value;
+  L.splice(at.value + 1 + n, 0, ...songs);
+  batch(() => {
+    queue.value = L;
+    added.value = n + songs.length;
+  });
+  toast(
+    songs.length > 1
+      ? `${songs.length} songs added to your queue`
+      : n
+        ? `Plays after ${n} other${n > 1 ? 's' : ''}`
+        : 'Plays next',
+    [
+      'Show',
+      () => {
+        listed.value = open.value = true;
+      },
+    ],
+  );
+  track('queue', { n: songs.length });
+}
+/* The queue changed by hand: the k-th of the added songs taken out, or put in another place, and all of them let go. */
+export function unqueue(k) {
   const L = queue.value.slice();
-  L.splice(at.value + 1, 0, s);
+  L.splice(at.value + 1 + k, 1);
+  batch(() => {
+    queue.value = L;
+    added.value--;
+  });
+}
+export function requeue(k, to) {
+  const L = queue.value.slice(),
+    [s] = L.splice(at.value + 1 + k, 1);
+  L.splice(at.value + 1 + Math.max(0, Math.min(added.value - 1, to)), 0, s);
   queue.value = L;
-  toast('Plays next');
+}
+export function clearQueue() {
+  const L = queue.value.slice(),
+    W = L.splice(at.value + 1, added.value);
+  batch(() => {
+    queue.value = L;
+    added.value = 0;
+  });
+  toast('Your queue is empty', ['Undo', () => enqueue(...W)]);
 }
 export const isNow = s => now.value?.id === s.id;
 /* Which song of a list is on, if any. */

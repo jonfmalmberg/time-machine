@@ -951,3 +951,20 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **Choice:** the room knows flavours (`spices` in `src/worker/evening.js`): the day, and each country the people or the place have to do with. Each says how often it wants to turn up in each part: half of a Christmas dinner, a quarter of the dancing, a third of both from the families' own countries; one song in four from where they come from, one in two at "an Italian dinner". The DJ looks at his own last eleven songs and brings the flavour that is furthest behind (`due` in `src/shared/dj.js`), so the share holds all evening, whatever is asked for in between.
 - **A country is a flavour, not a fence.** Only "Italian songs for a dinner" or "music from Brazil" means nothing else. A barbecue in Vancouver is not an evening of Canadian music.
 - **With children or grandparents there** the DJ leaves out rap and alternative R&B of his own accord. Anybody may still ask for it.
+
+### D172. What the listener adds comes next, and the list goes on after it
+- **Choice:** the player still has one list. The songs right behind the one that is on are the listener's own, and `added` in `src/app/core/player.js` counts them. They are shown apart, under "Your queue", can be moved and taken out, and stay when another list is started. A song chosen by hand further down leaves them waiting; one step back puts the song that was on among them again.
+- **In a room** "Add to queue" asks the DJ for the song.
+
+### D173. The host's words belong to the playlist, and the player waits for them
+- **Choice:** what is said is kept with the song or the section it comes before (`talk`, at most 600 letters, about forty seconds), so it is shared, moved and deleted with it. The player says it before the song (`src/app/core/host.js`), and a listener can switch the host off once for all playlists. "Next" goes past the words to the song.
+- **The site's host** is written by rule (`src/shared/host.js`) from what the library holds: before the first song of each section and before every third or fourth of the others. It costs nothing and invents nothing. Whenever the songs change it is written anew, because "now thirty years back" has to stay true. As soon as a person or their assistant has written a word, the site's host changes nothing more (`host` in the playlist: `house` or `own`).
+- **The first try** told, before a playlist for somebody's father, that Víctor Jara was tortured and killed. Sentences of that kind stay on the style's page and are not read out between two songs. A style's story is also left out before a song that is older than the style.
+- **The voice** is a small free model (`src/worker/voice.js`). It is asked the first time somebody hears the words, and the recording stays with the playlist, so it is paid once: about 19 units a minute, a twentieth of what the playlist cost. When the allowance is used up, or the listener prefers it, the device reads the words. Where there is no voice at all they stay on the screen for as long as it takes to read them.
+- **Considered:** a natural voice from the same provider costs 2,700 units for 1,000 letters, so one playlist would use up most of a day. A model of 86 MB in the listener's own browser is free and natural, and too much for a phone on the road.
+
+### D174. The DJ's words are ready before the song is over
+- **Choice:** half a minute before the end of a song the room writes and records what is said before the next one, and tells the devices that play, which fetch it. When the song is over the next one is set to begin when the words are done, so that devices in two cities say it and play it together.
+- **When it speaks:** at the beginning, when a new part of the evening begins, before a song that somebody asked for, and otherwise when three songs went by without a word. Never twice in a row for a request. A song that was skipped or taken out leaves no time, and the next one simply begins.
+- **Who decides:** whoever opens the room, and any host in the room's menu. Rooms opened before this stay quiet.
+

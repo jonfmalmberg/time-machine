@@ -5,7 +5,21 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { signal } from '@preact/signals';
 import { encode } from 'uqr';
 import { Icon, Mark } from '../ui/icons.jsx';
-import { Art, Empty, Li, Sec, Seg, Sheet, Skeleton, Spin, Top, openMenu, openSheet, songMenu } from '../ui/kit.jsx';
+import {
+  Art,
+  Empty,
+  Li,
+  Sec,
+  Seg,
+  Sheet,
+  Skeleton,
+  Spin,
+  Switch,
+  Top,
+  openMenu,
+  openSheet,
+  songMenu,
+} from '../ui/kit.jsx';
 import { palette } from '../ui/player.jsx';
 import { card as spot } from '../ui/whole.jsx';
 import * as P from '../core/player.js';
@@ -39,6 +53,7 @@ export function NewParty() {
   const [t, set] = useState(() => get('evening', '')),
     [h, setH] = useState(3),
     [n, setN] = useState(myName.value),
+    [talks, setTalks] = useState(() => get('dj', true)),
     [busy, setBusy] = useState(false),
     from = base.value;
   useEffect(() => {
@@ -52,6 +67,7 @@ export function NewParty() {
       const id = await openRoom({
         text: t.trim(),
         minutes: h * 60,
+        voice: talks,
         from: from && { title: from.title, songs: from.songs },
       });
       base.value = null;
@@ -118,6 +134,24 @@ export function NewParty() {
           <button class="ib sm fill" aria-label="More" onClick={() => setH(Math.min(12, h + 1))}>
             <Icon n="plus" />
           </button>
+        </div>
+        <div class="li">
+          <span class="grow">
+            <span class="t" style="display:block">
+              The DJ speaks
+            </span>
+            <span class="cap" style="display:block">
+              A few words now and then: who asked for a song, and where it comes from
+            </span>
+          </span>
+          <Switch
+            label="The DJ speaks"
+            on={talks}
+            onChange={v => {
+              setTalks(v);
+              put('dj', v);
+            }}
+          />
         </div>
         <label class="li">
           <span class="t">Your name</span>
@@ -505,6 +539,12 @@ function menu(el, L, me) {
       },
     host && n && { icon: 'next', label: 'Next song', on: () => L.send({ t: 'skip' }) },
     host && {
+      icon: 'host',
+      label: h.voice ? 'The DJ keeps quiet' : 'Let the DJ speak',
+      sub: h.voice ? 'Only music from now on' : 'A few words between the songs',
+      on: () => L.send({ t: 'voice', on: !h.voice }),
+    },
+    host && {
       icon: 'clock',
       label: 'An hour longer',
       on: () => (L.send({ t: 'longer', by: 60 }), toast('One hour more')),
@@ -573,7 +613,8 @@ function Stage({ L, s }) {
     film = L.plays && P.film.value === 'youtube' && P.now.value?.id === s?.id,
     lost = L.lost.value && L.lost.value === n?.q,
     stands = L.plays && L.stalled.value > 0,
-    again = !L.plays && L.row.loud && h.state === 'open';
+    again = !L.plays && L.row.loud && h.state === 'open',
+    saying = (L.beat.value, L.plays && n?.say && n.at && L.pos() < -0.5);
   /* the service's player lies in the place the page keeps free for it */
   useLayoutEffect(() => {
     if (!film) return;
@@ -642,6 +683,15 @@ function Stage({ L, s }) {
     <div class="rm-stage">
       <div class={'pic' + (film ? ' film' : '')} ref={hole}>
         {!film && <Art key={s.id} s={s} fluid r={L.plays ? 22 : 16} px={640} eager />}
+        {saying && !film && (
+          <span class="ov dj">
+            <small>
+              <Icon n="host" />
+              The DJ
+            </small>
+            <span class={n.say.length > 220 ? 'long' : ''}>{n.say}</span>
+          </span>
+        )}
         {L.plays && !film && P.waiting.value && (
           <span class="ov">
             <Spin />

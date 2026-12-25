@@ -1,4 +1,5 @@
 /* Playlists: the list of them, asking for one, and the playlist itself, where a person listens, judges and sends it back. */
+import { Fragment } from 'preact';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { signal, useSignal } from '@preact/signals';
 import { Icon } from '../ui/icons.jsx';
@@ -30,6 +31,7 @@ import { palette } from '../ui/player.jsx';
 import { KeepList } from '../ui/keep.jsx';
 import { take } from '../ui/take.jsx';
 import { Heard, PlayPair } from '../ui/ways.jsx';
+import { HostSwitch, Said, hostSheet, sayBefore } from '../ui/host.jsx';
 import { card as spot } from '../ui/whole.jsx';
 import { base } from '../core/party.js';
 import { Rooms } from './party.jsx';
@@ -39,6 +41,7 @@ import {
   create,
   Live,
   songsOf,
+  wordsIn,
   wipe,
   editRoom,
   pullRooms,
@@ -179,6 +182,7 @@ export function NewPlaylist() {
     r = useRef(),
     mine = useMemo(tasteOf, []),
     [lean, setLean] = useState(() => get('lean', false)),
+    [host, setHost] = useState(() => get('hosted', false)),
     [own, setOwn] = useState(() => get('maker', 'house') === 'own'),
     helper = nameOf();
   useEffect(() => {
@@ -198,6 +202,7 @@ export function NewPlaylist() {
           length: n,
           ...(taste === 'mixed' ? {} : { taste }), // left as it is, the request itself may say it
           ...(lean && mine.n > 4 ? { likes: { artists: mine.artists, genres: mine.genres } } : {}),
+          ...(host ? { host } : {}),
         },
       });
       put('draft', '');
@@ -268,6 +273,24 @@ export function NewPlaylist() {
               ['mixed', 'A mix'],
               ['deep', 'Discoveries'],
             ]}
+          />
+        </div>
+        <div class="li">
+          <span class="grow">
+            <span class="t" style="display:block">
+              A host between the songs
+            </span>
+            <span class="cap" style="display:block">
+              Says a few words before some of them, like on the radio
+            </span>
+          </span>
+          <Switch
+            label="A host between the songs"
+            on={host}
+            onChange={v => {
+              setHost(v);
+              put('hosted', v);
+            }}
           />
         </div>
         {mine.n > 4 && (
@@ -436,7 +459,13 @@ function useRoom(id) {
   );
   return L;
 }
-const ctxOf = d => ({ kind: 'room', room: d.id, title: d.title, href: '/p/' + d.id });
+const ctxOf = d => ({
+  kind: 'room',
+  room: d.id,
+  title: d.title,
+  href: '/p/' + d.id,
+  words: wordsIn(() => live.get(d.id)?.doc.value || d),
+});
 const BUSY = {
   reading: ['Reading your request', 'Working out what it needs.'],
   choosing: ['Choosing songs', 'Section by section, from songs that can be heard.'],
@@ -571,6 +600,7 @@ export function RoomView({ id }) {
             </div>
           )}
           {playable.length > 0 && <Heard songs={playable} list={d} />}
+          <HostSwitch d={d} />
         </div>
       </div>
       <div class="talk">
@@ -629,9 +659,13 @@ export function RoomView({ id }) {
                 </div>
               </header>
             )}
+            <Said o={c} L={L} name={c.title} />
             {C.length ? (
               C.map(x => (
-                <JudgeRow key={x.id} x={x} s={by[x.id]} m={M[x.id]} L={L} list={S} i={S.indexOf(by[x.id])} ctx={ctx} />
+                <Fragment key={x.id}>
+                  <Said o={x} L={L} name={x.s[1]} />
+                  <JudgeRow x={x} s={by[x.id]} m={M[x.id]} L={L} list={S} i={S.indexOf(by[x.id])} ctx={ctx} />
+                </Fragment>
               ))
             ) : (
               <div class="row" style="padding:14px 0">
@@ -670,6 +704,7 @@ function Wash({ s }) {
     />
   );
 }
+const toQueue = S => ({ icon: 'next', label: 'Add to queue', on: () => P.enqueue(...S) });
 const roomMenu = (d, L, addSong, flow) => {
   const some = d.songs.length > 0,
     mine = d.may === MADE;
@@ -679,6 +714,7 @@ const roomMenu = (d, L, addSong, flow) => {
       label: 'Open in…',
       on: () => take(d),
     },
+    some && toQueue(songsOf(d)),
     some && {
       icon: 'people',
       label: 'Listen to it together',
@@ -688,6 +724,7 @@ const roomMenu = (d, L, addSong, flow) => {
       },
     },
     some && { icon: 'plus', label: 'Add a song', on: () => addSong() },
+    some && { icon: 'host', label: 'A host between the songs', on: () => hostSheet(d, L) },
     d.songs.length > 3 && { icon: 'sort', label: 'Order for the best flow', on: flow },
     { icon: 'pencil', label: 'Rename', on: () => openSheet(({ close }) => <RenameSheet d={d} L={L} close={close} />) },
     d.brief?.text &&
@@ -853,6 +890,7 @@ function Shared({ d }) {
                 label: 'Open in…',
                 on: () => take(d),
               },
+              S.length > 0 && toQueue(S),
               null,
               offList(d),
             ])
@@ -874,6 +912,7 @@ function Shared({ d }) {
               <PlayPair songs={S} ctx={ctx} list={d} />
             </div>
           )}
+          <HostSwitch d={d} />
         </div>
       </div>
       <Rise d={d} />
@@ -888,23 +927,26 @@ function Shared({ d }) {
                 </div>
               </header>
             )}
+            <Said o={c} />
             <div class="songs">
               {C.map(x => {
                 const s = by[x.id];
                 return (
-                  <SongRow
-                    key={x.id}
-                    s={s}
-                    list={S}
-                    i={S.indexOf(s)}
-                    ctx={ctx}
-                    sub={
-                      <>
-                        {[s.artist, s.year || null].filter(Boolean).join(' · ')}
-                        {x.note && <span class="nt2">{x.note}</span>}
-                      </>
-                    }
-                  />
+                  <Fragment key={x.id}>
+                    <Said o={x} />
+                    <SongRow
+                      s={s}
+                      list={S}
+                      i={S.indexOf(s)}
+                      ctx={ctx}
+                      sub={
+                        <>
+                          {[s.artist, s.year || null].filter(Boolean).join(' · ')}
+                          {x.note && <span class="nt2">{x.note}</span>}
+                        </>
+                      }
+                    />
+                  </Fragment>
                 );
               })}
             </div>
@@ -1116,6 +1158,11 @@ function JudgeRow({ x, s, m, L, list, i, ctx }) {
           songMenu(e.currentTarget, s, {
             first: [
               { icon: 'comment', label: m?.note ? 'Change the comment' : 'Comment', on: () => noteSheet(L, x, m) },
+              {
+                icon: 'host',
+                label: x.talk ? 'Change what the host says' : 'Let a host say something',
+                on: () => sayBefore(L, x, s.title),
+              },
             ],
           })
         }

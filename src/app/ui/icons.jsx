@@ -41,6 +41,9 @@ import locate from 'framework7-icons/svg/location_fill.svg';
 import note from 'framework7-icons/svg/music_note.svg';
 import notes from 'framework7-icons/svg/music_note_2.svg';
 import mic from 'framework7-icons/svg/music_mic.svg';
+import host from 'framework7-icons/svg/mic_fill.svg';
+import phone from 'framework7-icons/svg/device_phone_portrait.svg';
+import stop from 'framework7-icons/svg/stop_fill.svg';
 import guitar from 'framework7-icons/svg/guitars.svg';
 import album from 'framework7-icons/svg/music_albums_fill.svg';
 import list from 'framework7-icons/svg/list_bullet.svg';
@@ -142,6 +145,9 @@ const RAW = {
   note,
   notes,
   mic,
+  host,
+  phone,
+  stop,
   guitar,
   album,
   list,

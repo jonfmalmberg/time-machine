@@ -7,6 +7,7 @@ import { keep } from './data.js';
 import { remember, rooms, toast } from './store.js';
 import { user, sb } from './account.js';
 import { track } from './track.js';
+import { hosting } from './host.js';
 export const LISTENS = 1,
   EDITS = 2,
   MADE = 3; // what `may` in a playlist says
@@ -31,6 +32,31 @@ const api = async (path, method = 'GET', body) => {
   const j = await r.json().catch(() => ({}));
   if (!r.ok) throw Object.assign(new Error(j.error || 'That did not work. Try again.'), { status: r.status });
   return j;
+};
+/* What the host says in a playlist, before each song that has words, or whose section has: [{text, sound}]. `live()` is the playlist as it
+   stands at that moment. A recording is fetched once. */
+const heard = new Map();
+export const wordsIn = live => s => {
+  const d = hosting.value && live();
+  if (!d) return [];
+  const x = d.songs.find(x => x.id === s.id),
+    first = x && d.songs.find(y => y.ch === x.ch && !(d.marks[y.id]?.v < 0));
+  return [first === x && d.chapters.find(c => c.id === x?.ch), x]
+    .filter(o => o?.talk)
+    .map(o => ({
+      text: o.talk,
+      sound: () => {
+        const k = `${d.id}/${o.id}/${o.talk}`;
+        if (!heard.has(k)) {
+          const p = fetch(`/api/rooms/${d.id}/voice/${o.id}`, {
+            headers: keyOf(d.id) ? { 'X-Key': keyOf(d.id) } : {},
+          }).then(r => (r.ok ? r.blob() : Promise.reject(new Error('no voice'))));
+          p.catch(() => heard.delete(k));
+          heard.set(k, p);
+        }
+        return heard.get(k);
+      },
+    }));
 };
 export const songsOf = d => d.songs.map(x => keep(song(x.s)));
 /* A line of the account's list of playlists. The key is left out when it is not known here, so the one that is kept there stays. */
@@ -200,6 +226,11 @@ export class Live {
   }
   edit(e) {
     return api(`/${this.id}/edit`, 'POST', e).catch(x => toast(x.message));
+  }
+  /* The site's own host writes what is said between the songs, or, with `off`, nobody does. */
+  host(off = false) {
+    track('host', { k: off ? 'off' : 'house' });
+    return api(`/${this.id}/host`, 'POST', { off }).catch(x => toast(x.message));
   }
   hand(to, name) {
     return api(`/${this.id}/hand`, 'POST', { to, name }).catch(x => toast(x.message));

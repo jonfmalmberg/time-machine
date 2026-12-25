@@ -275,7 +275,7 @@ export function songMenu(el, s, { first = [], last = [] } = {}) {
     ...first,
     null,
     { icon: on ? 'heart_fill' : 'heart', label: on ? 'Remove from loved' : 'Love', on: () => love(s) },
-    { icon: 'next', label: 'Play next', on: () => P.enqueue(s) },
+    { icon: 'next', label: 'Add to queue', on: () => P.enqueue(s) },
     { icon: 'plus', label: 'Add to a playlist', on: () => import('../views/playlists.jsx').then(m => m.addTo(s)) },
     null,
     ours && { icon: 'info', label: 'About this song', href: '/song/' + s.id },

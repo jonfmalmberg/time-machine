@@ -1,6 +1,49 @@
 {
  "rounds": [
   {
+   "id": "2026-12-24i",
+   "date": "2026-12-24",
+   "title": "A host between the songs, and a queue",
+   "note": "",
+   "items": [
+    {
+     "id": "host",
+     "asked": "When agents build playlists we have the option to have narration, like a radio host would. The app generates voice.",
+     "did": "Any playlist can have a host. Open its menu, then \"A host between the songs\": the site's own host is there at once and says the song, the year, where it comes from, a first place in the charts and how the style began, all from the library. Or switch it on when you ask for a new playlist. The words are on the screen while they are said, Next goes past them, and one switch turns the host off.",
+     "test": "Put the host on one of your playlists and listen to three songs. Does he say too much, too little, the right things?",
+     "href": "/playlists"
+    },
+    {
+     "id": "voice",
+     "asked": "Voice samples work.",
+     "did": "In the same place you choose the voice and hear it: the site's, which is free and the same for everyone, or the one of your device. I cannot hear them, so I do not know how the site's voice deals with Swedish or Chinese names.",
+     "test": "Tap both voices. Is the site's good enough to keep?",
+     "href": "/playlists"
+    },
+    {
+     "id": "own",
+     "asked": "For using your own agent, we want to allow it the freedom of writing things unverified.",
+     "did": "\"Ask Claude to write it\" opens a chat with the request in it, and what Claude writes goes in as it is. You can also write or change the words before any song yourself, in the song's menu.",
+     "test": "Let Claude host the playlist for your dad.",
+     "href": "/playlists"
+    },
+    {
+     "id": "dj",
+     "asked": "The agent generates this with the playlist or for the room.",
+     "did": "In a listening room the DJ can speak too: a welcome, for whom a song is, a new part of the evening, and now and then where a song comes from. All devices that play say it together. It is on for new rooms, and off in those that are open already; a host changes that in the room's menu.",
+     "test": "Open a room, ask for a song under your name, and wait for it.",
+     "href": "/room/new"
+    },
+    {
+     "id": "queue",
+     "asked": "The user can add something to their queue to hear it next without stopping the playlist they were listening to.",
+     "did": "\"Add to queue\" in the menu of any song, playlist or list. What you add plays next, in the order you added it, and then the playlist goes on where it was. The list in the player shows your queue on top; drag to move, minus to take out. The number on Next says how many wait.",
+     "test": "While something plays, add three songs from different places and move the last one up.",
+     "href": "/library/songs"
+    }
+   ]
+  },
+  {
    "id": "2026-12-24h",
    "date": "2026-12-24",
    "title": "Listen together: a room with a DJ",

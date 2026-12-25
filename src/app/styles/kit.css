@@ -1126,7 +1126,7 @@ button.li:active {
   z-index: 80;
   min-width: 220px;
   max-width: 300px;
-  max-height: min(60vh, 440px);
+  max-height: min(68vh, 560px);
   overflow: auto;
   border-radius: 22px;
   padding: 6px;
@@ -1685,6 +1685,57 @@ button.li:active {
 .np .stage .art.rest {
   transform: scale(0.82);
 }
+/* what the host says, in front of the picture */
+.np .stage > * {
+  grid-area: 1/1;
+}
+.np .stage .art.dim {
+  transform: scale(0.94);
+  filter: brightness(0.34) saturate(0.85);
+}
+.np .saying {
+  z-index: 1;
+  width: 100%;
+  max-height: 100%;
+  overflow-y: auto;
+  padding: 10px 26px;
+  text-align: center;
+  text-wrap: pretty;
+  animation: page-in 0.5s var(--ease) both;
+}
+.np .saying small {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  color: rgba(255, 255, 255, 0.66);
+  font-size: 13px;
+  font-weight: 600;
+}
+.np .saying small svg {
+  width: 13px;
+  height: 13px;
+}
+.np .saying p {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.34;
+  letter-spacing: -0.012em;
+}
+.np .saying.mid p {
+  font-size: clamp(15px, 2.4dvh, 18px);
+  line-height: 1.38;
+}
+.np .saying.long p {
+  font-size: clamp(13.5px, 1.9dvh, 16px);
+  line-height: 1.4;
+}
+.np.listed .saying {
+  max-height: 24dvh;
+}
+.np.listed .saying p {
+  font-size: 15.5px;
+}
 /* the place kept free for the player of YouTube, Spotify or Apple Music */
 .np .hole {
   width: 100%;
@@ -1815,6 +1866,12 @@ button.li:active {
 .np .alt .seg button[aria-selected='true'] {
   color: #fff;
 }
+@media (max-width: 380px) {
+  .np .alt .seg button {
+    font-size: 11.5px;
+    letter-spacing: -0.02em;
+  }
+}
 .np .alt .seg small {
   color: rgba(255, 255, 255, 0.55);
 }
@@ -1845,7 +1902,14 @@ button.li:active {
   margin-top: 12px;
   letter-spacing: 0;
 }
-.np .src a {
+.np .src button {
+  color: inherit;
+  font: inherit;
+  padding: 6px 10px;
+  margin: -6px 0;
+}
+.np .src a,
+.np .src button {
   text-decoration: underline;
   text-underline-offset: 2px;
 }
@@ -1856,6 +1920,69 @@ button.li:active {
   margin: 6px -10px 0;
   padding: 0 10px;
   overscroll-behavior: contain;
+}
+/* its headings, and the songs the listener has added */
+.np .qh {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 18px 0 6px;
+  font-size: 15px;
+}
+.np .qh span {
+  min-width: 0;
+  color: rgba(255, 255, 255, 0.6);
+}
+.np .qh button {
+  margin-left: auto;
+  padding: 6px 0 6px 14px;
+  color: #ffc46a;
+  font-weight: 600;
+}
+.np .queue .edr {
+  background: none;
+}
+.np .queue .edr.held {
+  background: rgba(70, 62, 58, 0.96);
+}
+.np .queue .edr .ar {
+  color: rgba(255, 255, 255, 0.6);
+}
+.np .queue .edx {
+  margin-left: -9px;
+}
+.np .queue .edx svg {
+  background: rgba(255, 255, 255, 0.24);
+}
+.np .queue .grip {
+  color: rgba(255, 255, 255, 0.5);
+}
+/* on the small player: how many wait */
+.mini .ib {
+  position: relative;
+}
+.mini .qn {
+  position: absolute;
+  top: 3px;
+  right: -3px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+}
+.np .queue .qa {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  text-align: left;
 }
 .np .queue .song .ar,
 .np .queue .song .rk {

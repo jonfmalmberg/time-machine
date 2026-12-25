@@ -51,13 +51,14 @@ const ACTS = {
   edit: b => [b, 'listener'],
   flow: () => [],
   hand: b => [b.to, b.name],
+  host: b => [b],
   share: b => [b],
 };
 async function rooms(request, env, url) {
-  const [, , , id, act] = url.pathname.split('/'),
+  const [, , , id, act, what] = url.pathname.split('/'),
     body = async () => {
       const t = await request.text();
-      if (t.length > 40000) throw new Error('too long');
+      if (t.length > 60000) throw new Error('too long');
       return t ? JSON.parse(t) : {};
     },
     few = async k => !env.LIMIT || (await env.LIMIT.limit({ key: k + (await who(request)) })).success;
@@ -94,6 +95,10 @@ async function rooms(request, env, url) {
     const d = await ask('read');
     return d instanceof Response ? d : json(d);
   }
+  if (request.method === 'GET' && act === 'voice') {
+    const v = await ask('voice', String(what || '').slice(0, 14));
+    return v instanceof Response ? v : spoken(v);
+  }
   if (request.method === 'DELETE' && !act) {
     const d = await ask('wipe');
     return d instanceof Response ? d : json({ ok: true });
@@ -108,10 +113,15 @@ async function rooms(request, env, url) {
   return json({ ok: true, state: v.state });
 }
 
+/* What a host says, as sound (voice.js), or why there is none: the page then uses the voice of the device. */
+const spoken = v =>
+  v?.sound
+    ? new Response(v.sound, { headers: { 'Content-Type': 'audio/mpeg', 'Cache-Control': 'private, max-age=86400' } })
+    : json({ none: v?.none || 'silent' }, 404);
 /* Listening rooms (party.js): opened here, and looked at by whoever has the address before they come in. Everything else goes over the live
    connection. */
 async function party(request, env, url) {
-  const [, , , id, act] = url.pathname.split('/'),
+  const [, , , id, act, what] = url.pathname.split('/'),
     few = async k => !env.LIMIT || (await env.LIMIT.limit({ key: k + (await who(request)) })).success;
   if (!id) {
     if (request.method !== 'POST') return bad('Not found', 404);
@@ -128,6 +138,7 @@ async function party(request, env, url) {
     const d = await p.look();
     return d ? json(d) : bad('No such room', 404);
   }
+  if (request.method === 'GET' && act === 'voice') return spoken(await p.voice(String(what || '').slice(0, 12)));
   /* the evening as a playlist, for whoever asks: each gets one of their own */
   if (request.method === 'POST' && act === 'keep') {
     if (!(await few('new'))) return bad('One moment, then try again.', 429);

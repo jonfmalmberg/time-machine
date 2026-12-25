@@ -1,0 +1,91 @@
+/* The host: what is said before a song. The site's voice records it once (worker/voice.js); where that is not to be had, or the listener
+   would rather, the voice of the device reads it. Where there is no voice at all, the words stay on the screen as long as it takes to read
+   them. The player waits for the end of it (`start` in player.js). */
+import { signal } from '@preact/signals';
+import { saved } from './store.js';
+
+export const hosting = saved('host', true); // whether the listener wants to hear a host
+export const voice = saved('voice', 'site'); // whose voice: 'site' or 'device'
+export const talk = signal(null); // {text, still}: what is being said, and whether it was stopped for a moment; null when nobody speaks
+export const V = new Audio();
+V.preload = 'auto';
+
+const S = window.speechSynthesis;
+/* The voice of the device that sounds most like a person. Macs also have voices that are jokes. */
+const JOKES =
+  /albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|junior|ralph|fred|kathy|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley/i;
+const best = () =>
+  S.getVoices()
+    .filter(v => /^en/i.test(v.lang) && !JOKES.test(v.name))
+    .map(v => ({
+      v,
+      n:
+        4 * /natural|premium|enhanced|siri|neural/i.test(v.name) +
+        2 * /google|samantha|ava|allison|daniel|serena|karen|aria|jenny/i.test(v.name) +
+        /en[-_](us|ca|gb)/i.test(v.lang),
+    }))
+    .sort((a, b) => b.n - a.n)[0]?.v;
+
+let turn = 0, // which of its turns the host is at: one that was cut short has nothing more to say
+  cut = null,
+  url = '';
+/* L: [{text, sound}], one after the other; `sound` promises the recording, or nothing. In a `room` it is always the recording, which is as
+   long for everybody. Done when all of it has been said or it was cut. */
+export async function say(L) {
+  hush();
+  const my = ++turn,
+    stop = new Promise(ok => (cut = ok));
+  for (const x of L) {
+    talk.value = { text: x.text, still: false };
+    const b =
+      (voice.value === 'site' || x.room) && x.sound
+        ? await Promise.race([x.sound().catch(() => null), pause(9000), stop])
+        : null;
+    if (turn !== my) return;
+    await Promise.race([b ? play(b).catch(() => read(x.text)) : read(x.text), stop]);
+    if (turn !== my) return;
+  }
+  hush();
+}
+const pause = ms => new Promise(ok => setTimeout(ok, ms, null));
+function play(b) {
+  URL.revokeObjectURL(url);
+  V.src = url = URL.createObjectURL(b);
+  return new Promise((ok, no) => {
+    V.onended = ok;
+    V.onerror = no;
+    V.play().catch(no);
+  });
+}
+function read(text) {
+  const long = 1500 + text.length * 62; // to read it with one's eyes
+  if (!S) return pause(long);
+  return new Promise(ok => {
+    const u = new SpeechSynthesisUtterance(text);
+    u.voice = best() || null;
+    u.lang = u.voice?.lang || 'en-US';
+    u.onend = ok;
+    u.onerror = () => setTimeout(ok, long);
+    S.cancel();
+    S.speak(u);
+    setTimeout(() => !S.speaking && !talk.value?.still && ok(), long + 2500); // some never say that they are done
+    setTimeout(ok, text.length * 110 + 8000);
+  });
+}
+export function hush() {
+  turn++;
+  if (!cut) return;
+  cut();
+  cut = null;
+  talk.value = null;
+  V.pause();
+  S?.cancel();
+}
+/* Stopped for a moment, and on again. */
+export function hold(still) {
+  const t = talk.value;
+  if (!t) return;
+  talk.value = { ...t, still };
+  if (S?.speaking) still ? S.pause() : S.resume();
+  else if (V.src) still ? V.pause() : V.play().catch(() => {});
+}
