@@ -8,7 +8,6 @@ import { RemoteShelf } from './shelf.js';
 import { elsewhere } from './agent.js';
 import { answer, evening, PLAYS } from './evening.js';
 import { newKey } from './ids.js';
-import { record, seconds } from './voice.js';
 import { intro } from '../shared/host.js';
 import * as DJ from '../shared/dj.js';
 import { line as row, XMAS } from '../shared/cook.js';
@@ -26,6 +25,7 @@ const S = (v, n) =>
   REST = 25000, // a room where nobody plays any more waits so long before it stops the clock
   STAY = 30 * 864e5, // and is cleared away so long after the last visit
   HOLD = 260, // units of the model's allowance set aside while it thinks
+  SAID = 12.5, // letters a second, as a device reads them to people
   UNNAMED = 'Listening room';
 const total = a => Object.values(a.votes || {}).reduce((s, v) => s + v, 0);
 /* "Family evening at my mother's. Eleven people, …" is called by its first words until somebody calls it something else. */
@@ -164,7 +164,7 @@ export class Party extends DurableObject {
     }
     if (past('say')) {
       delete d.due.say;
-      await this.prepare().catch(e => console.error('voice', e?.stack || e));
+      await this.prepare();
       this.tell(this.parts('next'));
     }
     if (past('end')) {
@@ -248,8 +248,7 @@ export class Party extends DurableObject {
       if (a.L && !d.next.some(x => x.by === a.i))
         if (a.none || a.out || (a.got && a.kind === 'song') || Date.now() - a.at > 72e5) delete a.L;
   }
-  /* What the DJ says before the next song is written and recorded while the last half minute of this one plays, so that nobody waits for
-     it. It is of use for that one song only. */
+  /* What the DJ says before the next song is written while the last half minute of this one plays. It is of use for that one song only. */
   async prepare() {
     const d = this.d,
       x = d.next[0],
@@ -258,21 +257,11 @@ export class Party extends DurableObject {
     await this.shelf.core();
     const m = DJ.moment(d.arc, d.spent + (d.now ? (d.now.dur || DJ.SONG) / 60 : 0)).i,
       g = (x.s[5] || []).find(g => K.C.gen[g]),
-      text = intro(d, x, K.C, {
+      t = intro(d, x, K.C, {
         part: d.part !== undefined && m !== d.part ? d.arc[m].title : '',
         hook: g && (await this.shelf.file(`g/${g}.json`).catch(() => null))?.hook,
       });
-    if (!text) return;
-    const { sound } = await record(this.env, this.ai.AI, text),
-      sec = sound ? seconds(sound) : 0;
-    if (sound) await this.ctx.storage.put('voice', { q: x.q, b: sound });
-    else await this.ctx.storage.delete('voice');
-    d.ready = { q: x.q, t: text, sec: sec || text.length / 13, g };
-  }
-  /* The recording of the words before a song, for the devices that play. */
-  async voice(q) {
-    const v = await this.ctx.storage.get('voice');
-    return v?.q === +q ? { sound: v.b } : { none: 'silent' };
+    if (t) d.ready = { q: x.q, t, g, sec: t.length / SAID };
   }
   left() {
     const n = this.d.now;
@@ -460,8 +449,7 @@ export class Party extends DurableObject {
           s: x.s,
           ...(n.love || n.yes || n.no || n.hate ? { n } : {}),
           ...(x.by ? { by: x.by, who: who?.n || '', c: who?.c || 0 } : {}),
-          ...(x.say ? { say: x.say } : {}),
-          ...(d.ready?.q === x.q ? { words: 1 } : {}),
+          ...(x.say || d.ready?.q === x.q ? { say: x.say || d.ready.t } : {}),
         };
       },
       of = {

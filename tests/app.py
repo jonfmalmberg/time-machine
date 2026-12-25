@@ -1274,6 +1274,21 @@ with sync_playwright() as pw:
     # ---- a host between the songs: heard before a song, stopped, passed over, written by hand and sent away ----
     q = device('phone')
     q.route(re.compile(r'\.m4a|dzcdn'), lambda r: r.fulfill(body=hush(30), content_type='audio/wav'))
+    # a voice for the browser, which has none here: ten thousandths of a second a letter
+    q.add_init_script("""Object.defineProperty(window, 'speechSynthesis', { value: {
+        speaking: false, getVoices: () => [], pause() { this.still = true }, resume() { this.still = false },
+        cancel() { this.u = null; this.speaking = this.still = false },
+        speak(u) {
+            let left = u.text.length * 10;
+            this.u = u; this.speaking = true;
+            const go = () => {
+                if (this.u !== u) return;
+                if (!this.still) left -= 50;
+                if (left > 0) return setTimeout(go, 50);
+                this.speaking = false; u.onend?.();
+            };
+            go();
+        } } })""")
     q.add_init_script("localStorage.setItem('wmtm.way', JSON.stringify('preview'))")
     q.goto(B + '/new')
     q.locator('.ta').fill('My dad, born 1960 in Santiago, moved to Vancouver in 1985')
@@ -1326,16 +1341,18 @@ with sync_playwright() as pw:
     q.wait_for_timeout(400)
     q.locator('.jr .jm').nth(1).click()
     q.locator('.menu [role=menuitem]', has_text='host say something').click()
-    q.locator('.sheet .ta').fill('In silence we danced to this one in the kitchen.')
+    q.locator('.sheet .ta').fill('We danced to this one in the kitchen, and your mother sang along.')
     q.locator('.sheet .btn.prime').click()
     q.wait_for_selector('.said:has-text("in the kitchen")', timeout=8000)
     ok(
         'words of one’s own stand before that song',
-        q.evaluate("[...document.querySelectorAll('.jr')][1].previousElementSibling.textContent").endswith('kitchen.'),
+        q.evaluate("[...document.querySelectorAll('.jr')][1].previousElementSibling.textContent").endswith(
+            'sang along.'
+        ),
     )
     q.locator('.jr .jart').nth(1).click()
-    q.wait_for_timeout(600)
-    ok('where the site has no voice the device speaks', q.locator('.mini .tx').inner_text().endswith('kitchen.'))
+    q.wait_for_timeout(200)
+    ok('and are said', q.locator('.mini .tx').inner_text().endswith('sang along.'))
     for _ in range(80):
         if q.locator('.mini .tx b').inner_text() != 'The host':
             break

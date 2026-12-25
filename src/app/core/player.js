@@ -102,6 +102,7 @@ for (const a of A) {
 function unlock() {
   if (unlocked) return;
   unlocked = true;
+  H.wake();
   for (const o of [A[1 - cur], W.voice, H.V])
     if (!o.src) {
       o.src = HUSH;
@@ -459,7 +460,7 @@ async function start(i, soft = false, pick = false, so = '') {
 }
 /* What the host says before the next song is fetched while this one plays. */
 const ready = () => {
-  const n = !led.value && H.voice.value === 'site' && queue.value[after(at.value)];
+  const n = !led.value && queue.value[after(at.value)];
   for (const w of (n && context.value?.words?.(n)) || []) w.sound?.().catch(() => {});
 };
 function stopSound() {

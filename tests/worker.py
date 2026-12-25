@@ -651,16 +651,6 @@ call(f'/api/rooms/{P}', method='DELETE')
 
 
 # ---- a host between the songs ----
-def sound(path, key=''):
-    """(status, kind, bytes) of a recording."""
-    r = urllib.request.Request(B + path, headers={'X-Key': key, 'User-Agent': 'wmtm-test/2.0'})
-    try:
-        x = urllib.request.urlopen(r, timeout=60)
-        return x.status, x.headers['Content-Type'], len(x.read())
-    except urllib.error.HTTPError as e:
-        return e.code, e.headers['Content-Type'], len(e.read())
-
-
 s, r, _ = call(
     '/api/rooms',
     {
@@ -680,12 +670,6 @@ ok('the host speaks before the first song', W and W[0][0] == 0 and W[0][1].start
 ok('and before some of the others', 3 < len(W) < len(d['songs']) * 0.7, (len(W), len(d['songs'])))
 ok('what it says names the song', all(d['songs'][i]['s'][2].split(',')[0].split(' ')[0] in w for i, w in W), W)
 ok('nothing that is hard to hear', not re.search(r'kill|tortur|murder|suicid|dead\b', ' '.join(w for _, w in W)), W)
-v = f'/api/rooms/{P}/voice/{d["songs"][0]["id"]}'
-s, k, m = sound(v, K)
-ok('it can be heard', (s, k) == (200, 'audio/mpeg') and m > 2000 if MODEL else s == 404, (s, k, m))
-ok('by nobody who may not hear the playlist', sound(v)[0] == 403, sound(v))
-mute = next(x['id'] for x in d['songs'] if not x.get('talk'))
-ok('where nothing is said there is no sound', sound(f'/api/rooms/{P}/voice/{mute}', K)[0] == 404)
 call(
     f'/api/rooms/{P}/edit',
     {'layout': [{**{k: c[k] for k in ('id', 'title')}, 'songs': []} for c in d['chapters'][::-1]]},
@@ -716,13 +700,12 @@ ok('and call it back', call('/api/rooms/' + P)[1]['songs'][0].get('talk', '').st
 t, _ = tool(
     'edit_playlist',
     playlist=f'{P}#{K}',
-    talk=[{'id': d['songs'][0]['id'], 'text': 'Good evening. ' + 'silence ' * 90}, {'id': 'zzzzzzzzzz', 'text': 'x'}],
+    talk=[{'id': d['songs'][0]['id'], 'text': 'Good evening. ' + 'Friends! ' * 80}, {'id': 'zzzzzzzzzz', 'text': 'x'}],
 )
 d = call('/api/rooms/' + P)[1]
 x = next(x for x in d['songs'] if x['id'] == d['songs'][0]['id'])
 ok('an agent writes what it likes, and is told what went nowhere', 'zzzzzzzzzz' in t, t)
 ok('at most so much', x['talk'].startswith('Good evening.') and len(x['talk']) == 600, len(x['talk']))
-ok('without a voice the page is told', sound(f'/api/rooms/{P}/voice/{x["id"]}', K)[0] == 404)
 ok('and an agent reads what is said', 'HOST: "Good evening.' in tool('read_playlist', playlist=f'{P}#{K}')[0])
 call(f'/api/rooms/{P}', method='DELETE')
 # ---- asked for on the site, made by the person's own agent ----

@@ -22,7 +22,6 @@ import {
   called,
 } from './agent.js';
 import { newKey } from './ids.js';
-import { record } from './voice.js';
 import { script } from '../shared/host.js';
 import { dances, note } from '../shared/cook.js';
 import { carried, fit } from '../shared/flow.js';
@@ -48,7 +47,6 @@ const GUEST = 1, // may listen
     review: FRIEND,
     edit: FRIEND,
     order: FRIEND,
-    voice: GUEST,
     host: FRIEND,
     waitReview: FRIEND,
     hand: MAKER,
@@ -1376,7 +1374,6 @@ export class Room extends DurableObject {
         ...gone.map(s => ({ id: s.id, t: s.s[1], a: s.s[2], note: d.marks[s.id]?.note || '', rev: d.rev })),
       ].slice(-200);
     for (const s of gone) delete d.marks[s.id];
-    if (gone.length) await this.ctx.storage.delete(gone.map(s => 'voice:' + s.id).slice(0, 128));
     for (const { c, old, found } of parts) {
       const ch = old || this.section(c);
       if (!old) d.chapters.push(ch);
@@ -1492,18 +1489,6 @@ export class Room extends DurableObject {
       F = await Promise.all(G.map(g => this.shelf.file(`g/${g}.json`).catch(() => null))),
       T = new Map(script(d, K.C, Object.fromEntries(G.map((g, i) => [g, F[i]?.hook]))).map(w => [w.id, w.text]));
     for (const s of d.songs) this.words(s, T.get(s.id));
-  }
-  /* The same as sound. It is recorded the first time somebody hears it and kept until the words change. A minute costs the model's
-     allowance about 19 units, which is a twentieth of a playlist. {sound}, or {none: why not}. */
-  async voice(id) {
-    const d = this.doc,
-      x = d.songs.find(s => s.id === id) || d.chapters.find(c => c.id === id);
-    if (!x?.talk) return { none: 'words' };
-    const had = await this.ctx.storage.get('voice:' + id);
-    if (had?.t === x.talk) return { sound: had.b };
-    const r = await record(this.env, this.ai.AI, x.talk);
-    if (r.sound) await this.ctx.storage.put('voice:' + id, { t: x.talk, b: r.sound });
-    return r;
   }
   async wipe() {
     this.tell({ t: 'gone' });

@@ -1,11 +1,8 @@
 /* The host on the screen: the words while they are being said, the same words on a playlist's page before the song they belong to, the sheet
-   to write them, and the sheet that says who writes them and whose voice it is. */
+   to write them, and the sheet that says who writes them. */
 import { useEffect, useRef, useState } from 'preact/hooks';
 import * as H from '../core/host.js';
-import * as P from '../core/player.js';
-import { wordsIn } from '../core/rooms.js';
 import { chatUrl, hostWords, nameOf, opens } from '../core/assistant.js';
-import { toast } from '../core/store.js';
 import { Icon } from './icons.jsx';
 import { Li, Sheet, Spin, Switch, openSheet } from './kit.jsx';
 
@@ -53,15 +50,9 @@ export function Said({ o, L, name }) {
   );
 }
 export const spoken = d => d.songs.some(s => s.talk) || d.chapters.some(c => c.talk);
-/* Whether the listener wants to hear the host that a playlist has. What is said first is fetched right away, so that it can begin at once. */
-export function HostSwitch({ d }) {
-  const s = d.songs.find(s => !(d.marks[s.id]?.v < 0)),
-    has = spoken(d);
-  useEffect(() => {
-    if (has && s && H.voice.value === 'site') for (const w of wordsIn(() => d)(s)) w.sound().catch(() => {});
-  }, [has, s?.talk]);
-  if (!has) return null;
-  return (
+/* Whether the listener wants to hear the host that a playlist has. */
+export const HostSwitch = ({ d }) =>
+  spoken(d) && (
     <label class="hosted">
       <Icon n="host" />
       <span>A host speaks between the songs</span>
@@ -75,7 +66,6 @@ export function HostSwitch({ d }) {
       />
     </label>
   );
-}
 
 const MOST = 600;
 export const sayBefore = (L, o, name) => openSheet(({ close }) => <SaySheet L={L} o={o} name={name} close={close} />);
@@ -119,8 +109,7 @@ function SaySheet({ L, o, name, close }) {
   );
 }
 
-const SAMPLE = 'This is how I sound. I say a few words before a song, and then the music goes on.';
-/* Who writes what is said, and the voice. */
+/* Who writes what is said. */
 export const hostSheet = (d, L) => openSheet(({ close }) => <HostSheet id={d.id} L={L} close={close} />);
 function HostSheet({ L, close }) {
   const d = L.doc.value,
@@ -131,17 +120,6 @@ function HostSheet({ L, close }) {
     setBusy(off ? 'off' : 'house');
     const r = await L.host(off);
     if (r && !off) H.hosting.value = true;
-    setBusy('');
-  };
-  /* One sentence in that voice: from this playlist where it has some, so that the names in it can be heard too. */
-  const hear = async v => {
-    P.pause();
-    H.voice.value = v;
-    const s = d.songs.find(s => s.talk),
-      [w] = (s && v === 'site' && wordsIn(() => L.doc.value)({ id: s.id })) || [];
-    if (v === 'site' && !w) return;
-    setBusy(v);
-    await H.say([w || { text: s?.talk || SAMPLE }]);
     setBusy('');
   };
   const tick = k => (busy === k ? <Spin /> : <Icon n="check" class="chosen" />);
@@ -178,32 +156,6 @@ function HostSheet({ L, close }) {
         )}
       </div>
       <p class="gf">Write or change the words before any song yourself, in its menu.</p>
-      {on && (
-        <>
-          <div class="gh">Voice</div>
-          <div class="group">
-            {[
-              ['site', 'This site’s voice', 'The same for everyone who listens'],
-              ['device', 'This device’s voice', 'Works without waiting'],
-            ].map(([k, t, s]) => (
-              <Li
-                key={k}
-                icon={k === 'site' ? 'sound' : 'phone'}
-                tint={k === 'site' ? '#7a5cc0' : '#4d8a63'}
-                title={t}
-                sub={s}
-                onClick={() => (busy === k ? H.hush() : hear(k))}
-                chev={false}
-              >
-                {busy === k ? <Icon n="stop" class="chosen" /> : H.voice.value === k && tick(k)}
-              </Li>
-            ))}
-          </div>
-          <p class="gf">
-            Tap one to hear it. When this site’s voice has nothing left for the day, this device’s voice takes over.
-          </p>
-        </>
-      )}
     </Sheet>
   );
 }

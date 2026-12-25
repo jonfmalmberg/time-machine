@@ -16,8 +16,8 @@
     {
      "id": "voice",
      "asked": "Voice samples work.",
-     "did": "In the same place you choose the voice and hear it: the site's, which is free and the same for everyone, or the one of your device. I cannot hear them, so I do not know how the site's voice deals with Swedish or Chinese names.",
-     "test": "Tap both voices. Is the site's good enough to keep?",
+     "did": "For now your device reads the words, in the best English voice it has. The free voice the site was to have was withdrawn by its maker in November. A natural voice that costs nothing would have to be made on your own device; that is tried next.",
+     "test": "Is the voice of your phone bearable for a whole playlist?",
      "href": "/playlists"
     },
     {
