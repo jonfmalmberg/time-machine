@@ -178,6 +178,31 @@
   font-size: 13px;
   color: var(--fg-2);
 }
+.tm-by {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 2px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.3;
+  color: var(--fg-2);
+}
+.tm-by b {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  max-width: 100%;
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--fg);
+}
+.tm-by span {
+  max-width: 100%;
+}
 .tm-at {
   display: grid;
   gap: 1px;

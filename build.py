@@ -190,6 +190,13 @@ def build(dev=False):
         .replace('@JS@', js)
         .replace('@CSS@', css)
     )
+    if os.environ.get('APPLE_KEY'):  # Apple Music for those who pay for it (src/app/core/apple.js)
+        made = subprocess.run(['node', 'tools/apple_pass.mjs'], cwd=ROOT, capture_output=True, text=True)
+        if made.returncode:
+            print('Apple: the key was not understood, so its music is not offered')
+        else:
+            open(os.path.join(DIST, 'apple.json'), 'w').write(made.stdout)
+            page = page.replace('<html lang="en">', '<html lang="en" data-apple="1">')
     open(os.path.join(DIST, 'index.html'), 'w', encoding='utf-8').write(page)
     for f in glob.glob(os.path.join(DIST, 'app.*.js')) + [os.path.join(DIST, 'names.json')]:
         if os.path.exists(f):

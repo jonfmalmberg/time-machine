@@ -199,6 +199,7 @@ def people(v):
     for x in re.split(r'[|,;/•·*\n:]|\s(?:and|&|with|feat\.?|featuring)\s|\s-\s', v):
         x = re.sub('\x01(\\d+)\x02', lambda m: keep[int(m[1])], x)
         x = re.sub(r'\s+', ' ', x).strip(' .\'"–—-()[]{}')
+        x = re.sub(r'^by (?=[A-Z])', '', x)  # "arranged by", with the first word on another line
         if (
             2 < len(x) < 42
             and re.search(r'[^\W\d_]{2}', x)

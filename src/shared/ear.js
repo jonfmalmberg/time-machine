@@ -9,7 +9,14 @@ import { feel } from './flow.js';
 export const EACH = 8; // songs of a stage at first
 export const MORE = 6; // and when they want to go deeper
 const style = s => s.tags[0] || '';
-/* How alike two songs are, from 0 to about 2: the style before anything else, then the language and the country, then how lively they are. */
+/* Who people put into the same lists with the singer of a song: `be`, the nearest first. It knows what style, year and country do not: that
+   whoever loves Los Jaivas loves Congreso, and not everybody who sang in Chile in 1975. */
+const beside = (a, b) => {
+  const i = a.be?.indexOf(b.aids[0]) ?? -1;
+  return i < 0 ? 0 : 1 - i * 0.06;
+};
+/* How alike two songs are, from 0 to about 2: the style before anything else, then who else likes them, the language and the country, and how
+   lively they are. */
 export function alike(a, b, C) {
   const f = s => C.gen[s.genres[0]]?.family || style(s),
     ea = feel(a.feel)?.e,
@@ -20,7 +27,7 @@ export function alike(a, b, C) {
   else if (f(a) && f(a) === f(b)) v += 0.4;
   if (a.cc && a.cc === b.cc) v += 0.25;
   if (ea && eb) v += Math.abs(ea - eb) < 1 ? 0.2 : Math.abs(ea - eb) > 3 ? -0.25 : 0;
-  if (a.aids.some(x => b.aids.includes(x))) v += 0.7;
+  v += a.aids.some(x => b.aids.includes(x)) ? 0.7 : 0.65 * Math.max(beside(a, b), beside(b, a));
   return Math.max(0, v);
 }
 /* The stages of a life, seven at most: a new one begins with every move, and in one place at twelve, eighteen, twenty-five and thirty-eight,

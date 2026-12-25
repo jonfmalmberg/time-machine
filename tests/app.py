@@ -1024,6 +1024,8 @@ with sync_playwright() as pw:
         q.locator('.tm-at').count() > 12 and 'Number one' in q.locator('.tm-at').first.inner_text(),
         q.locator('.tm-at').all_inner_texts()[:3],
     )
+    near = q.locator('.tm-by b').all_inner_texts()
+    ok('and whom people put into the same playlists', 3 <= len(near) <= 10 and 'The Beatles' not in near, near)
     t = q.locator('.who').inner_text()
     ok('who they were, and where that is written', 'Hamburg' in t and 'Source: Wikipedia, The Beatles' in t, t)
     ok('it fits a small phone', q.evaluate('document.documentElement.scrollWidth - innerWidth') <= 0)
@@ -1346,6 +1348,115 @@ with sync_playwright() as pw:
         ok(f'{kind}: it leads to its own', q.locator('.np.in').count() == 1)
         ok(f'{kind}: no errors with whole songs', not q.errs, q.errs)
         q.context.close()
+
+    # ---- Apple Music for those who pay for it: let in once, then whole songs without a video ----
+    def offered(r):  # the site as it is when it was built with Apple's key
+        a = r.fetch()
+        r.fulfill(response=a, body=a.text().replace('<html lang="en">', '<html lang="en" data-apple="1">'))
+
+    def all_there(r):  # every song of that year is on Apple Music
+        a = r.fetch()
+        j = a.json()
+        for x in j['s']:
+            x += [0] * (13 - len(x))
+            x[12] = 2
+        r.fulfill(response=a, json=j)
+
+    def with_apple(w=360, app=False):
+        q = device('phone', 'dark', w)
+        if app:
+            q.add_init_script("Object.defineProperty(navigator, 'standalone', {value: true})")
+        q.route(re.compile('^' + re.escape(B) + r'/(settings|place/GB/1985)$'), offered)
+        q.route('**/apple.json', lambda r: r.fulfill(json={'token': 'pass', 'till': 4e9}))
+        q.route('https://js-cdn.music.apple.com/**', lambda r: r.fulfill(**js('musickit.js')))
+        q.route('**/d/*/c/GB/1980.json', all_there)
+        q.goto(B + '/settings')
+        q.wait_for_function('window.mk?.token')
+        return q
+
+    q = with_apple()
+    q.context.route(
+        'https://authorize.music.apple.com/**', lambda r: r.fulfill(body='Apple asks', content_type='text/html')
+    )
+    q.evaluate('mk.member = false')
+    q.locator('.li', has_text='Connect Apple Music').click()
+    q.wait_for_selector('.toast:has-text("no Apple Music subscription")')
+    ok('whoever does not pay is told so', q.locator('.li', has_text='Connect Apple Music').count() == 1)
+    q.evaluate('mk.member = true')
+    q.locator('.li', has_text='Connect Apple Music').click()
+    q.wait_for_selector('.li:has-text("Apple Music plays here")')
+    ok('the site is let in, with its pass', q.evaluate('mk.token') == 'pass')
+    q.goto(B + '/place/GB/1985')
+    q.wait_for_function("document.querySelectorAll('main .song').length > 30")
+    q.locator('.song').first.click()
+    q.wait_for_function('window.mk?.calls.length > 1', timeout=20000)
+    now = lambda: q.locator('.mini b').inner_text()
+    on = lambda: q.evaluate('MusicKit.getInstance().nowPlayingItem?.id')
+    first, did = now(), q.evaluate('mk.calls')
+    ok(
+        'a song plays, and the next one is handed over at once',
+        did[0] == 'set ' + on() and did[1].startswith('next '),
+        did,
+    )
+    ok('no video stands anywhere', q.locator('.whole.big').count() + q.locator('.whole.small').count() == 0)
+    q.locator('.mini [aria-label=Pause]').click()
+    q.wait_for_selector('.mini [aria-label=Play]')
+    t = q.evaluate('MusicKit.getInstance().currentPlaybackTime')
+    q.wait_for_timeout(500)
+    ok('our own button stops it', q.evaluate('MusicKit.getInstance().currentPlaybackTime') == t, t)
+    q.locator('.mini [aria-label=Play]').click()
+    q.wait_for_function(f'document.querySelector(".mini b")?.innerText !== {json.dumps(first)}', timeout=15000)
+    q.wait_for_function('mk.calls.length > 2')
+    did = q.evaluate('mk.calls')
+    ok(
+        'the next song follows by itself, and the page goes along',
+        did[2].startswith('next ') and did[1] == 'next ' + on(),
+        did,
+    )
+    q.wait_for_selector('.mini [aria-label=Pause]')
+    was = q.evaluate('mk.calls.length')
+    mine = q.locator('.page .song .tt > span:first-child').nth(9).inner_text()
+    q.locator('.page .song .end .ib').nth(9).scroll_into_view_if_needed()
+    q.wait_for_timeout(400)  # a menu shuts when the page moves
+    q.locator('.page .song .end .ib').nth(9).click()
+    q.locator('.menu [role=menuitem]', has_text='Add to queue').click()
+    q.wait_for_function(f'mk.calls.length > {was}')
+    q.wait_for_function(f'document.querySelector(".mini b")?.innerText === {json.dumps(mine)}', timeout=15000)
+    ok('a song that was put in between takes the place of the one handed over', True)
+    q.locator('.song').nth(3).click()
+    q.locator('.song').nth(4).click()
+    second = q.locator('.page .song .tt > span:first-child').nth(4).inner_text()
+    q.wait_for_function(
+        f'document.querySelector(".mini b")?.innerText === {json.dumps(second)} && MusicKit.getInstance().isPlaying'
+    )
+    ok('of two quick taps the second one counts', True)
+    q.evaluate("mk.foreign = new Proxy({}, {get: (o, k) => String(k).startsWith('77') ? 0 : '77' + String(k)})")
+    q.locator('.song').nth(6).click()
+    q.wait_for_function("String(MusicKit.getInstance().nowPlayingItem?.id).startsWith('77')", timeout=9000)
+    ok('a number of another country is turned into the one of this store', True)
+    q.goto(B + '/settings')
+    q.locator('.li', has_text='Apple Music plays here').click()
+    q.wait_for_selector('.li:has-text("Connect Apple Music")')
+    ok('and it can be let out again', q.evaluate("JSON.parse(localStorage['wmtm.apple'])") is False)
+    ok('no errors with Apple Music', not q.errs, q.errs)
+    q.context.close()
+
+    # in the app on a Home Screen, Apple's page takes the place of ours and gives the listener back
+    q = with_apple(app=True)
+    letter = base64.b64encode(json.dumps({'itre': '0', 'musicUserToken': 'u' * 300, 'cid': 'c'}).encode()).decode()
+
+    def back(r):
+        to = urllib.parse.parse_qs(urllib.parse.urlparse(r.request.url).query)['referrer'][0]
+        r.fulfill(body=f'<script>location.replace({json.dumps(to + "#" + letter)})</script>', content_type='text/html')
+
+    q.context.route(re.compile(r'^https://authorize\.music\.apple\.com/woa'), back)
+    q.locator('.li', has_text='Connect Apple Music').click()
+    q.wait_for_selector('.li:has-text("Apple Music plays here")', timeout=15000)
+    ok('the answer behind the address is read', q.evaluate('mk.answer') == 'u' * 300)
+    ok('and nothing of it stays there', q.url == B + '/settings', q.url)
+    ok('no errors on the way back from Apple', not q.errs, q.errs)
+    q.context.close()
+
     # ---- a song that has no preview anywhere but a video is judged by a piece of it, in the place of the picture ----
     q = device('phone')
     film = js('youtube.js')

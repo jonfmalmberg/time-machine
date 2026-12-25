@@ -1,8 +1,10 @@
 /* Whole songs. The records of the first decades of recording, which belong to nobody any more, come as plain sound from the Internet
    Archive and play with the phone locked too. Everything else plays in the services' own players, which is the only way they allow. One player of each service is made when it is first wanted
    and kept for the whole visit, so music goes on while the page around it changes. They are steered through the same few calls, and each
-   says what it is doing, so every button on the site shows the truth. Apple's cannot be steered and says nothing: its player obeys only
-   the finger on it. The elements they live in are laid out by ui/whole.jsx. */
+   says what it is doing, so every button on the site shows the truth. Apple's cannot be steered and says nothing, and obeys only the
+   finger on it, unless the listener has let the site into their Apple Music (core/apple.js). The elements they live in are laid out by
+   ui/whole.jsx. */
+import * as Apple from './apple.js';
 
 let hear = () => {};
 /* f(service, what, seconds, length): what is 'playing', 'waiting', 'paused', 'time', 'ended', 'failed', 'stuck', or 'blocked' when the
@@ -14,7 +16,7 @@ export const listen = f => {
 let watch = 0;
 const expect = kind => {
   clearTimeout(watch);
-  if (kind !== 'apple') watch = setTimeout(() => hear(kind, 'stuck'), 12000);
+  if (kind !== 'apple' || Apple.linked.value) watch = setTimeout(() => hear(kind, 'stuck'), 12000);
 };
 const say = (kind, what, ...rest) => {
   if (what === 'waiting') expect(kind);
@@ -167,7 +169,18 @@ const make = {
       ),
     );
   },
-  async apple(id) {
+  async apple(id, from) {
+    if (Apple.linked.value) {
+      rooms.apple?.replaceChildren();
+      const p = await Apple.player(
+        id,
+        from,
+        (...x) => say('apple', ...x),
+        () => hush.apple,
+      );
+      clocks.apple = p.second;
+      return p;
+    }
     const f = document.createElement('iframe');
     f.title = 'Apple Music';
     f.allow = 'autoplay *; encrypted-media *;';
@@ -215,5 +228,17 @@ export function pause(kind) {
   clearTimeout(watch);
   tell(kind, 'pause');
 }
+/* What comes after the song that plays, for a player that can go on to it by itself. */
+export const follow = (kind, id) =>
+  players[kind]?.then(
+    p => p.follow?.(id),
+    () => {},
+  );
+/* Another player of this service from now on. */
+export const forget = kind => {
+  if (players[kind]) pause(kind);
+  delete players[kind];
+  want[kind] = '';
+};
 export const seek = (kind, t) => tell(kind, 'seek', t);
 export const second = kind => clocks[kind]?.();

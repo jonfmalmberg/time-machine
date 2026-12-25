@@ -2,7 +2,7 @@
 buckets of songs and artists. Everything is worked out here, so the page and the agent read the same lists.
 Called by build.py. Files go to dist/d/<version>/ and can be kept by a browser for ever, because the version changes with the data."""
 
-import json, glob, os, re, collections, hashlib, math, unicodedata
+import json, glob, os, re, collections, functools, hashlib, math, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENGLISH = set(  # countries where most songs in English are nobody's choice of a foreign language
@@ -816,6 +816,8 @@ def build(out_dir):
                 aks[c['artist']].append(k)
     ppl = {r['artist']: r for r in rows('data/people/*.json')}  # tools/library/52_artist_facts.py
     told = jl('artist_stories.json')  # who they were and why it mattered, written by hand out of the articles it names
+    # whom people put into the same lists, tools/library/53_beside.py
+    near = jl('beside.json') if os.path.exists(os.path.join(ROOT, 'data', 'beside.json')) else {}
 
     def time_and_place(a, L):
         """What an artist's page tells of a life beside the songs: `bo` and `di`, the day and the town of birth and death (or of a band's beginning
@@ -840,9 +842,18 @@ def build(out_dir):
             'on': [[c, len(o[0]), *o[1:]] for c, o in sorted(on.items(), key=lambda x: (-len(x[1][0]), x[1][1], x[0]))],
         }
 
+    @functools.cache
+    def tile(a):
+        """An artist as a round picture with a name: [key, name, country, the picture of the best known song]."""
+        best = sorted(aks[a], key=lambda k: (-pop(k), k))
+        cc = arts[a].get('country')
+        art = next((T[k][6] for k in best if len(T[k]) > 6 and T[k][6]), '')
+        return [a[2:], arts[a]['name'], cc if cc in CS else '', art]
+
     for a, L in aks.items():
         A = arts[a]
         L.sort(key=lambda k: (-pop(k), k))
+        N = [tile(b) for b in near.get(a, ()) if b in aks]
         r = {
             'name': A['name'],
             'alias': A.get('alias'),
@@ -855,6 +866,7 @@ def build(out_dir):
             's': [T[k] for k in L[:120]],
             **time_and_place(a, L),
             'st': [told[a]['t'], *told[a]['src']] if a in told else None,
+            'be': N if len(N) > 2 else None,
         }
         AB[bucket(a[2:])][a[2:]] = {x: y for x, y in r.items() if y}
 

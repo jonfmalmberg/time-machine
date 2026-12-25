@@ -1081,3 +1081,11 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **The page has no portraits.** There is no free picture of most of them, so the cover of the best known song stands in the round.
 - **After a song in the game** the story's first sentence is told, or its second where that one can stand alone. None about death, drugs or violence: children play too.
 
+### D195. Whole songs from Apple are built, and wait for the key
+25 December. The owner will probably join Apple's developer programme for other projects and said that playing with the phone locked is worth it to him. The player that Apple gives away cannot do it: it takes no orders and does not say when a song is over. MusicKit, Apple's script for sites, can (`src/app/core/apple.js`).
+- **Everything is there before the key is,** and nothing shows without it, so his part is three values in the build settings and no waiting. The pass is signed when the site is built, not by the Worker: one place for both sites, and no secret beside what answers the public.
+- **Connected, "Auto" prefers Apple to YouTube:** no video that has to stay in sight, no advertisement, and it goes on with the phone locked. The next song is handed to MusicKit while one plays, and it goes on to it by itself; the page follows. When the queue changes, the song that was handed over is replaced.
+- **Not in a room and not in the game.** There everybody has to hear the same recording at the same second, whether they subscribe or not.
+- **It stays free in every plan.** Apple's rules for apps (App Review Guidelines, 4.5.2) forbid asking money for access to Apple Music, directly or indirectly.
+- **On a Home Screen** a second window knows nothing of the first, so there Apple's page takes the place of ours and gives the listener back with the answer behind the address. Apple's script reads it, and it is taken out of the address at once.
+- **What was tried** is the script Apple served that day (3.2646.0), with a made-up shop and sounds of our own behind it: songs follow each other, a song put in between is played, and two quick taps play the second. That is how it was found that it drops a second order to play within a quarter of a second. The stand-in for the checks (`tests/stand/musickit.js`) does the same now. Signing in, and a song as Apple sends it, need the key.

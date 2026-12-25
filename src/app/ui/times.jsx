@@ -1,6 +1,7 @@
 /* An artist in their time and place. Their life as a line, with the songs people know best standing on it in the years they came out; under it
    the bands they were in, or, for a band, who was in it and when. Then their family in the library, and the countries on whose charts they
-   were. The facts are MusicBrainz's (tools/library/52_artist_facts.py) and those of the charts. */
+   were, and whom people put into the same playlists. The facts are MusicBrainz's (tools/library/52_artist_facts.py), those of the charts, and
+   what is in the lists people have made public (53_beside.py). */
 import { Art, Face, Flag, Sec } from './kit.jsx';
 import * as P from '../core/player.js';
 import { place } from '../core/data.js';
@@ -181,6 +182,25 @@ export function Around({ d }) {
     </Sec>
   );
 }
+/* Whom people put into the same playlists, the nearest first. */
+export const Beside = ({ d }) =>
+  d.be ? (
+    <Sec title="Often in the same playlists">
+      <div class="rail" style={{ '--w': '104px' }}>
+        {d.be.map(([id, n, cc, art]) => (
+          <a key={id} class="tm-by" href={'/artist/' + id}>
+            <Art s={{ id, title: n, art }} size={104} r={52} px={240} />
+            <b>{n}</b>
+            {cc && (
+              <span class="trunc">
+                <Flag iso={cc} /> {place(cc)}
+              </span>
+            )}
+          </a>
+        ))}
+      </div>
+    </Sec>
+  ) : null;
 /* The countries on whose charts they were. */
 export function Charted({ d }) {
   const n = d.on?.length;

@@ -9,7 +9,8 @@ import { voiceSheet } from '../ui/host.jsx';
 import { core, country, place, genre } from '../core/data.js';
 import { user, profile, isOwner, signIn, signOut, busy, initials, env, dbDown } from '../core/account.js';
 import * as P from '../core/player.js';
-import { DotsSwitch, wayName, waysSheet } from '../ui/ways.jsx';
+import { AppleRow, DotsSwitch, wayName, waysSheet } from '../ui/ways.jsx';
+import { offered as appleOffered } from '../core/apple.js';
 import { stats, forget, pull, pullLoves, pullTrips, trips } from '../core/passport.js';
 import { KINDS, rowsOf } from '../core/smart.js';
 import { spanOf, years } from '../core/past.js';
@@ -492,6 +493,7 @@ export function Settings() {
           />
         )}
         <DotsSwitch icon="list" tint="#7b5cd6" />
+        {appleOffered && <AppleRow icon="note" tint="#e0435c" />}
         <Li
           icon="note"
           tint="#e0524d"

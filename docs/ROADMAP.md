@@ -118,7 +118,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 8.2 **Sign in once.** Done on 23 December, on the phone.
 - [ ] 8.3 **The notice about January.** You said on 15 December that the accounts database will be paused for good because of plan changes. Both databases answer today. If the notice stands, send what it says: everything but signing in works without them, and the accounts can move.
 - [ ] 8.4 **An address of its own.** A domain costs about 10 US dollars a year and would take your name out of the address people share.
-- [ ] 8.5 **Whole songs from Apple in our own player.** Apple's embedded player takes no orders from a page and does not say when a song has ended, so a list cannot go on by itself, as you found. Apple allows a site to play whole songs to subscribers through its developer programme, at 99 US dollars a year. Spotify allows the same for Premium subscribers, but gives a small app five users (1.12).
+- [~] 8.5 **Whole songs from Apple in our own player.** It is built and waits for your key from Apple's developer programme, at 99 US dollars a year. Whoever subscribes to Apple Music connects it once in Settings. From then on lists play whole without a video, one song after another, and they go on with the phone locked. Until the site is built with the key nothing of it is to be seen. Apple's own script has been tried with sounds of ours; signing in and a real song could not be tried yet.
 - [x] 8.6 **A free key for YouTube.** Done on 24 December. A job on GitHub asks YouTube which videos still play and looks for songs that have none. It runs every day by itself, because YouTube lets nobody keep its answers for more than 30 days.
 
 ## 9. Together
@@ -146,7 +146,7 @@ Nothing here is charged for before 10.1 is reached. Prices and reasons are in th
 - [x] 10.3 **Spotify's player.** Switched off on 25 December, as the owner decided: see 13.1.
 - [-] 10.4 **A life in songs, as a present.** Two real lists showed that one made without the person does not feel like them, and with an assistant of one's own a list costs nothing. The owner turned it down on 25 December.
 - [ ] 10.5 **A better model for the page's own agent.** The same eight requests on two models, read song by song. It needs an account with a card and a limit.
-- [ ] 10.6 **An iPhone app.** Whole songs with the phone locked, for those with Apple Music, and a message when a friend opens a room. The page runs inside it, so there is one app to keep and not two.
+- [ ] 10.6 **An iPhone app.** Only if the site itself falls silent on a locked phone although Apple Music is connected (8.5). Then the page runs inside the app, with Apple's player beside it, so there is one app to keep and not two. A message when a friend opens a room comes without it.
 - [ ] 10.7 **A subscription.** The strong model, larger and longer rooms and the natural voice, for those who listen every week.
 - [ ] 10.8 **Care homes.** A playlist for each resident from their birth year and places, and group hours with a DJ. First three conversations with people who run activities in one.
 - [-] 10.9 **A stream of its own.** Only if rooms are full every evening. Rooms need songs on request, which no radio licence covers and no supplier has cleared with the labels.
@@ -167,7 +167,7 @@ Nothing here is charged for before 10.1 is reached. Prices and reasons are in th
 
 - [ ] 12.1 **Discord.** Signing in, for people who already listen together there.
 - [x] 12.2 **What somebody has listened to.** The listener's own file from Spotify, Apple Music or Last.fm, read on their device: see 13.4.
-- [ ] 12.3 **Apple.** Signing in with it comes with the iPhone app, and so does the listener's own library.
+- [ ] 12.3 **Apple.** Signing in with an Apple account, and a look at the listener's own Apple Music library, both need the same membership as 8.5.
 
 ## 13. People and their music
 

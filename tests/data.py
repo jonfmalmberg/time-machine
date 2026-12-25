@@ -88,6 +88,9 @@ for a, s in load('artist_stories.json').items():
         bad('story of an artist without its source', a)
     if not 40 <= len(s['t'].split()) <= 84:
         bad('story of an artist too short or too long', a, f'{s["src"][0]}: {len(s["t"].split())} words')
+for a, L in (load('beside.json') if os.path.exists(f'{D}/beside.json') else {}).items():
+    if a not in arts or a in L or not set(L) <= arts.keys() or not 3 <= len(L) <= 10 or len({*L}) < len(L):
+        bad('beside an artist stands nobody, too many, or the artist again', a, L)
 DAY = re.compile(r'^\d{4}(-\d\d(-\d\d)?)?$')
 for r in (r for p in sorted(glob.glob(f'{D}/people/*.json')) for r in load(p)):
     a = r['artist']

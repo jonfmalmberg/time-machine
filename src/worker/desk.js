@@ -117,9 +117,11 @@ export class Desk extends DurableObject {
     if (b.stage) {
       const c = S.find(c => c.id === b.stage),
         heard = async L =>
-          (await this.shelf.songs((L || []).slice(0, 60).map(x => String(x[0]))))
-            .map((r, i) => r && { ...r.song, y: +L[i][1] || r.song.year })
-            .filter(Boolean);
+          this.shelf.inCompany(
+            (await this.shelf.songs((L || []).slice(0, 60).map(x => String(x[0]))))
+              .map((r, i) => r && { ...r.song, y: +L[i][1] || r.song.year })
+              .filter(Boolean),
+          );
       if (!c) return { songs: [] };
       const near = L => L.filter(x => x.y >= c.from - 12 && x.y <= c.to + 12),
         yes = near(await heard(b.yes)),

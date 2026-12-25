@@ -2,6 +2,14 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-25, noon (Apple Music, prepared)
+
+**Built, 09:47 to 10:15**
+- Whole songs from Apple in our own player, for those who subscribe (D195). It waits for the owner's key, and nothing of it is to be seen before.
+- `tools/apple_pass.mjs` signs the pass for it when the site is built.
+
+**Not tried:** signing in at Apple, on a computer or from a Home Screen, and a song as Apple sends it. Both need the key. The first thing to do when it is there: connect in Settings on the test site, play a list, lock the phone.
+
 ## 2026-12-25, before noon (the people)
 
 **Built, 08:30 to 09:45**

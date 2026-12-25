@@ -5,11 +5,12 @@
    decades from the Internet Archive (core/whole.js). Which of the two it is, the listener says (`way` below), and every list can tell
    beforehand (`plays`). Whatever plays, everything on the site reads and
    steers it here. */
-import { signal, computed, batch } from '@preact/signals';
+import { signal, computed, batch, effect, untracked } from '@preact/signals';
 import { fill, filled, artistInfo, songInfo } from './data.js';
 import { artUrl } from '../../shared/model.js';
 import { findSound, askServer, inStore, names, ofDeezer, pickDeezer } from '../../shared/apple.js';
 import * as W from './whole.js';
+import * as Apple from './apple.js';
 import * as H from './host.js';
 import { get, put, saved, shopOf, toast } from './store.js';
 import { heard } from './passport.js';
@@ -29,9 +30,9 @@ export const teller = computed(() => (led.value ? 'The DJ' : context.value?.tell
 export const open = signal(false); // now-playing screen
 export const listed = signal(false); // and it shows what is coming
 export const via = signal(''); // who plays the song that is on: 'youtube', 'spotify', 'apple', 'archive', or '' for our own preview
-/* The service whose player has to be in sight. The Archive's records are plain sound and need none. */
-export const film = computed(() => (via.value === 'archive' ? '' : via.value));
-export const deaf = computed(() => via.value === 'apple'); // Apple's player takes no orders and does not say what it does
+const plain = k => k === 'archive' || (k === 'apple' && Apple.linked.value); // sound alone, with no player to be shown
+export const film = computed(() => (plain(via.value) ? '' : via.value)); // the service whose player has to be in sight
+export const deaf = computed(() => via.value === 'apple' && !plain('apple')); // Apple's own player takes no orders and does not say what it does
 export const now = computed(() => queue.value[at.value] || null);
 export const silent = signal(new Set()); // songs no service had sound for
 export const hold = signal(false); // while songs are judged one by one, a silent one stays on screen instead of being passed over
@@ -41,25 +42,33 @@ export const hold = signal(false); // while songs are judged one by one, a silen
    a service  the whole songs that service has; the others are passed over
    'preview'  half a minute of each
    Nobody has chosen yet (null): the globe plays previews, which start at once, and the first list that is played makes it 'auto'. */
-/* A phone plays whole songs inside a page from YouTube alone: there Spotify gives thirty seconds and Apple ninety, member or not. In
-   Safari Spotify's player gives thirty seconds on a computer too (its own script asks `isSafari`, read on 24 December 2026). */
+/* A phone plays whole songs inside a page from YouTube alone, and from Apple once the listener has let the site in: the players that
+   Spotify and Apple give away play thirty and ninety seconds there, member or not. In Safari Spotify's gives thirty seconds on a computer
+   too (its own script asks `isSafari`, read on 24 December 2026). */
 const ua = navigator.userAgent;
 export const HAND = /iP(hone|ad|od)|Android/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1);
 export const SAFARI = /Safari\//.test(ua) && !/Chrom|Android|CriOS|FxiOS|Edg|OPR/.test(ua);
 /* The owner's switch for each player. Spotify wants its player neither beside an agent nor beside another service's songs, and in nothing that
    earns, so it is off since 25 December 2026. Opening a song or a list in Spotify is not playback, and stays (docs/DECISIONS.md D190). */
 export const SWITCH = { youtube: true, apple: true, spotify: false };
-export const PLAYERS = (HAND ? ['youtube'] : SAFARI ? ['youtube', 'apple'] : ['youtube', 'spotify', 'apple']).filter(
-  k => SWITCH[k],
+export const PLAYERS = computed(() =>
+  (HAND
+    ? Apple.linked.value
+      ? ['youtube', 'apple']
+      : ['youtube']
+    : SAFARI
+      ? ['youtube', 'apple']
+      : ['youtube', 'spotify', 'apple']
+  ).filter(k => SWITCH[k]),
 );
-export const WAYS = ['auto', ...PLAYERS, 'preview'];
+export const WAYS = computed(() => ['auto', ...PLAYERS.value, 'preview']);
 const old = get('full', null); // the setting of 23 December: '' or a service, with previews for what it lacked
 if (old !== null) {
   put('way', { youtube: 'auto', spotify: 'spotify', apple: 'apple' }[old] || 'preview');
   put('full');
 }
 export const way = saved('way', null);
-const chosen = () => (way.value === null || WAYS.includes(way.value) ? way.value : 'auto');
+const chosen = () => (way.value === null || WAYS.value.includes(way.value) ? way.value : 'auto');
 export const how = computed(() => chosen() || 'auto'); // how a list is heard
 export const wayNow = computed(() => chosen() || (context.value?.quick ? 'preview' : 'auto')); // how the queue is heard now
 const member = saved('member', false); // Spotify has played a whole song in this browser, so 'auto' may count on it
@@ -78,11 +87,13 @@ export const plays = (s, w = how.value) =>
         : null
       : has('archive', s)
         ? 'archive'
-        : has('youtube', s)
-          ? 'youtube'
-          : member.value && PLAYERS.includes('spotify') && has('spotify', s)
-            ? 'spotify'
-            : '';
+        : Apple.linked.value && !led.value && has('apple', s) // in a room every device plays the same recording
+          ? 'apple'
+          : has('youtube', s)
+            ? 'youtube'
+            : member.value && PLAYERS.value.includes('spotify') && has('spotify', s)
+              ? 'spotify'
+              : '';
 /* How many songs of a list are heard that way, and how many of them whole. */
 export const count = (songs, w = how.value) => {
   let n = 0,
@@ -514,6 +525,7 @@ async function numberAt(kind, s) {
     s.ap = s.ap || r?.ap || 0;
   }
   if (kind === 'spotify') return s.sp;
+  if (Apple.linked.value) return s.ap ? String(s.ap) : '';
   return (s.store ??= await inStore(
     s,
     async () => (s.aids?.[0] ? (await artistInfo(s.aids[0]).catch(() => null))?.ap : 0),
@@ -534,15 +546,41 @@ function whole(kind, id, s, part = false) {
   batch(() => {
     via.value = kind;
     length.value = part ? PIECE[1] : 0;
-    if (kind === 'apple') playing.value = waiting.value = false;
+    if (deaf.value) playing.value = waiting.value = false;
   });
   meta(s);
   W.load(kind, id, part ? PIECE[0] : from);
   from = 0;
   ready();
-  const n = queue.value[after(at.value)];
-  if (n && plays(n, mode()) === 'archive') numberAt('archive', n); // so that it can follow at once, with the phone locked too
+  ahead();
 }
+/* So that the next song follows at once, with the phone locked too: its number is looked up while this one plays, and Apple's player, which can
+   go on by itself, is handed it, unless somebody speaks before it. */
+const upNext = () => (hold.value ? null : queue.value[after(at.value)] || null);
+async function ahead() {
+  const n = upNext(),
+    then = n && plays(n, mode());
+  if (then === 'archive') numberAt('archive', n);
+  if (via.value !== 'apple' || deaf.value) return;
+  const id = then === 'apple' && !context.value?.words?.(n)?.length ? await numberAt('apple', n) : '';
+  if (n !== upNext()) return;
+  await W.follow('apple', id);
+  keys();
+}
+effect(() => {
+  [queue.value, way.value, hold.value, context.value]; // when one of these changes, something else may come next
+  untracked(() => via.value === 'apple' && ahead());
+});
+/* The listener let the site into their Apple Music, or out of it: another player from now on, for the song that is on too. */
+let was = Apple.linked.value;
+Apple.linked.subscribe(yes => {
+  if (yes === was) return;
+  was = yes;
+  const on = via.peek() === 'apple' && playing.peek();
+  if (via.peek() === 'apple') stop();
+  W.forget('apple');
+  if (on) start(at.peek(), false, true);
+});
 W.listen((kind, what, t, n) => {
   if (kind !== via.value) return;
   if (what === 'time' && piece.value) {
@@ -578,7 +616,7 @@ W.listen((kind, what, t, n) => {
     batch(() => {
       playing.value = waiting.value = false;
     });
-    return kind !== 'archive' && toast('Tap the video to start it');
+    return !plain(kind) && toast('Tap the video to start it');
   }
   if (what === 'ended') {
     if (led.value) {
@@ -592,7 +630,7 @@ W.listen((kind, what, t, n) => {
       progress.value = 0;
     });
   }
-  if (what === 'failed' || (what === 'stuck' && (!picked || kind === 'archive'))) {
+  if (what === 'failed' || (what === 'stuck' && (!picked || plain(kind)))) {
     const s = now.value;
     if (kind === 'youtube' && what === 'failed') {
       gone.add(s.yt);
@@ -605,6 +643,10 @@ W.listen((kind, what, t, n) => {
     playing.value = what === 'playing' || what === 'waiting';
     waiting.value = what === 'waiting';
   });
+  if (kind === 'apple' && what === 'playing') {
+    meta(now.value); // MusicKit writes its own words on the lock screen, and takes its buttons
+    keys();
+  }
   if (what === 'paused') led.value?.paused();
 });
 /* How songs are heard from now on, beginning with the one that is on, or the next one that can be heard that way. */
@@ -645,7 +687,8 @@ function meta(s) {
     });
   } catch (e) {}
 }
-if ('mediaSession' in navigator)
+const keys = () => {
+  if (!('mediaSession' in navigator)) return;
   for (const [k, f] of [
     ['play', () => toggle()],
     ['pause', () => toggle()],
@@ -655,6 +698,8 @@ if ('mediaSession' in navigator)
     try {
       navigator.mediaSession.setActionHandler(k, f);
     } catch (e) {}
+};
+keys();
 
 /* A list from song `i` on, chosen by hand, or `all` of it from the first song that can be heard. A context that is `quick` belongs to the
    globe, where the first sounds are to come at once. */

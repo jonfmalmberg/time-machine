@@ -643,10 +643,13 @@ export class Room extends DurableObject {
      come back, to stand in the list. */
   async heard(E, o) {
     if (!E?.yes?.length && !E?.no?.length) return [];
-    const of = async L =>
-        (await this.shelf.songs((L || []).slice(0, 80).map(x => String(x?.[0]))))
-          .map((r, i) => r && { s: r.song, y: +L[i][1] || r.song.year })
-          .filter(Boolean),
+    const of = async L => {
+        const F = (await this.shelf.songs((L || []).slice(0, 80).map(x => String(x?.[0]))))
+            .map((r, i) => r && { s: r.song, y: +L[i][1] || r.song.year })
+            .filter(Boolean),
+          S = await this.shelf.inCompany(F.map(x => x.s));
+        return F.map((x, i) => ({ ...x, s: S[i] }));
+      },
       pack = ({ s, y }) => ({
         id: s.id,
         y,
@@ -656,6 +659,7 @@ export class Room extends DurableObject {
         cc: s.cc,
         feel: s.feel,
         aids: s.aids,
+        be: s.be,
       }),
       [yes, no] = [await of(E.yes), await of(E.no)];
     o.ear = { yes: yes.map(pack), no: no.map(pack) };

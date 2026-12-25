@@ -6,7 +6,15 @@ import { KNOWN, pass, seal } from '../src/worker/push.js';
 import { fits, tally } from '../src/worker/budget.js';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { createDecipheriv, createECDH, createPublicKey, hkdfSync, randomBytes, verify } from 'node:crypto';
+import {
+  createDecipheriv,
+  createECDH,
+  createPublicKey,
+  generateKeyPairSync,
+  hkdfSync,
+  randomBytes,
+  verify,
+} from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -567,6 +575,21 @@ await test('the game: a sentence out of the singer’s story', async () => {
   assert.ok(said.length > S.length * 0.8, said.length);
   for (const t of said) assert.ok(/^[\p{Lu}\d]/u.test(t) && /[.!?]$/.test(t) && t.length < 215, t);
 });
+await test('the pass for Apple Music: signed with the key, for our own addresses, and good for less than half a year', async () => {
+  const { pass } = await import('../tools/apple_pass.mjs'),
+    { publicKey, privateKey } = generateKeyPairSync('ec', { namedCurve: 'P-256' }),
+    p8 = privateKey.export({ type: 'pkcs8', format: 'pem' });
+  for (const key of [p8, p8.replaceAll('\n', '\\n'), p8.replaceAll('\n', ' ')]) {
+    const { token, till } = pass({ APPLE_KEY: key, APPLE_KEY_ID: 'ABC123DEFG', APPLE_TEAM: 'DEF123GHIJ' }, 1.8e9),
+      [h, b, s] = token.split('.'),
+      read = x => JSON.parse(Buffer.from(x, 'base64url'));
+    assert.deepEqual(read(h), { alg: 'ES256', kid: 'ABC123DEFG', typ: 'JWT' });
+    assert.equal(read(b).iss, 'DEF123GHIJ');
+    assert.ok(till - 1.8e9 < 15777000 && read(b).exp === till && read(b).origin.every(o => o.startsWith('https://')));
+    const sig = { key: publicKey, dsaEncoding: 'ieee-p1363' };
+    assert.ok(verify('sha256', Buffer.from(`${h}.${b}`), sig, Buffer.from(s, 'base64url')));
+  }
+});
 await test('the round by ear: songs that differ, from every stage of a life', async () => {
   const E = await import('../src/shared/ear.js'),
     C = await K.core(),
@@ -589,6 +612,17 @@ await test('the round by ear: songs that differ, from every stage of a life', as
     assert.equal(new Set(L.map(x => x.s.artist)).size, E.EACH);
     assert.ok(new Set(L.map(x => x.s.tags[0])).size >= 6, L.map(x => x.s.tags[0]).join());
   }
+});
+await test('those whom people put into the same lists are alike, the nearest the most', async () => {
+  const { alike, lean } = await import('../src/shared/ear.js'),
+    C = await K.core(),
+    by = (a, g, be) => ({ tags: [g], genres: [g], cc: 'CL', feel: 0, aids: [a], be }),
+    loved = by('a1', 'nuevacancion', ['a2', 'a3', 'a4']),
+    [near, further, stranger] = ['a2', 'a4', 'a9'].map(a => by(a, 'cumbia'));
+  assert.ok(alike(loved, near, C) > alike(loved, further, C) && alike(loved, further, C) > alike(loved, stranger, C));
+  assert.equal(alike(loved, near, C), alike(near, loved, C));
+  const ear = { yes: [{ ...loved, y: 1970 }], no: [] };
+  assert.ok(lean(ear, near, 1970, C) > lean(ear, stranger, 1970, C) + 8);
 });
 await test('what was theirs leans the list, the nearer in life the more', async () => {
   const E = await import('../src/shared/ear.js'),

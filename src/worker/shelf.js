@@ -73,6 +73,12 @@ export class Shelf {
   songs(ids) {
     return Promise.all(ids.map(i => this.song(i)));
   }
+  /* These songs, each with whom people put into the same lists as its singer (`be`, shared/ear.js). */
+  async inCompany(songs) {
+    const A = [...new Set(songs.map(s => s.aids[0]).filter(Boolean))],
+      R = await Promise.all(A.map(a => this.record('a', a)));
+    return songs.map(s => ({ ...s, be: (R[A.indexOf(s.aids[0])]?.be || []).slice(0, 8).map(b => b[0]) }));
+  }
   async artist(id) {
     const r = await this.record('a', id);
     return r && { ...r, songs: r.s.map(song) };

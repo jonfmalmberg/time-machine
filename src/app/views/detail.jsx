@@ -35,7 +35,7 @@ import {
 } from '../ui/kit.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { PlayPair } from '../ui/ways.jsx';
-import { Around, Charted, Times } from '../ui/times.jsx';
+import { Around, Beside, Charted, Times } from '../ui/times.jsx';
 import { Sound, Written } from '../ui/mood.jsx';
 import { feel, unlike } from '../../shared/flow.js';
 import { love, loved, fmtYear, service, plural } from '../core/store.js';
@@ -222,7 +222,7 @@ function Whole({ s, d }) {
               o.sub ||
               (o.k === 'archive'
                 ? 'Plays whole on this page'
-                : P.PLAYERS.includes(o.k) && P.has(o.k, s) && o.sure
+                : P.PLAYERS.value.includes(o.k) && P.has(o.k, s) && o.sure
                   ? 'Also plays whole on this page'
                   : null)
             }
@@ -431,6 +431,7 @@ export function ArtistView({ id }) {
         max={by === 'top' && L.length > 16 ? 12 : 40}
         sub={s => [s.year || null, others(s.artist, d.name)].filter(Boolean).join(' · ') || ' '}
       />
+      <Beside d={d} />
       <Around d={d} />
       <Charted d={d} />
     </main>

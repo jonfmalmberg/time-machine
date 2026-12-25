@@ -1,5 +1,7 @@
 /* How a list is heard, said before the first note: who plays it here, how many of its songs whole, and where else it can go. */
+import { useEffect } from 'preact/hooks';
 import * as P from '../core/player.js';
+import * as Apple from '../core/apple.js';
 import { dots } from '../core/store.js';
 import { Icon } from './icons.jsx';
 import { Li, openSheet, Seg, SERVICE, Sheet, Switch } from './kit.jsx';
@@ -15,7 +17,7 @@ export function Ways({ songs, short, value = P.how.value }) {
       label="How to listen"
       value={value}
       onChange={P.setWay}
-      options={P.WAYS.map(w => [
+      options={P.WAYS.value.map(w => [
         w,
         songs?.length ? (
           <>
@@ -48,7 +50,9 @@ function meaning(w, songs) {
   return {
     youtube: `One whole song after another, with the video in sight. YouTube may put an advertisement in between. ${rest}`,
     spotify: `Whole songs, if you are signed in to Spotify in this browser, and thirty seconds if you are not. ${rest}`,
-    apple: `Whole songs, if you subscribe and sign in inside Apple's player. It obeys nobody else: start each song with the button in it. ${rest}`,
+    apple: Apple.linked.value
+      ? `One whole song after another, out of your own Apple Music. ${rest}`
+      : `Whole songs, if you subscribe and sign in inside Apple's player. It obeys nobody else: start each song with the button in it. ${rest}`,
   }[w];
 }
 /* What goes along. Apple Music and Spotify get the names of all the songs and find them; YouTube gets the videos we know. */
@@ -65,7 +69,7 @@ function WaysSheet({ songs, list, close }) {
     <Sheet title="How to listen" onClose={close}>
       {shut => (
         <>
-          <Ways songs={songs} />
+          <Ways songs={songs} short={P.HAND} />
           <p class="sub" style="margin:12px 4px 0;min-height:2.7em">
             {meaning(P.how.value, songs)}
           </p>
@@ -88,20 +92,25 @@ function WaysSheet({ songs, list, close }) {
               </div>
             </>
           )}
-          {P.HAND ? (
-            <p class="gf">
-              On a phone, Apple Music plays whole songs only in its own app. A video stops when the phone is locked, and
-              previews go on.
-            </p>
-          ) : (
-            P.SAFARI &&
-            P.SWITCH.spotify && (
-              <p class="gf">
-                In Safari, Spotify gives this page only thirty seconds of a song. In Chrome, Edge and Firefox it plays
-                whole.
-              </p>
-            )
+          {Apple.offered && (
+            <div class="group" style="margin-top:22px">
+              <AppleRow />
+            </div>
           )}
+          {P.HAND
+            ? !Apple.linked.value && (
+                <p class="gf">
+                  {!Apple.offered && 'On a phone, Apple Music plays whole songs only in its own app. '}A video stops
+                  when the phone is locked, and previews go on.
+                </p>
+              )
+            : P.SAFARI &&
+              P.SWITCH.spotify && (
+                <p class="gf">
+                  In Safari, Spotify gives this page only thirty seconds of a song. In Chrome, Edge and Firefox it plays
+                  whole.
+                </p>
+              )}
           {songs && (
             <div class="group" style="margin-top:22px">
               <DotsSwitch />
@@ -110,6 +119,31 @@ function WaysSheet({ songs, list, close }) {
         </>
       )}
     </Sheet>
+  );
+}
+/* Whoever pays for Apple Music can let it play here. */
+export function AppleRow({ icon, tint }) {
+  useEffect(() => {
+    if (!Apple.linked.value) Apple.kit().catch(() => {}); // its window opens only right after a tap
+  }, []);
+  return Apple.linked.value ? (
+    <Li
+      icon={icon}
+      tint={tint}
+      title="Apple Music plays here"
+      sub="Whole songs, one after another, without a video"
+      value="Disconnect"
+      onClick={Apple.unlink}
+    />
+  ) : (
+    <Li
+      icon={icon}
+      tint={tint}
+      title="Connect Apple Music"
+      sub="If you subscribe, its songs play here whole, without a video"
+      chev
+      onClick={Apple.link}
+    />
   );
 }
 export const DotsSwitch = ({ icon, tint }) => (

@@ -36,6 +36,7 @@ The site is a small app that runs in the visitor's browser, and a library of son
 | The build | `build.py`, `tools/site_data.py` | Turns `data/` into the small files, joins the app with esbuild, copies pictures and fonts. About a minute |
 | Library tools | `tools/library/`, `tools/charts/` | Scripts that collect songs from open catalogues and charts from Wikipedia. Run by hand, twice a year. The order is in `tools/library/README.md` |
 | Asking YouTube | `.github/workflows/videos.yml` | A job on GitHub, where the key for YouTube's official interface is kept. It asks which videos still play and looks for missing ones (`tools/library/45_videos.py`) |
+| The pass for Apple Music | `tools/apple_pass.mjs` | Run by the build when it is told Apple's key: signs a pass for our own addresses that lasts 150 days and puts it into `dist/apple.json`. See "Sound" |
 | Pictures of countries | `tools/earth.py` | Draws every country and its outline from one file, for the globe and for the countries' own pages |
 | The accounts database | `db/NNN_name.sql` | Numbered files, run in order on both databases (one for the test site, one for the live site) |
 | Tests | `tests/`, `db/test.sh` | `python3 tests/run.py` runs all of them |
@@ -192,11 +193,13 @@ Friends, messages and pages live in the accounts database and nowhere else. The 
 
 | Service | In our player | Whole songs in the page | What our buttons can do with it |
 | :- | :- | :- | :- |
-| Apple Music | Half a minute, to anyone | In Apple's own player, for a signed-in subscriber | Nothing: it takes no orders and says nothing |
+| Apple Music | Half a minute, to anyone. Whole songs to a subscriber who has connected it, once the site has Apple's key | In Apple's own player, for a signed-in subscriber | Everything, when it is connected, and it goes on when the phone is locked. Nothing in Apple's own player: it takes no orders and says nothing |
 | Deezer | Half a minute, to anyone | No | |
 | YouTube | No | Yes, in YouTube's player, to anyone | Play, pause, next, and it goes on by itself |
 | Spotify | No | In Spotify's own player, for someone signed in, on a computer and not in Safari | The same as YouTube |
 | Internet Archive | Whole songs, recorded before 1926, to anyone | They play in ours | Everything, and they go on when the phone is locked |
+
+**Apple's key.** The site offers Apple Music only when it was built with three values, which the owner puts into the build settings of the hosting account himself: `APPLE_KEY` (the text of the .p8 file), `APPLE_KEY_ID` (its ten signs) and `APPLE_TEAM` (the ten signs of the membership). They come from Apple's developer pages: a Media ID with MusicKit first, then a key with Media Services for it. They never go into the repository or a chat. The pass that the build signs with them is public by nature and works for our addresses alone. The site has to be built again within 150 days, which any push does.
 
 There is one player for the whole visit. A service's player is made once and moves between the playing screen and a small window, so music goes on while the page around it changes.
 
