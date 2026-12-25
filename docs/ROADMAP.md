@@ -32,6 +32,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 2.8 **The library.** All songs, artists, genres and places as lists, filtered by country, years and genre, with a view of what is covered by decade. Long lists fold into groups. A filter can be kept as a smart playlist.
 - [~] 2.9 **A story for more genres.** 372 genres tell how they came about: what led up to them, where, who, and how they spread, each with the articles it rests on. The next ones are those people open most.
 - [x] 2.10 **The course, told from other places.** The usual account, one from China and one from Africa stand side by side, one tap apart: nine chapters each, resting on named articles, with songs under the paragraph they belong to.
+- [x] 2.12 **Loved at home.** The songs that people put most often into the lists they make of their own country's music: a page for each of 180 countries, and one song from every country on a page of its own. They also come first in the country's years and in playlists for somebody who lived there.
 - [-] 2.11 **The tunnel.** A flight through time with genres as stars. It was handsome and nobody could use it; the globe and the tree do its work.
 
 ## 3. Playlists made with an agent
@@ -152,10 +153,13 @@ Nothing here is charged for before 10.1 is reached. Prices and reasons are in th
 
 ## 11. What a song is like
 
-- [ ] 11.1 **The key.** The measurements that gave energy and tempo also hold the key. Tested on 50,000 classical recordings whose title names it, 71 in 100 are right, counting old instruments that sound a semitone lower.
-- [ ] 11.2 **What a song is about.** One to three themes for the best known songs, such as heartbreak, coming home or winter, told by a language model without any lyrics, marked as an estimate, and tested on 200 songs by hand first.
-- [ ] 11.3 **Filters for the mood.** How lively, how fast, which key, sung or not, and later the theme, in the list of songs and for agents.
-- [ ] 11.4 **An order that sounds well.** Songs follow each other by energy and tempo now. With the key, neighbours also fit in harmony.
+- [x] 11.1 **The key.** What a machine heard names the right key for only half of the popular songs, so it is shown to nobody. It does hear which notes there are, and that helps to lay songs side by side. The key on a song's page is the one written down on Wikipedia.
+- [x] 11.2 **What a song is about.** Taken from Wikipedia, where people have filed songs under loneliness, trains or New York, and not guessed by a model. 34 themes in the library, and songs about a country on its page.
+- [x] 11.3 **Filters for the mood.** How lively, how fast, sung or not, which key and the keys beside it, the theme and the language of the words, in the list of songs. Agents can ask for a language, a subject and a writer.
+- [x] 11.4 **An order that sounds well.** Neighbours in a list now fit in harmony too: in 42 of 100 cases, up from 28, without losing anything in energy or tempo.
+- [x] 11.7 **The people behind the songs.** Who wrote a song and who produced it stands on its page, and everybody with two songs or more has a page of their own: Max Martin, Diane Warren, Burt Bacharach.
+- [x] 11.8 **Songs like this one.** At the foot of a song's page: of the same style, as lively and as fast, in a key that goes with it.
+- [x] 11.9 **Songs in a language.** "Songs in Spanish" bring Mexico and Colombia as well as Spain, and "French songs" are first of all those sung in French.
 - [ ] 11.5 **One song into the next.** Spotify forbids it, and YouTube forbids altering a video's sound. It is possible in an iPhone app with Apple's own player, and with records nobody owns any more.
 - [ ] 11.6 **Songs nobody has measured.** The measurements ended in 2022. A program of our own could go on with key and tempo, once it is settled what it may listen to.
 

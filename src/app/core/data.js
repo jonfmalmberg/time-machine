@@ -194,6 +194,29 @@ export async function genreInfo(id) {
   return g ? { ...g, all: unpack(g.s) } : null;
 }
 
+/* Somebody who wrote or produced songs: {n the name, songs, r what they did for each, w, p how many of both, a an artist's page}. */
+export const slug = name => fold(name).replace(/ /g, '-');
+export async function makerInfo(id) {
+  const r = (await load('b/' + bucket(id) + '.json'))?.[id];
+  return r ? { ...r, songs: unpack(r.s) } : null;
+}
+/* Songs about a country, each with the town in it that it is about. */
+export async function sungOf(iso) {
+  const j = await load('p/' + iso + '.json');
+  return j ? unpack(j.s).map((s, i) => ({ ...s, town: j.at[i] })) : [];
+}
+
+/* What people put into lists of their own country's music, the most kept first: {n: how many lists were read, s: songs, each with `in`, how
+   many hold it}; and the first song of every country, with `of`, whose it is. */
+export async function keptIn(iso) {
+  const j = await load('o/' + iso + '.json');
+  return j && { n: j.n, s: unpack(j.s).map((s, i) => ({ ...s, in: j.in[i] })) };
+}
+export async function favourites() {
+  const j = await load('loved.json');
+  return unpack((j || []).map(r => r[3])).map((s, i) => ({ ...s, of: j[i][0], in: j[i][2], n: j[i][1] }));
+}
+
 /* The whole library in columns, best known first, fetched when search or the library is opened: the songs people know at
    once, the rest a moment later. Artwork and sound addresses come separately, a thousand songs at a time, when a row is
    about to be seen. */
@@ -323,6 +346,28 @@ function shelf(j) {
   };
   return L;
 }
+/* How the songs of the library sound, their keys and what they are about (ui/mood.jsx), in the library's order. Fetched when somebody
+   asks for it. */
+export const moods = signal(null);
+let moodP = null;
+export const sounds = () =>
+  (moodP ||= load('mood.json').then(
+    j => {
+      const sets = {};
+      moods.value = {
+        ...j,
+        /* the places in the library of the songs about something, each written as the distance from the one before */
+        about: t => {
+          if (!sets[t] && j.ab[t]) {
+            let i = -1;
+            sets[t] = new Set(j.ab[t].map(d => (i += d)));
+          }
+          return sets[t];
+        },
+      };
+    },
+    () => (moodP = null),
+  ));
 /* Adds artists and songs a few thousand at a time, so the page stays smooth while the rest of the library arrives. */
 async function rows(L, j) {
   const P = L.artists,

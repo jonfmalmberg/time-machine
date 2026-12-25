@@ -7,7 +7,7 @@ import { rpc, suggest, tell } from './room.js';
 import { addressed, newId } from './ids.js';
 import { SCOPE, signIn } from './connect.js';
 import { PLAYS } from './evening.js';
-import { line } from '../shared/cook.js';
+import { line, tongueOf } from '../shared/cook.js';
 import { exportText } from '../shared/export.js';
 import { carried, feel, said } from '../shared/flow.js';
 import { WIDGET } from './generated.js';
@@ -85,7 +85,7 @@ export const TOOLS = [
     name: 'songs_from',
     title: 'Songs from a place and time',
     description:
-      'List songs of a country (or city) in a year or span of years. list "charts": what people there were hearing, from published charts, imports included. "made_there": songs by artists from that country, best known first. "both" (default) mixes them. Without a place, songs of one genre from anywhere, best known first. Returns id, year, title, artist, energy and beats a minute where they were measured (e7 118), and what is known about each. This is the main way to find songs, for someone who lived somewhere or for a mood.',
+      'List songs of a country (or city) in a year or span of years. list "charts": what people there were hearing, from published charts, imports included. "made_there": songs by artists from that country, best known first. "both" (default) mixes them. Without a place, songs of one genre, in one language or about one subject, from anywhere, best known first. Returns id, year, title, artist, energy and beats a minute where they were measured (e7 118), and what is known about each. This is the main way to find songs, for someone who lived somewhere or for a mood.',
     annotations: RO,
     inputSchema: obj(
       {
@@ -93,7 +93,10 @@ export const TOOLS = [
         from: int('First year, 1900 or later. Needed with a place'),
         to: int('Last year; leave out for a single year'),
         list: str('Which songs of the place', { enum: ['both', 'charts', 'made_there'] }),
-        genre: str('Only this genre, by name. Needed without a place'),
+        genre: str('Only this genre, by name'),
+        language: str('Only songs known to be sung in this language, in English: "Swedish"'),
+        about: str('Only songs about this, as Wikipedia files them: "trains", "loneliness", "New York"'),
+        made_by: str('Only songs this person wrote or produced, whoever sings them: "Carole King"'),
         energy_from: int('Only songs with at least this energy, 1 (a lullaby) to 9 (full blast)'),
         energy_to: int('Only songs with at most this energy'),
         limit: int('How many, up to 80 (default 40)'),
@@ -606,7 +609,33 @@ export class Tools {
     if (a.place && !p) return fail(`No country or city called "${a.place}" here. Try the country's English name.`);
     if (a.genre && !g)
       return fail(`No genre called "${a.genre}" here. search_library with kind "genre" lists near names.`);
-    if (!p && !g) return fail('Give a place and a year, or a genre.');
+    const tongue = a.language ? tongueOf('in ' + a.language)?.[0] : '';
+    if (a.language && !tongue) return fail(`No language called "${a.language}" here. Say it in English.`);
+    if (tongue === 'en') return fail('Most songs are in English; leave the language out.');
+    if (!p && !g && !tongue && !a.about && !a.made_by)
+      return fail('Give a place and a year, a genre, a language, a subject or the name of a writer.');
+    if (tongue || a.about || a.made_by) {
+      /* one of the three makes the list, and whatever else was asked for narrows it */
+      const his = a.made_by && (await K.madeBy(a.made_by)),
+        said = tongue && (await K.sungIn(tongue)),
+        about = a.about && (await K.filed(a.about)),
+        only = [his, about && said].filter(Boolean).map(L => new Set(L.map(s => s.id))),
+        from = +a.from || 0,
+        to = +a.to || +a.from || 9999,
+        fits = s =>
+          only.every(x => x.has(s.id)) &&
+          (!from || (s.year >= from && s.year <= to)) &&
+          (!p || s.cc === p.iso) &&
+          (!g || s.genres.includes(g.id)) &&
+          lively(a)(s),
+        L = (about ? about.sure : said || his).filter(fits),
+        near = about ? about.near.filter(fits) : [],
+        by = new Map(),
+        P = [...L, ...near].filter(s => by.set(s.aids[0], (by.get(s.aids[0]) || 0) + 1).get(s.aids[0]) < 4).slice(0, n);
+      return text(
+        `${P.length} songs${tongue ? ` in ${a.language}` : ''}${his ? ` by ${a.made_by}` : ''}${about ? ` about ${a.about}${L.length ? '' : ', by the theme it belongs to: check that each is'}` : ''}${p ? `, by artists from ${p.name}` : ''}${g ? ', ' + g.name : ''}. ${L.length + near.length > P.length ? `${L.length + near.length} are available.` : ''}\n\n${P.map(s => row(s, about && L.length && !L.includes(s) ? 'of the same theme' : '')).join('\n')}${P.length < 8 ? '\n\nFew are filed here. Name songs you know, and look titles up with search_library.' : ''}`,
+      );
+    }
     if (!p) {
       const one = Math.max(1900, Math.min(NOW, +a.from || 1900)),
         two = a.from && !a.to ? one : Math.max(one, Math.min(NOW, +a.to || NOW)),

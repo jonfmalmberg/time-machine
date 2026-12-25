@@ -190,8 +190,41 @@ for p in glob.glob(f'{D}/media/*.json'):
             bad('song under no word', k, m['b'])
         if any(g not in G for g in m.get('g', [])):
             bad('song in no genre', k, m['g'])
+        if not (0 <= m.get('key', 0) <= 23 and 40 <= m.get('bpm', 40) <= 220 and 0.4 <= m.get('energy', 1) <= 9.6):
+            bad('measured beyond what there is', k, [m.get('key'), m.get('bpm'), m.get('energy')])
+        if m.get('lang') and (m.get('wordless') or not re.fullmatch(r'[a-z]{2,3}', m['lang'])):
+            bad('a language for a song without words, or none that there is', k, m['lang'])
         if k in songs and {'chanson', 'quebecsong'} & set(m.get('g', ())):
             said.append(songs[k]['title'])
+
+# facts out of Wikipedia's articles (tools/library/48_wikipedia.py): each belongs to a song, names its page, and keeps to what there is
+model = open(f'{ROOT}/src/shared/model.js', encoding='utf-8').read()
+THEMES = set(re.findall(r'^  (\w+):', re.search(r'export const THEMES = \{\n(.*?)\n\}', model, re.S)[1], re.M))
+ISO = {c['id'] for c in load('countries.json')}
+told = set()
+for p in glob.glob(f'{D}/wiki/*.json'):
+    for w in json.load(open(p, encoding='utf-8')):
+        k = w['song']
+        if k not in songs or k in told or not w.get('page'):
+            bad('a fact for no song, twice, or without its page', rel(p), k)
+        told.add(k)
+        if not 0 <= w.get('key', 0) <= 23 or not 40 <= w.get('tempo', 40) <= 220:
+            bad('no such key or tempo', k, [w.get('key'), w.get('tempo')])
+        if set(w.get('about', ())) - THEMES or any(c not in ISO for c, _ in w.get('places', ())):
+            bad('about nothing we know', k, [w.get('about'), w.get('places')])
+        if any(not 2 < len(n) < 42 or re.search(r'[\[\]{}|<>]', n) for n in w.get('by', []) + w.get('made', [])):
+            bad('a name that is none', k, w.get('by', []) + w.get('made', []))
+
+# what people put into lists of their own country's music (tools/library/50_lists.py)
+for p in glob.glob(f'{D}/lists/*.json'):
+    head, *L = json.load(open(p, encoding='utf-8'))
+    if head.get('country') != os.path.basename(p)[:2] or head['country'] not in ISO:
+        bad('lists of no country', rel(p), head)
+    K = [x['song'] for x in L]
+    if any(k not in songs for k in K) or len(K) != len(set(K)):
+        bad('a list holds no song of ours, or one twice', rel(p), [k for k in K if k not in songs][:3])
+    if any(not 2 <= x['in'] <= head['makers'] for x in L):
+        bad('in more lists than there are, or in one alone', rel(p))
 
 # chanson and the Quebec song are sung in French: an artist's tags must not bring them to what he sings in English
 english = [

@@ -335,7 +335,7 @@ if MODEL:
     )
     d = settled(P, 2)
     new = [x for x in d['songs'] if x.get('fresh')]
-    home = [x for x in new if x['s'][11] == 'PH' and 1969 <= x['s'][4] <= 1980]
+    home = [x for x in new if x['s'][11] == 'PH' and x['y'] in range(1969, 1981)]
     band = [x for x in new if 'Eraserheads' in x['s'][2]]
     ok('a review gets what it asks for', len(home) >= 3 and len(band) == 2, names(new))
     ok('and little else', len(new) - len(home) - len(band) <= 3, names(new))
@@ -398,6 +398,8 @@ s, r, _ = call('/mcp')
 ok('a person at the address is told where to go', s == 405 and '/connect' in str(r), r)
 t, _ = tool('songs_from', place='Chile', **{'from': 1998, 'to': 2003}, limit=14)
 ok('songs from Chile', len(re.findall(r'^\w{8,} \|', t, re.M)) >= 10, t)
+t, _ = tool('songs_from', place='Sweden', list='made_there', limit=30, **{'from': 1975, 'to': 1985})
+ok('an assistant learns which songs a country loves', 'Loved in Sweden' in t, t[:300])
 t, _ = tool('songs_from', place='Atlantis', **{'from': 1980})
 ok('a place that is not one', 'No country' in t, t)
 for q in ('teresa teng', 'dancing queen abba', 'plastic love'):
@@ -442,6 +444,14 @@ t, _ = tool(
 ok('a draft', t.count(' | ') >= 18, t)
 t, _ = tool('songs_from', genre='Bossa nova', to=1969, limit=20)
 ok('a genre from anywhere', t.count(' | ') >= 20 and 'from anywhere' in t, t)
+t, _ = tool('songs_from', language='Swedish', to=1985, limit=12, **{'from': 1960})
+ok('songs in a language', '12 songs in Swedish' in t and '(SE)' in t and 'Dancing Queen' not in t, t)
+t, _ = tool('songs_from', about='trains', limit=30)
+ok('songs about something', 'about trains' in t and 'Folsom Prison Blues' in t, t)
+t, _ = tool('songs_from', about='New York', language='Spanish', limit=5)
+ok('both at once, and an answer when there is little', 'in Spanish about New York' in t, t)
+t, _ = tool('songs_from', language='Klingon')
+ok('a language that is none', 'No language called' in t, t)
 t, _ = tool('songs_from', limit=5)
 ok('neither place nor genre is said', 'Give a place' in t, t)
 t, _ = tool(

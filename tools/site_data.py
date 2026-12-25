@@ -5,6 +5,10 @@ Called by build.py. Files go to dist/d/<version>/ and can be kept by a browser f
 import json, glob, os, re, collections, hashlib, math, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ENGLISH = set(  # countries where most songs in English are nobody's choice of a foreign language
+    'GB IE US CA AU NZ JM TT BS BB LC GD VC AG DM KN VI KY BM BZ GY FK NG GH GM SL LR ZM ZW MW ZA NA BW LS SZ MU SC UG KE TZ SG PG FJ SB VU'
+    ' WS TO GU KI FM MH PW CK IM JE MP AS MS TC SH NU MT'.split()
+)
 NOW = 2026  # the newest year with music in the library; build() works it out
 Y0 = 1900
 REG = {
@@ -175,6 +179,9 @@ def build(out_dir):
     NOW = max(y for y, n in heard.items() if y and n >= 300)
     arts = {r['id']: r for r in rows('data/artists/*.json')}
     media = {r['song']: r for r in rows('data/media/*.json')}
+    wiki = {
+        r['song']: r for r in rows('data/wiki/*.json')
+    }  # facts out of Wikipedia's articles on songs (tools/library/48_wikipedia.py)
     NOT_XMAS = set(json.load(open('data/not_holiday.json', encoding='utf-8'))['songs'])
     ev = {r['id']: r for r in rows('data/evidence/*.json')}
     genres = jl('genres.json')
@@ -211,10 +218,15 @@ def build(out_dir):
     usual = {g: sum(L) / len(L) for g, L in usual.items() if len(L) > 14}
 
     def feel(k):
-        """67118: energy 6.7, 118 beats a minute; 100000 more: hardly a voice; without beats an estimate (src/shared/flow.js)."""
+        """22067118: A minor, energy 6.7, 118 beats a minute; 100000 more: hardly a voice; without beats an estimate (src/shared/flow.js)."""
         m = media.get(k, {})
         if m.get('energy'):
-            return round(m['energy'] * 10) * 1000 + m.get('bpm', 0) + 100000 * bool(m.get('wordless'))
+            return (
+                round(m['energy'] * 10) * 1000
+                + m.get('bpm', 0)
+                + 100000 * bool(m.get('wordless'))
+                + 1000000 * (m.get('key', -1) + 1)
+            )
         L = [x for c in songs[k]['credits'][:1] for x in his[c['artist']]]
         g = usual.get(style(k))
         if len(L) < 2 and g is None:
@@ -222,6 +234,12 @@ def build(out_dir):
         return round(10 * (sum(L) + 2 * (g or sum(L) / len(L))) / (len(L) + 2)) * 1000
 
     cc_of = {}
+
+    def tongue(k):
+        """Of a singer from a country where English is not the first language: 1 when the song is in another one, 2 when it is in English."""
+        l = media.get(k, {}).get('lang')
+        return (2 if l == 'en' else 1) if l and cc_of[k] and cc_of[k] not in ENGLISH else 0
+
     for k, s in songs.items():
         A = [arts[c['artist']] for c in s['credits'] if c['artist'] in arts]
         m = media.get(k, {})
@@ -260,11 +278,24 @@ def build(out_dir):
             cc,
             has(m),
             feel(k),
+            tongue(k),
         ]
         while t and not t[-1]:
             t.pop()
         T[k] = t
     pop = lambda k: media.get(k, {}).get('pop', 0)
+    # ---- what people put into lists of their own country's music (tools/library/50_lists.py), from 0 to 100: how well known a song is at
+    #      home, where the worldwide count hardly knows it. A hundred is what the tenth of a country's songs reaches ----
+    kept, read = {}, {}
+    for r in rows('data/lists/*.json'):
+        if 'country' in r:
+            c = r['country']
+            read[c] = r['makers']
+        elif cc_of.get(r['song']) == c:
+            kept[r['song']] = r['in']
+    tenth = {c: max(8, *sorted((n for k, n in kept.items() if cc_of[k] == c), reverse=True)[9:10], 0) for c in read}
+    loved = lambda k: min(100, 100 * math.log1p(kept[k]) / math.log1p(tenth[cc_of[k]])) if k in kept else 0
+    home = lambda k: max(pop(k) * 0.92 + 2, loved(k) * 0.96)
     # ---- places: made there, and on the charts there ----
     H = collections.defaultdict(dict)
     FR = collections.defaultdict(dict)
@@ -279,9 +310,9 @@ def build(out_dir):
         y = 0 if dec else int(p)
         d = int(p[:4]) // 10 * 10
         rank = r.get('rank') or 0
-        home = r['role'] == 'home' or (r['role'] == 'charted' and cc_of[k] == c)
-        if home:
-            sc = 0.62 * pop(k) + (38 * max(0.12, 1 - (rank - 1) / 45) if rank and not dec else 20)
+        own = r['role'] == 'home' or (r['role'] == 'charted' and cc_of[k] == c)
+        if own:
+            sc = 0.62 * max(pop(k), loved(k)) + (38 * max(0.12, 1 - (rank - 1) / 45) if rank and not dec else 20)
             ry = T[k][4] if len(T[k]) > 4 else 0
             yy = y or (ry if ry // 10 * 10 == d else 0)
             o = H[(c, d)].get((k, yy))
@@ -292,7 +323,7 @@ def build(out_dir):
             if o is None or rank < o[0]:
                 FR[(c, d)][(k, y)] = (rank, r.get('weeks') or 0, r.get('peak') or r.get('chart_pos') or 0)
             where[k].append((c, y, rank, r.get('peak') or r.get('chart_pos') or 0, r.get('weeks') or 0))
-        elif dec and not home:
+        elif dec and not own:
             where[k].append((c, d, 0, 0, 0))
         for e in r.get('evidence') or []:
             u = ev.get(e, {}).get('url')
@@ -304,7 +335,7 @@ def build(out_dir):
         if y and c and y >= Y0:
             d = y // 10 * 10
             o = H[(c, d)].get((k, y))
-            H[(c, d)][(k, y)] = max(o or 0, pop(k) * 0.92 + 2)
+            H[(c, d)][(k, y)] = max(o or 0, home(k))
     # ---- a song whose year nobody wrote down stands in the decades its artist was recording in, as one without a year. A page takes it
     #      where few songs with a year are at hand, and says so ----
     dated = collections.defaultdict(list)
@@ -341,7 +372,7 @@ def build(out_dir):
         if w:
             lo, hi = max(Y0, w[0]), w[1]
             for d in range(lo // 10 * 10, hi + 1, 10):
-                H[(c, d)].setdefault((k, 0), (pop(k) * 0.92 + 2, max(lo, d), min(hi, d + 9)))
+                H[(c, d)].setdefault((k, 0), (home(k), max(lo, d), min(hi, d + 9)))
             for y in range(lo, hi + 1):
                 maybe[(c, y)] += 1 / (hi - lo + 1)
     files = {}
@@ -355,7 +386,12 @@ def build(out_dir):
         def at(k):
             if k not in ix:
                 ix[k] = len(S)
-                S.append(T[k])
+                # on its own country's pages a song is as well known as it is at home
+                S.append(
+                    [*T[k][:10], max(T[k][10], round(loved(k) * 0.9)), *T[k][11:]]
+                    if k in kept and cc_of[k] == c
+                    else T[k]
+                )
             return ix[k]
 
         byy = collections.defaultdict(list)
@@ -613,6 +649,52 @@ def build(out_dir):
                 '|'.join(al),
             ]
         )
+    # ---- who wrote and who produced the songs: a page for everybody with two or more ----
+    makers = collections.defaultdict(lambda: {'name': collections.Counter(), 'did': {}})
+    for k, w in wiki.items():
+        if k in T:
+            for bit, L in ((1, w.get('by', ())), (2, w.get('made', ()))):
+                for n in L:
+                    m = makers[fold(n).replace(' ', '-')]
+                    m['name'][n] += 1
+                    m['did'][k] = m['did'].get(k, 0) | bit
+    makers.pop('', None)
+    BB = collections.defaultdict(dict)
+    many = []
+    for slug, m in makers.items():
+        L = sorted(m['did'], key=lambda k: (-pop(k), k))
+        if len(L) < 2:
+            continue
+        name, sung = (
+            m['name'].most_common(1)[0][0],
+            collections.Counter(c['artist'] for k in L for c in songs[k]['credits']),
+        )
+        BB[bucket(slug)][slug] = {
+            'n': name,
+            's': [T[k] for k in L[:200]],
+            'r': ''.join(
+                str(m['did'][k]) for k in L[:200]
+            ),  # what they did for each: 1 wrote it, 2 produced it, 3 both
+            'w': sum(1 for k in L if m['did'][k] & 1),
+            'p': sum(1 for k in L if m['did'][k] & 2),
+            **{'a': a[2:] for a in sung if a in arts and fold(arts[a]['name']).replace(' ', '-') == slug},
+        }
+        # those who worked for many others, for the page of the library
+        if len(sung) > 5 and sung.most_common(1)[0][1] < 0.45 * len(L):
+            many.append((sum(pop(k) for k in L), slug, name, len(L)))
+    for b, v in BB.items():
+        files[f'b/{b}.json'] = v
+    made_by = lambda L: [[n, len(makers[fold(n).replace(' ', '-')]['did'])] for n in L]
+    # ---- what every country keeps of its own, and the first of each ----
+    fav, firsts = collections.defaultdict(list), []
+    for k in kept:
+        fav[cc_of[k]].append(k)
+    for c, L in fav.items():
+        L.sort(key=lambda k: (-kept[k], -pop(k), k))
+        firsts.append([c, read[c], kept[L[0]], T[L[0]]])
+        if len(L) >= 8:
+            files[f'o/{c}.json'] = {'n': read[c], 's': [T[k] for k in L[:100]], 'in': [kept[k] for k in L[:100]]}
+    files['loved.json'] = sorted(firsts, key=lambda x: (-x[2] / max(x[1], 20), x[0]))
     # ---- songs and artists, in buckets ----
     B = collections.defaultdict(dict)
     AB = collections.defaultdict(dict)
@@ -640,10 +722,30 @@ def build(out_dir):
         for a in ('ap', 'sp', 'mb', 'ia', 'y2'):  # y2: another video, for when the first is gone
             if m.get(a):
                 r[a] = m[a]
+        if k in wiki:
+            w = wiki[k]
+            r['w'] = {
+                a: w[b]
+                for a, b in (
+                    ('p', 'page'),
+                    ('by', 'by'),
+                    ('made', 'made'),
+                    ('k', 'key'),
+                    ('t', 'tempo'),
+                    ('ab', 'about'),
+                    ('at', 'places'),
+                )
+                if b in w
+            }
+            for a in ('by', 'made'):
+                if a in r['w']:
+                    r['w'][a] = made_by(r['w'][a])
         if songs[k].get('also') and m.get('b') != 'classical' and not songs[k].get('work'):
             r['aka'] = songs[k]['also'][
                 0
             ]  # the title most people outside its country know: プラスティック・ラブ is Plastic Love
+        if k in kept:
+            r['kept'] = [kept[k], read[cc_of[k]]]
         if srcs.get(k):
             r['src'] = [[short(u), u.replace('?action=raw', '')] for u in list(srcs[k])[:3]]
         B[bucket(sid(k))][sid(k)] = r
@@ -750,6 +852,52 @@ def build(out_dir):
         upto = max([met, *(1 + ai[c['artist']] for k in O for c in songs[k]['credits'] if c['artist'] in ai)])
         files['lib.json' if n == 1 else f'lib{n}.json'] = {**(lib if n == 1 else {}), **people(al[met:upto]), **cols(O)}
         met = upto
+    # ---- how the songs sound, in the same order: a letter for the energy, in quarters and 39 more where hardly a voice was heard, one for the
+    #      tempo, in steps of 2.5 beats from 40, and one for the key that Wikipedia names, one for the language of the words; "0" where it is not known. And what they are about:
+    #      the places of the songs, each as its distance from the one before (src/app/core/data.js, src/app/ui/mood.jsx) ----
+    letter_ = lambda x: chr(49 + x) if x is not None else '0'
+    heard_ = [media[k] if media.get(k, {}).get('bpm') and media[k].get('energy') else None for k in order]
+    tongues = collections.Counter(m['lang'] for k in order if (m := media.get(k, {})).get('lang')).most_common(75)
+    place_ = {l: chr(49 + i) for i, (l, _) in enumerate(tongues)}
+    tone = lambda l: place_.get(l, '0')
+    ab = collections.defaultdict(list)
+    for i, k in enumerate(order):
+        for t in wiki.get(k, {}).get('about', ()):
+            ab[t].append(i)
+    files['mood.json'] = {
+        'e': ''.join(letter_(m and min(38, round(m['energy'] * 4)) + 39 * bool(m.get('wordless'))) for m in heard_),
+        'b': ''.join(letter_(m and max(0, round((m['bpm'] - 40) / 2.5))) for m in heard_),
+        'k': ''.join(letter_(wiki.get(k, {}).get('key')) for k in order),
+        'l': ''.join(tone(media.get(k, {}).get('lang')) for k in order),
+        'langs': [l for l, _ in tongues],
+        'ab': {t: [b - a for a, b in zip([-1, *L], L)] for t, L in ab.items()},
+        'heard': sum(1 for m in heard_ if m),
+        'keyed': sum(1 for k in order if 'key' in wiki.get(k, {})),
+    }
+    # ---- the best known songs in each language but English, and the songs about each subject that Wikipedia has a category for, or a theme:
+    #      a request for either is answered from here (src/shared/cook.js) ----
+    for l, n in tongues:
+        if l != 'en' and n >= 20:
+            files[f'l/{l}.json'] = {'s': [T[k] for k in order if media.get(k, {}).get('lang') == l][:1500]}
+    subjects = collections.defaultdict(list)
+    for k in order:
+        for t in wiki.get(k, {}).get('of', ()):
+            subjects[fold(t)].append(k)
+    names_ = {}
+    for t, L in sorted(subjects.items()):
+        if t and len(L) >= 5:
+            names_[t] = [f's{len(names_)}', len(L)]
+            files[f't/{names_[t][0]}.json'] = {'s': [T[k] for k in L[:400]]}
+    for t, L in ab.items():
+        files[f't/{t}.json'] = {'s': [T[order[i]] for i in L[:900]]}
+    files['t/index.json'] = names_
+    # songs about a country, or about a town or a state in it, which is named beside the song
+    sung_of = collections.defaultdict(list)
+    for k in order:
+        for c in dict.fromkeys(c for c, _ in wiki.get(k, {}).get('places', ())):
+            sung_of[c].append((k, next(t for i, t in wiki[k]['places'] if i == c)))
+    for c, L in sung_of.items():
+        files[f'p/{c}.json'] = {'s': [T[k] for k, _ in L[:200]], 'at': [t for _, t in L[:200]]}
     # ---- one line per song, for the server's search: what is written in Latin letters apart from the rest, because a text with one
     #      Chinese character in it takes twice the room in memory; and in files of twelve megabytes, because 25 is the most a file may have ----
     L_ = ([], [])
@@ -855,6 +1003,13 @@ def build(out_dir):
         'cities': crows,
         'moments': [{**m, 'a': (pictured(leads(m['c'], m['y'], 30)) or [''] * 7)[6]} for m in jl('moments.json')],
         'words': in_word.most_common(),
+        'tongues': tongues,
+        'makers': [[s, n, c] for _, s, n, c in sorted(many, reverse=True)[:60]],
+        'sung': {c: len(L) for c, L in sung_of.items()},  # how many songs are about each country
+        'loved': {
+            c: len(L) for c, L in fav.items() if len(L) >= 8
+        },  # how many of its own songs its people keep in lists
+        'themes': sorted(((t, len(L)) for t, L in ab.items()), key=lambda x: (-x[1], x[0])),
         'stats': {
             'songs': len(T),
             'artists': len(aks),

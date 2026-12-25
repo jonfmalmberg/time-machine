@@ -72,36 +72,12 @@ COLLECTION = re.compile(
     r'اجمل|أجمل|روائع|كلاسيك|أفضل|افضل|مجموعة|лучш|золот|избран|хиты|największe|przeboje|zlatá|legjobb|най-добр|επιτυχ',
     re.I,
 )
-# Countries whose singers the pages of a neighbour count as their own.
-NEAR = [
-    {'CN', 'HK', 'TW', 'MO'},
-    {'SG', 'MY'},
-    {'IN', 'PK', 'BD'},
-    {'CD', 'CG'},
-    {'GP', 'MQ', 'GF', 'DM'},
-    {'PR', 'US'},
-    {'GB', 'IE'},
-]
-NEAR += [
-    {'EG', 'LB', 'SY', 'PS', 'JO'},
-    {'SA', 'KW', 'BH', 'QA', 'AE', 'OM', 'YE', 'IQ'},
-    {'CZ', 'SK', 'XC'},
-    {'DE', 'AT', 'CH', 'XG'},
-]
-NEAR += [
-    {'RS', 'BA', 'HR', 'ME', 'MK', 'SI', 'XK', 'AL', 'YU'},
-    set('RU SU UA BY KZ GE AM AZ UZ LV LT EE MD TM KG TJ'.split()),
-]
 
 
 def flat(x):
     """A name as names are compared: no gaps, no accents, and no article before it."""
     n = norm(x)
     return (n[4:] if n[:4] == 'the ' and len(n) > 7 else n).replace(' ', '')
-
-
-def near(c, cc):
-    return c == cc or any(c in g and cc in g for g in NEAR)
 
 
 def wanted():

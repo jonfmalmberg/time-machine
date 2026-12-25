@@ -1,13 +1,14 @@
 /* A place in a year: what was made there, and what was on its charts. */
 import { useEffect, useMemo, useState } from 'preact/hooks';
-import { country, decade, genre, heat, inPlace, core, around, group } from '../core/data.js';
+import { country, decade, genre, heat, inPlace, core, around, group, sungOf } from '../core/data.js';
 import { made, charted, decadeOf, flag, NOW } from '../../shared/model.js';
-import { Top, Seg, SongList, Skeleton, Empty, Flag, Sec, GenreChip, useLoad, share } from '../ui/kit.jsx';
+import { Top, Seg, SongList, Skeleton, Empty, Flag, Sec, GenreChip, useLoad, share, Lazy } from '../ui/kit.jsx';
 import { Dial } from '../ui/dial.jsx';
 import { PlayPair } from '../ui/ways.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { year, fmtYear } from '../core/store.js';
 import { go } from '../core/router.js';
+import { LovedHere } from './loved.jsx';
 
 export function PlaceBody({ iso, y, setY, sheet }) {
   const c = country(iso),
@@ -125,6 +126,22 @@ export function PlaceBody({ iso, y, setY, sheet }) {
   );
 }
 
+/* Songs about the place, from everywhere and of all years. */
+function Sung({ iso }) {
+  const { d } = useLoad(() => sungOf(iso), [iso]),
+    title = `Songs about ${inPlace(iso)}`;
+  return d?.length ? (
+    <Sec title={title}>
+      <SongList
+        songs={d}
+        cols
+        max={8}
+        ctx={{ kind: 'about', iso, title, href: '/place/' + iso }}
+        sub={s => [s.artist, s.year, s.town].filter(Boolean).join(' · ')}
+      />
+    </Sec>
+  ) : null;
+}
 export function PlaceView({ iso, y: y0 }) {
   const c = country(iso),
     first = parseInt(y0, 10),
@@ -159,6 +176,8 @@ export function PlaceView({ iso, y: y0 }) {
         <p class="sub">{core.value.regions[c.region]}</p>
       </div>
       <PlaceBody iso={iso} y={y} setY={setY} />
+      {core.value.loved?.[iso] > 0 && <Lazy>{() => <LovedHere iso={iso} />}</Lazy>}
+      {core.value.sung?.[iso] > 2 && <Lazy>{() => <Sung iso={iso} />}</Lazy>}
       <Sec title="Take it further">
         <div class="stack">
           <a class="btn wide" href={`/new?place=${iso}&year=${y}`}>

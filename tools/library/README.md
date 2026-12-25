@@ -42,7 +42,14 @@ The scripts are numbered in the order they were written. They are run in this or
 | 28 | `43_missing_years.py`, then `write` | Discogs, the Internet Archive | a year for songs that have none |
 | 29 | `44_feel.py want`, `moods.c`, `44_feel.py`, then `write` | AcousticBrainz | how much energy a song has, how fast it is and whether anybody sings, as measured in the recording. Reads 40 GB as they arrive, in an hour; what was read once need not be read again, since AcousticBrainz has ended |
 | | `45_videos.py`, then `write` | YouTube, through the job `.github/workflows/videos.yml` | which videos still play and where, which are the wrong song, and videos for songs that have none, from artists' and record companies' own channels; the key is kept on GitHub and only the job can use it |
-| 30 | `moved.py`, `../course_stops.py` | our own data | where the songs and artists went that had another key, so that old links and playlists still open; the songs of the three courses |
+| 30 | `46_words.py fetch`, then `write` | MusicBrainz, AcousticBrainz | in which language a song is sung, and whether anybody sings at all |
+| 31 | `47_key.py`, then `write` | AcousticBrainz | the key a machine heard, for the order of lists only |
+| 32 | `48_wikipedia.py read 0` and `read 1` side by side, then `write` | Wikipedia | who wrote and produced a song, its key and tempo, what it is about: `data/wiki/`. Reads 27 GB as they arrive, in two hours; what is done is kept. `themes.txt` says which of Wikipedia's categories make which theme |
+| | `48_wikipedia.py missing LIST`, then `add_songs.py LIST --sure --write` | Wikipedia, Deezer | songs with an article of their own that were not here |
+| 33 | `49_tempo.py`, then `write` | the two above | tempos that the machine counted double |
+| | `50_lists.py ask`, `who`, `add --write` | Deezer | the songs that people put into lists of their own country's music, "svenska klassiker" or "música chilena", and that were not here. After it steps 20, 22, 28 and 14 once more |
+| 34 | `moved.py`, `../course_stops.py` | our own data | where the songs and artists went that had another key, so that old links and playlists still open; the songs of the three courses |
+| 35 | `50_lists.py write` | Deezer | in how many of its country's lists a song stands: `data/lists/`. Last of all, since it names songs by their keys |
 
 `styles.py` says which genre of our tree a tag, a label or a country means, and which of twenty plain words a song is filed under when no genre fits. `roman.py` reads a title in Latin letters back into its own script, and `han.py` makes the table that lets Chinese characters old and new be compared. `add_songs.py` adds songs by name, such as the ones accepted in Admin. With `--sure` it takes one Deezer finds under that very name and title even where no other catalogue confirms it. `video_titles.py` tells from a video's title which song it is and whether it is another take. `common.py` holds what they share.
 
@@ -54,10 +61,10 @@ The downloads are large (about 60 GB unpacked) and stay outside the repository: 
 
 **What was settled by hand.** `data/homes.json` holds artists whom no catalogue places right, `not_genre.json` labels that mean somebody else, `not_holiday.json` songs that only sound like Christmas, `same_song.json` one song under two titles, `same_artist.json` one artist under two entries, `same_name.json` whose song it is where two artists share a name, and `right_year.json` years, each with who says so. Each step reads them, so they outlast a rebuild.
 
-**What is added and what is rebuilt.** Records marked `"added": "catalogue"` are dropped and made again when step 12 runs; steps 17 to 29 then have to be run again too. Those marked `"asked"` stay. Two steps that write `data/` never run at the same time. Do not pipe a step's output into `head`: a tool that prints before it writes is stopped before it writes.
+**What is added and what is rebuilt.** Records marked `"added": "catalogue"` are dropped and made again when step 12 runs; steps 17 to 33 then have to be run again too. Those marked `"asked"` stay. Two steps that write `data/` never run at the same time. Do not pipe a step's output into `head`: a tool that prints before it writes is stopped before it writes.
 
 **Whose year is taken.** MusicBrainz first. Wikidata, Discogs, the Internet Archive and Apple correct it where they show it to be a reissue, a demo or somebody else's song; `discogs_year` and `old_year` in `20_integrate.py` hold the rules, and `docs/DECISIONS.md` D103 the reasons.
 
 The services ask to be asked slowly: Apple about twenty questions a minute, Deezer fifty in five seconds, YouTube six a second as we chose it, ListenBrainz and Wikidata as their answers say.
 
-MusicBrainz core data, ListenBrainz, AcousticBrainz, Wikidata and Discogs' monthly files are public domain (CC0). MusicBrainz tags are CC BY-NC-SA and are used for styles only. Apple's previews and artwork are shown with a link to Apple Music, as its terms ask, and are never stored.
+MusicBrainz core data, ListenBrainz, AcousticBrainz, Wikidata and Discogs' monthly files are public domain (CC0). MusicBrainz tags are CC BY-NC-SA and are used for styles only. Wikipedia's text is under CC BY-SA; only facts are taken out of it, and every song's page links to the article. Apple's previews and artwork are shown with a link to Apple Music, as its terms ask, and are never stored.

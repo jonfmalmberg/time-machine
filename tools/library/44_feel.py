@@ -7,12 +7,12 @@ an hour.
     for i in $(seq 0 29); do python3 44_feel.py fetch highlevel-json $i | zstd -dc | ./moods $TM_CACHE/ab_want.bin > $TM_CACHE/ab_moods$i.tsv; done
     for t in rhythm lowlevel; do python3 44_feel.py fetch lowlevel-features $t | zstd -dc | ./moods $TM_CACHE/ab_want.bin csv > $TM_CACHE/ab_$t.csv; done
     python3 44_feel.py                      what they make together, and how well it agrees with songs everybody knows
-    python3 44_feel.py write                into data/media: `energy`, `bpm`, `wordless`
+    python3 44_feel.py write                into data/media: `energy`, `bpm`
 
 Energy is one number from 1, a lullaby, to 9, a full dance floor. No machine measures that, so 470 well known songs rated by hand
 (known_energy.txt) say how the seventeen things it did measure add up to it. Left out one at a time, those songs are told within a
-point and a half in four cases of five. Beats a minute are right in three cases of four and double or half in most others. Whether
-anybody sings is only a hint: it is right for five songs of six. In the concert hall the composer's own words count too: an allegro is not
+point and a half in four cases of five. Beats a minute are right in three cases of four and double or half in most others.
+Whether anybody sings it hears badly; step 46 makes something of that. In the concert hall the composer's own words count too: an allegro is not
 calm, however quiet the record is. How cheerful a song is could not be told, so it is not said."""
 
 import array, collections, glob, os, re, sys
@@ -117,7 +117,7 @@ def moods():
 
 R, L, M = table('rhythm', (2, 7, 8)), table('lowlevel', (2, 3, 4)), moods()
 del of
-bpm, voice = R[:, 0], M[:, 9]
+bpm = R[:, 0]
 odds = lambda p: np.log(np.clip(p, 1, 99) / (100 - np.clip(p, 1, 99)))
 off = np.abs(np.log2(np.maximum(bpm, 20) / 115))  # how far from the pace of a walk
 A = np.c_[bpm / 120, off, R[:, 1:], L[:, :2], L[:, 2] / 100, np.clip(M[:, 0], -20, 10) / 5, odds(M[:, 1:])]
@@ -204,7 +204,7 @@ if mode != 'write':
     sys.exit()
 n = collections.Counter()
 for k, m in media.items():
-    for f in ('energy', 'bpm', 'wordless'):
+    for f in ('energy', 'bpm'):
         m.pop(f, None)
     i = at.get(k)
     asks = written(songs[k]['title']) if m.get('b') == 'classical' else 0
@@ -216,9 +216,7 @@ for k, m in media.items():
     m['energy'] = max(round(float(E[i]), 1), asks)
     if 40 <= bpm[i] <= 220:
         m['bpm'] = round(float(bpm[i]))
-    if voice[i] < 12:
-        m['wordless'] = True
-    n.update(f for f in ('energy', 'bpm', 'wordless') if f in m)
+    n.update(f for f in ('energy', 'bpm') if f in m)
 dump_all = collections.defaultdict(list)
 for k, m in media.items():
     dump_all[k[2]].append(m)

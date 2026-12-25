@@ -1,0 +1,222 @@
+# How people name the lists they make of their own country's music: "svenska klassiker", "música chilena". One line for each country:
+# its letters, what its music is called in English, and the names in the languages spoken there. 50_lists.py looks for lists of these names.
+GB British,English: uk hits; britpop; british invasion; british rock; british pop; british 60s; british 80s; uk 80s; uk garage; uk rap; uk grime; uk number ones; northern soul; british folk; pub rock; english folk; scottish music; scottish folk; scottish songs; welsh music; cymraeg; cerddoriaeth gymraeg
+IE Irish: irish pub songs; irish rebel songs; irish folk; irish rock; irish traditional; irish country; irish trad; gaeilge; irish ballads; irish pub; ireland
+FR French: chanson française; chansons françaises; variété française; classiques français; rap français; rock français; musique française; pop française; années 80 françaises; années 60 françaises; yéyé; rap fr; variété; françaises; vieilles chansons françaises; chanson française années 70; french touch; musique bretonne; musique corse
+DE German: deutsche klassiker; deutsche hits; deutschrock; deutschrap; deutsche schlager; schlager; neue deutsche welle; ndw; deutschpop; deutsche musik; deutsche lieder; deutsch; ostrock; volksmusik; deutsche oldies; deutsche 80er; krautrock; liedermacher; kölsch
+NL Dutch: nederlandstalig; nederlandse klassiekers; nederpop; hollandse hits; nederlandse muziek; nederhop; nederlandse hits; hollands; nederlands; levenslied; piratenhits; nederlandse rap; kleinkunst; fries
+BE Belgian: belpop; belgische muziek; vlaamse hits; vlaamse klassiekers; vlaams; musique belge; rap belge; belgium; vlaamse schlagers; belge
+LU Luxembourgish: lëtzebuergesch; lëtzebuerger musek; luxembourg; letzebuerg
+CH Swiss: schweizer musik; mundart; schweizer hits; mundartrock; schweizer klassiker; schweiz; schwiizerdütsch; suisse; ch musik; mundart hits
+AT Austrian: austropop; österreichische musik; österreich; wienerlied; austria; austropop klassiker; österreichische volksmusik
+IT Italian: musica italiana; canzoni italiane; classici italiani; cantautori; cantautori italiani; anni 60 italiani; anni 80 italiani; anni 70 italiani; rock italiano; rap italiano; sanremo; italiana; italiane; italiani; italia; canzone napoletana; napoletane; pop italiano; indie italiano; vecchie canzoni italiane
+ES Spanish: música española; clásicos españoles; pop español; rock español; copla; flamenco; rumba catalana; movida madrileña; española; españolas; indie español; canción española; años 80 españa; música catalana; català; euskal musika; euskera; galego; rumbas; coplas; rock catalan
+PT Portuguese: música portuguesa; fado; rock português; tuga; portugal; pimba; pop português; hip hop tuga; portuguesas; musica portuguesa; fados; portuguesa; clássicos portugueses; rap tuga
+GR Greek: ελληνικά; ελληνική μουσική; λαϊκά; ρεμπέτικα; έντεχνο; ελληνικό ροκ; greek laika; rebetiko; rempetika; ελληνικα; ellinika; laika; entexna; παλιά ελληνικά; λαικα; greek old
+CY Cypriot: cyprus; κυπριακά; kypriaka
+MT Maltese: malta; maltese festival
+SE Swedish: svenska klassiker; svensk musik; svenska låtar; svenska hits; svenska favoriter; svensk pop; svensk rock; svensk hiphop; svensk hip hop; dansband; svenska visor; svensk schlager; allsång; sverige; svenska; svenskt; svensk; svensk indie; melodifestivalen; svensk punk; svenska sånger; svenska dansband; visor
+NO Norwegian: norske klassikere; norsk musikk; norske låter; norske hits; norsk rock; norsk rap; norsk pop; norsk; norske; norske viser; norge; norsk musikk 80-tallet; norske favoritter; danseband
+DK Danish: danske klassikere; dansk musik; danske hits; dansk rock; dansk rap; dansk pop; dansk; danske; danske sange; dansktop; danmark; gamle danske; danske viser; dansk hip hop; danske 80er
+FI Finnish: suomalaiset klassikot; suomi; suomipop; suomirock; suomirap; iskelmä; suomalainen musiikki; suomi hitit; suomalaista; kotimaiset; kotimaista; suomi rock; suomi klassikot; finland; suomalaisia; vanhoja suomalaisia; suomirokki; iskelmät
+IS Icelandic: íslensk tónlist; íslenskt; íslensk lög; iceland; ísland; islenskt
+FO Faroese: føroyskt; faroe islands; faroe; føroyar
+EE Estonian: eesti muusika; eesti; eesti laulud; eesti hitid; estonia; eesti pop
+LV Latvian: latviešu mūzika; latviešu dziesmas; latviešu; latvija; latviesu; latvia
+LT Lithuanian: lietuviška muzika; lietuviškos dainos; lietuviškos; lietuviška; lietuviska; lietuviskos; lietuva; lithuania
+PL Polish: polska muzyka; polskie hity; polskie klasyki; polski rock; polski rap; polskie; disco polo; polska; polskie piosenki; polski pop; polskie przeboje; prl; polskie stare; polski hip hop; stare polskie; poezja śpiewana; polski punk
+CZ Czech: české písničky; české hity; české; český rock; česká hudba; ceske; český rap; české klasiky; cz; czech rock; trampské; české pecky; česká klasika; čeština
+SK Slovak: slovenské pesničky; slovenské hity; slovenské; slovenská hudba; slovenský rap; slovensko; slovenske; cz sk; slovenské ľudovky; slovakia
+HU Hungarian: magyar zenék; magyar slágerek; magyar; magyar rock; magyar retro; magyar zene; magyar rap; magyar nóta; retro magyar; magyarok; magyar pop; hungary; magyar népzene; mulatós
+RO Romanian: muzică românească; românești; muzica romaneasca; rock romanesc; manele; muzica populara; romania; hip hop romanesc; romanesti; romaneasca; romanesc; muzica veche romaneasca; românească; muzica usoara romaneasca
+BG Bulgarian: българска музика; български; чалга; българска; български хитове; български рок; народна музика; bulgaria; стари градски песни; balgarska; bg; bg rap; chalga; bulgarian folk
+MD Moldovan: moldova; muzică moldovenească; moldovenesti
+UA Ukrainian: українська музика; українські пісні; українське; україна; українські; ukraine; українська; украинские; украинские песни; ukrainian rock; ukrainian folk
+BY Belarusian: беларуская музыка; belarus; беларускае; беларусь; белорусские
+RU Russian: русская музыка; русский рок; русские песни; русские хиты; советские песни; ссср; русский рэп; русский; шансон; russian rock; russian pop; русское; дискотека 90-х; советские; русские; russian rap; soviet; русский шансон; романсы; russian 90s; soviet songs; бардовские песни; russian post punk
+RS Serbian: srpska muzika; srpski rok; narodna muzika; narodne; yu rock; ex yu; domaća muzika; turbo folk; domace; domaće; srpske pesme; yugoslavia; yu; starogradske; srpske; ex-yu; ex yu rock; narodnjaci; yugo; balkan; srpski rap; trube
+HR Croatian: hrvatska glazba; hrvatske pjesme; hrvatski hitovi; dalmatinske pjesme; hrvatska; domoljubne; klape; hrvatski rock; hrvatske; dalmacija; croatia; hrvatski pop; tamburaši; klapa; hrvatski
+SI Slovenian: slovenske pesmi; slovenska glasba; slovenske; slovenski rock; slovenija; narodnozabavna; slovenia; slovensko glasba; slovenski hiti
+BA Bosnian: bosanske pjesme; sevdah; sevdalinke; bosna; sarajevo; bosanske; sevdalinka
+ME Montenegrin: crna gora; montenegro
+MK Macedonian: македонска музика; македонски песни; makedonski; makedonija; makedonska; macedonia; makedonski pesni; македонски
+AL Albanian: muzikë shqip; shqip; hite shqip; kengë shqip; muzike shqip; kenge shqip; albania; shqiptare; shqipe; tallava; këngë; albanian rap
+XK Kosovan,Kosovar: kosovo; kosova; kenge kosovare
+GL Greenlandic: greenland; kalaallit; grønland; kalaallisut
+MC Monegasque: monaco
+AD Andorran: andorra
+LI Liechtenstein: liechtenstein
+SM Sammarinese: san marino
+US American: american classics; americana; great american songbook; hawaiian; tejano; cajun; zydeco; oldies; doo wop; motown; country classics; classic country; classic rock; classic soul; southern rock; 90s hip hop; old school hip hop; west coast rap; bluegrass; delta blues; swing; hawaii; native american; new orleans; soul classics; 60s oldies; 50s rock and roll; jazz standards; 90s country; 90s rnb
+CA Canadian: canadian rock; cancon; québécois; musique québécoise; chanson québécoise; canada; rap québécois; québec; quebec; quebecois; rock québécois; newfoundland; east coast canadian; canadian indie; canadian country; canadian 90s; canada day; québ; acadie; acadien; canadiana; inuit; celtic cape breton; maritime music; rap queb; quebecoise; country québécois; indie canada
+CU Cuban: cuba; cubana; música cubana; son cubano; timba; nueva trova; trova cubana; reparto; salsa cubana; musica cubana; cubaton; son; cubanas; guaracha; bolero cubano
+JM Jamaican: reggae; dancehall; jamaica; ska; rocksteady; roots reggae; lovers rock; dub; reggae classics; dancehall 90s; old school dancehall; reggae gospel; roots; reggae oldies; old school reggae; jamaican oldies; mento
+HT Haitian: haiti; kompa; konpa; haïti; rara; compas; kreyol; musique haïtienne; konpa love; rap kreyol; compas love; kompa lakay; racine haiti
+DO Dominican: dominicana; merengue; bachata; merengue típico; dembow; república dominicana; merengue clásico; bachata clásica; merengues; bachatas; merengue de los 80; bachata vieja; merengues viejos; dembow dominicano; dominicano
+PR Puerto Rican: puerto rico; salsa; reggaeton; boricua; plena; bomba y plena; salsa vieja; salsa romántica; reggaeton viejo; navidad puerto rico; reggaeton old school; salsa clásica; salsa romantica; parranda; salsa gorda
+TT Trinidadian,Trini: soca; calypso; trinidad; chutney; chutney soca; parang; steelpan; soca parang; groovy soca; old school soca; calypso classics; trinidad carnival; soca classics; trinidad and tobago
+BS Bahamian: bahamas; junkanoo; rake and scrape
+BB Bajan,Barbadian: barbados; bajan soca; crop over; bashment soca
+MQ Martinican: martinique; bèlè; zouk love; zouk; martinique music; madinina; dancehall 972; 972
+GP Guadeloupean: guadeloupe; gwoka; gwo ka; antilles; zouk rétro; biguine; zouk retro; zouk nostalgie; antillais; 971; musique antillaise
+LC Saint Lucian: st lucia; saint lucia; dennery segment; dennery
+GD Grenadian: grenada; jab jab; grenada soca; jab
+VC Vincentian: st vincent; vincy; vincy soca; vincy mas
+AG Antiguan: antigua; antigua soca
+DM Dominica: dominica; bouyon; cadence lypso; bouyon music
+KN Kittitian: st kitts; st kitts and nevis; sugar mas
+CW Curaçaoan: curaçao; ritmo kombina; tumba; papiamento; papiamentu; curacao; antilliaans; antillen
+AW Aruban: aruba
+VI Virgin Islands: virgin islands; usvi; quelbe
+KY Caymanian: cayman; cayman islands
+BM Bermudian: bermuda
+MX Mexican: música mexicana; rancheras; mexicanas; corridos; banda; mariachi; rock mexicano; norteñas; norteño; boleros; clásicos mexicanos; mexico; regional mexicano; cumbia mexicana; baladas mexicanas; rock en español; grupera; gruperas; duranguense; corridos tumbados; huapangos; sones jarochos; música mexicana antigua; norteñas viejitas; banda romántica; viejitas pero bonitas; pop mexicano; cumbias sonideras; mexicano; ranchera; son jarocho; rancheras viejas
+GT Guatemalan: guatemala; guatemalteca; chapín; marimba; marimba guatemala; música de guatemala; chapin; guatemalteco
+BZ Belizean: belize; punta rock; garifuna; belize music
+HN Honduran: honduras; hondureña; catracha; punta honduras; música hondureña; hondureños
+SV Salvadoran: el salvador; salvadoreña; cumbia salvadoreña; cumbias salvadoreñas; salvadoreñas; cumbia el salvador; guanaca
+NI Nicaraguan: nicaragua; nicaragüense; música nica; nica; nicaraguense; música nicaragüense
+CR Costa Rican: costa rica; costarricense; música costarricense; ticos; tico; pura vida
+PA Panamanian: panamá; panama; panameña; típico panameño; reggae panameño; plenas; tipico panameño; panameño; plena panama; reggae en español; murga panameña
+CO Colombian: colombia; vallenato; cumbia colombiana; colombiana; vallenatos; música colombiana; salsa choke; carranga; rock colombiano; porro; champeta; salsa colombiana; vallenatos viejos; música popular colombiana; porros; cumbias colombianas; vallenatos clásicos; despecho; colombiano; bambuco; salsa caleña; vallenato viejo; carrilera; pop colombiano; diciembre colombia; guasca
+VE Venezuelan: venezuela; venezolana; gaita; joropo; música llanera; venezolanas; gaitas; rock venezolano; salsa venezolana; música venezolana; llanera; gaitas zulianas; gaitas venezolanas; pop venezolano; venezolano; aguinaldos; venezolanos; musica llanera
+EC Ecuadorian: ecuador; ecuatoriana; pasillos; sanjuanito; música nacional ecuador; ecuatoriano; pasillos ecuatorianos; música ecuatoriana; ecuatorianos; rockola; sanjuanitos; rock ecuatoriano; musica ecuatoriana
+PE Peruvian: perú; peruana; cumbia peruana; huayno; chicha; música criolla; vals peruano; rock peruano; peru; criolla; peruanos; música peruana; huaynos; cumbias peruanas; musica criolla; valses peruanos; música criolla peruana; peruano; festejo; landó; rock peruano 80s; huaynos del peru; marinera; peruanas; chicha peruana; valses criollos
+BO Bolivian: bolivia; boliviana; tinkus; caporales; morenada; saya; folklore boliviano; música boliviana; folklore bolivia; morenadas; boliviano; tinku; folclore boliviano; cumbia boliviana; caporal
+CL Chilean: música chilena; clásicos chilenos; rock chileno; cumbia chilena; cueca; cuecas; nueva canción chilena; folklore chileno; trap chileno; chilena; chile; pop chileno; cumbias chilenas; chilenos; fiestas patrias; 18 de septiembre; nueva ola chilena; hip hop chileno; chilenas; musica chilena; chileno; 80s chile; cueca brava; folclore chileno; rap chileno; reggaeton chileno; rock chileno 90; fiestas patrias chile
+AR Argentine,Argentinian: rock nacional; música argentina; tango; folklore argentino; cumbia argentina; cuarteto; argentina; rock argentino; cumbia villera; chamamé; trap argentino; clásicos argentinos; rock nacional argentino; tangos; argentino; folclore argentino; cachengue; folklore; chamame; rock nacional 80; cuartetazo; zambas; cumbias viejas; argentinos; argento; chacareras; tango argentino; rock nac; folclore; milongas; cumbias argentinas; enganchados
+UY Uruguayan: uruguay; uruguaya; candombe; rock uruguayo; cumbia uruguaya; murga; plena uruguaya; música uruguaya; uruguayos; uruguayo; murgas; canto popular uruguayo; murga uruguaya
+PY Paraguayan: paraguay; paraguaya; guarania; polca paraguaya; polka paraguaya; música paraguaya; guaranias; paraguayo; polcas paraguayas; polkas; purahei; cachaca paraguaya
+BR Brazilian: mpb; bossa nova; samba; brasil; sertanejo; pagode; axé; forró; rock nacional anos 80; rock brasileiro; música brasileira; funk brasil; tropicália; jovem guarda; brega; sertanejo raiz; nacional; brazil; piseiro; choro; samba enredo; rap nacional; mpb anos 70; pagode anos 90; flashback nacional; samba de raiz; axé anos 90; modão; forró pé de serra; mpb antigas; sertanejo antigo; gospel nacional; nacionais; pagode antigo; samba raiz; brasileiras; pop rock nacional; frevo; modão sertanejo; rock br; bossa
+GY Guyanese: guyana; guyana chutney
+SR Surinamese: suriname; surinaamse; kaseko; kawina; sranan; surinaamse muziek; su; sranan poku
+GF Guianese: guyane; kasekò; guyane française; 973
+NG Nigerian: naija; afrobeats; afrobeat; highlife; juju; fuji; naija oldies; nigerian gospel; nigeria; igbo; yoruba; hausa; old naija; naija old school; naija throwback; igbo highlife; afro beats; naija gospel; old nigerian; arewa; naija hits; yoruba gospel; old school naija
+GH Ghanaian: ghana; hiplife; ghana gospel; azonto; ghana highlife; ghana oldies; ghana music; twi; highlife ghana; old ghana; gh gospel; ghana hiplife; drill ghana
+SN Senegalese: sénégal; sénégalais; mbalax; senegal; musique sénégalaise; rap galsen; galsen; wolof; mbalakh; senegalais; rap senegal; salsa senegalaise
+GM Gambian: gambia
+ML Malian: mali; malien; musique malienne; wassoulou; mandingue; bamako; rap malien; bambara; tuareg; mali music; griot
+GN Guinean: guinée; guinéen; musique guinéenne; guinee conakry; guinee; conakry; guineen; rap guinéen; pular; mandingue guinée
+GW Bissau-Guinean: guiné bissau; guine bissau; guine-bissau; gumbe
+SL Sierra Leonean: sierra leone; salone
+LR Liberian: liberia; hipco; liberian gospel
+CI Ivorian: côte d'ivoire; coupé décalé; zouglou; ivoirien; coupe decale; rap ivoire; cote d'ivoire; ivoirienne; rap ivoirien; zoblazo; babi; ziglibithy; maimouna; musique ivoirienne; côte d'ivoire gospel
+BF Burkinabe: burkina faso; burkina; burkinabè; mossi
+NE Nigerien: niger; nigérien
+TG Togolese: togo; togolais; togolaise
+BJ Beninese: bénin; béninois; benin; béninoise; 229; benin music
+CM Cameroonian: cameroun; makossa; bikutsi; camerounais; cameroon; musique camerounaise; assiko; bamileke; 237; camerounaise; makossa rétro; bamiléké; mbole; bend skin; douala
+TD Chadian: tchad; tchadien; chad
+CF Central African: centrafrique; bangui; centrafricaine
+GA Gabonese: gabon; gabonais; gabonaise; 241
+GQ Equatoguinean: guinea ecuatorial; equatorial guinea
+CG Congolese: congo brazzaville; brazzaville; 242; coupé dombolo
+CD Congolese: rumba congolaise; ndombolo; soukous; lingala; musique congolaise; rdc; congo; rap congolais; congolaise; congolais; kinshasa; rumba; zaire; zaïre; vieux zaïko; seben; 243; gospel lingala; rumba zaire; gospel congolais; rumba africaine
+AO Angolan: angola; semba; kizomba; kuduro; angolana; música angolana; angolanas; kizombas; kizomba antiga; sembas; angolano; kizomba angola; musica angolana; tarraxinha
+ZM Zambian: zambia; zamrock; kalindula; zambian gospel; bemba; zambian oldies
+ZW Zimbabwean: zimbabwe; sungura; zimdancehall; chimurenga; shona; zim; zim hip hop; ndebele; zim oldies; zimbabwe gospel; sungura music; jiti
+MW Malawian: malawi; malawi gospel; malawi music
+MZ Mozambican: moçambique; marrabenta; mozambique; moçambicana; pandza; moz; mocambique
+ZA South African: mzansi; amapiano; kwaito; maskandi; sa hip hop; afrikaans; afrikaanse treffers; mzansi gospel; sa house; bubblegum; gqom; zulu; afrikaanse musiek; mbaqanga; sa gospel; old school kwaito; afrikaanse; sokkie; south african gospel; mzansi old school; xhosa; sa jazz; boeremusiek; sa rock; isicathamiya; sokkie treffers; south africa; sa classics; clap and tap; old school mzansi; sepedi; tsonga; venda; sotho; sa rnb; durban
+NA Namibian: namibia; oshiwambo; nam music; namibian music
+BW Botswanan,Motswana: botswana; tswana; setswana; botswana music; mokwakwa
+LS Basotho: lesotho; famo; sesotho; lesotho music; famo music
+SZ Swazi: eswatini; swaziland; siswati; swazi gospel
+MG Malagasy: madagascar; gasy; salegy; hira malagasy; madagasikara; hira gasy; tsapiky; kilalaky; malagasy taloha; hira taloha
+MU Mauritian: sega; mauritius; ile maurice; seggae; sega maurice; séga; mauricien; seggae maurice; maurice
+RE Réunionese: maloya; réunion; sega réunion; 974; reunion; ségas; la réunion; maloya réunion; dancehall 974; ile de la réunion; sega 974
+SC Seychellois: seychelles; seselwa; sesel; moutya
+KM Comorian: comores; comorien; twarab; comorienne; comoros; twarab comores
+TZ Tanzanian: tanzania; bongo flava; bongo; taarab; zilipendwa; singeli; swahili; bongo fleva; tanzania gospel; bongo flava old school; bongo old school; dansi
+KE Kenyan: kenya; gengetone; kikuyu; luo; benga; genge; kenyan gospel; zilizopendwa; kenyan oldies; mugithi; kalenjin; kamba; kenya gospel; ohangla; kenyan old school; kapuka; luhya; swahili gospel
+UG Ugandan: uganda; luganda; kadongo kamu; ugandan oldies; ugandan gospel; ug
+RW Rwandan: rwanda; kinyarwanda; nyarwanda; indirimbo; karahanyuze; indirimbo za kera; rwanda gospel; gakondo
+BI Burundian: burundi; kirundi; burundi music
+ET Ethiopian: ethiopia; habesha; amharic; tigrigna; ethio jazz; oromo; ethio; amharic songs; ethiopian jazz; oldies amharic; afaan oromo; ethiopian gospel; addis; tilahun; ethiopian oldies; መዝሙር; የአማርኛ
+ER Eritrean: eritrea; tigrinya; asmara; tigrinya music
+SO Somali: hees; somalia; somaliland; qaraami; hees somali; heeso; somali oldies
+DJ Djiboutian: djibouti
+SS South Sudanese: south sudan; dinka; nuer
+CV Cape Verdean: cabo verde; morna; coladeira; cape verde; kizomba cabo verde; funaná; cap vert; caboverdianas; funana; mornas; caboverdiana; coladeiras; caboverde; batuku; cabo zouk; cv; kriolu; cap-vert; zouk cabo verde
+ST São Toméan: são tomé; sao tome; são tomé e príncipe; santomense
+MR Mauritanian: mauritanie; mauritania; hassaniya; موريتانيا
+MA Moroccan: maroc; marocain; chaabi marocain; musique marocaine; rap marocain; مغربي; gnawa; amazigh; marocaine; maroc chaabi; tachelhit; reggada; chaabi maroc; nass el ghiwane; اغاني مغربية; rap maroc; gnaoua; morocco; izlan; andaloussi; مغربية; chleuh; melhoun; tamazight; aita; rif
+DZ Algerian: algérien; raï; rai; chaabi; kabyle; musique algérienne; algérie; جزائري; rap dz; staifi; algérienne; chaoui; rai ancien; dz; chaabi algerien; algeria; raï ancien; kabyle ancien; rai 90; raï années 90; raina rai; gasba; idir; chansons kabyles; rai sentimental; hawzi; musique kabyle; algerie; rap algerien
+TN Tunisian: tunisien; تونسي; tunisie; musique tunisienne; rap tunisien; mezoued; tunisienne; tunisia; mezwed; اغاني تونسية; tounsi; tn; malouf; tunis
+LY Libyan: libya; ليبي; اغاني ليبية
+EG Egyptian: مصري; طرب; مهرجانات; اغاني مصرية; زمن الفن الجميل; egypt; tarab; mahraganat; masri; عبد الحليم; ام كلثوم; umm kulthum; belly dance; cairo; مصرية; أغاني قديمة; اغاني قديمة; شعبي; 90s arabic; arabic oldies; shaabi; arabic classics; old arabic; عمرو دياب
+SD Sudanese: sudan; سوداني; اغاني سودانية; سودانية; sudani; الحقيبة
+EH Sahrawi: sahara; sahraoui; saharaui; western sahara
+IL Israeli: ישראלי; שירים ישראליים; מוזיקה ישראלית; hebrew; מזרחית; ישראלית; hebrew songs; עברית; ישראל; israel; שירי ארץ ישראל; mizrahi; ארץ ישראל הישנה; רוק ישראלי; hebrew music; מוזיקה מזרחית; שירים עבריים; שקט ישראלי; israeli folk; ישן וטוב
+PS Palestinian: palestine; فلسطين; فلسطيني; free palestine; فلسطينية; falastin
+LB Lebanese: لبناني; lebanon; dabke; دبكة; فيروز; fairuz; lebanese dabke; libanais; liban; lebanese oldies; لبنانية; lebanese classics; arabic pop; dabkeh; اغاني لبنانية
+SY Syrian: سوري; syria; سورية; sham; حلب; syrian dabke; قدود حلبية; اغاني سورية
+JO Jordanian: jordan music; اردني; اردنية; أردني
+IQ Iraqi: عراقي; اغاني عراقية; عراقية; iraq; عراقي قديم; chobi; maqam; kurdish; kurdi; کوردی; اغاني عراقية قديمة; عراقيات
+IR Iranian,Persian: آهنگ ایرانی; ایرانی; farsi; irani; ahang; iran; خاطره; persian old; آهنگ; persian pop; قدیمی; persian classics; سنتی; persian dance; persian rap; persian traditional; iranian old; رپ فارسی; آهنگ قدیمی; ahang irani; nostalgia persian; persian 80s; tehran; persian rock; persian oldies; موسیقی سنتی; رپ; فارسی; googoosh; persian classical
+TR Turkish: türkçe pop; türkçe; türk sanat müziği; türkçe rock; arabesk; türkü; türk halk müziği; türkçe rap; anadolu rock; türkçe slow; türkçe 90lar; nostalji; türküler; tsm; 90lar; türkçe nostalji; 90'lar türkçe pop; anadolu pop; turkce; türkiye; turkce pop; anatolian rock; damar; turkish rock; 80ler türkçe; sanat müziği; halk müziği; turkce 90lar; ankara havaları; rakı sofrası; meyhane; fantezi; alaturka; turkish 90s; turkish pop; karadeniz; özgün müzik; turkish rap
+SA Saudi: سعودي; خليجي; khaleeji; saudi arabia; خليجية; محمد عبده; سعودية; khaliji; شيلات; اغاني خليجية; saudi; طلال مداح
+YE Yemeni: yemen; يمني; اغاني يمنية; yemenite; يمنية; صنعاني
+OM Omani: oman; عماني; عمانية
+AE Emirati: اماراتي; uae; إماراتي; اماراتية; dubai
+QA Qatari: qatar; قطري
+BH Bahraini: bahrain; بحريني
+KW Kuwaiti: kuwait; كويتي; كويتية; سامري
+IN Indian: bollywood; hindi; old hindi songs; bollywood classics; kishore kumar; tamil; telugu; punjabi; malayalam; ghazal; bhajan; 90s bollywood; hindi old; kannada; marathi; carnatic; bhojpuri; retro hindi; lata mangeshkar; mohammed rafi; tamil hits; old bollywood; bollywood 90s; ghazals; hindi classics; ilaiyaraaja; punjabi old; bhajans; gujarati; rabindra; a r rahman; bhangra; tamil melody; bollywood oldies; hindustani classical; indian classical; telugu hits; malayalam old; hindi songs; bollywood romantic; old is gold; rajasthani; haryanvi; tamil old; indie india; sufi; garba; bollywood retro; 2000s bollywood; odia; assamese; tamil 90s; punjabi folk; desi; hindi indie; hindi 90s
+PK Pakistani: pakistan; qawwali; coke studio; urdu; pakistani classics; nusrat; urdu ghazals; pakistani pop; qawali; pakistani oldies; pashto; pakistani rock; punjabi pakistani; coke studio pakistan; qawwalis; sindhi; saraiki; balochi; noor jehan
+BD Bangladeshi: bangla; bangla band; rabindra sangeet; bangladesh; bangla songs; bengali; bangla old; nazrul; baul; adhunik; bangla rock; bengali songs; rabindrasangeet; bangla gaan; folk bangla
+LK Sri Lankan: sinhala; sri lanka; sinhala songs; baila; sinhala old; old sinhala; sinhala classics
+NP Nepali: nepali songs; nepal; nepali lok; nepali old; old nepali; nepali pop; nepali rock; nepalese; nepali folk; lok dohori; nepali classics
+BT Bhutanese: bhutan; dzongkha
+MV Maldivian: maldives; dhivehi
+AF Afghan: افغانی; afghani; afghanistan; pashto songs; dari; ahmad zahir; hazaragi; afghan old; afghani old; afghan songs; afghan classics
+KZ Kazakh: қазақша; қазақ әндері; казахские песни; kazakhstan; қазақ; казахские; qazaq; казахстан; kazakh rap; қазақша әндер
+UZ Uzbek: uzbekcha; узбекские песни; uzbekistan; uzbek; узбекские; o'zbek; uzbek music
+TM Turkmen: turkmenistan; türkmen; turkmen aydymlary; turkmen aydym
+KG Kyrgyz: кыргызча; kyrgyzstan; кыргыз; киргизские; кыргыз ырлары
+TJ Tajik: tajikistan; тоҷикӣ; таджикские; таджикские песни; tojiki
+AZ Azerbaijani,Azeri: azerbaijan; azəri mahnıları; azerbaycan; азербайджанские песни; muğam; azeri; azərbaycan; азербайджанские; mugham; meyxana; azeri retro; baku
+AM Armenian: հայկական; hayastan; армянские песни; armenia; армянские; haykakan; haykakan; rabiz; armenian folk; armenian dance; duduk; armenian revolutionary; yerevan; armenian old
+GE Georgian: ქართული; ქართული სიმღერები; georgian folk; qartuli; грузинские; грузинские песни; tbilisi; georgian polyphony; ქართული მუსიკა; kartuli
+MN Mongolian: монгол; mongolia; монгол дуу; mongol; throat singing; mongolian rock; mongol duu; монгол дуунууд; mongolian hip hop
+CN Chinese,Mandarin: 中文; 华语; 中国; 经典老歌; 国语; 中文歌; 华语歌; 民谣; cpop; c-pop; 老歌; 粤语; 抖音; 华语经典; 中文老歌; 中文歌曲; 流行; mandopop; 古风; chinese pop; 国风; 中国风; chinese traditional; 民歌; 中文经典; 摇滚; 说唱; chinese rock; 怀旧; 经典; 华语流行; 中文歌单; chinese old songs; 邓丽君; 周杰伦; 红歌; chinese ballads; beijing; chinese rap; 京剧; mandarin pop; 儿歌; chinese new year; 新年歌
+JP Japanese: jpop; j-pop; 日本; 昭和; city pop; 邦楽; 昭和歌謡; j-rock; jrock; 演歌; enka; 日本語; 懐メロ; ボカロ; vocaloid; showa; 平成; anison; アニソン; japanese city pop; カラオケ; japanese folk; フォーク; 歌謡曲; japanese jazz; showa kayo; 90年代 邦楽; j pop 90s; japanese 80s; studio ghibli; visual kei; japanese indie; 昭和ポップス; min'yo; 沖縄; okinawa; japanese punk; 昭和の名曲; shibuya kei; 日本の歌; 青春; 名曲; jpop 2000s; j-hip hop; 90s jpop; group sounds; japanese hip hop
+KR Korean: kpop; k-pop; 한국; 발라드; 트로트; korean ballad; k-indie; 가요; 한국 노래; korean ost; trot; khiphop; korean rock; 90년대 가요; 7080; k-rock; 인디; k-ballad; 옛날 노래; 추억의 노래; old kpop; korean indie; 2nd gen kpop; 한국 가요; k-drama ost; 노래; k-hip hop; 힙합; 포크; korean folk; 90년대; 2000년대; 80년대; pansori; korean oldies; 케이팝; 국악; gugak; kpop old; korean r&b; korean 90s
+KP North Korean: north korea; dprk; moranbong
+TW Taiwanese: 台灣; 台語; 台语; taiwan; 國語; 台語歌; 華語; 國語歌; 國語老歌; 台語老歌; 中文歌曲 台灣; 獨立音樂; 台灣獨立; 華語流行; 閩南語; 闽南语; taiwan indie; hokkien; 五月天; 周杰倫; 老歌 國語; 校園民歌; 民歌
+HK Cantonese,Hong Kong: cantopop; 粵語; 廣東歌; 香港; 粤语歌; 粤语经典; 粵語歌; 粤语老歌; 張國榮; beyond; 經典粵語; 陳奕迅; canto; 粵語流行; 粤语歌曲; canto pop; 經典; 廣東歌 經典; 梅艷芳; canton pop; cantonese classics
+MO Macanese: macau; macao; 澳門
+TH Thai: เพลงไทย; ลูกทุ่ง; t-pop; หมอลำ; thailand; thai pop; molam; เพลงเก่า; luk thung; tpop; เพลง; เพลงเพื่อชีวิต; สตริง; ไทย; thai rock; thai indie; thai funk; ลูกกรุง; เพลงไทยเก่า; thai 90s; carabao; เพลงไทยสากล; ไทยสากล; เพลงรัก; thai molam
+VN Vietnamese: nhạc việt; nhạc vàng; nhạc trẻ; vpop; v-pop; vietnam; nhạc xưa; nhạc trịnh; nhac viet; nhac tre; nhac vang; bolero viet; nhạc đỏ; nhac; nhạc; cải lương; việt nam; nhac xua; nhạc bolero; nhac tru tinh; paris by night; rap viet; nhac trinh; tân cổ; nhạc trữ tình; viet; trịnh công sơn; nhạc cách mạng
+KH Khmer,Cambodian: cambodia; khmer songs; ខ្មែរ; sinn sisamouth; cambodian rock; khmer oldies; khmer old; khmer music
+LA Lao,Laotian: laos; ລາວ; lao songs; lao music; lam lao
+MM Burmese,Myanmar: myanmar; မြန်မာ; myanmar songs; burma; karen songs; myanmar music; chin songs
+MY Malaysian: malaysia; lagu melayu; melayu; lagu raya; rock kapak; lagu lama; malay; malay songs; raya; p ramlee; lagu malaysia; melayu klasik; malaysian indie; lagu jiwang; irama malaysia; malay oldies; malay rock; nasyid; 90s malay; melayu 90an; pop yeh yeh
+SG Singaporean: singapore; xinyao; ndp songs; ndp; national day songs; 新谣; singapore songs
+ID Indonesian: indonesia; lagu indonesia; dangdut; lagu kenangan; pop indonesia; lagu jawa; keroncong; campursari; koplo; indo; lagu batak; lagu indo; tembang kenangan; indonesia lama; indonesia 90an; lawas; lagu lawas; dangdut lawas; band indonesia; indie indonesia; lagu galau; indo pop; batak; rohani; lagu rohani; indonesia 2000an; nostalgia indonesia; iwan fals; dangdut koplo; ambon; minang; sunda; gamelan; indo 90s; indo 2000s; lagu minang; dewa 19; indonesian rock; indo rock; melayu indonesia
+PH Filipino,Pinoy: opm; tagalog; opm classics; kundiman; bisaya; opm hits; pinoy rock; philippines; opm 90s; manila sound; opm love songs; opm old; opm rock; opm 80s; opm 2000s; opm songs; opm oldies; tagalog love songs; tagalog songs; opm band; pinoy classics; opm playlist; visayan; pinoy hits; opm rap; ilocano; harana; opm acoustic; old opm; pamaskong; paskong pinoy; christian tagalog; eraserheads; bisrock; juan de la cruz
+BN Bruneian: brunei
+TL Timorese: timor leste; timor; tetun
+AU Australian,Aussie: aussie rock; aussie; australia; aussie pub rock; aussie hip hop; triple j; aussie hits; oz rock; pub rock australia; aussie anthems; australian rock; australia day; aussie 80s; australian indie; aussie country; australian country; aussie punk; aussie 90s; aussie pub classics; bush ballads; aboriginal; aussie rap; triple j hottest 100; australiana; pub classics; aussie bbq; indigenous australia
+NZ New Zealand,Kiwi: nz music; māori; maori; nz; aotearoa; waiata; nz reggae; kiwi bbq; kiwi reggae; te reo; nz hits; nz rock; kiwi music; kiwi rock; flying nun; new zealand reggae; kiwi anthems; waiata māori; kiwiana; nz hip hop; bbq reggae; te reo māori; nz roots
+PG Papua New Guinean: png; papua new guinea; png music; png gospel; png oldies; tolai
+FJ Fijian: fiji; fiji songs; sigidrigi; vude; fijian gospel
+SB Solomon Islands: solomon islands; solomon; solomons music
+VU Vanuatu: vanuatu; vanuatu music; string band vanuatu
+NC New Caledonian: nouvelle calédonie; kaneka; kanak; nouvelle caledonie; nouvelle-calédonie; kaneka kanaky; 988; caledonie; reggae kanak
+WS Samoan: samoa; samoan songs; pese samoa; pese; samoan gospel; samoan oldies; samoan reggae; fa'a samoa
+TO Tongan: tonga; tongan songs; hiva tonga; tongan gospel; tongan love songs; hiva
+PF Tahitian,Polynesian: tahiti; tahitien; polynésie; polynesie; polynésie française; tahitienne; kaina; himene; fenua; marquises; ukulele tahiti; bringue; ori tahiti; reggae tahiti
+GU Chamorro,Guamanian: guam; chamoru; chamorro songs; marianas; cnmi
+KI Kiribati: kiribati; ikiribati
+FM Micronesian: micronesia; chuuk; chuukese; pohnpei; pohnpeian; kosrae; yap; micronesian songs
+MH Marshallese: marshall islands; marshallese songs; majol
+PW Palauan: palau; belau
+CK Cook Islands: cook islands; rarotonga; cook island; kuki airani; cook islands music
+MP Northern Marianas: saipan
+AS American Samoan: american samoa
+MS Montserratian: montserrat
+IM Manx: manx; isle of man
+JE Jersey: 
+NU Niuean: niue
+TC Turks and Caicos: turks and caicos

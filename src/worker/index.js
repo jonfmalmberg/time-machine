@@ -384,9 +384,17 @@ async function about(path, env) {
     const x = await entry('a', b);
     return x ? { t: x.name, d: `${x.s.length} songs to hear.`, art: x.s.find(t => t[6])?.[6] } : null;
   }
-  if (a === 'place' || a === 'globe' || a === 'genre' || a === 'now') {
+  if (a === 'place' || a === 'globe' || a === 'genre' || a === 'now' || (a === 'loved' && b)) {
     CORE ||= await file('names.json');
     if (!CORE) return null;
+    if (a === 'loved')
+      return CORE.c[b]
+        ? {
+            t: `Loved in ${CORE.c[b][0]}`,
+            d: 'The songs its people put into their own lists most.',
+            art: CORE.c[b][1],
+          }
+        : null;
     if (a === 'genre') return CORE.g[b] ? { t: CORE.g[b][0], d: CORE.g[b][1], art: CORE.g[b][2] } : null;
     if (a !== 'globe' && CORE.c[b])
       return {
@@ -412,6 +420,10 @@ async function about(path, env) {
       tree: { t: 'The family tree of music', d: 'Every genre, what it came from and what it led to.' },
       connect: { t: 'Connect your own agent', d: 'Let Claude or another assistant make playlists here with you.' },
       authorize: { t: 'Connect an assistant', d: 'Let your assistant put playlists into your account.' },
+      loved: {
+        t: 'Loved at home',
+        d: 'One song from every country: the one its people put into their own lists most.',
+      },
       life: { t: 'A life in songs', d: 'Say where you lived and when, and hear it.' },
     }[a] || null
   );

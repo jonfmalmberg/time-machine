@@ -481,6 +481,10 @@ ok(
 );
 await says('host_room', { room: `${B}/room/${meal.id}#${meal.key}`, tell: 'Good evening.', agent: 'Robot' });
 ok('one that says something is', await until(() => ann.head.dj === 'Robot'), ann.head);
+const es = await ann.ask('something in Spanish'),
+  king = await ann.ask('songs written by Carole King');
+ok('it knows what is sung in Spanish', es.s && !/not/i.test(es.note), es);
+ok('and what somebody wrote for others', king.s && !/not/i.test(king.note), king);
 /* ---- with a model that reads the evening ---- */
 if (MODEL) {
   const M = await open({ text: 'Christmas Eve at my mother’s (robot)', minutes: 120 }),

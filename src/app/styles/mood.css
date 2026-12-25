@@ -1,0 +1,118 @@
+/* How a song sounds: the filter with its circle of fifths, and the three facts on a song's page (ui/mood.jsx). */
+.moods {
+  display: grid;
+  padding-bottom: 4px;
+}
+.moods > .gh:first-child {
+  margin-top: 4px;
+}
+.moods .gh {
+  margin-bottom: 7px;
+}
+/* it stands at the foot of the sheet, over what scrolls beneath it, down to the very edge */
+.moods .show {
+  position: sticky;
+  bottom: calc(-26px - var(--safe-b));
+  margin: 14px -20px calc(-26px - var(--safe-b));
+  padding: 14px 20px calc(26px + var(--safe-b));
+  background: linear-gradient(transparent, var(--bg) 14px);
+  box-shadow: 0 6px 0 var(--bg);
+}
+.fifths {
+  display: block;
+  width: min(100%, 330px);
+  margin: 0 auto 14px;
+  font-family: var(--round);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+.fifths g {
+  cursor: pointer;
+  outline: 0;
+}
+.fifths path {
+  fill: var(--fill);
+  stroke: var(--bg);
+  stroke-width: 3;
+  transition: fill 0.2s;
+}
+.fifths text {
+  fill: var(--fg);
+  font-size: 19px;
+  font-weight: 600;
+  text-anchor: middle;
+  pointer-events: none;
+}
+.fifths .low text {
+  fill: var(--fg-2);
+  font-size: 13.5px;
+}
+.fifths .near path {
+  fill: var(--accent-soft);
+}
+.fifths .on path {
+  fill: var(--accent-fill);
+}
+.fifths .on text {
+  fill: var(--on-accent);
+}
+.fifths g:focus-visible path {
+  stroke: var(--accent);
+}
+@media (hover: hover) {
+  .fifths g:not(.on):hover path {
+    fill: var(--fill-2);
+  }
+}
+.sounds {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+.sounds a {
+  display: grid;
+  align-content: start;
+  gap: 2px;
+  min-height: 92px;
+  padding: 12px 14px 13px;
+  border-radius: 20px;
+  background: var(--bg-2);
+  transition: transform 0.2s;
+}
+:root:not([data-theme='dark']) .sounds a {
+  box-shadow: 0 0 0 0.5px var(--glass-line);
+}
+.sounds a:active {
+  transform: scale(0.97);
+}
+.sounds small {
+  color: var(--fg-2);
+  font-size: 12.5px;
+  font-weight: 500;
+}
+.sounds b {
+  font: 700 23px/1.2 var(--round);
+}
+.sounds span {
+  color: var(--fg-3);
+  font-size: 12.5px;
+}
+.sounds .bar {
+  position: relative;
+  height: 5px;
+  margin-top: 7px;
+  border-radius: 3px;
+  background: var(--fill-2);
+  overflow: hidden;
+}
+.sounds .bar::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 3px;
+  background: var(--accent-fill);
+  transform-origin: left;
+  transform: scaleX(var(--v));
+}

@@ -1,9 +1,30 @@
-/* How a song feels, as it was measured in the recording (tools/library/44_feel.py), and the order of a list that comes from it.
-   One number in a song's record holds all of it. 67118 is an energy of 6.7, on a scale from 1, a lullaby, to 9, a full dance floor, and
-   118 beats a minute; 100,000 more means that hardly a voice was heard. Without beats nobody measured this recording: the energy is then
-   what is usual for the artist and the style. */
+/* How a song feels, as it was measured in the recording (tools/library/44_feel.py and 47_key.py), and the order of a list that comes from it.
+   One number in a song's record holds all of it. 22067118 is an energy of 6.7, on a scale from 1, a lullaby, to 9, a full dance floor, and
+   118 beats a minute; 100,000 more means that hardly a voice was heard. The millions are the key: 1 to 12 for C major to B major, 13 to 24
+   for C minor to B minor, so 22 is A minor, and 0 where the machine was not sure. It hears well which notes there are and often takes the
+   wrong one of them for the key note, so this key helps to lay songs side by side and is shown to nobody. Without beats nobody measured
+   this recording: the energy is then what is usual for the artist and the style. */
 export const feel = n =>
-  n ? { e: Math.floor((n % 1e5) / 1000) / 10, bpm: n % 1000, plays: n >= 1e5, sure: n % 1000 > 0 } : null;
+  n
+    ? {
+        e: Math.floor((n % 1e5) / 1000) / 10,
+        bpm: n % 1000,
+        plays: Math.floor(n / 1e5) % 10 === 1,
+        sure: n % 1000 > 0,
+        key: Math.floor(n / 1e6) - 1,
+      }
+    : null;
+const MAJOR = ['C', 'D♭', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'],
+  MINOR = ['C', 'C♯', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'G♯', 'A', 'B♭', 'B'];
+export const keyName = k => (k < 0 ? '' : k < 12 ? MAJOR[k] + ' major' : MINOR[k - 12] + ' minor');
+/* Where a key stands on the circle of fifths, a minor key at the place of the major one that shares its notes. */
+export const fifth = k => ((k < 12 ? k : k + 3) * 7) % 12;
+/* How far apart two keys are: 0 for the same notes, little for a neighbour on the circle, which differs in one note, and up to 1. */
+export const apart = (a, b) => {
+  if (a < 0 || b < 0) return 0.35;
+  const d = Math.abs(fifth(a) - fifth(b));
+  return [0, 0.1, 0.35, 0.6, 0.8, 0.9, 1][Math.min(d, 12 - d)];
+};
 /* The same as words for whoever chooses: "e7 118", or "e~7" where it is an estimate. */
 export const said = n => {
   const f = feel(n);
@@ -45,8 +66,8 @@ const step = (a, b) => {
   return 2 * Math.abs(r - Math.round(r));
 };
 
-/* The songs of one section in an order that carries: the energy follows a line from the first to the last, tempos move in small steps, and
-   nobody sings twice in a row. `L` holds { n, who } and comes in the order somebody thought of, which counts for a little; `way` is the
+/* The songs of one section in an order that carries: the energy follows a line from the first to the last, tempos move in small steps, one
+   key leads to the next, and nobody sings twice in a row. `L` holds { n, who } and comes in the order somebody thought of, which counts for a little; `way` is the
    section's line, or null for a gentle hill. A song that was chosen to open the list or to close it stays there, unless it does not fit
    at all. Returns the places in `L`, in their new order. */
 export function carry(L, way, { opens, closes } = {}) {
@@ -76,7 +97,10 @@ export function carry(L, way, { opens, closes } = {}) {
           a +
           (j === undefined
             ? 0
-            : 0.3 * (E[i] - E[j]) ** 2 + step(F[i]?.bpm, F[j]?.bpm) + (L[i].who === L[j].who ? 60 : 0)),
+            : 0.3 * (E[i] - E[j]) ** 2 +
+              step(F[i]?.bpm, F[j]?.bpm) +
+              0.5 * apart(F[i]?.key ?? -1, F[j]?.key ?? -1) +
+              (L[i].who === L[j].who ? 60 : 0)),
         0,
       ),
     /* start from the songs laid along the line, then swap two as long as it helps */
@@ -104,3 +128,12 @@ export function carry(L, way, { opens, closes } = {}) {
 }
 /* The same for candidates of the engine or songs of a playlist: `of` says what a thing's number and artist are. */
 export const carried = (L, way, of, ends) => carry(L.map(of), way, ends).map(i => L[i]);
+/* How unlike two songs sound, by energy, tempo, key and whether anybody sings: 0 for the same, about 1 for quite another. Null where one of
+   them was not measured. */
+export const unlike = (a, b) => {
+  const x = feel(a),
+    y = feel(b);
+  return x?.sure && y?.sure
+    ? 0.12 * (x.e - y.e) ** 2 + 0.8 * step(x.bpm, y.bpm) + 0.4 * apart(x.key, y.key) + (x.plays === y.plays ? 0 : 0.7)
+    : null;
+};

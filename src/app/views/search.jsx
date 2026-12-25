@@ -1,8 +1,8 @@
 /* Search, and the library behind it: every song, artist, genre and place, sorted and filtered as you like. */
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Missing } from './playlists.jsx';
-import { core, country, genre, library, lib, size, tick, searchLib, dig, heat } from '../core/data.js';
-import { fold, flag, NOW, WORDS, OLD, spanName, spanOf } from '../../shared/model.js';
+import { core, country, genre, library, lib, size, tick, searchLib, dig, heat, moods, sounds } from '../core/data.js';
+import { fold, flag, NOW, THEMES, WORDS, OLD, spanName, spanOf } from '../../shared/model.js';
 import {
   Top,
   SongRow,
@@ -23,6 +23,7 @@ import {
 } from '../ui/kit.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { Heard } from '../ui/ways.jsx';
+import { ENERGY, MoodPick, moody, sounding } from '../ui/mood.jsx';
 import { Avatar } from '../ui/shell.jsx';
 import { go, at } from '../core/router.js';
 import { get, put, fmtYear, plural, shape } from '../core/store.js';
@@ -344,7 +345,8 @@ export function SongsOf({ rows, ctx, ranked }) {
 }
 
 function Browse({ c }) {
-  const rec = get('recent', []),
+  const [all, setAll] = useState(false),
+    rec = get('recent', []),
     fams = c.families.filter(f => c.genres.some(g => g[2] === f[0])),
     regs = Object.entries(c.regions);
   return (
@@ -384,6 +386,42 @@ function Browse({ c }) {
           ))}
         </div>
       </Sec>
+      <Sec title="By mood">
+        <div class="bgrid dec">
+          {[...ENERGY.map(x => ['e=' + x[0], x[1]]), ['b=1', 'Slow'], ['v=2', 'No singing']].map(([q, l], i) => (
+            <a key={q} class="bcard sm" href={'/library/songs?' + q} style={{ '--h': HUES[(i + 7) % HUES.length] }}>
+              <b>{l}</b>
+            </a>
+          ))}
+        </div>
+      </Sec>
+      {c.themes?.length > 0 && (
+        <Sec title="What they are about">
+          <div class="bgrid dec">
+            {c.themes.slice(0, all ? 99 : 9).map(([t], i) => (
+              <a key={t} class="bcard sm" href={`/library/songs?t=${t}`} style={{ '--h': HUES[(i + 2) % HUES.length] }}>
+                <b>{THEMES[t]}</b>
+              </a>
+            ))}
+          </div>
+          {!all && c.themes.length > 9 && (
+            <button class="btn small wide" style="margin-top:12px" onClick={() => setAll(true)}>
+              Show all {c.themes.length}
+            </button>
+          )}
+        </Sec>
+      )}
+      {c.makers?.length > 8 && (
+        <Sec title="The people behind them">
+          <div class="chips">
+            {c.makers.map(([s, n]) => (
+              <a key={s} class="chip" href={'/by/' + encodeURIComponent(s)}>
+                {n}
+              </a>
+            ))}
+          </div>
+        </Sec>
+      )}
       <Sec title="By style">
         <div class="bgrid dec">
           {c.words
@@ -574,13 +612,14 @@ function sieve(L, q) {
 }
 /* While the second half of the library is on its way, the number says that there are more. */
 const count = (L, n, w) => (L.n < L.total ? `${n.toLocaleString('en')}+ ${w}s` : plural(n, w));
-function Filters({ q, set, sorts }) {
+function Filters({ q, set, sorts, more = {} }) {
   const sort = q.sort || 'pop',
     cc = q.c || '',
     d = +q.d || 0,
     st = WORDS[q.s] ? q.s : '',
     menu = (e, L) => openMenu(e.currentTarget, L),
-    [first] = useState(() => [...'cdsg'].filter(k => q[k])); // what the list was opened with stands where it can be seen
+    all = [...'cdsg', ...Object.keys(more)],
+    [first] = useState(() => all.filter(k => (k === 'm' ? q.e || q.b || q.v || q.k : q[k]))); // what the list was opened with stands where it can be seen
   const picks = {
     c: (
       <Pick
@@ -648,7 +687,7 @@ function Filters({ q, set, sorts }) {
         <Icon n="sort" />
         {sorts[sort] || sorts.pop}
       </span>
-      {[...first, ...'cdsg'].filter((k, i, A) => A.indexOf(k) === i).map(k => picks[k])}
+      {[...new Set([...first, ...all])].map(k => picks[k] || more[k])}
     </div>
   );
 }
@@ -664,21 +703,46 @@ const reach = (L, ix, w) => {
   }
   return { n, whole };
 };
+/* The places in the library of the songs that pass every filter. */
+function passing(L, q, t) {
+  const f = fold(t),
+    fits = sieve(L, q),
+    like = sounding(q),
+    ci = q.c ? L.ccs.indexOf(q.c) : -1,
+    out = [];
+  for (let i = 0; i < L.n; i++) {
+    if (ci >= 0 && L.cc[i] !== ci) continue;
+    if (fits && !fits(i)) continue;
+    if (like && !like(i)) continue;
+    if (f && !L.hayT[i].includes(f) && !L.by[i].some(a => L.hayA[a].includes(f))) continue;
+    out.push(i);
+  }
+  return out;
+}
+const pickTheme = on =>
+  pickFrom(
+    'Theme',
+    core.value.themes.map(([id, n]) => ({ id, name: THEMES[id], n })),
+    on,
+  );
+/* The name of a language, as this device says it in English. */
+const said = new Intl.DisplayNames(['en'], { type: 'language' }),
+  tongue = l => said.of(l) || l,
+  pickTongue = on =>
+    pickFrom(
+      'Language',
+      core.value.tongues.map(([id, n]) => ({ id, name: tongue(id), n })),
+      on,
+    );
 function Songs({ L, q, set, t, wide }) {
   const sort = q.sort || 'pop',
-    cc = q.c || '';
+    waits = moody(q) && !moods.value;
+  useEffect(() => {
+    if (waits) sounds();
+  }, [waits]);
   const ix = useMemo(() => {
-    const f = fold(t),
-      fits = sieve(L, q),
-      ci = cc ? L.ccs.indexOf(cc) : -1,
-      out = [];
-    for (let i = 0; i < L.n; i++) {
-      if (ci >= 0 && L.cc[i] !== ci) continue;
-      if (fits && !fits(i)) continue;
-      if (f && !L.hayT[i].includes(f) && !L.by[i].some(a => L.hayA[a].includes(f))) continue;
-      out.push(i);
-    }
-    const P = L.pop,
+    const out = passing(L, q, t),
+      P = L.pop,
       Y = L.year;
     out.sort(
       sort === 'pop'
@@ -690,14 +754,49 @@ function Songs({ L, q, set, t, wide }) {
             : (a, b) => (L.hayT[a] < L.hayT[b] ? -1 : 1),
     );
     return out;
-  }, [L, size.value, t, sort, cc, q.d, q.g, q.s]);
+  }, [L, size.value, moods.value, t, sort, q.c, q.d, q.g, q.s, q.e, q.b, q.v, q.k, q.kn, q.t, q.l]);
   const list = useMemo(() => ix.slice(0, 400).map(L.row), [ix]),
     ctx = { kind: 'library', title: 'Library' };
   return (
     <>
-      <Filters q={q} set={set} sorts={SORT} />
+      <Filters
+        q={q}
+        set={set}
+        sorts={SORT}
+        more={{
+          m: (
+            <MoodPick
+              key="m"
+              q={q}
+              set={set}
+              count={o => {
+                const n = passing(L, { ...q, ...o }, t).length;
+                return [n, count(L, n, 'song')];
+              }}
+            />
+          ),
+          t: (
+            <Pick
+              key="t"
+              label="Theme"
+              value={THEMES[q.t]}
+              onClear={() => set({ t: '' })}
+              onClick={() => pickTheme(t => set({ t }))}
+            />
+          ),
+          l: (
+            <Pick
+              key="l"
+              label="Language"
+              value={q.l && tongue(q.l)}
+              onClear={() => set({ l: '' })}
+              onClick={() => pickTongue(l => set({ l }))}
+            />
+          ),
+        }}
+      />
       <div class="row" style="margin:14px 0 8px">
-        <span class="cap grow num">{count(L, ix.length, 'song')}</span>
+        <span class="cap grow num">{waits ? ' ' : count(L, ix.length, 'song')}</span>
         <button class="btn small tint" disabled={!ix.length} onClick={() => P.play(list, 0, ctx, true)}>
           <Icon n="play" />
           Play
@@ -747,6 +846,8 @@ function Songs({ L, q, set, t, wide }) {
             );
           }}
         />
+      ) : waits ? (
+        <Skeleton n={8} />
       ) : (
         <Empty icon="filter" title="No songs match">
           Take a filter off to see more.

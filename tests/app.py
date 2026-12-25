@@ -799,6 +799,94 @@ with sync_playwright() as pw:
     q.locator('.sheet .in .li', has_text='Bossa nova').click()
     q.wait_for_timeout(700)
     ok('a genre is picked from its group', 'g=bossa' in q.url, q.url)
+    # ---- how songs sound, what they are about, and in which language ----
+    u = device('desk')
+    number = lambda: int(re.sub(r'\D', '', u.locator('.cap.grow.num').first.inner_text()) or 0)
+    u.goto(B + '/library/songs')
+    u.wait_for_function(
+        "/^[\\d,]+ songs$/.test(document.querySelector('.cap.grow.num')?.innerText || '')", timeout=90000
+    )
+    every = number()
+    u.locator('.chips .chip', has_text='Mood').click()
+    s = u.locator('.sheet')
+    s.locator('.seg button', has_text='Calm').click()
+    s.locator('.seg button', has_text='Instrumental').click()
+    u.wait_for_function(
+        "/Show [\\d,]+ songs/.test(document.querySelector('.sheet .show')?.innerText || '')", timeout=30000
+    )
+    say = int(re.sub(r'\D', '', s.locator('.show').inner_text()))
+    s.locator('.show button').click()
+    u.wait_for_timeout(700)
+    ok('calm music without singing', say == number() and 1000 < say < every / 10, (say, number(), every))
+    ok('the address says it', 'e=1' in u.url and 'v=2' in u.url, u.url)
+    u.locator('.chips .chip', has_text='Calm').click()
+    s.locator('.seg button', has_text='Any').first.click()
+    s.locator('.seg[aria-label=Voice] button', has_text='Any').click()
+    s.locator('[aria-label="A minor"]').click()
+    u.wait_for_timeout(400)
+    one = int(re.sub(r'\D', '', s.locator('.show').inner_text()))
+    s.locator('.switch').click()
+    u.wait_for_timeout(400)
+    five = int(re.sub(r'\D', '', s.locator('.show').inner_text()))
+    ok('a key, and the keys beside it', 50 < one < five / 2, (one, five))
+    s.locator('[aria-label="A minor"]').press('ArrowRight')
+    u.wait_for_timeout(300)
+    ok(
+        'the circle turns with the arrow keys',
+        s.locator('.fifths [aria-checked=true]').get_attribute('aria-label') == 'E minor',
+    )
+    u.keyboard.press('Escape')
+    u.goto(B + '/library/songs?t=road&l=en')
+    u.wait_for_selector('.vrow .song', timeout=30000)
+    ok(
+        'songs about the road, in English',
+        'On the road' in u.locator('.chips').inner_text() and number() > 50,
+        number(),
+    )
+    u.locator('.vrow .song').first.locator('.ib').click()
+    u.locator('.menu [role=menuitem], .menu a', has_text='About this song').first.click()
+    u.wait_for_selector('.spic')
+    u.wait_for_timeout(900)
+    t = u.locator('main').inner_text()
+    ok(
+        'its page says who wrote it, what it is about and where that stands',
+        all(x in t for x in ('Wrote it', 'On the road', 'Wikipedia')),
+        t,
+    )
+    u.locator('main .li', has_text='Wrote it').first.click()
+    u.wait_for_url('**/by/**')
+    u.wait_for_selector('.song')
+    ok(
+        'and leads to what else they wrote',
+        re.search(r'Wrote \d+ songs', u.locator('main').inner_text()) and u.locator('.song').count() > 1,
+    )
+    u.goto(B + '/place/CA')
+    for _ in range(14):
+        u.mouse.wheel(0, 1800)
+        u.wait_for_timeout(200)
+    t = u.locator('main').inner_text()
+    ok(
+        'songs about a country stand on its page, and what it loves',
+        'Songs about Canada' in t and 'Loved in Canada' in t,
+    )
+    u.goto(B + '/loved')
+    u.wait_for_selector('.song')
+    every = u.locator('.song').count()
+    ok('one song from every country', every > 100 and 'Sommartider' in u.locator('main').inner_text(), every)
+    u.locator('[aria-label="More that is loved in Sweden"]').click()
+    u.wait_for_url('**/loved/SE')
+    u.wait_for_selector('.song')
+    first = u.locator('.song').first.inner_text()
+    ok('and what one of them loves, with how many lists hold it', re.search(r'· \d+ lists', first), first)
+    u.locator('.song').first.locator('.ib').click()
+    u.locator('.menu [role=menuitem], .menu a', has_text='About this song').first.click()
+    u.wait_for_selector('.spic')
+    u.wait_for_timeout(700)
+    t = u.locator('main').inner_text()
+    ok('the page of a song says so too', re.search(r'Loved in Sweden\s+In \d+ of \d+ lists', t), t)
+    ok('no errors in the library', not u.errs, u.errs)
+    u.context.close()
+    # ---- lists that keep themselves ----
     q.evaluate(
         "localStorage.setItem('wmtm.heard', JSON.stringify([{s:'wzg34zgyxp',t:'Whole Lotta Love',a:'Led Zeppelin',art:'',p:'GB',y:1985,at:Date.now()}]))"
     )
@@ -893,6 +981,9 @@ with sync_playwright() as pw:
         q.route('**/d/*/s/*.json', file)
         q.route(re.compile(r'\.m4a'), lambda r: r.fulfill(body=hush(4), content_type='audio/wav'))
         q.goto(B + '/place/GB/1985')
+        q.wait_for_function(
+            "document.querySelectorAll('main .song').length > 30"
+        )  # the year's own, not those further down
         q.locator('.song').first.click()
         q.wait_for_selector('.mini')
         on = lambda: q.locator('.np .ttl b').inner_text()
@@ -1005,6 +1096,9 @@ with sync_playwright() as pw:
         q.locator('.np .pp').click()
         until('and pauses', lambda: button() == 'Play')
         q.goto(B + '/place/GB/1985')
+        q.wait_for_function(
+            "document.querySelectorAll('main .song').length > 30"
+        )  # the year's own, not those further down
         q.locator('.song').first.click()  # Spotify is remembered from here on
         a = on()
         for _ in range(8):
@@ -1113,6 +1207,7 @@ with sync_playwright() as pw:
     q.route('**/d/*/s/*.json', side)
     q.route('https://archive.org/download/**', shellac)
     q.goto(B + '/place/GB/1985')
+    q.wait_for_function("document.querySelectorAll('main .song').length > 30")  # the year's own, not those further down
     q.locator('.song').first.click()
     q.wait_for_selector('.mini')
     q.locator('.mini').click()

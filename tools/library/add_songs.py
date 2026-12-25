@@ -12,7 +12,8 @@ asked_deezer.json and asked_apple.json, so a second run asks nothing again.
 list.json: [{"artist": "E.T. Mensah", "title": "Ghana Freedom", "year": 1957, "place": "GH", "apple": 201599702}, ...]
 Only artist and title are needed. `year` is the year first released: without it the song takes Apple's, which for old
 recordings is that of a later pressing; 0 says that it is not known. `store` is the country whose Apple store has it, when that is not
-the artist's own. `alias` is another name of a new artist. A song the library already has is left alone."""
+the artist's own. `alias` is another name of a new artist, and `who` the ids of our artists, where the list knows them. A song the library
+already has is left alone."""
 
 import os, sys, time, urllib.parse, urllib.request, collections
 from common import *
@@ -167,13 +168,14 @@ if SURE:
     if WRITE:
         Y1, WHO = known([(x['artist'], key(x['title'])) for x in F])
         for x in F:
-            x['year'] = Y1.get((norm(x['artist']), key(x['title'])), 0)
+            x['year'] = Y1.get((norm(x['artist']), key(x['title']))) or x.get('year', 0)
             x['mb'], x['place'] = WHO.get(norm(x['artist']), ('', x.get('place') if x.get('home') else ''))
     L = F
 for x in L:
-    a = max(names.get(norm(x['artist']), []), key=lambda i: n[i], default=None)
+    on = [a for a in x.get('who', ()) if a in arts]
+    a = on[0] if on else max(names.get(norm(x['artist']), []), key=lambda i: n[i], default=None)
     k = key(x['title']).replace(' ', '')
-    if a and (a, k) in have:
+    if any((i, k) in have for i in on or [a]):
         print('has    ', x['artist'], '-', x['title'])
         continue
     q = x.pop('asked', x)
@@ -193,7 +195,7 @@ for x in L:
     songs[sid] = {
         'id': sid,
         'title': x['title'],
-        'credits': [{'artist': a, 'role': 'main'}],
+        'credits': [{'artist': i, 'role': 'main'} for i in on or [a]],
         **({'released': {'year': y, 'source': 'given' if x.get('year') else 'apple'}} if y else {}),
         **({'genre': x['genre'], 'genre_basis': 'given'} if x.get('genre') else {}),
         'added': 'asked',

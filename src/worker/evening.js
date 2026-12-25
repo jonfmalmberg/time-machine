@@ -2,7 +2,7 @@
    first, because they cost nothing and answer at once. The model reads the evening, and the lines that rules cannot read. The room itself is
    in party.js, the DJ's judgement in shared/dj.js. */
 import { MODELS, ask, clean, plainly } from './agent.js';
-import { line as row, XMAS } from '../shared/cook.js';
+import { line as row, makerOf, tongueOf, XMAS } from '../shared/cook.js';
 import { EVENING } from '../shared/dj.js';
 import { feel } from '../shared/flow.js';
 import { fold, forms, song } from '../shared/model.js';
@@ -364,6 +364,12 @@ export async function answer(room, text, { song: sid, artist: aid, genre: gid } 
     if (s) return one(s);
   }
 
+  /* "something in Spanish", "songs written by Carole King" */
+  const by = makerOf(text),
+    his = by ? await K.madeBy(by) : [],
+    [tongue] = tongueOf(text) || [],
+    said = tongue && tongue !== 'en' ? await K.sungIn(tongue) : [];
+  if (his.length > 2 || said.length > 7) return kindOf(his.length > 2 ? his : said);
   /* What can be read in it: styles, countries, years, how it should be, what it should be about. */
   const r = K.read(text),
     kind = KIND.test(text),

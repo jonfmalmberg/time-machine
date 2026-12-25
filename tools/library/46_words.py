@@ -4,11 +4,13 @@
     python3 46_words.py            what would be written, and how often the guesses are right
     python3 46_words.py write      into data/media: `lang`, `wordless`
 
-MusicBrainz knows the work behind a recording and the language of its words, or that it has none; `fetch` needs four more tables of the dump
-than the other steps: l_recording_work, link_attribute, work and work_language.
-"""
+MusicBrainz knows the work behind a recording and the language of its words, or that it has none (CC0); `fetch` needs four more tables of the
+dump than the other steps: l_recording_work, link_attribute, work and work_language. Where it does not know whether anybody sings, the
+artist's other songs, the style, the title and what a machine heard (step 44) say it together. The machine alone was right in one case of
+three."""
 
-import array, collections, json, math, os, re, sys
+import collections, glob, math, os, random, re, sys
+import numpy as np
 from common import *
 
 mode = sys.argv[1] if len(sys.argv) > 1 else ''
@@ -85,3 +87,137 @@ if mode == 'fetch':
                 g.write(f'{s}\t{linked[i]}\t{plain[i]}\t{" ".join(f"{k}:{n}" for k, n in lang[i].most_common())}\n')
     print(len(lang), 'songs with a language')
     sys.exit()
+
+# ---- what MusicBrainz knows: 1 nobody sings, 0 somebody does, and in which language ----
+arts, songs, media = {}, {}, {}
+for r in rows('data/artists/*.json'):
+    arts[r['id']] = r['name']
+for r in rows('data/songs/*.json'):
+    songs[r['id']] = (r['title'], r['credits'][0]['artist'] if r['credits'] else '')
+for r in rows('data/media/*.json'):
+    media[r['song']] = r
+true, lang = {}, {}
+for l in open(AT, encoding='utf-8'):
+    s, linked, plain, L = l.rstrip('\n').split('\t')
+    if s not in songs:
+        continue
+    d = collections.Counter({k: int(n) for k, n in (x.split(':') for x in L.split())})
+    d.pop('\\N', 0)
+    none, sung = d.pop('zxx', 0), sum(d.values())
+    if int(plain) > int(linked) or none >= 2 * max(sung, 0.5):
+        true[s] = 1
+    elif sung >= 2 * max(none, 0.5):
+        true[s] = 0
+        k, n = d.most_common(1)[0]
+        if n >= 0.6 * sung and k not in ('mul', 'art', 'und', 'mis'):
+            lang[s] = k
+
+# ---- what the machine heard (step 44): how sure it was of a voice, in percent, the middle one of all recordings of a song ----
+of, voice = {}, collections.defaultdict(list)
+for l in open(os.path.join(CACHE, 'ab_songs.tsv')):
+    g, s = l.split()
+    of[g] = s
+for f in glob.glob(os.path.join(CACHE, 'ab_moods*.tsv')):
+    for l in open(f):
+        p = l.rstrip('\n').split('\t')
+        if len(p) == 4 and p[0] in of and len(q := p[3].split(' ')) == 9:
+            voice[of[p[0]]].append(float(q[8]))
+del of
+voice = {s: float(np.median(L)) for s, L in voice.items() if s in songs}
+
+# ---- the others are told by what is known of the artist's other songs, of the style, of the title, and by the machine ----
+CUE = re.compile(
+    r'\b(?:symphon\w*|concerto|sonat\w*|op\.|suite|pr[eé]lude|nocturne|[eé]tude|waltz(?:es)?|theme|instrumental|overture|quartet|quintet|trio'
+    r'|fugue|rhapsody|march|rag|stomp|jam|dub|intro|interlude|pt\.|part|variations?|adagio|allegro|andante|bolero|tango|polka|reel|jig'
+    r'|hornpipe|mazurka|polonaise|impromptu|bagatelle|m[ei]nuet|gavotte)\b',
+    re.I,
+)
+odds = lambda p: np.log(p / (1 - p))
+heard = lambda s: odds(np.clip(voice[s], 0.5, 99.5) / 100)
+style = lambda s: (media.get(s, {}).get('g') or ['?'])[0]
+word = lambda s: media.get(s, {}).get('b') or '?'
+by, his, of_style, of_word = (collections.defaultdict(lambda: [0, 0]) for _ in range(4))
+for s, t in true.items():
+    for d, k in ((by, songs[s][1]), (of_style, style(s)), (of_word, word(s))):
+        d[k][0] += t
+        d[k][1] += 1
+for s in voice:
+    his[songs[s][1]][0] += heard(s)
+    his[songs[s][1]][1] += 1
+usual = sum(true.values()) / len(true)
+
+
+def signs(s, known):
+    """What tells whether anybody sings. A song that is known itself is left out of what is said of its artist."""
+    a = songs[s][1]
+    g = of_style.get(style(s)) or of_word.get(word(s)) or (0, 0)
+    g = (g[0] + 3 * usual) / (g[1] + 3)
+    n, m = by.get(a, (0, 0))
+    if known:
+        n, m = n - true[s], m - 1
+    v = heard(s) if s in voice else 0
+    w, k = his.get(a, (0, 0))
+    if s in voice:
+        w, k = w - v, k - 1
+    return [
+        1,
+        v,
+        s in voice,
+        odds(np.clip(g, 0.002, 0.998)),
+        odds(np.clip((n + 1.5 * g) / (m + 1.5), 0.002, 0.998)),
+        w / (k + 1.5),
+        math.log1p(max(m, 0)),
+        bool(CUE.search(songs[s][0])),
+        word(s) == 'classical',
+    ]
+
+
+K = sorted(true)
+random.Random(1).shuffle(K)
+X, y = np.array([signs(s, True) for s in K], float), np.array([true[s] for s in K], float)
+mid, wide = X.mean(0), X.std(0) + 1e-9
+mid[0], wide[0] = 0, 1
+X = (X - mid) / wide
+
+
+def learn(X, y):
+    w = np.zeros(X.shape[1])
+    for _ in range(30):
+        p = 1 / (1 + np.exp(-X @ w))
+        w += np.linalg.solve((X * (p * (1 - p))[:, None]).T @ X + np.eye(len(w)), X.T @ (y - p) - w)
+    return w
+
+
+SURE = 0.7
+h = len(K) // 5
+p = 1 / (1 + np.exp(-X[:h] @ learn(X[h:], y[h:])))
+print(
+    f'{len(true)} songs known, {sum(true.values())} of them without words. Tried on {h} of them: of those it calls wordless'
+    f' {y[:h][p > SURE].mean():.0%} are, and it finds {(p > SURE)[y[:h] > 0].mean():.0%} of all'
+)
+w = learn(X, y)
+rest = [s for s in songs if s not in true]
+p = 1 / (1 + np.exp(-(np.array([signs(s, False) for s in rest], float) - mid) / wide @ w))
+mute = {s for s, t in true.items() if t} | {s for s, x in zip(rest, p) if x > SURE}
+print(
+    len(mute),
+    'songs without words;',
+    len(lang),
+    'songs with a language:',
+    collections.Counter(lang.values()).most_common(24),
+)
+if mode != 'write':
+    new = random.Random(2).sample([s for s, x in zip(rest, p) if x > SURE], 40)
+    print('; '.join(f'{songs[s][0]} – {arts.get(songs[s][1])}' for s in new))
+    sys.exit()
+out = collections.defaultdict(list)
+for s, m in media.items():
+    m.pop('wordless', None)
+    m.pop('lang', None)
+    if s in mute:
+        m['wordless'] = True
+    elif s in lang:
+        m['lang'] = lang[s]
+    out[s[2]].append(m)
+for b, L in out.items():
+    dump(f'{REPO}/data/media/{b}.json', sorted(L, key=lambda m: m['song']))

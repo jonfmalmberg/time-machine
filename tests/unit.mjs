@@ -26,12 +26,12 @@ import {
   alike,
   NOW,
 } from '../src/shared/model.js';
-import { dances, Kitchen } from '../src/shared/cook.js';
+import { dances, Kitchen, tongueOf } from '../src/shared/cook.js';
 import { exportText } from '../src/shared/export.js';
 import { refOfArt } from '../src/shared/apple.js';
 import { readList } from '../src/shared/paste.js';
 import { called, compose, plainly, short, title, wishes } from '../src/worker/agent.js';
-import { astray, carried, carry, feel, fit, said } from '../src/shared/flow.js';
+import { apart, astray, carried, carry, feel, fit, keyName, said, unlike } from '../src/shared/flow.js';
 import * as DJ from '../src/shared/dj.js';
 import { evening as evening0, homes } from '../src/worker/evening.js';
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))),
@@ -208,6 +208,21 @@ await test('a country without charts gets its neighbours and the world', async (
     JSON.stringify([0, 1, 2].map(k => L.filter(x => (x.far || 0) === k).length)),
   );
   assert.ok(L.length === 30);
+});
+await test('what a country loves comes before what the world plays of it, and is said', async () => {
+  const best = made(await file('c/SE/1980.json'), 1982, { near: 0, want: 6 }).map(s => s.title);
+  assert.ok(best.includes('Sommartider'), best.join(' | '));
+  const { o, picks } = await cook({ born: 1952, legs: [{ place: 'SE', from: 1952, to: 1984 }], length: 30 });
+  assert.ok(picks.filter(p => p.why.startsWith('Loved in Sweden')).length >= 2, picks.map(p => p.why).join(' | '));
+  /* a Swede grew up with Norwegian and Danish songs, and hardly with one in Finnish */
+  const near = (await K.widePool(o.legs[0], o, 30)).filter(c => c.far === 1);
+  assert.ok(
+    near.some(c => c.s.cc === 'DK' || c.s.cc === 'NO') && !near.some(c => c.s.cc === 'FI' && c.s.own !== 2),
+    near
+      .filter(c => c.s.cc === 'FI')
+      .map(c => c.s.title)
+      .join(' | '),
+  );
 });
 await test('coming home is called that', () => {
   const o = K.plan({
@@ -564,10 +579,41 @@ await test('a list about a subject holds to it, and goes back in years when ther
   assert.equal(o.subject, 'trains');
   assert.ok(o.words.includes('train'));
 });
+await test('songs in a language and songs about something are found without a model', async () => {
+  assert.deepEqual(tongueOf('songs in French'), ['fr', 'french']);
+  assert.deepEqual(tongueOf('Swedish-language pop'), ['sv', 'swedish']);
+  for (const t of ['a dinner in Italian restaurants', 'nothing in German please', 'my mother speaks Swedish'])
+    assert.equal(tongueOf(t), null, t);
+  const ask = async text => {
+      const o = K.plan({ ...K.read(text), text, length: 20 });
+      return {
+        o,
+        L: (o.subject ? (await K.subjectPool(o, [], [])).pool : await K.sectionPool(o.sections[0], o, [])).map(
+          x => x.s,
+        ),
+      };
+    },
+    es = await ask('Songs in Spanish for a party');
+  assert.deepEqual(es.o.only, [], 'not only from Spain');
+  assert.ok(new Set(es.L.slice(0, 40).map(s => s.cc)).size > 5);
+  const trains = await ask('Songs about trains'),
+    names = trains.L.slice(0, 40).map(s => s.title);
+  assert.ok(names.includes('Midnight Train to Georgia') && names.includes('Folsom Prison Blues'), names.join());
+  const place = await ask('Songs about New York');
+  assert.equal(place.o.subject, 'New York');
+  assert.ok(place.L.length > 20 && !place.o.legs.length);
+  const alone = await ask('songs about being lonely');
+  assert.ok(alone.L.slice(0, 30).some(s => !/lone/i.test(s.title)) && alone.L.length > 40);
+  /* a country's own language comes before its hits in English */
+  const fr = (await ask('French songs for a dinner')).L.slice(0, 30);
+  assert.ok(fr.filter(s => s.own === 2).length < 3, fr.map(s => s.title).join());
+});
 await test('the energy and the tempo of a song are one number, and an estimate is called one', () => {
-  assert.deepEqual(feel(67118), { e: 6.7, bpm: 118, plays: false, sure: true });
-  assert.deepEqual(feel(109085), { e: 0.9, bpm: 85, plays: true, sure: true });
-  assert.equal(said(67118), 'e7 118');
+  assert.deepEqual(feel(67118), { e: 6.7, bpm: 118, plays: false, sure: true, key: -1 });
+  assert.deepEqual(feel(109085), { e: 0.9, bpm: 85, plays: true, sure: true, key: -1 });
+  assert.deepEqual(feel(22167118), { e: 6.7, bpm: 118, plays: true, sure: true, key: 21 });
+  assert.equal(keyName(21), 'A minor');
+  assert.equal(said(22067118), 'e7 118', 'the measured key is told to nobody');
   assert.equal(said(43000), 'e~4');
   assert.equal(said(0), '');
   assert.ok(fit(67118, { energy: [6, 8] }) > 0 && fit(23070, { energy: [6, 8] }) < -25);
@@ -596,6 +642,13 @@ await test('songs are laid along the line of their section, and nobody comes twi
     assert.ok(jump(P) < jump(L) * 0.7, 'smaller steps');
     for (let i = 1; i < P.length; i++) assert.notEqual(P[i].who, P[i - 1].who);
   }
+  /* of two that are as lively and as fast, the one in a key that goes with it comes next: C, G, D and not C, D flat, G */
+  assert.ok(apart(0, 21) === 0 && apart(0, 7) === 0.1 && apart(0, 1) > 0.8 && apart(-1, 3) === 0.35);
+  const keyed = [0, 1, 7, 2].map((k, i) => ({ n: 1e6 * (k + 1) + 60120, who: 'k' + i })),
+    turn = carry(keyed, null).map(i => feel(keyed[i].n).key),
+    hard = turn.slice(1).reduce((a, k, i) => a + apart(k, turn[i]), 0);
+  assert.ok(hard < 1.3, turn.join());
+  assert.ok(unlike(22060120, 1060120) < 0.05 && unlike(60120, 20070) > 1 && unlike(60000, 60120) === null);
   /* songs nobody measured keep the order they came in */
   assert.deepEqual(carry([{ n: 0 }, { n: 55100 }, { n: 0 }, { n: 0 }], [3, 9]), [0, 1, 2, 3]);
 });
@@ -1042,6 +1095,12 @@ await test('the host says what the library knows, and passes over what he cannot
     /^This is Four songs\. Here is El canto del cuculí, by Quilapayún from Chile, 1967\. The style is Nueva canción\./,
   );
   assert.ok(!/killed/.test(W[0].text) && /New songs followed/.test(W[0].text), W[0].text);
+  /* what Wikipedia adds: who wrote it, unless they sing it, and the place it is about, unless the title says so */
+  const more = w => host.script(d, C, {}, { a: w })[0].text;
+  assert.match(more({ by: [['Víctor Jara', 3]] }), /Víctor Jara/);
+  assert.doesNotMatch(more({ by: [['Quilapayún', 3]] }), /wr[oi]t/);
+  assert.match(more({ at: [['CL', 'Santiago']] }), /It is about Santiago\./);
+  assert.match(more({ at: [['GB', '']] }), /It is about the United Kingdom\./);
   for (let i = 0; i < 4; i++) {
     assert.ok(!/Remaster/.test(host.line(host.facts(S[1], C), i)));
     const [ja, tw] = [S[2], S[3]].map(s => host.line(host.facts(s, C), i));

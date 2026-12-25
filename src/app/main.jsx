@@ -12,7 +12,8 @@ import { findShop, hooks, toast } from './core/store.js';
 import { Listen, NowView } from './views/listen.jsx';
 import { GlobeView } from './views/globe.jsx';
 import { PlaceView } from './views/place.jsx';
-import { SongView, ArtistView, GenreView } from './views/detail.jsx';
+import { SongView, ArtistView, GenreView, MakerView } from './views/detail.jsx';
+import { LovedView } from './views/loved.jsx';
 import { SearchView, LibraryView } from './views/search.jsx';
 import { Playlists, NewPlaylist, RoomView, RoomListen } from './views/playlists.jsx';
 import { NewParty, PartyView } from './views/party.jsx';
@@ -32,6 +33,7 @@ import './styles/views.css';
 import './styles/more.css';
 import './styles/party.css';
 import './styles/friends.css';
+import './styles/mood.css';
 import '../shared/editor.css';
 import './styles/flat.css';
 
@@ -46,6 +48,9 @@ const ROUTES = [
   ['/now/:iso', p => <NowView key={p.iso} {...p} />, p => `${country(p.iso)?.name} today`],
   ['/song/:id', p => <SongView key={p.id} {...p} />, 'Song'],
   ['/artist/:id', p => <ArtistView key={p.id} {...p} />, 'Artist'],
+  ['/by/:who', p => <MakerView key={p.who} {...p} />, 'Behind the songs'],
+  ['/loved', () => <LovedView />, 'Loved at home'],
+  ['/loved/:iso', p => <LovedView key={p.iso} {...p} />, 'Loved at home'],
   ['/genre/:id', p => <GenreView key={p.id} {...p} />, p => genre(p.id)?.name || 'Genre'],
   ['/search', () => <SearchView />, 'Search'],
   ['/library/:kind?', p => <LibraryView key={p.kind} {...p} />, 'Library'],

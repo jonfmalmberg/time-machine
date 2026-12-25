@@ -273,6 +273,7 @@ export class Party extends DurableObject {
         intro(d, x, K.C, {
           part: d.part !== undefined && m !== d.part ? d.arc[m].title : '',
           hook: g && (await this.shelf.file(`g/${g}.json`).catch(() => null))?.hook,
+          wiki: (await this.shelf.song(x.s[0]).catch(() => null))?.w,
         });
     if (t) d.ready = { q: x.q, t, g, sec: t.length / SAID };
   }

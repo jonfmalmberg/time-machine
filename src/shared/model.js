@@ -61,6 +61,43 @@ export const WORDS = {
   holiday: 'Holiday',
   comedy: 'Comedy',
 };
+/* What a song is about, as Wikipedia files it (tools/library/themes.txt). */
+export const THEMES = {
+  heartache: 'Heartache',
+  love: 'Love',
+  lonely: 'Loneliness',
+  cheating: 'Cheating',
+  desire: 'Desire',
+  friends: 'Friendship',
+  family: 'Family',
+  youth: 'Growing up',
+  past: 'Looking back',
+  places: 'A place',
+  road: 'On the road',
+  sea: 'The sea',
+  nature: 'Nature',
+  weather: 'Rain and sun',
+  seasons: 'The seasons',
+  night: 'Night and sleep',
+  dance: 'Dancing',
+  party: 'Parties and drink',
+  drugs: 'Drugs',
+  music: 'Music itself',
+  work: 'Work and money',
+  war: 'War and peace',
+  protest: 'Protest and rights',
+  death: 'Death',
+  crime: 'Crime',
+  faith: 'Faith',
+  person: 'Somebody real',
+  self: 'Standing tall',
+  mind: 'Dark days',
+  space: 'Outer space',
+  sport: 'Sport',
+  food: 'Food',
+  animals: 'Animals',
+  holiday: 'Holidays',
+};
 export const song = t => ({
   id: t[0],
   title: t[1],
@@ -77,6 +114,7 @@ export const song = t => ({
   cc: t[11] || '',
   sv: t[12] ?? (t[9] ? 4 : 0) + (/^ap\d/.test(t[0]) ? 2 : 0), // records from before 24 December 2026 do not say
   feel: t[13] || 0, // flow.js
+  own: t[14] || 0, // sung in the language of the singer's country: 1, or in English instead: 2
 });
 /* Traditional Chinese characters are searched as the simplified ones, so either way of writing a title finds it. The pairs come
    with the library (data/han.json); until they are there, a title is found as it is written. */

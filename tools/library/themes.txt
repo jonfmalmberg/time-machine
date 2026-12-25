@@ -1,0 +1,35 @@
+# What a song is about: a theme of the site (THEMES in src/shared/model.js) and the names of Wikipedia's categories that make it, as a
+# regular expression. A category that names a place makes "places" by itself (48_wikipedia.py).
+heartache | about heartache|^torch songs|breakup songs|about divorce|about parting|past lovers|about regret
+love | about romance|about kissing|about marriage|wedding songs|love themes|about falling in love|about love\b
+lonely | about loneliness|about homesickness|about solitude
+cheating | about infidelity|about jealousy|about adultery
+desire | about sexuality|about human sexuality|about sex\b|about seduction|about prostitut
+friends | about friendship
+family | about famil|about parenthood|about mothers|about fathers|about siblings|about children|about pregnancy|about parent|about daughters|about sons
+youth | about childhood|about school|about teenagers|about adolescence|about youth|about coming of age|graduation songs|about birthdays
+past | about nostalgia|about old age|about ag(?:e)?ing|about memor
+road | about transport|about cars|about automobiles|about trains|about roads|about aviation|about ships|about boats|about bicycles|about travel|truck|about motorcycl|about buses|about taxis|about walking|about hitchhik|about migration|about human migration|about immigra|about highways|about rail
+sea | about oceans|about the sea|about beaches|about sailing|about sailors|about rivers|sea shanties|about surfing|about fishing|about islands
+nature | about nature|about plants|about flowers|about trees|about mountains|about forests|about gardens|about environment|environmental
+weather | about weather|about rain|about storms|about wind|about the sun\b|about snow
+seasons | about seasons|about summer|about winter|about spring|about autumn|about months|about january|about september|about october|about november|about december
+night | about nights?|about the night|about sleep|lullab|about dreams|about insomnia
+dance | about dancing|about dance|novelty and fad dances|about ballet
+party | about parties|about partying|about nightclubs|about nightlife|about alcohol|drinking songs|about bars|about beer|about wine|about celebrations
+drugs | about drugs|about cannabis|about cocaine|about heroin|about addiction|about the illegal drug|about narcotics|about lsd|about smoking|about tobacco
+music | about music|about musical instruments|about radio|about singing|about songs|about rock music|about guitars|about pianos|about jazz|about hip.hop|about country music|about disco
+work | about economics|about money|about labor|about labour|about occupations|about mining|about poverty|about wealth|work songs|^work music|about farm|about unemploy|about consumerism|about businesspeople|about gambling|about luck
+war | about war|anti-war|about the military|about soldiers|vietnam war|world war|about peace|peace songs|about nuclear|about the cold war|about terrorism|about september 11|songs of the .* war|about veterans|about the troubles
+protest | protest songs|political songs|about social issues|about racism|civil rights|feminist|about freedom|about slavery|about censorship|about homelessness|about human rights|about apartheid|about revolution|about inequality|lgbtq?.*(?:songs|anthems)|about immigration policy|about corruption|about discrimination
+death | about death|about grief|about suicide|commemoration songs|about mourning|about funerals|inspired by deaths|about loss
+crime | about crime|about criminals|murder ballads|about murder|about outlaws|about prison|about violence|about domestic violence|about organized crime|about serial killers|about theft|about guns
+faith | about religion|about jesus|about god\b|about angels|based on the bible|gospel songs|hymns|christian songs|about the devil|about heaven|about hell|spirituals|about faith|about spirituality|about buddhism|about islam|about biblical|about saints
+person | about real people|about musicians|about actors|about royalty|about monarchs|about elvis|about politicians|about presidents|about sportspeople|about artists|about writers|about celebrities|cultural depictions|about scientists|about models|about john lennon
+self | about self.confidence|about self.esteem|about self.acceptance|about empowerment|about female empowerment|about independence|about perseverance|about success|about fame|about body image|about narcissism|about vanity
+mind | about depression|about mental health|about anxiety|about self.hatred|about disability|about diseases|about psychiatr|about madness|about neurodiversity|about stress
+space | about outer space|about the moon|about stars|about planets|about astronauts|about extraterrestrial|about spaceflight|about space\b
+sport | sporting songs|about sports?\b|football songs|about baseball|about boxing|about cycling|olympic|fifa world cup|about association football|about basketball|about running|cricket songs
+food | about food|about restaurants|about coffee|about fruit|about drinks|about cooking|about tea\b
+animals | about animals|about birds|about horses|about cats|about dogs|about insects|about fish\b|about wolves|about elephants|about butterfl|about snakes|about bears|about monkeys
+holiday | christmas (?:songs|carols|novelty)|halloween songs|easter songs|new year(?:'s)? songs|about christmas|hanukkah|holiday songs|thanksgiving|about new year|about halloween|about santa|valentine

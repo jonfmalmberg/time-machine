@@ -1,7 +1,7 @@
 /* What the site's own host says between the songs. All of it is taken from the library: the song, its singer, the country, the year, the
-   charts, and the first lines of a style's story, whose sources stand on the style's page. A person's own agent writes what it likes
+   charts, who wrote it, a place it is about, and the first lines of a style's story, whose sources stand on the style's page. A person's own agent writes what it likes
    instead (docs/DECISIONS.md D170). */
-import { song } from './model.js';
+import { fold, song } from './model.js';
 
 const cap = t => t.replace(/^./, c => c.toUpperCase()),
   and = L => (L.length < 3 ? L.join(' and ') : L.slice(0, 2).join(', ') + ' and others'),
@@ -67,6 +67,24 @@ export const facts = (row, C) => {
     genre: s.genres?.[0],
   };
 };
+/* What Wikipedia adds to a song (`w` in its own file): the place it is about, unless the title says so, and who wrote it, unless they
+   sing it themselves. */
+const beside = (w, x, C) => {
+  const [iso, town] = w?.at?.[0] || [],
+    c = C.cty[iso],
+    at = town || (c ? (c.the ? 'the ' : '') + c.name : ''),
+    W = (w?.by || []).map(x => x[0]).filter(latin),
+    sings = fold(x.who);
+  return [
+    at && !fold(x.name).includes(fold(at)) && `It is about ${at}.`,
+    W.length > 0 &&
+      W.length < 4 &&
+      !W.some(n => sings.includes(fold(n)) || sings.includes(fold(n).split(' ').at(-1))) &&
+      (x.id.charCodeAt(1) % 2 ? `${and(W)} wrote it.` : `It was written by ${and(W)}.`),
+  ]
+    .filter(Boolean)
+    .join(' ');
+};
 /* The names in a line, and the country they are said as in. */
 export const names = row => {
   const s = song(row);
@@ -92,8 +110,8 @@ const opening = (c, town) => {
   return `${(c.city || c.title) === town ? 'Still in' : 'On to'} ${where}, ${a} years old now.`;
 };
 /* For a playlist: [{id, text}], before the first song of each section and before every third or fourth of the others, there where the
-   library has most to tell. `hooks`: the first lines of the styles' stories, by style. */
-export function script(d, C, hooks = {}) {
+   library has most to tell. `hooks`: the first lines of the styles' stories, by style; `wiki`: what Wikipedia adds, by song. */
+export function script(d, C, hooks = {}, wiki = {}) {
   const out = [],
     told = new Set(),
     songs = d.songs.filter(s => !(d.marks?.[s.id]?.v < 0));
@@ -127,8 +145,8 @@ export function script(d, C, hooks = {}) {
     if (tale && (!head || i === 0 || !no1)) {
       T.push(tale);
       told.add(x.genre);
-    } else if (no1) T.push(no1);
-    out.push({ id: s.id, text: T.join(' ') });
+    } else T.push(no1, beside(wiki[s.id], x, C));
+    out.push({ id: s.id, text: T.filter(Boolean).join(' ') });
     since = 1;
     was = x;
   });
@@ -136,8 +154,9 @@ export function script(d, C, hooks = {}) {
 }
 
 /* What the DJ of a listening room says before the song `x`, or '' when there is no reason to: the evening begins, a new part of it does
-   (`part`, its title), somebody asked for the song, or three songs went by without a word. `hook` begins the story of its style. */
-export function intro(d, x, C, { part = '', hook = '' } = {}) {
+   (`part`, its title), somebody asked for the song, or three songs went by without a word. `hook` begins the story of its style, `wiki` is
+   what Wikipedia adds. */
+export function intro(d, x, C, { part = '', hook = '', wiki = null } = {}) {
   const f = facts(x.s, C),
     first = !d.now && !d.done.length,
     a = x.by && d.asks.find(a => a.i === x.by),
@@ -158,10 +177,11 @@ export function intro(d, x, C, { part = '', hook = '' } = {}) {
         : [`This one is for ${who}.`, `${who} asked for this one.`, `${who}, here it is.`][pick(x.s[0], -1) % 3],
     );
   T.push(line(f, first ? FIRST : pick(x.s[0], -1)));
-  const g = C.gen[f.genre];
-  if (!who && !first && g && !(d.told || []).includes(f.genre) && (!f.year || !g.began || f.year >= g.began - 2)) {
-    const s = story(g, hook, 240);
-    if (s) T.push(s);
-  }
-  return T.join(' ');
+  const g = C.gen[f.genre],
+    s =
+      !who && !first && g && !(d.told || []).includes(f.genre) && (!f.year || !g.began || f.year >= g.began - 2)
+        ? story(g, hook, 240)
+        : '';
+  T.push(s || beside(wiki, f, C));
+  return T.filter(Boolean).join(' ');
 }

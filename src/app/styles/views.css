@@ -499,6 +499,16 @@
 .bgrid.dec {
   grid-template-columns: repeat(3, 1fr);
 }
+/* three beside each other on a small phone: "Heartache" and "Electronic" still fit */
+@media (max-width: 419px) {
+  .bgrid.dec .bcard {
+    padding: 12px 11px;
+  }
+  .bgrid.dec .bcard b {
+    font-size: 15px;
+    letter-spacing: -0.025em;
+  }
+}
 @media (min-width: 700px) {
   .bgrid.dec {
     grid-template-columns: repeat(6, 1fr);

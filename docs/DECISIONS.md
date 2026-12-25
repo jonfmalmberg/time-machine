@@ -1007,3 +1007,40 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 ### D181. What an assistant is told first has to fit in 4,096 letters
 - **Found** in a session of Claude that had this connector: the guide ended in the middle of a sentence, after exactly 4,096 letters. The live site's was just short enough, the test site's was not.
 - **Choice:** the guide says what matters for all tools together, and each tool's own description says the rest, in at most 1,024 letters. `tests/worker.py` measures both.
+
+### D182. The key that was measured orders a list, and is shown to nobody
+- **Found:** against the keys that Wikidata names for 630 popular songs, the machine's key is right for 41 in 100. Seven more have the relative key, sixteen are a fifth off. It hears which notes there are and takes the wrong one for the key note. In 77 of 100 cases its notes are the right ones, or all but one of them.
+- **Choice:** where the recordings of a song agree, its key goes into the number that says how the song feels (`src/shared/flow.js`), and the order of a list prefers neighbours on the circle of fifths. On 420 lists of fourteen songs, 42 in 100 neighbours then go together, up from 28, and the steps in energy and tempo stay as small as they were.
+- **What a page says of a key** comes from the song's article on Wikipedia, with a link. Where there is none, nothing is said.
+
+### D183. What is written about songs comes from Wikipedia, and only facts are taken
+- **Choice:** the whole file of articles is read once, and from the articles on songs come the writers, the producers, the key, the tempo, and the categories people have filed the song under ("Songs about loneliness", "Songs about New York City"). `themes.txt` gathers those into 34 themes.
+- **Instead of a model:** the plan had been to let a language model say what the best known songs are about. People have done it already, for more songs, and each can be looked up.
+- **The licence** (CC BY-SA) is for the text. Names, keys and subjects are facts; none of the text is copied, the page About names the source and every song links to its article. It allows uses that earn money, which the tags behind our styles do not.
+- **A song and its article** belong together when the title is the same and the box, or the short description, names the artist. An article often tells of several versions: each version's key and tempo are only those that stand under its own box.
+
+### D184. Whether anybody sings is worked out, not heard
+- **Found:** the machine's word for it was right in one case of three: of 68,500 songs it called wordless, more than half are sung.
+- **Choice:** MusicBrainz knows for 200,000 songs that they have words, or none. For the others the artist's other songs, the style, the title and the machine together decide, by what those 200,000 teach. Tried on songs it had not seen, nine in ten of those it calls wordless are.
+
+### D185. A tempo that was counted double is halved
+- **Found:** where Wikipedia names a tempo, the machine's is the same in 71 of 100 cases, and double in most of the others: a ballad of 70 beats is heard as 140.
+- **Choice:** how fast it says a song is, how lively the recording is and the style tell when that has happened; learned from the songs with a tempo on Wikipedia. That makes 76 of 100 right. Where an article names the tempo, that one is taken.
+
+### D186. The people behind the songs have pages
+- **Choice:** who wrote and who produced a song stands on its page, and leads to everything else of theirs in the library. In the articles a name is taken from the page it links to and not from its label, so Timothy Mosley is Timbaland.
+- **Left out:** a search for them. They are found from a song, from the page Search, and by asking for "songs written by Carole King".
+
+### D187. "French songs" are first of all sung in French
+- **Choice:** in a list that must come from one country, songs known to be in English come after the others. "Songs in Spanish" and "Spanish-language" mean the language and not the country, so Mexico and Colombia are in it.
+
+### D188. What a country loves is read from people's own lists
+- **The problem:** worldwide counts hardly know a song that every Austrian can sing, and a chart says what was sold in one week and not what stayed. Lists for a life had the right charts and missed the songs people still like.
+- **Choice:** Deezer shows everybody the lists its listeners make and name themselves: "svenska klassiker", "música chilena". `lists_by_name.txt` holds how such lists are called in 220 countries, up to 160 lists of each are read, and a song counts once for every person who put it into one. Lists that are copies of each other count once, and so do the lists of one person. A list in which fewer than a quarter of the songs we know are from there, or from the neighbours, is about something else. What is loved is taken from lists named as one does at home, where twenty people have made some: "city pop" and "Thai songs" are names that listeners abroad give, and their favourites are others.
+- **Use:** the first hundred of a country have a page (`/loved/SE`), the first of every country stand together (`/loved`). On a country's own pages and in lists for people who lived there a song is as well known as it is at home. Elsewhere the worldwide count goes on being used.
+- **Kept:** how many lists hold a song, in `data/lists/`. Not whose they are: the reader keeps a number that tells two makers apart, and that stays outside the repository.
+- **What they lack:** lists are made by people who use Deezer now, so what is loved leans to those under sixty and to countries where it is used. China, Korea and Iran have few.
+
+### D189. A neighbour's song counts where it is understood
+- **Found:** a list for a Swedish woman had three songs in Finnish that no Swede would know, because a year without charts borrows from the neighbours.
+- **Choice:** `HEARS` in `src/shared/cook.js` says whose songs cross which border: Norwegian and Danish ones reach Sweden, Tanzanian ones Kenya, Russian ones Estonia and not the other way round. Songs in English cross everywhere. Where neighbours share a language, as in South America or the Arab world, all of them count as before.

@@ -1,6 +1,42 @@
 {
  "rounds": [
   {
+   "id": "2026-12-25c",
+   "date": "2026-12-25",
+   "title": "What a country loves, and what a song is like",
+   "note": "",
+   "items": [
+    {
+     "id": "loved",
+     "asked": "We want strong and complete song library.",
+     "did": "The charts say what was sold, not what stayed. So I read the lists that people make of their own country's music and show to everybody, such as \"svenska klassiker\" or \"música chilena\": up to 160 for a country. The songs they hold most often are on a page for each country, and one song from every country stands on a page of its own. They also come first in the country's years, and in playlists for somebody who lived there. A list for a Swede no longer has songs in Finnish.",
+     "test": "Look at Chile and at Sweden. Which song would your dad or your mother name first that is not there?",
+     "href": "/loved"
+    },
+    {
+     "id": "mood",
+     "asked": "I want to add to roadmap thinking about mood analysis like key signature, tempo, or lyrics analysis, and future option of mood filters.",
+     "did": "In the library's list of songs there are three more filters. Mood: how lively, how fast, sung or not, and the key, chosen on the circle of fifths, with the neighbouring keys if you like. Theme: 34 of them, from heartache to trains. Language: what a song is sung in. They work together, and a filtered list can be kept or made into a playlist.",
+     "test": "Set Mood to calm and instrumental, then add a year. Do the songs sound like that?",
+     "href": "/library/songs"
+    },
+    {
+     "id": "behind",
+     "asked": "Lyrics analysis, how to potentially build those legally.",
+     "did": "Nothing is taken from the words of a song. What it is about comes from Wikipedia, where people have sorted songs by subject, and so do its key, its tempo, who wrote it and who produced it, each with a link to the article. 53,500 songs have some of that. Everybody who wrote or produced two songs or more has a page, a country's page shows the songs about it, and under a song stand others that sound like it. You can ask for \"songs about trains\", \"songs in Spanish\" or \"songs written by Carole King\".",
+     "test": "Open a song you like and tap whoever wrote it.",
+     "href": "/by/max-martin"
+    },
+    {
+     "id": "order",
+     "asked": "Automated or agent led playlist song mixing.",
+     "did": "Playlists and rooms put songs beside each other that go together in harmony too, besides energy and tempo: 42 of 100 neighbours now, 28 before. Fading one song into the next is another matter: Spotify and YouTube forbid it in a page. It would be possible in an iPhone app with Apple's player.",
+     "test": "In a playlist you know, open Edit, choose \"The best flow\" and listen to where one song follows another.",
+     "href": "/playlists"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25b",
    "date": "2026-12-25",
    "title": "Your own Claude as the DJ of a room",

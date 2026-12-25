@@ -1492,7 +1492,11 @@ export class Room extends DurableObject {
     await this.fresh();
     const G = [...new Set(d.songs.map(s => (s.s[5] || [])[0]).filter(g => K.C.gen[g]))],
       F = await Promise.all(G.map(g => this.shelf.file(`g/${g}.json`).catch(() => null))),
-      T = new Map(script(d, K.C, Object.fromEntries(G.map((g, i) => [g, F[i]?.hook]))).map(w => [w.id, w.text]));
+      hooks = Object.fromEntries(G.map((g, i) => [g, F[i]?.hook])),
+      /* which songs get a word does not depend on what Wikipedia adds, so only those are looked up */
+      R = await this.shelf.resolveAll(script(d, K.C, hooks).map(w => w.id)).catch(() => []),
+      wiki = Object.fromEntries(R.filter(r => r?.w).map(r => [r.song.id, r.w])),
+      T = new Map(script(d, K.C, hooks, wiki).map(w => [w.id, w.text]));
     for (const s of d.songs) this.words(s, T.get(s.id));
   }
   /* The same words as sound, made on the device of somebody who may work on the playlist (app/core/voice.js), for everyone who hears it. `m`

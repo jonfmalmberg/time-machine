@@ -622,6 +622,16 @@ export function About() {
           </p>
           <p>Release years are the earliest one on record. For old recordings that is sometimes a later pressing.</p>
           <p>
+            <b style="color:var(--fg)">Who wrote and produced a song</b>, its key and what it is about are taken from
+            its article on <A h="https://en.wikipedia.org">Wikipedia</A> (CC BY-SA 4.0), which every song's page links
+            to. The language of the words is from MusicBrainz.
+          </p>
+          <p>
+            <b style="color:var(--fg)">How a song sounds</b> was measured in the recording by a program, for{' '}
+            <A h="https://acousticbrainz.org">AcousticBrainz</A>. It is sometimes wrong: a slow song can be counted
+            twice as fast.
+          </p>
+          <p>
             Genre tags come from listeners on MusicBrainz, and the family tree is our own reading of music history. Both
             can be argued with.
           </p>

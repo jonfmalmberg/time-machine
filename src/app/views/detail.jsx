@@ -1,6 +1,17 @@
 /* One song, one artist, one genre. */
 import { useMemo, useState } from 'preact/hooks';
-import { songInfo, artistInfo, genreInfo, genre, country, place, inPlace, core, decade } from '../core/data.js';
+import {
+  songInfo,
+  artistInfo,
+  genreInfo,
+  makerInfo,
+  genre,
+  country,
+  place,
+  inPlace,
+  core,
+  decade,
+} from '../core/data.js';
 import { flag, artUrl, decadeOf, WORDS } from '../../shared/model.js';
 import {
   Top,
@@ -24,6 +35,8 @@ import {
 } from '../ui/kit.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { PlayPair } from '../ui/ways.jsx';
+import { Sound, Written } from '../ui/mood.jsx';
+import { feel, unlike } from '../../shared/flow.js';
 import { love, loved, fmtYear, service, plural } from '../core/store.js';
 import * as P from '../core/player.js';
 
@@ -127,10 +140,19 @@ export function SongView({ id }) {
           ))}
         </div>
       )}
-      {heard.length > 0 && (
+      <Sound s={s} w={d.w} />
+      {(heard.length > 0 || d.kept) && (
         <>
           <div class="gh">Where people heard it</div>
           <div class="group">
+            {d.kept && (
+              <Li
+                icon="heart"
+                href={core.value.loved?.[s.cc] ? '/loved/' + s.cc : '/place/' + s.cc}
+                title={`Loved in ${inPlace(s.cc)}`}
+                sub={`In ${d.kept[0]} of ${d.kept[1]} lists people made of its music`}
+              />
+            )}
             {heard.slice(0, 14).map(h => (
               <Li
                 key={h[0]}
@@ -175,7 +197,9 @@ export function SongView({ id }) {
           )}
         </>
       )}
+      <Written w={d.w} />
       <Whole s={s} d={d} />
+      <Lazy>{() => <Alike s={s} />}</Lazy>
       <Lazy>{() => <More s={s} />}</Lazy>
     </main>
   );
@@ -209,6 +233,30 @@ function Whole({ s, d }) {
     </>
   );
 }
+/* Songs of the same styles that sound most like it: about as lively and as fast, in a key that goes with it, not too far off in time, and
+   one of each artist. */
+function Alike({ s }) {
+  const { d } = useLoad(async () => {
+    if (!feel(s.feel)?.sure) return null;
+    const G = await Promise.all(s.genres.slice(0, 2).map(g => genreInfo(g))),
+      by = new Set(s.aids),
+      out = [];
+    for (const x of new Map(G.flatMap(g => g?.all || []).map(x => [x.id, x])).values()) {
+      const u = x.id === s.id || x.aids.some(a => by.has(a)) ? null : unlike(s.feel, x.feel);
+      if (u !== null) out.push([u + Math.abs((x.year || s.year) - s.year) / 60 - x.pop / 250, x]);
+    }
+    return out
+      .sort((a, b) => a[0] - b[0])
+      .map(x => x[1])
+      .filter(x => !by.has(x.aids[0]) && by.add(x.aids[0]))
+      .slice(0, 8);
+  }, [s.id]);
+  return d?.length > 3 ? (
+    <Sec title="Sounds like it">
+      <SongList songs={d} ctx={{ kind: 'alike', title: `Like ${s.title}`, href: '/song/' + s.id }} />
+    </Sec>
+  ) : null;
+}
 function More({ s }) {
   const { d } = useLoad(() => (s.aids[0] ? artistInfo(s.aids[0]) : null), [s.id]);
   const L = (d?.songs || []).filter(x => x.id !== s.id).slice(0, 12);
@@ -225,6 +273,72 @@ const others = (all, one) =>
     .replace(`, ${one}, `, ', ')
     .replace(/^, |, $/g, '')
     .trim();
+/* Somebody who wrote songs or produced them, mostly for others. */
+export function MakerView({ who }) {
+  const { d, on } = useLoad(() => makerInfo(who), [who]),
+    [by, set] = useState('top');
+  if (!d)
+    return (
+      <main class="page">
+        <Top backTo="/search" title={on ? '' : 'Nobody by that name'} />
+        {on && <Skeleton />}
+      </main>
+    );
+  const did = Object.fromEntries(d.songs.map((s, i) => [s.id, +d.r[i]])),
+    ctx = { kind: 'maker', title: 'By ' + d.n, href: '/by/' + who },
+    L = by === 'top' ? d.songs : [...d.songs].sort((a, b) => (a.year || 9999) - (b.year || 9999)),
+    both = d.w > 0 && d.p > 0;
+  return (
+    <main class="page">
+      <Top backTo="/search">
+        <button class="ib fill sm" aria-label="Share" onClick={() => share(location.href, d.n)}>
+          <Icon n="share" />
+        </button>
+      </Top>
+      <div class="row" style="gap:18px;margin:6px 0 18px">
+        <div style="width:104px">
+          <Mosaic songs={d.songs} r={22} eager />
+        </div>
+        <div class="grow">
+          <h1 class="h1">{d.n}</h1>
+          <div class="sub">
+            {[
+              d.w && `Wrote ${plural(d.w, 'song')}`,
+              d.p && `${both ? 'produced' : 'Produced'} ${both ? d.p : plural(d.p, 'song')}`,
+            ]
+              .filter(Boolean)
+              .join(', ')}
+          </div>
+          {d.a && (
+            <a class="cap" style="color:var(--accent)" href={'/artist/' + d.a}>
+              Their own records
+            </a>
+          )}
+        </div>
+      </div>
+      <PlayPair songs={L} ctx={ctx} />
+      <div style="margin:22px 0 8px;max-width:360px">
+        <Seg
+          label="Order"
+          value={by}
+          onChange={set}
+          options={[
+            ['top', 'Best known'],
+            ['time', 'By year'],
+          ]}
+        />
+      </div>
+      <SongList
+        songs={L}
+        ctx={ctx}
+        cols
+        max={40}
+        sub={s => [s.artist, s.year, both && ['', '', 'produced', ''][did[s.id]]].filter(Boolean).join(' · ')}
+      />
+      <p class="gf">Who wrote and produced a song is taken from Wikipedia. Songs without an article are not here.</p>
+    </main>
+  );
+}
 export function ArtistView({ id }) {
   const { d, on } = useLoad(() => artistInfo(id), [id]),
     [by, set] = useState('top');

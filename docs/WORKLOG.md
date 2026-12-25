@@ -2,6 +2,20 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-25, night (what a song is like, what a country loves)
+
+**Built, 01:30 to 05:00**
+- Section 11 of the plan. Key, tempo, subject, writers and producers of 53,500 songs from the whole of English Wikipedia (27 GB read as they arrived, D183), whether anybody sings (D184), tempos counted double (D185), the key that was measured, for the order of lists only (D182). In the app: filters for mood, theme and language, pages for the people behind the songs, songs that sound alike, songs about a country.
+- "Loved at home" (D188). A list for a Swedish or a Chilean listener had the right charts and missed what people there still sing. Deezer shows the lists its listeners make and name themselves; 187 countries have some about their own music, by 14,000 people. In lists for lives in Sweden, Finland, Austria, Portugal and Estonia, read side by side with the old ones, the songs everybody there knows are now in.
+- Songs in Finnish no longer turn up in lists for Swedes (D189).
+- Titles are recognised across scripts: by the code of the recording at MusicBrainz, and by how a title is read. Before that, half of what seemed to be missing from Hong Kong was there under its Chinese name.
+
+**Found:** 47,000 songs stand in three lists or more of their country and are not in the library, and 24,700 songs by our artists have an article on Wikipedia and are not either. They are looked up now and come with the next push.
+
+**Checks:** 60 unit, 193 of the Worker, 110 of a room, 903 in the browser, 275 of the accounts' rules.
+
+**Not tried:** the filters on a real phone.
+
 ## 2026-12-24, late evening (the history told aloud, friends)
 
 **Built, 22:55 to 00:40**

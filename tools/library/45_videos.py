@@ -185,6 +185,10 @@ def worth():
             w[k] += 1
     for k in {r['song'] for r in rows('data/links/c/*/*.json') if r.get('song') in w}:
         w[k] += 1
+    # three in ten of the well known pieces of the concert hall play whole, and seven or eight in ten of everything else
+    for k in w:
+        if media[k].get('b') == 'classical' and pop(k) >= 20:
+            w[k] = 3 * w[k] + 0.5
     return w
 
 

@@ -16,6 +16,7 @@ import { track } from '../core/track.js';
 import { log } from '../core/passport.js';
 import { lately } from '../core/party.js';
 import { FromFriends } from './friends.jsx';
+import { LovedRail } from './loved.jsx';
 import { heatArray, listFor, playPlace, surprise, zoomFor, placeCtx } from './globe.jsx';
 
 const spot = signal(null); // {iso, year, songs}: what the front globe is turned to
@@ -419,6 +420,13 @@ export function Listen() {
                   <NowTile key={i} iso={i} />
                 ))}
             </div>
+          </Sec>
+        )}
+      </Lazy>
+      <Lazy h={260}>
+        {() => (
+          <Sec title="Loved at home" href="/loved" more="All countries">
+            <LovedRail rot={L => rot(L, today * 5)} />
           </Sec>
         )}
       </Lazy>

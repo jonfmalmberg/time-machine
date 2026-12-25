@@ -89,6 +89,28 @@ def matched():
     yield from lines('artists_more.jsonl')
 
 
+# Countries whose singers a neighbour counts as its own.
+NEAR = [
+    {'CN', 'HK', 'TW', 'MO'},
+    {'SG', 'MY'},
+    {'IN', 'PK', 'BD'},
+    {'CD', 'CG'},
+    {'GP', 'MQ', 'GF', 'DM'},
+    {'PR', 'US'},
+    {'GB', 'IE'},
+    {'EG', 'LB', 'SY', 'PS', 'JO'},
+    {'SA', 'KW', 'BH', 'QA', 'AE', 'OM', 'YE', 'IQ'},
+    {'CZ', 'SK', 'XC'},
+    {'DE', 'AT', 'CH', 'XG'},
+    {'RS', 'BA', 'HR', 'ME', 'MK', 'SI', 'XK', 'AL', 'YU'},
+    set('RU SU UA BY KZ GE AM AZ UZ LV LT EE MD TM KG TJ'.split()),
+]
+
+
+def near(c, cc):
+    return c == cc or any(c in g and cc in g for g in NEAR)
+
+
 JUNK = re.compile(
     r'\((?:[^()]*\b(?:remaster(?:ed)?|version|edit|mix|live|feat|ft|with|from|theme|soundtrack|mono|stereo|bonus|acoustic|radio|single|original|vivo|directo|remasteri[sz]\w*|versi[oó]n|versão|unplugged|sped up|slowed)\b[^()]*)\)|\[[^\]]*\]|\s-\s.*\b(?:remaster(?:ed)?|version|edit|mix|live|mono|stereo|radio|single|original|vivo|directo|remasteri[sz]\w*|versi[oó]n|versão|unplugged|sped up|slowed)\b.*$',
     re.I,
