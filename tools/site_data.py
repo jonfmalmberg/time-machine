@@ -815,6 +815,7 @@ def build(out_dir):
             if c['artist'] in arts:
                 aks[c['artist']].append(k)
     ppl = {r['artist']: r for r in rows('data/people/*.json')}  # tools/library/52_artist_facts.py
+    told = jl('artist_stories.json')  # who they were and why it mattered, written by hand out of the articles it names
 
     def time_and_place(a, L):
         """What an artist's page tells of a life beside the songs: `bo` and `di`, the day and the town of birth and death (or of a band's beginning
@@ -853,8 +854,33 @@ def build(out_dir):
             'ap': A.get('apple'),
             's': [T[k] for k in L[:120]],
             **time_and_place(a, L),
+            'st': [told[a]['t'], *told[a]['src']] if a in told else None,
         }
         AB[bucket(a[2:])][a[2:]] = {x: y for x, y in r.items() if y}
+
+    # ---- those with a story, the oldest first: [key, name, country, born, ended, picture, how the story begins, 1 for one person, the name in
+    #      its own script] ----
+    def begins(t, most=172):
+        """As many whole sentences as fit on a card, the first in any case."""
+        P = re.findall(r'.+?[.!?](?= |$)', re.sub(r'\b(St|Dr|Mr|Mrs|No|[A-Z])\. ', '\\1.\u00a0', t))
+        out = P[0]
+        for x in P[1:]:
+            if len(out) + len(x) > most:
+                break
+            out += x
+        return out.replace('\u00a0', ' ')
+
+    famous = []
+    for a in told.keys() & aks.keys():
+        A, art = arts[a], next((T[k][6] for k in aks[a] if len(T[k]) > 6 and T[k][6]), '')
+        cc = A.get('country') if A.get('country') in CS else ''
+        # beside the name that readers of English know stands the one in its own script
+        own = '' if re.search(r'[A-Za-z]', A.get('alias') or 'x') else A['alias']
+        famous.append(
+            [a[2:], A['name'], cc, A.get('born') or 0, A.get('ended') or 0, art, begins(told[a]['t'])]
+            + [int(bool(A.get('person'))), own]
+        )
+    files['people.json'] = sorted(famous, key=lambda r: (r[3] or 9999, r[1]))
     # a key that was published once stays good (tools/library/moved.py)
     if os.path.exists(os.path.join(ROOT, 'data', 'moved.json')):
         gone = jl('moved.json')
@@ -1095,6 +1121,9 @@ def build(out_dir):
         'loved': {
             c: len(L) for c, L in fav.items() if len(L) >= 8
         },  # how many of its own songs its people keep in lists
+        'who': collections.Counter(
+            r[2] for r in famous if r[2]
+        ),  # how many of those with a story are from each country
         'themes': sorted(((t, len(L)) for t, L in ab.items()), key=lambda x: (-x[1], x[0])),
         'stats': {
             'songs': len(T),

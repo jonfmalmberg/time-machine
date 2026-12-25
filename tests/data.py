@@ -81,6 +81,26 @@ for g, s in load('stories.json').items():
     if not 60 < len(s.get('hook', '')) < 345 or sum(bool(s.get(x)) for x in ('before', 'who', 'why', 'after')) < 3:
         bad('story without a beginning, or with too little to it', g, len(s.get('hook', '')))
 
+for a, s in load('artist_stories.json').items():
+    if a not in arts:
+        bad('story of no artist', a, s.get('src'))
+    if len(s.get('src', ())) != 1 or not s.get('checked'):
+        bad('story of an artist without its source', a)
+    if not 40 <= len(s['t'].split()) <= 84:
+        bad('story of an artist too short or too long', a, f'{s["src"][0]}: {len(s["t"].split())} words')
+DAY = re.compile(r'^\d{4}(-\d\d(-\d\d)?)?$')
+for r in (r for p in sorted(glob.glob(f'{D}/people/*.json')) for r in load(p)):
+    a = r['artist']
+    if a not in arts:
+        bad('life of no artist', a)
+    if any(not DAY.match(r[x]) for x in ('born', 'died') if x in r):
+        bad('a day that is none', a, [r.get('born'), r.get('died')])
+    if r.get('born', '')[:4] > r.get('died', '9999')[:4]:
+        bad('ended before it began', a, [r['born'], r['died']])
+    for x in r.get('kin', ()):
+        if x[1] not in arts or x[1] == a:
+            bad('kin of nobody', a, x)
+
 # ---- songs and artists ----
 NOT = re.compile(
     r'休榜|待补充|待補充|暂无|暫無|未公布|轮空|輪空|從缺|从缺|^(n/a|tba|tbc|unknown|no chart|not available|no number one)$|colspan|rowspan|\{\{|\}\}|\[\[|<ref|</|\[\d+\]',

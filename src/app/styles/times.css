@@ -1,3 +1,47 @@
+/* who an artist was, in a few sentences (views/detail.jsx) */
+.who {
+  margin-top: 24px;
+  gap: 8px;
+}
+/* the people with a story (views/people.jsx) */
+.people {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
+  gap: 14px;
+}
+.person {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 12px;
+  padding: 16px;
+  min-width: 0;
+  transition: transform 0.35s var(--spring);
+}
+.person:active {
+  transform: scale(0.98);
+}
+.person .grow {
+  min-width: 0;
+}
+.person b,
+.person .cap {
+  display: block;
+}
+.person b {
+  font-size: 17px;
+  line-height: 1.25;
+}
+.person small {
+  margin-left: 4px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--fg-2);
+}
+.person .say {
+  font: 400 16px/1.45 var(--serif);
+  color: var(--fg-2);
+}
 /* an artist in their time and place (ui/times.jsx) */
 .times {
   padding: 18px 18px 16px;

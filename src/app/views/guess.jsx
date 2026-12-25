@@ -837,9 +837,13 @@ function Alone({ songs, title, day: D, done }) {
     film = P.film.value === 'youtube' && P.now.value?.id === s?.id,
     hole = useSpot(film && step !== 'end'),
     sum = got.reduce((x, g) => x + g[0] + g[1], 0),
-    off = useRef();
+    off = useRef(),
+    wait = useRef();
   off.current = () => {
-    if (step === 'where' && n + 1 < songs.length) setN(n + 1); // it does not play here: another one
+    if (step !== 'where' || n + 1 >= songs.length) return;
+    clearTimeout(wait.current); // it does not play here: another one, and its own question
+    setA({});
+    setN(n + 1);
   };
   useEffect(() => {
     P.follow({
@@ -879,7 +883,7 @@ function Alone({ songs, title, day: D, done }) {
   }, [step, s?.id]);
   const where = v => {
       setA({ where: v });
-      setTimeout(() => setStep('when'), 900);
+      wait.current = setTimeout(() => setStep('when'), 900);
     },
     when = y => {
       const p = [Q.points(q, a.where), Q.points({ kind: 'when', right: t[4] }, y)];

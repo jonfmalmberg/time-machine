@@ -20,6 +20,7 @@ import { NewParty, PartyView } from './views/party.jsx';
 import { Guess } from './views/guess.jsx';
 import { History, Chapter } from './views/history.jsx';
 import { TreeView } from './views/tree.jsx';
+import { People } from './views/people.jsx';
 import { You, Stamps, Trips, Settings, About } from './views/you.jsx';
 import { Past } from './views/years.jsx';
 import { Style } from './views/style.jsx';
@@ -76,6 +77,7 @@ const ROUTES = [
   ['/history/africa/:n', p => <Chapter key={'a' + p.n} from="africa" {...p} />, 'Music history, told from Africa'],
   ['/history/:n', p => <Chapter key={p.n} {...p} />, 'How music moved'],
   ['/tree', () => <TreeView />, 'Family tree'],
+  ['/people', () => <People />, 'The people'],
   ['/smart/:kind', p => <SmartView key={p.kind} {...p} />, 'Your songs'],
   ['/you', () => <You />, 'You'],
   ['/you/stamps', () => <Stamps />, 'Stamps'],

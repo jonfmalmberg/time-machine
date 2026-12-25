@@ -2,6 +2,16 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-25, before noon (the people)
+
+**Built, 08:30 to 09:45**
+- Stories of 173 artists whom everybody has heard of, from Umm Kulthum and Fela Kuti to Violeta Parra, Teresa Teng and Evert Taube (D194). They stand on the artist's page, begin on a page of their own by place or by time, on the History tab some of them every day, and on the page of each country.
+- In "Guess the music" the song tells a line of its singer's story once it has said what it is.
+- When a song does not play in the game alone and another takes its place, the question starts anew. Before, an answer already given stayed with the new song.
+- A rule and a list by hand for artists who stand twice (`33_twins.py`, `data/same_artist.json`): Puzić Meho is Meho Puzić, and Noriko Awaya is 淡谷のり子. It works with the next change of the library: some 190 of them.
+
+**Not tried:** nobody but me has read the stories against their articles.
+
 ## 2026-12-25, later in the morning (the first round by ear)
 
 **Built, 07:00 to 08:00**

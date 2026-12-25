@@ -10,8 +10,9 @@ It compares the songs of one artist, "T (X)" with "T". When X says that this is 
 the name of a mix, and the better known of the two stays, and what it lacks (sound, video, artwork, an earlier year) comes from the other. Two that lie
 more than three years apart are left alone unless one is far better known, because then they may be two songs. A title in its own script with its
 reading beside it is the same song as the reading, and a band's record is not also one by its singer. Two songs with one number at Deezer are one
-recording, and it belongs to everyone Deezer names on it. Artists who stand twice become one first (data/same_artist.json). Chart places, genre lists and courses follow, and data/moved.json remembers the
-old key of everything that was published before. Run after step 32."""
+recording, and it belongs to everyone Deezer names on it. Artists who stand twice become one first, by the words of their names or by hand
+(data/same_artist.json). Chart places, genre lists and courses follow, and data/moved.json remembers the old key of everything that was
+published before. Run after step 32."""
 
 import collections, concurrent.futures, glob, json, os, re, subprocess, sys
 from common import *
@@ -177,10 +178,46 @@ def ask(need):
                 print(n, flush=True)
 
 
+# What may stand before or behind a name and says nothing of who it is.
+BESIDE = set(
+    'the le la les el los las grupo group band orquesta orchestra orchestre ensemble trio ustad pandit dr sir de y su and his official'.split()
+)
+
+
+def same_words(arts, two):
+    """Names no catalogue knows that are made of the words of one that MusicBrainz has: Puzić Meho is Meho Puzić, Noriko Awaya is 淡谷のり子,
+    Grupo Kazzabe is Kazzabe. Two words or more, and no country that speaks against it; one word, or one with a "Grupo" before it, only
+    where both are from one country. `two` are those who look alike and are not."""
+    words = lambda x: frozenset(norm(x).split())
+    bare = lambda x: words(x) - BESIDE or words(x)
+    full, less = collections.defaultdict(set), collections.defaultdict(set)
+    for a in arts.values():
+        if a.get('mb'):
+            for x in {a['name'], a.get('alias') or '', *(a.get('also') or ())} - {''}:
+                full[words(x)].add(a['id'])
+                less[bare(x)].add(a['id'])
+    out = []
+    for a in arts.values():
+        if a.get('mb'):
+            continue
+        cc = a.get('country')
+        w, b = words(a['name']), bare(a['name'])
+        same = [
+            x
+            for x in full[w]
+            if arts[x].get('country') == cc and cc or len(w) > 1 and not (cc and arts[x].get('country'))
+        ]
+        same = same or [x for x in less[b] if cc and arts[x].get('country') == cc]
+        same = [x for x in same if [a['name'], arts[x]['name']] not in two]
+        if len(same) == 1 and sum(map(len, b)) > 4:
+            out.append((same, [a['id']]))
+    return out
+
+
 def one_artist(songs, arts, moved, tracks, number):
     """Artists who stand twice: the songs of the second go to the first, and its name is kept as another name. Some are written down by hand in
-    data/same_artist.json. The others are names a chart brought, unknown to MusicBrainz, whose songs Deezer files under the very number it has
-    for the one artist of that name MusicBrainz knows."""
+    data/same_artist.json. The others are names a chart or a list brought, unknown to MusicBrainz: made of the same words (same_words), or
+    with songs that Deezer files under the very number it has for the one artist of that name MusicBrainz knows."""
     by, named, of = (
         collections.defaultdict(list),
         collections.defaultdict(list),
@@ -194,9 +231,9 @@ def one_artist(songs, arts, moved, tracks, number):
             for n, name, _ in (tracks.get(str(number(i))) or {}).get('c') or ():
                 if norm(name) == norm(arts[c['artist']]['name']):
                     of[c['artist']][n] += 1
+    hand = json.load(open(REPO + '/data/same_artist.json', encoding='utf-8'))
     pairs = [
-        (by.get(tuple(r['keep']), ()), [a for g in r['gone'] for a in by.get(tuple(g), ())])
-        for r in json.load(open(REPO + '/data/same_artist.json', encoding='utf-8'))['pairs']
+        (by.get(tuple(r['keep']), ()), [a for g in r['gone'] for a in by.get(tuple(g), ())]) for r in hand['pairs']
     ]
     for L in named.values():
         a, b = [x for x in L if arts[x].get('mb')], [x for x in L if not arts[x].get('mb')]
@@ -205,6 +242,7 @@ def one_artist(songs, arts, moved, tracks, number):
                 same = [x for x in a if of[x] and of[y] and of[x].most_common(1)[0][0] == of[y].most_common(1)[0][0]]
                 if len(same) == 1:
                     pairs.append((same, [y]))
+    pairs += same_words(arts, hand['two'])
     to = {}
     for keep, gone in pairs:
         keep = [a for a in keep if a in arts]

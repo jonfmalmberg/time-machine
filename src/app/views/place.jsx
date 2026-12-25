@@ -9,6 +9,7 @@ import { Icon } from '../ui/icons.jsx';
 import { year, fmtYear } from '../core/store.js';
 import { go } from '../core/router.js';
 import { LovedHere } from './loved.jsx';
+import { PeopleOf } from './people.jsx';
 
 export function PlaceBody({ iso, y, setY, sheet }) {
   const c = country(iso),
@@ -176,6 +177,7 @@ export function PlaceView({ iso, y: y0 }) {
         <p class="sub">{core.value.regions[c.region]}</p>
       </div>
       <PlaceBody iso={iso} y={y} setY={setY} />
+      {core.value.who?.[iso] > 0 && <Lazy>{() => <PeopleOf iso={iso} />}</Lazy>}
       {core.value.loved?.[iso] > 0 && <Lazy>{() => <LovedHere iso={iso} />}</Lazy>}
       {core.value.sung?.[iso] > 2 && <Lazy>{() => <Sung iso={iso} />}</Lazy>}
       <Sec title="Take it further">

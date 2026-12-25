@@ -6,6 +6,7 @@ import { Top, Sec, SongRow, useLoad, Skeleton, Pic, Seg, Sources } from '../ui/k
 import { Heard } from '../ui/ways.jsx';
 import { Icon } from '../ui/icons.jsx';
 import { Avatar } from '../ui/shell.jsx';
+import { PeopleRail } from './people.jsx';
 import * as P from '../core/player.js';
 import * as H from '../core/host.js';
 import { told as recorded } from '../core/voice.js';
@@ -82,6 +83,7 @@ export function History({ from = 'world' }) {
           ))}
         </div>
       )}
+      <PeopleRail />
       <a class="treecard" href="/tree">
         <TreeArt />
         <div>

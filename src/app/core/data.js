@@ -189,6 +189,11 @@ export async function artistInfo(id) {
   if (r.to) return artistInfo(r.to);
   return { ...r, songs: unpack(r.s) };
 }
+/* Those with a story, the oldest first. */
+export const people = async () =>
+  ((await load('people.json')) || []).map(([id, name, cc, b, e, art, say, one, own]) => {
+    return { id, name, cc, b, e, art, say, one, own };
+  });
 export async function genreInfo(id) {
   const g = await load('g/' + id + '.json');
   return g ? { ...g, all: unpack(g.s) } : null;

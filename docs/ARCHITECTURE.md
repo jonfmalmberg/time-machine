@@ -85,6 +85,8 @@ Everything is in `data/`, one record per line, and records point at each other b
 | `evidence/` | 11,418 | The pages behind the charts |
 | `genres.json`, `parentage.json`, `presence.json` | 788, 1,591, 5,634 | Genres, what came from what, and where each was heard |
 | `stories.json`, `course.json`, `course_china.json`, `course_africa.json`, `moments.json` | 372, 11 chapters, 9 chapters, 9 chapters, 48 | The history: how genres came about, the course as usually told, from China and from Africa, moments for the globe. Each names what it rests on |
+| `people/` | 57,000 | Artists' lives: days and towns, who was in a band and when, who is whose child or pupil |
+| `artist_stories.json` | 173 | Who the best known artists were, a few sentences each, with the article they rest on |
 | `groups.json` | 434 | Styles known by name: 371 wait for their place and year, the others are part of a genre |
 | `countries.json`, `cities.json` | 226, 1,619 | Places |
 | `home.json` | 124 | Artists filed under another country than their catalogue says, because they are known to come from there |

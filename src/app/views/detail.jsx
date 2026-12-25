@@ -405,6 +405,12 @@ export function ArtistView({ id }) {
             ))}
         </div>
       )}
+      {d.st && (
+        <div class="story who">
+          <p>{d.st[0]}</p>
+          <Sources list={[d.st[1]]} />
+        </div>
+      )}
       <Times d={d} ctx={ctx} />
       <div style="margin:30px 0 8px;max-width:360px">
         <Seg

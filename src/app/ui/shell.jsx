@@ -24,7 +24,7 @@ const tabOf = p =>
       ? '/globe'
       : /^\/(playlists|p\/|new|life|smart|room)/.test(p)
         ? '/playlists'
-        : /^\/(history|tree|genre)/.test(p)
+        : /^\/(history|tree|genre|people)/.test(p)
           ? '/history'
           : /^\/(search|library)/.test(p)
             ? '/search'

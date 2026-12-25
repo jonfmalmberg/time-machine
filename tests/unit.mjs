@@ -545,6 +545,28 @@ await test('the game: what is told of a song is a sentence', async () => {
   for (const t of T) assert.match(t, /^[\p{Lu}\d].*\.$/u);
   assert.deepEqual(Q.tells(s, { C }), []);
 });
+await test('the game: a sentence out of the singer’s story', async () => {
+  const { saying } = await import('../src/shared/quiz.js'),
+    by = (name, t) => ({ name, st: [t, name] });
+  const his = by(
+    'Miles Davis',
+    'A dentist’s son from near St. Louis, he left the music school in New York. He changed jazz.',
+  );
+  assert.equal(saying(his), 'A dentist’s son from near St. Louis, he left the music school in New York.');
+  const hers = by('Celia Cruz', 'She sang guarachas for fifteen years with one band. More.');
+  assert.equal(saying(hers), 'Celia Cruz sang guarachas for fifteen years with one band.');
+  assert.equal(saying(hers, true), 'She sang guarachas for fifteen years with one band.');
+  /* nothing of death at a party, and no second sentence that hangs on the first */
+  assert.equal(
+    saying(by('X', 'His brother was murdered on the way to the studio. That is why he never sang again after it.')),
+    '',
+  );
+  assert.equal(saying(null), '');
+  const S = Object.values(JSON.parse(readFileSync(new URL('../data/artist_stories.json', import.meta.url), 'utf8'))),
+    said = S.map(x => saying({ name: x.src[0], st: [x.t] })).filter(Boolean);
+  assert.ok(said.length > S.length * 0.8, said.length);
+  for (const t of said) assert.ok(/^[\p{Lu}\d]/u.test(t) && /[.!?]$/.test(t) && t.length < 215, t);
+});
 await test('the round by ear: songs that differ, from every stage of a life', async () => {
   const E = await import('../src/shared/ear.js'),
     C = await K.core(),

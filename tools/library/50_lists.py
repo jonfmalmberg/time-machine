@@ -435,14 +435,20 @@ PEOPLE = re.compile(r'\s*(?:,|&|\+| and | y | et | und | x )\s*', re.I)
 
 
 def who(W, line, S):
-    """Asks Deezer who else is on a recording, for those MusicBrainz does not tell; the answers are kept in deezer_tracks.json."""
+    """Which recordings have to be asked for at Deezer, those MusicBrainz tells nobody of. The library fills the memory and the asking takes
+    an hour, so a small process takes the place of this one."""
+    L = dict.fromkeys((line[q][1][0], line[q][1][6]) for q, _ in W)
+    with open(os.path.join(CACHE, 'deezer_need.json'), 'w', encoding='utf-8') as f:
+        json.dump([i for i, c in L if c not in S.said], f)
+    sys.stdout.flush()
+    os.execv(sys.executable, [sys.executable, '-u', os.path.join(HERE, '50_lists.py'), 'fetch'])
+
+
+def fetch():
+    """Asks Deezer who is on each recording of deezer_need.json; the answers are kept in deezer_tracks.json."""
     at = os.path.join(CACHE, 'deezer_tracks.json')
     kept = json.load(open(at, encoding='utf-8')) if os.path.exists(at) else {}
-    need = [
-        i
-        for i, c in dict.fromkeys((line[q][1][0], line[q][1][6]) for q, _ in W)
-        if str(i) not in kept and c not in S.said
-    ]
+    need = [i for i in json.load(open(os.path.join(CACHE, 'deezer_need.json'), encoding='utf-8')) if str(i) not in kept]
     print(len(need), 'to ask', flush=True)
 
     def one(i):
@@ -686,6 +692,10 @@ def write(S, have, home):
     print(dict(n))
 
 
+if __name__ == '__main__' and 'fetch' in sys.argv:
+    fetch()
+    sys.exit()
+
 if __name__ == '__main__' and 'codes' in sys.argv:
     codes(Shelf())
     sys.exit()
@@ -695,7 +705,6 @@ if __name__ == '__main__' and 'ask' not in sys.argv:
     W = wanted(makers, gone)
     if 'who' in sys.argv:
         who(W, line, S)
-        sys.exit()
     if 'add' in sys.argv:
         add(S, W, gone, line, makers, '--write' in sys.argv)
         sys.exit()

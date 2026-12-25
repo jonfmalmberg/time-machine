@@ -1077,5 +1077,7 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **Of a family only those are named who make music themselves and are in the library.** The others are nobody's business.
 - **A quarter gives way to its city:** John Lennon died in New York, not in "Upper West Side".
 - **The countries on whose charts an artist was** come from the charts themselves, with how many songs and the best place.
-- A text is written only for artists of whom there is something surprising to tell, by the lead, with its source.
+- **A text only for those whom everybody has heard of,** 173 to begin with, from every part of the world (`data/artist_stories.json`). Claude wrote them out of the English article named under each: what is surprising first, how it came about, what it has to do with the rest of music, 45 to 80 words, no praise. `tools/library/54_artist_stories.py` names every name, year and number of a story that its article does not have; each of those was looked up or changed. What is left are ages that follow from two years, and Volare. No person has read all of them against their sources.
+- **The page has no portraits.** There is no free picture of most of them, so the cover of the best known song stands in the round.
+- **After a song in the game** the story's first sentence is told, or its second where that one can stand alone. None about death, drugs or violence: children play too.
 

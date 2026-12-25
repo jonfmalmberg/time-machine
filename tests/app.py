@@ -1024,7 +1024,42 @@ with sync_playwright() as pw:
         q.locator('.tm-at').count() > 12 and 'Number one' in q.locator('.tm-at').first.inner_text(),
         q.locator('.tm-at').all_inner_texts()[:3],
     )
+    t = q.locator('.who').inner_text()
+    ok('who they were, and where that is written', 'Hamburg' in t and 'Source: Wikipedia, The Beatles' in t, t)
     ok('it fits a small phone', q.evaluate('document.documentElement.scrollWidth - innerWidth') <= 0)
+    q.goto(B + '/history')
+    q.wait_for_selector('.rail .person')
+    ok('some of them every day beside the chapters', q.locator('.rail .person').count() == 14)
+    q.get_by_role('link', name=re.compile(r'^All \d+$')).click()
+    q.wait_for_selector('.people .person')
+    all_ = q.locator('.person').count()
+    ok('all of them by place', all_ > 150 and q.locator('h2', has_text='Latin America').count() == 1, all_)
+    ok(
+        'a name also in its own script',
+        '鄧麗君' in q.locator('.person', has_text='Teresa Teng').inner_text(),
+        q.locator('.person', has_text='Teresa Teng').inner_text(),
+    )
+    q.get_by_text('By time', exact=True).click()
+    ok(
+        'and by time, nobody lost',
+        q.locator('.person').count() == all_ and 'Bach' in q.locator('.person').first.inner_text(),
+        [all_, q.locator('.person').count()],
+    )
+    ok('and it fits a small phone too', q.evaluate('document.documentElement.scrollWidth - innerWidth') <= 0)
+    q.locator('.person', has_text='Violeta Parra').click()
+    q.wait_for_selector('.who')
+    q.goto(B + '/place/CL')
+    q.wait_for_selector('.phead')
+    for _ in range(12):
+        q.mouse.wheel(0, 900)
+        q.wait_for_timeout(120)
+        if q.locator('.people .person').count():
+            break
+    ok(
+        "a country's page says who comes from there",
+        'Violeta Parra' in ' '.join(q.locator('.people .person b').all_inner_texts()),
+        q.locator('.people .person b').all_inner_texts(),
+    )
     ok("no errors on an artist's page", not q.errs, q.errs)
     q.context.close()
     # ---- what somebody played before, out of the file of their music service ----
@@ -1950,8 +1985,11 @@ with sync_playwright() as pw:
     ok('and the year stands on the line', re.fullmatch(r'\d{4}', p.locator('.gm-line em').inner_text().strip()))
     for _ in range(9):
         p.locator('.gm-foot .btn').click()
-        p.locator('.gm-opts button:not(:disabled)').first.click()
-        p.wait_for_selector('.gm-when')
+        for _ in range(4):  # a song that does not play here makes room for another, perhaps under the finger
+            p.locator('.gm-opts button:not(:disabled)').first.click()
+            p.wait_for_timeout(1300)
+            if p.locator('.gm-when').count():
+                break
         p.locator('.gm-when .btn').click()
         p.wait_for_selector('.gm-told')
     p.locator('.gm-foot .btn').click()

@@ -175,8 +175,31 @@ export const points = (q, v) =>
 export const and = L => (L.length < 2 ? L.join('') : `${L.slice(0, -1).join(', ')} and ${L.at(-1)}`),
   HARD =
     /\b(?:kill|tortur|murder|massacr|suicide|died|dead|death|rape|slave|genocid|overdos|aids|hiv|hang|execut|lynch)/i;
-/* A few sentences about a song, out of the library: its charts, how loved it is at home, how old its singer was, who wrote it, what it is
-   about, and how its style began. `rec` is the song's own file, `by` its artist's, `hook` the first lines of the story of `style`. */
+/* Out of an artist's story the first sentence that is fit for a party. Where no line before it names them, their name stands in it. */
+const DARK = /\b(?:drugs?|heroin|cocaine|shot|shooting)\b/i;
+export function saying(by, named) {
+  const L =
+    String(by?.st?.[0] || '')
+      .replace(/\b(St|Dr|Mr|Mrs|No|[A-Z])\. /g, '$1.\u00a0')
+      .match(/.+?[.!?](?= |$)/g) || [];
+  for (const [i, x] of L.slice(0, 2).entries()) {
+    const t = x.trim().replaceAll('\u00a0', ' ');
+    /* the second one has to stand by itself */
+    if (
+      t.length < 40 ||
+      t.length > 190 ||
+      HARD.test(t) ||
+      DARK.test(t) ||
+      (i && !/^(?:He|She|They|His|Her|Their|At|In \d)\b/.test(t))
+    )
+      continue;
+    return named ? t : t.replace(/^(?:He|She|They)\b/, by.name).replace(/^(?:His|Her|Their)\b/, `${by.name}'s`);
+  }
+  return '';
+}
+/* A few sentences about a song, out of the library: its charts, how old its singer was and what their story says, how loved it is at home, who
+   wrote it, what it is about, and how its style began. `rec` is the song's own file, `by` its artist's, `hook` the first lines of the story
+   of `style`. */
 export function tells(s, { rec, by, hook, style = '', C }, most = 3) {
   const the = iso => (C.cty[iso]?.the ? 'the ' : '') + (C.cty[iso]?.name || ''),
     y = s[4],
@@ -196,6 +219,8 @@ export function tells(s, { rec, by, hook, style = '', C }, most = 3) {
     out.push(`${by.name}${by.city ? `, from ${by.city},` : ''} was ${y - by.b} when it came out.`);
   else if (by && !by.person && by.city && (s[3] || []).length === 1)
     out.push(`${by.name} ${by.e ? 'were' : 'are'} from ${by.city}.`);
+  const said = saying(by, out.at(-1)?.startsWith(by?.name));
+  if (said) out.push(said);
   if (rec?.kept && rec.kept[1] >= 12 && rec.kept[0] / rec.kept[1] > 0.12)
     out.push(`${rec.kept[0]} of ${rec.kept[1]} people from ${the(s[11])} have it in their lists of music from home.`);
   const W = (w?.by || []).filter(x => !fold(s[2]).includes(fold(x[0]))).slice(0, 3);

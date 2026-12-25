@@ -1,6 +1,28 @@
 {
  "rounds": [
   {
+   "id": "2026-12-25f",
+   "date": "2026-12-25",
+   "title": "The people",
+   "note": "",
+   "items": [
+    {
+     "id": "stories",
+     "asked": "The information of time and place, which we could also research and write on famous artists so it becomes more like a wiki.",
+     "did": "173 artists whom everybody has heard of have a story of a few sentences, from every part of the world and from Bach to Bad Bunny. They stand on the artist's page above their life, and all of them are on one page, by place or by time. On the History tab there are others every day, and a country's page says who comes from there.",
+     "test": "Open History, The people, and read the ones you know most about: Violeta Parra, Los Jaivas, Ted Gärdestad, Teresa Teng. Is something wrong, or told in a way that you would not tell it? Who is missing?",
+     "href": "/people"
+    },
+    {
+     "id": "told",
+     "asked": "Cool information or random facts about each track.",
+     "did": "In Guess the music, once a song has said what it is, it tells a line about its singer: that ABBA had to ask a factory for tinned fish for its name, or that Leslie Cheung tended a bar in Southend.",
+     "test": "Play today's ten. Do you learn something you would tell at the table?",
+     "href": "/guess"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25e",
    "date": "2026-12-25",
    "title": "Which songs were yours",

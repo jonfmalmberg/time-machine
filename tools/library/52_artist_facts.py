@@ -16,9 +16,13 @@ FAMILY = {  # link type: what the second is to the first, and the first to the s
     'married': ('spouse', 'spouse'),
     'teacher': ('pupil', 'teacher'),
 }
-date = lambda y, m, d: (
-    '' if y == '\\N' else y + (f'-{int(m):02}' + (f'-{int(d):02}' if d != '\\N' else '') if m != '\\N' else '')
-)
+
+
+def date(y, m, d):
+    """As much of a day as is known: 1917-10-04, 1917-10 or 1917. The boys' choir of Regensburg is of 0975."""
+    if y == '\\N' or int(y) < 1:
+        return ''
+    return f'{int(y):04}' + (f'-{int(m):02}' + (f'-{int(d):02}' if d != '\\N' else '') if m != '\\N' else '')
 
 
 def main():
@@ -49,16 +53,10 @@ def main():
         r = rest.rstrip('\n').split('\t')
         num[i] = a
         sex[i] = {'1': 'm', '2': 'f'}.get(r[10], '')
-        out[a] = {
-            k: v
-            for k, v in (
-                ('born', date(*r[2:5])),
-                ('in', city(r[15])),
-                ('died', date(*r[5:8])),
-                ('at', city(r[16])),
-            )
-            if v
-        }
+        born, died = date(*r[2:5]), date(*r[5:8])
+        if died and died[:4] < born[:4]:
+            died = ''
+        out[a] = {k: v for k, v in (('born', born), ('in', city(r[15])), ('died', died), ('at', city(r[16]))) if v}
     kind = {}
     for l in open(DUMP + 'link_type', encoding='utf-8'):
         r = l.split('\t')

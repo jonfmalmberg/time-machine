@@ -555,7 +555,7 @@ export const Sources = ({ list }) =>
               rel="noopener"
               href={`https://${lang}.wikipedia.org/wiki/${encodeURIComponent(t.replaceAll(' ', '_'))}`}
             >
-              {t.replace(/ \((?:song|band|singer|album|music)\)$/, '')}
+              {t.replace(/ \([^()]*\)$/, '')}
             </a>
             {lang !== 'en' && ` in ${new Intl.DisplayNames(['en'], { type: 'language' }).of(lang)}`}
           </span>
