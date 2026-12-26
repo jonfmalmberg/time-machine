@@ -1,4 +1,4 @@
-/* You: the passport (what you have heard, stamped by place), what you loved, and the settings. */
+/* You: the passport (what you have heard, stamped by place), what you loved, whom you follow, and the settings. */
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { Icon } from '../ui/icons.jsx';
 import { Sec, Li, Seg, Flag, Empty, Sheet, openSheet, openMenu, SERVICE, ServiceMenu, Top, Spin } from '../ui/kit.jsx';
@@ -11,7 +11,7 @@ import { user, profile, isOwner, signIn, signOut, busy, initials, env, dbDown } 
 import * as P from '../core/player.js';
 import { AppleRow, DotsSwitch, wayName, waysSheet } from '../ui/ways.jsx';
 import { offered as appleOffered } from '../core/apple.js';
-import { stats, forget, pull, pullLoves, pullTrips, trips } from '../core/passport.js';
+import { stats, forget, pull, pullArtists, pullLoves, pullTrips, trips } from '../core/passport.js';
 import { KINDS, rowsOf } from '../core/smart.js';
 import { spanOf, years } from '../core/past.js';
 import { get, theme, service, born, isDark, plural, toast } from '../core/store.js';
@@ -19,6 +19,7 @@ import { go } from '../core/router.js';
 import { zoomFor } from './globe.jsx';
 import { Assistant, Connections } from './connect.jsx';
 import { FriendsRail, nameSheet } from './friends.jsx';
+import { ArtistsRail } from './artists.jsx';
 import { page } from '../core/friends.js';
 import { NOW } from '../../shared/model.js';
 
@@ -30,6 +31,7 @@ export function You() {
   useEffect(() => {
     pull();
     pullLoves();
+    pullArtists();
     pullTrips();
   }, [u?.id]);
   return (
@@ -77,6 +79,7 @@ export function You() {
         ))}
         <Way href="/you/stamps" title="Stamps" icon="ticket" tint="#b8761c" n={S.places.length} />
       </div>
+      <ArtistsRail />
       <FriendsRail />
       {S.places.length ? (
         <>

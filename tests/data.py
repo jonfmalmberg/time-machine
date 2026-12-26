@@ -111,7 +111,7 @@ NOT = re.compile(
 )
 
 
-REAL = {'n/A', '</c0de>'}  # two songs that are called so
+REAL = {'n/A', '</c0de>', 'produk 29 [101]'}  # three songs that are called so
 
 
 def shape(k, t, what):
@@ -153,8 +153,8 @@ for k, s in songs.items():
         bad('work without a number', k, s['work'])
     if s.get('genre') and s['genre'] not in G:
         bad('song in no genre', k, s['genre'])
-    same[(frozenset(c['artist'] for c in s['credits']), fold(s['title']))].append(k)
-for (a, t), L in same.items():
+    same[(frozenset(c['artist'] for c in s['credits']), fold(s['title']), s.get('work'))].append(k)
+for (a, t, _), L in same.items():
     if len(L) > 1 and t:
         bad(
             'the same song twice',

@@ -419,7 +419,22 @@ check "and not when it was read already"        "[]" "[$(one "$(as authenticated
 check "nobody reads the devices"                "permission denied" "$(as authenticated $B 'select count(*) from public.bells')"
 check "at most ten of them"                     "10" "$(for i in $(seq 10 24); do as authenticated $B "select public.bell_set('aaaabbbbccccddddeeeeff$i', true)" >/dev/null; done; $P -At -c "select count(*) from public.bells where user_id = '$B'")"
 check "switched off, it is gone"                "9" "$(as authenticated $B "select public.bell_set('aaaabbbbccccddddeeeeff24', false)" >/dev/null; $P -At -c "select count(*) from public.bells where user_id = '$B'")"
-check "somebody who leaves takes it all along"  "0 0" "$($P -c "delete from auth.users where id = '$O'"; echo $($P -At -c "select count(*) from public.messages" -c "select count(*) from public.friends"))"
+# --- 020_artists.sql ---  O and B are friends again
+$P -f "$HERE/020_artists.sql"
+FO="insert into public.follows (user_id, artist, name, cc, genres) values ('$O', 'abc1234567', 'Fela Kuti', 'NG', '{afrobeat}') on conflict (user_id, artist) do update set at = now()"
+check "a member follows an artist, once"        "1" "$(as authenticated $O "$FO" >/dev/null; as authenticated $O "$FO" >/dev/null; as authenticated $O 'select count(*) from public.follows')"
+check "nobody else sees whom"                   "0 0" "$(as authenticated $A 'select count(*) from public.follows')$(as authenticated $B 'select count(*) from public.follows')"
+check "a visitor cannot store that"             "permission denied" "$(as anon '' "insert into public.follows (user_id, artist, name) values ('$O', 'abc1234568', 'x')")"
+check "nor anybody for somebody else"           "row-level security" "$(as authenticated $O "insert into public.follows (user_id, artist, name) values ('$B', 'abc1234568', 'x')")"
+check "a key that is none is refused"           "violates check" "$(as authenticated $O "insert into public.follows (user_id, artist, name) values ('$O', 'a b', 'x')")"
+as authenticated $O "select public.page_set('friends', '', false, false)" >/dev/null
+check "a friend is not told unasked"            '"artists" : null' "$(as authenticated $B "select public.page_of('Olga')")"
+as authenticated $O "select public.page_set('friends', '', true, false)" >/dev/null
+check "and is where she shows what she loves"   '"artist" : "abc1234567", "name" : "Fela Kuti"' "$(as authenticated $B "select public.page_of('Olga')")"
+check "a stranger still sees nothing"           "0" "$(as authenticated $K "select public.page_of('Olga')" | grep -c 'Fela')"
+check "at most a thousand of them"              "1000" "$($P -c "insert into public.follows (user_id, artist, name) select '$O', 'zzz' || lpad(g::text, 7, '0'), 'x' from generate_series(1, 1010) g"; $P -At -c "select count(*) from public.follows where user_id = '$O'")"
+check "one can be let go again"                 "0" "$(as authenticated $O "delete from public.follows where artist = 'zzz0001010'" >/dev/null; $P -At -c "select count(*) from public.follows where artist = 'zzz0001010'")"
+check "somebody who leaves takes it all along"  "0 0 0" "$($P -c "delete from auth.users where id = '$O'"; echo $($P -At -c "select count(*) from public.messages" -c "select count(*) from public.friends" -c "select count(*) from public.follows"))"
 $P -c "insert into auth.users (id) select gen_random_uuid() from generate_series(1,997)"
 check "sign-ups refused at the cap"             "user cap" "$($P -c "insert into auth.users (id) values (gen_random_uuid())" 2>&1 | tr '\n' ' ')"
 check "cap holds at 1000 profiles"              "1000" "$($P -At -c "select count(*) from public.profiles")"

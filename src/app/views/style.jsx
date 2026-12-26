@@ -190,8 +190,8 @@ export function Style() {
       <main class="page narrow">
         <Top backTo="/you" title="Your style" />
         <Empty icon="heart" title="Not enough yet">
-          Give a heart to a dozen songs, or open your listening history under What you played. Then your music shows
-          here as one picture.
+          Follow a few artists, give a heart to a dozen songs, or open your listening history under What you played.
+          Then your music shows here as one picture.
         </Empty>
       </main>
     );
@@ -220,7 +220,8 @@ export function Style() {
         </button>
       </div>
       <p class="gf" style="text-align:center">
-        Made on this device from your hearts and what you played. Nobody sees it unless you share it.
+        Made on this device from your hearts, the artists you follow and what you played. Nobody sees it unless you
+        share it.
       </p>
       <Sec title="Where it comes from">
         <div class="group">

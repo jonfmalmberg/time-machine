@@ -49,6 +49,7 @@ export async function findShop() {
 export const year = saved('year', 1985); // the year on the dial, shared by the globe and the places
 export const born = saved('born', 0);
 export const loved = saved('loved', {}); // song id -> {at, t title, a artist, art, g genres, y year, c country, r in the database}
+export const followed = saved('artists', {}); // artist id -> {at, n name, art, g genres, c country, r in the database}
 export const rooms = saved('rooms', []); // playlists: {id, title, for, art[], n, at, k its key, may what it lets you do, acc in whose account}
 export const seen = saved('seen', {}); // one-time notices already shown
 
@@ -87,8 +88,8 @@ export function toast(t, act) {
     act ? 5000 : 2600,
   );
 }
-/* What else happens: when a heart changes, `love` (core/passport.js) and `loved` (main.jsx); when a song was heard, `heard` (core/friends.js); before somebody signs out, `leaving`
-   (core/bell.js). */
+/* What else happens: when a heart changes, `love` (core/passport.js) and `loved` (main.jsx); when an artist is followed or no longer, `follow` (core/passport.js); when a song was
+   heard, `heard` (core/friends.js); before somebody signs out, `leaving` (core/bell.js). */
 export const hooks = {};
 export function love(s) {
   const L = { ...loved.value },
@@ -108,21 +109,40 @@ export function love(s) {
   if (on) hooks.loved?.();
   return on;
 }
-/* What the hearts say about taste: the artists and genres that come back most. A playlist can lean on it. */
+/* `a`: {id, name, art, cc, genres}. */
+export function follow(a) {
+  const L = { ...followed.value },
+    on = !L[a.id];
+  if (on) L[a.id] = { at: Date.now(), n: a.name, art: a.art || '', g: (a.genres || []).slice(0, 3), c: a.cc || '' };
+  else delete L[a.id];
+  followed.value = L;
+  hooks.follow?.(a.id, on);
+  return on;
+}
+/* What somebody has said about their taste: the artists they follow, the newest first, and out of their hearts the artists and genres that come
+   back most. A playlist can lean on it once there is `enough`. */
 export function taste() {
   const A = new Map(),
     G = new Map(),
-    L = Object.values(loved.value);
+    L = Object.values(loved.value),
+    F = Object.values(followed.value).sort((a, b) => b.at - a.at);
   for (const x of L) {
     for (const a of (x.a || '').split(', ').slice(0, 2)) if (a) A.set(a, (A.get(a) || 0) + 1);
     for (const g of x.g || []) G.set(g, (G.get(g) || 0) + 1);
   }
+  for (const x of F) for (const g of x.g || []) G.set(g, (G.get(g) || 0) + 1);
   const top = (M, n) =>
     [...M]
       .sort((a, b) => b[1] - a[1])
       .slice(0, n)
       .map(x => x[0]);
-  return { n: L.length, artists: top(A, 12), genres: top(G, 6) };
+  return {
+    songs: L.length,
+    by: F.length,
+    enough: L.length > 4 || F.length > 1,
+    artists: [...new Set([...F.map(x => x.n), ...top(A, 12)])].slice(0, 24),
+    genres: top(G, 6),
+  };
 }
 export function remember(r) {
   const L = rooms.value.filter(x => x.id !== r.id),

@@ -8,7 +8,7 @@ import { Whole } from './whole.jsx';
 import { SheetHost, MenuHost, ToastHost, Mosaic } from './kit.jsx';
 import { user, profile, isOwner, initials } from '../core/account.js';
 import { friends, fresh } from '../core/friends.js';
-import { get, loved, plural, rooms } from '../core/store.js';
+import { followed, get, loved, plural, rooms } from '../core/store.js';
 import * as P from '../core/player.js';
 
 const TABS = [
@@ -132,6 +132,12 @@ export function Shell({ children }) {
             Loved songs
           </a>
         )}
+        {Object.keys(followed.value).length > 0 && (
+          <a class={'nav' + (p.startsWith('/you/artists') ? ' on' : '')} href="/you/artists">
+            <Icon n="mic" />
+            Your artists
+          </a>
+        )}
         {rooms.value
           .filter(r => r.title)
           .slice(0, 8)
@@ -156,7 +162,7 @@ export function Shell({ children }) {
             </a>
           )}
           <a
-            class={'nav' + (/^\/(you|passport|settings|connect)/.test(p) ? ' on' : '')}
+            class={'nav' + (/^\/(you(?!\/artists)|passport|settings|connect)/.test(p) ? ' on' : '')}
             href="/you"
             style="height:44px"
           >

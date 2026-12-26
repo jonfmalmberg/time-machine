@@ -1,6 +1,42 @@
 {
  "rounds": [
   {
+   "id": "2026-12-25i",
+   "date": "2026-12-25",
+   "title": "Follow an artist",
+   "note": "Not tried: an account of your own on two devices, only the stand-in for it.",
+   "items": [
+    {
+     "id": "follow",
+     "asked": "We are missing follow/fan/subscribe artist feature on the artist page.",
+     "did": "Every artist's page has a Follow button. The ones you follow stand together under You, Your artists, with their best known songs to play, one artist after the other. They go along with your account like the hearts.",
+     "test": "Open an artist you like, tap Follow, then Your artists in the line that comes up. Play it there.",
+     "href": "/artist/tr6bye0bqp"
+    },
+    {
+     "id": "choose",
+     "asked": "To select artists you like.",
+     "did": "A page of faces to tap, half of them from your country and half from elsewhere. Whoever you choose brings along others that people put into the same playlists, so the page grows where you take it. Anybody else is found by name.",
+     "test": "Tap through it for a minute. Do the faces come nearer to what you like?",
+     "href": "/you/artists/choose"
+    },
+    {
+     "id": "new-records",
+     "asked": "",
+     "did": "What they put out in the last four months stands on the front page and under Your artists: singles, EPs and albums, to play here. Best-ofs and old songs on a new single are left out.",
+     "test": "Follow a few who are active now and look at the front page. Is anything there that is not new?",
+     "href": "/"
+    },
+    {
+     "id": "lean-on-them",
+     "asked": "",
+     "did": "A new playlist can lean on them (Lean on my taste), and a life in songs for yourself does. Your style counts them, and friends see them on your page if you show what you love.",
+     "test": "Switch on Lean on my taste and ask for a playlist.",
+     "href": "/new"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25h",
    "date": "2026-12-25",
    "title": "More songs, and who belongs together",

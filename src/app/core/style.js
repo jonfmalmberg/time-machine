@@ -1,8 +1,9 @@
-/* What somebody loves, in places, years and sounds: out of their hearts, what they have played here, and their listening history where they have
-   opened it (core/past.js). It is worked out on the device, and nothing of it leaves it unless they share the picture (views/style.jsx). */
+/* What somebody loves, in places, years and sounds: out of their hearts, the artists they follow, what they have played here, and their listening
+   history where they have opened it (core/past.js). It is worked out on the device, and nothing of it leaves it unless they share the picture (views/style.jsx). */
 import { core, lib, library } from './data.js';
 import { past, years } from './past.js';
 import { rowsOf } from './smart.js';
+import { followed } from './store.js';
 
 const LEAST = 12; // songs, before anything can be said
 const sum = M => [...M.values()].reduce((a, b) => a + b, 0),
@@ -18,13 +19,21 @@ export async function styleOf() {
   for (const r of rowsOf('loved')) add(W, r.s.id, 8);
   for (const r of rowsOf('lately')) add(W, r.s.id, Math.min(6, r.n));
   for (const y of years.value) for (const [, , n, id] of past.value.years[y].top) if (id) add(W, id, Math.log2(1 + n));
-  if (W.size < LEAST) return null;
+  const F = Object.keys(followed.value);
+  if (W.size + 4 * F.length < LEAST) return null;
   await library(true);
   const L = lib.value,
-    rows = [...W]
-      .map(([id, v]) => ({ i: L.at.get(id), v }))
-      .filter(x => x.i !== undefined)
-      .sort((a, b) => b.v - a.v);
+    /* an artist somebody follows speaks with the four songs of theirs that are known best */
+    left = new Map(F.map(id => [L.artists.at.get(id), 4]));
+  for (let i = 0; i < L.n; i++) {
+    const a = L.by[i][0],
+      n = left.get(a);
+    if (n) (add(W, L.ids[i], 3), left.set(a, n - 1));
+  }
+  const rows = [...W]
+    .map(([id, v]) => ({ i: L.at.get(id), v }))
+    .filter(x => x.i !== undefined)
+    .sort((a, b) => b.v - a.v);
   if (rows.length < LEAST) return null;
   const cc = new Map(),
     dec = new Map(),

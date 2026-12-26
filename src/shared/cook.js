@@ -1900,8 +1900,14 @@ export class Kitchen {
     const said = o.partly && (await this.speaks(o));
     if (said && A.filter(s => said.quota.is(s)).length < 2 * o.length * o.partly.part)
       for (const s of said.best) if (within(s, Y)) out.put(s, 2 + known(s.pop) + styled(s), 'maybe');
+    /* "from Brazil" is kept to: sooner a shorter list than one with others in it */
+    const L = out.list(),
+      home = o.only?.length && !o.partly ? L.filter(x => o.only.includes(x.s.cc)) : [],
+      n = new Set(home.map(x => called(x.s))).size,
+      kept = n >= Math.max(8, 0.4 * o.length);
     return {
-      pool: Object.assign(out.list(), { own: [...own] }, said && { quota: said.quota }),
+      pool: Object.assign(kept ? home : L, { own: [...own] }, said && { quota: said.quota }),
+      few: kept && n < o.length ? n : 0,
       from: Y && from < Y[0] ? from : 0,
     };
   }

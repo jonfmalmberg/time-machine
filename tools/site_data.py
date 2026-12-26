@@ -897,8 +897,9 @@ def build(out_dir):
 
     @functools.cache
     def tile(a):
-        """An artist as a round picture with a name: [key, name, country, the picture of the best known song]."""
-        best = sorted(aks[a], key=lambda k: (-pop(k), k))
+        """An artist as a round picture with a name: [key, name, country, the picture of the best known song]. The sleeve of a song on which they
+        are somebody's guest shows somebody else."""
+        best = sorted(aks[a], key=lambda k: (T[k][3][:1] != [a[2:]], -pop(k), k))
         cc = arts[a].get('country')
         art = next((T[k][6] for k in best if len(T[k]) > 6 and T[k][6]), '')
         return [a[2:], arts[a]['name'], cc if cc in CS else '', art]
@@ -916,6 +917,9 @@ def build(out_dir):
             'e': A.get('ended'),
             'person': A.get('person'),
             'ap': A.get('apple'),
+            'sp': A.get('spotify'),
+            'dz': A.get('deezer'),
+            'yt': A.get('youtube'),
             's': [T[k] for k in L[:120]],
             **time_and_place(a, L),
             'st': [told[a]['t'], *told[a]['src']] if a in told else None,

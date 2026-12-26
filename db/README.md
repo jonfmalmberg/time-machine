@@ -23,6 +23,7 @@ Each numbered `.sql` file is one change to the Supabase database, kept here so t
 | `016_connections.sql` | Which assistant may reach a person's playlists, hashes of its keys, and the only functions that take one; the key of a playlist in its maker's list | 24 Dec 2026 | 24 Dec 2026 |
 | `018_friends.sql` | Pages people show of themselves, friends made by a link, messages with songs in them, blocking and reporting, and the song somebody heard last, for friends who may see it. Nobody reads these tables; every way in is a function | 24 Dec 2026 | |
 | `019_bells.sql` | On which devices somebody wants a notification when a friend has written, and that each message is told of once | 25 Dec 2026 | |
+| `020_artists.sql` | The artists somebody follows, so that they go along with the account; on the page friends may see they stand beside the songs | 25 Dec 2026 | |
 | `001_make_owner.sql` | Makes the first signed-in person the owner | 22 Nov 2026 | 22 Nov 2026 |
 
 ## How changes are applied

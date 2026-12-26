@@ -27,7 +27,9 @@ import {
   Li,
   Mosaic,
   doors,
+  doorsOf,
   whereabouts,
+  openMenu,
   SongRow,
   Seg,
   Lazy,
@@ -38,7 +40,11 @@ import { PlayPair } from '../ui/ways.jsx';
 import { Around, Beside, Charted, Times } from '../ui/times.jsx';
 import { Sound, Written } from '../ui/mood.jsx';
 import { feel, unlike } from '../../shared/flow.js';
-import { love, loved, fmtYear, service, plural } from '../core/store.js';
+import { Follow } from './artists.jsx';
+import { plays } from '../core/artists.js';
+import { go } from '../core/router.js';
+import { create } from '../core/rooms.js';
+import { love, loved, fmtYear, service, plural, toast } from '../core/store.js';
 import * as P from '../core/player.js';
 
 const ord = n =>
@@ -358,7 +364,7 @@ export function ArtistView({ id }) {
     );
   const ctx = { kind: 'artist', title: d.name, href: '/artist/' + id },
     L = by === 'top' ? d.songs : [...d.songs].sort((a, b) => (a.year || 9999) - (b.year || 9999)),
-    pic = d.songs.find(s => s.art),
+    pic = d.songs.find(s => s.art && s.aids[0] === id) || d.songs.find(s => s.art), // not the sleeve of somebody they sang with
     G = new Map();
   for (const s of d.songs) for (const g of s.genres) G.set(g, (G.get(g) || 0) + 1);
   return (
@@ -367,6 +373,27 @@ export function ArtistView({ id }) {
       <Top backTo="/library/artists">
         <button class="ib fill sm" aria-label="Share" onClick={() => share(location.href, d.name)}>
           <Icon n="share" />
+        </button>
+        <button
+          class="ib fill sm"
+          aria-label="More"
+          onClick={e =>
+            openMenu(e.currentTarget, [
+              {
+                icon: 'playlists',
+                label: 'Make a playlist from these',
+                on: () =>
+                  create({ title: d.name, songs: L.slice(0, 60).map(s => ({ id: s.id })), kind: 'smart' }).then(
+                    r => go('/p/' + r.id),
+                    e => toast(e.message),
+                  ),
+              },
+              null,
+              ...doorsOf(d).map(o => ({ ...o, svc: o.k, out: true })),
+            ])
+          }
+        >
+          <Icon n="more" />
         </button>
       </Top>
       <div class="row" style="gap:18px;margin:6px 0 18px">
@@ -391,6 +418,7 @@ export function ArtistView({ id }) {
               .filter(Boolean)
               .reduce((a, x, i) => (i ? [...a, ' · ', x] : [x]), [])}
           </div>
+          <Follow a={{ id, name: d.name, art: pic?.art, cc: d.cc, genres: plays(d.songs) }} />
         </div>
       </div>
       <PlayPair songs={L} ctx={ctx} />

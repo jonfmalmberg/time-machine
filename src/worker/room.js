@@ -584,6 +584,7 @@ export class Room extends DurableObject {
             ? `${mine.length === 1 ? 'One song was' : `${mine.length} songs were`} ${d.for ? `${d.for}'s` : 'yours'} by ear, and the rest is chosen to go with ${mine.length === 1 ? 'it' : 'those'}. `
             : '') +
           (plainly(o.say) || (o.model ? FIRST : BY_RULE(this.ai.meter.why))) +
+          (o.few ? ' ' + o.few : '') +
           (none.length ? ` The library has nothing by ${none.join(' or ')}.` : '')
         : 'I could not make a list of that. Say what it is for (a dinner, a run), what it should be about, or whose life it follows, with a birth year and the places.',
       rev: d.rev,
@@ -596,8 +597,9 @@ export class Room extends DurableObject {
   async themed(o) {
     const K = this.shelf.kitchen,
       d = this.doc,
-      SEC = o.sections,
-      want = K.shares(o);
+      SEC = o.sections;
+    let want = K.shares(o),
+      few = 0;
     d.chapters = SEC.map((s, i) => ({
       id: 'c' + (i + 1),
       title: s.title,
@@ -639,6 +641,8 @@ export class Room extends DurableObject {
     if (o.subject) {
       const r = await K.subjectPool(o, [...named, ...got], await this.shelf.titled(o.words));
       from = r.from;
+      few = r.few;
+      if (few) want = K.shares({ ...o, length: few });
       for (const _ of SEC) pools.push(r.pool);
     } else
       for (const [i, s] of SEC.entries())
@@ -654,8 +658,10 @@ export class Room extends DurableObject {
         artists: new Map(),
       };
     if (c.say) o.say = c.say;
+    /* where there are few, what the model left out stays out */
+    const chosen = few && c.out.flat().length >= 8;
     for (const [i, L] of c.out.entries()) {
-      const short = want[i] - L.length;
+      const short = chosen ? 0 : want[i] - L.length;
       if (short > 0) {
         const more = K.offer(pools[i], short, {
           used: c.used,
@@ -686,6 +692,8 @@ export class Room extends DurableObject {
       }
     d.songs = S_;
     d.chapters = d.chapters.filter(c => S_.some(s => s.ch === c.id));
+    if (few)
+      o.few = `The library has only ${S_.length} songs about ${o.subject} from ${o.only.map(x => K.C.cty[x]?.name).join(' and ')}, so the list is no longer than that.`;
   }
   /* The same songs in the order that flows best, whoever made the list. */
   async order() {

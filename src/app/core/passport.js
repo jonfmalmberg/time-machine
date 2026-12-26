@@ -1,7 +1,7 @@
 /* The passport: what this person has actually heard. A song counts after eight seconds.
    Kept in this browser; when signed in, also in the database, so it follows them to another device. */
 import { signal, computed } from '@preact/signals';
-import { get, put, loved, hooks } from './store.js';
+import { get, put, loved, followed, hooks } from './store.js';
 export const log = signal(get('heard', [])); // newest first: {s, t, a, art, p, y, at}
 let pending = get('heardq', []),
   timer = 0;
@@ -66,64 +66,92 @@ export async function pull() {
     }
   } catch (e) {}
 }
-/* Hearts follow the account. A heart taken away on one device is taken away on the others; one given while signed out is added. */
-const row = ([id, x]) => ({
-  song: id,
-  title: (x.t || '').slice(0, 200),
-  artist: (x.a || '').slice(0, 200),
-  art: (x.art || '').slice(0, 200) || null,
-  genres: (x.g || []).slice(0, 3),
-  at: new Date(x.at || Date.now()).toISOString(),
-});
-hooks.love = async (id, on) => {
-  const { user, sb } = await import('./account.js');
-  if (!user.value) {
-    return;
-  }
-  try {
-    if (on) {
-      await sb.upsert('loves', [row([id, loved.value[id]])], 'user_id,song');
-      if (loved.value[id]) loved.value = { ...loved.value, [id]: { ...loved.value[id], r: 1 } };
-    } else await sb.remove('loves', 'song=eq.' + id);
-  } catch (e) {
-    if (!on) put('unloved', [...get('unloved', []), id].slice(-200));
-  }
-};
-let pulling = null;
-export const pullLoves = () =>
-  (pulling ||= pullLoves1().finally(() => {
-    pulling = null;
-  }));
-async function pullLoves1() {
-  const { user, sb } = await import('./account.js');
-  if (!user.value) return;
-  const t0 = Date.now();
-  try {
-    const off = get('unloved', []);
-    if (off.length) {
-      await sb.remove('loves', `song=in.(${off.join(',')})`);
-      put('unloved', []);
-    }
-    const R = (await sb.select('loves', 'select=song,title,artist,art,genres,at&order=at.desc&limit=5000')) || [],
-      there = new Map(R.map(r => [r.song, r])),
-      L = { ...loved.value },
-      fresh = [];
-    for (const [id, x] of Object.entries(L))
-      if (!there.has(id)) {
-        if (x.r && x.at < t0) delete L[id];
-        else {
-          fresh.push([id, x]);
-          L[id] = { ...x, r: 1 };
-        }
+/* Hearts, and the artists somebody follows, go along with the account. What is taken away on one device is taken away on the others; what was added
+   while signed out is added there. `kept` holds them by key, `row` and `back` turn one into the database's row and back, `gone` is where the
+   ones taken away wait when the database could not be reached. */
+function mirror({ table, key, kept, gone, cols, row, back }) {
+  const send = (sb, L) => sb.upsert(table, L.map(row), 'user_id,' + key);
+  async function pull() {
+    const { user, sb } = await import('./account.js');
+    if (!user.value) return;
+    const t0 = Date.now(),
+      was = kept.value;
+    try {
+      const off = get(gone, []);
+      if (off.length) {
+        await sb.remove(table, `${key}=in.(${off.join(',')})`);
+        put(gone, []);
       }
-    for (const [id, r] of there)
-      if (!L[id]?.r)
-        L[id] = { at: +new Date(r.at), t: r.title, a: r.artist, art: r.art || '', g: r.genres || [], r: 1 };
-    for (let i = 0; i < fresh.length; i += 200)
-      await sb.upsert('loves', fresh.slice(i, i + 200).map(row), 'user_id,song');
-    loved.value = L;
-  } catch (e) {}
+      const R = (await sb.select(table, `select=${key},${cols},at&order=at.desc&limit=5000`)) || [],
+        there = new Map(R.map(r => [r[key], r])),
+        [old, fresh] = [[], []];
+      for (const [id, x] of Object.entries(was)) if (!there.has(id)) (x.r && x.at < t0 ? old : fresh).push([id, x]);
+      for (let i = 0; i < fresh.length; i += 200) await send(sb, fresh.slice(i, i + 200));
+      const L = { ...kept.value }; // whoever is reading may have changed something in the meantime
+      for (const [id] of old) delete L[id];
+      for (const [id] of fresh) if (L[id]) L[id] = { ...L[id], r: 1 };
+      for (const [id, r] of there) if (L[id] ? !L[id].r : !was[id]) L[id] = { at: +new Date(r.at), ...back(r), r: 1 };
+      kept.value = L;
+    } catch (e) {}
+  }
+  let pulling = null;
+  return {
+    pull: () =>
+      (pulling ||= pull().finally(() => {
+        pulling = null;
+      })),
+    change: async (id, on) => {
+      const { user, sb } = await import('./account.js');
+      if (!user.value) return;
+      try {
+        if (on) {
+          await send(sb, [[id, kept.value[id]]]);
+          if (kept.value[id]) kept.value = { ...kept.value, [id]: { ...kept.value[id], r: 1 } };
+        } else await sb.remove(table, `${key}=eq.${id}`);
+      } catch (e) {
+        if (!on) put(gone, [...get(gone, []), id].slice(-200));
+      }
+    },
+  };
 }
+const cut = (t, n = 200) => (t || '').slice(0, n),
+  when = x => new Date(x.at || Date.now()).toISOString();
+const hearts = mirror({
+  table: 'loves',
+  key: 'song',
+  kept: loved,
+  gone: 'unloved',
+  cols: 'title,artist,art,genres',
+  row: ([song, x]) => ({
+    song,
+    title: cut(x.t),
+    artist: cut(x.a),
+    art: cut(x.art) || null,
+    genres: (x.g || []).slice(0, 3),
+    at: when(x),
+  }),
+  back: r => ({ t: r.title, a: r.artist, art: r.art || '', g: r.genres || [] }),
+});
+const artists = mirror({
+  table: 'follows',
+  key: 'artist',
+  kept: followed,
+  gone: 'unfollowed',
+  cols: 'name,art,cc,genres',
+  row: ([artist, x]) => ({
+    artist,
+    name: cut(x.n),
+    art: cut(x.art) || null,
+    cc: x.c || '',
+    genres: (x.g || []).slice(0, 3),
+    at: when(x),
+  }),
+  back: r => ({ n: r.name, art: r.art || '', g: r.genres || [], c: r.cc || '' }),
+});
+hooks.love = hearts.change;
+hooks.follow = artists.change;
+export const pullLoves = hearts.pull;
+export const pullArtists = artists.pull;
 /* Trips made with the first version of the site (November and December 2026) are stamps too. They are only ever read. */
 export const trips = signal(get('trips', []));
 export async function pullTrips() {

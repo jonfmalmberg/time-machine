@@ -17,6 +17,7 @@ import { log } from '../core/passport.js';
 import { lately } from '../core/party.js';
 import { FromFriends } from './friends.jsx';
 import { LovedRail } from './loved.jsx';
+import { NewRail } from './artists.jsx';
 import { heatArray, listFor, playPlace, surprise, zoomFor, placeCtx } from './globe.jsx';
 
 const spot = signal(null); // {iso, year, songs}: what the front globe is turned to
@@ -418,6 +419,7 @@ export function Listen() {
           </div>
         </Sec>
       )}
+      <NewRail />
       <Sec title="Places in time" href="/library/places" more="All places">
         <div class="rail" style={{ '--w': 'min(236px,62vw)' }}>
           {M.slice(0, 14).map(m => (

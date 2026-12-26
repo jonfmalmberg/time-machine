@@ -25,6 +25,7 @@ import { PlayPair } from '../ui/ways.jsx';
 import { Mini } from '../ui/player.jsx';
 import { SearchField, useSearch } from './search.jsx';
 import { Code, guests } from './party.jsx';
+import { Rounds } from './artists.jsx';
 import { busy, profile, setHandle, signIn, user } from '../core/account.js';
 import { complete, tick } from '../core/data.js';
 import * as B from '../core/bell.js';
@@ -1176,6 +1177,7 @@ export function PersonView({ name }) {
       </main>
     );
   const S = (d.loves || []).map(F.songIn),
+    A = (d.artists || []).map(a => ({ id: a.artist, name: a.name, art: a.art, cc: a.cc })),
     then = p => p.then(read, tell);
   return (
     <main class="page">
@@ -1255,12 +1257,17 @@ export function PersonView({ name }) {
               </div>
             </Sec>
           )}
+          {A.length > 0 && (
+            <Sec title="Artists">
+              <Rounds L={A} />
+            </Sec>
+          )}
           {S.length > 0 && (
             <Sec title="Loved songs">
               <LovedBy S={S} ctx={{ kind: 'person', title: `Loved by ${d.name}`, href: '/u/' + d.name }} />
             </Sec>
           )}
-          {!d.playlists.length && !S.length && (
+          {!d.playlists.length && !S.length && !A.length && (
             <Empty icon="note" title="Nothing on it yet">
               {d.mine ? 'Choose what stands here under “Change your page”.' : `${d.name} has put nothing here so far.`}
             </Empty>
@@ -1364,8 +1371,13 @@ export function PageEdit() {
                 onBlur={keepAbout}
               />
               <div class="group" style="margin-top:12px">
-                <Li icon="heart_fill" tint="#e0524d" title="Songs you love" sub="The newest hundred">
-                  <Switch label="Songs you love" on={g.loves} onChange={v => put({ loves: v })} />
+                <Li
+                  icon="heart_fill"
+                  tint="#e0524d"
+                  title="What you love"
+                  sub="Your newest hundred songs, and the artists you follow"
+                >
+                  <Switch label="What you love" on={g.loves} onChange={v => put({ loves: v })} />
                 </Li>
               </div>
               {L.length > 0 && (

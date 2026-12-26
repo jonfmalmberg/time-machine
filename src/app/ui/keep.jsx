@@ -41,7 +41,7 @@ export function Keep({ at, title, children }) {
     </section>
   );
 }
-const device = () => (/iPhone|Android.*Mobile/.test(navigator.userAgent) ? 'this phone' : 'this device');
+export const device = () => (/iPhone|Android.*Mobile/.test(navigator.userAgent) ? 'this phone' : 'this device');
 /* On the front page, for someone who came back and has something here. */
 export function KeepAll() {
   const n = [

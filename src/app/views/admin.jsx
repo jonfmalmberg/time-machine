@@ -182,6 +182,7 @@ const ASKED = {
   playlist: 'In a playlist',
   heart: 'After the third loved song',
   loved: 'Loved songs',
+  artists: 'Your artists',
 };
 const HEARD = { preview: 'Previews', youtube: 'YouTube', apple: 'Apple Music', spotify: 'Spotify' };
 function Returning() {

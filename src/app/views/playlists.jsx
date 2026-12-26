@@ -188,6 +188,7 @@ const IDEAS = [
   ['Like this song', 'Songs that feel like Dreams by Fleetwood Mac, from anywhere in the world.'],
   ['A sound', '25 songs that explain highlife and Afrobeat.'],
 ];
+const the = (n, w) => (n > 1 ? `the ${plural(n, w)}` : `the ${w}`);
 export function NewPlaylist() {
   const q = at.value.q,
     pl = q.place && country(q.place),
@@ -217,7 +218,7 @@ export function NewPlaylist() {
         given: {
           length: n,
           ...(taste === 'mixed' ? {} : { taste }), // left as it is, the request itself may say it
-          ...(lean && mine.n > 4 ? { likes: { artists: mine.artists, genres: mine.genres } } : {}),
+          ...(lean && mine.enough ? { likes: { artists: mine.artists, genres: mine.genres } } : {}),
           ...(host ? { host } : {}),
         },
       });
@@ -309,14 +310,19 @@ export function NewPlaylist() {
             }}
           />
         </div>
-        {mine.n > 4 && (
+        {mine.enough ? (
           <div class="li">
             <span class="grow">
               <span class="t" style="display:block">
                 Lean on my taste
               </span>
               <span class="cap" style="display:block">
-                From the {plural(mine.n, 'song')} you gave a heart
+                {`From ${[
+                  mine.by && `${the(mine.by, 'artist')} you follow`,
+                  mine.songs && `${the(mine.songs, 'song')} you gave a heart`,
+                ]
+                  .filter(Boolean)
+                  .join(' and ')}`}
               </span>
             </span>
             <Switch
@@ -328,6 +334,14 @@ export function NewPlaylist() {
               }}
             />
           </div>
+        ) : (
+          <Li
+            title="Lean on my taste"
+            sub="Choose the artists you like, and it can"
+            href="/you/artists/choose"
+            ind="16px"
+            chev
+          />
         )}
       </div>
       <div class="gh">Made by</div>

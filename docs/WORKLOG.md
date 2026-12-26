@@ -2,6 +2,18 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-25, evening (artists to follow)
+
+At 19:28 he wrote that following an artist is missing on the artist's page.
+
+**Built, 19:30 to 20:20**
+- Follow on every artist's page, a page of faces to choose from, "Your artists" with their songs and what they put out lately, the same on the front page (D210). `db/020_artists.sql` is in the dev database; the live one needs it with the next release, after 018 and 019.
+- An artist's page has a menu: a playlist of these songs, and the artist's own page at Apple Music, Spotify, YouTube and Deezer. `63_artist_numbers.py` brings the numbers for it with the next change of the library; until then some of these are searches.
+- Hearts and followed artists go to the account by one piece of code. A heart that was given while the page was reading the account's hearts could get lost; it no longer can.
+- The picture of an artist is no longer the sleeve of somebody they sang with.
+
+**Not tried:** a real account on two real devices. Apple's answers for artists were read for some forty of them, from Taylor Swift to Caetano Veloso.
+
 ## 2026-12-25, afternoon (a larger library)
 
 **Built, 11:50 to 13:40**

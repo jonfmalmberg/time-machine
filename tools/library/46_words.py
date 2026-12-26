@@ -150,8 +150,13 @@ usual = sum(true.values()) / len(true)
 def signs(s, known):
     """What tells whether anybody sings. A song that is known itself is left out of what is said of its artist."""
     a = songs[s][1]
-    g = of_style.get(style(s)) or of_word.get(word(s)) or (0, 0)
-    g = (g[0] + 3 * usual) / (g[1] + 3)
+    f = of_word.get(word(s)) or (0, 0)
+    f = (f[0] + 10 * usual) / (f[1] + 10)
+    g = of_style.get(style(s)) or (
+        0,
+        0,
+    )  # leans to how the song is filed: of Moroccan hip hop only eleven songs are known
+    g = (g[0] + 20 * f) / (g[1] + 20)
     n, m = by.get(a, (0, 0))
     if known:
         n, m = n - true[s], m - 1

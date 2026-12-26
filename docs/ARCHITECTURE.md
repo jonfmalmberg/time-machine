@@ -29,7 +29,7 @@ The site is a small app that runs in the visitor's browser, and a library of son
 | :- | :- | :- |
 | The app | `src/app/` | Every screen. `core/` is what it knows (addresses, library, player, account, passport), `ui/` the pieces screens are built from, `views/` one file per screen, `styles/` the look |
 | Shared rules | `src/shared/` | What the app and the Worker must agree on: how a song is packed, how names are compared, the playlist engine (`cook.js`), how a song feels and the order that follows from it (`flow.js`), the judgement of a room's DJ (`dj.js`), the rules of the game (`quiz.js`), the list that several people make out of what each said was theirs (`both.js`), the first round by ear (`ear.js`), what stands in a listening history (`plays.js`), the editor of a playlist (`editor.jsx`), the export and paste formats |
-| The Worker | `src/worker/` | `index.js` the front door, `room.js` one playlist, `agent.js` the site's own agent, `party.js` one listening room, `evening.js` what its DJ understands, `game.js` "Guess the music" in it, `desk.js` search over all titles and `mcp.js` the outside agents, `connect.js` how an assistant signs in, `bell.js` the notification when a friend writes, `shelf.js` the library as both read it, `files.js` the helper that opens its files, `outside.js` the question to Apple and Deezer |
+| The Worker | `src/worker/` | `index.js` the front door, `room.js` one playlist, `agent.js` the site's own agent, `party.js` one listening room, `evening.js` what its DJ understands, `game.js` "Guess the music" in it, `desk.js` search over all titles and `mcp.js` the outside agents, `connect.js` how an assistant signs in, `bell.js` the notification when a friend writes, `shelf.js` the library as both read it, `files.js` the helper that opens its files, `outside.js` the question to Apple and Deezer, `releases.js` the question what an artist put out lately |
 | The natural voice | `src/app/voice/`, `tools/voice/`, the branches `voice` and `told` | Lets the listener's own device speak between the songs: the thread that does it, and where its large files come from; and the recorded chapters of the history |
 | The player in a chat | `src/widget/` | The same playlist inside Claude or another assistant |
 | The music data | `data/` | Songs, artists, charts, genres and places, one record per line, so a change can be read |
@@ -213,7 +213,7 @@ Of a hundred songs, 97 have half a minute at a known address: 83 at Apple, the o
 | Table | Holds | Who can read it |
 | :- | :- | :- |
 | `profiles` | A handle, a role, a status | The person; the owner |
-| `plays`, `loves`, `playlists`, `smart_lists` | What a signed-in person heard, gave a heart, and made | The person alone. The owner sees counts |
+| `plays`, `loves`, `follows`, `playlists`, `smart_lists` | What a signed-in person heard, gave a heart, whom they follow, and what they made | The person alone, and friends as far as the person shows it (`pages`). The owner sees counts |
 | `trips` | Playlists asked for with the first version | The person; never written to any more |
 | `events`, `anon_events` | An action and a place, song or screen, for a visit, and how many times its device has been here; no name, no address | The owner, as totals |
 | `pages`, `listening` | What somebody shows of themselves, and the song they heard last | Whoever the person has opened it for, through a function |
@@ -222,6 +222,10 @@ Of a hundred songs, 97 have half a minute at a known address: 83 at Apple, the o
 | `flags` | Somebody, or a message, that was reported | The owner |
 | `connections`, `connection_keys` | Which assistant may reach someone's playlists, and hashes of its keys | The person sees and ends their own; nobody reads the hashes |
 | `suggestions`, `reports`, `problems`, `verdicts` | Songs asked for, mistakes found, what agents ran into, how songs fared | The owner |
+
+Hearts and followed artists live on the device first and go along with the account by one piece of code (`mirror` in `core/passport.js`): what was added while signed out is added there, and what was taken away on one device is taken away on the others.
+
+**What followed artists put out.** The page asks the Worker for up to twelve artists at a time by their keys (`/api/new`). The Worker looks up their numbers at Apple in the library, asks Apple for their newest records in one question and for the songs on them in a second, and keeps the answer about each artist for twenty hours, for everybody. Nobody who asks is written down. The page keeps it for half a day.
 
 The access rules live in the database itself, so a mistake in the page cannot open what they close. `db/test.sh` tries every rule as a visitor, a member, another member and the owner. The keys in the source are the public kind and can do only what the rules allow.
 

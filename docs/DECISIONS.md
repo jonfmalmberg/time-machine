@@ -1160,3 +1160,22 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **A list that is to be quiet has nothing loud in it.** What was measured in the recording decides. It does not hold where the request says that it gets livelier later.
 - What somebody does not want says nothing about the years they do want: "no modern pop" is not a wish for new songs.
 
+
+### D208. A genre needs somebody else who says so
+25 December. Scorpions stood under the rock of East Germany, Buena Vista Social Club under reggaeton, and Johnny Cash first of all under gospel. Each label came from one reading that nothing else bore out, so `61_witnesses.py` asks for a second witness, and `62_missing_labels.py` gives what the witnesses say and we did not have. The witnesses are people's lists named after a genre (90,000 of them), listeners' tags, the shelves at Discogs, and our own stories of the genres, which were written from their articles.
+- **The article on a genre is no witness for whoever it links to.** It names those who came after, and those who only live there. What Wikidata says of an artist counts, unless all else he plays is far from it on the tree.
+- **A word that means a hundred genres means none.** "Latin" was read as the one Latin genre alive in Cuba in 2000, "folk" as bluegrass for a singer from Prague. Such words now count only where they do mean one thing, such as "folk" in Turkey (`AT_HOME` in `styles.py`).
+- **What none of the many ever say goes.** 158 people have David Guetta in a list of some genre, and not one in a list of variété française. It takes twenty people, and lists of a country's own music do not count here, since they say nothing about a style: nobody would call Aria anything but Russian rock there, and it is still heavy metal. A song's own tags are believed.
+- **What a third of them say is given,** to all the songs of the years in which people have him there, or to those songs alone when it has nothing to do with the rest: Ariana Grande sang in a musical and is no musical singer. The genre most people name comes first.
+- A singer-songwriter from Italy is a cantautore, and one from the Netherlands sings luisterliedjes; the word "singer-songwriter" had put them into the folk revival of New York.
+- 22,000 labels went and 60,000 came. What was decided by reading stands in tables in the two steps and in `data/not_genre.json`, with single songs from now on.
+
+### D209. A list is no longer than what there is
+25 December. "Songs about rain from Brazil" gave twenty songs of which five came from elsewhere, because the library had fifteen. Where a request names a subject and a country, or a language, the list now holds only such songs as long as there are eight of them, is shorter than asked, and says so. Below eight it fills up with what comes closest, as before.
+
+### D210. Whoever is followed is asked about at Apple, and nobody is told
+25 December, asked for at 19:28: "follow/fan/subscribe artist feature on the artist page. To select artists you like." Hearts said which songs somebody loves and nothing said whom.
+- **Choosing is a page of faces,** in turn one from where the listener is and one from elsewhere, leaning to the years when they were young. At home both count, whom people have in the lists of their country's music and whom the world knows; for Canada the first alone gave a page of singers from Quebec, and the second alone would have left them out.
+- **What is new comes from Apple,** by the artist's number there (`63_artist_numbers.py` found 14,600 more of them, 54,800 now), and is kept for everybody for most of a day. The page looks when it is opened. A notification would need a server that reads who follows whom, and nobody but the person may read that.
+- **Old music in new clothes is not new:** a single whose song the library knows from earlier years, a best-of, the fifth version of one song. Nothing comes from those who have died, since labels go on putting out their records every month.
+- An artist somebody follows counts first where a playlist leans on their taste. Friends see them under the same switch as the loved songs, which is off until it is switched on.

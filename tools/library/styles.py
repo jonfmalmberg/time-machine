@@ -86,6 +86,12 @@ MAN = {
     'pop rap': 'poprap',
     'singer songwriter': 'folkrev singersong',
     'singer songwriters': 'folkrev singersong',
+    'contemporary folk': 'folkrev singersong',
+    'cinematic classical': 'filmscore',
+    'film composer': 'filmscore',
+    'film score composer': 'filmscore',
+    'film soundtrack': 'filmscore',
+    'score': 'filmscore',
     'vocal jazz': 'tinpan vocaljazz',
     'traditional pop': 'tinpan vocaljazz',
     'jazz pop': 'vocaljazz',
@@ -162,6 +168,9 @@ MAN = {
     'salsa y tropical': 'salsa',
     'afro pop': 'safropop',
     'afro beat': 'afrobeat',
+    'post punk revival': 'indierock',
+    'golden age': 'hiphop',
+    'golden age hip hop': 'hiphop',
     'german pop': '',
     'german rock': '',
     'hip hop': 'hiphop',
@@ -337,7 +346,7 @@ VAGUE = {'holiday', 'soundtrack', 'kids', 'comedy', 'world', 'pop', 'gospel'}
 
 
 # Chanson is sung in French. An artist's tags bring it to everything he sang, "All by Myself" and "These Boots Are Made for Walkin'" included.
-FRENCH = {'chanson', 'quebecsong'}
+FRENCH = {'chanson', 'quebecsong', 'varietefrancaise'}
 ENGLISH = re.compile(
     r"\b(?:the|you|your|my|and|for|is|are|with|love|loved|don[’'´]t|can[’'´]t|i[’'´]m|i|it[’'´]s|we|this|that|of|to|be|by|when|what|where|how|"
     r'night|heart|world|will|never|baby|one|time|song|back|down|only|falling|think|twice|taking|chances?|high|deep|mountain|against|fire|new|day|'
@@ -360,6 +369,10 @@ def in_french(songs, media, arts, shown=()):
         if i in songs and songs[i]['credits'] and FRENCH & set(m.get('g', ())):
             t = songs[i]['title']
             L[i] = 'fr' if IN_FRENCH.search(t) else 'en' if ENGLISH.search(t) else ''
+            if m.get('lang') in ('en', 'fr') or m.get(
+                'wordless'
+            ):  # what was heard or written about counts more than how a title looks
+                L[i] = 'fr' if m.get('lang') == 'fr' else 'en'
             tongue[songs[i]['credits'][0]['artist']][L[i]] += 1
     for i, said in L.items():
         a, m = songs[i]['credits'][0]['artist'], media[i]
@@ -368,6 +381,53 @@ def in_french(songs, media, arts, shown=()):
         stay = [g for g in m['g'] if g not in FRENCH or (i, g) in shown]
         if stay != m['g']:
             m['g'] = stay or (['varietefrancaise'] if arts.get(a, {}).get('country') in ('FR', 'BE') else ['poprock'])
+            n += 1
+    return n
+
+
+DANCED = set('dancepop electropop eurodance house edm techno trance europop popcorn'.split())
+
+
+def after_its_time(songs, media, arts, shown=()):
+    """Two labels that stay on songs from long after. Discogs files any pop single of 1987 one can dance to under disco, "Bad" and "Man in the
+    Mirror" among them, and gives it to a ballad of 2012 because its singer also made "Treasure": from 1984 to 1999 it goes where there is another
+    label, and after that from slow and quiet songs. And Romania's easy music ended with the radio orchestras in 1990. What came after it is
+    popcorn when people dance to it, and no manele, which other singers sing."""
+    n, dance, of = 0, collections.Counter(), collections.Counter()
+    year = lambda s: (s.get('released') or {}).get('year') or 0
+    who = lambda s: s['credits'][0]['artist'] if s['credits'] else None
+    for i, m in media.items():
+        if i in songs and m.get('g') and arts.get(who(songs[i]), {}).get('country') in ('RO', 'MD'):
+            of[who(songs[i])] += 1
+            dance[who(songs[i])] += bool(DANCED & set(m['g']))
+    for i, m in media.items():
+        if i not in songs or not m.get('g'):
+            continue
+        g, y, a = m['g'], year(songs[i]), who(songs[i])
+        stay = [x for x in g if (i, x) in shown]
+        if 'disco' in g and 'disco' not in stay and (1984 <= y < 2000 or y >= 2000 and 0 < (m.get('energy') or 0) < 5):
+            g = [x for x in g if x != 'disco'] or (['dancepop'] if y < 2000 else g)
+        if y >= 1996 and 'muzicausoara' in g and 'muzicausoara' not in stay:
+            danced = DANCED & set(g) or dance[a] >= 0.3 * of[a]
+            g = [x for x in g if x != 'muzicausoara' and not (danced and x == 'manele' and x not in stay)]
+            if danced and y >= 2006 and 'popcorn' not in g:
+                g = ['popcorn', *g][:3]
+            g = g or ['poprock']
+        if g != m['g']:
+            m['g'] = g
+            n += 1
+    return n
+
+
+def no_words(songs, media, shown=()):
+    """The rap of a country is known by its words. A beat without any is instrumental hip hop, and since the 2010s, when it is quiet, lo-fi."""
+    of = {g for L in HOME['hiphop'].values() for _, g in L} - {'japanesehiphop'}
+    n = 0
+    for i, m in media.items():
+        if i in songs and m.get('wordless') and of & set(m.get('g') or ()):
+            y = (songs[i].get('released') or {}).get('year') or 0
+            left = [g for g in m['g'] if g not in of or (i, g) in shown]
+            m['g'] = left or ['lofihiphop' if y >= 2013 and 0 < (m.get('energy') or 0) < 6 else 'instrhiphop']
             n += 1
     return n
 
@@ -814,6 +874,33 @@ def concert_only(songs, media):
     return n
 
 
+# Words that mean a hundred genres. Each was read as the one of its genres that happened to be alive in a singer's country and year: "latin" as
+# reggaeton for Buena Vista Social Club, "folk" as bluegrass for Karel Kryl of Prague, "classical" as minimal music for Itzhak Perlman.
+TOO_WIDE = set(
+    'latin|folk|electronic|metal|classical|western classical|modern classical|contemporary classical|jazz|j rock|asian rock|latin rock|edm|breaks'
+    '|breakbeat|cabaret|trap|afro jazz|avant garde jazz|islamic religious music|islamic modal music'.split('|')
+)
+# Where such a word does mean one thing: (genre, countries, first year, last year)
+AT_HOME = {
+    'folk': [
+        ('argfolk', 'AR', 0, 9999),
+        ('balkanfolk', 'BG RS MK BA ME XK AL', 0, 9999),
+        ('romfolk', 'RO MD', 0, 9999),
+        ('russfolk', 'RU', 0, 9999),
+        ('turkfolk', 'TR', 0, 9999),
+        ('folkrev', 'US CA GB IE AU NZ', 1955, 1972),
+        ('singersong', 'US CA GB IE AU NZ', 1988, 9999),
+    ],
+    'jazz': [
+        ('jazz', 'US', 1915, 1932),
+        ('swing', 'US CA', 1933, 1946),
+        ('bebop', 'US CA', 1947, 1954),
+        ('modjazz', 'US CA', 1955, 1969),
+        ('ethiojazz', 'ET', 1965, 9999),
+    ],
+}
+
+
 class Styles:
     def __init__(self, repo, rows):
         L = json.load(open(repo + '/data/genres.json', encoding='utf-8'))
@@ -848,6 +935,8 @@ class Styles:
             k = norm(g['name'])
             if not self.direct.get(k) and g.get('kind') != 'near':
                 self.loose[k] = [x for x in g['genres'] if x in self.G]
+        for k in TOO_WIDE:
+            self.loose.pop(k, None)
         self.home = {}
         for kind, words in (('pop', AS_POP), ('rock', AS_ROCK), ('hiphop', AS_HIPHOP)):
             for w in words:
@@ -904,6 +993,10 @@ class Styles:
                     F = [x for x in F if x[0] >= b * 0.6]
                 for f, g in F:
                     S[g] += w * f / len(F) ** 0.5
+            elif k in AT_HOME:
+                for g, where, since, till in AT_HOME[k]:
+                    if cc in where.split() and since <= (y or since) <= till:
+                        S[g] += w * 0.7 * self.fits(g, cc, y)
             elif k in self.loose:
                 F = [(self.fits(g, cc, y), g) for g in self.loose[k]]
                 F = [x for x in F if x[0] >= 1]

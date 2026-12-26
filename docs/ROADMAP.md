@@ -91,6 +91,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 5.4 **Trips from the first version.** They became stamps and are listed in the passport as they were.
 - [x] 5.5 **Your settings.** Light or dark, your music service, and the year you were born, which adds the songs from when you were fifteen.
 - [x] 5.6 **Smart playlists.** Any filter of the library, or of the songs you loved, can be kept as a list that fills itself.
+- [x] 5.7 **Follow an artist.** A button on every artist's page, and a page of faces to choose from, half of them from your country; whoever you choose brings others people play with them. Their best known songs play one after the other, and what they put out in the last four months stands on the front page. Playlists can lean on them, and with an account they are on every device.
 
 ## 6. The owner's page
 

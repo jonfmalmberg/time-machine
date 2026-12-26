@@ -1,6 +1,6 @@
-/* The Worker. It answers eight things and leaves every other file to Cloudflare's static hosting:
-   the page itself (so a shared link shows what it links to), /api/rooms (playlists), /api/party (listening rooms), /api/now (today's charts), /api/sound (a song's
-   half minute, for phones that cannot ask Apple), /api/bell and /api/ring (a sign on a friend's phone), /mcp (outside agents) and the addresses with which an agent signs in (connect.js). */
+/* The Worker. It answers nine things and leaves every other file to Cloudflare's static hosting:
+   the page itself (so a shared link shows what it links to), /api/rooms (playlists), /api/party (listening rooms), /api/now (today's charts), /api/new (what artists put
+   out lately), /api/sound (a song's half minute, for phones that cannot ask Apple), /api/bell and /api/ring (a sign on a friend's phone), /mcp (outside agents) and the addresses with which an agent signs in (connect.js). */
 import { DATA } from './generated.js'; // first: it also sets the library's newest year
 import { Room, rpc } from './room.js';
 import { Party } from './party.js';
@@ -9,9 +9,9 @@ import { newId } from './ids.js';
 import { Bells, tell } from './bell.js';
 import { CONNECT, connect } from './connect.js';
 import { Files } from './files.js';
-import { Shelf } from './shelf.js';
+import { RemoteShelf, Shelf } from './shelf.js';
 import { artRef } from './outside.js';
-import { artUrl, bucket } from '../shared/model.js';
+import { NOW, artUrl, bucket } from '../shared/model.js';
 import { appleSearch, names, ofDeezer, pickDeezer } from '../shared/apple.js';
 import { names as people } from '../shared/both.js';
 export { Room, Party, Desk, Bells, Files };
@@ -284,6 +284,58 @@ async function now(cc, env, ctx) {
   return out;
 }
 
+/* What the artists somebody follows have put out lately: {new: {artist's key: [record]}}, each record with its songs (releases.js). Whoever has died
+   puts out nothing new, whatever a label does. What the library knows from earlier years is an old song on a new single, or a best-of. */
+const FRESH = 72000; // seconds
+async function releases(request, env, ctx, url) {
+  const ids = [...new Set((url.searchParams.get('a') || '').split(','))]
+      .filter(i => /^[0-9a-z]{10}$/.test(i))
+      .slice(0, 12),
+    cc = (/^[A-Z]{2}$/.test(request.cf?.country || '') ? request.cf.country : 'US').toLowerCase(),
+    at = i => new Request(`https://cache.site/new/${cc}/${i}?v=${DATA}`),
+    out = {};
+  await Promise.all(
+    ids.map(async i => {
+      const hit = await caches.default.match(at(i));
+      if (hit) out[i] = await hit.json();
+    }),
+  );
+  const ask = ids.filter(i => !out[i]);
+  if (!ask.length) return json({ new: out });
+  if (!(await env.DESKS.get(env.DESKS.idFromName('desk')).may('new' + (await who(request)), 20, 6e4)))
+    return bad('One moment, then try again.', 429);
+  const shelf = new RemoteShelf(env, ctx.exports.Files),
+    A = await Promise.all(ask.map(i => shelf.record('a', i).catch(() => null))),
+    lives = ask
+      .map((i, k) => [i, A[k]])
+      .filter(([, r]) => r?.ap && !(r.person && (r.e ? r.e < NOW : r.b && r.b < NOW - 95))),
+    L = lives.length
+      ? await ctx.exports.Files.releases(
+          lives.map(([, r]) => r.ap),
+          cc,
+        )
+      : [];
+  if (!L) return json({ new: out }); // Apple did not answer: asked again the next time
+  const S = L.flat().flatMap(r => r.songs.slice(0, 12)),
+    K = await shelf.resolveAll(S.map(s => `${s.artist} - ${s.title}`)).catch(() => []),
+    ours = new Map(S.map((s, i) => [s.id, K[i] && !K[i].other ? K[i] : null]));
+  ask.forEach(i => (out[i] = []));
+  lives.forEach(([i], k) => {
+    out[i] = L[k]
+      .map(r => {
+        const known = r.songs.map(s => ours.get(s.id)).filter(Boolean),
+          old = known.filter(x => x.song.year && x.song.year < new Date(r.at).getUTCFullYear() - 1);
+        return old.length * 2 > known.length || (old.length && r.kind === 'Single')
+          ? null
+          : { ...r, songs: r.songs.map(s => (ours.get(s.id) ? { ...s, t: ours.get(s.id).t } : s)) };
+      })
+      .filter(Boolean);
+  });
+  for (const i of ask)
+    ctx.waitUntil(caches.default.put(at(i), json(out[i], 200, { 'Cache-Control': 'public, max-age=' + FRESH })));
+  return json({ new: out });
+}
+
 /* Half a minute of a song the library has no sound for, on behalf of a page that cannot find it itself: Apple first, then Deezer.
    What is found at Apple is kept a month, and that a song is not there a day; Deezer's addresses run out after some minutes. */
 async function sound(request, env, ctx, url) {
@@ -520,6 +572,7 @@ export default {
       if (p.startsWith('/api/party')) return await party(request, env, url);
       if (p === '/api/helper' && request.method === 'POST') return await helper(request, env);
       if (p.startsWith('/api/now/')) return await now(p.slice(9), env, ctx);
+      if (p === '/api/new') return await releases(request, env, ctx, url);
       if (p === '/api/ear' && request.method === 'POST') return await ear(request, env);
       if (p === '/api/sound') return open(await sound(request, env, ctx, url));
       if (p === '/api/songs' && request.method === 'POST') return await records(request, env, ctx);

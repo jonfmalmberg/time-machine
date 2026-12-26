@@ -4,7 +4,7 @@ import { useEffect } from 'preact/hooks';
 import { at, match, oldLink, go } from './core/router.js';
 import { start, core, country, genre, onMoved } from './core/data.js';
 import { finishSignIn, user, env } from './core/account.js';
-import { pullLoves } from './core/passport.js';
+import { pullArtists, pullLoves } from './core/passport.js';
 import { look } from './core/friends.js';
 import { Shell } from './ui/shell.jsx';
 import { now, open, playing } from './core/player.js';
@@ -14,6 +14,7 @@ import { GlobeView } from './views/globe.jsx';
 import { PlaceView } from './views/place.jsx';
 import { SongView, ArtistView, GenreView, MakerView } from './views/detail.jsx';
 import { LovedView } from './views/loved.jsx';
+import { Choose, YourArtists } from './views/artists.jsx';
 import { SearchView, LibraryView } from './views/search.jsx';
 import { Playlists, NewPlaylist, RoomView, RoomListen } from './views/playlists.jsx';
 import { NewParty, PartyView } from './views/party.jsx';
@@ -88,6 +89,8 @@ const ROUTES = [
   ['/you/trips', () => <Trips />, 'Trips'],
   ['/you/years', () => <Past />, 'What you played'],
   ['/you/style', () => <Style />, 'Your style'],
+  ['/you/artists', () => <YourArtists />, 'Your artists'],
+  ['/you/artists/choose', () => <Choose />, 'Choose artists'],
   ['/you/page', () => <PageEdit />, 'Your page'],
   ['/friends', () => <Friends />, 'Friends'],
   ['/friends/:name', p => <TalkView key={p.name} {...p} />, p => p.name],
@@ -168,7 +171,7 @@ onMoved.fn = () => {
   render(<App />, document.getElementById('app'));
   if (user.value) {
     look();
-    setTimeout(pullLoves, 2500);
+    setTimeout(() => pullLoves().then(pullArtists), 2500);
   }
   setTimeout(findShop, 6000);
   /* Cloudflare Web Analytics, without cookies, on the live address only. The token is a public one. */

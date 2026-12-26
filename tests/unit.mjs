@@ -1482,6 +1482,71 @@ await test('a message to a phone is sealed as the standard asks, signed by the s
     assert.ok(!KNOWN.test(x), x);
 });
 
+await test('what an artist put out lately: new songs, each once, and nothing old in new clothes', async () => {
+  const { newest, songsOf } = await import('../src/worker/releases.js'),
+    today = Date.parse('2026-12-25T12:00:00Z'),
+    rec = (collectionId, collectionName, day, trackCount = 1, more = {}) => ({
+      wrapperType: 'collection',
+      collectionId,
+      collectionName,
+      releaseDate: day + 'T07:00:00Z',
+      trackCount,
+      artistName: 'Ayo',
+      copyright: `℗ ${day.slice(0, 4)} Label`,
+      ...more,
+    }),
+    clean = { collectionExplicitness: 'cleaned' },
+    L = newest(
+      [
+        rec(1, 'Rain - Single', '2026-12-01'),
+        rec(2, 'Rain (Acoustic) - Single', '2026-12-09'), // the same song once more
+        rec(3, 'Harvest', '2026-11-20', 12, clean),
+        rec(4, 'Harvest', '2026-11-20', 12),
+        rec(5, 'Old Gold - Single', '2026-12-05', 1, { copyright: '℗ 1998 Label' }),
+        rec(6, 'Summer - Single', '2026-05-02'),
+        rec(7, 'Summer (Remix) - Single', '2026-12-10'),
+        rec(8, 'Moon', '2001-02-01', 10),
+        rec(9, 'Moon (Anniversary Edition)', '2026-10-30', 20),
+        rec(10, 'Tomorrow - Single', '2027-01-08'),
+        rec(11, "Today's Hits (DJ Mix)", '2026-12-20', 40),
+        rec(12, 'Christmas Party', '2026-12-02', 20, { artistName: 'Various Artists' }),
+        rec(13, 'Dusk (feat. Lali) - EP', '2026-12-18', 4),
+      ],
+      today,
+    );
+  assert.deepEqual(
+    L.map(r => [r.id, r.title, r.kind]),
+    [
+      [13, 'Dusk', 'EP'],
+      [1, 'Rain', 'Single'],
+      [4, 'Harvest', 'Album'],
+      [9, 'Moon (Anniversary Edition)', 'Album'],
+    ],
+  );
+  const track = (trackId, collectionId, trackNumber, more = {}) => ({
+      wrapperType: 'track',
+      kind: 'song',
+      trackId,
+      collectionId,
+      trackNumber,
+      discNumber: 1,
+      trackName: 'Song ' + trackNumber,
+      artistName: 'Ayo',
+      previewUrl: 'https://audio-ssl.itunes.apple.com/itunes-assets/x.m4a',
+      ...more,
+    }),
+    T = [track(41, 4, 2), track(42, 4, 1), track(43, 4, 3, { previewUrl: '' }), track(11, 1, 1), track(12, 1, 2)];
+  assert.deepEqual(
+    songsOf(L[2], T).map(s => s.id),
+    ['ap42', 'ap41'],
+    'an album in its order, without what cannot be heard',
+  );
+  assert.deepEqual(
+    songsOf(L[1], T).map(s => [s.id, s.year]),
+    [['ap11', 2026]],
+    'a single is one song',
+  );
+});
 await test('hymns for Christmas morning are for Christmas, and hymns', async () => {
   const t = 'Worship songs and old hymns for Christmas morning with my mom. She does not like modern pop.',
     o = K.plan({ kind: 'theme', length: 24, taste: 'known', ...K.read(t), text: t }),
@@ -1524,9 +1589,10 @@ await test('a quiet list has nothing loud in it', async () => {
 await test('a subject is found in the languages songs are sung in, and where it is asked for', async () => {
   const make = async t => {
     const o = K.plan({ kind: 'theme', length: 24, taste: 'known', ...K.read(t), text: t }),
-      { pool } = await K.subjectPool(o, [], []);
+      { pool, few } = await K.subjectPool(o, [], []);
     return {
       o,
+      few,
       L: K.offer(pool, 24, { used: new Set(), artists: new Map(), cap: 2, own: pool.own, quota: pool.quota }).map(
         x => x.s,
       ),
@@ -1534,7 +1600,8 @@ await test('a subject is found in the languages songs are sung in, and where it 
   };
   const rain = await make('Songs about rain from Brazil');
   assert.deepEqual([rain.o.subject, rain.o.only], ['rain', ['BR']]);
-  assert.ok(rain.L.filter(s => s.cc === 'BR' && /chuva|chove/i.test(s.title)).length > 9);
+  assert.ok(rain.L.filter(s => /chuva|chove/i.test(s.title)).length > 9);
+  assert.ok(rain.L.every(s => s.cc === 'BR') && (!rain.few || rain.L.length <= rain.few), 'and nowhere else');
   const sea = await make('Songs about the sea for my father, who sailed out of Bergen. Some in Norwegian');
   assert.equal(sea.o.only.length, 0);
   assert.ok(sea.L.filter(s => s.cc === 'NO').length > 4 && new Set(sea.L.map(s => s.cc)).size > 7);

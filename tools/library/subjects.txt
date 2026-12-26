@@ -44,7 +44,7 @@ sea | \b(?:sea|seas|seaside|oceans?|sailors?|sailing|waves?|beach(?:es)?)\b
     el θάλασσα θάλασσες πέλαγος κύμα | tr deniz denizde denizler dalga | ar بحر البحر الموج | he ים הים גלים | fa دریا | hi sagar samundar | ja 海 波 渚
     zh 大海 海浪 海边 海洋 听海 看海 海阔天空 大海啊 | ko 바다 파도 | id laut lautan pantai ombak | tl dagat | vi biển_nhớ bãi_biển | sw bahari
 rain | \b(?:rain\w*|storms?|showers?)\b
-    es lluvia llueve lloviendo tormenta | pt chuva chuvas chove | fr pluie pleut orage | it pioggia piove temporale | de regen regnet gewitter
+    es lluvia lluvias llueve llover lloviendo tormenta aguacero | pt chuva chuvas chove chover chovendo tempestade temporal garoa águas_de_março | fr pluie pleut orage | it pioggia piove temporale | de regen regnet gewitter
     nl regen regent | sv regn regnet regnar | no regn regnet | da regn regnen regnvejr | fi sade sateen sataa | is rigning | pl deszcz deszczu
     cs déšť dešti prší | hu eső esőben | ro ploaie ploaia ploua | ru дождь дожди дождя дождик | uk дощ дощі | sh kiša kiše kiši киша | bg дъжд
     el βροχή βρέχει | tr yağmur yağmurlar | ar مطر المطر الشتا | he גשם הגשם | fa باران | hi barsaat barish sawan | ja 雨 | zh 雨 | ko 비 빗속 소나기 비가

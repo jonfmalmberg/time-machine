@@ -8,7 +8,7 @@ import { SearchField } from './search.jsx';
 import { core, country, place, load } from '../core/data.js';
 import { spanOf, years } from '../core/past.js';
 import { flag, fold, NOW } from '../../shared/model.js';
-import { saved, toast, born as myBorn } from '../core/store.js';
+import { saved, taste, toast, born as myBorn } from '../core/store.js';
 import { create } from '../core/rooms.js';
 import { go } from '../core/router.js';
 const draft = saved('life', { who: '', born: 0, legs: [], n: 40 });
@@ -119,6 +119,7 @@ export function Life({ step }) {
       draft.value = { ...draft.value, ...x };
     },
     born = bornOf(d),
+    mine = taste(),
     [busy, setBusy] = useState(false);
   async function make(ear) {
     setBusy(true);
@@ -129,7 +130,14 @@ export function Life({ step }) {
         kind: 'life',
         for: who,
         text: `A life in songs${who ? ' for ' + who : ''}. Born ${born}. ${d.legs.map(l => `${l.city ? l.city + ', ' : ''}${place(l.iso)} from ${l.from} to ${l.to}`).join('; ')}.`,
-        given: { born, legs, length: d.n, mix: 'both', ...(who ? { for: who } : {}), ...(ear ? { ear } : {}) },
+        given: {
+          born,
+          legs,
+          length: d.n,
+          mix: 'both',
+          ...(who ? { for: who } : mine.enough ? { likes: { artists: mine.artists, genres: [] } } : {}),
+          ...(ear ? { ear } : {}),
+        },
       });
       forgetEar();
       go('/p/' + r.id, { replace: true });
@@ -198,6 +206,14 @@ export function Life({ step }) {
                 : 'With the file from Spotify or Apple Music your own songs stand in those years'
             }
             href="/you/years"
+          />
+          <Li
+            icon="mic"
+            tint="#b0447d"
+            title="Your artists"
+            sub={mine.by ? 'The list leans on them' : 'Choose the ones you like, and the list leans on them'}
+            value={mine.by || ''}
+            href={mine.by ? '/you/artists' : '/you/artists/choose'}
           />
         </div>
       )}

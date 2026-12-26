@@ -5,6 +5,7 @@
 import { WorkerEntrypoint } from 'cloudflare:workers';
 import { DATA } from './generated.js';
 import { outside } from './outside.js';
+import { releases } from './releases.js';
 import { bucket } from '../shared/model.js';
 export class Files extends WorkerEntrypoint {
   async #read(p) {
@@ -33,5 +34,8 @@ export class Files extends WorkerEntrypoint {
   }
   outside(L) {
     return Promise.all(L.map(x => outside(x.artist, x.title, x.cc)));
+  }
+  releases(ids, cc) {
+    return releases(ids, cc);
   }
 }

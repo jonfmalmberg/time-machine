@@ -26,7 +26,8 @@ import { Heard } from '../ui/ways.jsx';
 import { ENERGY, MoodPick, moody, sounding } from '../ui/mood.jsx';
 import { Avatar } from '../ui/shell.jsx';
 import { go, at } from '../core/router.js';
-import { get, put, fmtYear, plural, shape } from '../core/store.js';
+import { followed, get, put, fmtYear, plural, shape } from '../core/store.js';
+import { Rounds } from './artists.jsx';
 import { KINDS as OWN, facts, narrow, rowsOf } from '../core/smart.js';
 import * as P from '../core/player.js';
 import { track } from '../core/track.js';
@@ -198,7 +199,7 @@ export function SearchView() {
   }, [q, own, !!L]);
   const ctx = { kind: 'search', title: 'Search: ' + q },
     c = core.value,
-    mine = rowsOf('loved').length + rowsOf('lately').length > 0;
+    mine = rowsOf('loved').length + rowsOf('lately').length + Object.keys(followed.value).length > 0;
   return (
     <main class="page">
       <div class="top">
@@ -301,24 +302,42 @@ function Own({ kind, q }) {
     facts();
   }, []);
   const all = rowsOf(kind),
-    L = useMemo(() => narrow(all, { q, sort: 'new' }), [all, q]);
-  return L.length ? (
+    L = useMemo(() => narrow(all, { q, sort: 'new' }), [all, q]),
+    f = fold(q),
+    A =
+      kind === 'loved'
+        ? Object.entries(followed.value)
+            .filter(([, x]) => fold(x.n).includes(f))
+            .sort((a, b) => b[1].at - a[1].at)
+            .slice(0, 24)
+            .map(([id, x]) => ({ id, name: x.n, art: x.art }))
+        : [];
+  return L.length || A.length ? (
     <>
-      <div class="row" style="margin:14px 0 2px">
-        <span class="cap grow num">{plural(L.length, 'song')}</span>
-        <a
-          class="cap"
-          style="color:var(--accent);font-weight:600"
-          href={'/smart/' + kind + (q ? '?q=' + encodeURIComponent(q) : '')}
-        >
-          {OWN[kind].title}
-        </a>
-      </div>
+      {A.length > 0 && (
+        <div style="margin-top:16px">
+          <Rounds L={A} />
+        </div>
+      )}
+      {L.length > 0 && (
+        <div class="row" style="margin:14px 0 2px">
+          <span class="cap grow num">{plural(L.length, 'song')}</span>
+          <a
+            class="cap"
+            style="color:var(--accent);font-weight:600"
+            href={'/smart/' + kind + (q ? '?q=' + encodeURIComponent(q) : '')}
+          >
+            {OWN[kind].title}
+          </a>
+        </div>
+      )}
       <SongsOf rows={L.slice(0, 300).map(r => r.s)} ctx={{ kind, title: OWN[kind].title, href: '/smart/' + kind }} />
     </>
   ) : (
     <Empty icon={OWN[kind].icon} title={q ? `Nothing for “${q}” here` : 'Nothing here yet'}>
-      {kind === 'loved' ? 'Tap the heart on a song and it is found here.' : 'Songs you listen to are found here.'}
+      {kind === 'loved'
+        ? 'Tap the heart on a song, or follow an artist, and it is found here.'
+        : 'Songs you listen to are found here.'}
     </Empty>
   );
 }

@@ -1677,6 +1677,121 @@ with sync_playwright() as pw:
     )
     ok('no errors while asking', not q.errs, q.errs)
     q.context.close()
+    # ---- the artists somebody follows: on their page, on a page of faces, with what they put out lately, and on every device ----
+    NEW = {
+        'id': 77,
+        'title': 'Night Train',
+        'by': 'ABBA',
+        'art': 'Music221/b356c994b4ce15c0571bbe5fdfcacd23/1200220710126.jpg',
+        'at': 0,
+        'kind': 'EP',
+        'n': 2,
+        'songs': [
+            {'id': 'ap101', 'title': 'Night Train', 'artist': 'ABBA', 'ap': 101, 'art': '', 'prev': '', 'year': 2026},
+            {'id': 'ap102', 'title': 'Last Stop', 'artist': 'ABBA', 'ap': 102, 'art': '', 'prev': '', 'year': 2026},
+        ],
+    }
+    ABBA, asked = '20753dhnqa', []
+
+    def lately(r):
+        L = re.search(r'a=([\w,]+)', r.request.url)[1].split(',')
+        asked.extend(L)
+        r.fulfill(json={'new': {i: [{**NEW, 'at': time.time() * 1000 - 3 * 864e5}] if i == ABBA else [] for i in L}})
+
+    q = device('phone', 'light', 360)
+    q.route('**/api/new?*', lately)
+    q.goto(f'{B}/artist/{ABBA}')
+    q.locator('.follow').click()
+    ok(
+        'an artist is followed on their page',
+        q.locator('.follow[aria-pressed=true]').inner_text().strip() == 'Following',
+    )
+    ok('and one word leads to all of them', 'Your artists' in q.locator('.toast').inner_text())
+    q.locator('[aria-label=More]').first.click()
+    q.wait_for_selector('.menu a')
+    doors = dict(q.locator('.menu a').evaluate_all('L => L.map(a => [a.innerText.split("\\n")[0], a.href])'))
+    ok('the page leads to where they are', {'Apple Music', 'Spotify', 'YouTube', 'Deezer'} <= set(doors), doors)
+    ok('by their number where it is known', re.search(r'/artist/\d+$', doors.get('Apple Music', '')), doors)
+    q.goto(B + '/you/artists/choose')
+    q.wait_for_selector('.pick > button')
+    face = lambda k: q.locator('.pick > button').nth(k)
+    n0 = q.locator('.pick > button').count()
+    ok('whoever is followed stands first among the faces', face(0).inner_text() == 'ABBA' and n0 > 60, n0)
+    ok(
+        'and is marked',
+        face(0).get_attribute('aria-pressed') == 'true' and face(1).get_attribute('aria-pressed') == 'false',
+    )
+    face(2).click()
+    soon(
+        q,
+        'beside one who is chosen come others people play with them',
+        lambda: q.locator('.pick > button').count() > n0,
+    )
+    ok('two are marked now', q.locator('.pick .on').count() == 2)
+    face(2).click()
+    ok('a second tap lets go', q.locator('.pick .on').count() == 1)
+    q.get_by_placeholder('Any artist').fill('hikaru utada')
+    q.locator('.pick > button', has_text='Hikaru Utada').first.click()
+    q.locator('.done').click()
+    ok('one who was searched for is there afterwards', face(0).inner_text() == 'Hikaru Utada', face(0).inner_text())
+    ok('the faces fit a narrow phone', q.evaluate('document.documentElement.scrollWidth <= innerWidth'))
+    q.goto(B + '/you/artists')
+    q.wait_for_selector('.rec')
+    t = q.locator('main').inner_text()
+    ok(
+        'all of them on one page, with what is new',
+        'Night Train' in t and '3 days ago' in t and 'Hikaru Utada' in t,
+        t[:300],
+    )
+    ok('nobody is asked about twice', sorted(asked) == sorted(set(asked)) and ABBA in asked, asked)
+    q.locator('.rec .cover').click()
+    q.wait_for_selector('.sheet .song')
+    ok(
+        'a record opens with its songs',
+        q.locator('.sheet .song').count() == 2 and 'EP' in q.locator('.sheet').inner_text(),
+    )
+    q.locator('.sheet a', has_text='ABBA').click()
+    q.wait_for_url('**/artist/' + ABBA)
+    q.wait_for_timeout(500)
+    ok('and its artist leads out of it', q.locator('.sheet').count() == 0)
+    q.goto(B + '/you/artists')
+    q.wait_for_selector('.pair .btn:not([disabled])')
+    q.locator('.pair .btn').first.click()
+    q.wait_for_selector('.mini')
+    q.evaluate("document.querySelector('.mini').click()")
+    q.wait_for_selector('.np.in')
+    ok(
+        'the songs of all of them play, the first of each first',
+        'ABBA' in q.locator('.np').inner_text() or 'Utada' in q.locator('.np').inner_text(),
+    )
+    q.goto(B + '/')
+    q.wait_for_selector('.rec')
+    ok('the front page says that there is something new', 'New from your artists' in q.locator('main').inner_text())
+    q.goto(B + '/new')
+    ok('a new playlist can lean on them', 'From the 2 artists you follow' in q.locator('main').inner_text())
+    q.goto(B + '/search?in=loved')
+    ok('they are found among what is loved', 'Hikaru Utada' in q.locator('main').inner_text())
+    q.locator('.follow').count()
+    ok('no errors with artists', not q.errs, q.errs)
+    q.context.close()
+    if DB:
+        x, y = signed_in(device('phone'), MEMBER), signed_in(device('desk'), MEMBER)
+        for z in (x, y):
+            z.route('**/api/new?*', lately)
+        x.goto(f'{B}/artist/{ABBA}')
+        x.locator('.follow').click()
+        x.wait_for_timeout(900)
+        y.goto(B + '/you/artists')
+        soon(y, 'whom somebody follows is there on another device', lambda: y.locator('.rounds a').count() == 1)
+        soon(y, 'and in the sidebar', lambda: y.locator('.side', has_text='Your artists').count() == 1)
+        y.goto(f'{B}/artist/{ABBA}')
+        y.locator('.follow[aria-pressed=true]').click()
+        y.wait_for_timeout(900)
+        x.goto(B + '/you')
+        soon(x, 'and let go there, gone here', lambda: 'Choose the artists you like' in x.locator('main').inner_text())
+        for z in (x, y):
+            ok('no errors with artists and an account', not z.errs, z.errs)
+            z.context.close()
     # ---- before the first note: how much of a list plays whole, who has each song, and the way to a service ----
     for kind in ('phone', 'desk'):
         q = device(kind)

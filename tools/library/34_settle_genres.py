@@ -9,11 +9,13 @@ import collections, json, sys
 from common import CACHE, DUMP, REPO, dump, original, rows
 from styles import (
     afrobeats,
+    after_its_time,
     concert_only,
     drop_odd,
     games_and_films,
     gospel_at_home,
     in_french,
+    no_words,
     not_rap,
     of_their_artist,
     only_style,
@@ -25,13 +27,17 @@ from styles import (
 songs = {s['id']: s for s in rows('data/songs/*.json')}
 media = {m['song']: m for m in rows('data/media/*.json')}
 arts = {a['id']: a for a in rows('data/artists/*.json')}
-said = {j['mb']: j for j in json.load(open(f'{REPO}/data/not_genre.json', encoding='utf-8'))['artists']}
+hand = json.load(open(f'{REPO}/data/not_genre.json', encoding='utf-8'))
+said = {j['mb']: j for j in hand['artists']}
 
 n = 0
 for i, s in songs.items():
     j = said.get(arts.get(s['credits'][0]['artist'], {}).get('mb')) if s['credits'] else None
     m = media.get(i)
-    if j and m and set(m.get('g', ())) & set(j['not']):
+    if j and m and j.get('only') and m.get('g') != [j['genre']]:
+        m['g'] = [j['genre']]
+        n += 1
+    elif j and m and set(m.get('g', ())) & set(j['not']):
         m['g'] = [g for g in m['g'] if g not in j['not']] or ([j['genre']] if j.get('genre') else [])
         if not m['g']:
             del m['g']
@@ -48,11 +54,19 @@ print('dance genres that came with a remix', remixed(songs, media, shown))
 print('gospel put where it is from', gospel_at_home(songs, media, arts, shown))
 print('genres that do not go with the filing taken out', drop_odd(media.values()))
 print('chanson taken from songs in English', in_french(songs, media, arts, shown))
+print('disco and easy music long after their time', after_its_time(songs, media, arts, shown))
+print('hip hop of a country without a word of it', no_words(songs, media, shown))
 print('hip hop taken from singers who are no rappers', not_rap(songs, media, arts, DUMP, shown))
 print('R&B put where its year is', rnb_of_its_time(songs, media, arts, DUMP, f'{CACHE}/dg_styles.tsv', shown))
 print('beat and Afropop out of their place', out_of_place(songs, media, arts, shown))
 print('game music that is something else', games_and_films(songs, media, arts, DUMP, shown))
 print('songs that take the only style of their artist', only_style(songs, media, arts))
+n = 0
+for j in hand['songs']:
+    if j['song'] in media and media[j['song']].get('g') != j['genres']:
+        media[j['song']]['g'] = j['genres']
+        n += 1
+print('single songs by hand', n)
 if '--write' in sys.argv:
     by = collections.defaultdict(list)
     for m in media.values():

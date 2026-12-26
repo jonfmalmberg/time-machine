@@ -268,6 +268,25 @@ export function doors(s, x, ap) {
     })),
   );
 }
+/* Where an artist has a page of their own, the listener's own service first. `d` is what the library's file says; without their number there it
+   is a search. */
+export function doorsOf(d) {
+  const q = encodeURIComponent(d.name),
+    shop = 'https://music.apple.com/' + shopOf(),
+    L = {
+      apple: d.ap ? `${shop}/artist/${d.ap}` : `${shop}/search?term=${q}`,
+      spotify: 'https://open.spotify.com/' + (d.sp ? 'artist/' + d.sp : `search/${q}/artists`),
+      youtube: 'https://www.youtube.com/' + (d.yt ? 'channel/' + d.yt : 'results?search_query=' + q),
+      deezer: 'https://www.deezer.com/' + (d.dz ? 'artist/' + d.dz : `search/${q}/artist`),
+    },
+    sure = { apple: d.ap, spotify: d.sp, youtube: d.yt, deezer: d.dz };
+  return [...new Set([service.value, ...Object.keys(SERVICE)])].map(k => ({
+    k,
+    href: L[k],
+    label: SERVICE[k],
+    sub: sure[k] ? null : 'A search there',
+  }));
+}
 /* What that takes beyond the row of a list: the song's numbers with the services, and its place in the listener's own store at Apple. */
 export async function whereabouts(s) {
   const x = /^(ap|dz)\d+$/.test(s.id) ? null : await songInfo(s.id).catch(() => null),

@@ -86,7 +86,7 @@ export async function outside(artist, title, cc = 'us') {
   return heard ? null : false;
 }
 /* A title as people know it: "Rain", not "Rain (Remastered 2009)" or "Rain (feat. Somebody)". */
-const tidy = t =>
+export const tidy = t =>
   String(t || '')
     .replace(/\s*[([](?:feat\.?|ft\.?|with (?=[A-Z0-9])(?!You\b|Me\b))[^)\]]*[)\]]/g, '')
     .replace(/\s*[([][^)\]]*\b(?:re-?master(?:ed)?|album version|radio edit|explicit|mono|stereo)\b[^)\]]*[)\]]/gi, '')
