@@ -786,10 +786,10 @@ with sync_playwright() as pw:
     q.wait_for_selector('.covg')
     ok('decades too', q.locator('.covg').count() == 10 and q.locator('.cov .covr:not(.covg)').count() == 8)
     q.goto(B + '/library/artists?d=1980&s=metal')
-    q.wait_for_function("/\\d artists$/.test(document.querySelector('p.cap.num')?.innerText || '')", timeout=60000)
+    q.wait_for_function("/\\d\\+? artists$/.test(document.querySelector('p.cap.num')?.innerText || '')", timeout=60000)
     few = q.locator('p.cap.num').inner_text()
-    ok('artists by decade and style', 20 < int(few.split()[0].replace(',', '')) < 5000, few)
-    five = ' '.join(q.locator('.song').all_inner_texts()[:6])
+    ok('artists by decade and style', 20 < int(re.sub(r'\D', '', few)) < 5000, few)
+    five = ' '.join(q.locator('.song').all_inner_texts()[:8])
     ok('with the best known first', 'Metallica' in five, five)
     q.goto(B + '/library/songs')
     q.wait_for_selector('.chips .chip')
@@ -799,6 +799,48 @@ with sync_playwright() as pw:
     q.locator('.sheet .in .li', has_text='Bossa nova').click()
     q.wait_for_timeout(700)
     ok('a genre is picked from its group', 'g=bossa' in q.url, q.url)
+    ok('no errors in long lists', not q.errs, q.errs)
+    q.context.close()
+    # ---- the library comes as far as it is needed ----
+    small = device('phone')
+    got = []
+    small.on('request', lambda r: got.append(r.url.rsplit('/', 1)[1]) if re.search(r'/lib\d*\.json$', r.url) else None)
+    said = lambda: small.locator('.cap.grow.num').first.inner_text()
+    small.goto(B + '/library/songs')
+    small.wait_for_selector('.vrow .song')
+    small.wait_for_timeout(1800)
+    v = small.evaluate(
+        "performance.getEntriesByType('resource').map(x => x.name).find(x => /core\\.json/.test(x)).split('/').at(-2)"
+    )
+    C = small.context.request.get(f'{B}/d/{v}/core.json').json()
+    last = f'lib{small.context.request.get(f"{B}/d/{v}/lib.json").json()["parts"]}.json'
+    ok('of the library the best known songs are fetched, and no more', got == ['lib.json'], got)
+    ok('and yet it says how many there are', said() == f'{C["stats"]["songs"]:,} songs', said())
+    small.evaluate('scrollTo(0, document.documentElement.scrollHeight)')
+    for _ in range(60):
+        if len(got) > 1:
+            break
+        small.wait_for_timeout(250)
+    ok('at its end the next ones follow', 'lib2.json' in got, got)
+    few = min((r for r in C['countries'] if r[9] > 900), key=lambda r: r[9])
+    small.goto(B + '/library/songs?c=' + few[0])
+    small.wait_for_selector('.vrow .song')
+    a = said()
+    small.wait_for_function("document.querySelectorAll('.vrow .song').length > 9", timeout=30000)
+    got.clear()
+    small.goto(B + '/library/songs?sort=old&c=' + few[0])
+    for _ in range(240):
+        if last in got:
+            break
+        small.wait_for_timeout(250)
+    small.wait_for_timeout(1500)
+    ok(
+        'a country has as many songs as was said beforehand',
+        a == said() == f'{few[9]:,} songs',
+        (few[1], a, said(), few[9]),
+    )
+    ok('no errors while it comes', not small.errs, small.errs)
+    small.context.close()
     # ---- how songs sound, what they are about, and in which language ----
     u = device('desk')
     number = lambda: int(re.sub(r'\D', '', u.locator('.cap.grow.num').first.inner_text()) or 0)
@@ -812,12 +854,12 @@ with sync_playwright() as pw:
     s.locator('.seg button', has_text='Calm').click()
     s.locator('.seg button', has_text='Instrumental').click()
     u.wait_for_function(
-        "/Show [\\d,]+ songs/.test(document.querySelector('.sheet .show')?.innerText || '')", timeout=30000
+        "/Show [\\d,]+\\+? songs/.test(document.querySelector('.sheet .show')?.innerText || '')", timeout=30000
     )
     say = int(re.sub(r'\D', '', s.locator('.show').inner_text()))
     s.locator('.show button').click()
     u.wait_for_timeout(700)
-    ok('calm music without singing', say == number() and 1000 < say < every / 10, (say, number(), every))
+    ok('calm music without singing', say == number() and 300 < say < every / 10, (say, number(), every))
     ok('the address says it', 'e=1' in u.url and 'v=2' in u.url, u.url)
     u.locator('.chips .chip', has_text='Calm').click()
     s.locator('.seg button', has_text='Any').first.click()
@@ -901,13 +943,16 @@ with sync_playwright() as pw:
     ok('no errors in the library', not u.errs, u.errs)
     u.context.close()
     # ---- lists that keep themselves ----
+    q = device('phone')
+    q.goto(B + '/library')
+    q.wait_for_selector('main h1')
     q.evaluate(
         "localStorage.setItem('wmtm.heard', JSON.stringify([{s:'wzg34zgyxp',t:'Whole Lotta Love',a:'Led Zeppelin',art:'',p:'GB',y:1985,at:Date.now()}]))"
     )
     q.goto(B + '/smart/lately')
     q.wait_for_selector('.song')
     q.evaluate(
-        "{ const a = document.createElement('a'); a.href = '/library/songs?q=1'; document.body.append(a); a.click(); a.remove(); }"
+        "{ const a = document.createElement('a'); a.href = '/library/songs?c=GB&d=1960&g=hardrock'; document.body.append(a); a.click(); a.remove(); }"
     )
     q.wait_for_function("document.querySelectorAll('.song').length > 5", timeout=60000)
     s = q.locator('.song', has_text='Led Zeppelin').first.inner_text()
@@ -1295,7 +1340,7 @@ with sync_playwright() as pw:
                 s += [0] * (13 - len(s))
                 s[9] = ['video%06d' % i, '', 'dead%07d' % i][i % 3]  # with a video, without, with one its owner forbids
                 s[12] = 3 + 4 * bool(s[9])
-                video[s[1]] = s[9]
+                video.setdefault(s[1], s[9])  # of two songs of one name, the better known comes first
             r.fulfill(response=a, json=j)
 
         def file(r):  # the songs' own files know no other video

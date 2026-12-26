@@ -3,6 +3,7 @@
     python3 45_videos.py ask [units]   runs on GitHub (.github/workflows/videos.yml), the only place that has the key
     python3 45_videos.py               here, with the answers: what they would change
     python3 45_videos.py write         into data/media: `yt`, `y2`
+    python3 45_videos.py names         data/known_as.json, from MusicBrainz's tables: who else a singer is
 
 The answers are files under the tag `videos-said`, one for each day something was asked. To bring them here:
 
@@ -211,7 +212,7 @@ ASIDES = re.compile(r'[(\[【（]([^()\[\]【】（）]*)[)\]】）]')
 CUT = re.compile(r'\s+[-–—―~|:•·/]+\s+|\s*[–—―|•·]+\s*|:\s+|\s+-|-\s+|\s*[「」『』"“”«»]+\s*')
 AND = re.compile(r'\s*[,;+]\s*|\s+(?:&|feat\.?|ft\.?|featuring|with|x|and|y|e|et|und|og|och|ja|a|i|и|с)\s+', re.I)
 NO_NAME = set(
-    'audio video live official lyrics hd hq album music full song songs topic single remastered clip vinyl stereo mono'.split()
+    'audio video live official lyrics lyrical hd hq album music full song songs topic single remastered clip vinyl stereo mono promo exclusive'.split()
 ) | {''}
 
 
@@ -452,7 +453,7 @@ def lands(where):
 reach = lambda S: sum(LANDS[c] for c in S) / sum(LANDS.values())
 WASTE = re.compile(
     r'\b(karaok[eê]|sped up|slowed|nightcore|8d|tutorial|lesson|how to play|drum cam|reaction|a ?cappella|acapella|backing track|bass boosted|'
-    r'ringtone|type beat|reverb|teaser|trailer|snippet|(?:piano|guitar|drum|bass|violin|cello|ukulele|sax\w*|flute|harp|metal|choir) cover)\b|'
+    r'ringtone|type beat|reverb|teaser|trailer|snippet|shorts|(?:piano|guitar|drum|bass|violin|cello|ukulele|sax\w*|flute|harp|metal|choir) cover)\b|'
     r'カラオケ|伴奏',
     re.I,
 )
@@ -495,6 +496,131 @@ def stranger(k, v):
     )
 
 
+@functools.cache
+def everybody():
+    """{name: who is called that} of the singers and players in the library, and {artist: other names of his, of his bands and their members}."""
+    who, kin = collections.defaultdict(set), collections.defaultdict(set)
+    known = json.load(open(REPO + '/data/known_as.json', encoding='utf-8'))
+    other = set(known['other'])
+    lands = {close(c['name']) for c in json.load(open(REPO + '/data/countries.json', encoding='utf-8'))}
+    for a, r in arts.items():
+        for x in (r['name'], r.get('alias'), *(r.get('also') or ())) if a not in other else ():
+            if x and len(close(x)) > 2 and close(x) not in lands:
+                who[close(x)].add(a)
+    for r in rows('data/people/*.json'):
+        kin[r['artist']] = {close(x[0]) for x in (*r.get('bands', ()), *r.get('members', ()))}
+    for a, L in known['as'].items():
+        kin[a].update(L)
+    for s in songs.values():
+        A = [c['artist'] for c in s['credits']]
+        for a in A if 1 < len(A) < 6 else ():
+            kin[a].update(close(arts[b]['name']) for b in A if b != a and b in arts)
+    return who, kin
+
+
+# the names of films stand where others write the singer
+FILMS = re.compile(
+    r'(?i)t-series|zee music|sony ?music ?(?:india|south)|yrf|saregama|think music|tips (?:official|music)|eros now|venus|ishtar|aditya music|lahari|'
+    r'goldmines|shemaroo|speed records|times music|muzik247|mango music|hindi songs|bollywood'
+)
+is_title = lambda x, T: close(x) in T or any(len(t) > 7 and t in close(x) for t in T)
+
+
+def another(k, v):
+    """Whether the title of a video names another singer whom the library knows, and nobody of the song's own: "The Corrs - Dreams" is not
+    Fleetwood Mac. The song's singer may be there in another spelling, under another name, by a band he was in, or with somebody he sings with."""
+    from rapidfuzz import fuzz
+
+    name, vt = V[v][5], V[v][6]
+    if topic(name) or FILMS.search(name):
+        return False
+    A, T = called(k)
+    hay, text = close(vt) + ' ' + close(name), f'{norm(vt)} {norm(name)}'
+    if any(n in hay for n in A):
+        return False
+    ours = [c['artist'] for c in songs[k]['credits'] if c['artist'] in arts]
+    spelt = [norm(x) for a in ours for x in (arts[a]['name'], arts[a].get('alias'), *(arts[a].get('also') or ())) if x]
+    if any(fuzz.partial_ratio(n, text) >= 80 if len(n) > 4 else f' {n} ' in f' {text} ' for n in spelt):
+        return False
+    who, kin = everybody()
+    flat = FINE.sub(' ', vt)
+    aside = any(is_title(x, T) for x in ASIDES.findall(flat))  # "Queen - Evolution (Heaven For Everyone)"
+    said = {}  # as it is compared: as it is written
+    for part in ASIDES.sub(' ', flat).split('|'):  # what stands behind a "|" is a film, its actors or a label
+        L = [x for x in CUT.split(part) if x and x.strip()]
+        if aside or any(is_title(x, T) for x in L):
+            # many a word is the name of some band: one word counts only before a dash, "Madonna - I Want You"
+            said |= {
+                close(x): norm(x)
+                for x in L
+                if not is_title(x, T)
+                and key(x) not in NO_NAME
+                and (' ' in x.strip() or re.match(r'\s*' + re.escape(x) + r'\s*[-–—:"“]', part))
+            }
+        whole = close(part)  # "The Ramones-Baby I Love You": the name stands right before or after the title
+        said |= {x: x for t in T if len(t) > 5 and t in whole for x in whole.split(t, 1) if len(x) > 7}
+    words = [set(n.split()) - {'the', 'and', 'his', 'orchestra'} for n in spelt]
+    for x, n in said.items():
+        W = set(n.split()) - {'the', 'and', 'his', 'orchestra'}
+        if (
+            any(x in kin[a] for a in ours)
+            or any(x in y for y in A if len(x) > 3)
+            or any(W <= o or o <= W for o in words if W and o)
+        ):
+            return False
+    return any(x in who and not who[x] & set(ours) for x in said)
+
+
+def known_as():
+    """data/known_as.json: under which names of others here a singer is known, too, by MusicBrainz's aliases and by what it says of who is who.
+    Avicii is Tim Bergling, and Beast were called Highlight later. And who is no singer: a film, a game, a figure in one."""
+    ours = {r['mb']: a for a, r in arts.items() if r.get('mb')}
+    who = collections.defaultdict(set)
+    for a, r in arts.items():
+        who[close(r['name'])].add(a)
+    num, name, other = {}, {}, []
+    for l in open(DUMP + 'artist', encoding='utf-8'):
+        r = l.rstrip('\n').split('\t')
+        name[r[0]] = r[2]
+        if r[1] in ours:
+            num[r[0]] = ours[r[1]]
+            if r[10] in ('3', '4'):
+                other.append(ours[r[1]])
+    out = collections.defaultdict(set)
+    add = lambda a, x: who.get(x, set()) - {a} and out[a].add(x)
+    for l in open(DUMP + 'artist_alias', encoding='utf-8'):
+        r = l.split('\t', 3)
+        if r[1] in num:
+            add(num[r[1]], close(r[2]))
+    kind = {}
+    for l in open(DUMP + 'link_type', encoding='utf-8'):
+        r = l.split('\t')
+        if r[4] == r[5] == 'artist' and r[6] in ('is person', 'artist rename', 'subgroup', 'collaboration', 'founder'):
+            kind[r[0]] = r[6]
+    link = {r[0] for r in (l.split('\t', 2) for l in open(DUMP + 'link', encoding='utf-8')) if r[1] in kind}
+    for l in open(DUMP + 'l_artist_artist', encoding='utf-8'):
+        r = l.rstrip('\n').split('\t')
+        if r[1] in link:
+            for x, y in ((r[2], r[3]), (r[3], r[2])):
+                if x in num and y in name:
+                    add(num[x], close(name[y]))
+    with open(REPO + '/data/known_as.json', 'w', encoding='utf-8') as f:
+        json.dump(
+            {
+                'note': re.sub(r'\s+', ' ', known_as.__doc__),
+                'as': {a: sorted(L) for a, L in sorted(out.items())},
+                'other': sorted(other),
+            },
+            f,
+            ensure_ascii=False,
+            indent=0,
+        )
+    print(len(out), 'singers have a name of somebody else here,', len(other), 'are no singers')
+
+
+WRONG = {(r['song'], r['video']) for r in json.load(open(REPO + '/data/wrong_video.json', encoding='utf-8'))['videos']}
+
+
 def judge(k, v):
     """Why this video should not stand for this song, or ''."""
     from rapidfuzz import fuzz
@@ -502,6 +628,8 @@ def judge(k, v):
     r = V.get(v)
     if not r:
         return 'not asked'
+    if (k, v) in WRONG:
+        return 'by hand'
     if r[1] != 'ok':
         return r[1]
     s, sec, name, vt = songs[k], int(r[2]), r[5], r[6]
@@ -511,7 +639,7 @@ def judge(k, v):
     own, hay = {close(x) for x in halves(vt)}, close(vt) + ' ' + re.sub(r'\W+', '', norm(vt)) + ' ' + close(name)
     if topic(name) and own & T:
         return ''  # a duet stands on the page of the one named first
-    if topic(name) and stranger(k, v):
+    if topic(name) and stranger(k, v) or another(k, v):
         return 'somebody else'
     if sec > 1200 and not s.get('work') and media[k].get('b') != 'classical' and not any(t in hay for t in T):
         return 'an album'
@@ -529,10 +657,18 @@ def judge(k, v):
             ):
                 return 'another song'
     m, c = WASTE.search(vt), COVER.search(vt)
-    if m and norm(m[0]) not in norm(s['title']):
+    if (
+        m
+        and norm(m[0])
+        not in f'{norm(s["title"])} {" ".join(norm(arts[c["artist"]]["name"]) for c in s["credits"] if c["artist"] in arts)}'
+    ):
         return 'another take'
-    if c and (
-        any(n in close(c[1]) for n in A) or c[2] and not any(n in close(c[2]) or close(c[2][3:]) in n for n in A)
+    if (
+        c
+        and not any(n in close(name) for n in A)
+        and (  # on the channel of the one who sings it, "(his cover)" is the song itself
+            any(n in close(c[1]) for n in A) or c[2] and not any(n in close(c[2]) or close(c[2][3:]) in n for n in A)
+        )
     ):
         return 'another take'
     return ''
@@ -586,7 +722,7 @@ def main():
     for why, L in ex.items():
         L.sort(key=lambda x: -x[0])
         print('##', why or 'plays in fewer countries', len(L))
-        for x in L[:14] + random.sample(L[14:], min(16, len(L[14:]))):
+        for x in L if why in sys.argv else L[:14] + random.sample(L[14:], min(16, len(L[14:]))):
             print('   ', *x)
     if 'write' in sys.argv:
         by = collections.defaultdict(list)
@@ -607,4 +743,4 @@ def main():
 
 
 if __name__ == '__main__':
-    ask() if 'ask' in sys.argv else main()
+    ask() if 'ask' in sys.argv else known_as() if 'names' in sys.argv else main()

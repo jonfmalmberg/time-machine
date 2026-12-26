@@ -172,8 +172,9 @@ export const OnwardSwitch = ({ icon, tint }) => (
   </Li>
 );
 
-/* Under the buttons of every list. `list` is what goes elsewhere: {title, songs}, or a playlist as it is. */
-export function Heard({ songs, list, n, of }) {
+/* Under the buttons of every list. `list` is what goes elsewhere: {title, songs}, or a playlist as it is. `part`: there are more than the `of`
+   songs that are counted here, less known ones. */
+export function Heard({ songs, list, n, of, part }) {
   const w = P.how.value,
     all = of ?? songs.length,
     c = n ? n(w) : P.count(songs, w);
@@ -190,14 +191,14 @@ export function Heard({ songs, list, n, of }) {
               'All songs whole'
             ) : (
               <>
-                <b class="num">{c.whole.toLocaleString('en')}</b> of <span class="num">{all.toLocaleString('en')}</span>{' '}
-                whole
+                <b class="num">{c.whole.toLocaleString('en')}</b> of {part && 'the first '}
+                <span class="num">{all.toLocaleString('en')}</span> whole
               </>
             )
           ) : (
             <>
-              <b class="num">{c.n.toLocaleString('en')}</b> of <span class="num">{all.toLocaleString('en')}</span> on{' '}
-              {SERVICE[w]}
+              <b class="num">{c.n.toLocaleString('en')}</b> of {part && 'the first '}
+              <span class="num">{all.toLocaleString('en')}</span> on {SERVICE[w]}
             </>
           )}
         </span>

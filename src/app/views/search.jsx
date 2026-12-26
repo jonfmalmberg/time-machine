@@ -1,7 +1,21 @@
 /* Search, and the library behind it: every song, artist, genre and place, sorted and filtered as you like. */
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Missing } from './playlists.jsx';
-import { core, country, genre, library, lib, size, tick, searchLib, dig, heat, moods, sounds } from '../core/data.js';
+import {
+  core,
+  country,
+  genre,
+  further,
+  library,
+  lib,
+  size,
+  tick,
+  searchLib,
+  dig,
+  heat,
+  moods,
+  sounds,
+} from '../core/data.js';
 import { fold, flag, INSTRUMENTS, NOW, THEMES, TYPES, WORDS, OLD, spanName, spanOf } from '../../shared/model.js';
 import {
   Top,
@@ -605,7 +619,7 @@ export function LibraryView({ kind = 'songs' }) {
     L = lib.value,
     c = core.value;
   useEffect(() => {
-    if (kind === 'songs' || kind === 'artists') library(true);
+    if (kind === 'songs' || kind === 'artists') library();
   }, [kind]);
   const set = o => {
     const u = new URLSearchParams(q);
@@ -658,8 +672,34 @@ function sieve(L, q) {
   return i =>
     (!d || spanOf(L.year[i]) === d) && (!q.g || L.gen[i].includes(gi)) && (!si || L.word.charCodeAt(i) === si);
 }
-/* While the second half of the library is on its way, the number says that there are more. */
-const count = (L, n, w) => (L.n < L.total ? `${n.toLocaleString('en')}+ ${w}s` : plural(n, w));
+/* The fifty thousand best known songs are here at once. The others are fetched, a hundred thousand at a time, when a list comes out short,
+   when somebody reaches its end, or when it is put in another order. */
+const every = L => L.got >= L.parts;
+function useMore(L, short) {
+  useEffect(() => {
+    if (short && !every(L)) further();
+  }, [L, short, size.value]);
+}
+/* How many there are: known beforehand when nothing or one thing is asked, and otherwise once every song is here. */
+const count = (L, n, w, all = 0) =>
+  every(L) ? plural(n, w) : all ? plural(all, w) : `${n.toLocaleString('en')}+ ${w}s`;
+function songsIn(q, t) {
+  const c = core.value,
+    K = 'cdsgebvktwli'.split('').filter(k => q[k]),
+    of = L => L.find(x => x[0] === q[K[0]])?.[1];
+  if (t || K.length > 1) return 0;
+  if (!K.length) return c.stats.songs;
+  return (
+    {
+      c: () => country(q.c)?.made,
+      g: () => genre(q.g)?.n,
+      t: () => of(c.themes),
+      w: () => of(c.kinds),
+      l: () => of(c.tongues),
+      i: () => of(c.insts),
+    }[K[0]]?.() || 0
+  );
+}
 function Filters({ q, set, sorts, more = {} }) {
   const sort = q.sort || 'pop',
     cc = q.c || '',
@@ -815,6 +855,8 @@ function Songs({ L, q, set, t, wide }) {
     );
     return out;
   }, [L, size.value, moods.value, t, sort, q.c, q.d, q.g, q.s, q.e, q.b, q.v, q.k, q.kn, q.t, q.w, q.l, q.i]);
+  const [far, setFar] = useState(false); // somebody has scrolled to the end of what is here
+  useMore(L, !waits && (sort !== 'pop' || ix.length < 60 || far));
   const list = useMemo(() => ix.slice(0, 400).map(L.row), [ix]),
     ctx = { kind: 'library', title: 'Library' };
   return (
@@ -874,7 +916,7 @@ function Songs({ L, q, set, t, wide }) {
         }}
       />
       <div class="row" style="margin:14px 0 8px">
-        <span class="cap grow num">{waits ? ' ' : count(L, ix.length, 'song')}</span>
+        <span class="cap grow num">{waits ? ' ' : count(L, ix.length, 'song', songsIn(q, t))}</span>
         <button class="btn small tint" disabled={!ix.length} onClick={() => P.play(list, 0, ctx, true)}>
           <Icon n="play" />
           Play
@@ -898,13 +940,20 @@ function Songs({ L, q, set, t, wide }) {
         </button>
       </div>
       {ix.length > 0 && (
-        <Heard songs={list} list={{ title: 'From the library', songs: list }} of={ix.length} n={w => reach(L, ix, w)} />
+        <Heard
+          songs={list}
+          list={{ title: 'From the library', songs: list }}
+          of={ix.length}
+          part={!every(L)}
+          n={w => reach(L, ix, w)}
+        />
       )}
       {ix.length ? (
         <Virtual
           n={ix.length}
           h={66}
           cols={wide ? 2 : 1}
+          end={setFar}
           render={i => {
             const s = L.row(ix[i]);
             return (
@@ -924,7 +973,7 @@ function Songs({ L, q, set, t, wide }) {
             );
           }}
         />
-      ) : waits ? (
+      ) : waits || !every(L) ? (
         <Skeleton n={8} />
       ) : (
         <Empty icon="filter" title="No songs match">
@@ -976,16 +1025,19 @@ function Artists({ L, q, set, t, wide }) {
     );
     return out;
   }, [L, size.value, M, t, cc, sort]);
+  const [far, setFar] = useState(false);
+  useMore(L, sort !== 'pop' || ix.length < 60 || far);
   return (
     <>
       <Filters q={q} set={set} sorts={ASORT} />
       <p class="cap num" style="margin:14px 0 8px">
-        {count(L, ix.length, 'artist')}
+        {count(L, ix.length, 'artist', t || cc || M !== A ? 0 : core.value.stats.artists)}
       </p>
       <Virtual
         n={ix.length}
         h={66}
         cols={wide ? 2 : 1}
+        end={setFar}
         render={i => {
           const a = ix[i],
             c = L.ccs[A.cc[a]];
@@ -1001,7 +1053,7 @@ function Artists({ L, q, set, t, wide }) {
                 </span>
               </span>
               <span class="end num" style="padding-right:4px">
-                {M.count[a]}
+                {(M === A || every(L)) && M.count[a]}
               </span>
             </a>
           );

@@ -64,7 +64,7 @@ The files of the library sit under an address that changes when the library does
 | `g/<genre>.json`, `more/<genre>.json` | A genre: where, when, its story, its songs; and for the agent, less played ones of every decade |
 | `a/`, `s/` | All of an artist's songs; all about a song, with its number at each service |
 | `w/<word>.json` | Songs filed under a plain word where no genre fits (pop, rock, holiday), for the agent |
-| `lib.json`, `lib2.json` and on | All songs and artists in columns, best known first, for the library's lists and for search in the page |
+| `lib.json`, `lib2.json` and on | All songs and artists in columns, best known first, for the library's lists and for search in the page. The first holds 50,000 songs; each of the others is fetched when a list needs it (D223) |
 | `find1.txt` and on, `han.json` | The same as text, for the server's search |
 | `towns.json`, `tree.json`, `course.json`, `course-china.json`, `course-africa.json`, `waiting.json` | Towns for a life, the family tree, the three courses, the styles that wait for a place |
 
@@ -86,9 +86,9 @@ Everything is in `data/`, one record per line, and records point at each other b
 | `links/g/` | 658 files | Which songs define a genre |
 | `evidence/` | 11,418 | The pages behind the charts |
 | `genres.json`, `parentage.json`, `presence.json` | 789, 1,593, 5,655 | Genres, what came from what, and where each was heard |
-| `stories.json`, `course.json`, `course_china.json`, `course_africa.json`, `moments.json` | 475, 11 chapters, 9 chapters, 9 chapters, 48 | The history: how genres came about, the course as usually told, from China and from Africa, moments for the globe. Each names what it rests on |
+| `stories.json`, `course.json`, `course_china.json`, `course_africa.json`, `moments.json` | 789, 11 chapters, 9 chapters, 9 chapters, 48 | The history: how genres came about, the course as usually told, from China and from Africa, moments for the globe. Each names what it rests on |
 | `people/` | 62,944 | Artists' lives: days and towns, who was in a band and when, who is whose child or pupil |
-| `artist_stories.json` | 173 | Who the best known artists were, a few sentences each, with the article they rest on |
+| `artist_stories.json` | 275 | Who the best known artists were, a few sentences each, with the article they rest on |
 | `groups.json` | 434 | Styles known by name: 371 wait for their place and year, the others are part of a genre |
 | `countries.json`, `cities.json` | 226, 1,619 | Places |
 | `home.json` | 124 | Artists filed under another country than their catalogue says, because they are known to come from there |

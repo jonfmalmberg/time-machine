@@ -1230,7 +1230,7 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 ### D220. Kinds of songs
 26 December. "One-hit wonders" or "songs by women" is a plain request, and neither a style nor a mood nor a subject answers it.
 - **Eighteen kinds come from the categories of Wikipedia's articles on songs** (`KIND` in `48_wikipedia.py`, `kind` in `data/wiki/`), from number ones in 60 countries to songs the BBC banned. Charity singles were left out, since the category names the song for a cover that somebody else recorded. Duets are also counted from our own credits, a woman and a man of equal rank, because Wikipedia's are nearly all English.
-- **One-hit wonders are counted, not listed.** A song is one when it alone of its singer's was among the first twenty of a chart on record, none of the others is within twenty points of it in how well known they are, and it is six years old or more, since the second hit may still come. That finds 300, with The Archies, Taco and Baz Luhrmann among them (`one_hit` in `site_data.py`).
+- **One-hit wonders are counted, not listed.** A song is one when it alone of its singer's was among the first twenty of a chart on record, none of the others is within twenty points of it in how well known they are, and it is six years old or more, since the second hit may still come. That finds 316, with The Archies, Taco and Baz Luhrmann among them (`one_hit` in `site_data.py`).
 - **Who is a woman, MusicBrainz says** of 13,400 of our singers (`woman` beside an artist). Bands count when two members or more are known and all of them are women, 801 of them, from The Supremes to Babymetal. A band with a woman singing and men around her is not among them, since no catalogue here says who sings. In a request it holds for every song, unless the model named it.
 
 ### D221. The years that were asked for are kept to
@@ -1241,3 +1241,26 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **What follows is made from people's own lists, not by a model:** the singer and the ten who stand most often in the same lists (D197), and of their songs those of the same style, from about the same years and about as lively, nobody twice among four. After a list it goes by three of its last ten songs, the loved ones first. Christmas goes on with Christmas.
 - **It is on until somebody switches it off,** in the queue, where it can be seen beforehand, or in the settings. It stays away where songs are judged one by one, from a chapter's short examples, and from a room, where the DJ says what comes next.
 - What was heard in the last three hours does not come again.
+
+### D223. The library comes as far as it is needed
+26 December. Opening the list of songs fetched all 780,000 of them, 22 MB, although hardly anybody looks further than the first few hundred. Now the 50,000 best known come at once, 1.4 MB, and the others a hundred thousand at a time: when a filter leaves fewer than sixty, when somebody reaches the end of a list, or when it is put in another order.
+- The number above the list is that of all songs where it is known beforehand, which it is for one filter. For two or more it is what has been found so far, with a plus sign.
+- The start file is asked for in the page's head by a script and not by a preload link, because Safari fetched it a second time. That was seen when the main screens were opened in Safari's engine for the first time (`webkit` in Playwright); they look and work as in Chrome.
+
+### D224. A video by another singer is another song
+26 December. Dreams by Fleetwood Mac played the version by the Corrs, because the check asked only whether the title was right (`judge` in `45_videos.py`). 850 of 425,000 videos went, 320 of them by somebody else.
+- **A video is refused when its title names a singer whom the library knows, and nobody of the song's own.** The song's singer may stand there in another spelling, under another name or by the name of his band: `data/known_as.json` says so, from MusicBrainz. On the channels of Indian film companies the rule does not hold, since they write the film where others write the singer.
+- Where the title names nobody we know, a person has to look. Of 520 that were read, 93 were wrong and stand in `data/wrong_video.json`.
+- What is refused gets its second choice at once, or is looked for by the daily job.
+
+### D225. How well known a song is, beside those of others
+26 December. The number that orders every list came mostly from plays at Deezer. It is good within an artist's songs and unreliable between artists, because plays are split when a record stands there several times: Enter Sandman had 78 and Holy Diver 86, Cotton Eye Joe 62 and Spirit in the Sky 65.
+- **Two more witnesses are asked** (`67_known.py`): listeners at ListenBrainz with people's own lists, the charts and the records a song is on, taken together; and the readers of its articles in 89 Wikipedias in November 2026. The second does not come from people who listen to such music anyway.
+- **A song rises only as far as both say.** Weighing all three by how far they err was tried first and took from songs that one witness simply does not know, such as Iris and what is newer than the count. A witness knows too little of a song, hardly ever too much.
+- There are as many songs of every number as before, in the West and elsewhere, so what the engine calls well known keeps its meaning. The order within an artist's songs stays, since step 59 has settled it.
+
+### D226. Every genre has its story
+26 December. 171 of the 789 genres had none, nearly all of them from outside Europe and North America: the bihu of Assam, the timbila of Mozambique, the pop of Burma. The page of such a genre was a list of names nobody knew, exactly where an explanation is needed most.
+- **Claude wrote them out of the English articles named under each,** which were taken from Wikipedia's own dump of December 2026. A script then looked for every name and every number in the articles (nothing but spellings and well known places was left over), and every sentence that said more than its article was changed. Nobody else has read them against their sources.
+- Where the article of a style is thin, the story follows a person of whom more is known: Hira Devi Waiba for the Tamang selo, Pedro Morales Pino for the bambuco.
+- **A genre without a story is an error now** (`tests/data.py`).

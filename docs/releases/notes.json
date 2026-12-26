@@ -1,6 +1,42 @@
 {
  "rounds": [
   {
+   "id": "2026-12-26d",
+   "date": "2026-12-26",
+   "title": "The right singer, the world's hits at the top, and a story for every genre",
+   "note": "",
+   "items": [
+    {
+     "id": "singer",
+     "asked": "",
+     "did": "Dreams by Fleetwood Mac played a video of the Corrs. 850 videos like this are gone, and 13,000 songs that had no video have one now: 437,000 play whole.",
+     "test": "Play five songs you know well. Is each by the right singer?",
+     "href": "/library/songs"
+    },
+    {
+     "id": "hits",
+     "asked": "We want strong and complete song library.",
+     "did": "The best known songs stand at the top now. Smells Like Teen Spirit, Enter Sandman and Rolling in the Deep had been below songs that few remember. How often people look a song up in Wikipedia counts as well, beside what they play.",
+     "test": "A genre you know well, Best known. Are the first ten the ones you would name?",
+     "href": "/library/songs?g=grunge"
+    },
+    {
+     "id": "stories-all",
+     "asked": "",
+     "did": "Every one of the 789 genres tells its story now. The last 171 are mostly from places one hears little about, from the pearl divers of Bahrain to the xylophones of Mozambique.",
+     "test": "Open two or three you have never heard of. Do you want to hear the music afterwards?",
+     "href": "/genre/timbila"
+    },
+    {
+     "id": "library-light",
+     "asked": "",
+     "did": "The library opens with its 50,000 best known songs and fetches the others only when a list needs them. Before, it fetched 22 MB whenever it had changed.",
+     "test": "Library, Songs, and a small country. Is the list there within a few seconds?",
+     "href": "/library/songs?c=IS"
+    }
+   ]
+  },
+  {
    "id": "2026-12-26c",
    "date": "2026-12-26",
    "title": "Music that goes on",

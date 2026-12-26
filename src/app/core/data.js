@@ -57,7 +57,9 @@ export function keep(s) {
 export const unpack = L => (L || []).map(t => keep(song(t)));
 
 export async function start() {
-  const c = await load('core.json');
+  /* The head of the page has asked for it already, before this script was here. Safari does not use what a preload link has brought. */
+  const r = await window.first?.catch(() => null),
+    c = r?.ok ? await r.json() : await load('core.json');
   c.cty = Object.fromEntries(
     c.countries.map((r, i) => [
       r[0],
@@ -72,6 +74,7 @@ export async function start() {
         i,
         the: r[7] || '',
         zoom: r[8] || 0,
+        made: r[9] || 0,
       },
     ]),
   );
@@ -229,8 +232,8 @@ export const lib = signal(null);
 export const size = signal(0); // how many songs of the library have arrived
 export const tick = signal(0); // goes up when more artwork has arrived
 let libP = null,
-  restP = null;
-/* Search keeps the best known songs here and asks the server for the rest; the library's own lists need every song. */
+  nextP = null;
+/* The best known songs come first, and are enough for most of what people look for. `every` waits for all of them, some 22 MB. */
 export async function library(every) {
   const L = await (libP ||= load('lib.json').then(
     async j => {
@@ -247,18 +250,23 @@ export async function library(every) {
       throw e;
     },
   ));
-  if (every && L.total > L.n) await (restP ||= rest(L).catch(() => (restP = null)));
+  while (every && L.parts > L.got) if (!(await further())) break;
   return L;
 }
-/* The files that follow, one after the other: what has arrived can be looked through already. */
-async function rest(L) {
-  while (L.parts > L.got) {
-    const k = await load(`lib${L.got + 1}.json`);
-    if (k) await rows(L, k);
-    L.got++;
-    size.value = L.n;
-  }
-}
+/* The next of the files that follow. What has arrived can be looked through already. */
+export const further = () =>
+  (nextP ||= (async () => {
+    const L = await library();
+    if (L.parts > L.got) {
+      const k = await load(`lib${L.got + 1}.json`);
+      if (k) await rows(L, k);
+      L.got++;
+      size.value = L.n;
+    }
+    return true;
+  })()
+    .catch(() => false)
+    .finally(() => (nextP = null)));
 export async function dig(q, signal) {
   const r = await fetch('/api/find?q=' + encodeURIComponent(q), { signal });
   return r.ok ? unpack((await r.json()).songs) : [];

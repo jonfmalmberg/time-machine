@@ -45,7 +45,7 @@ The connector's address is the site's own with `/mcp` at the end. It speaks the 
 
 ## Sources
 
-Songs, artists and years: [MusicBrainz](https://musicbrainz.org) (core data CC0; tags CC BY-NC-SA). Years and videos: [Discogs](https://www.discogs.com) monthly data (CC0), [Wikidata](https://www.wikidata.org) (CC0) and the Internet Archive. Listening counts: [ListenBrainz](https://listenbrainz.org) and [Deezer](https://www.deezer.com). Charts: Wikipedia and the pages it cites, each named beside its entry. Previews and artwork: Apple Music, provided courtesy of iTunes, and Deezer; streamed, never stored. Earth: NASA Blue Marble and Black Marble. Borders: Natural Earth.
+Songs, artists and years: [MusicBrainz](https://musicbrainz.org) (core data CC0; tags CC BY-NC-SA). Years and videos: [Discogs](https://www.discogs.com) monthly data (CC0), [Wikidata](https://www.wikidata.org) (CC0) and the Internet Archive. Listening counts: [ListenBrainz](https://listenbrainz.org) and [Deezer](https://www.deezer.com); how often people look a song up: Wikimedia's [page views](https://dumps.wikimedia.org/other/analytics/) (CC0). Charts: Wikipedia and the pages it cites, each named beside its entry. Previews and artwork: Apple Music, provided courtesy of iTunes, and Deezer; streamed, never stored. Earth: NASA Blue Marble and Black Marble. Borders: Natural Earth.
 
 ## Licence
 

@@ -73,6 +73,8 @@ for e in load('parentage.json'):
 for g, c in P.items():
     if c['principal'] != 1 or c['other'] > 2:
         bad('parents of a genre', g, dict(c))
+for g in sorted(G.keys() - load('stories.json').keys()):
+    bad('genre without a story', g)
 for g, s in load('stories.json').items():
     if g not in G:
         bad('story of no genre', g)

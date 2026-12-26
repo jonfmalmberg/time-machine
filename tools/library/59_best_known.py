@@ -64,7 +64,7 @@ def apple_order(arts):
     return out
 
 
-def told(songs, arts):
+def told(songs, arts, media):
     """{song: how often MusicBrainz has it on a record}, {song: listeners at ListenBrainz}, {song: how many artists have one of that name}, from
     what steps 6 and 10 have read. The last tells a standard from the rest where titles are not everyday words."""
     ours, at = {a['mb']: a['id'] for a in arts.values() if a.get('mb')}, {}
@@ -72,12 +72,17 @@ def told(songs, arts):
         r = l.split('\t', 2)
         if r[1] in ours:
             at[int(r[0])] = ours[r[1]]
+    # a title belongs to the song the artist sings himself before it belongs to one where he stands behind somebody else: Children is Robert Miles's,
+    # and not that of whoever has remixed it with him
     want = {}
-    for k, s in songs.items():
-        for c in s['credits']:
-            for t in (s['title'], *(s.get('also') or ())):
-                for x in keys(t):
-                    want.setdefault((c['artist'], x.replace(' ', '')), k)
+    for i in range(max(len(s['credits']) for s in songs.values())):
+        for k, s in sorted(
+            songs.items(), key=lambda x: (len(x[1]['credits']), -media.get(x[0], {}).get('pop', 0), x[0])
+        ):
+            if i < len(s['credits']):
+                for t in (s['title'], *(s.get('also') or ())):
+                    for x in keys(t):
+                        want.setdefault((s['credits'][i]['artist'], x.replace(' ', '')), k)
     times, who, sung, names = collections.Counter(), {}, collections.Counter(), collections.defaultdict(list)
     for (_, x), k in want.items():
         names[x].append(k)
@@ -113,7 +118,7 @@ def main():
             of[s['credits'][0]['artist']].append(k)
     AP = apple_order(arts)
     print(len(AP), 'artists with an order at Apple', flush=True)
-    times, heard, others = told(songs, arts)
+    times, heard, others = told(songs, arts, media)
     print(len(times), 'songs on a record of MusicBrainz,', len(heard), 'with listeners', flush=True)
     held, chart, plays, stands = (
         collections.Counter(),

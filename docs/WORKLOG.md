@@ -2,6 +2,18 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-26, morning (the right singer)
+
+**Built, 05:45 to 07:50**
+- The library comes in parts (D223). The start file had been fetched twice in Safari.
+- 850 videos by other singers are gone, and 13,000 songs more have one: 437,000 play whole (D224).
+- How well known a song is, beside others (D225): the numbers of 221,000 songs moved, 6,700 of them by ten or more.
+- A story for each of the 171 genres that had none (D226).
+- Looked at in Safari's engine, fifteen screens in light and the player, the menus, the queue and a new playlist in dark: no errors, and the same as in Chrome.
+- Read as lists: the first thirty of metal, grunge, bossa nova, disco, eurodance, afrobeats, K-pop, ska, blues rock and trip hop, and of the United States and Britain.
+
+**Not tried:** the daily search for videos goes by the older rule until the next release, so a wrong video can come back into its answers; the check here refuses it again.
+
 ## 2026-12-26, morning (music that goes on)
 
 **Built, 05:00 to 05:45**

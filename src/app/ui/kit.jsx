@@ -427,7 +427,7 @@ function ReportSheet({ s, close }) {
   );
 }
 /* Only the rows near the screen are drawn, so a hundred thousand songs scroll as easily as ten. */
-export function Virtual({ n, h, render, cols = 1 }) {
+export function Virtual({ n, h, render, cols = 1, end }) {
   tick.value;
   const r = useRef(),
     [w, set] = useState([0, 30]);
@@ -441,6 +441,7 @@ export function Virtual({ n, h, render, cols = 1 }) {
       const a = Math.max(0, Math.floor(-b.top / h) - 6),
         z = Math.min(rows, Math.ceil((innerHeight - b.top) / h) + 8);
       set(o => (o[0] === a && o[1] === z ? o : [a, z]));
+      end?.(z > rows - 60); // its last rows are in sight, or nearly
     };
     const g = () => {
       k ||= requestAnimationFrame(f);

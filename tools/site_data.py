@@ -1106,6 +1106,7 @@ def build(out_dir):
         files[f'a/{b}.json'] = v
     # ---- the whole library in columns, best known first ----
     order = sorted(T, key=lambda k: (-pop(k), k))
+    made = collections.Counter(cc_of[k] for k in T)
     rk = {}
     [rk.setdefault(c['artist'], len(rk)) for k in order for c in songs[k]['credits'] if c['artist'] in arts]
     al = sorted(aks, key=lambda a: rk[a])
@@ -1129,7 +1130,7 @@ def build(out_dir):
     for g, L in by_word.items():
         files[f'w/{g[1:]}.json'] = {'s': L}
     # the first file holds the songs people know and those who made them; the rest follows in others
-    HEAD, PART = 50000, 150000
+    HEAD, PART = 50000, 100000
     parts = [order[:HEAD], *(order[i : i + PART] for i in range(HEAD, len(order), PART))]
     # the plain word each song is filed under, one letter a song: the word's place in `words`, counted from "A"; "@" is none
     in_word = collections.Counter(media[k]['b'] for k in order if media.get(k, {}).get('b'))
@@ -1368,6 +1369,9 @@ def build(out_dir):
                 much[c['id']],
                 1 if c.get('the') else 0,
                 c['zoom'],
+                made[
+                    c['id']
+                ],  # songs by artists from there; the number before the years counts what was on the charts there, too
             ]
             for c in countries
         ],

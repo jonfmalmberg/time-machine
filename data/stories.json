@@ -154,6 +154,32 @@
   ],
   "checked": "2026-12-25"
  },
+ "agreek": {
+  "hook": "The oldest song that survives whole stands on a gravestone. A pillar found at Tralles, in today's Turkey, carries its words and, in small signs above them, the melody.",
+  "before": "Weddings, funerals and sacrifices in ancient Greece all had their music, and epic poems were half sung. The word itself comes from the Muses, the daughters of Zeus.",
+  "who": "Professionals played the kithara, a large lyre, and the aulos, a pipe with a reed. Pythagoras and his followers looked for simple numbers behind the notes that sound well together.",
+  "why": "Only fragments were written down. From them, from painted pots and from what the philosophers say, scholars work out how it may have sounded.",
+  "after": "What the Pythagoreans found became a ground for the science of sound. Builders make the old pipes again, and one is heard in the music of the film The Odyssey of 2026.",
+  "src": [
+   "Music of ancient Greece",
+   "Seikilos epitaph",
+   "Aulos"
+  ],
+  "checked": "2026-12-26"
+ },
+ "akyn": {
+  "hook": "Two poets sit side by side, each with a lute, and insult each other in verse. They have to make it up on the spot, and the crowd decides.",
+  "before": "Among the Kazakhs and the Kyrgyz few could read. The akyn told people what had happened, mocked the powerful and praised heroes.",
+  "who": "Toktogul, a Kyrgyz akyn, attacked the lords of his valley in his songs. He was sent to Siberia, because they said that he had joined a revolt.",
+  "why": "One strums a few chords, on the dombra or the komuz, and answers in rhymes what the other has just said.",
+  "after": "The contest is called aitysh. Under the Soviets Toktogul became the musician of the people, a town was named after him, and his songs are still sung.",
+  "src": [
+   "Aqyn",
+   "Aytysh",
+   "Toktogul Satylganov"
+  ],
+  "checked": "2026-12-26"
+ },
  "algchaabi": {
   "hook": "Ya Rayah went around the world in the 1990s, when Rachid Taha sang it. Many who danced to it did not know that it is about people who had to leave home, or how old it was: Dahmane El Harrachi had written it in 1973.",
   "before": "In the old town of Algiers people knew the Andalusi music of fine houses. In the 1930s it moved down into back rooms where men drank coffee and smoked, and there it became something of its own. Respectable people were shocked.",
@@ -239,6 +265,18 @@
   ],
   "checked": "2026-11-24"
  },
+ "amazighahwashandah": {
+  "hook": "More than a hundred people may take part, which is why it hardly ever leaves its village. In the High Atlas men stand on one side and women on the other, and they sing to each other.",
+  "before": "The Amazigh, the Berbers of Morocco, had it for their feasts long before anybody made records.",
+  "who": "It is called ahwash in the south and ahidus in the Middle Atlas. There they stand shoulder to shoulder in a circle or in two rows.",
+  "why": "A poet makes up a verse, a chorus takes it up, and frame drums and the steps of the dancers carry it.",
+  "after": "Because it stays at home, every village has a way of its own.",
+  "src": [
+   "Ahwash",
+   "Ahidus"
+  ],
+  "checked": "2026-12-26"
+ },
  "amazighbands": {
   "hook": "In 1972 six young men in Agadir called themselves Izenzaren, the rays of the sun. Their families had come from the mountains to the town, where everybody spoke Arabic. They sang in Tashelhit, the language they had brought along, about longing for home and about anger.",
   "before": "In Casablanca Nass El Ghiwane had shown since 1969 how a band could stand on a stage with nothing but drums, a lute and a banjo, and still sound as big as the Beatles.",
@@ -310,6 +348,19 @@
   ],
   "checked": "2026-12-23"
  },
+ "apala": {
+  "hook": "People said that Haruna Ishola could kill a man by praising him. It was not a bad way to go, others said.",
+  "before": "It grew in the late 1930s out of wéré, a music of the Yoruba who were Muslims, and became less religious with time.",
+  "who": "Ishola's first record of 1948 did not sell. In 1971 one of his sold five million. Ayinla Omowura, a blacksmith's son, sang of politics and quarrelled with everybody.",
+  "why": "Two or three drums that speak, rattles, a bell, and a big thumb piano that never stops. The singer sits, and a chorus answers him. Ishola let no Western instrument in.",
+  "after": "In 1969 Ishola and I. K. Dairo founded a record company that belonged to its musicians. Rappers mix apala with trap today.",
+  "src": [
+   "Apala",
+   "Haruna Ishola",
+   "Ayinla Omowura"
+  ],
+  "checked": "2026-12-26"
+ },
  "arabclass": {
   "hook": "Between the white and the black keys of a piano there are notes that Arabic music needs. An oud, a violin or a flute can play them, a piano cannot, and so many of its scales cannot be played on one at all.",
   "before": "For a long time nobody wrote the notes down exactly. Around 1900 the octave was divided into 24 steps, so that western notes would do, more or less.",
@@ -378,6 +429,18 @@
    "Music of Argentina"
   ],
   "checked": "2026-12-23"
+ },
+ "arrocha": {
+  "hook": "One man, one keyboard, and a bar full of people with broken hearts. That was all it took in the towns of Bahia.",
+  "before": "Since the 1970s singers in the bars had imitated the stars of brega, Waldick Soriano and Reginaldo Rossi.",
+  "who": "In Candeias it got a name of its own around 2000. Pablo, Silvanno Salles and Nara Costa were on the radio in Bahia by 2004.",
+  "why": "Keyboards and an electronic beat under songs in the manner of brega. They are about trouble in love and hardly anything else.",
+  "after": "The middle class looked down on it. Later the great stars of sertanejo took its beat, and all Brazil danced to it.",
+  "src": [
+   "Arrocha",
+   "Seresta (music)"
+  ],
+  "checked": "2026-12-26"
  },
  "artpop": {
   "hook": "In the 1960s an art school was where bright working-class boys in Britain went when they did not fit anywhere else. John Lennon, Pete Townshend, Bryan Ferry and Brian Eno all learnt there that a soup tin could be art. They took the idea to the hit parade.",
@@ -462,6 +525,19 @@
   ],
   "checked": "2026-12-24"
  },
+ "baila": {
+  "hook": "A traffic policeman in Colombo played banjo, violin and guitar, and put new words to old marching songs. Wally Bastiansz became the king of baila.",
+  "before": "The Portuguese came to Ceylon in 1505 and brought slaves from Africa. Out of their dances and those of the coast came the kaffirinha.",
+  "who": "Bastiansz put Sinhala words to it in the 1940s. M. S. Fernando, called the emperor, made it the dance music of the whole island by the 1970s.",
+  "why": "The beat is quick and has a peculiar jerk in it. The words are about simple people, with humour and mockery.",
+  "after": "It is played at parties and weddings, and Catholics in Goa and Mangalore dance it too.",
+  "src": [
+   "Baila music",
+   "Wally Bastiansz",
+   "M. S. Fernando"
+  ],
+  "checked": "2026-12-26"
+ },
  "balada": {
   "hook": "Take a bolero, slow it down, give it an orchestra and a singer with a very large voice. That is the balada, and in the 1970s Spanish was full of them, on both sides of the ocean.",
   "before": "The bolero of Lucho Gatica and Los Panchos had taught the singers how to suffer. Italy, France and Paul Anka added the piano and the strings around 1960.",
@@ -472,6 +548,18 @@
    "Latin ballad"
   ],
   "checked": "2026-12-23"
+ },
+ "baladi": {
+  "hook": "Bread can be baladi, and so can a dance or a person. It means from here, from the country, not refined.",
+  "before": "It is a folk style of the early twentieth century. Then musicians in the towns took up the accordion and the saxophone.",
+  "who": "Hardly any of these songs has a name behind it, Hassan Ya Koulli for instance. Out of them grew shaabi, the pop of the workers in Cairo, whose first star was Adaweyah in 1972.",
+  "why": "A drummer and an accordion or a saxophone make it up together, one part after the other, in an order that both of them know.",
+  "after": "Belly dancers have their folk style from it, and one of the drum rhythms bears its name.",
+  "src": [
+   "Baladi",
+   "Shaabi"
+  ],
+  "checked": "2026-12-26"
  },
  "balkanfolk": {
   "hook": "A Swiss man collected recordings of Bulgarian women's choirs for fifteen years and put them out in 1975. Ten years later a rock singer lent somebody a worn-out cassette of it, and the choir became famous around the world.",
@@ -485,6 +573,19 @@
   ],
   "checked": "2026-12-25"
  },
+ "bambuco": {
+  "hook": "He was a painter who could play the bandola. Pedro Morales Pino, born in Cartago in 1863, is called the father of Colombian music.",
+  "before": "The bambuco is at home in the Andes of Colombia, where people dance it in groups.",
+  "who": "Morales Pino grew up poor and came to Bogotá because somebody paid for his lessons. His Lira Colombiana was the first band from the country to tour abroad.",
+  "why": "It is counted in three, like a waltz, or in six, and the ear may change from one to the other. Plucked strings carry it.",
+  "after": "Every year around the feast of Saint Peter the city of Neiva holds a festival for it. Cuatro Preguntas is still among the best loved songs of Colombia.",
+  "src": [
+   "Bambuco",
+   "Pedro Morales Pino",
+   "Festival Folclórico y Reinado Nacional del Bambuco"
+  ],
+  "checked": "2026-12-26"
+ },
  "banda": {
   "hook": "In the middle of the nineteenth century villages in Mexico heard the military bands of the emperor and wanted something like it. So they founded bands of their own, with trumpets, tubas and clarinets.",
   "before": "In Sinaloa on the Pacific coast there lived many Germans, and with them came the polka.",
@@ -495,6 +596,17 @@
    "Banda music"
   ],
   "checked": "2026-12-24"
+ },
+ "bandari": {
+  "hook": "A goatskin full of air is its voice. The ney anban, a bagpipe, belongs to the harbours in the south of Iran.",
+  "before": "Bandar means port. Along the Persian Gulf people speak dialects of their own and sing in them.",
+  "who": "Nematollah Aghasi made it popular all over the country. Mohsen Sharifian of Bushehr is the great master of the ney anban.",
+  "why": "Six quick beats on drums with skins of goat and of fish, the tombak, the daf and the darbuka. Now there are congas and electric drums as well.",
+  "after": "It is played at weddings above all. On the Arab side of the Gulf they call it chamak.",
+  "src": [
+   "Bandari music"
+  ],
+  "checked": "2026-12-26"
  },
  "banglarock": {
   "hook": "On 1 August 1971 George Harrison and Ravi Shankar gave two concerts in New York for the refugees of a country that was being born. It was the first great benefit concert there ever was. In Dhaka a young man who had fought in that war heard the record and formed a band.",
@@ -587,6 +699,19 @@
   ],
   "checked": "2026-12-25"
  },
+ "bele": {
+  "hook": "The drummer rides his drum like a horse. In front of him a man and a woman show each other what they can do.",
+  "before": "On Martinique and its neighbours the slaves worked, mourned and courted to the drum.",
+  "who": "A singer leads, and those who stand around answer. First the man dances, then she replies, and at the end both dance as wildly as they can.",
+  "why": "Two sticks on a piece of bamboo, the tibwa, keep one pattern. The drum marks the high points and improvises.",
+  "after": "Chouval bwa, the music of the merry-go-rounds, grew out of it, and that is one of the roots of zouk.",
+  "src": [
+   "Bélé",
+   "Chouval bwa",
+   "Music of Martinique"
+  ],
+  "checked": "2026-12-26"
+ },
  "benga": {
   "hook": "The Luo of western Kenya have a lyre with eight strings, the nyatiti. When the first guitars arrived, the young tried to play on them what their elders played on the lyre, fast and with a jumping bass.",
   "before": "In the 1940s the radio in Nairobi played Congolese rumba, Cuban records and kwela from South Africa.",
@@ -597,6 +722,19 @@
    "Benga music"
   ],
   "checked": "2026-12-24"
+ },
+ "bengalisong": {
+  "hook": "Hemanta Mukherjee was to become an engineer, and his father was against it when he chose to sing. People called his voice the voice of God.",
+  "before": "Bengal had the songs of its poets, above all of Tagore. Then others wrote new ones for the gramophone, and people called them simply modern songs.",
+  "who": "Salil Chowdhury had grown up on a tea plantation in Assam, where the Irish doctor owned a gramophone and Western records. Shyamal Mitra and Manna Dey sang beside Hemanta.",
+  "why": "A poem, a melody and an arrangement, made for one voice. Chowdhury, who played the flute, the piano and the esraj, often wrote all three.",
+  "after": "The same people made the songs of the films, in Bengali and in Hindi.",
+  "src": [
+   "Hemant Kumar",
+   "Salil Chowdhury",
+   "Shyamal Mitra"
+  ],
+  "checked": "2026-12-26"
  },
  "berlinschool": {
   "hook": "The tape was running while three men in a studio tried out a Moog synthesizer. It went out of tune as it warmed up, and you can still hear it drift. They kept the recording. It became the title piece of Phaedra by Tangerine Dream, and in 1974 the album reached number 15 in Britain, which nobody had expected.",
@@ -644,6 +782,33 @@
   ],
   "checked": "2026-12-25"
  },
+ "bhawaiyaandbhatial": {
+  "hook": "The boat drifts on the ebb, and the boatman has nothing to do but sing. Bhatiali is named after the falling water.",
+  "before": "Bengal has rivers in the south and dusty roads in the north. Each made songs of its own for people who are far from home.",
+  "who": "The other kind, bhawaiya, came from men who drove carts, herded buffalo or led elephants, and from the women who waited for them. Abbasuddin Ahmed, born near Cooch Behar in 1901, taught himself to sing them and recorded for His Master's Voice.",
+  "why": "No rules of the schools apply. Notes are held long, and in them are the loss, the pain and the longing.",
+  "after": "Since the 1950s they have been sung on stage, in Bangladesh as in West Bengal.",
+  "src": [
+   "Bhatiali",
+   "Bhawaiya",
+   "Abbasuddin Ahmed"
+  ],
+  "checked": "2026-12-26"
+ },
+ "bhojpuri": {
+  "hook": "A barber's son who could hardly write became the Shakespeare of his language. Bhikhari Thakur's play Bidesiya is about a man who goes to the city for work, and the wife who waits.",
+  "before": "Bhojpuri is spoken in Bihar and the east of Uttar Pradesh. Women have songs there for every wedding and for the feast of the sun, Chhath.",
+  "who": "Thakur took his troupe from village to village, and men played the women. Sharda Sinha recorded the songs of the women, and people called her the cuckoo of Bihar.",
+  "why": "Two groups sing to each other, with a drum, small cymbals and a harmonium. The verses joke, complain and say goodbye.",
+  "after": "Workers took it to the plantations of Mauritius, Trinidad and Suriname, where chutney grew out of it. At home it went into the films from 1963 on.",
+  "src": [
+   "Bhojpuri music",
+   "Bhikhari Thakur",
+   "Sharda Sinha",
+   "Bhojpuri cinema"
+  ],
+  "checked": "2026-12-26"
+ },
  "bigbeat": {
   "hook": "On Friday nights between 1995 and 2001 a club in Brighton played whatever made people jump: hip hop, old rock and soul, sirens, bits of film, and under it all the largest drums that would fit. It was called the Big Beat Boutique, and one of its DJs was Norman Cook, better known as Fatboy Slim.",
   "before": "Dance music had split into many schools that did not mix. Rave, hip hop and house were played in different rooms.",
@@ -666,6 +831,18 @@
    "Begin the Beguine"
   ],
   "checked": "2026-12-25"
+ },
+ "bihusongs": {
+  "hook": "In April people in Assam go from house to house, sing, dance and are given betel nuts. Then the new year has come.",
+  "before": "Many peoples live along the Brahmaputra, and the feast took something from each of them. Its songs belong to the fields and to young love.",
+  "who": "Young men and women dance together, in red, with quick hands. The elders have songs of their own for the houses they visit, called husori.",
+  "why": "Drums beat and a pipe made from buffalo horn cries over them. The verses are short, and new ones are made up on the way.",
+  "after": "It was first danced on a stage in 1962, in Guwahati. In 2023 some 11,000 people danced and drummed it together in one stadium.",
+  "src": [
+   "Bihu",
+   "Bihu dance"
+  ],
+  "checked": "2026-12-26"
  },
  "bikutsi": {
   "hook": "Bikutsi means: beat the earth. The women of the Beti in Cameroon stamped it at night and sang about their husbands, without mercy. A guitarist called Zanzibar put foam rubber under his strings, so that the electric guitar went tock like the xylophone they danced to.",
@@ -824,6 +1001,18 @@
   ],
   "checked": "2026-12-23"
  },
+ "brass": {
+  "hook": "In Serbia the trumpets were first those of an uprising. When people rose against the Ottomans in 1804, signals became songs.",
+  "before": "Armies marched to a beat, and every town wanted a band like theirs.",
+  "who": "In the north of England men from the mines and the mills formed bands and competed with one another. The Salvation Army has had its own since 1878.",
+  "why": "Strauss's Radetzky March and those of John Philip Sousa set the pattern: a firm beat, a tune, and a quieter part before the end.",
+  "after": "The bands of New Orleans, of the Balkans and of the English coalfields play on, and none of them sounds like another.",
+  "src": [
+   "Brass band",
+   "March (music)"
+  ],
+  "checked": "2026-12-26"
+ },
  "braziliangospel": {
   "hook": "On 10 July 2003 about two million people stood on an airfield in São Paulo, for the recording of an album by a church choir. No Christian concert is known to have had more. The group was Diante do Trono, Before the Throne, from Belo Horizonte.",
   "before": "Brazil was the largest Catholic country on earth. From the 1980s millions went over to the free churches, and those have bands.",
@@ -872,6 +1061,18 @@
    "Reginaldo Rossi"
   ],
   "checked": "2026-12-25"
+ },
+ "bregafunk": {
+  "hook": "She was about fifteen. MC Loma's Envolvimento was the song of the carnival of 2018, and more than 200 million watched the video.",
+  "before": "Recife had its brega, sentimental songs for the poor quarters. From Rio came funk.",
+  "who": "MCs and producers of Recife put the two together in the early 2010s. MC Loma sings with two girls who call themselves the twins, and there is always a joke in it.",
+  "why": "It runs at 160 to 180 beats, but feels half as fast. A metallic snare drum rings above the bass, and there is a piano out of the computer.",
+  "after": "Pabllo Vittar and Anitta took it up.",
+  "src": [
+   "Funk carioca",
+   "MC Loma"
+  ],
+  "checked": "2026-12-26"
  },
  "bretonmusic": {
   "hook": "The Celtic harp had gone from Brittany. A civil servant built one at home in the early 1950s, and his nine-year-old son learned to play it. The son became Alan Stivell and made people all over the world listen to Breton music.",
@@ -987,6 +1188,55 @@
   ],
   "checked": "2026-12-25"
  },
+ "budots": {
+  "hook": "Tiw ti-ti-tiw goes the whistle, and everybody bends the knees. Sherwin Tuna, who ran an internet café in Davao, had made it on the computer there.",
+  "before": "Budots is a word for people who hang around. In the streets of the city they danced like that to whatever techno there was.",
+  "who": "Tuna calls himself DJ Love. From 2009 he put films of his friends dancing on the internet, with the words Yes to Dance, No to Drugs.",
+  "why": "It runs at 140 beats a minute, with the bass between the beats, that whistle, and noises from the street.",
+  "after": "It is held to be the first electronic music that is truly Filipino. The mayor of Davao was filmed dancing to it in 2015, a year before he became president.",
+  "src": [
+   "Budots"
+  ],
+  "checked": "2026-12-26"
+ },
+ "burgerhighlife": {
+  "hook": "Highlife was made anew in Germany. Musicians from Ghana had gone there and met German producers.",
+  "before": "Around 1980 a great many people left Ghana, and Germany was one of the places they went to.",
+  "who": "George Darko, a chief's son who had built his first guitar out of wood and wire, had a hit with Ako Te Brofo in 1983. Then came Lee Dodou, the Lumba Brothers and Charles Amoah.",
+  "why": "The guitar lines and the language are Ghana's. The rest comes from disco and funk.",
+  "after": "Darko went back in 1988 and became a chief himself. His hit is still played at funerals and parties.",
+  "src": [
+   "Burger-highlife",
+   "George Darko"
+  ],
+  "checked": "2026-12-26"
+ },
+ "burmesestereoandco": {
+  "hook": "Burma calls rock music stereo. Most of the hits were songs from abroad with new words, and people called them copy tunes.",
+  "before": "Rock and country music from the West were the models when Burmese pop took shape in the 1970s.",
+  "who": "Some wrote their own. Sai Htee Saing, a Shan from the hills, and his band The Wild Ones began in 1973. Khin Maung Toe had a hit with Maha Hsan Thu in 1984, and Htoo Eain Thin brought a harder sound soon after.",
+  "why": "Guitars and a voice, near to country music with Sai Htee Saing, nearer to rock with the others.",
+  "after": "Until 2012 a censor read every text. Since 2000 more bands have written songs of their own.",
+  "src": [
+   "Music of Myanmar",
+   "Sai Htee Saing",
+   "Khin Maung Toe",
+   "Htoo Ein Thin"
+  ],
+  "checked": "2026-12-26"
+ },
+ "byzantine": {
+  "hook": "Romanos read so badly in church one Christmas Eve that somebody else had to go on. The legend says that Mary came to him in his sleep and gave him a scroll to eat, and that he woke up singing.",
+  "before": "The empire of Constantinople had songs for its court and its churches. In the fifth century came the kontakion, a long sermon in verse, probably from Syria.",
+  "who": "Romanos brought it to its height in the sixth century. John Koukouzeles, in the fourteenth, was the most famous of the masters who wrote chant anew.",
+  "why": "One melody is sung without chords. Since about the sixteenth century others hold a single low note under it, the ison.",
+  "after": "It outlived the fall of Constantinople in 1453. In the early nineteenth century Chrysanthos and two others made its signs simple enough to learn, and Orthodox cantors sing from such books today.",
+  "src": [
+   "Byzantine music",
+   "Romanos the Melodist"
+  ],
+  "checked": "2026-12-26"
+ },
  "cadencelypso": {
   "hook": "Dominica has some 70,000 people, and in the seventies its songs were danced to in Paris and in West Africa. Gordon Henderson had moved to Guadeloupe, sent home for musicians, and called the band Exile One. In 1975 a large French company signed them, the first band that sang in Creole.",
   "before": "The Haitians had cadence and Trinidad had calypso. Henderson put them together, and the name with them.",
@@ -998,6 +1248,18 @@
    "Cadence-lypso"
   ],
   "checked": "2026-12-25"
+ },
+ "cailuong": {
+  "hook": "A wife hears the drum at night and waits for her husband. Cao Văn Lầu wrote that song in the south of Vietnam around 1918, and a whole theatre sings on its melody.",
+  "before": "The old opera came from China and told of kings. The south wanted something newer, and called it reformed theatre.",
+  "who": "It began in the early twentieth century and flowered in the 1930s, under the French, as the theatre of the middle class.",
+  "why": "Actors speak, and when the heart is full they sing the vọng cổ, longing for the past. A zither goes with it, or a guitar that has been changed to suit it.",
+  "after": "Some plays are about old legends and others about families of today. It was loved well into the video age, and is in decline now.",
+  "src": [
+   "Cải lương",
+   "Dạ cổ hoài lang"
+  ],
+  "checked": "2026-12-26"
  },
  "cajun": {
   "hook": "In April 1928 the singer lost his nerve in front of the microphone in a hotel in New Orleans. So Joe Falcon, who had only come to play the accordion, sang as well, and his wife Cléoma Breaux played the guitar. \"Allons à Lafayette\" was the first Cajun record. The company had made it only because a jeweler promised to buy 500 of them himself.",
@@ -1023,6 +1285,18 @@
    "Calypso music"
   ],
   "checked": "2026-12-23"
+ },
+ "campursari": {
+  "hook": "He sang on pavements for years, and named himself after it. Kempot is short for the singers of the sidewalk.",
+  "before": "Java has the gamelan and the slow langgam, and Indonesia has dangdut. Campursari means a mixture of all the essences.",
+  "who": "Didi Kempot wrote some 700 songs in Javanese, nearly all about a broken heart. Studios left his tapes with the guard at the gate, until one did not.",
+  "why": "The gamelan together with keyboard and guitar. The Javanese half has the say.",
+  "after": "People from Java took it to Suriname and the Netherlands. In his last years, before he died in 2020, he was called the godfather of the broken-hearted.",
+  "src": [
+   "Campursari",
+   "Didi Kempot"
+  ],
+  "checked": "2026-12-26"
  },
  "campusfolksong": {
   "hook": "Sing our own songs, students in Taiwan told each other. In 1971 their country had lost its seat at the United Nations to the People's Republic, and what they heard around them was mostly western rock.",
@@ -1117,6 +1391,30 @@
   ],
   "checked": "2026-11-24"
  },
+ "catru": {
+  "hook": "A listener has a drum of his own, and by the way he hits it he tells the singer whether he is pleased. The name means songs for tally cards.",
+  "before": "It began at the court and at religious ceremonies in the north of Vietnam. Later the wealthy had it for their own pleasure.",
+  "who": "A woman sings. She was called đào nương, and one tale traces the word to a musician named Đào whom the court of the Lý loved.",
+  "why": "She sings poems and strikes a piece of bamboo with sticks, a man plays a long lute with three strings, and one of the listeners has the drum.",
+  "after": "By 2009 there were so few who knew it that UNESCO put it on the list of what has to be saved quickly.",
+  "src": [
+   "Ca trù"
+  ],
+  "checked": "2026-12-26"
+ },
+ "cefolk": {
+  "hook": "The dance is full of hopping and stamping, and at times somebody yodels. The ländler is older than the waltz and has three beats like it.",
+  "before": "In the inns of Austria, Bohemia and Bavaria couples turned to fiddles. Schubert and many others wrote ländler for the piano.",
+  "who": "In Vienna the brothers Johann and Josef Schrammel, two violinists, began to play folk songs, marches and dances with a guitarist in 1878.",
+  "why": "When dance halls became fashionable, the steps grew smoother and quicker.",
+  "after": "Schrammelmusik is still played in Vienna's wine taverns. On television a sweeter kind, volkstümliche Musik, took its place, with star singers and new songs.",
+  "src": [
+   "Ländler",
+   "Schrammelmusik",
+   "Volkstümliche Musik"
+  ],
+  "checked": "2026-12-26"
+ },
  "celticdance": {
   "hook": "In every town in Ireland there is a pub where musicians sit in a corner in the evening and play for one another, one tune running into the next. The tunes are mostly reels and jigs, they are two or three hundred years old, and hardly anyone looks at a sheet of music.",
   "before": "Dance tunes went back and forth between Ireland and Scotland for centuries, and with the emigrants to Cape Breton and Appalachia.",
@@ -1150,6 +1448,19 @@
   ],
   "checked": "2026-12-23"
  },
+ "centralafr": {
+  "hook": "In the 1960s Israel sent Simha Arom to the Central African Republic to found a brass band. Then he heard the Aka sing in the forest, and their music became his life's work.",
+  "before": "The Aka, the Baka and the Mbuti lived from hunting and gathering in the forests of the Congo. Singing went with everything they did.",
+  "who": "Nobody leads and nobody only listens. Arom recorded them every year from 1971 to 1991 and found out how the voices fit together.",
+  "why": "Several lines are sung at once, each with its own rhythm, and everybody changes his own a little as he goes. Harps and bows of wood join in.",
+  "after": "Arom says that Europe was as far as this only in the fourteenth century. It has been on UNESCO's list since 2008, and Herbie Hancock and Madonna have borrowed from it.",
+  "src": [
+   "Pygmy music",
+   "Aka people",
+   "Simha Arom"
+  ],
+  "checked": "2026-12-26"
+ },
  "chamame": {
   "hook": "The word is said to mean a party, or a mess, in Guaraní. In the north-east of Argentina it is what comes about when the accordion of German immigrants meets the language and the songs of the Guaraní.",
   "before": "Jesuits had run settlements there until they were expelled in the eighteenth century, and in them the Guaraní learned European instruments. Germans from the Volga later brought the schottische.",
@@ -1172,6 +1483,18 @@
   ],
   "checked": "2026-12-24"
  },
+ "changga": {
+  "hook": "The first popular record of Korea was sung by a soprano. Yun Sim-deok could not live on classical music, so she took a waltz called Waves of the Danube and sang Korean words to it.",
+  "before": "Hymns had come with the missionaries at the end of the nineteenth century, then school songs and songs from Japan. All of it was called changga.",
+  "who": "Yun had been the first Korean at the music school in Tokyo. She recorded Hymn of Death in Osaka in 1926, with her sister at the piano, and died that summer, at 29. The record sold 100,000 copies.",
+  "why": "Western melodies with Korean words, and often only a piano. What was in fashion was called yuhaeng changga.",
+  "after": "Out of these fashionable songs grew trot.",
+  "src": [
+   "Yun Sim-deok",
+   "Trot (music)"
+  ],
+  "checked": "2026-12-26"
+ },
  "changui": {
   "hook": "In the hills behind Guantánamo, where sugar and coffee grew, a party could go on for days. Four or five people played for it, and what they played is older than anything else that led to salsa.",
   "before": "Spanish verses and the guitar met African drumming among the people who worked on the plantations in the 19th century.",
@@ -1193,6 +1516,17 @@
    "Chanson"
   ],
   "checked": "2026-12-23"
+ },
+ "cheo": {
+  "hook": "The clown may say what nobody else may. In the villages of northern Vietnam actors stood in the square and made fun of officials.",
+  "before": "The court had its own theatre, with painted faces and scenery. The farmers had chèo, which needed neither.",
+  "who": "Troupes of half-amateurs went from place to place and learned the plays by ear. The songs go back to the twelfth century, the plays as they are now to about the sixteenth.",
+  "why": "Set scenes and set tunes are joined with whatever comes to mind. A moon-shaped lute, a flute and a drum play along.",
+  "after": "Professionals perform it indoors now, with larger bands, and it is still satire.",
+  "src": [
+   "Chèo"
+  ],
+  "checked": "2026-12-26"
  },
  "chicagoblues": {
   "hook": "Muddy Waters came up from Mississippi in 1943. He knew the blues as one man with a guitar plays it at home. The clubs of Chicago were loud, so he took an electric guitar and a band with drums.",
@@ -1239,6 +1573,19 @@
   ],
   "checked": "2026-12-23"
  },
+ "chileancumbia": {
+  "hook": "The five Palacios brothers were the first Chileans to record a cumbia, in 1962. Ever since it has been a dance of Chile.",
+  "before": "It came from the Caribbean. When Amparito Jiménez had a hit in Chile with La Pollera Colorá, the dance bands had to learn it.",
+  "who": "On the Sonora Palacios's first album were La Mafafa and El Caminante. The brothers got as far as Czechoslovakia and Yugoslavia with it, and at home they were guests on Sábado Gigante time and again.",
+  "why": "Chile made a kind of its own out of it, the cumbia sonora. Large dance orchestras play it, such as the Huambaly and the one of Tommy Rey.",
+  "after": "Since about 2000 young bands have mixed it with rock, ska and Balkan brass and sing about life in the city.",
+  "src": [
+   "Sonora Palacios",
+   "Music of Chile",
+   "New Chilean cumbia"
+  ],
+  "checked": "2026-12-26"
+ },
  "chillwave": {
   "hook": "A satirical blog made the word up in the summer of 2009, to laugh at young men who recorded alone in their bedrooms and sounded like a holiday video from 1985. Before the year was out serious magazines were using it.",
   "before": "Ariel Pink had been making tapes that sounded like an old radio for some years. Panda Bear of Animal Collective had put the Beach Boys under water.",
@@ -1283,6 +1630,18 @@
    "The Rap of China"
   ],
   "checked": "2026-12-25"
+ },
+ "chipmunk": {
+  "hook": "Play a soul record too fast, and the singer sounds like a squirrel in a cartoon. Hip hop made a style of that.",
+  "before": "Producers had always cut pieces out of old soul records. RZA and DJ Premier were among the first to leave the voices high.",
+  "who": "Just Blaze used it, and Kanye West built his first album on it, The College Dropout of 2004. On Through the Wire he raps over such a voice.",
+  "why": "The sample is sped up until it fits the beat, and nobody hides what that does to it. Strings and a choir often lie around it.",
+  "after": "The name comes from Alvin and the Chipmunks. Reggae and rock have been put through the same treatment since.",
+  "src": [
+   "Chipmunk soul",
+   "The College Dropout"
+  ],
+  "checked": "2026-12-26"
  },
  "choro": {
   "hook": "The name means weeping, and most choros are quick and cheerful. In Rio at the end of the nineteenth century men from the post office, the railway and the telegraph met after work and played the polkas and waltzes of Europe in their own way.",
@@ -1400,6 +1759,20 @@
    "Cinq études de bruits"
   ],
   "checked": "2026-12-25"
+ },
+ "conga": {
+  "hook": "Three steps and a kick, one behind the other. A young man from Santiago de Cuba taught America to dance like that, long before everybody knew him as Ricky Ricardo.",
+  "before": "In Santiago whole quarters go through the streets at carnival. The dance is believed to have come with the slaves from Africa.",
+  "who": "The young man was Desi Arnaz, a mayor's son who had fled from Cuba with his family. The politicians of the island had used the conga to win votes before that, and a dictator had banned it.",
+  "why": "Drums of every size, brake drums from old cars beaten with iron, and in Santiago a Chinese oboe that cries over all of it.",
+  "after": "The big groups, the comparsas, are handed down from one generation to the next. Some go back to the nineteenth century.",
+  "src": [
+   "Conga (music)",
+   "Conga line",
+   "Comparsa",
+   "Desi Arnaz"
+  ],
+  "checked": "2026-12-26"
  },
  "conscious": {
   "hook": "In 1998 two young men from Brooklyn, Mos Def and Talib Kweli, made an album named after the ships of Marcus Garvey, Black Star. The radio was full of champagne. They rapped about reading, police and what a neighbourhood owes its children.",
@@ -1562,6 +1935,44 @@
   ],
   "checked": "2026-11-24"
  },
+ "cuple": {
+  "hook": "She climbed out of the convent on the gardener's ladder. Then she sewed robes for priests, and people stopped in the street to hear her sing.",
+  "before": "In Madrid around 1900 a cuplé was a naughty song for an audience of men, sung by a woman alone on a small stage.",
+  "who": "Raquel Meller, the girl from the convent, made it respectable after 1911. La Violetera and El Relicario by José Padilla took her to Paris and New York.",
+  "why": "A little story in a few verses, more acted than sung, with a refrain that everybody can hum.",
+  "after": "The copla of the 1930s grew out of it. In 1957 the film El Último Cuplé with Sara Montiel made more money than any film in Spanish before.",
+  "src": [
+   "Cuplé",
+   "Raquel Meller",
+   "The Last Torch Song"
+  ],
+  "checked": "2026-12-26"
+ },
+ "currulao": {
+  "hook": "On Colombia's Pacific coast the tune belongs to a xylophone. It is made of palm wood, and it resembles the balafon of West Africa.",
+  "before": "The people there descend from Africans who were brought as slaves, and the marimba came with them.",
+  "who": "Four musicians are enough. Baudilio Cuama of Buenaventura is one of the old masters of the marimba, and Grupo Gualajó and Grupo Socavón are among the best-known groups.",
+  "why": "One plays the cununo, a tall drum, with a hand on the skin and a stick on the wood. Another shakes a tube filled with seeds, and the marimba runs over both.",
+  "after": "It has been on UNESCO's list since 2010. ChocQuibTown, whose members come from the same coast, have brought its sound into hip-hop.",
+  "src": [
+   "Music of Colombia",
+   "Marimba",
+   "ChocQuibTown"
+  ],
+  "checked": "2026-12-26"
+ },
+ "dabke": {
+  "hook": "Roofs in the villages of the Levant were of mud. When one cracked, the neighbours stood in a row and stamped it firm, and that, people say, is how the dance began.",
+  "before": "Lebanon, Syria, Palestine and Jordan have it in common. No wedding is without it.",
+  "who": "The first in the row leads. He is quick and light on his feet, breaks out of the row to dance alone, and turns now to the others and now to those who watch.",
+  "why": "Hands or shoulders are linked, and the feet stamp together. A pipe with two tubes and a drum are enough for hours.",
+  "after": "Omar Souleyman sang at weddings in the north-east of Syria from 1994. With a keyboard instead of the pipe he has played at festivals all over the world.",
+  "src": [
+   "Dabke",
+   "Omar Souleyman"
+  ],
+  "checked": "2026-12-26"
+ },
  "dalmatianpop": {
   "hook": "\"What do I want with Copacabana?\" Oliver Dragojević sang at the festival of Split in 1974, and won. A year later came the song about a gull, and all of Yugoslavia knew the man from Vela Luka.",
   "before": "On the Dalmatian coast friends stand together in the evening and sing in many voices, without instruments. Such a group is called a klapa. In 1960 Split began a festival for new songs.",
@@ -1574,6 +1985,20 @@
    "Klapa"
   ],
   "checked": "2026-12-25"
+ },
+ "danceband": {
+  "hook": "Britain's favourite singer of the thirties was born in Mozambique, the son of a Greek and a Lebanese, and had been a barber in Johannesburg. Often his name was not even on the record.",
+  "before": "Between the wars London danced, in halls and in the ballrooms of hotels. Every one of them wanted an orchestra.",
+  "who": "He was Al Bowlly, and he sang more than a thousand songs, many of them by Ray Noble. Ambrose, a rag dealer's son from Warsaw, led one of the best bands.",
+  "why": "Jazz with good manners. The melody comes first, the singer has one chorus, and sometimes there is a joke from the music hall.",
+  "after": "Noble went to America. Bowlly was killed by a bomb in London in 1941. Ballroom dancers have kept the old records alive.",
+  "src": [
+   "British dance band",
+   "Al Bowlly",
+   "Ray Noble",
+   "Ambrose (bandleader)"
+  ],
+  "checked": "2026-12-26"
  },
  "dancehall": {
   "hook": "The 1985 hit \"Under Mi Sleng Teng\" was built on the \"rock\" preset of a small Casio keyboard, because one of its makers could not afford a Yamaha. Many artists recorded over the same rhythm track, and dancehall's faster electronic beat shaped Spanish-language reggae.",
@@ -1669,6 +2094,19 @@
   ],
   "checked": "2026-12-25"
  },
+ "dansi": {
+  "hook": "A trade union paid the band, with a wage for every musician. NUTA Jazz, of 1964, is still playing under another name.",
+  "before": "Congolese bands and their records were loved all over East Africa. Dar es Salaam had dance clubs with music on seven nights a week.",
+  "who": "The Dar es Salaam Jazz Band began in 1932. Mbaraka Mwinshehe left school in 1965 to play the guitar with Morogoro Jazz, and founded Super Volcano later. Ministries and unions kept bands when Tanzania was free.",
+  "why": "It is rumba in Swahili, with electric guitars, horns, and solos at which people went wild.",
+  "after": "Good players went to whoever paid best. The young prefer bongo flava now.",
+  "src": [
+   "Muziki wa dansi",
+   "Msondo Ngoma",
+   "Morogoro Jazz Band"
+  ],
+  "checked": "2026-12-26"
+ },
  "dansktop": {
   "hook": "From 1 September 1968 Danish radio played the hits of the week in Danish only, and the listeners voted. In the first programme thirteen of the fifteen songs were German, Swedish or American tunes with Danish words. In 1977 the radio stopped it. By then two and a half million people listened, half the country, and they were furious.",
   "before": "English songs were pushing the Danish ones aside, and the Swedes had shown with Svensktoppen what could be done about it.",
@@ -1729,6 +2167,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "dikirbarat": {
+  "hook": "Ten or fifteen men sit cross-legged on a platform, clap, move as one and sing. Beside them sits the other team.",
+  "before": "Farmers in Patani, now in the south of Thailand, sang verses to each other at the rice harvest. In the 1930s it came to Kelantan.",
+  "who": "The tok juara leads the first and more difficult part. Then comes the tukang karut, who makes up verses about whatever the audience is talking about.",
+  "why": "Rhymed four-line verses, pantun, are thrown to the chorus, and it throws them back. Drums and a gong go with it, or nothing at all.",
+  "after": "Malaysia promotes it as part of its culture, and in Singapore it has had a style of its own since the 1970s.",
+  "src": [
+   "Dikir barat"
+  ],
+  "checked": "2026-12-26"
+ },
  "dimotiko": {
   "hook": "In 1963 Domna Samiou began to drive through the villages of Greece with a tape recorder. She was the daughter of refugees from Asia Minor, and had been taught the old songs since she was thirteen. In 1971 she sang them in a rock club in Athens, for students who were against the military government, and they listened.",
   "before": "Until the refugees came in the twenties, bringing other music with them, these were simply the songs of the Greeks. Nobody knows who wrote them. They are about love, death and the sea, and about the klephts, the bandits who held out against the Ottomans in the mountains.",
@@ -1764,6 +2213,17 @@
   ],
   "checked": "2026-12-24"
  },
+ "dohori": {
+  "hook": "The men sit on one side and the women on the other. One side sings a question, the other has to sing an answer, and it goes on until somebody has no words left. It is said to have lasted seven days once.",
+  "before": "It began in the villages of Nepal. There are contests of men against men and of women against women as well.",
+  "who": "Nobody owns the songs. Everybody knows the line that comes back, and the couplets between are made up.",
+  "why": "A well-known tune goes round and round. The rhymes pull in love, politics, plants, animals and food, whatever fits.",
+  "after": "It is sung in the cities as well now, and Nepalis in Britain, America and Bahrain sing it too.",
+  "src": [
+   "Dohori"
+  ],
+  "checked": "2026-12-26"
+ },
  "doowop": {
   "hook": "They sang on street corners without instruments, so voices took the part of the drums with syllables such as doo-wop, and a deep voice that of the bass. In 1954 Sh-Boom by the Chords was the first rhythm and blues record to reach the American top ten. A few months later a white group's copy was number one for nine weeks.",
   "before": "The Mills Brothers and the Ink Spots had made close harmony popular in the 1930s and 1940s. The young singers had learned to sing together in church.",
@@ -1785,6 +2245,20 @@
    "Downtempo"
   ],
   "checked": "2026-12-23"
+ },
+ "doyo": {
+  "hook": "A man remembers being carried on his sister's back, and a red dragonfly in the evening sun. Every Japanese knows Akatombo, of 1927.",
+  "before": "The songs at school had foreign tunes, or tunes made after foreign ones. In 1918 the magazine Red Bird asked the best poets and composers of the country for something better.",
+  "who": "Hakushū Kitahara wrote words, and Shinpei Nakayama, whose mother had taken in washing, wrote tunes. Kōsaku Yamada set the poem about the dragonfly.",
+  "why": "Small melodies about rain, birds and flowers, from a gentler and simpler time.",
+  "after": "They got into the schoolbooks after all, and most Japanese love them all their lives.",
+  "src": [
+   "Doyo",
+   "Akatombo",
+   "Shinpei Nakayama",
+   "Hakushū Kitahara"
+  ],
+  "checked": "2026-12-26"
  },
  "drill": {
   "hook": "To drill means to hit back. In 2010 a rapper called Pac Man, from a few blocks on Chicago's South Side, put the word on a track. Two years later Chief Keef and his videos had made it known all over the country.",
@@ -2017,6 +2491,18 @@
   ],
   "checked": "2026-12-25"
  },
+ "ethiozema": {
+  "hook": "An insect climbs a tree, falls, and tries again until it reaches the top. Yared, who had failed at school, is said to have watched it and gone back to learn.",
+  "before": "The kingdom of Aksum had become Christian. Its church prays in Ge'ez, and in that language zema means a pleasing sound.",
+  "who": "Saint Yared, who lived in the sixth century, is honoured as the maker of its chant and of the first Ethiopian way to write music down.",
+  "why": "There are three manners of chanting, and the signs for them are called melekket. The hymns follow the seasons: some are for the rains, others for the harvest.",
+  "after": "The Orthodox churches of Ethiopia and Eritrea still sing it.",
+  "src": [
+   "Ethiopian chant",
+   "Yared"
+  ],
+  "checked": "2026-12-26"
+ },
  "eurobeatandparapar": {
   "hook": "An Italian producer was asked by a Japanese company what his music was called. He had no word for it and said Eurobeat. In Italy hardly anybody knows it. In Japan it has filled hundreds of records.",
   "before": "Italo disco had gone out of fashion at home in the 1980s, but discos in Tokyo could not get enough of it.",
@@ -2097,6 +2583,18 @@
    "Fado"
   ],
   "checked": "2026-12-23"
+ },
+ "falak": {
+  "hook": "The word means the firmament, and that is where these songs are sent.",
+  "before": "In the south of Tajikistan it is played at weddings and other feasts.",
+  "who": "Davlatmand Kholov from Kulob had studied the music of the court cities and turned back to that of his home. He sang verses by Rumi and set falak for a symphony orchestra.",
+  "why": "A voice, and with it the dutar, a lute with two strings, or the ghijak, a fiddle.",
+  "after": "Close to it are the gharibi, the songs of strangers. Farm workers made them when they had to leave their land.",
+  "src": [
+   "Music of Tajikistan",
+   "Davlatmand Kholov"
+  ],
+  "checked": "2026-12-26"
  },
  "famo": {
   "hook": "Men from Lesotho went down into the gold mines of South Africa and sang about it afterwards in the bars, with an accordion and a drum made of an old can. The famo is fast, hoarse and proud. Its greatest star owned thirteen liquor stores.",
@@ -2425,6 +2923,17 @@
   ],
   "checked": "2026-12-25"
  },
+ "gambangkromong": {
+  "hook": "No rich Chinese family in old Jakarta gave a party without it. The orchestra had Javanese gongs, Chinese fiddles and, later, a trumpet.",
+  "before": "Batavia, the city of the Dutch, was full of people from southern China. An official of theirs, Nie Hoe Kong, is said to have begun it in the eighteenth century.",
+  "who": "By the early twentieth century nearly every quarter of the city had one. Around 1937 it was at its height, and all the players of the well-known Ngo Hong Lao were Chinese.",
+  "why": "A xylophone and a set of small gongs, tuned to a Chinese scale, with fiddles made from coconuts and drums. Guitars and saxophones may join.",
+  "after": "It plays for the cokek, a dance for couples, and for the lenong, the folk theatre of Jakarta.",
+  "src": [
+   "Gambang kromong"
+  ],
+  "checked": "2026-12-26"
+ },
  "gamelan": {
   "hook": "An orchestra of bronze, in which no two sets are tuned alike, so the instruments stay together for life. A Javanese legend says that a god who ruled the island made the first gong to call the other gods, and then needed two more for messages that were less simple.",
   "before": "It is older than the Hindu and Buddhist courts of Java. Stone reliefs at Borobudur from the 8th century show musicians with drums, flutes and metal bars.",
@@ -2458,6 +2967,19 @@
    "Garage rock"
   ],
   "checked": "2026-12-23"
+ },
+ "garbaanddandiyaraa": {
+  "hook": "For nine nights Gujarat dances around a clay pot with a light in it. The word garba means womb, and the light stands for the life inside.",
+  "before": "Navaratri, the nine nights, belongs to the mother goddess. Women danced in a circle around her lamp.",
+  "who": "Late in the evening follows the raas, in which everybody holds two sticks and strikes them against those of a partner. Falguni Pathak, a singer from Mumbai, has made it known all over India since 1987.",
+  "why": "Everybody goes round in circles, night after night, and the sticks of the raas beat the time.",
+  "after": "Wherever Gujaratis live, there is garba in the autumn, and students in America compete in raas. It has been on UNESCO's list since 2023.",
+  "src": [
+   "Garba (dance)",
+   "Dandiya Raas",
+   "Falguni Pathak"
+  ],
+  "checked": "2026-12-26"
  },
  "genge": {
   "hook": "Paul Nunda grew up in California, which is a housing estate in Nairobi. In 2000 he and Clement Rapudo, a friend from childhood, founded a record company and called it Calif. What came out of it was rap in Sheng, the slang of the city, and Clement named it genge: that is Sheng for a crowd of people.",
@@ -2509,6 +3031,18 @@
    "Mehdi Hassan"
   ],
   "checked": "2026-11-24"
+ },
+ "ghiwane": {
+  "hook": "Martin Scorsese called them the Rolling Stones of Africa. They were the first in Morocco to play the banjo.",
+  "before": "Nass El Ghiwane, people of song, is an old name for those who sang the malhun. In Casablanca some young actors of a political theatre took it.",
+  "who": "They began in 1969. Larbi Batma, Boujmii, Omar Sayed and others took verses from Sufi poets. In 1972 Jil Jilala followed in Marrakesh, nearer to the malhun and to the songs of a brotherhood.",
+  "why": "Drums, a banjo and voices together, in the manner of the Gnawa, whose music leads into a trance.",
+  "after": "Scorsese put a song of theirs into a film of his own. Jil Jilala's song about the Green March became almost a national anthem.",
+  "src": [
+   "Nass El Ghiwane",
+   "Jil Jilala"
+  ],
+  "checked": "2026-12-26"
  },
  "glammetal": {
   "hook": "There was one mile of Los Angeles, the Sunset Strip, where in the early 1980s every pole was covered with the handbills of bands whose hair was larger than their guitars. MTV had just started and needed something to look at.",
@@ -2621,6 +3155,20 @@
   ],
   "checked": "2026-12-24"
  },
+ "groupsounds": {
+  "hook": "The Beatles played at the Budokan in 1966. After that every boy in Japan wanted a band.",
+  "before": "Japanese pop songs, kayōkyoku, had had little to do with rock until then.",
+  "who": "The Spiders were there first, from 1961. The Tigers, with Kenji Sawada, made films and were on the cover of Rolling Stone in America. Kōichi Sugiyama wrote their hits. The Blue Comets won the Japan Record Award in 1967 with Blue Chateau.",
+  "why": "Beat music from England with Japanese melodies, guitars and an electric organ.",
+  "after": "The Tigers gave their last concert in 1971. Sawada went on alone, with make-up and daring clothes, and became one of the stars of the seventies.",
+  "src": [
+   "Group sounds",
+   "The Tigers (Japanese band)",
+   "The Spiders (Japanese band)",
+   "Jackey Yoshikawa and His Blue Comets"
+  ],
+  "checked": "2026-12-26"
+ },
  "grunge": {
   "hook": "Recording was expensive, so bands around Seattle left the sound dirty and turned it up. In 1988 a small label there used the word grunge in its catalogue. Three years later Nirvana's Nevermind was selling 400,000 copies a week, and in January 1992 it took the place of Michael Jackson at number one.",
   "before": "In the 1980s bands in Washington State had little money and little experience of studios. For the compilation Deep Six, in 1986, each of six bands got four hours of studio time.",
@@ -2655,6 +3203,19 @@
   ],
   "checked": "2026-12-25"
  },
+ "guangdongmusic": {
+  "hook": "In Shanghai's ballrooms of the 1920s people danced to Chinese fiddles and a saxophone. The players came from the south, so it was called the music of Guangdong.",
+  "before": "The tunes came out of Cantonese opera, and new ones were written for the dance floor.",
+  "who": "Lü Wencheng, who had come to Shanghai as a child of three, put steel strings on the fiddle, tuned it higher and held it between his knees. That is the gaohu, and it leads the band.",
+  "why": "It is quicker and merrier than most Chinese music. Xylophone, guitar and drums could join in, and some pieces swing.",
+  "after": "His Autumn Moon over the Calm Lake and Higher Step by Step are known all over China.",
+  "src": [
+   "Guangdong music (genre)",
+   "Lü Wencheng",
+   "Gaohu"
+  ],
+  "checked": "2026-12-26"
+ },
  "guaracha": {
   "hook": "The word meant a joke, a good time or a dance for people whom nobody respectable would invite. In Havana it was sung in the comic theatre, in dance halls and, a hundred years later, in the brothels. In 1801 a newspaper in Havana complained of what was sung in the houses of the city.",
   "before": "Spanish papers of the 1780s already advertise guarachas for guitar. In Cuba they met African drumming and the way of singing in which one leads and many answer.",
@@ -2666,6 +3227,45 @@
   ],
   "checked": "2026-12-23"
  },
+ "guarania": {
+  "hook": "He shined shoes and sold newspapers in Asunción, and at eleven he played in the police band. At twenty-one José Asunción Flores invented the music of Paraguay.",
+  "before": "The polka of the country is fast and merry. In 1925 Flores tried one arrangement of an old song after another, until something slow had come out of it.",
+  "who": "Three years later he met the poet Manuel Ortiz Guerrero, and together they wrote India. The government made it a national song in 1944.",
+  "why": "It is slow and melancholy, and it was meant to say how the people of Paraguay feel. In the country they went on dancing the polka.",
+  "after": "Flores turned down a medal in 1949, because a student had been killed at a protest. For that he was called a traitor, and from 1954 on he was not allowed to come home.",
+  "src": [
+   "Guarania (music)",
+   "José Asunción Flores"
+  ],
+  "checked": "2026-12-26"
+ },
+ "guayla": {
+  "hook": "They go round in a circle, one behind the other, and hardly lift their feet. Then they turn to each other in twos and threes, and the shoulders begin to shake.",
+  "before": "It is the dance of the Tigrinya in the highlands of Eritrea. The word guayla means the music for it as well.",
+  "who": "Bereket Mengisteab, a farmer's boy, taught himself the krar. He played in the emperor's orchestra in Addis Ababa, named his own band after the dance, and joined the fight for independence in 1974. He died in 2025.",
+  "why": "The krar, a lyre with five or six strings, repeats a figure on five notes. Now it is plugged in, and the drum may be a machine.",
+  "after": "Eritreans dance it all over the world.",
+  "src": [
+   "Bereket Mengisteab",
+   "Krar",
+   "Music of Eritrea"
+  ],
+  "checked": "2026-12-26"
+ },
+ "gulffolk": {
+  "hook": "The pearl divers of Bahrain and Kuwait had singers of their own, and a clay pot for a drum.",
+  "before": "Before there was oil, people on the coast lived from the sea and those inland from their herds.",
+  "who": "At sea they sang fijiri, with hand drums and a clay pot. In the desert men danced the ardah with their swords before they went to war, and samri was for the late evening.",
+  "why": "Two rows of men stand or kneel opposite each other, sway and clap. One sings, and the others answer.",
+  "after": "The ardah is danced at weddings and national holidays now. The popular music of the Gulf, khaliji, has its rhythms from here.",
+  "src": [
+   "Ardah",
+   "Fijiri",
+   "Samri",
+   "Khaliji (music)"
+  ],
+  "checked": "2026-12-26"
+ },
  "gumbe": {
   "hook": "The name has crossed the Atlantic twice. Maroons from Jamaica, who had won their freedom in the mountains, were brought to Freetown in 1800, and with them came a square drum called gumbe. Along the coast the word then stood for whatever people danced to.",
   "before": "In Sierra Leone the Krio people made it their own. In Guinea-Bissau it met the songs of half a dozen peoples.",
@@ -2676,6 +3276,31 @@
    "Gumbe"
   ],
   "checked": "2026-12-23"
+ },
+ "guoyue": {
+  "hook": "The erhu was a fiddle of the common people. Liu Tianhua taught it at the university and wrote ten pieces for it that belong on a stage.",
+  "before": "After 1900 China heard more and more music from Europe. The word guoyue, national music, was meant to hold something against it.",
+  "who": "Liu taught at Peking University from 1922, founded a society to improve Chinese music and died in 1932, at 37.",
+  "why": "He changed the fiddle so that it could be heard in a hall, and gave the lute more frets and the tuning of the piano. His pieces paint pictures, such as a moonlit night or birds in an empty valley.",
+  "after": "Orchestras were built on the model of the symphony, with plucked strings where the others have brass. Conservatories in China, Taiwan and Singapore teach it.",
+  "src": [
+   "Guoyue",
+   "Liu Tianhua",
+   "Chinese orchestra"
+  ],
+  "checked": "2026-12-26"
+ },
+ "guqin": {
+  "hook": "A piece for this quiet instrument is on its way out of the solar system. NASA put it on the golden record of the two Voyager probes in 1977.",
+  "before": "It has seven strings and no frets, and scholars played it for themselves or for a friend. Confucius is said to have been one of them.",
+  "who": "The player on that record is Guan Pinghu, born in Suzhou in 1897, who had learned from his father and from masters of three schools.",
+  "why": "The strings were of twisted silk. A finger slides along them after they are plucked, and 91 harmonics have places of their own.",
+  "after": "UNESCO added it to its list in 2003. In 2010 one from the Song dynasty was sold for 22 million dollars.",
+  "src": [
+   "Guqin",
+   "Guan Pinghu"
+  ],
+  "checked": "2026-12-26"
  },
  "gwoka": {
   "hook": "The law of the French kings forbade the slaves of Guadeloupe to have drums. So they made the drums with their mouths, with throat and breath. The art is called bouladjèl and is still practised, although the drums have come back.",
@@ -2722,6 +3347,30 @@
   ],
   "checked": "2026-12-25"
  },
+ "harana": {
+  "hook": "A young man stands under a window at night with his friends and a guitar. If she likes what she hears, she opens it, and the family may ask them in to eat.",
+  "before": "The Spaniards brought the serenade to the Philippines, and Mexico had a part in it. There had been songs for courting before.",
+  "who": "What they sang was the kundiman, a love song in Tagalog. Francisco Santiago and Nicanor Abelardo made an art of it in the early twentieth century.",
+  "why": "Three slow beats, a melody with wide steps, first in minor and then, from the middle on, in major.",
+  "after": "Under foreign rule the beloved could also mean the country. Then came electric light, disco and a curfew, and since the 1980s one hardly hears a serenade.",
+  "src": [
+   "Harana (serenade)",
+   "Kundiman"
+  ],
+  "checked": "2026-12-26"
+ },
+ "hardangerfiddleand": {
+  "hook": "In Norway there were people who said it would be best for the soul to burn the fiddles. They led to wild dances, to drinking and to fights.",
+  "before": "The oldest one that is known was built in Hardanger in 1651. In the southwest it played for weddings and dances.",
+  "who": "Torgeir Augundsson, called Myllarguten, the miller's boy, was the most famous player of the nineteenth century and lived as a pauper most of his life. The violinist Ole Bull heard him in 1831 and wrote down his tunes.",
+  "why": "Four strings are bowed, and four or five more lie under them and sound along by themselves. The player stamps the beat with his foot.",
+  "after": "It is the national instrument of Norway now, and may be played in church.",
+  "src": [
+   "Hardanger fiddle",
+   "Myllarguten"
+  ],
+  "checked": "2026-12-26"
+ },
  "hardbass": {
   "hook": "It was meant as a joke. In 2010 producers from Saint Petersburg put on tracksuits, squatted on a playground and danced to their own track, to make fun of the toughs who came to raves only to look for trouble. The toughs of half of eastern Europe copied it in masks, on squares and in trams.",
   "before": "In the late 1990s the clubs of Saint Petersburg played house music with a bass like a rubber hose. The DJs turned it up a little faster every year.",
@@ -2765,6 +3414,19 @@
    "Hardstyle"
   ],
   "checked": "2026-12-24"
+ },
+ "hausa": {
+  "hook": "Every Thursday evening the emir shows that he rules, and long trumpets say so. The kakaki is up to four metres of metal.",
+  "before": "In the cities of the Hausa, in the north of Nigeria, musicians belonged to the court. Out in the country people had their own songs.",
+  "who": "Praise singers such as Ibrahim Narambada sang of one patron all their lives. Mamman Shata sang for everybody, for more than fifty years: of farming and religion, of politics, of new coins and of driving on the right.",
+  "why": "Drums that speak go with the voice, and the goje, a fiddle with a single string.",
+  "after": "The fiddle and much else went into the popular music of Nigeria.",
+  "src": [
+   "Hausa music",
+   "Mamman Shata",
+   "Kakaki"
+  ],
+  "checked": "2026-12-26"
  },
  "hawaiian": {
   "hook": "Cowboys from Mexico brought the guitar to Hawaii in the early nineteenth century and showed people how to play it. That is how Hawaiians tell it. They themselves slackened the strings until the open guitar gave a chord, and each family kept its tunings secret.",
@@ -2823,6 +3485,18 @@
    "Hi-NRG"
   ],
   "checked": "2026-12-25"
+ },
+ "hipco": {
+  "hook": "The co comes from Kolokwa, the English that people speak in Liberia. Hardly anything has ever been printed in it, but everybody raps in it.",
+  "before": "Former slaves from America founded the country, and those who ruled spoke as they did. The language of the street was looked down on.",
+  "who": "It began in the 1980s and went on through fourteen years of war. Takun J, who had lived in refugee camps, sang about policemen and corruption.",
+  "why": "Rap over whatever beat is there. What counts is that one says it in Kolokwa and that it hits somebody in power.",
+  "after": "In 2014 songs warned of Ebola in the same way, and they were on the radio everywhere.",
+  "src": [
+   "Hipco",
+   "Takun J"
+  ],
+  "checked": "2026-12-26"
  },
  "hiphop": {
   "hook": "On 11 August 1973 a DJ stretched the parts of the records that people danced to hardest, at a party his sister gave in the recreation room of their building in the Bronx. For years the music existed only live. Then a studio band copied Chic's Good Times, the Sugarhill Gang rapped over it, and Rapper's Delight was a hit.",
@@ -2902,6 +3576,55 @@
   ],
   "checked": "2026-11-24"
  },
+ "hsaingwaing": {
+  "hook": "The leader of a Burmese orchestra sits inside a ring of up to 21 drums and plays tunes on them.",
+  "before": "In Burma no theatre, no feast for the spirits and no puppet play could do without the orchestra.",
+  "who": "Sein Beda of Mandalay, born in 1882, began at sixteen. He knew the harp and the xylophone, and the banjo and the cornet as well.",
+  "why": "Drums, gongs in a circle and a loud oboe play the same tune at once, and each one plays it in his own way.",
+  "after": "Thailand, Laos and Cambodia have orchestras like it, but none of them has the ring of drums. It is tuned as drums are in India.",
+  "src": [
+   "Hsaing waing",
+   "Sein Beda"
+  ],
+  "checked": "2026-12-26"
+ },
+ "huaer": {
+  "hook": "Two people sing at each other and make up the words as they go. In Gansu and Qinghai it is a contest, and often a courtship.",
+  "before": "Chinese, Hui, Tibetans, Mongols and Salar live side by side there. These songs of the hills belong to all of them.",
+  "who": "They sing of love and of whatever has just happened, and one answers the other.",
+  "why": "Usually nothing plays along. The tunes leap up and down in large steps. The name means flowers, and the word shan'ge, for all such songs, means songs of the mountains.",
+  "after": "Wang Luobin collected and rewrote songs of the west from 1938 on, and people all over China know them. The hua'er has been on UNESCO's list since 2009.",
+  "src": [
+   "Shan'ge",
+   "Music of Qinghai",
+   "Wang Luobin"
+  ],
+  "checked": "2026-12-26"
+ },
+ "huapango": {
+  "hook": "The dancers are the drum. They stand on a platform of wood, and the word huapango probably comes from an Aztec one for that platform.",
+  "before": "In the Huasteca, in the north-east of Mexico, Spanish strings met the people who already lived there. The music took its form at the end of the nineteenth century.",
+  "who": "Three play: a violin, a small jarana and a large guitar with eight strings. In El Querreque two singers tease each other for as long as they can think of something.",
+  "why": "Twos and threes run against each other. When the voices come in and jump up into falsetto, the violin is silent and the feet step softly.",
+  "after": "Mariachi bands took it over, as in Cucurrucucú Paloma. In 1941 José Pablo Moncayo wrote a Huapango for orchestra.",
+  "src": [
+   "Huapango",
+   "Son huasteco"
+  ],
+  "checked": "2026-12-26"
+ },
+ "humppa": {
+  "hook": "Hump goes the tuba on the first beat, and pa the band on the second. A man at the Finnish radio made the word up in the 1950s, after he had been to the Oktoberfest.",
+  "before": "The dances themselves had come to Finland by 1913, with the one-step and the two-step.",
+  "who": "Antero Alpola needed the name for a radio show that played the old dance music again. In the 1970s Erkki Junkkarinen and others made it the favourite of older people, and of the young in the villages of the east.",
+  "why": "Two beats, about 120 of them a minute, over a strong bass. Whoever dances it bounces.",
+  "after": "Since 1993 the band Eläkeläiset, the pensioners, has turned rock songs into humppa. It plays more often in Germany than at home.",
+  "src": [
+   "Humppa",
+   "Eläkeläiset"
+  ],
+  "checked": "2026-12-26"
+ },
  "hunbeat": {
   "hook": "In 1968 a band from Budapest was invited to England and made its first album there, in English and for Decca. It was called Omega: Red Star from Hungary.",
   "before": "Omega began at a technical university in Budapest in 1962 and played British songs. In 1967 Gábor Presser joined and they began to write their own.",
@@ -2925,6 +3648,19 @@
   ],
   "checked": "2026-12-25"
  },
+ "hymns": {
+  "hook": "Isaac Watts was sixteen when he complained that people in church had only psalms to sing. His father told him to do better, and he wrote some 750 hymns.",
+  "before": "In church the choir sang in Latin and the people listened. Martin Luther put sacred songs into German, so that everybody could join in.",
+  "who": "The first hymnals of his kind were printed in 1524. In England Watts was followed by Charles Wesley, who sang of what a believer feels.",
+  "why": "Luther used old church tunes and known songs of the street. By the end of the seventeenth century a setting for four voices was usual, and Bach wrote hundreds of them.",
+  "after": "In America the hymns travelled in books with notes of different shapes, such as The Sacred Harp, and a new style grew out of them that was called gospel.",
+  "src": [
+   "Chorale",
+   "Hymn",
+   "Isaac Watts"
+  ],
+  "checked": "2026-12-26"
+ },
  "hyperpop": {
   "hook": "In 2018 someone who sorts songs at Spotify put the label hyperpop on a group of artists. The next year a song by the duo 100 gecs went round the internet, the service made a playlist, and a scene had a name. Many of those in it did not want one.",
   "before": "In London A. G. Cook had started PC Music in the early 2010s, a label and a circle of artists who took the shiniest pop of the day and pushed it until it tipped over.",
@@ -2946,6 +3682,19 @@
    "Hyphy"
   ],
   "checked": "2026-12-23"
+ },
+ "iberianpop": {
+  "hook": "Knights, sieges and unfaithful wives: the romances of Spain are news from the Middle Ages, and people sang them for centuries.",
+  "before": "Such ballads were learned by ear in the villages. At court men played the vihuela, an early guitar, and printed books of pieces for it.",
+  "who": "In the 1930s the poet Rafael de León, the composer Manuel Quiroga and Antonio Quintero wrote coplas for singers such as Estrellita Castro and Concha Piquer.",
+  "why": "A copla is a short drama for one voice, about love and shame, with something Andalusian in every turn.",
+  "after": "It was at its height in the 1940s. Later it seemed old, until Carlos Cano and others brought it back.",
+  "src": [
+   "Romancero",
+   "Copla (music)",
+   "Music of Spain"
+  ],
+  "checked": "2026-12-26"
  },
  "idm": {
   "hook": "In 1992 a label in Sheffield put out a collection for people who came home from the club and wanted to go on listening. It was called Artificial Intelligence. The next year its fans started a mailing list and named it Intelligent Dance Music, a name that nearly every musician on it has disliked.",
@@ -3074,6 +3823,32 @@
   ],
   "checked": "2026-12-23"
  },
+ "iramamalaysia": {
+  "hook": "She sang at weddings, then came a talent contest on television. Noraniza Idris is called the queen of ethnic pop.",
+  "before": "Since the 1960s Malaysian pop had been guitar bands after the Beatles, and ballads. In the 1990s singers went back to the old dances.",
+  "who": "M. Nasir, a painter from Singapore who grew up with Bob Dylan and Led Zeppelin, wrote for others and for himself. Noraniza Idris and Siti Nurhaliza filled halls with it and sang at the Commonwealth Games of 1998.",
+  "why": "Old Malay forms such as the inang and the ghazal, with new and quick songs in them and a pop band behind.",
+  "after": "Television and prizes had a category for it, called Malaysian melodies.",
+  "src": [
+   "Music of Malaysia",
+   "Noraniza Idris",
+   "M. Nasir"
+  ],
+  "checked": "2026-12-26"
+ },
+ "iranianhiphop": {
+  "hook": "They threw their CDs through the windows of cars that stood at the traffic lights. Rap was forbidden in Iran, so there was no other way.",
+  "before": "In the late 1990s some in Tehran put Persian words to American records and sent them over the internet.",
+  "who": "Hichkas, which means nobody, founded the group 021, named after Tehran's telephone code. Zedbazi, friends from school who had met through breakdancing, made gangsta rap.",
+  "why": "Beats made in bedrooms and cellars, and words about what the young in Iran have to deal with.",
+  "after": "Hichkas spoke for those at the bottom. He has lived in London since the protests of 2009.",
+  "src": [
+   "Iranian hip-hop",
+   "Hichkas",
+   "Zedbazi"
+  ],
+  "checked": "2026-12-26"
+ },
  "iranianrock": {
   "hook": "\"Gol-e Yakh\", ice flower, sold five million copies in Iran, the singer says, and the company paid him just enough for the studio. That was in 1973. Six years later came the revolution, and Kourosh Yaghmaei's name was not allowed in the newspapers any more.",
   "before": "In a restaurant in Tehran, Couchini, a young man sang Ray Charles for American guests in the 1960s. He was Farhad Mehrad, and his band was the Black Cats.",
@@ -3096,6 +3871,43 @@
    "Iranian pop music"
   ],
   "checked": "2026-12-23"
+ },
+ "iraqimaqam": {
+  "hook": "In the market of Baghdad a young man helped his father to weigh grain. The title of the trade, al-Qubanchi, stayed with him when he had become the greatest singer of the maqam.",
+  "before": "Baghdad had been the centre of an empire, and its music has relatives from Azerbaijan to Uzbekistan.",
+  "who": "Muhammad al-Qubanchi, born in 1904, knew the old way and changed it. The small band that played along was called the chalghi of Baghdad.",
+  "why": "A singer improvises on a poem in the high language or in that of the city. A box zither, a fiddle and drums follow him, and one evening can last for hours.",
+  "after": "Each part is named after the mode in which it begins, such as Bayat or Hijaz. At the very end there may be a short, light song, the pasta.",
+  "src": [
+   "Iraqi maqam",
+   "Muhammad al-Qubanchi"
+  ],
+  "checked": "2026-12-26"
+ },
+ "iraqipastasong": {
+  "hook": "When the maqam is over, after an hour of the highest art, everybody wants something to sing along to. That is the pasta, short, light and in the language of the street.",
+  "before": "In the Baghdad of the 1920s nearly all musicians were Jews. It was not done for a Muslim woman to sing in public.",
+  "who": "Salima Murad, a Jew born in 1900, became the voice of Iraq. Saleh al-Kuwaity wrote songs for her, and in 1936 he and his brother Daoud helped to found the radio.",
+  "why": "In the clubs oud, qanun and two drummers played along, and on the radio a flute and a cello too.",
+  "after": "Umm Kulthum came in 1932 and sang one of her songs, the only Iraqi one she ever sang. Most Jews left Iraq in the early 1950s. Murad stayed until she died in 1974.",
+  "src": [
+   "Salima Murad",
+   "Music of Iraq"
+  ],
+  "checked": "2026-12-26"
+ },
+ "irishshow": {
+  "hook": "In April 1962 the Beatles opened the evening in Liverpool. The main act was the Royal Showband from Waterford.",
+  "before": "Dance orchestras in Ireland sat behind music stands and played for five hours. Then the bands grew smaller, got microphones and a singer in front, and learned steps.",
+  "who": "Brendan Bowyer of the Royal sang like Elvis, and Elvis came to hear him in Las Vegas. Dickie Rock led the Miami to number one again and again.",
+  "why": "Whatever was in the charts that week, and after it a céilí dance, a country song and a joke. Three or four horns were part of it.",
+  "after": "In 1975 three of the Miami were murdered at a false checkpoint on the way home from the north. Discos did the rest.",
+  "src": [
+   "Irish showband",
+   "Brendan Bowyer",
+   "The Miami Showband"
+  ],
+  "checked": "2026-12-26"
  },
  "iskelma": {
   "hook": "In Finland the tango is a national dance. It sings of moonlight on a lake, a lost home and a land far away, nearly always in minor.",
@@ -3177,6 +3989,18 @@
   ],
   "checked": "2026-12-24"
  },
+ "jaipongan": {
+  "hook": "The president forbade rock and roll in 1961 and told the musicians to look for something of their own. Gugum Gumbira took twelve years over it.",
+  "before": "In the villages of West Java people danced ketuk tilu at feasts, and young men learned pencak silat, the art of fighting.",
+  "who": "Gugum, from Bandung, travelled around and studied both. He showed what he had made of them in 1974.",
+  "why": "Drums lead, and they rush, stop and surprise the dancers. The name is what the audience shouted to imitate them.",
+  "after": "The singer Idjah Hadidjah made it known abroad with the album Tonggeret in 1987.",
+  "src": [
+   "Jaipongan",
+   "Gugum Gumbira"
+  ],
+  "checked": "2026-12-26"
+ },
  "jamband": {
   "hook": "No two evenings are alike, so people follow the band from town to town. The Grateful Dead had thousands of such followers in the 1980s, and from 1984 they kept a part of the hall for those who brought a tape recorder. The tapes were swapped from hand to hand.",
   "before": "San Francisco in the 1960s: blues, country, folk and jazz in one band, and nobody in a hurry to finish a song.",
@@ -3198,6 +4022,19 @@
    "Japanese hip-hop"
   ],
   "checked": "2026-12-23"
+ },
+ "japanoise": {
+  "hook": "At the concerts of Hijokaidan food and rubbish flew through the room, and the equipment and the hall itself were damaged.",
+  "before": "In 1960 six young musicians recorded a vacuum cleaner, an oil drum and a set of dishes beside their instruments. They called themselves Group Ongaku.",
+  "who": "Masami Akita has made music as Merzbow since 1979, more than 500 recordings of it. The name comes from a house that the artist Kurt Schwitters filled with things he had found.",
+  "why": "There is no tune and no beat, only distortion, feedback and volume, which the player shapes like clay.",
+  "after": "In the 1990s listeners elsewhere made one word out of it, Japanoise. Some of the musicians do not like it, since they hardly knew one another.",
+  "src": [
+   "Japanoise",
+   "Merzbow",
+   "Hijokaidan"
+  ],
+  "checked": "2026-12-26"
  },
  "japart": {
   "hook": "Yatsuhashi Kengyo, a blind Kyoto musician, learned the koto from a court musician and is credited as the first to teach it to the public. The shakuhachi came from wandering Zen monks who played it as meditation, and after 1868 it joined koto and shamisen in a trio.",
@@ -3239,6 +4076,68 @@
   ],
   "checked": "2026-12-25"
  },
+ "jewish": {
+  "hook": "In the Hebrew Bible, small marks above and below the words tell the reader how to sing them. Each mark stands for a turn of melody.",
+  "before": "The scriptures are chanted in the synagogue and not simply read. The Masoretes wrote the marks beside the letters and vowels of their text of the Bible.",
+  "who": "The hazzan, a singer trained for it, leads the prayers. Between the two world wars men such as Yossele Rosenblatt and Gershon Sirota made this a golden age.",
+  "why": "The signs are the same everywhere and the melodies are not: Yemenite and Sephardi Jews each sing them in their own way.",
+  "after": "The opera tenors Richard Tucker and Jan Peerce sang as cantors too. In synagogues the marks are still learned and sung.",
+  "src": [
+   "Hebrew cantillation",
+   "Hazzan"
+  ],
+  "checked": "2026-12-26"
+ },
+ "jfree": {
+  "hook": "Kaoru Abe taught himself the alto saxophone and mostly played it alone on stage. He died in 1978, at twenty-nine.",
+  "before": "Jazz in Japan had copied the records of Blue Note. In cafés of a special kind people met only to listen to them.",
+  "who": "In the 1960s players such as the guitarist Masayuki Takayanagi, the pianist Yosuke Yamashita and the drummer Masahiko Togashi left the tunes behind.",
+  "why": "No theme, no beat that one could count on: everybody plays at once, as long and as loud as it takes.",
+  "after": "Takayanagi is counted among the makers of noise music, too. Abe played with free improvisers from abroad, such as Derek Bailey and Milford Graves.",
+  "src": [
+   "Japanese jazz",
+   "Kaoru Abe",
+   "Masayuki Takayanagi"
+  ],
+  "checked": "2026-12-26"
+ },
+ "jfusion": {
+  "hook": "Whoever watched Formula One on Japanese television from 1987 on knew Truth. The race began when T-Square's theme did.",
+  "before": "American players had joined jazz with rock and electric instruments. In Japan the makers of the instruments held contests for young bands.",
+  "who": "Casiopea and The Square, later T-Square, both began in 1976. Casiopea had come to notice at Yamaha's contest.",
+  "why": "Clean guitar, slap bass, bright keyboards and a tune one can whistle, all of it played with great precision. Mint Jams, recorded live in Tokyo in 1982, is the album people name first.",
+  "after": "T-Square have won twelve of the gold discs that Japan's record industry gives, and both names are still on stage.",
+  "src": [
+   "Casiopea",
+   "T-Square (band)",
+   "Jazz fusion"
+  ],
+  "checked": "2026-12-26"
+ },
+ "jiangnansizhu": {
+  "hook": "Silk is what the strings were made of, and bamboo the flutes. The name says no more than that: silk and bamboo from south of the river.",
+  "before": "Such bands had been known since the Ming emperors. In the nineteenth century they were at home south of the lower Yangtze.",
+  "who": "By the early twentieth century Shanghai was full of amateur clubs. People of good family played there for parties and for their own pleasure.",
+  "why": "Flutes, fiddles, lutes and a dulcimer play old melodies. Out of a single one, the Old Six Beats, they have made many, by filling in more and more notes between the first ones.",
+  "after": "The big orchestras of Chinese instruments, founded in the twentieth century, were built on it.",
+  "src": [
+   "Jiangnan sizhu"
+  ],
+  "checked": "2026-12-26"
+ },
+ "jit": {
+  "hook": "The first time John Peel of the BBC saw the Bhundu Boys from Harare on a stage, he wept.",
+  "before": "Villagers around Harare sang jit in a circle, to one or two drums and rattles. In the war of the 1970s boys who helped the guerrillas in the bush were called bhundu boys.",
+  "who": "Biggie Tembo had been one of them. After independence his band had four number ones in Zimbabwe. The Four Brothers and others played in the beer gardens as well.",
+  "why": "The drums run quickly and lightly, and the guitar takes over what the old instruments did. Rumba from the Congo has a part in it.",
+  "after": "In 1990 a film was named after it. Parties still use the old songs with drums in their campaigns.",
+  "src": [
+   "Jit",
+   "Bhundu Boys",
+   "Jit (film)"
+  ],
+  "checked": "2026-12-26"
+ },
  "joik": {
   "hook": "One does not joik about a friend, one joiks the friend. A joik is that person, or that wolf, or that mountain, for as long as it lasts. Many Sámi are given one of their own when they are born.",
   "before": "The Sámi of northern Scandinavia had no written language, and nobody knows how old the joik is. The story goes that fairies and elves gave it to them.",
@@ -3260,6 +4159,17 @@
    "Joropo"
   ],
   "checked": "2026-12-24"
+ },
+ "jota": {
+  "hook": "Bizet needed one for Carmen, Glinka wrote one for orchestra, and Falla put one into his Three-Cornered Hat. The jota is what others hear when they think of Spain, along with flamenco.",
+  "before": "It comes from Aragon or from Valencia, and nearly every region has made one of its own.",
+  "who": "In Aragon it counts most. In Valencia people once even danced it at funerals.",
+  "why": "Couples hop and turn with castanets, in three beats, to guitars, lutes and bandurrias. In Galicia the bagpipe plays for it.",
+  "after": "The verses speak of the homeland, of religion and of love affairs, and every region knows itself by its own.",
+  "src": [
+   "Jota (music)"
+  ],
+  "checked": "2026-12-26"
  },
  "jovemguarda": {
   "hook": "The name is said to come from Lenin, who wrote that the future belongs to the young guard. In 1965 it became a television show in São Paulo, and soon it stood for all the rock and roll of Brazil.",
@@ -3328,6 +4238,56 @@
   ],
   "checked": "2026-12-23"
  },
+ "kabyle": {
+  "hook": "The best-known song in Kabyle is a lullaby. Idir wrote it for a singer on Radio Algiers, she did not want it, and so he sang it himself.",
+  "before": "Kabylia is mountain country in the north of Algeria. Its people speak a Berber language, and the state wanted everybody to speak Arabic.",
+  "who": "Slimane Azem worked in the Paris Métro and sang for those who were homesick like him. At home he was banned. Lounès Matoub recorded 36 albums, sang against the state and against the Islamists, and was murdered in 1998.",
+  "why": "Azem had loved the fables of La Fontaine at school, and one hears it in his songs. Matoub played the mandole, with an orchestra like those of Algiers and words that were meant to hurt.",
+  "after": "A Vava Inouva of 1976 was translated into Arabic, French, Spanish and Greek.",
+  "src": [
+   "Slimane Azem",
+   "Lounès Matoub",
+   "A Vava Inouva"
+  ],
+  "checked": "2026-12-26"
+ },
+ "kadongokamu": {
+  "hook": "The name means one little guitar. One man stands in a street of Kampala and tells a long story to it, until the people around him give him something.",
+  "before": "The Baganda had always told stories to music. From the 1950s on guitars were easier to get.",
+  "who": "Fred Masagazi sang when Uganda became free in 1962. Christopher Ssebaduka and Herman Basudde came later, and Paulo Kafeero, who had made bricks to live, was the star of the 1990s.",
+  "why": "The guitar has taken over the beat of old dances such as the bakisimba. The first songs lasted three minutes and were about love, and later they grew long and spoke of suffering.",
+  "after": "It is the oldest popular music of Uganda. Kafeero's Walumbe Zaaya is discussed like a work of literature.",
+  "src": [
+   "Kadongo Kamu",
+   "Paulo Kafeero"
+  ],
+  "checked": "2026-12-26"
+ },
+ "kalevalarunosong": {
+  "hook": "A doctor travelled through Finland and Karelia and wrote down what old people sang. Out of it he made the national epic of Finland.",
+  "before": "The peoples around the Baltic, Finns, Karelians and Estonians, sang of how the world was made. There were songs for weddings and for work.",
+  "who": "Elias Lönnrot put the Kalevala together from what his singers knew. It was printed in 1835.",
+  "why": "The lines do not rhyme. Words begin with the same sound, one line says again what the last has said, and a small melody goes round. The kantele, a zither, could go with it.",
+  "after": "The Seto in Estonia still sing it in several voices. Tolkien and Sibelius took what they needed from the epic.",
+  "src": [
+   "Runic song",
+   "Kalevala",
+   "Kantele"
+  ],
+  "checked": "2026-12-26"
+ },
+ "kalindula": {
+  "hook": "The kalindula is a bass that people built at home. It gave its name to the music that was played with it.",
+  "before": "In Luapula, in the north of Zambia, young people had danced to such bands since the 1940s.",
+  "who": "In the late 1970s the president ordered that nearly all the music on the radio had to be Zambian. By the mid-1980s bands such as Serenje Kalindula, Masasu and Amayenge played it with electric guitars.",
+  "why": "A home-made banjo runs along with quick fingers, two drums are beaten with sticks, and somebody taps a bottle with a nail.",
+  "after": "In the south of the country the bands compete every year, and the winner may record for the radio station.",
+  "src": [
+   "Kalindula",
+   "Music of Zambia"
+  ],
+  "checked": "2026-12-26"
+ },
  "kaneka": {
   "hook": "In 1984 New Caledonia was to hold the festival of Pacific arts, and Jean-Marie Tjibaou, who spoke for the Kanak movement, asked musicians for a hymn. The festival was called off when civil war began to break out. The music stayed, and that same year it got its name.",
   "before": "The name comes from Kanaké, a hero of the old stories. The musicians wanted something of their own beside the rock, reggae and soul that everybody played.",
@@ -3350,6 +4310,18 @@
    "Hiroshi Yoshimura"
   ],
   "checked": "2026-12-25"
+ },
+ "kantrum": {
+  "hook": "They live in Thailand and speak Khmer. A verse may be in Thai, and the answer to it in their own language.",
+  "before": "In the provinces along the border with Cambodia people used to dance to a fiddle, drums and singers.",
+  "who": "In the mid-1980s they plugged it in. Darkie became its great star, and in the later 1990s the rest of Thailand knew him too.",
+  "why": "It is quick, and the fiddle is still in front, now with electric instruments. Rhymes jump from one language to the other.",
+  "after": "Years later people in the West found his version of a song by Sinn Sisamouth on the internet.",
+  "src": [
+   "Kantrum",
+   "Northern Khmer people"
+  ],
+  "checked": "2026-12-26"
  },
  "kapuka": {
   "hook": "The beat goes ka-pu-ka, and so the music had its name. In 2001 the Ogopa DJs in Nairobi made an album with young singers whom nobody knew, and Kenyan radio, which had played America all day, played Kenya.",
@@ -3411,6 +4383,18 @@
   ],
   "checked": "2026-12-25"
  },
+ "kcourt": {
+  "hook": "On the first Sunday of May, music is played in Seoul for kings who have been dead for centuries. The rite at the Jongmyo shrine is for the rulers of Joseon.",
+  "before": "Korea took over the ritual music of the Chinese court and kept it. It had its own music beside it, and a third kind that was a mixture of both.",
+  "who": "Offices of the court taught the musicians and the dancers. They played at banquets and before the ancestors.",
+  "why": "Aak is the ritual music, hyangak the Korean, dangak the mixed. Dancers stand in lines and move with it.",
+  "after": "The rite and its music have been on UNESCO's list since 2001.",
+  "src": [
+   "Korean court music",
+   "Jongmyo jerye"
+  ],
+  "checked": "2026-12-26"
+ },
  "kecak": {
   "hook": "There is no instrument. Fifty to a hundred men sit in circles around one lamp and say a single syllable, chak, each in his own place in the rhythm, until together they are an orchestra.",
   "before": "Such a chorus used to accompany a ritual in which dancers fell into a trance.",
@@ -3455,6 +4439,31 @@
    "Sinn Sisamouth"
   ],
   "checked": "2026-12-25"
+ },
+ "kidandali": {
+  "hook": "The word means a party in the neighbourhood. This is what is played there, and at the ceremony when a bridegroom visits the family of the bride.",
+  "before": "After independence Kampala had bands that played Congolese rumba. The Cranes were one of them.",
+  "who": "Out of the Cranes came Afrigo in the 1970s. Moses Matovu led it for some fifty years, until he died in 2026. No band in Uganda has lasted as long.",
+  "why": "The bass leads, as the one guitar did in kadongo kamu. The other guitars and the trumpets come from the Congo, and below them runs a beat from Jamaican ragga.",
+  "after": "The songs tell stories and give advice. After 2000 the singers of one company, Eagles Production, took over, Mesach Semakula and Ronald Mayinja among them.",
+  "src": [
+   "Kidandali",
+   "Afrigo Band"
+  ],
+  "checked": "2026-12-26"
+ },
+ "kirtan": {
+  "hook": "The founder of the Sikhs sang his teaching, and a Muslim played for him. Wherever Guru Nanak went, Mardana went along with his lute.",
+  "before": "Poets of India had long sung to God in the language of the people. For Nanak it was the best way to speak with him.",
+  "who": "Mardana's successors, the rababis, played for all the gurus after him. The verses stand in the holy book of the Sikhs, and each has its raga.",
+  "why": "A few singers, small drums and, in the old days, string instruments. In the nineteenth century the harmonium came and drove them out, though it cannot slide from note to note.",
+  "after": "When Punjab was divided in 1947, many of the Muslim rababis had to leave for Pakistan. Sikhs sing the verses in every gurdwara.",
+  "src": [
+   "Sikh music",
+   "Rababi",
+   "Bhai Mardana"
+  ],
+  "checked": "2026-12-26"
  },
  "kizomba": {
   "hook": "Kizomba is the word for a party in Kimbundu. In Angola around 1980 bands slowed the semba down and put a deeper bass under it, and couples danced to it with the steps they already knew.",
@@ -3504,6 +4513,19 @@
   ],
   "checked": "2026-12-23"
  },
+ "kobzardumy": {
+  "hook": "The singers were blind. Boys who could not see learned from a master to play and to sing of battles, and then they walked from fair to fair.",
+  "before": "The Cossacks of Ukraine fought Turks and Poles, and their minstrels made long poems of it, the dumy.",
+  "who": "Ostap Veresai, born in 1803 to a family of serfs, was one of the last great ones. Scholars wrote down what he knew, and he sang in Saint Petersburg.",
+  "why": "The voice speaks more than it sings, in lines of any length, over a lute, the kobza, or later the bandura with its many strings.",
+  "after": "In the 1930s the Soviet state put an end to the kobzars. The bandura is still played.",
+  "src": [
+   "Kobzar",
+   "Duma (epic)",
+   "Ostap Veresai"
+  ],
+  "checked": "2026-12-26"
+ },
  "kompa": {
   "hook": "In 1955 the saxophonist Nemours Jean-Baptiste founded a band in Port-au-Prince and gave the old Haitian méringue a pulse that never changes. He called it konpa dirèk, the direct beat.",
   "before": "Haiti danced the méringue, and jazz and Latin dance music were coming in from all sides.",
@@ -3536,6 +4558,18 @@
    "Korean hip-hop"
   ],
   "checked": "2026-12-23"
+ },
+ "koreanminyo": {
+  "hook": "There are some 3,600 versions of one song. Arirang is sung in the south of Korea and in the north, and both have sent it to UNESCO.",
+  "before": "Every region of Korea sings in its own way.",
+  "who": "Arirang seems to come from the mountains of Jeongseon, and a manuscript of 1756 mentions it. A legend tells of two lovers whom a river keeps apart.",
+  "why": "One sings a verse and all sing the line that returns, over a rhythm that the drum repeats. In the southwest the voices are deep and dramatic, and in the east simple and bright.",
+  "after": "When Korea belonged to Japan, it became a song of longing for the country. In 2000 the teams of both Koreas marched into the Olympic stadium together to it.",
+  "src": [
+   "Arirang",
+   "Traditional music of Korea"
+  ],
+  "checked": "2026-12-26"
  },
  "koreanrock": {
   "hook": "In 1972 the office of the president asked Shin Joong-hyun for a song in praise of him. He wrote ten minutes about the beauty of the country instead. The police took his guitars and cut his hair.",
@@ -3595,6 +4629,31 @@
   ],
   "checked": "2026-12-24"
  },
+ "kulintang": {
+  "hook": "A young man could not visit an unmarried girl. But he could sit in the room while she played, and that was the whole point of many an evening.",
+  "before": "On Mindanao and the islands around it people had sent signals with gongs. Rows of tuned gongs came with traders from Java.",
+  "who": "It was the instrument of the women. The master Danongan Kalanduyan and Usopay Cadar later taught it in the United States, where Filipinos took it up as their own.",
+  "why": "Eight small gongs lie in a row and carry the tune. Large hanging gongs and a drum play around them. The old way is slow and graceful, and the young like it fast.",
+  "after": "It is older on these islands than Islam and Christianity, and it is the best developed music of its kind in Southeast Asia.",
+  "src": [
+   "Kulintang"
+  ],
+  "checked": "2026-12-26"
+ },
+ "kumidaiko": {
+  "hook": "A jazz drummer was asked to read an old sheet of music for a shrine. He found it too simple, and wondered why nobody played the drums of Japan together.",
+  "before": "The taiko had stood in temples, at the theatre and at feasts, one or two at a time.",
+  "who": "That was Daihachi Oguchi, in 1951. He gave each player another drum, like the parts of a drum kit. In 1969 Den Tagayasu gathered young people on the island of Sado: Ondekoza, the demon drummers. Kodo came out of that group.",
+  "why": "Small drums keep the beat like a snare drum, and large ones roar like a bass drum. How the players stand and strike is rehearsed as much as the rhythm.",
+  "after": "There are groups in America, Europe and Brazil now.",
+  "src": [
+   "Taiko",
+   "Daihachi Oguchi",
+   "Ondekoza",
+   "Kodō (taiko group)"
+  ],
+  "checked": "2026-12-26"
+ },
  "kundiman": {
   "hook": "It begins in minor and turns to major in the middle. Without that turn, many say, it is no kundiman.",
   "before": "Young men used to sing under a girl's window. The songs were called kundiman, perhaps from words that mean \"if it is not to be\".",
@@ -3628,6 +4687,18 @@
    "Dengbêj"
   ],
   "checked": "2026-12-25"
+ },
+ "kuy": {
+  "hook": "A küy is a short piece for two strings, and it tells a story without a word.",
+  "before": "Among the Kazakhs everybody knew the dombra, a lute with a long neck. Pieces passed from master to pupil by ear.",
+  "who": "Kurmangazy, who lived from 1823 to 1896, wrote the best known ones. On the money of Kazakhstan he had his own note.",
+  "why": "In the west of the country the whole hand strikes both strings, fast and loud. In the east the fingers pluck them, and it is quieter.",
+  "after": "The country's conservatory is named after Kurmangazy, and the dombra is its national instrument.",
+  "src": [
+   "Dombra",
+   "Kurmangazy Sagyrbaev"
+  ],
+  "checked": "2026-12-26"
  },
  "kwaito": {
   "hook": "In the townships of South Africa most schools had no music lessons, no instruments and nowhere to practise. When apartheid ended, young people in Soweto slowed down house music, talked over it in the languages of the street, and needed none of those things. It became the sound of the first years of freedom.",
@@ -3689,6 +4760,31 @@
   ],
   "checked": "2026-11-24"
  },
+ "lavani": {
+  "hook": "Soldiers on campaign needed cheering up, and so the armies of the Marathas had singers and dancers with them.",
+  "before": "It became great under the last Peshwas, the rulers of Pune, around 1800. Lords paid for it.",
+  "who": "Poets such as Ram Joshi and Honaji Bala wrote the songs. Honaji's friend Bala sang them, and the two had a troupe that bore both their names.",
+  "why": "Women in saris nine yards long dance to the dholki, a drum with two heads, quickly and with bells at their ankles. The words are about desire and mean two things at once.",
+  "after": "It belongs to the tamasha, the travelling theatre of Maharashtra, and to the films in Marathi.",
+  "src": [
+   "Lavani",
+   "Honaji Bala"
+  ],
+  "checked": "2026-12-26"
+ },
+ "lebsong": {
+  "hook": "Two brothers were policemen in Beirut and carried paper at the radio. Then they wrote a jingle, and the station paid them for it.",
+  "before": "Arab songs came from Cairo in those days, in Egyptian, and lasted half an hour.",
+  "who": "Assi and Mansour Rahbani met a girl from the choir of the radio in 1951. She called herself Fairuz, and Assi married her. In 1957 they were the first Lebanese at the festival among the ruins of Baalbek.",
+  "why": "Songs of three minutes in the speech of Lebanon, and each of them tells a story.",
+  "after": "They wrote plays with music for her as well. Fairuz sang in Carnegie Hall and the Albert Hall, and people call her the voice of Lebanon.",
+  "src": [
+   "Rahbani brothers",
+   "Fairuz",
+   "Baalbeck International Festival"
+  ],
+  "checked": "2026-12-26"
+ },
  "levenslied": {
   "hook": "The Dutch call the saddest of these songs a smartlap, a bandage for sorrow. Levenslied means a song about life, and that is what it is: love, misery and sunny places far away, with a simple tune and a refrain.",
   "who": "Johnny Jordaan and Tante Leen were stars of the working people. André Hazes sang with such feeling that he was called the Dutch blues, and he won over the rest of the country.",
@@ -3735,6 +4831,18 @@
   ],
   "checked": "2026-12-23"
  },
+ "longsong": {
+  "hook": "Four minutes can hold ten words. Each syllable is drawn out so far that the longest song, about an old man and a bird, takes three hours.",
+  "before": "Herders sang it on the steppe of Mongolia. It belongs to feasts, and many songs are about horses.",
+  "who": "Namjilyn Norovbanzad came from a family of herders and was a typist until she won the singing contests.",
+  "why": "The voice moves freely, high and without a beat. In the east the horse-head fiddle goes with it, while in the west people sing it alone.",
+  "after": "Under socialism a singer had three to five minutes on stage for it. UNESCO put it on its list in 2005, and the long ones have since been recorded at full length.",
+  "src": [
+   "Long song",
+   "Namjilyn Norovbanzad"
+  ],
+  "checked": "2026-12-26"
+ },
  "loversrock": {
   "hook": "In 1975 a girl of fourteen, Louisa Mark, sang an old American soul song over a reggae beat in London and had a hit. Reggae in Jamaica was about faith and politics just then. In South London it was about being in love.",
   "before": "Jamaican singers such as Ken Boothe and John Holt had sung love songs since the days of rocksteady. The parents of these girls had come from the Caribbean, and there was a sound system in every quarter.",
@@ -3745,6 +4853,19 @@
    "Lovers rock"
   ],
   "checked": "2026-12-24"
+ },
+ "lukkrung": {
+  "hook": "The name means child of the city. Bangkok wanted to dance to tango and rumba with Thai words, and Eua Sunthornsanan gave it more than 2,000 songs.",
+  "before": "The kings had brought teachers for Western instruments. In 1932 Siam got a constitution, and ballrooms and radio came with the new time.",
+  "who": "Eua, a violinist, founded the band Suntaraporn in 1939. In the 1950s Suthep Wongkamhaeng, who made more than 3,000 recordings, was called the Frank Sinatra of Thailand.",
+  "why": "A dance band and a soft voice. The words are like poems and need thinking about.",
+  "after": "People in the country had their own songs, luk thung, child of the fields. Eua's songs are still sung at new year and at the festival of lights.",
+  "src": [
+   "Luk krung",
+   "Eua Sunthornsanan",
+   "Suthep Wongkamhaeng"
+  ],
+  "checked": "2026-12-26"
  },
  "lukthung": {
   "hook": "In May 1964 Thai television tried a programme with singers from the temple fairs. Viewers disliked it and it was taken off. It came back in December under a new name, Phleng Luk Thung, songs of the child of the fields, and within six months it had won the country over.",
@@ -3757,6 +4878,17 @@
   ],
   "checked": "2026-12-23"
  },
+ "lundu": {
+  "hook": "The Inquisition took this dance for witchcraft. A few decades later the best families of Brazil danced it.",
+  "before": "Ships went to and fro between Portugal, Angola and Brazil, with enslaved people on board and with their music.",
+  "who": "Those who had been brought from Angola and the Congo danced it on the plantations. Owners put up with it because they were afraid of a revolt.",
+  "why": "In 1749 Manuel de Almeida Botelho took it to Lisbon, together with the modinha, and it came into the salons with a guitar.",
+  "after": "Historians call it the most typical song and dance of Brazil and Portugal in the late eighteenth century. It is related to the fandango of Spain.",
+  "src": [
+   "Lundu (dance)"
+  ],
+  "checked": "2026-12-26"
+ },
  "madchester": {
   "hook": "The Haçienda in Manchester belonged partly to the band New Order, and until 1986 bands played there. Then it became a place to dance. House music arrived, and ecstasy with it, and the guitar bands of the city came to look and stayed to dance.",
   "before": "The Smiths, the Fall and New Order had made the city proud of itself. The Stone Roses had held parties in warehouses from 1985, with a DJ before and after.",
@@ -3767,6 +4899,31 @@
    "Madchester"
   ],
   "checked": "2026-12-23"
+ },
+ "magyarnota": {
+  "hook": "The mayor of Szatmár did not want a Roma musician for his daughter, so the two ran away together. Pista Dankó wrote songs to more than 400 poems.",
+  "before": "Hungarians sang in inns and at home, and Roma bands played for them. Composers of the nineteenth century wrote new songs in that manner.",
+  "who": "Dankó, from Szeged, had a band of his own. Loránd Fráter was no Roma but a politician as well as a composer.",
+  "why": "Some are fast, like a csárdás. Others are slow ballads in which nobody counts.",
+  "after": "It is called gypsy music, though the peasants' songs and the songs of the Roma themselves are something else.",
+  "src": [
+   "Nóta",
+   "Pista Dankó",
+   "Music of Hungary"
+  ],
+  "checked": "2026-12-26"
+ },
+ "mahagita": {
+  "hook": "When Burma destroyed Ayutthaya, the capital of Siam, in 1767, it took the musicians prisoner. They played at the Burmese court, and soon people there wrote songs in their style.",
+  "before": "At court the music of the Pyu, the Mon and the Burmans grew into one. Conquered kingdoms added to it.",
+  "who": "Songs in the style of Ayutthaya are called Yodaya. U Sa, a general and minister who served four kings and lived from 1766 to 1853, wrote many.",
+  "why": "The great songs, as the name says, are sorted by kind and tuning. The singer keeps time with a bell and a clapper, and a harp or a xylophone goes along.",
+  "after": "They are played at weddings, at Buddhist feasts and on state television.",
+  "src": [
+   "Mahāgīta",
+   "Myawaddy Mingyi U Sa"
+  ],
+  "checked": "2026-12-26"
  },
  "mahraganat": {
   "hook": "The songs went from one telephone to the next and came out of every taxi and tuk-tuk in Cairo, long before a radio had played one.",
@@ -3814,6 +4971,17 @@
   ],
   "checked": "2026-12-25"
  },
+ "malhun": {
+  "hook": "Craftsmen of Morocco wrote long poems and sang them to each other. The word means a poem with a melody.",
+  "before": "It began in the oases of Tafilalt, at the edge of the desert, as poetry in the language that people spoke and not in that of the scholars.",
+  "who": "The oldest one that is known tells of a sultan of the fourteenth century who tried to unite the Maghreb. In the cities the guilds of the craftsmen took it over, and only men sang.",
+  "why": "The poem is what counts. It is long, it is in Moroccan Arabic, and it is sung from the first verse to the last.",
+  "after": "It spread to other parts of the Maghreb. UNESCO put it on its list in 2023.",
+  "src": [
+   "Malhun"
+  ],
+  "checked": "2026-12-26"
+ },
  "maloya": {
   "hook": "France feared this music so much that it was forbidden to play it on Réunion, in some cases until the 1980s. Its songs speak of slavery and poverty, and its players were close to the communist party.",
   "before": "It goes back to the slaves from Africa and Madagascar and to the workers from India, and it belonged to rites for the ancestors.",
@@ -3835,6 +5003,19 @@
    "Cha-cha-chá (music)"
   ],
   "checked": "2026-11-24"
+ },
+ "mandepop": {
+  "hook": "The president dissolved all dance bands. Then he founded new ones, and the state paid them.",
+  "before": "Before independence the dance orchestras of West Africa loved whatever came from Cuba. Sékou Touré, Guinea's first president, wanted them to look at their own past.",
+  "who": "Bembeya Jazz came from the small town of Beyla and became the national orchestra in 1966. Its guitarist Sekou Diabaté, from a family of griots, was called Diamond Fingers. In Bamako the Rail Band played at the hotel of the railway station from 1970.",
+  "why": "Old songs of praise with electric guitars that run like a kora, Cuban drums and horns.",
+  "after": "That policy ended with Touré's death in 1984. Bembeya Jazz came back in the late nineties and toured Europe.",
+  "src": [
+   "Bembeya Jazz National",
+   "Music of Guinea",
+   "Rail Band"
+  ],
+  "checked": "2026-12-26"
  },
  "manele": {
   "hook": "Many Romanians say that they cannot stand manele, and most radio and television stations do not play them. People marry to them all the same.",
@@ -3882,6 +5063,20 @@
    "pt:Maracatu"
   ],
   "checked": "2026-11-24"
+ },
+ "marchinha": {
+  "hook": "The first march for carnival was written by a woman. Chiquinha Gonzaga made Ó Abre Alas for a carnival club in 1899.",
+  "before": "Until then nobody in Rio had written songs just for carnival.",
+  "who": "Gonzaga had left a husband who forbade her the piano, and became the first woman in Brazil to conduct an orchestra. In 1930 Carmen Miranda sang Taí, and Lamartine Babo wrote one mocking march after another.",
+  "why": "A little march that makes fun of the big ones. Trombones, tubas and drums go through the street, and the words laugh at everybody.",
+  "after": "Street bands still play the old ones every year and write new ones.",
+  "src": [
+   "Marchinha",
+   "Chiquinha Gonzaga",
+   "Carmen Miranda",
+   "Lamartine Babo"
+  ],
+  "checked": "2026-12-26"
  },
  "mariachi": {
   "hook": "Mariachi began in Jalisco with guitars and harps played by men in peasant clothes; the trumpet came later, from the fashion for jazz and Cuban music. Films from 1936 on made it a symbol of ethnic pride for Mexican Americans.",
@@ -4042,6 +5237,44 @@
   ],
   "checked": "2026-12-23"
  },
+ "meringue": {
+  "hook": "The dance seems to be named after beaten egg white with sugar, because it is as light as that.",
+  "before": "It grew out of the contredanse of the French and what the slaves made of it.",
+  "who": "Trained composers such as Occide Jeanty and Ludovic Lamothe wrote it for the piano. In 1893 Michel Mauléart Monton set a poem of Oswald Durand to music, about a woman who leaves him for a Frenchman.",
+  "why": "Five uneven notes, long, short, long, short, long, make it sway. Guitars and strings play it, or a piano, but no accordion.",
+  "after": "That song, Choucoune, went round the world as Yellow Bird.",
+  "src": [
+   "Méringue",
+   "Choucoune (song)",
+   "Choucoune (poem)"
+  ],
+  "checked": "2026-12-26"
+ },
+ "mesoamerican": {
+  "hook": "The Aztecs told that two servants of the sun had been banished to the earth and turned into drums. Whoever beat them made a god speak.",
+  "before": "Shells, flutes and rattles are far older there: some of the instruments that were found are from 2500 BCE.",
+  "who": "In the Aztec cities children went to a house of songs, the cuicacalli. In Bonampak a wall painted by the Maya around 775 shows an orchestra of twelve, with two long trumpets.",
+  "why": "One drum, the teponaztli, is a hollow log with two tongues that give two notes. The other, the huehuetl, stands upright and is played with the hands.",
+  "after": "Nothing was written down as notes. What is played now is worked out from the instruments and the pictures.",
+  "src": [
+   "Aztec music",
+   "Maya music",
+   "Teponaztli"
+  ],
+  "checked": "2026-12-26"
+ },
+ "mesop": {
+  "hook": "The oldest song that can still be played was pressed into wet clay about 1400 BCE. It was first heard again in 1974.",
+  "before": "In Uruk the signs for harp and musician are among the first that anybody wrote. Temples and palaces had their players.",
+  "who": "Nobody knows who made the hymn. It asks something of Nikkal, a goddess of orchards, and lay in the ruins of the palace of Ugarit in Syria with some 36 others.",
+  "why": "The tablet has the words, and under them what to play on a lyre with nine strings. Other tablets explain how such a lyre is tuned.",
+  "after": "It is a thousand years older than any written music from Greece. Scholars still do not agree on how it went, so every recording is a proposal.",
+  "src": [
+   "Hurrian songs",
+   "Music of Mesopotamia"
+  ],
+  "checked": "2026-12-26"
+ },
  "metal": {
   "hook": "Tony Iommi lost the ends of two fingers in a work accident, so he tuned his guitar down and leaned on power chords, which were easier to finger. Black Sabbath's first album in 1970 is taken as the first heavy metal record, and American bands later built thrash from the style.",
   "before": "British bands such as the Rolling Stones and the Yardbirds made blues rock by covering blues songs at faster tempos.",
@@ -4088,6 +5321,17 @@
    "Mexican cumbia"
   ],
   "checked": "2026-12-25"
+ },
+ "meykhana": {
+  "hook": "The word means tavern. One man rhymes on a subject, to a beat and with no instrument, and the next has to do it better.",
+  "before": "Before the revolution it belonged to the young people in the settlements around Baku. The Soviets banned it.",
+  "who": "All the same the poems of Aliagha Vahid were often rhymed that way. In the 1990s Aghasalim Childagh and others put electronic music to it, and Nizami Ramzi was the first to do it on television.",
+  "why": "At first there is no instrument at all, only the beat and the rhymes. Later came synthesizers and drum machines.",
+  "after": "Azerbaijanis call it their national rap, and there are contests on television. Some masters have kept to the old way.",
+  "src": [
+   "Meykhana"
+  ],
+  "checked": "2026-12-26"
  },
  "mezwed": {
   "hook": "The mezwed is a bagpipe: a skin, two pipes, and two cow horns at the end. The word means a sack for food. For a long time neither the radio nor the television of Tunisia would play it. So it went from hand to hand on cassettes, and everybody knew it by heart.",
@@ -4146,6 +5390,19 @@
   ],
   "checked": "2026-12-25"
  },
+ "mizikrasin": {
+  "hook": "The band is named after a vodou priest and after Jimi Hendrix. Boukman led the ceremony with which the slaves' revolt began in 1791.",
+  "before": "The dictators of Haiti had made use of vodou. When the last Duvalier fled in 1986, young musicians wanted it back.",
+  "who": "Boukman Eksperyans had begun in 1978. In 1991 soldiers took power, and the band went into exile until 1994. RAM, led by Richard Morse, played every Thursday at an old hotel in Port-au-Prince.",
+  "why": "Drums from the ceremonies, some cool and some hot, and the bamboo horns of rara, with electric guitars and keyboards over them.",
+  "after": "The words are prayers, and everybody understood what else they meant.",
+  "src": [
+   "Rasin",
+   "Boukman Eksperyans",
+   "RAM (band)"
+  ],
+  "checked": "2026-12-26"
+ },
  "mizrahimusic": {
   "hook": "It spread on cassettes. A recording of one wedding party was copied so often that a business grew out of it, and the station in Tel Aviv became the market for what the radio did not play. The singers were called cassette singers.",
   "before": "Jews who had come from Arab countries played at weddings in their neighbourhoods from the 1950s on: songs in Hebrew, in an Arab manner, with oud, kanun and darbuka. Jo Amar, born in Morocco, was the first to be known.",
@@ -4202,6 +5459,19 @@
    "Migos"
   ],
   "checked": "2026-11-24"
+ },
+ "modinha": {
+  "hook": "The son of a freed slave sang in the great houses of Lisbon. People called Domingos Caldas Barbosa the singer with the guitar, and did not mean it kindly.",
+  "before": "Portugal had learned songs for the salon, and beggars sang simple ones in the street. Whether the modinha began there or in Brazil, nobody can say for sure.",
+  "who": "Barbosa, from Rio de Janeiro, made up verses on the spot. A hundred years later Catulo da Paixão Cearense, a watchmaker, wrote words as people spoke in the dry northeast.",
+  "why": "A sad and tender love song. In the salon it had a harpsichord, and in the streets of Rio at night a flute, a guitar and a cavaquinho.",
+  "after": "With the lundu it is where Brazil's popular music begins.",
+  "src": [
+   "Modinha",
+   "Domingos Caldas Barbosa",
+   "Catulo da Paixão Cearense"
+  ],
+  "checked": "2026-12-26"
  },
  "modjazz": {
   "hook": "In 1955 jazz had two temperatures. On the West Coast it was cool, light and thought out beforehand. In New York Art Blakey and Horace Silver wanted people to stamp their feet, and brought in the church and the blues. That was called hard bop. Then Miles Davis, who had helped to start the first, made Kind of Blue.",
@@ -4392,6 +5662,17 @@
   ],
   "checked": "2026-12-25"
  },
+ "nanguan": {
+  "hook": "Barbers and actors were not allowed to join. Whoever belonged to the club played for the temple, never for money.",
+  "before": "Quanzhou in Fujian was one of the great harbours of the world, and the ships brought sounds from far away. The music has kept many of its oldest features.",
+  "who": "The emperor Kangxi is said to have had it played for him. Emigrants took it to Taiwan, above all to Lukang, and to the Chinese in Southeast Asia.",
+  "why": "A lute leads, with a flute, a fiddle and a second lute, and a singer who beats time with a clapper of wood. It is slow, soft and turned inwards.",
+  "after": "Women, who used to be kept out, sing and play it today. It has been on UNESCO's list since 2009.",
+  "src": [
+   "Nanguan music"
+  ],
+  "checked": "2026-12-26"
+ },
  "napoletana": {
   "hook": "From the 1830s Naples held a contest for the best new song every year, at the feast of the Madonna of Piedigrotta. The first to win was Te voglio bene assaje, and nobody is quite sure who wrote it.",
   "before": "The city sang in its own language, love songs and serenades above all, as a rule with one man's voice.",
@@ -4425,6 +5706,31 @@
    "Nashville sound"
   ],
   "checked": "2026-12-23"
+ },
+ "natyasangeet": {
+  "hook": "The greatest star of the Marathi stage played women, because women were not allowed to act. A politician had heard him as a boy and called him young Gandharva, after the singers of heaven.",
+  "before": "The plays had been spoken, until Annasaheb Kirloskar put 209 songs into his Shakuntala in 1880.",
+  "who": "He had been a teacher, a policeman and a clerk before that. Bal Gandharva sang in the great time of these plays, and Khadilkar wrote Manapman, about a hero and his love.",
+  "why": "Ragas of the north and of the south, and lighter tunes among them. The song has to be over when the story goes on.",
+  "after": "The films in Marathi learned from it. Songs from the plays are still among the best loved in Maharashtra.",
+  "src": [
+   "Sangeet Natak",
+   "Bal Gandharva",
+   "Annasaheb Kirloskar"
+  ],
+  "checked": "2026-12-26"
+ },
+ "nazrulgeeti": {
+  "hook": "He wrote a poem called The Rebel and was called that ever after. Kazi Nazrul Islam made nearly 4,000 songs, and Bangladesh made him its national poet.",
+  "before": "He had sung with a village theatre as a boy, called people to prayer at a mosque and learned Persian as a soldier in Karachi.",
+  "who": "Many of his songs came out on gramophone records. Those against British rule, which sent him to prison, were sung again in the war for Bangladesh in 1971.",
+  "why": "He was the first to write ghazals in Bengali. There are marches, love songs and songs of faith.",
+  "after": "One of them opens the feast at the end of Ramadan in Bangladesh, and another is its national march.",
+  "src": [
+   "Nazrul Geeti",
+   "Kazi Nazrul Islam"
+  ],
+  "checked": "2026-12-26"
  },
  "ndombolo": {
   "hook": "In December 1997 the best band of Kinshasa broke in two, and the city with it: one was for JB Mpiana or for Werrason. The minister of information had called both of them to his office to make peace. It did not help, and both went on with the same dance.",
@@ -4512,6 +5818,19 @@
   ],
   "checked": "2026-12-25"
  },
+ "nepalisong": {
+  "hook": "Three friends in Kathmandu practised Hindi film songs in a room full of instruments. One of them, Narayan Gopal, became the emperor of the voice.",
+  "before": "Nepal had its folk songs, and from India came the songs of the films. The radio gave new songs in Nepali a place.",
+  "who": "Narayan Gopal recorded 137 songs before he died in 1990. Amber Gurung, a policeman's son from Darjeeling, wrote Nau Lakh Tara about the Nepalis who live abroad, and much later the national anthem.",
+  "why": "Modern songs, they are called: a poem and a tune written for it, with sitar, harmonium and flute behind a soft voice.",
+  "after": "Since 1965 the radio has held a contest every year for the best new one.",
+  "src": [
+   "Narayan Gopal",
+   "Amber Gurung",
+   "Music of Nepal"
+  ],
+  "checked": "2026-12-26"
+ },
  "neuedeutscheharte": {
   "hook": "Rammstein's first album came out in 1995: six men from East Germany, a rolled r, a deep voice and a great deal of fire. The press needed a word and called it the new German hardness.",
   "before": "Ten years earlier the Neue Deutsche Welle had made it normal to sing pop in German. Groove metal came from America and hard electronic music from Belgium.",
@@ -4556,6 +5875,46 @@
   ],
   "checked": "2026-12-23"
  },
+ "newmusic": {
+  "hook": "In 1973 a man in dark glasses sold more than a million albums, which nobody in Japan had done. Yōsui Inoue's songs were sad and clever, and not about politics.",
+  "before": "Around 1970 the folk singers of Japan were there to criticize society. These new songs were about what one felt oneself.",
+  "who": "Takuro Yoshida sold a million of Tabi no Yado in 1972. Yumi Arai, later Matsutoya, wrote her own words and music, and Kaguyahime's Kandagawa, named after a river in Tokyo, sold 1.6 million.",
+  "why": "A singer who writes, a guitar or a piano, and harmonies from Europe and America. Matsutoya put progressive rock and European pop into it.",
+  "after": "Yoshida and Inoue founded a record company of their own in 1975. Matsutoya has had an album at number one in eighteen years running.",
+  "src": [
+   "Yumi Matsutoya",
+   "Takuro Yoshida",
+   "Yōsui Inoue",
+   "Kaguyahime (band)"
+  ],
+  "checked": "2026-12-26"
+ },
+ "ngoma": {
+  "hook": "The word means drum, and dance, and feast. In East Africa nobody needed three words for it.",
+  "before": "Peoples who speak Bantu languages, from the Congo to Zanzibar, have drums of this name, and each has its own way of playing them.",
+  "who": "In Burundi the drums belonged to the king and were sacred. The royal drummers played when a king was crowned or buried, and later they took them round the world.",
+  "why": "Hollowed trunks are covered with skin. One drum leads, others keep a steady beat, and more answer. The players dance and take turns at the large one.",
+  "after": "In Tanzania it is now taught at schools and universities, as an art that the state supports.",
+  "src": [
+   "Ngoma music",
+   "Ngoma drums",
+   "Royal Drummers of Burundi"
+  ],
+  "checked": "2026-12-26"
+ },
+ "nhaco": {
+  "hook": "The composer of the national anthem had to stop composing. Artists had asked for more freedom in 1956, and after that most of Văn Cao's songs were banned in the north.",
+  "before": "Songs for independence had been around since the early twentieth century. The Việt Minh took them along in the war.",
+  "who": "Đinh Nhu was one of the first to write them. Văn Cao wrote his march in 1944, and it has been the anthem since 1946.",
+  "why": "Marches above all, and long songs about a river where a battle was won. They were to make people hold out until the country was one.",
+  "after": "Other new music was banned in the north as bourgeois. Today a singer such as Trọng Tấn is called the prince of red music.",
+  "src": [
+   "Nhạc đỏ",
+   "Văn Cao",
+   "Music of Vietnam"
+  ],
+  "checked": "2026-12-26"
+ },
  "nhactre": {
   "hook": "In 1983 Tô Văn Lai put on a show in Paris for people who had fled from Vietnam, so that they had something to laugh and cry at together. \"Paris by Night\" has been filmed more than a hundred times since, mostly in California. It has never been filmed in Vietnam and may not be sold there. Copies go from hand to hand.",
   "before": "Before the war ended in 1975 young people in Saigon had put Vietnamese words to French and American hits, and called that nhạc trẻ, young music. Many of the singers went abroad.",
@@ -4579,6 +5938,59 @@
    "Yellow music"
   ],
   "checked": "2026-12-25"
+ },
+ "nifolk": {
+  "hook": "In the desert of Rajasthan women sing of fetching water. Panihari songs are about wells and the way to them.",
+  "before": "Every occasion from birth to death has its songs, for weddings, fairs and harvests, and most of them belong to nobody.",
+  "who": "In Rajasthan music is the trade of whole families. The Langas played for Muslims, and the Manganiars for whoever asked. The scholar Komal Kothari recorded them for some 25 years.",
+  "why": "In Punjab the dhol, a large drum, plays at weddings and matches. A song begins with an alap, slow and free, and a couplet before the tune sets in.",
+  "after": "Sons and daughters of Punjab in Britain made bhangra out of it, and in the 1990s it was mixed with reggae and disco.",
+  "src": [
+   "Music of Punjab",
+   "Folk music of Punjab",
+   "Music of Rajasthan"
+  ],
+  "checked": "2026-12-26"
+ },
+ "nigerianreggae": {
+  "hook": "Majek Fashek sang for rain, and people called him the Rainmaker. Send Down the Rain was the song of the year in Nigeria in 1988.",
+  "before": "There had been reggae bands in Nigeria since the late 1960s. In the mid-1980s the radio stations took them up.",
+  "who": "Fashek had sung in a church choir in Benin City and played with Ras Kimono in the band Jah Stix. When it broke up in 1987, each went his own way. Kimono's Rum-Bar Stylée was a hit in 1989.",
+  "why": "The beat is Jamaica's, and so is the wish to change the world by singing. Fashek had learned the trumpet and the guitar for his church.",
+  "after": "They sang of poverty, of apartheid and of borders that others had drawn. Daniel Wilson added the quick talking of ragamuffin.",
+  "src": [
+   "Nigerian reggae",
+   "Majek Fashek",
+   "Ras Kimono"
+  ],
+  "checked": "2026-12-26"
+ },
+ "nigun": {
+  "hook": "It needs no words. Bim-bam and ai-ai-ai are enough, and so it is a prayer that anybody can join.",
+  "before": "In the eighteenth century the Baal Shem Tov taught the Jews of Ukraine that one can be close to God in everything one does, and most of all in prayer.",
+  "who": "The Hasidim, who followed him, made melodies for prayer and for the table. In the twentieth century Shlomo Carlebach wrote new ones that are sung in synagogues everywhere. After his death women accused him of sexual abuse.",
+  "why": "Everybody sings together and round and round, slowly at first. Some are laments, others are for dancing.",
+  "after": "A violin, a clarinet or a piano may go with it. Verses from the Bible are sung to such tunes, too.",
+  "src": [
+   "Nigun",
+   "Baal Shem Tov",
+   "Shlomo Carlebach"
+  ],
+  "checked": "2026-12-26"
+ },
+ "noh": {
+  "hook": "The ruler of Japan saw a boy act and took him to his court. Zeami became the man who made the noh, and the plays he wrote are still performed.",
+  "before": "Before that there had been sarugaku, with acrobats, jugglers and mimes. Zeami's father had a family troupe.",
+  "who": "The hero is often a ghost or a spirit. He comes in the shape of a man, tells his story, and then shows who he is. In Osaka from 1684 puppets played, and Takemoto Gidayū sang for all of them.",
+  "why": "A flute, two or three drums and a chorus of six or eight men. With the puppets it is one singer and a shamisen.",
+  "after": "Noh is the oldest theatre in Japan that has never stopped. Families hand down the parts.",
+  "src": [
+   "Noh",
+   "Zeami Motokiyo",
+   "Bunraku",
+   "Jōruri (music)"
+  ],
+  "checked": "2026-12-26"
  },
  "noise": {
   "hook": "In 1913 the Italian painter Luigi Russolo wrote that the ear had grown tired of pure sounds, and that music should now use the noise of machines. He built boxes that rattled, howled and hissed and gave concerts with them. In 1917 the audience came to blows, as he had expected.",
@@ -4615,6 +6027,20 @@
    "Norteño (music)"
   ],
   "checked": "2026-12-24"
+ },
+ "northwestwind": {
+  "hook": "A trumpeter of the Beijing symphony sang in 1986 that he had nothing to his name. After that China had rock music.",
+  "before": "The country had long been closed to music from the West. Friends of musicians smuggled cassettes in.",
+  "who": "The trumpeter was Cui Jian. His Nothing to My Name begins like a song of the dry hills in the northwest, a xintianyou. Others sang in that way too, and out of it grew the rock bands.",
+  "why": "A fast, hard beat and a heavy bass, quite unlike the soft songs from Hong Kong and Taiwan. Where others have a guitar solo, Cui's song has a suona, a shrill oboe.",
+  "after": "The students in Tiananmen Square sang Cui's song in 1989. For more than ten years afterwards he could hardly ever play in Beijing.",
+  "src": [
+   "Northwest Wind",
+   "Cui Jian",
+   "Nothing to My Name",
+   "Chinese rock"
+  ],
+  "checked": "2026-12-26"
  },
  "norwegianblackmeta": {
   "hook": "Around 1991 a record shop in Oslo was called Helvete, hell. The young men who met there painted their faces like corpses and wanted a music so raw and cold that nobody else would want it. Some of them burned down churches, and two of them committed murder.",
@@ -4660,6 +6086,19 @@
    "Lepa Lukić"
   ],
   "checked": "2026-12-25"
+ },
+ "nubianmusic": {
+  "hook": "Hamza El Din's village lies under water. Egypt dammed the Nile at Aswan in the 1960s, and the Nubians had to leave.",
+  "before": "Their land lies on both sides of the border between Egypt and Sudan. Many had moved to Cairo before, and there they sang at each other's weddings.",
+  "who": "Hamza El Din went home with his oud to collect songs, and later played with the Grateful Dead. Ali Hassan Kuban put saxophone, electric guitar and organ to the wedding music in the 1950s.",
+  "why": "A frame drum, the tar, is the old companion of the voice. Hamza El Din played it, and the oud, and sang in Arabic and in Nubian.",
+  "after": "Mohamed Mounir, whose village was flooded too, mixed it with jazz and reggae, and Egypt calls him the King.",
+  "src": [
+   "Hamza El Din",
+   "Ali Hassan Kuban",
+   "Mohamed Mounir"
+  ],
+  "checked": "2026-12-26"
  },
  "nudisco": {
   "hook": "Disco had been laughed out of the charts in 1979. In the 1990s a few DJs went back to the old records with scissors and tape, cut out the best eight bars and let them run. After a while they began to play such music themselves.",
@@ -4727,6 +6166,19 @@
   ],
   "checked": "2026-12-23"
  },
+ "nurthi": {
+  "hook": "A lawyer gave up the courts for the stage. John de Silva wrote plays about the old kings of Ceylon, and they were full of songs.",
+  "before": "The Parsis of Bombay had a musical theatre that toured all over India. C. Don Bastian, who also edited the first daily paper in Sinhala, made plays of that kind in his own language.",
+  "who": "De Silva followed from 1903 on with Siri Sangabo, Sri Vikrama Rajasinha and others. He took his stories from history and from the Buddhist books.",
+  "why": "The actors speak and sing by turns. The word nurthi stood for plays with music, as nadagam did for an older kind from the south of India.",
+  "after": "Strict Buddhists thought it worthless. A theatre in Colombo bears de Silva's name.",
+  "src": [
+   "John de Silva",
+   "Theatre of Sri Lanka",
+   "Parsi theatre"
+  ],
+  "checked": "2026-12-26"
+ },
  "oberkrainer": {
   "hook": "Slavko Avsenik from a village in Slovenia had taught himself to play. In 1954 his band played a new polka, \"Na Golici\", named after a mountain on which he never set foot in his life. A man from Bavarian radio heard it on a station in Austria. As \"Trompetenecho\" it is by some counts the most played instrumental there is.",
   "before": "Upper Carniola, Oberkrain in German, is the corner of Slovenia below the Alps. Slavko had the tunes, and his brother Vilko, who had studied, wrote them out.",
@@ -4739,6 +6191,18 @@
    "Avsenik Brothers Ensemble"
   ],
   "checked": "2026-12-25"
+ },
+ "okinawan": {
+  "hook": "The instrument of these islands is covered with snakeskin. The sanshin came from China in the fifteenth century, and Japan's shamisen came from it.",
+  "before": "Okinawa was a kingdom of its own, Ryukyu. The court in Shuri had its music, and what people sang in the villages counted for little.",
+  "who": "After the kingdom was abolished in 1879 the songs of the people and those of the court met. New ones have been written in the old manner ever since.",
+  "why": "Three strings, a voice that slides, and often others who answer it. People tell apart what is classical and what is min'yō, the songs of the people.",
+  "after": "Later it was joined with rock and with dub, and that is called Uchinaa pop.",
+  "src": [
+   "Okinawan music",
+   "Sanshin"
+  ],
+  "checked": "2026-12-26"
  },
  "opera": {
   "hook": "In the 1590s some gentlemen in Florence wanted to know how the ancient Greeks had spoken their plays, and came to the conclusion that they had sung them. They were probably wrong. The attempt was called an opera, which only means a work.",
@@ -4762,6 +6226,19 @@
   ],
   "checked": "2026-12-23"
  },
+ "orthodoxchant": {
+  "hook": "The notes look like hooks, and that is what they are called. One of them is named dear dove, and each one also says in what spirit it is to be sung.",
+  "before": "The faith had come to Kiev from Byzantium, and with it a way to write down chant.",
+  "who": "Around 1575 the monks of Volokolamsk wrote down their services and songs in a book, the Obikhod. In the eighteenth century Dmitry Bortniansky, who had studied in Italy, wrote concertos for choir.",
+  "why": "At first all sing one melody, long and even, without a beat. Later there were several voices at once.",
+  "after": "Rimsky-Korsakov revised the Obikhod, and the edition of 1909 is used to this day. Old Believers still sing from the hooks.",
+  "src": [
+   "Znamenny chant",
+   "Obikhod",
+   "Dmitry Bortniansky"
+  ],
+  "checked": "2026-12-26"
+ },
  "ostrock": {
   "hook": "To be on a record in East Germany a band needed a licence to play, songs in German and no opinions. The Puhdys got into a film in 1973, and it was soon taken out of the cinemas. Three million people had seen it by then, and their four songs were hits.",
   "before": "People could not buy records from the West, so bands played them at dances. Rock was looked at with suspicion until Erich Honecker came to power in 1971 and the state's own label opened its door.",
@@ -4773,6 +6250,19 @@
    "Karat (band)"
   ],
   "checked": "2026-12-25"
+ },
+ "ottoman": {
+  "hook": "In 1935 the Turkish Republic banned the old music of its own palace from the radio. It was thought to stand in the way of a modern country.",
+  "before": "It goes back to the Persian and the Greek world. In the palace, in the large cities and in the lodges of the dervishes it grew into an art of its own, at its height around the early eighteenth century.",
+  "who": "Dede Efendi learned among the Mevlevi dervishes and sang before Sultan Selim III. Tanburi Cemil Bey was a master of improvising on the lute.",
+  "why": "A singer stands before a small group with long-necked lute, reed flute, fiddle and zither. More than 600 makams, scales with their own ways of moving, have been used.",
+  "after": "The ban lasted only a few years, but for half a century the state decided what could be played.",
+  "src": [
+   "Ottoman music",
+   "Hammamizade İsmail Dede Efendi",
+   "Cemil Bey"
+  ],
+  "checked": "2026-12-26"
  },
  "outlaw": {
   "hook": "In Nashville the record companies chose the producer, the studio and the players. Waylon Jennings and Willie Nelson wanted to record with their own people. When they had won the right to, they were called outlaws.",
@@ -4867,6 +6357,17 @@
   ],
   "checked": "2026-12-24"
  },
+ "palodemayo": {
+  "hook": "An English maypole stands on the Caribbean coast of Nicaragua, hung with mangoes and pineapples. The missionary who saw the dance in 1874 was horrified.",
+  "before": "British settlers brought the pole with its ribbons. The Creoles of Bluefields had memories of West Africa.",
+  "who": "At first women in long dresses held hands and danced round a tree full of fruit. Miss Lizzie, who taught the old steps, had seventy-year-old women show the young how it was done.",
+  "why": "Drums made of tree trunks, a washboard and the jawbone of a donkey used to play for it. Now there are horns and electric guitars, calypso and soca have come in, and the dancers are closer too.",
+  "after": "All of May is feast time there, to greet the rain.",
+  "src": [
+   "Palo de Mayo"
+  ],
+  "checked": "2026-12-26"
+ },
  "pansori": {
   "hook": "One singer, one drummer and a fan, and it may last eight hours. The singer is the narrator, the lover, the wicked official and the rabbit, and the audience shouts at the right moments to keep her going.",
   "before": "From the seventeenth century on entertainers sang such stories for the common people of Korea.",
@@ -4888,6 +6389,32 @@
    "Parang"
   ],
   "checked": "2026-12-23"
+ },
+ "parlour": {
+  "hook": "The song sold 100,000 copies and made the publisher rich. John Howard Payne, who had written the words of Home! Sweet Home! in 1823, got next to nothing.",
+  "before": "In the nineteenth century more and more families could pay for a piano and for lessons. There was no other music in the house.",
+  "who": "Thomas Moore put new verses to old Irish tunes and sang them in the salons of London. Arias by Bellini and Donizetti, hymns and songs from the stage were made easier for the same pianos.",
+  "why": "One voice and one piano, written so that amateurs could manage it. The words are about love, home and those who have gone.",
+  "after": "Sheet music was the business until the gramophone and the radio came. Then people listened instead.",
+  "src": [
+   "Parlour music",
+   "Home! Sweet Home!",
+   "Thomas Moore"
+  ],
+  "checked": "2026-12-26"
+ },
+ "pashtofolksong": {
+  "hook": "Two lines, the first short and the second longer: the tappa holds everything a Pashtun has to say. It is the only song that is sung at weddings and in mourning alike.",
+  "before": "On both sides of the border between Afghanistan and Pakistan children sing them on the way to school, women at the well and old men in the guest house.",
+  "who": "Nobody knows who made them. Zarsanga, born in 1946, sang them on Radio Pakistan in Peshawar and later around the world.",
+  "why": "A voice, a rubab, which is a lute cut from one piece of wood, and a clay pot for a drum. There are up to sixteen tunes for one tappa.",
+  "after": "The rubab is the national instrument of Afghanistan, and the sarod of India descends from it.",
+  "src": [
+   "Pashto music",
+   "Zarsanga",
+   "Rubab (instrument)"
+  ],
+  "checked": "2026-12-26"
  },
  "pasillo": {
   "hook": "The waltz came over from Europe during the wars of independence, and in the Andes it turned into small quick steps. That is what the name says: a little step. Colombia kept it closer to the waltz of Vienna, and in Ecuador it became slow and sad.",
@@ -4933,6 +6460,19 @@
    "Dastgah"
   ],
   "checked": "2026-12-25"
+ },
+ "phlengphueachiwit": {
+  "hook": "When the police stormed the university in Bangkok in 1976, the band fled to the hills with the students. Caravan went on playing there, for the farmers.",
+  "before": "In October 1973 protests had driven out three dictators. Songs were to be of use to life, as a Marxist thinker had asked of literature.",
+  "who": "Caravan's Man and Buffalo of 1975 is about a peasant and his animal. In the 1980s Carabao took over, which is a word for the buffalo in the Philippines, where the members had met at college.",
+  "why": "Acoustic guitars as with Bob Dylan, whose tunes they borrowed at first, and beside them a Thai lute and bamboo pipes. Later came electric guitars and reggae.",
+  "after": "Songs by Carabao were banned from radio and television time and again. That did not keep the band from becoming the best known in the country.",
+  "src": [
+   "Phleng phuea chiwit",
+   "Caravan (Thai band)",
+   "Carabao (band)"
+  ],
+  "checked": "2026-12-26"
  },
  "phonk": {
   "hook": "In the early 1990s rappers in Memphis made dark, rough records with a drum machine. Twenty-five years later producers in Russia cut those records up and let the machine's cowbell play the tune, and it ran under videos of cars going sideways round corners.",
@@ -4991,6 +6531,20 @@
   ],
   "checked": "2026-12-23"
  },
+ "pipeband": {
+  "hook": "For generations one family on Skye taught others to play. The MacCrimmons were pipers to the chiefs of the MacLeods and kept a college for it. How much of the old music is theirs, nobody can prove.",
+  "before": "Bagpipes had been in Scotland since about 1400, first of all where there was fighting. Drums came to them only in the nineteenth century, in the Scottish regiments of the British army.",
+  "who": "The great music of the pipes, the pibroch, is older than any band. A piper plays a slow theme and then one variation after another, each with more ornaments.",
+  "why": "In a band six to twenty-five pipers play as one. The side drums rattle in between, and the bass drum carries the step.",
+  "after": "With the army it went to Canada, Australia and New Zealand. Bands from all over the world compete in Glasgow every August.",
+  "src": [
+   "Pipe band",
+   "Pibroch",
+   "MacCrimmon (piping family)",
+   "Great Highland bagpipe"
+  ],
+  "checked": "2026-12-26"
+ },
  "piseiro": {
   "hook": "One singer, one keyboard and a wall of loudspeakers: more is not needed. The style is from the dry inland of Bahia, from Monte Santo. In 2019 the young singer Vitor Fernandes began, and a few months later he had twenty concerts a month.",
   "before": "Forró had accordion, triangle and drum, and later big bands with dancers. A keyboard costs less than one of the dancers.",
@@ -5001,6 +6555,19 @@
    "Pisadinha"
   ],
   "checked": "2026-12-25"
+ },
+ "plains": {
+  "hook": "Several people sit around one large drum and sing together while they beat it. One of them begins, the others take it up, and the whole song goes round four times.",
+  "before": "The word comes from the Narragansett, who called a spiritual leader powwaw. Gatherings of this kind have been held since 1923.",
+  "who": "Northern Cree, founded in 1982 by three brothers named Wood in Alberta, are among the best known drum groups.",
+  "why": "Many songs have no words, so that they belong to no language more than to another. The grand entry opens the day with all the dancers.",
+  "after": "Many nations meet there, for a day or for a week. The dancers often compete for prizes.",
+  "src": [
+   "Powwow",
+   "Northern Cree",
+   "Indigenous music of North America"
+  ],
+  "checked": "2026-12-26"
  },
  "plena": {
   "hook": "A sung newspaper, people called it. If someone drowned, if a bishop came to town or a hurricane struck, there was soon a plena about it.",
@@ -5108,6 +6675,20 @@
    "Pop kreatif"
   ],
   "checked": "2026-12-25"
+ },
+ "popmelayu": {
+  "hook": "ST 12 is an address: Station Street East 12 in Bandung. The members met in a studio there, and in the mid-2000s their Malay pop was all over Indonesia.",
+  "before": "Malay orchestras had played since the 1930s, with something from India and something from Arabia in them. In the 1960s guitar bands in Singapore took up such songs.",
+  "who": "After ST 12 came Kangen Band from Lampung on Sumatra, Wali from a town near Jakarta, and many more.",
+  "why": "A guitar band with Malay rhythms. The words often have the form of the pantun, an old verse of four lines.",
+  "after": "Malaysia and Brunei bought it as well. Bands that had played quite different things now had to sound like that too.",
+  "src": [
+   "Pop melayu",
+   "ST 12",
+   "Kangen Band",
+   "Wali (band)"
+  ],
+  "checked": "2026-12-26"
  },
  "poppunk": {
   "hook": "In 1994 a band from a punk club in Berkeley sold four million copies of an album in a year. It was called Dookie, the band was Green Day, and part of the punk scene said that they had sold out.",
@@ -5289,6 +6870,18 @@
   ],
   "checked": "2026-12-23"
  },
+ "pungmul": {
+  "hook": "Farmers in Korea weeded their rice to drums. Later students marched with the same drums against the dictatorship.",
+  "before": "Villages worked their fields together, and the band went ahead. It played at feasts and for the spirits as well.",
+  "who": "Dozens of players dance while they drum, and none of them stands still. In the 1970s the movement for democracy took it up.",
+  "why": "Two gongs and two kinds of drum are enough. One player with a small gong gives the signs, and ribbons on the hats whirl to the beat.",
+  "after": "In 1978 four men brought it into a theatre and played it sitting down. They called it samul nori, four things, and that made it known around the world.",
+  "src": [
+   "Pungmul",
+   "Samul nori"
+  ],
+  "checked": "2026-12-26"
+ },
  "punjabipop": {
   "hook": "A student from the village of Moosa went to Canada to study and brought out his first song there in 2017. He called himself after his village, Sidhu Moose Wala. Five years later he was shot in his car, at twenty-eight, and his songs went on entering the charts.",
   "before": "Punjab has always sent its people out: to England, to Canada, to the army. The songs travelled with them, and came back with drum machines.",
@@ -5326,6 +6919,20 @@
   ],
   "checked": "2026-12-25"
  },
+ "qaraami": {
+  "hook": "The lorry had broken down. While he repaired it, in 1943, Abdi Sinimo hummed a few lines, and Somalia had its first modern song.",
+  "before": "The Somalis are a nation of poets. In the 1930s young men in white shoes wrote love poems and were asked to recite them at weddings.",
+  "who": "Abdi Sinimo drove between Djibouti and Addis Ababa, and founded a band in 1944. Abdullahi Qarshe, who had grown up in Aden with Indian and Arab films, brought the oud to it.",
+  "why": "A singer, an oud, now and then a flute and a small drum. It is slow, and it speaks of longing.",
+  "after": "Magool and Mohamed Sulayman Tubeec sang it later. Qarshe also wrote the national anthem.",
+  "src": [
+   "Qaraami",
+   "Abdi Sinimo",
+   "Abdullahi Qarshe",
+   "Music of Somalia"
+  ],
+  "checked": "2026-12-26"
+ },
  "qasidahmodern": {
   "hook": "In 1975 a teacher of the Koran in Semarang formed a band of nine of his students, all of them women. They began with frame drums. Then came a bass, a violin and a guitar. Nasida Ria play to this day.",
   "before": "A qasida was a poem in old Arabia. In Java people sang such verses with frame drums and nothing else.",
@@ -5360,6 +6967,17 @@
    "Q-pop"
   ],
   "checked": "2026-12-25"
+ },
+ "quanho": {
+  "hook": "Two women sing a phrase, and two men have to answer it with the same tune and new words. Then the men begin, and the women have to answer.",
+  "before": "In the villages around Bắc Ninh this went with the spring feasts after the Vietnamese new year, and it was first written about in the thirteenth century.",
+  "who": "Groups of young women and groups of young men take turns. They used to begin on the evening before the feast.",
+  "why": "The voices sing in pairs and without instruments, mostly of love.",
+  "after": "Now they sing on the day of the feast itself. It has been on UNESCO's list since 2009.",
+  "src": [
+   "Quan họ"
+  ],
+  "checked": "2026-12-26"
  },
  "quebecsong": {
   "hook": "Félix Leclerc had to go to Paris first. The impresario Jacques Canetti found him in 1950 and took him along, France loved him, and when he came home in 1953 he had shown that a songwriter from Quebec could be a star.",
@@ -5407,6 +7025,18 @@
   ],
   "checked": "2026-12-25"
  },
+ "rage": {
+  "hook": "Playboi Carti became a vampire for Whole Lotta Red. Critics were divided when it came out on Christmas Day in 2020, and soon a whole generation of rappers wanted to sound like it.",
+  "before": "Trap had slowed down and grown dark. Rappers such as Lil Uzi Vert and Travis Scott wanted something for a crowd that jumps.",
+  "who": "Carti and Trippie Redd were first. The producer F1lthy and his group Working on Dying gave it its pattern.",
+  "why": "A short synthesizer line, wide and bright, runs round and round over a plain trap beat, and the rapper shouts along rather than telling a story.",
+  "after": "Yeat, Ken Carson and Destroy Lonely took it further, and what came after them was harsher still.",
+  "src": [
+   "Rage (music genre)",
+   "Whole Lotta Red"
+  ],
+  "checked": "2026-12-26"
+ },
  "ragtime": {
   "hook": "It was heard in brothels and at a world's fair before anyone printed it. In 1899 Scott Joplin's Maple Leaf Rag was a great hit, and it was sold as printed notes, for people to play themselves. In the 1970s a film, The Sting, made his music popular again.",
   "before": "Black musicians in the American South played for dances called rags, on banjo and fiddle, with jigs and reels among the tunes. The banjo gave the off-beat rhythm. Nothing of it was written down before the 1890s.",
@@ -5428,6 +7058,32 @@
    "Raï"
   ],
   "checked": "2026-12-23"
+ },
+ "rapso": {
+  "hook": "The police wrecked their rehearsal room in 1983. Brother Resistance and his band were thought to be dangerous, though all they had were drums and words.",
+  "before": "In the 1970s Trinidad was full of unrest, with Black Power and the unions. The calypso and its talkers were older than all of that.",
+  "who": "Lancelot Layne recorded Blow 'Way in that year. Cheryl Byron was jeered at when she spoke her poems in a calypso tent, and is now called the mother of rapso.",
+  "why": "The power of the word in the rhythm of the word, they said. Somebody speaks in rhythm, in the manner of the masked talkers of the carnival such as the Midnight Robber.",
+  "after": "In the 1990s groups such as Kindred made it young again. It is not hip-hop, its people insist, but calypso's own poetry.",
+  "src": [
+   "Rapso",
+   "Lancelot Layne",
+   "Brother Resistance",
+   "Cheryl Byron"
+  ],
+  "checked": "2026-12-26"
+ },
+ "rara": {
+  "hook": "Slaves in Haiti were let out of the plantation once a year, for church at Easter. They talked to each other with the sound of their feet on the way.",
+  "before": "From Ash Wednesday to Easter the bands go through the streets. The songs are in Creole, and vodou goes along with them.",
+  "who": "A band is a crowd: trumpeters, drummers, dancers, and men who twirl metal sticks. Some were banned or driven into exile for what they sang, among them Manno Charlemagne, who later became mayor of Port-au-Prince.",
+  "why": "Each vaksin, a tube of bamboo, has a single note. The players share out a tune between them, note by note, and beat the rhythm on the tube with a stick.",
+  "after": "Politicians order songs of praise from rara bands. Other songs speak of poverty and oppression.",
+  "src": [
+   "Rara music",
+   "Vaccine (instrument)"
+  ],
+  "checked": "2026-12-26"
  },
  "rautalanka": {
   "hook": "Rautalanka is iron wire, and in Finland in 1961 it meant the strings of an electric guitar. Every schoolboy in the country seemed to have started a band without a singer.",
@@ -5461,6 +7117,20 @@
    "Rebetiko"
   ],
   "checked": "2026-12-23"
+ },
+ "redsong": {
+  "hook": "Eight operas for eight hundred million people, went the joke. During the Cultural Revolution there was hardly anything else to hear in China.",
+  "before": "Nie Er, who died at 23, had written the March of the Volunteers for a film in 1935. It became the anthem. The East Is Red had been a love song of the peasants.",
+  "who": "Jiang Qing, Mao's wife, had the old emperors and beauties taken off the stage. Soldiers and peasants came on instead, as heroes.",
+  "why": "Choruses, marches and arias in the style of the Peking opera, with a Western orchestra. Loudspeakers played them in schools, factories and fields.",
+  "after": "Until the 1980s political songs were most of what radio and television played.",
+  "src": [
+   "Revolutionary opera",
+   "The East Is Red (song)",
+   "Nie Er",
+   "Political music in China"
+  ],
+  "checked": "2026-12-26"
  },
  "reggae": {
   "hook": "In 1968 a Kingston engineer left the vocal off a record by accident, and the sound-system operator who had ordered it kept the result. Five years later Lee \"Scratch\" Perry released Blackboard Jungle Dub, and British reggae went on to feed drum and bass and dubstep.",
@@ -5733,6 +7403,19 @@
   ],
   "checked": "2026-12-25"
  },
+ "russfolk": {
+  "hook": "Eighteen peasants stood on the stage of the nobles' club in Moscow in 1911 and sang as they did at home. Rachmaninoff and Chaliapin were delighted.",
+  "before": "In the late nineteenth century Russians began to collect what the villages sang. Vasily Andreyev had the first balalaika for concerts built in 1886.",
+  "who": "Mitrofan Pyatnitsky had brought his singers from Voronezh, Ryazan and Smolensk, and the choir bears his name. Lidia Ruslanova grew up in an orphanage, sang for the soldiers in the war and in front of the Reichstag in Berlin.",
+  "why": "The peasants sang, acted and danced as they did at home, and played their own instruments. No composer had touched the songs.",
+  "after": "In the 1930s the state gave the choir an orchestra and dancers, and it has more than a hundred members now.",
+  "src": [
+   "Pyatnitsky Choir",
+   "Lidia Ruslanova",
+   "Russian folk music"
+  ],
+  "checked": "2026-12-26"
+ },
  "russianchanson": {
   "hook": "When the camps were emptied in the 1950s, the songs came home with the prisoners. Students sang them and copied them from tape to tape, and the state could do little about it.",
   "before": "Serfs and the Tsar's political prisoners had sung of much the same things.",
@@ -5768,6 +7451,18 @@
   ],
   "checked": "2026-12-23"
  },
+ "russromance": {
+  "hook": "The Nightingale was written in prison. Alexander Alyabyev was locked up in 1825, after a game of cards that ended with a dead man.",
+  "before": "In the salons of Russia people sang to the piano, in the manner of Italian opera. The poor had a harder kind, the cruel romance, with forbidden love and an early death.",
+  "who": "Alyabyev, Titov, Varlamov and Gurilyov wrote the first ones. Around 1910 Varvara Panina, Nadezhda Plevitskaya and Alexander Vertinsky were its stars.",
+  "why": "One voice, a piano or a guitar with seven strings, and a feeling that is said outright.",
+  "after": "The Soviets had little love for it. The cruel romance is said to have led to the Russian chanson.",
+  "src": [
+   "Russian romance",
+   "Alexander Alyabyev"
+  ],
+  "checked": "2026-12-26"
+ },
  "rways": {
   "hook": "A rays is a poet and a bandleader in one. With a one-stringed fiddle, a couple of lutes and a row of women who dance and answer him, he went from market to market in the south of Morocco, and what he sang there was also the news. The language is Tashelhit.",
   "before": "Every evening has the same plan. First the fiddle alone finds the melody, then comes the poem, then a song and a dance that get quicker and quicker, until everything stops at one stroke.",
@@ -5793,6 +7488,20 @@
    "Juluka"
   ],
   "checked": "2026-12-25"
+ },
+ "saidimusic": {
+  "hook": "Far from Cairo, up the Nile, Egypt has a music of its own. Men dance to it with long sticks as if they were fighting.",
+  "before": "The stick fight, tahtib, was once in earnest, and there are pictures of it from the time of the pyramids. Later it became a dance for weddings.",
+  "who": "The government chose Metqal Qenawi and his group to show the folk music of Egypt abroad. As the Musicians of the Nile they toured Europe for more than thirty years. Peter Gabriel took them onto his label.",
+  "why": "Its fiddle has two strings on half a coconut. The mizmar, a wooden oboe, is so loud that it needs no loudspeaker.",
+  "after": "Women have a dance with a light stick, bent like a cane, and that has become part of the belly dance.",
+  "src": [
+   "Music of Egypt",
+   "Tahtib",
+   "Rebab",
+   "Mizmar (instrument)"
+  ],
+  "checked": "2026-12-26"
  },
  "salegy": {
   "hook": "Eusèbe Jaojoby was waiting for a bus when he got talking with a hotel manager. The same evening he sang James Brown in the hotel bar, and before the song was over he had a contract. He was a journalist then. Later he sang the music of his own coast, and all Madagascar danced to it.",
@@ -5872,6 +7581,18 @@
    "Sinawi"
   ],
   "checked": "2026-12-23"
+ },
+ "saralagee": {
+  "hook": "A teacher wrote a song for his pupils in Galle to sing. It became the anthem of the country.",
+  "before": "In the 1930s songs in Ceylon had tunes from the north of India, and often the words meant nothing.",
+  "who": "Ananda Samarakoon began with Ennada Menike in 1940, in which a village boy and a girl talk. Sunil Santha had studied in India as well, gave up his English name and wrote songs on the language of home.",
+  "why": "The words are poems, in good Sinhala. The tunes are made for them, and not borrowed from India or England.",
+  "after": "Both are called fathers of modern Sinhala music. Sunil Santha also wrote the music for the first films of Lester James Peries.",
+  "src": [
+   "Ananda Samarakoon",
+   "Sunil Santha"
+  ],
+  "checked": "2026-12-26"
  },
  "sardana": {
   "hook": "In 1924 the governor of Barcelona banned a dance tune. It was La santa espina, a sardana, and he thought it sounded too Catalan. After that it was more Catalan than ever.",
@@ -5983,6 +7704,30 @@
   ],
   "checked": "2026-12-25"
  },
+ "shangaanelectrotso": {
+  "hook": "A man who repaired mobile phones saw how many people came to the street dances in Soweto. So he closed his shops and made the music for them.",
+  "before": "Tsonga disco, with Paul Ndlovu as its king, had been slower. He died in a car accident in 1986.",
+  "who": "The man calls himself Nozinja, the dog. He produces the songs, films the videos and sells them himself. Honest Jon's in London put out an album of it in 2010.",
+  "why": "It has little bass and races along at up to 190 beats a minute. The dancers wear costumes and masks and have to keep up.",
+  "after": "It was played at clubs in Berlin and at Sónar in Barcelona, and producers of techno remixed it.",
+  "src": [
+   "Shangaan electro",
+   "Nozinja",
+   "Paul Ndlovu"
+  ],
+  "checked": "2026-12-26"
+ },
+ "shashmaqam": {
+  "hook": "In 1951 a decree in Uzbekistan put an end to it: the music of the old courts was held to be feudal. A few years later it was allowed again.",
+  "before": "The name is Persian for six modes. It probably took shape in Bukhara, at the court of the emirs.",
+  "who": "Abdul Rauf Fitrat wrote a book about it in 1927, as the great music of the Uzbek people. The Soviet state thought otherwise.",
+  "why": "The words are poems of the Sufis about divine love. Two long-necked lutes, a frame drum with rings and a bowed lute keep behind the voices.",
+  "after": "Because two republics claimed it, there was a Tajik one in Dushanbe and an Uzbek one in Tashkent, and the books of each were silent about the other. In the 1980s that began to change.",
+  "src": [
+   "Shashmaqam"
+  ],
+  "checked": "2026-12-26"
+ },
  "shibuyakei": {
   "hook": "In the Tokyo of the early 1990s there were shops with every forgotten record of the West: French girls of the sixties, film music from Rome, bossa nova. Young people bought them, took them apart and made pop songs out of the pieces.",
   "before": "Japan was rich, and its hit parade was made by a few big companies.",
@@ -6016,6 +7761,19 @@
   ],
   "checked": "2026-12-23"
  },
+ "shokaandgunka": {
+  "hook": "Japan wanted its children to sing as they did in Boston, so it hired the man who taught them there.",
+  "before": "The new state wanted an army, bands and schools like those of the West. Its schools had no lessons in music yet.",
+  "who": "Isawa Shūji had been sent to America to learn how to train teachers, and he met Luther Whiting Mason by chance. From 1880 to 1882 they made Japan's first series of songbooks for schools.",
+  "why": "Children sang simple tunes together, and soldiers marched to songs of the same kind. More than one school song became a march.",
+  "after": "Until 1945 the songs of the army were taught at school. War Comrade, of 1905, about helping a friend in battle, is still known today.",
+  "src": [
+   "Gunka",
+   "Isawa Shūji",
+   "Luther Whiting Mason"
+  ],
+  "checked": "2026-12-26"
+ },
  "shomyo": {
   "hook": "Two monks brought it back from China at the beginning of the 9th century, Kūkai and Saichō, each in his own way. Their schools, Shingon and Tendai, still sing it, and they still do not sing it alike.",
   "before": "Buddhist chant had come from India to China with the scriptures. In Japan it was heard when the Great Buddha of Nara was consecrated in 752.",
@@ -6038,6 +7796,18 @@
    "Sierreño"
   ],
   "checked": "2026-12-25"
+ },
+ "singeli": {
+  "hook": "At 200 to 300 beats a minute most people cannot even count. In Dar es Salaam they dance to it all night.",
+  "before": "In the early 2000s women in the poor quarters of the city held parties for each other, to cassettes of taarab.",
+  "who": "Someone had to speak over the music, and Msaga Sumu was one of the first. In Tandale, in the middle of the 2000s, a style of its own came out of it.",
+  "why": "Taarab at a mad speed. Men rap over it as fast as they can, and women sing more in the manner of a choir.",
+  "after": "By 2020 it was played all over Tanzania and beyond, and a festival in Uganda, Nyege Nyege, put its people on stage.",
+  "src": [
+   "Singeli",
+   "Nyege Nyege"
+  ],
+  "checked": "2026-12-26"
  },
  "singersong": {
   "hook": "Record companies had given up on people with a guitar and a story when Suzanne Vega's first album sold far better than anyone had planned. In 1988 Tracy Chapman, who had sung in the streets of Boston, stood alone with a guitar in Wembley Stadium and played Fast Car.",
@@ -6129,6 +7899,19 @@
   ],
   "checked": "2026-11-24"
  },
+ "songo": {
+  "hook": "The drummer could not do it with the drums he had. For the new rhythm of Los Van Van, Changuito added the bass drum of a rock band to his timbales.",
+  "before": "Since the 1940s Cuba had danced to son and mambo. After the revolution every band tried to have a rhythm of its own.",
+  "who": "The bassist Juan Formell founded Los Van Van in 1969. Blas Egües was their first drummer, and with Changuito, the second, songo became known everywhere.",
+  "why": "It takes from the rumba of the streets, leaves the old pattern of the son, and is open to rock and funk.",
+  "after": "The timba of the nineties grew out of it. Formell led the band until he died in 2014.",
+  "src": [
+   "Songo music",
+   "Los Van Van",
+   "Changuito"
+  ],
+  "checked": "2026-12-26"
+ },
  "sonjarocho": {
   "hook": "La Bamba is a song nobody wrote. It comes from the coast of Veracruz, where people had long been stamping it out on wooden boards when Ritchie Valens put an electric guitar to it in 1958.",
   "before": "The Spanish brought the songs and the fandango of Andalusia, enslaved Africans brought their rhythms, and the people of the coast had a high way of singing of their own.",
@@ -6163,6 +7946,32 @@
   ],
   "checked": "2026-11-24"
  },
+ "soulpop": {
+  "hook": "Amy Winehouse found her second album in a pub. She played pool in Camden, and the jukebox had sixties girl groups and Motown.",
+  "before": "British singers had loved American soul since the days of the Beatles. By 2000 it was music for collectors.",
+  "who": "Joss Stone had begun it in 2003. For Back to Black, in 2006, Winehouse worked with Mark Ronson and with the Dap-Kings, a band from Brooklyn that played as if it were still 1965.",
+  "why": "Horns, strings and a tambourine on the beat, recorded by people in one room, and over them words nobody would have dared to sing in 1965.",
+  "after": "She won five Grammys in one night in 2008. Duffy, Adele and Paloma Faith followed, and American papers wrote of a British soul invasion.",
+  "src": [
+   "Back to Black",
+   "British soul",
+   "Blue-eyed soul"
+  ],
+  "checked": "2026-12-26"
+ },
+ "soundcloud": {
+  "hook": "Anybody could upload a song, and nobody had to ask a record company. In South Florida around 2015 that was enough to become famous.",
+  "before": "Trap was the sound of the time, and the website SoundCloud was where unknown rappers put theirs.",
+  "who": "XXXTentacion began there after he came out of youth detention, and Look at Me! made him known in 2016. He was shot dead two years later, at twenty.",
+  "why": "The songs are short and rough, with distorted bass. Words are mumbled or shouted, and how something sounds counts for more than what it says.",
+  "after": "Critics called it mumble rap, and that was not meant kindly. Emo rap and rage both came out of it.",
+  "src": [
+   "Mumble rap",
+   "XXXTentacion",
+   "SoundCloud"
+  ],
+  "checked": "2026-12-26"
+ },
  "southern": {
   "hook": "The South got something to say. André 3000 of OutKast said it in 1995 in New York, on a stage where people were booing him for being from Atlanta. Ten years later most of the rap on American radio came from the South.",
   "before": "Miami had its bass music in the 1980s, made for loud cars. Houston had the Geto Boys.",
@@ -6184,6 +7993,20 @@
    "Southern gospel"
   ],
   "checked": "2026-12-25"
+ },
+ "sovmass": {
+  "hook": "The film Circus made Wide Is My Motherland famous in 1936. Three years later its first notes, played on a vibraphone, became the call sign of Soviet radio.",
+  "before": "Composers were to write what the masses could sing at once, at meetings and on parade. An encyclopedia called it a means of organizing them.",
+  "who": "Isaak Dunayevsky wrote for operettas, films and jazz bands and was the best at it. Matvey Blanter wrote Katyusha in 1938, about a girl whose soldier is far away.",
+  "why": "Verse and chorus, a march that is never sad, in a range that anybody can manage.",
+  "after": "It was propaganda and was meant to be. Soldiers named a rocket launcher after Katyusha, and both songs have outlived the state they were written for.",
+  "src": [
+   "Mass song",
+   "Isaak Dunayevsky",
+   "Wide is My Motherland",
+   "Katyusha (song)"
+  ],
+  "checked": "2026-12-26"
  },
  "spanish1960slights": {
   "hook": "Joan Manuel Serrat was to sing for Spain at Eurovision in 1968, and he wanted to do it in Catalan. He was taken off the list. Twelve days later Massiel stood in London in his place, sang \"La, la, la\", and won by a single point.",
@@ -6253,6 +8076,59 @@
    "Thai pop music"
   ],
   "checked": "2026-12-23"
+ },
+ "sudanesehaqiba": {
+  "hook": "He sang of a woman called Azza, and everybody knew that he meant Sudan. British officials could find nothing wrong with a love song.",
+  "before": "In Omdurman, across the Nile from Khartoum, men sang in praise of the Prophet. In the 1920s singers used the same way of singing for love.",
+  "who": "Khalil Farah, born in a Nubian village in 1894, wrote Azza. Abdel Karim Karouma left several hundred songs and died in 1947.",
+  "why": "One voice, a chorus and percussion, still close to the religious songs. On a record it had to end after three minutes, though in life it lasted much longer.",
+  "after": "In the 1940s a presenter of Radio Omdurman played such records out of his briefcase. That is what haqiba means.",
+  "src": [
+   "Khalil Farah",
+   "Abdel Karim Karouma",
+   "Music of Sudan"
+  ],
+  "checked": "2026-12-26"
+ },
+ "sudanesepopularson": {
+  "hook": "In 1990 Mohammed Wardi sang in a refugee camp in Ethiopia, and 250,000 people from Sudan stood and listened.",
+  "before": "Singers in Khartoum used to have a chorus and a drum. Around the end of the war Ibrahim al Kashif put violins behind him.",
+  "who": "Wardi, a teacher from Nubia, came to Khartoum in 1953 and recorded 17 songs in his first year at the radio. Mohammed al Amin played the oud and wrote about the revolution of 1964. Both were put in prison, and both went into exile.",
+  "why": "Violins, a flute and an accordion play long introductions, on scales of five notes. The words are poems, about love or about the country.",
+  "after": "When people went into the streets of Khartoum in 2018 and 2019, they played al Kashif's Land of Good.",
+  "src": [
+   "Mohammed Wardi",
+   "Ibrahim al Kashif",
+   "Mohammed al Amin",
+   "Music of Sudan"
+  ],
+  "checked": "2026-12-26"
+ },
+ "sufikafi": {
+  "hook": "In these songs the lover is the soul and the beloved is God, and nobody has to say so. Bulleh Shah wrote more than 150 of them in the Punjab of the early eighteenth century.",
+  "before": "Sufis did not want to preach in Persian or Arabic. They used Punjabi and Sindhi, the languages of the fields.",
+  "who": "Shah Hussain, who died in 1599, was the first to make the form his own. Today Abida Parveen, from Larkana in Sindh, is called the queen of it.",
+  "why": "One voice sings a short poem and returns to one line again and again, a little differently each time.",
+  "after": "It is sung at the shrines, on stages and on television, in Pakistan and in India.",
+  "src": [
+   "Kafi",
+   "Bulleh Shah",
+   "Shah Hussain",
+   "Abida Parveen"
+  ],
+  "checked": "2026-12-26"
+ },
+ "sufirock": {
+  "hook": "He had seen Led Zeppelin in New York and saved 235 dollars for a guitar. Back in Lahore Salman Ahmad studied medicine, and then founded a band.",
+  "before": "The poems of Bulleh Shah and other Sufis have been sung in Pakistan for centuries.",
+  "who": "Junoon, his band, began in 1990. With the singer Ali Azmat and an old friend from America on bass it found its own sound on Inquilaab in 1996.",
+  "why": "Hard guitars and tablas, melodies near to a raga, and verses from poets of long ago.",
+  "after": "A journalist named it Sufi rock in 1993. Junoon sold millions of records, in India too. Turkey has bands of the same kind.",
+  "src": [
+   "Sufi rock",
+   "Junoon (band)"
+  ],
+  "checked": "2026-12-26"
  },
  "sungura": {
   "hook": "One band broke up in the middle of the 1980s, and most of those who had been in it became stars on their own.",
@@ -6356,6 +8232,19 @@
   ],
   "checked": "2026-12-23"
  },
+ "synthrevival": {
+  "hook": "Taylor Swift named an album after the year she was born, and it sounds like that year. With 1989 the largest star of country music went over to synthesizers.",
+  "before": "Synth-pop had ruled the early eighties and was then laughed at: the machines, people said, played it by themselves.",
+  "who": "From the 2000s on younger musicians took it up again. In 2010 Kesha was nine weeks at the top in America, and Chvrches and M83 did it in their own way.",
+  "why": "Wide synthesizers and drum machines from the old records, with a voice as close as on a phone. French house producers and the game Vice City made others long for the eighties as well, and theirs is called synthwave.",
+  "after": "The synthesizer has had a lasting place in pop since the first synth-pop, and house music grew from it as well.",
+  "src": [
+   "Synth-pop",
+   "1989 (album)",
+   "Synthwave"
+  ],
+  "checked": "2026-12-26"
+ },
  "synthwave": {
   "hook": "A game set in Miami in 1986 came out in 2002 and made the 1980s beautiful again for people who had been small children then. In France some of them, Kavinsky and College, began to write music for films that had never been made.",
   "before": "John Carpenter had scored his own horror films on synthesizers. Vangelis wrote the music for Blade Runner, and Tangerine Dream that for a dozen others.",
@@ -6377,6 +8266,19 @@
    "Taarab"
   ],
   "checked": "2026-12-23"
+ },
+ "tamangselo": {
+  "hook": "A king shot a beautiful deer, and his wife wept over it. To comfort her he stretched its skin over a ring of wood and sang: that, say the Tamang, was the first damphu.",
+  "before": "The Tamang are a people of Nepal. They call the drum and their small lute nail and flesh, because one is nothing without the other.",
+  "who": "Hira Devi Waiba came from a family of musicians on a tea plantation near Kurseong. Hers is said to be the first Tamang selo on a record, and she sang some 300 songs in forty years.",
+  "why": "The flat damphu gives the beat, with a small lute, the tungna. The songs are lively or slow, and they tell of love and of everyday life.",
+  "after": "People all over Nepal know them, and her children have gone on with the work.",
+  "src": [
+   "Tamang Selo",
+   "Damphu drum",
+   "Hira Devi Waiba"
+  ],
+  "checked": "2026-12-26"
  },
  "tamilfilm": {
   "hook": "Ilaiyaraaja travelled the south of India with his brother's troupe for ten years before he wrote for a film. Then he wrote more than 6,500 songs, and joined the tunes of Tamil villages to the harmonies of a European orchestra.",
@@ -6494,6 +8396,19 @@
   ],
   "checked": "2026-12-24"
  },
+ "thaiclass": {
+  "hook": "Sorn could play the circle of gongs when he was five. He became the most famous musician of Siam, and is remembered by the title he was given, Luang Pradit Pairoh.",
+  "before": "The court had one orchestra for holy things and the theatre, and another for its pleasure.",
+  "who": "The piphat, with oboe, xylophones, gongs and drums, plays for prayers, masked dances and the shadow play. The mahori, for the evenings at court, has strings in place of the oboe.",
+  "why": "Six instruments are enough for the smallest piphat: an oboe, a xylophone, a circle of gongs, two kinds of drum and small cymbals.",
+  "after": "Cambodia has the pinpeat and Laos the pinphat, which are its close relatives.",
+  "src": [
+   "Piphat",
+   "Mahori",
+   "Luang Pradit Pairoh"
+  ],
+  "checked": "2026-12-26"
+ },
  "thirdstream": {
   "hook": "If jazz is one river and classical music another, said the composer Gunther Schuller in a lecture in 1957, then there could be a third. He played the horn in the orchestra of the Metropolitan Opera and had recorded with Miles Davis, so he knew both.",
   "before": "Composers had borrowed from jazz since the 1920s, and Ellington had long written pieces that were too long for a dance. What was new was to ask of the players that they should be at home in both.",
@@ -6527,6 +8442,19 @@
   ],
   "checked": "2026-12-24"
  },
+ "tienchien": {
+  "hook": "He was about sixteen and wrote a song about sadness at the end of autumn. Văn Cao's first songs, of 1939 and the years after, are among the most loved in Vietnam.",
+  "before": "Prewar music, it is called, because it is from the years before the long wars. The French were still in Hanoi.",
+  "who": "Văn Cao wrote of a stream in a dream and of a spring wharf. His friend Phạm Duy, who sang them with a travelling troupe, wrote more than a thousand songs of his own.",
+  "why": "Lyrical, romantic songs in the Western manner, with Vietnamese words that are poems.",
+  "after": "Later the north banned nearly all of Văn Cao's songs and every one by Phạm Duy. The south kept them, and those who fled abroad after 1975.",
+  "src": [
+   "Văn Cao",
+   "Phạm Duy",
+   "Music of Vietnam"
+  ],
+  "checked": "2026-12-26"
+ },
  "tilawa": {
   "hook": "The first call to prayer was given by Bilal ibn Rabah, a freed slave chosen for his loud voice. Scholars wrote down the rules of recitation as Islam spread beyond Arabic speakers, and from the 1940s Egyptian Radio's reciters were recorded and broadcast in other Arab countries.",
   "before": "Islamic tradition holds that Muhammad received his first revelation in 610 in the Cave of Hira, and further revelations over 23 years.",
@@ -6555,6 +8483,19 @@
   ],
   "checked": "2026-12-24"
  },
+ "timbila": {
+  "hook": "Ten xylophones play a work of eleven movements, with an overture. Nobody has written it down.",
+  "before": "The Chopi live on the coast of Mozambique. Henri-Alexandre Junod, who knew the country well, wrote in 1913 that nobody there made music as well as they did.",
+  "who": "The leader is poet, composer and conductor. He writes the text, finds a melody in the way the words are spoken, and sets a second one against it.",
+  "why": "The keys lie over gourds, which make them buzz. There are high instruments and low ones, and the largest has three or four keys and is played standing.",
+  "after": "Dancers belong to it, and they have a say in the music. It has been on UNESCO's list since 2005.",
+  "src": [
+   "Chopi people",
+   "Music of Mozambique",
+   "Xylophone"
+  ],
+  "checked": "2026-12-26"
+ },
  "tinpan": {
   "hook": "On West 28th Street in Manhattan, publishers who had been corset and button salesmen turned songwriting into a trade, with pluggers such as George Gershwin playing new songs in music stores to sell the sheet music. The phonograph, radio and film then replaced sheet music, and rock and roll later upstaged it.",
   "before": "Before it, publishers mostly printed European songs to avoid royalties; only about 10 to 30 percent of music printed in the United States was by American composers. After the Civil War, middle-class families owned pianos and bought sheet music to play new songs at home.",
@@ -6565,6 +8506,31 @@
    "Tin Pan Alley"
   ],
   "checked": "2026-11-24"
+ },
+ "toimusic": {
+  "hook": "Whoever has a wedding in Kazakhstan invites everybody, and the singer has to keep them on the floor. A feast is called toi, and the music is named after it.",
+  "before": "The Kazakhs have long sung to the dombra, a lute with two strings. Now a keyboard stands beside it.",
+  "who": "Kairat Nurtas was on stage at ten, with his mother as his manager. In 2008 he gave his first concert of his own in Almaty, and has been at the top ever since.",
+  "why": "Dance beats with melodies in Kazakh. Nurtas also sings songs by older composers, such as Shamshi Kaldayakov.",
+  "after": "In 2015 the group Ninety One came, dressed and trained like the stars of Korea and singing in Kazakh. Concerts were called off, because some were outraged at men with make-up and earrings.",
+  "src": [
+   "Q-pop",
+   "Kairat Nurtas",
+   "Ninety One (group)"
+  ],
+  "checked": "2026-12-26"
+ },
+ "tonada": {
+  "hook": "Four students in Santiago named themselves in 1937 after the fence of a rodeo and sang songs of the country. Los Quincheros still exist, with other members.",
+  "before": "The tonada came from Spain. In the Chilean countryside it is slow, on few notes, and rather sad.",
+  "who": "They took the place of Los Cuatro Huasos on the radio, whom people then called the old cowboys, and themselves the new ones.",
+  "why": "Guitars and a few voices are enough. Beside it stands the cueca, which is there for dancing.",
+  "after": "Venezuela has tonadas for milking and for harvesting coffee. Simón Díaz collected and recorded them.",
+  "src": [
+   "Tonada",
+   "Los Huasos Quincheros"
+  ],
+  "checked": "2026-12-26"
  },
  "tongguitarandnorae": {
   "hook": "Yang Hee-eun was a first-year student in 1971 when she recorded \"Morning Dew\". Kim Min-ki, whom she knew from a youth club, had written it, about dew on the grass after a long night. It was soon forbidden. The students sang it all the more, at every demonstration, until the generals gave way in 1987.",
@@ -6600,6 +8566,18 @@
    "Drill music"
   ],
   "checked": "2026-12-24"
+ },
+ "trapsoul": {
+  "hook": "Bryson Tiller worked for a pizza chain and a parcel service to feed his daughter. In 2014 he put a song called Don't on SoundCloud.",
+  "before": "R&B singers and rappers already shared producers. The drums of trap were everywhere, and slow songs still had their own.",
+  "who": "Tiller, from Louisville, put both together. Timbaland and Drake noticed him, and his first album came out in 2015.",
+  "why": "He half sings and half raps over the rattling hi-hats and deep bass of trap, with a slowed piece of an old R&B song beneath.",
+  "after": "The album was called Trapsoul, and the name stayed with everybody who has sung like this since.",
+  "src": [
+   "Bryson Tiller",
+   "Trapsoul"
+  ],
+  "checked": "2026-12-26"
  },
  "triphop": {
   "hook": "Bristol had grown up on Jamaican sound systems when hip-hop arrived. A crew called the Wild Bunch slowed the beat down, and Massive Attack and Tricky came out of it. Portishead, who made the sound famous, hated the name: people in London had thought of it, they said, and people in Bristol had to put up with it.",
@@ -6657,6 +8635,19 @@
    "Troubadour"
   ],
   "checked": "2026-12-24"
+ },
+ "trovayuc": {
+  "hook": "Kaurismäki put his song into a film, and dedicated another one to him. Guty Cárdenas had been dead for more than fifty years by then.",
+  "before": "Yucatán, far away from Mexico City, has a kind of song that is named after it, the canción yucateca.",
+  "who": "Cárdenas, a singer with a guitar, spent some years in the United States and recorded for Columbia. He was killed in a bar in Mexico City in 1932, by a bullet that was not meant for him. He was 27.",
+  "why": "A voice, a guitar and a poem are enough. The words of Nunca are by Ricardo López Méndez.",
+  "after": "Felipe Carrillo Puerto, the governor, had a song written for the American reporter Alma Reed: Peregrina. He was shot before they could marry.",
+  "src": [
+   "Guty Cárdenas",
+   "Felipe Carrillo Puerto",
+   "Alma Reed"
+  ],
+  "checked": "2026-12-26"
  },
  "tsugaru": {
   "hook": "Blind men without a home went from door to door in the north of Japan and played for whatever they were given. This music is theirs.",
@@ -6797,6 +8788,19 @@
   ],
   "checked": "2026-12-23"
  },
+ "ukhouse": {
+  "hook": "Two brothers took dance records apart in a room above their father's auction house in Surrey. They wanted to know how they were made.",
+  "before": "House came from Chicago, and garage had been London's own version of it in the nineties. Around 2010 the clubs were playing darker things.",
+  "who": "The brothers, Guy and Howard Lawrence, called themselves Disclosure. Latch, sung by the unknown Sam Smith, was a hit in 2012.",
+  "why": "They called it electronic house music with a pop structure: the skipping beat of garage, a deep bass, and a song with a chorus on top.",
+  "after": "Settle, their first album, was nominated for a Grammy. Deep house was suddenly on the radio, and old friends of the genre complained that much of it was not deep at all.",
+  "src": [
+   "Disclosure (band)",
+   "UK garage",
+   "Deep house"
+  ],
+  "checked": "2026-12-26"
+ },
  "ukrainianpop": {
   "hook": "A student of nineteen wrote a song about a red flower that brings luck in love to the girl who finds it. In 1971 it won the title Song of the Year in Moscow. \"Chervona Ruta\" is sung at weddings today, and many people take it for a folk song.",
   "before": "At school Volodymyr Ivasiuk had listened to the Beatles and written big beat songs. Sofia Rotaru sang his music in a film named after the flower.",
@@ -6810,6 +8814,19 @@
   ],
   "checked": "2026-12-25"
  },
+ "uyghur": {
+  "hook": "To hear all twelve muqams takes about 24 hours. Turdi Akhun knew them by heart, and in his seventies he played them for a recording.",
+  "before": "In the oases of the west, such as Yarkand, songs, dances and epics were strung together into long suites.",
+  "who": "Amannisa Khan, a forester's daughter who married the ruler of Yarkand, is said to have collected them in the sixteenth century. Only one old book names her.",
+  "why": "Each begins slowly and without a beat. Then come songs in fixed rhythms, tales of lovers, and dances.",
+  "after": "Since 2005 they are on UNESCO's list of the world's heritage.",
+  "src": [
+   "Muqam",
+   "Amannisa Khan",
+   "Turdi Akhun"
+  ],
+  "checked": "2026-12-26"
+ },
  "uzbekpop": {
   "hook": "In 1981 a song about a town in the Uzbek desert went around the whole Soviet Union: \"Uchkuduk, three wells\". The band that sang it was called Yalla.",
   "before": "Every republic had its bands, and Moscow showed the best of them on television. Yalla had been there since 1970, with Uzbek instruments beside the guitars.",
@@ -6822,6 +8839,19 @@
    "Sevara Nazarkhan"
   ],
   "checked": "2026-12-25"
+ },
+ "uzbeksong": {
+  "hook": "Munojot means prayer, and she sings that way. Munojot Yolchiyeva from the Fergana valley almost became an opera singer, and went back to the slow old songs.",
+  "before": "The cities of Bukhara and Samarkand had their great suites, the shashmaqam. In the valley of Fergana people sang to the dutar, a lute with two strings.",
+  "who": "Her teacher, the rubab player Shavkat Mirzaev, writes for her and plays beside her. Turgun Alimatov composed for the long lutes, the tanbur and the dutar, and played them himself.",
+  "why": "A song starts low, climbs slowly to its highest place and sinks back to where it began.",
+  "after": "In the 1950s the Soviet radio did not play it. Since independence it is on the air again, on radio and television.",
+  "src": [
+   "Music of Uzbekistan",
+   "Munojot Yoʻlchiyeva",
+   "Dutar"
+  ],
+  "checked": "2026-12-26"
  },
  "vallenato": {
   "hook": "Cattle drivers on the plains of northern Colombia carried the news from town to town and sang it. When two of the best met, they fought with verses made up on the spot. One such meeting, between Emiliano Zuleta and Lorenzo Morales, gave La Gota Fría, which Carlos Vives sang to the world.",
@@ -6867,6 +8897,18 @@
   ],
   "checked": "2026-12-23"
  },
+ "vedic": {
+  "hook": "Students learn the same verse in eleven ways. In some of them the words run forward and then back again, so that nobody can forget or change anything.",
+  "before": "The Vedas, the oldest scriptures of India, were handed down by voice. What is chanted today has been fixed since about 800 BCE.",
+  "who": "One of the four, the Samaveda, is the Veda of melodies: 1,875 verses, nearly all of them from the Rigveda, made to be sung at the sacrifice.",
+  "why": "Four tones, marked by small lines above and below the letters, are enough. The accent of a word is part of what has to be remembered.",
+  "after": "It may be the oldest unbroken oral tradition there is. UNESCO put it on its list of the world's heritage.",
+  "src": [
+   "Vedic chant",
+   "Samaveda"
+  ],
+  "checked": "2026-12-26"
+ },
  "venezuelansalsa": {
   "hook": "Oscar D'León drove a taxi in Caracas by day and played the bass at night. He had taught himself. In 1974 he sang \"Llorarás\" with his band Dimensión Latina, and there is no salsa dancer on earth who has not moved to it.",
   "before": "As a boy he did the bass with his throat and the drums on whatever stood before him. At school that brought him trouble.",
@@ -6878,6 +8920,18 @@
    "Dimensión Latina"
   ],
   "checked": "2026-12-25"
+ },
+ "verbunkos": {
+  "hook": "Hussars danced so that young men would join the army. The word comes from the German one for recruiting.",
+  "before": "Until 1849 the emperor in Vienna got his Hungarian soldiers this way. A sergeant began slowly, and the youngest finished with leaps and clicking spurs.",
+  "who": "Roma played for it. The violinist János Bihari, who left 84 pieces, played at the Congress of Vienna, had a servant to carry his violin and died poor.",
+  "why": "First comes a slow part with proud, dotted steps, then a fast one in which the violin runs.",
+  "after": "Haydn and Liszt used it, and Bartók still called a movement of his Contrasts Verbunkos in 1938.",
+  "src": [
+   "Verbunkos",
+   "János Bihari"
+  ],
+  "checked": "2026-12-26"
  },
  "vgm": {
   "hook": "Four low notes, over and over, and quicker as the enemies come closer. Space Invaders of 1978 was the first game with music that never stopped, and it was already doing what game music does: it watched the player.",
@@ -6973,6 +9027,19 @@
   ],
   "checked": "2026-11-24"
  },
+ "waka": {
+  "hook": "She was about fifteen when her first record came out, and it sold more than a million. No woman singing in Yoruba had done that before Salawa Abeni.",
+  "before": "Yoruba women who were Muslims had sung at religious feasts. The songs are older than juju and fuji.",
+  "who": "Batile Alake from Ijebu took them to concerts and parties in the 1950s and was the first to make an album. Salawa Abeni was crowned queen of waka in 1992 by the king of Oyo.",
+  "why": "The singer chants more than she sings, as in the old praise poems that women recited. Drums and a few more voices stand behind her.",
+  "after": "The younger ones sang faster and about what was in the news.",
+  "src": [
+   "Waka music",
+   "Batile Alake",
+   "Salawa Abeni"
+  ],
+  "checked": "2026-12-26"
+ },
  "waltz": {
   "hook": "Around 1750 country people in Bavaria, Tyrol and Styria danced in pairs, close together, turning. At court one still danced the minuet, at arm's length, and bored noblemen slipped away to the balls of their servants.",
   "before": "The minuet was the dance of polite society. In the villages there was the ländler, also in three, but with stamping.",
@@ -6996,6 +9063,19 @@
   ],
   "checked": "2026-12-25"
  },
+ "weimarcabaret": {
+  "hook": "Claire Waldoff stood on the stage in a shirt and tie, with short hair and a cigarette, and swore. Berlin had never seen a singer like her, and loved her.",
+  "before": "Paris had the Chat Noir. In 1901 Berlin got its first cabaret, the Überbrettl, but every joke had to pass a censor.",
+  "who": "When the emperor was gone, writers such as Kurt Tucholsky made texts for it, and Friedrich Hollaender music. Waldoff, one of sixteen children of an innkeeper, had 300 songs of her own.",
+  "why": "One singer, one piano and a small room. The songs are in the slang of the city, and even the love songs have a sting.",
+  "after": "In 1933 the Nazis banned Waldoff for a time. Hollaender, who was a Jew, had to leave, and wrote the music for more than a hundred American films.",
+  "src": [
+   "Kabarett",
+   "Claire Waldoff",
+   "Friedrich Hollaender"
+  ],
+  "checked": "2026-12-26"
+ },
  "westernswing": {
   "hook": "When Bob Wills played three nights at the pier in Venice, California, police stopped the ticket sales at eleven because they feared for the dance floor. This was country music with fiddles in front, and it swung like a jazz band.",
   "before": "In small towns on the plains, fiddlers and guitarists played at house parties and on ranches. In the late 1920s some of them began to put jazz into it.",
@@ -7018,6 +9098,20 @@
   ],
   "checked": "2026-12-25"
  },
+ "xinminge": {
+  "hook": "She began to sing opera at six and was on the stage of the provincial capital at eleven. In the 1940s Guo Lanying was the White-Haired Girl, a peasant who hides in a cave from her landlord.",
+  "before": "In the 1940s the Communists took over the yangge, the village dance of the north, to win the peasants.",
+  "who": "Guo is remembered for Nanniwan, a song of 1943, and for My Motherland of 1956. In 1980 Li Guyi sang a gentle love song, Homeland Love. It was banned for years, because it sounded like Teresa Teng of Taiwan.",
+  "why": "Village melodies and a voice trained for the opera, with an orchestra of Chinese or European instruments behind it.",
+  "after": "Guo gave up the stage in 1982 and taught in Beijing. She died in 2026.",
+  "src": [
+   "Guo Lanying",
+   "The White-Haired Girl",
+   "Yangge",
+   "Li Guyi"
+  ],
+  "checked": "2026-12-26"
+ },
  "y2krnb": {
   "hook": "In the late 1990s Timbaland took hip-hop's drum breaks into R&B, breaking up a track's smooth flow on records for Aaliyah and Missy Elliott. In Britain, bootleg garage remixes of songs such as \"The Boy Is Mine\" fed the rise of UK garage.",
   "who": "In Virginia Beach in 1991, Pharrell Williams and Chad Hugo, entering a talent contest against their friends Missy Elliott and Timbaland & Magoo, were found by producer Teddy Riley. Timbaland, born in Norfolk and schooled in Virginia Beach, went to New York with Elliott when DeVante Swing of Jodeci signed her group Sista.",
@@ -7030,6 +9124,19 @@
    "Rodney Jerkins"
   ],
   "checked": "2026-11-24"
+ },
+ "yayue": {
+  "hook": "In 1978 a marquis's grave was opened in Hubei, and in it hung 64 bronze bells in three rows. They were made in 433 BCE.",
+  "before": "Under the Zhou, music was a part of government, beside the laws and the rites. It was played at court and in the temples.",
+  "who": "Confucius praised it as music that makes people better, and blamed the songs of the state of Zheng for doing the opposite.",
+  "why": "Bells, stones and dances in rows went with a ceremony, slow and exact. The word means elegant music, and all the rest was called common.",
+  "after": "It ended as court music with the last dynasty. Korea, Japan and Vietnam had each made a court music of their own from it.",
+  "src": [
+   "Yayue",
+   "Bianzhong of Marquis Yi of Zeng",
+   "Korean court music"
+  ],
+  "checked": "2026-12-26"
  },
  "yeye": {
   "hook": "In February 1962 Françoise Hardy, eighteen years old, sang a song on French television that began with yeah yeah yeah yeah. The hostess asked her what that was supposed to mean.",
@@ -7096,6 +9203,55 @@
    "Zamrock"
   ],
   "checked": "2026-12-25"
+ },
+ "zapinandjoget": {
+  "hook": "For centuries only men might dance the zapin, and only for God. Women joined in much later.",
+  "before": "Merchants and preachers from Arabia and Persia brought it to the Malay harbours, perhaps in the fourteenth century.",
+  "who": "In Malacca the Portuguese had a dance of their own, and out of that came the joget, for couples and for weddings.",
+  "why": "Zapin has a short lute, the gambus, an accordion and frame drums. Joget has a violin and a gong, is quicker, and the dancers tease each other.",
+  "after": "In 2026 Singapore, Brunei, Indonesia and Malaysia together asked UNESCO to put zapin on its list.",
+  "src": [
+   "Zapin",
+   "Joget"
+  ],
+  "checked": "2026-12-26"
+ },
+ "zarzuela": {
+  "hook": "The king went hunting near Madrid, and in the lodge among the brambles there was theatre. The brambles, zarzas, gave the place its name, and the place gave it to the plays.",
+  "before": "In the 1650s the poet Calderón wrote pieces for the court in which gods and shepherds spoke, sang and danced. Then Italian opera pushed them out.",
+  "who": "Around 1850 Francisco Asenjo Barbieri and Joaquín Gaztambide began again. They wanted Spanish theatre with Spanish music.",
+  "why": "People talk, and then they sing. The songs are those of the street as much as of the opera, and there are always dances.",
+  "after": "It went to Cuba and the Philippines with the ships, and there people wrote their own.",
+  "src": [
+   "Zarzuela",
+   "Francisco Asenjo Barbieri"
+  ],
+  "checked": "2026-12-26"
+ },
+ "ziglibithy": {
+  "hook": "The Ivory Coast danced to everybody's music except its own. Then Ernesto Djédjé came home from Paris.",
+  "before": "It had many peoples with a music of their own each, but no popular style that came out of it.",
+  "who": "Djédjé had played the guitar since he was fifteen. Manu Dibango helped him with his first recording. In 1977 he made Ziboté, and the president honoured him in 1982. A year later he was dead, at 35.",
+  "why": "Dances of the Bété, his mother's people, meet the Congolese rumba. The guitars wind about, and fat horns push in between.",
+  "after": "It was the first style that the country could call its own.",
+  "src": [
+   "Ernesto Djédjé",
+   "Ziglibithy",
+   "Music of Ivory Coast"
+  ],
+  "checked": "2026-12-26"
+ },
+ "zoblazo": {
+  "hook": "You need a white handkerchief for it. Meiway swung his, and the Ivory Coast danced again to something of its own.",
+  "before": "The peoples of the southern coast have rhythms of their own, and share some of them with Ghana.",
+  "who": "Frédéric Ehui, called Meiway, comes from Grand Bassam. His first record came out in 1989, and the second was called 200% Zoblazo. The one of 2007 had got to 900%.",
+  "why": "The steps and rhythms of the coast, played fast and with the newest machines the studio had.",
+  "after": "After Alpha Blondy he became the best-known singer of his country.",
+  "src": [
+   "Zoblazo",
+   "Meiway"
+  ],
+  "checked": "2026-12-26"
  },
  "zouglou": {
   "hook": "Every big record company in France refused \"Premier Gaou\" by four friends from Abidjan. A radio host paid for the album himself. In 2002 a DJ made a dance version of the song, and all of France sang along with a story about a man who lets himself be fooled.",
