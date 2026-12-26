@@ -1250,7 +1250,8 @@ with sync_playwright() as pw:
     q.on(
         'request', lambda r: asked.append(r.url) if re.search(r'/api/sound|itunes\.apple\.com/search', r.url) else None
     )
-    q.route('**/api.deezer.com/**', lambda r: r.abort())
+    for shut in ('**/api.deezer.com/**', '**/itunes.apple.com/lookup**'):  # nor do the numbers a song has lead anywhere
+        q.route(shut, lambda r: r.abort())
     q.add_init_script("localStorage.setItem('wmtm.way', '\"preview\"')")
     q.goto(B + '/')
     quiet = q.evaluate("""async () => {
@@ -1407,7 +1408,7 @@ with sync_playwright() as pw:
         q.wait_for_function(
             "document.querySelectorAll('main .song').length > 30"
         )  # the year's own, not those further down
-        q.locator('.song').first.click()
+        q.locator('.song:not(.mute)').first.click()
         q.locator('.mini').click()
         q.wait_for_selector('.np.in')
         q.locator('.np .seg button', has_text='Apple').click()

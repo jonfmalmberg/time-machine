@@ -1,5 +1,5 @@
 {
- "note": "Genres that an artist was given and does not play: MusicBrainz's tags mean somebody else of the same name, or the genre's article on Wikipedia only links to them. By hand, with the reason. Steps 20 and 34 read it.",
+ "note": "Genres that an artist was given and does not play: MusicBrainz's tags mean somebody else of the same name, or the genre's article on Wikipedia only links to them. \"songs\" are single songs that are filed under something else than what they are, and take the genres given here; an artist with \"only\" is of one genre whatever he plays. By hand, with the reason. Steps 20 and 34 read it.",
  "artists": [
   {
    "mb": "412ff65d-26bf-4849-ba19-d2a58030fd1a",
@@ -446,6 +446,350 @@
    ],
    "genre": "bengalisong",
    "why": "known for modern Bengali songs and those of films"
+  },
+  {
+   "mb": "c8e94c78-0e17-4d9a-b1f6-96e1b22ebe97",
+   "name": "2CELLOS",
+   "not": [],
+   "genre": "classicalcrossover",
+   "why": "two cellos that play songs by others: their genres stood on 2CELLOS as well",
+   "only": true
+  },
+  {
+   "mb": "6427d4bb-1a78-4b6f-b222-514cee62df58",
+   "name": "Kočani Orkestar",
+   "not": [
+    "freeimprov"
+   ],
+   "genre": "romabrass",
+   "why": "a Romani brass band from Kočani; Discogs files one record under free improvisation"
+  },
+  {
+   "mb": "1d543e07-d0d2-4834-a8db-d65c50c2a856",
+   "name": "Dolly Parton",
+   "not": [
+    "bluegrass"
+   ],
+   "genre": "countrypop",
+   "why": "made three bluegrass records about 2000; it stood on Jolene and 9 to 5"
+  },
+  {
+   "mb": "31445b1e-96f3-4c7f-84ec-dd02e647e690",
+   "name": "DJ Snake",
+   "not": [
+    "frenchhiphop",
+    "varietefrancaise"
+   ],
+   "genre": "edm",
+   "why": "an electronic producer who works with rappers"
+  },
+  {
+   "mb": "12d432a3-feb0-49b1-a107-d20751880764",
+   "name": "Yann Tiersen",
+   "not": [
+    "indierock",
+    "altrock",
+    "varietefrancaise"
+   ],
+   "genre": "postminimal",
+   "why": "piano and accordion without words"
+  },
+  {
+   "mb": "d3b2bec4-b70e-460e-b433-a865ceac2de8",
+   "name": "Anastacia",
+   "not": [
+    "contempjazz"
+   ],
+   "genre": "dancepop",
+   "why": "no jazz singer"
+  },
+  {
+   "mb": "34cf95c7-4be9-4efd-a48a-c2ea4a0bb114",
+   "name": "America",
+   "not": [
+    "hiphop"
+   ],
+   "genre": "softrock",
+   "why": "a rapper of the same name"
+  }
+ ],
+ "songs": [
+  {
+   "song": "s_zx06emjemq",
+   "title": "Please Please Please",
+   "by": "Sabrina Carpenter",
+   "genres": [
+    "dancepop"
+   ],
+   "why": "the shop files it under something else than what it is"
+  },
+  {
+   "song": "s_e4wfwnma4x",
+   "title": "Moonlight",
+   "by": "XXXTentacion",
+   "genres": [
+    "emorap",
+    "soundcloud"
+   ],
+   "why": "no dance pop"
+  },
+  {
+   "song": "s_m71tajzbvd",
+   "title": "Monster",
+   "by": "LUM!X",
+   "genres": [
+    "edm"
+   ],
+   "why": "the shop files it under something else than what it is"
+  },
+  {
+   "song": "s_dgf582mzg2",
+   "title": "Azizam",
+   "by": "Ed Sheeran",
+   "genres": [
+    "dancepop"
+   ],
+   "why": "only its title is Persian"
+  },
+  {
+   "song": "s_dvb6ex54wm",
+   "title": "Dreams",
+   "by": "Gabrielle",
+   "genres": [
+    "dancepop"
+   ],
+   "why": "the shop files it under something else than what it is"
+  },
+  {
+   "song": "s_1fgnv9cc2q",
+   "title": "It Will Rain",
+   "by": "Bruno Mars",
+   "genres": [
+    "softrock"
+   ],
+   "why": "the shop files it under something else than what it is"
+  },
+  {
+   "song": "s_33xckx3xqd",
+   "title": "Nobody's Perfect",
+   "by": "Jessie J",
+   "genres": [
+    "dancepop"
+   ],
+   "why": "the shop files it under something else than what it is"
+  },
+  {
+   "song": "s_60vt755f6c",
+   "title": "I Remember Everything",
+   "by": "Zach Bryan",
+   "genres": [
+    "altcountry"
+   ],
+   "why": "a country ballad; the shops file it under alternative"
+  },
+  {
+   "song": "s_ky8zysw0rm",
+   "title": "Where Is My Mind",
+   "by": "Maxence Cyrin",
+   "genres": [
+    "postminimal"
+   ],
+   "why": "a song by the Pixies played on a piano"
+  },
+  {
+   "song": "s_wybyr5kzct",
+   "title": "Lost Without You",
+   "by": "Freya Ridings",
+   "genres": [
+    "singersong"
+   ],
+   "why": "the shop files it under something else than what it is"
+  },
+  {
+   "song": "s_0sg0bgrh54",
+   "title": "(Sittin' On) The Dock of the Bay",
+   "by": "Otis Redding",
+   "genres": [
+    "soul"
+   ],
+   "why": "no gospel"
+  },
+  {
+   "song": "s_fd33mcvn30",
+   "title": "This Christmas",
+   "by": "Donny Hathaway",
+   "genres": [
+    "soul"
+   ],
+   "why": "no gospel"
+  },
+  {
+   "song": "s_tqkjqs9gvs",
+   "title": "Dolencias",
+   "by": "Inti-Illimani",
+   "genres": [
+    "andean",
+    "nuevacancion"
+   ],
+   "why": "an old song of the Andes"
+  },
+  {
+   "song": "s_x4f01vd32w",
+   "title": "Heal the World",
+   "by": "Michael Jackson",
+   "genres": [
+    "poprock"
+   ],
+   "why": "a slow song that Discogs files under disco"
+  },
+  {
+   "song": "s_e1av0sswgj",
+   "title": "Earth Song",
+   "by": "Michael Jackson",
+   "genres": [
+    "poprock"
+   ],
+   "why": "a slow song that Discogs files under disco"
+  },
+  {
+   "song": "s_wdxf58x3c9",
+   "title": "Man in the Mirror",
+   "by": "Michael Jackson",
+   "genres": [
+    "soul",
+    "dancepop"
+   ],
+   "why": "no disco, as Discogs has it"
+  },
+  {
+   "song": "s_qg1m83hs52",
+   "title": "Black or White",
+   "by": "Michael Jackson",
+   "genres": [
+    "dancepop",
+    "poprock"
+   ],
+   "why": "no disco, as Discogs has it"
+  },
+  {
+   "song": "s_1dxbd575hz",
+   "title": "Ascension Day",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_1t5zbj3m1q",
+   "title": "Desire",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_50gtz2nwx1",
+   "title": "Inheritance",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_569debjawg",
+   "title": "Eden",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_8p9wnajkqm",
+   "title": "The Rainbow",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_g7r91pfhkz",
+   "title": "New Grass",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_jcjpmej544",
+   "title": "Runeii",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_pt0z69kz8x",
+   "title": "After the Flood",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_wt65wa4w0q",
+   "title": "Myrrhman",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_y1gk7gncpb",
+   "title": "Wealth",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_yqew9vhrjy",
+   "title": "Taphead",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_z3f6ky6ssb",
+   "title": "I Believe in You",
+   "by": "Talk Talk",
+   "genres": [
+    "postrock",
+    "artpop"
+   ],
+   "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
   }
  ]
 }

@@ -3,6 +3,7 @@
 
     python3 32_classics.py            says what it would add
     python3 32_classics.py --write
+    python3 32_classics.py more --write      only what is asked for by name and not there yet; everything else stays as it is
 
 What the list lacks and anyone would look for (Schubert's Ave Maria, Tallis, Hildegard von Bingen) is asked by name: classics_by_name.txt.
 
@@ -13,7 +14,7 @@ step 20. The composers are chosen by hand from Wikidata's list, because it also 
 import collections, concurrent.futures as cf, json, re, sys
 from common import *
 
-WRITE = '--write' in sys.argv
+WRITE, MORE = '--write' in sys.argv, 'more' in sys.argv
 D = json.load(open(os.path.join(CACHE, 'wd_works2.json'), encoding='utf-8'))
 AT = os.path.join(CACHE, 'asked_classics.json')
 KEPT = json.load(open(AT, encoding='utf-8')) if os.path.exists(AT) else {}
@@ -63,8 +64,47 @@ IMPRESSION = {
     'Enrique Granados',
     'Ottorino Respighi',
     'Francisco Tárrega',
+    'Joaquín Turina',
+    'Federico Mompou',
+    'Lili Boulanger',
+    'Joseph Canteloube',
+    'Frederick Delius',
+}
+MINIMAL = {
+    'Philip Glass',
+    'Steve Reich',
+    'Terry Riley',
+    'Michael Nyman',
+    'Gavin Bryars',
+    'Arvo Pärt',
+    'Henryk Górecki',
+    'John Tavener',
 }
 ROMANTIC = {
+    'Alexander Glazunov',
+    'Reinhold Glière',
+    'Nikolai Medtner',
+    'Sergei Bortkiewicz',
+    'Erich Wolfgang Korngold',
+    'Ernő Dohnányi',
+    'Mieczysław Karłowicz',
+    'Toivo Kuula',
+    'Emīls Dārziņš',
+    'Mikalojus Konstantinas Čiurlionis',
+    'Jacob Gade',
+    'Robert Stolz',
+    'Ralph Benatzky',
+    'Oskar Nedbal',
+    'Eric Coates',
+    'Albert Ketèlbey',
+    'Roger Quilter',
+    'George Butterworth',
+    'John Ireland',
+    'Samuel Coleridge-Taylor',
+    'Agustín Barrios',
+    'Manuel Ponce',
+    'Luis A. Calvo',
+    'Josef Suk',
     'Sergei Rachmaninoff',
     'Franz Lehár',
     'Emmerich Kálmán',
@@ -140,7 +180,7 @@ def tracks(q):
 
 def tidy(t, c):
     """ "Symphony No. 5, Op. 67 : Beethoven: Symphony No. 5, Op. 67: I. Allegro" is the work, the composer, and both again."""
-    t = plain_title(t).split(' : ')[-1]
+    t = re.sub(r'\s*\[\d+\];?', '', plain_title(t).split(' : ')[-1])
     t = re.sub(
         r'^(?:Strauss\b[^:]{0,20}|(?:Johann|Josef|Jos|J|Jr|Sr)\.?\s?(?:II|I|Jr\.?|Sr\.?)?|Franck, C)\s*:\s*', '', t
     )
@@ -205,7 +245,8 @@ TEMPO = set(
     maestoso grave espressivo grazioso variation variations theme tema first second third movement iii op no nr book major minor flat sharp
     symphony sonata piano concerto quartet string violin cello orchestra trio nocturne nocturnes etude etudes prelude preludes waltz waltzes
     impromptu suite in the of and for a act scene aria arie air recitative recitativo recit chorus coro chor choral chorale part pt book bwv hwv rv kv
-    hob woo wwv""".split()
+    hob woo wwv concierto danza dance elegy elegie romance romanza berceuse barcarolle ballade serenade serenata toccata fantasia
+    polonaise mazurka rhapsody march marche quintet sextet octet concert tango gavotte gavota minueto vals valse""".split()
 )
 
 
@@ -233,7 +274,7 @@ AVOID = set(
         str.strip,
         """orquesta sinfonica de hamhung|beeth moz|cosmicfruit|the great kat|classic hertz|index finger|cha medical center|
     cyberchambermusic|hamada takasi|renato tagliabue|instrumental music factory|the cathedral 대성당|gerardo taube horowitz|
-    carlo diminico|hana|jyoze""".replace('\n', '').split('|'),
+    carlo diminico|hana|jyoze|canon pachelbel|carmina burana|musique triste|roe deers""".replace('\n', '').split('|'),
     )
 )
 OWN = {
@@ -245,7 +286,11 @@ OWN = {
     'kv': 'mozart',
     'twv': 'telemann',
 }
-OTHERS = re.compile(r'^(?:Keiser|Telemann|Buxtehude|Hasse|Anon\w*)\b')
+# Composers without a work in ten Wikipedias: a title that begins with their name is theirs, whoever else is on the record.
+OTHERS = re.compile(
+    r'(?:^| : )(?:(?:[A-Z][\w.-]*,? ){0,2})(?:Keiser|Telemann|Buxtehude|Hasse|Torelli|Hummel|Rott|Manfredini|Locatelli|Geminiani|Albinoni|'
+    r'Marcello|Reinecke|Rubinstein|Frahm|Anon\w*): '
+)
 
 
 def find(w, c):
@@ -274,7 +319,7 @@ def find(w, c):
             if (
                 any(OWN[a.lower()] != sur.split()[-1] for a in re.findall(r'\b(BWV|HWV|RV|Hob|WWV|KV|TWV)\b', t[1]))
                 or OTHERS.search(t[1])
-                and not OTHERS.search(c)
+                and not OTHERS.search(c + ': ')
             ):
                 continue
             named = any(re.search(rf'(?:^| ){re.escape(n)}(?: |$)(?!\d)', title) for n in N)
@@ -329,12 +374,52 @@ def other_names(w, title):
 
 
 SMALL = set('in of the from for a and la le il de no op'.split())
+# Whom a surname means by itself: the composer with most to their name. Names that are also first names, words or somebody else's count for nobody.
+FIRST = {}
+for w in D['works'].values():
+    for q, x in w['c'].items():
+        if x[0] not in SONGS:
+            k, n = last(x[0]).split()[-1], D['composers'].get(q, {}).get('n', 0)
+            FIRST[k] = max(FIRST.get(k, (0, '')), (n, x[0]))
+for k in """williams price still field bridge ireland gould anderson hill carter cage bonds riley adam alain arnold thomas martin young smith
+    leo leroy franz albert ernst grand smyth bull hall engel klein haas hill robles castro calvo plaza soro wolf berg blow king marx cole simon
+    stone taylor moore clarke brown white green black ross edwards gluck rose long day may benjamin harrison glass reich adams jenkins""".split():
+    if k not in ('gluck', 'glass', 'reich', 'wolf', 'berg'):
+        FIRST[k] = (0, '')
+
+
+def theirs(t, c):
+    """Whether a record says that it is by this composer: the whole name, or the surname where it can only be them."""
+    hay, k = f' {norm(t[1])} {norm(t[2])} {norm(t[3])} ', last(c).split()[-1]
+    return f' {norm(c)} ' in hay or (FIRST.get(k) or (0, ''))[1] == c and f' {last(c)} ' in hay
+
+
+PLAYS = re.compile(r'\b(?:conducts?|plays?|spielt|dirigiert|joue|toca|dirige)\b', re.I)
+POOR = re.compile(
+    r'healing|introduction to|\bteil \d|kapitel|\bband \d|hörbuch|audiobook|\bvariation\b|\bsamba\b|\bremix|\bfor kids\b|ambient',
+    re.I,
+)
+ASKED = set(
+    'barriere stolzel rachmaninov tchaikowsky tschaikowsky tchaikovski skrjabin haendel schostakowitsch prokofjew moussorgsky strawinsky'.split()
+)  # everyone asked for by name: a title that begins with one of them is not by another
+
+
+def number(title):
+    """What tells two pieces of one composer apart: the numbers in their catalogues, which of an opus, and which movement."""
+    return (
+        {(a.lower().rstrip('v') if a.lower() == 'kv' else a.lower(), b.lower()) for a, b in CATALOG.findall(title)},
+        frozenset(re.findall(r'\bno\.? ?(\d+)', title.lower())),
+        tuple(re.findall(r'(?:^|[ :])([IVX]+)[.:]', title)),
+    )
 
 
 def by_word(piece, c):
     """The best known recording of a piece asked by name: every word of the name is in the title, and the composer is on the record."""
     sur = last(c)
     P = [x for x in norm(re.sub(r'\([^)]*\)', '', piece)).split() if x not in SMALL]
+    # "Symphony No. 2" and "Dreams" are by many, and some of them conduct: the composer stands in the title, or alone on the record
+    plain = len(P) < 2 or all(x in TEMPO or x.isdigit() or len(x) == 1 for x in P)
+    K = {(a.lower(), b.lower()) for a, b in CATALOG.findall(piece)}
     got = {}
     for q in dict.fromkeys([f'{sur} {norm(piece)}', f'{sur} {" ".join(P)}']):
         if got:
@@ -347,18 +432,31 @@ def by_word(piece, c):
                 or NOT.search(t[1] + ' ' + t[3])
                 or NOT.search(t[2])
                 or len(t[1]) > 130
-                or f' {sur} ' not in f' {norm(t[1])} {norm(t[2])} {norm(t[3])} '
+                or not theirs(t, c)
+                or plain
+                and f' {sur} ' not in f' {norm(t[1])} '
+                and (
+                    f' {sur} ' not in f' {norm(t[3])} '
+                    or PLAYS.search(t[3])
+                    or (LASTS | ASKED) & set(norm(t[3]).split()) - set(sur.split())
+                )
+                or len(re.findall(r'\bNo\.? ?\d', t[1])) > 3
+                or POOR.search(t[1])
+                and not POOR.search(piece)
             ):
                 continue
             if (
                 any(OWN[a.lower()] != sur.split()[-1] for a in re.findall(r'\b(BWV|HWV|RV|Hob|WWV|KV|TWV)\b', t[1]))
                 or OTHERS.search(t[1])
-                and not OTHERS.search(c)
+                and not OTHERS.search(c + ': ')
             ):
                 continue
             other = {norm(x).split()[-1] for x in re.findall(r'(?:^| : )([^:]{2,24}): ', t[1]) if norm(x)}
-            if other & LASTS and sur.split()[-1] not in other:
+            if other & (LASTS | ASKED) and sur.split()[-1] not in other:
                 continue
+            k2 = {(a.lower(), b.lower()) for a, b in CATALOG.findall(t[1])}
+            if K and k2 and not K & k2 and {x for x, _ in K} & {x for x, _ in k2}:
+                continue  # Op. 6 No. 8 is not Op. 8 No. 6
             if all(re.search(rf' {re.escape(x)}(?:s|e|es|n)? ' if len(x) > 3 else rf' {re.escape(x)} ', H) for x in P):
                 got.setdefault(norm(CATALOG.sub('', t[1])).replace(sur, '').strip(), t)
     good = lambda t: (
@@ -374,6 +472,7 @@ def composers():
     """(composer as Wikidata or MusicBrainz knows them, piece) for every line of classics_by_name.txt."""
     Q = {norm(x[0]): (c, x[0], x[1]) for w in D['works'].values() for c, x in w['c'].items()}
     L = [l.strip().split(': ', 1) for l in open('classics_by_name.txt', encoding='utf-8') if l.strip() and l[0] != '#']
+    ASKED.update(last(a).split()[-1] for a, _ in L)
     want = {norm(a) for a, _ in L} - set(Q)
     rows_, num = collections.defaultdict(list), {}
     for l in open(os.path.join(CACHE, 'mb_artist_country.tsv'), encoding='utf-8'):
@@ -392,7 +491,7 @@ def composers():
         if k in Q:
             c = Q[k]
         else:
-            R = sorted((r for r in rows_[k] if 900 < age(r) < 1945), key=lambda r: (norm(r[2]) != k, age(r)))
+            R = sorted((r for r in rows_[k] if 900 < age(r) < 1965), key=lambda r: (norm(r[2]) != k, age(r)))
             if not R:
                 print('not known:', a)
                 continue
@@ -429,10 +528,13 @@ def main():
         (x.get('work') and k == new_id('s', 'work', x['work'], norm(x['title'])))
         or k == new_id('s', 'piece', x['credits'][0]['artist'], norm(x['title']))
     )
-    for k in [
-        k for k, x in songs.items() if x.get('genre_basis') == 'given' and x.get('added') == 'catalogue' and mine(k, x)
-    ]:
-        del songs[k], media[k]  # a rerun rebuilds what an earlier run added
+    if not MORE:
+        for k in [
+            k
+            for k, x in songs.items()
+            if x.get('genre_basis') == 'given' and x.get('added') == 'catalogue' and mine(k, x)
+        ]:
+            del songs[k], media[k]  # a rerun rebuilds what an earlier run added
     by_mb = {r['mb']: a for a, r in arts.items() if r.get('mb')}
     by_name = collections.defaultdict(list)
     n = collections.Counter(c['artist'] for s in songs.values() for c in s['credits'])
@@ -468,10 +570,10 @@ def main():
     )  # an aria known by itself before the opera it is from
     print(len(todo), 'works', len({c[0] for _, _, c in todo}), 'composers')
     with cf.ThreadPoolExecutor(8) as ex:
-        list(ex.map(lambda x: find(x[1], x[2][1]), todo))
+        MORE or list(ex.map(lambda x: find(x[1], x[2][1]), todo))
         list(ex.map(lambda x: by_word(x[1], x[0][1]), NAMED))
         SEEN.update(a for q, T in KEPT.items() if q[0] != '#' for a in {t[2] for t in T})
-        F = list(ex.map(lambda x: find(x[1], x[2][1]), todo))
+        F = [[] for _ in todo] if MORE else list(ex.map(lambda x: find(x[1], x[2][1]), todo))
         G = list(ex.map(lambda x: by_word(x[1], x[0][1]), NAMED))
         picked = {t[0] for L in F + G for t in L}
 
@@ -499,6 +601,13 @@ def main():
     titles = collections.defaultdict(
         list
     )  # composer -> what their pieces are called, to see whether one asked by name is there
+    there = collections.defaultdict(list)
+    if MORE:
+        for s in songs.values():
+            r = arts[s['credits'][0]['artist']]
+            for x in {norm(r['name']), norm(r.get('alias', ''))} - {''}:
+                titles[x].append(f' {norm(s["title"])} {norm(" ".join(s.get("also", [])))} ')
+                there[x].append(number(s['title']))
     for (q, w, (c, cname, born)), L in zip(todo, F):
         p = D['composers'][c]
         if not L and q:
@@ -506,7 +615,7 @@ def main():
         died = int(p.get('d') or 0)
         y0 = year_of(w, born, died)
         P = [x for x in norm(re.sub(r'\([^)]*\)', '', w['l'])).split() if x not in SMALL]
-        if not q and any(all(f' {x}' in h for x in P) for h in titles[cname]):
+        if not q and any(all(f' {x}' in h for x in P) for h in titles[norm(cname)]):
             continue  # "Moonlight Sonata" is there as the Sonata No. 14
         for t in L:
             y = y0
@@ -540,6 +649,10 @@ def main():
                 )
             if t[0] in used:
                 continue
+            k = number(t[1])
+            if MORE and any(k[0] & x[0] and k[1:] == x[1:] for x in there[norm(cname)]):
+                continue  # the same movement of the same work is there under another name
+            there[norm(cname)].append(k)
             used.add(t[0])
             m = next((x for x in p['mb'] if x in by_mb), None)
             a = by_mb[m] if m else None
@@ -584,6 +697,9 @@ def main():
                 if b != a and b not in P:
                     P.append(b)
             title = tidy(t[1], cname)
+            asked = [x for x in norm(re.sub(r'\([^)]*\)', '', w['l'])).split() if x not in SMALL]
+            if not w['k'] and sum(f' {x}' in f' {norm(title)}' for x in asked) * 2 < len(asked):
+                title = plain_title(t[1]).replace(' : ', ': ')  # the name of the work went with the composer's
             part = part_of(t[1], cname)
             line = frozenset(
                 x
@@ -593,7 +709,7 @@ def main():
             if len(line) > 1 and any(alike(line, x) for x in told[cname]):
                 continue  # "Nessun dorma" is in Turandot
             told[cname].append(line)
-            titles[cname].append(f' {norm(title)} {norm(" ".join(other_names(w, title)))} ')
+            titles[norm(cname)].append(f' {norm(title)} {norm(" ".join(other_names(w, title)))} ')
             if any(STAGE.search(k) for k in w['k']) and len(title) > 40:
                 title = re.sub(r'\s*\([^)]*\)\s*$', '', title)  # who sings it, in the terms of the plot
             g = (
@@ -601,6 +717,8 @@ def main():
                 if any(STAGE.search(k) for k in w['k']) and cname not in ('Johann Sebastian Bach',)
                 else 'impression'
                 if cname in IMPRESSION
+                else 'minimal'
+                if cname in MINIMAL
                 else 'romantic'
                 if cname in ROMANTIC
                 else next(e for b, e in reversed(ERA) if born >= b)

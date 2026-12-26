@@ -1,6 +1,56 @@
 {
  "rounds": [
   {
+   "id": "2026-12-25j",
+   "date": "2026-12-25",
+   "title": "More from Japan, and genres you can trust",
+   "note": "",
+   "items": [
+    {
+     "id": "home-songs",
+     "asked": "We want our song data up to date. We want strong and complete song library.",
+     "did": "45,900 more songs, 780,000 in all. Most of them have an article of their own in the Wikipedia of the country they come from, and half of those are from Japan: one in five of the Japanese ones was here before, now two in three. From Italy, France, Germany, Sweden and Turkey more than 80 in 100 are here. What people play today in 170 countries is in, too. Titles in Japanese, Chinese or Hebrew are found by how they sound: hatsukoi, or plastic love.",
+     "test": "Open Japan or Italy in a few years since 1960. Who is still missing?",
+     "href": "/place/JP/1984"
+    },
+    {
+     "id": "concert-hall",
+     "asked": "",
+     "did": "1,800 more pieces from the concert hall and the opera, because a Claude that made a playlist here had looked for Corelli's Christmas Concerto and Finzi's Eclogue in vain. Each stands under its composer, with whoever plays it beside. Six that stood under the wrong composer are put right.",
+     "test": "Look for three pieces you like. Is one missing, or under the wrong name?",
+     "href": "/search?q=Nacht%20und%20Tr%C3%A4ume"
+    },
+    {
+     "id": "probably",
+     "asked": "",
+     "did": "2,600 artists who stood nowhere on the globe have a country, The High Kings among them. It comes from the lists people put them into and from the codes of their recordings, so their pages say \"probably\". Songs that stood under somebody else of the same name went to the one who sings them, and 490 that stood twice, once in Japanese and once in Latin letters, are one.",
+     "test": "Open an artist from a small country you know. Is the flag right?",
+     "href": "/search?q=The%20High%20Kings"
+    },
+    {
+     "id": "second-witness",
+     "asked": "",
+     "did": "The genres of songs were checked against 90,000 lists that people name after a genre. 22,000 labels went (Scorpions stood under the rock of East Germany) and 60,000 came (Dr. Dre was not under gangsta rap). The best known songs of an artist come first more often, above all for singers from Asia and the Arab world.",
+     "test": "Open three artists you know well. Are the genres under the name right, and the first five songs?",
+     "href": "/library/artists"
+    },
+    {
+     "id": "people-275",
+     "asked": "The information of time and place, which we could also research and write on famous artists so it becomes more like a wiki.",
+     "did": "102 more artists have a story, 275 from 105 countries, and 142 more genres, 617. Each names the articles it was written from.",
+     "test": "Read a few you know something about. Is anything wrong?",
+     "href": "/people"
+    },
+    {
+     "id": "kept-to",
+     "asked": "",
+     "did": "A playlist keeps to what you asked. Quiet lets nothing loud in, \"some in Norwegian\" brings some, and songs about rain from Brazil come from Brazil. If the library has fewer than you asked for, the list is shorter and says so. Subjects are found in 31 languages, and carols and hymns by their names.",
+     "test": "Ask for songs about rain from Brazil, or for old hymns for Christmas morning.",
+     "href": "/new?text=Songs%20about%20rain%20from%20Brazil"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25i",
    "date": "2026-12-25",
    "title": "Follow an artist",

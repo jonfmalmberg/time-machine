@@ -1,6 +1,6 @@
 [
 {"song":"s_j871aj18q7","scope":"g:russfolk","role":"intro"},
-{"song":"s_p8gnbpvjf8","scope":"g:russfolk","role":"intro"},
+{"song":"s_fae260gger","scope":"g:russfolk","role":"intro"},
 {"song":"s_rw6khhwjhy","scope":"g:russfolk","role":"peak"},
 {"song":"s_cppa4hzr8x","scope":"g:russfolk","role":"peak"},
 {"song":"s_n5w7k6qqzh","scope":"g:russfolk","role":"peak"},
@@ -10,7 +10,7 @@
 {"song":"s_rw6khhwjhy","scope":"g:russfolk","role":"reference"},
 {"song":"s_n5w7k6qqzh","scope":"g:russfolk","role":"reference"},
 {"song":"s_j871aj18q7","scope":"g:russfolk","role":"reference"},
-{"song":"s_p8gnbpvjf8","scope":"g:russfolk","role":"reference"},
+{"song":"s_fae260gger","scope":"g:russfolk","role":"reference"},
 {"song":"s_vxtr4jm6y7","scope":"g:russfolk","role":"near miss","belongs_to":"bard","reason":"City guitar poetry, not village song"},
 {"release":"r_p3y1z3knt9","scope":"g:russfolk","role":"album"}
 ]

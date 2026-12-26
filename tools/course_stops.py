@@ -355,7 +355,7 @@ AFRICA = [
     ],
     [
         (
-            'Solomon Linda and the Evening Birds - Mbube',
+            "Solomon Linda's Original Evening Birds - Mbube",
             'The last line he sings, high above the others, is the tune the world knows.',
             0,
         ),

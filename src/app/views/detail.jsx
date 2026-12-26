@@ -405,7 +405,7 @@ export function ArtistView({ id }) {
             {[
               d.cc && (
                 <a key="c" href={'/place/' + d.cc}>
-                  <Flag iso={d.cc} /> {d.city ? d.city + ', ' : ''}
+                  <Flag iso={d.cc} /> {d.city ? d.city + ', ' : d.maybe ? 'probably ' : ''}
                   {place(d.cc)}
                 </a>
               ),

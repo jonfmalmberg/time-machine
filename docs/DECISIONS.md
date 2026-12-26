@@ -1121,8 +1121,10 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 ### D200. A song with an article where it comes from belongs into the library
 25 December. Measured against the charts and against people's lists at Deezer the library looked full, and it was not: of 26,000 songs with an article of their own in the Japanese Wikipedia it had one in six. Few people in Japan use Deezer or ListenBrainz, so nothing had said so. `57_home_articles.py` asks Wikidata which songs have an article in each of 84 languages by a singer from where that language is spoken, and brings in those that Apple or Deezer has.
 - **The title is the article's, in its own script,** and the names it has in Latin letters stand beside it, so that Plastic Love finds プラスティック・ラブ.
+- **Every title in another script has its reading,** so that "hatsukoi" finds 初恋 and "shi nian" 十年. 23,000 songs that came after the great rebuild had none, because only that step gave them; now `55_tidy.py` does, whenever songs are added.
 - **The year is Wikidata's,** which for a song with an article is that of its first release.
 - **Apple's shop of the country itself is asked for the sound,** a singer at a time and not a song at a time, because it answers twenty questions a minute.
+- **Now 68 in 100 of the Japanese ones are here,** 85 of the Italian (30 before), 87 of the French (64), 83 of the Swedish (53) and Hebrew (47), 88 of the Turkish (43). What is missing has no sound at Apple or Deezer, or a singer whom neither names in a way that can be matched.
 - English is left out: its articles are read by step 48.
 
 ### D201. What people play today comes in too
@@ -1133,7 +1135,7 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 ### D202. The order of an artist's songs rests on eight witnesses
 25 December. Songs came in by many ways, and each way counted by its own measure how well known they are. In Asia and the Arab world that went wrong: 十年 stood twenty-second among the songs of Eason Chan, and Al Atlal sixty-fifth among those of Umm Kulthum. `59_best_known.py` asks for every artist alike: the order there was, Apple's in his own country, people's own lists, the charts, plays, on how many records a song is, listeners, and how many others sing it.
 - **Only the order within an artist changes.** The numbers stay what they were and go to other songs of his, so nobody becomes more famous by it.
-- Measured on the songs of `tests/canon.txt`: of 502, 213 stood first among their singer's songs before and 252 after it, and 418 instead of 378 among the first five.
+- Measured on the songs of `tests/canon.txt`: of 500, 210 stood first among their singer's songs before and 273 after it, and 421 instead of 377 among the first five. Al Atlal is fourth now. 十年 is eighteenth: no list of ours holds it, and Apple in Hong Kong puts it thirty-sixth.
 
 ### D203. A list about one kind of music stays with it
 25 December. A list spreads over countries, decades and styles, so that it does not sound the same all evening. For "a summer evening with forró" that worked against the listener: every further song of forró counted as one too many, and in came a milonga and a children's song. Among the styles that were asked for a list now spreads evenly, and it leaves them only when they have nothing more to give.
@@ -1179,3 +1181,17 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 - **What is new comes from Apple,** by the artist's number there (`63_artist_numbers.py` found 14,600 more of them, 54,800 now). The page asks: our own server was turned away twenty-four times out of twenty-four, a phone is answered. A notification would need a server that reads who follows whom, and nobody but the person may read that.
 - **Old music in new clothes is not new:** a single whose song the library knows from earlier years, a best-of, the fifth version of one song. Nothing comes from those who have died, since labels go on putting out their records every month.
 - An artist somebody follows counts first where a playlist leans on their taste. Friends see them under the same switch as the loved songs, which is off until it is switched on.
+
+### D211. An artist nobody places is placed by those who listen
+25 December. 11,000 artists with 18,400 songs had no country and stood nowhere on the globe, The High Kings, Nação Zumbi and Cody Jinks among them. `64_homes.py` asks what is there already: in how many lists of which country's music people have them, which country gave out the codes of their recordings, the language of their songs, and what they play.
+- **Every kind of evidence is tried first on the artists whose country is known.** Codes from Brazil with songs in Portuguese are nearly always right. Codes from Germany or France by themselves are right half the time, since companies there release for the whole world, so they place nobody. Of 33,000 known artists, treated as if nobody knew them, it placed 8,700, and 97.6 in 100 of those where they belong.
+- 2,200 artists got a home this way and 460 by their number at Wikidata. Their pages say "probably Brazil" for the first and "Brazil" for the second. 8,300 artists with 13,400 songs still have none.
+- **The same evidence tells two people of one name apart.** The songs of the Malaysian band Spring stood under a Belgian one, and those of Papillon from Peru under the rapper from Portugal. 94 songs went to whoever sings them.
+- What was considered and left: reading the country out of the spelling of titles. It would have placed more, and nobody could have checked why.
+
+### D212. A piece of music belongs to its composer, whoever else is on the record
+25 December, after the report behind D204. A record with concertos by Corelli and Torelli gave Torelli's to Corelli, because his name was on it. Of 2,200 pieces six stood under the wrong composer. Now a title that begins with one composer's name is never another's, "Op. 6 No. 8" is not "Op. 8 No. 6", and a name many have used, such as "Symphony No. 2" or "Nocturne", counts only where the composer stands in the title or alone on the record: Bernstein conducts more symphonies than he wrote.
+- The list of names to ask for grew from 200 lines to 670, and `32_classics.py more` adds what is missing without touching the rest. What it adds is what Deezer has, under the title it has there.
+
+### D213. One song in two scripts is one song
+25 December. 490 songs stood twice, as 真夏の通り雨 and as "Manatsu No Tooriame", half of them from Japan. The readings that the catalogues give for 23,000 titles now settle it (`33_twins.py`): the same artist, the same sounds however they are spelt, and the same numbers in the title. The song keeps its own script, and is found by both.

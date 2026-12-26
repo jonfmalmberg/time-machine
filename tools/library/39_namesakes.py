@@ -175,7 +175,7 @@ def main():
             put(i, S[i][0], g)
     for a, g in same.items():
         print('only the number:', arts[a]['name'], arts[a].get('country'), arts[a].get('born', ''), '->', known[g][3:8])
-        for f in ('country', 'city', 'born', 'ended', 'person', 'apple', 'also'):
+        for f in ('country', 'city', 'born', 'ended', 'person', 'also', 'apple', 'spotify', 'deezer', 'youtube'):
             arts[a].pop(f, None)
         arts[a].update(about(g))
         moved.update((i, a) for i in to if S[i][0] == a)

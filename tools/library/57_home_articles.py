@@ -237,6 +237,16 @@ def latin_names():
     print(sum(bool(x) for x in kept.values()), 'of', len(kept), 'have one', flush=True)
 
 
+KANA = str.maketrans({'ー': None, 'ァ': 'ア', 'ィ': 'イ', 'ェ': 'エ', 'ォ': 'オ', ' ': None})
+
+
+def heard_as(t):
+    """The keys of a title as it sounds: プラスティック・ラヴ is プラスティック・ラブ, and ヴァイオリン バイオリン."""
+    for a, b in (('ヴァ', 'バ'), ('ヴィ', 'ビ'), ('ヴェ', 'ベ'), ('ヴォ', 'ボ'), ('ヴ', 'ブ')):
+        t = t.replace(a, b)
+    return [k.translate(KANA) for k in keys(t)]
+
+
 def called(write):
     """Gives our songs the Latin names their articles have elsewhere, so that they are found by them too."""
     LAT = json.load(open(os.path.join(CACHE, 'home_latin.json'), encoding='utf-8'))
@@ -245,8 +255,8 @@ def called(write):
     for s in songs.values():
         for c in s['credits']:
             for t in (s['title'], *(s.get('also') or ())):
-                for k in keys(t):
-                    at.setdefault((c['artist'], k.replace(' ', '')), s['id'])
+                for k in heard_as(t):
+                    at.setdefault((c['artist'], k), s['id'])
     for a in arts.values():
         for x in (a.get('mb'), key(a['name']), *(key(y) for y in (a.get('alias') or '', *(a.get('also') or ())) if y)):
             if x:
@@ -259,7 +269,7 @@ def called(write):
                 if not LAT.get(q) or not set(p[3]) & land:
                     continue
                 for a in by.get(p[1]) or by.get(key(p[2])) or ():
-                    k = next((at[(a, x.replace(' ', ''))] for x in keys(t) if (a, x.replace(' ', '')) in at), None)
+                    k = next((at[a, x] for x in heard_as(t) if (a, x) in at), None)
                     if not k:
                         continue
                     s = songs[k]

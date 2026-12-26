@@ -2,6 +2,21 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-25, evening (Japan, and the right names for things)
+
+**Built, 13:40 to 23:10**
+- 45,900 more songs, 779,642 in all: 28,000 with an article of their own where they come from (D200), what is played today in 170 countries (D201), songs for Christmas and hymns (D205), and singers from Zimbabwe, South Africa and Switzerland out of the list of names. Measured against the four lists I had written down from memory: of 425 songs from Sweden 39 are missing (77 before), of 331 worship songs 34 (128), of 609 from Chile 142 (199), of 948 in Chinese 269 (369).
+- Titles in another script are found by their reading or their English name, also those that came lately: 23,000 readings (`55_tidy.py`), and プラスティック・ラブ for "plastic love".
+- Genres with a second witness (D208). I read the labels of the 380 best known artists by eye; what is left is small, such as country gospel on a few songs of Johnny Cash.
+- The order of an artist's songs (D202), the nearest songs for one we do not have (D204), subjects in 31 languages (D206), "some" and "quiet" (D207), a list no longer than what there is (D209).
+- Stories of 142 more genres, 617 in all, and of 102 more artists, 275 from 105 countries.
+- 1,800 more pieces of the concert hall, by name, and six that stood under the wrong composer put right (D212). 490 songs that stood twice, in their own script and in Latin letters, are one (D213).
+- 2,600 artists with 5,000 songs have a home who had none, and 94 songs went from one namesake to the other (D211).
+- Two browser checks had relied on the order of the songs in a file. They now pick a song by what it is.
+- The listens of ListenBrainz read once more, 115 gigabytes, for the new songs: videos and numbers at Spotify.
+
+**Untested:** nobody but me has read the stories against their articles.
+
 ## 2026-12-25, evening (artists to follow)
 
 At 19:28 he wrote that following an artist is missing on the artist's page.

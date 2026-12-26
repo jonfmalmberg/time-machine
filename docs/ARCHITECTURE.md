@@ -68,7 +68,7 @@ The files of the library sit under an address that changes when the library does
 | `find1.txt` and on, `han.json` | The same as text, for the server's search |
 | `towns.json`, `tree.json`, `course.json`, `course-china.json`, `course-africa.json`, `waiting.json` | Towns for a life, the family tree, the three courses, the styles that wait for a place |
 
-**Why small files and not a database:** files cost nothing to serve however many people come, and are fast everywhere. **What it costs:** the library changes only with a new build, and Cloudflare allows 20,000 files; we use about 11,300.
+**Why small files and not a database:** files cost nothing to serve however many people come, and are fast everywhere. **What it costs:** the library changes only with a new build, and Cloudflare allows 20,000 files; we use about 11,900.
 
 ## The library
 
@@ -76,12 +76,12 @@ Everything is in `data/`, one record per line, and records point at each other b
 
 | Files | Records | Hold |
 | :- | -: | :- |
-| `songs/` | 733,742 | A recording: title, credits, first year, genres |
-| `artists/` | 111,894 | A person or group: name, other names, country, city, years |
-| `media/` | 733,742 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
-| `lists/`, `genre_lists/` | 98,356, 130,500 | How many of the lists that people make of a country's music, or of a genre, hold a song |
-| `beside.json` | 46,378 | Whom people put into the same lists as an artist |
-| `wiki/` | 71,027 | Facts out of a song's article on Wikipedia: its page, who wrote and who produced it, its key and tempo, what it is about |
+| `songs/` | 779,642 | A recording: title, credits, first year, genres |
+| `artists/` | 117,695 | A person or group: name, other names, country, city, years, their numbers at the services |
+| `media/` | 779,642 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
+| `lists/`, `genre_lists/` | 98,733, 133,203 | How many of the lists that people make of a country's music, or of a genre, hold a song |
+| `beside.json` | 46,698 | Whom people put into the same lists as an artist |
+| `wiki/` | 71,718 | Facts out of a song's article on Wikipedia: its page, who wrote and who produced it, its key and tempo, what it is about |
 | `links/c/` | 383 files | Which song was on which chart: country, year, position, weeks at number one, and the page it was read from |
 | `links/g/` | 658 files | Which songs define a genre |
 | `evidence/` | 11,418 | The pages behind the charts |

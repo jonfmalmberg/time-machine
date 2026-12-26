@@ -9,11 +9,12 @@
   or by name, and otherwise the artist has none;
 - "Various Artists", "Traditional" and the like are nobody: they are not credited beside somebody who is;
 - the year in square brackets behind a title belongs into the year, and the title in its own script takes the place of its reading;
-- entries whose title only says that nobody knew it, and artists who are left without a song, go."""
+- entries whose title only says that nobody knew it, and artists who are left without a song, go;
+- a title in another script gets its reading in Latin letters, so that the search finds 初恋 for "hatsukoi"."""
 
 import collections, re, sys
 from common import *
-from roman import script
+from roman import script, spelled
 
 WRITE = '--write' in sys.argv
 NOBODY = {
@@ -128,6 +129,13 @@ def main():
         ):
             out.add(k)
             print('  goes:', t, '–', ', '.join(arts[c['artist']]['name'] for c in s['credits']))
+    for k, s in songs.items():
+        m = media.get(k)
+        if m and not m.get('rom') and not latin(s['title']):
+            r = spelled(s['title'], arts[s['credits'][0]['artist']].get('country', '') if s['credits'] else '')
+            if r:
+                m['rom'] = r
+                n['readings'] += 1
     used = {c['artist'] for k, s in songs.items() if k not in out for c in s['credits']}
     named = set(json.load(open(REPO + '/data/artist_stories.json', encoding='utf-8')))
     named |= {a for r in json.load(open(REPO + '/data/releases.json', encoding='utf-8')) for a in r['credits']}

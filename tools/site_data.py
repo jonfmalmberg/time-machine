@@ -912,6 +912,7 @@ def build(out_dir):
             'name': A['name'],
             'alias': A.get('alias'),
             'cc': A.get('country') if A.get('country') in CS else None,
+            'maybe': 1 if A.get('placed') else None,  # by who lists them, not by a catalogue
             'city': A.get('city'),
             'b': A.get('born'),
             'e': A.get('ended'),

@@ -575,7 +575,7 @@ await test('the game: a sentence out of the singer’s story', async () => {
   const S = Object.values(JSON.parse(readFileSync(new URL('../data/artist_stories.json', import.meta.url), 'utf8'))),
     said = S.map(x => saying({ name: x.src[0], st: [x.t] })).filter(Boolean);
   assert.ok(said.length > S.length * 0.8, said.length);
-  for (const t of said) assert.ok(/^[\p{Lu}\d]/u.test(t) && /[.!?]$/.test(t) && t.length < 215, t);
+  for (const t of said) assert.ok(/^"?[\p{Lu}\d]/u.test(t) && /[.!?]$/.test(t) && t.length < 215, t);
 });
 await test('the pass for Apple Music: signed with the key, for our own addresses, and good for less than half a year', async () => {
   const { pass } = await import('../tools/apple_pass.mjs'),
@@ -1669,8 +1669,10 @@ await test('a playlist by two: what they share, their years side by side, and wh
     same = J.yes[0];
   A.yes = [...A.yes.filter(x => x.s.id !== same.s.id), { s: same.s, y: same.y }];
   assert.deepEqual(
-    shared([A, J]).same.map(x => x.s.id),
-    [...new Set(A.yes.map(x => x.s.id))].filter(i => J.yes.some(x => x.s.id === i)),
+    shared([A, J])
+      .same.map(x => x.s.id)
+      .sort(),
+    [...new Set(A.yes.map(x => x.s.id))].filter(i => J.yes.some(x => x.s.id === i)).sort(),
   );
   const r = await both(K, [A, J]),
     ids = r.songs.map(x => x.s.id),

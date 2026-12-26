@@ -73,7 +73,7 @@ for commit in sys.argv[1:] or ['HEAD']:
         to = to or by_title(s['title'], ' '.join(A[c['artist']]['name'] for c in s['credits'] if c['artist'] in A))
         if to:
             moved['songs'][s['id']] = to
-        else:
+        elif s['id'] not in moved['songs']:  # step 33 may have said where it went
             lost.append(s['title'])
 for kind, L in (('songs', songs), ('artists', arts)):  # one that moved twice points at where it is now
     M = moved[kind]

@@ -205,6 +205,9 @@
   {"keep": ["La Perfecta", "bc6e47c6-a323-415a-93c7-a5f40add1710"], "gone": [["Perfecta", ""]]},
   {"keep": ["陳雷", "52f3bed1-2ec3-4691-a661-27fe5d6482a1"], "gone": [["Chen Lei", ""]]},
   {"keep": ["Omega Tribe", "bdb97078-2cc7-40c1-a771-de1d51fbf971"], "gone": [["1986 Omega Tribe", ""]]},
-  {"keep": ["Kevin o Chris", "c5fcb6b9-b5c6-4a2a-a54d-3eff1926830d"], "gone": [["MC Kevin o Chris", "c6beb50a-cc88-4988-9f86-8f1a0623f94c"]]}
+  {"keep": ["Kevin o Chris", "c5fcb6b9-b5c6-4a2a-a54d-3eff1926830d"], "gone": [["MC Kevin o Chris", "c6beb50a-cc88-4988-9f86-8f1a0623f94c"]]},
+  {"keep": ["W. D. Amaradeva", "99596d05-6c0d-4a5d-b4ba-eaf673ab3fc2"], "gone": [["Pandith Amaradeva", ""], ["Pandith W.D. Amaradeva", ""]]},
+  {"keep": ["ג׳יין בורדו", "413ae880-4c26-42f3-8fd3-e57d9a060644"], "gone": [["ג'יין בורדו ו אקו", ""]], "why": "a chart writes the band and its guest as one name"},
+  {"keep": ["ג׳ימבו ג׳יי", "424fd947-e151-4cbf-bc85-792ff309a647"], "gone": [["ג'ימבו ג'יי ו להקת ספא", ""], ["ג'ימבו ג'יי ולהקת ספא עם רביד פלוטניק", ""]], "why": "a chart writes the band and its guest as one name"}
  ]
 }

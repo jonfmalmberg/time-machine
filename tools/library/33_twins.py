@@ -9,7 +9,7 @@ to the record everyone knows. The catalogues keep every pressing, mix and spelli
 It compares the songs of one artist, "T (X)" with "T". When X says that this is another take, T stays. Otherwise X is the rest of the name or
 the name of a mix, and the better known of the two stays, and what it lacks (sound, video, artwork, an earlier year) comes from the other. Two that lie
 more than three years apart are left alone unless one is far better known, because then they may be two songs. A title in its own script with its
-reading beside it is the same song as the reading, and a band's record is not also one by its singer. Two songs with one number at Deezer are one
+reading beside it is the same song as the reading, and so is one whose reading a catalogue gives, and a band's record is not also one by its singer. Two songs with one number at Deezer are one
 recording, and it belongs to everyone Deezer names on it. Artists who stand twice become one first, by the words of their names or by hand
 (data/same_artist.json). Chart places, genre lists and courses follow, and data/moved.json remembers the old key of everything that was
 published before. Run after step 32."""
@@ -17,7 +17,7 @@ published before. Run after step 32."""
 import collections, concurrent.futures, glob, json, os, re, subprocess, sys
 from common import *
 from rapidfuzz import fuzz
-from roman import bones, bones_of, plain, script
+from roman import bones, bones_of, loose, plain, script
 
 WRITE = '--write' in sys.argv
 BANDS = 'bands' in sys.argv
@@ -257,7 +257,7 @@ def one_artist(songs, arts, moved, tracks, number):
                 }
                 if also:
                     k['also'] = sorted(set(k.get('also') or ()) | also)
-                for f in ('country', 'city', 'born', 'apple', 'mb'):
+                for f in ('country', 'city', 'born', 'mb', 'apple', 'spotify', 'deezer', 'youtube'):
                     if g.get(f) and not k.get(f):
                         k[f] = g[f]
                 del arts[a]
@@ -282,6 +282,27 @@ PRESS = re.compile(r'\s*[(\[]?\b(?:remasteris\w*|remaster\w*|version|original|di
 PIECE = re.compile(
     r'\d|\b(?:[IVX]+|pt|part|vol|no|live)\b|improvis|ta[kq]s[ie]+m|tak?s[ie]m|avaz|m[ao]ww?a+l|تقسيم|تقاسيم|موال|آواز'
 )
+
+
+def sounds(r, s):
+    """A reading as everybody would spell it the same: Juugo and Jyugo, Kissu and Kisu."""
+    r = re.sub(r'[^a-z0-9]', '', plain(r).lower())
+    for a, b in (('jy', 'j'), ('sy', 'sh'), ('ty', 'ch'), ('zy', 'j'), ('tu', 'tsu'), ('ttsu', 'tsu')):
+        r = r.replace(a, b)
+    return re.sub(r'(.)\1+', r'\1', loose(r, s))
+
+
+def said_alike(reading, other, s, y0, y1):
+    """Whether a title in Latin letters is the one whose reading is given. The numbers in them have to be the same."""
+    a, b = sounds(reading, s), sounds(re.split(r'\s*[(\[〜～]', other)[0] or other, s)
+    if min(len(a), len(b)) < 5 or re.findall(r'\d+', reading) != re.findall(r'\d+', other):
+        return False
+    if fuzz.ratio(a, b) >= 88:
+        return True
+    short, long = sorted((a, b), key=len)
+    return (
+        len(short) >= 8 and long.startswith(short) and len(short) > 0.55 * len(long) and (y0 == y1 or not (y0 and y1))
+    )
 
 
 def as_heard(t):
@@ -409,6 +430,24 @@ def main():
                 )
                 if (k[0] == 'l' or not (f and g) or fuzz.ratio(f, g) >= 62) and join(x, y, name):
                     told('in two scripts', x, y)
+    # ---- the same title in its own letters and in Latin ones, by the reading a catalogue gives for it: 真夏の通り雨, Manatsu No Tooriame ----
+    for a, T in of.items():
+        L = [i for X in T.values() for i in X if i not in to]
+        own = [i for i in L if media.get(i, {}).get('rom') and not latin(songs[i]['title'])]
+        other = [i for i in L if latin(songs[i]['title'])] if own else []
+        for x in own:
+            s, r = script(songs[x]['title']), media[x]['rom']
+            t = SHAPE.match(songs[x]['title'])
+            name = t[1] if t and TAKE.search(t[2]) else songs[x]['title']  # 前前前世 (movie ver.)
+            for y in other:
+                if y in to or not said_alike(r, songs[y]['title'], s, year(x), year(y)):
+                    continue
+                best, less = sorted((x, y), key=lambda i: -pop(i))
+                t = SHAPE.match(songs[y]['title'])
+                if join(less, best, title.get(best) or name, other=bool(t and TAKE.search(t[2]))):
+                    told('by its reading', less, best)
+                    if x in to:
+                        break
     last[0] = False
     # ---- the same makers in another order ----
     same = collections.defaultdict(list)

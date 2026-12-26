@@ -1,10 +1,10 @@
-"""Titles written in Latin letters, well enough to recognise that "Qing Hua Ci" is 青花瓷 and "Gruppa krovi" is Группа крови.
-Not for display: only 15_merge.py uses it, to find that two records are one song."""
+"""Titles written in Latin letters, well enough to recognise that "Qing Hua Ci" is 青花瓷 and "Gruppa krovi" is Группа крови, and to find
+青花瓷 for whoever types it so. Not for display."""
 
 import re
 import unicodedata
 
-from common import latin
+from common import latin, norm
 
 CYR = dict(
     zip(
@@ -128,6 +128,29 @@ def roman(t, home=''):
             ''.join(GRK.get(c, c) for c in unicodedata.normalize('NFKD', t.lower()) if not unicodedata.combining(c))
         )
     return ''
+
+
+def spelled(t, home=''):
+    """A title in another script as somebody would type it, for the search: Japanese by its sound, Chinese in pinyin with the syllables apart and
+    together, everything else letter by letter. '' for a title in Latin letters."""
+    global _kks
+    if latin(t):
+        return ''
+    han = re.search(r'[\u4e00-\u9fff]', t)
+    if re.search(r'[\u3040-\u30ff]', t) or (home == 'JP' and han):
+        if _kks is None:
+            import pykakasi
+
+            _kks = pykakasi.kakasi()
+        return norm(' '.join(x['hepburn'] for x in _kks.convert(t)))[:80]
+    if han:
+        from pypinyin import lazy_pinyin
+
+        L = lazy_pinyin(t)
+        return norm(' '.join(L) + ' ' + ''.join(L))[:80]
+    from unidecode import unidecode
+
+    return norm(unidecode(t))[:80]
 
 
 def loose(r, s):

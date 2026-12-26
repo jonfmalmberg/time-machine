@@ -7,6 +7,7 @@ Nothing already recorded from a checked source is overwritten. Songs already in 
 import sys, array, bisect, collections, gc, itertools, math, re, time, os
 import pypinyin
 from common import *
+from roman import spelled
 from styles import Styles, afrobeats, concert_only, drop_odd, remixed
 
 sys.path.append(os.path.join(REPO, 'tools'))
@@ -35,7 +36,7 @@ for s in songs.values():  # and so are the other singers it credited the old son
     s['credits'] = [c for i, c in enumerate(s['credits']) if i == 0 or c['artist'] in arts]
 known_mb = {a: r['mb'] for a, r in arts.items() if r.get('mb')}
 for r in arts.values():
-    for f in ('mb', 'country', 'city', 'born', 'ended', 'alias', 'person', 'apple'):
+    for f in ('mb', 'country', 'city', 'born', 'ended', 'alias', 'person', 'apple', 'spotify', 'deezer', 'youtube'):
         r.pop(f, None)
 say('library', len(songs), 'songs', len(arts), 'artists')
 
@@ -1564,31 +1565,14 @@ for m, L in mine_.items():
             media[k]['pop'] = p or 1
 say('songs put in order for', len(mine_), 'artists')
 
-# ---- titles spelled in Latin letters, for search only ----
-from unidecode import unidecode
-import pykakasi
-
-KK = pykakasi.kakasi()
-
-
-def roman(t, cc):
-    if latin(t):
-        return ''
-    if re.search(r'[\u3040-\u30ff]', t) or (cc == 'JP' and re.search(r'[\u4e00-\u9fff]', t)):
-        return norm(' '.join(x['hepburn'] for x in KK.convert(t)))
-    if re.search(r'[\u4e00-\u9fff]', t):
-        a = ''.join(pypinyin.lazy_pinyin(t))
-        return norm(' '.join(pypinyin.lazy_pinyin(t)) + ' ' + a)
-    return norm(unidecode(t))
-
-
+# ---- titles spelled in Latin letters, for search only (step 55 does the same for songs that come later) ----
 for k, s in songs.items():
     if latin(s['title']):
         continue
     c = s['credits'][0]['artist'] if s['credits'] else ''
-    r = roman(s['title'], country_of(c))
+    r = spelled(s['title'], country_of(c))
     if r and k in media:
-        media[k]['rom'] = r[:80]
+        media[k]['rom'] = r
 say('romanised', sum('rom' in o for o in media.values()))
 
 # ---- artists ----
@@ -1635,7 +1619,7 @@ for a, r in arts.items():
     L = []
     for x in own:
         if x and not latin(x):
-            w = roman(x, r.get('country', '')).split()
+            w = spelled(x, r.get('country', '')).split()
             joined = len(w) > 2 and w[-1] == ''.join(w[:-1])  # a Chinese name syllable by syllable, and in one word
             L += [' '.join(w[:-1]), w[-1]] if joined else [' '.join(w)]
     L += [x for _, _, x in sorted(also[a], key=lambda x: x[:2])]
