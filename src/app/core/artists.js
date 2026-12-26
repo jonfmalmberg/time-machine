@@ -4,6 +4,7 @@ import { artistInfo, genre, keep, keptIn, lib, library } from './data.js';
 import { born, followed, hooks, saved, shopOf, taste } from './store.js';
 import { rowsOf } from './smart.js';
 import { fold, song } from '../../shared/model.js';
+import { really, releases } from '../../shared/releases.js';
 
 /* What an artist mostly plays: the three genres most of the songs have. */
 export function plays(songs) {
@@ -27,7 +28,8 @@ export async function meet(id) {
 }
 
 /* ---- what they put out lately ----
-   Our own server asks Apple (src/worker/releases.js). What it said is kept here for half a day, so that a page opened again has it at once. */
+   Apple is asked from here (shared/releases.js), our own server says under which number and which of the songs are old. What came is kept for half a
+   day, so that a page opened again has it at once. */
 const told = saved('new', {}); // artist's key -> {at, L: [{id, title, by, art, at, kind, n, songs}]}
 export const fresh = computed(() => {
   const M = new Map(); // two of them on one record are one record
@@ -46,16 +48,30 @@ export const lookOut = () =>
     .finally(() => {
       asking = null;
     }));
+const ours = async (path, body) => {
+  const r = await fetch('/api/new' + path, body && { method: 'POST', body: JSON.stringify(body) });
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+};
 async function ask() {
   const now = Date.now(),
     due = Object.keys(followed.value).filter(i => !(told.value[i]?.at > now - 432e5));
   for (let i = 0; i < Math.min(due.length, 120); i += 12) {
-    const r = await fetch('/api/new?a=' + due.slice(i, i + 12).join(','));
-    if (!r.ok) return;
-    const { new: N } = await r.json(),
+    const who = due.slice(i, i + 12),
+      { ap } = await ours('?a=' + who.join(',')),
+      ids = who.filter(id => ap[id]),
+      R = ids.length
+        ? await releases(
+            ids.map(id => ap[id]),
+            shopOf(),
+          )
+        : [];
+    if (!R) return; // Apple does not answer: asked again the next time
+    const S = R.flat().flatMap(r => r.songs.slice(0, 12)),
+      { known } = S.length ? await ours('', { songs: S.map(s => [s.id, s.artist, s.title]) }) : { known: {} },
       o = {};
     for (const id in told.value) if (followed.value[id]) o[id] = told.value[id];
-    for (const id in N) o[id] = { at: now, L: N[id] };
+    for (const id of who) o[id] = { at: now, L: really(R[ids.indexOf(id)] || [], known) };
     told.value = o;
   }
 }

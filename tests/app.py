@@ -1678,28 +1678,52 @@ with sync_playwright() as pw:
     ok('no errors while asking', not q.errs, q.errs)
     q.context.close()
     # ---- the artists somebody follows: on their page, on a page of faces, with what they put out lately, and on every device ----
-    NEW = {
-        'id': 77,
-        'title': 'Night Train',
-        'by': 'ABBA',
-        'art': 'Music221/b356c994b4ce15c0571bbe5fdfcacd23/1200220710126.jpg',
-        'at': 0,
-        'kind': 'EP',
-        'n': 2,
-        'songs': [
-            {'id': 'ap101', 'title': 'Night Train', 'artist': 'ABBA', 'ap': 101, 'art': '', 'prev': '', 'year': 2026},
-            {'id': 'ap102', 'title': 'Last Stop', 'artist': 'ABBA', 'ap': 102, 'art': '', 'prev': '', 'year': 2026},
-        ],
-    }
     ABBA, asked = '20753dhnqa', []
+    ART = 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/56/c9/b356c994-b4ce-15c0-571b-be5fdfcacd23/1.jpg/100x100bb.jpg'
+    three = time.strftime('%Y-%m-%dT07:00:00Z', time.gmtime(time.time() - 3 * 86400))
+    RECORD = {
+        'wrapperType': 'collection',
+        'collectionId': 77,
+        'collectionName': 'Night Train - EP',
+        'artistName': 'ABBA',
+        'artworkUrl100': ART,
+        'releaseDate': three,
+        'trackCount': 2,
+    }
+    TRACKS = [
+        {
+            'wrapperType': 'track',
+            'kind': 'song',
+            'collectionId': 77,
+            'trackId': 100 + n,
+            'discNumber': 1,
+            'trackNumber': n,
+            'trackName': t,
+            'artistName': 'ABBA',
+            'artworkUrl100': ART,
+            'previewUrl': 'https://audio-ssl.itunes.apple.com/itunes-assets/x.m4a',
+        }
+        for n, t in ((1, 'Night Train'), (2, 'Last Stop'))
+    ]
 
-    def lately(r):
+    def lately(r):  # our own server: the numbers of the artists, and which songs are old
+        if r.request.method == 'POST':
+            return r.fulfill(json={'known': {}})
         L = re.search(r'a=([\w,]+)', r.request.url)[1].split(',')
         asked.extend(L)
-        r.fulfill(json={'new': {i: [{**NEW, 'at': time.time() * 1000 - 3 * 864e5}] if i == ABBA else [] for i in L}})
+        r.fulfill(json={'ap': {i: 5 for i in L if i == ABBA}})
 
-    q = device('phone', 'light', 360)
-    q.route('**/api/new?*', lately)
+    def apple(r):
+        first = {'wrapperType': 'artist', 'artistId': 5, 'artistName': 'ABBA'}
+        L = [first, RECORD] if 'entity=album' in r.request.url else TRACKS if 'entity=song' in r.request.url else []
+        r.fulfill(json={'resultCount': len(L), 'results': L}, headers={'access-control-allow-origin': '*'})
+
+    def with_news(p):
+        p.route(re.compile(r'/api/new(\?|$)'), lately)
+        p.route('https://itunes.apple.com/lookup?*', apple)
+        return p
+
+    q = with_news(device('phone', 'light', 360))
     q.goto(f'{B}/artist/{ABBA}')
     q.locator('.follow').click()
     ok(
@@ -1777,7 +1801,7 @@ with sync_playwright() as pw:
     if DB:
         x, y = signed_in(device('phone'), MEMBER), signed_in(device('desk'), MEMBER)
         for z in (x, y):
-            z.route('**/api/new?*', lately)
+            with_news(z)
         x.goto(f'{B}/artist/{ABBA}')
         x.locator('.follow').click()
         x.wait_for_timeout(900)

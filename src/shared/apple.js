@@ -1,9 +1,24 @@
 /* A song that no list of ours has a sound address for is looked up in Apple's free catalogue search, by the page or by the
    player inside a chat. The nearest title and artist wins, and nothing is returned when none is near enough. */
 import { fold } from './model.js';
-export const refOfArt = u => {
-  const m = /thumb\/([^/]+)\/v4\/..\/..\/..\/([0-9a-f-]{36})\/(.+?)\/\d+x\d+/.exec(u || '');
-  return m ? `${m[1]}/${m[2].replace(/-/g, '')}/${m[3]}` : '';
+/* A title as people know it: "Rain", not "Rain (Remastered 2009)" or "Rain (feat. Somebody)". */
+export const tidy = t =>
+  String(t || '')
+    .replace(/\s*[([](?:feat\.?|ft\.?|with (?=[A-Z0-9])(?!You\b|Me\b))[^)\]]*[)\]]/g, '')
+    .replace(/\s*[([][^)\]]*\b(?:re-?master(?:ed)?|album version|radio edit|explicit|mono|stereo)\b[^)\]]*[)\]]/gi, '')
+    .replace(/\s+-\s+(?:\d{4}\s+)?(?:digital\s+)?re-?master.*$/i, '')
+    .trim() || t;
+export const artRef = u => {
+  const m = /thumb\/([^/]+)\/v4\/..\/..\/..\/([0-9a-f-]{36})\/(.+)\/\d+x\d+/.exec(u || '');
+  if (m) return `${m[1]}/${m[2].replace(/-/g, '')}/${m[3]}`;
+  const n = /\/image\/thumb\/(.+)\/\d+x\d+/.exec(u || '');
+  return n ? '~' + n[1] : '';
+};
+export const prevRef = u => {
+  const m = /itunes-assets\/AudioPreview(\d*)\/v4\/..\/..\/..\/([0-9a-f-]{36})\/mzaf_(\d+)\.(.+)$/.exec(u || '');
+  if (m) return `${m[1]}/${m[2].replace(/-/g, '')}/${m[3]}${m[4] === 'plus.aac.p.m4a' ? '' : '/' + m[4]}`;
+  const n = /audio-ssl\.itunes\.apple\.com\/itunes-assets\/(.+)$/.exec(u || '');
+  return n ? '~' + n[1] : '';
 };
 /* "Chris Barber's Jazz Band" is filed under Chris Barber, "Glenn Miller and His Orchestra" under Glenn Miller. */
 export const names = s => {
@@ -57,7 +72,7 @@ function pick(L, s, first) {
       best = x;
     }
   }
-  return best && { url: best.previewUrl, art: refOfArt(best.artworkUrl100), ap: best.trackId, at: Date.now() };
+  return best && { url: best.previewUrl, art: artRef(best.artworkUrl100), ap: best.trackId, at: Date.now() };
 }
 /* The same for Deezer, whose sound addresses run out after a while. */
 export function pickDeezer(L, s, first) {

@@ -12,7 +12,9 @@ At 19:28 he wrote that following an artist is missing on the artist's page.
 - Hearts and followed artists go to the account by one piece of code. A heart that was given while the page was reading the account's hearts could get lost; it no longer can.
 - The picture of an artist is no longer the sleeve of somebody they sang with.
 
-**Not tried:** a real account on two real devices. Apple's answers for artists were read for some forty of them, from Taylor Swift to Caetano Veloso.
+- The first version asked Apple from our own server, which Apple turned away every time once it stood on the test site. Now the page asks, and the server only says which songs are old.
+
+**Not tried:** a real account on two real devices. Apple's answers were read for some ninety artists, from Taylor Swift to aiko and J. Perry of Haiti, and what the page makes of them for ten.
 
 ## 2026-12-25, afternoon (a larger library)
 

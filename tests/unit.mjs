@@ -36,7 +36,7 @@ import {
 } from '../src/shared/model.js';
 import { dances, Kitchen, tongueOf } from '../src/shared/cook.js';
 import { exportText } from '../src/shared/export.js';
-import { refOfArt } from '../src/shared/apple.js';
+import { artRef } from '../src/shared/apple.js';
 import { readList } from '../src/shared/paste.js';
 import { called, compose, plainly, short, title, wishes } from '../src/worker/agent.js';
 import { apart, astray, carried, carry, feel, fit, keyName, said, unlike } from '../src/shared/flow.js';
@@ -104,7 +104,7 @@ await test('the pictures on the globe are the ones the page itself would choose'
 await test('an artwork address survives being taken apart and put back', () => {
   const u =
       'https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/100x100bb.jpg',
-    r = refOfArt(u);
+    r = artRef(u);
   assert.equal(r, 'Music115/60f8a6bce875238df2f8f34a6034e6d2/14UMGIM07615.rgb.jpg');
   assert.equal(artUrl(r, 100), u.replace('bb.jpg', 'bb.webp'));
   assert.equal(artUrl(''), '');
@@ -1483,7 +1483,7 @@ await test('a message to a phone is sealed as the standard asks, signed by the s
 });
 
 await test('what an artist put out lately: new songs, each once, and nothing old in new clothes', async () => {
-  const { newest, songsOf } = await import('../src/worker/releases.js'),
+  const { newest, really, songsOf } = await import('../src/shared/releases.js'),
     today = Date.parse('2026-12-25T12:00:00Z'),
     rec = (collectionId, collectionName, day, trackCount = 1, more = {}) => ({
       wrapperType: 'collection',
@@ -1545,6 +1545,22 @@ await test('what an artist put out lately: new songs, each once, and nothing old
     songsOf(L[1], T).map(s => [s.id, s.year]),
     [['ap11', 2026]],
     'a single is one song',
+  );
+  const row = (id, year) => [id, 'x', 'Ayo', [], year],
+    R = L.map(r => ({
+      ...r,
+      songs: [1, 2, 3].slice(0, r.kind === 'Single' ? 1 : 3).map(k => ({ id: `${r.id}-${k}` })),
+    }));
+  assert.deepEqual(
+    really(R, { '1-1': row('a', 1998), '4-1': row('b', 2026), '4-2': row('c', 1990), '9-1': row('d', 2001) }).map(r => [
+      r.id,
+      r.songs.filter(s => s.t).length,
+    ]),
+    [
+      [13, 0],
+      [4, 2],
+    ],
+    'an old song on a new single is not new, nor a record of old songs',
   );
 });
 await test('hymns for Christmas morning are for Christmas, and hymns', async () => {

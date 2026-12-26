@@ -1144,17 +1144,19 @@ ok(
 s, r, H = call('/api/where')
 ok('the page learns which country it is in, and nothing else', s == 200 and set(r) == {'cc'}, r)
 s, r, H = call('/api/new?a=bet4p16tte,x,m95z7xd0q8')
-new = r.get('new', {}) if s == 200 else {}
-ok('what artists put out lately, asked by their keys', s == 200 and set(new) <= {'bet4p16tte', 'm95z7xd0q8'}, r)
-ok('whoever has died puts out nothing new', not new.get('bet4p16tte'), new.get('bet4p16tte'))
-if new.get('m95z7xd0q8'):  # Apple may be out of reach
-    x = new['m95z7xd0q8'][0]
-    ok(
-        'a record says what it is and brings its songs',
-        x['kind'] in ('Single', 'EP', 'Album') and x['songs'][0]['id'][:2] == 'ap',
-        x,
-    )
-ok('without a key there is nothing to tell', call('/api/new?a=')[1] == {'new': {}})
+ok(
+    'a page learns the number of an artist at Apple, not of one who has died',
+    s == 200 and list(r['ap']) == ['m95z7xd0q8'],
+    r,
+)
+s, r, H = call(
+    '/api/new', {'songs': [['ap1', 'Taylor Swift', 'Love Story'], ['ap2', 'Nobody Real', 'Not A Song Xyz'], 7]}
+)
+ok(
+    'and which songs on a new record are old ones',
+    s == 200 and list(r['known']) == ['ap1'] and r['known']['ap1'][4] == 2008,
+    r,
+)
 s, r, H = call('/api/now/jp')
 ok("today's chart", s == 200 and (LOCAL or len(r['songs']) >= 20), r)  # Apple's feed may be out of reach locally
 print(f'{n - bad} of {n} Worker checks passed')

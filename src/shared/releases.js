@@ -1,8 +1,7 @@
-/* What the artists somebody follows have put out lately. Apple is asked about several of them in one question, and what it says about one is kept
-   for everybody for most of a day (index.js). Who asked is written down nowhere. */
-import { fold } from '../shared/model.js';
-import { patient } from '../shared/apple.js';
-import { artRef, prevRef, tidy } from './outside.js';
+/* What the artists somebody follows have put out lately, out of Apple's free catalogue. The page asks: Apple answers our own server next to never,
+   and a phone every time. Several artists go into one question. */
+import { fold } from './model.js';
+import { artRef, patient, prevRef, tidy } from './apple.js';
 
 const DAY = 864e5,
   NEW = 120 * DAY, // how long a record is new
@@ -40,7 +39,7 @@ export function newest(rows, today = Date.now()) {
       by: r.artistName,
       art: artRef(r.artworkUrl100),
       at: Math.min(...N.map(x => x.at)),
-      kind: / - Single$/.test(best.t) || n < 3 ? 'Single' : / - EP$/.test(best.t) ? 'EP' : 'Album',
+      kind: / - EP$/.test(best.t) ? 'EP' : / - Single$/.test(best.t) || n < 3 ? 'Single' : 'Album',
       n,
     });
   }
@@ -61,6 +60,16 @@ export function songsOf(rec, rows) {
     year: new Date(rec.at).getUTCFullYear(),
   }));
 }
+/* Which of these records are new music. `known` says, by a song's id, what the library has under that name (its row): a song from earlier years
+   on a new single is an old song, and a record made of such songs a best-of. What the library has is played from there. */
+export const really = (L, known) =>
+  L.map(r => {
+    const K = r.songs.map(s => known[s.id]).filter(Boolean),
+      old = K.filter(t => t[4] && t[4] < new Date(r.at).getUTCFullYear() - 1).length;
+    return old * 2 > K.length || (old && r.kind === 'Single')
+      ? null
+      : { ...r, songs: r.songs.map(s => (known[s.id] ? { ...s, t: known[s.id] } : s)) };
+  }).filter(Boolean);
 const ask = async q => {
   const r = await patient('https://itunes.apple.com/lookup?' + new URLSearchParams(q));
   return r.ok ? (await r.json()).results || [] : null;
