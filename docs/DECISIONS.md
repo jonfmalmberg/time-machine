@@ -1195,3 +1195,34 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 
 ### D213. One song in two scripts is one song
 25 December. 490 songs stood twice, as 真夏の通り雨 and as "Manatsu No Tooriame", half of them from Japan. The readings that the catalogues give for 23,000 titles now settle it (`33_twins.py`): the same artist, the same sounds however they are spelt, and the same numbers in the title. The song keeps its own script, and is found by both.
+
+### D214. A request nobody can read still gets songs, and is told so
+26 December. When the day's time for the model is used up, the engine reads a request by rule. Of 25 everyday requests sixteen came out as an empty page: music for cleaning the house, a long flight, a saxophone, songs from films.
+- **It knows nine more occasions, 23 in all, and 22 instruments** (`MOODS` and `BROAD` in `cook.js`). The hour and the weather give way to what somebody is doing: an evening drive is a drive.
+- **What it cannot read gets songs for anybody,** by styles nearly everybody likes, or what is close to the songs somebody has loved here. The note says that rules alone cannot tell what this should sound like, and what to say instead. An empty page taught people that the site does not work. A list for somebody still asks for a year of birth and places first, since without them it would be about nobody.
+- **In the concert hall it counts what something is played on.** "Peaceful piano" had brought the furious second movement of a string quartet by Shostakovich. A title says what it is for: a nocturne is for piano, a symphony is not. Where nothing was measured, the word for the speed says how lively it is, so a presto is no lullaby.
+
+### D215. R&B since 2010 is a genre of its own
+26 December. The tree has a branch for every stretch of R&B, from jump blues to the R&B of 2000, and beside them alternative R&B and trap soul. Whatever came after 2010 and was neither had been left without one (`rnb_of_its_time` in `styles.py`), and that was 7 rings, Pillowtalk and most of Chris Brown.
+- **The name is what people write over their lists,** "Modern R&B"; Wikipedia keeps it as the last chapter of contemporary R&B, and the story is written from there. Its origin, Atlanta, is an estimate like those of the other branches.
+- A song belongs here when listeners, Discogs or people's lists say contemporary R&B of it or its singer, and it is from 2011 or later. What is called alternative stays where it is.
+
+### D216. A piece takes the genre of its composer, not of the orchestra
+26 December. The Ride of the Valkyries stood under minimal music, because an old rule had read "classical" as the one classical genre alive in London in 1994. For pieces that stand under those who play them, the composer is now found by his name in the title, or by the piece where it is here under him: 454 changed. Minimal music stays with 38 who are known for it, and 141 songs of others lost it.
+- 376 songs filed as classical, whose artist's others stand elsewhere, went there: Bryan Adams beside a tenor, The Jam, film music by John Williams.
+
+### D217. When a year is believed after somebody's death
+26 December. A year after the end of a career was taken for that of a reissue, which is right for most and wrong for Nirvana's You Know You're Right (2002), Free as a Bird (1995) and half of what Johnny Cash is known for. Now it stands when MusicBrainz and Apple agree on it, and the artist's records are well written down: of a singer with six songs here, the record of 2019 is only the first that anybody entered.
+- **The year in a recording's code counts** where the date in the shop is the same and the singer sang in those years. An old recording gets a new code when it is sold again, so of a singer nobody knows a year of, it says nothing.
+- **A work has the year under which its article is filed,** "1888 compositions", where Wikidata has none (`65_written.py`). What was written over many years, such as the Songs Without Words, has none.
+
+### D218. What a song is played on
+26 December. "Quiet piano" was answered with whatever stood under classical, and "saxophone for a late night" could not be answered at all, because nothing in the library says what is heard on a recording.
+- **For most music it is the player who says it:** whoever is known for the saxophone, by Wikidata's list of his occupations and by what listeners on MusicBrainz write, and is on the record under his own name (`66_players.py`, `plays` beside 1,690 artists). A singer who also plays the piano does not count, nor do composers, leaders of dance bands, and those who write for films. Some 230 well known names are written by hand, where nobody had written them down.
+- **In the concert hall the title says it first,** then the player, then the ensemble: a nocturne is for piano whoever plays it, and an aria is for no instrument, whatever orchestra is there. Singers of the hall are marked `voice` for this.
+- What nobody can say stays open. The filter shows 19,000 songs of 780,000 and does not claim to be all of them.
+
+### D219. "Like Nick Drake" means the company he is put in
+26 December. A request that names an artist as an example brought twenty songs by that artist when the model was away, and a guess from its memory when it was there.
+- **People have already answered it:** the ten artists who stand most often in the same lists as him (`data/beside.json`, D197) fill most of the list, he himself has two or three songs, and what only shares his style has to be from about his years. The model chooses from these, too.
+- **Names are looked up, not guessed.** The longest name that exists counts, so "Simon & Garfunkel and Cat Stevens" is two and "Chicago" after "like" is the band. In small letters it has to be somebody known, since nearly every word is the name of some band. "Songs like Bohemian Rhapsody" goes by whoever sings the best known song of that name.

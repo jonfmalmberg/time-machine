@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Missing } from './playlists.jsx';
 import { core, country, genre, library, lib, size, tick, searchLib, dig, heat, moods, sounds } from '../core/data.js';
-import { fold, flag, NOW, THEMES, WORDS, OLD, spanName, spanOf } from '../../shared/model.js';
+import { fold, flag, INSTRUMENTS, NOW, THEMES, WORDS, OLD, spanName, spanOf } from '../../shared/model.js';
 import {
   Top,
   SongRow,
@@ -430,6 +430,17 @@ function Browse({ c }) {
           )}
         </Sec>
       )}
+      {c.insts?.length > 0 && (
+        <Sec title="Played on">
+          <div class="chips">
+            {c.insts.map(([i]) => (
+              <a key={i} class="chip" href={`/library/songs?i=${i}`}>
+                {INSTRUMENTS[i]}
+              </a>
+            ))}
+          </div>
+        </Sec>
+      )}
       {c.makers?.length > 8 && (
         <Sec title="The people behind them">
           <div class="chips">
@@ -484,7 +495,14 @@ function PickSheet({ title, rows, groups, on, close }) {
     <Sheet
       title={title}
       onClose={close}
-      head={<SearchField value={q} onInput={set} placeholder={'Find a ' + title.toLowerCase()} auto={!groups} />}
+      head={
+        <SearchField
+          value={q}
+          onInput={set}
+          placeholder={`Find ${/^[aeiou]/i.test(title) ? 'an' : 'a'} ${title.toLowerCase()}`}
+          auto={!groups}
+        />
+      }
     >
       {shut => {
         const row = r => (
@@ -753,6 +771,12 @@ const said = new Intl.DisplayNames(['en'], { type: 'language' }),
       core.value.tongues.map(([id, n]) => ({ id, name: tongue(id), n })),
       on,
     );
+const pickHand = on =>
+  pickFrom(
+    'Instrument',
+    core.value.insts.map(([id, n]) => ({ id, name: INSTRUMENTS[id], n })),
+    on,
+  );
 function Songs({ L, q, set, t, wide }) {
   const sort = q.sort || 'pop',
     waits = moody(q) && !moods.value;
@@ -773,7 +797,7 @@ function Songs({ L, q, set, t, wide }) {
             : (a, b) => (L.hayT[a] < L.hayT[b] ? -1 : 1),
     );
     return out;
-  }, [L, size.value, moods.value, t, sort, q.c, q.d, q.g, q.s, q.e, q.b, q.v, q.k, q.kn, q.t, q.l]);
+  }, [L, size.value, moods.value, t, sort, q.c, q.d, q.g, q.s, q.e, q.b, q.v, q.k, q.kn, q.t, q.l, q.i]);
   const list = useMemo(() => ix.slice(0, 400).map(L.row), [ix]),
     ctx = { kind: 'library', title: 'Library' };
   return (
@@ -810,6 +834,15 @@ function Songs({ L, q, set, t, wide }) {
               value={q.l && tongue(q.l)}
               onClear={() => set({ l: '' })}
               onClick={() => pickTongue(l => set({ l }))}
+            />
+          ),
+          i: core.value.insts && (
+            <Pick
+              key="i"
+              label="Played on"
+              value={INSTRUMENTS[q.i]}
+              onClear={() => set({ i: '' })}
+              onClick={() => pickHand(i => set({ i }))}
             />
           ),
         }}

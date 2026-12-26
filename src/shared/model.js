@@ -62,6 +62,31 @@ export const WORDS = {
   comedy: 'Comedy',
 };
 /* What a song is about, as Wikipedia files it (tools/library/themes.txt). */
+/* What a song can be played on (tools/site_data.py), as the filter names it. */
+export const INSTRUMENTS = {
+  piano: 'Piano',
+  guitar: 'Guitar',
+  saxophone: 'Saxophone',
+  trumpet: 'Trumpet',
+  trombone: 'Trombone',
+  clarinet: 'Clarinet',
+  flute: 'Flute',
+  violin: 'Violin',
+  cello: 'Cello',
+  harp: 'Harp',
+  accordion: 'Accordion',
+  harmonica: 'Harmonica',
+  organ: 'Organ',
+  sitar: 'Sitar',
+  oud: 'Oud',
+  kora: 'Kora',
+  banjo: 'Banjo',
+  ukulele: 'Ukulele',
+  pipes: 'Bagpipes',
+  quartet: 'String quartet',
+  orchestra: 'Orchestra',
+  choir: 'Choir',
+};
 export const THEMES = {
   heartache: 'Heartache',
   love: 'Love',

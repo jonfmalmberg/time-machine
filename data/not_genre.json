@@ -511,6 +511,15 @@
    ],
    "genre": "softrock",
    "why": "a rapper of the same name"
+  },
+  {
+   "mb": "2a85ecff-41e9-4be1-aca6-c87054a4c334",
+   "name": "Buena Vista Social Club",
+   "not": [
+    "easylistening"
+   ],
+   "genre": "son",
+   "why": "Cuban son and bolero by those who sang them in the forties; the tag is about how it is listened to"
   }
  ],
  "songs": [
@@ -790,6 +799,62 @@
     "artpop"
    ],
    "why": "from Spirit of Eden or Laughing Stock, the two records post-rock is traced back to"
+  },
+  {
+   "song": "s_dxktnphga1",
+   "title": "Chan Chan",
+   "by": "Buena Vista Social Club",
+   "genres": [
+    "son"
+   ],
+   "why": "the best known son of all had no genre"
+  },
+  {
+   "song": "s_k542amx08h",
+   "title": "Veinte Años",
+   "by": "Buena Vista Social Club",
+   "genres": [
+    "bolero",
+    "son"
+   ],
+   "why": "a habanera sung as a bolero"
+  },
+  {
+   "song": "s_jz67b0a2qp",
+   "title": "El cuarto de Tula",
+   "by": "Buena Vista Social Club",
+   "genres": [
+    "son"
+   ],
+   "why": "a descarga on a son"
+  },
+  {
+   "song": "s_tykfm4e5gf",
+   "title": "Candela",
+   "by": "Buena Vista Social Club",
+   "genres": [
+    "son"
+   ],
+   "why": "a son"
+  },
+  {
+   "song": "s_0h1btd4ydh",
+   "title": "El Carretero",
+   "by": "Buena Vista Social Club",
+   "genres": [
+    "son"
+   ],
+   "why": "a guajira son"
+  },
+  {
+   "song": "s_6f6jb9h5ye",
+   "title": "Folsom Prison Blues",
+   "by": "Johnny Cash",
+   "genres": [
+    "rocknroll",
+    "honkytonk"
+   ],
+   "why": "recorded at Sun in 1955; no gospel"
   }
  ]
 }

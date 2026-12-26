@@ -34,11 +34,11 @@ import {
   alike,
   NOW,
 } from '../src/shared/model.js';
-import { dances, Kitchen, tongueOf } from '../src/shared/cook.js';
+import { dances, Kitchen, tongueOf, whoIn } from '../src/shared/cook.js';
 import { exportText } from '../src/shared/export.js';
 import { artRef } from '../src/shared/apple.js';
 import { readList } from '../src/shared/paste.js';
-import { called, compose, plainly, short, title, wishes } from '../src/worker/agent.js';
+import { called, compose, plainly, plan as planned, short, title, wishes } from '../src/worker/agent.js';
 import { apart, astray, carried, carry, feel, fit, keyName, said, unlike } from '../src/shared/flow.js';
 import * as DJ from '../src/shared/dj.js';
 import { evening as evening0, homes } from '../src/worker/evening.js';
@@ -348,6 +348,66 @@ await test('an occasion shapes a list of the styles that were named', () => {
   assert.equal(K.read('For my dad from Chile, for a dinner').only, undefined);
   /* no occasion, or one that is in the name of the style: the years give the order */
   for (const t of ['Big band for my grandmother', 'dance pop', 'I love jazz and soul']) assert.deepEqual(p(t), [], t);
+});
+await test('no request is left with an empty page when there is no model', async () => {
+  for (const [text, first] of [
+    ['Something for a long flight', 'On the way'],
+    ['Music for cleaning the house', 'Hands busy'],
+    ['What should I play while painting the fence', 'Hands busy'],
+    ['Acoustic guitar for a campfire', 'By the fire'],
+    ['Songs that make me feel like a movie star', 'Epic'],
+    ['Songs for my cat', 'For a pet'],
+    ['Funny songs', 'Funny songs'],
+    ['Choir music for a cold church', 'Choir music'],
+    ['Songs with whistling', 'For anybody'],
+    ['One hit wonders', 'For anybody'],
+  ]) {
+    const o = await planned({ meter: { shut: true } }, K, text);
+    assert.equal(o.sections[0]?.title, first, text);
+    assert.equal(!!o.lost, first === 'For anybody', text + ': whether it was understood');
+    assert.ok((await K.sectionPool(o.sections[0], o, [])).length > 40, text + ': songs to choose from');
+  }
+  /* what is close to the songs somebody loves comes before what is for anybody, and a life that was set by hand needs no words */
+  const near = await planned({ meter: { shut: true } }, K, 'One hit wonders', {
+      likes: { genres: ['fado'], artists: [] },
+    }),
+    life = await planned({ meter: { shut: true } }, K, 'A life in songs.', {
+      born: 1950,
+      legs: [{ place: 'Peru', from: 1950, to: 1975 }],
+    });
+  assert.equal(near.sections[0].title, 'Close to what you love');
+  assert.ok(life.legs.length === 1 && !life.sections.length && !life.lost);
+  /* what is understood is not lost, whichever way it is said */
+  for (const text of [
+    'Lagos in 1972',
+    'Music like Radiohead',
+    'Songs in Spanish',
+    'Saxophone',
+    'Songs about rain',
+    'For my dad, born 1950 in Lima',
+  ])
+    assert.ok(!K.read(text).lost, text);
+});
+await test('a request for the concert hall hears what is played', async () => {
+  const best = async text => {
+    const o = K.plan({ ...K.read(text), text });
+    o.length = 16;
+    const [s] = o.sections;
+    return K.offer(await K.sectionPool(s, o, []), 16, {
+      used: new Set(),
+      artists: new Map(),
+      cap: 2,
+      energy: s.energy,
+    });
+  };
+  const said = L => L.map(x => x.s.title).join(' | ');
+  const piano = await best('Peaceful piano for studying');
+  assert.ok(!/symphon|quartet|requiem|violin concerto|\bAct\b/i.test(said(piano)), said(piano));
+  const four = await best('Symphonies for a stormy night');
+  assert.ok(
+    four.filter(x => /symphon|orchest|suite|overture|philharm/i.test(x.s.title + x.s.artist)).length > 10,
+    said(four),
+  );
 });
 await test('a country has as large a part in a list as in what the list is made from', async () => {
   const make = async (text, open) => {
@@ -1072,6 +1132,25 @@ await test('what the agent says keeps its instructions to itself', () => {
     'Most of it is quiet.',
   ]);
 });
+await test('who is named as an example, and who is what is wanted', () => {
+  for (const [asked, k, who] of [
+    ['Music like Nick Drake', 'like', 'Nick Drake'],
+    ['something a bit like Enya, please', 'like', 'Enya, please'],
+    ['For fans of Björk', 'like', 'Björk'],
+    ['in the style of Fela Kuti. Long ones.', 'like', 'Fela Kuti'],
+    ['Songs by ABBA', 'by', 'ABBA'],
+    ['The best of Queen', 'of', 'Queen'],
+    ['My mother likes Queen', '', ''],
+    ['A dinner by the sea', '', ''],
+  ]) {
+    const r = whoIn(asked);
+    assert.deepEqual(
+      Object.entries(r).filter(x => x[1]),
+      k ? [[k, who]] : [],
+      asked,
+    );
+  }
+});
 await test('a list made by rule is named after what it holds', () => {
   const t = 'Highlife and Afrobeat for a barbecue in the park',
     o = K.plan({ ...K.read(t), text: t });
@@ -1085,11 +1164,22 @@ await test('a list without a title is named after the request', () => {
   );
   assert.equal(
     short('please create a playlist of modern Christmas songs for a family party'),
-    'Modern Christmas songs',
+    'Modern Christmas songs for a family party',
   );
   assert.equal(short('songs about rain'), 'Songs about rain');
   assert.equal(short('Something for cooking'), 'Cooking');
   assert.equal(short('圣诞歌曲'), '圣诞歌曲');
+  for (const [asked, name] of [
+    ['Songs by women', 'Songs by women'],
+    ['Songs with whistling', 'Songs with whistling'],
+    ['Songs my dog would like', 'Songs my dog would like'],
+    ['Play me some music that sounds like the sea', 'Music that sounds like the sea'],
+    ['What should I play while painting the fence?', 'Painting the fence'],
+    ['What should I put on for a barbecue', 'A barbecue'],
+    ['A playlist for my grandmother', 'For my grandmother'],
+    ['Songs that make you want to dance in the kitchen with your best friend', 'Songs that make you want to dance'],
+  ])
+    assert.equal(short(asked), name);
 });
 
 /* ---- the DJ of a listening room ---- */

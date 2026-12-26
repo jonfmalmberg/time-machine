@@ -24,7 +24,7 @@ import {
 } from './agent.js';
 import { newKey } from './ids.js';
 import { script, seal } from '../shared/host.js';
-import { dances, note } from '../shared/cook.js';
+import { dances, note, whoIn } from '../shared/cook.js';
 import { carried, fit } from '../shared/flow.js';
 import { MOST, both, names } from '../shared/both.js';
 import { fold, song, NOW, WORDS } from '../shared/model.js';
@@ -39,6 +39,12 @@ const MAX = 120,
 const FIRST = 'Here is a first version. Listen, and mark what does not fit.',
   BY_RULE = why =>
     `${why === 'allowance' ? 'My daily allowance for thinking is used up' : 'I could not think this one through just now'}, so this list was made by rule: well known songs in the styles that suit it, laid out by how lively each recording is. Mark what does not fit, or ask again ${why === 'allowance' ? 'tomorrow' : 'in a few minutes'} for a list with more thought in it.`;
+const BESIDE = (why, L) =>
+  `${why === 'allowance' ? 'My daily allowance for thinking is used up' : 'I could not think this one through just now'}, so this list was made by rule: a few songs by ${names(L)}, and more by those whom people put into the same playlists. Mark what does not fit.`;
+const THEIRS = (why, L) =>
+  `The best known songs by ${names(L)}, in the order they came out. Mark what does not fit, or say what else you want to hear.`;
+const LOST = (why, by) =>
+  `${why === 'allowance' ? 'My daily allowance for thinking is used up, and by' : 'I could not think this one through just now, and by'} rule alone I cannot tell what this should sound like. These are ${by === 'loved' ? 'close to the songs you have loved here' : 'well known songs from many places'}. Say a style, a place, a mood or what it is for, and I will change them.`;
 /* What each may do. A playlist from before 24 December 2026 has no key: whoever has its address counts as its maker, as it was then. */
 const GUEST = 1, // may listen
   FRIEND = 2, // may listen, mark and change
@@ -461,7 +467,8 @@ export class Room extends DurableObject {
     const K = this.shelf.kitchen,
       d = this.doc;
     await this.shelf.core();
-    const o = job.same ? { ...d.brief, say: '' } : await plan(this.ai, K, d.brief.text, job.given),
+    const whom = await this.whom(job.same ? { like: (d.brief.like || []).join(', ') } : whoIn(d.brief.text)),
+      o = job.same ? { ...d.brief, say: '' } : await plan(this.ai, K, d.brief.text, job.given, whom),
       mine = await this.heard(job.given?.ear, o);
     d.brief = o;
     if (!job.same) d.title = o.title || title(o, K);
@@ -499,6 +506,7 @@ export class Room extends DurableObject {
           each: Math.max(2, Math.ceil((o.length * (o.genres.length ? 0.4 : 1)) / o.artists.length)),
         });
         P = [...P.slice(0, Math.max(0, o.length - L.length)), ...L];
+        if (!o.genres.length) P.sort((a, b) => y(a) - y(b)); // "songs by ABBA": as they came out
       }
       d.songs = P.map(p => ({ ...line(p), rev: 1 }));
     } else if (o.legs.length) {
@@ -583,7 +591,13 @@ export class Room extends DurableObject {
         ? (mine.length
             ? `${mine.length === 1 ? 'One song was' : `${mine.length} songs were`} ${d.for ? `${d.for}'s` : 'yours'} by ear, and the rest is chosen to go with ${mine.length === 1 ? 'it' : 'those'}. `
             : '') +
-          (plainly(o.say) || (o.model ? FIRST : BY_RULE(this.ai.meter.why))) +
+          (plainly(o.say) ||
+            (o.model
+              ? FIRST
+              : (o.lost ? LOST : o.like ? BESIDE : o.by ? THEIRS : BY_RULE)(
+                  this.ai.meter.why,
+                  o.lost || o.like || o.by,
+                ))) +
           (o.few ? ' ' + o.few : '') +
           (none.length ? ` The library has nothing by ${none.join(' or ')}.` : '')
         : 'I could not make a list of that. Say what it is for (a dinner, a run), what it should be about, or whose life it follows, with a birth year and the places.',
@@ -636,7 +650,8 @@ export class Room extends DurableObject {
     );
     let at = 0,
       from = 0;
-    const pools = [],
+    const near = this.company ? { ...o, company: this.company } : o,
+      pools = [],
       named = own.map(r => r?.song);
     if (o.subject) {
       const r = await K.subjectPool(o, [...named, ...got], await this.shelf.titled(o.words));
@@ -646,7 +661,7 @@ export class Room extends DurableObject {
       for (const _ of SEC) pools.push(r.pool);
     } else
       for (const [i, s] of SEC.entries())
-        pools.push(await K.sectionPool(s, o, [...(i ? [] : named), ...got.slice(at, (at += s.songs.length))]));
+        pools.push(await K.sectionPool(s, near, [...(i ? [] : named), ...got.slice(at, (at += s.songs.length))]));
     /* a list about one or two artists may have more than two songs by each */
     const by = new Map();
     for (const s of got) if (s) by.set(s.artist, (by.get(s.artist) || 0) + 1);
@@ -741,6 +756,53 @@ export class Room extends DurableObject {
         ).map(s => s.id),
       })),
       say: 'The same songs, laid out by how much energy each recording has and how fast it is, so that one leads to the next.',
+    };
+  }
+  /* Whom a request names as what it wants, and whom as an example of it. For those: their styles, and the `company` they keep: songs by the ten
+     artists who stand most often in the same lists of other people, and a few of their own. */
+  async whom({ like, by, of }) {
+    const K = this.shelf.kitchen,
+      style = n => fold(K.findGenre(n)?.name || '') === fold(n),
+      A = like ? await this.shelf.whose(like, style, true) : [],
+      B = by ? await this.shelf.whose(by) : of ? await this.shelf.whose(of, n => style(n) || !!K.findPlace(n)) : [];
+    this.company = null;
+    if (!A.length) return { like: [], by: B.map(a => a.name), genres: [] };
+    const near = new Map(),
+      kinds = new Map(),
+      own = A.flatMap(a => a.songs.slice(0, 40));
+    for (const a of A) (a.be || []).forEach(([id], i) => near.set(id, (near.get(id) || 0) + 66 - 2 * i));
+    for (const a of A) near.set(a.id, 68);
+    for (const s of own) s.genres.forEach((g, i) => kinds.set(g, (kinds.get(g) || 0) + 3 - i));
+    const theirs = new Set(
+        [...kinds]
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 6)
+          .map(k => k[0]),
+      ),
+      L = await Promise.all(
+        [...near].map(async ([id, v]) => [id, v, A.find(a => a.id === id) || (await this.shelf.artist(id))]),
+      ),
+      Y = own
+        .map(s => s.year)
+        .filter(Boolean)
+        .sort((a, b) => a - b);
+    this.company = {
+      songs: L.flatMap(([id, v, a]) =>
+        (a?.songs || [])
+          .filter(s => s.aids[0] === id)
+          .slice(0, 12)
+          .map(s => [s, Math.min(80, v) + (theirs.has(s.genres[0]) ? 5 : s.genres.some(g => theirs.has(g)) ? 0 : -14)]),
+      ),
+      /* when they were at it: what only shares a style with them should be of about that time */
+      span: Y.length > 4 ? [Y[Y.length >> 3] - 6, Y[Y.length - 1 - (Y.length >> 3)] + 8] : null,
+    };
+    return {
+      like: A.map(a => a.name),
+      by: [],
+      genres: [...kinds]
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 3)
+        .map(k => k[0]),
     };
   }
   /* The artists they love: the best known songs, leaning to the years when music stayed with them, each in its chapter. */

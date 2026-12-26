@@ -1,6 +1,56 @@
 {
  "rounds": [
   {
+   "id": "2026-12-26a",
+   "date": "2026-12-26",
+   "title": "Never an empty playlist",
+   "note": "",
+   "items": [
+    {
+     "id": "no-empty",
+     "asked": "",
+     "did": "When the day's time for the model is used up, the site makes a playlist by itself. Most plain requests came out empty then, music for cleaning the house for one. It reads 23 occasions and moods now, and 22 instruments. Where it cannot tell what you mean, it says so and brings what is close to the songs you have loved.",
+     "test": "Ask for something odd in the evening, when the model has done its work for the day. Does the list make sense, and does the note?",
+     "href": "/new?text=Music%20for%20cleaning%20the%20house"
+    },
+    {
+     "id": "played-on",
+     "asked": "",
+     "did": "The library has a filter \"Played on\": 22 instruments, from piano and saxophone to kora and oud. A request can name one, too.",
+     "test": "Library, Songs, Played on, Saxophone. Then ask for \"saxophone for a late night\".",
+     "href": "/library/songs?i=saxophone"
+    },
+    {
+     "id": "music-like",
+     "asked": "",
+     "did": "\"Music like Radiohead\" brings two or three of their songs, and more by those whom people put into the same playlists. \"Songs by ABBA\" brings theirs, in the order they came out.",
+     "test": "Name an artist you know well. Does the company fit?",
+     "href": "/new?text=Music%20like%20Nick%20Drake"
+    },
+    {
+     "id": "modern-rnb",
+     "asked": "",
+     "did": "Modern R&B is a genre of its own. What Ariana Grande, Beyoncé, Chris Brown and Summer Walker have sung since 2010 stood under no genre before.",
+     "test": "Open it. Are the songs the right ones, and is it in the right place on the family tree?",
+     "href": "/genre/modernrnb"
+    },
+    {
+     "id": "years",
+     "asked": "",
+     "did": "3,100 more songs have a year. Among them is what came out after a singer's death, such as Ain't No Grave by Johnny Cash, and pieces of the concert hall by the year they were written.",
+     "test": "Is any song you know under the wrong year?",
+     "href": "/search?q=Ain%27t%20No%20Grave"
+    },
+    {
+     "id": "by-composer",
+     "asked": "",
+     "did": "A piece takes the genre of its composer. The Ride of the Valkyries had stood under minimal music, after the orchestra that plays it. A list for quiet piano brings piano pieces, and no string quartets.",
+     "test": "Ask for peaceful piano music for studying.",
+     "href": "/new?text=Peaceful%20piano%20for%20studying"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25j",
    "date": "2026-12-25",
    "title": "More from Japan, and genres you can trust",

@@ -152,7 +152,7 @@ MAN = {
     '国语流行': 'shidaiqu',
     'post rock': 'postrock',
     'electro swing': 'acidjazz',
-    'contemporary r and b': 'crnb hiphopsoul y2krnb altrnb',
+    'contemporary r and b': 'crnb hiphopsoul y2krnb altrnb modernrnb',
     'big band': 'swing',
     'doo wop': 'doowop',
     'outlaw country': 'outlaw',
@@ -478,15 +478,21 @@ def not_rap(songs, media, arts, dump, shown=()):
     return n
 
 
-RNB = {'crnb': 'new jack swing', 'hiphopsoul': '', 'y2krnb': '', 'altrnb': 'alternative r&b'}
+RNB = {
+    'crnb': 'new jack swing',
+    'hiphopsoul': '',
+    'y2krnb': '',
+    'altrnb': 'alternative r&b',
+    'modernrnb': 'contemporary r&b',
+}
 
 
 def rnb_of_its_time(songs, media, arts, dump, discogs, shown=()):
     """Listeners have one word for forty years of music, contemporary R&B, and the tree has a branch for each stretch of it. A song stood on
     several: "Hello" by Lionel Richie (1984) under new jack swing, "All of Me" (2013) under Y2K R&B. Now each stands where its year puts it.
     New jack swing and alternative R&B also need somebody who says so, of the recording or of its singer: MusicBrainz' listeners, one for every
-    four who call him anything else, or Discogs (`discogs`: artist, styles). A slow song before 1992 is quiet storm. For R&B of the 2010s and
-    since that nobody calls alternative the tree has no branch: it is filed as R&B."""
+    four who call him anything else, or Discogs (`discogs`: artist, styles). A slow song before 1992 is quiet storm. What came after 2010 and nobody
+    calls alternative is modern R&B; so is a song without a genre that the shops file as R&B, when its singer is known for contemporary R&B."""
     tag = {r[1]: r[0] for r in (l.split('\t', 2) for l in open(dump + 'tag', encoding='utf-8'))}
     number = {tag[t]: g for g, t in RNB.items() if t}
     said = collections.defaultdict(set)
@@ -508,10 +514,17 @@ def rnb_of_its_time(songs, media, arts, dump, discogs, shown=()):
         n = {k: int(v) for k, v in (x.rsplit(':', 1) for x in s.split('|'))}
         if n.get('New Jack Swing', 0) >= 0.1 * sum(n.values()):
             said[a].add('crnb')
-    n = 0
+        if n.get('Contemporary R&B', 0) + n.get('RnB/Swing', 0) >= 0.25 * sum(n.values()):
+            said[a].add('modernrnb')
+    n, by_hand = 0, {i for i, _ in shown}
     for i, m in media.items():
         G = m.get('g') or []
         y = (songs[i].get('released') or {}).get('year') if i in songs else 0
+        if not G and (y or 0) > 2010 and m.get('b') == 'rnb' and songs[i]['credits']:
+            if i not in by_hand and 'modernrnb' in said[arts.get(songs[i]['credits'][0]['artist'], {}).get('mb')]:
+                m['g'] = ['modernrnb']
+                n += 1
+            continue
         if not y or not RNB.keys() & set(G) or any((i, g) in shown for g in RNB):
             continue
         e = m.get('energy')
@@ -521,6 +534,7 @@ def rnb_of_its_time(songs, media, arts, dump, discogs, shown=()):
             'hiphopsoul': 1990 <= y <= 2003,
             'y2krnb': 1997 <= y <= 2010,
             'altrnb': 'altrnb' in his and y >= 2009,
+            'modernrnb': y > 2010 and 'altrnb' not in G,
         }
         rest = [g for g in G if g not in RNB]
         new = [g for g in G if fits.get(g, True)]
@@ -537,7 +551,7 @@ def rnb_of_its_time(songs, media, arts, dump, discogs, shown=()):
                 if 1990 <= y < 1998
                 else 'y2krnb'
                 if 1998 <= y <= 2010
-                else ''
+                else 'modernrnb'
             )
             if to and to not in new:
                 new.insert(min(next(k for k, g in enumerate(G) if g in RNB), len(new)), to)
@@ -836,6 +850,153 @@ def gospel_at_home(songs, media, arts, shown=()):
         G = m.get('g', []) if m else []
         if own and {'gospel', 'contemporarychrist'} & set(G) and not any((i, g) in shown for g in G):
             m['g'] = list(dict.fromkeys(own if g in ('gospel', 'contemporarychrist') else g for g in G))
+            n += 1
+    return n
+
+
+HALL_WORDS = set(
+    """op opus no nr n in the a an of and for from des der die das de la le les el il lo i ii iii iv v vi vii viii ix x xi xii major minor flat sharp dur moll
+    maj min major act scene movement mov mvt part pt bwv kv k rv hwv d hob woo sz s l wwv trv arr arranged by version live remastered remaster orchestra
+    piano violin cello strings orchestral allegro andante adagio largo presto vivace moderato lento molto con moto ma non troppo assai un poco""".split()
+)
+
+
+# Titles that many have written: a name without a composer
+MANY_WROTE = {
+    frozenset(x.split())
+    for x in 'love theme|pie jesu|immolation scene|hark herald angels sing|ave maria|agnus dei|te deum|stabat mater|dies irae|in bleak midwinter|bleak midwinter|kyrie eleison|main theme'.split(
+        '|'
+    )
+}
+FOR_THE_STAGE = set(
+    'Giacomo Puccini|Giuseppe Verdi|Vincenzo Bellini|Gaetano Donizetti|Gioachino Rossini|Ruggero Leoncavallo|Pietro Mascagni|Umberto Giordano'
+    '|Francesco Cilea|Alfredo Catalani|Jacques Offenbach|Franz Lehár|Charles Gounod|Giacomo Meyerbeer|Léo Delibes|Ambroise Thomas'.split(
+        '|'
+    )
+)
+MINIMALISTS = set(
+    'Philip Glass|Philip Glass Ensemble|Steve Reich|Steve Reich and Musicians|Terry Riley|Michael Nyman|John Adams|Arvo Pärt|Wim Mertens|Meredith Monk'
+    '|Julius Eastman|Charlemagne Palestine|Moondog|Glenn Branca|Kronos Quartet|Gavin Bryars|John Tavener|Henryk Górecki|La Monte Young|Tony Conrad'
+    '|Pauline Oliveros|David Borden|Louis Andriessen|Nico Muhly|Bang on a Can All-Stars|Penguin Cafe Orchestra|Uakti|Bruce Brubaker|Michael Riesman'
+    '|Lubomyr Melnyk|Mivos Quartet|Paul Hillier|Synergy Vocals|Midori Takada|Daniel Wohl|Barbara Borden|Colin Currie'.split(
+        '|'
+    )
+)
+MINIMAL_NAMES = (
+    r'\b(Glass|Reich|Riley|Nyman|P[äa]rt|G[óo]recki|Tavener|Adams)\b|Electric Counterpoint|Spiegel im Spiegel'
+)
+
+
+def composer_of(songs, media, arts):
+    """Who wrote a piece that is filed under those who play it: his school, by his name in the title, or by the piece, when the library has it under
+    its composer. A performer's own label says nothing of it: "The Ride of the Valkyries" was minimal music, because an orchestra is so many things."""
+    school, many, pieces = (
+        collections.defaultdict(collections.Counter),
+        collections.Counter(),
+        collections.defaultdict(set),
+    )
+
+    def line(t):
+        t = re.sub(r'\([^)]*\)|\[[^\]]*\]', ' ', t)
+        return frozenset(w for w in norm(t).split() if w not in HALL_WORDS and not w.isdigit() and len(w) > 1)
+
+    for i, s in songs.items():
+        g = media.get(i, {}).get('g') or []
+        if s.get('work') and s['credits'] and g and g[0] in CONCERT:
+            a = s['credits'][0]['artist']
+            school[a][g[0]] += 1
+            many[a] += 1
+            for t in {s['title'], re.split(r'[:–]', s['title'])[-1]}:
+                L = line(t)
+                if len(L) > 1 and L not in MANY_WROTE:
+                    pieces[L].add((a, g[0]))
+    by_name = collections.defaultdict(list)
+    for a, n in many.items():
+        w = norm(arts[a]['name']).split()
+        if (
+            n > 1
+            and len(w) > 1
+            and len(w[-1]) > 3
+            and w[-1] not in ('price', 'field', 'still', 'wolf', 'carter', 'cage', 'adams', 'glass', 'reich', 'young')
+        ):
+            by_name[w[-1]].append((n, a))
+    name = {w: max(L)[1] for w, L in by_name.items() if len(L) == 1 or sorted(L)[-1][0] > 3 * sorted(L)[-2][0]}
+    out = {}
+    for i, s in songs.items():
+        m = media.get(i)
+        if not m or m.get('b') != 'classical' or s.get('work') or not s['credits']:
+            continue
+        if any(c['artist'] in many for c in s['credits']):
+            continue
+        W = norm(s['title']).split()
+        who = {name[w] for w in W if w in name}
+        if len(who) == 1:
+            a = who.pop()
+            L = [g for g, _ in school[a].most_common()]
+            out[i] = (next((g for g in L if g != 'opera'), L[0]), a)
+            continue
+        for t in (s['title'], re.split(r'[:–]', s['title'])[-1]):
+            P = pieces.get(line(t), ())
+            if len({a for a, _ in P}) == 1:
+                a, g = next(iter(P))
+                out[i] = (g, a)
+                break
+    return out
+
+
+def of_its_composer(songs, media, arts):
+    """The genre of a piece is its composer's. What is left of minimal music after that stays with those who are known for it."""
+    n = [0, 0]
+    for i, (g, a) in composer_of(songs, media, arts).items():
+        old = media[i].get('g') or []
+        if 'classicalcrossover' in old:
+            continue
+        new = ['opera', 'romantic'] if arts[a]['name'] in FOR_THE_STAGE else ['opera'] if 'opera' in old else [g]
+        if old != new:
+            media[i]['g'] = new
+            media[i].pop('g_by', None)
+            n[0] += 1
+    for i, m in media.items():
+        s = songs.get(i)
+        if not s or 'minimal' not in (m.get('g') or []) or s.get('work') or m.get('g_by') == 'artist':
+            continue
+        if not any(MINIMALISTS & {arts[c['artist']]['name']} for c in s['credits']) and not re.search(
+            MINIMAL_NAMES, s['title']
+        ):
+            m['g'] = [g for g in m['g'] if g != 'minimal']
+            if not m['g']:
+                del m['g']
+            n[1] += 1
+    return n
+
+
+def off_the_shelf(songs, media, arts):
+    """A song filed as classical whose artist's others stand elsewhere: Bryan Adams beside a tenor, a film score, The Jam."""
+    of = collections.defaultdict(collections.Counter)
+    for i, m in media.items():
+        if m.get('b') and i in songs and songs[i]['credits']:
+            of[songs[i]['credits'][0]['artist']][m['b']] += 1
+    n = 0
+    for i, m in media.items():
+        s = songs.get(i)
+        if m.get('b') != 'classical' or not s or s.get('work') or not s['credits']:
+            continue
+        if re.search(
+            r'orchest|philharmon|symphon|choir|quartet|ensemble', arts[s['credits'][0]['artist']]['name'], re.I
+        ):
+            continue
+        c = of[s['credits'][0]['artist']]
+        rest = [(k, x) for k, x in c.most_common() if k != 'classical']
+        own = {'postminimal', 'filmscore', 'modernism', 'minimal'} & set(m.get('g') or [])
+        if own and rest and rest[0][0] != 'soundtrack':
+            continue  # what is composed for the piano stays where it is, whoever wrote it
+        if (
+            rest
+            and sum(c.values()) >= 8
+            and c['classical'] < 0.2 * sum(c.values())
+            and not set(m.get('g') or []) & {'baroque', 'classical', 'romantic', 'impression', 'renaiss'}
+        ):
+            m['b'] = rest[0][0]
             n += 1
     return n
 

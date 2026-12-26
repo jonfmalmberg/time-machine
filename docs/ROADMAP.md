@@ -25,12 +25,13 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 2.1 **The globe.** Sharp at any zoom, with day and night where they are now. Countries glow by how much there is to hear in the year on the dial.
 - [x] 2.2 **A place in a year.** What was made there and what was on the charts there. A year with no chart on record shows what the neighbours and the world were playing, and says so.
 - [x] 2.3 **Every screen has an address.** A link opens the same place, year, genre, song or playlist for anyone, and shows its name and picture in a chat. (The picture is missing in the iPhone's own share menu, for every site: that menu shows none.)
-- [x] 2.4 **Genres.** 788 of them: where and when each began, what it came from, what it led to, and the songs that define it. Another 371, small branches of these, are known by name; Admin, Songs lists them.
+- [x] 2.4 **Genres.** 789 of them: where and when each began, what it came from, what it led to, and the songs that define it. Another 371, small branches of these, are known by name; Admin, Songs lists them.
 - [x] 2.5 **The family tree.** Every genre by region and decade, to wander through.
 - [x] 2.6 **How music moved.** The history of music in eleven short chapters, with 73 songs that play as you read.
 - [x] 2.7 **Search.** Songs, artists, places and genres in one field, in any script and in Latin letters, under the names people use.
-- [x] 2.8 **The library.** All songs, artists, genres and places as lists, filtered by country, years and genre, with a view of what is covered by decade. Long lists fold into groups. A filter can be kept as a smart playlist.
-- [~] 2.9 **A story for more genres.** 617 genres tell how they came about: what led up to them, where, who, and how they spread, each with the articles it rests on. The next ones are those people open most.
+- [x] 2.8 **The library.** All songs, artists, genres and places as lists, filtered by country, years, genre, mood, theme, language and instrument, with a view of what is covered by decade. Long lists fold into groups. A filter can be kept as a smart playlist.
+- [x] 2.13 **Played on.** 19,000 songs by the instrument their player is known for, from piano and saxophone to kora and oud, and the pieces of the concert hall by what they are written for. A filter in the library, a word in a request, and something an assistant can ask for.
+- [~] 2.9 **A story for more genres.** 618 genres tell how they came about: what led up to them, where, who, and how they spread, each with the articles it rests on. The next ones are those people open most.
 - [x] 2.10 **The course, told from other places.** The usual account, one from China and one from Africa stand side by side, one tap apart: nine chapters each, resting on named articles, with songs under the paragraph they belong to.
 - [x] 2.12 **Loved at home.** The songs that people put most often into the lists they make of their own country's music: a page for each of 180 countries, and one song from every country on a page of its own. They also come first in the country's years and in playlists for somebody who lived there.
 - [-] 2.11 **The tunnel.** A flight through time with genres as stars. It was handsome and nobody could use it; the globe and the tree do its work.
@@ -64,6 +65,8 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 3.25 **Lists that sound right.** Every part of a list has an energy, and songs are chosen and put in order by what was measured in their recordings: how lively they are and how fast. Before, the agent knew only titles and styles, and put ballads on the dance floor. A list made without the model holds together now, too. A line over the songs shows how the list goes, from calm to lively.
 - [x] 3.26 **What was asked is kept to.** "Quiet" lets nothing loud in, "some in Norwegian" brings some, a list about forró stays with forró, and songs about rain from Brazil come from Brazil. Where the library has fewer than were asked for, the list is shorter and says so.
 - [x] 3.27 **The nearest when there is none.** An assistant that asks for a song we do not have gets the three that come closest, by the same artist or with words in common, and takes one or says that there is none.
+- [x] 3.28 **Never an empty page.** When the day's time for the model is used up, the site makes the list by itself. Of 25 everyday requests it could read nine; it reads all but the oddest now, such as cleaning the house, a long flight, a saxophone or a string quartet. Where it cannot tell what something should sound like, it says so, and brings what is close to the songs you have loved.
+- [x] 3.29 **Music like somebody.** "Music like Radiohead" brings two or three of their songs and more by those whom people put into the same playlists, from about their years. "Songs by ABBA" brings theirs, in the order they came out.
 
 ## 4. The library
 
@@ -91,6 +94,8 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 4.22 **Two witnesses for every genre.** 22,000 labels that one reading had given and nothing else bore out went, such as Scorpions under the rock of East Germany. 60,000 that people's own lists say and no tag had came in, such as Dr. Dre under gangsta rap.
 - [x] 4.23 **A home for artists nobody places.** 11,000 artists had no country and stood nowhere on the globe, The High Kings and Nação Zumbi among them. 2,600 of them have one now, from the lists that people put them into, the codes of their recordings, their language and what they play; 98 in 100 songs stand somewhere. Their pages say "probably". Songs that stood under a namesake from another country went to the one who sings them.
 - [x] 4.24 **The pieces people know from the concert hall.** 1,800 more, from Schubert's Nacht und Träume to Guastavino, because an assistant had looked for Corelli and Finzi in vain. A piece stands under its composer, with whoever plays it beside.
+- [x] 4.25 **Modern R&B.** What Ariana Grande, Beyoncé, Chris Brown and Summer Walker have sung since 2010 stood under no genre, because the tree ended with the R&B of 2010. It has a branch of its own now, with 1,600 songs by 313 singers, its place on the tree and its story.
+- [x] 4.26 **Years that were missing.** 3,100 more songs have one: what came out after a singer's death, such as Ain't No Grave by Johnny Cash, pieces of the concert hall by the year they were written, and records whose code and date agree. 50,700 songs still have none, seven in a hundred, and stand under no year.
 
 ## 5. You
 

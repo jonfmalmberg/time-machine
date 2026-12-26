@@ -70,8 +70,8 @@ const BROAD = {
   rap: RAP,
   trap: 'trap moderntrap trapsoul latintrap edmtrap',
   soul: 'soul rnb doowop funk neosoul gospel ~rnb',
-  'r and b': 'rnb soul crnb hiphopsoul altrnb y2krnb neosoul ~rnb',
-  rnb: 'rnb soul crnb hiphopsoul altrnb y2krnb neosoul ~rnb',
+  'r and b': 'rnb soul crnb hiphopsoul altrnb y2krnb modernrnb neosoul ~rnb',
+  rnb: 'rnb soul crnb hiphopsoul altrnb y2krnb modernrnb neosoul ~rnb',
   blues: 'blues chicagoblues boogiewoogie bluesrock rnb ~blues',
   country:
     'country honkytonk nashvillesound outlaw countrypop bluegrass westernswing neotrad altcountry countryrock brocountry ~country',
@@ -113,6 +113,32 @@ for (const [names, ids] of [
   ['rumba', 'rumba rumbacongo rumbaflam'],
   ['cajun', 'cajun zydeco'],
   ['bollywood', 'filmi'],
+  [
+    'chamber music|orchestral music|symphonic music|string quartets|symphonies|classical piano|piano music|piano pieces|solo piano|quiet piano|calm piano|peaceful piano|relaxing piano|soft piano|gentle piano|violin music|cello music|organ music|concert music',
+    'classical baroque romantic impression modernism minimal postminimal ~classical',
+  ],
+  ['arias|aria|opera arias', 'opera'],
+  ['saxophone|saxophones|sax|saxophone music', 'modjazz bebop smoothjazz contempjazz swing'],
+  ['accordion|accordions|accordion music', 'musette tango vallenato forro norteno chamame'],
+  [
+    'spanish guitar|classical guitar|guitar music|solo guitar',
+    'flamenco rumbaflam classical romantic impression modernism',
+  ],
+  ['acoustic|acoustic guitar|acoustic songs|acoustic music', 'singersong folkrev indiefolk folkrock ~folk'],
+  ['harmonica|harmonicas', 'blues chicagoblues folkrev'],
+  ['banjo|banjos', 'bluegrass country'],
+  ['fiddle|fiddles|fiddle music', 'celticfolk bluegrass'],
+  ['bagpipes|bagpipe', 'pipeband celticfolk'],
+  ['trumpets|trumpet music', 'swing modjazz bebop mariachi'],
+  ['sitar', 'hindustani'],
+  ['ukulele|ukulele songs', 'hawaiian'],
+  ['steel drums|steel pan|steelpan', 'steelband calypso soca'],
+  [
+    'epic music|movie songs|film songs|songs from films|songs from movies|movie music|movie soundtracks',
+    'filmscore musical ~soundtrack',
+  ],
+  ['funny songs|funny music|comedy songs|comedy|novelty songs|silly songs|parodies', '~comedy'],
+  ['choral music|choir music|sacred music', 'renaiss baroque romantic modernism hymns ~classical'],
   ['show tunes|show tune|showtunes|musicals|broadway|musical theater', 'musical'],
   ['film scores|film score|movie scores', 'filmscore ~soundtrack'],
   ['crooners|crooner', 'tinpan vocaljazz'],
@@ -181,8 +207,26 @@ const REGIONS = Object.entries({
   BR: 'minas gerais,pernambuco',
   ID: 'sumatra,sulawesi',
 }).flatMap(([iso, names]) => names.split(',').map(n => [n, iso]));
+/* "Music like Nick Drake", "for fans of Björk": whoever is named is an example of what is wanted. "Songs by ABBA", "the best of Queen": they
+   are what is wanted. What stands after such words; whose name it is the library knows (shelf.js, `whose`). */
+const LIKE =
+    /\b(?:music|songs?|tunes?|tracks?|something|anything|stuff|bands?|groups?|artists?|singers?|musicians?|voices?|sounds?|sounding|feels?|more|playlist|mix|list|people)\s+(?:(?:that|which|who)\s+(?:is|are|sounds?|feels?)\s+)?(?:(?:a (?:bit|little)|more|much|kind of|sort of)\s+)?like\s+|\b(?:similar to|reminiscent of|(?:in|along) the (?:style|vein|spirit|manner|lines|tradition) of|for (?:fans|lovers) of|if (?:you|i|we|they) (?:liked?|loved?))\s+/i,
+  BY =
+    /\b(?:songs?|music|hits?|ballads?|tunes?|tracks?|records?|classics|best|everything|something|covers?|playlist|mix|list|only|just|nothing but)\b[^.;!?\n]{0,20}?\bby\s+/i,
+  OF = /\b(?:best|hits|finest|essentials?|classics|introduction|guide)\b[^.;!?\n]{0,16}?\b(?:of|to|from)\s+/i;
+export const whoIn = text => {
+  const after = rx => {
+    const m = rx.exec(text);
+    return m ? text.slice(m.index + m[0].length).split(/[.;!?\n]/)[0] : '';
+  };
+  const like = after(LIKE),
+    by = like ? '' : after(BY);
+  return { like, by, of: like || by ? '' : after(OF) };
+};
 export const XMAS =
   /christmas|x-?mas|\bno[eë]l\b|navidad|\bnatal\b|natale|weihnacht|santa (claus|baby)|jingle|sleigh|mistletoe|rudolph|let it snow|winter wonderland|silent night|drummer boy|wonderful time of the year|feliz ano|クリスマス|聖誕|圣诞|크리스마스|\bjul(en|e)?\b/i;
+/* For a request nobody can read: better than an empty page, as long as it is said that they are for anybody. */
+export const ANYBODY = { title: 'For anybody', genres: ['soul', 'soft rock', 'pop', 'folk rock'], energy: [4, 6] };
 const cap = s => (s ? s[0].toUpperCase() + s.slice(1) : s),
   within = (s, Y) => !Y || !s?.year || (s.year >= Y[0] - 1 && s.year <= Y[1] + 1);
 /* What being well known is worth, by taste. Whoever wants something else is not offered what everybody knows. */
@@ -209,7 +253,7 @@ const MOODS = [
   [/\b(party|dancing|dance|wedding|birthday)\b/i, 'Dancing', ['disco', 'funk', 'house', 'salsa', 'dance-pop'], [6, 9]],
   [/\b(road ?trip|driving|drive|highway)\b/i, 'On the road', ['classic rock', 'country', 'soul'], [5, 7]],
   [
-    /\b(a?sleep\w*|lullab\w*|calm|quiet|relax\w*|chill\w*|study\w*|focus|reading|meditat\w*)\b/i,
+    /\b(a?sleep\w*|lullab\w*|calm|quiet|relax\w*|chill\w*|study\w*|focus|reading|meditat\w*|yoga|bath|spa|massage)\b/i,
     'Quiet',
     ['ambient', 'classical', 'jazz'],
     [2, 1],
@@ -227,12 +271,135 @@ const MOODS = [
   [/\b(happy|feel.?good|cheer\w*|upbeat|good mood)\b/i, 'Good mood', ['soul', 'funk', 'ska', 'dance-pop'], [6, 8]],
   [/\b(angry|anger|rage|furious|loud)\b/i, 'Loud', ['heavy metal', 'punk', 'grunge'], [8, 9]],
   [/\b(late night|midnight|after dark|at night)\b/i, 'Late', ['trip hop', 'neo-soul', 'synth-pop'], [3, 4]],
+  [
+    /\b(flight|airport|plane|trains?|bus ride|commut\w*|travel\w*|long journey)\b/i,
+    'On the way',
+    ['soul', 'folk rock', 'indie folk', 'bossa nova'],
+    [4, 3],
+  ],
+  [
+    /\b(clean\w*|housework|chores|tidy\w*|laundry|ironing|dishes|painting (?:the|my|our|a)|garden\w*|moving house)\b/i,
+    'Hands busy',
+    ['soul', 'funk', 'disco', 'classic rock'],
+    [6, 8],
+  ],
+  [
+    /\b(camp ?fire|bonfire|camping|fireside|fireplace)\b/i,
+    'By the fire',
+    ['folk', 'country', 'indie folk', 'folk rock'],
+    [4, 2],
+  ],
+  [/\b(epic|heroic|battle|movie star|main character)\b/i, 'Epic', ['film music'], [5, 8]],
+  [/\b(cats?|dogs?|pets?|kittens?|pupp(?:y|ies))\b/i, 'For a pet', ['reggae', 'soft rock', 'classical'], [3, 2]],
+  [/\b(winter|snow\w*|autumn|fog\w*)\b/i, 'Cold outside', ['indie folk', 'vocal jazz', 'classical'], [2, 4]],
+  [/\b(nostalg\w*|memories|memory lane|throwback)\b/i, 'Looking back', ['soul', 'soft rock', 'doo-wop'], [4, 5]],
+  [/\b(walk\w*|hik\w*|stroll\w*)\b/i, 'On foot', ['folk rock', 'soul', 'indie pop'], [4, 6]],
+  [/\b(warm night|evening|terrace|balcony|candle\w*)\b/i, 'Evening', ['bossa nova', 'soul', 'vocal jazz'], [3, 4]],
 ];
+/* The hour, the weather and the mood give way to what somebody is doing: "a run in the morning, upbeat". */
+const HOUR = new Set(['Slow morning', 'Good mood', 'Evening', 'Cold outside']);
 /* Louder than a quiet list may be. An estimate counts only when it is far off. */
 export const loud = (n, hush) => {
   const f = hush && feel(n);
   return !!f && f.e > hush + (f.sure ? 0.4 : 1.6);
 };
+/* What something is played on: [what a request says, the library's files of songs that are (tools/site_data.py), and in the concert hall what a
+   title says for it and against it]. The form says it as well as the word there: a nocturne is for piano, and a concerto is no quiet piano. */
+const HALL = new Set(
+    'classical baroque romantic opera modernism impression renaiss medpoly minimal postminimal ~classical'.split(' '),
+  ),
+  FULL =
+    'symphon|orchest|philharmon|overt[uü]re|ouvert[uü]re|opera|\\bact\\b|\\baria\\b|requiem|\\bmass\\b|choir|chor(?:us|al|ale)?\\b|cantata|passion|ballet|four seasons|te deum|stabat|magnificat',
+  SOLO = FULL + '|concerto|quartet|quintet|\\btrio\\b',
+  HANDS = Object.fromEntries(
+    Object.entries({
+      piano: [
+        /\bpianos?\b(?! (?:bars?|m[ae]n\b|ballads?|rock\b))/,
+        'piano',
+        'piano (?!concerto|trio|quartet|quintet)|klavier|nocturne|[ée]tude|pr[ée]lude|impromptu|ballade|polonaise|mazurka|gymnop|gnossienn|goldberg|well.tempered|kinderszenen|tr[äa]umerei|arabesque|consolation|liebestr|without words|ohne worte|clair de lune|f[üu]r elise|sonatin|bagatelle|moments? music|r[êe]verie|invention|barcarolle',
+        SOLO + '|violin|cello|viola\\b|flute|oboe|clarinet|trumpet|horn\\b|guitar',
+      ],
+      quartet: [
+        /\bstring quartets?\b/,
+        'quartet',
+        'quartet|quartett|quatuor \\w+$',
+        FULL + '|concerto|piano|guitar|fin du temps',
+      ],
+      chamber: [
+        /\bchamber music\b/,
+        'quartet cello violin',
+        'sonata|\\btrio\\b|quartet|quintet|sextet|septet|octet|\\bduo\\b|romance|berceuse',
+        FULL + '|concerto',
+      ],
+      symphony: [
+        /\bsymphon(?:y|ies|ic)\b/,
+        'orchestra',
+        '^[^–]*(?:symphon|sinfoni)',
+        '\\baria\\b|\\bact\\b|quartet|sonata|nocturne|clair de lune|\\bbwv|\\brv\\b|\\bpsalms',
+        true,
+      ],
+      orchestra: [
+        /\borchestral?\b|\borchestras\b/,
+        'orchestra',
+        'symphon|overt[uü]re|ouvert[uü]re|orchestral|ballet|fanfare|rhapsod',
+        '\\baria\\b|nocturne|[ée]tude|quartet|quintet|\\btrio\\b|guitar|sonata|clair de lune|concerto',
+      ],
+      choir: [
+        /\bchoirs?\b|\bchoral\b/,
+        'choir',
+        'choir|chor(?:us|al)\\b|motet|magnificat|requiem|\\bmass\\b|missa|kyrie|sanctus|agnus|miserere|cantate|o magnum',
+        'piano|sonata|quartet|concerto|symphon(?:y|ie) no|guitar|\\baria\\b',
+      ],
+      violin: [
+        /\bviolins?\b/,
+        'violin',
+        'violin|geige|zigeunerweisen|cs[áa]rd[áa]s|partita',
+        'piano sonata|nocturne|cello suite|guitar|choir|\\bact\\b',
+      ],
+      cello: [
+        /\bcellos?\b/,
+        'cello',
+        'cello|violoncell|the swan|le cygne',
+        'piano sonata|nocturne|violin|guitar|choir|\\bact\\b',
+      ],
+      guitar: [
+        /\b(?:spanish|classical|flamenco|solo|instrumental|nylon) guitars?\b|\bguitar (?:music|pieces|solos?|instrumentals?)\b/,
+        'guitar',
+        'guitar|asturias|recuerdos|capricho|l[áa]grima|aranjuez|cavatina',
+        'piano|quartet|symphon|violin|choir|\\bact\\b',
+      ],
+      organ: [
+        /\b(?:church |pipe )?organs?\b/,
+        'organ',
+        '\\borgan\\b|orgel|\\borgue\\b|toccata',
+        'piano|violin|guitar|quartet|\\bact\\b',
+      ],
+      saxophone: [/\bsax(?:es|ophones?)?\b/, 'saxophone'],
+      trumpet: [/\btrumpets?\b/, 'trumpet'],
+      trombone: [/\btrombones?\b/, 'trombone'],
+      clarinet: [/\bclarinets?\b/, 'clarinet'],
+      flute: [/\bflutes?\b/, 'flute'],
+      harmonica: [/\bharmonicas?\b/, 'harmonica'],
+      accordion: [/\baccordions?\b|\bbandone[oó]ns?\b/, 'accordion'],
+      harp: [/\bharps?\b/, 'harp'],
+      sitar: [/\bsitars?\b/, 'sitar'],
+      oud: [/\bouds?\b/, 'oud'],
+      kora: [/\bkoras?\b/, 'kora'],
+      banjo: [/\bbanjos?\b/, 'banjo'],
+      ukulele: [/\bukuleles?\b/, 'ukulele'],
+      pipes: [/\bbagpipes?\b/, 'pipes'],
+    }).map(([k, [said, files, yes, no, strict]]) => [
+      k,
+      {
+        said,
+        files: files.split(' ').filter(Boolean),
+        yes: yes && new RegExp(yes, 'i'),
+        no: no && new RegExp(no, 'i'),
+        strict, // an orchestra plays more than symphonies: the title has to say so
+      },
+    ]),
+  ),
+  handsIn = text => Object.keys(HANDS).filter(h => HANDS[h].said.test(text.toLowerCase()));
 /* What people dance to. A song can be loud and fast and still clear the floor, so a part of a list that is for dancing takes its songs from
    these styles. */
 const DANCE = new Set(
@@ -1013,7 +1180,7 @@ export class Kitchen {
         M = MOODS.map(m => [bare.search(m[0]), m])
           .filter(m => m[0] >= 0)
           .sort((a, b) => a[0] - b[0])
-          .filter(([, m], i, L) => L.length < 2 || (m[1] !== 'Slow morning' && m[1] !== 'Good mood'))
+          .filter(([, m], i, L) => L.length < 2 || !HOUR.has(m[1]))
           .slice(0, 3),
         near = g => {
           const at = f.indexOf(' ' + g + ' ');
@@ -1024,6 +1191,15 @@ export class Kitchen {
           const own = b.genres.filter(g => near(g) === m);
           return { title: m[1][1], genres: own.length ? own : b.genres, energy: m[1][3] };
         });
+      /* "Choir music", "solo piano": one part, so that what it is played on counts. "Funny songs" are one part too: they are no branch of the
+         tree that a list could walk through. */
+      if (
+        !M.length &&
+        b.genres.length &&
+        !land &&
+        (handsIn(t).length || b.genres.every(g => BROAD[g] && !/(?:^| )[^~]/.test(BROAD[g])))
+      )
+        b.sections = [{ title: cap(b.genres[0]), genres: b.genres }];
       if (M.length && land) {
         b.only = [...new Set(b.legs.map(l => l.place))];
         if (b.legs[0].from) b.years = [b.legs[0].from, b.legs[0].to];
@@ -1050,7 +1226,7 @@ export class Kitchen {
       } else {
         /* "a run in the morning, upbeat" is one thing; "a slow morning that turns into dancing" is two */
         const steps = /\b(then|turns?|into|until|before|after|ends?|finally|first|starts?)\b/i.test(t),
-          main = M.filter(([, m]) => m[1] !== 'Slow morning' && m[1] !== 'Good mood');
+          main = M.filter(([, m]) => !HOUR.has(m[1]));
         b.sections = (steps || !main.length ? M : main)
           .slice(0, 3)
           .map(([, m]) => ({ title: m[1], genres: m[2], energy: m[3] }));
@@ -1067,6 +1243,23 @@ export class Kitchen {
       b.legs = [];
       delete b.only;
       if (fold(b.for || '') === b.words[0]) delete b.for;
+    }
+    /* Nothing in it that a rule knows. A list for somebody is another matter, since it takes their years and places. */
+    if (
+      !b.sections?.length &&
+      !b.legs.length &&
+      !b.roots.length &&
+      !b.genres.length &&
+      !b.artists.length &&
+      !b.born &&
+      !b.for &&
+      !b.only &&
+      !b.years &&
+      !XMAS.test(t) &&
+      !tongueOf(t) &&
+      !makerOf(t)
+    ) {
+      b.lost = true;
     }
     return b;
   }
@@ -1256,6 +1449,18 @@ export class Kitchen {
     if (b.kind !== 'life' && !o.born && !LOUDER.test(o.text) && (HUSH.test(o.text) || ASLEEP.test(o.text))) {
       o.hush = ASLEEP.test(o.text) ? 3 : 4.4;
       for (const s of o.sections) if (s.energy) s.energy = s.energy.map(e => Math.min(e, o.hush - 0.4));
+    }
+    /* What it is to be played on, said of one part or of the whole. Said of the whole, it holds for a list of one part, and leans the parts of
+       a longer one that way: a dinner with cello and then dancing. */
+    if (b.kind !== 'life' && !o.born) {
+      const all = handsIn(o.text),
+        own = o.sections.map(s =>
+          o.sections.length > 1 ? handsIn([s.title, s.feel, ...Object.values(s.named)].join(' ')) : all,
+        );
+      o.sections.forEach((s, i) => {
+        if (own[i].length) s.hands = own[i];
+        else if (all.length && !own.some(L => L.length)) Object.assign(s, { hands: all, soft: true });
+      });
     }
     for (const s of o.sections)
       if (
@@ -1718,7 +1923,11 @@ export class Kitchen {
       .map(s => ({
         s,
         y: s.year || this.C.gen[id]?.began || 0,
-        v: (key.has(s.id) ? 44 : 8) + (g.fit ? s.pop * 0.3 + (fit[s.id] || 0) * 0.3 : s.pop * 0.55) - unheard(s),
+        v:
+          (key.has(s.id) ? 44 : 8) +
+          (g.fit ? s.pop * 0.3 + (fit[s.id] || 0) * 0.3 : s.pop * 0.55) +
+          2 * this.plays(s, o.hands, o.soft) -
+          unheard(s),
         why: key.has(s.id)
           ? `A defining ${name} record${s.year ? ', ' + s.year : ''}`
           : `${name}${s.year ? ', ' + s.year : ''}`,
@@ -1737,14 +1946,18 @@ export class Kitchen {
   /* What can go into one section of a list without a life: the songs that were thought of by name, as far as they exist (`found`), then the
      best of its styles. */
   async sectionPool(sec, o, found) {
-    const out = this.sifter(o, sec.energy, sec.dance),
+    const known_ = sec.hands ? await this.played(sec.hands) : [],
+      out = this.sifter(o, sec.energy, sec.dance, sec.hands, sec.soft),
       also_ = o.partly && (await this.speaks(o)),
       /* with the styles that were asked for, which `offer` stays with, and which songs are in the language some should be in */
       list = () => {
         for (const s of also_?.best || [])
           if (within(s, sec.years))
             out.put(s, 4 + known(s.pop) + (own.length ? (s.genres.some(g => own.includes(g)) ? 8 : -8) : 0));
-        return Object.assign(out.list(), { own }, also_ && { quota: also_.quota });
+        const all = out.list(),
+          /* what is played on it, and nothing else, where there is enough of that */
+          those = sec.hands && !sec.soft ? all.filter(x => x.named || this.plays(x.s, sec.hands) > 0) : [];
+        return Object.assign(those.length > 1.5 * o.length ? those : all, { own }, also_ && { quota: also_.quota });
       },
       known = KNOWN[o.taste],
       most = Math.floor(30 / o.sections.length), // files: a room may ask for fifty things at a time
@@ -1776,6 +1989,10 @@ export class Kitchen {
         'named',
       ),
     );
+    /* "music like Nick Drake": songs by those who stand beside him in people's lists, and by himself (room.js, `whom`) */
+    for (const [s, v] of o.company?.songs || []) if (from(s) && within(s, sec.years)) out.put(s, v + known(s.pop));
+    const [early, late] = o.company?.span || [0, 9999],
+      then = s => (s.year && (s.year < early || s.year > late) ? 24 : 0);
     if (said?.length > 11) {
       for (const s of said)
         if (from(s) && within(s, sec.years))
@@ -1796,6 +2013,15 @@ export class Kitchen {
               tongue(c.s),
           );
     }
+    for (const s of known_)
+      if (from(s) && within(s, sec.years))
+        out.put(
+          s,
+          (sec.soft ? 0 : 8) +
+            known(s.pop) +
+            (own.length ? (s.genres.some(g => own.includes(g)) ? 8 : -10) : 0) +
+            tongue(s),
+        );
     /* A song's genres stand in the order of how sure they are: one that is of this style first of all fits better than one that also is. */
     const sure = s => {
       const i = s.genres.findIndex(g => S.includes(g));
@@ -1811,10 +2037,33 @@ export class Kitchen {
             ? -12
             : 0;
     };
-    for (const L of await Promise.all(S.map(g => this.genrePool(g, { ...o, years: sec.years, genres: sec.genres }))))
+    for (const L of await Promise.all(
+      S.map(g => this.genrePool(g, { ...o, years: sec.years, genres: sec.genres, hands: sec.hands, soft: sec.soft })),
+    ))
       for (const c of L)
-        if (from(c.s)) out.put(c.s, 6 + known(c.s.pop) + sure(c.s) + tongue(c.s) - (sec.years && !c.s.year ? 22 : 0));
+        if (from(c.s))
+          out.put(c.s, 6 + known(c.s.pop) + sure(c.s) + tongue(c.s) - then(c.s) - (sec.years && !c.s.year ? 22 : 0));
     return list();
+  }
+  /* The songs known to be played on an instrument: a sax by a saxophonist, a piano by whoever plays it or by what the piece is. */
+  async played(hands) {
+    this.HS ||= {};
+    const F = [...new Set(hands.flatMap(h => HANDS[h].files))],
+      L = await Promise.all(F.map(async f => ((await this.file(`i/${f}.json`))?.s || []).map(song)));
+    F.forEach((f, i) => (this.HS[f] ||= new Set(L[i].map(s => s.id))));
+    return L.flat();
+  }
+  /* What that is worth: 14 for a song that is, 26 less in the concert hall for what is played on something else, and less for the rest. */
+  plays(s, hands, soft) {
+    if (!hands?.length) return 0;
+    const hall = s.tags?.some(g => HALL.has(g)),
+      t = `${s.title} – ${s.artist}`,
+      f = feel(s.feel),
+      is = hands.some(h => !HANDS[h].strict && HANDS[h].files.some(i => this.HS?.[i]?.has(s.id)));
+    if (hall && hands.every(h => HANDS[h].no?.test(t))) return soft ? 0 : is ? -6 : -26;
+    if (is || (hall && hands.some(h => HANDS[h].yes?.test(t)))) return 14;
+    if (soft) return 0;
+    return hall && f?.sure && !f.plays && !hands.includes('choir') ? -16 : -8;
   }
   /* The songs somebody wrote or produced. */
   async madeBy(name) {
@@ -1911,10 +2160,11 @@ export class Kitchen {
       from: Y && from < Y[0] ? from : 0,
     };
   }
-  sifter(o, energy, dance) {
+  sifter(o, energy, dance, hands, soft) {
     const out = new Map(),
       T = this.tasteOf(o),
-      av = o.avoid.map(fold).filter(Boolean);
+      av = o.avoid.map(fold).filter(Boolean),
+      heard = s => this.plays(s, hands, soft);
     return {
       put(s, v, how) {
         if (
@@ -1932,7 +2182,8 @@ export class Kitchen {
           v:
             v -
             unheard(s) +
-            fit(s.feel, { energy, pace: o.pace, plays: o.plays }) -
+            fit(s.feel, { energy, pace: o.pace, plays: o.plays }) +
+            heard(s) -
             (dance && !dances(s) ? 30 : 0) -
             (loud(s.feel, o.hush) ? 45 : 0),
           why: '',

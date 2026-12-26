@@ -33,6 +33,10 @@ XMAS = re.compile(
     r'|vive le vent|petit papa no|dominick the donkey|leise rieselt|ihr kinderlein|kling,? gl[oö]ckchen|o du fr[oö]hliche'
     r'|winter wonderland|silent night|holy night|little town of bethlehem|star of bethlehem|o,? come,? all|o come,? o come|adeste fideles'
     r'|hark!? the|god rest ye|holly jolly|deck the hall|carol of|carols|drummer boy|wonderful time of the year|feliz ano|stille nacht'
+    r'|i saw three ships|(?<!singing )joy to the world|angels we have heard|bleak midwinter|midnight clear|minuit,? chr[ée]tiens|gaudete\b(?! in domino)'
+    r'|campana sobre campana|mary,? did you know|(?:wexford|coventry|sussex|huron) carol|first nowell|merry gentlemen|il est n[ée] le divin'
+    r'|how a rose e|es ist ein.? ros|good christian men|(?:road to|cradle in|birth in) bethlehem|personent hodie|in dulci jubilo|once in royal'
+    r'|while shepherds|patapan'
     r'|tannenbaum|away in a manger|frosty the|クリスマス|聖誕|圣诞|크리스마스|рождеств|\bjul(en|e|afton|sang|sång|etid)?\b|joulu',
     re.I,
 )
@@ -126,6 +130,76 @@ _F = str.maketrans(
 
 
 HAN = {}  # traditional characters to simplified ones, filled by build()
+
+# What a piece of the concert hall is played on, by its title: [instrument, what says so, what speaks against it]. The first that fits counts.
+PIECE = [
+    (i, re.compile(yes, re.I), re.compile(no, re.I) if no else None)
+    for i, yes, no in (
+        ('quartet', r'string quartet|streichquartett|quatuor [aà] cordes|cuarteto de cuerda|quartetto d.archi', ''),
+        (
+            'choir',
+            r'\bmotet|\bmass in\b|\bmissa\b|requiem|magnificat|kyrie|miserere|te deum|\bcantata\b|kantate|hallelujah chorus|messiah.*hallelujah|\bchorus|\bch(?:oe|œ)ur|spem in|o magnum|madrigal|\banthem\b',
+            r'piano|violin|guitar',
+        ),
+        (
+            'orchestra',
+            r'symphon|sinfoni[aek]|overture|ouvert[uü]re|orchestral|concerto grosso|brandenburg|\bballet\b|the planets|pictures at an exhibition|bol[eé]ro|peer gynt|nutcracker|swan lake|sleeping beauty|rite of spring|sacre du printemps|firebird|water music|royal fireworks|blue danube|radetzky|finlandia|moldau|vltava|fanfare',
+            r'piano|organ\b|orgel|guitar|concertante|vesp',
+        ),
+    )
+]
+SOLO = [
+    (i, re.compile(yes, re.I), re.compile(no, re.I) if no else None)
+    for i, yes, no in (
+        ('organ', r'\borgan\b|\borgel|\borgue\b|toccata (?:and|&|und|et) fug', r'piano|guitar'),
+        (
+            'guitar',
+            r'guitar|recuerdos de la alhambra|capricho [aá]rabe|l[aá]grima|aranjuez|cavatina',
+            r'quartet|furtiva|con tu amor',
+        ),
+        ('cello', r'\bcello\b|violoncell|the swan\b|le cygne', r'piano sonata|quartet|quintet|\btrio\b'),
+        (
+            'violin',
+            r'\bviolin\b|\bviolon\b|\bvioline\b|zigeunerweisen|four seasons|quattro stagioni|lark ascending',
+            r'piano|quartet|quintet|\btrio\b',
+        ),
+        ('flute', r'\bflute\b|\bfl[öo]te\b|\bsyrinx\b', r'magic|zauber|quartet|piano'),
+        ('trumpet', r'\btrumpet\b|\btrompete\b', r'piano'),
+        ('clarinet', r'\bclarinet\b|\bklarinette\b', r'piano'),
+        (
+            'piano',
+            r'\bpiano\b(?! (?:trio|quartet|quintet))|klavier|nocturne|[eé]tude|impromptu|polonaise|mazurka|gymnop[eé]d|gnossienn|goldberg|well.tempered|kinderszenen|tr[äa]umerei|arabesque|consolation|liebestr|without words|ohne worte|clair de lune|f[üu]r elise|sonatin|bagatelle|moments? music|r[eê]verie|two.part invention|barcarolle|ann[eé]es de p|estampes|children.s corner|lyric pieces',
+            r'orchest|symphon|violin|cello|quartet|quintet|\btrio\b|\bact\b|flute|guitar|chorus',
+        ),
+    )
+]
+# and by who plays it, where the title does not say: an orchestra with a choir is an orchestra
+BY_NAME = [
+    ('quartet', re.compile(r'\bquartet|\bquatuor|\bquartett', re.I)),
+    ('orchestra', re.compile(r'orchest|orkest|philharmon|filharmon|symphon|staatskapelle|academy of st', re.I)),
+    (
+        'choir',
+        re.compile(
+            r'\bchoir|\bchorale?\b|\bchor\b|\bch(?:oe|œ)ur|\bsingers\b|\bcantorum|\bvoices\b|the sixteen|\bcoro\b', re.I
+        ),
+    ),
+]
+HALL_GENRES = set('classical baroque romantic impression modernism renaiss medpoly minimal opera'.split())
+INSTRUMENTS = 'piano guitar saxophone trumpet violin cello flute clarinet harmonica accordion organ harp trombone sitar oud kora banjo ukulele pipes quartet orchestra choir'.split()
+
+
+def played_on(title, who, hall, opera, sung):
+    """What a song is played on, or ''. who: [(name, what he is known for playing)] of everybody on the record but the composer. sung: whether
+    the language of its words is known, as of 'O sole mio with an orchestra."""
+    known = next((p for _, p in who if p and p != 'voice'), '')
+    if not hall:
+        return next((p for _, p in who[:2] if p and p != 'voice'), '')
+    by = lambda L: next((i for i, yes, no in L if yes.search(title) and not (no and no.search(title))), '')
+    if opera or (sung or any(p == 'voice' for _, p in who)) and by(PIECE) != 'choir':
+        stage = re.search(r'overture|ouvert[uü]re|prelude|intermezzo|polonaise|polovtsian|valkyr', title, re.I)
+        return 'orchestra' if stage and not sung else ''
+    names = '' if 'pour la fin' in title else ' / '.join(n for n, _ in who)
+    return by(PIECE) or known or by(SOLO) or next((i for i, rx in BY_NAME if rx.search(names)), '')
 
 
 def fold(s):
@@ -283,6 +357,26 @@ def build(out_dir):
             for c in songs[k]['credits'][:1]:
                 his[c['artist']].append(m['energy'])
     usual = {g: sum(L) / len(L) for g, L in usual.items() if len(L) > 14}
+    # In the concert hall the composer wrote down how a piece goes. The two numbers are what was measured in 200 recordings whose titles have
+    # such a word: 1.4 to 1.6 for nocturnes and andantes, 4.6 to 4.8 for marches and allegros.
+    slow = re.compile(
+        r'\b(?:largo|larghetto|lento|lent|adagio|adagietto|grave|andante|andantino|nocturnes?|notturno|berceuse|lullaby|wiegenlied|pavane|'
+        r'r[eê]verie|sarabande|langsam|ruhig|tranquillo|lacrimosa|lacrymosa|cantabile|sostenuto|calme)\b',
+        re.I,
+    )
+    quick = re.compile(
+        r'\b(?:allegro|allegretto|vivace|vivo|vivacissimo|presto|prestissimo|scherzo|marche?|marcia|marsch|con brio|con fuoco|agitato|furioso|'
+        r'galopp?|polka|tarantella|saltarello|dies irae|schnell|lebhaft|rasch|vif|anim[eé]|csárdás|hopak|trepak|can-?can|precipitato|feroce)\b',
+        re.I,
+    )
+
+    def written(title):
+        """The word that says how it goes, in the part after the last colon if there is one: "String Quartet No. 8: II. Allegro molto"."""
+        for x in (title.rsplit(': ', 1)[-1], title):
+            a, b = slow.search(x), quick.search(x)
+            if a or b:
+                return 1.5 if a and (not b or a.start() < b.start()) else 4.7
+        return 0
 
     def feel(k):
         """22067118: A minor, energy 6.7, 118 beats a minute; 100000 more: hardly a voice; without beats an estimate (src/shared/flow.js)."""
@@ -294,6 +388,8 @@ def build(out_dir):
                 + 100000 * bool(m.get('wordless'))
                 + 1000000 * (m.get('key', -1) + 1)
             )
+        if m.get('b') == 'classical' and (w := written(songs[k]['title'])):
+            return round(10 * w) * 1000
         L = [x for c in songs[k]['credits'][:1] for x in his[c['artist']]]
         g = usual.get(style(k))
         if len(L) < 2 and g is None:
@@ -1058,6 +1154,29 @@ def build(out_dir):
     }
     # ---- the best known songs in each language but English, and the songs about each subject that Wikipedia has a category for, or a theme:
     #      a request for either is answered from here (src/shared/cook.js) ----
+    # what they are played on: the best known for each instrument, and a column of letters like that for the languages
+    plays_on = {}
+    for k in order:
+        s, m = songs[k], media.get(k, {})
+        crew = [
+            (arts[c['artist']]['name'], arts[c['artist']].get('plays', '')) for c in s['credits'] if c['artist'] in arts
+        ]
+        tags = T[k][5]
+        hall = m.get('b') == 'classical' or any(g in HALL_GENRES for g in tags)
+        if hall and len(crew) > 1 and (s.get('work') or s.get('written') or crew[0][1] == ''):
+            crew = crew[1:]  # the first is who wrote it
+        if '~holiday' not in tags and (
+            i := played_on(s['title'], crew, hall, 'opera' in tags, m.get('lang') not in (None, 'zxx'))
+        ):
+            plays_on[k] = i
+    heard_on = collections.Counter(plays_on.values())
+    insts = sorted((i for i in INSTRUMENTS if heard_on[i] >= 12), key=lambda i: -heard_on[i])
+    files['mood.json'] |= {
+        'i': ''.join(chr(49 + insts.index(plays_on[k])) if plays_on.get(k) in insts else '0' for k in order),
+        'insts': insts,
+    }
+    for i in insts:
+        files[f'i/{i}.json'] = {'s': [T[k] for k in order if plays_on.get(k) == i][:1200]}
     for l, n in tongues:
         if l != 'en' and n >= 20:
             files[f'l/{l}.json'] = {'s': [T[k] for k in order if media.get(k, {}).get('lang') == l][:1500]}
@@ -1203,6 +1322,7 @@ def build(out_dir):
         'moments': [{**m, 'a': (pictured(leads(m['c'], m['y'], 30)) or [''] * 7)[6]} for m in jl('moments.json')],
         'words': in_word.most_common(),
         'tongues': tongues,
+        'insts': [[i, heard_on[i]] for i in insts],
         'makers': [[s, n, c] for _, s, n, c in sorted(many, reverse=True)[:60]],
         'sung': {c: len(L) for c, L in sung_of.items()},  # how many songs are about each country
         'loved': {

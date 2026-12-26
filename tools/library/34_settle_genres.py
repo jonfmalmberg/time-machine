@@ -17,7 +17,9 @@ from styles import (
     in_french,
     no_words,
     not_rap,
+    of_its_composer,
     of_their_artist,
+    off_the_shelf,
     only_style,
     out_of_place,
     remixed,
@@ -47,6 +49,8 @@ print(
     'originals that take the genres of their artist',
     of_their_artist(songs, media, {i for i, s in songs.items() if original(s)}),
 )
+print('pieces put with their composer, and taken from minimal music', of_its_composer(songs, media, arts))
+print('songs that are not classical, put on the shelf of their artist', off_the_shelf(songs, media, arts))
 print('genres of the concert hall taken from other songs', concert_only(songs, media))
 print('Afrobeat told from Afrobeats', afrobeats(songs, media, arts))
 shown = {(r['song'], r['scope'][2:]) for r in rows('data/links/g/*.json') if r.get('song')}

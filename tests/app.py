@@ -836,6 +836,15 @@ with sync_playwright() as pw:
         s.locator('.fifths [aria-checked=true]').get_attribute('aria-label') == 'E minor',
     )
     u.keyboard.press('Escape')
+    u.goto(B + '/library/songs')
+    u.wait_for_selector('.vrow .song', timeout=30000)
+    u.locator('[role=button]', has_text='Played on').click()
+    u.locator('.sheet').get_by_text('Kora', exact=True).click()
+    u.wait_for_function("document.querySelector('.vrow .song')?.innerText.includes('Mory Kanté')", timeout=30000)
+    ok('songs played on the kora', 'i=kora' in u.url and 'Kora' in u.locator('.chips').inner_text(), u.url)
+    u.locator('[aria-label="Clear Played on"]').click()
+    u.wait_for_function("!location.search.includes('kora')", timeout=8000)
+    ok('and all of them again', 'Played on' in u.locator('.chips').inner_text())
     u.goto(B + '/library/songs?t=road&l=en')
     u.wait_for_selector('.vrow .song', timeout=30000)
     ok(

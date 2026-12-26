@@ -429,6 +429,27 @@ for _ in range(110):
 ok('the best flow moves songs and changes none', sorted(x['id'] for x in d['songs']) == sorted(I), len(d['songs']))
 ok('and says what it did', d['log'][-1]['by'] == 'house' and len(d['log'][-1]['text']) > 20, d['log'][-1])
 call(f'/api/rooms/{P}', method='DELETE')
+# ---- artists as an example of what is wanted, and as what is wanted ----
+
+
+def ready(text, n):
+    r = call('/api/rooms', {'text': text, 'by': 'test', 'given': {'length': n}})[1]
+    for _ in range(110):
+        d = call('/api/rooms/' + r['id'])[1]
+        if d['state'] == 'ready':
+            break
+        time.sleep(1)
+    call('/api/rooms/' + r['id'], method='DELETE')
+    return d, [x['s'][2] for x in d['songs']]
+
+
+d, W = ready('music like the smiths for a rainy day', 20)
+ok('music like somebody is that of others too', 1 <= sum('The Smiths' in w for w in W) <= 3 and len(set(W)) > 9, W)
+ok('and is called so', d['title'] == 'Music like The Smiths', d['title'])
+d, W = ready('Songs by Simon & Garfunkel and ABBA', 16)
+ok('songs by two artists are theirs alone', {'ABBA', 'Simon & Garfunkel'} == set(W) and len(W) >= 14, W)
+Y = [x['s'][4] for x in d['songs'] if x['s'][4]]
+ok('in the order they came out', Y == sorted(Y), Y)
 # ---- the same again with new songs, and a playlist brought from elsewhere ----
 s, r, _ = call(
     '/api/rooms',
@@ -660,6 +681,12 @@ t, _ = tool('songs_from', about='New York', language='Spanish', limit=5)
 ok('both at once, and an answer when there is little', 'in Spanish about New York' in t, t)
 t, _ = tool('songs_from', language='Klingon')
 ok('a language that is none', 'No language called' in t, t)
+t, _ = tool('songs_from', played_on='kora', limit=20)
+ok('songs played on something', 'Toumani Diabaté' in t and ', kora' in t, t)
+t, _ = tool('songs_from', played_on='piano', genre='jazz', limit=10, **{'from': 1955, 'to': 1965})
+ok('and in a genre, of some years', t.count(' | ') >= 10 and 'Einaudi' not in t, t)
+t, _ = tool('songs_from', played_on='theremin')
+ok('an instrument nothing is filed under', 'Choose one of: piano' in t, t)
 t, _ = tool('songs_from', limit=5)
 ok('neither place nor genre is said', 'Give a place' in t, t)
 t, _ = tool(

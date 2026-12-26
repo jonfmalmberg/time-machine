@@ -6,9 +6,15 @@ years after the singer's first record: that is the date of a reissue, and no yea
 
     python3 43_missing_years.py artists    the Discogs numbers of those who have songs without a year, to dg_late.txt
     python3 43_missing_years.py            says what it would do; reads the lines beginning with Y in dg_short.txt
-    python3 43_missing_years.py write"""
+    python3 43_missing_years.py write
+    python3 43_missing_years.py late [write]   what came out only after its singer's death or the end of the band: "Hurt" is not lost because Johnny
+                                           Cash died, nor "Free as a Bird". Here two must agree on the year: the first that MusicBrainz knows of any
+                                           recording of that title by them, and the date Apple gives the record.
+    python3 43_missing_years.py codes [write]  the year in the recording's code, where the date at Deezer is the same and the singer sang in those
+                                           years: others of theirs are from then, or none is from before 1995. An old recording gets a new code
+                                           when it is sold again, so of a singer nobody knows a year of, it says nothing."""
 
-import collections, html, sys
+import collections, html, json, sys, time, urllib.request
 from common import *
 
 NOW = 2026
@@ -27,6 +33,106 @@ for l in open(os.path.join(CACHE, 'dg_artists.tsv'), encoding='utf-8'):
     of[d] |= mine.get(m, set())
 of = {d: A for d, A in of.items() if A}
 print(len(mute), 'songs without a year, by', len(who), 'artists,', len(set().union(*of.values())), 'of them at Discogs')
+if 'codes' in sys.argv:
+    T = json.load(open(os.path.join(CACHE, 'deezer_tracks.json'), encoding='utf-8'))
+    dz = {m['song']: str(m.get('dz')) for m in rows('data/media/*.json') if m['song'] in mute}
+    his = collections.defaultdict(list)
+    for s in songs.values():
+        if year(s) and s['credits']:
+            his[s['credits'][0]['artist']].append(year(s))
+    n, out = collections.Counter(), {}
+    for i, s in mute.items():
+        r = T.get(dz.get(i)) or {}
+        c, a = re.sub(r'\W', '', r.get('isrc') or ''), arts[s['credits'][0]['artist']]
+        if s.get('written') or not r.get('y') or len(c) != 12 or not c[5:7].isdigit():
+            continue
+        y, z = int(c[5:7]) + (1900 if c[5:7] > '40' else 2000), int(r['y'])
+        if abs(y - z) > 1:
+            n['the two differ'] += 1
+            continue
+        y, L, b, one = min(y, z), his[a['id']], a.get('born') or 0, a.get('person')
+        if a.get('ended') and y > a['ended'] + 1 or b and y < (b + 12 if one else b - 1):
+            n['not in their life'] += 1
+        elif b >= (1972 if one else 1990) or L and min(L) >= 1995 or sum(abs(x - y) <= 6 for x in L) > 1:
+            n['a year'] += 1
+            out[i] = y
+        else:
+            n['of an old singer, or of one nobody knows a year of'] += 1
+    print(dict(n))
+    if 'write' in sys.argv:
+        B = collections.defaultdict(list)
+        for i, s in songs.items():
+            if i in out:
+                s['released'] = {'year': out[i], 'source': 'isrc'}
+            B[i[2]].append(s)
+        for b, L in B.items():
+            dump(f'{REPO}/data/songs/{b}.json', sorted(L, key=lambda s: s['id']))
+    sys.exit()
+if 'late' in sys.argv:
+    AT = os.path.join(CACHE, 'apple_dates.json')
+    said = json.load(open(AT, encoding='utf-8')) if os.path.exists(AT) else {}
+    apple = {m['song']: str(m['ap']) for m in rows('data/media/*.json') if m.get('ap') and m['song'] in mute}
+    late = {
+        i: s
+        for i, s in mute.items()
+        if i in apple and not s.get('written') and arts[s['credits'][0]['artist']].get('ended')
+    }
+    need = sorted({apple[i] for i in late} - set(said))
+    for i in range(0, len(need), 150):
+        r = urllib.request.Request(
+            'https://itunes.apple.com/lookup?id=' + ','.join(need[i : i + 150]), headers={'User-Agent': 'Mozilla/5.0'}
+        )
+        got = {
+            str(x.get('trackId')): x.get('releaseDate', '')[:4]
+            for x in json.load(urllib.request.urlopen(r, timeout=60))['results']
+        }
+        said.update({n: got.get(n, '') for n in need[i : i + 150]})
+        time.sleep(4)
+    json.dump(said, open(AT, 'w', encoding='utf-8'))
+    title = lambda s: key(s['title'])
+    # Somebody whose records are written down: a song of theirs that nobody knows from before their death was not out before it. Of a singer with six
+    # songs here, the record of 2019 is the first that anybody entered.
+    pop = {m['song']: m.get('pop') or 0 for m in rows('data/media/*.json')}
+    own = collections.defaultdict(list)
+    for s in songs.values():
+        if s['credits']:
+            own[s['credits'][0]['artist']].append(s)
+
+    def told_of(a):
+        L = own[a]
+        return (
+            len(L) >= 25 and sum(bool(year(s)) for s in L) >= 0.8 * len(L) and max(pop.get(s['id'], 0) for s in L) >= 60
+        )
+
+    mb, _ = known({(arts[s['credits'][0]['artist']]['name'], title(s)) for s in late.values()})
+    n, out = collections.Counter(), {}
+    for i, s in late.items():
+        a = arts[s['credits'][0]['artist']]
+        y, z = mb.get((norm(a['name']), title(s)), 0), int(said.get(apple[i]) or 0)
+        if not y or not z:
+            n['only one witness'] += 1
+        elif abs(y - z) > 1:
+            n['they do not agree'] += 1
+        elif y > a['ended'] + 1 and not told_of(a['id']):
+            n['perhaps only issued again'] += 1
+        else:
+            out[i] = min(y, z)
+            n['after the end' if y > a['ended'] + 1 else 'in their time'] += 1
+    print(len(late), 'by those who are gone;', dict(n))
+    for i in sorted(
+        (i for i in out if out[i] > arts[songs[i]['credits'][0]['artist']]['ended'] + 1), key=lambda i: -pop.get(i, 0)
+    ):
+        a = arts[songs[i]['credits'][0]['artist']]
+        print(out[i], '|', songs[i]['title'][:60], '|', a['name'], a.get('ended'))
+    if 'write' in sys.argv:
+        B = collections.defaultdict(list)
+        for i, s in songs.items():
+            if i in out:
+                s['released'] = {'year': out[i], 'source': 'musicbrainz'}
+            B[i[2]].append(s)
+        for b, L in B.items():
+            dump(f'{REPO}/data/songs/{b}.json', sorted(L, key=lambda s: s['id']))
+    sys.exit()
 if 'artists' in sys.argv:
     with open(os.path.join(CACHE, 'dg_late.txt'), 'w') as g:
         g.write('\n'.join(of) + '\n')

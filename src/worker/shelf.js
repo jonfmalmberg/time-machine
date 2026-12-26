@@ -33,6 +33,9 @@ const keep = (M, k, max, make) => {
   }
   return M.get(k);
 };
+const AND = /^(?:and|or|&|y|et|und|och|e)$/i,
+  SMALL =
+    /^(?:a|an|my|our|his|her|their|in|on|at|it|this|that|these|those|when|what|to|for|women|men|girls|boys|ladies|children|kids|people|friends|female|male|young|old|new|unknown|different|various|local)\b/i;
 export class Shelf {
   constructor(env, files) {
     this.env = env;
@@ -212,6 +215,46 @@ export class Shelf {
     const [who, sum] = [...N].filter(n => bare(n[0]) !== f).sort((a, b) => b[1] - a[1])[0] || [];
     if (own.length && !(sum > 6 * own.reduce((a, l) => a + l.pop, 0))) return own.sort(best);
     return who ? L.filter(l => l.a.split(' / ').includes(who)).sort(best) : [];
+  }
+  /* The artists whose names a piece of a request begins with: "simon & garfunkel and cat stevens for a rainy day" is two of them. The longest name
+     that is one counts. In small letters it has to be somebody known, since nearly every word is the name of some band. */
+  async whose(text, no = () => false, titles = false) {
+    const out = [],
+      bare = n => fold(n).replace(/^the /, '');
+    let W = text.trim().split(/\s+/);
+    while (W[0] && out.length < 6) {
+      let hit = null;
+      for (let n = Math.min(6, W.length); n && !hit; n--) {
+        const name = W.slice(0, n)
+            .join(' ')
+            .replace(/^["“«]+|[",:”»]+$/g, ''),
+          big = /^(?:the |\d+ )?[\p{Lu}\p{Lo}\d]/u.test(name),
+          alone = n === 1 && big && (/,$/.test(W[0]) || !/^\p{Lu}/u.test(W[1] || ''));
+        if (!bare(name) || no(name) || (!big && SMALL.test(name))) continue;
+        const L = await this.byArtist(name, { star: alone });
+        if (!(L[0]?.pop >= (big ? 20 : 45))) continue;
+        if (alone || L.some(l => l.a.split(' / ').some(x => bare(x) === bare(name)))) hit = { n, L };
+      }
+      /* "songs like Bohemian Rhapsody": whoever sings the best known song of that name */
+      for (let n = Math.min(6, W.length); titles && n && !hit; n--) {
+        const name = W.slice(0, n)
+          .join(' ')
+          .replace(/^["“«]+|[",:”»]+$/g, '');
+        if (name.length < 5 || no(name)) continue;
+        const L = (await this.lines(name, { limit: 60 })).filter(l => l.pop >= 60 && l.forms.includes(fold(name)));
+        if (L.length) hit = { n, L: L.sort((a, b) => b.pop - a.pop).slice(0, 1) };
+      }
+      if (!hit) break;
+      /* the one who is on most of their best known songs */
+      const ids = (await this.songs(hit.L.slice(0, 5).map(l => l.id))).flatMap(r => r?.song?.aids || []),
+        id = [...new Set(ids)].sort((a, b) => ids.filter(x => x === b).length - ids.filter(x => x === a).length)[0],
+        r = id && (await this.artist(id));
+      if (!r) break;
+      out.push({ id, ...r });
+      const more = /,$/.test(W[hit.n - 1]) || AND.test(W[hit.n] || '');
+      W = more ? W.slice(hit.n + (AND.test(W[hit.n] || '') ? 1 : 0)) : [];
+    }
+    return out;
   }
   /* "Artist - Title" or a song id, to one song of the library, or null. The title has to be the same in one of its forms, or nearly
      so among the songs of that artist; a wrong song is worse than none. A title may name a recording, "(1981 Version)": that one is

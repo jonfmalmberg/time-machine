@@ -76,16 +76,16 @@ Everything is in `data/`, one record per line, and records point at each other b
 
 | Files | Records | Hold |
 | :- | -: | :- |
-| `songs/` | 779,642 | A recording: title, credits, first year, genres |
-| `artists/` | 117,695 | A person or group: name, other names, country, city, years, their numbers at the services |
-| `media/` | 779,642 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
+| `songs/` | 779,760 | A recording: title, credits, first year, genres |
+| `artists/` | 117,727 | A person or group: name, other names, country, city, years, what they are known for playing, their numbers at the services |
+| `media/` | 779,760 | Per song: its preview, artwork, addresses and numbers at the services, and how well known it is, 0 to 100 |
 | `lists/`, `genre_lists/` | 98,733, 133,203 | How many of the lists that people make of a country's music, or of a genre, hold a song |
 | `beside.json` | 46,698 | Whom people put into the same lists as an artist |
 | `wiki/` | 71,718 | Facts out of a song's article on Wikipedia: its page, who wrote and who produced it, its key and tempo, what it is about |
 | `links/c/` | 383 files | Which song was on which chart: country, year, position, weeks at number one, and the page it was read from |
 | `links/g/` | 658 files | Which songs define a genre |
 | `evidence/` | 11,418 | The pages behind the charts |
-| `genres.json`, `parentage.json`, `presence.json` | 788, 1,591, 5,634 | Genres, what came from what, and where each was heard |
+| `genres.json`, `parentage.json`, `presence.json` | 789, 1,593, 5,655 | Genres, what came from what, and where each was heard |
 | `stories.json`, `course.json`, `course_china.json`, `course_africa.json`, `moments.json` | 475, 11 chapters, 9 chapters, 9 chapters, 48 | The history: how genres came about, the course as usually told, from China and from Africa, moments for the globe. Each names what it rests on |
 | `people/` | 62,944 | Artists' lives: days and towns, who was in a band and when, who is whose child or pupil |
 | `artist_stories.json` | 173 | Who the best known artists were, a few sentences each, with the article they rest on |
@@ -103,7 +103,7 @@ Five ideas carry the rest:
 - **How well known** (0 to 100) mixes plays on Deezer, listeners on ListenBrainz and time on the charts. Outside the West, where ListenBrainz has few listeners, charts and Deezer count for more. It favours what is streamed today, so older music sits lower than it deserves; the page says so.
 - **Loved at home.** A worldwide count hardly knows what every Austrian can sing. So the lists are read that people make of their own country's music and show to everybody, "svenska klassiker" or "música chilena", up to 160 for a country (`tools/library/50_lists.py`, D188). In how many of them a song stands orders the country's own pages, weighs in every playlist for somebody who lived there, and gives each country a page of its hundred most loved songs (`o/`).
 - **How a song feels.** AcousticBrainz let machines listen to seven million recordings until 2022, and gives the results away. From them each song has an energy, from 1 (a lullaby) to 9 (a full dance floor), and its beats a minute (`tools/library/44_feel.py`). They are known for nine in ten of the well known songs; elsewhere the artist's other songs and the style give an estimate, marked as one. Playlists are made with them, and one that follows a mood shows them as a line over its songs, never as numbers. The key was measured too; it helps to lay songs side by side and is shown nowhere, because half the time it is the wrong one (D182). Whether anybody sings is worked out from what MusicBrainz knows (D184).
-- **What is written about a song.** Wikipedia has articles on some hundred thousand songs. Out of their boxes and categories come the writers and producers, the key, the tempo and the subject (`tools/library/48_wikipedia.py`, D183). From these the site is cut four more kinds of files: a page for everybody behind two songs or more (`b/`), songs about a subject (`t/`) or a place (`p/`), and the columns by which the library is filtered (`mood.json`). Songs in a language (`l/`) come from MusicBrainz.
+- **What is written about a song.** Wikipedia has articles on some hundred thousand songs. Out of their boxes and categories come the writers and producers, the key, the tempo and the subject (`tools/library/48_wikipedia.py`, D183). From these the site is cut four more kinds of files: a page for everybody behind two songs or more (`b/`), songs about a subject (`t/`) or a place (`p/`), and the columns by which the library is filtered (`mood.json`). Songs in a language (`l/`) come from MusicBrainz, and what a song is played on (`i/`) from what its player is known for or, in the concert hall, from the title (D218).
 - **Neighbours.** Countries that share a language or the same radio are grouped (`NEAR` in `tools/site_data.py`), so that Chile in 2001, which has no chart on record, can show what the Spanish-speaking world was playing. Where the neighbours sing in another language, as around the Philippines or Hungary, the country stands alone and the world's hits help out. In a playlist a neighbour's song in its own language counts only where it was heard across the border (`HEARS` in `src/shared/cook.js`, D189).
 
 ## Playlists and the agent
@@ -131,7 +131,7 @@ Without the model the words of the request say which styles and what energy are 
 
 *Revise.* When a playlist comes back, the model reads what was kept, what was turned down and why, and says what to look for; the engine finds it. The order the listener made is left alone, unless they ask for the best flow, which is step 5 again.
 
-The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance that **the whole site shares**: 10,000 units a day, and a playlist costs 200 to 500: a theme about 240, a life with many chapters the most. The site counts what it used in the last 24 hours (`budget.js`) and stops short of the limit, because an account that goes over it is locked out for about a day: 7,000 units for the live site, about 20 playlists, and 2,500 for each test site. When they are used up or the model fails, the engine does the whole job by rule and says so.
+The model is `gpt-oss-120b`, run by Cloudflare inside a free daily allowance that **the whole site shares**: 10,000 units a day, and a playlist costs 200 to 500: a theme about 240, a life with many chapters the most. The site counts what it used in the last 24 hours (`budget.js`) and stops short of the limit, because an account that goes over it is locked out for about a day: 7,000 units for the live site, about 20 playlists, and 2,500 for each test site. When they are used up or the model fails, the engine does the whole job by rule and says so. It reads 23 occasions and moods, 22 instruments, places, years, styles, languages and subjects; what it cannot read gets songs for anybody, and the note says that too (D214).
 
 **How an outside agent works.** `/mcp` speaks the Model Context Protocol, the standard Claude and others use for connectors. It offers sixteen tools. Thirteen are for the library and playlists: search, songs from a place, time or genre, about a genre or place, a first draft by the engine, start a playlist, read it, wait for the listener's review, edit or put in order, export, keep it in the listener's account, find the listener's playlists, ask for a missing song, and report a problem. Three are for a listening room. It uses none of the site's own allowance: the assistant does the thinking. The agent and the listener work on the same room. An assistant that can show small apps in its chat gets the player as well (`src/widget/`).
 

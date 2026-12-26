@@ -152,15 +152,25 @@ def homes(S):
     return out
 
 
-def write(S, have, makers):
+def write(S, have, makers, style):
     """data/genre_lists/s.json: for each genre how many people's lists were read, and the songs that at least two of them hold."""
     D = os.path.join(REPO, 'data/genre_lists')
     os.makedirs(D, exist_ok=True)
     for f in os.listdir(D):
         os.remove(os.path.join(D, f))
     n, by = collections.Counter(), collections.defaultdict(list)
+
+    def meant(g, k):
+        """Many write "afrobeat" over what Lagos dances to now: a newer song is that only when step 22 says so (styles.py, afrobeats)."""
+        y = (S.songs[k].get('released') or {}).get('year') or 9999
+        return (
+            g != 'afrobeat'
+            or 'afrobeat' in (style.get(k) or ())
+            or (y < 2005 and 'afrobeats' not in (style.get(k) or ()))
+        )
+
     for g, H in sorted(have.items()):
-        F = sorted(((len(u), k) for k, u in H.items() if len(u) > 1), key=lambda x: (-x[0], x[1]))[:400]
+        F = sorted(((len(u), k) for k, u in H.items() if len(u) > 1 and meant(g, k)), key=lambda x: (-x[0], x[1]))[:400]
         if makers[g] < 5 or not F:
             continue
         n['genres'] += 1
@@ -201,7 +211,7 @@ if __name__ == '__main__':
             land=lambda name, num, g: home.get(num, ''),
         )
     elif 'write' in sys.argv:
-        write(S, have, makers)
+        write(S, have, makers, style)
     else:
         M = collections.defaultdict(list)
         for q, g in W:

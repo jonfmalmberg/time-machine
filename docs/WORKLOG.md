@@ -2,6 +2,23 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-26, night (never an empty page)
+
+The first list made with the new library was an hour of quiet piano and chamber music. It held a song from Fujian and a furious quartet by Shostakovich, and when the day's time for the model was used up, most plain requests came out empty.
+
+**Built, 23:45 to 03:50**
+- Requests without the model (D214): nine more occasions, 22 instruments, what a piece is played on, and songs for anybody where nothing can be read, with a note that says so. Of 31 everyday requests one brings no songs now: a playlist for a grandmother of whom nothing is said, which asks back.
+- Modern R&B (D215), genre 789, with 148 songs out of people's lists that were missing.
+- The genre of a piece by its composer (D216).
+- What a song is played on (D218): a filter in the library, a word in a request, a parameter for assistants.
+- Music like somebody, and songs by somebody (D219).
+- Titles that a list gets from its request: "Songs by women" had been called "By women".
+- 140 carols such as I Saw Three Ships were marked as Christmas songs by nobody, and one had stood in a list for choir.
+- Many people write "afrobeat" over lists of what Lagos dances to now. On the page of Afrobeat, Burna Boy and Rema had stood before Fela Kuti.
+- 3,100 more years (D217).
+- By hand: seven songs of the Swedish band Graveyard stood under Graveland of Poland, nine of a rapper named Damia under the chanson singer of 1911, and nine pieces such as Pachelbel's Canon under Erik Satie, whose name a piano label had put on them.
+- The inbox of the test site is settled: what agents had missed is in the library, and a title that is not found brings the nearest ones.
+
 ## 2026-12-25, evening (Japan, and the right names for things)
 
 **Built, 13:40 to 23:10**

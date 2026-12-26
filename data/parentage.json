@@ -469,6 +469,8 @@
 {"from":"hiphopsoul","to":"neosoul","kind":"other"},
 {"from":"hiphopsoul","to":"y2krnb","kind":"principal"},
 {"from":"y2krnb","to":"altrnb","kind":"principal"},
+{"from":"y2krnb","to":"modernrnb","kind":"principal"},
+{"from":"altrnb","to":"modernrnb","kind":"other"},
 {"from":"melodic","to":"altrnb","kind":"other"},
 {"from":"postpunk","to":"altrnb","kind":"other"},
 {"from":"altrnb","to":"trapsoul","kind":"principal"},

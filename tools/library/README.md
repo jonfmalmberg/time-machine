@@ -40,6 +40,8 @@ The scripts are numbered in the order they were written. They are run in this or
 | 26 | `41_originals.py write`, then `sound`; after it `40_right_years.py write`, `33_twins.py bands --write`, `34_settle_genres.py --write`, then 38 `match`, 36 `ask` and `write`, and 25 `write` once more | MusicBrainz, Apple, Deezer | originals that the library only had as a later duet or remix, because both begin with the same name and title: One by U2 stood under Mary J. Blige |
 | 27 | `42_first_records.py ask`, then `--write`, `33_twins.py bands --write` and 25 `write` once more | the Internet Archive, MusicBrainz | songs recorded before 1926, whole: those that both catalogues know. Every January the records of one more year are free |
 | 28 | `43_missing_years.py`, then `write` | Discogs, the Internet Archive | a year for songs that have none |
+| | `43_missing_years.py codes write`, `43_missing_years.py late write` | Deezer, Apple, MusicBrainz | years where the recording's code and the shop's date agree, and years after a singer's death where two catalogues agree |
+| | `65_written.py ask`, then `--write` | Wikidata, Wikipedia | the year in which a piece of the concert hall was written |
 | 29 | `44_feel.py want`, `moods.c`, `44_feel.py`, then `write` | AcousticBrainz | how much energy a song has, how fast it is and whether anybody sings, as measured in the recording. Reads 40 GB as they arrive, in an hour; what was read once need not be read again, since AcousticBrainz has ended |
 | | `45_videos.py`, then `write` | YouTube, through the job `.github/workflows/videos.yml` | which videos still play and where, which are the wrong song, and videos for songs that have none, from artists' and record companies' own channels; the key is kept on GitHub and only the job can use it |
 | 30 | `46_words.py fetch`, then `write` | MusicBrainz, AcousticBrainz | in which language a song is sung, and whether anybody sings at all |
@@ -64,6 +66,7 @@ The scripts are numbered in the order they were written. They are run in this or
 | 36 | `52_artist_facts.py write` | MusicBrainz dump | days and towns of birth and death, who was in a band and when, and who of our artists is whose child, wife or pupil, `data/people/` |
 | | `54_artist_stories.py ask`, then without a word | Wikipedia | the articles that the stories of the best known artists rest on, `data/artist_stories.json`, and what in a story its article does not have. The stories are written by hand |
 | 37 | `53_beside.py write` | the lists of 33 and 34 | whom people put into the same lists as an artist, `data/beside.json` |
+| 38 | `66_players.py ask`, then `--write` | Wikidata, MusicBrainz | what an artist is known for playing, `plays` in `data/artists/`: the filter "Played on" |
 
 `styles.py` says which genre of our tree a tag, a label or a country means, and which of twenty plain words a song is filed under when no genre fits. `roman.py` reads a title in Latin letters back into its own script, and `han.py` makes the table that lets Chinese characters old and new be compared. `add_songs.py` adds songs by name, such as the ones accepted in Admin. With `--sure` it takes one Deezer finds under that very name and title even where no other catalogue confirms it. `video_titles.py` tells from a video's title which song it is and whether it is another take. `common.py` holds what they share.
 

@@ -1,7 +1,7 @@
 /* The agent that comes with the site. It reads the request, chooses among songs the library offers, and answers a review.
    It runs on Cloudflare's free daily allowance of model time; when that is used up, or the model fails, the playlist engine
    does the whole job by rule and says so in plain words. It never invents a song: it only picks numbers from a list. */
-import { bump, dances, had, line, loud, note } from '../shared/cook.js';
+import { ANYBODY, bump, dances, had, line, loud, note, whoIn } from '../shared/cook.js';
 import { astray, feel, said } from '../shared/flow.js';
 import { fold } from '../shared/model.js';
 export const MODELS = ['@cf/openai/gpt-oss-120b', '@cf/openai/gpt-oss-20b'];
@@ -88,7 +88,8 @@ There are two kinds. "life": it follows a person's life, or asks for the music o
 Rules for a life. "sections" is empty. A leg is a place someone lived, worked or visited, with the years they were there. Put legs in time order and let them overlap only if the request says so. If a birth year is given, start at birth and stop near age 32 unless later years are named. If years are missing, make the most ordinary guess. "genres" are the styles they like or asked for, in everyday words (jazz, classical, bossa nova, rock and roll); "after" is only for someone who does not care for newer music. A country only the parents came from is a root, not a leg. Use mix "both" whenever a person is in it, or the request says heard, danced to, played or popular; "home" only when it asks for the music of a country itself.
 Rules for a theme. "legs" is empty and "born" is null. Plan 2 to 5 sections in the order they play, one if the list is short or keeps one even mood, so that the whole opens, builds and comes down as the occasion asks: a party peaks late, a dinner stays under the talk, a workout warms up first. "energy" goes from 1 (a lullaby) through 3 (talk over dinner), 5 (a walk in the sun) and 7 (people dance) to 9 (full blast), and carries on from one section to the next. "share" says how much of the list a section takes. Under "songs" name real, released songs you are sure of, about one and a half times as many as the section needs, the best fits first and the original version of each; at most two by one artist, unless the request is about that artist. Never make a song up: each one is looked up, and what does not exist is dropped. Do not reach for the first hits that come to mind: for taste "known" most people should know the songs, for "mixed" half of them are songs they would not have thought of themselves, for "deep" nearly all. "taste" is "deep" when the request wants something new to them or not heard too often. This is a site of music from the whole world: where the request leaves room, a third of the songs or more come from outside the United States and Britain, and several are not sung in English. Keep every limit in the request, such as years, language, country: "nothing older than 2010" is [2010, this year]. "New" or "modern" means about the last ten years, unless a year is given.
 "say" is written in the first person, about what you took as given and the one thing they should correct, for example: "I took Vancouver to be home until 1998 and again from 2003. Tell me if the years are off." or "I took it as a dinner that turns into dancing after the plates are gone." No praise, no promises, no exclamation marks.`;
-export async function plan(env, K, text, given = {}) {
+/* `whom`: the artists it names as an example of what is wanted (`like`, with their styles), or as what is wanted (`by`). See `whom` in room.js. */
+export async function plan(env, K, text, given = {}, whom = {}) {
   const rule = K.read(text),
     j = await ask(
       env,
@@ -96,6 +97,28 @@ export async function plan(env, K, text, given = {}) {
       `Request: ${text}\n${Object.keys(given).length ? 'Already known: ' + JSON.stringify(given) : ''}\nThis year is ${new Date().getUTCFullYear()}.`,
       { max: 2600 + 50 * Math.min(80, given.length || 30) },
     );
+  /* A request that no rule can read gets songs for anybody. Whoever has loved songs here gets what is close to those, and where the model read
+     it, what the model said is enough. */
+  const loved = given.likes?.genres || [],
+    whole = [...(whom.like || []), ...(whom.by || [])].map(fold);
+  /* "music like Chicago" is about the band, and "songs by Cat Stevens" not for a cat */
+  if (whole.length && rule.legs.every(l => whole.includes(fold(l.city || K.place(l.place).name)))) rule.legs = [];
+  const life = rule.legs.length || rule.born || given.legs?.length || given.born,
+    like = !life && whom.like?.length ? whom.like : null;
+  if (like) {
+    rule.artists = rule.artists.filter(a => !fold(whoIn(text).like).includes(fold(a)));
+    /* a rainy day says how lively it is, and the artist what it sounds like */
+    const S = rule.lost || !rule.sections?.length ? [{ title: `Like ${like.join(' and ')}` }] : rule.sections;
+    rule.sections = S.map(s => ({ ...s, genres: rule.genres.length ? rule.genres : whom.genres }));
+    rule.lost = false;
+  } else if (!life && whom.by?.length) {
+    Object.assign(rule, { artists: whom.by, sections: [], genres: [], lost: false });
+  }
+  if (life) rule.lost = false;
+  if (rule.lost && ![j?.genres, j?.artists, j?.legs, j?.only, j?.years, j?.subject].some(x => x?.length))
+    rule.sections = [
+      loved.length ? { title: 'Close to what you love', genres: loved.slice(0, 5), energy: [4, 6] } : ANYBODY,
+    ];
   const b = j
     ? {
         ...rule,
@@ -128,8 +151,11 @@ export async function plan(env, K, text, given = {}) {
   const o = K.plan({ ...b, ...given, text });
   o.say = String(j?.say || '').slice(0, 320);
   o.model = !!j;
-  if (o.legs.length || !o.title || o.title.length > 44)
-    o.title = o.sections.length && o.title?.length <= 44 ? o.title : title(o, K);
+  if (like) o.like = like;
+  else if (!j && whom.by?.length && o.artists.length && !o.legs.length) o.by = whom.by;
+  if (!j && rule.lost) o.lost = loved.length ? 'loved' : 'all';
+  if (o.legs.length || !o.title || o.title.length > 48)
+    o.title = o.sections.length && o.title?.length <= 48 ? o.title : title(o, K);
   return o;
 }
 export const clean = j => {
@@ -137,31 +163,49 @@ export const clean = j => {
   for (const k in j) if (j[k] !== null && j[k] !== '' && !(Array.isArray(j[k]) && !j[k].length)) o[k] = j[k];
   return o;
 };
-/* A name from the request itself: its first words, without the asking. "Make me a playlist for a long drive that …" is "A long drive". */
+/* A name from the request itself: its first words, without the asking. "Make me a playlist for a long drive that …" is "A long drive", and "Songs
+   that my dog would like" keeps its first word, since nothing else says what the rest is about. */
 const ASKING =
-  /^(please|hi|hello|hey|could you|can you|would you|i want|i would like|i'd like|i need|give me|make|create|build|cook|put together|me|us|a list|a playlist|playlist|a mix|mix|some music|music|songs?|something|of|for|to|with|about)\s+/i;
+    /^(please|hi|hello|hey|could you|can you|would you|i want|i would like|i'd like|i need|i'm looking for|give me|make|create|build|cook|put together|find|play|hear|listen to|me|us|a list|a playlist|playlist|a mix|mix|some|music|songs?|something|of|for|to|with|about)\s+/i,
+  KEEP =
+    /^(?:(?:songs?|music) (?:(?:that|which|by|with|without|in|on|under|over|where|when|sung|played|you|i|we|about|for|like|from|to|my|our|his|her|their)\b|similar)|something (?:that|which|like|similar|with)\b)/i,
+  BARE = /^(?:the |some |a few |all )?(?:songs?|music|tunes?|tracks?|hits|something)$/i,
+  WHOSE = /^(?:my|our|his|her|their|a friend|someone|somebody|grandma|grandpa|mum|mom|dad|(?:fans|lovers) of)\b/i;
 export const short = text => {
-  let t = String(text || '')
-      .split(/[.!?;:\n]/)[0]
-      .trim(),
+  const first = String(text || '')
+    .split(/[.!?;:\n]/)[0]
+    .trim()
+    /* "What should I play while painting the fence" */
+    .replace(
+      /^(?:what|which)\b.*?\b(?:play|hear|to|put on|music|songs?)\s+(?:while\s+(?=\S+ing\b)|(?=(?:while|for|when|during|at|on|in|before|after)\b))/i,
+      '',
+    );
+  let t = first,
     u;
   while (
     (u = t.replace(ASKING, '')) !== t &&
     u &&
-    !/^(songs?|music) (about|for|like|from|to)\b/i.test(t) &&
+    !KEEP.test(t) &&
     (/\s/.test(u) || /^(for|of|about|with|to) /i.test(t))
   )
     t = u;
+  if (WHOSE.test(t) && /\bfor $/i.test(first.slice(0, first.length - t.length))) t = 'for ' + t;
+  const whole = t;
   t = t.split(/,| (?:that|which|who|where|when|while|so|but|starting|with songs|with music)\b/)[0].trim();
-  if (t.length > 40) {
+  if (BARE.test(t)) t = whole.split(',')[0].trim();
+  if (t.length > 46) {
     const at = t.lastIndexOf(' for ');
-    if (at > 9 && at <= 40) t = t.slice(0, at);
-    while (t.length > 40 && /\s/.test(t)) t = t.replace(/\s+\S+$/, '');
-    t = t.slice(0, 40).replace(/\s+(and|or|for|with|a|an|the|of|to|in|on|at|by|from)$/i, '');
+    if (at > 9 && at <= 46) t = t.slice(0, at);
+    while (t.length > 46 && /\s/.test(t)) t = t.replace(/\s+\S+$/, '');
+    t = t.slice(0, 46).replace(/(?:\s+(?:and|or|for|with|a|an|the|of|to|in|on|at|by|from))+$/i, '');
   }
   return t.length > 2 ? t[0].toUpperCase() + t.slice(1) : '';
 };
 export const title = (o, K) =>
+  o.like?.length && !o.legs.length
+    ? `Music like ${o.like.join(' and ').length < 38 ? o.like.join(' and ') : o.like[0]}`
+    : titled(o, K);
+const titled = (o, K) =>
   o.genres.length && !o.legs.length && !o.sections?.length
     ? o.genres
         .slice(0, 2)
@@ -177,7 +221,7 @@ export const title = (o, K) =>
               .filter((x, i, L) => L.indexOf(x) === i)
               .slice(0, 3)
               .join(' to ')
-          : 'New playlist';
+          : (o.text && short(o.text)) || 'New playlist';
 
 const LATE =
   'By this age most people go on with what they already love: prefer the styles they like and records by the artists of their youth to the hits of the day.';
