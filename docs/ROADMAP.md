@@ -19,6 +19,7 @@ How to read an item: `[x]` done, `[~]` partly done, `[ ]` to do, `[-]` dropped. 
 - [x] 1.11 **Who has each song.** Three small dots beside a title, for those who switch them on.
 - [-] 1.12 **Your own Spotify, in our player.** Spotify's player is switched off (13.1), and its rules exclude an app with an agent.
 - [x] 1.13 **Recordings nobody owns any more.** In the United States records from before 1926 are free. 1,780 of them play whole in our own player, with the phone locked too, from the Internet Archive, and the photograph of the record's label is their sleeve. On 1 January the records of 1926 join them: one step to run.
+- [x] 1.14 **Music that goes on.** When a list has ended, songs like its last ones follow, unless you switch it off. "Play songs like this" in a song's menu and "Play music like this" on an artist's page start with that song or artist and go on for as long as you listen.
 
 ## 2. Explore
 

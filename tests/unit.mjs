@@ -32,10 +32,12 @@ import {
   bones,
   sounds,
   alike,
+  bucket,
   TYPES,
   NOW,
 } from '../src/shared/model.js';
 import { dances, Kitchen, tongueOf, whoIn } from '../src/shared/cook.js';
+import { basis, onwards, weave } from '../src/shared/onward.js';
 import { exportText } from '../src/shared/export.js';
 import { artRef } from '../src/shared/apple.js';
 import { readList } from '../src/shared/paste.js';
@@ -389,6 +391,65 @@ await test('no request is left with an empty page when there is no model', async
     'For my dad, born 1950 in Lima',
   ])
     assert.ok(!K.read(text).lost, text);
+});
+await test('what goes on after a song is like it, and by many', async () => {
+  const art = async id => (await K.file('a/' + bucket(id) + '.json'))?.[id];
+  for (const [genre, title, singer] of [
+    ['softrock', 'Dreams', 'Fleetwood Mac'],
+    ['bossa', 'Chega de Saudade', 'João Gilberto'],
+    ['afrobeat', 'Zombie', 'Fela Kuti'],
+  ]) {
+    const seed = (await K.file(`g/${genre}.json`)).s
+        .map(song)
+        .find(s => s.title === title && s.artist.startsWith(singer)),
+      A = await art(seed.aids[0]),
+      near = A.be.map(b => b[0]),
+      C = [A, ...(await Promise.all(near.map(art)))].map((x, i) =>
+        (x?.s || []).map(song).filter(s => s.aids[0] === (i ? near[i - 1] : seed.aids[0])),
+      ),
+      L = onwards(seed, C, [], { n: 20, chance: () => 0.5 }),
+      who = [seed, ...L].map(s => s.aids[0]);
+    assert.equal(L.length, 20);
+    assert.ok(
+      new Set(who).size > 7 && who.every((x, i) => !who.slice(i + 1, i + 4).includes(x)),
+      title + ': one after the other',
+    );
+    assert.ok(L.filter(s => s.genres.includes(genre)).length > 9, title + ': its style');
+    assert.ok(L.filter(s => Math.abs(s.year - seed.year) < 16).length > 14, title + ': its years');
+    assert.ok(!L.some(s => fold(s.title) === fold(title)), title + ': not itself again');
+  }
+  /* a list goes on from three of its last songs, the loved one first, and nobody comes twice among four */
+  const at = (id, aid, pop) => ({ id, title: id, artist: aid, aids: [aid], pop, genres: [], tags: [] }),
+    L = [
+      at('a1', 'a', 90),
+      ...Array.from({ length: 9 }, (_, i) => at('b' + i, 'b' + (i % 5), 40 + i)),
+      at('z', 'z', 5),
+    ];
+  assert.deepEqual(
+    basis(L, s => s.id === 'z').map(s => s.id),
+    ['z', 'b8', 'b7'],
+  );
+  const W = weave(
+    [
+      [at('1', 'x', 1), at('2', 'x', 1), at('3', 'y', 1)],
+      [at('4', 'w', 1), at('1', 'x', 1), at('5', 'v', 1)],
+    ],
+    9,
+    [at('0', 'w', 1)],
+  );
+  assert.deepEqual(
+    W.map(s => s.id),
+    ['1', '3', '5', '4', '2'],
+  );
+  /* what cannot be heard here is left out, and what was there already */
+  const s = { id: 'a', title: 'A', artist: 'X', aids: ['x'], year: 1980, genres: ['pop'], tags: [], pop: 50, feel: 0 },
+    M = [1, 2, 3, 4].map(i => ({ ...s, id: 's' + i, title: 'T' + i, aids: ['y' + i] }));
+  assert.deepEqual(
+    onwards(s, [[], M], [], { not: ['s1'], can: x => (x.id === 's2' ? null : 0) })
+      .map(x => x.id)
+      .sort(),
+    ['s3', 's4'],
+  );
 });
 await test('kinds of songs that are asked for by name, and songs by women', async () => {
   for (const [text, kind, says] of [

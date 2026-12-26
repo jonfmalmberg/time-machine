@@ -3,7 +3,9 @@
    were, and whom people put into the same playlists. The facts are MusicBrainz's (tools/library/52_artist_facts.py), those of the charts, and
    what is in the lists people have made public (53_beside.py). */
 import { Art, Face, Flag, Sec } from './kit.jsx';
+import { Icon } from './icons.jsx';
 import * as P from '../core/player.js';
+import { station } from '../core/station.js';
 import { place } from '../core/data.js';
 import { plural } from '../core/store.js';
 import { NOW } from '../../shared/model.js';
@@ -182,10 +184,22 @@ export function Around({ d }) {
     </Sec>
   );
 }
-/* Whom people put into the same playlists, the nearest first. */
-export const Beside = ({ d }) =>
+/* Whom people put into the same playlists, the nearest first; and their music, played together. */
+export const Beside = ({ d, id }) =>
   d.be ? (
-    <Sec title="Often in the same playlists">
+    <Sec
+      title="Often in the same playlists"
+      action={
+        <button
+          class="btn small tint"
+          aria-label={`Play music like ${d.name}`}
+          onClick={() => station(d.songs.find(s => s.aids[0] === id) || d.songs[0], `Music like ${d.name}`)}
+        >
+          <Icon n="play" />
+          Play
+        </button>
+      }
+    >
       <div class="rail" style={{ '--w': '104px' }}>
         {d.be.map(([id, n, cc, art]) => (
           <a key={id} class="tm-by" href={'/artist/' + id}>

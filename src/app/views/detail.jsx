@@ -46,6 +46,7 @@ import { go } from '../core/router.js';
 import { create } from '../core/rooms.js';
 import { love, loved, fmtYear, service, plural, toast } from '../core/store.js';
 import * as P from '../core/player.js';
+import { station } from '../core/station.js';
 
 const ord = n =>
   n +
@@ -365,6 +366,7 @@ export function ArtistView({ id }) {
   const ctx = { kind: 'artist', title: d.name, href: '/artist/' + id },
     L = by === 'top' ? d.songs : [...d.songs].sort((a, b) => (a.year || 9999) - (b.year || 9999)),
     pic = d.songs.find(s => s.art && s.aids[0] === id) || d.songs.find(s => s.art), // not the sleeve of somebody they sang with
+    own = d.songs.find(s => s.aids[0] === id),
     G = new Map();
   for (const s of d.songs) for (const g of s.genres) G.set(g, (G.get(g) || 0) + 1);
   return (
@@ -388,6 +390,7 @@ export function ArtistView({ id }) {
                     e => toast(e.message),
                   ),
               },
+              own && { icon: 'radio', label: 'Play music like this', on: () => station(own, `Music like ${d.name}`) },
               null,
               ...doorsOf(d).map(o => ({ ...o, svc: o.k, out: true })),
             ])
@@ -459,7 +462,7 @@ export function ArtistView({ id }) {
         max={by === 'top' && L.length > 16 ? 12 : 40}
         sub={s => [s.year || null, others(s.artist, d.name)].filter(Boolean).join(' · ') || ' '}
       />
-      <Beside d={d} />
+      <Beside d={d} id={id} />
       <Around d={d} />
       <Charted d={d} />
     </main>

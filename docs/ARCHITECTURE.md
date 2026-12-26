@@ -206,6 +206,8 @@ There is one player for the whole visit. A service's player is made once and mov
 
 Each song's record says who has it (`sv` in `model.js`: 1 Spotify, 2 Apple Music, 4 YouTube, 8 the Internet Archive). From that and the listener's choice (`way` in `core/player.js`) one function, `plays`, tells of any song who would play it: a service, our own preview, or nobody. The queue, the counts under a list, the marks beside a title and the control all ask it, so they cannot disagree.
 
+When two songs are left in the queue, songs like them follow (`core/station.js`, D222). They come from the files of a few artists that the page can load by itself: those of the singer and of the ten whom people put beside them. No server and no model take part. `shared/onward.js` chooses among them.
+
 Of a hundred songs, 97 have half a minute at a known address: 83 at Apple, the others at Deezer. For the rest, and when an address has gone stale, the app looks the song up by its number at Apple, and otherwise asks our server (`/api/sound`), which looks in the library and at Deezer. An iPhone cannot use Apple's search, so the app never does. Browsers on phones do not allow sound before the first tap, so the first song always needs one. What was tried, and what each service allows, is in [`research/2026-12-23-playback.md`](research/2026-12-23-playback.md).
 
 ## People's data

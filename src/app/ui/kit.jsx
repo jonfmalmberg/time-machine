@@ -8,6 +8,7 @@ import { back, came } from '../core/router.js';
 import { complete, place, genre, songInfo, tick } from '../core/data.js';
 import { inStore } from '../../shared/apple.js';
 import * as P from '../core/player.js';
+import { station } from '../core/station.js';
 import { askIn, lately } from '../core/party.js';
 import { friends, songItem } from '../core/friends.js';
 import { toastMsg, toast, love, loved, copy, dots, share, service, shopOf } from '../core/store.js';
@@ -306,6 +307,7 @@ export function songMenu(el, s, { first = [], last = [] } = {}) {
     { icon: on ? 'heart_fill' : 'heart', label: on ? 'Remove from loved' : 'Love', on: () => love(s) },
     { icon: 'next', label: 'Add to queue', on: () => P.enqueue(s) },
     { icon: 'plus', label: 'Add to a playlist', on: () => import('../views/playlists.jsx').then(m => m.addTo(s)) },
+    s.aids?.length > 0 && { icon: 'radio', label: 'Play songs like this', on: () => station(s) },
     null,
     ours && { icon: 'info', label: 'About this song', href: '/song/' + s.id },
     s.aids?.[0] && { icon: 'person', label: s.artist.split(',')[0], href: '/artist/' + s.aids[0] },

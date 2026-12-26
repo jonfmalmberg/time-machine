@@ -2,6 +2,14 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-26, morning (music that goes on)
+
+**Built, 05:00 to 05:45**
+- Songs like the last ones follow when a list has ended, with a switch in the queue and in the settings. A station for a song from its menu, and for an artist from theirs (D222).
+- Read as lists: what follows Dreams, Zombie by Fela Kuti, Chega de Saudade, Satie, Miriam Makeba, Queen and Nirvana, and what follows lists of enka, Christmas, a party and the baroque.
+
+**Not tried:** on a real iPhone with the phone locked.
+
 ## 2026-12-26, early morning (kinds of songs)
 
 **Built, 03:50 to 05:00**

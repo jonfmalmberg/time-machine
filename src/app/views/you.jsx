@@ -9,7 +9,7 @@ import { voiceSheet } from '../ui/host.jsx';
 import { core, country, place, genre } from '../core/data.js';
 import { user, profile, isOwner, signIn, signOut, busy, initials, env, dbDown } from '../core/account.js';
 import * as P from '../core/player.js';
-import { AppleRow, DotsSwitch, wayName, waysSheet } from '../ui/ways.jsx';
+import { AppleRow, DotsSwitch, OnwardSwitch, wayName, waysSheet } from '../ui/ways.jsx';
 import { offered as appleOffered } from '../core/apple.js';
 import { stats, forget, pull, pullArtists, pullLoves, pullTrips, trips } from '../core/passport.js';
 import { KINDS, rowsOf } from '../core/smart.js';
@@ -495,6 +495,7 @@ export function Settings() {
             onClick={voiceSheet}
           />
         )}
+        <OnwardSwitch icon="radio" tint="#c26a2e" />
         <DotsSwitch icon="list" tint="#7b5cd6" />
         {appleOffered && <AppleRow icon="note" tint="#e0435c" />}
         <Li

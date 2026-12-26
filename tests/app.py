@@ -1966,6 +1966,68 @@ with sync_playwright() as pw:
     q.wait_for_timeout(600)
     ok('no errors in the queue', not q.errs, q.errs)
     q.context.close()
+    # ---- songs like this, and what goes on when a list has ended ----
+    q = device('phone')
+    q.route(re.compile(r'\.m4a|dzcdn'), lambda r: r.fulfill(body=hush(30), content_type='audio/wav'))
+    q.add_init_script("localStorage.setItem('wmtm.way', JSON.stringify('preview'))")
+    q.goto(B + '/genre/bossa')
+    q.wait_for_selector('.page .song')
+    first = q.locator('.page .song .tt > span:first-child').first.inner_text()
+    q.locator('.page .song .end .ib').first.scroll_into_view_if_needed()
+    q.wait_for_timeout(600)  # a menu shuts when the page moves
+    q.locator('.page .song .end .ib').first.click()
+    q.locator('.menu [role=menuitem]', has_text='Play songs like this').click()
+    q.wait_for_selector('.mini')
+    q.locator('.mini').click()
+    q.wait_for_selector('.np.in')
+    q.locator('.np [aria-label=Queue]').click()
+    q.wait_for_function("document.querySelectorAll('.np .queue .song').length > 15", timeout=15000)
+    who = q.evaluate("[...document.querySelectorAll('.np .queue .song .ar')].map(x => x.innerText.split(' · ')[0])")
+    ok('songs like one song are by many', len(set(who)) > 6 and all(a != b for a, b in zip(who, who[1:])), who)
+    ok(
+        'and the list says what it is',
+        f'Songs like {first}' in q.locator('.np .queue').inner_text() and not q.locator('.np .queue .switch').count(),
+    )
+    q.locator('.np .grab').click()
+    q.wait_for_timeout(600)
+    q.locator('.page .song .end .ib').nth(1).click()
+    q.locator('.menu [role=menuitem]', has_text='About this song').click()
+    q.wait_for_url('**/song/**')
+    q.locator('.btn.prime', has_text='Play').first.click()
+    q.wait_for_selector('.mini')
+    q.locator('.mini').click()
+    q.wait_for_selector('.np.in')
+    if not q.locator('.np .queue').count():
+        q.locator('.np [aria-label=Queue]').click()
+    q.wait_for_function("document.querySelectorAll('.np .queue .song').length > 8", timeout=15000)
+    ok('after a single song others like it go on', 'Keep playing' in q.locator('.np .queue').inner_text())
+    q.locator('.np .queue .switch').click()
+    q.wait_for_timeout(400)
+    ok('unless that is turned off', q.locator('.np .queue .song').count() == 1, q.locator('.np .queue .song').count())
+    q.locator('.np .queue .switch').click()
+    q.wait_for_function("document.querySelectorAll('.np .queue .song').length > 8", timeout=15000)
+    # a station for the song that is on does not begin it again
+    sec = lambda: q.evaluate(
+        "[...document.querySelector('.np').innerText.matchAll(/(\\d+):(\\d\\d)/g)].map(m => m[1] * 60 + +m[2])[0]"
+    )
+    for _ in range(40):
+        if sec() > 1:
+            break
+        q.wait_for_timeout(250)
+    was = sec()
+    q.locator('.np [aria-label=More], .np [aria-label^="More"]').last.click()
+    q.locator('.menu [role=menuitem]', has_text='Play songs like this').click()
+    q.wait_for_function(
+        "document.querySelector('.np .queue').innerText.includes('Songs like') && document.querySelectorAll('.np .queue .song').length > 15",
+        timeout=15000,
+    )
+    ok(
+        'a station for the song that is on lets it play on',
+        q.locator('.np [aria-label=Pause]').count() == 1 and sec() >= was > 1,
+        (was, sec()),
+    )
+    ok('no errors while it goes on', not q.errs, q.errs)
+    q.context.close()
     # ---- a host between the songs: heard before a song, stopped, passed over, written by hand and sent away ----
     q = device('phone')
     q.route(re.compile(r'\.m4a|dzcdn'), lambda r: r.fulfill(body=hush(30), content_type='audio/wav'))

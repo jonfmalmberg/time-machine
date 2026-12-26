@@ -1939,6 +1939,14 @@ button.li:active {
   color: #ffc46a;
   font-weight: 600;
 }
+.np .qh .switch {
+  flex: none;
+  align-self: center;
+  padding: 0;
+}
+.np .qh:has(.switch) {
+  align-items: center;
+}
 .np .queue .edr {
   background: none;
 }

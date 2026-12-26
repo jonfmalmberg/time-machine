@@ -725,16 +725,34 @@ export function play(list, i = 0, ctx = null, all = false) {
 }
 /* Another list takes the place of the one that played. What was added by hand still comes next. */
 let root = []; // the list as it was handed over
+/* What follows when the list has ended, put behind everything else (station.js): these are known apart, so that they can go again. */
+export const grown = signal(new Set());
+export function grow(songs) {
+  const L = queue.value,
+    N = songs.filter(s => !L.some(x => x.id === s.id));
+  batch(() => {
+    grown.value = new Set([...grown.value, ...N.map(s => s.id)]);
+    queue.value = [...L, ...N];
+  });
+}
+export const prune = () => (queue.value = queue.value.filter((s, k) => k <= at.value || !grown.value.has(s.id)));
 function begin(list, i, ctx) {
   const W = queue.value.slice(at.value + 1, at.value + 1 + added.value);
   root = list.map(s => s.id);
   guest = false;
   spoke = '';
   batch(() => {
+    grown.value = new Set();
     queue.value = [...list.slice(0, i + 1), ...W, ...list.slice(i + 1)];
     at.value = i;
     context.value = ctx;
   });
+}
+/* A list that begins with one song. When that song is on already it stays on, and only what comes after it changes. */
+export function lead(s, ctx) {
+  if (now.value?.id !== s.id || led.value) return play([s], 0, ctx, true);
+  begin([s], 0, ctx);
+  if (!playing.value) toggle();
 }
 /* A song that the chosen service does not have, tapped all the same: what is playing goes on, and the preview is one tap away. */
 function absent(list, i, ctx) {

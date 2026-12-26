@@ -1235,3 +1235,9 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 
 ### D221. The years that were asked for are kept to
 26 December. A list of the 1980s could hold songs from 1978 to 1991, because the engine looked two years to either side. It does so now only where fewer than twelve songs of a style are from the years themselves.
+
+### D222. Music goes on when a list has ended
+26 December. A list ended in silence, and a single song after three minutes. The big services go on by themselves, and the owner had asked on 23 December that music should not stop.
+- **What follows is made from people's own lists, not by a model:** the singer and the ten who stand most often in the same lists (D197), and of their songs those of the same style, from about the same years and about as lively, nobody twice among four. After a list it goes by three of its last ten songs, the loved ones first. Christmas goes on with Christmas.
+- **It is on until somebody switches it off,** in the queue, where it can be seen beforehand, or in the settings. It stays away where songs are judged one by one, from a chapter's short examples, and from a room, where the DJ says what comes next.
+- What was heard in the last three hours does not come again.

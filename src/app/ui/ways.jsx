@@ -2,7 +2,8 @@
 import { useEffect } from 'preact/hooks';
 import * as P from '../core/player.js';
 import * as Apple from '../core/apple.js';
-import { dots } from '../core/store.js';
+import { setOnward } from '../core/station.js';
+import { dots, onward } from '../core/store.js';
 import { Icon } from './icons.jsx';
 import { Li, openSheet, Seg, SERVICE, Sheet, Switch } from './kit.jsx';
 import { take, TAKERS } from './take.jsx';
@@ -163,6 +164,11 @@ export const DotsSwitch = ({ icon, tint }) => (
     }
   >
     <Switch on={dots.value} label="Show who has each song" onChange={v => (dots.value = v)} />
+  </Li>
+);
+export const OnwardSwitch = ({ icon, tint }) => (
+  <Li icon={icon} tint={tint} title="Keep playing" sub="When a list has ended, songs like it go on">
+    <Switch on={onward.value} label="Keep playing" onChange={setOnward} />
   </Li>
 );
 

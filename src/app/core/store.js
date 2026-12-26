@@ -30,6 +30,7 @@ export function saved(k, d) {
 export const theme = saved('theme', 'auto'); // auto, light, dark
 export const service = saved('service', 'apple'); // the listener's own music service: it stands first where a song or a list can be opened
 export const dots = saved('dots', false); // beside every song, which services have it
+export const onward = saved('onward', true); // when a list has ended, songs like its last go on (station.js)
 /* The country whose Apple store the listener shops in: where they are, as our server sees it, else where their language is spoken. */
 const shop = saved('shop', null); // {cc, at}
 export const shopOf = () => {

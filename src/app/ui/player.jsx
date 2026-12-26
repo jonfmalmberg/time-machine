@@ -3,14 +3,15 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import * as P from '../core/player.js';
 import * as H from '../core/host.js';
 import { Icon } from './icons.jsx';
-import { ARCHIVE, Art, SongRow, Spin, SERVICE, SongMenu, doors, ink } from './kit.jsx';
+import { ARCHIVE, Art, SongRow, Spin, SERVICE, SongMenu, Switch, doors, ink } from './kit.jsx';
 import { Ways } from './ways.jsx';
 import { Saying } from './host.jsx';
 import { place as spot, pull } from './whole.jsx';
 import { artUrl, flag } from '../../shared/model.js';
 import { carry, land } from '../../shared/carry.js';
 import { place, genre } from '../core/data.js';
-import { love, loved, shape } from '../core/store.js';
+import { love, loved, onward, shape } from '../core/store.js';
+import { setOnward } from '../core/station.js';
 
 /* How far what is heard now has gone, and how long it is, in seconds: the song, or the words before it. */
 const run = () => {
@@ -129,7 +130,11 @@ function Coming({ title }) {
     held = useRef(null),
     L = P.queue.value,
     a = P.at.value,
-    n = P.added.value;
+    n = P.added.value,
+    /* where the songs begin that follow by themselves; a station is made of nothing else */
+    from = L.findIndex((s, k) => k > a + n && P.grown.value.has(s.id)),
+    ends = !P.led.value && !P.hold.value && !P.context.value?.quick && !P.context.value?.seed,
+    cut = ends && from > 0 ? from : L.length;
   useLayoutEffect(() => {
     const on = pane.current.querySelector('.song.now');
     if (on) pane.current.scrollTop = on.offsetTop - pane.current.offsetTop;
@@ -192,13 +197,21 @@ function Coming({ title }) {
           </div>
         </>
       )}
-      {L.length > a + 1 + n && (
+      {cut > a + 1 + n && (
         <div class="qh">
           <b>{!n ? 'Next' : title ? 'Then goes on with' : 'Then'}</b>
           {title && <span class="trunc">{title}</span>}
         </div>
       )}
-      {L.slice(a + 1 + n).map((s, i) => row(s, a + 1 + n + i))}
+      {L.slice(a + 1 + n, cut).map((s, i) => row(s, a + 1 + n + i))}
+      {ends && (
+        <div class="qh">
+          <b>Keep playing</b>
+          <span class="trunc">songs like these</span>
+          <Switch on={onward.value} onChange={setOnward} label="Keep playing songs like these" />
+        </div>
+      )}
+      {L.slice(cut).map((s, i) => row(s, cut + i))}
     </div>
   );
 }

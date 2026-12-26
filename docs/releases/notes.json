@@ -1,6 +1,28 @@
 {
  "rounds": [
   {
+   "id": "2026-12-26c",
+   "date": "2026-12-26",
+   "title": "Music that goes on",
+   "note": "",
+   "items": [
+    {
+     "id": "onward",
+     "asked": "It would be nice if it music continued playing across site",
+     "did": "When a list has ended, songs like its last ones follow. The queue shows them two songs before, under \"Keep playing\", with a switch.",
+     "test": "Play a single song from its page and open the queue: would you leave the songs after it on?",
+     "href": "/song/bw9fn69y9a"
+    },
+    {
+     "id": "station",
+     "asked": "",
+     "did": "\"Play songs like this\" stands in the menu of every song, and \"Play music like this\" in the menu of every artist. It starts at once and goes on for as long as you listen.",
+     "test": "An artist you know well, the three dots, Play music like this. Who is in it that does not belong there?",
+     "href": "/library/artists"
+    }
+   ]
+  },
+  {
    "id": "2026-12-26b",
    "date": "2026-12-26",
    "title": "Kinds of songs",
