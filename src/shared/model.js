@@ -62,6 +62,31 @@ export const WORDS = {
   comedy: 'Comedy',
 };
 /* What a song is about, as Wikipedia files it (tools/library/themes.txt). */
+/* Kinds of songs that people ask for by name: as Wikipedia files them, and one-hit wonders as the charts and the listeners tell
+   (tools/site_data.py). The filter "Theme" offers them beside what songs are about. */
+export const TYPES = {
+  women: 'By women',
+  girls: 'Bands of women',
+  ones: 'Number ones',
+  onehit: 'One-hit wonders',
+  duets: 'Duets',
+  eurovision: 'Eurovision',
+  winners: 'Won Eurovision',
+  film: 'Film themes',
+  tv: 'Television themes',
+  oscars: 'Won an Oscar',
+  grammy: 'Won a Grammy',
+  bond: 'James Bond',
+  novelty: 'Novelty songs',
+  banned: 'Banned songs',
+  diss: 'Diss tracks',
+  answer: 'Answers to a song',
+  after: 'Out after a death',
+  feminist: 'Women’s anthems',
+  cup: 'World Cup',
+  acappella: 'Voices only',
+  medley: 'Medleys',
+};
 /* What a song can be played on (tools/site_data.py), as the filter names it. */
 export const INSTRUMENTS = {
   piano: 'Piano',
@@ -139,7 +164,8 @@ export const song = t => ({
   cc: t[11] || '',
   sv: t[12] ?? (t[9] ? 4 : 0) + (/^ap\d/.test(t[0]) ? 2 : 0), // records from before 24 December 2026 do not say
   feel: t[13] || 0, // flow.js
-  own: t[14] || 0, // sung in the language of the singer's country: 1, or in English instead: 2
+  own: t[14] & 3, // sung in the language of the singer's country: 1, or in English instead: 2
+  she: (t[14] & 4) > 0, // by a woman
 });
 /* Traditional Chinese characters are searched as the simplified ones, so either way of writing a title finds it. The pairs come
    with the library (data/han.json); until they are there, a title is found as it is written. */

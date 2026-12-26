@@ -2,6 +2,17 @@
 
 One entry per working session, newest first: what was done, what was decided and why, what was left unfinished or untested. This is the project's journal. The plan is in [`ROADMAP.md`](ROADMAP.md).
 
+## 2026-12-26, early morning (kinds of songs)
+
+**Built, 03:50 to 05:00**
+- Twenty-one kinds of songs that people ask for by name (D220): in the library, on the search page, on a song's page, in a request and for assistants.
+- Songs by women, alone or with a style, a place or years: "jazz by women", "female singers from Mali".
+- A list for given years keeps to them (D221).
+- "Nothing sad" had been read as sad, and "songs that feel like Dreams by Fleetwood Mac" as a wish for the Japanese band Dreams Come True. Both were examples on our own page. All eleven are read rightly now.
+- By hand: 65 songs whose first label was wrong, such as hip hop for Glass Tiger and reggae for Vanessa-Mae. Christmas songs are known by their titles in fifteen more languages.
+
+**Not tried:** a request for one of these with the model, whose time on the test site is used up until tonight.
+
 ## 2026-12-26, night (never an empty page)
 
 The first list made with the new library was an hour of quiet piano and chamber music. It held a song from Fujian and a furious quartet by Shostakovich, and when the day's time for the model was used up, most plain requests came out empty.

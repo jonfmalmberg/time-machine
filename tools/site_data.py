@@ -37,6 +37,8 @@ XMAS = re.compile(
     r'|campana sobre campana|mary,? did you know|(?:wexford|coventry|sussex|huron) carol|first nowell|merry gentlemen|il est n[ée] le divin'
     r'|how a rose e|es ist ein.? ros|good christian men|(?:road to|cradle in|birth in) bethlehem|personent hodie|in dulci jubilo|once in royal'
     r'|while shepherds|patapan'
+    r'|\bpasko|mamasko|karácsony|vánoc|vianoc|božić|crăciun|\bkolęd|\bkoled(?!z)|boże narodzenie|\bkerst|\bjõul|kalėd|ziemassvēt|\bjóla'
+    r'|és nadal|nadal de|різдв|коляд|χριστούγ|κάλαντα|giáng sinh|성탄|恋人がサンタクロース'
     r'|tannenbaum|away in a manger|frosty the|クリスマス|聖誕|圣诞|크리스마스|рождеств|\bjul(en|e|afton|sang|sång|etid)?\b|joulu',
     re.I,
 )
@@ -186,6 +188,24 @@ BY_NAME = [
 ]
 HALL_GENRES = set('classical baroque romantic impression modernism renaiss medpoly minimal opera'.split())
 INSTRUMENTS = 'piano guitar saxophone trumpet violin cello flute clarinet harmonica accordion organ harp trombone sitar oud kora banjo ukulele pipes quartet orchestra choir'.split()
+
+
+KINDS = 'women girls ones onehit duets eurovision winners film tv oscars grammy bond novelty banned diss answer after feminist cup acappella medley'.split()
+
+
+def one_hit(AB, now):
+    """The songs that are the only hit of whoever sings them: one alone was high on a chart on record, and of the others none is half as well known.
+    Not of the last years, since there the second may still come."""
+    out = set()
+    for A in AB.values():
+        for a, r in A.items():
+            L = [t for t in r.get('s', ()) if t[3] and t[3][0] == a]
+            if not L or not r.get('on') or max(o[1] for o in r['on']) != 1 or min(o[2] for o in r['on']) > 20:
+                continue
+            P = [t[10] if len(t) > 10 else 0 for t in L[:2]] + [0]
+            if P[0] >= 52 and P[1] <= min(54, P[0] - 20) and L[0][4] and L[0][4] <= now - 6:
+                out.add(L[0][0])
+    return out
 
 
 def played_on(title, who, hall, opera, sung):
@@ -403,6 +423,29 @@ def build(out_dir):
         l = media.get(k, {}).get('lang')
         return (2 if l == 'en' else 1) if l and cc_of[k] and cc_of[k] not in ENGLISH else 0
 
+    def hers(k):
+        """Whether it is by a woman: the first who is named, or in the concert hall whoever sings."""
+        A = [arts[c['artist']] for c in songs[k]['credits'] if c['artist'] in arts]
+        hall = songs[k].get('work') or media.get(k, {}).get('b') == 'classical'
+        return bool(A and (A[0].get('woman') or hall and any(a.get('woman') and a.get('plays') == 'voice' for a in A)))
+
+    def duet(k):
+        """Whether a woman and a man sing it together: two names of equal rank, neither of them somebody's guest, a player or a producer."""
+        C, m = songs[k]['credits'], media.get(k, {})
+        if len(C) != 2 or any(c['role'] != 'main' or c['artist'] not in arts for c in C):
+            return False
+        a, b = (arts[c['artist']] for c in C)
+        if not all(x.get('person') and x.get('mb') and x.get('plays', 'voice') == 'voice' for x in (a, b)):
+            return False
+        loud = {G[g]['family'] for g in m.get('g', ())[:1] if g in G} & {'dance', 'electronica', 'hiphop'}
+        return (
+            bool(a.get('woman')) != bool(b.get('woman'))
+            and not loud
+            and m.get('b') not in ('electronic', 'dance', 'hiphop', 'classical')
+            and not m.get('wordless')
+            and {a['name'], b['name']} != {'John Lennon', 'Yoko Ono'}
+        )
+
     for k, s in songs.items():
         A = [arts[c['artist']] for c in s['credits'] if c['artist'] in arts]
         m = media.get(k, {})
@@ -443,7 +486,7 @@ def build(out_dir):
             cc,
             has(m),
             feel(k),
-            tongue(k),
+            tongue(k) + 4 * hers(k),
         ]
         while t and not t[-1]:
             t.pop()
@@ -943,6 +986,7 @@ def build(out_dir):
                     ('t', 'tempo'),
                     ('ab', 'about'),
                     ('at', 'places'),
+                    ('kd', 'kind'),
                 )
                 if b in w
             }
@@ -1139,8 +1183,17 @@ def build(out_dir):
     place_ = {l: chr(49 + i) for i, (l, _) in enumerate(tongues)}
     tone = lambda l: place_.get(l, '0')
     ab = collections.defaultdict(list)
+    # and what kind of song it is, by the same: a duet, a number one; by a woman; and the only hit its singer had
+    once = one_hit(AB, NOW)
+    kind_of = lambda k: [
+        *(x for x in wiki.get(k, {}).get('kind', ()) if x in KINDS),
+        *(['duets'] if duet(k) and 'duets' not in wiki.get(k, {}).get('kind', ()) else []),
+        *(['women'] if hers(k) else []),
+        *(['girls'] if hers(k) and not arts[songs[k]['credits'][0]['artist']].get('person') else []),
+        *(['onehit'] if sid(k) in once else []),
+    ]
     for i, k in enumerate(order):
-        for t in wiki.get(k, {}).get('about', ()):
+        for t in [*wiki.get(k, {}).get('about', ()), *kind_of(k)]:
             ab[t].append(i)
     files['mood.json'] = {
         'e': ''.join(letter_(m and min(38, round(m['energy'] * 4)) + 39 * bool(m.get('wordless'))) for m in heard_),
@@ -1190,7 +1243,11 @@ def build(out_dir):
             names_[t] = [f's{len(names_)}', len(L)]
             files[f't/{names_[t][0]}.json'] = {'s': [T[k] for k in L[:400]]}
     for t, L in ab.items():
-        files[f't/{t}.json'] = {'s': [T[order[i]] for i in L[:900]]}
+        # the best known of all, and of each country the best forty: "Italian duets" has to find some. Of the number ones enough for every year.
+        n, O, of_cc = 4000 if t == 'ones' else 900, [order[i] for i in L], collections.Counter()
+        files[f't/{t}.json'] = {
+            's': [T[k] for x, k in enumerate(O) if of_cc.update([cc_of[k]]) or x < n or of_cc[cc_of[k]] <= 40]
+        }
     # and the songs whose title names something people ask for songs about, in the language of where they come from: Wikipedia's categories
     # know mostly English ones. Of a country no more than forty for each.
     names = Named()
@@ -1331,7 +1388,8 @@ def build(out_dir):
         'who': collections.Counter(
             r[2] for r in famous if r[2]
         ),  # how many of those with a story are from each country
-        'themes': sorted(((t, len(L)) for t, L in ab.items()), key=lambda x: (-x[1], x[0])),
+        'themes': sorted(((t, len(L)) for t, L in ab.items() if t not in KINDS), key=lambda x: (-x[1], x[0])),
+        'kinds': [[t, len(ab[t])] for t in KINDS if len(ab.get(t, ())) > 11],
         'stats': {
             'songs': len(T),
             'artists': len(aks),

@@ -845,6 +845,11 @@ with sync_playwright() as pw:
     u.locator('[aria-label="Clear Played on"]').click()
     u.wait_for_function("!location.search.includes('kora')", timeout=8000)
     ok('and all of them again', 'Played on' in u.locator('.chips').inner_text())
+    u.locator('[role=button]', has_text='Kind').click()
+    u.locator('.sheet').get_by_text('One-hit wonders', exact=True).click()
+    u.wait_for_function("location.search.includes('w=onehit')", timeout=8000)
+    u.wait_for_function("document.querySelector('.vrow .song')?.innerText.includes('Stardust')", timeout=30000)
+    ok('the only hits of those who had one', number() > 100, number())
     u.goto(B + '/library/songs?t=road&l=en')
     u.wait_for_selector('.vrow .song', timeout=30000)
     ok(

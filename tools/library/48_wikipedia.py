@@ -297,6 +297,37 @@ SAME = [  # categories that are not called "Songs about …", and what they are 
 ]
 
 
+KIND = [  # what people ask for by name and no title tells: the category that says it. The names are in KINDS, src/shared/model.js
+    (re.compile(a, re.I), b)
+    for a, b in (
+        (r'number.one (?:\w+ )*(?:singles|songs)', 'ones'),
+        (r'vocal duets$', 'duets'),
+        (r'^eurovision songs of|eurovision song contest.winning songs', 'eurovision'),
+        (r'eurovision song contest.winning songs', 'winners'),
+        (r'^film theme songs|^love themes from|songs from james bond films|songs written for films', 'film'),
+        (r'(?:television|telenovela|animated|drama|sitcom|soap opera|anime|children.s)\b.*theme (?:songs|music)', 'tv'),
+        (r'best original song academy award', 'oscars'),
+        (r'songs from james bond films', 'bond'),
+        (r'songs banned by|banned songs', 'banned'),
+        (r'novelty songs|musical parodies', 'novelty'),
+        (r'diss tracks', 'diss'),
+        (r'songs released posthumously', 'after'),
+        (r'fifa world cup (?:official )?songs|world cup songs', 'cup'),
+        (r'grammy award for (?:record|song) of the year', 'grammy'),
+        (r'a cappella songs', 'acappella'),
+        (r'answer songs', 'answer'),
+        (r'music medleys', 'medley'),
+        (r'feminist anthems|songs about feminism', 'feminist'),
+    )
+]
+
+
+def kinds(cats):
+    """What kind of song it is, as far as a category says so: ['ones', 'duets']."""
+    C = [c.replace('_', ' ').strip() for c in cats]
+    return [k for r, k in KIND if any(r.search(c) for c in C)]
+
+
 def themes(cats):
     """The themes, the most telling first; the subjects as they are called, "trains"; and the places: [('US', 'New York City')]."""
     T, S, P = [], [], []
@@ -375,6 +406,8 @@ def main():
     for k, s in songs.items():
         for t in keys(s['title']):
             have[t].append(k)
+    DUO = re.compile(r'&| and | y | und | et |/')  # two people under one name
+    who_ = lambda k: arts[songs[k]['credits'][0]['artist']]['name'] if songs[k]['credits'] else ''
     out, n = {}, collections.Counter()
     for f in sorted(os.listdir(OUT)):
         if not f.endswith('.jsonl'):
@@ -391,6 +424,7 @@ def main():
             )
             wrote = people(' | '.join(r['boxes'][0].get(x, '') for x in ('writer', 'composer', 'lyricist')))
             T, S, P = themes(r['cats'])
+            kind = kinds(r['cats'])
             hits = set()
             for i, b in enumerate(r['boxes']):
                 who = singers(b, '' if i else r['about'])
@@ -418,11 +452,20 @@ def main():
                                     w['of'] = S[:6]
                                 if P:
                                     w['places'] = P[:3]
+                                if K := [
+                                    x
+                                    for x in kind
+                                    if x != 'duets' or len(songs[k]['credits']) > 1 or DUO.search(who_(k))
+                                ]:
+                                    w['kind'] = K
                                 if k not in out or len(w) > len(out[k]):
                                     out[k] = w
             n['found'] += bool(hits)
     print(dict(n), len(out), 'songs of ours')
-    print({x: sum(1 for w in out.values() if x in w) for x in ('by', 'made', 'key', 'tempo', 'about', 'places')})
+    print(
+        {x: sum(1 for w in out.values() if x in w) for x in ('by', 'made', 'key', 'tempo', 'about', 'places', 'kind')}
+    )
+    print(collections.Counter(x for w in out.values() for x in w.get('kind', ())).most_common())
     return out, songs, arts, media, called
 
 

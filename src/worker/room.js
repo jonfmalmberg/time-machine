@@ -763,7 +763,11 @@ export class Room extends DurableObject {
   async whom({ like, by, of }) {
     const K = this.shelf.kitchen,
       style = n => fold(K.findGenre(n)?.name || '') === fold(n),
-      A = like ? await this.shelf.whose(like, style, true) : [],
+      /* "songs that feel like Dreams by Fleetwood Mac": the song says how lively, and whoever sings it what it sounds like */
+      [, name, singer] = /^["“]?(.{2,60}?)["”]? by (.+)$/i.exec(like || '') || [],
+      hers = singer ? await this.shelf.whose(singer) : [],
+      seed = hers[0] && (await this.shelf.resolve(`${hers[0].name} - ${name}`)),
+      A = seed ? hers.slice(0, 1) : like ? await this.shelf.whose(like, style, true) : [],
       B = by ? await this.shelf.whose(by) : of ? await this.shelf.whose(of, n => style(n) || !!K.findPlace(n)) : [];
     this.company = null;
     if (!A.length) return { like: [], by: B.map(a => a.name), genres: [] };
@@ -798,6 +802,7 @@ export class Room extends DurableObject {
     };
     return {
       like: A.map(a => a.name),
+      song: seed || null,
       by: [],
       genres: [...kinds]
         .sort((a, b) => b[1] - a[1])

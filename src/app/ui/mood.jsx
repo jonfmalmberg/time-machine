@@ -2,7 +2,7 @@
    the keys on the circle of fifths, and the facts on a song's own page. */
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { apart, feel, fifth, keyName } from '../../shared/flow.js';
-import { THEMES } from '../../shared/model.js';
+import { THEMES, TYPES } from '../../shared/model.js';
 import { moods, slug, sounds } from '../core/data.js';
 import { Li, Pick, Seg, Sheet, Spin, Switch, openSheet } from './kit.jsx';
 
@@ -37,7 +37,7 @@ const words = q =>
     .map((w, i) => (i && !/ (?:major|minor)/.test(w) ? w.toLowerCase() : w))
     .join(', ');
 /* Whether a list of the library is asked for something that stands in mood.json. */
-export const moody = q => !!(q.e || q.b || q.v || q.k || q.t || q.l || q.i);
+export const moody = q => !!(q.e || q.b || q.v || q.k || q.t || q.w || q.l || q.i);
 /* Which songs of the library are like that, from the columns of mood.json. A song that nobody measured, or whose key or subject is not
    written down anywhere, is not among them. Null when nothing is asked. */
 export function sounding(q) {
@@ -49,11 +49,12 @@ export function sounding(q) {
   if (!moody(q)) return null;
   if (!M) return () => false;
   const about = q.t && M.about(q.t),
+    kind = q.w && M.about(q.w),
     tongue = q.l && 49 + M.langs.indexOf(q.l), // "0" and 48 is a song whose language nobody has written down
     hand = q.i && 49 + (M.insts || []).indexOf(q.i);
   if (tongue === 48 || hand === 48) return () => false;
   return i => {
-    if (q.t && !about?.has(i)) return false;
+    if ((q.t && !about?.has(i)) || (q.w && !kind?.has(i))) return false;
     if (q.l && M.l.charCodeAt(i) !== tongue) return false;
     if (q.i && M.i.charCodeAt(i) !== hand) return false;
     if (e || b || v) {
@@ -271,11 +272,16 @@ export function Written({ w }) {
         ))}
         <Li title="The whole story" sub="Wikipedia" href={wiki(w.p)} out />
       </div>
-      {w.ab && (
+      {(w.ab || w.kd) && (
         <div class="wrap" style="margin-top:12px">
-          {w.ab.map(t => (
+          {w.ab?.map(t => (
             <a key={t} class="chip" href={'/library/songs?t=' + t}>
               {THEMES[t]}
+            </a>
+          ))}
+          {w.kd?.map(t => (
+            <a key={t} class="chip" href={'/library/songs?w=' + t}>
+              {TYPES[t]}
             </a>
           ))}
         </div>

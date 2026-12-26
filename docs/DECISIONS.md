@@ -1226,3 +1226,12 @@ Worked out with the owner by screenshots on 23 Nov. The reasons matter more than
 26 December. A request that names an artist as an example brought twenty songs by that artist when the model was away, and a guess from its memory when it was there.
 - **People have already answered it:** the ten artists who stand most often in the same lists as him (`data/beside.json`, D197) fill most of the list, he himself has two or three songs, and what only shares his style has to be from about his years. The model chooses from these, too.
 - **Names are looked up, not guessed.** The longest name that exists counts, so "Simon & Garfunkel and Cat Stevens" is two and "Chicago" after "like" is the band. In small letters it has to be somebody known, since nearly every word is the name of some band. "Songs like Bohemian Rhapsody" goes by whoever sings the best known song of that name.
+
+### D220. Kinds of songs
+26 December. "One-hit wonders" or "songs by women" is a plain request, and neither a style nor a mood nor a subject answers it.
+- **Eighteen kinds come from the categories of Wikipedia's articles on songs** (`KIND` in `48_wikipedia.py`, `kind` in `data/wiki/`), from number ones in 60 countries to songs the BBC banned. Charity singles were left out, since the category names the song for a cover that somebody else recorded. Duets are also counted from our own credits, a woman and a man of equal rank, because Wikipedia's are nearly all English.
+- **One-hit wonders are counted, not listed.** A song is one when it alone of its singer's was among the first twenty of a chart on record, none of the others is within twenty points of it in how well known they are, and it is six years old or more, since the second hit may still come. That finds 300, with The Archies, Taco and Baz Luhrmann among them (`one_hit` in `site_data.py`).
+- **Who is a woman, MusicBrainz says** of 13,400 of our singers (`woman` beside an artist). Bands count when two members or more are known and all of them are women, 801 of them, from The Supremes to Babymetal. A band with a woman singing and men around her is not among them, since no catalogue here says who sings. In a request it holds for every song, unless the model named it.
+
+### D221. The years that were asked for are kept to
+26 December. A list of the 1980s could hold songs from 1978 to 1991, because the engine looked two years to either side. It does so now only where fewer than twelve songs of a style are from the years themselves.

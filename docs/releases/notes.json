@@ -1,6 +1,35 @@
 {
  "rounds": [
   {
+   "id": "2026-12-26b",
+   "date": "2026-12-26",
+   "title": "Kinds of songs",
+   "note": "",
+   "items": [
+    {
+     "id": "kinds",
+     "asked": "",
+     "did": "The library has a filter \"Kind\": number ones, one-hit wonders, duets, Eurovision, James Bond, songs that won an Oscar, songs that were banned, and twelve more. They stand on the search page, too, and a song's own page says which it is.",
+     "test": "Library, Songs, Kind, One-hit wonders. Is somebody in there who had more than one hit?",
+     "href": "/library/songs?w=onehit"
+    },
+    {
+     "id": "women",
+     "asked": "",
+     "did": "Songs by women, alone or with a style, a country or a decade. It knows 13,400 singers and 800 bands of women. A band with a woman singing and men around her is not among them, because no catalogue says who sings.",
+     "test": "Ask for \"jazz by women\", or choose Kind, By women and a country you know.",
+     "href": "/library/songs?w=women"
+    },
+    {
+     "id": "years-kept",
+     "asked": "",
+     "did": "A playlist for the 1980s holds songs from 1980 to 1989. Before, a few were from the years around them.",
+     "test": "Ask for one-hit wonders of the eighties.",
+     "href": "/new?text=One-hit%20wonders%20of%20the%20eighties"
+    }
+   ]
+  },
+  {
    "id": "2026-12-26a",
    "date": "2026-12-26",
    "title": "Never an empty playlist",

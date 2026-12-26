@@ -175,6 +175,36 @@ def listeners(arts):
     return out
 
 
+def women(arts):
+    """Who is a woman, by MusicBrainz, so that somebody can ask for songs by women; and the bands of which two members or more are known, all of
+    them women."""
+    by = {a['mb']: i for i, a in arts.items() if a.get('mb')}
+    she, band, sex = set(), {}, {}
+    for l in open(DUMP + 'artist', encoding='utf-8'):
+        r = l.split('\t', 13)
+        if r[10] == '1' and r[12] != '\\N':
+            sex[r[0]] = r[12] == '2'
+        if r[1] in by:
+            if r[10] == '1' and r[12] == '2':
+                she.add(by[r[1]])
+            elif r[10] != '1':
+                band[r[0]] = by[r[1]]
+    kind = {
+        r[0]
+        for r in (l.split('\t') for l in open(DUMP + 'link_type', encoding='utf-8'))
+        if r[4] == r[5] == 'artist' and r[6] == 'member of band'
+    }
+    link = {r[0] for r in (l.split('\t', 2) for l in open(DUMP + 'link', encoding='utf-8')) if r[1] in kind}
+    of = collections.defaultdict(dict)
+    for l in open(DUMP + 'l_artist_artist', encoding='utf-8'):
+        r = l.split('\t', 4)
+        if r[1] in link and r[3] in band:
+            of[r[3]][r[2]] = sex.get(r[2])
+    all_ = {band[b] for b, M in of.items() if len(M) > 1 and all(M.values())}
+    print(len(she), 'women,', len(all_), 'bands of women:', ', '.join(sorted(arts[a]['name'] for a in all_)[:60]))
+    return she | all_
+
+
 def main():
     arts = {a['id']: a for a in rows('data/artists/*.json')}
     if 'ask' in sys.argv:
@@ -261,10 +291,14 @@ def main():
     for t in [*TRADES, 'voice']:
         L = sorted(C[t], reverse=True)
         print(f'## {t} {len(L)}:', ', '.join(f'{x}' for _, x in L[: 60 if 'show' in sys.argv else 14]))
+    she = women(arts)
     if '--write' in sys.argv:
         B = collections.defaultdict(list)
         for a in arts.values():
             a.pop('plays', None)
+            a.pop('woman', None)
+            if a['id'] in she:
+                a['woman'] = True
             if a['id'] in out:
                 a['plays'] = out[a['id']]
             B[a['id'][2]].append(a)

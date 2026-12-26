@@ -446,6 +446,12 @@ def ready(text, n):
 d, W = ready('music like the smiths for a rainy day', 20)
 ok('music like somebody is that of others too', 1 <= sum('The Smiths' in w for w in W) <= 3 and len(set(W)) > 9, W)
 ok('and is called so', d['title'] == 'Music like The Smiths', d['title'])
+d, W = ready('Songs that feel like Dreams by Fleetwood Mac, from anywhere in the world.', 16)
+ok(
+    'a song as the example',
+    d['title'] == 'Songs like Dreams' and len(set(W)) > 7 and 'DREAMS COME TRUE' not in W,
+    (d['title'], W),
+)
 d, W = ready('Songs by Simon & Garfunkel and ABBA', 16)
 ok('songs by two artists are theirs alone', {'ABBA', 'Simon & Garfunkel'} == set(W) and len(W) >= 14, W)
 Y = [x['s'][4] for x in d['songs'] if x['s'][4]]
@@ -679,6 +685,10 @@ t, _ = tool('songs_from', about='trains', limit=30)
 ok('songs about something', 'about trains' in t and 'Folsom Prison Blues' in t, t)
 t, _ = tool('songs_from', about='New York', language='Spanish', limit=5)
 ok('both at once, and an answer when there is little', 'in Spanish about New York' in t, t)
+t, _ = tool('songs_from', about='Eurovision', place='Ireland', limit=6)
+ok('a kind of song, from one country', t.count(' (IE)') >= 5, t)
+t, _ = tool('songs_from', genre='country', by_women=True, limit=12, **{'from': 1965, 'to': 1985})
+ok('songs by women in a genre', t.count(' | ') >= 12 and 'Johnny Cash –' not in t and 'Dolly Parton' in t, t)
 t, _ = tool('songs_from', language='Klingon')
 ok('a language that is none', 'No language called' in t, t)
 t, _ = tool('songs_from', played_on='kora', limit=20)

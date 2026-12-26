@@ -1,7 +1,7 @@
 /* The playlist engine. Given who it is for and where and when they lived, it picks songs from the library and says why.
    It works without any language model; a model, ours or the visitor's own, can choose among the same candidates with more feeling.
    `file(path)` returns a parsed file of the library, or null. */
-import { song, made, charted, decadeOf, fold, setHan, bucket, NOW, WORDS } from './model.js';
+import { song, made, charted, decadeOf, fold, setHan, bucket, TYPES, NOW, WORDS } from './model.js';
 import { lean } from './ear.js';
 import { feel, fit, line as way } from './flow.js';
 
@@ -225,10 +225,46 @@ export const whoIn = text => {
 };
 export const XMAS =
   /christmas|x-?mas|\bno[eë]l\b|navidad|\bnatal\b|natale|weihnacht|santa (claus|baby)|jingle|sleigh|mistletoe|rudolph|let it snow|winter wonderland|silent night|drummer boy|wonderful time of the year|feliz ano|クリスマス|聖誕|圣诞|크리스마스|\bjul(en|e)?\b/i;
+/* Kinds of songs that people ask for by name, and the words a request has for each. Their names are in TYPES (model.js), the songs in t/….json. */
+const KIND = [
+    [/\bone.?hit.?wonders?\b|\bonly hits?\b/, 'onehit'],
+    [
+      /\bgirl.?(?:groups?|bands?)\b|\b(?:all.)?(?:female|women|girl) (?:bands?|groups?)\b|\bbands of (?:women|girls)\b/,
+      'girls',
+    ],
+    [
+      /\bnumber.?(?:ones?|1s?)\b(?! (?:fan|friend|mum|mom|dad))|\bno\. ?1s?\b|#1s?\b|\bchart.?toppers?\b|\btopped the charts?\b/,
+      'ones',
+    ],
+    [/\beurovision.{0,20}\bw(?:in|on)|\bw(?:in|on)\w*\b.{0,20}\beurovision/, 'winners'],
+    [/\beurovision\b/, 'eurovision'],
+    [/\bduets?\b/, 'duets'],
+    [/\bjames bond\b|\bbond (?:themes?|songs?|films?|movies?)\b|\b007\b/, 'bond'],
+    [/\boscar.?(?:winners?|winning)\b|\bsongs?\b.*\b(?:oscars?|academy awards?)\b/, 'oscars'],
+    [/\bgrammy|\bgrammies\b/, 'grammy'],
+    [
+      /\b(?:tv|television|series|sitcom|cartoon) (?:themes?|theme songs?|tunes?|intros?|songs?)\b|\b(?:songs?|themes?|tunes?) (?:from|of|to) (?:tv|television|series|sitcoms)\b/,
+      'tv',
+    ],
+    [/\b(?:film|movie) (?:themes?|theme songs?)\b|\btheme songs?\b/, 'film'],
+    [/\bbanned\b/, 'banned'],
+    [/\bnovelty\b|\bparod(?:y|ies)\b/, 'novelty'],
+    [/\bdiss (?:tracks?|songs?)\b/, 'diss'],
+    [/\banswer (?:songs?|records?)\b/, 'answer'],
+    [/\bposthumous\w*\b|\b(?:released|out) after (?:\w+ ){1,3}death\b/, 'after'],
+    [/\bworld cup\b/, 'cup'],
+    [/\ba.?cappella\b|\bwithout instruments\b/, 'acappella'],
+    [/\bfeminis[mt]\w*\b|\bwomen.s (?:day|rights|anthems?)\b|\bgirl power\b/, 'feminist'],
+    [/\bmedleys?\b/, 'medley'],
+  ],
+  kindIn = text => KIND.find(k => k[0].test(String(text || '').toLowerCase()))?.[1];
+/* "Songs by women", "female singers from Mali": whoever sings has to be one (`she` beside a song). */
+const HERS =
+  /\b(?:by|from) (?:only |all |black |young |strong |great )?(?:women|female|ladies)\b|\bby (?:the )?girls\b|\bfemale (?:singers?|voices?|vocals?|vocalists?|artists?|musicians?|rappers?|composers?|songwriters?|fronted|jazz|country|pop|rock|punk|rap)\b|\bwomen (?:singers?|artists?|musicians?|rappers?|composers?|songwriters?|only|who (?:sing|rock|rap)|in (?:music|jazz|rock|punk|country|hip.?hop|rap|metal|soul|blues|folk|pop))\b|\b(?:only|all|just) women\b/i;
 /* For a request nobody can read: better than an empty page, as long as it is said that they are for anybody. */
 export const ANYBODY = { title: 'For anybody', genres: ['soul', 'soft rock', 'pop', 'folk rock'], energy: [4, 6] };
 const cap = s => (s ? s[0].toUpperCase() + s.slice(1) : s),
-  within = (s, Y) => !Y || !s?.year || (s.year >= Y[0] - 1 && s.year <= Y[1] + 1);
+  within = (s, Y, by = 0) => !Y || !s?.year || (s.year >= Y[0] - by && s.year <= Y[1] + by);
 /* What being well known is worth, by taste. Whoever wants something else is not offered what everybody knows. */
 const KNOWN = {
   known: p => p * 0.75,
@@ -608,7 +644,7 @@ const DULL =
   );
 const TENS = ['twenties', 'thirties', 'forties', 'fifties', 'sixties', 'seventies', 'eighties', 'nineties'],
   SOUNDS =
-    /^(songs?|music|hits?|ballads?|tunes?|classics|records|singers?|artists?|bands?|pop|rock|rap|hip-hop|jazz|folk|disco|soul|oldies|karaoke|party|night|evening|dinner|mix|playlist)$/i,
+    /^(songs?|music|hits?|ballads?|tunes?|classics|records|singers?|artists?|musicians?|bands?|groups?|duets?|women|themes?|winners?|wonders?|one-hit|number|pop|rock|rap|hip-hop|jazz|folk|disco|soul|oldies|karaoke|party|night|evening|dinner|mix|playlist)$/i,
   DECADES = new RegExp(`\\b((?:19|20)\\d0)['’]?s\\b|(?<!\\d)['’]?([2-9]0)['’]?s\\b|\\b(${TENS.join('|')})\\b`, 'gi');
 /* Asked for something other than the songs everybody knows. */
 const FRESH =
@@ -942,7 +978,14 @@ export class Kitchen {
       );
     if (who) b.for = who[1].trim();
     const no = this.dislikes(t, b.born),
-      off = i => no.at.some(q => i >= q[0] && i < q[1]); // inside what they do not want
+      off = i => no.at.some(q => i >= q[0] && i < q[1]), // inside what they do not want
+      /* a mood right after such a word: "nothing sad", "not a party" */
+      denied = m => {
+        const i = t.search(m[0]);
+        return no.at.some(
+          ([a, z]) => i >= a && i < z && !t.slice(a, i).includes(',') && t.slice(a, i).trim().split(/\s+/).length < 4,
+        );
+      };
     const Y = [],
       ry =
         /\b((?:18|19|20)\d\d)(s)?(?:\s*(?:to|until|till|-|–|through)\s*((?:18|19|20)?\d\d|now|today|present)(s)?)?/gi;
@@ -1178,7 +1221,7 @@ export class Kitchen {
         turns = [...f.matchAll(/ (?:then|turns?|into|until|before|after|ends?|finally|later) /g)].map(m => m.index),
         far = (a, z) => Math.abs(a - z) + 1000 * turns.filter(i => i > Math.min(a, z) && i < Math.max(a, z)).length,
         M = MOODS.map(m => [bare.search(m[0]), m])
-          .filter(m => m[0] >= 0)
+          .filter(m => m[0] >= 0 && !denied(m[1]))
           .sort((a, b) => a[0] - b[0])
           .filter(([, m], i, L) => L.length < 2 || !HOUR.has(m[1]))
           .slice(0, 3),
@@ -1212,7 +1255,7 @@ export class Kitchen {
     if (!b.legs.length && (about || !b.only) && !b.born && (about || !b.genres.length) && !b.artists.length) {
       /* the moods it names, in its own order: "dinner that turns into dancing" */
       const M = MOODS.map(m => [t.search(m[0]), m])
-        .filter(m => m[0] >= 0)
+        .filter(m => m[0] >= 0 && !denied(m[1]))
         .sort((a, b) => a[0] - b[0]);
       if (about) {
         b.subject = about[2].toLowerCase();
@@ -1243,6 +1286,27 @@ export class Kitchen {
       b.legs = [];
       delete b.only;
       if (fold(b.for || '') === b.words[0]) delete b.for;
+    }
+    /* "One-hit wonders of the eighties", "Eurovision songs from Sweden", "duets for a dinner"; and "songs by women", where nothing else is said.
+       "Number ones in Japan in 1985" is a place and a time. */
+    if (HERS.test(t) && !b.genres.length)
+      b.genres = /\brappers?\b/i.test(t) ? ['hip hop'] : /\bcomposers?\b/i.test(t) ? ['classical'] : [];
+    const kind =
+      kindIn(t) ||
+      (HERS.test(t) && !b.sections?.length && !b.legs.length && !b.genres.length && !b.only && !b.artists.length
+        ? 'women'
+        : '');
+    if (kind && !b.born && !b.roots.length && !(kind === 'ones' && b.legs.length)) {
+      if (b.legs.length) {
+        b.only = [...new Set(b.legs.map(l => l.place))];
+        if (b.legs[0].from) b.years = [b.legs[0].from, b.legs[0].to || b.legs[0].from];
+        b.legs = [];
+      }
+      if (kind === 'girls') b.genres = b.genres.filter(g => !/\bgirl\b/.test(g)); // they are a style of 1962, too
+      b.subject = TYPES[kind].toLowerCase();
+      b.words = [];
+      b.type = kind;
+      if (!b.sections?.length) b.sections = [{ title: TYPES[kind], ...(b.genres.length ? { genres: b.genres } : {}) }];
     }
     /* Nothing in it that a rule knows. A list for somebody is another matter, since it takes their years and places. */
     if (
@@ -1524,6 +1588,7 @@ export class Kitchen {
       l.to = Math.max(l.from, Math.min(NOW, l.to));
     });
     if (o.sections.length) L = [];
+    if (HERS.test(o.text)) o.she = true;
     /* music without singing, and so many beats a minute: only when the request says so */
     if (b.plays || WORDLESS.test(o.text)) o.plays = true;
     const beats = BEATS.exec(o.text) || [],
@@ -1633,6 +1698,7 @@ export class Kitchen {
   /* What every candidate's worth is adjusted by: the genres asked for, the listener's age that year, how familiar it may be, their taste. */
   suit(v, s, y, o) {
     const T = this.tasteOf(o);
+    if (o.she && !s.she) return -999;
     if (s.tags.some(x => T.no.has(x)) || (!o.xmas && (XMAS.test(s.title) || s.tags.includes('~holiday')))) return -999;
     if (T.shut(s.year || y)) return -999;
     const own = s.tags.some(x => T.yes.has(x));
@@ -1909,15 +1975,17 @@ export class Kitchen {
       av = o.avoid.map(fold),
       T = this.tasteOf(o);
     /* how much the people who love the genre agree on a song counts as much as how often it is played */
-    const fit = Object.fromEntries((g.fit || []).map((f, i) => [g.s[i][0], f]));
-    return [...(g.s || []), ...(more?.s || [])]
-      .map(song)
+    const fit = Object.fromEntries((g.fit || []).map((f, i) => [g.s[i][0], f])),
+      all = [...(g.s || []), ...(more?.s || [])].map(song),
+      slack = Y && all.filter(s => s.year && within(s, Y)).length < 12 ? 2 : 0; // the years asked for, and those around them where there are few
+    return all
       .filter(
         s =>
           !s.tags.some(x => T.no.has(x)) &&
           !T.shut(s.year) &&
+          (!o.she || s.she) &&
           (o.xmas || !XMAS.test(s.title)) &&
-          (!Y || !s.year || (s.year >= Y[0] - 2 && s.year <= Y[1] + 2)) &&
+          within(s, Y, slack) &&
           !av.some(a => a && fold(s.title + ' ' + s.artist).includes(a)),
       )
       .map(s => ({
@@ -2086,6 +2154,9 @@ export class Kitchen {
   /* The songs that Wikipedia files under a subject: `sure` those about it by name ("trains", "New York City"), `near` those of the theme it
      belongs to. */
   async filed(subject) {
+    const kind =
+      Object.keys(TYPES).find(k => TYPES[k].toLowerCase() === String(subject || '').toLowerCase()) || kindIn(subject);
+    if (kind) return { kind, sure: ((await this.file(`t/${kind}.json`))?.s || []).map(song), abroad: [], near: [] };
     const T = (this.AB ||= (await this.file('t/index.json')) || {}),
       f = fold(subject || ''),
       one = w => T[w] || T[w + 's'] || T[w.replace(/s$/, '')] || T['the ' + w],
@@ -2114,10 +2185,10 @@ export class Kitchen {
       xmas = o.xmas ? ((await this.file('w/holiday.json'))?.s || []).map(song) : [],
       A = [...xmas, ...filed.sure, ...filed.abroad, ...lines, ...wide],
       Y = o.years,
-      need = o.length * 2.4;
+      need = o.length * (filed.kind ? 1.1 : 2.4); // few songs are the only hit of somebody
     let from = Y?.[0] || 0;
     if (Y) {
-      const n = f => A.filter(s => s.year >= f && s.year <= Y[1] + 1).length;
+      const n = f => A.filter(s => s.year >= f && s.year <= Y[1]).length;
       while (from > 1900 && n(from) < need) from -= 3;
     }
     /* A song thought of by name may only seem to be about it: when the title does not say so, whoever chooses is told. */
@@ -2127,7 +2198,7 @@ export class Kitchen {
       near = new Set(filed.near.map(s => s.id)),
       /* the styles that were asked for beside it */
       own = new Set(o.sections.flatMap(s => Object.values(s.styles || {}).flat())),
-      styled = s => (!own.size || !s.tags ? 0 : s.tags.some(t => own.has(t)) ? 14 : -10),
+      styled = s => (!own.size || !s.tags ? 0 : s.tags.some(t => own.has(t)) ? (filed.kind ? 40 : 14) : -10),
       /* and the countries they should come from: the others only where there are too few */
       away = s => (o.only?.length && !o.only.includes(s.cc) ? 60 : 0);
     found.forEach(
@@ -2136,7 +2207,7 @@ export class Kitchen {
         out.put(s, 74 - i * 0.4 - (within(s, Y) ? 0 : 40) - (says(s) ? 0 : 25) - away(s), says(s) ? 'named' : 'maybe'),
     );
     for (const s of A)
-      if (!Y || (s.year >= from && s.year <= Y[1] + 1))
+      if (!Y || (s.year >= from && s.year <= Y[1]))
         out.put(
           s,
           (sure.has(s.id) ? 32 : near.has(s.id) ? 16 : 24) +
@@ -2150,7 +2221,10 @@ export class Kitchen {
     if (said && A.filter(s => said.quota.is(s)).length < 2 * o.length * o.partly.part)
       for (const s of said.best) if (within(s, Y)) out.put(s, 2 + known(s.pop) + styled(s), 'maybe');
     /* "from Brazil" is kept to: sooner a shorter list than one with others in it */
-    const L = out.list(),
+    const all = out.list(),
+      /* and a style that was named, where there are enough of it: "duets from Bollywood" */
+      mine = own.size ? all.filter(x => styled(x.s) > 0) : [],
+      L = mine.length >= (filed.kind ? 1 : 2.5) * o.length ? mine : all,
       home = o.only?.length && !o.partly ? L.filter(x => o.only.includes(x.s.cc)) : [],
       n = new Set(home.map(x => called(x.s))).size,
       kept = n >= Math.max(8, 0.4 * o.length);
@@ -2170,6 +2244,7 @@ export class Kitchen {
         if (
           !s ||
           out.has(s.id) ||
+          (o.she && !s.she && !how) || // of a name the model came up with it may know better than we
           s.tags?.some(x => T.no.has(x) && !(o.xmas && x === '~holiday')) ||
           T.shut(s.year) ||
           av.some(a => fold(s.title + ' ' + s.artist).includes(a)) ||

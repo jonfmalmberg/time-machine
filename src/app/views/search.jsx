@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Missing } from './playlists.jsx';
 import { core, country, genre, library, lib, size, tick, searchLib, dig, heat, moods, sounds } from '../core/data.js';
-import { fold, flag, INSTRUMENTS, NOW, THEMES, WORDS, OLD, spanName, spanOf } from '../../shared/model.js';
+import { fold, flag, INSTRUMENTS, NOW, THEMES, TYPES, WORDS, OLD, spanName, spanOf } from '../../shared/model.js';
 import {
   Top,
   SongRow,
@@ -430,6 +430,17 @@ function Browse({ c }) {
           )}
         </Sec>
       )}
+      {c.kinds?.length > 0 && (
+        <Sec title="Kinds of songs">
+          <div class="chips">
+            {c.kinds.map(([k]) => (
+              <a key={k} class="chip" href={`/library/songs?w=${k}`}>
+                {TYPES[k]}
+              </a>
+            ))}
+          </div>
+        </Sec>
+      )}
       {c.insts?.length > 0 && (
         <Sec title="Played on">
           <div class="chips">
@@ -762,6 +773,12 @@ const pickTheme = on =>
     core.value.themes.map(([id, n]) => ({ id, name: THEMES[id], n })),
     on,
   );
+const pickKind = on =>
+  pickFrom(
+    'Kind',
+    core.value.kinds.map(([id, n]) => ({ id, name: TYPES[id], n })),
+    on,
+  );
 /* The name of a language, as this device says it in English. */
 const said = new Intl.DisplayNames(['en'], { type: 'language' }),
   tongue = l => said.of(l) || l,
@@ -797,7 +814,7 @@ function Songs({ L, q, set, t, wide }) {
             : (a, b) => (L.hayT[a] < L.hayT[b] ? -1 : 1),
     );
     return out;
-  }, [L, size.value, moods.value, t, sort, q.c, q.d, q.g, q.s, q.e, q.b, q.v, q.k, q.kn, q.t, q.l, q.i]);
+  }, [L, size.value, moods.value, t, sort, q.c, q.d, q.g, q.s, q.e, q.b, q.v, q.k, q.kn, q.t, q.w, q.l, q.i]);
   const list = useMemo(() => ix.slice(0, 400).map(L.row), [ix]),
     ctx = { kind: 'library', title: 'Library' };
   return (
@@ -825,6 +842,15 @@ function Songs({ L, q, set, t, wide }) {
               value={THEMES[q.t]}
               onClear={() => set({ t: '' })}
               onClick={() => pickTheme(t => set({ t }))}
+            />
+          ),
+          w: core.value.kinds && (
+            <Pick
+              key="w"
+              label="Kind"
+              value={TYPES[q.w]}
+              onClear={() => set({ w: '' })}
+              onClick={() => pickKind(w => set({ w }))}
             />
           ),
           l: (

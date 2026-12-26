@@ -93,7 +93,7 @@ function lands(s, C, chance) {
   const cc = s[11],
     English = LIKE[0].includes(cc) || cc === 'IE' || cc === 'NZ',
     near = new Set(LIKE.filter(g => g.includes(cc)).flat());
-  if (s[14] === 2) for (const c of ['GB', 'US', 'NL', 'SE']) near.add(c); // sung in English: it could be from anywhere
+  if ((s[14] & 3) === 2) for (const c of ['GB', 'US', 'NL', 'SE']) near.add(c); // sung in English: it could be from anywhere
   near.delete(cc);
   const far = LIKE.flat().filter(c => c !== cc && !near.has(c) && C.cty[c]?.n > 40),
     A = shuffled(
@@ -115,7 +115,7 @@ function others(s, pool, say, chance) {
       Math.abs((o[4] || 0) - s[4]) +
         (o[11] === s[11] ? 0 : 7) +
         (o[5]?.[0] === s[5]?.[0] ? 0 : 5) +
-        ((o[14] || 0) === (s[14] || 0) ? 0 : 6) +
+        ((o[14] & 3) === (s[14] & 3) ? 0 : 6) +
         chance() * 5,
       say(o),
     ]);

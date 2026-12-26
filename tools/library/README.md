@@ -46,7 +46,7 @@ The scripts are numbered in the order they were written. They are run in this or
 | | `45_videos.py`, then `write` | YouTube, through the job `.github/workflows/videos.yml` | which videos still play and where, which are the wrong song, and videos for songs that have none, from artists' and record companies' own channels; the key is kept on GitHub and only the job can use it |
 | 30 | `46_words.py fetch`, then `write` | MusicBrainz, AcousticBrainz | in which language a song is sung, and whether anybody sings at all |
 | 31 | `47_key.py`, then `write` | AcousticBrainz | the key a machine heard, for the order of lists only |
-| 32 | `48_wikipedia.py read 0` and `read 1` side by side, then `write` | Wikipedia | who wrote and produced a song, its key and tempo, what it is about: `data/wiki/`. Reads 27 GB as they arrive, in two hours; what is done is kept. `themes.txt` says which of Wikipedia's categories make which theme |
+| 32 | `48_wikipedia.py read 0` and `read 1` side by side, then `write` | Wikipedia | who wrote and produced a song, its key and tempo, what it is about and what kind of song it is: `data/wiki/`. Reads 27 GB as they arrive, in two hours; what is done is kept. `themes.txt` says which of Wikipedia's categories make which theme |
 | | `48_wikipedia.py missing LIST`, then `add_songs.py LIST --sure --write` | Wikipedia, Deezer | songs with an article of their own that were not here |
 | 33 | `49_tempo.py`, then `write` | the two above | tempos that the machine counted double |
 | | `50_lists.py ask`, `codes`, `who`, `add --write` | Deezer, MusicBrainz | the songs that people put into lists of their own country's music, "svenska klassiker" or "música chilena", and that were not here; `lists_by_name.txt` holds the names of such lists |
@@ -66,7 +66,7 @@ The scripts are numbered in the order they were written. They are run in this or
 | 36 | `52_artist_facts.py write` | MusicBrainz dump | days and towns of birth and death, who was in a band and when, and who of our artists is whose child, wife or pupil, `data/people/` |
 | | `54_artist_stories.py ask`, then without a word | Wikipedia | the articles that the stories of the best known artists rest on, `data/artist_stories.json`, and what in a story its article does not have. The stories are written by hand |
 | 37 | `53_beside.py write` | the lists of 33 and 34 | whom people put into the same lists as an artist, `data/beside.json` |
-| 38 | `66_players.py ask`, then `--write` | Wikidata, MusicBrainz | what an artist is known for playing, `plays` in `data/artists/`: the filter "Played on" |
+| 38 | `66_players.py ask`, then `--write` | Wikidata, MusicBrainz | what an artist is known for playing, `plays` in `data/artists/`: the filter "Played on"; and who is a woman, `woman` |
 
 `styles.py` says which genre of our tree a tag, a label or a country means, and which of twenty plain words a song is filed under when no genre fits. `roman.py` reads a title in Latin letters back into its own script, and `han.py` makes the table that lets Chinese characters old and new be compared. `add_songs.py` adds songs by name, such as the ones accepted in Admin. With `--sure` it takes one Deezer finds under that very name and title even where no other catalogue confirms it. `video_titles.py` tells from a video's title which song it is and whether it is another take. `common.py` holds what they share.
 

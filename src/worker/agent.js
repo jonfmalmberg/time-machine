@@ -108,7 +108,11 @@ export async function plan(env, K, text, given = {}, whom = {}) {
   if (like) {
     rule.artists = rule.artists.filter(a => !fold(whoIn(text).like).includes(fold(a)));
     /* a rainy day says how lively it is, and the artist what it sounds like */
-    const S = rule.lost || !rule.sections?.length ? [{ title: `Like ${like.join(' and ')}` }] : rule.sections;
+    const e = whom.song && feel(whom.song.feel)?.e,
+      S =
+        rule.lost || !rule.sections?.length
+          ? [{ title: `Like ${whom.song?.title || like.join(' and ')}`, ...(e ? { energy: [e, e] } : {}) }]
+          : rule.sections;
     rule.sections = S.map(s => ({ ...s, genres: rule.genres.length ? rule.genres : whom.genres }));
     rule.lost = false;
   } else if (!life && whom.by?.length) {
@@ -123,7 +127,7 @@ export async function plan(env, K, text, given = {}, whom = {}) {
     ? {
         ...rule,
         ...clean(j),
-        subject: j.subject || '',
+        subject: j.subject || (rule.type && rule.type !== 'women' ? rule.subject : ''),
         words: j.words || [],
         genres: j.genres?.length ? j.genres : rule.genres,
         artists: j.artists?.length ? j.artists : rule.artists,
@@ -151,7 +155,7 @@ export async function plan(env, K, text, given = {}, whom = {}) {
   const o = K.plan({ ...b, ...given, text });
   o.say = String(j?.say || '').slice(0, 320);
   o.model = !!j;
-  if (like) o.like = like;
+  if (like) Object.assign(o, { like, ...(whom.song ? { song: whom.song.title } : {}) });
   else if (!j && whom.by?.length && o.artists.length && !o.legs.length) o.by = whom.by;
   if (!j && rule.lost) o.lost = loved.length ? 'loved' : 'all';
   if (o.legs.length || !o.title || o.title.length > 48)
@@ -202,9 +206,13 @@ export const short = text => {
   return t.length > 2 ? t[0].toUpperCase() + t.slice(1) : '';
 };
 export const title = (o, K) =>
-  o.like?.length && !o.legs.length
-    ? `Music like ${o.like.join(' and ').length < 38 ? o.like.join(' and ') : o.like[0]}`
-    : titled(o, K);
+  o.she && !o.born && !o.for && short(o.text)
+    ? short(o.text)
+    : o.song && !o.legs.length && o.song.length < 38
+      ? `Songs like ${o.song}`
+      : o.like?.length && !o.legs.length
+        ? `Music like ${o.like.join(' and ').length < 38 ? o.like.join(' and ') : o.like[0]}`
+        : titled(o, K);
 const titled = (o, K) =>
   o.genres.length && !o.legs.length && !o.sections?.length
     ? o.genres

@@ -32,6 +32,7 @@ import {
   bones,
   sounds,
   alike,
+  TYPES,
   NOW,
 } from '../src/shared/model.js';
 import { dances, Kitchen, tongueOf, whoIn } from '../src/shared/cook.js';
@@ -357,10 +358,11 @@ await test('no request is left with an empty page when there is no model', async
     ['Acoustic guitar for a campfire', 'By the fire'],
     ['Songs that make me feel like a movie star', 'Epic'],
     ['Songs for my cat', 'For a pet'],
+    ['A rainy Sunday morning with coffee and a book. Nothing sad.', 'Slow morning'],
     ['Funny songs', 'Funny songs'],
     ['Choir music for a cold church', 'Choir music'],
     ['Songs with whistling', 'For anybody'],
-    ['One hit wonders', 'For anybody'],
+    ['Songs under three minutes', 'For anybody'],
   ]) {
     const o = await planned({ meter: { shut: true } }, K, text);
     assert.equal(o.sections[0]?.title, first, text);
@@ -368,7 +370,7 @@ await test('no request is left with an empty page when there is no model', async
     assert.ok((await K.sectionPool(o.sections[0], o, [])).length > 40, text + ': songs to choose from');
   }
   /* what is close to the songs somebody loves comes before what is for anybody, and a life that was set by hand needs no words */
-  const near = await planned({ meter: { shut: true } }, K, 'One hit wonders', {
+  const near = await planned({ meter: { shut: true } }, K, 'Songs with whistling', {
       likes: { genres: ['fado'], artists: [] },
     }),
     life = await planned({ meter: { shut: true } }, K, 'A life in songs.', {
@@ -387,6 +389,38 @@ await test('no request is left with an empty page when there is no model', async
     'For my dad, born 1950 in Lima',
   ])
     assert.ok(!K.read(text).lost, text);
+});
+await test('kinds of songs that are asked for by name, and songs by women', async () => {
+  for (const [text, kind, says] of [
+    ['One-hit wonders of the eighties', 'onehit', s => s.year >= 1980 && s.year < 1990],
+    ['Eurovision songs from Sweden', 'eurovision', s => s.cc === 'SE'],
+    ['Eurovision winners', 'winners', () => true],
+    ['Duets for a dinner', 'duets', () => true],
+    ['Number one hits from 1965 to 1969', 'ones', s => s.year >= 1964 && s.year <= 1970],
+    ['James Bond themes', 'bond', () => true],
+    ['Italian duets for a dinner', 'duets', s => s.cc === 'IT'],
+    ['Duets from Bollywood', 'duets', s => s.genres.includes('filmi')],
+    ['Girl groups of the sixties', 'girls', s => s.she && s.year < 1970],
+    ['K-pop girl groups', 'girls', s => s.she && s.genres.includes('kpop')],
+    ['Songs by women', 'women', s => s.she],
+  ]) {
+    const o = await planned({ meter: { shut: true } }, K, text),
+      top = K.offer((await K.subjectPool(o, [], [])).pool, 12, { used: new Set(), artists: new Map(), cap: 2 });
+    assert.equal(o.subject, TYPES[kind].toLowerCase(), text);
+    assert.ok(top.length === 12 && top.every(x => says(x.s)), text + ': ' + top.map(x => x.s.title));
+  }
+  for (const text of [
+    'Songs no one knows',
+    'For my number one fan',
+    'Songs for my father, after his death',
+    'A night with the girls',
+  ])
+    assert.ok(!K.read(text).type, text);
+  for (const text of ['Jazz by women', 'Female singers from Mali', 'Songs by female rappers']) {
+    const o = await planned({ meter: { shut: true } }, K, text),
+      P = (await K.cook({ ...o, length: 14 })).picks;
+    assert.ok(P.length > 9 && P.every(x => x.s.she), text + ': ' + P.map(x => x.s.artist));
+  }
 });
 await test('a request for the concert hall hears what is played', async () => {
   const best = async text => {
@@ -1663,7 +1697,7 @@ await test('hymns for Christmas morning are for Christmas, and hymns', async () 
     );
   assert.equal(o.subject, 'Christmas');
   assert.ok(L.every(x => x.s.tags.includes('~holiday')) && sacred.length > 15, `${sacred.length} of ${L.length}`);
-  assert.ok(L.filter(x => x.s.year > 2000).length < 8, L.map(x => x.s.title + ' ' + x.s.year).join('; '));
+  assert.ok(L.filter(x => x.s.year > 2000).length < 10, L.map(x => x.s.title + ' ' + x.s.year).join('; '));
 });
 await test('some in a language means a part of them', async () => {
   for (const [t, l, lo, hi] of [

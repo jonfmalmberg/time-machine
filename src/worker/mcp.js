@@ -95,9 +95,15 @@ export const TOOLS = [
         list: str('Which songs of the place', { enum: ['both', 'charts', 'made_there'] }),
         genre: str('Only this genre, by name'),
         language: str('Only songs known to be sung in this language, in English: "Swedish"'),
-        about: str('Only songs about this, as Wikipedia files them: "trains", "loneliness", "New York"'),
+        about: str(
+          'Only songs about this, as Wikipedia files them: "trains", "loneliness", "New York"; or of this kind: "duets", "one-hit wonders", "number ones", "Eurovision", "James Bond", "won an Oscar", "television themes", "banned songs"',
+        ),
         made_by: str('Only songs this person wrote or produced, whoever sings them: "Carole King"'),
         played_on: str('Only songs played on this, by somebody known for it', { enum: Object.keys(INSTRUMENTS) }),
+        by_women: {
+          type: 'boolean',
+          description: 'Only songs by a woman, as far as a catalogue says so of whoever sings',
+        },
         energy_from: int('Only songs with at least this energy, 1 (a lullaby) to 9 (full blast)'),
         energy_to: int('Only songs with at most this energy'),
         limit: int('How many, up to 80 (default 40)'),
@@ -476,11 +482,12 @@ const text = (t, extra = {}) => ({ content: [{ type: 'text', text: t }], ...extr
 const heard = n => (n ? ' | ' + said(n) : '');
 const row = (s, note) =>
   `${s.id} | ${s.year || '?'} | ${s.title} – ${s.artist}${s.cc ? ` (${s.cc})` : ''}${heard(s.feel)}${note ? ' | ' + note : ''}`;
-/* Whether a song's energy lies in the span an agent asked for. */
+/* Whether a song's energy lies in the span an agent asked for, and it is by a woman where that was asked. */
 const lively = a => {
   const lo = +a.energy_from || 0,
     hi = +a.energy_to || 0;
   return s => {
+    if (a.by_women && !s.she) return false;
     if (!lo && !hi) return true;
     const e = Math.round(feel(s.feel)?.e || 0);
     return e > 0 && e >= (lo || 1) && e <= (hi || 9);
@@ -655,7 +662,7 @@ export class Tools {
         by = new Map(),
         P = [...L, ...near].filter(s => by.set(s.aids[0], (by.get(s.aids[0]) || 0) + 1).get(s.aids[0]) < 4).slice(0, n);
       return text(
-        `${P.length} songs${tongue ? ` in ${a.language}` : ''}${his ? ` by ${a.made_by}` : ''}${hand ? `, ${INSTRUMENTS[a.played_on].toLowerCase()}` : ''}${about ? ` about ${a.about}${L.length ? '' : ', by the theme it belongs to: check that each is'}` : ''}${p ? `, by artists from ${p.name}` : ''}${g ? ', ' + g.name : ''}. ${L.length + near.length > P.length ? `${L.length + near.length} are available.` : ''}\n\n${P.map(s => row(s, about && L.length && !L.includes(s) ? 'of the same theme' : '')).join('\n')}${P.length < 8 ? '\n\nFew are filed here. Name songs you know, and look titles up with search_library.' : ''}`,
+        `${P.length} songs${tongue ? ` in ${a.language}` : ''}${his ? ` by ${a.made_by}` : ''}${hand ? `, ${INSTRUMENTS[a.played_on].toLowerCase()}` : ''}${about ? ` ${about.kind ? 'of the kind' : 'about'} ${a.about}${L.length ? '' : ', by the theme it belongs to: check that each is'}` : ''}${p ? `, by artists from ${p.name}` : ''}${g ? ', ' + g.name : ''}. ${L.length + near.length > P.length ? `${L.length + near.length} are available.` : ''}\n\n${P.map(s => row(s, about && L.length && !L.includes(s) ? 'of the same theme' : '')).join('\n')}${P.length < 8 ? '\n\nFew are filed here. Name songs you know, and look titles up with search_library.' : ''}`,
       );
     }
     if (!p) {
